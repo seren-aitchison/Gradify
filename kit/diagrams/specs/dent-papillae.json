@@ -1,0 +1,78 @@
+{
+ "id": "dent-papillae",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "The oral mucosa",
+ "title": "Tongue papillae",
+ "caption": "Circumvallate papillae sit in a V in front of the sulcus terminalis.",
+ "alt": "Four rows: filiform, most numerous, keratinised, no taste buds; fungiform, with taste buds; circumvallate, 8–12, taste buds in trenches; foliate, lateral borders posteriorly.",
+ "description": [
+  "Filiform.",
+  "Fungiform.",
+  "Circumvallate.",
+  "Foliate."
+ ],
+ "terms": [
+  "filiform",
+  "fungiform",
+  "circumvallate",
+  "foliate"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Filiform",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Most; no taste buds",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Fungiform",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Taste buds",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Circumvallate",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "8–12 in a V",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Foliate",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Lateral borders",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

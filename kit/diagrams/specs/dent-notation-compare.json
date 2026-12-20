@@ -1,0 +1,64 @@
+{
+ "id": "dent-notation-compare",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Dental notation systems",
+ "title": "One tooth, three systems",
+ "caption": "Say FDI digits separately: 34 is three four.",
+ "alt": "The lower left first premolar written three ways: FDI 34; Palmer, 4 in the lower left angle of the cross (LL4); Universal 21.",
+ "description": [
+  "FDI 34.",
+  "Palmer LL4.",
+  "Universal 21."
+ ],
+ "terms": [
+  "FDI World Dental Federation",
+  "Palmer",
+  "Universal"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "FDI",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "34",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Palmer",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "LL4 (4 in lower-left angle)",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Universal",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "21 (1–32 from upper right 8)",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

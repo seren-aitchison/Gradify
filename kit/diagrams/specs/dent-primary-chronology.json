@@ -1,0 +1,90 @@
+{
+ "id": "dent-primary-chronology",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Eruption and the chronology of the dentition",
+ "title": "Primary eruption (approximate)",
+ "caption": "Ages vary by months: guides, not rules. Complete by about 2½ to 3 years.",
+ "alt": "Five rows: lower central incisors about 6 months; incisors by about 1 year; first molars 12–16 months; canines 16–20 months; second molars 20–30 months.",
+ "description": [
+  "Lower centrals 6 months.",
+  "Incisors 1 year.",
+  "First molars.",
+  "Canines.",
+  "Second molars."
+ ],
+ "terms": [
+  "Primary teeth",
+  "lower central incisors",
+  "about 6 months"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Lower central incisors",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "~6 months",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "All incisors",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "by ~1 year",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "First molars",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "12–16 months",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Canines",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "16–20 months",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Second molars",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "20–30 months",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": "dent-tissue-composition",
+ "renderer": "barchart",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Amelogenesis and enamel structure",
+ "title": "Mineral content of enamel, dentine and cementum",
+ "caption": "By weight. Enamel is hard but brittle; it depends on the more resilient dentine beneath.",
+ "alt": "Bars of mineral content by weight: enamel about 96%, dentine about 70%, cementum about 47% (45–50%).",
+ "description": [
+  "Enamel 96%.",
+  "Dentine 70%.",
+  "Cementum about 47%."
+ ],
+ "terms": [
+  "96% mineral",
+  "hydroxyapatite",
+  "brittleness"
+ ],
+ "categories": [
+  "enamel",
+  "dentine",
+  "cementum"
+ ],
+ "values": [
+  96,
+  70,
+  47
+ ],
+ "range": {
+  "y": [
+   0,
+   100
+  ]
+ },
+ "ticks": [
+  25,
+  50,
+  75,
+  100
+ ],
+ "axisLabels": [
+  "tissue",
+  "% mineral by weight"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "enamel",
+   "name": "enamel is the most mineralised"
+  }
+ ]
+}

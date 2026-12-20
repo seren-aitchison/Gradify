@@ -1,0 +1,39 @@
+{
+ "id": "dent-amelogenesis",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Amelogenesis and enamel structure",
+ "title": "The stages of amelogenesis",
+ "caption": "Proteases MMP-20 and KLK4 break down matrix proteins during maturation.",
+ "alt": "A chain: presecretory, inner enamel epithelium becomes ameloblasts; secretory, amelogenin matrix and Tomes' processes build prisms to full thickness; maturation, calcium and phosphate in, protein and water out; protective, reduced enamel epithelium.",
+ "description": [
+  "Presecretory.",
+  "Secretory.",
+  "Maturation.",
+  "Protective."
+ ],
+ "terms": [
+  "Presecretory stage",
+  "Secretory stage",
+  "Maturation stage",
+  "Protective stage",
+  "Tomes' process"
+ ],
+ "kind": "chain",
+ "end": "Protective: reduced enamel epithelium",
+ "steps": [
+  {
+   "label": "Presecretory",
+   "note": "ameloblasts form"
+  },
+  {
+   "label": "Secretory",
+   "note": "matrix, Tomes' process"
+  },
+  {
+   "label": "Maturation",
+   "note": "mineral in, protein out"
+  }
+ ]
+}

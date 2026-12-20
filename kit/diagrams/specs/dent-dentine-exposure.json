@@ -1,0 +1,45 @@
+{
+ "id": "dent-dentine-exposure",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Dentine sensitivity and the hydrodynamic theory",
+ "title": "How dentine becomes exposed",
+ "caption": "Only dentine with open, patent tubules is sensitive.",
+ "alt": "Three boxes: gingival recession exposing root dentine; enamel loss from erosion, abrasion or attrition; periodontal treatment exposing root surfaces.",
+ "description": [
+  "Recession.",
+  "Enamel loss.",
+  "Periodontal treatment."
+ ],
+ "terms": [
+  "Gingival recession",
+  "Enamel loss",
+  "Periodontal treatment"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Gingival recession",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Enamel loss",
+   "note": "erosion, abrasion",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Periodontal treatment",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

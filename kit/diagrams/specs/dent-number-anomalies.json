@@ -1,0 +1,92 @@
+{
+ "id": "dent-number-anomalies",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Developmental anomalies of the teeth",
+ "title": "Anomalies of number and size",
+ "caption": "Multiple supernumeraries occur in cleidocranial dysplasia.",
+ "alt": "Five rows: hypodontia, one or more missing (lower second premolars, upper laterals); oligodontia, six or more; anodontia, all; supernumerary, often mesiodens; microdontia, often peg-shaped upper laterals.",
+ "description": [
+  "Hypodontia.",
+  "Oligodontia.",
+  "Anodontia.",
+  "Supernumerary.",
+  "Microdontia."
+ ],
+ "terms": [
+  "Hypodontia",
+  "Oligodontia",
+  "Anodontia",
+  "mesiodens",
+  "Microdontia"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Hypodontia",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Lower 5s, upper 2s",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Oligodontia",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Six or more missing",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Anodontia",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "All missing",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Supernumerary",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Mesiodens",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Microdontia",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Peg-shaped laterals",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

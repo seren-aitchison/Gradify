@@ -1,0 +1,52 @@
+{
+ "id": "dent-cementum-types",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Root formation and cementum",
+ "title": "Two kinds of cementum",
+ "caption": "Cementum is avascular and not remodelled like bone.",
+ "alt": "Two rows. Acellular extrinsic fibre cementum: cervical and middle root, slow, dense Sharpey's fibres, main attachment. Cellular intrinsic fibre cementum: apical third and furcations, cementocytes, faster, repairs resorption.",
+ "description": [
+  "Acellular: attachment.",
+  "Cellular: apical, repair."
+ ],
+ "terms": [
+  "Acellular extrinsic fibre cementum",
+  "Cellular intrinsic fibre cementum",
+  "Sharpey's fibres",
+  "cementocytes"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Acellular extrinsic",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cervical, middle; attachment",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cellular intrinsic",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Apical, furcation; repair",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

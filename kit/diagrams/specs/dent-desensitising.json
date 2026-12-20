@@ -1,0 +1,51 @@
+{
+ "id": "dent-desensitising",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Dentine sensitivity and the hydrodynamic theory",
+ "title": "How treatments reduce sensitivity",
+ "caption": "Erosion removes the smear layer and opens tubules, which is why acidic diet aggravates sensitivity.",
+ "alt": "Two rows. Occlude tubules: block fluid movement so the stimulus cannot move fluid. Reduce erosion: protect the smear layer that keeps tubules closed.",
+ "description": [
+  "Occlude tubules.",
+  "Protect smear layer."
+ ],
+ "terms": [
+  "open, patent tubules",
+  "smear layer",
+  "Erosion"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Occlude tubules",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "No fluid flow, no pain",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Limit acid erosion",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Keeps smear layer",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

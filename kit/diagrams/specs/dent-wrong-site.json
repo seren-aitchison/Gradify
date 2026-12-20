@@ -1,0 +1,36 @@
+{
+ "id": "dent-wrong-site",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Dental notation systems",
+ "title": "Preventing wrong-site extraction",
+ "caption": "Use one notation system consistently.",
+ "alt": "A chain: check the tooth against the referral; against the radiograph, watching for mirrored images; against the patient's mouth; confirm with the patient before treatment.",
+ "description": [
+  "Referral.",
+  "Radiograph.",
+  "Mouth.",
+  "Confirm."
+ ],
+ "terms": [
+  "Wrong-site tooth extraction",
+  "referral",
+  "radiograph",
+  "mirrored"
+ ],
+ "kind": "chain",
+ "end": "Confirm, then treat",
+ "steps": [
+  {
+   "label": "Check referral"
+  },
+  {
+   "label": "Check radiograph",
+   "note": "mirrored images?"
+  },
+  {
+   "label": "Check the mouth"
+  }
+ ]
+}

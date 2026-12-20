@@ -1,0 +1,61 @@
+{
+ "id": "dent-primary-differences",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Primary teeth",
+ "title": "How primary teeth differ",
+ "caption": "Caries reaches the pulp quickly in primary teeth.",
+ "alt": "A centre, primary teeth, with six differences: enamel and dentine about half as thick; large pulps and prominent horns; whiter; constricted necks with a cervical bulge; broad flat contacts; long slender, widely splayed roots.",
+ "description": [
+  "Thin tissues.",
+  "Big pulps.",
+  "Whiter.",
+  "Cervical bulge.",
+  "Flat contacts.",
+  "Splayed roots."
+ ],
+ "terms": [
+  "Thinner enamel and dentine",
+  "Large pulps",
+  "cervical bulge",
+  "Broad, flat contact areas",
+  "widely splayed"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Primary teeth"
+ },
+ "arms": [
+  {
+   "label": "Thin enamel, dentine",
+   "note": "about half",
+   "dir": 0
+  },
+  {
+   "label": "Large pulps",
+   "note": "prominent horns",
+   "dir": 60
+  },
+  {
+   "label": "Whiter",
+   "dir": 120
+  },
+  {
+   "label": "Cervical bulge",
+   "note": "constricted neck",
+   "dir": 180
+  },
+  {
+   "label": "Flat contacts",
+   "note": "hidden caries",
+   "dir": 240
+  },
+  {
+   "label": "Splayed roots",
+   "note": "room for premolar",
+   "dir": 300
+  }
+ ]
+}

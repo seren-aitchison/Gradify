@@ -1,0 +1,78 @@
+{
+ "id": "dent-primary-molars",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Primary teeth",
+ "title": "Primary molars and their look-alikes",
+ "caption": "Primate spaces lie mesial to upper and distal to lower primary canines.",
+ "alt": "Four rows: upper primary second molar resembles the upper first permanent molar; lower primary second molar resembles the lower first permanent molar; lower primary first molar is unlike any permanent tooth; upper primary first molar is premolar-like.",
+ "description": [
+  "Upper E ≈ upper 6.",
+  "Lower E ≈ lower 6.",
+  "Lower D unique.",
+  "Upper D premolar-like."
+ ],
+ "terms": [
+  "upper primary second molar",
+  "lower primary second molar",
+  "lower primary first molar",
+  "primate spaces"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Upper primary 2nd molar",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Like upper first permanent molar",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Lower primary 2nd molar",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Like lower first permanent molar",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lower primary 1st molar",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Unique: big mesial bulge",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Upper primary 1st molar",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Premolar-like",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

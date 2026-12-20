@@ -1,0 +1,93 @@
+{
+ "id": "dent-pdl-fibres",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "The periodontal ligament and alveolar bone",
+ "title": "Principal fibre groups of the PDL",
+ "caption": "Transseptal fibres belong to the gingiva and contribute to orthodontic relapse.",
+ "alt": "Five rows: alveolar crest, resists extrusion; horizontal, resists lateral force; oblique, the most numerous, turns biting force into tension on bone; apical; interradicular, in furcations.",
+ "description": [
+  "Alveolar crest.",
+  "Horizontal.",
+  "Oblique.",
+  "Apical.",
+  "Interradicular."
+ ],
+ "terms": [
+  "Alveolar crest",
+  "Horizontal",
+  "Oblique",
+  "Apical",
+  "interradicular",
+  "Sharpey's fibres"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Alveolar crest",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Resists extrusion",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Horizontal",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Resists lateral force",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Oblique (most)",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Bite → tension on bone",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Apical",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Around apex",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Interradicular",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Furcations",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

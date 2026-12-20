@@ -1,0 +1,78 @@
+{
+ "id": "dent-surfaces",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "The primary and permanent dentitions",
+ "title": "Naming tooth surfaces",
+ "caption": "Anatomical crown is enamel-covered; clinical crown is what shows in the mouth.",
+ "alt": "Three pairs: mesial (towards the midline) and distal; buccal or labial (towards cheek or lip) and lingual or palatal; occlusal (posterior) or incisal edge (anterior).",
+ "description": [
+  "Mesial/distal.",
+  "Buccal/lingual.",
+  "Occlusal/incisal."
+ ],
+ "terms": [
+  "mesial",
+  "distal",
+  "buccal",
+  "lingual",
+  "occlusal"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Mesial",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Distal",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Towards midline",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Away from midline",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Buccal / labial",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Lingual / palatal",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Occlusal (back teeth)",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Incisal edge (front)",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

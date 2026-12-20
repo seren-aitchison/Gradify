@@ -1,0 +1,49 @@
+{
+ "id": "dent-pdl-functions",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "The periodontal ligament and alveolar bone",
+ "title": "What the PDL does",
+ "caption": "Mechanoreceptors give fine proprioception of bite force and direction.",
+ "alt": "Centre PDL, about 0.2 mm wide. Arms: support and shock absorption; sensory; nutritive; formative and remodelling.",
+ "description": [
+  "Support.",
+  "Sensory.",
+  "Nutritive.",
+  "Formative."
+ ],
+ "terms": [
+  "support",
+  "sensory",
+  "nutritive",
+  "0.2 mm"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "PDL (~0.2 mm)"
+ },
+ "arms": [
+  {
+   "label": "Support",
+   "note": "shock absorption",
+   "dir": 45
+  },
+  {
+   "label": "Sensory",
+   "note": "proprioception",
+   "dir": 135
+  },
+  {
+   "label": "Nutritive",
+   "note": "vascular",
+   "dir": 225
+  },
+  {
+   "label": "Formative",
+   "note": "remodelling",
+   "dir": 315
+  }
+ ]
+}

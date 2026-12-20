@@ -1,0 +1,35 @@
+{
+ "id": "dent-primary-shedding",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Primary teeth",
+ "title": "How a primary tooth is shed",
+ "caption": "Forceps are applied carefully to avoid damaging the successor.",
+ "alt": "A chain: the permanent successor develops beneath; odontoclasts resorb the primary root; then crown support; the tooth is shed.",
+ "description": [
+  "Successor develops.",
+  "Root resorbs.",
+  "Support lost.",
+  "Shed."
+ ],
+ "terms": [
+  "resorb",
+  "odontoclasts",
+  "successor"
+ ],
+ "kind": "chain",
+ "end": "Primary tooth shed",
+ "steps": [
+  {
+   "label": "Successor develops",
+   "note": "in crypt beneath"
+  },
+  {
+   "label": "Odontoclasts resorb root"
+  },
+  {
+   "label": "Crown support removed"
+  }
+ ]
+}

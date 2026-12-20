@@ -1,0 +1,65 @@
+{
+ "id": "dent-upper-6",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Permanent molars",
+ "title": "The upper first molar",
+ "caption": "The MB2 canal is often missed, a cause of persistent infection after root canal treatment.",
+ "alt": "Three rows. Cusps: mesiobuccal, distobuccal, mesiopalatal (largest), distopalatal, plus Carabelli on the mesiopalatal; oblique ridge joins MP and DB. Roots: mesiobuccal, distobuccal, palatal (longest). Canals: MB root often has MB2.",
+ "description": [
+  "Four cusps + Carabelli.",
+  "Three roots.",
+  "MB2."
+ ],
+ "terms": [
+  "mesiopalatal (the largest)",
+  "oblique ridge",
+  "cusp of Carabelli",
+  "MB2"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cusps",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "MP largest; Carabelli; oblique ridge",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Roots",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "MB, DB, palatal (longest)",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Canals",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "MB2 often in MB root",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

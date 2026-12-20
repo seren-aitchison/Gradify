@@ -1,0 +1,52 @@
+{
+ "id": "dent-eruption-investigate",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Eruption and the chronology of the dentition",
+ "title": "When to investigate delayed eruption",
+ "caption": "Supernumerary teeth are a common cause of an unerupted upper central incisor.",
+ "alt": "Four boxes: not erupted 6 months after the contralateral tooth; disrupted sequence; retained primary tooth with no successor erupting; unilateral delay.",
+ "description": [
+  "6 months after partner.",
+  "Sequence.",
+  "Retained primary.",
+  "Unilateral."
+ ],
+ "terms": [
+  "6 months after its contralateral partner",
+  "supernumerary teeth",
+  "unilateral delay"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "6 months behind partner",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sequence disrupted",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Retained primary",
+   "note": "no successor",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Unilateral delay",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

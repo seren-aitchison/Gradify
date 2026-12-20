@@ -1,0 +1,64 @@
+{
+ "id": "dent-cap-parts",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Odontogenesis: from bud to bell",
+ "title": "What each part of the tooth germ becomes",
+ "caption": "Reciprocal epithelial–mesenchymal signalling drives development.",
+ "alt": "Three rows: enamel organ (epithelium), forms enamel via ameloblasts; dental papilla (mesenchyme inside the cap), forms dentine and pulp; dental follicle (surrounding mesenchyme), forms cementum, periodontal ligament and alveolar bone.",
+ "description": [
+  "Enamel organ: enamel.",
+  "Papilla: dentine, pulp.",
+  "Follicle: cementum, PDL, bone."
+ ],
+ "terms": [
+  "enamel organ",
+  "dental papilla",
+  "dental follicle"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Enamel organ",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Enamel",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Dental papilla",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Dentine and pulp",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Dental follicle",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cementum, PDL, bone",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

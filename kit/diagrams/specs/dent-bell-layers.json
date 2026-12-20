@@ -1,0 +1,53 @@
+{
+ "id": "dent-bell-layers",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Odontogenesis: from bud to bell",
+ "title": "The enamel organ at the bell stage",
+ "caption": "Folding of the inner enamel epithelium sets the crown's shape.",
+ "alt": "From outside in: outer enamel epithelium; stellate reticulum; stratum intermedium; inner enamel epithelium, which becomes the ameloblasts.",
+ "description": [
+  "Outer enamel epithelium.",
+  "Stellate reticulum.",
+  "Stratum intermedium.",
+  "Inner enamel epithelium."
+ ],
+ "terms": [
+  "outer enamel epithelium",
+  "stellate reticulum",
+  "stratum intermedium",
+  "inner enamel epithelium"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "",
+ "expect": [
+  "Outer enamel epithelium",
+  "Stellate reticulum",
+  "Stratum intermedium",
+  "Inner enamel epithelium"
+ ],
+ "items": [
+  {
+   "label": "Outer enamel epithelium",
+   "detail": null,
+   "colour": "a1"
+  },
+  {
+   "label": "Stellate reticulum",
+   "detail": null,
+   "colour": "a3"
+  },
+  {
+   "label": "Stratum intermedium",
+   "detail": null,
+   "colour": "a4"
+  },
+  {
+   "label": "Inner enamel epithelium",
+   "detail": "→ ameloblasts",
+   "colour": "a5"
+  }
+ ]
+}

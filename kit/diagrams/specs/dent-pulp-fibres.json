@@ -1,0 +1,52 @@
+{
+ "id": "dent-pulp-fibres",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "The dental pulp",
+ "title": "Two kinds of pulp nerve fibre",
+ "caption": "Nerves form the subodontoblastic plexus of Raschkow.",
+ "alt": "Two rows. A-delta: myelinated, fast, near the pulp–dentine border, sharp well-localised pain from dentine stimulation. C fibres: unmyelinated, slow, deeper, dull aching poorly localised pain typical of inflammation.",
+ "description": [
+  "A-delta: sharp.",
+  "C: dull ache."
+ ],
+ "terms": [
+  "A-delta fibres",
+  "C fibres",
+  "sharp, well-localised pain",
+  "poorly localised"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "A-delta",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Fast; sharp, localised",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "C fibre",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Slow; dull, poorly localised",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "dent-sclerosis",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Dentinogenesis and dentine",
+ "title": "Why a slow lesion has a hard base",
+ "caption": "Sclerotic dentine also forms with age and in exposed roots.",
+ "alt": "A chain: slow caries; mineral occludes the tubules (sclerotic dentine); permeability falls; a hard, often dark base under the lesion.",
+ "description": [
+  "Slow caries.",
+  "Tubules occluded.",
+  "Less permeable.",
+  "Hard base."
+ ],
+ "terms": [
+  "Sclerotic dentine",
+  "occluded",
+  "permeability"
+ ],
+ "kind": "chain",
+ "end": "Hard, dark base",
+ "steps": [
+  {
+   "label": "Slow caries"
+  },
+  {
+   "label": "Tubules occluded by mineral"
+  },
+  {
+   "label": "Permeability falls"
+  }
+ ]
+}

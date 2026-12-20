@@ -1,0 +1,57 @@
+{
+ "id": "dent-fdi-quadrants",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Dental notation systems",
+ "title": "FDI quadrants",
+ "caption": "As the dentist faces the patient: the patient's right is on your left. Primary teeth use 5 to 8.",
+ "alt": "Four quadrants as the dentist faces the patient: 1 upper right and 2 upper left on top; 4 lower right and 3 lower left below. Primary: 5, 6, 8 and 7 in the same positions.",
+ "description": [
+  "1 upper right.",
+  "2 upper left.",
+  "3 lower left.",
+  "4 lower right."
+ ],
+ "terms": [
+  "quadrant",
+  "1 upper right",
+  "3 lower left",
+  "ISO 3950"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "narrowGrid": true,
+ "blocks": [
+  {
+   "label": "1: upper right",
+   "note": "primary 5",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "2: upper left",
+   "note": "primary 6",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "4: lower right",
+   "note": "primary 8",
+   "col": 0,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "3: lower left",
+   "note": "primary 7",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

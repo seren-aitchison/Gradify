@@ -1,0 +1,53 @@
+{
+ "id": "dent-keratinised-layers",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "The oral mucosa",
+ "title": "Layers of keratinised oral epithelium",
+ "caption": "In parakeratinised epithelium, common in gingiva, surface cells keep shrunken nuclei.",
+ "alt": "From surface to base: keratinised layer; granular layer; prickle cell layer joined by desmosomes; basal layer of dividing cells.",
+ "description": [
+  "Keratinised.",
+  "Granular.",
+  "Prickle.",
+  "Basal."
+ ],
+ "terms": [
+  "keratinised layer",
+  "granular layer",
+  "prickle cell layer",
+  "basal layer"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "",
+ "expect": [
+  "Keratinised layer",
+  "Granular layer",
+  "Prickle cell layer",
+  "Basal layer"
+ ],
+ "items": [
+  {
+   "label": "Keratinised layer",
+   "detail": "surface",
+   "colour": "a1"
+  },
+  {
+   "label": "Granular layer",
+   "detail": "keratohyalin",
+   "colour": "a3"
+  },
+  {
+   "label": "Prickle cell layer",
+   "detail": "desmosomes",
+   "colour": "a4"
+  },
+  {
+   "label": "Basal layer",
+   "detail": "dividing cells",
+   "colour": "a5"
+  }
+ ]
+}

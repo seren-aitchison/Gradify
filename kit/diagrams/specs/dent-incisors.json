@@ -1,0 +1,79 @@
+{
+ "id": "dent-incisors",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Permanent incisors and canines",
+ "title": "Telling the incisors apart",
+ "caption": "The upper lateral is one of the most commonly missing teeth.",
+ "alt": "Four rows: upper central, widest, sharp mesio-incisal angle, mamelons when new; upper lateral, smaller, rounded angles, deep palatal pit, may be peg-shaped; lower central, smallest, symmetrical, often two canals; lower lateral, slightly larger, crown twisted distally.",
+ "description": [
+  "Upper central.",
+  "Upper lateral.",
+  "Lower central.",
+  "Lower lateral."
+ ],
+ "terms": [
+  "Upper central incisor",
+  "Upper lateral incisor",
+  "Lower central incisor",
+  "mamelons",
+  "dens invaginatus"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Upper central",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Widest; sharp mesio-incisal angle",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Upper lateral",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Palatal pit; may be peg",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lower central",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Smallest, symmetrical; 2 canals",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Lower lateral",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Crown twisted distally",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

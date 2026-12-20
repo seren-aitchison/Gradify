@@ -1,0 +1,52 @@
+{
+ "id": "dent-lower-5-forms",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Permanent premolars",
+ "title": "Two forms of the lower second premolar",
+ "caption": "The three-cusp form has a Y-shaped fissure pattern.",
+ "alt": "Two forms side by side. Two-cusp form: one buccal and one lingual cusp. Three-cusp form: one buccal and two lingual cusps with a Y-shaped fissure.",
+ "description": [
+  "Two-cusp.",
+  "Three-cusp, Y fissure."
+ ],
+ "terms": [
+  "two-cusp form",
+  "three-cusp form",
+  "Y-shaped"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 70,
+ "narrowGrid": true,
+ "blocks": [
+  {
+   "label": "Two-cusp",
+   "note": "1 buccal + 1 lingual",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Three-cusp",
+   "note": "1 buccal + 2 lingual",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Straight fissure",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Y-shaped fissure",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

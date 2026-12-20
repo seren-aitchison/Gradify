@@ -1,0 +1,51 @@
+{
+ "id": "dent-imperfecta",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Developmental anomalies of the teeth",
+ "title": "Inherited defects of structure",
+ "caption": "Both affect all teeth of both dentitions.",
+ "alt": "Two rows. Amelogenesis imperfecta: enamel, hypoplastic, hypomaturation or hypocalcified. Dentinogenesis imperfecta: dentine, amber-grey, bulbous crowns, obliterated pulps, enamel chips away.",
+ "description": [
+  "Amelogenesis imperfecta.",
+  "Dentinogenesis imperfecta."
+ ],
+ "terms": [
+  "Amelogenesis imperfecta",
+  "Dentinogenesis imperfecta",
+  "obliterated pulps"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Amelogenesis imperfecta",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Enamel: thin or soft",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Dentinogenesis imperfecta",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Amber-grey, obliterated pulps",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

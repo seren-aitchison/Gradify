@@ -1,0 +1,42 @@
+{
+ "id": "dent-odontogenesis",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Odontogenesis: from bud to bell",
+ "title": "From band to bell",
+ "caption": "Ectomesenchyme derives from the neural crest.",
+ "alt": "A chain: primary epithelial band at about 6 weeks; dental lamina; bud stage; cap stage (enamel organ, dental papilla, dental follicle, enamel knot); bell stage (crown shape set; ameloblasts and odontoblasts differentiate).",
+ "description": [
+  "Band.",
+  "Lamina.",
+  "Bud.",
+  "Cap.",
+  "Bell."
+ ],
+ "terms": [
+  "primary epithelial band",
+  "dental lamina",
+  "Bud stage",
+  "Cap stage",
+  "Bell stage"
+ ],
+ "kind": "chain",
+ "end": "Bell: crown shape, hard tissues",
+ "steps": [
+  {
+   "label": "Primary epithelial band",
+   "note": "about 6 weeks"
+  },
+  {
+   "label": "Dental lamina"
+  },
+  {
+   "label": "Bud"
+  },
+  {
+   "label": "Cap",
+   "note": "enamel knot"
+  }
+ ]
+}

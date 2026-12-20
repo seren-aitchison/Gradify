@@ -1,0 +1,35 @@
+{
+ "id": "dent-root-trunk",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Permanent molars",
+ "title": "Why the root trunk matters",
+ "caption": "First molars erupt at about 6 years; their fissures are prime targets for sealants.",
+ "alt": "A chain: the root trunk is the distance from the cervical line to the furcation; a short trunk means bone loss reaches the furcation sooner; furcation involvement makes periodontal treatment harder.",
+ "description": [
+  "Root trunk length.",
+  "Bone loss.",
+  "Furcation reached."
+ ],
+ "terms": [
+  "root trunk",
+  "furcation",
+  "periodontal bone loss"
+ ],
+ "kind": "chain",
+ "end": "Furcation involved sooner",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Root trunk",
+   "note": "cervical line to furcation"
+  },
+  {
+   "label": "Trunk is short"
+  },
+  {
+   "label": "Periodontal bone loss"
+  }
+ ]
+}

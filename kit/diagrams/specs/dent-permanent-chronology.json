@@ -1,0 +1,104 @@
+{
+ "id": "dent-permanent-chronology",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Eruption and the chronology of the dentition",
+ "title": "Permanent eruption (approximate)",
+ "caption": "Lower teeth usually erupt before upper; girls slightly earlier than boys.",
+ "alt": "Six rows: first molars and lower centrals 6–7 years; upper centrals and lower laterals 7–8; upper laterals 8–9; lower canines 9–10; first premolars 10–11; second premolars and upper canines 11–12; second molars 12–13.",
+ "description": [
+  "6–7.",
+  "7–8.",
+  "8–9.",
+  "9–10.",
+  "10–11.",
+  "11–13."
+ ],
+ "terms": [
+  "Permanent teeth",
+  "first molars",
+  "lower canines",
+  "second molars"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "6–7 yr",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "First molars, lower centrals",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "7–8 yr",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Upper centrals, lower laterals",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "8–9 yr",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Upper laterals",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "9–10 yr",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Lower canines",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "10–12 yr",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Premolars, upper canines",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "12–13 yr",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Second molars",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

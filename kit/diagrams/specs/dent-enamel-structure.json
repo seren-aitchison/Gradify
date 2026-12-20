@@ -1,0 +1,92 @@
+{
+ "id": "dent-enamel-structure",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Amelogenesis and enamel structure",
+ "title": "Reading enamel structure",
+ "caption": "Prisms run in a wavy course from the EDJ, which resists cracks.",
+ "alt": "Five rows: prisms (rods) 4–5 µm, wavy, Hunter–Schreger bands, gnarled under cusps; prismless outer layer; striae of Retzius, reaching the surface as perikymata; neonatal line marking birth; tufts, lamellae and spindles near the EDJ.",
+ "description": [
+  "Prisms.",
+  "Prismless layer.",
+  "Retzius, perikymata.",
+  "Neonatal line.",
+  "Tufts, lamellae, spindles."
+ ],
+ "terms": [
+  "Hunter–Schreger bands",
+  "gnarled enamel",
+  "striae of Retzius",
+  "perikymata",
+  "neonatal line"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Prisms",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Wavy: Hunter–Schreger, gnarled",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Outer layer",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Prismless",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Striae of Retzius",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Surface: perikymata",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Neonatal line",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Marks birth",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Near EDJ",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Tufts, lamellae, spindles",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "dent-gingiva-path",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "The oral mucosa",
+ "title": "From tooth to alveolar mucosa",
+ "caption": "Healthy sulcus probing depth is up to about 3 mm.",
+ "alt": "A sequence: gingival sulcus floored by junctional epithelium; free gingiva; attached gingiva bound to bone; mucogingival junction; redder alveolar lining mucosa.",
+ "description": [
+  "Sulcus.",
+  "Free.",
+  "Attached.",
+  "Junction."
+ ],
+ "terms": [
+  "gingival sulcus",
+  "junctional epithelium",
+  "free gingiva",
+  "attached gingiva",
+  "mucogingival junction"
+ ],
+ "kind": "sequence",
+ "end": "Alveolar (lining) mucosa",
+ "steps": [
+  {
+   "label": "Sulcus",
+   "note": "junctional epithelium floor"
+  },
+  {
+   "label": "Free gingiva"
+  },
+  {
+   "label": "Attached gingiva",
+   "note": "bound to bone"
+  },
+  {
+   "label": "Mucogingival junction"
+  }
+ ]
+}

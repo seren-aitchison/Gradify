@@ -1,0 +1,76 @@
+{
+ "id": "dent-dental-formula",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "The primary and permanent dentitions",
+ "title": "Dental formulae (one side, upper over lower)",
+ "caption": "Permanent molars have no primary predecessors; premolars replace primary molars.",
+ "alt": "Two columns. Primary: incisors 2/2, canine 1/1, molars 2/2: 10 per side, 20 in all. Permanent: incisors 2/2, canine 1/1, premolars 2/2, molars 3/3: 16 per side, 32 in all.",
+ "description": [
+  "Primary: 20.",
+  "Permanent: 32."
+ ],
+ "terms": [
+  "primary dentition",
+  "permanent dentition",
+  "diphyodont",
+  "heterodont"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Primary",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Permanent",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "I 2/2, C 1/1",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "I 2/2, C 1/1",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "M 2/2",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "P 2/2, M 3/3",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "20 teeth",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "32 teeth",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -244835,5 +244835,2516 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "dent-alveolar-bone": {
+  "title": "Alveolar bone, from root outwards",
+  "caption": "On a radiograph the alveolar bone proper is the white lamina dura; the PDL is a thin dark line.",
+  "alt": "Layers from the root: PDL space; alveolar bone proper (bundle bone, lamina dura); trabecular bone; cortical plate.",
+  "description": [
+   "PDL.",
+   "Alveolar bone proper.",
+   "Trabecular.",
+   "Cortical."
+  ],
+  "course": "dentistry",
+  "lesson": "The periodontal ligament and alveolar bone",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: The periodontal ligament and alveolar bone"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "PDL space > Alveolar bone proper > Trabecular bone > Cortical plate"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-amelogenesis": {
+  "title": "The stages of amelogenesis",
+  "caption": "Proteases MMP-20 and KLK4 break down matrix proteins during maturation.",
+  "alt": "A chain: presecretory, inner enamel epithelium becomes ameloblasts; secretory, amelogenin matrix and Tomes' processes build prisms to full thickness; maturation, calcium and phosphate in, protein and water out; protective, reduced enamel epithelium.",
+  "description": [
+   "Presecretory.",
+   "Secretory.",
+   "Maturation.",
+   "Protective."
+  ],
+  "course": "dentistry",
+  "lesson": "Amelogenesis and enamel structure",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Amelogenesis and enamel structure"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-bell-layers": {
+  "title": "The enamel organ at the bell stage",
+  "caption": "Folding of the inner enamel epithelium sets the crown's shape.",
+  "alt": "From outside in: outer enamel epithelium; stellate reticulum; stratum intermedium; inner enamel epithelium, which becomes the ameloblasts.",
+  "description": [
+   "Outer enamel epithelium.",
+   "Stellate reticulum.",
+   "Stratum intermedium.",
+   "Inner enamel epithelium."
+  ],
+  "course": "dentistry",
+  "lesson": "Odontogenesis: from bud to bell",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Odontogenesis: from bud to bell"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Outer enamel epithelium > Stellate reticulum > Stratum intermedium > Inner enamel epithelium"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-canines": {
+  "title": "Upper and lower canines",
+  "caption": "The upper canine is the longest tooth in the mouth.",
+  "alt": "Two rows. Upper canine: longest tooth, pointed cusp, mesial cusp ridge shorter than distal, strong labial ridge, root forms the canine eminence. Lower canine: narrower, blunter cusp, mesial outline in line with the root, occasionally bifid root.",
+  "description": [
+   "Upper.",
+   "Lower."
+  ],
+  "course": "dentistry",
+  "lesson": "Permanent incisors and canines",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Permanent incisors and canines"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-cap-parts": {
+  "title": "What each part of the tooth germ becomes",
+  "caption": "Reciprocal epithelial–mesenchymal signalling drives development.",
+  "alt": "Three rows: enamel organ (epithelium), forms enamel via ameloblasts; dental papilla (mesenchyme inside the cap), forms dentine and pulp; dental follicle (surrounding mesenchyme), forms cementum, periodontal ligament and alveolar bone.",
+  "description": [
+   "Enamel organ: enamel.",
+   "Papilla: dentine, pulp.",
+   "Follicle: cementum, PDL, bone."
+  ],
+  "course": "dentistry",
+  "lesson": "Odontogenesis: from bud to bell",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Odontogenesis: from bud to bell"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-cej": {
+  "title": "Three ways enamel and cementum meet",
+  "caption": "Where dentine is exposed, recession can quickly cause sensitivity.",
+  "alt": "Three boxes: cementum overlaps enamel; edge to edge; a gap exposing dentine.",
+  "description": [
+   "Overlap.",
+   "Edge to edge.",
+   "Gap."
+  ],
+  "course": "dentistry",
+  "lesson": "Root formation and cementum",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Root formation and cementum"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-cementum-types": {
+  "title": "Two kinds of cementum",
+  "caption": "Cementum is avascular and not remodelled like bone.",
+  "alt": "Two rows. Acellular extrinsic fibre cementum: cervical and middle root, slow, dense Sharpey's fibres, main attachment. Cellular intrinsic fibre cementum: apical third and furcations, cementocytes, faster, repairs resorption.",
+  "description": [
+   "Acellular: attachment.",
+   "Cellular: apical, repair."
+  ],
+  "course": "dentistry",
+  "lesson": "Root formation and cementum",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Root formation and cementum"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-dental-formula": {
+  "title": "Dental formulae (one side, upper over lower)",
+  "caption": "Permanent molars have no primary predecessors; premolars replace primary molars.",
+  "alt": "Two columns. Primary: incisors 2/2, canine 1/1, molars 2/2: 10 per side, 20 in all. Permanent: incisors 2/2, canine 1/1, premolars 2/2, molars 3/3: 16 per side, 32 in all.",
+  "description": [
+   "Primary: 20.",
+   "Permanent: 32."
+  ],
+  "course": "dentistry",
+  "lesson": "The primary and permanent dentitions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: The primary and permanent dentitions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-dentine-exposure": {
+  "title": "How dentine becomes exposed",
+  "caption": "Only dentine with open, patent tubules is sensitive.",
+  "alt": "Three boxes: gingival recession exposing root dentine; enamel loss from erosion, abrasion or attrition; periodontal treatment exposing root surfaces.",
+  "description": [
+   "Recession.",
+   "Enamel loss.",
+   "Periodontal treatment."
+  ],
+  "course": "dentistry",
+  "lesson": "Dentine sensitivity and the hydrodynamic theory",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Dentine sensitivity and the hydrodynamic theory"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-dentine-types": {
+  "title": "Primary, secondary and tertiary dentine",
+  "caption": "Reparative dentine is often less tubular and less regular.",
+  "alt": "Four rows: primary, until the root is complete; secondary, slowly throughout life, narrowing the pulp; reactionary tertiary, by surviving odontoblasts after a mild stimulus; reparative tertiary, by new odontoblast-like cells after the originals die.",
+  "description": [
+   "Primary.",
+   "Secondary.",
+   "Reactionary.",
+   "Reparative."
+  ],
+  "course": "dentistry",
+  "lesson": "Dentinogenesis and dentine",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Dentinogenesis and dentine"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-dentinogenesis": {
+  "title": "How dentine forms",
+  "caption": "First-formed mantle dentine lies next to the EDJ; the rest is circumpulpal.",
+  "alt": "A chain: odontoblasts from the dental papilla secrete collagen matrix (predentine); it mineralises at the mineralisation front; odontoblasts retreat towards the pulp; each leaves a process in a dentinal tubule.",
+  "description": [
+   "Odontoblasts.",
+   "Predentine.",
+   "Mineralisation front.",
+   "Tubules."
+  ],
+  "course": "dentistry",
+  "lesson": "Dentinogenesis and dentine",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Dentinogenesis and dentine"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-dentition-phases": {
+  "title": "Three phases of the dentition",
+  "caption": "Third molars erupt from late adolescence, if at all.",
+  "alt": "A timeline in three blocks: primary dentition complete by about 2½ to 3 years; mixed dentition from about 6 years (first permanent molars, lower incisors) to about 12 (last primary tooth shed); permanent dentition after.",
+  "description": [
+   "Primary to 2½–3 y.",
+   "Mixed 6–12 y.",
+   "Permanent after 12."
+  ],
+  "course": "dentistry",
+  "lesson": "The primary and permanent dentitions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: The primary and permanent dentitions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-desensitising": {
+  "title": "How treatments reduce sensitivity",
+  "caption": "Erosion removes the smear layer and opens tubules, which is why acidic diet aggravates sensitivity.",
+  "alt": "Two rows. Occlude tubules: block fluid movement so the stimulus cannot move fluid. Reduce erosion: protect the smear layer that keeps tubules closed.",
+  "description": [
+   "Occlude tubules.",
+   "Protect smear layer."
+  ],
+  "course": "dentistry",
+  "lesson": "Dentine sensitivity and the hydrodynamic theory",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Dentine sensitivity and the hydrodynamic theory"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-enamel-structure": {
+  "title": "Reading enamel structure",
+  "caption": "Prisms run in a wavy course from the EDJ, which resists cracks.",
+  "alt": "Five rows: prisms (rods) 4–5 µm, wavy, Hunter–Schreger bands, gnarled under cusps; prismless outer layer; striae of Retzius, reaching the surface as perikymata; neonatal line marking birth; tufts, lamellae and spindles near the EDJ.",
+  "description": [
+   "Prisms.",
+   "Prismless layer.",
+   "Retzius, perikymata.",
+   "Neonatal line.",
+   "Tufts, lamellae, spindles."
+  ],
+  "course": "dentistry",
+  "lesson": "Amelogenesis and enamel structure",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Amelogenesis and enamel structure"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-eruption-investigate": {
+  "title": "When to investigate delayed eruption",
+  "caption": "Supernumerary teeth are a common cause of an unerupted upper central incisor.",
+  "alt": "Four boxes: not erupted 6 months after the contralateral tooth; disrupted sequence; retained primary tooth with no successor erupting; unilateral delay.",
+  "description": [
+   "6 months after partner.",
+   "Sequence.",
+   "Retained primary.",
+   "Unilateral."
+  ],
+  "course": "dentistry",
+  "lesson": "Eruption and the chronology of the dentition",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Eruption and the chronology of the dentition"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-eruption-phases": {
+  "title": "Three phases of eruption",
+  "caption": "The dental follicle coordinates bone resorption above the tooth and formation below.",
+  "alt": "A chain: pre-eruptive, the crypt moves within the growing jaw; pre-functional eruptive, from root formation to the occlusal plane, with reduced enamel epithelium fusing with oral epithelium; functional, slow continued eruption for wear and growth.",
+  "description": [
+   "Pre-eruptive.",
+   "Pre-functional eruptive.",
+   "Functional."
+  ],
+  "course": "dentistry",
+  "lesson": "Eruption and the chronology of the dentition",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Eruption and the chronology of the dentition"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-fdi-quadrants": {
+  "title": "FDI quadrants",
+  "caption": "As the dentist faces the patient: the patient's right is on your left. Primary teeth use 5 to 8.",
+  "alt": "Four quadrants as the dentist faces the patient: 1 upper right and 2 upper left on top; 4 lower right and 3 lower left below. Primary: 5, 6, 8 and 7 in the same positions.",
+  "description": [
+   "1 upper right.",
+   "2 upper left.",
+   "3 lower left.",
+   "4 lower right."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental notation systems",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Dental notation systems"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-fluorosis-mih": {
+  "title": "Fluorosis or MIH?",
+  "caption": "A Turner tooth is a single localised defect from a primary predecessor's infection or trauma.",
+  "alt": "Two columns. Fluorosis: diffuse, symmetrical, fine white lines to brown pitting, from excess fluoride. MIH: demarcated, first permanent molars often with incisors, enamel may break down.",
+  "description": [
+   "Fluorosis: diffuse.",
+   "MIH: demarcated."
+  ],
+  "course": "dentistry",
+  "lesson": "Developmental anomalies of the teeth",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Developmental anomalies of the teeth"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-gingiva-path": {
+  "title": "From tooth to alveolar mucosa",
+  "caption": "Healthy sulcus probing depth is up to about 3 mm.",
+  "alt": "A sequence: gingival sulcus floored by junctional epithelium; free gingiva; attached gingiva bound to bone; mucogingival junction; redder alveolar lining mucosa.",
+  "description": [
+   "Sulcus.",
+   "Free.",
+   "Attached.",
+   "Junction."
+  ],
+  "course": "dentistry",
+  "lesson": "The oral mucosa",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: The oral mucosa"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-hers": {
+  "title": "How a root forms",
+  "caption": "Root formation completes about two to three years after eruption.",
+  "alt": "A chain: inner and outer enamel epithelia fuse at the cervical loop; Hertwig's epithelial root sheath grows down; it induces odontoblasts to form root dentine; the sheath fragments into the rests of Malassez.",
+  "description": [
+   "Cervical loop.",
+   "HERS.",
+   "Root dentine.",
+   "Rests of Malassez."
+  ],
+  "course": "dentistry",
+  "lesson": "Root formation and cementum",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Root formation and cementum"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-hydrodynamic": {
+  "title": "The hydrodynamic theory",
+  "caption": "Proposed by Brännström.",
+  "alt": "A chain: a stimulus (cold, air, sweet, heat) on exposed dentine; rapid fluid movement in open tubules; the odontoblast layer is deformed; A-delta nerves fire; short sharp pain.",
+  "description": [
+   "Stimulus.",
+   "Fluid moves.",
+   "Deformation.",
+   "A-delta fires.",
+   "Sharp pain."
+  ],
+  "course": "dentistry",
+  "lesson": "Dentine sensitivity and the hydrodynamic theory",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Dentine sensitivity and the hydrodynamic theory"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-imperfecta": {
+  "title": "Inherited defects of structure",
+  "caption": "Both affect all teeth of both dentitions.",
+  "alt": "Two rows. Amelogenesis imperfecta: enamel, hypoplastic, hypomaturation or hypocalcified. Dentinogenesis imperfecta: dentine, amber-grey, bulbous crowns, obliterated pulps, enamel chips away.",
+  "description": [
+   "Amelogenesis imperfecta.",
+   "Dentinogenesis imperfecta."
+  ],
+  "course": "dentistry",
+  "lesson": "Developmental anomalies of the teeth",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Developmental anomalies of the teeth"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-incisors": {
+  "title": "Telling the incisors apart",
+  "caption": "The upper lateral is one of the most commonly missing teeth.",
+  "alt": "Four rows: upper central, widest, sharp mesio-incisal angle, mamelons when new; upper lateral, smaller, rounded angles, deep palatal pit, may be peg-shaped; lower central, smallest, symmetrical, often two canals; lower lateral, slightly larger, crown twisted distally.",
+  "description": [
+   "Upper central.",
+   "Upper lateral.",
+   "Lower central.",
+   "Lower lateral."
+  ],
+  "course": "dentistry",
+  "lesson": "Permanent incisors and canines",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Permanent incisors and canines"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-keratinised-layers": {
+  "title": "Layers of keratinised oral epithelium",
+  "caption": "In parakeratinised epithelium, common in gingiva, surface cells keep shrunken nuclei.",
+  "alt": "From surface to base: keratinised layer; granular layer; prickle cell layer joined by desmosomes; basal layer of dividing cells.",
+  "description": [
+   "Keratinised.",
+   "Granular.",
+   "Prickle.",
+   "Basal."
+  ],
+  "course": "dentistry",
+  "lesson": "The oral mucosa",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: The oral mucosa"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Keratinised layer > Granular layer > Prickle cell layer > Basal layer"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-lower-5-forms": {
+  "title": "Two forms of the lower second premolar",
+  "caption": "The three-cusp form has a Y-shaped fissure pattern.",
+  "alt": "Two forms side by side. Two-cusp form: one buccal and one lingual cusp. Three-cusp form: one buccal and two lingual cusps with a Y-shaped fissure.",
+  "description": [
+   "Two-cusp.",
+   "Three-cusp, Y fissure."
+  ],
+  "course": "dentistry",
+  "lesson": "Permanent premolars",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Permanent premolars"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-lower-molars": {
+  "title": "Lower first and second molars",
+  "caption": "Third molars are the most variable teeth, often impacted or absent.",
+  "alt": "Two rows. Lower first: five cusps (three buccal, two lingual), two well-separated roots, mesial root usually two canals. Lower second: four similar cusps with a cross-shaped fissure, roots closer together.",
+  "description": [
+   "Lower 6: five cusps.",
+   "Lower 7: four cusps, cross fissure."
+  ],
+  "course": "dentistry",
+  "lesson": "Permanent molars",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Permanent molars"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-mucosa-types": {
+  "title": "Three types of oral mucosa",
+  "caption": "Lining mucosa is more permeable, which is why sublingual drugs absorb rapidly.",
+  "alt": "Three rows. Masticatory: gingiva and hard palate, keratinised, bound to bone. Lining: lips, cheeks, floor of mouth, non-keratinised, flexible. Specialised: dorsum of the tongue, with papillae.",
+  "description": [
+   "Masticatory.",
+   "Lining.",
+   "Specialised."
+  ],
+  "course": "dentistry",
+  "lesson": "The oral mucosa",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: The oral mucosa"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-notation-compare": {
+  "title": "One tooth, three systems",
+  "caption": "Say FDI digits separately: 34 is three four.",
+  "alt": "The lower left first premolar written three ways: FDI 34; Palmer, 4 in the lower left angle of the cross (LL4); Universal 21.",
+  "description": [
+   "FDI 34.",
+   "Palmer LL4.",
+   "Universal 21."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental notation systems",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Dental notation systems"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-number-anomalies": {
+  "title": "Anomalies of number and size",
+  "caption": "Multiple supernumeraries occur in cleidocranial dysplasia.",
+  "alt": "Five rows: hypodontia, one or more missing (lower second premolars, upper laterals); oligodontia, six or more; anodontia, all; supernumerary, often mesiodens; microdontia, often peg-shaped upper laterals.",
+  "description": [
+   "Hypodontia.",
+   "Oligodontia.",
+   "Anodontia.",
+   "Supernumerary.",
+   "Microdontia."
+  ],
+  "course": "dentistry",
+  "lesson": "Developmental anomalies of the teeth",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Developmental anomalies of the teeth"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-odontogenesis": {
+  "title": "From band to bell",
+  "caption": "Ectomesenchyme derives from the neural crest.",
+  "alt": "A chain: primary epithelial band at about 6 weeks; dental lamina; bud stage; cap stage (enamel organ, dental papilla, dental follicle, enamel knot); bell stage (crown shape set; ameloblasts and odontoblasts differentiate).",
+  "description": [
+   "Band.",
+   "Lamina.",
+   "Bud.",
+   "Cap.",
+   "Bell."
+  ],
+  "course": "dentistry",
+  "lesson": "Odontogenesis: from bud to bell",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Odontogenesis: from bud to bell"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-papillae": {
+  "title": "Tongue papillae",
+  "caption": "Circumvallate papillae sit in a V in front of the sulcus terminalis.",
+  "alt": "Four rows: filiform, most numerous, keratinised, no taste buds; fungiform, with taste buds; circumvallate, 8–12, taste buds in trenches; foliate, lateral borders posteriorly.",
+  "description": [
+   "Filiform.",
+   "Fungiform.",
+   "Circumvallate.",
+   "Foliate."
+  ],
+  "course": "dentistry",
+  "lesson": "The oral mucosa",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: The oral mucosa"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-pdl-fibres": {
+  "title": "Principal fibre groups of the PDL",
+  "caption": "Transseptal fibres belong to the gingiva and contribute to orthodontic relapse.",
+  "alt": "Five rows: alveolar crest, resists extrusion; horizontal, resists lateral force; oblique, the most numerous, turns biting force into tension on bone; apical; interradicular, in furcations.",
+  "description": [
+   "Alveolar crest.",
+   "Horizontal.",
+   "Oblique.",
+   "Apical.",
+   "Interradicular."
+  ],
+  "course": "dentistry",
+  "lesson": "The periodontal ligament and alveolar bone",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: The periodontal ligament and alveolar bone"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-pdl-functions": {
+  "title": "What the PDL does",
+  "caption": "Mechanoreceptors give fine proprioception of bite force and direction.",
+  "alt": "Centre PDL, about 0.2 mm wide. Arms: support and shock absorption; sensory; nutritive; formative and remodelling.",
+  "description": [
+   "Support.",
+   "Sensory.",
+   "Nutritive.",
+   "Formative."
+  ],
+  "course": "dentistry",
+  "lesson": "The periodontal ligament and alveolar bone",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: The periodontal ligament and alveolar bone"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Support, Sensory, Nutritive, Formative"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-permanent-chronology": {
+  "title": "Permanent eruption (approximate)",
+  "caption": "Lower teeth usually erupt before upper; girls slightly earlier than boys.",
+  "alt": "Six rows: first molars and lower centrals 6–7 years; upper centrals and lower laterals 7–8; upper laterals 8–9; lower canines 9–10; first premolars 10–11; second premolars and upper canines 11–12; second molars 12–13.",
+  "description": [
+   "6–7.",
+   "7–8.",
+   "8–9.",
+   "9–10.",
+   "10–11.",
+   "11–13."
+  ],
+  "course": "dentistry",
+  "lesson": "Eruption and the chronology of the dentition",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Eruption and the chronology of the dentition"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-premolars": {
+  "title": "The four premolars",
+  "caption": "Premolars, commonly the first, are most often extracted for orthodontics.",
+  "alt": "Four rows: upper first, buccal cusp longer, mesial concavity, two roots and canals; upper second, cusps nearly equal, single root; lower first, dominant buccal cusp, tiny lingual cusp, crown tilted lingually; lower second, two or three cusps, apex near the mental foramen.",
+  "description": [
+   "Upper 4.",
+   "Upper 5.",
+   "Lower 4.",
+   "Lower 5."
+  ],
+  "course": "dentistry",
+  "lesson": "Permanent premolars",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Permanent premolars"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-primary-chronology": {
+  "title": "Primary eruption (approximate)",
+  "caption": "Ages vary by months: guides, not rules. Complete by about 2½ to 3 years.",
+  "alt": "Five rows: lower central incisors about 6 months; incisors by about 1 year; first molars 12–16 months; canines 16–20 months; second molars 20–30 months.",
+  "description": [
+   "Lower centrals 6 months.",
+   "Incisors 1 year.",
+   "First molars.",
+   "Canines.",
+   "Second molars."
+  ],
+  "course": "dentistry",
+  "lesson": "Eruption and the chronology of the dentition",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Eruption and the chronology of the dentition"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-primary-differences": {
+  "title": "How primary teeth differ",
+  "caption": "Caries reaches the pulp quickly in primary teeth.",
+  "alt": "A centre, primary teeth, with six differences: enamel and dentine about half as thick; large pulps and prominent horns; whiter; constricted necks with a cervical bulge; broad flat contacts; long slender, widely splayed roots.",
+  "description": [
+   "Thin tissues.",
+   "Big pulps.",
+   "Whiter.",
+   "Cervical bulge.",
+   "Flat contacts.",
+   "Splayed roots."
+  ],
+  "course": "dentistry",
+  "lesson": "Primary teeth",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Primary teeth"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Thin enamel, dentine, Large pulps, Whiter, Cervical bulge, Flat contacts, Splayed roots"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-primary-molars": {
+  "title": "Primary molars and their look-alikes",
+  "caption": "Primate spaces lie mesial to upper and distal to lower primary canines.",
+  "alt": "Four rows: upper primary second molar resembles the upper first permanent molar; lower primary second molar resembles the lower first permanent molar; lower primary first molar is unlike any permanent tooth; upper primary first molar is premolar-like.",
+  "description": [
+   "Upper E ≈ upper 6.",
+   "Lower E ≈ lower 6.",
+   "Lower D unique.",
+   "Upper D premolar-like."
+  ],
+  "course": "dentistry",
+  "lesson": "Primary teeth",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Primary teeth"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-primary-shedding": {
+  "title": "How a primary tooth is shed",
+  "caption": "Forceps are applied carefully to avoid damaging the successor.",
+  "alt": "A chain: the permanent successor develops beneath; odontoclasts resorb the primary root; then crown support; the tooth is shed.",
+  "description": [
+   "Successor develops.",
+   "Root resorbs.",
+   "Support lost.",
+   "Shed."
+  ],
+  "course": "dentistry",
+  "lesson": "Primary teeth",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Primary teeth"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-pulp-fibres": {
+  "title": "Two kinds of pulp nerve fibre",
+  "caption": "Nerves form the subodontoblastic plexus of Raschkow.",
+  "alt": "Two rows. A-delta: myelinated, fast, near the pulp–dentine border, sharp well-localised pain from dentine stimulation. C fibres: unmyelinated, slow, deeper, dull aching poorly localised pain typical of inflammation.",
+  "description": [
+   "A-delta: sharp.",
+   "C: dull ache."
+  ],
+  "course": "dentistry",
+  "lesson": "The dental pulp",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: The dental pulp"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-pulp-strangulation": {
+  "title": "Why an inflamed pulp can die",
+  "caption": "Older pulps respond less vigorously and have narrower canals.",
+  "alt": "A chain: inflammation causes swelling; the pulp is enclosed in rigid dentine with a narrow apical blood supply; pressure rises and compresses vessels; ischaemia and necrosis.",
+  "description": [
+   "Inflammation.",
+   "Rigid walls.",
+   "Vessels compressed.",
+   "Necrosis."
+  ],
+  "course": "dentistry",
+  "lesson": "The dental pulp",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: The dental pulp"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-pulp-zones": {
+  "title": "Four zones of the pulp",
+  "caption": "Fibroblasts are the main cell type.",
+  "alt": "From the dentine inwards: odontoblast layer; cell-free zone of Weil, rich in nerves and capillaries; cell-rich zone with fibroblasts and stem cells; pulp core with larger vessels and nerves.",
+  "description": [
+   "Odontoblast layer.",
+   "Cell-free zone.",
+   "Cell-rich zone.",
+   "Core."
+  ],
+  "course": "dentistry",
+  "lesson": "The dental pulp",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: The dental pulp"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Odontoblast layer > Cell-free zone (Weil) > Cell-rich zone > Pulp core"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-root-trunk": {
+  "title": "Why the root trunk matters",
+  "caption": "First molars erupt at about 6 years; their fissures are prime targets for sealants.",
+  "alt": "A chain: the root trunk is the distance from the cervical line to the furcation; a short trunk means bone loss reaches the furcation sooner; furcation involvement makes periodontal treatment harder.",
+  "description": [
+   "Root trunk length.",
+   "Bone loss.",
+   "Furcation reached."
+  ],
+  "course": "dentistry",
+  "lesson": "Permanent molars",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Permanent molars"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-sclerosis": {
+  "title": "Why a slow lesion has a hard base",
+  "caption": "Sclerotic dentine also forms with age and in exposed roots.",
+  "alt": "A chain: slow caries; mineral occludes the tubules (sclerotic dentine); permeability falls; a hard, often dark base under the lesion.",
+  "description": [
+   "Slow caries.",
+   "Tubules occluded.",
+   "Less permeable.",
+   "Hard base."
+  ],
+  "course": "dentistry",
+  "lesson": "Dentinogenesis and dentine",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Dentinogenesis and dentine"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-shape-anomalies": {
+  "title": "Anomalies of shape",
+  "caption": "Dens invaginatus lets bacteria close to the pulp.",
+  "alt": "Six rows: gemination, one germ splits; fusion, two join; dens invaginatus, infolding in upper laterals; taurodontism, long pulp chamber; dilaceration, bent root; concrescence, roots joined by cementum.",
+  "description": [
+   "Gemination.",
+   "Fusion.",
+   "Invaginatus.",
+   "Taurodontism.",
+   "Dilaceration.",
+   "Concrescence."
+  ],
+  "course": "dentistry",
+  "lesson": "Developmental anomalies of the teeth",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Developmental anomalies of the teeth"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-surfaces": {
+  "title": "Naming tooth surfaces",
+  "caption": "Anatomical crown is enamel-covered; clinical crown is what shows in the mouth.",
+  "alt": "Three pairs: mesial (towards the midline) and distal; buccal or labial (towards cheek or lip) and lingual or palatal; occlusal (posterior) or incisal edge (anterior).",
+  "description": [
+   "Mesial/distal.",
+   "Buccal/lingual.",
+   "Occlusal/incisal."
+  ],
+  "course": "dentistry",
+  "lesson": "The primary and permanent dentitions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: The primary and permanent dentitions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-tissue-composition": {
+  "title": "Mineral content of enamel, dentine and cementum",
+  "caption": "By weight. Enamel is hard but brittle; it depends on the more resilient dentine beneath.",
+  "alt": "Bars of mineral content by weight: enamel about 96%, dentine about 70%, cementum about 47% (45–50%).",
+  "description": [
+   "Enamel 96%.",
+   "Dentine 70%.",
+   "Cementum about 47%."
+  ],
+  "course": "dentistry",
+  "lesson": "Amelogenesis and enamel structure",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Amelogenesis and enamel structure"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "enamel is the most mineralised",
+    "ok": true,
+    "detail": "computed enamel"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "9 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "9 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "dent-upper-6": {
+  "title": "The upper first molar",
+  "caption": "The MB2 canal is often missed, a cause of persistent infection after root canal treatment.",
+  "alt": "Three rows. Cusps: mesiobuccal, distobuccal, mesiopalatal (largest), distopalatal, plus Carabelli on the mesiopalatal; oblique ridge joins MP and DB. Roots: mesiobuccal, distobuccal, palatal (longest). Canals: MB root often has MB2.",
+  "description": [
+   "Four cusps + Carabelli.",
+   "Three roots.",
+   "MB2."
+  ],
+  "course": "dentistry",
+  "lesson": "Permanent molars",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Permanent molars"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-wrong-site": {
+  "title": "Preventing wrong-site extraction",
+  "caption": "Use one notation system consistently.",
+  "alt": "A chain: check the tooth against the referral; against the radiograph, watching for mirrored images; against the patient's mouth; confirm with the patient before treatment.",
+  "description": [
+   "Referral.",
+   "Radiograph.",
+   "Mouth.",
+   "Confirm."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental notation systems",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u02.js: Dental notation systems"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

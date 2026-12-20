@@ -1,0 +1,48 @@
+{
+ "id": "dent-dentition-phases",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "The primary and permanent dentitions",
+ "title": "Three phases of the dentition",
+ "caption": "Third molars erupt from late adolescence, if at all.",
+ "alt": "A timeline in three blocks: primary dentition complete by about 2½ to 3 years; mixed dentition from about 6 years (first permanent molars, lower incisors) to about 12 (last primary tooth shed); permanent dentition after.",
+ "description": [
+  "Primary to 2½–3 y.",
+  "Mixed 6–12 y.",
+  "Permanent after 12."
+ ],
+ "terms": [
+  "primary dentition",
+  "mixed dentition",
+  "permanent dentition"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "narrowGrid": true,
+ "blocks": [
+  {
+   "label": "Primary",
+   "note": "complete by 2½–3 y",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Mixed",
+   "note": "about 6–12 y",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Permanent",
+   "note": "from about 12 y",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

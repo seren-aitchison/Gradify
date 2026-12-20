@@ -1,0 +1,37 @@
+{
+ "id": "dent-dentinogenesis",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Dentinogenesis and dentine",
+ "title": "How dentine forms",
+ "caption": "First-formed mantle dentine lies next to the EDJ; the rest is circumpulpal.",
+ "alt": "A chain: odontoblasts from the dental papilla secrete collagen matrix (predentine); it mineralises at the mineralisation front; odontoblasts retreat towards the pulp; each leaves a process in a dentinal tubule.",
+ "description": [
+  "Odontoblasts.",
+  "Predentine.",
+  "Mineralisation front.",
+  "Tubules."
+ ],
+ "terms": [
+  "Odontoblasts",
+  "predentine",
+  "mineralisation front",
+  "dentinal tubule"
+ ],
+ "kind": "chain",
+ "end": "Process left in a tubule",
+ "steps": [
+  {
+   "label": "Odontoblasts secrete",
+   "note": "type I collagen"
+  },
+  {
+   "label": "Predentine",
+   "note": "unmineralised"
+  },
+  {
+   "label": "Mineralisation front"
+  }
+ ]
+}

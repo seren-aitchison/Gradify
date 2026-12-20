@@ -1,0 +1,78 @@
+{
+ "id": "dent-dentine-types",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Dentinogenesis and dentine",
+ "title": "Primary, secondary and tertiary dentine",
+ "caption": "Reparative dentine is often less tubular and less regular.",
+ "alt": "Four rows: primary, until the root is complete; secondary, slowly throughout life, narrowing the pulp; reactionary tertiary, by surviving odontoblasts after a mild stimulus; reparative tertiary, by new odontoblast-like cells after the originals die.",
+ "description": [
+  "Primary.",
+  "Secondary.",
+  "Reactionary.",
+  "Reparative."
+ ],
+ "terms": [
+  "Primary dentine",
+  "Secondary dentine",
+  "Reactionary",
+  "reparative"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Primary",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Until root complete",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Secondary",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lifelong; pulp narrows",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Reactionary",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Surviving odontoblasts",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Reparative",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "New odontoblast-like cells",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

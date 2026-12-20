@@ -1,0 +1,41 @@
+{
+ "id": "dent-hydrodynamic",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Dentine sensitivity and the hydrodynamic theory",
+ "title": "The hydrodynamic theory",
+ "caption": "Proposed by Brännström.",
+ "alt": "A chain: a stimulus (cold, air, sweet, heat) on exposed dentine; rapid fluid movement in open tubules; the odontoblast layer is deformed; A-delta nerves fire; short sharp pain.",
+ "description": [
+  "Stimulus.",
+  "Fluid moves.",
+  "Deformation.",
+  "A-delta fires.",
+  "Sharp pain."
+ ],
+ "terms": [
+  "hydrodynamic theory",
+  "dentinal tubules",
+  "A-delta",
+  "Brännström"
+ ],
+ "kind": "chain",
+ "end": "Short, sharp pain",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Stimulus on dentine",
+   "note": "cold, air, sweet"
+  },
+  {
+   "label": "Tubule fluid moves"
+  },
+  {
+   "label": "Odontoblast layer deformed"
+  },
+  {
+   "label": "A-delta fires"
+  }
+ ]
+}

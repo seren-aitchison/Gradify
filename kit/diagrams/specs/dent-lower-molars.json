@@ -1,0 +1,52 @@
+{
+ "id": "dent-lower-molars",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Permanent molars",
+ "title": "Lower first and second molars",
+ "caption": "Third molars are the most variable teeth, often impacted or absent.",
+ "alt": "Two rows. Lower first: five cusps (three buccal, two lingual), two well-separated roots, mesial root usually two canals. Lower second: four similar cusps with a cross-shaped fissure, roots closer together.",
+ "description": [
+  "Lower 6: five cusps.",
+  "Lower 7: four cusps, cross fissure."
+ ],
+ "terms": [
+  "Lower first molar",
+  "five cusps",
+  "Lower second molar",
+  "four cusps"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Lower first molar",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "5 cusps; 2 roots; mesial 2 canals",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Lower second molar",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "4 cusps; + fissure; roots closer",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": "dent-alveolar-bone",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "The periodontal ligament and alveolar bone",
+ "title": "Alveolar bone, from root outwards",
+ "caption": "On a radiograph the alveolar bone proper is the white lamina dura; the PDL is a thin dark line.",
+ "alt": "Layers from the root: PDL space; alveolar bone proper (bundle bone, lamina dura); trabecular bone; cortical plate.",
+ "description": [
+  "PDL.",
+  "Alveolar bone proper.",
+  "Trabecular.",
+  "Cortical."
+ ],
+ "terms": [
+  "alveolar bone proper",
+  "bundle bone",
+  "lamina dura",
+  "cortical plates"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "",
+ "expect": [
+  "PDL space",
+  "Alveolar bone proper",
+  "Trabecular bone",
+  "Cortical plate"
+ ],
+ "items": [
+  {
+   "label": "PDL space",
+   "detail": "dark line on film",
+   "colour": "a1"
+  },
+  {
+   "label": "Alveolar bone proper",
+   "detail": "bundle bone; lamina dura",
+   "colour": "a3"
+  },
+  {
+   "label": "Trabecular bone",
+   "detail": "support",
+   "colour": "a4"
+  },
+  {
+   "label": "Cortical plate",
+   "detail": "outer",
+   "colour": "a5"
+  }
+ ]
+}

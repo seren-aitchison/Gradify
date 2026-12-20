@@ -1,0 +1,38 @@
+{
+ "id": "dent-eruption-phases",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Eruption and the chronology of the dentition",
+ "title": "Three phases of eruption",
+ "caption": "The dental follicle coordinates bone resorption above the tooth and formation below.",
+ "alt": "A chain: pre-eruptive, the crypt moves within the growing jaw; pre-functional eruptive, from root formation to the occlusal plane, with reduced enamel epithelium fusing with oral epithelium; functional, slow continued eruption for wear and growth.",
+ "description": [
+  "Pre-eruptive.",
+  "Pre-functional eruptive.",
+  "Functional."
+ ],
+ "terms": [
+  "pre-eruptive",
+  "pre-functional eruptive",
+  "functional",
+  "dental follicle",
+  "reduced enamel epithelium"
+ ],
+ "kind": "chain",
+ "end": "Functional: slow lifelong eruption",
+ "steps": [
+  {
+   "label": "Pre-eruptive",
+   "note": "crypt moves in jaw"
+  },
+  {
+   "label": "Pre-functional eruptive",
+   "note": "root forms; reaches occlusal plane"
+  },
+  {
+   "label": "Emerges",
+   "note": "via fused epithelium, no bleeding"
+  }
+ ]
+}

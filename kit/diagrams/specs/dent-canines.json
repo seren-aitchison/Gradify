@@ -1,0 +1,53 @@
+{
+ "id": "dent-canines",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Permanent incisors and canines",
+ "title": "Upper and lower canines",
+ "caption": "The upper canine is the longest tooth in the mouth.",
+ "alt": "Two rows. Upper canine: longest tooth, pointed cusp, mesial cusp ridge shorter than distal, strong labial ridge, root forms the canine eminence. Lower canine: narrower, blunter cusp, mesial outline in line with the root, occasionally bifid root.",
+ "description": [
+  "Upper.",
+  "Lower."
+ ],
+ "terms": [
+  "Upper canine",
+  "longest tooth",
+  "canine eminence",
+  "Lower canine",
+  "bifid root"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Upper canine",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Longest; pointed; canine eminence",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Lower canine",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Narrower; sometimes bifid root",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

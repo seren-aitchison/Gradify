@@ -1,0 +1,106 @@
+{
+ "id": "dent-shape-anomalies",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Developmental anomalies of the teeth",
+ "title": "Anomalies of shape",
+ "caption": "Dens invaginatus lets bacteria close to the pulp.",
+ "alt": "Six rows: gemination, one germ splits; fusion, two join; dens invaginatus, infolding in upper laterals; taurodontism, long pulp chamber; dilaceration, bent root; concrescence, roots joined by cementum.",
+ "description": [
+  "Gemination.",
+  "Fusion.",
+  "Invaginatus.",
+  "Taurodontism.",
+  "Dilaceration.",
+  "Concrescence."
+ ],
+ "terms": [
+  "Gemination",
+  "fusion",
+  "Dens invaginatus",
+  "Taurodontism",
+  "Dilaceration",
+  "Concrescence"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Gemination",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "One germ splits",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Fusion",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Two germs join",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Dens invaginatus",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Infolding, near pulp",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Taurodontism",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Long chamber, short roots",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Dilaceration",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Sharp root bend",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Concrescence",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Joined by cementum",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "dent-cej",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Root formation and cementum",
+ "title": "Three ways enamel and cementum meet",
+ "caption": "Where dentine is exposed, recession can quickly cause sensitivity.",
+ "alt": "Three boxes: cementum overlaps enamel; edge to edge; a gap exposing dentine.",
+ "description": [
+  "Overlap.",
+  "Edge to edge.",
+  "Gap."
+ ],
+ "terms": [
+  "overlap",
+  "edge to edge",
+  "gap"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Overlap",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Edge to edge",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Gap",
+   "note": "dentine exposed",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

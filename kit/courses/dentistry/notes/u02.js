@@ -15,9 +15,11 @@ P: The **FDI World Dental Federation** system, adopted as **ISO 3950**, gives ea
 - Upper right permanent canine: **13**. Lower left first permanent molar: **36**.
 - Upper left primary second molar: **65**. Lower right primary canine: **83**.
 - Say the digits separately: 36 is "three six", not "thirty-six".
+D: dent-fdi-quadrants
 H: Palmer and Universal
 P: The **Palmer (Zsigmondy–Palmer)** system draws a cross dividing the mouth into quadrants, as seen from the front, and places the tooth number (1 to 8 for permanent teeth, A to E for primary teeth) in the angle for its quadrant. It is compact but hard to type, so written records often describe it in words (upper right 6, abbreviated UR6).
 P: The **Universal** system numbers permanent teeth 1 to 32, starting at the upper right third molar, running along the upper arch to the upper left third molar (16), then from the lower left third molar (17) to the lower right third molar (32). Primary teeth are lettered A to T in the same order.
+D: dent-notation-compare
 K: In FDI, 1 to 4 are permanent quadrants and 5 to 8 primary; the second digit counts out from the midline. Universal 3 is the upper right first molar, which is FDI 16.
 X: Convert the lower left first premolar into each system.
 > FDI: lower left is quadrant 3; the first premolar is the fourth tooth from the midline: **34**.
@@ -26,6 +28,7 @@ X: Convert the lower left first premolar into each system.
 !: Treating "11" in FDI as the eleventh tooth. In FDI, 11 is the upper right central incisor; in Universal, 11 is the upper left canine. Always state which system a record uses, because the same number means different teeth.
 H: Notation and patient safety
 P: Wrong-site tooth extraction is a recognised patient safety incident, and confusion between notation systems, mirrored radiographs and left and right is a common contributor. Checking the tooth against the referral, the radiograph and the patient before treatment, and using one system consistently, reduces the risk.
+D: dent-wrong-site
 EV: established | The FDI two-digit system is the international standard notation (ISO 3950).
 EV: established | Wrong-tooth extraction is a recognised patient safety incident, and inconsistent notation is a known contributing factor.
 T: FDI notation | The two-digit tooth notation (ISO 3950): quadrant digit then tooth digit counted from the midline
@@ -61,6 +64,8 @@ O: Use the standard terms for tooth surfaces, crown features and root features
 O: Describe the stages of the primary, mixed and permanent dentitions
 H: The two dentitions
 P: Humans are **diphyodont** (two generations of teeth) and **heterodont** (teeth of different classes). The **primary dentition** has 20 teeth: in each quadrant two incisors, one canine and two molars. The **permanent dentition** has 32: in each quadrant two incisors, one canine, two premolars and three molars. The permanent molars have no primary predecessors; the premolars replace the primary molars.
+D: dent-dental-formula
+D: dent-dentition-phases
 E: Primary: I 2/2, C 1/1, M 2/2 :: dental formula for one side, upper over lower; 10 teeth per side, 20 in all
 E: Permanent: I 2/2, C 1/1, P 2/2, M 3/3 :: dental formula for one side, upper over lower; 16 teeth per side, 32 in all
 P: The **primary dentition** is complete by about 2½ to 3 years. The **mixed dentition** runs from the eruption of the first permanent molars and lower incisors at about 6 years until the last primary tooth is shed at about 12. The **permanent dentition** follows, with third molars erupting from late adolescence, if at all.
@@ -69,6 +74,7 @@ H: Describing teeth
 - **Crown features**: cusps, ridges (marginal, triangular, oblique), fossae, fissures, pits, the **cingulum** on anterior teeth, contact areas and embrasures.
 - **Root features**: the cervical line and cemento-enamel junction (CEJ), the root trunk and furcation of multi-rooted teeth, and the apex with its apical foramen.
 - **Anatomical crown** is the part covered by enamel; **clinical crown** is the part visible in the mouth.
+D: dent-surfaces
 K: Mesial and distal follow the curve of the arch, not left and right: the mesial surface of a central incisor faces the other central incisor; the mesial surface of a molar faces the premolar in front of it.
 X: Describe the surfaces involved in a cavity on the side of a lower left first molar that faces the second premolar, extending onto the biting surface.
 > The surface facing the premolar is towards the midline along the arch: mesial.
@@ -113,9 +119,11 @@ H: Incisors
 - **Upper lateral incisor**: smaller and more variable; rounded incisal angles; often a deeper palatal pit, a site of caries and of **dens invaginatus**. It is one of the most commonly **missing** teeth and may be **peg-shaped**.
 - **Lower central incisor**: the smallest permanent tooth; narrow, **symmetrical** crown; the root is flattened mesiodistally and often has **two canals** (labial and lingual).
 - **Lower lateral incisor**: slightly larger than the central and less symmetrical, the crown slightly twisted distally on the root.
+D: dent-incisors
 H: Canines
 - **Upper canine**: the **longest tooth** in the mouth, with a single pointed cusp; the mesial cusp ridge is shorter than the distal. A prominent cingulum and a strong labial ridge. Its long root forms the **canine eminence** and anchors the corner of the arch.
 - **Lower canine**: narrower crown, cusp less pointed, mesial outline nearly straight in line with the root; occasionally a **bifid root** (labial and lingual).
+D: dent-canines
 K: The upper canine's long root and its position at the corner of the arch make it the keystone of the anterior dentition: it guides lateral movements and is usually the last tooth to be lost.
 X: How can you tell an extracted upper right central incisor from an upper left one?
 > Hold it with the labial surface facing you and the crown down, as in the mouth.
@@ -160,9 +168,11 @@ O: Relate premolar root and canal anatomy to clinical procedures
 H: Upper premolars
 - **Upper first premolar**: two cusps, the **buccal cusp longer and sharper** than the palatal; a **mesial concavity** on the crown and root, which complicates matrix placement; usually **two roots** (buccal and palatal) or a bifurcated root, with **two canals** in most teeth. The root bifurcation makes extraction more prone to root fracture.
 - **Upper second premolar**: two cusps of **nearly equal height**, a shorter central fissure and a more rounded outline; usually a **single root**, often with one canal but sometimes two.
+D: dent-premolars
 H: Lower premolars
 - **Lower first premolar**: a dominant, pointed **buccal cusp** and a **small, non-functional lingual cusp**; the crown tilts lingually on the root, like a small canine. A single root; usually one canal, though the canal may divide in the apical part.
 - **Lower second premolar**: larger lingual cusp; two forms: a **two-cusp form** and a **three-cusp form** (one buccal and two lingual cusps, with a Y-shaped fissure pattern). A single root and usually one canal. Its apex is often close to the **mental foramen**.
+D: dent-lower-5-forms
 K: Upper premolars have buccal and palatal cusps of similar width; the upper first usually has two roots. Lower premolars are tilted lingually; the lower first's lingual cusp is tiny.
 X: Identify a premolar crown with a tall pointed buccal cusp, a tiny lingual cusp and a crown tilted towards the tongue.
 > A tiny lingual cusp and lingual tilt are features of the lower premolars.
@@ -207,10 +217,12 @@ O: Relate molar canal anatomy and furcations to endodontic and periodontal care
 H: Upper molars
 - **Upper first molar**: a rhomboid occlusal outline with four main cusps: mesiobuccal, distobuccal, **mesiopalatal (the largest)** and distopalatal. An **oblique ridge** joins the mesiopalatal and distobuccal cusps. A fifth cusp, the **cusp of Carabelli**, often sits on the mesiopalatal surface. **Three roots**: mesiobuccal, distobuccal and palatal (the longest). The mesiobuccal root frequently contains a **second canal (MB2)**.
 - **Upper second molar**: smaller, with a reduced or absent distopalatal cusp, no Carabelli cusp and roots closer together, sometimes fused.
+D: dent-upper-6
 H: Lower molars
 - **Lower first molar**: a roughly rectangular-pentagonal outline with **five cusps**: mesiobuccal, distobuccal and distal on the buccal side, mesiolingual and distolingual on the lingual. **Two roots**, mesial and distal, well separated; the mesial root usually has **two canals** (mesiobuccal and mesiolingual), the distal one or two.
 - **Lower second molar**: **four cusps** of similar size separated by a cross-shaped fissure pattern; two roots closer together than the first molar's.
 - **Third molars** in both arches are the most variable teeth, often with fused roots and often impacted or absent.
+D: dent-lower-molars
 K: Upper molars have three roots and the largest cusp is mesiopalatal; lower molars have two roots, and the first has five cusps, the second four.
 X: Why is the upper first molar a common site of persistent infection after root canal treatment?
 > Its mesiobuccal root is broad buccopalatally and often contains a second canal (MB2) palatal to the main canal.
@@ -219,6 +231,7 @@ X: Why is the upper first molar a common site of persistent infection after root
 !: Thinking furcations are only an endodontic issue. Bone loss into the furcation of a molar makes plaque control very difficult and worsens the periodontal prognosis.
 H: Molars in practice
 P: First permanent molars erupt at about 6 years, often unnoticed behind the primary teeth, and their deep fissures are a key target for fissure sealants. The **root trunk** (the distance from the cervical line to the furcation) determines how soon periodontal bone loss reaches the furcation.
+D: dent-root-trunk
 EV: established | The mesiobuccal root of the upper first molar frequently contains a second canal.
 EV: contested | Reported prevalence of MB2 ranges widely between studies depending on the method (clinical detection, sectioning, micro-CT) and population.
 T: Cusp of Carabelli | An accessory cusp on the mesiopalatal surface of the upper first molar
@@ -260,8 +273,10 @@ H: How primary teeth differ
 - **Broad, flat contact areas** between molars, so approximal caries is hard to see.
 - **Roots long and slender relative to the crown**, with molar roots **widely splayed** to make room for the developing premolar beneath.
 - Enamel rods in the cervical region slope **occlusally** rather than cervically.
+D: dent-primary-differences
 H: Primary molars
 P: The **upper primary second molar** resembles the upper first permanent molar, and the **lower primary second molar** resembles the lower first permanent molar, with three buccal cusps of nearly equal size. The **lower primary first molar** is unlike any permanent tooth: a prominent mesiobuccal cervical bulge and a large mesial marginal ridge. The **upper primary first molar** is premolar-like with a variable crown. Spacing between primary teeth is normal and helps the larger permanent incisors fit; the **primate spaces** lie mesial to the upper primary canines and distal to the lower primary canines.
+D: dent-primary-molars
 K: The primary second molars look like the first permanent molars that erupt behind them: check the number of teeth and the root development on a radiograph before extracting a "molar" in a child.
 X: Why does caries in a primary molar need early treatment or arrest?
 > Enamel and dentine are thin, and the pulp horns are high.
@@ -270,6 +285,7 @@ X: Why does caries in a primary molar need early treatment or arrest?
 !: Mistaking a lower primary second molar for a lower first permanent molar during extraction. The first permanent molar has no successor and must not be removed in error; the primary molar has divergent roots around a developing premolar.
 H: Roots and successors
 P: Primary roots **resorb** as the permanent successor develops, with odontoclasts removing root and then crown support until the tooth is shed. Splayed molar roots straddle the premolar crypt, so forceps are applied carefully to avoid damaging the successor.
+D: dent-primary-shedding
 EV: established | Primary enamel and dentine are thinner and pulps proportionately larger than in permanent teeth.
 EV: contested | How far untreated caries in primary molars should be restored rather than managed by prevention and monitoring is debated; trials comparing approaches (such as the FiCTION trial) found no clear difference in pain or infection.
 T: Cervical bulge | The pronounced bulge of enamel near the neck of a primary molar, especially on the buccal surface
@@ -305,10 +321,13 @@ O: State what each part of the tooth germ will form
 O: Explain the role of epithelial–mesenchymal signalling and the enamel knot
 H: Initiation
 P: At about the sixth week of embryonic life the oral epithelium thickens into a horseshoe-shaped **primary epithelial band**, which divides into the **vestibular lamina** (forming the vestibule) and the **dental lamina**. At sites along the dental lamina, epithelium proliferates into the underlying **ectomesenchyme**, which derives from the **neural crest**.
+D: dent-odontogenesis
 H: The stages
 - **Bud stage**: a round epithelial bud surrounded by condensing ectomesenchyme.
 - **Cap stage**: the epithelium forms a cap over the condensed mesenchyme. The epithelium is now the **enamel organ**; the mesenchyme inside the cap is the **dental papilla**; the mesenchyme surrounding both is the **dental follicle (sac)**. A cluster of non-dividing cells, the **enamel knot**, acts as a signalling centre.
 - **Bell stage**: the enamel organ differentiates into **outer enamel epithelium**, **stellate reticulum**, **stratum intermedium** and **inner enamel epithelium**, and the shape of the crown is set by folding of the inner enamel epithelium (**morphodifferentiation**). In the late bell stage, cells differentiate into ameloblasts and odontoblasts (**histodifferentiation**) and hard tissues begin to form.
+D: dent-cap-parts
+D: dent-bell-layers
 K: Enamel organ → enamel (via ameloblasts). Dental papilla → dentine and pulp (via odontoblasts). Dental follicle → cementum, periodontal ligament and alveolar bone.
 H: Signalling
 P: Development is driven by reciprocal **epithelial–mesenchymal signalling**: the epithelium first instructs the mesenchyme, then the mesenchyme takes over the instructive role. Signalling families include **BMP**, **FGF**, **Shh** and **Wnt**. Primary and secondary enamel knots at the future cusp tips coordinate the folding that shapes cusps. Odontoblasts differentiate first and lay down dentine; this signals inner enamel epithelium cells to become ameloblasts and secrete enamel.
@@ -354,14 +373,17 @@ O: Explain the secretory and maturation stages of amelogenesis
 O: Relate enamel structure to its properties, to caries and to developmental defects
 H: Composition
 P: Mature enamel is about **96% mineral by weight**, mainly crystals of **hydroxyapatite** (carbonated and partly substituted with fluoride), with under 1% organic matter and the rest water. The crystals are long and tightly packed, giving enamel great hardness but brittleness; it depends on the more resilient dentine beneath. Enamel is **acellular** and has no nerves or blood supply.
+D: dent-tissue-composition
 H: Amelogenesis
 - **Presecretory stage**: inner enamel epithelium cells elongate into **ameloblasts** after the first dentine is laid down.
 - **Secretory stage**: ameloblasts secrete enamel matrix proteins, mainly **amelogenin** with ameloblastin and enamelin, and initiate long, thin crystals. Each ameloblast develops a **Tomes' process**, whose shape and movement organise crystals into **prisms (rods)** and the **interprismatic** enamel between them. The enamel reaches its full thickness but is only partly mineralised.
 - **Maturation stage**: ameloblasts shorten and alternate between ruffle-ended and smooth-ended forms, pumping in calcium and phosphate and removing water and protein (broken down by the proteases **MMP-20** and **KLK4**). Crystals grow in width until enamel is almost entirely mineral.
 - **Protective stage**: ameloblasts and the remaining enamel organ form the **reduced enamel epithelium**, which protects the crown until eruption and then contributes to the junctional epithelium.
+D: dent-amelogenesis
 K: Most of enamel's mineral is added in the maturation stage, after the full thickness has been laid down; disturbance there gives soft, poorly mineralised enamel, whereas disturbance in the secretory stage gives thin or pitted enamel.
 H: Structure
 P: Prisms run from the **enamel–dentine junction (EDJ)** towards the surface, about 4–5 µm across, in a wavy course that resists crack propagation (seen as **Hunter–Schreger bands**; under cusps the twisting is extreme, as **gnarled enamel**). The outermost layer is often **prismless (aprismatic)**. Daily cross-striations and the longer-period **striae of Retzius** record rhythmic growth; where striae reach the surface they form **perikymata**. The **neonatal line** marks birth in teeth mineralising at that time. Hypomineralised structures near the EDJ include **tufts**, **lamellae** and **spindles** (odontoblast processes trapped in enamel).
+D: dent-enamel-structure
 X: Why does caries spread sideways along the enamel–dentine junction?
 > Enamel resists acid by its dense crystal packing; once a lesion reaches the EDJ it meets more organic, less mineralised tissue.
 > Tufts and the EDJ itself offer easier paths for acid and bacteria.
@@ -403,12 +425,14 @@ O: Explain how dentine responds to caries, wear and ageing
 H: Composition and formation
 P: Dentine is about **70% mineral** (hydroxyapatite), **20% organic** (mainly **type I collagen**, with non-collagenous proteins such as dentine sialophosphoprotein) and **10% water** by weight. It is softer and more elastic than enamel. **Odontoblasts**, derived from the dental papilla, secrete an unmineralised collagen matrix, **predentine**, which mineralises at the **mineralisation front**. As they retreat towards the pulp, each leaves a process inside a **dentinal tubule**, so dentine is crossed by tubules from pulp to EDJ.
 P: The first-formed layer next to the EDJ is **mantle dentine**; the rest is **circumpulpal dentine**. Tubules are more crowded and wider near the pulp, where they occupy much more of the surface area than near the EDJ, so deep dentine is more permeable.
+D: dent-dentinogenesis
 H: Types of dentine
 - **Primary dentine**: formed until the root is complete.
 - **Secondary dentine**: formed slowly throughout life after root completion, gradually narrowing the pulp chamber.
 - **Tertiary dentine**: formed in response to a stimulus. **Reactionary** dentine is made by surviving original odontoblasts after a mild stimulus; **reparative** dentine is made by new odontoblast-like cells after the original cells have died, and is often less tubular and less regular.
 - **Peritubular (intratubular)** dentine lines the tubules and is highly mineralised; **intertubular** dentine lies between them.
 - **Sclerotic dentine**: tubules occluded by mineral, which reduces permeability, seen under slow caries, with age and in exposed roots.
+D: dent-dentine-types
 K: Dentine and pulp behave as one unit, the **dentine–pulp complex**: any stimulus to dentine reaches the odontoblast processes and the pulp, which is why dentine is sensitive and why deep cavities can inflame the pulp.
 X: Why does a slowly progressing lesion often have a dark, hard base?
 > Over months the odontoblasts respond by tubular sclerosis and tertiary dentine beneath the lesion.
@@ -417,6 +441,7 @@ X: Why does a slowly progressing lesion often have a dark, hard base?
 !: Thinking all stained dentine must be removed. Hard, stained, sclerotic dentine at the base of an arrested lesion is a defence; minimally invasive caries management keeps it.
 H: Other features
 P: **Interglobular dentine** is a zone of unfused mineralisation globules just beneath mantle dentine in the crown; **Tomes' granular layer** is a similar granular zone under the cementum in the root. **Incremental lines (von Ebner)** and the **contour lines of Owen** record growth. Dead tracts are groups of empty tubules whose odontoblasts have died.
+D: dent-sclerosis
 EV: established | Odontoblasts survive in the pulp throughout life and can produce secondary and tertiary dentine.
 EV: contested | Whether odontoblast processes extend through the full thickness of dentine to the EDJ in human teeth, or only partway, has been debated.
 T: Predentine | The unmineralised collagenous matrix secreted by odontoblasts before it mineralises
@@ -457,8 +482,11 @@ P: The pulp occupies the **pulp chamber** in the crown, with **pulp horns** unde
 - The **cell-rich zone**, with fibroblasts and undifferentiated mesenchymal (stem) cells.
 - The **pulp core**, with larger vessels and nerves.
 P: Pulp cells include fibroblasts (the main cell type), odontoblasts, stem cells and immune cells (dendritic cells, macrophages, lymphocytes). The matrix contains collagen types I and III and ground substance.
+D: dent-pulp-zones
 H: Nerves and functions
 P: Nerves enter at the apex and branch to form the **subodontoblastic plexus of Raschkow**. **A-delta fibres**, myelinated and fast, lie near the pulp–dentine border and give **sharp, well-localised pain** when dentine is stimulated. **C fibres**, unmyelinated and slow, lie deeper and give **dull, aching, poorly localised pain**, typical of inflammation. Functions: **formative** (dentine), **nutritive**, **sensory** and **defensive** (tertiary dentine, inflammation and immune response).
+D: dent-pulp-fibres
+D: dent-pulp-strangulation
 K: Sharp, brief pain on a stimulus suggests A-delta activity in vital dentine; lingering, throbbing, poorly localised pain suggests C-fibre activity from pulpal inflammation.
 X: Why can an inflamed pulp die even though inflammation is a protective response?
 > The pulp is enclosed in rigid dentine with a small apical foramen: a **low-compliance** environment.
@@ -503,11 +531,14 @@ O: Evaluate the management of dentine hypersensitivity in the light of the theor
 H: The hydrodynamic theory
 P: Proposed by **Brännström**, the hydrodynamic theory states that stimuli applied to exposed dentine cause rapid **movement of fluid within the dentinal tubules**. This movement deforms the odontoblast layer and activates **A-delta** nerve endings near the pulp–dentine border, producing a short, sharp pain. Cold, air blasts and evaporation draw fluid outwards; sweet or hypertonic solutions draw it out osmotically; heat expands it inwards.
 P: Other explanations, that nerves run the full length of the tubules or that odontoblasts act as sensory receptors (transducers), are less well supported, though odontoblast ion channels are an active research area.
+D: dent-hydrodynamic
 H: Exposure of dentine
 - **Gingival recession**, exposing root dentine after cementum is lost.
 - **Enamel loss** from erosion, abrasion or attrition.
 - Periodontal treatment, which removes deposits and can expose root surfaces.
 P: Only dentine with **open, patent tubules** is sensitive. Sensitive dentine has more and wider open tubules at the surface than insensitive exposed dentine, where tubules are occluded by a smear layer or mineral. **Erosion** opens tubules by removing the smear layer, which is why acidic diet aggravates sensitivity.
+D: dent-dentine-exposure
+D: dent-desensitising
 K: Dentine hypersensitivity is a **diagnosis of exclusion**: short, sharp pain from exposed dentine that cannot be explained by another defect such as caries, a cracked tooth or a leaking restoration.
 X: How does the theory explain why desensitising toothpastes work?
 > Pain needs fluid flow in open tubules.
@@ -550,13 +581,16 @@ O: Distinguish acellular and cellular cementum and their functions
 O: Relate root development and cementum to clinical findings such as open apices, rests of Malassez and hypercementosis
 H: Root formation
 P: When the crown is complete, the inner and outer enamel epithelia fuse at the cervical loop and grow down as a double layer, **Hertwig's epithelial root sheath (HERS)**. It induces the adjacent dental papilla cells to become odontoblasts and form root dentine, mapping out the shape and number of roots; inward flaps of the sheath (the epithelial diaphragm) divide the root trunk in multi-rooted teeth. The sheath then fragments, leaving the **epithelial rests of Malassez** in the periodontal ligament. Root formation is completed about two to three years after eruption in permanent teeth, until then the apex is open.
+D: dent-hers
 H: Cementum
 P: **Cementum** is a thin, bone-like mineralised tissue (about 45–50% mineral) covering the root, made by **cementoblasts** from the dental follicle. It is avascular and is not remodelled like bone. It anchors the **Sharpey's fibres** of the periodontal ligament.
 - **Acellular extrinsic fibre cementum**: covers the cervical and middle root; formed slowly; contains densely packed Sharpey's fibres; the main attachment tissue.
 - **Cellular intrinsic fibre cementum**: mainly in the apical third and furcations; contains cementocytes in lacunae; forms faster and can be laid down in response to wear and tooth movement, helping repair resorption defects.
+D: dent-cementum-types
 K: Acellular cementum anchors the tooth; cellular cementum adapts, filling in at the apex as the tooth erupts further to compensate for occlusal wear.
 H: The cemento-enamel junction
 P: At the CEJ, cementum may **overlap** enamel, meet it **edge to edge**, or leave a small **gap** exposing dentine. Where dentine is exposed, gingival recession can quickly cause sensitivity.
+D: dent-cej
 X: A radiograph of a 9-year-old shows an upper central incisor with a wide-open apex. Why does this matter if the tooth is injured?
 > The root is incomplete, with thin dentine walls and a wide apical foramen.
 > The wide apex gives a better blood supply, so the pulp has a greater chance of surviving or revascularising after injury.
@@ -600,12 +634,15 @@ O: Identify eruption patterns that warrant investigation
 H: How teeth erupt
 P: Eruption has a **pre-eruptive** phase (movement of the crypt within the growing jaw), a **pre-functional eruptive** phase (from root formation to reaching the occlusal plane) and a **functional** phase (continued slow eruption to compensate for wear and growth). The **dental follicle** is essential: it coordinates bone resorption above the tooth (by osteoclasts) and bone formation below. Root growth and periodontal ligament forces contribute but are not sufficient on their own: teeth without roots can still erupt.
 P: As the crown approaches the mouth, the **reduced enamel epithelium** fuses with the oral epithelium, creating an epithelium-lined path so the tooth emerges without bleeding, and later forms the junctional epithelium.
+D: dent-eruption-phases
 K: The dental follicle drives eruption by orchestrating bone resorption and formation; removing the follicle stops eruption in experimental models.
 H: Chronology
 P: Ages vary by several months between children, so they are guides, not rules.
 - **Primary teeth**: lower central incisors at about 6 months; incisors by about 1 year; first molars about 12–16 months; canines about 16–20 months; second molars about 20–30 months. Complete by about 2½ to 3 years. Mineralisation of primary teeth begins at about 4 months in utero.
 - **Permanent teeth**: first molars and lower central incisors at about 6–7 years; upper central and lower lateral incisors 7–8; upper lateral incisors 8–9; lower canines 9–10; first premolars 10–11; second premolars and upper canines 11–12; second molars 12–13; third molars 17–21 or never. Mineralisation of the first permanent molar begins at about birth.
 - Lower teeth usually erupt before upper, and girls slightly earlier than boys.
+D: dent-primary-chronology
+D: dent-permanent-chronology
 X: A 10-year-old has erupted upper central and lateral incisors, and the upper primary canines are firm. No bulge can be felt in the buccal sulcus above them. Is this worrying?
 > Upper permanent canines usually erupt at 11–12 and can normally be felt as a buccal bulge from about 10.
 > Absence of the bulge at 10 is not yet abnormal, but if it is still absent at 10–11, or there is asymmetry, the canine may be **palatally displaced**.
@@ -613,6 +650,7 @@ X: A 10-year-old has erupted upper central and lateral incisors, and the upper p
 !: Equating chronological age with dental age. Eruption varies widely; comparing one side with the other and the sequence of eruption is often more informative than a single age.
 H: When to investigate
 P: Investigate a tooth that has not erupted **6 months after its contralateral partner**, a disrupted sequence, a retained primary tooth without its successor erupting, or unilateral delay. Causes include supernumerary teeth (a common cause of an unerupted upper central incisor), crowding, cysts, ankylosis and displaced crypts.
+D: dent-eruption-investigate
 EV: established | Permanent first molars and lower central incisors typically erupt at about 6 to 7 years.
 EV: hypothetical | The exact molecular signals by which the dental follicle couples bone resorption to bone formation during eruption are still being worked out.
 T: Dental follicle | The connective tissue sac around a developing tooth that coordinates eruption and forms supporting tissues
@@ -653,11 +691,14 @@ P: The PDL is a highly cellular, vascular connective tissue, typically about **0
 - **Oblique** fibres, the most numerous, running down from bone to cementum, converting biting forces into tension on the bone.
 - **Apical** fibres around the apex and **interradicular** fibres in furcations.
 P: **Gingival fibres**, including the **transseptal** fibres running between adjacent teeth over the crest, are part of the gingiva rather than the PDL; transseptal fibres contribute to orthodontic relapse.
+D: dent-pdl-fibres
 H: Cells and functions
 P: Cells include **fibroblasts** (with an unusually high collagen turnover), **osteoblasts** and **osteoclasts**, **cementoblasts**, **undifferentiated mesenchymal cells**, the **rests of Malassez** and immune cells. Functions: **support** and shock absorption, **sensory** (mechanoreceptors give fine proprioception of bite force and direction, feeding to the mesencephalic nucleus), **nutritive** and **formative and remodelling**, which allows tooth movement.
+D: dent-pdl-functions
 K: Orthodontic force compresses the PDL on one side (bone resorption) and stretches it on the other (bone formation), so the tooth moves through bone. Excessive force causes hyalinisation, slowing movement and risking root resorption.
 H: Alveolar bone
 P: The **alveolar process** consists of the **alveolar bone proper**, the thin bone lining the socket (a cribriform plate perforated by vessels, called **bundle bone** where Sharpey's fibres insert), supported by trabecular bone and the outer **cortical plates**. On radiographs, the alveolar bone proper appears as the white **lamina dura**, and the PDL space as a thin dark line around the root. Alveolar bone exists because of the teeth: after extraction it resorbs.
+D: dent-alveolar-bone
 X: What does a widened PDL space with loss of the lamina dura at a molar apex suggest?
 > The PDL space normally appears uniform and thin, bounded by an intact lamina dura.
 > Widening and loss of lamina dura at the apex suggest inflammatory resorption from a necrotic pulp.
@@ -700,11 +741,15 @@ H: Types of mucosa
 - **Masticatory mucosa** (about a quarter of the area): the gingiva and hard palate. Keratinised or parakeratinised epithelium, firmly bound to bone (mucoperiosteum), resisting friction.
 - **Lining mucosa** (the majority): lips, cheeks, vestibule, soft palate, floor of mouth and ventral tongue. **Non-keratinised**, flexible and loosely attached, with a submucosa; more permeable, which is why sublingual drugs are absorbed rapidly there.
 - **Specialised mucosa**: the dorsum of the tongue, with **papillae**: **filiform** (most numerous, keratinised, no taste buds), **fungiform** (with taste buds), **circumvallate** (8–12 in a V in front of the sulcus terminalis, with taste buds in their trenches) and **foliate** (on the lateral borders posteriorly).
+D: dent-mucosa-types
+D: dent-papillae
 H: Epithelium
 P: Oral epithelium is **stratified squamous**. In keratinised epithelium the layers are the **basal layer** (stem and dividing cells), **prickle cell layer** (stratum spinosum, joined by desmosomes), **granular layer** and **keratinised layer**; in **parakeratinised** epithelium (common in gingiva) the surface cells retain shrunken nuclei. Non-keratinised epithelium has basal, prickle, intermediate and superficial layers. Non-epithelial cells include **melanocytes** (racial pigmentation), **Langerhans cells** (antigen-presenting), **Merkel cells** (touch) and lymphocytes. The **lamina propria** beneath contains papillary and reticular layers.
+D: dent-keratinised-layers
 K: Most oral cancers arise in the non-keratinised, thin lining mucosa of the lateral and ventral tongue and floor of the mouth, which are therefore examined carefully at every visit.
 H: The gingiva
 P: The **free gingiva** surrounds the neck of the tooth; the **attached gingiva** is bound to bone and ends at the **mucogingival junction**, where it meets the redder alveolar (lining) mucosa. The **gingival sulcus** is a shallow groove, with a clinical probing depth in health up to about 3 mm. Its floor is formed by the **junctional epithelium**, a thin, non-keratinised collar attached to the enamel by **hemidesmosomes** and an **internal basal lamina**. Junctional epithelium has wide intercellular spaces and a very rapid turnover, so it is permeable to bacterial products and to defence cells migrating outward.
+D: dent-gingiva-path
 X: Why is the junctional epithelium both a weak point and a defence?
 > It is thin, permeable and attached to the tooth by a basal lamina rather than embedded fibres.
 > Bacterial products cross it easily, starting gingival inflammation.
@@ -747,6 +792,7 @@ H: Number and size
 - **Hypodontia**: developmental absence of one or more teeth (excluding third molars it affects a few percent of people of European descent). The teeth most often missing, after third molars, are the **lower second premolars** and **upper lateral incisors**. **Oligodontia** is absence of six or more (excluding third molars), often with a syndrome such as ectodermal dysplasia. **Anodontia** is absence of all teeth.
 - **Supernumerary teeth**: extra teeth, most commonly the **mesiodens** in the upper midline; may be conical, tuberculate, supplemental or odontome-like, and can prevent eruption of incisors. Multiple supernumeraries occur in cleidocranial dysplasia.
 - **Microdontia** (often **peg-shaped upper laterals**) and **macrodontia**.
+D: dent-number-anomalies
 H: Shape
 - **Gemination** (one tooth germ partially splitting; normal tooth count) and **fusion** (two germs joining; one fewer tooth if the fused tooth is counted once).
 - **Dens invaginatus**: an infolding of enamel and dentine, usually in upper lateral incisors, allowing bacteria close to the pulp.
@@ -754,6 +800,7 @@ H: Shape
 - **Taurodontism**: elongated pulp chamber and short roots in molars.
 - **Dilaceration**: a sharp bend in the root, often after trauma to the primary predecessor.
 - **Concrescence**: roots of two teeth joined by cementum.
+D: dent-shape-anomalies
 H: Structure
 - **Amelogenesis imperfecta**: inherited enamel defects affecting all teeth of both dentitions; hypoplastic (thin), hypomaturation or hypocalcified types.
 - **Dentinogenesis imperfecta**: inherited dentine defect (often linked to DSPP variants, or occurring with osteogenesis imperfecta); amber-grey translucent teeth, bulbous crowns, constricted roots and obliterated pulps; enamel chips away.
@@ -761,6 +808,8 @@ H: Structure
 - **Molar–incisor hypomineralisation (MIH)**: demarcated opacities in one or more first permanent molars, often with incisors, from a systemic disturbance around birth and early childhood; enamel may break down after eruption.
 - **Turner tooth**: a localised enamel defect in a single permanent tooth from infection or trauma of its primary predecessor.
 - **Tetracycline staining**: grey-brown banding from tetracycline given during tooth formation.
+D: dent-fluorosis-mih
+D: dent-imperfecta
 K: Pattern reveals cause: all teeth in both dentitions affected suggests a genetic disorder; teeth forming at the same time affected symmetrically suggests a systemic insult at that time; a single tooth suggests a local cause.
 X: Distinguish fluorosis from MIH in a 9-year-old with white opacities.
 > Fluorosis: diffuse, poorly demarcated, symmetrical opacities following the perikymata on teeth that formed together, with a history of high fluoride intake.

@@ -1,0 +1,53 @@
+{
+ "id": "dent-pulp-zones",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "The dental pulp",
+ "title": "Four zones of the pulp",
+ "caption": "Fibroblasts are the main cell type.",
+ "alt": "From the dentine inwards: odontoblast layer; cell-free zone of Weil, rich in nerves and capillaries; cell-rich zone with fibroblasts and stem cells; pulp core with larger vessels and nerves.",
+ "description": [
+  "Odontoblast layer.",
+  "Cell-free zone.",
+  "Cell-rich zone.",
+  "Core."
+ ],
+ "terms": [
+  "odontoblast layer",
+  "cell-free zone",
+  "cell-rich zone",
+  "pulp core"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "",
+ "expect": [
+  "Odontoblast layer",
+  "Cell-free zone (Weil)",
+  "Cell-rich zone",
+  "Pulp core"
+ ],
+ "items": [
+  {
+   "label": "Odontoblast layer",
+   "detail": "lines dentine",
+   "colour": "a1"
+  },
+  {
+   "label": "Cell-free zone (Weil)",
+   "detail": "nerves, capillaries",
+   "colour": "a3"
+  },
+  {
+   "label": "Cell-rich zone",
+   "detail": "fibroblasts, stem cells",
+   "colour": "a4"
+  },
+  {
+   "label": "Pulp core",
+   "detail": "vessels, nerves",
+   "colour": "a5"
+  }
+ ]
+}

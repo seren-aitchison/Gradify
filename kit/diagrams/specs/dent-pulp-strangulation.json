@@ -1,0 +1,37 @@
+{
+ "id": "dent-pulp-strangulation",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "The dental pulp",
+ "title": "Why an inflamed pulp can die",
+ "caption": "Older pulps respond less vigorously and have narrower canals.",
+ "alt": "A chain: inflammation causes swelling; the pulp is enclosed in rigid dentine with a narrow apical blood supply; pressure rises and compresses vessels; ischaemia and necrosis.",
+ "description": [
+  "Inflammation.",
+  "Rigid walls.",
+  "Vessels compressed.",
+  "Necrosis."
+ ],
+ "terms": [
+  "inflammation",
+  "apical foramen",
+  "defensive"
+ ],
+ "kind": "chain",
+ "end": "Pulp necrosis",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Inflammation",
+   "note": "swelling"
+  },
+  {
+   "label": "Rigid dentine walls",
+   "note": "small apical foramen"
+  },
+  {
+   "label": "Pressure compresses vessels"
+  }
+ ]
+}

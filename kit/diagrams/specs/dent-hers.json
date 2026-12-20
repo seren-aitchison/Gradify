@@ -1,0 +1,35 @@
+{
+ "id": "dent-hers",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Root formation and cementum",
+ "title": "How a root forms",
+ "caption": "Root formation completes about two to three years after eruption.",
+ "alt": "A chain: inner and outer enamel epithelia fuse at the cervical loop; Hertwig's epithelial root sheath grows down; it induces odontoblasts to form root dentine; the sheath fragments into the rests of Malassez.",
+ "description": [
+  "Cervical loop.",
+  "HERS.",
+  "Root dentine.",
+  "Rests of Malassez."
+ ],
+ "terms": [
+  "cervical loop",
+  "Hertwig's epithelial root sheath",
+  "epithelial rests of Malassez"
+ ],
+ "kind": "chain",
+ "end": "Sheath fragments: rests of Malassez",
+ "steps": [
+  {
+   "label": "Cervical loop"
+  },
+  {
+   "label": "HERS grows down"
+  },
+  {
+   "label": "Root dentine forms",
+   "note": "odontoblasts induced"
+  }
+ ]
+}

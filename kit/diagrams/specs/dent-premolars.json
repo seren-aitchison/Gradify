@@ -1,0 +1,79 @@
+{
+ "id": "dent-premolars",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u02",
+ "lesson": "Permanent premolars",
+ "title": "The four premolars",
+ "caption": "Premolars, commonly the first, are most often extracted for orthodontics.",
+ "alt": "Four rows: upper first, buccal cusp longer, mesial concavity, two roots and canals; upper second, cusps nearly equal, single root; lower first, dominant buccal cusp, tiny lingual cusp, crown tilted lingually; lower second, two or three cusps, apex near the mental foramen.",
+ "description": [
+  "Upper 4.",
+  "Upper 5.",
+  "Lower 4.",
+  "Lower 5."
+ ],
+ "terms": [
+  "Upper first premolar",
+  "mesial concavity",
+  "Upper second premolar",
+  "Lower first premolar",
+  "three-cusp form"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Upper first",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Two roots; mesial concavity",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Upper second",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Equal cusps; one root",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lower first",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Tiny lingual cusp; canine-like",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Lower second",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "2 or 3 cusps; near mental foramen",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}
