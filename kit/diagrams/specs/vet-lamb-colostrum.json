@@ -1,0 +1,39 @@
+{
+ "id": "vet-lamb-colostrum",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Lambing and neonatal lamb losses",
+ "title": "Colostrum for lambs",
+ "caption": "Weak or cold lambs may need stomach tubing.",
+ "alt": "Two boxes: about 50 mL/kg within the first few hours; about 200 mL/kg in the first 24 hours.",
+ "description": [
+  "50 mL/kg early.",
+  "200 mL/kg in 24 h."
+ ],
+ "terms": [
+  "50 mL/kg",
+  "200 mL/kg",
+  "stomach tubing"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "50 mL/kg",
+   "note": "first few hours",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "200 mL/kg",
+   "note": "first 24 hours",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

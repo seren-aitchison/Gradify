@@ -1,0 +1,65 @@
+{
+ "id": "vet-calf-scour",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Calf health and the colostrum",
+ "title": "Calf scour",
+ "caption": "Cryptosporidium is zoonotic, so handlers must wash hands.",
+ "alt": "Three rows. Causes: rotavirus, coronavirus, Cryptosporidium parvum, E. coli, often together. Treatment: oral rehydration with electrolytes, keep feeding milk, IV fluids if severe. Prevention: colostrum, clean calving, dam vaccination, hygiene.",
+ "description": [
+  "Causes.",
+  "Rehydrate.",
+  "Prevent."
+ ],
+ "terms": [
+  "rotavirus",
+  "Cryptosporidium parvum",
+  "oral rehydration",
+  "vaccinating dams"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Causes",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Rotavirus, coronavirus, crypto, E. coli",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Treat",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Oral electrolytes; keep milk",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Prevent",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Colostrum, hygiene, vaccinate dams",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

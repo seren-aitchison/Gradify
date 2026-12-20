@@ -1,0 +1,41 @@
+{
+ "id": "vet-sheep-quarantine",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Sheep health planning",
+ "title": "Quarantining bought-in sheep",
+ "caption": "Isolate for at least three weeks and check feet and condition.",
+ "alt": "A chain: isolate on arrival; treat for sheep scab; treat for roundworms with an effective wormer, such as a newer group; hold off pasture; turn onto land that has carried sheep, to avoid bringing in resistant worms.",
+ "description": [
+  "Isolate.",
+  "Scab treatment.",
+  "Effective wormer.",
+  "Hold off pasture.",
+  "Dirty pasture."
+ ],
+ "terms": [
+  "quarantining",
+  "sheep scab",
+  "anthelmintic-resistant",
+  "at least three weeks"
+ ],
+ "kind": "chain",
+ "end": "Turn onto land that has carried sheep",
+ "steps": [
+  {
+   "label": "Isolate",
+   "note": "3 weeks +"
+  },
+  {
+   "label": "Treat for scab"
+  },
+  {
+   "label": "Effective wormer",
+   "note": "newer group"
+  },
+  {
+   "label": "Hold off pasture"
+  }
+ ]
+}

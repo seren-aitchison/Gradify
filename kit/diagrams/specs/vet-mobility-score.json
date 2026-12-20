@@ -1,0 +1,52 @@
+{
+ "id": "vet-mobility-score",
+ "renderer": "layers",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Lameness in cattle",
+ "title": "The AHDB mobility score",
+ "caption": "Score regularly, for example monthly; treat 2s and 3s promptly.",
+ "alt": "Four scores: 0 good mobility; 1 imperfect mobility; 2 impaired mobility, treat promptly; 3 severely impaired, treat promptly.",
+ "description": [
+  "0 good.",
+  "1 imperfect.",
+  "2 impaired: treat.",
+  "3 severe: treat."
+ ],
+ "terms": [
+  "AHDB mobility score",
+  "good mobility",
+  "severely impaired"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "higher score = more lame",
+ "expect": [
+  "3",
+  "2",
+  "1",
+  "0"
+ ],
+ "items": [
+  {
+   "label": "3",
+   "detail": "severely impaired: treat now",
+   "colour": "a1"
+  },
+  {
+   "label": "2",
+   "detail": "impaired: treat promptly",
+   "colour": "a3"
+  },
+  {
+   "label": "1",
+   "detail": "imperfect",
+   "colour": "a4"
+  },
+  {
+   "label": "0",
+   "detail": "good mobility",
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "vet-notifiable-examples",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Notifiable diseases of livestock",
+ "title": "Examples of notifiable livestock diseases",
+ "caption": "Bluetongue serotype 3 cases were found in England from 2023.",
+ "alt": "Four rows: foot-and-mouth disease, blisters on feet and mouth in cattle, sheep and pigs; bovine TB, avian influenza, swine fevers; bluetongue, spread by midges; anthrax, rabies, sheep and goat pox, BSE.",
+ "description": [
+  "FMD.",
+  "TB, AI, swine fevers.",
+  "Bluetongue.",
+  "Others."
+ ],
+ "terms": [
+  "Foot-and-mouth disease",
+  "Bluetongue",
+  "midges",
+  "BSE"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Foot-and-mouth",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Blisters: feet, mouth",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "TB, bird flu",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "African, classical swine fever",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Bluetongue",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Midges; BTV-3 from 2023",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Anthrax, rabies",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Sheep and goat pox, BSE",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

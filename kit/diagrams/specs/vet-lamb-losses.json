@@ -1,0 +1,47 @@
+{
+ "id": "vet-lamb-losses",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Lambing and neonatal lamb losses",
+ "title": "Why lambs die",
+ "caption": "Starvation and hypothermia are often linked.",
+ "alt": "A centre, lamb losses, with four arms: starvation and hypothermia; dystocia; infections such as watery mouth and joint ill; abortion from enzootic abortion and toxoplasmosis.",
+ "description": [
+  "Starvation, hypothermia.",
+  "Dystocia.",
+  "Infection.",
+  "Abortion."
+ ],
+ "terms": [
+  "Starvation and hypothermia",
+  "Dystocia",
+  "watery mouth",
+  "joint ill"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Lamb losses"
+ },
+ "arms": [
+  {
+   "label": "Starvation, cold",
+   "note": "leading cause",
+   "dir": 45
+  },
+  {
+   "label": "Dystocia",
+   "dir": 135
+  },
+  {
+   "label": "Infection",
+   "note": "watery mouth, joint ill",
+   "dir": 225
+  },
+  {
+   "label": "Abortion",
+   "dir": 315
+  }
+ ]
+}

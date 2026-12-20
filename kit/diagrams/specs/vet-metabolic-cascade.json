@@ -1,0 +1,35 @@
+{
+ "id": "vet-metabolic-cascade",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Metabolic disease of dairy cows",
+ "title": "Metabolic diseases are linked",
+ "caption": "Prevent with good body condition at calving, low-DCAB dry cow diets and comfort.",
+ "alt": "A chain: milk fever reduces muscle tone and appetite; increased risk of ketosis; displaced abomasum; and mastitis.",
+ "description": [
+  "Milk fever.",
+  "Ketosis.",
+  "LDA.",
+  "Mastitis."
+ ],
+ "terms": [
+  "milk fever increases the risk of ketosis",
+  "low-DCAB",
+  "body condition"
+ ],
+ "kind": "chain",
+ "end": "Mastitis risk up",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Milk fever"
+  },
+  {
+   "label": "Ketosis risk up"
+  },
+  {
+   "label": "Displaced abomasum"
+  }
+ ]
+}

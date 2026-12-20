@@ -1,0 +1,49 @@
+{
+ "id": "vet-pregnancy-rate",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Fertility and herd health planning",
+ "title": "Calculating pregnancy rate",
+ "caption": "Pregnancy rate shows how quickly cows get back in calf.",
+ "alt": "Submission rate 50% (eligible cows served in each 21 days) times conception rate 40% (services resulting in pregnancy) gives a pregnancy rate of 20%.",
+ "description": [
+  "Submission 50%.",
+  "Conception 40%.",
+  "Pregnancy rate 20%."
+ ],
+ "terms": [
+  "Submission rate",
+  "Conception rate",
+  "Pregnancy rate",
+  "50% × 40% = 20%"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "narrowGrid": true,
+ "blocks": [
+  {
+   "label": "Submission 50%",
+   "note": "served per 21 days",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "× Conception 40%",
+   "note": "services → pregnant",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "= Pregnancy 20%",
+   "note": "per 21 days",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

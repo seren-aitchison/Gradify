@@ -1,0 +1,57 @@
+{
+ "id": "vet-colostrum-4q",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Calf health and the colostrum",
+ "title": "The four Qs of colostrum",
+ "caption": "Check passive transfer with serum total protein or Brix in calves.",
+ "alt": "Four boxes: quality, at least 50 g/L IgG (Brix 22% or more); quantity, about 10% of body weight, 4 litres for a 40 kg calf; quickly, within 2 hours; clean, hygienic collection and storage.",
+ "description": [
+  "Quality.",
+  "Quantity.",
+  "Quickly.",
+  "Clean."
+ ],
+ "terms": [
+  "Quality",
+  "Quantity",
+  "Quickly",
+  "Clean",
+  "Brix"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Quality",
+   "note": "≥ 50 g/L IgG; Brix ≥ 22%",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Quantity",
+   "note": "10% body weight",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Quickly",
+   "note": "within 2 hours",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Clean",
+   "note": "hygienic",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

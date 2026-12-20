@@ -1,0 +1,76 @@
+{
+ "id": "vet-pig-diseases",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Pig health and production",
+ "title": "Pig diseases: endemic and exotic",
+ "caption": "African swine fever has no vaccine in general use.",
+ "alt": "Two columns. Endemic: PRRS, porcine circovirus 2, swine dysentery, enzootic pneumonia. Exotic notifiable: African swine fever (not found in UK pigs), classical swine fever.",
+ "description": [
+  "Endemic.",
+  "Exotic notifiable."
+ ],
+ "terms": [
+  "Endemic",
+  "porcine reproductive and respiratory syndrome",
+  "African swine fever",
+  "classical swine fever"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Endemic",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Exotic notifiable",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "PRRS, circovirus 2",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "African swine fever",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Swine dysentery",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Classical swine fever",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Enzootic pneumonia",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Report on suspicion",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

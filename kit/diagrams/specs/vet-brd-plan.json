@@ -1,0 +1,65 @@
+{
+ "id": "vet-brd-plan",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Bovine respiratory disease",
+ "title": "Managing a pneumonia problem",
+ "caption": "Thoracic ultrasound can detect lung lesions early.",
+ "alt": "Three rows. Detect: health scoring and thoracic ultrasound. Treat: antibiotics for bacterial infection and NSAIDs. Prevent: colostrum, ventilated draught-free housing, avoid mixing, vaccinate before risk periods.",
+ "description": [
+  "Detect.",
+  "Treat.",
+  "Prevent."
+ ],
+ "terms": [
+  "health scoring",
+  "thoracic ultrasound",
+  "NSAIDs",
+  "vaccination"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Detect",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Health scores, lung ultrasound",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Treat",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Antibiotics + NSAIDs",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Prevent",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Ventilation, no mixing, vaccinate",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

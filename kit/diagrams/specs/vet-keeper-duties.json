@@ -1,0 +1,47 @@
+{
+ "id": "vet-keeper-duties",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Poultry health and avian influenza",
+ "title": "Every bird keeper's duties",
+ "caption": "Dead wild birds should not be handled.",
+ "alt": "Three boxes: register birds with APHA (compulsory for all keepers since 2024); report suspicion of avian influenza or Newcastle disease immediately; biosecurity, keeping wild birds from feed and water.",
+ "description": [
+  "Register.",
+  "Report.",
+  "Biosecurity."
+ ],
+ "terms": [
+  "register",
+  "report",
+  "biosecurity"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Register",
+   "note": "with APHA, all keepers",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Report",
+   "note": "suspicion, at once",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Biosecurity",
+   "note": "wild birds off feed",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

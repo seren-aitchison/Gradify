@@ -1,0 +1,52 @@
+{
+ "id": "vet-tb-control",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Bovine tuberculosis",
+ "title": "Controlling bovine TB",
+ "caption": "The aim is for England to be officially TB-free by 2038.",
+ "alt": "A centre, TB control, with five arms: regular testing; slaughter of reactors with compensation; movement restrictions and pre-movement testing; biosecurity against wildlife; badger vaccination (policy has moved from culling).",
+ "description": [
+  "Testing.",
+  "Reactors removed.",
+  "Movement controls.",
+  "Biosecurity.",
+  "Badger vaccination."
+ ],
+ "terms": [
+  "pre-movement testing",
+  "compensation",
+  "badger vaccination",
+  "2038"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "TB control"
+ },
+ "arms": [
+  {
+   "label": "Regular testing",
+   "dir": 0
+  },
+  {
+   "label": "Remove reactors",
+   "note": "compensation",
+   "dir": 72
+  },
+  {
+   "label": "Movement controls",
+   "note": "pre-movement tests",
+   "dir": 144
+  },
+  {
+   "label": "Wildlife biosecurity",
+   "dir": 216
+  },
+  {
+   "label": "Badger vaccination",
+   "dir": 288
+  }
+ ]
+}

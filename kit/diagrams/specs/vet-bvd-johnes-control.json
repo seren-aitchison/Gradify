@@ -1,0 +1,51 @@
+{
+ "id": "vet-bvd-johnes-control",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Bovine viral diarrhoea and Johne's disease",
+ "title": "Control schemes",
+ "caption": "Both diseases show why biosecurity matters when buying cattle.",
+ "alt": "Two rows. BVD: remove PI animals, vaccinate, biosecurity; compulsory scheme in Scotland since 2013, BVDFree England voluntary. Johne's: National Johne's Management Plan, assess risk, test, manage high-risk cows, cleaner calving and colostrum.",
+ "description": [
+  "BVD.",
+  "Johne's."
+ ],
+ "terms": [
+  "BVDFree England",
+  "National Johne's Management Plan",
+  "biosecurity"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "BVD",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Remove PIs; vaccinate; BVDFree",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Johne's",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "NJMP: test; clean calving",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

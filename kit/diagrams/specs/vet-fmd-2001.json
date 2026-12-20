@@ -1,0 +1,39 @@
+{
+ "id": "vet-fmd-2001",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Notifiable diseases of livestock",
+ "title": "The cost of the 2001 foot-and-mouth outbreak",
+ "caption": "Early reporting and rapid response are vital.",
+ "alt": "Two boxes: over 6 million animals culled; cost to the UK economy of billions of pounds.",
+ "description": [
+  "6 million culled.",
+  "Billions of pounds."
+ ],
+ "terms": [
+  "2001 foot-and-mouth outbreak",
+  "over 6 million animals",
+  "billions of pounds"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "6 million +",
+   "note": "animals culled",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Billions",
+   "note": "of pounds lost",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "id": "vet-sheep-vaccines",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Sheep health planning",
+ "title": "Vaccines and iceberg diseases",
+ "caption": "Iceberg diseases are chronic and often hidden in the flock.",
+ "alt": "Three rows. Clostridial vaccines: pulpy kidney, tetanus. Abortion vaccines: enzootic abortion, toxoplasmosis. Iceberg diseases: Maedi Visna, CLA, OPA, Johne's, border disease.",
+ "description": [
+  "Clostridial.",
+  "Abortion.",
+  "Iceberg."
+ ],
+ "terms": [
+  "Clostridial",
+  "Enzootic abortion",
+  "toxoplasmosis",
+  "Iceberg diseases",
+  "Maedi Visna"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Clostridial vaccine",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Pulpy kidney, tetanus",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Abortion vaccines",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Enzootic abortion, toxo",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Iceberg diseases",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "MV, CLA, OPA, Johne's",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

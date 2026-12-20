@@ -1,0 +1,45 @@
+{
+ "id": "vet-cold-lamb",
+ "renderer": "decision-tree",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Lambing and neonatal lamb losses",
+ "title": "A cold lamb",
+ "caption": "Intraperitoneal injection is given only by trained people.",
+ "alt": "Is the lamb under 5 hours old? If yes, dry it, warm it and feed colostrum. If no, is it able to swallow and lift its head? If no, it needs intraperitoneal glucose before warming. If yes, dry, feed by tube and warm.",
+ "description": [
+  "Under 5 h: dry, warm, feed.",
+  "Older and weak: glucose first.",
+  "Older, can swallow: tube feed, warm."
+ ],
+ "terms": [
+  "Hypothermic lambs",
+  "over 5 hours old",
+  "intraperitoneal glucose"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Over 5 hours old?",
+   "yes": "b",
+   "no": "y"
+  },
+  "y": {
+   "outcome": "Dry, warm, give colostrum",
+   "tone": "good"
+  },
+  "b": {
+   "q": "Can swallow and lift its head?",
+   "yes": "z",
+   "no": "x"
+  },
+  "x": {
+   "outcome": "Intraperitoneal glucose, then warm",
+   "tone": "bad"
+  },
+  "z": {
+   "outcome": "Tube feed, then warm",
+   "tone": "a3"
+  }
+ }
+}

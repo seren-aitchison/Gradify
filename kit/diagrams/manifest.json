@@ -219023,26 +219023,28 @@
   ]
  },
  "vet-herd-health-plan": {
-  "title": "The herd health plan cycle",
-  "caption": "Red Tractor requires a herd health plan and regular vet involvement.",
-  "alt": "A cycle: record lameness, mastitis, fertility and mortality; review with the vet; act on housing, nutrition, vaccination and biosecurity; record again.",
+  "title": "What a herd health plan covers",
+  "caption": "Required by farm assurance schemes such as Red Tractor; reviewed regularly.",
+  "alt": "A centre, herd health plan (vet and farmer), with six arms: disease risks and vaccination; parasite control; biosecurity; fertility; mastitis and lameness; monitoring key performance indicators.",
   "description": [
-   "Record.",
-   "Review.",
-   "Act.",
-   "Re-record."
+   "Vaccination.",
+   "Parasites.",
+   "Biosecurity.",
+   "Fertility.",
+   "Mastitis, lameness.",
+   "KPIs."
   ],
   "course": "veterinary",
-  "lesson": "Dairy and beef cattle systems",
+  "lesson": "Fertility and herd health planning",
   "also": [],
-  "renderer": "process",
+  "renderer": "radial",
   "status": "validated",
   "review": null,
   "checks": [
    {
     "name": "the lesson exists",
     "ok": true,
-    "detail": "kit/courses/veterinary/notes/u04.js: Dairy and beef cattle systems"
+    "detail": "kit/courses/veterinary/notes/u11.js: Fertility and herd health planning"
    },
    {
     "name": "the lesson places this diagram (D: line)",
@@ -219053,14 +219055,19 @@
     "ok": true
    },
    {
-    "name": "steps are distinct and there are at least three",
+    "name": "7 elements including the hub",
     "ok": true,
-    "detail": "4 steps"
+    "detail": "6 arms plus the hub"
    },
    {
-    "name": "a cycle returns from its last step to its first",
+    "name": "arms are distinct and none repeats the hub",
     "ok": true,
-    "detail": "Monitor → Record"
+    "detail": "Vaccination, Parasite control, Biosecurity, Fertility, Mastitis, lameness, KPIs"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
    },
    {
     "name": "every term on the diagram is in the lesson",
@@ -219761,17 +219768,16 @@
   ]
  },
  "vet-pig-welfare": {
-  "title": "Pig welfare: the rules",
-  "caption": "Routine tail docking is banned; it is a last resort.",
-  "alt": "Four points. About 40% of breeding sows are outdoors. Sow stalls banned in 1999. Farrowing crates remain common but are debated; free farrowing pens are an alternative. Manipulable material such as straw is required (2007 Regulations).",
+  "title": "Welfare and antibiotics in pigs",
+  "caption": "Vaccination, weaning management and biosecurity support lower antibiotic use.",
+  "alt": "Three rows: tail biting, linked to barren pens and density, enrichment required, no routine docking; antibiotic use fallen through targets and eMB-Pigs; high-dose zinc oxide ended in 2022.",
   "description": [
-   "40% sows outdoors.",
-   "Stalls banned 1999.",
-   "Crates debated.",
-   "Manipulable material."
+   "Tail biting.",
+   "Antibiotics.",
+   "Zinc oxide."
   ],
   "course": "veterinary",
-  "lesson": "Sheep and pig systems",
+  "lesson": "Pig health and production",
   "also": [],
   "renderer": "blocks",
   "status": "validated",
@@ -219780,7 +219786,7 @@
    {
     "name": "the lesson exists",
     "ok": true,
-    "detail": "kit/courses/veterinary/notes/u04.js: Sheep and pig systems"
+    "detail": "kit/courses/veterinary/notes/u11.js: Pig health and production"
    },
    {
     "name": "the lesson places this diagram (D: line)",
@@ -219798,12 +219804,12 @@
    {
     "name": "the blocks cover the whole grid",
     "ok": true,
-    "detail": "10 of 10 cells"
+    "detail": "6 of 6 cells"
    },
    {
     "name": "every term on the diagram is in the lesson",
     "ok": true,
-    "detail": "5 terms found in the lesson text"
+    "detail": "4 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
@@ -233330,6 +233336,2056 @@
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
     "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "vet-brd-plan": {
+  "title": "Managing a pneumonia problem",
+  "caption": "Thoracic ultrasound can detect lung lesions early.",
+  "alt": "Three rows. Detect: health scoring and thoracic ultrasound. Treat: antibiotics for bacterial infection and NSAIDs. Prevent: colostrum, ventilated draught-free housing, avoid mixing, vaccinate before risk periods.",
+  "description": [
+   "Detect.",
+   "Treat.",
+   "Prevent."
+  ],
+  "course": "veterinary",
+  "lesson": "Bovine respiratory disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Bovine respiratory disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-brd": {
+  "title": "Bovine respiratory disease is multifactorial",
+  "caption": "Lung damage can reduce growth for life.",
+  "alt": "A centre, pneumonia, with four interacting arms: viruses (BRSV, PI3, IBR, BVD); bacteria (Mannheimia, Pasteurella, Histophilus, Mycoplasma bovis); environment (ventilation, humidity, draughts, mixing); the calf's immunity (passive transfer, nutrition).",
+  "description": [
+   "Viruses.",
+   "Bacteria.",
+   "Environment.",
+   "Immunity."
+  ],
+  "course": "veterinary",
+  "lesson": "Bovine respiratory disease",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Bovine respiratory disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Viruses, Bacteria, Environment, Calf immunity"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-bvd-johnes-control": {
+  "title": "Control schemes",
+  "caption": "Both diseases show why biosecurity matters when buying cattle.",
+  "alt": "Two rows. BVD: remove PI animals, vaccinate, biosecurity; compulsory scheme in Scotland since 2013, BVDFree England voluntary. Johne's: National Johne's Management Plan, assess risk, test, manage high-risk cows, cleaner calving and colostrum.",
+  "description": [
+   "BVD.",
+   "Johne's."
+  ],
+  "course": "veterinary",
+  "lesson": "Bovine viral diarrhoea and Johne's disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Bovine viral diarrhoea and Johne's disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-bvd-pi": {
+  "title": "How a persistently infected calf is made",
+  "caption": "Ear notch tissue tests at birth identify PI calves for removal.",
+  "alt": "A chain: a cow is infected with BVD in roughly the first four months of pregnancy; the fetus treats the virus as self; the calf is born persistently infected, shedding huge amounts of virus for life without antibodies; many die of mucosal disease.",
+  "description": [
+   "Early pregnancy infection.",
+   "Fetus tolerates virus.",
+   "PI calf sheds for life.",
+   "Mucosal disease."
+  ],
+  "course": "veterinary",
+  "lesson": "Bovine viral diarrhoea and Johne's disease",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Bovine viral diarrhoea and Johne's disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-calf-scour": {
+  "title": "Calf scour",
+  "caption": "Cryptosporidium is zoonotic, so handlers must wash hands.",
+  "alt": "Three rows. Causes: rotavirus, coronavirus, Cryptosporidium parvum, E. coli, often together. Treatment: oral rehydration with electrolytes, keep feeding milk, IV fluids if severe. Prevention: colostrum, clean calving, dam vaccination, hygiene.",
+  "description": [
+   "Causes.",
+   "Rehydrate.",
+   "Prevent."
+  ],
+  "course": "veterinary",
+  "lesson": "Calf health and the colostrum",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Calf health and the colostrum"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cattle-lameness": {
+  "title": "Causes of lameness in cattle",
+  "caption": "Most lameness arises in the foot, usually the outer hind claw.",
+  "alt": "Three rows: sole ulcers and white line disease, claw horn lesions linked to standing time, hard floors, nutrition and calving; digital dermatitis (Treponema), infectious heel lesion; interdigital phlegmon (foul), sudden swelling.",
+  "description": [
+   "Claw horn.",
+   "Digital dermatitis.",
+   "Foul."
+  ],
+  "course": "veterinary",
+  "lesson": "Lameness in cattle",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Lameness in cattle"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-claw-treatment": {
+  "title": "Treating a claw lesion",
+  "caption": "Digital dermatitis is treated topically and controlled with footbaths.",
+  "alt": "Three boxes: foot trimming to rebalance the claw; a block on the healthy claw to take weight off the lesion; NSAIDs for pain relief.",
+  "description": [
+   "Trim.",
+   "Block.",
+   "NSAID."
+  ],
+  "course": "veterinary",
+  "lesson": "Lameness in cattle",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Lameness in cattle"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cold-lamb": {
+  "title": "A cold lamb",
+  "caption": "Intraperitoneal injection is given only by trained people.",
+  "alt": "Is the lamb under 5 hours old? If yes, dry it, warm it and feed colostrum. If no, is it able to swallow and lift its head? If no, it needs intraperitoneal glucose before warming. If yes, dry, feed by tube and warm.",
+  "description": [
+   "Under 5 h: dry, warm, feed.",
+   "Older and weak: glucose first.",
+   "Older, can swallow: tube feed, warm."
+  ],
+  "course": "veterinary",
+  "lesson": "Lambing and neonatal lamb losses",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Lambing and neonatal lamb losses"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "vet-colostrum-4q": {
+  "title": "The four Qs of colostrum",
+  "caption": "Check passive transfer with serum total protein or Brix in calves.",
+  "alt": "Four boxes: quality, at least 50 g/L IgG (Brix 22% or more); quantity, about 10% of body weight, 4 litres for a 40 kg calf; quickly, within 2 hours; clean, hygienic collection and storage.",
+  "description": [
+   "Quality.",
+   "Quantity.",
+   "Quickly.",
+   "Clean."
+  ],
+  "course": "veterinary",
+  "lesson": "Calf health and the colostrum",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Calf health and the colostrum"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-colostrum-closure": {
+  "title": "Gut absorption of antibodies falls fast",
+  "caption": "Illustrative shape: the ability to absorb IgG falls rapidly over the first 24 hours.",
+  "alt": "Illustrative curve of the calf's ability to absorb antibodies from colostrum, starting at 100% at birth and falling steeply to near zero by 24 hours. Feeding within 2 hours catches most of the window.",
+  "description": [
+   "Highest at birth.",
+   "Falls steeply.",
+   "Near zero by 24 h."
+  ],
+  "course": "veterinary",
+  "lesson": "Calf health and the colostrum",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Calf health and the colostrum"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "near zero by 24 h",
+    "ok": true,
+    "detail": "100*0.86^x at 24 = 2.68; expected 2–4"
+   },
+   {
+    "name": "about 74 at 2 h",
+    "ok": true,
+    "detail": "100*0.86^x at 2 = 73.96; expected 73–75"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "vet-five-point": {
+  "title": "The Five Point Plan for lameness",
+  "caption": "Routine foot trimming is no longer recommended for footrot.",
+  "alt": "Five boxes: cull repeatedly lame sheep; quarantine bought-in sheep; treat lame sheep promptly; avoid spreading infection at gathering points; vaccinate against footrot.",
+  "description": [
+   "Cull.",
+   "Quarantine.",
+   "Treat.",
+   "Avoid.",
+   "Vaccinate."
+  ],
+  "course": "veterinary",
+  "lesson": "Sheep scab, fly strike and lameness",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Sheep scab, fly strike and lameness"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-fmd-2001": {
+  "title": "The cost of the 2001 foot-and-mouth outbreak",
+  "caption": "Early reporting and rapid response are vital.",
+  "alt": "Two boxes: over 6 million animals culled; cost to the UK economy of billions of pounds.",
+  "description": [
+   "6 million culled.",
+   "Billions of pounds."
+  ],
+  "course": "veterinary",
+  "lesson": "Notifiable diseases of livestock",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Notifiable diseases of livestock"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-goat-cascade": {
+  "title": "Prescribing for goats",
+  "caption": "Goats metabolise some drugs faster than sheep, so doses may differ.",
+  "alt": "A chain: few medicines are licensed for goats; the vet prescribes under the cascade using products for other species; dose may differ from sheep; statutory withdrawal periods for milk and meat must be followed.",
+  "description": [
+   "Few licensed.",
+   "Cascade.",
+   "Dose differs.",
+   "Withdrawal."
+  ],
+  "course": "veterinary",
+  "lesson": "Goat medicine",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Goat medicine"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-goat-diseases": {
+  "title": "Important goat diseases",
+  "caption": "Goats also suffer heavy worm burdens and anthelmintic resistance.",
+  "alt": "Four rows: CAE, viral arthritis and mastitis in adults, encephalitis in kids, spread in colostrum and milk; CLA, lymph node abscesses; Johne's and enterotoxaemia; urolithiasis in castrated males fed concentrates.",
+  "description": [
+   "CAE.",
+   "CLA.",
+   "Johne's, enterotoxaemia.",
+   "Urolithiasis."
+  ],
+  "course": "veterinary",
+  "lesson": "Goat medicine",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Goat medicine"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-hpai-response": {
+  "title": "Responding to avian influenza",
+  "caption": "Outbreaks often peak in autumn and winter.",
+  "alt": "A chain: wild waterfowl spread HPAI; an Avian Influenza Prevention Zone requires enhanced biosecurity and sometimes housing; suspicion is reported; infected premises are culled; protection and surveillance zones are set.",
+  "description": [
+   "Wild birds.",
+   "AIPZ.",
+   "Report.",
+   "Cull.",
+   "Zones."
+  ],
+  "course": "veterinary",
+  "lesson": "Poultry health and avian influenza",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Poultry health and avian influenza"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-johnes": {
+  "title": "The long road of Johne's disease",
+  "caption": "Tests are imperfect, especially early in infection.",
+  "alt": "A chain: calf infected early in life through faeces, colostrum and milk; years of hidden infection, shedding MAP in faeces; adult cattle develop chronic diarrhoea and wasting.",
+  "description": [
+   "Calf infected.",
+   "Hidden years.",
+   "Adult wasting."
+  ],
+  "course": "veterinary",
+  "lesson": "Bovine viral diarrhoea and Johne's disease",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Bovine viral diarrhoea and Johne's disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-keeper-duties": {
+  "title": "Every bird keeper's duties",
+  "caption": "Dead wild birds should not be handled.",
+  "alt": "Three boxes: register birds with APHA (compulsory for all keepers since 2024); report suspicion of avian influenza or Newcastle disease immediately; biosecurity, keeping wild birds from feed and water.",
+  "description": [
+   "Register.",
+   "Report.",
+   "Biosecurity."
+  ],
+  "course": "veterinary",
+  "lesson": "Poultry health and avian influenza",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Poultry health and avian influenza"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-lamb-colostrum": {
+  "title": "Colostrum for lambs",
+  "caption": "Weak or cold lambs may need stomach tubing.",
+  "alt": "Two boxes: about 50 mL/kg within the first few hours; about 200 mL/kg in the first 24 hours.",
+  "description": [
+   "50 mL/kg early.",
+   "200 mL/kg in 24 h."
+  ],
+  "course": "veterinary",
+  "lesson": "Lambing and neonatal lamb losses",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Lambing and neonatal lamb losses"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-lamb-losses": {
+  "title": "Why lambs die",
+  "caption": "Starvation and hypothermia are often linked.",
+  "alt": "A centre, lamb losses, with four arms: starvation and hypothermia; dystocia; infections such as watery mouth and joint ill; abortion from enzootic abortion and toxoplasmosis.",
+  "description": [
+   "Starvation, hypothermia.",
+   "Dystocia.",
+   "Infection.",
+   "Abortion."
+  ],
+  "course": "veterinary",
+  "lesson": "Lambing and neonatal lamb losses",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Lambing and neonatal lamb losses"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Starvation, cold, Dystocia, Infection, Abortion"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-mastitis-control": {
+  "title": "Controlling mastitis",
+  "caption": "Selective dry cow therapy reduces antibiotic use.",
+  "alt": "A centre, mastitis control, with five arms: milking routine (clean dry teats, gloves, post-milking dip); machine maintenance; clean dry housing; cull chronic cases; selective dry cow therapy with teat sealants.",
+  "description": [
+   "Milking routine.",
+   "Machine.",
+   "Housing.",
+   "Culling.",
+   "Selective dry cow therapy."
+  ],
+  "course": "veterinary",
+  "lesson": "Mastitis",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Mastitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Milking routine, Machine, Housing, Cull chronic cows, Selective dry cow"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-mastitis-types": {
+  "title": "Kinds of mastitis",
+  "caption": "Records show whether infections come mainly from contagious or environmental sources.",
+  "alt": "Two pairs. Clinical: visible changes in milk or udder. Subclinical: no visible signs, raised somatic cell count, lower yield. Contagious pathogens (Staph. aureus, Strep. agalactiae) spread cow to cow at milking. Environmental pathogens (E. coli, Strep. uberis) come from bedding.",
+  "description": [
+   "Clinical vs subclinical.",
+   "Contagious vs environmental."
+  ],
+  "course": "veterinary",
+  "lesson": "Mastitis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Mastitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-metabolic-cascade": {
+  "title": "Metabolic diseases are linked",
+  "caption": "Prevent with good body condition at calving, low-DCAB dry cow diets and comfort.",
+  "alt": "A chain: milk fever reduces muscle tone and appetite; increased risk of ketosis; displaced abomasum; and mastitis.",
+  "description": [
+   "Milk fever.",
+   "Ketosis.",
+   "LDA.",
+   "Mastitis."
+  ],
+  "course": "veterinary",
+  "lesson": "Metabolic disease of dairy cows",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Metabolic disease of dairy cows"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-metabolic-diseases": {
+  "title": "The main metabolic diseases",
+  "caption": "Hypomagnesaemia is an emergency.",
+  "alt": "Four rows: milk fever (low calcium), weakness, cold ears, recumbency, IV calcium borogluconate; ketosis, reduced appetite and yield, ketones, propylene glycol; left displaced abomasum, ping on percussion, surgery; grass staggers (low magnesium), tremors, convulsions, sudden death.",
+  "description": [
+   "Milk fever.",
+   "Ketosis.",
+   "LDA.",
+   "Grass staggers."
+  ],
+  "course": "veterinary",
+  "lesson": "Metabolic disease of dairy cows",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Metabolic disease of dairy cows"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-mobility-score": {
+  "title": "The AHDB mobility score",
+  "caption": "Score regularly, for example monthly; treat 2s and 3s promptly.",
+  "alt": "Four scores: 0 good mobility; 1 imperfect mobility; 2 impaired mobility, treat promptly; 3 severely impaired, treat promptly.",
+  "description": [
+   "0 good.",
+   "1 imperfect.",
+   "2 impaired: treat.",
+   "3 severe: treat."
+  ],
+  "course": "veterinary",
+  "lesson": "Lameness in cattle",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Lameness in cattle"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "3 > 2 > 1 > 0"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-notifiable-examples": {
+  "title": "Examples of notifiable livestock diseases",
+  "caption": "Bluetongue serotype 3 cases were found in England from 2023.",
+  "alt": "Four rows: foot-and-mouth disease, blisters on feet and mouth in cattle, sheep and pigs; bovine TB, avian influenza, swine fevers; bluetongue, spread by midges; anthrax, rabies, sheep and goat pox, BSE.",
+  "description": [
+   "FMD.",
+   "TB, AI, swine fevers.",
+   "Bluetongue.",
+   "Others."
+  ],
+  "course": "veterinary",
+  "lesson": "Notifiable diseases of livestock",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Notifiable diseases of livestock"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-notifiable-livestock": {
+  "title": "From suspicion to control",
+  "caption": "Failure to report is an offence under the Animal Health Act 1981.",
+  "alt": "A chain: suspicion; report to APHA; investigation and movement restrictions; if confirmed, culling, protection and surveillance zones, standstills, cleansing and disinfection, and sometimes vaccination.",
+  "description": [
+   "Suspect.",
+   "Report.",
+   "Investigate.",
+   "Control."
+  ],
+  "course": "veterinary",
+  "lesson": "Notifiable diseases of livestock",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Notifiable diseases of livestock"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-pig-biosecurity": {
+  "title": "Keeping ASF off a pig unit",
+  "caption": "Feeding kitchen scraps or catering waste to pigs is illegal and a major ASF risk.",
+  "alt": "A centre, pig unit, with four arms: control movements of people, vehicles, feed and pigs; showers and dedicated clothing; never feed kitchen scraps; quarantine incoming stock.",
+  "description": [
+   "Movements.",
+   "Showers, clothing.",
+   "No kitchen scraps.",
+   "Quarantine."
+  ],
+  "course": "veterinary",
+  "lesson": "Pig health and production",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Pig health and production"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Control movements, Shower in, No kitchen scraps, Quarantine"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-pig-diseases": {
+  "title": "Pig diseases: endemic and exotic",
+  "caption": "African swine fever has no vaccine in general use.",
+  "alt": "Two columns. Endemic: PRRS, porcine circovirus 2, swine dysentery, enzootic pneumonia. Exotic notifiable: African swine fever (not found in UK pigs), classical swine fever.",
+  "description": [
+   "Endemic.",
+   "Exotic notifiable."
+  ],
+  "course": "veterinary",
+  "lesson": "Pig health and production",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Pig health and production"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-poor-fertility": {
+  "title": "Causes of poor fertility",
+  "caption": "Poor heat detection lowers the submission rate.",
+  "alt": "A centre, poor fertility, with four arms: poor heat detection; negative energy balance and poor body condition; uterine infection (metritis, endometritis); lameness, mastitis and infections such as BVD.",
+  "description": [
+   "Heat detection.",
+   "Energy balance.",
+   "Uterine infection.",
+   "Other disease."
+  ],
+  "course": "veterinary",
+  "lesson": "Fertility and herd health planning",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Fertility and herd health planning"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Poor heat detection, Negative energy balance, Uterine infection, Lameness, mastitis, BVD"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-poultry-diseases": {
+  "title": "Poultry diseases",
+  "caption": "Welfare concerns include stocking density, broiler lameness and feather pecking.",
+  "alt": "Four rows: avian influenza, highly pathogenic H5N1, notifiable; Newcastle disease, notifiable; Salmonella, National Control Programme; red mite, coccidiosis and respiratory disease, common.",
+  "description": [
+   "Avian influenza.",
+   "Newcastle.",
+   "Salmonella.",
+   "Common problems."
+  ],
+  "course": "veterinary",
+  "lesson": "Poultry health and avian influenza",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Poultry health and avian influenza"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-pregnancy-rate": {
+  "title": "Calculating pregnancy rate",
+  "caption": "Pregnancy rate shows how quickly cows get back in calf.",
+  "alt": "Submission rate 50% (eligible cows served in each 21 days) times conception rate 40% (services resulting in pregnancy) gives a pregnancy rate of 20%.",
+  "description": [
+   "Submission 50%.",
+   "Conception 40%.",
+   "Pregnancy rate 20%."
+  ],
+  "course": "veterinary",
+  "lesson": "Fertility and herd health planning",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Fertility and herd health planning"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-scab-strike": {
+  "title": "Sheep scab and blowfly strike",
+  "caption": "Strike causes severe suffering and can kill quickly.",
+  "alt": "Two columns. Scab: Psoroptes ovis mite, intense itch and wool loss, very contagious, skin scrape or blood ELISA, macrocyclic lactone injection or OP dip. Strike: Lucilia sericata maggots, warm humid weather and dirty fleeces, prevent with dagging, worm control and insect growth regulators.",
+  "description": [
+   "Scab: Psoroptes.",
+   "Strike: Lucilia."
+  ],
+  "course": "veterinary",
+  "lesson": "Sheep scab, fly strike and lameness",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Sheep scab, fly strike and lameness"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-scc-thresholds": {
+  "title": "Somatic cell count thresholds",
+  "caption": "The California Mastitis Test checks SCC cow-side, quarter by quarter.",
+  "alt": "Two thresholds. Individual cow over about 200,000 cells/mL suggests intramammary infection. Bulk milk over 400,000 cells/mL does not meet legal standards for sale.",
+  "description": [
+   "Cow > 200,000: infection.",
+   "Bulk > 400,000: not saleable."
+  ],
+  "course": "veterinary",
+  "lesson": "Mastitis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Mastitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-sheep-bcs": {
+  "title": "Body condition scoring in ewes",
+  "caption": "Score fat cover over the loin; targets vary through the year.",
+  "alt": "A scale from 1 (thin) to 5 (fat). Lowland ewes at mating target about 3 to 3.5. Thin ewes have lower fertility and lamb survival; over-fat ewes have more lambing problems.",
+  "description": [
+   "1 thin.",
+   "3–3.5 target at mating.",
+   "5 fat."
+  ],
+  "course": "veterinary",
+  "lesson": "Sheep health planning",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Sheep health planning"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-sheep-quarantine": {
+  "title": "Quarantining bought-in sheep",
+  "caption": "Isolate for at least three weeks and check feet and condition.",
+  "alt": "A chain: isolate on arrival; treat for sheep scab; treat for roundworms with an effective wormer, such as a newer group; hold off pasture; turn onto land that has carried sheep, to avoid bringing in resistant worms.",
+  "description": [
+   "Isolate.",
+   "Scab treatment.",
+   "Effective wormer.",
+   "Hold off pasture.",
+   "Dirty pasture."
+  ],
+  "course": "veterinary",
+  "lesson": "Sheep health planning",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Sheep health planning"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-sheep-vaccines": {
+  "title": "Vaccines and iceberg diseases",
+  "caption": "Iceberg diseases are chronic and often hidden in the flock.",
+  "alt": "Three rows. Clostridial vaccines: pulpy kidney, tetanus. Abortion vaccines: enzootic abortion, toxoplasmosis. Iceberg diseases: Maedi Visna, CLA, OPA, Johne's, border disease.",
+  "description": [
+   "Clostridial.",
+   "Abortion.",
+   "Iceberg."
+  ],
+  "course": "veterinary",
+  "lesson": "Sheep health planning",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Sheep health planning"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-siCCT": {
+  "title": "The SICCT skin test",
+  "caption": "The interferon-gamma blood test is used alongside it in some situations.",
+  "alt": "A chain: inject avian and bovine tuberculin into the neck skin; read after 72 hours; a greater reaction to bovine tuberculin makes the animal a reactor; reactors are removed and the herd is restricted.",
+  "description": [
+   "Inject both tuberculins.",
+   "Read at 72 h.",
+   "Bovine > avian: reactor.",
+   "Remove, restrict."
+  ],
+  "course": "veterinary",
+  "lesson": "Bovine tuberculosis",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Bovine tuberculosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-tb-control": {
+  "title": "Controlling bovine TB",
+  "caption": "The aim is for England to be officially TB-free by 2038.",
+  "alt": "A centre, TB control, with five arms: regular testing; slaughter of reactors with compensation; movement restrictions and pre-movement testing; biosecurity against wildlife; badger vaccination (policy has moved from culling).",
+  "description": [
+   "Testing.",
+   "Reactors removed.",
+   "Movement controls.",
+   "Biosecurity.",
+   "Badger vaccination."
+  ],
+  "course": "veterinary",
+  "lesson": "Bovine tuberculosis",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Bovine tuberculosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Regular testing, Remove reactors, Movement controls, Wildlife biosecurity, Badger vaccination"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-transition": {
+  "title": "Why the transition period is risky",
+  "caption": "The transition period runs from about three weeks before to three weeks after calving.",
+  "alt": "A chain: calving; milk yield rises fast; demand for calcium and energy soars while appetite is low; negative energy balance and fat mobilisation; risk of milk fever, ketosis and displaced abomasum.",
+  "description": [
+   "Calving.",
+   "Yield rises.",
+   "Demand exceeds intake.",
+   "Negative energy balance."
+  ],
+  "course": "veterinary",
+  "lesson": "Metabolic disease of dairy cows",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Metabolic disease of dairy cows"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-twin-lamb": {
+  "title": "Twin lamb disease",
+  "caption": "Prevented by feeding guided by scanning results.",
+  "alt": "A chain: late pregnancy with multiple lambs; energy demand exceeds intake; fat mobilised (pregnancy toxaemia); dullness, blindness, recumbency.",
+  "description": [
+   "Multiple lambs.",
+   "Energy shortfall.",
+   "Toxaemia.",
+   "Dull, blind, down."
+  ],
+  "course": "veterinary",
+  "lesson": "Lambing and neonatal lamb losses",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u11.js: Lambing and neonatal lamb losses"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
  }

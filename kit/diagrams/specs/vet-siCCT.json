@@ -1,0 +1,38 @@
+{
+ "id": "vet-siCCT",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Bovine tuberculosis",
+ "title": "The SICCT skin test",
+ "caption": "The interferon-gamma blood test is used alongside it in some situations.",
+ "alt": "A chain: inject avian and bovine tuberculin into the neck skin; read after 72 hours; a greater reaction to bovine tuberculin makes the animal a reactor; reactors are removed and the herd is restricted.",
+ "description": [
+  "Inject both tuberculins.",
+  "Read at 72 h.",
+  "Bovine > avian: reactor.",
+  "Remove, restrict."
+ ],
+ "terms": [
+  "single intradermal comparative cervical tuberculin",
+  "72 hours",
+  "reactors",
+  "movement restrictions"
+ ],
+ "kind": "chain",
+ "end": "Remove reactor; herd restricted",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Inject avian + bovine",
+   "note": "neck skin"
+  },
+  {
+   "label": "Read at 72 hours"
+  },
+  {
+   "label": "Bovine reaction bigger?",
+   "note": "reactor"
+  }
+ ]
+}

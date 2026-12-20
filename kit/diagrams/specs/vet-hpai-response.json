@@ -1,0 +1,41 @@
+{
+ "id": "vet-hpai-response",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Poultry health and avian influenza",
+ "title": "Responding to avian influenza",
+ "caption": "Outbreaks often peak in autumn and winter.",
+ "alt": "A chain: wild waterfowl spread HPAI; an Avian Influenza Prevention Zone requires enhanced biosecurity and sometimes housing; suspicion is reported; infected premises are culled; protection and surveillance zones are set.",
+ "description": [
+  "Wild birds.",
+  "AIPZ.",
+  "Report.",
+  "Cull.",
+  "Zones."
+ ],
+ "terms": [
+  "waterfowl",
+  "Avian Influenza Prevention Zone",
+  "housing measures",
+  "surveillance zones"
+ ],
+ "kind": "chain",
+ "end": "Protection and surveillance zones",
+ "steps": [
+  {
+   "label": "Wild waterfowl",
+   "note": "autumn, winter"
+  },
+  {
+   "label": "AIPZ",
+   "note": "biosecurity, housing"
+  },
+  {
+   "label": "Report suspicion"
+  },
+  {
+   "label": "Cull infected premises"
+  }
+ ]
+}

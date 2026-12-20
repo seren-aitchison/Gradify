@@ -1,0 +1,41 @@
+{
+ "id": "vet-transition",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Metabolic disease of dairy cows",
+ "title": "Why the transition period is risky",
+ "caption": "The transition period runs from about three weeks before to three weeks after calving.",
+ "alt": "A chain: calving; milk yield rises fast; demand for calcium and energy soars while appetite is low; negative energy balance and fat mobilisation; risk of milk fever, ketosis and displaced abomasum.",
+ "description": [
+  "Calving.",
+  "Yield rises.",
+  "Demand exceeds intake.",
+  "Negative energy balance."
+ ],
+ "terms": [
+  "transition period",
+  "calcium",
+  "negative energy balance",
+  "mobilise fat"
+ ],
+ "kind": "chain",
+ "end": "Metabolic disease risk",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Calving"
+  },
+  {
+   "label": "Milk yield soars"
+  },
+  {
+   "label": "Demand > intake",
+   "note": "calcium, energy"
+  },
+  {
+   "label": "Negative energy balance",
+   "note": "fat mobilised"
+  }
+ ]
+}

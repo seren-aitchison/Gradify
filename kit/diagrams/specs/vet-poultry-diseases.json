@@ -1,0 +1,78 @@
+{
+ "id": "vet-poultry-diseases",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Poultry health and avian influenza",
+ "title": "Poultry diseases",
+ "caption": "Welfare concerns include stocking density, broiler lameness and feather pecking.",
+ "alt": "Four rows: avian influenza, highly pathogenic H5N1, notifiable; Newcastle disease, notifiable; Salmonella, National Control Programme; red mite, coccidiosis and respiratory disease, common.",
+ "description": [
+  "Avian influenza.",
+  "Newcastle.",
+  "Salmonella.",
+  "Common problems."
+ ],
+ "terms": [
+  "H5N1",
+  "Newcastle disease",
+  "National Control Programme",
+  "Red mite"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Avian influenza",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "H5N1; notifiable",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Newcastle disease",
+   "col": 0,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Notifiable",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Salmonella",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "National Control Programme",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Red mite, coccidiosis",
+   "col": 0,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Common",
+   "col": 1,
+   "row": 3,
+   "colour": "a4"
+  }
+ ]
+}

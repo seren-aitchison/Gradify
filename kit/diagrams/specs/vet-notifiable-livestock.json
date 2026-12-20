@@ -1,0 +1,36 @@
+{
+ "id": "vet-notifiable-livestock",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Notifiable diseases of livestock",
+ "title": "From suspicion to control",
+ "caption": "Failure to report is an offence under the Animal Health Act 1981.",
+ "alt": "A chain: suspicion; report to APHA; investigation and movement restrictions; if confirmed, culling, protection and surveillance zones, standstills, cleansing and disinfection, and sometimes vaccination.",
+ "description": [
+  "Suspect.",
+  "Report.",
+  "Investigate.",
+  "Control."
+ ],
+ "terms": [
+  "suspicion",
+  "Animal Health Act 1981",
+  "movement restrictions",
+  "surveillance zones"
+ ],
+ "kind": "chain",
+ "end": "Confirmed: cull, zones, standstill",
+ "steps": [
+  {
+   "label": "Suspect"
+  },
+  {
+   "label": "Report to APHA"
+  },
+  {
+   "label": "APHA investigates",
+   "note": "movement restrictions"
+  }
+ ]
+}

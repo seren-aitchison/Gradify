@@ -434,7 +434,7 @@ table("u03-16", "vet-common-defects", "Common congenital defects in practice",
       "Six. Cleft palate. Umbilical and inguinal hernias. Cryptorchidism. Atresia ani in calves and piglets. Congenital heart defects (PDA, pulmonic and subaortic stenosis in dogs; VSD in calves and foals). Portosystemic shunts and hydrocephalus in toy breeds.",
       ["Cleft palate.", "Hernias.", "Cryptorchidism.", "Atresia ani.", "Heart defects.", "Shunts, hydrocephalus."],
       ["cleft palate", "umbilical and inguinal hernias", "cryptorchidism", "atresia ani", "patent ductus arteriosus", "portosystemic shunts"],
-      [("Cleft palate", "Milk from the nose"), ("Hernias", "Umbilical, inguinal"), ("Cryptorchidism", None), ("Atresia ani", "Calves, piglets"),
+      [("Cleft palate", "Milk from the nose"), ("Hernias", "Umbilical, inguinal"), ("Cryptorchidism", "Testis retained"), ("Atresia ani", "Calves, piglets"),
        ("Heart", "PDA, PS, SAS (dog); VSD (calf, foal)"), ("Toy breeds", "Shunts, hydrocephalus")])
 
 chain("u03-16", "vet-freemartin", "How a freemartin forms",

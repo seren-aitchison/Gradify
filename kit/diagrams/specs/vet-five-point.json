@@ -1,0 +1,65 @@
+{
+ "id": "vet-five-point",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Sheep scab, fly strike and lameness",
+ "title": "The Five Point Plan for lameness",
+ "caption": "Routine foot trimming is no longer recommended for footrot.",
+ "alt": "Five boxes: cull repeatedly lame sheep; quarantine bought-in sheep; treat lame sheep promptly; avoid spreading infection at gathering points; vaccinate against footrot.",
+ "description": [
+  "Cull.",
+  "Quarantine.",
+  "Treat.",
+  "Avoid.",
+  "Vaccinate."
+ ],
+ "terms": [
+  "Five Point Plan",
+  "cull",
+  "quarantine",
+  "vaccinate",
+  "footrot"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Cull",
+   "note": "repeat cases",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Quarantine",
+   "note": "bought-in",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Treat",
+   "note": "promptly",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Avoid",
+   "note": "spread at gathering",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Vaccinate",
+   "note": "footrot",
+   "col": 4,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

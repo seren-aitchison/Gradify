@@ -1,0 +1,46 @@
+{
+ "id": "vet-poor-fertility",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Fertility and herd health planning",
+ "title": "Causes of poor fertility",
+ "caption": "Poor heat detection lowers the submission rate.",
+ "alt": "A centre, poor fertility, with four arms: poor heat detection; negative energy balance and poor body condition; uterine infection (metritis, endometritis); lameness, mastitis and infections such as BVD.",
+ "description": [
+  "Heat detection.",
+  "Energy balance.",
+  "Uterine infection.",
+  "Other disease."
+ ],
+ "terms": [
+  "heat detection",
+  "Negative energy balance",
+  "metritis",
+  "endometritis"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Poor fertility"
+ },
+ "arms": [
+  {
+   "label": "Poor heat detection",
+   "dir": 45
+  },
+  {
+   "label": "Negative energy balance",
+   "note": "low condition",
+   "dir": 135
+  },
+  {
+   "label": "Uterine infection",
+   "dir": 225
+  },
+  {
+   "label": "Lameness, mastitis, BVD",
+   "dir": 315
+  }
+ ]
+}

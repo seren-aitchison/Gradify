@@ -1,0 +1,50 @@
+{
+ "id": "vet-brd",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Bovine respiratory disease",
+ "title": "Bovine respiratory disease is multifactorial",
+ "caption": "Lung damage can reduce growth for life.",
+ "alt": "A centre, pneumonia, with four interacting arms: viruses (BRSV, PI3, IBR, BVD); bacteria (Mannheimia, Pasteurella, Histophilus, Mycoplasma bovis); environment (ventilation, humidity, draughts, mixing); the calf's immunity (passive transfer, nutrition).",
+ "description": [
+  "Viruses.",
+  "Bacteria.",
+  "Environment.",
+  "Immunity."
+ ],
+ "terms": [
+  "multifactorial",
+  "BRSV",
+  "Mannheimia haemolytica",
+  "Mycoplasma bovis",
+  "ventilation"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Calf pneumonia"
+ },
+ "arms": [
+  {
+   "label": "Viruses",
+   "note": "BRSV, PI3, IBR, BVD",
+   "dir": 45
+  },
+  {
+   "label": "Bacteria",
+   "note": "Mannheimia, Mycoplasma",
+   "dir": 135
+  },
+  {
+   "label": "Environment",
+   "note": "ventilation, mixing",
+   "dir": 225
+  },
+  {
+   "label": "Calf immunity",
+   "note": "colostrum, nutrition",
+   "dir": 315
+  }
+ ]
+}

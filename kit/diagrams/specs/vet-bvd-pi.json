@@ -1,0 +1,38 @@
+{
+ "id": "vet-bvd-pi",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Bovine viral diarrhoea and Johne's disease",
+ "title": "How a persistently infected calf is made",
+ "caption": "Ear notch tissue tests at birth identify PI calves for removal.",
+ "alt": "A chain: a cow is infected with BVD in roughly the first four months of pregnancy; the fetus treats the virus as self; the calf is born persistently infected, shedding huge amounts of virus for life without antibodies; many die of mucosal disease.",
+ "description": [
+  "Early pregnancy infection.",
+  "Fetus tolerates virus.",
+  "PI calf sheds for life.",
+  "Mucosal disease."
+ ],
+ "terms": [
+  "first four months of pregnancy",
+  "persistently infected",
+  "mucosal disease",
+  "Ear notch"
+ ],
+ "kind": "chain",
+ "end": "Main source; often mucosal disease",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Cow infected",
+   "note": "first ~4 months of pregnancy"
+  },
+  {
+   "label": "Fetus tolerates virus"
+  },
+  {
+   "label": "PI calf",
+   "note": "sheds for life, no antibodies"
+  }
+ ]
+}

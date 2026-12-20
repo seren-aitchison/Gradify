@@ -1,0 +1,36 @@
+{
+ "id": "vet-goat-cascade",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Goat medicine",
+ "title": "Prescribing for goats",
+ "caption": "Goats metabolise some drugs faster than sheep, so doses may differ.",
+ "alt": "A chain: few medicines are licensed for goats; the vet prescribes under the cascade using products for other species; dose may differ from sheep; statutory withdrawal periods for milk and meat must be followed.",
+ "description": [
+  "Few licensed.",
+  "Cascade.",
+  "Dose differs.",
+  "Withdrawal."
+ ],
+ "terms": [
+  "prescribing cascade",
+  "faster than sheep",
+  "withdrawal periods"
+ ],
+ "kind": "chain",
+ "end": "Statutory withdrawal: milk, meat",
+ "steps": [
+  {
+   "label": "Few goat licences"
+  },
+  {
+   "label": "Prescribing cascade",
+   "note": "other species' products"
+  },
+  {
+   "label": "Adjust dose",
+   "note": "faster metabolism"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "vet-scab-strike",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Sheep scab, fly strike and lameness",
+ "title": "Sheep scab and blowfly strike",
+ "caption": "Strike causes severe suffering and can kill quickly.",
+ "alt": "Two columns. Scab: Psoroptes ovis mite, intense itch and wool loss, very contagious, skin scrape or blood ELISA, macrocyclic lactone injection or OP dip. Strike: Lucilia sericata maggots, warm humid weather and dirty fleeces, prevent with dagging, worm control and insect growth regulators.",
+ "description": [
+  "Scab: Psoroptes.",
+  "Strike: Lucilia."
+ ],
+ "terms": [
+  "Psoroptes ovis",
+  "blood ELISA",
+  "Lucilia sericata",
+  "dagging",
+  "insect growth regulators"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Sheep scab",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Blowfly strike",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Psoroptes ovis mite",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lucilia maggots",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Itch, wool loss",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Warm, humid, dirty fleece",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Scrape or ELISA; MLs or dip",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Dag, worm control, IGRs",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

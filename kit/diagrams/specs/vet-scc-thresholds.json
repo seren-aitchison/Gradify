@@ -1,0 +1,40 @@
+{
+ "id": "vet-scc-thresholds",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Mastitis",
+ "title": "Somatic cell count thresholds",
+ "caption": "The California Mastitis Test checks SCC cow-side, quarter by quarter.",
+ "alt": "Two thresholds. Individual cow over about 200,000 cells/mL suggests intramammary infection. Bulk milk over 400,000 cells/mL does not meet legal standards for sale.",
+ "description": [
+  "Cow > 200,000: infection.",
+  "Bulk > 400,000: not saleable."
+ ],
+ "terms": [
+  "200,000 cells/mL",
+  "400,000 cells/mL",
+  "California Mastitis Test"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "narrowGrid": true,
+ "blocks": [
+  {
+   "label": "Cow > 200,000/mL",
+   "note": "suggests infection",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Bulk > 400,000/mL",
+   "note": "not legal for sale",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

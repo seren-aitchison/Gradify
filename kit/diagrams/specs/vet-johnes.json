@@ -1,0 +1,38 @@
+{
+ "id": "vet-johnes",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Bovine viral diarrhoea and Johne's disease",
+ "title": "The long road of Johne's disease",
+ "caption": "Tests are imperfect, especially early in infection.",
+ "alt": "A chain: calf infected early in life through faeces, colostrum and milk; years of hidden infection, shedding MAP in faeces; adult cattle develop chronic diarrhoea and wasting.",
+ "description": [
+  "Calf infected.",
+  "Hidden years.",
+  "Adult wasting."
+ ],
+ "terms": [
+  "paratuberculosis",
+  "faeces",
+  "wasting",
+  "ELISA"
+ ],
+ "kind": "chain",
+ "end": "Adult: diarrhoea, wasting",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Calf infected",
+   "note": "faeces, colostrum, milk"
+  },
+  {
+   "label": "Hidden for years",
+   "note": "tests unreliable early"
+  },
+  {
+   "label": "Sheds MAP in faeces",
+   "note": "infects next calves"
+  }
+ ]
+}

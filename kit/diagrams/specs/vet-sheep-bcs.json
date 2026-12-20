@@ -1,0 +1,59 @@
+{
+ "id": "vet-sheep-bcs",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Sheep health planning",
+ "title": "Body condition scoring in ewes",
+ "caption": "Score fat cover over the loin; targets vary through the year.",
+ "alt": "A scale from 1 (thin) to 5 (fat). Lowland ewes at mating target about 3 to 3.5. Thin ewes have lower fertility and lamb survival; over-fat ewes have more lambing problems.",
+ "description": [
+  "1 thin.",
+  "3–3.5 target at mating.",
+  "5 fat."
+ ],
+ "terms": [
+  "Body condition scoring",
+  "3 to 3.5",
+  "1 (thin) to 5 (fat)"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "1",
+   "note": "thin",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "2",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "3–3.5",
+   "note": "target",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "4",
+   "col": 3,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "5",
+   "note": "fat",
+   "col": 4,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

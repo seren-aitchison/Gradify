@@ -1,0 +1,76 @@
+{
+ "id": "vet-mastitis-types",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Mastitis",
+ "title": "Kinds of mastitis",
+ "caption": "Records show whether infections come mainly from contagious or environmental sources.",
+ "alt": "Two pairs. Clinical: visible changes in milk or udder. Subclinical: no visible signs, raised somatic cell count, lower yield. Contagious pathogens (Staph. aureus, Strep. agalactiae) spread cow to cow at milking. Environmental pathogens (E. coli, Strep. uberis) come from bedding.",
+ "description": [
+  "Clinical vs subclinical.",
+  "Contagious vs environmental."
+ ],
+ "terms": [
+  "Clinical mastitis",
+  "Subclinical mastitis",
+  "Contagious",
+  "Environmental"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Clinical",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Subclinical",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Clots, hot swollen udder",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "No signs; high SCC",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Contagious",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Environmental",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cow to cow at milking",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Bedding: E. coli, Strep. uberis",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

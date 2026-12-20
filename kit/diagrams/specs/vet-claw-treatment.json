@@ -1,0 +1,48 @@
+{
+ "id": "vet-claw-treatment",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Lameness in cattle",
+ "title": "Treating a claw lesion",
+ "caption": "Digital dermatitis is treated topically and controlled with footbaths.",
+ "alt": "Three boxes: foot trimming to rebalance the claw; a block on the healthy claw to take weight off the lesion; NSAIDs for pain relief.",
+ "description": [
+  "Trim.",
+  "Block.",
+  "NSAID."
+ ],
+ "terms": [
+  "foot trimming",
+  "block",
+  "NSAIDs",
+  "footbaths"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Trim",
+   "note": "rebalance the claw",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Block",
+   "note": "on the healthy claw",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "NSAID",
+   "note": "pain relief",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

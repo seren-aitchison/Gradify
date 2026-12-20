@@ -1,0 +1,78 @@
+{
+ "id": "vet-goat-diseases",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Goat medicine",
+ "title": "Important goat diseases",
+ "caption": "Goats also suffer heavy worm burdens and anthelmintic resistance.",
+ "alt": "Four rows: CAE, viral arthritis and mastitis in adults, encephalitis in kids, spread in colostrum and milk; CLA, lymph node abscesses; Johne's and enterotoxaemia; urolithiasis in castrated males fed concentrates.",
+ "description": [
+  "CAE.",
+  "CLA.",
+  "Johne's, enterotoxaemia.",
+  "Urolithiasis."
+ ],
+ "terms": [
+  "Caprine arthritis encephalitis",
+  "Caseous lymphadenitis",
+  "enterotoxaemia",
+  "Urolithiasis"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "CAE",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Arthritis, mastitis; via milk",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "CLA",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lymph node abscesses",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Johne's, enterotoxaemia",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Wasting; clostridial",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Urolithiasis",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Castrated males on concentrates",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

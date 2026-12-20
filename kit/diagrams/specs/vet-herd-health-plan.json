@@ -1,39 +1,55 @@
 {
  "id": "vet-herd-health-plan",
- "renderer": "process",
+ "renderer": "radial",
  "course": "veterinary",
- "unit": "u04",
- "lesson": "Dairy and beef cattle systems",
- "title": "The herd health plan cycle",
- "caption": "Red Tractor requires a herd health plan and regular vet involvement.",
- "alt": "A cycle: record lameness, mastitis, fertility and mortality; review with the vet; act on housing, nutrition, vaccination and biosecurity; record again.",
+ "unit": "u11",
+ "lesson": "Fertility and herd health planning",
+ "title": "What a herd health plan covers",
+ "caption": "Required by farm assurance schemes such as Red Tractor; reviewed regularly.",
+ "alt": "A centre, herd health plan (vet and farmer), with six arms: disease risks and vaccination; parasite control; biosecurity; fertility; mastitis and lameness; monitoring key performance indicators.",
  "description": [
-  "Record.",
-  "Review.",
-  "Act.",
-  "Re-record."
+  "Vaccination.",
+  "Parasites.",
+  "Biosecurity.",
+  "Fertility.",
+  "Mastitis, lameness.",
+  "KPIs."
  ],
  "terms": [
-  "herd health plans",
-  "lameness, mastitis, fertility and mortality",
-  "biosecurity"
+  "herd health plan",
+  "Red Tractor",
+  "key performance indicators"
  ],
- "kind": "cycle",
- "end": "",
- "steps": [
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Herd health plan"
+ },
+ "arms": [
   {
-   "label": "Record",
-   "note": "lameness, mastitis, fertility"
+   "label": "Vaccination",
+   "dir": 0
   },
   {
-   "label": "Review with vet"
+   "label": "Parasite control",
+   "dir": 60
   },
   {
-   "label": "Act",
-   "note": "housing, nutrition, vaccines"
+   "label": "Biosecurity",
+   "dir": 120
   },
   {
-   "label": "Monitor"
+   "label": "Fertility",
+   "dir": 180
+  },
+  {
+   "label": "Mastitis, lameness",
+   "dir": 240
+  },
+  {
+   "label": "KPIs",
+   "note": "monitoring",
+   "dir": 300
   }
  ]
 }

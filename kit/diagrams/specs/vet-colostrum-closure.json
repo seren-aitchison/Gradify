@@ -1,0 +1,105 @@
+{
+ "id": "vet-colostrum-closure",
+ "renderer": "graph",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Calf health and the colostrum",
+ "title": "Gut absorption of antibodies falls fast",
+ "caption": "Illustrative shape: the ability to absorb IgG falls rapidly over the first 24 hours.",
+ "alt": "Illustrative curve of the calf's ability to absorb antibodies from colostrum, starting at 100% at birth and falling steeply to near zero by 24 hours. Feeding within 2 hours catches most of the window.",
+ "description": [
+  "Highest at birth.",
+  "Falls steeply.",
+  "Near zero by 24 h."
+ ],
+ "terms": [
+  "24 hours",
+  "colostrum",
+  "2 hours"
+ ],
+ "range": {
+  "x": [
+   0,
+   24
+  ],
+  "y": [
+   0,
+   110
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   2,
+   6,
+   12,
+   24
+  ],
+  [
+   0,
+   50,
+   100
+  ]
+ ],
+ "height": 260,
+ "axisLabels": [
+  "hours after birth",
+  "absorption (illustrative %)"
+ ],
+ "xLabelBelow": true,
+ "labelHalo": true,
+ "curves": [
+  {
+   "expr": "100*0.86^x",
+   "domain": [
+    0,
+    24
+   ],
+   "colour": "a1",
+   "width": 3,
+   "label": "absorption",
+   "labelAt": [
+    9,
+    60
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "x": 2,
+   "to": 74
+  }
+ ],
+ "points": [
+  {
+   "x": 2,
+   "y": 73.96,
+   "label": "feed by 2 h",
+   "dx": 44,
+   "dy": -6,
+   "colour": "good"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "100*0.86^x",
+   "x": 24,
+   "between": [
+    2,
+    4
+   ],
+   "name": "near zero by 24 h"
+  },
+  {
+   "type": "value",
+   "expr": "100*0.86^x",
+   "x": 2,
+   "between": [
+    73,
+    75
+   ],
+   "name": "about 74 at 2 h"
+  }
+ ]
+}

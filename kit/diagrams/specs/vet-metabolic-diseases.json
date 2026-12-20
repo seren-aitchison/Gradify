@@ -1,0 +1,79 @@
+{
+ "id": "vet-metabolic-diseases",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Metabolic disease of dairy cows",
+ "title": "The main metabolic diseases",
+ "caption": "Hypomagnesaemia is an emergency.",
+ "alt": "Four rows: milk fever (low calcium), weakness, cold ears, recumbency, IV calcium borogluconate; ketosis, reduced appetite and yield, ketones, propylene glycol; left displaced abomasum, ping on percussion, surgery; grass staggers (low magnesium), tremors, convulsions, sudden death.",
+ "description": [
+  "Milk fever.",
+  "Ketosis.",
+  "LDA.",
+  "Grass staggers."
+ ],
+ "terms": [
+  "Milk fever",
+  "calcium borogluconate",
+  "Ketosis",
+  "Left displaced abomasum",
+  "grass staggers"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Milk fever: low Ca",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cold ears, down; IV calcium",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ketosis",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Ketones; propylene glycol",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Displaced abomasum",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Ping; surgery",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Grass staggers: low Mg",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Convulsions: emergency",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

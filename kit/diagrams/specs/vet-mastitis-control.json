@@ -1,0 +1,54 @@
+{
+ "id": "vet-mastitis-control",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Mastitis",
+ "title": "Controlling mastitis",
+ "caption": "Selective dry cow therapy reduces antibiotic use.",
+ "alt": "A centre, mastitis control, with five arms: milking routine (clean dry teats, gloves, post-milking dip); machine maintenance; clean dry housing; cull chronic cases; selective dry cow therapy with teat sealants.",
+ "description": [
+  "Milking routine.",
+  "Machine.",
+  "Housing.",
+  "Culling.",
+  "Selective dry cow therapy."
+ ],
+ "terms": [
+  "milking routine",
+  "teat disinfection",
+  "Selective dry cow therapy",
+  "internal teat sealants"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Mastitis control"
+ },
+ "arms": [
+  {
+   "label": "Milking routine",
+   "note": "post-milking dip",
+   "dir": 0
+  },
+  {
+   "label": "Machine",
+   "note": "maintenance",
+   "dir": 72
+  },
+  {
+   "label": "Housing",
+   "note": "clean, dry",
+   "dir": 144
+  },
+  {
+   "label": "Cull chronic cows",
+   "dir": 216
+  },
+  {
+   "label": "Selective dry cow",
+   "note": "teat sealants",
+   "dir": 288
+  }
+ ]
+}

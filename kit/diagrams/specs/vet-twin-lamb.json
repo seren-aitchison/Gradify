@@ -1,0 +1,35 @@
+{
+ "id": "vet-twin-lamb",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Lambing and neonatal lamb losses",
+ "title": "Twin lamb disease",
+ "caption": "Prevented by feeding guided by scanning results.",
+ "alt": "A chain: late pregnancy with multiple lambs; energy demand exceeds intake; fat mobilised (pregnancy toxaemia); dullness, blindness, recumbency.",
+ "description": [
+  "Multiple lambs.",
+  "Energy shortfall.",
+  "Toxaemia.",
+  "Dull, blind, down."
+ ],
+ "terms": [
+  "Twin lamb disease",
+  "pregnancy toxaemia",
+  "scanning"
+ ],
+ "kind": "chain",
+ "end": "Dull, blind, recumbent",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Late pregnancy, multiples"
+  },
+  {
+   "label": "Energy demand > intake"
+  },
+  {
+   "label": "Pregnancy toxaemia"
+  }
+ ]
+}

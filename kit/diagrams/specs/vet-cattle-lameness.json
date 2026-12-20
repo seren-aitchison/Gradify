@@ -1,0 +1,66 @@
+{
+ "id": "vet-cattle-lameness",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Lameness in cattle",
+ "title": "Causes of lameness in cattle",
+ "caption": "Most lameness arises in the foot, usually the outer hind claw.",
+ "alt": "Three rows: sole ulcers and white line disease, claw horn lesions linked to standing time, hard floors, nutrition and calving; digital dermatitis (Treponema), infectious heel lesion; interdigital phlegmon (foul), sudden swelling.",
+ "description": [
+  "Claw horn.",
+  "Digital dermatitis.",
+  "Foul."
+ ],
+ "terms": [
+  "Sole ulcers",
+  "white line disease",
+  "Digital dermatitis",
+  "Treponema",
+  "Interdigital phlegmon"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Sole ulcer, white line",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Claw horn: standing, floors",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Digital dermatitis",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Treponema; heel",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Foul in the foot",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Sudden swelling",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

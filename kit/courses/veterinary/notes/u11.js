@@ -12,13 +12,16 @@ H: Types
 - **Subclinical mastitis**: no visible signs but raised **somatic cell count (SCC)** and reduced yield.
 - **Contagious** pathogens, such as *Staphylococcus aureus* and *Streptococcus agalactiae*, spread cow to cow during milking.
 - **Environmental** pathogens, such as *Escherichia coli* and *Streptococcus uberis*, come from bedding and the environment.
+D: vet-mastitis-types
 H: Somatic cell counts
 - An individual cow SCC above about **200,000 cells/mL** suggests intramammary infection.
 - **Bulk milk SCC** reflects the herd; milk with a bulk SCC above **400,000 cells/mL** does not meet legal standards for sale.
 - The **California Mastitis Test** is a cow-side test of SCC by quarter.
 - Milk culture identifies pathogens and guides treatment.
+D: vet-scc-thresholds
 H: Control
 P: The **AHDB Mastitis Control Plan** uses records to identify whether infections arise mainly in the dry period or lactation and from contagious or environmental sources. Measures include a good **milking routine** (clean, dry teats, gloves, post-milking teat disinfection), machine maintenance, clean dry housing, culling chronically infected cows and prompt treatment of clinical cases. **Selective dry cow therapy**, giving antibiotics only to infected cows and using **internal teat sealants** in others, reduces antibiotic use as part of responsible stewardship.
+D: vet-mastitis-control
 X: A rising cell count.
 > A herd's bulk SCC rises from 180,000 to 320,000 cells/mL over three months.
 > Records show most new infections occur in early lactation, and cultures grow Streptococcus uberis.
@@ -55,12 +58,15 @@ H: Common causes
 - **Digital dermatitis**: an infectious skin disease of the heel caused by *Treponema* species, often called "Mortellaro".
 - **Interdigital phlegmon** (foul in the foot): sudden swelling and lameness.
 - Most lameness in cattle arises in the **foot**, usually the outer claw of the hind legs.
+D: vet-cattle-lameness
 H: Mobility scoring
 - The **AHDB mobility score** grades cows from **0** (good mobility) to **3** (severely impaired).
 - Cows scoring 2 or 3 should be treated promptly.
 - Regular scoring, for example monthly, detects lameness early, when treatment is most effective.
+D: vet-mobility-score
 H: Treatment and prevention
 P: Treatment includes **foot trimming** to rebalance the claw, a **block** on the healthy claw to relieve weight on a lesion, and **NSAIDs** for pain relief. Digital dermatitis is treated topically and controlled with **footbaths**. Prevention includes regular preventive trimming, comfortable lying areas to reduce standing time, good cow tracks, a healthy transition period and biosecurity. Lameness reduces milk yield and fertility and is a major welfare concern.
+D: vet-claw-treatment
 X: A lame cow.
 > During monthly mobility scoring, a cow scores 2, with a shortened stride on her left hind leg.
 > The foot trimmer finds a sole ulcer on the outer claw.
@@ -96,13 +102,16 @@ H: The transition period
 - The **transition period** runs from about three weeks before to three weeks after calving.
 - Milk production rises rapidly, demanding large amounts of **calcium** and **energy**, while appetite is reduced.
 - Cows enter **negative energy balance** and mobilise fat.
+D: vet-transition
 H: The main diseases
 - **Milk fever (hypocalcaemia)**: around calving, especially in older, high-yielding cows; weakness, cold ears, recumbency; treated with **intravenous calcium borogluconate**.
 - **Ketosis**: from negative energy balance; reduced appetite and yield, ketones in milk or blood; treated with propylene glycol and glucose.
 - **Left displaced abomasum (LDA)**: the abomasum moves to the left, causing reduced appetite and a "ping" on percussion; usually needs surgical correction.
 - **Hypomagnesaemia (grass staggers)**: low magnesium, often on lush spring grass; tremors, convulsions and sudden death; an **emergency**.
+D: vet-metabolic-diseases
 H: Prevention
 P: Good transition management includes appropriate **body condition** at calving (avoid over-fat cows), dry cow diets that control calcium balance, such as **low-DCAB** (dietary cation-anion balance) diets, adequate feed intake and comfort, and monitoring for early signs. **Magnesium supplementation** prevents grass staggers in at-risk animals. Metabolic diseases are linked: milk fever increases the risk of ketosis, displaced abomasum and mastitis.
+D: vet-metabolic-cascade
 X: A cow down after calving.
 > A 6-year-old high-yielding cow is found lying down 12 hours after calving.
 > Her ears are cold, she has a fast weak pulse and an S-shaped neck.
@@ -138,14 +147,17 @@ H: Passive transfer
 - Calves are born with almost no antibodies because the bovine placenta does not allow them to pass.
 - They absorb antibodies (**immunoglobulins**, mainly IgG) from **colostrum** through the gut, but this ability falls rapidly in the first **24 hours**.
 - **Failure of passive transfer** leaves calves vulnerable to disease and death.
+D: vet-colostrum-closure
 H: Colostrum management
 - **Quality**: colostrum with at least **50 g/L IgG** (a **Brix** reading of at least 22%) is good.
 - **Quantity**: about **10% of body weight** at the first feed, around 4 litres for a 40 kg calf.
 - **Quickly**: ideally within the first **2 hours**.
 - **Clean**: collected and stored hygienically to avoid bacterial contamination.
 - Passive transfer can be checked by measuring serum total protein or Brix in calves.
+D: vet-colostrum-4q
 H: Calf scour
 P: **Calf scour** (diarrhoea) is a major cause of death in young calves. Causes include **rotavirus**, **coronavirus**, **Cryptosporidium parvum** and **E. coli**, often together. The key treatment is **oral rehydration** with electrolytes, continuing milk feeding, with intravenous fluids for severely dehydrated calves. Prevention includes colostrum management, clean calving and calf housing, vaccinating dams against rotavirus, coronavirus and E. coli, and hygiene. *Cryptosporidium* is zoonotic, so handlers must wash hands.
+D: vet-calf-scour
 X: A colostrum check.
 > A farm loses several calves to scour.
 > Blood tests on healthy calves show many have low serum protein, suggesting failure of passive transfer.
@@ -181,6 +193,7 @@ H: Causes
 - Bovine respiratory disease is **multifactorial**: viruses, bacteria, the environment and the calf's immunity interact.
 - Viruses include **bovine respiratory syncytial virus (BRSV)**, **parainfluenza-3**, **infectious bovine rhinotracheitis (IBR)** and **BVD**.
 - Bacteria include **Mannheimia haemolytica**, **Pasteurella multocida**, **Histophilus somni** and **Mycoplasma bovis**.
+D: vet-brd
 H: Risk factors
 - Poor **ventilation**, high humidity and draughts at calf level.
 - **Mixing** calves of different ages and sources, and transport stress.
@@ -188,6 +201,7 @@ H: Risk factors
 - Weaning and other stresses.
 H: Diagnosis, treatment and prevention
 P: Signs include fever, cough, nasal discharge, increased breathing rate and reduced appetite. Calf **health scoring** and **thoracic ultrasound** can detect lung lesions early. Treatment includes appropriate **antibiotics** for bacterial infection and **NSAIDs** to reduce inflammation and fever. Prevention focuses on good **colostrum**, well-ventilated housing without draughts, avoiding mixing, and **vaccination** against key viruses and bacteria before risk periods. Lung damage can reduce growth for life.
+D: vet-brd-plan
 X: A pneumonia outbreak.
 > Several 8-week-old calves in a shed develop fever and coughing in damp autumn weather.
 > The vet finds the shed has poor air movement and calves from different farms were mixed.
@@ -229,8 +243,10 @@ H: Testing
 - Cattle with a greater reaction to bovine tuberculin are **reactors** and are removed; the herd faces movement restrictions.
 - The **interferon-gamma blood test** is used alongside the skin test in some situations.
 - England is divided into risk areas with different testing frequencies.
+D: vet-siCCT
 H: Control and debate
 P: Control includes regular testing, slaughter of reactors with **compensation**, movement restrictions, **pre-movement testing** and biosecurity to reduce contact with wildlife. The government's strategy aims for England to be officially TB-free by **2038**. **Badger culling** to reduce TB in cattle has been controversial: supporters cite reductions in herd breakdowns in cull areas, while opponents point to welfare concerns and alternative measures. Government policy has moved towards **badger vaccination** and improved cattle testing. A cattle vaccine is being developed alongside tests to distinguish vaccinated from infected animals.
+D: vet-tb-control
 X: A herd breakdown.
 > A routine skin test finds two reactors in a dairy herd in the High Risk Area.
 > The reactors are removed and the farmer receives compensation.
@@ -267,12 +283,15 @@ H: Bovine viral diarrhoea
 - If a cow is infected in roughly the first four months of pregnancy, the calf may be born **persistently infected (PI)**: it sheds huge amounts of virus for life without developing antibodies.
 - PI animals are the main source of infection; many develop fatal **mucosal disease**.
 - **Ear notch tissue tests** at birth identify PI calves for removal.
+D: vet-bvd-pi
 H: Johne's disease
 - Caused by **Mycobacterium avium subspecies paratuberculosis (MAP)**.
 - Calves are infected early in life, mainly through **faeces**, colostrum and milk, but signs of chronic diarrhoea and wasting usually appear only in adult cattle.
 - Tests include milk or blood **ELISA** and faecal culture or PCR; tests are imperfect, especially early in infection.
+D: vet-johnes
 H: Control schemes
 P: **BVD** can be eradicated by removing PI animals, vaccination and biosecurity. Scotland has had a compulsory BVD eradication scheme since 2013, and England has the voluntary industry scheme **BVDFree England**. For **Johne's**, the **National Johne's Management Plan** supports dairy farmers to assess risk, test, manage high-risk cows and improve calving and colostrum hygiene to reduce calf exposure. Both diseases highlight the importance of biosecurity when buying cattle.
+D: vet-bvd-johnes-control
 X: Finding a PI calf.
 > A herd has poor fertility and frequent calf pneumonia.
 > Ear notch testing of all new calves identifies one persistently infected calf.
@@ -310,13 +329,16 @@ H: Fertility measures
 - **Conception rate**: the percentage of services resulting in pregnancy.
 - **Pregnancy rate** = submission rate × conception rate; for example 50% × 40% = 20%.
 - Pregnancy rate is a key measure of how quickly cows get back in calf.
+D: vet-pregnancy-rate
 H: Causes of poor fertility
 - Poor **heat detection**, reducing submission rate.
 - **Negative energy balance** and poor body condition after calving.
 - Uterine infections, such as metritis and endometritis.
 - Lameness, mastitis and infectious diseases such as BVD.
+D: vet-poor-fertility
 H: Herd health planning
 P: A **herd health plan** is a written, proactive plan agreed between the vet and farmer, reviewed regularly. It sets out disease risks, vaccination, parasite control, biosecurity, fertility management, mastitis and lameness control, and monitoring of key performance indicators. Herd health plans are required by farm assurance schemes such as **Red Tractor**. Regular fertility visits allow pregnancy diagnosis and early treatment of problem cows.
+D: vet-herd-health-plan
 X: Improving pregnancy rate.
 > A dairy herd has a 21-day submission rate of 40% and a conception rate of 35%.
 > Its pregnancy rate is 40% × 35% = 14%.
@@ -352,12 +374,15 @@ H: Body condition
 - **Body condition scoring (BCS)** on a scale of 1 (thin) to 5 (fat) assesses fat cover over the loin.
 - Target scores vary through the year, for example around **3 to 3.5** for lowland ewes at mating.
 - Poor condition reduces fertility and lamb survival; over-fat ewes have more lambing problems.
+D: vet-sheep-bcs
 H: Vaccination and iceberg diseases
 - **Clostridial** vaccines protect against diseases such as pulpy kidney and tetanus.
 - **Enzootic abortion** (*Chlamydia abortus*) and **toxoplasmosis** vaccines reduce abortion.
 - **Iceberg diseases**, such as **Maedi Visna**, **caseous lymphadenitis (CLA)**, **ovine pulmonary adenocarcinoma (OPA)**, **Johne's** and **border disease**, are chronic and often hidden in the flock.
+D: vet-sheep-vaccines
 H: Quarantine
 P: Bought-in sheep are a major source of disease. The SCOPS approach recommends **quarantining** incoming sheep, treating them for **sheep scab** and for roundworms with an effective anthelmintic, such as a newer group of wormer, then holding them off pasture before turning onto land that has carried sheep, to avoid bringing in **anthelmintic-resistant** worms. Isolate them for at least three weeks and check feet and condition. A written flock health plan agreed with the vet sets out vaccination, parasite control and biosecurity.
+D: vet-sheep-quarantine
 X: New rams.
 > A farmer buys two new rams at a sale.
 > He isolates them for three weeks, treats them for scab and worms using a quarantine treatment, and checks their feet.
@@ -394,12 +419,16 @@ H: Causes of lamb losses
 - **Dystocia** (difficult birth), from large lambs or malpresentation.
 - **Infections**, such as **watery mouth** (E. coli) and joint ill, from poor hygiene and colostrum.
 - **Abortion** from infections such as enzootic abortion and toxoplasmosis.
+D: vet-lamb-losses
 H: Colostrum and warmth
 - Lambs need about **50 mL/kg** of colostrum within the first few hours and around **200 mL/kg** in the first 24 hours.
 - Weak or cold lambs may need stomach tubing.
 - Hypothermic lambs: dry and warm; lambs over 5 hours old that are very cold may need an **intraperitoneal glucose** injection before warming, given by trained people.
+D: vet-lamb-colostrum
+D: vet-cold-lamb
 H: Ewe problems
 P: **Twin lamb disease (pregnancy toxaemia)** occurs in late pregnancy when ewes with multiple lambs cannot meet energy demands, causing dullness, blindness and recumbency; it is prevented by good nutrition guided by **scanning** results. **Hypocalcaemia**, prolapses and mastitis also occur. Good lambing hygiene, adequate staff, clean bedding, navel dipping and checking every lamb has had colostrum reduce losses.
+D: vet-twin-lamb
 X: A cold lamb.
 > A shepherd finds a twin lamb weak and cold, with a rectal temperature of 36 °C, at 8 hours old.
 > She dries the lamb and, as it is over 5 hours old and very cold, gives intraperitoneal glucose after training.
@@ -437,6 +466,7 @@ H: Sheep scab
 - Diagnosed by skin scrapings or a **blood ELISA test**.
 - Treated with injectable **macrocyclic lactones** or plunge dipping with organophosphates; resistance to some products has been reported, so correct diagnosis and use matter.
 - Sheep scab is notifiable in Scotland.
+D: vet-scab-strike
 H: Blowfly strike
 - Mainly caused by the greenbottle fly **Lucilia sericata**, whose larvae (maggots) feed on the sheep's skin.
 - Risk is highest in warm, humid weather and in dirty fleeces.
@@ -444,6 +474,7 @@ H: Blowfly strike
 - Strike causes severe suffering and can kill quickly.
 H: Lameness
 P: Common causes include **footrot** (*Dichelobacter nodosus*), **scald**, and **contagious ovine digital dermatitis (CODD)**. The **Five Point Plan** reduces lameness: **cull** repeatedly lame sheep, **quarantine** bought-in sheep, **treat** lame sheep promptly with appropriate antibiotics, **avoid** spreading infection at gathering points, and **vaccinate** against footrot. Routine foot trimming is no longer recommended for footrot, as it can delay healing and spread infection.
+D: vet-five-point
 X: Itchy sheep.
 > In autumn, several ewes are rubbing against fences and have patches of wool loss.
 > Skin scrapings confirm Psoroptes ovis.
@@ -481,10 +512,12 @@ H: Important diseases
 - **Johne's disease** and **enterotoxaemia** (clostridial disease).
 - **Urolithiasis**: urinary stones, especially in castrated males fed concentrates.
 - Goats are also susceptible to heavy worm burdens and **anthelmintic resistance**.
+D: vet-goat-diseases
 H: Medicines
 - Few veterinary medicines are licensed for goats, so vets often prescribe under the **prescribing cascade**, using products licensed for other species.
 - Goats metabolise some drugs faster than sheep, so doses may differ.
 - Statutory **withdrawal periods** must be followed for milk and meat when using products under the cascade.
+D: vet-goat-cascade
 H: Law and welfare
 P: In the UK, **disbudding** of goat kids must be carried out by a **veterinary surgeon** under anaesthesia, because the procedure is painful and the skull is thin. Goats are curious and active, and need shelter from rain, as their coats are less waterproof than sheep's. Keepers must register their holding and identify and record goat movements. Herd health planning, including CAE and CLA testing, helps protect dairy goat herds.
 X: A lame dairy goat.
@@ -522,13 +555,16 @@ H: Diseases
 - **Endemic** diseases include **porcine reproductive and respiratory syndrome (PRRS)**, **porcine circovirus type 2**, **swine dysentery** and **enzootic pneumonia**.
 - **Exotic notifiable** diseases include **African swine fever (ASF)**, which has spread across parts of Europe and Asia but has not been found in UK pigs, and **classical swine fever**.
 - ASF has no vaccine in general use and causes very high mortality.
+D: vet-pig-diseases
 H: Biosecurity
 - Control movements of people, vehicles, feed and pigs onto units.
 - Showers or changing facilities and dedicated clothing for staff and visitors.
 - Never feed **kitchen scraps** or catering waste to pigs: this is illegal and a major ASF risk.
 - Quarantine incoming stock.
+D: vet-pig-biosecurity
 H: Welfare and antibiotics
 P: **Tail biting** is a major welfare problem linked to barren environments, stocking density and health; UK law requires **environmental enrichment**, and tail docking must not be carried out routinely. **Antibiotic use** in UK pigs has fallen considerably through industry targets and the electronic medicine book (**eMB-Pigs**). The use of high-dose **zinc oxide** in feed to prevent post-weaning diarrhoea ended in 2022. Vaccination, better weaning management and biosecurity support lower antibiotic use.
+D: vet-pig-welfare
 X: Tail biting.
 > A grower unit sees an outbreak of tail biting.
 > The vet notes the pens have little enrichment and are crowded after a delayed sale.
@@ -566,13 +602,16 @@ H: Poultry diseases
 - **Salmonella**: controlled by the **National Control Programme** in commercial flocks.
 - **Red mite**, coccidiosis and respiratory diseases are common problems.
 - Welfare concerns include stocking density, lameness in fast-growing broilers and feather pecking.
+D: vet-poultry-diseases
 H: Avian influenza
 - Wild birds, especially waterfowl, spread HPAI, with outbreaks often peaking in autumn and winter.
 - The government can declare an **Avian Influenza Prevention Zone (AIPZ)**, requiring enhanced biosecurity and sometimes **housing measures** for all birds.
 - Infected premises are culled, with protection and surveillance zones around them.
 - Since 2021, Great Britain has experienced its largest avian influenza outbreaks on record.
+D: vet-hpai-response
 H: Keepers' duties
 P: All bird keepers in Great Britain, including backyard keepers, must **register** their birds with APHA (registration became compulsory for all keepers in 2024). Keepers must **report** any suspicion of avian influenza or Newcastle disease immediately. Good biosecurity includes keeping wild birds away from feed and water, footdips, cleaning equipment and limiting visitors. Avian influenza can occasionally infect people, so dead wild birds should not be handled.
+D: vet-keeper-duties
 X: A backyard flock.
 > A family keeps six hens in their garden.
 > During an AIPZ with housing measures, they move the hens into a covered run.
@@ -608,13 +647,16 @@ H: Notifiable diseases
 - A **notifiable disease** is one that must be reported to the government even on **suspicion**, under the **Animal Health Act 1981**.
 - In England, reports go to the **Animal and Plant Health Agency (APHA)**.
 - Failure to report is an offence.
+D: vet-notifiable-livestock
 H: Examples
 - **Foot-and-mouth disease (FMD)**: cattle, sheep, pigs; blisters on feet and mouth.
 - **Bovine tuberculosis**, **avian influenza**, **African and classical swine fever**.
 - **Bluetongue**: spread by midges; serotype 3 cases were found in England from 2023.
 - **Anthrax**, **rabies**, **sheep and goat pox** and **BSE**.
+D: vet-notifiable-examples
 H: Control
 P: When disease is suspected, APHA investigates and may impose movement restrictions. If confirmed, control can include **culling** infected and exposed animals, **protection** and **surveillance zones**, national **movement standstills**, cleansing and disinfection and, for some diseases, **vaccination**. The **2001 foot-and-mouth outbreak** led to the culling of over 6 million animals and cost the UK economy billions of pounds, showing why early reporting and rapid response are vital. Vets play a central role in recognising and reporting disease.
+D: vet-fmd-2001
 X: Blisters on the feet.
 > A vet examining lame sheep finds blisters on their feet and in their mouths.
 > She suspects foot-and-mouth disease and immediately reports it to APHA, keeping all animals on the farm.

@@ -1,0 +1,48 @@
+{
+ "id": "vet-pig-biosecurity",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Pig health and production",
+ "title": "Keeping ASF off a pig unit",
+ "caption": "Feeding kitchen scraps or catering waste to pigs is illegal and a major ASF risk.",
+ "alt": "A centre, pig unit, with four arms: control movements of people, vehicles, feed and pigs; showers and dedicated clothing; never feed kitchen scraps; quarantine incoming stock.",
+ "description": [
+  "Movements.",
+  "Showers, clothing.",
+  "No kitchen scraps.",
+  "Quarantine."
+ ],
+ "terms": [
+  "kitchen scraps",
+  "Quarantine incoming stock",
+  "dedicated clothing"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Pig unit"
+ },
+ "arms": [
+  {
+   "label": "Control movements",
+   "note": "people, vehicles, feed",
+   "dir": 45
+  },
+  {
+   "label": "Shower in",
+   "note": "dedicated clothing",
+   "dir": 135
+  },
+  {
+   "label": "No kitchen scraps",
+   "note": "illegal",
+   "dir": 225
+  },
+  {
+   "label": "Quarantine",
+   "note": "incoming pigs",
+   "dir": 315
+  }
+ ]
+}
