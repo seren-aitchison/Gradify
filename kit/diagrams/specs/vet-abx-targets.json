@@ -1,0 +1,93 @@
+{
+ "id": "vet-abx-targets",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Antimicrobials",
+ "title": "Where antibacterials act",
+ "caption": "Clavulanate inhibits beta-lactamases.",
+ "alt": "Five targets. Cell wall: beta-lactams (penicillins, cephalosporins) on penicillin-binding proteins. Protein synthesis at the ribosome: aminoglycosides, tetracyclines, macrolides, lincosamides, phenicols. DNA gyrase: fluoroquinolones. Folate synthesis: potentiated sulphonamides. DNA damage: metronidazole.",
+ "description": [
+  "Cell wall.",
+  "Ribosome.",
+  "DNA gyrase.",
+  "Folate.",
+  "DNA damage."
+ ],
+ "terms": [
+  "Beta-lactams",
+  "penicillin-binding proteins",
+  "protein synthesis",
+  "DNA gyrase",
+  "potentiated sulphonamides",
+  "Metronidazole"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cell wall",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Beta-lactams (+ clavulanate)",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ribosome",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Aminoglycosides, tetracyclines, macrolides",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "DNA gyrase",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Fluoroquinolones",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Folate",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Potentiated sulphonamides",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "DNA damage",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Metronidazole",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

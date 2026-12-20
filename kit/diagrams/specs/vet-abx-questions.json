@@ -1,0 +1,56 @@
+{
+ "id": "vet-abx-questions",
+ "renderer": "decision-tree",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Responsible use of antimicrobials",
+ "title": "Does this case need an antimicrobial?",
+ "caption": "Many cases of acute diarrhoea recover without one.",
+ "alt": "Is there evidence of bacterial infection? If no, no antimicrobial. Will it fail to recover without one? If no, no antimicrobial. Can topical treatment, drainage or cleaning not do the job? If no, use those. If yes, take a culture sample and use the narrowest suitable drug for the shortest course.",
+ "description": [
+  "Bacterial?",
+  "Would it recover anyway?",
+  "Topical enough?",
+  "Culture; narrow, short."
+ ],
+ "terms": [
+  "bacterial",
+  "topical",
+  "culture and sensitivity",
+  "narrowest suitable drug"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Evidence of bacterial infection?",
+   "yes": "b",
+   "no": "n1"
+  },
+  "n1": {
+   "outcome": "No antimicrobial",
+   "tone": "good"
+  },
+  "b": {
+   "q": "Unlikely to recover without one?",
+   "yes": "c",
+   "no": "n2"
+  },
+  "n2": {
+   "outcome": "No antimicrobial",
+   "tone": "good"
+  },
+  "c": {
+   "q": "Topical, drainage or cleaning not enough?",
+   "yes": "go",
+   "no": "top"
+  },
+  "top": {
+   "outcome": "Use topical or local care",
+   "tone": "good"
+  },
+  "go": {
+   "outcome": "Culture; narrowest drug, shortest course",
+   "tone": "neutral"
+  }
+ }
+}

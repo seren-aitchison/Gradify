@@ -1,0 +1,47 @@
+{
+ "id": "vet-amr-surveillance",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Responsible use of antimicrobials",
+ "title": "Tracking antimicrobial use",
+ "caption": "HP-CIA use in food animals has fallen to very low levels.",
+ "alt": "Three mechanisms: UK-VARSS publishes sales and use each year; the RUMA Targets Task Force sets sector targets; Red Tractor requires annual reviews of antibiotic use.",
+ "description": [
+  "UK-VARSS.",
+  "RUMA targets.",
+  "Red Tractor."
+ ],
+ "terms": [
+  "UK-VARSS",
+  "RUMA Targets Task Force",
+  "Red Tractor"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "UK-VARSS",
+   "note": "annual sales and use",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "RUMA Targets Task Force",
+   "note": "sector targets",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Red Tractor",
+   "note": "annual review",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

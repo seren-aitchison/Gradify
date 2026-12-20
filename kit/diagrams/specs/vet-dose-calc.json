@@ -1,0 +1,55 @@
+{
+ "id": "vet-dose-calc",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Drug calculations: principles",
+ "title": "Working a volume: fictional Drug A",
+ "caption": "Practice only: real doses always come from the SPC or formulary.",
+ "alt": "Fictional Drug A, 2 mg per kg, for a 15 kg dog, as a 1% solution (10 mg/ml). Total = 15 × 2 = 30 mg. Volume = 30 ÷ 10 = 3 ml. Check it is sensible and ask a colleague to double-check.",
+ "description": [
+  "15 kg × 2 mg/kg = 30 mg.",
+  "1% = 10 mg/ml.",
+  "30 ÷ 10 = 3 ml.",
+  "Double-check."
+ ],
+ "terms": [
+  "Drug A",
+  "weight (kg) multiplied by amount per kg",
+  "divided by concentration",
+  "double-check"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "15 kg × 2 mg/kg",
+   "note": "= 30 mg",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "1% solution",
+   "note": "= 10 mg/ml",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "30 mg ÷ 10 mg/ml",
+   "note": "= 3 ml",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Sensible? Double-check",
+   "col": 3,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

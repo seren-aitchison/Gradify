@@ -135,6 +135,11 @@
    "course": "pharmacy",
    "lesson": "Steady state and accumulation",
    "unit": "u03"
+  },
+  {
+   "course": "veterinary",
+   "lesson": "Pharmacokinetics",
+   "unit": "u07"
   }
  ]
 }

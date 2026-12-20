@@ -1,0 +1,80 @@
+{
+ "id": "vet-opioid-types",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Opioids and analgesia",
+ "title": "Opioids by action",
+ "caption": "Naloxone reverses effects, including analgesia.",
+ "alt": "Four. Full mu agonists (methadone, morphine, fentanyl): severe pain. Partial mu agonist (buprenorphine): slow onset, long action, ceiling; mild to moderate pain. Kappa agonist, mu antagonist (butorphanol): sedation, short analgesia. Antagonist (naloxone): reversal.",
+ "description": [
+  "Full mu.",
+  "Partial mu.",
+  "Butorphanol.",
+  "Naloxone."
+ ],
+ "terms": [
+  "Full mu agonists",
+  "Buprenorphine",
+  "partial mu agonist",
+  "ceiling effect",
+  "Butorphanol",
+  "Naloxone"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Full mu agonist",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Methadone, morphine, fentanyl",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Partial mu agonist",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Buprenorphine: ceiling",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "κ agonist, μ antagonist",
+   "col": 0,
+   "row": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "Butorphanol: sedation",
+   "col": 1,
+   "row": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "Antagonist",
+   "col": 0,
+   "row": 3,
+   "colour": "good"
+  },
+  {
+   "label": "Naloxone: reversal",
+   "col": 1,
+   "row": 3,
+   "colour": "good"
+  }
+ ]
+}

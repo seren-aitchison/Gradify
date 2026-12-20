@@ -1,0 +1,45 @@
+{
+ "id": "vet-vomit-tree",
+ "renderer": "decision-tree",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Drugs acting on the gut",
+ "title": "Before giving an antiemetic",
+ "caption": "Some phosphate enemas are toxic to cats and small dogs.",
+ "alt": "Is obstruction (e.g. a swallowed toy) ruled out? If no, investigate and do not give a prokinetic. Is the animal free of red flags (repeated vomiting, blood, pain, collapse)? If no, urgent care. If yes, an antiemetic such as maropitant with diet and fluids.",
+ "description": [
+  "Obstruction?",
+  "Red flags?",
+  "Then antiemetic."
+ ],
+ "terms": [
+  "obstruction",
+  "Repeated vomiting",
+  "maropitant"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Obstruction ruled out?",
+   "yes": "b",
+   "no": "x1"
+  },
+  "x1": {
+   "outcome": "Investigate; no prokinetic",
+   "tone": "bad"
+  },
+  "b": {
+   "q": "No blood, pain or collapse?",
+   "yes": "ok",
+   "no": "x2"
+  },
+  "x2": {
+   "outcome": "Urgent veterinary care",
+   "tone": "bad"
+  },
+  "ok": {
+   "outcome": "Antiemetic + diet, fluids",
+   "tone": "good"
+  }
+ }
+}

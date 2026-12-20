@@ -1,0 +1,40 @@
+{
+ "id": "vet-ga-stages",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Sedatives and anaesthetic agents",
+ "title": "Stages of general anaesthesia",
+ "caption": "Many anaesthetic deaths occur after surgery: monitor until fully awake.",
+ "alt": "A chain: premedication (sedatives, analgesics); induction (propofol, alfaxalone, ketamine); maintenance (isoflurane, sevoflurane; potency as MAC); recovery with monitoring.",
+ "description": [
+  "Premedication.",
+  "Induction.",
+  "Maintenance.",
+  "Recovery."
+ ],
+ "terms": [
+  "Premedication",
+  "Induction",
+  "propofol",
+  "Maintenance",
+  "isoflurane",
+  "Recovery"
+ ],
+ "kind": "chain",
+ "end": "recovery: monitor until awake",
+ "steps": [
+  {
+   "label": "Premedication",
+   "note": "sedative + analgesic"
+  },
+  {
+   "label": "Induction",
+   "note": "propofol, alfaxalone"
+  },
+  {
+   "label": "Maintenance",
+   "note": "isoflurane, sevoflurane"
+  }
+ ]
+}

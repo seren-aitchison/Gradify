@@ -1,0 +1,40 @@
+{
+ "id": "vet-cascade-steps",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "The prescribing cascade",
+ "title": "The prescribing cascade, in order",
+ "caption": "Move down only if nothing suitable exists at the step above; cost is not a reason.",
+ "alt": "A chain: first, a UK medicine authorised for this condition in this species. Only if none: Step 1, a UK veterinary medicine for another species or condition. Only if none: Step 2, a UK human medicine or a veterinary medicine imported under a special import certificate. Only if none: Step 3, an extemporaneous preparation.",
+ "description": [
+  "Authorised product.",
+  "Step 1.",
+  "Step 2.",
+  "Step 3."
+ ],
+ "terms": [
+  "prescribing cascade",
+  "Step 1",
+  "Step 2",
+  "special import certificate",
+  "Step 3",
+  "extemporaneous"
+ ],
+ "kind": "chain",
+ "end": "Step 3: extemporaneous preparation",
+ "steps": [
+  {
+   "label": "Authorised for this use",
+   "note": "first choice"
+  },
+  {
+   "label": "Step 1",
+   "note": "UK vet medicine, other species or condition"
+  },
+  {
+   "label": "Step 2",
+   "note": "UK human, or imported vet medicine"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "id": "vet-time-conc",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Antimicrobials",
+ "title": "Time-dependent against concentration-dependent killing",
+ "caption": "Bactericidal drugs kill; bacteriostatic drugs such as tetracyclines stop growth.",
+ "alt": "Time-dependent (beta-lactams): keep levels above the MIC for long periods: dose frequently. Concentration-dependent (aminoglycosides, fluoroquinolones): high peak levels: larger, less frequent doses.",
+ "description": [
+  "Time-dependent: above MIC long.",
+  "Concentration-dependent: high peaks."
+ ],
+ "terms": [
+  "Time-dependent",
+  "Concentration-dependent",
+  "minimum inhibitory concentration",
+  "Bactericidal",
+  "Bacteriostatic"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 60,
+ "narrowGrid": true,
+ "narrowRowH": 72,
+ "blocks": [
+  {
+   "label": "Time-dependent",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Concentration-dependent",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Beta-lactams",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Aminoglycosides, fluoroquinolones",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Time above MIC",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "High peak level",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  }
+ ]
+}

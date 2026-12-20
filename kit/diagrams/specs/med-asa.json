@@ -68,5 +68,12 @@
    "row": 0,
    "colour": "muted"
   }
+ ],
+ "also": [
+  {
+   "course": "veterinary",
+   "lesson": "Sedatives and anaesthetic agents",
+   "unit": "u07"
+  }
  ]
 }

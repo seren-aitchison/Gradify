@@ -1,0 +1,108 @@
+{
+ "id": "vet-withdrawal-graph",
+ "renderer": "graph",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Withdrawal periods and food-producing animals",
+ "title": "Why a withdrawal period exists",
+ "caption": "Each authorised product's SPC states its withdrawal periods.",
+ "alt": "Illustrative residue concentration falling after the last treatment, with the maximum residue limit as a horizontal line. Food may enter the food chain only after residues fall below the MRL: the end of the withdrawal period.",
+ "description": [
+  "Residue falls.",
+  "MRL line.",
+  "Withdrawal ends below MRL."
+ ],
+ "terms": [
+  "residue",
+  "maximum residue limit",
+  "withdrawal period"
+ ],
+ "range": {
+  "x": [
+   0,
+   30
+  ],
+  "y": [
+   0,
+   110
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   10,
+   20,
+   30
+  ],
+  [
+   0,
+   20,
+   100
+  ]
+ ],
+ "height": 260,
+ "axisLabels": [
+  "days after last treatment (illustrative)",
+  "residue level"
+ ],
+ "xLabelBelow": true,
+ "labelHalo": true,
+ "curves": [
+  {
+   "expr": "100*0.85^x",
+   "domain": [
+    0,
+    30
+   ],
+   "colour": "a1",
+   "width": 3,
+   "label": "residue",
+   "labelAt": [
+    5,
+    70
+   ]
+  },
+  {
+   "expr": "20",
+   "domain": [
+    0,
+    30
+   ],
+   "colour": "bad",
+   "width": 2,
+   "label": "MRL",
+   "labelAt": [
+    27,
+    26
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "x": 10,
+   "to": 20
+  }
+ ],
+ "points": [
+  {
+   "x": 10,
+   "y": 19.7,
+   "label": "withdrawal ends",
+   "dx": 40,
+   "dy": -12,
+   "colour": "good"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "100*0.85^x",
+   "x": 10,
+   "between": [
+    19,
+    20.5
+   ],
+   "name": "below MRL at 10 days"
+  }
+ ]
+}

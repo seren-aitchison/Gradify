@@ -1,0 +1,37 @@
+{
+ "id": "vet-adr-steps",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Adverse drug reactions and pharmacovigilance",
+ "title": "Managing a suspected reaction",
+ "caption": "Suspicion is enough to report.",
+ "alt": "A chain: stop the suspected medicine if safe and treat the animal; record product, batch, timing, signs and outcome; report to the VMD and the marketing authorisation holder; the VMD analyses reports and can change data sheets or withdraw products.",
+ "description": [
+  "Stop, treat.",
+  "Record.",
+  "Report to VMD.",
+  "VMD acts."
+ ],
+ "terms": [
+  "Veterinary Medicines Directorate",
+  "batch number",
+  "Pharmacovigilance",
+  "suspicion is enough"
+ ],
+ "kind": "chain",
+ "end": "VMD may change data sheet or withdraw",
+ "steps": [
+  {
+   "label": "Stop and treat"
+  },
+  {
+   "label": "Record",
+   "note": "product, batch, timing"
+  },
+  {
+   "label": "Report",
+   "note": "VMD + MA holder"
+  }
+ ]
+}

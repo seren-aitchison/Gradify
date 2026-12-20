@@ -72,6 +72,11 @@
    "course": "pharmacy",
    "lesson": "First-pass metabolism",
    "unit": "u03"
+  },
+  {
+   "course": "veterinary",
+   "lesson": "Pharmacokinetics",
+   "unit": "u07"
   }
  ]
 }

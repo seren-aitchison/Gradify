@@ -1,0 +1,89 @@
+{
+ "id": "vet-cepsaf",
+ "renderer": "graph",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Sedatives and anaesthetic agents",
+ "title": "Anaesthetic-related death risk (CEPSAF)",
+ "caption": "Risk rises with ASA grade, extremes of age and size, and emergencies.",
+ "alt": "The CEPSAF study (2008) found anaesthetic-related deaths of about 0.17% in dogs and 0.24% in cats.",
+ "description": [
+  "Dogs 0.17%.",
+  "Cats 0.24%."
+ ],
+ "terms": [
+  "CEPSAF",
+  "0.17 percent",
+  "0.24 percent"
+ ],
+ "range": {
+  "x": [
+   0,
+   0.3
+  ],
+  "y": [
+   0,
+   3
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   0.1,
+   0.17,
+   0.24,
+   0.3
+  ],
+  []
+ ],
+ "grid": false,
+ "height": 200,
+ "axisLabels": [
+  "anaesthetic-related deaths (%)",
+  ""
+ ],
+ "xLabelBelow": true,
+ "labelHalo": true,
+ "curves": [
+  {
+   "expr": "2",
+   "domain": [
+    0,
+    0.17
+   ],
+   "colour": "a1",
+   "width": 10,
+   "label": "dogs",
+   "labelAt": [
+    0.2,
+    2
+   ]
+  },
+  {
+   "expr": "1",
+   "domain": [
+    0,
+    0.24
+   ],
+   "colour": "a2",
+   "width": 10,
+   "label": "cats",
+   "labelAt": [
+    0.27,
+    1
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "2",
+   "x": 0.1,
+   "between": [
+    1.9,
+    2.1
+   ],
+   "name": "dog bar"
+  }
+ ]
+}

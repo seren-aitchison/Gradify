@@ -1,0 +1,66 @@
+{
+ "id": "vet-sedatives",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Sedatives and anaesthetic agents",
+ "title": "Sedatives compared",
+ "caption": "Atipamezole reverses alpha-2 agonists; acepromazine cannot be reversed.",
+ "alt": "Three. Alpha-2 agonists (medetomidine, dexmedetomidine, xylazine, detomidine, romifidine): reliable sedation, some analgesia; bradycardia, early hypertension; reversible with atipamezole. Acepromazine: calming, no analgesia, vasodilation, irreversible. Benzodiazepines (midazolam): little sedation alone.",
+ "description": [
+  "α2: reversible.",
+  "ACP: no analgesia.",
+  "Benzodiazepines."
+ ],
+ "terms": [
+  "Alpha-2 adrenoceptor agonists",
+  "atipamezole",
+  "Acepromazine",
+  "vasodilation",
+  "Benzodiazepines"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Alpha-2 agonists",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sedation, analgesia; bradycardia; atipamezole",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Acepromazine",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Calm; no analgesia; hypotension; irreversible",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Benzodiazepines",
+   "col": 0,
+   "row": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "Little sedation alone",
+   "col": 1,
+   "row": 2,
+   "colour": "a5"
+  }
+ ]
+}

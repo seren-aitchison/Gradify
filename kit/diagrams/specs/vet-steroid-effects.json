@@ -1,0 +1,78 @@
+{
+ "id": "vet-steroid-effects",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Corticosteroids",
+ "title": "Corticosteroid effects",
+ "caption": "Never combine with NSAIDs: risk of gut ulceration.",
+ "alt": "Short-term: thirst, urination, appetite, panting in dogs. Long-term: iatrogenic hyperadrenocorticism, muscle wasting, thin skin, infection, poor healing. Species: diabetes mellitus in cats; laminitis risk in some horses.",
+ "description": [
+  "Short-term: PU/PD.",
+  "Long-term: iatrogenic Cushing's.",
+  "Cat: diabetes.",
+  "Horse: laminitis."
+ ],
+ "terms": [
+  "iatrogenic hyperadrenocorticism",
+  "muscle wasting",
+  "diabetes mellitus",
+  "laminitis"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Short-term",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Thirst, urination, appetite, panting",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Long-term",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Iatrogenic Cushing's, thin skin",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Cat",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Diabetes mellitus",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Horse",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Laminitis risk",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

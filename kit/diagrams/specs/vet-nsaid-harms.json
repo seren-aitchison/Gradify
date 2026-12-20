@@ -1,0 +1,49 @@
+{
+ "id": "vet-nsaid-harms",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Non-steroidal anti-inflammatory drugs",
+ "title": "NSAID adverse effects",
+ "caption": "Risk rises with high doses, steroid or NSAID combinations and old age.",
+ "alt": "NSAIDs in the centre with four harms: gastrointestinal ulceration and bleeding; kidney injury (dehydration, hypotension); liver damage (idiosyncratic); reduced platelet function.",
+ "description": [
+  "Gut.",
+  "Kidney.",
+  "Liver.",
+  "Platelets."
+ ],
+ "terms": [
+  "Gastrointestinal",
+  "Kidney",
+  "Liver",
+  "platelet"
+ ],
+ "count": 5,
+ "inward": false,
+ "centre": {
+  "label": "NSAID"
+ },
+ "arms": [
+  {
+   "label": "Gut",
+   "note": "ulcer, bleeding",
+   "dir": 45
+  },
+  {
+   "label": "Kidney",
+   "note": "dehydration, hypotension",
+   "dir": 135
+  },
+  {
+   "label": "Liver",
+   "note": "idiosyncratic",
+   "dir": 225
+  },
+  {
+   "label": "Platelets",
+   "note": "bleeding",
+   "dir": 315
+  }
+ ]
+}

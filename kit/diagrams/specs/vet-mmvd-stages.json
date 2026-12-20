@@ -1,0 +1,85 @@
+{
+ "id": "vet-mmvd-stages",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Cardiovascular drugs",
+ "title": "ACVIM stages of MMVD and the evidence",
+ "caption": "EPIC: pimobendan delays failure in B2; QUEST: extends survival in CHF.",
+ "alt": "Stage A: at risk. B1: murmur, no enlargement. B2: enlarged heart; pimobendan delays onset of heart failure (EPIC). C: congestive heart failure; diuretics plus pimobendan (QUEST). D: refractory failure.",
+ "description": [
+  "A.",
+  "B1.",
+  "B2: EPIC.",
+  "C: QUEST.",
+  "D."
+ ],
+ "terms": [
+  "ACVIM consensus",
+  "EPIC",
+  "B2",
+  "QUEST",
+  "congestive heart failure"
+ ],
+ "cols": 5,
+ "rows": 2,
+ "cover": true,
+ "rowH": 70,
+ "blocks": [
+  {
+   "label": "A",
+   "note": "at risk",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "B1",
+   "note": "murmur",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "B2",
+   "note": "enlarged heart",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "C",
+   "note": "heart failure",
+   "col": 3,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "D",
+   "note": "refractory",
+   "col": 4,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Monitor",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "Pimobendan delays failure (EPIC)",
+   "col": 2,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Diuretic + pimobendan (QUEST)",
+   "col": 3,
+   "row": 1,
+   "cs": 2,
+   "colour": "a2"
+  }
+ ]
+}

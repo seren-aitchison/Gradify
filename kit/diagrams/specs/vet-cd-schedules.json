@@ -1,0 +1,80 @@
+{
+ "id": "vet-cd-schedules",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Prescription categories and controlled drugs",
+ "title": "Controlled drug schedules",
+ "caption": "Schedule 2 and 3 prescriptions are valid for 28 days.",
+ "alt": "Four schedules. Schedule 2: morphine, methadone, fentanyl; register and safe custody. Schedule 3: buprenorphine, tramadol; special prescription rules. Schedule 4: benzodiazepines (diazepam), anabolic steroids. Schedule 5: low-strength preparations, minimal controls.",
+ "description": [
+  "S2: register, locked.",
+  "S3: buprenorphine.",
+  "S4: diazepam.",
+  "S5: minimal."
+ ],
+ "terms": [
+  "Schedule 2",
+  "Schedule 3",
+  "Schedule 4",
+  "Schedule 5",
+  "28 days",
+  "controlled drugs register"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Schedule 2",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Morphine, methadone, fentanyl: register, safe",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Schedule 3",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Buprenorphine, tramadol",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Schedule 4",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Diazepam, anabolic steroids",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Schedule 5",
+   "col": 0,
+   "row": 3,
+   "colour": "muted"
+  },
+  {
+   "label": "Low strength: minimal",
+   "col": 1,
+   "row": 3,
+   "colour": "muted"
+  }
+ ]
+}

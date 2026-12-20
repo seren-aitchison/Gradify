@@ -1,0 +1,64 @@
+{
+ "id": "vet-adr-ab",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Adverse drug reactions and pharmacovigilance",
+ "title": "Type A against type B reactions",
+ "caption": "Other kinds: long-term, delayed (injection site sarcoma) and lack of efficacy.",
+ "alt": "Type A (augmented): predictable, dose-related exaggeration of the normal effect, e.g. gastrointestinal ulceration with NSAIDs. Type B (bizarre): unpredictable, not dose-related, e.g. anaphylaxis or idiosyncratic liver damage.",
+ "description": [
+  "Type A: predictable, dose-related.",
+  "Type B: unpredictable."
+ ],
+ "terms": [
+  "type A (augmented)",
+  "type B (bizarre)",
+  "anaphylaxis",
+  "idiosyncratic"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 60,
+ "narrowGrid": true,
+ "narrowRowH": 72,
+ "blocks": [
+  {
+   "label": "Type A (augmented)",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Type B (bizarre)",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Predictable, dose-related",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Unpredictable, not dose-related",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "NSAID gut ulcer",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Anaphylaxis, idiosyncratic liver",
+   "col": 1,
+   "row": 2,
+   "colour": "a2"
+  }
+ ]
+}

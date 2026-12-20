@@ -1,0 +1,35 @@
+{
+ "id": "vet-steroid-taper",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Corticosteroids",
+ "title": "Why long courses are tapered",
+ "caption": "Owners must not stop long-term steroids without speaking to the vet.",
+ "alt": "A chain: long-term glucocorticoids suppress the hypothalamic-pituitary-adrenal axis; the adrenal glands shrink; they cannot respond to stress; sudden stopping causes an adrenal crisis; so courses are tapered.",
+ "description": [
+  "HPA suppressed.",
+  "Adrenals shrink.",
+  "No stress response.",
+  "Crisis if stopped."
+ ],
+ "terms": [
+  "hypothalamic-pituitary-adrenal axis",
+  "adrenal crisis",
+  "tapered"
+ ],
+ "kind": "chain",
+ "end": "taper gradually",
+ "steps": [
+  {
+   "label": "HPA axis suppressed"
+  },
+  {
+   "label": "Adrenals shrink"
+  },
+  {
+   "label": "Stop suddenly",
+   "note": "adrenal crisis"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "vet-cox-pathway",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Non-steroidal anti-inflammatory drugs",
+ "title": "COX-1 and COX-2",
+ "caption": "COX-2 selective drugs: meloxicam, robenacoxib, firocoxib.",
+ "alt": "Arachidonic acid is converted by COX enzymes. COX-1 (constitutive): protects the stomach lining, maintains kidney blood flow, supports platelets. COX-2 (induced): pain, swelling and fever. NSAIDs block COX.",
+ "description": [
+  "Arachidonic acid.",
+  "COX-1: protective.",
+  "COX-2: inflammation."
+ ],
+ "terms": [
+  "cyclo-oxygenase",
+  "arachidonic acid",
+  "COX-1",
+  "COX-2",
+  "prostaglandins",
+  "meloxicam"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 64,
+ "narrowGrid": true,
+ "narrowRowH": 76,
+ "blocks": [
+  {
+   "label": "Arachidonic acid → prostaglandins",
+   "note": "NSAIDs block COX",
+   "col": 0,
+   "row": 0,
+   "cs": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "COX-1 (constitutive)",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "COX-2 (induced)",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Stomach, kidney flow, platelets",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Pain, swelling, fever",
+   "col": 1,
+   "row": 2,
+   "colour": "a2"
+  }
+ ]
+}

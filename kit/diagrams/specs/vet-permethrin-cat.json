@@ -1,0 +1,35 @@
+{
+ "id": "vet-permethrin-cat",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Species differences in drug handling",
+ "title": "A cat given a dog flea product",
+ "caption": "Suspected permethrin poisoning needs urgent veterinary treatment.",
+ "alt": "A chain: a permethrin dog spot-on is applied to a cat; the cat cannot clear it well; tremors, twitching and seizures; urgent veterinary treatment.",
+ "description": [
+  "Dog spot-on on cat.",
+  "Poor clearance.",
+  "Tremors, seizures.",
+  "Urgent treatment."
+ ],
+ "terms": [
+  "permethrin",
+  "dog spot-on",
+  "urgent veterinary treatment"
+ ],
+ "kind": "chain",
+ "end": "urgent veterinary treatment",
+ "steps": [
+  {
+   "label": "Permethrin spot-on",
+   "note": "made for dogs"
+  },
+  {
+   "label": "Cat clears it poorly"
+  },
+  {
+   "label": "Tremors, seizures"
+  }
+ ]
+}

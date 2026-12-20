@@ -8,6 +8,8 @@ O: Define bioavailability, volume of distribution, clearance and half-life
 O: Apply half-life to predict drug levels and time to steady state
 H: ADME
 P: **Pharmacokinetics** is the study of how a drug moves through the body, summarised as **ADME**. **Absorption** is movement from the site of giving into the blood; drugs given **intravenously** skip this step, while oral drugs must cross the gut wall and may be broken down by the liver before reaching the circulation, the **first-pass effect**. **Distribution** carries the drug to tissues and depends on blood flow, **plasma protein binding** and how fat-soluble the drug is. **Metabolism**, mostly in the **liver**, converts drugs into more water-soluble forms through **phase I** reactions such as oxidation by **cytochrome P450** enzymes and **phase II** conjugation reactions such as **glucuronidation**. **Excretion** removes the drug or its metabolites, mainly by the **kidneys** in urine and the liver in **bile**.
+D: med-bioavailability
+D: vet-adme
 H: Key measures
 - **Bioavailability (F)**: the fraction of a dose that reaches the systemic circulation unchanged; 100 percent for intravenous drugs.
 - **Volume of distribution (Vd)**: how widely a drug spreads into tissues compared with plasma.
@@ -20,6 +22,8 @@ H: Using half-life
 - With repeated dosing, **steady state** is reached after about **four to five half-lives**.
 - A **loading dose** can be used to reach target levels quickly when a drug has a long half-life.
 - Liver or kidney disease can lengthen half-life, so drug choice may need review by the vet.
+D: nurs-steady-state
+D: med-half-life
 X: Thinking through a drug's half-life.
 > A drug has a half-life of 6 hours in a dog.
 > After 6 hours, half the peak plasma concentration remains; after 12 hours, a quarter.
@@ -52,18 +56,21 @@ O: Distinguish agonists, partial agonists and antagonists
 O: Interpret dose-response curves, potency, efficacy and therapeutic index
 H: Drug targets and binding
 P: **Pharmacodynamics** is the study of how drugs produce their effects. Most drugs act on one of four protein targets: **receptors**, **enzymes**, **ion channels** and **transporters**. **Affinity** is how strongly a drug binds its target, while **intrinsic activity** is how well it activates it once bound. An **agonist** binds and activates a receptor, a **partial agonist** activates it only partly even at full occupancy, and an **antagonist** binds without activating, blocking the agonist. **Competitive antagonists** can be overcome by more agonist, while **non-competitive antagonists** cannot. For example, **naloxone** competitively blocks opioid receptors, and **atipamezole** reverses alpha-2 agonist sedatives.
+D: vet-drug-targets
 H: Dose-response
 - A **dose-response curve** plots effect against dose or concentration, usually on a log scale.
 - **Potency** is the amount of drug needed for a given effect; the **EC50** is the concentration giving half the maximum effect.
 - **Efficacy** is the maximum effect a drug can produce.
 - A more potent drug is not necessarily more effective.
 - A competitive antagonist shifts the agonist curve to the right without lowering the maximum.
+D: med-dose-response
 H: Safety margins
 - The **therapeutic index** compares the toxic dose with the effective dose (TD50 divided by ED50).
 - A **narrow therapeutic index** means small changes in level can cause toxicity, so monitoring is needed.
 - **Tolerance** is a reduced response after repeated use.
 - **Selectivity** is never absolute: higher doses affect other targets and cause side effects.
 - Drug **interactions** can be pharmacodynamic, such as two drugs with additive effects.
+D: vet-therapeutic-index
 X: Reversing sedation.
 > A dog is sedated with an alpha-2 agonist for a minor procedure.
 > When finished, the vet gives atipamezole, an alpha-2 antagonist.
@@ -96,18 +103,21 @@ O: Identify key species-specific drug hazards
 O: Apply species differences to safe prescribing decisions
 H: Why species differ
 P: Animals differ in **metabolism**, **gut anatomy**, **body composition** and **genetics**, so the same drug can behave very differently. **Cats** have low activity of some **glucuronidation** enzymes (UGT1A6), so they clear drugs such as **paracetamol**, aspirin and some NSAIDs slowly and are prone to toxicity. Cats are also very sensitive to **permethrin**, found in some dog flea products. **Ruminants** have a large **rumen** that dilutes and degrades oral drugs, and oral antibiotics can disrupt rumen microbes. **Horses** are **hindgut fermenters**, and some antibiotics, such as clindamycin and lincomycin, can cause fatal **colitis**. Birds, reptiles and fish differ again, so data on dogs or humans cannot simply be transferred.
+D: vet-species-pk
 H: Genetic differences
 - Many herding breeds, such as **Collies** and Australian Shepherds, can carry the **MDR1** (ABCB1) gene mutation.
 - Affected dogs lack a working P-glycoprotein pump in the blood-brain barrier.
 - They can show severe neurological signs with **macrocyclic lactones** such as ivermectin and some other drugs.
 - A genetic test is available, and data sheets warn about these breeds.
 - Greyhounds and other sighthounds can recover slowly from some anaesthetic agents.
+D: vet-mdr1
 H: Prescribing safely
 - Use medicines **authorised for the species** wherever possible, following the data sheet.
 - Never give human medicines to pets without veterinary advice.
 - Warn owners not to use dog spot-on products containing permethrin on cats.
 - Consult references such as the **BSAVA Small Animal Formulary**.
 - Suspected poisoning, such as a cat exposed to permethrin, needs urgent veterinary treatment.
+D: vet-permethrin-cat
 X: A cat treated with a dog flea product.
 > An owner applies a dog spot-on to their cat to save money.
 > Within hours the cat is twitching, trembling and having seizures.
@@ -141,6 +151,7 @@ O: Describe the UK pharmacovigilance system for veterinary medicines
 O: Report and manage a suspected adverse event
 H: Types of adverse reaction
 P: An **adverse drug reaction (ADR)** is a harmful, unintended response to a medicine used normally. ADRs are classified into **type A (augmented)** reactions, which are predictable, dose-related exaggerations of the normal effect, such as gastrointestinal ulceration with NSAIDs, and **type B (bizarre)** reactions, which are unpredictable and not dose-related, such as **anaphylaxis** or **idiosyncratic** liver damage. Other categories include reactions from long-term use, delayed effects such as **injection site sarcoma** in cats, and lack of expected efficacy. Risk factors include age, breed, organ disease and **drug interactions**.
+D: vet-adr-ab
 H: Pharmacovigilance in the UK
 - **Pharmacovigilance** is the monitoring of medicine safety after a product is authorised.
 - The **Veterinary Medicines Directorate (VMD)** runs the UK system.
@@ -153,6 +164,7 @@ H: Managing a suspected reaction
 - Report to the VMD and the marketing authorisation holder.
 - A reaction does not have to be proven to be reported; suspicion is enough.
 - Signs such as collapse, facial swelling or breathing difficulty after a medicine need urgent veterinary care.
+D: vet-adr-steps
 X: Facial swelling after a vaccine.
 > A dog develops a swollen face and itching 30 minutes after a routine vaccine.
 > The vet treats the reaction and observes the dog until it recovers.
@@ -186,18 +198,21 @@ O: Explain marketing authorisations and the role of the VMD
 O: Identify the record-keeping duties for medicines
 H: Purpose of the regulations
 P: The **Veterinary Medicines Regulations 2013 (VMR)**, substantially amended in **2024**, are the main UK law on veterinary medicines in Great Britain. They aim to protect **animal health**, **public health** (including consumers of food) and the **environment**. They cover the manufacture, **marketing authorisation**, classification, supply, prescription, possession, administration, labelling and record-keeping of veterinary medicines. They are enforced by the **Veterinary Medicines Directorate (VMD)**, an executive agency of Defra. Northern Ireland follows different rules under the Windsor Framework. The **RCVS** sets the professional standards for how vets prescribe within this law.
+D: vet-vmr-aims
 H: Marketing authorisations
 - A veterinary medicine must have a **marketing authorisation (MA)** before it can be sold in the UK.
 - The MA is granted when the product is shown to be of good **quality**, **safe** and **effective**.
 - Each authorised product has a **summary of product characteristics (SPC)**, the data sheet.
 - The SPC sets out the authorised species, indications, contraindications and withdrawal periods.
 - Using a product outside its SPC is **off-label** and is allowed only under the **cascade**.
+D: vet-ma-to-spc
 H: Records and duties
 - Vets must keep records of medicines received and supplied, kept for **five years**.
 - Keepers of **food-producing animals** must record all medicines bought and given.
 - Records include the product, batch, date, amount, animal identity and withdrawal period.
 - Medicines must be stored as the SPC requires, including fridge storage for vaccines.
 - **Veterinary practice premises** that supply medicines must be registered with the VMD.
+D: vet-medicine-records
 X: A farm medicines inspection.
 > A VMD or farm assurance inspector visits a dairy farm.
 > The inspector checks the farm medicine book against the vet's invoices.
@@ -237,12 +252,14 @@ H: The steps
 - **Step 3**: a medicine prepared specially (an **extemporaneous** preparation) by a vet, pharmacist or authorised manufacturer.
 - The vet may move down the steps only if there is no suitable option at the step above.
 - Cost is not a valid reason to use the cascade when an authorised product is suitable.
+D: vet-cascade-steps
 H: Food-producing animals
 - Active substances must be listed as allowed in food-producing animals, with **maximum residue limits** set.
 - **Statutory minimum withdrawal periods** apply unless the product sets a longer one.
 - Records must be kept by the vet and the keeper.
 - Horses declared as food-producing in their **passport** follow these rules; those signed out of the food chain do not.
 - Using a banned substance in a food animal is a criminal offence.
+D: vet-cascade-food
 X: Treating a rabbit under the cascade.
 > A rabbit needs a treatment for which no product is authorised in rabbits.
 > The vet finds a suitable product authorised in cats, a step 1 option.
@@ -275,6 +292,7 @@ O: Explain the schedules and duties for controlled drugs
 O: Apply prescribing and storage rules in practice
 H: Legal categories
 P: The Veterinary Medicines Regulations place every authorised veterinary medicine in a **distribution category**. **POM-V** (prescription-only medicine, veterinarian) may be prescribed only by a vet after a **clinical assessment** of animals under their care. **POM-VPS** may be prescribed by a vet, a **pharmacist** or a **Suitably Qualified Person (SQP)**, also called a registered animal medicines advisor, and includes many farm wormers. **NFA-VPS** (non-food animal) medicines can be supplied by the same people for companion animals. **AVM-GSL** (authorised veterinary medicine, general sales list) can be sold by any retailer. A **written prescription** must be provided if a client asks for one, so they can buy medicines elsewhere.
+D: vet-distribution-categories
 H: Controlled drugs
 - Controlled drugs fall under the **Misuse of Drugs Act 1971** and the **Misuse of Drugs Regulations 2001**.
 - **Schedule 2** includes strong opioids such as morphine, methadone and fentanyl, with a **controlled drugs register** and **safe custody** in a locked cabinet.
@@ -282,12 +300,14 @@ H: Controlled drugs
 - **Schedule 4** includes benzodiazepines such as diazepam and anabolic steroids.
 - **Schedule 5** includes low-strength preparations with minimal controls.
 - Prescriptions for Schedules 2 and 3 are valid for **28 days**.
+D: vet-cd-schedules
 H: Practice duties
 - Keep a running balance in the CD register for Schedule 2 drugs and check it regularly.
 - Destruction of Schedule 2 stock must be witnessed by an **authorised person**.
 - Keep CD keys under the control of a vet or authorised person.
 - Report thefts or losses to the police, and follow RCVS and Home Office guidance.
 - Staff with concerns about misuse should raise them through practice procedures.
+D: vet-cd-duties
 X: Recording a controlled drug.
 > A vet gives methadone to a dog for pain after surgery.
 > The vet records the date, patient, owner, amount used and new running balance in the CD register.
@@ -321,6 +341,7 @@ O: Describe statutory minimum withdrawal periods under the cascade
 O: Calculate and apply withdrawal periods on farm
 H: Residues and limits
 P: A **residue** is any amount of a medicine or its breakdown products left in food from a treated animal. A **maximum residue limit (MRL)** is the highest concentration of a residue legally allowed in food, set so that it is safe for consumers. Only substances with an MRL, or found not to need one, may be given to **food-producing animals**. The **withdrawal period** is the minimum time between the last treatment and when meat, milk, eggs or honey may enter the food chain, so that residues fall below the MRL. Each authorised product's **SPC** states its withdrawal periods for each food. The **Veterinary Medicines Directorate** runs the **National Residues Control Programme**, which tests food samples.
+D: vet-withdrawal-graph
 H: Statutory minimum withdrawal periods
 - If a medicine is used under the **cascade** in a food-producing animal, minimum withdrawal periods apply.
 - **Meat** from mammals and poultry: at least **28 days**.
@@ -328,12 +349,14 @@ H: Statutory minimum withdrawal periods
 - **Eggs**: at least **7 days**.
 - **Fish**: at least **500 degree-days**.
 - A longer period is used if the product's authorised withdrawal period for any species is longer.
+D: vet-statutory-withdrawal
 H: Farm practice
 - Record the date of the last treatment and the date the withdrawal period ends.
 - Mark treated animals, for example with leg bands or spray marks on dairy cows.
 - Discard milk from treated cows during the withdrawal period, and keep it out of the bulk tank.
 - Use **milk residue tests** where appropriate before returning cows to the herd.
 - Horses must have a passport declaration before many medicines can be used.
+D: vet-withdrawal-practice
 X: Treating a dairy cow with mastitis.
 > A cow is treated with an intramammary product with a 4-day milk withdrawal.
 > The last treatment is given on Monday morning.
@@ -366,18 +389,21 @@ O: Explain national targets and surveillance of antimicrobial use
 O: Evaluate whether antimicrobial treatment is justified in a case
 H: Rules and duties
 P: Since the **2024 amendments to the Veterinary Medicines Regulations**, UK law restricts antimicrobial use more tightly. Antimicrobials must not be used **routinely** or to make up for poor hygiene or husbandry. **Prophylaxis** (treating before infection) is allowed only in exceptional cases for individual animals or a restricted number of animals when the risk of infection is very high, and **metaphylaxis** (treating a group when some animals are already sick) only when the risk of spread is high and no alternative is available. Prescriptions for antimicrobials should be for a limited quantity and duration, based on clinical assessment. The **RCVS** expects vets to follow responsible use principles, and the **BSAVA PROTECT ME** and **RUMA** guidance help put them into practice.
+D: vet-prophylaxis-metaphylaxis
 H: Targets and surveillance
 - The **UK-VARSS** report publishes sales and use of antimicrobials in animals each year.
 - Sales of antibiotics for food-producing animals in the UK fell substantially after 2014.
 - **RUMA Targets Task Force** sets sector targets for cattle, sheep, pigs, poultry and other sectors.
 - Farm assurance schemes such as **Red Tractor** require annual reviews of antibiotic use.
 - **HP-CIA** use in food-producing animals has fallen to very low levels.
+D: vet-amr-surveillance
 H: Evaluating a case
 - Is there evidence of a **bacterial** infection, or is the cause likely viral or non-infectious?
 - Would the animal recover without an antimicrobial, as in many cases of acute diarrhoea?
 - Can **topical** treatment, drainage or cleaning replace a systemic drug?
 - Has a sample been taken for **culture and sensitivity**?
 - What is the narrowest suitable drug, and for how short a course?
+D: vet-abx-questions
 X: A dog with acute diarrhoea.
 > A bright, eating dog has had diarrhoea for two days, with no blood and no fever.
 > The vet considers that most such cases are self-limiting and not caused by bacteria needing treatment.
@@ -412,12 +438,15 @@ O: Distinguish bactericidal from bacteriostatic and time-dependent from concentr
 O: Explain the factors that guide antimicrobial choice
 H: Classes and targets
 P: Antibacterial drugs work because bacteria have targets that mammalian cells lack or that differ. **Beta-lactams**, such as **penicillins** and **cephalosporins**, block cell wall synthesis by binding **penicillin-binding proteins**; **clavulanate** is added to some penicillins to inhibit beta-lactamases. **Aminoglycosides**, **tetracyclines**, **macrolides**, **lincosamides** and **phenicols** inhibit **protein synthesis** at the bacterial ribosome. **Fluoroquinolones** inhibit **DNA gyrase**, and **potentiated sulphonamides** block **folate synthesis** at two steps. **Metronidazole** damages DNA in **anaerobes**, and **polymyxins** disrupt Gram-negative membranes. Each class has a typical **spectrum**: penicillin G is mainly active against Gram-positive bacteria, while aminoglycosides act mainly against aerobic Gram-negative bacteria.
+D: vet-abx-targets
 H: How they kill
 - **Bactericidal** drugs kill bacteria, such as beta-lactams, aminoglycosides and fluoroquinolones.
 - **Bacteriostatic** drugs stop growth and rely on host defences, such as tetracyclines.
 - **Time-dependent** drugs, such as beta-lactams, work best when levels stay above the **minimum inhibitory concentration (MIC)** for long periods.
 - **Concentration-dependent** drugs, such as aminoglycosides and fluoroquinolones, work best with high peak levels.
 - The MIC is the lowest concentration that prevents visible bacterial growth in the laboratory.
+D: med-mic
+D: vet-time-conc
 H: Choosing an antimicrobial
 - The likely or confirmed organism and its **susceptibility**.
 - Whether the drug reaches the site, such as the prostate, brain, eye or inside cells.
@@ -458,18 +487,21 @@ O: Identify key safety concerns with antiparasitic drugs
 O: Choose an appropriate antiparasitic for a parasite, species and situation
 H: Classes and actions
 P: **Antiparasitic drugs** are grouped as **endoparasiticides** (against internal parasites), **ectoparasiticides** (against external parasites) and **endectocides**, which act on both. **Benzimidazoles** bind **beta-tubulin**, starving worms of energy. **Levamisole** acts on nicotinic receptors, causing **spastic paralysis**. **Macrocyclic lactones**, such as ivermectin, moxidectin and milbemycin, act on **glutamate-gated chloride channels**, causing **flaccid paralysis**, and also act on many ectoparasites. **Praziquantel** acts against **tapeworms**. **Isoxazolines**, such as fluralaner, sarolaner and afoxolaner, block insect and tick **GABA-gated chloride channels** and are used for fleas and ticks. Flukicides such as **triclabendazole** are active against immature and adult liver fluke.
+D: vet-antiparasitic-actions
 H: Safety issues
 - Dogs with the **MDR1** mutation are sensitive to high levels of macrocyclic lactones.
 - **Permethrin** is toxic to cats.
 - Isoxazolines carry a data sheet warning about **neurological** adverse events in some dogs.
 - Some ectoparasiticides harm **aquatic life**, so dogs should not swim soon after spot-on treatment, and products should be disposed of safely.
 - Withdrawal periods apply in food animals, and some products are not allowed in dairy animals producing milk for people.
+D: vet-antiparasitic-safety
 H: Choosing a product
 - Identify the parasite and its life stage, such as immature or adult fluke.
 - Check the product is authorised for the species and age.
 - Consider resistance status on the farm.
 - Match the route to the situation: oral, injectable, pour-on, spot-on or collar.
 - Follow ESCCAP, SCOPS or COWS advice, and weigh the animal so it receives the full intended amount.
+D: vet-choose-antiparasitic
 X: Planning flea and tick control.
 > An owner of a dog and two cats asks for flea and tick protection.
 > The vet chooses a product authorised in cats and warns against using the dog's product on the cats.
@@ -503,6 +535,7 @@ O: Describe the main adverse effects and risk factors
 O: Apply safe-use principles for NSAIDs in dogs, cats and horses
 H: Mechanism
 P: **Non-steroidal anti-inflammatory drugs (NSAIDs)** inhibit **cyclo-oxygenase (COX)** enzymes, which convert **arachidonic acid** into **prostaglandins** and **thromboxanes**. **COX-1** is constitutive and produces prostaglandins that protect the **stomach lining**, maintain **kidney blood flow** and support **platelet** function. **COX-2** is largely induced during inflammation and drives pain, swelling and fever. Older NSAIDs block both enzymes, while **COX-2 selective** or **preferential** drugs, such as meloxicam, robenacoxib and firocoxib, aim to reduce side effects, though COX-2 also has protective roles. NSAIDs provide **analgesic**, **anti-inflammatory** and **antipyretic** effects and are central to **multimodal analgesia** for osteoarthritis and surgery.
+D: vet-cox-pathway
 H: Adverse effects
 - **Gastrointestinal** ulceration, vomiting and bleeding.
 - **Kidney** injury, especially with dehydration, hypotension or existing kidney disease.
@@ -510,12 +543,14 @@ H: Adverse effects
 - Reduced **platelet** function and bleeding risk with some drugs.
 - Risk rises with high doses, combinations with **corticosteroids** or another NSAID and old age.
 - Cats are more sensitive because of limited glucuronidation of some NSAIDs.
+D: vet-nsaid-harms
 H: Safe use
 - Use only products authorised for the species, following the data sheet.
 - Never combine with corticosteroids or another NSAID; allow a **washout** when switching.
 - Assess hydration and blood pressure before surgery; avoid NSAIDs in shocked or dehydrated animals.
 - Monitor kidney and liver values in long-term use, as ISFM and AAFP guidelines advise for cats.
 - Tell owners to stop the drug and contact the vet promptly if vomiting, black faeces or loss of appetite develop.
+D: vet-nsaid-safe
 X: Long-term NSAID use in an older cat.
 > A 14-year-old cat with osteoarthritis would benefit from long-term pain relief.
 > Before starting, the vet checks blood pressure, kidney values and urine.
@@ -550,18 +585,21 @@ O: Describe the main clinical uses and adverse effects of corticosteroids
 O: Explain the need for tapering and species-specific risks
 H: Mechanism and effects
 P: **Corticosteroids** are synthetic versions of hormones from the **adrenal cortex**. **Glucocorticoids**, such as **prednisolone** and **dexamethasone**, enter cells and bind **glucocorticoid receptors**, which change **gene transcription**. They reduce production of inflammatory mediators, including prostaglandins and cytokines, reduce migration of white cells and suppress lymphocytes. At low levels they are **anti-inflammatory** and at higher levels **immunosuppressive**. They also raise blood glucose, break down protein, redistribute fat and affect fluid balance. **Mineralocorticoids**, such as **fludrocortisone** and **desoxycorticosterone**, act mainly on sodium and potassium balance and are used to treat **hypoadrenocorticism** (Addison's disease).
+D: vet-steroid-action
 H: Uses and adverse effects
 - Uses include allergic skin disease, immune-mediated diseases such as IMHA, some cancers, asthma in cats and recurrent airway obstruction in horses.
 - Short-term effects: increased thirst, urination and appetite, and panting in dogs.
 - Long-term effects: **iatrogenic hyperadrenocorticism**, muscle wasting, thin skin, infections and poor wound healing.
 - Cats may develop **diabetes mellitus**, and corticosteroids are linked with **laminitis** risk in some horses.
 - They should not be combined with NSAIDs because of the risk of gut ulceration.
+D: vet-steroid-effects
 H: Stopping safely
 - Long-term glucocorticoids suppress the **hypothalamic-pituitary-adrenal axis**.
 - The adrenal glands shrink and cannot respond quickly to stress.
 - Stopping suddenly can cause an **adrenal crisis** with weakness, vomiting and collapse.
 - Long courses are therefore **tapered** gradually under veterinary guidance.
 - Owners must not stop long-term steroids without speaking to the vet, and collapse needs urgent care.
+D: vet-steroid-taper
 X: Tapering after immune-mediated disease.
 > A dog with immune-mediated thrombocytopenia is treated with prednisolone for several months.
 > Once platelet counts are stable, the vet plans a gradual reduction over weeks.
@@ -595,12 +633,14 @@ O: Explain the adverse effects and legal controls of opioids
 O: Apply pain scoring and multimodal analgesia to clinical cases
 H: Receptors and drugs
 P: **Opioids** act on **mu (MOP)**, **kappa (KOP)** and **delta (DOP)** receptors in the brain, spinal cord and peripheral tissues, reducing transmission of pain signals. **Full mu agonists**, such as **methadone**, **morphine** and **fentanyl**, provide strong analgesia for severe pain. **Buprenorphine** is a **partial mu agonist** with a slow onset, long action and a ceiling effect, suitable for mild to moderate pain. **Butorphanol** is a kappa agonist and mu antagonist that gives sedation and short-lived analgesia. **Naloxone** is a competitive antagonist used to reverse opioid effects. Most opioids are **controlled drugs** under the Misuse of Drugs Regulations.
+D: vet-opioid-types
 H: Adverse effects and species
 - **Respiratory depression**, especially with full agonists in sick patients.
 - **Bradycardia**, vomiting with some opioids, constipation and urinary retention.
 - **Excitement** in cats and horses at high doses, rather than sedation.
 - Body temperature can rise in cats after some opioids.
 - Effects can be reversed with naloxone, which also reverses analgesia.
+D: vet-opioid-adverse
 H: Pain assessment and multimodal analgesia
 - Pain should be scored regularly using validated tools, such as the **Glasgow Composite Measure Pain Scale** for dogs.
 - The **Feline Grimace Scale** and **Horse Grimace Scale** use facial expressions.
@@ -608,6 +648,7 @@ H: Pain assessment and multimodal analgesia
 - **Pre-emptive analgesia** given before surgery reduces later pain.
 - **Local anaesthetic** techniques, such as nerve blocks, reduce the need for systemic drugs.
 - Untreated pain is a welfare problem, as WSAVA pain guidelines emphasise.
+D: vet-multimodal
 X: Pain relief after a fracture repair.
 > A dog has surgery to repair a fractured femur.
 > Before surgery it receives a full mu agonist, and a local nerve block is placed.
@@ -641,18 +682,22 @@ O: Explain the stages of general anaesthesia and the drugs used
 O: Evaluate anaesthetic risk using ASA status and published data
 H: Sedatives
 P: **Alpha-2 adrenoceptor agonists**, such as **medetomidine**, **dexmedetomidine**, **xylazine**, **detomidine** and **romifidine**, give reliable **sedation**, muscle relaxation and some analgesia, but cause **bradycardia**, early **hypertension** and vomiting in some species. Their effects can be **reversed** with **atipamezole**. **Ruminants** are much more sensitive to xylazine than horses. **Acepromazine**, a **phenothiazine**, gives calming without analgesia, lowers blood pressure through **vasodilation** and cannot be reversed. **Benzodiazepines**, such as midazolam, give little sedation in healthy animals but are useful in sick or old patients and for **seizures**.
+D: vet-sedatives
 H: General anaesthesia
 - **Premedication**: sedatives and analgesics that calm the animal and reduce the drugs needed.
 - **Induction**: injectable agents such as **propofol**, **alfaxalone** or **ketamine** produce unconsciousness.
 - **Maintenance**: inhaled agents such as **isoflurane** and **sevoflurane**, or continued injectable drugs.
 - **MAC** (minimum alveolar concentration) measures the potency of inhaled agents.
 - **Recovery**: monitoring continues until the animal is fully awake, as many deaths occur after surgery.
+D: vet-ga-stages
 H: Risk and monitoring
 - The **ASA physical status** classification grades patients from I (healthy) to V (moribund).
 - The **CEPSAF** study (Brodbelt and others, 2008) found anaesthetic-related death rates of about 0.17 percent in dogs and 0.24 percent in cats.
 - Risk rises with ASA grade, extremes of age and body size, and emergency procedures.
 - Monitor heart rate, breathing, oxygen saturation, blood pressure and temperature.
 - Use a **safety checklist** and keep the animal warm during recovery.
+D: vet-cepsaf
+D: med-asa
 X: Planning anaesthesia for an older dog.
 > A 12-year-old dog with mild heart disease needs dental surgery.
 > The vet classes it as ASA III and chooses drugs with less effect on the heart and blood pressure.
@@ -686,17 +731,20 @@ O: Explain the evidence for treating myxomatous mitral valve disease
 O: Apply cardiovascular drug knowledge to clinical cases
 H: Drug classes
 P: Heart failure activates the **renin-angiotensin-aldosterone system (RAAS)** and the sympathetic system, which retain fluid and strain the heart. **Pimobendan** is an **inodilator**: it increases the heart's contraction by sensitising heart muscle to **calcium** and dilates vessels by inhibiting **phosphodiesterase III**. **Loop diuretics**, such as **furosemide** and **torasemide**, remove fluid in **congestive heart failure**. **Angiotensin-converting enzyme (ACE) inhibitors**, such as benazepril, reduce angiotensin II and aldosterone. **Spironolactone** blocks aldosterone receptors. **Amlodipine**, a calcium channel blocker, is the first-line treatment for **hypertension in cats**. Antiarrhythmic drugs and **antithrombotic** drugs such as clopidogrel are used in specific conditions, such as feline cardiomyopathy with risk of clots.
+D: vet-cardiac-drugs
 H: Evidence and guidance
 - The **ACVIM consensus statement** on myxomatous mitral valve disease (MMVD) stages disease from A to D.
 - The **EPIC** trial showed pimobendan delayed the onset of heart failure in dogs with stage B2 MMVD and enlarged hearts.
 - The **QUEST** trial showed pimobendan extended survival in dogs with congestive heart failure from MMVD compared with benazepril.
 - Dogs in stage C need diuretics, pimobendan and often other drugs.
 - The **ISFM consensus guidelines** guide treatment of hypertension in cats.
+D: vet-mmvd-stages
 H: Monitoring
 - Check kidney values and electrolytes after starting diuretics and ACE inhibitors.
 - Owners can count **resting respiratory rate** at home; a rising rate suggests fluid on the lungs.
 - Blood pressure should be measured after starting amlodipine.
 - Breathlessness, collapse or blue gums need emergency veterinary care.
+D: vet-cardiac-monitoring
 X: A dog with a heart murmur.
 > A 9-year-old Cavalier King Charles Spaniel has a loud mitral murmur but no signs of illness.
 > Echocardiography and radiographs show an enlarged left atrium and ventricle, ACVIM stage B2.
@@ -730,18 +778,21 @@ O: Explain how gastroprotectant, prokinetic and laxative drugs work
 O: Decide when gut drugs are appropriate and when urgent investigation is needed
 H: Antiemetics
 P: Vomiting is coordinated by the **emetic centre** in the brainstem, which receives signals from the **chemoreceptor trigger zone**, the gut, the vestibular system and higher centres. **Maropitant** blocks **neurokinin-1 (NK1)** receptors for substance P, acting centrally and peripherally against vomiting from many causes. **Metoclopramide** blocks **dopamine D2** receptors and also increases gastric emptying. **Ondansetron** blocks **5-HT3** serotonin receptors and is often used for vomiting linked to chemotherapy. Antiemetics treat the sign, not the cause, and should not mask conditions such as a **gut obstruction**, where vomiting continues and urgent investigation is needed.
+D: vet-antiemetics
 H: Gastroprotectants and prokinetics
 - **Proton pump inhibitors**, such as omeprazole, block acid secretion most effectively.
 - **H2 receptor antagonists**, such as famotidine, reduce acid less strongly.
 - **Sucralfate** forms a protective layer over ulcers.
 - **Prokinetics**, such as metoclopramide, increase gut movement; they must not be used if there is an obstruction.
 - Gastroprotectants are not needed routinely with NSAIDs, according to ACVIM consensus.
+D: vet-gastroprotectants
 H: Diarrhoea and constipation
 - Most acute diarrhoea is self-limiting and is managed with diet and fluids.
 - **Probiotics** and **kaolin** are used, though evidence varies.
 - **Lactulose** is an osmotic laxative used for constipation and hepatic encephalopathy.
 - Enemas need care: some phosphate enemas are toxic to cats and small dogs.
 - Repeated vomiting, blood, abdominal pain or collapse need urgent veterinary attention.
+D: vet-vomit-tree
 X: A vomiting dog that ate a toy.
 > A young dog has vomited six times today and is not passing faeces.
 > The owner says the dog chewed a toy, and the abdomen is painful.
@@ -774,6 +825,7 @@ O: Interpret concentrations expressed as percentages and mg per ml
 O: Calculate the volume and number of tablets needed from a prescribed amount
 H: Units and conversions
 P: Drug calculations start with **units**. Mass is measured in **kilograms (kg)**, **grams (g)**, **milligrams (mg)** and **micrograms**, with each step a factor of **1000**: 1 g equals 1000 mg and 1 mg equals 1000 micrograms. Volume is measured in **litres** and **millilitres (ml)**. The prescribed amount for a patient is usually written by the vet, from the data sheet or formulary, as an amount per kilogram of body weight, so an **accurate weight** is essential. In this lesson all amounts relate to a fictional **Drug A** and are for practice only: real doses must always come from the **SPC** or the **BSAVA Formulary** and be checked by the vet.
+D: vet-units
 H: Concentrations
 - Liquid concentrations are usually written as **mg per ml**.
 - A **percentage weight per volume (w/v)** means grams per 100 ml.
@@ -786,6 +838,7 @@ H: Step-by-step method
 - Step 3: volume (ml) = total amount (mg) divided by concentration (mg per ml).
 - Step 4: for tablets, number of tablets = total amount divided by tablet strength.
 - Step 5: check that the answer is sensible, and ask a colleague to double-check.
+D: vet-dose-calc
 X: Working out a volume for fictional Drug A.
 > A 20 kg dog is prescribed fictional Drug A at 2 mg per kg.
 > Total amount: 20 kg multiplied by 2 mg per kg gives 40 mg.

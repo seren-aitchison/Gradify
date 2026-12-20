@@ -1,0 +1,93 @@
+{
+ "id": "vet-cardiac-drugs",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Cardiovascular drugs",
+ "title": "Heart failure drugs",
+ "caption": "Heart failure activates RAAS and the sympathetic system.",
+ "alt": "Five. Pimobendan: inodilator (calcium sensitiser, PDE III inhibitor). Loop diuretics (furosemide, torasemide): remove fluid. ACE inhibitors (benazepril): less angiotensin II and aldosterone. Spironolactone: blocks aldosterone. Amlodipine: hypertension in cats.",
+ "description": [
+  "Pimobendan.",
+  "Loop diuretic.",
+  "ACE inhibitor.",
+  "Spironolactone.",
+  "Amlodipine."
+ ],
+ "terms": [
+  "Pimobendan",
+  "inodilator",
+  "phosphodiesterase III",
+  "Loop diuretics",
+  "Angiotensin-converting enzyme",
+  "Spironolactone"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Pimobendan",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Inodilator: Ca²⁺ sensitiser, PDE III",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Furosemide, torasemide",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Loop diuretics: fluid off",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Benazepril",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "ACE inhibitor",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Spironolactone",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Aldosterone blocker",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Amlodipine",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Hypertension (cats)",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

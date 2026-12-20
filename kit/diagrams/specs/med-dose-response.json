@@ -148,6 +148,11 @@
    "course": "pharmacy",
    "lesson": "Agonists and antagonists",
    "unit": "u02"
+  },
+  {
+   "course": "veterinary",
+   "lesson": "Pharmacodynamics",
+   "unit": "u07"
   }
  ]
 }

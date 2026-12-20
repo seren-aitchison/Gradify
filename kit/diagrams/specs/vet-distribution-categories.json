@@ -1,0 +1,79 @@
+{
+ "id": "vet-distribution-categories",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Prescription categories and controlled drugs",
+ "title": "Distribution categories",
+ "caption": "POM-V needs a clinical assessment of animals under the vet's care.",
+ "alt": "Four categories. POM-V: vet only, after clinical assessment. POM-VPS: vet, pharmacist or SQP; many farm wormers. NFA-VPS: same prescribers, companion animals. AVM-GSL: general sale.",
+ "description": [
+  "POM-V.",
+  "POM-VPS.",
+  "NFA-VPS.",
+  "AVM-GSL."
+ ],
+ "terms": [
+  "POM-V",
+  "POM-VPS",
+  "Suitably Qualified Person",
+  "NFA-VPS",
+  "AVM-GSL"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "POM-V",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Vet only; clinical assessment",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "POM-VPS",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Vet, pharmacist, SQP",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "NFA-VPS",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Same; companion animals",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "AVM-GSL",
+   "col": 0,
+   "row": 3,
+   "colour": "good"
+  },
+  {
+   "label": "General sale",
+   "col": 1,
+   "row": 3,
+   "colour": "good"
+  }
+ ]
+}

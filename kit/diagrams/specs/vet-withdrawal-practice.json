@@ -1,0 +1,54 @@
+{
+ "id": "vet-withdrawal-practice",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Withdrawal periods and food-producing animals",
+ "title": "Keeping residues out of food",
+ "caption": "Keep treated cows' milk out of the bulk tank.",
+ "alt": "Four practices: record the last treatment and the end of withdrawal; mark treated animals (leg bands, spray); discard milk during withdrawal; milk residue tests before returning cows to the herd.",
+ "description": [
+  "Record dates.",
+  "Mark animals.",
+  "Discard milk.",
+  "Residue test."
+ ],
+ "terms": [
+  "Mark treated animals",
+  "Discard milk",
+  "bulk tank",
+  "milk residue tests"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Record dates",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Mark animals",
+   "note": "leg bands, spray",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Discard milk",
+   "note": "not in bulk tank",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Residue test",
+   "col": 3,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

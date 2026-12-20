@@ -1,0 +1,39 @@
+{
+ "id": "vet-adme",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Pharmacokinetics",
+ "title": "ADME",
+ "caption": "Intravenous drugs skip absorption: bioavailability 100%.",
+ "alt": "A chain: absorption (into blood; first-pass effect for oral drugs); distribution (blood flow, protein binding, fat solubility); metabolism (mostly liver, phase I and II); excretion (kidney, bile).",
+ "description": [
+  "Absorption.",
+  "Distribution.",
+  "Metabolism.",
+  "Excretion."
+ ],
+ "terms": [
+  "Absorption",
+  "Distribution",
+  "Metabolism",
+  "first-pass effect",
+  "plasma protein binding"
+ ],
+ "kind": "chain",
+ "end": "excretion",
+ "steps": [
+  {
+   "label": "Absorption",
+   "note": "first-pass if oral"
+  },
+  {
+   "label": "Distribution",
+   "note": "protein binding, fat solubility"
+  },
+  {
+   "label": "Metabolism",
+   "note": "liver: phase I, II"
+  }
+ ]
+}

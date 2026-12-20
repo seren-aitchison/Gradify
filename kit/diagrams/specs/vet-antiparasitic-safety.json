@@ -1,0 +1,56 @@
+{
+ "id": "vet-antiparasitic-safety",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Antiparasitic drugs",
+ "title": "Antiparasitic safety issues",
+ "caption": "Dogs should not swim soon after a spot-on treatment.",
+ "alt": "Antiparasitic safety in the centre with five issues: MDR1 dogs and macrocyclic lactones; permethrin in cats; isoxazoline neurological warnings; harm to aquatic life; withdrawal periods and dairy restrictions.",
+ "description": [
+  "MDR1.",
+  "Permethrin.",
+  "Isoxazolines.",
+  "Aquatic life.",
+  "Withdrawal."
+ ],
+ "terms": [
+  "MDR1",
+  "Permethrin",
+  "neurological",
+  "aquatic life",
+  "Withdrawal periods"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Safety"
+ },
+ "arms": [
+  {
+   "label": "MDR1 dogs",
+   "note": "MLs",
+   "dir": 0
+  },
+  {
+   "label": "Cats",
+   "note": "permethrin",
+   "dir": 72
+  },
+  {
+   "label": "Isoxazolines",
+   "note": "neurological",
+   "dir": 144
+  },
+  {
+   "label": "Aquatic life",
+   "note": "spot-ons",
+   "dir": 216
+  },
+  {
+   "label": "Food animals",
+   "note": "withdrawal",
+   "dir": 288
+  }
+ ]
+}

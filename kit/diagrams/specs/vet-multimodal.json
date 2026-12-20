@@ -1,0 +1,48 @@
+{
+ "id": "vet-multimodal",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Opioids and analgesia",
+ "title": "Multimodal analgesia",
+ "caption": "Pre-emptive analgesia before surgery reduces later pain.",
+ "alt": "Multimodal analgesia in the centre: opioids, NSAIDs, local anaesthetics (nerve blocks) and ketamine acting at different points in the pain pathway.",
+ "description": [
+  "Opioid.",
+  "NSAID.",
+  "Local anaesthetic.",
+  "Ketamine."
+ ],
+ "terms": [
+  "Multimodal analgesia",
+  "opioids",
+  "NSAIDs",
+  "local anaesthetics",
+  "ketamine",
+  "Pre-emptive analgesia"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Multimodal analgesia"
+ },
+ "arms": [
+  {
+   "label": "Opioid",
+   "dir": 45
+  },
+  {
+   "label": "NSAID",
+   "dir": 135
+  },
+  {
+   "label": "Local anaesthetic",
+   "note": "nerve block",
+   "dir": 225
+  },
+  {
+   "label": "Ketamine",
+   "dir": 315
+  }
+ ]
+}

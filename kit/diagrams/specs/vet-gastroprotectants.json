@@ -1,0 +1,79 @@
+{
+ "id": "vet-gastroprotectants",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Drugs acting on the gut",
+ "title": "Gastroprotectants and prokinetics",
+ "caption": "Gastroprotectants are not needed routinely with NSAIDs (ACVIM consensus).",
+ "alt": "Four. Proton pump inhibitors (omeprazole): strongest acid block. H2 antagonists (famotidine): weaker. Sucralfate: coats ulcers. Prokinetics (metoclopramide): not if obstructed.",
+ "description": [
+  "PPI.",
+  "H2 antagonist.",
+  "Sucralfate.",
+  "Prokinetic."
+ ],
+ "terms": [
+  "Proton pump inhibitors",
+  "H2 receptor antagonists",
+  "Sucralfate",
+  "Prokinetics",
+  "obstruction"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "PPI (omeprazole)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Strongest acid block",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "H2 antagonist (famotidine)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Weaker",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Sucralfate",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Coats ulcers",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Prokinetic",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Never if obstructed",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

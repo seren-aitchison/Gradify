@@ -1,0 +1,118 @@
+{
+ "id": "vet-therapeutic-index",
+ "renderer": "graph",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Pharmacodynamics",
+ "title": "The therapeutic index",
+ "caption": "A narrow therapeutic index means monitoring is needed.",
+ "alt": "Two log dose–response curves: effect, with ED50 at log dose 0, and toxicity, with TD50 at log dose 1 (ten times higher). Therapeutic index = TD50 / ED50 = 10. Illustrative.",
+ "description": [
+  "ED50.",
+  "TD50.",
+  "TI = TD50/ED50."
+ ],
+ "terms": [
+  "therapeutic index",
+  "TD50 divided by ED50",
+  "narrow therapeutic index"
+ ],
+ "range": {
+  "x": [
+   -3,
+   4
+  ],
+  "y": [
+   0,
+   110
+  ]
+ },
+ "ticks": [
+  [
+   -2,
+   -1,
+   0,
+   1,
+   2,
+   3
+  ],
+  [
+   0,
+   50,
+   100
+  ]
+ ],
+ "height": 280,
+ "axisLabels": [
+  "log dose (illustrative)",
+  "% responding"
+ ],
+ "labelHalo": true,
+ "curves": [
+  {
+   "expr": "100/(1+10^(-2*x))",
+   "domain": [
+    -3,
+    4
+   ],
+   "colour": "good",
+   "width": 3,
+   "label": "effect",
+   "labelAt": [
+    -1.4,
+    70
+   ]
+  },
+  {
+   "expr": "100/(1+10^(-2*(x-1)))",
+   "domain": [
+    -3,
+    4
+   ],
+   "colour": "bad",
+   "width": 3,
+   "label": "toxicity",
+   "labelAt": [
+    2.4,
+    50
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 0,
+   "y": 50,
+   "label": "ED50",
+   "dx": -22
+  },
+  {
+   "x": 1,
+   "y": 50,
+   "label": "TD50",
+   "dx": 24,
+   "dy": 12
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "100/(1+10^(-2*x))",
+   "x": 0,
+   "between": [
+    49.9,
+    50.1
+   ],
+   "name": "ED50 at 0"
+  },
+  {
+   "type": "value",
+   "expr": "100/(1+10^(-2*(x-1)))",
+   "x": 1,
+   "between": [
+    49.9,
+    50.1
+   ],
+   "name": "TD50 at 1"
+  }
+ ]
+}

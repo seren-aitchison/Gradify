@@ -1,0 +1,80 @@
+{
+ "id": "vet-species-pk",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Species differences in drug handling",
+ "title": "Why species handle drugs differently",
+ "caption": "Never give human medicines to pets without veterinary advice.",
+ "alt": "Four. Cats: low glucuronidation (UGT1A6): paracetamol, aspirin, some NSAIDs; very sensitive to permethrin. Ruminants: the rumen dilutes and degrades oral drugs; antibiotics disrupt microbes. Horses: hindgut fermenters; some antibiotics (clindamycin) cause fatal colitis. Dogs with MDR1: ivermectin sensitivity.",
+ "description": [
+  "Cat: glucuronidation.",
+  "Ruminant: rumen.",
+  "Horse: hindgut.",
+  "MDR1 dogs."
+ ],
+ "terms": [
+  "glucuronidation",
+  "paracetamol",
+  "permethrin",
+  "Ruminants",
+  "hindgut fermenters",
+  "MDR1"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cat",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Low glucuronidation; permethrin",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ruminant",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Rumen dilutes, degrades oral drugs",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Horse",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Hindgut: some antibiotics dangerous",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Collie (MDR1)",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Macrocyclic lactones",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "vet-cd-duties",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Prescription categories and controlled drugs",
+ "title": "Controlled drug duties in practice",
+ "caption": "Report thefts or losses to the police.",
+ "alt": "Four duties: keep a running balance in the CD register and check it; destruction of Schedule 2 stock witnessed by an authorised person; CD keys held by a vet or authorised person; raise concerns about misuse through practice procedures.",
+ "description": [
+  "Running balance.",
+  "Witnessed destruction.",
+  "Key control.",
+  "Raise concerns."
+ ],
+ "terms": [
+  "running balance",
+  "authorised person",
+  "CD keys"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Running balance",
+   "note": "check regularly",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Destruction",
+   "note": "witnessed",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Keys",
+   "note": "vet or authorised",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Concerns",
+   "note": "practice procedure",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

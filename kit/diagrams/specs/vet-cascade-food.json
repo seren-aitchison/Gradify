@@ -1,0 +1,78 @@
+{
+ "id": "vet-cascade-food",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "The prescribing cascade",
+ "title": "Cascade rules for food-producing animals",
+ "caption": "Using a banned substance in a food animal is a criminal offence.",
+ "alt": "Four rules: the active substance must be allowed with MRLs set; statutory minimum withdrawal periods apply unless the product's is longer; vet and keeper keep records; horses declared food-producing in their passport follow these rules.",
+ "description": [
+  "MRL-listed substance.",
+  "Statutory withdrawal.",
+  "Records.",
+  "Horse passport."
+ ],
+ "terms": [
+  "maximum residue limits",
+  "Statutory minimum withdrawal periods",
+  "passport",
+  "criminal offence"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Substance",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Must be allowed, MRL set",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Withdrawal",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Statutory minimum or longer",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Records",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Vet and keeper",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Horses",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Food status from passport",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

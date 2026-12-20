@@ -1,0 +1,40 @@
+{
+ "id": "vet-choose-antiparasitic",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Antiparasitic drugs",
+ "title": "Choosing a product",
+ "caption": "Follow ESCCAP, SCOPS or COWS advice.",
+ "alt": "A chain: identify the parasite and its life stage; check the product is authorised for the species and age; consider farm resistance status; match the route (oral, injection, pour-on, spot-on, collar); weigh the animal and give the full amount.",
+ "description": [
+  "Parasite, stage.",
+  "Authorised.",
+  "Resistance.",
+  "Route.",
+  "Weigh."
+ ],
+ "terms": [
+  "life stage",
+  "authorised for the species",
+  "resistance status",
+  "ESCCAP"
+ ],
+ "kind": "chain",
+ "end": "weigh and dose fully",
+ "steps": [
+  {
+   "label": "Parasite and stage"
+  },
+  {
+   "label": "Authorised for species"
+  },
+  {
+   "label": "Resistance status"
+  },
+  {
+   "label": "Route",
+   "note": "oral, pour-on, spot-on"
+  }
+ ]
+}

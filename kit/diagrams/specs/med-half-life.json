@@ -114,6 +114,11 @@
    "course": "pharmacy",
    "lesson": "Half-life and the elimination rate constant",
    "unit": "u03"
+  },
+  {
+   "course": "veterinary",
+   "lesson": "Pharmacokinetics",
+   "unit": "u07"
   }
  ]
 }

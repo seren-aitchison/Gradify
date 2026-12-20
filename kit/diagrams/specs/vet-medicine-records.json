@@ -1,0 +1,78 @@
+{
+ "id": "vet-medicine-records",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "The Veterinary Medicines Regulations",
+ "title": "Records and duties",
+ "caption": "Practice premises that supply medicines must be registered with the VMD.",
+ "alt": "Four duties. Vets: records of medicines received and supplied, kept five years. Keepers of food animals: record all medicines bought and given. Records: product, batch, date, amount, animal, withdrawal period. Storage as the SPC says, e.g. fridge for vaccines.",
+ "description": [
+  "Vet records 5 years.",
+  "Keeper records.",
+  "Content.",
+  "Storage."
+ ],
+ "terms": [
+  "five years",
+  "food-producing animals",
+  "withdrawal period",
+  "Veterinary practice premises"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Vet",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Records kept 5 years",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Food-animal keeper",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Record everything bought, given",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Record contents",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Product, batch, date, animal, withdrawal",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Storage",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Per SPC: vaccines in fridge",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

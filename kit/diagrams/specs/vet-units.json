@@ -1,0 +1,92 @@
+{
+ "id": "vet-units",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Drug calculations: principles",
+ "title": "Units and concentrations",
+ "caption": "A 1% solution is 10 mg per ml.",
+ "alt": "Five facts: 1 g = 1000 mg; 1 mg = 1000 micrograms; w/v percentage = grams per 100 ml; 1% = 10 mg/ml, 5% = 50 mg/ml; 1 in 1000 = 1 mg/ml.",
+ "description": [
+  "1 g = 1000 mg.",
+  "1 mg = 1000 µg.",
+  "% w/v = g/100 ml.",
+  "1% = 10 mg/ml.",
+  "1:1000 = 1 mg/ml."
+ ],
+ "terms": [
+  "1000 mg",
+  "1000 micrograms",
+  "grams per 100 ml",
+  "10 mg per ml",
+  "1 in 1000"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "1 g",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "= 1000 mg",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "1 mg",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "= 1000 micrograms",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "% w/v",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "= g per 100 ml",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "1% / 5%",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "= 10 / 50 mg per ml",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "1 in 1000",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "= 1 mg per ml",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

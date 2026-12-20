@@ -1,0 +1,54 @@
+{
+ "id": "vet-drug-targets",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Pharmacodynamics",
+ "title": "Four protein targets",
+ "caption": "Affinity is how strongly a drug binds; intrinsic activity is how well it activates.",
+ "alt": "Most drugs act on receptors, enzymes, ion channels or transporters.",
+ "description": [
+  "Receptors.",
+  "Enzymes.",
+  "Ion channels.",
+  "Transporters."
+ ],
+ "terms": [
+  "receptors",
+  "enzymes",
+  "ion channels",
+  "transporters",
+  "Affinity",
+  "intrinsic activity"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Receptors",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Enzymes",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Ion channels",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Transporters",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

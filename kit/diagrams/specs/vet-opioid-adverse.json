@@ -1,0 +1,53 @@
+{
+ "id": "vet-opioid-adverse",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Opioids and analgesia",
+ "title": "Opioid adverse effects",
+ "caption": "Cats and horses may become excited at high doses.",
+ "alt": "Opioids in the centre with five effects: respiratory depression; bradycardia; vomiting; constipation and urinary retention; excitement in cats and horses.",
+ "description": [
+  "Respiratory depression.",
+  "Bradycardia.",
+  "Vomiting.",
+  "Constipation.",
+  "Excitement."
+ ],
+ "terms": [
+  "Respiratory depression",
+  "Bradycardia",
+  "vomiting",
+  "constipation",
+  "Excitement"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Opioid"
+ },
+ "arms": [
+  {
+   "label": "Respiratory depression",
+   "dir": 0
+  },
+  {
+   "label": "Bradycardia",
+   "dir": 72
+  },
+  {
+   "label": "Vomiting",
+   "dir": 144
+  },
+  {
+   "label": "Constipation",
+   "note": "urinary retention",
+   "dir": 216
+  },
+  {
+   "label": "Excitement",
+   "note": "cats, horses",
+   "dir": 288
+  }
+ ]
+}

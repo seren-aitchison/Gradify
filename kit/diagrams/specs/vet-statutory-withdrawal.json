@@ -1,0 +1,77 @@
+{
+ "id": "vet-statutory-withdrawal",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Withdrawal periods and food-producing animals",
+ "title": "Statutory minimum withdrawal periods (cascade use)",
+ "caption": "Use a longer period if the product's authorised period for any species is longer.",
+ "alt": "Four foods: meat from mammals and poultry at least 28 days; milk at least 7 days; eggs at least 7 days; fish at least 500 degree-days.",
+ "description": [
+  "Meat 28 days.",
+  "Milk 7 days.",
+  "Eggs 7 days.",
+  "Fish 500 degree-days."
+ ],
+ "terms": [
+  "28 days",
+  "7 days",
+  "500 degree-days"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Meat",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "≥ 28 days",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Milk",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "≥ 7 days",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Eggs",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "≥ 7 days",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Fish",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "≥ 500 degree-days",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

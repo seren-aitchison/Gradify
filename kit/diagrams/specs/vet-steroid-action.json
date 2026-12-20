@@ -1,0 +1,36 @@
+{
+ "id": "vet-steroid-action",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Corticosteroids",
+ "title": "How glucocorticoids act",
+ "caption": "Low levels are anti-inflammatory; higher levels immunosuppressive.",
+ "alt": "A chain: prednisolone or dexamethasone enters the cell; binds the glucocorticoid receptor; changes gene transcription; fewer inflammatory mediators, less white cell migration, lymphocytes suppressed.",
+ "description": [
+  "Enter cell.",
+  "Receptor.",
+  "Transcription.",
+  "Less inflammation."
+ ],
+ "terms": [
+  "prednisolone",
+  "glucocorticoid receptors",
+  "gene transcription",
+  "anti-inflammatory",
+  "immunosuppressive"
+ ],
+ "kind": "chain",
+ "end": "anti-inflammatory → immunosuppressive",
+ "steps": [
+  {
+   "label": "Enters cell"
+  },
+  {
+   "label": "Glucocorticoid receptor"
+  },
+  {
+   "label": "Gene transcription"
+  }
+ ]
+}

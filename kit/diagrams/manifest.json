@@ -225252,5 +225252,2409 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "vet-abx-questions": {
+  "title": "Does this case need an antimicrobial?",
+  "caption": "Many cases of acute diarrhoea recover without one.",
+  "alt": "Is there evidence of bacterial infection? If no, no antimicrobial. Will it fail to recover without one? If no, no antimicrobial. Can topical treatment, drainage or cleaning not do the job? If no, use those. If yes, take a culture sample and use the narrowest suitable drug for the shortest course.",
+  "description": [
+   "Bacterial?",
+   "Would it recover anyway?",
+   "Topical enough?",
+   "Culture; narrow, short."
+  ],
+  "course": "veterinary",
+  "lesson": "Responsible use of antimicrobials",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Responsible use of antimicrobials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "vet-abx-targets": {
+  "title": "Where antibacterials act",
+  "caption": "Clavulanate inhibits beta-lactamases.",
+  "alt": "Five targets. Cell wall: beta-lactams (penicillins, cephalosporins) on penicillin-binding proteins. Protein synthesis at the ribosome: aminoglycosides, tetracyclines, macrolides, lincosamides, phenicols. DNA gyrase: fluoroquinolones. Folate synthesis: potentiated sulphonamides. DNA damage: metronidazole.",
+  "description": [
+   "Cell wall.",
+   "Ribosome.",
+   "DNA gyrase.",
+   "Folate.",
+   "DNA damage."
+  ],
+  "course": "veterinary",
+  "lesson": "Antimicrobials",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Antimicrobials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-adme": {
+  "title": "ADME",
+  "caption": "Intravenous drugs skip absorption: bioavailability 100%.",
+  "alt": "A chain: absorption (into blood; first-pass effect for oral drugs); distribution (blood flow, protein binding, fat solubility); metabolism (mostly liver, phase I and II); excretion (kidney, bile).",
+  "description": [
+   "Absorption.",
+   "Distribution.",
+   "Metabolism.",
+   "Excretion."
+  ],
+  "course": "veterinary",
+  "lesson": "Pharmacokinetics",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Pharmacokinetics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-adr-ab": {
+  "title": "Type A against type B reactions",
+  "caption": "Other kinds: long-term, delayed (injection site sarcoma) and lack of efficacy.",
+  "alt": "Type A (augmented): predictable, dose-related exaggeration of the normal effect, e.g. gastrointestinal ulceration with NSAIDs. Type B (bizarre): unpredictable, not dose-related, e.g. anaphylaxis or idiosyncratic liver damage.",
+  "description": [
+   "Type A: predictable, dose-related.",
+   "Type B: unpredictable."
+  ],
+  "course": "veterinary",
+  "lesson": "Adverse drug reactions and pharmacovigilance",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Adverse drug reactions and pharmacovigilance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-adr-steps": {
+  "title": "Managing a suspected reaction",
+  "caption": "Suspicion is enough to report.",
+  "alt": "A chain: stop the suspected medicine if safe and treat the animal; record product, batch, timing, signs and outcome; report to the VMD and the marketing authorisation holder; the VMD analyses reports and can change data sheets or withdraw products.",
+  "description": [
+   "Stop, treat.",
+   "Record.",
+   "Report to VMD.",
+   "VMD acts."
+  ],
+  "course": "veterinary",
+  "lesson": "Adverse drug reactions and pharmacovigilance",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Adverse drug reactions and pharmacovigilance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-amr-surveillance": {
+  "title": "Tracking antimicrobial use",
+  "caption": "HP-CIA use in food animals has fallen to very low levels.",
+  "alt": "Three mechanisms: UK-VARSS publishes sales and use each year; the RUMA Targets Task Force sets sector targets; Red Tractor requires annual reviews of antibiotic use.",
+  "description": [
+   "UK-VARSS.",
+   "RUMA targets.",
+   "Red Tractor."
+  ],
+  "course": "veterinary",
+  "lesson": "Responsible use of antimicrobials",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Responsible use of antimicrobials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-antiemetics": {
+  "title": "Antiemetics and their receptors",
+  "caption": "Antiemetics treat the sign, not the cause: rule out obstruction.",
+  "alt": "Three. Maropitant: blocks NK1 receptors for substance P, central and peripheral. Metoclopramide: blocks dopamine D2 and speeds gastric emptying. Ondansetron: blocks 5-HT3, chemotherapy vomiting.",
+  "description": [
+   "Maropitant: NK1.",
+   "Metoclopramide: D2.",
+   "Ondansetron: 5-HT3."
+  ],
+  "course": "veterinary",
+  "lesson": "Drugs acting on the gut",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Drugs acting on the gut"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-antiparasitic-actions": {
+  "title": "How antiparasitic drugs act",
+  "caption": "Endectocides act on internal and external parasites.",
+  "alt": "Five. Benzimidazoles: bind beta-tubulin. Levamisole: nicotinic receptors, spastic paralysis. Macrocyclic lactones (ivermectin, moxidectin, milbemycin): glutamate-gated chloride channels, flaccid paralysis. Praziquantel: tapeworms. Isoxazolines (fluralaner): fleas and ticks.",
+  "description": [
+   "BZ: tubulin.",
+   "Levamisole: spastic.",
+   "ML: flaccid.",
+   "Praziquantel: tapeworms.",
+   "Isoxazolines."
+  ],
+  "course": "veterinary",
+  "lesson": "Antiparasitic drugs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Antiparasitic drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-antiparasitic-safety": {
+  "title": "Antiparasitic safety issues",
+  "caption": "Dogs should not swim soon after a spot-on treatment.",
+  "alt": "Antiparasitic safety in the centre with five issues: MDR1 dogs and macrocyclic lactones; permethrin in cats; isoxazoline neurological warnings; harm to aquatic life; withdrawal periods and dairy restrictions.",
+  "description": [
+   "MDR1.",
+   "Permethrin.",
+   "Isoxazolines.",
+   "Aquatic life.",
+   "Withdrawal."
+  ],
+  "course": "veterinary",
+  "lesson": "Antiparasitic drugs",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Antiparasitic drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "MDR1 dogs, Cats, Isoxazolines, Aquatic life, Food animals"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cardiac-drugs": {
+  "title": "Heart failure drugs",
+  "caption": "Heart failure activates RAAS and the sympathetic system.",
+  "alt": "Five. Pimobendan: inodilator (calcium sensitiser, PDE III inhibitor). Loop diuretics (furosemide, torasemide): remove fluid. ACE inhibitors (benazepril): less angiotensin II and aldosterone. Spironolactone: blocks aldosterone. Amlodipine: hypertension in cats.",
+  "description": [
+   "Pimobendan.",
+   "Loop diuretic.",
+   "ACE inhibitor.",
+   "Spironolactone.",
+   "Amlodipine."
+  ],
+  "course": "veterinary",
+  "lesson": "Cardiovascular drugs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Cardiovascular drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cardiac-monitoring": {
+  "title": "Monitoring heart patients",
+  "caption": "Breathlessness, collapse or blue gums need emergency care.",
+  "alt": "Three checks: kidney values and electrolytes after starting diuretics and ACE inhibitors; resting respiratory rate counted at home (rising suggests fluid on the lungs); blood pressure after starting amlodipine.",
+  "description": [
+   "Bloods.",
+   "Resting respiratory rate.",
+   "Blood pressure."
+  ],
+  "course": "veterinary",
+  "lesson": "Cardiovascular drugs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Cardiovascular drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cascade-food": {
+  "title": "Cascade rules for food-producing animals",
+  "caption": "Using a banned substance in a food animal is a criminal offence.",
+  "alt": "Four rules: the active substance must be allowed with MRLs set; statutory minimum withdrawal periods apply unless the product's is longer; vet and keeper keep records; horses declared food-producing in their passport follow these rules.",
+  "description": [
+   "MRL-listed substance.",
+   "Statutory withdrawal.",
+   "Records.",
+   "Horse passport."
+  ],
+  "course": "veterinary",
+  "lesson": "The prescribing cascade",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: The prescribing cascade"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cascade-steps": {
+  "title": "The prescribing cascade, in order",
+  "caption": "Move down only if nothing suitable exists at the step above; cost is not a reason.",
+  "alt": "A chain: first, a UK medicine authorised for this condition in this species. Only if none: Step 1, a UK veterinary medicine for another species or condition. Only if none: Step 2, a UK human medicine or a veterinary medicine imported under a special import certificate. Only if none: Step 3, an extemporaneous preparation.",
+  "description": [
+   "Authorised product.",
+   "Step 1.",
+   "Step 2.",
+   "Step 3."
+  ],
+  "course": "veterinary",
+  "lesson": "The prescribing cascade",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: The prescribing cascade"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cd-duties": {
+  "title": "Controlled drug duties in practice",
+  "caption": "Report thefts or losses to the police.",
+  "alt": "Four duties: keep a running balance in the CD register and check it; destruction of Schedule 2 stock witnessed by an authorised person; CD keys held by a vet or authorised person; raise concerns about misuse through practice procedures.",
+  "description": [
+   "Running balance.",
+   "Witnessed destruction.",
+   "Key control.",
+   "Raise concerns."
+  ],
+  "course": "veterinary",
+  "lesson": "Prescription categories and controlled drugs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Prescription categories and controlled drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cd-schedules": {
+  "title": "Controlled drug schedules",
+  "caption": "Schedule 2 and 3 prescriptions are valid for 28 days.",
+  "alt": "Four schedules. Schedule 2: morphine, methadone, fentanyl; register and safe custody. Schedule 3: buprenorphine, tramadol; special prescription rules. Schedule 4: benzodiazepines (diazepam), anabolic steroids. Schedule 5: low-strength preparations, minimal controls.",
+  "description": [
+   "S2: register, locked.",
+   "S3: buprenorphine.",
+   "S4: diazepam.",
+   "S5: minimal."
+  ],
+  "course": "veterinary",
+  "lesson": "Prescription categories and controlled drugs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Prescription categories and controlled drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cepsaf": {
+  "title": "Anaesthetic-related death risk (CEPSAF)",
+  "caption": "Risk rises with ASA grade, extremes of age and size, and emergencies.",
+  "alt": "The CEPSAF study (2008) found anaesthetic-related deaths of about 0.17% in dogs and 0.24% in cats.",
+  "description": [
+   "Dogs 0.17%.",
+   "Cats 0.24%."
+  ],
+  "course": "veterinary",
+  "lesson": "Sedatives and anaesthetic agents",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Sedatives and anaesthetic agents"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "dog bar",
+    "ok": true,
+    "detail": "2 at 0.1 = 2; expected 1.9–2.1"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "vet-choose-antiparasitic": {
+  "title": "Choosing a product",
+  "caption": "Follow ESCCAP, SCOPS or COWS advice.",
+  "alt": "A chain: identify the parasite and its life stage; check the product is authorised for the species and age; consider farm resistance status; match the route (oral, injection, pour-on, spot-on, collar); weigh the animal and give the full amount.",
+  "description": [
+   "Parasite, stage.",
+   "Authorised.",
+   "Resistance.",
+   "Route.",
+   "Weigh."
+  ],
+  "course": "veterinary",
+  "lesson": "Antiparasitic drugs",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Antiparasitic drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cox-pathway": {
+  "title": "COX-1 and COX-2",
+  "caption": "COX-2 selective drugs: meloxicam, robenacoxib, firocoxib.",
+  "alt": "Arachidonic acid is converted by COX enzymes. COX-1 (constitutive): protects the stomach lining, maintains kidney blood flow, supports platelets. COX-2 (induced): pain, swelling and fever. NSAIDs block COX.",
+  "description": [
+   "Arachidonic acid.",
+   "COX-1: protective.",
+   "COX-2: inflammation."
+  ],
+  "course": "veterinary",
+  "lesson": "Non-steroidal anti-inflammatory drugs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Non-steroidal anti-inflammatory drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-distribution-categories": {
+  "title": "Distribution categories",
+  "caption": "POM-V needs a clinical assessment of animals under the vet's care.",
+  "alt": "Four categories. POM-V: vet only, after clinical assessment. POM-VPS: vet, pharmacist or SQP; many farm wormers. NFA-VPS: same prescribers, companion animals. AVM-GSL: general sale.",
+  "description": [
+   "POM-V.",
+   "POM-VPS.",
+   "NFA-VPS.",
+   "AVM-GSL."
+  ],
+  "course": "veterinary",
+  "lesson": "Prescription categories and controlled drugs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Prescription categories and controlled drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-dose-calc": {
+  "title": "Working a volume: fictional Drug A",
+  "caption": "Practice only: real doses always come from the SPC or formulary.",
+  "alt": "Fictional Drug A, 2 mg per kg, for a 15 kg dog, as a 1% solution (10 mg/ml). Total = 15 × 2 = 30 mg. Volume = 30 ÷ 10 = 3 ml. Check it is sensible and ask a colleague to double-check.",
+  "description": [
+   "15 kg × 2 mg/kg = 30 mg.",
+   "1% = 10 mg/ml.",
+   "30 ÷ 10 = 3 ml.",
+   "Double-check."
+  ],
+  "course": "veterinary",
+  "lesson": "Drug calculations: principles",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Drug calculations: principles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-drug-targets": {
+  "title": "Four protein targets",
+  "caption": "Affinity is how strongly a drug binds; intrinsic activity is how well it activates.",
+  "alt": "Most drugs act on receptors, enzymes, ion channels or transporters.",
+  "description": [
+   "Receptors.",
+   "Enzymes.",
+   "Ion channels.",
+   "Transporters."
+  ],
+  "course": "veterinary",
+  "lesson": "Pharmacodynamics",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Pharmacodynamics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-ga-stages": {
+  "title": "Stages of general anaesthesia",
+  "caption": "Many anaesthetic deaths occur after surgery: monitor until fully awake.",
+  "alt": "A chain: premedication (sedatives, analgesics); induction (propofol, alfaxalone, ketamine); maintenance (isoflurane, sevoflurane; potency as MAC); recovery with monitoring.",
+  "description": [
+   "Premedication.",
+   "Induction.",
+   "Maintenance.",
+   "Recovery."
+  ],
+  "course": "veterinary",
+  "lesson": "Sedatives and anaesthetic agents",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Sedatives and anaesthetic agents"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-gastroprotectants": {
+  "title": "Gastroprotectants and prokinetics",
+  "caption": "Gastroprotectants are not needed routinely with NSAIDs (ACVIM consensus).",
+  "alt": "Four. Proton pump inhibitors (omeprazole): strongest acid block. H2 antagonists (famotidine): weaker. Sucralfate: coats ulcers. Prokinetics (metoclopramide): not if obstructed.",
+  "description": [
+   "PPI.",
+   "H2 antagonist.",
+   "Sucralfate.",
+   "Prokinetic."
+  ],
+  "course": "veterinary",
+  "lesson": "Drugs acting on the gut",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Drugs acting on the gut"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-ma-to-spc": {
+  "title": "From marketing authorisation to data sheet",
+  "caption": "Using a product outside its SPC is off-label: only under the cascade.",
+  "alt": "A chain: the product is shown to have good quality, safety and efficacy; a marketing authorisation is granted; the SPC (data sheet) sets species, indications, contraindications and withdrawal periods.",
+  "description": [
+   "Quality, safety, efficacy.",
+   "Marketing authorisation.",
+   "SPC."
+  ],
+  "course": "veterinary",
+  "lesson": "The Veterinary Medicines Regulations",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: The Veterinary Medicines Regulations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-mdr1": {
+  "title": "The MDR1 mutation",
+  "caption": "A genetic test is available; data sheets warn about herding breeds.",
+  "alt": "A chain: herding breeds such as Collies and Australian Shepherds carry the MDR1 (ABCB1) mutation; no working P-glycoprotein pump at the blood-brain barrier; macrocyclic lactones such as ivermectin enter the brain; severe neurological signs.",
+  "description": [
+   "MDR1 mutation.",
+   "No P-glycoprotein.",
+   "Drug enters brain.",
+   "Neurological signs."
+  ],
+  "course": "veterinary",
+  "lesson": "Species differences in drug handling",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Species differences in drug handling"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-medicine-records": {
+  "title": "Records and duties",
+  "caption": "Practice premises that supply medicines must be registered with the VMD.",
+  "alt": "Four duties. Vets: records of medicines received and supplied, kept five years. Keepers of food animals: record all medicines bought and given. Records: product, batch, date, amount, animal, withdrawal period. Storage as the SPC says, e.g. fridge for vaccines.",
+  "description": [
+   "Vet records 5 years.",
+   "Keeper records.",
+   "Content.",
+   "Storage."
+  ],
+  "course": "veterinary",
+  "lesson": "The Veterinary Medicines Regulations",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: The Veterinary Medicines Regulations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-mmvd-stages": {
+  "title": "ACVIM stages of MMVD and the evidence",
+  "caption": "EPIC: pimobendan delays failure in B2; QUEST: extends survival in CHF.",
+  "alt": "Stage A: at risk. B1: murmur, no enlargement. B2: enlarged heart; pimobendan delays onset of heart failure (EPIC). C: congestive heart failure; diuretics plus pimobendan (QUEST). D: refractory failure.",
+  "description": [
+   "A.",
+   "B1.",
+   "B2: EPIC.",
+   "C: QUEST.",
+   "D."
+  ],
+  "course": "veterinary",
+  "lesson": "Cardiovascular drugs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Cardiovascular drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-multimodal": {
+  "title": "Multimodal analgesia",
+  "caption": "Pre-emptive analgesia before surgery reduces later pain.",
+  "alt": "Multimodal analgesia in the centre: opioids, NSAIDs, local anaesthetics (nerve blocks) and ketamine acting at different points in the pain pathway.",
+  "description": [
+   "Opioid.",
+   "NSAID.",
+   "Local anaesthetic.",
+   "Ketamine."
+  ],
+  "course": "veterinary",
+  "lesson": "Opioids and analgesia",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Opioids and analgesia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Opioid, NSAID, Local anaesthetic, Ketamine"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-nsaid-harms": {
+  "title": "NSAID adverse effects",
+  "caption": "Risk rises with high doses, steroid or NSAID combinations and old age.",
+  "alt": "NSAIDs in the centre with four harms: gastrointestinal ulceration and bleeding; kidney injury (dehydration, hypotension); liver damage (idiosyncratic); reduced platelet function.",
+  "description": [
+   "Gut.",
+   "Kidney.",
+   "Liver.",
+   "Platelets."
+  ],
+  "course": "veterinary",
+  "lesson": "Non-steroidal anti-inflammatory drugs",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Non-steroidal anti-inflammatory drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Gut, Kidney, Liver, Platelets"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-nsaid-safe": {
+  "title": "Using NSAIDs safely",
+  "caption": "Tell owners to stop and call if vomiting, black faeces or anorexia develop.",
+  "alt": "Four rules: species-authorised product per data sheet; never with corticosteroids or another NSAID, with a washout when switching; avoid in shocked or dehydrated animals; monitor kidney and liver values long-term (ISFM, AAFP for cats).",
+  "description": [
+   "Authorised.",
+   "No combinations; washout.",
+   "Not if dehydrated.",
+   "Monitor."
+  ],
+  "course": "veterinary",
+  "lesson": "Non-steroidal anti-inflammatory drugs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Non-steroidal anti-inflammatory drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-opioid-adverse": {
+  "title": "Opioid adverse effects",
+  "caption": "Cats and horses may become excited at high doses.",
+  "alt": "Opioids in the centre with five effects: respiratory depression; bradycardia; vomiting; constipation and urinary retention; excitement in cats and horses.",
+  "description": [
+   "Respiratory depression.",
+   "Bradycardia.",
+   "Vomiting.",
+   "Constipation.",
+   "Excitement."
+  ],
+  "course": "veterinary",
+  "lesson": "Opioids and analgesia",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Opioids and analgesia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Respiratory depression, Bradycardia, Vomiting, Constipation, Excitement"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-opioid-types": {
+  "title": "Opioids by action",
+  "caption": "Naloxone reverses effects, including analgesia.",
+  "alt": "Four. Full mu agonists (methadone, morphine, fentanyl): severe pain. Partial mu agonist (buprenorphine): slow onset, long action, ceiling; mild to moderate pain. Kappa agonist, mu antagonist (butorphanol): sedation, short analgesia. Antagonist (naloxone): reversal.",
+  "description": [
+   "Full mu.",
+   "Partial mu.",
+   "Butorphanol.",
+   "Naloxone."
+  ],
+  "course": "veterinary",
+  "lesson": "Opioids and analgesia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Opioids and analgesia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-permethrin-cat": {
+  "title": "A cat given a dog flea product",
+  "caption": "Suspected permethrin poisoning needs urgent veterinary treatment.",
+  "alt": "A chain: a permethrin dog spot-on is applied to a cat; the cat cannot clear it well; tremors, twitching and seizures; urgent veterinary treatment.",
+  "description": [
+   "Dog spot-on on cat.",
+   "Poor clearance.",
+   "Tremors, seizures.",
+   "Urgent treatment."
+  ],
+  "course": "veterinary",
+  "lesson": "Species differences in drug handling",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Species differences in drug handling"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-prophylaxis-metaphylaxis": {
+  "title": "Prophylaxis and metaphylaxis under the 2024 rules",
+  "caption": "Antimicrobials must not be used routinely or to make up for poor husbandry.",
+  "alt": "Two terms. Prophylaxis: treating before infection; only in exceptional cases for individuals or a restricted number when infection risk is very high. Metaphylaxis: treating a group when some are already sick; only when spread risk is high and there is no alternative.",
+  "description": [
+   "Prophylaxis: exceptional.",
+   "Metaphylaxis: high risk, no alternative."
+  ],
+  "course": "veterinary",
+  "lesson": "Responsible use of antimicrobials",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Responsible use of antimicrobials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-sedatives": {
+  "title": "Sedatives compared",
+  "caption": "Atipamezole reverses alpha-2 agonists; acepromazine cannot be reversed.",
+  "alt": "Three. Alpha-2 agonists (medetomidine, dexmedetomidine, xylazine, detomidine, romifidine): reliable sedation, some analgesia; bradycardia, early hypertension; reversible with atipamezole. Acepromazine: calming, no analgesia, vasodilation, irreversible. Benzodiazepines (midazolam): little sedation alone.",
+  "description": [
+   "α2: reversible.",
+   "ACP: no analgesia.",
+   "Benzodiazepines."
+  ],
+  "course": "veterinary",
+  "lesson": "Sedatives and anaesthetic agents",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Sedatives and anaesthetic agents"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-species-pk": {
+  "title": "Why species handle drugs differently",
+  "caption": "Never give human medicines to pets without veterinary advice.",
+  "alt": "Four. Cats: low glucuronidation (UGT1A6): paracetamol, aspirin, some NSAIDs; very sensitive to permethrin. Ruminants: the rumen dilutes and degrades oral drugs; antibiotics disrupt microbes. Horses: hindgut fermenters; some antibiotics (clindamycin) cause fatal colitis. Dogs with MDR1: ivermectin sensitivity.",
+  "description": [
+   "Cat: glucuronidation.",
+   "Ruminant: rumen.",
+   "Horse: hindgut.",
+   "MDR1 dogs."
+  ],
+  "course": "veterinary",
+  "lesson": "Species differences in drug handling",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Species differences in drug handling"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-statutory-withdrawal": {
+  "title": "Statutory minimum withdrawal periods (cascade use)",
+  "caption": "Use a longer period if the product's authorised period for any species is longer.",
+  "alt": "Four foods: meat from mammals and poultry at least 28 days; milk at least 7 days; eggs at least 7 days; fish at least 500 degree-days.",
+  "description": [
+   "Meat 28 days.",
+   "Milk 7 days.",
+   "Eggs 7 days.",
+   "Fish 500 degree-days."
+  ],
+  "course": "veterinary",
+  "lesson": "Withdrawal periods and food-producing animals",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Withdrawal periods and food-producing animals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-steroid-action": {
+  "title": "How glucocorticoids act",
+  "caption": "Low levels are anti-inflammatory; higher levels immunosuppressive.",
+  "alt": "A chain: prednisolone or dexamethasone enters the cell; binds the glucocorticoid receptor; changes gene transcription; fewer inflammatory mediators, less white cell migration, lymphocytes suppressed.",
+  "description": [
+   "Enter cell.",
+   "Receptor.",
+   "Transcription.",
+   "Less inflammation."
+  ],
+  "course": "veterinary",
+  "lesson": "Corticosteroids",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Corticosteroids"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-steroid-effects": {
+  "title": "Corticosteroid effects",
+  "caption": "Never combine with NSAIDs: risk of gut ulceration.",
+  "alt": "Short-term: thirst, urination, appetite, panting in dogs. Long-term: iatrogenic hyperadrenocorticism, muscle wasting, thin skin, infection, poor healing. Species: diabetes mellitus in cats; laminitis risk in some horses.",
+  "description": [
+   "Short-term: PU/PD.",
+   "Long-term: iatrogenic Cushing's.",
+   "Cat: diabetes.",
+   "Horse: laminitis."
+  ],
+  "course": "veterinary",
+  "lesson": "Corticosteroids",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Corticosteroids"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-steroid-taper": {
+  "title": "Why long courses are tapered",
+  "caption": "Owners must not stop long-term steroids without speaking to the vet.",
+  "alt": "A chain: long-term glucocorticoids suppress the hypothalamic-pituitary-adrenal axis; the adrenal glands shrink; they cannot respond to stress; sudden stopping causes an adrenal crisis; so courses are tapered.",
+  "description": [
+   "HPA suppressed.",
+   "Adrenals shrink.",
+   "No stress response.",
+   "Crisis if stopped."
+  ],
+  "course": "veterinary",
+  "lesson": "Corticosteroids",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Corticosteroids"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-therapeutic-index": {
+  "title": "The therapeutic index",
+  "caption": "A narrow therapeutic index means monitoring is needed.",
+  "alt": "Two log dose–response curves: effect, with ED50 at log dose 0, and toxicity, with TD50 at log dose 1 (ten times higher). Therapeutic index = TD50 / ED50 = 10. Illustrative.",
+  "description": [
+   "ED50.",
+   "TD50.",
+   "TI = TD50/ED50."
+  ],
+  "course": "veterinary",
+  "lesson": "Pharmacodynamics",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Pharmacodynamics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "ED50 at 0",
+    "ok": true,
+    "detail": "100/(1+10^(-2*x)) at 0 = 50; expected 49.9–50.1"
+   },
+   {
+    "name": "TD50 at 1",
+    "ok": true,
+    "detail": "100/(1+10^(-2*(x-1))) at 1 = 50; expected 49.9–50.1"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "vet-time-conc": {
+  "title": "Time-dependent against concentration-dependent killing",
+  "caption": "Bactericidal drugs kill; bacteriostatic drugs such as tetracyclines stop growth.",
+  "alt": "Time-dependent (beta-lactams): keep levels above the MIC for long periods: dose frequently. Concentration-dependent (aminoglycosides, fluoroquinolones): high peak levels: larger, less frequent doses.",
+  "description": [
+   "Time-dependent: above MIC long.",
+   "Concentration-dependent: high peaks."
+  ],
+  "course": "veterinary",
+  "lesson": "Antimicrobials",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Antimicrobials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-units": {
+  "title": "Units and concentrations",
+  "caption": "A 1% solution is 10 mg per ml.",
+  "alt": "Five facts: 1 g = 1000 mg; 1 mg = 1000 micrograms; w/v percentage = grams per 100 ml; 1% = 10 mg/ml, 5% = 50 mg/ml; 1 in 1000 = 1 mg/ml.",
+  "description": [
+   "1 g = 1000 mg.",
+   "1 mg = 1000 µg.",
+   "% w/v = g/100 ml.",
+   "1% = 10 mg/ml.",
+   "1:1000 = 1 mg/ml."
+  ],
+  "course": "veterinary",
+  "lesson": "Drug calculations: principles",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Drug calculations: principles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-vmr-aims": {
+  "title": "What the VMR protects",
+  "caption": "Enforced by the Veterinary Medicines Directorate, an agency of Defra.",
+  "alt": "The Veterinary Medicines Regulations 2013 (amended 2024) in the centre, protecting animal health, public health (including food consumers) and the environment.",
+  "description": [
+   "Animal health.",
+   "Public health.",
+   "Environment."
+  ],
+  "course": "veterinary",
+  "lesson": "The Veterinary Medicines Regulations",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: The Veterinary Medicines Regulations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Animal health, Public health, Environment"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-vomit-tree": {
+  "title": "Before giving an antiemetic",
+  "caption": "Some phosphate enemas are toxic to cats and small dogs.",
+  "alt": "Is obstruction (e.g. a swallowed toy) ruled out? If no, investigate and do not give a prokinetic. Is the animal free of red flags (repeated vomiting, blood, pain, collapse)? If no, urgent care. If yes, an antiemetic such as maropitant with diet and fluids.",
+  "description": [
+   "Obstruction?",
+   "Red flags?",
+   "Then antiemetic."
+  ],
+  "course": "veterinary",
+  "lesson": "Drugs acting on the gut",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Drugs acting on the gut"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "vet-withdrawal-graph": {
+  "title": "Why a withdrawal period exists",
+  "caption": "Each authorised product's SPC states its withdrawal periods.",
+  "alt": "Illustrative residue concentration falling after the last treatment, with the maximum residue limit as a horizontal line. Food may enter the food chain only after residues fall below the MRL: the end of the withdrawal period.",
+  "description": [
+   "Residue falls.",
+   "MRL line.",
+   "Withdrawal ends below MRL."
+  ],
+  "course": "veterinary",
+  "lesson": "Withdrawal periods and food-producing animals",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Withdrawal periods and food-producing animals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "below MRL at 10 days",
+    "ok": true,
+    "detail": "100*0.85^x at 10 = 19.69; expected 19–20.5"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "vet-withdrawal-practice": {
+  "title": "Keeping residues out of food",
+  "caption": "Keep treated cows' milk out of the bulk tank.",
+  "alt": "Four practices: record the last treatment and the end of withdrawal; mark treated animals (leg bands, spray); discard milk during withdrawal; milk residue tests before returning cows to the herd.",
+  "description": [
+   "Record dates.",
+   "Mark animals.",
+   "Discard milk.",
+   "Residue test."
+  ],
+  "course": "veterinary",
+  "lesson": "Withdrawal periods and food-producing animals",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u07.js: Withdrawal periods and food-producing animals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

@@ -1,0 +1,55 @@
+{
+ "id": "vet-nsaid-safe",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Non-steroidal anti-inflammatory drugs",
+ "title": "Using NSAIDs safely",
+ "caption": "Tell owners to stop and call if vomiting, black faeces or anorexia develop.",
+ "alt": "Four rules: species-authorised product per data sheet; never with corticosteroids or another NSAID, with a washout when switching; avoid in shocked or dehydrated animals; monitor kidney and liver values long-term (ISFM, AAFP for cats).",
+ "description": [
+  "Authorised.",
+  "No combinations; washout.",
+  "Not if dehydrated.",
+  "Monitor."
+ ],
+ "terms": [
+  "authorised for the species",
+  "washout",
+  "dehydrated",
+  "ISFM"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Authorised product",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "No combinations",
+   "note": "washout",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Not if shocked",
+   "note": "or dehydrated",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Monitor bloods",
+   "note": "long-term",
+   "col": 3,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

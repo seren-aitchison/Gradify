@@ -1,0 +1,94 @@
+{
+ "id": "vet-antiparasitic-actions",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Antiparasitic drugs",
+ "title": "How antiparasitic drugs act",
+ "caption": "Endectocides act on internal and external parasites.",
+ "alt": "Five. Benzimidazoles: bind beta-tubulin. Levamisole: nicotinic receptors, spastic paralysis. Macrocyclic lactones (ivermectin, moxidectin, milbemycin): glutamate-gated chloride channels, flaccid paralysis. Praziquantel: tapeworms. Isoxazolines (fluralaner): fleas and ticks.",
+ "description": [
+  "BZ: tubulin.",
+  "Levamisole: spastic.",
+  "ML: flaccid.",
+  "Praziquantel: tapeworms.",
+  "Isoxazolines."
+ ],
+ "terms": [
+  "Benzimidazoles",
+  "beta-tubulin",
+  "spastic paralysis",
+  "glutamate-gated chloride channels",
+  "flaccid paralysis",
+  "Praziquantel",
+  "Isoxazolines"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Benzimidazoles",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Beta-tubulin",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Levamisole",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Nicotinic: spastic paralysis",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Macrocyclic lactones",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cl⁻ channels: flaccid paralysis",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Praziquantel",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Tapeworms",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Isoxazolines",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Fleas, ticks",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "vet-mdr1",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Species differences in drug handling",
+ "title": "The MDR1 mutation",
+ "caption": "A genetic test is available; data sheets warn about herding breeds.",
+ "alt": "A chain: herding breeds such as Collies and Australian Shepherds carry the MDR1 (ABCB1) mutation; no working P-glycoprotein pump at the blood-brain barrier; macrocyclic lactones such as ivermectin enter the brain; severe neurological signs.",
+ "description": [
+  "MDR1 mutation.",
+  "No P-glycoprotein.",
+  "Drug enters brain.",
+  "Neurological signs."
+ ],
+ "terms": [
+  "MDR1",
+  "P-glycoprotein",
+  "blood-brain barrier",
+  "macrocyclic lactones",
+  "Collies"
+ ],
+ "kind": "chain",
+ "end": "severe neurological signs",
+ "steps": [
+  {
+   "label": "MDR1 mutation",
+   "note": "Collies, Aussies"
+  },
+  {
+   "label": "No P-glycoprotein",
+   "note": "blood-brain barrier"
+  },
+  {
+   "label": "Ivermectin enters brain"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": "vet-antiemetics",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Drugs acting on the gut",
+ "title": "Antiemetics and their receptors",
+ "caption": "Antiemetics treat the sign, not the cause: rule out obstruction.",
+ "alt": "Three. Maropitant: blocks NK1 receptors for substance P, central and peripheral. Metoclopramide: blocks dopamine D2 and speeds gastric emptying. Ondansetron: blocks 5-HT3, chemotherapy vomiting.",
+ "description": [
+  "Maropitant: NK1.",
+  "Metoclopramide: D2.",
+  "Ondansetron: 5-HT3."
+ ],
+ "terms": [
+  "Maropitant",
+  "neurokinin-1",
+  "Metoclopramide",
+  "dopamine D2",
+  "Ondansetron",
+  "5-HT3"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Maropitant",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "NK1 (substance P)",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Metoclopramide",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "D2; prokinetic",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Ondansetron",
+   "col": 0,
+   "row": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "5-HT3: chemotherapy",
+   "col": 1,
+   "row": 2,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "vet-vmr-aims",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "The Veterinary Medicines Regulations",
+ "title": "What the VMR protects",
+ "caption": "Enforced by the Veterinary Medicines Directorate, an agency of Defra.",
+ "alt": "The Veterinary Medicines Regulations 2013 (amended 2024) in the centre, protecting animal health, public health (including food consumers) and the environment.",
+ "description": [
+  "Animal health.",
+  "Public health.",
+  "Environment."
+ ],
+ "terms": [
+  "Veterinary Medicines Regulations 2013",
+  "animal health",
+  "public health",
+  "environment"
+ ],
+ "count": 4,
+ "inward": false,
+ "centre": {
+  "label": "VMR 2013 (2024)"
+ },
+ "arms": [
+  {
+   "label": "Animal health",
+   "dir": 90
+  },
+  {
+   "label": "Public health",
+   "note": "food consumers",
+   "dir": 210
+  },
+  {
+   "label": "Environment",
+   "dir": 330
+  }
+ ]
+}

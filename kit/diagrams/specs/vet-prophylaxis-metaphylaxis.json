@@ -1,0 +1,63 @@
+{
+ "id": "vet-prophylaxis-metaphylaxis",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "Responsible use of antimicrobials",
+ "title": "Prophylaxis and metaphylaxis under the 2024 rules",
+ "caption": "Antimicrobials must not be used routinely or to make up for poor husbandry.",
+ "alt": "Two terms. Prophylaxis: treating before infection; only in exceptional cases for individuals or a restricted number when infection risk is very high. Metaphylaxis: treating a group when some are already sick; only when spread risk is high and there is no alternative.",
+ "description": [
+  "Prophylaxis: exceptional.",
+  "Metaphylaxis: high risk, no alternative."
+ ],
+ "terms": [
+  "Prophylaxis",
+  "metaphylaxis",
+  "routinely"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Prophylaxis",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Before infection: exceptional only",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Metaphylaxis",
+   "col": 0,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "Group with some sick: high risk, no alternative",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "Routine use",
+   "col": 0,
+   "row": 2,
+   "colour": "bad"
+  },
+  {
+   "label": "Not allowed",
+   "col": 1,
+   "row": 2,
+   "colour": "bad"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "vet-ma-to-spc",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u07",
+ "lesson": "The Veterinary Medicines Regulations",
+ "title": "From marketing authorisation to data sheet",
+ "caption": "Using a product outside its SPC is off-label: only under the cascade.",
+ "alt": "A chain: the product is shown to have good quality, safety and efficacy; a marketing authorisation is granted; the SPC (data sheet) sets species, indications, contraindications and withdrawal periods.",
+ "description": [
+  "Quality, safety, efficacy.",
+  "Marketing authorisation.",
+  "SPC."
+ ],
+ "terms": [
+  "marketing authorisation",
+  "quality",
+  "summary of product characteristics",
+  "off-label",
+  "cascade"
+ ],
+ "kind": "chain",
+ "end": "off-label only under the cascade",
+ "steps": [
+  {
+   "label": "Quality, safety, efficacy"
+  },
+  {
+   "label": "Marketing authorisation"
+  },
+  {
+   "label": "SPC (data sheet)",
+   "note": "species, indications, withdrawal"
+  }
+ ]
+}
