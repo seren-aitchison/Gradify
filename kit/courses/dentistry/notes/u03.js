@@ -21,8 +21,10 @@ H: The organelles and what they do
 - **Mitochondria**: make most ATP by oxidative phosphorylation; they carry their own small, maternally inherited genome.
 - **Peroxisomes**: oxidise very-long-chain fatty acids; their absence causes Zellweger spectrum disorders.
 - **Cytoskeleton**: microtubules (tubulin; the mitotic spindle and intracellular transport), actin microfilaments and intermediate filaments (such as keratins, used to type carcinomas).
+D: bio-organelles-al
 H: Drugs and diseases organelle by organelle
 P: Many drugs make sense once you know their cellular target. Colchicine binds tubulin and stops microtubule polymerisation, which impairs neutrophil migration into a gouty joint. Vincristine and the taxanes also act on microtubules, arresting dividing cancer cells in mitosis, and both cause peripheral neuropathy because long axons depend on microtubule transport. Aminoglycosides and macrolides target bacterial ribosomes, which differ from human cytoplasmic ribosomes; mitochondrial ribosomes resemble bacterial ones, which is one explanation offered for aminoglycoside ototoxicity in people with certain mitochondrial variants.
+D: med-organelle-disease
 X: A patient with gout is treated with colchicine and develops diarrhoea. Why does a gout drug upset the gut?
 > Colchicine works by blocking microtubule assembly, which neutrophils need to migrate and degranulate.
 > Microtubules also form the mitotic spindle, so rapidly dividing cells are vulnerable.
@@ -30,6 +32,7 @@ X: A patient with gout is treated with colchicine and develops diarrhoea. Why do
 K: Rapidly dividing tissues (gut lining, bone marrow, hair follicles) are the first to show the effects of drugs that act on DNA synthesis or the mitotic spindle.
 H: The cell cycle and its checkpoints
 P: Cells pass through G1 (growth), S (DNA synthesis), G2 and M (mitosis); non-dividing cells rest in G0. Cyclins and cyclin-dependent kinases drive the cycle forwards. At the G1/S checkpoint, the retinoblastoma protein (Rb) holds the E2F transcription factors until it is phosphorylated. p53 senses DNA damage and halts the cycle (via p21) for repair, or triggers apoptosis if the damage can't be repaired. Loss of these brakes lets damaged cells keep dividing, a step towards cancer.
+D: bio-cell-cycle
 !: Assuming all body cells can divide to replace losses. Neurones and cardiac myocytes are essentially permanent (non-dividing) cells, so their loss is replaced by scar, not new tissue.
 EV: established | Mitochondrial DNA is inherited through the mother, so mitochondrial DNA disorders pass from an affected mother to all her children, with variable severity.
 EV: established | p53 halts the cell cycle or triggers apoptosis in response to DNA damage, and TP53 is the gene most often mutated in human cancers.
@@ -70,8 +73,10 @@ H: Ways across the membrane
 - **Facilitated diffusion**: carriers move a solute down its gradient, such as glucose via GLUT transporters (GLUT4 is the insulin-responsive one in muscle and fat).
 - **Primary active transport**: ATP drives a pump against a gradient. The **Na⁺/K⁺-ATPase** moves 3 Na⁺ out and 2 K⁺ in per ATP, keeping intracellular K⁺ about 140 mmol/L and Na⁺ about 10–15 mmol/L. Digoxin inhibits it.
 - **Secondary active transport**: the Na⁺ gradient drives another solute uphill, such as SGLT2 reabsorbing glucose in the proximal tubule (the target of the gliflozins).
+D: med-membrane-routes
 H: Equilibrium potentials and the resting potential
 P: Because K⁺ is concentrated inside and the resting membrane is far more permeable to K⁺ than to other ions, K⁺ leaks out until the negative charge left behind holds it back. The voltage at which this balances is the K⁺ equilibrium potential, given by the Nernst equation.
+D: bio-resting-potential-al
 E: E = (RT / zF) · ln([ion]out / [ion]in) :: the Nernst equation for one ion
 E: E ≈ 61.5 · log₁₀([ion]out / [ion]in) mV :: the same at 37 °C for a monovalent cation
 P: With plasma K⁺ 4 and intracellular K⁺ 140 mmol/L, E_K ≈ 61.5 × log₁₀(4/140) ≈ −95 mV. For Na⁺ (145 outside, about 12 inside) E_Na ≈ +66 mV. The resting potential (about −70 mV in neurones and −90 mV in ventricular muscle) lies close to E_K because K⁺ permeability dominates at rest. An action potential is a brief switch to Na⁺ permeability, moving the membrane towards E_Na.
@@ -81,6 +86,7 @@ X: Plasma potassium rises from 4 to 7 mmol/L. What happens to E_K, and why does 
 > Fewer available Na⁺ channels means slower conduction and less excitable myocardium: peaked T waves, widened QRS and, eventually, ventricular arrhythmia or asystole.
 K: Resting potential is mainly a potassium potential. Change plasma K⁺ and you change the excitability of every nerve and muscle cell, most dangerously the heart's.
 P: This is why hyperkalaemia is an emergency. Intravenous calcium doesn't lower potassium; it stabilises the myocardial membrane (it raises the threshold for excitation), buying time while insulin with glucose shifts K⁺ into cells. Local anaesthetics such as lidocaine block voltage-gated Na⁺ channels, so nerves can't fire.
+D: med-potassium-ek
 !: Thinking hyperkalaemia makes cells more excitable for long. A small depolarisation first brings cells nearer threshold, but sustained depolarisation inactivates Na⁺ channels, so the net effect in the heart is depressed conduction.
 EV: established | The resting membrane potential is set mainly by the K⁺ gradient and the membrane's high resting K⁺ permeability, as described by the Goldman–Hodgkin–Katz equation.
 T: Equilibrium potential | The membrane voltage at which there is no net flow of a given ion, calculated by the Nernst equation
@@ -119,8 +125,11 @@ P: Walter Cannon (1932) named **homeostasis**: keeping the internal environment 
 - **Glucose**: a rise stimulates insulin from pancreatic β cells; glucose is taken up and stored. A fall stimulates glucagon, adrenaline, cortisol and growth hormone.
 - **Blood pressure**: carotid sinus and aortic baroreceptors sense a fall and the brainstem raises heart rate and vascular tone (the baroreflex).
 - **Hormone axes**: cortisol and thyroxine each inhibit their own releasing and stimulating hormones.
+D: bio-negative-feedback
 H: Positive feedback
 P: In **positive feedback** the response amplifies the change, driving a process to completion. Examples: oxytocin and uterine contraction in labour (the Ferguson reflex), the oestrogen-triggered LH surge before ovulation, and the coagulation cascade, where thrombin activates factors that make more thrombin. Positive feedback must be ended by an external event (delivery, ovulation, inhibitors of clotting).
+D: med-thyroid-patterns
+D: med-positive-feedback
 K: In an endocrine axis, a hormone that is high together with a high stimulating hormone points to a problem above the gland or a stimulus the gland can't ignore; a hormone that is low with a high stimulating hormone points to failure of the gland itself.
 X: Interpret these thyroid results: (a) TSH high, free T4 low; (b) TSH low, free T4 low; (c) TSH low, free T4 high.
 > (a) The gland is failing and the pituitary is responding: primary hypothyroidism (most often autoimmune Hashimoto's thyroiditis in the UK).
@@ -163,7 +172,9 @@ PRE: Membranes, transport and the resting potential
 H: The compartments
 P: Total body water is about 60% of body weight in an adult man (about 42 L at 70 kg), less in women and older people because of more fat. About two-thirds is **intracellular fluid** (ICF, about 28 L, rich in K⁺) and one-third is **extracellular fluid** (ECF, about 14 L, rich in Na⁺). The ECF is about three-quarters interstitial fluid (about 10.5 L) and one-quarter plasma (about 3.5 L).
 P: Water moves freely between compartments until osmolality is equal. Sodium is held mainly in the ECF by the Na⁺/K⁺-ATPase, so the amount of sodium in the body sets the ECF volume. Between plasma and interstitium, **Starling forces** decide the balance: capillary hydrostatic pressure pushes fluid out, plasma oncotic pressure (mostly albumin) holds it in, and lymphatics return the rest.
+D: med-fluid-compartments
 H: Osmolality and its control
+D: med-litre-distribution
 E: Calculated osmolality ≈ 2[Na⁺] + [glucose] + [urea] :: all in mmol/L; normal measured value 275–295 mOsm/kg
 E: Osmolar gap = measured − calculated osmolality :: normally under about 10; a raised gap suggests an unmeasured osmole such as ethanol, methanol or ethylene glycol
 P: Hypothalamic osmoreceptors respond to a rise of a few per cent in osmolality by causing thirst and releasing **ADH** (vasopressin), which inserts aquaporin-2 channels in the collecting duct so water is reabsorbed. Volume is sensed separately (baroreceptors, the kidney's juxtaglomerular apparatus) and corrected through the renin–angiotensin–aldosterone system and natriuretic peptides. A large fall in circulating volume also triggers ADH release, even at the cost of a falling sodium.
@@ -217,7 +228,9 @@ H: Primary disorders and compensation
 - **Metabolic acidosis**: bicarbonate consumed or lost; the lungs compensate within minutes by hyperventilating (Kussmaul breathing in ketoacidosis).
 - **Metabolic alkalosis**: bicarbonate gained or acid lost (vomiting, diuretics); hypoventilation compensates only partly.
 P: Compensation moves pH back towards normal but rarely all the way. A normal pH with abnormal CO₂ and bicarbonate suggests a mixed disorder.
+D: med-acid-base-disorders
 H: The anion gap
+D: med-gas-reading
 E: Anion gap = [Na⁺] − ([Cl⁻] + [HCO₃⁻]) :: normally about 8–12 mmol/L without K⁺ (check your laboratory's range)
 P: In a metabolic acidosis the gap separates acid *gain* from bicarbonate *loss*. A **raised gap** means an unmeasured acid anion: lactate, ketones, uraemia or toxins (methanol, ethylene glycol, salicylate). A **normal gap** (hyperchloraemic) acidosis means bicarbonate is lost and replaced by chloride: diarrhoea, renal tubular acidosis, ileal conduits, or large volumes of 0.9% saline.
 X: pH 7.24, PaCO₂ 3.1 kPa, HCO₃⁻ 10 mmol/L, Na⁺ 138, Cl⁻ 100 mmol/L. Interpret.
@@ -264,6 +277,7 @@ H: Adaptation
 - **Hyperplasia**: more cells, as in the endometrium under oestrogen or benign prostatic hyperplasia.
 - **Atrophy**: smaller cells and organs from disuse, denervation, ischaemia or loss of hormonal stimulation.
 - **Metaplasia**: one differentiated cell type replaced by another better able to withstand stress: squamous to columnar epithelium in the lower oesophagus with acid reflux (Barrett's oesophagus), or columnar to squamous in the bronchi of smokers. Metaplasia can progress to dysplasia and cancer.
+D: med-cell-adaptations
 H: Injury and the point of no return
 P: Hypoxia, toxins, infection, immune attack and nutritional imbalance all injure cells, mainly by depleting ATP, damaging membranes, raising intracellular calcium, generating free radicals and damaging DNA. **Reversible injury** shows cell swelling (failure of the ion pumps) and fatty change. Injury becomes **irreversible** when mitochondrial function can't be restored and membranes are badly damaged: enzymes leak out and the nucleus shrinks (pyknosis), fragments (karyorrhexis) and dissolves (karyolysis).
 K: Leakage of cell contents is the basis of many blood tests: troponin from dead myocytes, ALT from hepatocytes, creatine kinase from muscle and amylase or lipase from the pancreas.
@@ -275,6 +289,8 @@ H: Patterns of necrosis
 - **Fibrinoid**: immune complexes and fibrin in vessel walls; vasculitis and malignant hypertension.
 - **Gangrene**: a clinical term for necrosis of a limb or bowel, dry (ischaemic) or wet (with infection).
 P: **Apoptosis** is programmed, energy-dependent death of single cells: the cell shrinks, chromatin condenses and fragments are cleared by phagocytes without inflammation. It is triggered by the intrinsic (mitochondrial) pathway, controlled by the BCL-2 family and cytochrome c release, or the extrinsic pathway (Fas ligand, TNF), both converging on caspases. It shapes development, removes self-reactive lymphocytes and kills virus-infected cells; too little contributes to cancer, too much to neurodegeneration.
+D: med-necrosis-patterns
+D: bio-apoptosis-necrosis
 X: A 55-year-old has a 6-hour history of chest pain and a raised troponin. Explain the result in terms of cell injury.
 > Occlusion of a coronary artery stops oxygen delivery; ATP falls and myocytes swell (reversible injury).
 > After about 20–30 minutes of severe ischaemia, injury becomes irreversible and coagulative necrosis begins.
@@ -314,6 +330,7 @@ O: Explain the possible outcomes of acute inflammation and distinguish an exudat
 PRE: Cell injury, adaptation and death
 H: Vascular events
 P: Within minutes of injury, arterioles dilate (histamine, prostaglandins, nitric oxide), increasing blood flow: **redness** (rubor) and **heat** (calor). Endothelial cells contract and gaps open in post-capillary venules, so protein-rich fluid leaks into the tissue: **swelling** (tumor). Bradykinin and prostaglandins sensitise nerve endings: **pain** (dolor). Swelling and pain together cause **loss of function** (functio laesa).
+D: bio-inflammation
 H: Cellular events
 - **Margination and rolling**: slowed flow pushes leucocytes to the vessel wall, where selectins make them roll.
 - **Adhesion**: integrins on neutrophils bind ICAM-1 on activated endothelium.
@@ -321,11 +338,13 @@ H: Cellular events
 - **Chemotaxis**: they migrate towards bacterial products, C5a, leukotriene B4 and IL-8.
 - **Phagocytosis and killing**: opsonised microbes (coated with IgG or C3b) are engulfed and killed by reactive oxygen species and lysosomal enzymes.
 P: Neutrophils dominate the first 6–24 hours; macrophages take over by 24–48 hours and clear debris. Inherited defects of adhesion or killing (leucocyte adhesion deficiency, chronic granulomatous disease) cause recurrent severe bacterial infection.
+D: med-leucocyte-recruitment
 H: Mediators and systemic effects
 P: Histamine (mast cells) and serotonin act within seconds. Arachidonic acid is converted by **cyclooxygenase** to prostaglandins (vasodilation, pain, fever) and by **lipoxygenase** to leukotrienes (bronchoconstriction, permeability, chemotaxis). Complement gives C3a and C5a (anaphylatoxins), C3b (opsonin) and the membrane attack complex. The cytokines IL-1, IL-6 and TNF act on the hypothalamus (fever), the liver (acute-phase proteins such as **CRP** and fibrinogen, which raises the ESR) and the bone marrow (neutrophilia with a left shift).
 K: Every clinical sign and blood test of inflammation traces back to a mediator: fever and CRP to IL-1, IL-6 and TNF; redness and heat to vasodilators; swelling to leaky venules; pain to bradykinin and prostaglandins. NSAIDs relieve pain and fever by blocking cyclooxygenase.
 H: Outcomes
 P: Acute inflammation may **resolve** completely, form an **abscess** (pus walled off by fibrin and granulation tissue, needing drainage), heal by **fibrosis** where tissue can't regenerate, or progress to **chronic inflammation** if the stimulus persists. Fluid that collects in a body cavity can be an **exudate** (inflammatory, protein-rich) or a **transudate** (from altered pressures, protein-poor).
+D: med-inflammation-outcomes
 X: Pleural fluid has protein 42 g/L; serum protein is 70 g/L. Exudate or transudate?
 > Light's criteria: an exudate has fluid:serum protein ratio over 0.5, fluid:serum LDH over 0.6 or fluid LDH over two-thirds the upper limit of normal serum LDH.
 > 42/70 = 0.6, above 0.5: an exudate.
@@ -371,12 +390,14 @@ H: Regeneration or scar
 - **Labile** cells divide continually (skin and gut epithelium, bone marrow): lost cells are replaced.
 - **Stable** cells are quiescent but can divide when needed (hepatocytes, renal tubular cells): regeneration if the framework survives.
 - **Permanent** cells can't divide (neurones, cardiac myocytes): loss heals by scar.
+D: med-cell-regeneration
 H: The stages of wound healing
 - **Haemostasis** (minutes): platelet plug and fibrin clot.
 - **Inflammation** (days 1–4): neutrophils then macrophages clear debris and release growth factors (PDGF, TGF-β, VEGF).
 - **Proliferation** (days 3 to about 3 weeks): **granulation tissue** of fibroblasts and new capillaries fills the defect; myofibroblasts contract it; epithelium covers the surface.
 - **Remodelling** (weeks to over a year): type III collagen is replaced by stronger type I. A mature scar reaches only about 70–80% of the strength of unwounded skin.
 P: Wounds whose edges are brought together heal by **primary intention**, with a thin scar. Open wounds with tissue loss heal by **secondary intention**: more granulation tissue, more contraction, a bigger scar. Overactive repair causes hypertrophic scars and keloids; in organs, persistent injury causes fibrosis that destroys function (cirrhosis, pulmonary fibrosis).
+D: med-wound-healing
 X: A 68-year-old with poorly controlled diabetes, peripheral arterial disease and long-term prednisolone has a foot ulcer that hasn't healed in 8 weeks. Why?
 > Ischaemia: poor arterial supply limits oxygen and nutrient delivery to granulation tissue.
 > Hyperglycaemia impairs neutrophil function, raising infection risk; neuropathy means repeated unnoticed trauma.
@@ -421,8 +442,10 @@ H: Virchow's triad
 - **Endothelial injury**: atherosclerotic plaque rupture, vasculitis, catheters, smoking.
 - **Abnormal blood flow**: stasis (immobility, atrial fibrillation, heart failure, varicose veins) or turbulence (at bifurcations and aneurysms).
 - **Hypercoagulability**: inherited (factor V Leiden, prothrombin gene variant, protein C, protein S or antithrombin deficiency) or acquired (cancer, pregnancy and the postpartum period, oestrogen-containing medicines, surgery, antiphospholipid syndrome, nephrotic syndrome).
+D: med-virchow
 H: Arterial versus venous thrombi
 P: **Arterial thrombi** form at high flow on damaged endothelium, typically a ruptured plaque. They are platelet-rich ("white") and cause myocardial infarction, stroke and limb ischaemia; **antiplatelet** drugs (aspirin, P2Y₁₂ inhibitors) are the mainstay of prevention. **Venous thrombi** form in slow flow, mostly in the deep veins of the legs. They are fibrin- and red-cell-rich ("red") and cause deep vein thrombosis and pulmonary embolism; **anticoagulants** (heparins, direct oral anticoagulants, warfarin) prevent and treat them.
+D: med-arterial-venous
 K: Match the drug to the clot: platelets dominate arterial thrombi, so antiplatelets prevent MI and ischaemic stroke; fibrin dominates venous and atrial (AF) thrombi, so anticoagulants prevent DVT, PE and cardioembolic stroke.
 H: Embolism
 - **Thromboembolus**: most common; DVT to the lungs (PE), left atrial thrombus in AF to the brain.
@@ -474,6 +497,8 @@ H: Benign or malignant
 - **Benign**: well differentiated, slow-growing, often encapsulated, expansile, no invasion or metastasis. Harm comes from position (a meningioma compressing the brain), hormone production (a pituitary adenoma) or rarely malignant change.
 - **Malignant**: variable differentiation up to **anaplasia** (no resemblance to the tissue of origin), rapid growth, invasion of surrounding tissue and **metastasis**, the defining feature.
 P: Before invasion, epithelium may show **dysplasia**: disordered maturation, nuclear enlargement, increased and abnormal mitoses. Full-thickness dysplasia with an intact basement membrane is **carcinoma in situ**. Once the basement membrane is breached, the cancer is invasive and can reach lymphatics and vessels. Screening for cervical and bowel cancer aims to find and remove these pre-invasive stages.
+D: med-benign-malignant
+D: bio-tumour-progression
 H: Naming tumours
 - Benign tumours end in **-oma**: adenoma (glandular epithelium), papilloma, lipoma, leiomyoma (a uterine fibroid), chondroma.
 - Malignant epithelial tumours are **carcinomas**: adenocarcinoma, squamous cell carcinoma, urothelial carcinoma.
@@ -485,6 +510,7 @@ H: Spread, grade and stage
 - **Haematogenous spread**: typical of sarcomas and of some carcinomas (renal, follicular thyroid). Gut cancers go first to the liver via the portal vein; systemic venous drainage goes to the lungs. Breast, lung, prostate, kidney and thyroid cancers often metastasise to bone.
 - **Transcoelomic spread** across body cavities: ovarian cancer seeding the peritoneum.
 P: **Grade** describes how abnormal the cells look (differentiation, mitoses) and comes from the pathologist. **Stage** describes how far the tumour has spread, usually by the TNM system: size and local extent of the primary (T), regional nodes (N) and distant metastasis (M). Stage is generally the stronger predictor of outcome and the main guide to treatment.
+D: med-tumour-spread
 X: A pathology report reads: "moderately differentiated adenocarcinoma of the sigmoid colon, invading through the muscularis propria into pericolic fat; 3 of 18 nodes positive; no distant metastasis". Interpret it.
 > Adenocarcinoma: malignant tumour of glandular epithelium. "Moderately differentiated" is the grade (intermediate).
 > Invasion into pericolic fat is the T stage (T3); 3 positive nodes is N1; no metastasis is M0.
@@ -525,10 +551,13 @@ O: Relate carcinogens, inherited syndromes and targeted therapies to specific ge
 PRE: Neoplasia: benign and malignant tumours
 H: The hallmarks
 P: Hanahan and Weinberg (2000, updated 2011) summarised the capabilities a cell must acquire to become a cancer: **sustaining proliferative signalling**, **evading growth suppressors**, **resisting cell death**, **enabling replicative immortality** (telomerase), **inducing angiogenesis** and **activating invasion and metastasis**. The 2011 update added **reprogramming energy metabolism** and **evading immune destruction**, made possible by two enabling characteristics: **genome instability** and **tumour-promoting inflammation**.
+D: med-cancer-hallmarks
 H: Oncogenes and tumour suppressors
 - **Proto-oncogenes** promote growth. A gain-of-function change in **one allele** (point mutation, amplification, translocation) makes an oncogene: KRAS mutation in pancreatic and colorectal cancer, HER2 (ERBB2) amplification in breast cancer, the BCR-ABL fusion of chronic myeloid leukaemia, MYC translocation in Burkitt lymphoma.
 - **Tumour suppressor genes** restrain growth or repair DNA. **Both alleles** must be lost: RB1, TP53, APC, BRCA1 and BRCA2, and the mismatch repair genes.
 P: Knudson (1971) noticed that inherited retinoblastoma is often bilateral and early, while sporadic cases are single and later. He proposed that two "hits" are needed: in hereditary cases every cell already carries one, so a single further hit suffices. This explains why inherited cancer syndromes are **autosomal dominant at the level of the family** although the gene behaves recessively in the cell.
+D: med-two-hit
+D: bio-oncogene-al
 K: Oncogenes are accelerators stuck on (one mutant copy is enough); tumour suppressors are brakes that fail only when both copies are lost. Inherited syndromes usually involve a tumour suppressor: you inherit the first hit.
 H: Carcinogens and inherited syndromes
 - **Chemical**: tobacco smoke (lung, bladder, head and neck), aflatoxin (liver), aromatic amines (bladder).
@@ -581,11 +610,13 @@ H: The cells
 - **Dendritic cells**: capture antigen in tissues and carry it to lymph nodes to start the adaptive response.
 - **Natural killer cells**: kill virus-infected and tumour cells that have reduced their MHC class I ("missing self").
 - **Mast cells, basophils and eosinophils**: release histamine and other mediators; eosinophils fight parasites.
+D: med-missing-defence
 H: Complement
 P: Complement is a cascade of plasma proteins activated by three routes: the **classical pathway** (antibody bound to antigen, via C1q), the **lectin pathway** (mannose-binding lectin on microbial sugars) and the **alternative pathway** (spontaneous activation on microbial surfaces). All converge on C3 convertase, which splits C3.
 - **C3b**: opsonin, coating microbes for phagocytosis, and clearing immune complexes.
 - **C3a and C5a**: anaphylatoxins; C5a is also a potent neutrophil chemoattractant.
 - **C5b–C9**: the membrane attack complex, which lyses some bacteria, notably *Neisseria*.
+D: med-complement
 X: A 19-year-old has a second episode of meningococcal meningitis. What should you suspect?
 > Recurrent *Neisseria* infection is the signature of a defect in the terminal complement components (C5–C9), which form the membrane attack complex.
 > Eculizumab, which blocks C5, causes the same vulnerability, so patients receiving it are vaccinated against meningococcus.
@@ -626,11 +657,14 @@ O: Compare primary and secondary responses and active and passive immunity, with
 PRE: Innate immunity
 H: Lymphocytes and antigen recognition
 P: Each B and T cell carries a unique antigen receptor, generated by random rearrangement of gene segments (VDJ recombination), so the repertoire covers millions of antigens. Cells that recognise self strongly are deleted during development (central tolerance). When a lymphocyte meets its antigen with the right co-stimulatory signals it proliferates into a clone (**clonal selection**) and some daughters become long-lived **memory cells**.
+D: bio-immune-response
 H: MHC and T cells
 - **MHC class I** is on almost all nucleated cells and displays peptides from inside the cell (including viral proteins) to **CD8 cytotoxic T cells**, which kill the cell.
 - **MHC class II** is on antigen-presenting cells (dendritic cells, macrophages, B cells) and displays peptides from engulfed material to **CD4 helper T cells**.
 - **CD4 T cells** direct the response: Th1 cells activate macrophages (intracellular bacteria such as TB), Th2 cells drive IgE and eosinophils (parasites, allergy), Th17 cells recruit neutrophils, and regulatory T cells (Tregs) restrain responses.
 P: MHC molecules are the human leucocyte antigens (**HLA**), the most polymorphic genes in the genome. HLA matching matters for transplantation, and particular HLA types are linked to disease (HLA-B27 with ankylosing spondylitis, HLA-DQ2/DQ8 with coeliac disease) and to drug reactions (HLA-B*57:01 with abacavir hypersensitivity, which is why it is tested before prescribing).
+D: med-mhc-classes
+D: bio-clonal-selection
 H: Antibodies
 - **IgM**: first antibody made; a pentamer, good at activating complement.
 - **IgG**: main antibody of secondary responses; crosses the placenta, protecting newborns for months.
@@ -638,6 +672,7 @@ H: Antibodies
 - **IgE**: binds mast cells; allergy and anti-parasite immunity.
 - **IgD**: on naive B cells, as a receptor.
 P: Helper T cells let B cells **class switch** from IgM to IgG, IgA or IgE and undergo **affinity maturation** in germinal centres, so later antibodies bind more tightly.
+D: med-antibody-classes
 X: A pregnant woman has a positive IgM and positive IgG to rubella, while a second woman has IgG only. Interpret.
 > IgM appears early in a primary response and falls within weeks to months; IgG follows and persists.
 > IgM with IgG suggests recent primary infection (to be confirmed with avidity testing, because IgM can persist or be falsely positive), which matters greatly in early pregnancy.
@@ -683,6 +718,7 @@ H: The four types (Gell and Coombs)
 - **Type II, antibody against cells or matrix**: IgG or IgM binds antigens on cells or tissue, causing destruction or altered function. Autoimmune haemolytic anaemia, ABO transfusion reactions, Goodpasture's disease (anti-GBM), Graves' disease (stimulating anti-TSH receptor), myasthenia gravis (blocking anti-acetylcholine receptor).
 - **Type III, immune complex**: antigen–antibody complexes deposit in vessels, kidneys and joints, fix complement and recruit neutrophils. SLE, post-streptococcal glomerulonephritis, serum sickness.
 - **Type IV, delayed, T-cell mediated**: sensitised T cells and macrophages act over 48–72 hours. Contact dermatitis (nickel), the tuberculin skin test, granulomas, many drug rashes, transplant rejection.
+D: med-hypersensitivity
 X: A nurse develops an itchy, eczematous rash on her hands two days after starting to use a new brand of gloves. Which type of reaction?
 > The delay of 1–2 days and the eczematous pattern at the contact site suggest a type IV (T-cell) contact dermatitis, often to rubber accelerators.
 > An immediate reaction within minutes (urticaria, wheeze) would instead suggest type I latex allergy, which can cause anaphylaxis.
@@ -696,6 +732,7 @@ H: Autoantibodies
 - Anti-TPO: autoimmune (Hashimoto's) thyroiditis. TSH-receptor antibodies: Graves' disease.
 - Anti-tissue transglutaminase IgA: coeliac disease (check total IgA, because IgA deficiency gives a false negative).
 - Anti-acetylcholine receptor: myasthenia gravis. ANCA: small-vessel vasculitis.
+D: med-autoantibodies
 !: Diagnosing autoimmune disease from an antibody alone. A low-titre ANA is found in a meaningful minority of healthy people, especially older women; autoantibodies support a diagnosis only with a compatible clinical picture.
 EV: established | Mutations in AIRE cause autoimmune polyendocrine syndrome type 1, showing the role of thymic tolerance in preventing autoimmunity.
 EV: contested | The "hygiene hypothesis", that reduced early-life microbial exposure explains rising allergy and autoimmunity, is supported in parts but debated in its original form.
@@ -736,6 +773,9 @@ H: The main patterns
 - **X-linked dominant**: rare; an affected father passes it to all his daughters and none of his sons. X-linked hypophosphataemic rickets.
 - **Mitochondrial**: passed from mothers to all children; variable severity (heteroplasmy). Leber hereditary optic neuropathy, MELAS.
 P: Most common diseases (type 2 diabetes, coronary disease, schizophrenia) are **multifactorial**: many genetic variants of small effect plus environment, so relatives have increased risk but no simple ratio.
+D: med-inheritance-patterns
+D: bio-pedigree-xlinked
+D: bio-pedigree-recessive
 X: A couple's first child has cystic fibrosis. Both parents are well. (a) What is the risk for their next child? (b) What is the chance that their healthy older daughter is a carrier?
 > CF is autosomal recessive, so both parents must be carriers (Cc × Cc).
 > (a) Offspring: 1/4 CC, 1/2 Cc, 1/4 cc. The risk of an affected child is 1 in 4 in each pregnancy, independent of previous children.
@@ -787,9 +827,12 @@ H: Drug targets
 - **Kinase-linked receptors** (minutes to hours): the insulin receptor, growth-factor receptors.
 - **Nuclear receptors** (hours): steroid and thyroid hormone receptors, which alter gene transcription.
 - Also **enzymes** (ACE inhibitors, statins, proton pump inhibitors), **transporters** (SSRIs, loop diuretics, digoxin's Na⁺/K⁺-ATPase) and **ion channels** (calcium channel blockers, local anaesthetics).
+D: med-receptor-families
+D: nurs-drug-targets
 H: Agonists, antagonists and the dose–response curve
 P: **Affinity** is how tightly a drug binds; **efficacy** is how well it activates the receptor once bound. A **full agonist** produces the maximal response; a **partial agonist** (such as buprenorphine at opioid receptors) can't, however high the dose, and can reduce the effect of a full agonist; an **antagonist** has affinity but no efficacy.
 P: On a log dose–response curve, **potency** is shown by the EC₅₀ (the concentration giving half the maximum effect: further left is more potent) and **efficacy** by the maximum (Emax). A **competitive reversible antagonist** shifts the agonist curve to the right without lowering the maximum: enough agonist overcomes it (surmountable). An **irreversible or non-competitive antagonist** lowers the maximum.
+D: med-dose-response
 X: A patient given morphine is drowsy with a respiratory rate of 7/min. Naloxone is given and they wake within minutes, but become drowsy again an hour later. Explain.
 > Naloxone is a competitive antagonist at μ-opioid receptors with high affinity; it displaces morphine and reverses its effects.
 > Its duration of action is shorter than that of many opioids, so as naloxone is cleared, the remaining morphine re-occupies receptors.
@@ -834,14 +877,19 @@ PRE: Pharmacodynamics: receptors and dose–response
 H: Absorption and distribution
 P: **Bioavailability** (F) is the fraction of a dose reaching the systemic circulation unchanged: 100% intravenously, less orally because of incomplete absorption and **first-pass metabolism** in the gut wall and liver. Glyceryl trinitrate has extensive first-pass metabolism, so it is given sublingually, bypassing the portal circulation.
 P: **Volume of distribution** (Vd) relates the amount in the body to the plasma concentration. Drugs confined to plasma or extracellular fluid (heparin, gentamicin) have a small Vd; lipid-soluble drugs that concentrate in tissues (amiodarone, digoxin) have a very large one. Highly protein-bound drugs (warfarin, phenytoin) can be displaced by others, and low albumin raises the free fraction.
+D: med-bioavailability
 H: Metabolism and excretion
 P: The liver converts drugs to more water-soluble forms. **Phase I** reactions (oxidation, reduction, hydrolysis), largely by **cytochrome P450** enzymes (CYP3A4, 2D6, 2C9 and others), may activate or inactivate a drug. **Phase II** reactions conjugate it (glucuronidation, sulphation, acetylation). The kidneys then excrete water-soluble drugs and metabolites by filtration and tubular secretion; renal impairment lets renally cleared drugs (gentamicin, lithium, metformin, DOACs to varying degrees) accumulate.
 - **Enzyme inducers** (rifampicin, carbamazepine, phenytoin, St John's wort, chronic alcohol) speed metabolism over days to weeks, lowering levels of warfarin, combined hormonal contraceptives and ciclosporin.
 - **Enzyme inhibitors** (clarithromycin, erythromycin, azole antifungals, some HIV protease inhibitors, grapefruit juice for CYP3A4) slow metabolism quickly, raising levels: simvastatin myopathy, warfarin bleeding.
+D: nurs-metabolism-phases
+D: nurs-inducers-inhibitors
 H: Half-life, steady state and loading
+D: med-half-life
 E: t½ = 0.693 × Vd / CL :: half-life rises with a larger Vd or lower clearance
 E: Loading dose = Vd × target concentration :: (÷ F if not intravenous)
 P: With regular dosing, a drug accumulates until intake equals elimination: **steady state**, reached after about **4–5 half-lives**. When a drug has a long half-life and an effect is needed quickly, a **loading dose** fills the volume of distribution first (digoxin and amiodarone are examples). Most drugs follow **first-order kinetics** (a constant fraction is eliminated per unit time). When enzymes saturate, elimination becomes **zero-order** (a constant amount per unit time): phenytoin and ethanol at higher concentrations, so small dose increases can cause large rises in level.
+D: nurs-steady-state
 X: A hypothetical drug has a half-life of 12 hours and is given at the same dose every 12 hours. How long until steady state, and what fraction of a single dose remains after 48 hours?
 > Steady state is reached after about 4–5 half-lives: 48–60 hours.
 > After 48 hours (4 half-lives), the fraction of a single dose remaining is (1/2)⁴ = 1/16, about 6%.

@@ -20,8 +20,10 @@ H: The structure
 - **Family history (FH)**: illness in first-degree relatives and age at onset; draw a pedigree when inheritance is relevant.
 - **Social history (SH)**: smoking, alcohol, drugs, occupation and exposures, home, function and support, driving, travel.
 - **Systems review**: brief screening questions about each system to catch what the patient didn't mention.
+D: nurs-history-structure
 H: Exploring a symptom
 P: Start with an open question and listen without interrupting; then focus. For pain, **SOCRATES** structures the questions: **S**ite, **O**nset (sudden or gradual, what was the patient doing), **C**haracter, **R**adiation, **A**ssociated symptoms, **T**ime course (constant or intermittent, getting better or worse), **E**xacerbating and relieving factors, **S**everity (0–10, and the effect on function). For any symptom, ask about **red flags**: features that suggest a serious cause, such as weight loss, night sweats, bleeding, or new neurological deficits.
+D: nurs-socrates
 X: A 58-year-old says, "I get this tightness when I walk up the hill to the shop."
 > Character and site: central chest tightness. Radiation: to the left arm and jaw. Onset: on exertion, within 2 minutes of walking uphill.
 > Relief: settles within 5 minutes of rest. Time course: started 6 weeks ago, now happening at shorter distances.
@@ -29,6 +31,7 @@ X: A 58-year-old says, "I get this tightness when I walk up the hill to the shop
 > Concerns: worried it's his heart because of his father. This history alone makes stable angina likely and the worsening pattern deserves prompt assessment.
 K: The history is a diagnostic test with a high yield. Each question should either raise or lower the probability of a specific diagnosis, so learn which features discriminate, not just a list of questions.
 H: Quantifying exposures
+D: med-exposure-calcs
 E: Pack-years = (cigarettes per day ÷ 20) × years smoked :: one pack-year is 20 cigarettes a day for a year
 E: Units of alcohol = volume (mL) × ABV (%) ÷ 1000 :: one UK unit is 10 mL (8 g) of pure alcohol
 P: The UK Chief Medical Officers advise that, to keep health risks low, men and women should not regularly drink more than 14 units a week, spread over three or more days. Screen for harmful drinking with a validated tool such as AUDIT-C, and ask about withdrawal symptoms before a patient is admitted.
@@ -75,8 +78,10 @@ P: The Calgary–Cambridge guide (Kurtz and Silverman, 1996) divides the consult
 - **Explanation and planning**: the right amount and type of information, checking understanding, shared decisions.
 - **Closing the session**: summary, next steps, safety-netting.
 - Running throughout: **providing structure** (summarising, signposting) and **building the relationship** (non-verbal behaviour, empathy, involving the patient).
+D: med-calgary-cambridge
 H: Neighbour and the biopsychosocial model
 P: Roger Neighbour's *The Inner Consultation* (1987), written for general practice, describes five checkpoints: **connecting**, **summarising**, **handing over**, **safety-netting** and **housekeeping** (looking after one's own state before the next patient). Engel's **biopsychosocial model** (1977) argued that illness can't be understood through biology alone: beliefs, mood, relationships, work and culture shape how disease is experienced, presented and managed.
+D: med-neighbour
 X: A 42-year-old attends with back pain and, as the consultation closes, says, "While I'm here, I've been getting chest pains."
 > This is a "doorknob" or "by the way" comment, often the patient's real concern, raised when they finally feel safe or when time is running out.
 > Calgary–Cambridge would have screened for it at the start ("What else would you like to discuss today?").
@@ -123,6 +128,7 @@ O: Calculate absolute risk reduction, relative risk reduction and number needed 
 O: Present risk in ways that are accurate and understandable, avoiding framing bias
 O: Explain shared decision-making and the legal duty to disclose material risks after Montgomery
 H: Absolute and relative risk
+D: nurs-relative-absolute
 E: ARR = control event rate − treatment event rate :: absolute risk reduction
 E: RRR = ARR ÷ control event rate :: relative risk reduction
 E: NNT = 1 ÷ ARR :: number needed to treat to prevent one event (round up)
@@ -137,9 +143,11 @@ H: Making numbers understandable
 - Use **icon arrays** or other visual aids.
 - Avoid **framing** bias: give both "97 in 100 will survive" and "3 in 100 will die".
 - Avoid vague words: "rare" and "common" are interpreted very differently by different people.
+D: med-risk-three-ways
 H: Shared decision-making and the law
 P: Shared decision-making brings together the clinician's expertise on options, benefits and harms with the patient's values and preferences. Elwyn and colleagues (2012) describe three steps: **team talk** (there is a choice, and we'll make it together), **option talk** (the options, including doing nothing, with their pros and cons) and **decision talk** (exploring preferences and reaching a decision). NICE guideline NG197 (2021) sets out how to embed it, including decision aids.
 P: In ***Montgomery v Lanarkshire Health Board*** [2015] UKSC 11, the Supreme Court held that doctors must take reasonable care to ensure the patient is aware of any **material risks** of a treatment and of **reasonable alternatives**. A risk is material if a reasonable person in the patient's position would be likely to attach significance to it, or the doctor is or should reasonably be aware that this particular patient would. This replaced the Bolam-based test for disclosure.
+D: med-sdm-talk
 !: Thinking consent is a signature on a form. Consent is a process of dialogue in which the patient understands the options, material risks and alternatives; the form only records it.
 EV: established | Presenting risks as natural frequencies improves both patients' and clinicians' understanding compared with conditional probabilities.
 EV: established | Decision aids increase patients' knowledge and the accuracy of their risk perceptions and reduce decisional conflict (Cochrane review, Stacey et al.).
@@ -183,6 +191,7 @@ H: SPIKES
 - **K, Knowledge**: give a **warning shot** ("I'm afraid the results are not what we hoped"), then the news in plain language, in small chunks, checking understanding.
 - **E, Emotions**: notice and respond with empathy; allow silence.
 - **S, Strategy and summary**: agree a plan and next steps, summarise, and arrange follow-up and contact details.
+D: nurs-spikes
 X: How would you respond when a patient told she has cancer falls silent and then says, "But my daughter's wedding is in June"?
 > Don't rush to fill the silence with facts; she is processing the news.
 > Name and validate the emotion: "That's clearly so important to you. This must be a lot to take in."
@@ -192,6 +201,7 @@ K: Patients remember how they were told long after they forget the details. Pace
 H: Difficult situations
 P: Relatives sometimes ask doctors not to tell a patient their diagnosis (**collusion**). Explore their fears, which are usually protective; explain that the patient has a right to information and to make decisions, and that most people want to know. A patient may themselves choose not to know details, and that wish should be respected and recorded. The GMC's decision-making guidance allows withholding information only if giving it would cause the patient serious harm, meaning more than becoming upset; this exception is narrow.
 P: Use clear words ("cancer", "died"), not euphemisms ("a growth", "passed on") that may be misunderstood. Don't give exact prognostic figures unless asked, and then give ranges with honest uncertainty. Afterwards, document what was said and the patient's understanding, and inform the GP and the team.
+D: med-collusion
 !: Giving false reassurance to soften the blow ("I'm sure it will be fine"). It damages trust when the truth emerges and prevents patients planning; hope can be honest ("We'll do everything we can to control this").
 EV: established | Training in structured approaches such as SPIKES improves clinicians' confidence and observed communication when giving bad news.
 EV: contested | Whether communication training for bad news improves patients' long-term psychological outcomes, as distinct from their satisfaction, is uncertain.
@@ -232,12 +242,15 @@ H: Before you touch the patient
 - **Chaperone**: offer one for any intimate examination (breasts, genitalia, rectum) and whenever the patient or you would feel more comfortable; record the offer, the name of the chaperone or the patient's decision.
 - **Position and exposure**: for example 45° for cardiovascular and respiratory examination, flat for the abdomen; expose what you need while preserving dignity.
 - **Pain**: ask about it first and watch the patient's face during palpation.
+D: med-before-exam
+D: nurs-five-moments
 H: The sequence and general signs
 P: Most system examinations follow **inspection, palpation, percussion and auscultation**, often from the hands upwards: general appearance first, then hands, face and neck, then the region itself. Compare sides. At the end of the bed, look for distress, breathlessness, pallor, cyanosis, jaundice, cachexia, oedema, and clues around the bed (oxygen, inhalers, walking aids, catheter bags, sputum pots).
 - **Clubbing**: loss of the angle between nail and nail fold. Causes: lung cancer, bronchiectasis, cystic fibrosis, idiopathic pulmonary fibrosis, cyanotic congenital heart disease, infective endocarditis, inflammatory bowel disease, cirrhosis. Not caused by COPD alone: new clubbing in COPD suggests cancer.
 - **Central cyanosis** (blue tongue): deoxyhaemoglobin above about 50 g/L, hard to see in anaemia.
 - **Pallor** of the conjunctivae: suggests anaemia but is insensitive.
 - **Lymphadenopathy**: size, consistency, tenderness, fixation; hard, fixed, painless nodes suggest malignancy.
+D: med-exam-sequence
 X: A 64-year-old smoker with COPD has new clubbing. What does this suggest, and what next?
 > COPD doesn't cause clubbing, so a new cause must be sought.
 > The most important in a smoker is lung cancer (especially non-small cell); others include bronchiectasis and pulmonary fibrosis.
@@ -287,12 +300,16 @@ P: NEWS2 (Royal College of Physicians, 2017) scores six physiological parameters
 - **Pulse** 51–90/min (≤40 or ≥131 scores 3).
 - **Consciousness**: alert scores 0; **new confusion**, or response only to voice or pain, or unresponsive (ACVPU), scores 3.
 - **Temperature** 36.1–38.0 °C (≤35.0 scores 3).
+D: nurs-news2-parameters
+D: nurs-news2-resp
 H: Scores and responses
 - **0**: routine monitoring, at least 12-hourly.
 - **1–4**: at least 4–6-hourly; the registered nurse assesses and decides on escalation.
 - **3 in any single parameter**: urgent ward-based review by a clinician.
 - **5–6**: urgent response: at least hourly observations and urgent review by a clinician competent in assessing acutely ill patients (a key threshold for possible sepsis).
 - **7 or more**: emergency response: continuous monitoring and emergency assessment by a team with critical care competencies, usually with transfer to a higher level of care.
+D: med-news2-worked
+D: nurs-news2-response
 X: A 70-year-old on a surgical ward: RR 24, SpO₂ 95% on air, BP 105/60, pulse 112, alert, temperature 38.4 °C. Calculate NEWS2.
 > RR 24 → 2. SpO₂ 95% (scale 1) → 1. Air → 0.
 > Systolic 105 → 1. Pulse 112 → 2. Alert → 0. Temperature 38.4 → 1.
@@ -345,11 +362,13 @@ P: Inspect for scars (median sternotomy, left thoracotomy for mitral valvotomy),
 - **Tricuspid area**: 4th left intercostal space at the lower left sternal edge.
 - **Mitral area**: the apex.
 P: Time each sound against the carotid pulse: the first heart sound (mitral and tricuspid closure) comes just before it, the second (aortic and pulmonary closure) after. Listen with the bell and the diaphragm, then with manoeuvres: left lateral position with the bell at the apex for mitral stenosis; sitting forward in expiration at the lower left sternal edge for aortic regurgitation. Finish with the lung bases (crackles), sacral and ankle oedema, and peripheral pulses.
+D: med-auscultation-areas
 H: Common murmurs
 - **Aortic stenosis**: ejection systolic, loudest in the aortic area, radiating to the carotids; slow-rising pulse; soft second sound in severe disease.
 - **Mitral regurgitation**: pansystolic at the apex, radiating to the axilla.
 - **Aortic regurgitation**: early diastolic, at the lower left sternal edge, heard best sitting forward in expiration; collapsing pulse.
 - **Mitral stenosis**: mid-diastolic rumble at the apex, best with the bell in the left lateral position; often with atrial fibrillation and malar flush.
+D: med-murmurs
 X: An 80-year-old has exertional breathlessness and presyncope. The pulse is slow-rising, BP 110/90, and there is a harsh ejection systolic murmur at the right second intercostal space radiating to the neck, with a quiet second heart sound. Interpret.
 > Ejection systolic murmur in the aortic area radiating to the carotids: aortic stenosis.
 > Slow-rising pulse, narrow pulse pressure (20 mmHg) and a soft second sound suggest severe disease.
@@ -393,6 +412,7 @@ H: Inspection and peripheral signs
 - **Hands**: clubbing, tar staining, peripheral cyanosis, the flapping tremor of CO₂ retention, fine tremor from β-agonists.
 - **Face and neck**: central cyanosis, Horner's syndrome (apical lung tumour), raised JVP (cor pulmonale), lymphadenopathy.
 - **Chest**: shape (hyperexpanded barrel chest in COPD), scars, deformity, asymmetry of movement.
+D: med-resp-peripheral
 H: Palpation, percussion and auscultation
 P: Feel the **trachea** in the suprasternal notch: it moves *away* from a tension pneumothorax or large effusion and *towards* collapse or fibrosis. Assess **chest expansion**, which is reduced on the side of the pathology. **Percussion**: resonant is normal; **dull** over consolidation, collapse and fibrosis; **stony dull** over a pleural effusion; **hyper-resonant** over a pneumothorax.
 P: **Breath sounds** are vesicular normally; **bronchial** (harsh, with a gap between inspiration and expiration) over consolidation, because solid lung conducts sound from the bronchi well; reduced over effusion, pneumothorax and collapse. **Added sounds**: wheeze (narrowed airways), fine late inspiratory crackles (pulmonary fibrosis), coarse crackles (bronchiectasis, infection, pulmonary oedema), pleural rub. **Vocal resonance** is increased over consolidation and reduced over fluid or air.
@@ -402,6 +422,7 @@ H: The classic patterns
 - **Pneumothorax**: reduced expansion, hyper-resonant, reduced breath sounds; trachea away if tension.
 - **Lobar collapse**: dull, reduced breath sounds; trachea pulled towards.
 - **Pulmonary fibrosis**: bilateral fine end-inspiratory crackles at the bases, often with clubbing.
+D: med-chest-patterns
 X: A 70-year-old has breathlessness; the right base is stony dull with absent breath sounds and reduced vocal resonance, and the trachea is deviated to the left. Interpret.
 > Stony dullness with reduced breath sounds and vocal resonance means fluid between lung and chest wall: a right pleural effusion.
 > Tracheal deviation away from the dull side suggests a large effusion pushing the mediastinum.
@@ -444,6 +465,7 @@ H: Peripheral signs
 - **Hands**: leukonychia (hypoalbuminaemia), clubbing, palmar erythema, Dupuytren's contracture, asterixis (liver flap of hepatic encephalopathy).
 - **Face and eyes**: jaundice (sclerae), pallor, Kayser–Fleischer rings (Wilson's disease), xanthelasma, angular stomatitis.
 - **Chest and body**: spider naevi (more than about five is significant), gynaecomastia, loss of body hair, bruising, Virchow's node in the left supraclavicular fossa (Troisier's sign of gastric cancer).
+D: med-liver-signs
 H: The abdomen
 P: Lie the patient flat with one pillow and arms by their sides, expose from nipples to groin (preserving dignity), and inspect for distension, scars, stomas, visible peristalsis and caput medusae. Ask about pain and palpate the tender area last, watching the face. **Light palpation** of all nine regions detects tenderness and guarding; **deep palpation** detects masses.
 - **Liver**: start in the right iliac fossa and move up with each breath; the edge descends to meet the hand on inspiration. Percuss the upper and lower borders.
@@ -452,6 +474,7 @@ P: Lie the patient flat with one pillow and arms by their sides, expose from nip
 - **Ascites**: shifting dullness: percuss from the midline to the dull flank, keep your finger there, roll the patient towards you and wait; resonance at that point means fluid has shifted.
 - **Auscultation**: bowel sounds (absent in ileus or peritonitis, high-pitched and tinkling in obstruction), renal bruits.
 P: Complete the examination with the hernial orifices and external genitalia, and a digital rectal examination when clinically indicated, with consent and a chaperone offered.
+D: med-spleen-kidney
 X: How do you tell a large spleen from an enlarged left kidney on examination?
 > The spleen has a notch on its medial border; the kidney doesn't.
 > You can't get above the spleen (it emerges from under the costal margin); you can feel above a kidney.
@@ -498,6 +521,7 @@ H: The limb examination
 - **Reflexes** with root values: biceps C5–6, supinator C5–6, triceps C7, knee L3–4, ankle S1; plantar responses.
 - **Coordination**: finger–nose, heel–shin, rapid alternating movements.
 - **Sensation**: light touch, pin prick (spinothalamic), vibration and joint position sense (dorsal columns), mapped to dermatomes or nerves: C6 thumb, C7 middle finger, C8 little finger, T4 nipple, T10 umbilicus, L4 medial shin, L5 dorsum of the foot and big toe, S1 lateral foot and sole.
+D: med-mrc-power
 H: Upper or lower motor neurone
 - **Upper motor neurone** (brain, brainstem or spinal cord): spasticity, weakness in a pyramidal pattern (extensors weaker in the arms, flexors in the legs), hyperreflexia, clonus, upgoing plantars, little wasting.
 - **Lower motor neurone** (anterior horn cell, root, plexus, nerve): wasting, fasciculation, reduced tone, reduced or absent reflexes, downgoing plantars, weakness in the distribution of the affected root or nerve.
@@ -505,6 +529,8 @@ H: Upper or lower motor neurone
 - **Muscle** (myopathy): proximal weakness, normal sensation, reflexes preserved until late.
 - **Cerebellar** signs (**DANISH**): dysdiadochokinesia, ataxia, nystagmus, intention tremor, slurred (scanning) speech, hypotonia; signs are on the same side as the lesion.
 P: Once the site is known, the **tempo** suggests the pathology: sudden onset (minutes) suggests a vascular cause such as stroke; hours to days suggests inflammation, infection or compression; weeks to months suggests a tumour or degeneration; relapsing and remitting episodes suggest demyelination. Gradual symmetrical distal sensory loss in the feet ("glove and stocking") points to a length-dependent peripheral neuropathy, commonly from diabetes, alcohol or vitamin B12 deficiency.
+D: med-umn-lmn
+D: med-tempo
 X: A 45-year-old has weak legs. Tone is increased, power 4/5 with flexors weaker than extensors, knee and ankle reflexes brisk with clonus, plantars upgoing, and a sensory level at the umbilicus. Arms are normal. Localise.
 > Bilateral upper motor neurone signs in the legs only: the lesion is in the spinal cord below the arms' supply, or (less likely, given the sensory level) bilateral cerebral.
 > A sensory level at the umbilicus (T10) places the lesion at or above T10 in the thoracic cord (the level is often a few segments below the lesion).
@@ -545,6 +571,7 @@ O: Evaluate the main cognitive biases and strategies for reducing diagnostic err
 H: How clinicians reason
 P: **Dual-process theory** describes two modes. **System 1** is fast, intuitive pattern recognition, matching a patient to stored **illness scripts** (typical patient, timing, features, mechanism). **System 2** is slow, deliberate and analytical: systematically considering possibilities and testing them. Experts rely heavily on System 1 for familiar problems and switch to System 2 when something doesn't fit; novices need System 2 more often because they have fewer scripts.
 P: A **problem representation** is a one-sentence summary using abstract qualifiers: "a 67-year-old smoker with acute, pleuritic chest pain and hypoxia after a long flight". It helps retrieve the right scripts.
+D: med-dual-process
 H: Building a differential
 - Think **anatomically**: what structures lie where the symptom arises?
 - Use a **surgical sieve** for causes: vascular, infective, traumatic, autoimmune, metabolic, iatrogenic, neoplastic, congenital, degenerative (VITAMIN CD).
@@ -564,6 +591,7 @@ H: Biases and how to counter them
 - **Diagnostic momentum and framing**: labels passed on and accepted uncritically.
 - **Overconfidence** and **base-rate neglect**.
 P: Strategies: explicit consideration of alternatives, checklists for high-risk presentations, second opinions, feedback on outcomes, attention to fatigue and workload, and systems that make test results and follow-up reliable.
+D: med-biases
 !: Believing that thinking harder in every case eliminates error. Many errors arise from system failures (missed results, poor handover) and from conditions (fatigue, interruption) as much as from individual reasoning.
 EV: established | In a study of 100 diagnostic errors in internal medicine, cognitive factors contributed to 74% and system factors to 65%, with premature closure the most common cognitive problem (Graber et al., 2005).
 EV: contested | Whether teaching clinicians about cognitive biases ("debiasing") reduces diagnostic error is uncertain; knowledge-based interventions and system changes have stronger support in some studies.
@@ -600,6 +628,7 @@ O: Explain how pre-test probability and prevalence change predictive values, and
 O: Evaluate when testing is helpful, using rule-in, rule-out and treatment thresholds
 PRE: Clinical reasoning and diagnostic error
 H: The 2×2 table
+D: med-two-by-two
 E: Sensitivity = TP ÷ (TP + FN) :: the proportion of people with the disease who test positive
 E: Specificity = TN ÷ (TN + FP) :: the proportion of people without the disease who test negative
 E: PPV = TP ÷ (TP + FP) :: the probability of disease given a positive test
@@ -607,6 +636,7 @@ E: NPV = TN ÷ (TN + FN) :: the probability of no disease given a negative test
 E: LR+ = sensitivity ÷ (1 − specificity) ; LR− = (1 − sensitivity) ÷ specificity :: how much a result changes the odds of disease
 P: A highly **sensitive** test, when negative, helps rule a disease **out** (SnNout); a highly **specific** test, when positive, helps rule it **in** (SpPin). Sensitivity and specificity are properties of the test; predictive values depend on prevalence.
 H: Why prevalence matters
+D: med-ppv-prevalence
 X: A test has sensitivity 90% and specificity 95%. What is the PPV in a population where 1% have the disease?
 > Take 10,000 people: 100 have the disease, 9,900 don't.
 > True positives = 90% of 100 = 90. False positives = 5% of 9,900 = 495.
@@ -655,6 +685,8 @@ P: Reference ranges vary between laboratories; approximate adult values are: hae
 - **Macrocytic anaemia** (MCV over 100): vitamin B12 or folate deficiency (megaloblastic), alcohol, liver disease, hypothyroidism, reticulocytosis (haemolysis, bleeding), drugs (methotrexate, hydroxycarbamide), myelodysplasia.
 - **White cells**: neutrophilia (bacterial infection, steroids, inflammation, tissue necrosis), lymphocytosis (viral infection, chronic lymphocytic leukaemia), eosinophilia (allergy, asthma, parasites, drug reactions), neutropenia (chemotherapy, drugs such as clozapine and carbimazole, viral infection, marrow failure).
 - **Platelets**: thrombocytopenia (immune, marrow failure, sepsis and DIC, liver disease with hypersplenism, heparin-induced); thrombocytosis (reactive to inflammation, bleeding, iron deficiency; or myeloproliferative).
+D: med-anaemia-mcv
+D: med-white-cells
 H: The renal profile
 P: Approximate adult ranges: sodium 135–145 mmol/L, potassium 3.5–5.3 mmol/L, urea 2.5–7.8 mmol/L, creatinine about 60–110 µmol/L (depends on muscle mass). The **eGFR** is calculated from creatinine, age and sex; it assumes stable function, so it is unreliable in acute kidney injury. **Urea rises disproportionately to creatinine** in dehydration, upper gastrointestinal bleeding (digested blood is a protein load) and high protein intake or catabolism (steroids).
 X: A 68-year-old man has Hb 92 g/L, MCV 71 fL, platelets 480 × 10⁹/L and ferritin 8 µg/L. Interpret and plan.
@@ -702,10 +734,12 @@ H: A systematic approach
 - **4. PaCO₂** (4.7–6.0 kPa): reflects ventilation.
 - **5. Bicarbonate and base excess**: metabolic component and compensation.
 - **6. Anion gap, lactate, glucose and electrolytes**, which most blood gas machines also report.
+D: med-abg-system
 H: Respiratory failure
 - **Type 1**: PaO₂ under 8 kPa with a normal or low PaCO₂. A problem of gas exchange (ventilation–perfusion mismatch or shunt): pneumonia, pulmonary embolism, pulmonary oedema, asthma, ARDS.
 - **Type 2**: PaO₂ under 8 kPa with PaCO₂ over 6.0 kPa. A problem of ventilation: COPD, neuromuscular weakness, chest wall disease, opioid or sedative excess, exhaustion in severe asthma.
 P: In type 2 failure, check the pH and bicarbonate. **Acute** hypercapnia lowers the pH with a normal bicarbonate; **chronic** hypercapnia has a near-normal pH with a raised bicarbonate (renal compensation); **acute-on-chronic** has a raised bicarbonate and a low pH, as in an exacerbation of COPD. Acidotic hypercapnic respiratory failure that persists despite treatment is an indication to consider non-invasive ventilation.
+D: med-resp-failure
 E: A–a gradient = PAO₂ − PaO₂, with PAO₂ ≈ FiO₂ × (101.3 − 6.3) − PaCO₂ ÷ 0.8 (kPa) :: normal is under about 2 kPa in a young adult, rising with age
 P: A raised A–a gradient means a problem of gas exchange in the lung; a normal gradient with low PaO₂ means hypoventilation (or low inspired oxygen).
 X: A 68-year-old with COPD on 28% oxygen: pH 7.28, PaO₂ 7.6 kPa, PaCO₂ 8.9 kPa, HCO₃⁻ 33 mmol/L. Interpret.
@@ -750,6 +784,7 @@ O: Recognise ST elevation by territory, and the ECG features of hyperkalaemia, a
 PRE: Membranes, transport and the resting potential
 H: Leads and paper
 P: Six limb leads (I, II, III, aVR, aVL, aVF) view the heart in the frontal plane; six chest leads (V1–V6) in the horizontal plane. At the standard 25 mm/s, a small square is 0.04 s and a large square 0.2 s. The **P wave** is atrial depolarisation, the **QRS** ventricular depolarisation, the **T wave** ventricular repolarisation.
+D: nurs-ecg-chest-leads
 H: The system
 - **Rate**: 300 ÷ the number of large squares between R waves (regular rhythm), or the number of QRS complexes on a 10-second strip × 6 (any rhythm).
 - **Rhythm**: regular or irregular; a P wave before every QRS and a QRS after every P? Sinus rhythm has upright P waves in lead II.
@@ -758,12 +793,14 @@ H: The system
 - **QRS duration**: under 0.12 s. Broad: bundle branch block, ventricular rhythm, hyperkalaemia, pacing.
 - **QT interval**, corrected for rate (QTc): prolonged by drugs (some antiarrhythmics, antipsychotics, macrolides), hypokalaemia, hypomagnesaemia and hypocalcaemia, with risk of torsades de pointes.
 - **ST segments and T waves**: elevation, depression, inversion.
+D: med-ecg-intervals
 H: Ischaemia and territories
 - **Inferior** (II, III, aVF): usually the right coronary artery.
 - **Anterior** (V1–V4): the left anterior descending artery; **septal** V1–V2.
 - **Lateral** (I, aVL, V5–V6): the circumflex or diagonal branches.
 - **Posterior**: ST depression with tall R waves in V1–V3 (reciprocal); confirm with V7–V9.
 P: The Fourth Universal Definition of MI gives ST-elevation thresholds at the J point in two contiguous leads: at least 1 mm in most leads, but in V2–V3 at least 2 mm in men aged 40 or over, 2.5 mm in men under 40, and 1.5 mm in women. New left bundle branch block with symptoms of ischaemia also needs urgent specialist assessment. Pathological Q waves indicate established infarction.
+D: med-ecg-territories
 X: A 62-year-old with 40 minutes of central chest pain has 3 mm ST elevation in II, III and aVF and ST depression in I and aVL. Interpret.
 > Rate and rhythm: sinus at 60/min. ST elevation in the contiguous inferior leads above threshold: inferior STEMI, usually right coronary artery.
 > ST depression in I and aVL is reciprocal change, supporting a true STEMI.
@@ -771,6 +808,7 @@ X: A 62-year-old with 40 minutes of central chest pain has 3 mm ST elevation in 
 K: Read every ECG the same way, every time, and compare with an old one. STEMI is a time-critical diagnosis made on the ECG and the history, without waiting for troponin.
 H: Electrolytes
 P: **Hyperkalaemia** progresses from peaked T waves to flattened P waves, a long PR, broad QRS and a sine-wave pattern before ventricular fibrillation or asystole; ECG changes mandate urgent treatment. **Hypokalaemia** gives flattened T waves, ST depression, prominent U waves and a long QT interval.
+D: med-hyperk-ecg
 !: Diagnosing an MI from ST elevation alone without considering mimics: pericarditis (widespread saddle-shaped elevation with PR depression), benign early repolarisation, left ventricular hypertrophy, left bundle branch block and ventricular aneurysm. Context and serial ECGs matter.
 EV: established | ST-elevation thresholds in the Fourth Universal Definition of Myocardial Infarction vary by lead, sex and age because normal J-point elevation varies between these groups.
 T: QTc | The QT interval corrected for heart rate; prolongation increases the risk of torsades de pointes
@@ -810,12 +848,14 @@ H: Before you look at the lungs
 - **Rotation**: the medial ends of the clavicles should be equidistant from the spinous processes.
 - **Inspiration**: about 5–6 anterior ribs or 9–10 posterior ribs above the diaphragm at the mid-clavicular line.
 - **Penetration**: the vertebral bodies should just be visible behind the heart.
+D: med-cxr-quality
 H: ABCDE
 - **A, Airway**: trachea central, carina, main bronchi.
 - **B, Breathing**: compare the lung zones, look for opacity or lucency, check the pleural edges and costophrenic angles.
 - **C, Circulation (cardiac)**: heart size (cardiothoracic ratio under 0.5 on a PA film), borders, mediastinal width, hila.
 - **D, Diaphragm**: right usually higher than left, free gas beneath (pneumoperitoneum), costophrenic angles.
 - **E, Everything else**: bones (fractures, metastases), soft tissues (surgical emphysema), lines, tubes and devices (nasogastric tube position, central lines, pacemakers).
+D: med-cxr-abcde
 H: Common appearances
 - **Consolidation**: airspace opacity, often with **air bronchograms**; loss of a heart or diaphragm border shows where it is (**silhouette sign**: right heart border → right middle lobe; left heart border → lingula).
 - **Pleural effusion**: blunted costophrenic angle with a meniscus; a large one causes a "white-out" with mediastinal shift away.
@@ -823,6 +863,7 @@ H: Common appearances
 - **Lobar collapse**: volume loss with shift of fissures, hila or trachea towards the collapse (left lower lobe collapse gives a "sail sign" behind the heart).
 - **Pulmonary oedema**: cardiomegaly, upper lobe venous diversion, interstitial (Kerley B) lines, bat's-wing alveolar shadowing, effusions.
 - **Free gas under the diaphragm** on an erect film: perforated viscus until proven otherwise (or recent surgery).
+D: med-cxr-findings
 X: A patient with fever and cough has an opacity in the right lower zone; the right heart border is clearly visible but the right hemidiaphragm is lost. Where is the pneumonia?
 > The silhouette sign: a structure's edge disappears when opacity lies against it.
 > The right heart border is formed by the right middle lobe; it is preserved, so the middle lobe is clear.
@@ -863,6 +904,7 @@ O: Apply professional standards to written clinical records and explain why they
 PRE: The medical history
 H: The case presentation
 P: A good presentation tells a story that leads to your assessment. Open with a summary sentence (age, key background, presenting problem and duration), then the relevant history including pertinent positives and negatives, examination findings, results, your **assessment** (the most likely diagnosis and important differentials) and your **plan**. Tailor the length: a full presentation for a new patient on a post-take ward round, a few sentences for a review.
+D: med-case-presentation
 X: Present a new admission in one opening sentence.
 > "Mrs Ahmed is a 74-year-old woman with type 2 diabetes and chronic kidney disease who presents with a 3-day history of fever, productive cough and increasing breathlessness."
 > It gives the listener a frame (who, background, problem, tempo) before the detail.
@@ -873,6 +915,7 @@ H: SBAR for urgent communication
 - **Assessment**: your ABCDE findings and what you think is happening.
 - **Recommendation**: what you need ("Please could you review him within 15 minutes?"), and agree what happens meanwhile.
 P: SBAR was adapted from military communication and is widely used in the NHS because it puts the request up front and reduces ambiguity across hierarchies. Read back and document the advice you're given.
+D: nurs-sbar
 K: State your concern and your request explicitly. "I'm worried and I need you to come now" is clearer, and safer, than a list of observations that leaves the listener to guess.
 H: Medical records
 P: Records are for continuity of care, communication between professionals, legal protection and audit. Good medical practice requires records to be clear, accurate and legible, made at the time or as soon as possible after, and to include relevant findings, decisions, information given to patients, drugs prescribed and who is making the record. Each entry should have the date and time, the author's printed name, role and registration number (GMC number), and a clear plan. Never alter a previous entry; add a dated correction instead.

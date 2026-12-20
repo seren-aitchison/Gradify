@@ -1,0 +1,7 @@
+// The dentistry diagram plan: one file per unit in kit/diagrams/plans/dentistry/, written by
+// scripts/diagrams/dentistry/uNN.py (scripts/diagrams/specwriter.py); this index by scripts/diagrams/plan-index.py.
+// Run: node scripts/diagrams/coverage.mjs dentistry
+import { PLAN as U03 } from "./dentistry/u03.mjs";
+import { PLAN as U06 } from "./dentistry/u06.mjs";
+export const NAME = "Dentistry";
+export const PLAN = [...U03, ...U06];
