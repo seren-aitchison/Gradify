@@ -20,8 +20,10 @@ H: The structure
 - **Family history (FH)**: illness in first-degree relatives and age at onset; draw a pedigree when inheritance is relevant.
 - **Social history (SH)**: smoking, alcohol, drugs, occupation and exposures, home, function and support, driving, travel.
 - **Systems review**: brief screening questions about each system to catch what the patient didn't mention.
+D: nurs-history-structure
 H: Exploring a symptom
 P: Start with an open question and listen without interrupting; then focus. For pain, **SOCRATES** structures the questions: **S**ite, **O**nset (sudden or gradual, what was the patient doing), **C**haracter, **R**adiation, **A**ssociated symptoms, **T**ime course (constant or intermittent, getting better or worse), **E**xacerbating and relieving factors, **S**everity (0–10, and the effect on function). For any symptom, ask about **red flags**: features that suggest a serious cause, such as weight loss, night sweats, bleeding, or new neurological deficits.
+D: nurs-socrates
 X: A 58-year-old says, "I get this tightness when I walk up the hill to the shop."
 > Character and site: central chest tightness. Radiation: to the left arm and jaw. Onset: on exertion, within 2 minutes of walking uphill.
 > Relief: settles within 5 minutes of rest. Time course: started 6 weeks ago, now happening at shorter distances.
@@ -29,6 +31,7 @@ X: A 58-year-old says, "I get this tightness when I walk up the hill to the shop
 > Concerns: worried it's his heart because of his father. This history alone makes stable angina likely and the worsening pattern deserves prompt assessment.
 K: The history is a diagnostic test with a high yield. Each question should either raise or lower the probability of a specific diagnosis, so learn which features discriminate, not just a list of questions.
 H: Quantifying exposures
+D: med-exposure-calcs
 E: Pack-years = (cigarettes per day ÷ 20) × years smoked :: one pack-year is 20 cigarettes a day for a year
 E: Units of alcohol = volume (mL) × ABV (%) ÷ 1000 :: one UK unit is 10 mL (8 g) of pure alcohol
 P: The UK Chief Medical Officers advise that, to keep health risks low, men and women should not regularly drink more than 14 units a week, spread over three or more days. Screen for harmful drinking with a validated tool such as AUDIT-C, and ask about withdrawal symptoms before a patient is admitted.
@@ -49,6 +52,16 @@ NUM2#veterinary-u08-19-q2@3: A patient has smoked 30 cigarettes a day for 20 yea
 M2#veterinary-u08-19-q3@2: A patient says she is "allergic to amoxicillin" because it gave her loose stools. How should this be recorded? | As an intolerance (diarrhoea), not an allergy, with the reaction described | As a penicillin allergy, so that all penicillins are avoided in future | As anaphylaxis, so that the record errs firmly on the side of safety | As an allergy to amoxicillin only, with no description of the reaction | Gastrointestinal upset is a predictable side effect, not an immune reaction. Labelling it as allergy would needlessly exclude penicillins; recording the reaction lets prescribers decide.
 M3#veterinary-u08-19-q4@2,3: Which question adds the most diagnostic value in a patient with a headache? | Did it reach its maximum intensity within a minute or so? | Have you had headaches like this one at any time before? | How many cups of coffee or tea do you drink in a day? | Have you taken any painkillers for it, and did they help? | A thunderclap onset is a red flag for subarachnoid haemorrhage and changes management immediately. Discriminating questions shift probability; generic ones rarely do.
 SA3#veterinary-u08-19-q5@2,3: Explain why asking about a patient's ideas, concerns and expectations is part of an effective history, not an optional extra. | ICE reveals what the patient thinks is wrong and what they fear, which may differ from the doctor's view and can be the real reason they came. It improves diagnostic accuracy (patients offer clues), allows explanation to address their specific worry, makes shared decisions possible, improves adherence and satisfaction, and can prevent repeat attendance. Ignoring it risks reassuring about the wrong thing. | Defines ideas, concerns and expectations ; Hidden agenda or real reason for attending ; Tailored explanation ; Shared decision-making or adherence ; Risk of missing the concern
+Q: What is the presenting complaint in a medical history? | The problem in the patient's own words.
+Q: What does ICE stand for in history-taking? | The patient's ideas about the cause, their concerns and their expectations.
+Q: What should a drug history include besides prescribed medicines? | Over-the-counter, herbal and recreational drugs, with dose, timing, adherence and allergies with the reaction.
+Q: What should the family history record? | Illness in first-degree relatives and age at onset, with a pedigree when inheritance is relevant.
+Q: What is the purpose of the systems review? | Brief screening questions about each system to catch what the patient didn't mention.
+Q: How should exploring a symptom begin? | With an open question, listening without interrupting, before focusing.
+Q: What are red flags in a history? | Features suggesting a serious cause, such as weight loss, night sweats, bleeding or new neurological deficits.
+Q: What is a pack-year? | A measure of tobacco exposure: 20 cigarettes a day for one year.
+Q: What is one UK unit of alcohol? | 10 mL (8 g) of pure alcohol.
+Q: What is the UK Chief Medical Officers' low-risk drinking advice? | Not regularly more than 14 units a week, spread over three or more days.
 
 ## Consultation models and patient-centred care
 LV: Clinical · Foundation
@@ -65,8 +78,10 @@ P: The Calgary–Cambridge guide (Kurtz and Silverman, 1996) divides the consult
 - **Explanation and planning**: the right amount and type of information, checking understanding, shared decisions.
 - **Closing the session**: summary, next steps, safety-netting.
 - Running throughout: **providing structure** (summarising, signposting) and **building the relationship** (non-verbal behaviour, empathy, involving the patient).
+D: med-calgary-cambridge
 H: Neighbour and the biopsychosocial model
 P: Roger Neighbour's *The Inner Consultation* (1987), written for general practice, describes five checkpoints: **connecting**, **summarising**, **handing over**, **safety-netting** and **housekeeping** (looking after one's own state before the next patient). Engel's **biopsychosocial model** (1977) argued that illness can't be understood through biology alone: beliefs, mood, relationships, work and culture shape how disease is experienced, presented and managed.
+D: med-neighbour
 X: A 42-year-old attends with back pain and, as the consultation closes, says, "While I'm here, I've been getting chest pains."
 > This is a "doorknob" or "by the way" comment, often the patient's real concern, raised when they finally feel safe or when time is running out.
 > Calgary–Cambridge would have screened for it at the start ("What else would you like to discuss today?").
@@ -95,6 +110,16 @@ M2#veterinary-u08-20-q2@2: A patient speaks little English and has brought her 1
 TF1#veterinary-u08-20-q3@2: Teach-back means asking the patient to explain the plan back in their own words. | true | Asking patients to restate the plan checks understanding without testing them, and lets you correct misunderstandings before they leave.
 M3#veterinary-u08-20-q4@3: Which is the best criticism of applying consultation models as rigid checklists in assessments? | Students may perform the steps mechanically without genuinely responding to the patient | The models have no stages, so they can't be assessed | Consultation models were designed only for surgery | Checklists make consultations longer than they need to be in every case | The models describe skills to be used flexibly; ticking stages can produce formulaic empathy. Good assessment looks at whether the skills achieved their purpose.
 SA3#veterinary-u08-20-q5@2,3: Using the biopsychosocial model, explain why two patients with the same lumbar disc prolapse may have very different outcomes. | Biologically, the lesion may be similar. But psychological factors (fear-avoidance beliefs, catastrophising, low mood) predict pain and disability, and social factors (manual work, job insecurity, compensation claims, support at home) affect return to activity. A patient with reassurance, low fear and supportive work may recover quickly, whereas another with high distress and difficult work may develop chronic disability. Management therefore addresses beliefs, mood and work as well as the spine. | Biological lesion similar ; Psychological factors named ; Social factors named ; Effect on outcome explained ; Management implication
+Q: Who developed the Calgary–Cambridge guide, and when? | Kurtz and Silverman, in 1996.
+Q: Which two threads run throughout the Calgary–Cambridge consultation? | Providing structure and building the relationship.
+Q: What question helps identify all the reasons for attending? | "Is there anything else?", asked at the start.
+Q: What is "housekeeping" in Neighbour's model? | Looking after one's own state before the next patient.
+Q: What did Engel's biopsychosocial model (1977) argue? | Illness can't be understood through biology alone: beliefs, mood, relationships, work and culture shape it.
+Q: What is a "doorknob" comment? | A concern raised as the consultation closes, often the patient's real worry.
+Q: What should safety-netting tell the patient? | What to expect, which symptoms mean they should seek help, how urgently and where, and when they'll be reviewed.
+Q: What is the "cone" of questioning? | Starting with open questions and then focusing with closed ones.
+Q: What is "chunk and check"? | Giving information in small amounts and checking understanding.
+Q: What does patient-centred care not mean? | Doing whatever the patient asks; the doctor still gives honest advice and may decline requests not in their interest.
 
 ## Communicating risk and shared decision-making
 LV: Clinical · Application
@@ -103,6 +128,7 @@ O: Calculate absolute risk reduction, relative risk reduction and number needed 
 O: Present risk in ways that are accurate and understandable, avoiding framing bias
 O: Explain shared decision-making and the legal duty to disclose material risks after Montgomery
 H: Absolute and relative risk
+D: nurs-relative-absolute
 E: ARR = control event rate − treatment event rate :: absolute risk reduction
 E: RRR = ARR ÷ control event rate :: relative risk reduction
 E: NNT = 1 ÷ ARR :: number needed to treat to prevent one event (round up)
@@ -117,9 +143,11 @@ H: Making numbers understandable
 - Use **icon arrays** or other visual aids.
 - Avoid **framing** bias: give both "97 in 100 will survive" and "3 in 100 will die".
 - Avoid vague words: "rare" and "common" are interpreted very differently by different people.
+D: med-risk-three-ways
 H: Shared decision-making and the law
 P: Shared decision-making brings together the clinician's expertise on options, benefits and harms with the patient's values and preferences. Elwyn and colleagues (2012) describe three steps: **team talk** (there is a choice, and we'll make it together), **option talk** (the options, including doing nothing, with their pros and cons) and **decision talk** (exploring preferences and reaching a decision). NICE guideline NG197 (2021) sets out how to embed it, including decision aids.
 P: In ***Montgomery v Lanarkshire Health Board*** [2015] UKSC 11, the Supreme Court held that doctors must take reasonable care to ensure the patient is aware of any **material risks** of a treatment and of **reasonable alternatives**. A risk is material if a reasonable person in the patient's position would be likely to attach significance to it, or the doctor is or should reasonably be aware that this particular patient would. This replaced the Bolam-based test for disclosure.
+D: med-sdm-talk
 !: Thinking consent is a signature on a form. Consent is a process of dialogue in which the patient understands the options, material risks and alternatives; the form only records it.
 EV: established | Presenting risks as natural frequencies improves both patients' and clinicians' understanding compared with conditional probabilities.
 EV: established | Decision aids increase patients' knowledge and the accuracy of their risk perceptions and reduce decisional conflict (Cochrane review, Stacey et al.).
@@ -138,6 +166,16 @@ NUM2#veterinary-u08-21-q2@2: A treatment lowers the 10-year risk of a heart atta
 M2#veterinary-u08-21-q3@2: A drug "halves the risk" of an event whose baseline risk is 2 in 1,000 over 5 years. What is the best way to explain this to a patient? | Without it about 2 in 1,000 people have the event over 5 years, and with it about 1 in 1,000 | It cuts your risk by half, which is a large benefit, so it is clearly worth taking for you | It gives you a 50% chance of avoiding the event over the next five years if you take it | It reduces your risk by 50 percentage points, from a high risk down to a much lower one | Absolute figures with a time frame and same denominator show the real benefit (ARR 0.1%, NNT 1,000), which the relative figure hides.
 M3#veterinary-u08-21-q4@3: After Montgomery, which statement about disclosing a 1 in 10,000 risk of a serious complication is most accurate? | It must be disclosed if a reasonable person in the patient's position, or this patient, would attach significance to it | It never needs disclosing, because any risk below 1 in 100 is legally considered immaterial | It needs disclosing only if a responsible body of doctors would themselves have disclosed it | It needs disclosing only if the patient specifically asks about rare or unusual complications | Materiality depends on significance to the patient, not on a percentage threshold or professional practice; serious rare risks may well be material.
 SA3#veterinary-u08-21-q5@2,3: A patient asks whether to take a statin. Explain how you would present the benefit and harms to support a shared decision. | Begin with team talk: there is a real choice. Using their estimated 10-year cardiovascular risk, give absolute figures as natural frequencies with the same denominator, for example how many in 100 people like them would have a heart attack or stroke in 10 years with and without the statin, ideally with an icon array. Present harms the same way (muscle symptoms, small diabetes risk) and the option of lifestyle change alone. Avoid relative-only figures and framing bias, check understanding with teach-back, explore what matters to them and agree a decision, which they may revisit. | Team talk or acknowledgement of choice ; Absolute risks as natural frequencies with time frame ; Harms in the same format ; Alternatives including no treatment ; Explores values and checks understanding
+Q: How is absolute risk reduction calculated? | Control event rate − treatment event rate.
+Q: How is relative risk reduction calculated? | ARR ÷ control event rate.
+Q: Why should absolute figures always be given alongside relative risk? | Relative reductions sound large and stay the same whatever the baseline risk; absolute risks show the real difference.
+Q: A medicine cuts 5-year stroke risk from 4% to 3%. What is the NNT? | 100.
+Q: What are natural frequencies in risk communication? | Figures like "3 in 100 people like you", using the same denominator when comparing.
+Q: How can framing bias be avoided when describing risk? | Give both framings, such as "97 in 100 will survive" and "3 in 100 will die".
+Q: Why should vague words like "rare" be avoided? | Different people interpret them very differently.
+Q: What does NICE guideline NG197 (2021) cover? | How to embed shared decision-making, including decision aids.
+Q: What test for disclosure did Montgomery replace? | The Bolam-based test.
+Q: Is consent a signature on a form? | No: it is a dialogue in which the patient understands options, material risks and alternatives; the form only records it.
 
 ## Breaking bad news
 LV: Clinical · Application
@@ -153,6 +191,7 @@ H: SPIKES
 - **K, Knowledge**: give a **warning shot** ("I'm afraid the results are not what we hoped"), then the news in plain language, in small chunks, checking understanding.
 - **E, Emotions**: notice and respond with empathy; allow silence.
 - **S, Strategy and summary**: agree a plan and next steps, summarise, and arrange follow-up and contact details.
+D: nurs-spikes
 X: How would you respond when a patient told she has cancer falls silent and then says, "But my daughter's wedding is in June"?
 > Don't rush to fill the silence with facts; she is processing the news.
 > Name and validate the emotion: "That's clearly so important to you. This must be a lot to take in."
@@ -162,6 +201,7 @@ K: Patients remember how they were told long after they forget the details. Pace
 H: Difficult situations
 P: Relatives sometimes ask doctors not to tell a patient their diagnosis (**collusion**). Explore their fears, which are usually protective; explain that the patient has a right to information and to make decisions, and that most people want to know. A patient may themselves choose not to know details, and that wish should be respected and recorded. The GMC's decision-making guidance allows withholding information only if giving it would cause the patient serious harm, meaning more than becoming upset; this exception is narrow.
 P: Use clear words ("cancer", "died"), not euphemisms ("a growth", "passed on") that may be misunderstood. Don't give exact prognostic figures unless asked, and then give ranges with honest uncertainty. Afterwards, document what was said and the patient's understanding, and inform the GP and the team.
+D: med-collusion
 !: Giving false reassurance to soften the blow ("I'm sure it will be fine"). It damages trust when the truth emerges and prevents patients planning; hope can be honest ("We'll do everything we can to control this").
 EV: established | Training in structured approaches such as SPIKES improves clinicians' confidence and observed communication when giving bad news.
 EV: contested | Whether communication training for bad news improves patients' long-term psychological outcomes, as distinct from their satisfaction, is uncertain.
@@ -178,6 +218,16 @@ M2#veterinary-u08-22-q2@2: A son asks you not to tell his father that he has ter
 TF1#veterinary-u08-22-q3@1: A warning shot is given just before the bad news itself. | true | It prepares the person for what is coming, giving them a moment to brace and to signal how much they want to hear.
 M3#veterinary-u08-22-q4@3: Which is the best reason to avoid the phrase "a shadow on the scan" when telling someone they have lung cancer? | Euphemisms may be misunderstood, so the patient may leave not knowing they have cancer | The phrase is too technical, so most patients won't know what a scan shadow is | Using it would breach confidentiality if relatives were present in the room | Euphemisms are prohibited by GMC guidance on breaking bad news to patients | Clear words prevent misunderstanding; patients told about a "shadow" or "growth" may not realise the seriousness and so can't make informed decisions.
 SA3#veterinary-u08-22-q5@2,3: Describe how you would end a consultation in which you have told a patient their biopsy shows cancer. | Check what they've understood and what they want to know now. Summarise the key points in plain language. Agree the next steps: further tests, a multidisciplinary meeting, an appointment date with a named clinician. Offer written information and support (a specialist nurse with contact numbers). Ask whether they have someone to be with them and how they'll get home. Safety-net and confirm follow-up. Then document the conversation and inform the GP and team. | Checks understanding ; Summary ; Clear plan with named contact ; Support and written information ; Documentation and communication with GP
+Q: What does the Setting step of SPIKES involve? | A private room, enough time, phone handed over, the right people present and sitting down.
+Q: What does the Invitation step of SPIKES involve? | Asking how much the patient wants to know and how.
+Q: How should news be given in the Knowledge step of SPIKES? | After a warning shot, in plain language and small chunks, checking understanding.
+Q: How should you respond to emotion after giving bad news? | Notice it, respond with empathy and allow silence before giving more facts.
+Q: What is collusion when giving bad news? | A request, usually from relatives, to keep information from the patient.
+Q: How should a relative's request not to tell the patient be handled? | Explore their fears, then explain the patient's right to information and that most people want to know.
+Q: What should happen if a patient chooses not to know details? | Their wish should be respected and recorded.
+Q: Why use words like "cancer" rather than euphemisms? | Euphemisms such as "a growth" may be misunderstood.
+Q: How should prognosis be given if a patient asks? | As ranges with honest uncertainty, not exact figures.
+Q: What should be done after breaking bad news? | Document what was said and the patient's understanding, and inform the GP and the team.
 
 ## Principles of physical examination
 LV: Clinical · Foundation
@@ -192,12 +242,15 @@ H: Before you touch the patient
 - **Chaperone**: offer one for any intimate examination (breasts, genitalia, rectum) and whenever the patient or you would feel more comfortable; record the offer, the name of the chaperone or the patient's decision.
 - **Position and exposure**: for example 45° for cardiovascular and respiratory examination, flat for the abdomen; expose what you need while preserving dignity.
 - **Pain**: ask about it first and watch the patient's face during palpation.
+D: nurs-five-moments
+D: med-before-exam
 H: The sequence and general signs
 P: Most system examinations follow **inspection, palpation, percussion and auscultation**, often from the hands upwards: general appearance first, then hands, face and neck, then the region itself. Compare sides. At the end of the bed, look for distress, breathlessness, pallor, cyanosis, jaundice, cachexia, oedema, and clues around the bed (oxygen, inhalers, walking aids, catheter bags, sputum pots).
 - **Clubbing**: loss of the angle between nail and nail fold. Causes: lung cancer, bronchiectasis, cystic fibrosis, idiopathic pulmonary fibrosis, cyanotic congenital heart disease, infective endocarditis, inflammatory bowel disease, cirrhosis. Not caused by COPD alone: new clubbing in COPD suggests cancer.
 - **Central cyanosis** (blue tongue): deoxyhaemoglobin above about 50 g/L, hard to see in anaemia.
 - **Pallor** of the conjunctivae: suggests anaemia but is insensitive.
 - **Lymphadenopathy**: size, consistency, tenderness, fixation; hard, fixed, painless nodes suggest malignancy.
+D: med-exam-sequence
 X: A 64-year-old smoker with COPD has new clubbing. What does this suggest, and what next?
 > COPD doesn't cause clubbing, so a new cause must be sought.
 > The most important in a smoker is lung cancer (especially non-small cell); others include bronchiectasis and pulmonary fibrosis.
@@ -221,6 +274,16 @@ M2#veterinary-u08-23-q2@2: A patient with long-standing COPD develops clubbing. 
 TF1#veterinary-u08-23-q3@2: Central cyanosis is easier to detect in a patient with severe anaemia. | false | Cyanosis depends on the absolute amount of deoxygenated haemoglobin (about 50 g/L); with little haemoglobin, a patient can be severely hypoxic without looking blue.
 M3#veterinary-u08-23-q4@3: A sign has a positive likelihood ratio of 10 and a negative likelihood ratio of 0.9. Which statement is correct? | It is useful when present but its absence barely changes the probability | It is most useful to rule the diagnosis out when the sign is absent | It is unhelpful whether present or absent, as its ratios cancel out | It is equally useful for ruling in when present and out when absent | An LR+ of 10 raises the probability substantially; an LR− near 1 means its absence tells you little. Many specific signs behave like this.
 SA3#veterinary-u08-23-q5@2,3: Explain why examination should be guided by the history and pre-test probability rather than performed as a complete routine in every patient. | Signs vary in sensitivity, specificity and reliability, so their meaning depends on the pre-test probability set by the history. Targeted examination tests specific hypotheses and looks for signs that change management, which is more efficient and more accurate. A blind routine produces incidental and false-positive findings, which can lead to unnecessary tests, while key signs may be missed through lack of focus. A competent routine is still useful when the diagnosis is unclear or for screening. | Signs vary in reliability and accuracy ; Pre-test probability determines meaning ; Hypothesis-testing efficiency ; Risk of false positives or missed key signs ; Role for routine when unclear
+Q: What should you do before touching a patient for an examination? | Introduce yourself with name and role, confirm identity, explain what you'd like to do and why, and gain consent.
+Q: What should be recorded about a chaperone? | The offer, the chaperone's name or the patient's decision.
+Q: What positions are used for cardiovascular and abdominal examination? | About 45° for cardiovascular and respiratory; flat for the abdomen.
+Q: Why ask about pain and watch the face during palpation? | To avoid causing pain and to detect tenderness.
+Q: What sequence do most system examinations follow? | Inspection, palpation, percussion and auscultation, often from the hands upwards.
+Q: What is clubbing? | Loss of the angle between the nail plate and nail fold, with bulbous fingertips.
+Q: Above what level of deoxyhaemoglobin is central cyanosis seen? | About 50 g/L.
+Q: Which lymph node features suggest malignancy? | Hard, fixed, painless nodes.
+Q: How is inter-observer reliability of signs measured? | By the kappa statistic.
+Q: How do specific and sensitive signs help diagnosis? | A specific sign present raises probability greatly; a sensitive sign absent helps rule a diagnosis out.
 
 ## Vital signs and the early warning score (NEWS2)
 LV: Clinical · Application
@@ -237,12 +300,16 @@ P: NEWS2 (Royal College of Physicians, 2017) scores six physiological parameters
 - **Pulse** 51–90/min (≤40 or ≥131 scores 3).
 - **Consciousness**: alert scores 0; **new confusion**, or response only to voice or pain, or unresponsive (ACVPU), scores 3.
 - **Temperature** 36.1–38.0 °C (≤35.0 scores 3).
+D: nurs-news2-resp
+D: nurs-news2-parameters
 H: Scores and responses
 - **0**: routine monitoring, at least 12-hourly.
 - **1–4**: at least 4–6-hourly; the registered nurse assesses and decides on escalation.
 - **3 in any single parameter**: urgent ward-based review by a clinician.
 - **5–6**: urgent response: at least hourly observations and urgent review by a clinician competent in assessing acutely ill patients (a key threshold for possible sepsis).
 - **7 or more**: emergency response: continuous monitoring and emergency assessment by a team with critical care competencies, usually with transfer to a higher level of care.
+D: med-news2-worked
+D: nurs-news2-response
 X: A 70-year-old on a surgical ward: RR 24, SpO₂ 95% on air, BP 105/60, pulse 112, alert, temperature 38.4 °C. Calculate NEWS2.
 > RR 24 → 2. SpO₂ 95% (scale 1) → 1. Air → 0.
 > Systolic 105 → 1. Pulse 112 → 2. Alert → 0. Temperature 38.4 → 1.
@@ -264,6 +331,16 @@ NUM2#veterinary-u08-24-q2@2: Calculate NEWS2: RR 22, SpO₂ 93% on 2 L/min oxyge
 M2#veterinary-u08-24-q3@2: A patient scores NEWS2 2 overall, but the nurse is worried because "he just isn't himself". What should happen? | Escalate for clinical review, because clinical concern overrides a low score | Increase observations to hourly and escalate if the score reaches 5 | Repeat the observations in 12 hours, as the score is in the low band | Reassure the nurse that a low score excludes significant deterioration | Early warning scores support, not replace, clinical judgement; concern from staff or relatives should prompt review.
 M3#veterinary-u08-24-q4@3: Which is the strongest limitation of relying on NEWS2 alone? | Patients on beta-blockers, with chronic conditions or at the extremes of age may not mount typical physiological changes | It has not been validated in any adult population in the UK, so its scores can't be relied on at all | It leaves out the respiratory rate, which is the most sensitive single marker of deterioration | It is too complicated to calculate reliably at the bedside without an electronic system | Drugs (beta-blockers blunting tachycardia), chronic disease and frailty can mask deterioration; the score also isn't validated for children or pregnancy, which use their own charts.
 SA3#veterinary-u08-24-q5@2,3: Explain why respiratory rate is considered the most important vital sign for detecting deterioration, and why it is often recorded inaccurately. | Respiratory rate rises early in many forms of deterioration (sepsis, metabolic acidosis, hypoxaemia, pulmonary embolism, heart failure) as the body compensates, often before blood pressure falls. It is also scored heavily in NEWS2. It is often estimated rather than counted for a full minute, and recorded values cluster around 16–20, so early rises are missed. Counting for 60 seconds without the patient's awareness improves accuracy. | Early marker of physiological stress ; Examples of conditions ; Precedes hypotension ; Often estimated not counted ; Counting for a full minute
+Q: Who published NEWS2, and when? | The Royal College of Physicians, in 2017.
+Q: How many extra points does supplemental oxygen add in NEWS2? | 2 points.
+Q: What respiratory rate scores 0 in NEWS2? | 12–20 breaths/min.
+Q: What systolic blood pressure range scores 0 in NEWS2? | 111–219 mmHg.
+Q: What pulse range scores 0 in NEWS2? | 51–90/min.
+Q: How does new confusion score in NEWS2? | 3 points.
+Q: What response does a NEWS2 of 5–6 need? | At least hourly observations and urgent review by a clinician competent in assessing acutely ill patients.
+Q: How often should observations be done with a NEWS2 of 0? | At least 12-hourly.
+Q: Does a low NEWS2 override clinical concern? | No: staff or relatives' worry is itself a reason to escalate.
+Q: What is the danger of using SpO₂ scale 2 inappropriately? | It hides hypoxaemia; scale 2 must be prescribed by a clinician.
 
 ## The cardiovascular examination
 LV: Clinical · Application
@@ -285,11 +362,13 @@ P: Inspect for scars (median sternotomy, left thoracotomy for mitral valvotomy),
 - **Tricuspid area**: 4th left intercostal space at the lower left sternal edge.
 - **Mitral area**: the apex.
 P: Time each sound against the carotid pulse: the first heart sound (mitral and tricuspid closure) comes just before it, the second (aortic and pulmonary closure) after. Listen with the bell and the diaphragm, then with manoeuvres: left lateral position with the bell at the apex for mitral stenosis; sitting forward in expiration at the lower left sternal edge for aortic regurgitation. Finish with the lung bases (crackles), sacral and ankle oedema, and peripheral pulses.
+D: med-auscultation-areas
 H: Common murmurs
 - **Aortic stenosis**: ejection systolic, loudest in the aortic area, radiating to the carotids; slow-rising pulse; soft second sound in severe disease.
 - **Mitral regurgitation**: pansystolic at the apex, radiating to the axilla.
 - **Aortic regurgitation**: early diastolic, at the lower left sternal edge, heard best sitting forward in expiration; collapsing pulse.
 - **Mitral stenosis**: mid-diastolic rumble at the apex, best with the bell in the left lateral position; often with atrial fibrillation and malar flush.
+D: med-murmurs
 X: An 80-year-old has exertional breathlessness and presyncope. The pulse is slow-rising, BP 110/90, and there is a harsh ejection systolic murmur at the right second intercostal space radiating to the neck, with a quiet second heart sound. Interpret.
 > Ejection systolic murmur in the aortic area radiating to the carotids: aortic stenosis.
 > Slow-rising pulse, narrow pulse pressure (20 mmHg) and a soft second sound suggest severe disease.
@@ -310,6 +389,16 @@ M2#veterinary-u08-25-q2@2: A pansystolic murmur at the apex radiating to the axi
 MS2#veterinary-u08-25-q3@1,2: Which are peripheral signs of infective endocarditis? Choose all that apply. | Splinter haemorrhages ; Janeway lesions ; Osler's nodes | Xanthelasma ; Malar flush | Embolic and immune phenomena of endocarditis appear in the hands; xanthelasma suggests hyperlipidaemia and malar flush mitral stenosis.
 M3#veterinary-u08-25-q4@3: A patient has a collapsing pulse, a wide pulse pressure (BP 170/40) and a displaced apex. Which murmur would you expect? | An early diastolic murmur at the lower left sternal edge | A mid-diastolic rumble at the apex | An ejection systolic murmur radiating to the carotids | No murmur, as these signs are normal in older people | Regurgitation back into the ventricle in diastole lowers diastolic pressure and enlarges the ventricle: aortic regurgitation.
 SA3#veterinary-u08-25-q5@2,3: A patient has a raised JVP, bibasal crackles, a displaced apex beat and pitting ankle oedema. Explain what each sign indicates and what the combination suggests. | A raised JVP reflects increased right atrial pressure from fluid overload or right ventricular failure. Bibasal crackles suggest pulmonary oedema from raised left atrial and pulmonary venous pressure. A displaced apex indicates left ventricular dilatation. Pitting ankle oedema reflects raised venous pressure and salt and water retention. Together they suggest congestive (biventricular) heart failure, which needs confirmation with natriuretic peptide and echocardiography. | Raised JVP and right-sided pressure ; Crackles and pulmonary oedema ; Displaced apex and LV dilatation ; Oedema and fluid retention ; Heart failure with confirmatory tests
+Q: Which hand signs suggest infective endocarditis? | Clubbing, splinter haemorrhages, Janeway lesions and Osler's nodes.
+Q: What pulse character suggests aortic stenosis, and which aortic regurgitation? | Slow-rising in aortic stenosis; collapsing in aortic regurgitation.
+Q: What does radio-femoral delay suggest? | Coarctation of the aorta.
+Q: When should blood pressure be measured in both arms? | When aortic dissection is possible.
+Q: How is the JVP measured and what is normal? | Vertical height of the internal jugular pulsation above the sternal angle at 45°; normally up to about 3 cm.
+Q: What does a displaced apex beat suggest, and a heaving one? | Displaced suggests a dilated left ventricle; heaving suggests hypertrophy.
+Q: What does a parasternal heave suggest? | Right ventricular hypertrophy.
+Q: How do you time heart sounds? | Against the carotid pulse: S1 comes just before it and S2 after.
+Q: How is mitral stenosis best heard? | With the bell at the apex in the left lateral position: a mid-diastolic rumble.
+Q: Why is murmur loudness a poor guide to severity in aortic stenosis? | The murmur may become quieter as the valve narrows critically and cardiac output falls.
 
 ## The respiratory examination
 LV: Clinical · Application
@@ -323,6 +412,7 @@ H: Inspection and peripheral signs
 - **Hands**: clubbing, tar staining, peripheral cyanosis, the flapping tremor of CO₂ retention, fine tremor from β-agonists.
 - **Face and neck**: central cyanosis, Horner's syndrome (apical lung tumour), raised JVP (cor pulmonale), lymphadenopathy.
 - **Chest**: shape (hyperexpanded barrel chest in COPD), scars, deformity, asymmetry of movement.
+D: med-resp-peripheral
 H: Palpation, percussion and auscultation
 P: Feel the **trachea** in the suprasternal notch: it moves *away* from a tension pneumothorax or large effusion and *towards* collapse or fibrosis. Assess **chest expansion**, which is reduced on the side of the pathology. **Percussion**: resonant is normal; **dull** over consolidation, collapse and fibrosis; **stony dull** over a pleural effusion; **hyper-resonant** over a pneumothorax.
 P: **Breath sounds** are vesicular normally; **bronchial** (harsh, with a gap between inspiration and expiration) over consolidation, because solid lung conducts sound from the bronchi well; reduced over effusion, pneumothorax and collapse. **Added sounds**: wheeze (narrowed airways), fine late inspiratory crackles (pulmonary fibrosis), coarse crackles (bronchiectasis, infection, pulmonary oedema), pleural rub. **Vocal resonance** is increased over consolidation and reduced over fluid or air.
@@ -332,6 +422,7 @@ H: The classic patterns
 - **Pneumothorax**: reduced expansion, hyper-resonant, reduced breath sounds; trachea away if tension.
 - **Lobar collapse**: dull, reduced breath sounds; trachea pulled towards.
 - **Pulmonary fibrosis**: bilateral fine end-inspiratory crackles at the bases, often with clubbing.
+D: med-chest-patterns
 X: A 70-year-old has breathlessness; the right base is stony dull with absent breath sounds and reduced vocal resonance, and the trachea is deviated to the left. Interpret.
 > Stony dullness with reduced breath sounds and vocal resonance means fluid between lung and chest wall: a right pleural effusion.
 > Tracheal deviation away from the dull side suggests a large effusion pushing the mediastinum.
@@ -352,6 +443,16 @@ M2#veterinary-u08-26-q2@2: Which combination best fits lobar pneumonia? | Dull p
 TF1#veterinary-u08-26-q3@2: A large pleural effusion pushes the trachea away from the affected side. | true | Fluid occupying the hemithorax displaces the mediastinum to the opposite side; collapse pulls it towards.
 M3#veterinary-u08-26-q4@3: A patient has sudden breathlessness, hypotension, a hyper-resonant left chest with absent breath sounds and a trachea deviated to the right. What is the priority? | Immediate decompression of a suspected tension pneumothorax | A chest X-ray to confirm before any intervention | Nebulised bronchodilators | Diuretics for pulmonary oedema | Tension pneumothorax is a clinical diagnosis; haemodynamic compromise means immediate decompression without waiting for imaging.
 SA3#veterinary-u08-26-q5@2,3: Explain why consolidation produces bronchial breathing and increased vocal resonance, whereas a pleural effusion reduces both. | Normal air-filled lung filters high-frequency sounds, giving soft vesicular breath sounds. Consolidated lung is solid and airless but the bronchi remain open, so it conducts the harsh sounds of airflow in the large airways and the patient's voice to the chest wall efficiently: bronchial breathing and increased vocal resonance. In an effusion, fluid separates lung from chest wall and reflects and damps sound, so breath sounds and vocal resonance are reduced. | Air-filled lung filters sound ; Solid lung conducts sound well ; Patent bronchi needed ; Fluid separates lung from chest wall ; Fluid damps transmission
+Q: Which hand signs suggest CO₂ retention or β-agonist use? | A flapping tremor suggests CO₂ retention; a fine tremor suggests β-agonists.
+Q: What does Horner's syndrome suggest in a respiratory examination? | An apical lung tumour.
+Q: How is chest expansion affected by lung pathology? | It is reduced on the side of the pathology.
+Q: Which way does the trachea move in a tension pneumothorax? | Away from the affected side.
+Q: What percussion note is heard over a pleural effusion? | Stony dull.
+Q: Why is bronchial breathing heard over consolidation? | Solid lung conducts sound from the bronchi well.
+Q: What do coarse crackles suggest? | Bronchiectasis, infection or pulmonary oedema.
+Q: What signs does pneumonia (consolidation) give? | Reduced expansion, dullness, bronchial breathing, crackles and increased vocal resonance, with a central trachea.
+Q: What investigations follow a suspected pleural effusion? | Chest X-ray and ultrasound-guided pleural aspiration for protein, LDH, pH, microbiology and cytology.
+Q: What is the common mistake with a dull lung base? | Calling every dull base an effusion; consolidation and collapse are also dull.
 
 ## The abdominal examination
 LV: Clinical · Application
@@ -364,6 +465,7 @@ H: Peripheral signs
 - **Hands**: leukonychia (hypoalbuminaemia), clubbing, palmar erythema, Dupuytren's contracture, asterixis (liver flap of hepatic encephalopathy).
 - **Face and eyes**: jaundice (sclerae), pallor, Kayser–Fleischer rings (Wilson's disease), xanthelasma, angular stomatitis.
 - **Chest and body**: spider naevi (more than about five is significant), gynaecomastia, loss of body hair, bruising, Virchow's node in the left supraclavicular fossa (Troisier's sign of gastric cancer).
+D: med-liver-signs
 H: The abdomen
 P: Lie the patient flat with one pillow and arms by their sides, expose from nipples to groin (preserving dignity), and inspect for distension, scars, stomas, visible peristalsis and caput medusae. Ask about pain and palpate the tender area last, watching the face. **Light palpation** of all nine regions detects tenderness and guarding; **deep palpation** detects masses.
 - **Liver**: start in the right iliac fossa and move up with each breath; the edge descends to meet the hand on inspiration. Percuss the upper and lower borders.
@@ -372,6 +474,7 @@ P: Lie the patient flat with one pillow and arms by their sides, expose from nip
 - **Ascites**: shifting dullness: percuss from the midline to the dull flank, keep your finger there, roll the patient towards you and wait; resonance at that point means fluid has shifted.
 - **Auscultation**: bowel sounds (absent in ileus or peritonitis, high-pitched and tinkling in obstruction), renal bruits.
 P: Complete the examination with the hernial orifices and external genitalia, and a digital rectal examination when clinically indicated, with consent and a chaperone offered.
+D: med-spleen-kidney
 X: How do you tell a large spleen from an enlarged left kidney on examination?
 > The spleen has a notch on its medial border; the kidney doesn't.
 > You can't get above the spleen (it emerges from under the costal margin); you can feel above a kidney.
@@ -393,6 +496,16 @@ M2#veterinary-u08-27-q2@2: Which feature distinguishes splenomegaly from an enla
 TF1#veterinary-u08-27-q3@1: Asterixis can occur in CO₂ retention and uraemia as well as hepatic encephalopathy. | true | A flapping tremor is a sign of metabolic encephalopathy from several causes, not only liver failure.
 M3#veterinary-u08-27-q4@3: A patient lies very still with a board-like rigid abdomen and absent bowel sounds. What is the most likely process? | Generalised peritonitis, for example from a perforated viscus | Early small bowel obstruction from adhesions or a hernia | Renal colic, with pain that makes the patient lie very still | Severe constipation with faecal loading of the colon | Rigidity and immobility (because movement hurts), with a silent abdomen, indicate generalised peritonitis: a surgical emergency.
 SA3#veterinary-u08-27-q5@2,3: A patient with alcohol-related cirrhosis has a distended abdomen. Describe how you would show that the distension is due to ascites and what other signs you would look for. | Inspect for distension with everted umbilicus and flank fullness. Percuss from the umbilicus towards the flank until the note becomes dull, mark the point, roll the patient onto the opposite side, wait about 30 seconds and re-percuss: a change from dull to resonant indicates shifting dullness, so free fluid. A fluid thrill helps if the ascites is tense. Look for other signs of portal hypertension and decompensation: caput medusae, splenomegaly, jaundice, asterixis, peripheral oedema and stigmata of chronic liver disease. Confirm with ultrasound and diagnostic paracentesis. | Inspection features ; Shifting dullness technique ; Fluid thrill for tense ascites ; Signs of portal hypertension or decompensation ; Confirmation by ultrasound or paracentesis
+Q: What does leukonychia indicate? | Hypoalbuminaemia.
+Q: What are Kayser–Fleischer rings a sign of? | Wilson's disease.
+Q: What is Troisier's sign? | An enlarged Virchow's node in the left supraclavicular fossa, a sign of gastric cancer.
+Q: How should a patient be positioned and exposed for abdominal examination? | Flat with one pillow, arms by their sides, exposed from nipples to groin while preserving dignity.
+Q: In which order should tender areas be palpated? | The tender area last, watching the patient's face.
+Q: What do light and deep palpation of the abdomen each detect? | Light palpation detects tenderness and guarding; deep palpation detects masses.
+Q: How is the liver edge felt? | Start in the right iliac fossa and move up with each breath; the edge descends to meet the hand on inspiration.
+Q: How is shifting dullness tested? | Percuss from the midline to the dull flank, keep your finger there, roll the patient towards you, wait, and percuss again.
+Q: What do bowel sounds suggest when absent, and when high-pitched and tinkling? | Absent suggests ileus or peritonitis; high-pitched and tinkling suggests obstruction.
+Q: How much ascitic fluid is roughly needed for shifting dullness to be detected? | About 500 mL or more; ultrasound detects much smaller volumes.
 
 ## The neurological examination
 LV: Clinical · Application
@@ -408,6 +521,7 @@ H: The limb examination
 - **Reflexes** with root values: biceps C5–6, supinator C5–6, triceps C7, knee L3–4, ankle S1; plantar responses.
 - **Coordination**: finger–nose, heel–shin, rapid alternating movements.
 - **Sensation**: light touch, pin prick (spinothalamic), vibration and joint position sense (dorsal columns), mapped to dermatomes or nerves: C6 thumb, C7 middle finger, C8 little finger, T4 nipple, T10 umbilicus, L4 medial shin, L5 dorsum of the foot and big toe, S1 lateral foot and sole.
+D: med-mrc-power
 H: Upper or lower motor neurone
 - **Upper motor neurone** (brain, brainstem or spinal cord): spasticity, weakness in a pyramidal pattern (extensors weaker in the arms, flexors in the legs), hyperreflexia, clonus, upgoing plantars, little wasting.
 - **Lower motor neurone** (anterior horn cell, root, plexus, nerve): wasting, fasciculation, reduced tone, reduced or absent reflexes, downgoing plantars, weakness in the distribution of the affected root or nerve.
@@ -415,6 +529,8 @@ H: Upper or lower motor neurone
 - **Muscle** (myopathy): proximal weakness, normal sensation, reflexes preserved until late.
 - **Cerebellar** signs (**DANISH**): dysdiadochokinesia, ataxia, nystagmus, intention tremor, slurred (scanning) speech, hypotonia; signs are on the same side as the lesion.
 P: Once the site is known, the **tempo** suggests the pathology: sudden onset (minutes) suggests a vascular cause such as stroke; hours to days suggests inflammation, infection or compression; weeks to months suggests a tumour or degeneration; relapsing and remitting episodes suggest demyelination. Gradual symmetrical distal sensory loss in the feet ("glove and stocking") points to a length-dependent peripheral neuropathy, commonly from diabetes, alcohol or vitamin B12 deficiency.
+D: med-tempo
+D: med-umn-lmn
 X: A 45-year-old has weak legs. Tone is increased, power 4/5 with flexors weaker than extensors, knee and ankle reflexes brisk with clonus, plantars upgoing, and a sensory level at the umbilicus. Arms are normal. Localise.
 > Bilateral upper motor neurone signs in the legs only: the lesion is in the spinal cord below the arms' supply, or (less likely, given the sensory level) bilateral cerebral.
 > A sensory level at the umbilicus (T10) places the lesion at or above T10 in the thoracic cord (the level is often a few segments below the lesion).
@@ -435,6 +551,16 @@ M2#veterinary-u08-28-q2@2: Which combination indicates a lower motor neurone les
 MS2#veterinary-u08-28-q3@2: Which are cerebellar signs? Choose all that apply. | Dysdiadochokinesia ; Intention tremor ; Nystagmus ; Ataxia | Resting tremor ; Upgoing plantar | DANISH signs are cerebellar; a resting tremor suggests parkinsonism and an upgoing plantar an upper motor neurone lesion.
 M3#veterinary-u08-28-q4@3: A patient has wasting and fasciculation in the hands with brisk reflexes and upgoing plantars in the legs, and normal sensation. Which diagnosis best explains this mix? | Motor neurone disease | Multiple sclerosis | Peripheral neuropathy | Myasthenia gravis | Coexisting upper and lower motor neurone signs with no sensory loss is characteristic of motor neurone disease (cervical myelopathy with radiculopathy is the main alternative to exclude).
 SA3#veterinary-u08-28-q5@2,3: A patient has left-sided weakness of arm and leg with increased tone, brisk reflexes and an upgoing left plantar, and a left homonymous hemianopia. Localise the lesion and explain your reasoning. | Unilateral arm and leg weakness with UMN signs indicates a lesion of the corticospinal tract above the arm's supply. It is on the left side of the body, so the lesion is in the right hemisphere (the tract crosses in the medulla). A left homonymous hemianopia indicates a lesion of the right optic radiation or occipital cortex, which supports a right cerebral hemisphere lesion, such as a right middle cerebral artery territory stroke. | UMN pattern identified ; Contralateral hemisphere ; Decussation explained ; Visual field defect localised ; Right hemisphere lesion with plausible cause
+Q: What is spasticity, and in which lesions is it found? | Velocity-dependent, "clasp-knife" increased tone, found in upper motor neurone lesions.
+Q: What kind of tone is found in parkinsonism? | Rigidity: "lead-pipe", or "cogwheel" with tremor.
+Q: What does MRC power grade 2 mean? | Movement with gravity eliminated.
+Q: Which sensory modalities are carried by the dorsal columns and which by the spinothalamic tract? | Dorsal columns: vibration and joint position sense; spinothalamic tract: pin prick.
+Q: Which dermatomes lie at the nipple and at the umbilicus? | T4 at the nipple and T10 at the umbilicus.
+Q: What is the pyramidal pattern of weakness? | Extensors weaker in the arms and flexors weaker in the legs.
+Q: What are the features of a neuromuscular junction disorder such as myasthenia gravis? | Fatigable weakness with normal reflexes and sensation.
+Q: What does a sudden onset over minutes suggest about a neurological lesion? | A vascular cause, such as stroke.
+Q: What does "glove and stocking" sensory loss suggest, and what are common causes? | A length-dependent peripheral neuropathy, commonly from diabetes, alcohol or vitamin B12 deficiency.
+Q: Why might tone and reflexes be reduced just after an acute upper motor neurone lesion? | Spinal or cerebral shock in the first hours to days; spasticity develops later.
 
 ## Clinical reasoning and diagnostic error
 LV: Clinical · Evaluation
@@ -445,6 +571,7 @@ O: Evaluate the main cognitive biases and strategies for reducing diagnostic err
 H: How clinicians reason
 P: **Dual-process theory** describes two modes. **System 1** is fast, intuitive pattern recognition, matching a patient to stored **illness scripts** (typical patient, timing, features, mechanism). **System 2** is slow, deliberate and analytical: systematically considering possibilities and testing them. Experts rely heavily on System 1 for familiar problems and switch to System 2 when something doesn't fit; novices need System 2 more often because they have fewer scripts.
 P: A **problem representation** is a one-sentence summary using abstract qualifiers: "a 67-year-old smoker with acute, pleuritic chest pain and hypoxia after a long flight". It helps retrieve the right scripts.
+D: med-dual-process
 H: Building a differential
 - Think **anatomically**: what structures lie where the symptom arises?
 - Use a **surgical sieve** for causes: vascular, infective, traumatic, autoimmune, metabolic, iatrogenic, neoplastic, congenital, degenerative (VITAMIN CD).
@@ -464,6 +591,7 @@ H: Biases and how to counter them
 - **Diagnostic momentum and framing**: labels passed on and accepted uncritically.
 - **Overconfidence** and **base-rate neglect**.
 P: Strategies: explicit consideration of alternatives, checklists for high-risk presentations, second opinions, feedback on outcomes, attention to fatigue and workload, and systems that make test results and follow-up reliable.
+D: med-biases
 !: Believing that thinking harder in every case eliminates error. Many errors arise from system failures (missed results, poor handover) and from conditions (fatigue, interruption) as much as from individual reasoning.
 EV: established | In a study of 100 diagnostic errors in internal medicine, cognitive factors contributed to 74% and system factors to 65%, with premature closure the most common cognitive problem (Graber et al., 2005).
 EV: contested | Whether teaching clinicians about cognitive biases ("debiasing") reduces diagnostic error is uncertain; knowledge-based interventions and system changes have stronger support in some studies.
@@ -481,6 +609,16 @@ M2#veterinary-u08-29-q2@2: A doctor diagnoses gastritis in a patient labelled "d
 TF1#veterinary-u08-29-q3@1: Most diagnostic errors are caused by rare diseases that the doctor has never heard of. | false | Errors mostly involve common conditions and arise from cognitive processes such as premature closure, often combined with system failures.
 M3#veterinary-u08-29-q4@3: Which intervention is best supported for reducing diagnostic error in a hospital? | Combining reliable systems for test-result follow-up with prompts to consider alternatives in high-risk presentations | Teaching students a list of cognitive bias names once, early in medical school, so they recognise them | Ordering a broad panel of tests on every patient so that nothing important can be missed on admission | Replacing clinical judgement with decision algorithms in all cases so that bias is removed entirely | Because errors are multifactorial, system fixes (closing the loop on results) and targeted cognitive prompts are more promising than bias-naming alone; blanket testing creates false positives and harm.
 SA3#veterinary-u08-29-q5@2,3: A patient was discharged with "musculoskeletal back pain" and returned with a ruptured abdominal aortic aneurysm. Analyse how cognitive and system factors might have contributed and how the error could have been prevented. | Cognitive: anchoring on the common diagnosis, premature closure, availability (back pain is common), failing to consider a can't-miss diagnosis in an older man with vascular risk factors, and perhaps not examining the abdomen. System: time pressure, crowding, interruptions, lack of access to bedside ultrasound or senior review, poor safety-netting. Prevention: a differential with can't-miss diagnoses for back pain in older patients (AAA, cord compression, infection, malignancy), abdominal examination and ultrasound, a diagnostic time-out, senior review and explicit safety-netting advice about worsening pain or collapse. | Cognitive biases named and applied ; Can't-miss diagnosis omitted ; System factors ; Specific prevention steps ; Safety-netting
+Q: What is dual-process theory in clinical reasoning? | System 1 is fast, intuitive pattern recognition; System 2 is slow, deliberate analysis.
+Q: What is an illness script? | A clinician's stored mental model of a disease: who gets it, how it presents and why.
+Q: What is a problem representation? | A one-sentence summary of the case using abstract qualifiers, which helps retrieve the right illness scripts.
+Q: What does the surgical sieve VITAMIN CD stand for? | Vascular, infective, traumatic, autoimmune, metabolic, iatrogenic, neoplastic, congenital, degenerative.
+Q: Which test should you order when building a differential? | The one whose result would change your ranking of diagnoses.
+Q: What is anchoring bias? | Sticking with the first impression despite new information.
+Q: What is availability bias? | Judging likelihood by how easily cases come to mind, such as a recent memorable case.
+Q: What is confirmation bias? | Seeking evidence that supports, rather than tests, a hypothesis.
+Q: What is a diagnostic time-out? | A pause to ask "What else could this be? What doesn't fit?".
+Q: What did Graber et al. (2005) find about diagnostic errors? | Cognitive factors contributed to 74% and system factors to 65%; premature closure was the most common cognitive problem.
 
 ## Interpreting tests: sensitivity, specificity and predictive values
 LV: Clinical · Application
@@ -490,6 +628,7 @@ O: Explain how pre-test probability and prevalence change predictive values, and
 O: Evaluate when testing is helpful, using rule-in, rule-out and treatment thresholds
 PRE: Clinical reasoning and diagnostic error
 H: The 2×2 table
+D: med-two-by-two
 E: Sensitivity = TP ÷ (TP + FN) :: the proportion of people with the disease who test positive
 E: Specificity = TN ÷ (TN + FP) :: the proportion of people without the disease who test negative
 E: PPV = TP ÷ (TP + FP) :: the probability of disease given a positive test
@@ -497,6 +636,7 @@ E: NPV = TN ÷ (TN + FN) :: the probability of no disease given a negative test
 E: LR+ = sensitivity ÷ (1 − specificity) ; LR− = (1 − sensitivity) ÷ specificity :: how much a result changes the odds of disease
 P: A highly **sensitive** test, when negative, helps rule a disease **out** (SnNout); a highly **specific** test, when positive, helps rule it **in** (SpPin). Sensitivity and specificity are properties of the test; predictive values depend on prevalence.
 H: Why prevalence matters
+D: med-ppv-prevalence
 X: A test has sensitivity 90% and specificity 95%. What is the PPV in a population where 1% have the disease?
 > Take 10,000 people: 100 have the disease, 9,900 don't.
 > True positives = 90% of 100 = 90. False positives = 5% of 9,900 = 495.
@@ -520,6 +660,16 @@ NUM2#veterinary-u08-30-q2@2: A test was used in 1,000 people: 80 true positives,
 M2#veterinary-u08-30-q3@2: In the same 1,000 people (80 TP, 20 FN, 60 FP, 840 TN), what is the positive predictive value? | About 57% | 80% | About 93% | About 98% | PPV = 80 ÷ (80 + 60) = 57%. Specificity is 840 ÷ 900 = 93% and NPV 840 ÷ 860 = 98%.
 M3#veterinary-u08-30-q4@3: A young woman with pleuritic chest pain has a low clinical probability of pulmonary embolism and a negative D-dimer. A colleague suggests a CT pulmonary angiogram "to be safe". What is the best response? | A negative sensitive test in a low-probability patient makes PE very unlikely, and CT would add radiation and false-positive risk | CT is needed anyway, because D-dimer is too unreliable to exclude PE in any patient, whatever their risk | The D-dimer should be repeated in six hours, and CT arranged if the second result is positive | A positive D-dimer would have confirmed PE, so a negative one gives no useful information at all | Low pre-test probability plus a negative highly sensitive test puts the post-test probability below the test threshold; further imaging adds harm without benefit.
 SA3#veterinary-u08-30-q5@2,3: Explain why a screening test with high sensitivity and specificity can still produce more false positives than true positives, and what this means for screening programmes. | When a condition is rare in the screened population, even a small false-positive rate applied to the many people without the disease yields more false positives than the true positives from the few with it, so the PPV is low. Screening programmes therefore need tests with very high specificity, confirmatory diagnostic tests after a positive screen, clear information for participants about false positives, and targeting of groups with higher prevalence where appropriate. Harms of false positives (anxiety, invasive tests) must be weighed against benefits. | Low prevalence ; Specificity applied to many unaffected people ; Low PPV explained ; Confirmatory testing or high specificity needed ; Harms of false positives or targeting
+Q: How is specificity calculated? | TN ÷ (TN + FP).
+Q: How is the negative predictive value calculated? | TN ÷ (TN + FN).
+Q: How is the negative likelihood ratio calculated? | (1 − sensitivity) ÷ specificity.
+Q: What does SpPin mean? | A highly Specific test, when Positive, rules the disease in.
+Q: Which test properties depend on prevalence? | Predictive values; sensitivity and specificity are properties of the test.
+Q: How are post-test odds calculated? | Pre-test odds × likelihood ratio.
+Q: Which likelihood ratios change probability a lot, and which barely? | Above 10 or below 0.1 change it a lot; between 0.5 and 2 barely change it.
+Q: What are the test and treatment thresholds? | Below the test threshold, stop testing; above the treatment threshold, treat without further testing.
+Q: Why is a positive D-dimer unhelpful in a high-probability patient? | Imaging is needed anyway, so the result adds nothing.
+Q: What is spectrum bias? | Variation in sensitivity and specificity with disease severity and the population tested.
 
 ## Interpreting a full blood count and electrolytes
 LV: Clinical · Application
@@ -535,6 +685,8 @@ P: Reference ranges vary between laboratories; approximate adult values are: hae
 - **Macrocytic anaemia** (MCV over 100): vitamin B12 or folate deficiency (megaloblastic), alcohol, liver disease, hypothyroidism, reticulocytosis (haemolysis, bleeding), drugs (methotrexate, hydroxycarbamide), myelodysplasia.
 - **White cells**: neutrophilia (bacterial infection, steroids, inflammation, tissue necrosis), lymphocytosis (viral infection, chronic lymphocytic leukaemia), eosinophilia (allergy, asthma, parasites, drug reactions), neutropenia (chemotherapy, drugs such as clozapine and carbimazole, viral infection, marrow failure).
 - **Platelets**: thrombocytopenia (immune, marrow failure, sepsis and DIC, liver disease with hypersplenism, heparin-induced); thrombocytosis (reactive to inflammation, bleeding, iron deficiency; or myeloproliferative).
+D: med-white-cells
+D: med-anaemia-mcv
 H: The renal profile
 P: Approximate adult ranges: sodium 135–145 mmol/L, potassium 3.5–5.3 mmol/L, urea 2.5–7.8 mmol/L, creatinine about 60–110 µmol/L (depends on muscle mass). The **eGFR** is calculated from creatinine, age and sex; it assumes stable function, so it is unreliable in acute kidney injury. **Urea rises disproportionately to creatinine** in dehydration, upper gastrointestinal bleeding (digested blood is a protein load) and high protein intake or catabolism (steroids).
 X: A 68-year-old man has Hb 92 g/L, MCV 71 fL, platelets 480 × 10⁹/L and ferritin 8 µg/L. Interpret and plan.
@@ -557,6 +709,16 @@ M2#veterinary-u08-31-q2@2: A patient has Hb 100 g/L, MCV 64 fL, a normal ferriti
 TF1#veterinary-u08-31-q3@1: The eGFR is a reliable measure of kidney function during acute kidney injury. | false | eGFR assumes steady-state creatinine; in AKI creatinine lags behind the fall in filtration, so eGFR overestimates function.
 M3#veterinary-u08-31-q4@3: A patient on clozapine has a neutrophil count of 0.8 × 10⁹/L and a sore throat. What is the most important concern? | Clozapine-induced neutropenia, which can progress to agranulocytosis and sepsis | Benign ethnic neutropenia, which needs no change to clozapine treatment | A viral sore throat, which explains the count and needs no action | Clozapine-induced myocarditis, which commonly lowers the neutrophil count | Clozapine can cause agranulocytosis, which is why it requires mandatory blood monitoring; a low neutrophil count with infection needs urgent action under the monitoring protocol.
 SA3#veterinary-u08-31-q5@2,3: A 75-year-old has Hb 88 g/L and MCV 108 fL. Outline a structured approach to the cause. | This is a macrocytic anaemia. Check the reticulocyte count (raised in haemolysis or bleeding), vitamin B12 and folate, liver function, thyroid function and alcohol intake, and review drugs (methotrexate, hydroxycarbamide, some antiretrovirals). A blood film can show hypersegmented neutrophils (megaloblastic) or dysplastic features. If B12 is low, test for intrinsic factor antibodies (pernicious anaemia). If no cause is found, especially with other cytopenias, consider myelodysplasia and a haematology referral for marrow examination. | Identifies macrocytic anaemia ; Reticulocytes and B12 or folate ; Liver, thyroid, alcohol and drugs ; Blood film ; Myelodysplasia or haematology referral
+Q: What are approximate adult haemoglobin reference ranges? | About 130–170 g/L in men and 120–150 g/L in women.
+Q: What is the normal range for mean cell volume? | 80–100 fL.
+Q: What is the commonest cause of microcytic anaemia, and what should prompt investigation? | Iron deficiency; in an adult man or post-menopausal woman, look for gastrointestinal blood loss.
+Q: What suggests thalassaemia trait rather than iron deficiency? | Microcytosis out of proportion to the anaemia with a normal ferritin.
+Q: Give causes of normocytic anaemia. | Acute blood loss, anaemia of chronic disease, chronic kidney disease, haemolysis, marrow infiltration or mixed deficiency.
+Q: What does eosinophilia suggest? | Allergy, asthma, parasites or drug reactions.
+Q: Give causes of reactive thrombocytosis. | Inflammation, bleeding and iron deficiency.
+Q: Why can a normal ferritin be falsely reassuring? | Ferritin is an acute-phase protein that rises with inflammation, infection and liver disease.
+Q: What is the normal potassium range in adults? | About 3.5–5.3 mmol/L.
+Q: Why does a trend in results matter? | A rising trend, such as creatinine 80 to 160 µmol/L, can matter more than one value, and "normal" may be abnormal for that patient.
 
 ## Arterial blood gas interpretation
 LV: Clinical · Application
@@ -572,10 +734,12 @@ H: A systematic approach
 - **4. PaCO₂** (4.7–6.0 kPa): reflects ventilation.
 - **5. Bicarbonate and base excess**: metabolic component and compensation.
 - **6. Anion gap, lactate, glucose and electrolytes**, which most blood gas machines also report.
+D: med-abg-system
 H: Respiratory failure
 - **Type 1**: PaO₂ under 8 kPa with a normal or low PaCO₂. A problem of gas exchange (ventilation–perfusion mismatch or shunt): pneumonia, pulmonary embolism, pulmonary oedema, asthma, ARDS.
 - **Type 2**: PaO₂ under 8 kPa with PaCO₂ over 6.0 kPa. A problem of ventilation: COPD, neuromuscular weakness, chest wall disease, opioid or sedative excess, exhaustion in severe asthma.
 P: In type 2 failure, check the pH and bicarbonate. **Acute** hypercapnia lowers the pH with a normal bicarbonate; **chronic** hypercapnia has a near-normal pH with a raised bicarbonate (renal compensation); **acute-on-chronic** has a raised bicarbonate and a low pH, as in an exacerbation of COPD. Acidotic hypercapnic respiratory failure that persists despite treatment is an indication to consider non-invasive ventilation.
+D: med-resp-failure
 E: A–a gradient = PAO₂ − PaO₂, with PAO₂ ≈ FiO₂ × (101.3 − 6.3) − PaCO₂ ÷ 0.8 (kPa) :: normal is under about 2 kPa in a young adult, rising with age
 P: A raised A–a gradient means a problem of gas exchange in the lung; a normal gradient with low PaO₂ means hypoventilation (or low inspired oxygen).
 X: A 68-year-old with COPD on 28% oxygen: pH 7.28, PaO₂ 7.6 kPa, PaCO₂ 8.9 kPa, HCO₃⁻ 33 mmol/L. Interpret.
@@ -600,6 +764,16 @@ M2#veterinary-u08-32-q2@2: pH 7.22, PaCO₂ 9.0 kPa, HCO₃⁻ 26 mmol/L in a pa
 M2#veterinary-u08-32-q3@3: A patient on 60% oxygen has a PaO₂ of 12 kPa. Which statement is correct? | Gas exchange is severely impaired despite the normal-looking PaO₂ | Oxygenation is normal, because 12 kPa is in the reference range | The oxygen can be weaned off, as the PaO₂ is now satisfactory | The sample must be venous, because arterial PaO₂ would be higher | On 60% oxygen the expected PaO₂ is about 50 kPa; 12 kPa reflects a large A–a gradient.
 TF1#veterinary-u08-32-q4@1: A peripheral venous blood gas can reliably assess a patient's oxygenation. | false | Venous PO₂ reflects tissue extraction, not lung function; pulse oximetry or an arterial sample is needed for oxygenation.
 SA3#veterinary-u08-32-q5@2,3: A young woman with asthma has a PaCO₂ of 5.8 kPa during a severe attack. Explain why this is a worrying result. | In acute asthma, breathlessness drives hyperventilation, so the PaCO₂ is usually low. A "normal" PaCO₂ means ventilation is no longer keeping up, from exhaustion and severe airflow obstruction, and is a marker of life-threatening asthma. It may herald rising CO₂, respiratory acidosis and arrest. She needs immediate senior and critical care review alongside maximal treatment. | Expected low CO₂ from hyperventilation ; Normal CO₂ indicates tiring or severe obstruction ; Life-threatening feature ; Risk of deterioration ; Urgent senior or critical care escalation
+Q: What is the normal PaO₂ on air? | About 10–13 kPa.
+Q: Why must PaO₂ always be read with the FiO₂? | A "normal" PaO₂ on high-flow oxygen can hide severe lung disease.
+Q: What does PaCO₂ reflect? | Ventilation.
+Q: What is type 1 respiratory failure a problem of, and what causes it? | Gas exchange (V/Q mismatch or shunt): pneumonia, PE, pulmonary oedema, asthma or ARDS.
+Q: What causes type 2 respiratory failure? | Inadequate ventilation: COPD, neuromuscular weakness, chest wall disease, opioid or sedative excess, or exhaustion in severe asthma.
+Q: How does chronic hypercapnia appear on a blood gas? | Near-normal pH with a raised bicarbonate from renal compensation.
+Q: How does acute-on-chronic hypercapnia appear on a blood gas? | A raised bicarbonate with a low pH, as in a COPD exacerbation.
+Q: When should non-invasive ventilation be considered? | When acidotic hypercapnic respiratory failure persists despite treatment.
+Q: What does a normal A–a gradient with a low PaO₂ suggest? | Hypoventilation, or low inspired oxygen.
+Q: How should oxygen be given to patients at risk of hypercapnic failure? | Controlled, to a target of 88–92%, rechecking the gas; never withhold it.
 
 ## The 12-lead ECG: a systematic approach
 LV: Clinical · Application
@@ -610,6 +784,7 @@ O: Recognise ST elevation by territory, and the ECG features of hyperkalaemia, a
 PRE: Membranes, transport and the resting potential
 H: Leads and paper
 P: Six limb leads (I, II, III, aVR, aVL, aVF) view the heart in the frontal plane; six chest leads (V1–V6) in the horizontal plane. At the standard 25 mm/s, a small square is 0.04 s and a large square 0.2 s. The **P wave** is atrial depolarisation, the **QRS** ventricular depolarisation, the **T wave** ventricular repolarisation.
+D: nurs-ecg-chest-leads
 H: The system
 - **Rate**: 300 ÷ the number of large squares between R waves (regular rhythm), or the number of QRS complexes on a 10-second strip × 6 (any rhythm).
 - **Rhythm**: regular or irregular; a P wave before every QRS and a QRS after every P? Sinus rhythm has upright P waves in lead II.
@@ -618,12 +793,14 @@ H: The system
 - **QRS duration**: under 0.12 s. Broad: bundle branch block, ventricular rhythm, hyperkalaemia, pacing.
 - **QT interval**, corrected for rate (QTc): prolonged by drugs (some antiarrhythmics, antipsychotics, macrolides), hypokalaemia, hypomagnesaemia and hypocalcaemia, with risk of torsades de pointes.
 - **ST segments and T waves**: elevation, depression, inversion.
+D: med-ecg-intervals
 H: Ischaemia and territories
 - **Inferior** (II, III, aVF): usually the right coronary artery.
 - **Anterior** (V1–V4): the left anterior descending artery; **septal** V1–V2.
 - **Lateral** (I, aVL, V5–V6): the circumflex or diagonal branches.
 - **Posterior**: ST depression with tall R waves in V1–V3 (reciprocal); confirm with V7–V9.
 P: The Fourth Universal Definition of MI gives ST-elevation thresholds at the J point in two contiguous leads: at least 1 mm in most leads, but in V2–V3 at least 2 mm in men aged 40 or over, 2.5 mm in men under 40, and 1.5 mm in women. New left bundle branch block with symptoms of ischaemia also needs urgent specialist assessment. Pathological Q waves indicate established infarction.
+D: med-ecg-territories
 X: A 62-year-old with 40 minutes of central chest pain has 3 mm ST elevation in II, III and aVF and ST depression in I and aVL. Interpret.
 > Rate and rhythm: sinus at 60/min. ST elevation in the contiguous inferior leads above threshold: inferior STEMI, usually right coronary artery.
 > ST depression in I and aVL is reciprocal change, supporting a true STEMI.
@@ -631,6 +808,7 @@ X: A 62-year-old with 40 minutes of central chest pain has 3 mm ST elevation in 
 K: Read every ECG the same way, every time, and compare with an old one. STEMI is a time-critical diagnosis made on the ECG and the history, without waiting for troponin.
 H: Electrolytes
 P: **Hyperkalaemia** progresses from peaked T waves to flattened P waves, a long PR, broad QRS and a sine-wave pattern before ventricular fibrillation or asystole; ECG changes mandate urgent treatment. **Hypokalaemia** gives flattened T waves, ST depression, prominent U waves and a long QT interval.
+D: med-hyperk-ecg
 !: Diagnosing an MI from ST elevation alone without considering mimics: pericarditis (widespread saddle-shaped elevation with PR depression), benign early repolarisation, left ventricular hypertrophy, left bundle branch block and ventricular aneurysm. Context and serial ECGs matter.
 EV: established | ST-elevation thresholds in the Fourth Universal Definition of Myocardial Infarction vary by lead, sex and age because normal J-point elevation varies between these groups.
 T: QTc | The QT interval corrected for heart rate; prolongation increases the risk of torsades de pointes
@@ -646,6 +824,16 @@ NUM2#veterinary-u08-33-q2@2: On a regular ECG at 25 mm/s, there are 4 large squa
 M2#veterinary-u08-33-q3@2: ST elevation is seen in V1–V4. Which artery is most likely occluded? | The left anterior descending artery | The right coronary artery | The left circumflex artery | The posterior descending artery | V1–V4 face the anterior and septal walls, supplied by the left anterior descending artery.
 M3#veterinary-u08-33-q4@3: A patient with renal failure has tall peaked T waves and a QRS of 0.14 s. What is the priority? | Immediate IV calcium for membrane stabilisation alongside treatment to lower potassium | Repeat the ECG and potassium tomorrow before deciding on any treatment | Start a beta-blocker to slow the heart and protect against arrhythmia | Give oral calcium resonium alone and recheck potassium in 24 hours | A broad QRS with peaked T waves suggests severe hyperkalaemia with imminent arrhythmia risk; calcium protects the myocardium while insulin–glucose and other measures lower potassium.
 SA3#veterinary-u08-33-q5@2,3: Explain why widespread ST elevation with PR depression in a young person with pleuritic chest pain is unlikely to be a STEMI, and what else it could be. | STEMI produces ST elevation in a coronary territory, usually with reciprocal depression, and is often convex. Acute pericarditis inflames the epicardium widely, so ST elevation is diffuse across territories, often concave (saddle-shaped), without reciprocal change except in aVR and V1, and with PR depression from atrial injury. Pleuritic pain relieved by sitting forward and a pericardial rub support it. Echocardiography for effusion and troponin (myopericarditis) help. | Territorial versus widespread elevation ; Reciprocal change ; PR depression ; Clinical features of pericarditis ; Further tests
+Q: What do the P wave, QRS and T wave represent? | Atrial depolarisation, ventricular depolarisation and ventricular repolarisation.
+Q: At 25 mm/s, how long are a small and a large ECG square? | A small square is 0.04 s; a large square is 0.2 s.
+Q: What is the normal QRS axis? | Between −30° and +90°.
+Q: What does a short PR interval with a delta wave suggest? | Pre-excitation: Wolff–Parkinson–White.
+Q: What causes a broad QRS? | Bundle branch block, a ventricular rhythm, hyperkalaemia or pacing.
+Q: What prolongs the QTc, and what is the risk? | Some antiarrhythmics, antipsychotics, macrolides, low potassium, magnesium or calcium; risk of torsades de pointes.
+Q: How does a posterior MI appear on a 12-lead ECG? | ST depression with tall R waves in V1–V3, confirmed with V7–V9.
+Q: What is the STEMI ST-elevation threshold in V2–V3 for women? | At least 1.5 mm.
+Q: What are the ECG features of hypokalaemia? | Flattened T waves, ST depression, prominent U waves and a long QT.
+Q: Which conditions mimic STEMI on the ECG? | Pericarditis, benign early repolarisation, LVH, left bundle branch block and ventricular aneurysm.
 
 ## Chest X-ray interpretation
 LV: Clinical · Application
@@ -660,12 +848,14 @@ H: Before you look at the lungs
 - **Rotation**: the medial ends of the clavicles should be equidistant from the spinous processes.
 - **Inspiration**: about 5–6 anterior ribs or 9–10 posterior ribs above the diaphragm at the mid-clavicular line.
 - **Penetration**: the vertebral bodies should just be visible behind the heart.
+D: med-cxr-quality
 H: ABCDE
 - **A, Airway**: trachea central, carina, main bronchi.
 - **B, Breathing**: compare the lung zones, look for opacity or lucency, check the pleural edges and costophrenic angles.
 - **C, Circulation (cardiac)**: heart size (cardiothoracic ratio under 0.5 on a PA film), borders, mediastinal width, hila.
 - **D, Diaphragm**: right usually higher than left, free gas beneath (pneumoperitoneum), costophrenic angles.
 - **E, Everything else**: bones (fractures, metastases), soft tissues (surgical emphysema), lines, tubes and devices (nasogastric tube position, central lines, pacemakers).
+D: med-cxr-abcde
 H: Common appearances
 - **Consolidation**: airspace opacity, often with **air bronchograms**; loss of a heart or diaphragm border shows where it is (**silhouette sign**: right heart border → right middle lobe; left heart border → lingula).
 - **Pleural effusion**: blunted costophrenic angle with a meniscus; a large one causes a "white-out" with mediastinal shift away.
@@ -673,6 +863,7 @@ H: Common appearances
 - **Lobar collapse**: volume loss with shift of fissures, hila or trachea towards the collapse (left lower lobe collapse gives a "sail sign" behind the heart).
 - **Pulmonary oedema**: cardiomegaly, upper lobe venous diversion, interstitial (Kerley B) lines, bat's-wing alveolar shadowing, effusions.
 - **Free gas under the diaphragm** on an erect film: perforated viscus until proven otherwise (or recent surgery).
+D: med-cxr-findings
 X: A patient with fever and cough has an opacity in the right lower zone; the right heart border is clearly visible but the right hemidiaphragm is lost. Where is the pneumonia?
 > The silhouette sign: a structure's edge disappears when opacity lies against it.
 > The right heart border is formed by the right middle lobe; it is preserved, so the middle lobe is clear.
@@ -693,6 +884,16 @@ M2#veterinary-u08-34-q2@2: An erect chest X-ray shows a crescent of gas beneath 
 TF1#veterinary-u08-34-q3@1: The medial ends of the clavicles should be equidistant from the spinous processes on a well-centred film. | true | Asymmetry indicates rotation, which can make the mediastinum look widened and the lung zones unequal in density.
 M3#veterinary-u08-34-q4@3: A ventilated patient's X-ray shows complete opacification of the left hemithorax with the trachea and mediastinum pulled to the left. What is the most likely cause? | Collapse of the left lung, for example from a mucus plug or a misplaced endotracheal tube | A large left pleural effusion pushing the mediastinum across to the left side | A left tension pneumothorax pulling the trachea and mediastinum to the left | Left lower lobe pneumonia, which opacifies the whole hemithorax on its own | Volume loss pulls the mediastinum towards the opacity; an effusion would push it away. Check the tube position (too far down the right main bronchus) and for mucus plugging.
 SA3#veterinary-u08-34-q5@2,3: Describe the chest X-ray features of cardiogenic pulmonary oedema and explain the mechanism of each. | Cardiomegaly reflects a dilated failing heart. Raised pulmonary venous pressure first diverts blood to the upper lobes (upper lobe venous diversion). As pressure rises further, fluid enters the interstitium, thickening the interlobular septa (Kerley B lines) and peribronchial cuffing. Then fluid floods the alveoli, producing bilateral perihilar ("bat's wing") airspace shadowing. Raised pressures also cause pleural effusions. | Cardiomegaly ; Upper lobe diversion ; Interstitial lines from raised pressure ; Alveolar shadowing ; Pleural effusions
+Q: How do you check a chest X-ray for rotation? | The medial ends of the clavicles should be equidistant from the spinous processes.
+Q: How is adequate inspiration judged on a chest X-ray? | About 5–6 anterior or 9–10 posterior ribs above the diaphragm at the mid-clavicular line.
+Q: How is adequate penetration judged on a chest X-ray? | The vertebral bodies should just be visible behind the heart.
+Q: What is the silhouette sign? | Loss of a normal border between soft tissue and lung when adjacent lung becomes opaque.
+Q: Loss of the left heart border points to consolidation in which part of the lung? | The lingula.
+Q: What does a pneumothorax look like on a chest X-ray? | A visible lung edge with no lung markings beyond it.
+Q: Should a tension pneumothorax wait for an X-ray? | No: it is a clinical diagnosis.
+Q: What is the "sail sign" on a chest X-ray? | A sign behind the heart of left lower lobe collapse.
+Q: What are the X-ray features of pulmonary oedema? | Cardiomegaly, upper lobe venous diversion, Kerley B lines, bat's-wing shadowing and effusions.
+Q: What is "satisfaction of search"? | Stopping after the first abnormality, so a second finding is missed.
 
 ## Presenting a patient and documenting care
 LV: Clinical · Foundation
@@ -703,6 +904,7 @@ O: Apply professional standards to written clinical records and explain why they
 PRE: The medical history
 H: The case presentation
 P: A good presentation tells a story that leads to your assessment. Open with a summary sentence (age, key background, presenting problem and duration), then the relevant history including pertinent positives and negatives, examination findings, results, your **assessment** (the most likely diagnosis and important differentials) and your **plan**. Tailor the length: a full presentation for a new patient on a post-take ward round, a few sentences for a review.
+D: med-case-presentation
 X: Present a new admission in one opening sentence.
 > "Mrs Ahmed is a 74-year-old woman with type 2 diabetes and chronic kidney disease who presents with a 3-day history of fever, productive cough and increasing breathlessness."
 > It gives the listener a frame (who, background, problem, tempo) before the detail.
@@ -713,6 +915,7 @@ H: SBAR for urgent communication
 - **Assessment**: your ABCDE findings and what you think is happening.
 - **Recommendation**: what you need ("Please could you review him within 15 minutes?"), and agree what happens meanwhile.
 P: SBAR was adapted from military communication and is widely used in the NHS because it puts the request up front and reduces ambiguity across hierarchies. Read back and document the advice you're given.
+D: nurs-sbar
 K: State your concern and your request explicitly. "I'm worried and I need you to come now" is clearer, and safer, than a list of observations that leaves the listener to guess.
 H: Medical records
 P: Records are for continuity of care, communication between professionals, legal protection and audit. Good medical practice requires records to be clear, accurate and legible, made at the time or as soon as possible after, and to include relevant findings, decisions, information given to patients, drugs prescribed and who is making the record. Each entry should have the date and time, the author's printed name, role and registration number (GMC number), and a clear plan. Never alter a previous entry; add a dated correction instead.
@@ -732,4 +935,14 @@ M2#veterinary-u08-35-q2@2: You realise an entry you wrote yesterday contains a w
 TF1#veterinary-u08-35-q3@1: A case presentation should open with a one-sentence summary of the patient and their presenting problem. | true | The opening sentence frames the problem so the listener can interpret what follows.
 M3#veterinary-u08-35-q4@3: A junior doctor calls a registrar and lists 10 minutes of observations without saying what they want. What is the main risk? | The urgency and the request are unclear, so the registrar may not attend in time | The registrar will have too much information to make a diagnosis | Observations should never be shared by phone | There is no risk if all observations are correct | Without a clear assessment and recommendation the listener has to infer the concern, and escalation can fail; SBAR puts the request explicitly.
 SA3#veterinary-u08-35-q5@2,3: Write an SBAR call for a 70-year-old surgical patient with a NEWS2 of 7, suspected sepsis and falling urine output, and explain why each part matters. | Situation: "I'm Dr X, FY1 on ward 5. I'm calling about Mr Y, 70, two days after bowel resection; his NEWS2 is 7 and I think he has sepsis." Background: surgery, comorbidities, current fluids and antibiotics. Assessment: RR 26, SpO₂ 93% on air, BP 92/60, HR 118, temperature 38.6, lactate 3.2, urine output under 0.5 mL/kg/h for 3 hours, abdomen tender; likely intra-abdominal sepsis or anastomotic leak. Recommendation: "Please review him within 15 minutes; I've started the sepsis pathway; should I request a CT?" Each part frames the problem, supplies context, shares your reasoning and states an explicit, time-bound request that is read back. | Situation with concern stated ; Relevant background ; Assessment with key findings and impression ; Explicit time-bound recommendation ; Explains purpose of each part
+Q: How should a case presentation open? | With a summary sentence: age, key background, presenting problem and duration.
+Q: What should a case presentation end with? | Your assessment, with the likely diagnosis and important differentials, and your plan.
+Q: What goes in the Situation part of SBAR? | Who you are, where you are, the patient and the problem in one line.
+Q: What goes in the Assessment part of SBAR? | Your ABCDE findings and what you think is happening.
+Q: What should you do with advice given on an SBAR call? | Read it back and document it.
+Q: Why is SBAR widely used in the NHS? | It puts the request up front and reduces ambiguity across hierarchies.
+Q: What are medical records for? | Continuity of care, communication between professionals, legal protection and audit.
+Q: What is a contemporaneous record? | A record made at the time of events or as soon as possible afterwards.
+Q: Why is writing "chest clear" without examining a problem? | Records must reflect what was actually done; inaccurate notes mislead colleagues and are a probity issue.
+Q: How should a presentation's length be tailored? | Full for a new patient on a post-take ward round; a few sentences for a review.
 `;
