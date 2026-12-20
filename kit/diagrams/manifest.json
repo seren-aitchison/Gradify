@@ -233878,59 +233878,6 @@
    }
   ]
  },
- "vet-five-point": {
-  "title": "The Five Point Plan for lameness",
-  "caption": "Routine foot trimming is no longer recommended for footrot.",
-  "alt": "Five boxes: cull repeatedly lame sheep; quarantine bought-in sheep; treat lame sheep promptly; avoid spreading infection at gathering points; vaccinate against footrot.",
-  "description": [
-   "Cull.",
-   "Quarantine.",
-   "Treat.",
-   "Avoid.",
-   "Vaccinate."
-  ],
-  "course": "veterinary",
-  "lesson": "Sheep scab, fly strike and lameness",
-  "also": [],
-  "renderer": "blocks",
-  "status": "validated",
-  "review": null,
-  "checks": [
-   {
-    "name": "the lesson exists",
-    "ok": true,
-    "detail": "kit/courses/veterinary/notes/u11.js: Sheep scab, fly strike and lameness"
-   },
-   {
-    "name": "the lesson places this diagram (D: line)",
-    "ok": true
-   },
-   {
-    "name": "has alt text, a caption and a step-by-step description",
-    "ok": true
-   },
-   {
-    "name": "no two blocks overlap and all fit the grid",
-    "ok": true,
-    "detail": "0 overlaps, 0 outside"
-   },
-   {
-    "name": "the blocks cover the whole grid",
-    "ok": true,
-    "detail": "5 of 5 cells"
-   },
-   {
-    "name": "every term on the diagram is in the lesson",
-    "ok": true,
-    "detail": "5 terms found in the lesson text"
-   },
-   {
-    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
-   }
-  ]
- },
  "vet-fmd-2001": {
   "title": "The cost of the 2001 foot-and-mouth outbreak",
   "caption": "Early reporting and rapid response are vital.",
