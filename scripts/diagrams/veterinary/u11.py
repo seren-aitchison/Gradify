@@ -221,7 +221,7 @@ radial("u11-08", "vet-poor-fertility", "Causes of poor fertility",
        "Poor fertility", [("Poor heat detection", None), ("Negative energy balance", "low condition"), ("Uterine infection", None),
                           ("Lameness, mastitis, BVD", None)])
 
-radial("u11-08", "vet-herd-health-plan", "What a herd health plan covers",
+radial("u11-08", "vet-hhp-contents", "What a herd health plan covers",
        "Required by farm assurance schemes such as Red Tractor; reviewed regularly.",
        "A centre, herd health plan (vet and farmer), with six arms: disease risks and vaccination; parasite control; biosecurity; fertility; mastitis and lameness; monitoring key performance indicators.",
        ["Vaccination.", "Parasites.", "Biosecurity.", "Fertility.", "Mastitis, lameness.", "KPIs."],
@@ -334,7 +334,7 @@ radial("u11-13", "vet-pig-biosecurity", "Keeping ASF off a pig unit",
        "Pig unit", [("Control movements", "people, vehicles, feed"), ("Shower in", "dedicated clothing"), ("No kitchen scraps", "illegal"),
                     ("Quarantine", "incoming pigs")])
 
-table("u11-13", "vet-pig-welfare", "Welfare and antibiotics in pigs",
+table("u11-13", "vet-pig-welfare-amr", "Welfare and antibiotics in pigs",
       "Vaccination, weaning management and biosecurity support lower antibiotic use.",
       "Three rows: tail biting, linked to barren pens and density, enrichment required, no routine docking; antibiotic use fallen through targets and eMB-Pigs; high-dose zinc oxide ended in 2022.",
       ["Tail biting.", "Antibiotics.", "Zinc oxide."],

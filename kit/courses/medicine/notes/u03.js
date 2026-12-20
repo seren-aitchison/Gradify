@@ -13,8 +13,8 @@ H: The phases
 - **Ejection**: ventricular pressure exceeds aortic and pulmonary pressure, so the semilunar valves open.
 - **Isovolumetric relaxation**: pressure falls, aortic and pulmonary valves close (**S2**); the AV valves open again when ventricular pressure drops below atrial pressure.
 P: An extra **S3** in early diastole can be normal in young people and athletes but suggests rapid filling of a dilated ventricle in heart failure. **S4** in late diastole reflects atrial contraction into a stiff ventricle.
-D: bio-cardiac-cycle-al
 D: med-cardiac-cycle-phases
+D: bio-cardiac-cycle-al
 H: Cardiac output
 E: CO = HR × SV :: cardiac output (L/min) = heart rate × stroke volume
 E: SV = EDV − ESV; EF = SV ÷ EDV :: stroke volume and ejection fraction
@@ -75,8 +75,8 @@ H: Conduction and the ECG
 - **AV node**: conduction is delayed, allowing ventricular filling (**PR interval**, normally 120–200 ms).
 - Bundle of His → left and right bundle branches → Purkinje fibres → ventricles (**QRS complex**, normally under 120 ms).
 - **T wave**: ventricular repolarisation. **QT interval**: from QRS start to T end; varies with rate, so it is corrected (QTc).
-D: bio-heart-conduction-al
 D: med-conduction-ecg
+D: bio-heart-conduction-al
 X: Calculating heart rate on a standard 25 mm/s ECG.
 > One large square = 0.2 s; there are 300 large squares per minute.
 > If the R–R interval is 4 large squares, rate = 300 ÷ 4 = 75/min.
@@ -294,8 +294,8 @@ H: The spectrum
 - **NSTEMI**: myocardial infarction (rise and fall of troponin above the 99th percentile with ischaemic features) without persistent ST elevation.
 - **STEMI**: infarction with persistent ST elevation (or new left bundle branch block in the right clinical context), usually from complete occlusion of a coronary artery.
 P: The **Fourth Universal Definition of Myocardial Infarction** (2018) defines MI as acute myocardial injury (troponin rise) with clinical evidence of ischaemia; it separates type 1 MI (plaque rupture) from type 2 (supply–demand mismatch, for example in sepsis or anaemia).
-D: nurs-mi-sequence
 D: med-acs-spectrum
+D: nurs-mi-sequence
 H: Recognition
 - Central chest pain or pressure, often radiating to the arm or jaw, lasting over 15 minutes, with sweating, nausea or breathlessness.
 - Atypical presentations are more common in older people, women and people with diabetes.
@@ -541,8 +541,8 @@ H: Other valve lesions
 - **Mitral regurgitation**: pansystolic murmur at the apex radiating to the axilla. Causes: degenerative (prolapse), functional (dilated ventricle), ischaemic, endocarditis.
 - **Mitral stenosis**: mid-diastolic rumbling murmur at the apex, loud S1, opening snap; usually rheumatic. Often causes atrial fibrillation.
 P: Echocardiography is the key investigation for every suspected valve lesion: it confirms the lesion, grades its severity and measures ventricular size and function. NICE NG208 recommends echocardiography for adults with a murmur and symptoms, or a murmur suggestive of significant disease, and regular surveillance for moderate or severe lesions.
-D: bio-gcse-faulty-valves
 D: med-murmurs
+D: bio-gcse-faulty-valves
 X: An 80-year-old man faints while climbing stairs. He has an ejection systolic murmur radiating to the neck.
 > Exertional syncope and this murmur suggest severe aortic stenosis.
 > Arrange urgent echocardiography and cardiology review; advise him not to drive until assessed.

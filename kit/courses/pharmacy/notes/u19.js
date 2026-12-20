@@ -328,7 +328,7 @@ H: Requirements
 - Each year: **four CPD records** (at least **two planned**), **one peer discussion** and **one reflective account**, submitted online by the deadline.
 - Records describe what you learned, how it affected your practice, and the benefit to people using your services.
 - A sample of records is reviewed; feedback is given.
-D: pha-revalidation
+D: pha-revalidation-records
 H: Writing good records
 - **CPD**: link learning to real practice and patients; describe actions and impact.
 - **Peer discussion**: with someone you trust who understands your work (not necessarily a pharmacist), reflecting on your practice and changes.

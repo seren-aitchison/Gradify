@@ -1,0 +1,47 @@
+{
+ "id": "vet-seizure-origins",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Seizures and neurological disease",
+ "title": "Three kinds of seizure cause",
+ "caption": "Idiopathic epilepsy typically starts between six months and six years.",
+ "alt": "Three boxes: reactive (metabolic problem or toxin: low glucose, liver disease, poisoning); structural (tumour, inflammation, trauma); idiopathic epilepsy (presumed genetic or unknown).",
+ "description": [
+  "Reactive.",
+  "Structural.",
+  "Idiopathic."
+ ],
+ "terms": [
+  "reactive",
+  "structural",
+  "idiopathic epilepsy"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Reactive",
+   "note": "metabolic or toxin",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Structural",
+   "note": "tumour, inflammation",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Idiopathic",
+   "note": "genetic or unknown",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  }
+ ]
+}

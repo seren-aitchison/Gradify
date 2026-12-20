@@ -1037,8 +1037,8 @@ H: Change models
 - **Lewin's three-step model**: **unfreeze** (create readiness, show why change is needed), **change** (move to new ways of working), **refreeze** (embed and stabilise).
 - **Lewin's force field analysis**: identify driving and restraining forces, and strengthen drivers or reduce restraints.
 - **Kotter's eight steps**: create urgency, build a guiding coalition, form a vision, communicate it, empower action and remove barriers, generate short-term wins, sustain acceleration, and anchor changes in culture.
-D: nurs-kotter
 D: nurs-lewin-change
+D: nurs-kotter
 H: Diffusion of innovations
 - **Rogers**: adopters fall into **innovators**, **early adopters**, **early majority**, **late majority** and **laggards**.
 - Innovations spread faster when they have **relative advantage**, **compatibility**, low **complexity**, **trialability** and **observability**.

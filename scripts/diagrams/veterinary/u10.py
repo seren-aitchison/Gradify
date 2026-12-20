@@ -45,7 +45,7 @@ def stack(lesson, id, title, caption, alt, desc, terms, items, arrow):
 
 
 # u10-01 Colic
-table("u10-01", "vet-colic-types", "Kinds of colic",
+table("u10-01", "vet-colic-kinds", "Kinds of colic",
       "Colic is a sign, not a diagnosis: it means abdominal pain.",
       "Four rows. Spasmodic and gas colic: common, usually medical. Impaction, often of the pelvic flexure: reduced water, poor teeth, sudden stabling. Displacement of the large colon: medical or surgical. Strangulating lesions such as a pedunculated lipoma or epiploic foramen entrapment: fatal without surgery.",
       ["Spasmodic, gas: medical.", "Impaction.", "Displacement.", "Strangulating: surgery."],

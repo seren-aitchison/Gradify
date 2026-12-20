@@ -134,7 +134,7 @@ table("u09-03", "vet-resp-conditions", "Matching the patient to the condition",
       [("Flat-faced breed", "BOAS"), ("Cat, cough, expiratory effort", "Feline asthma"), ("Harsh cough after kennels", "Kennel cough"),
        ("Small breed, honking cough", "Tracheal collapse"), ("Old large dog, stridor", "Laryngeal paralysis")])
 
-row("u09-03", "vet-boas", "BOAS: three narrow points",
+row("u09-03", "vet-boas-airway", "BOAS: three narrow points",
     "The Respiratory Function Grading Scheme grades Pugs, French Bulldogs and Bulldogs.",
     "Three boxes along the airway: narrow nostrils; long soft palate; narrow trachea. Surgery can widen nostrils and shorten the soft palate. Heatstroke risk is high.",
     ["Nostrils.", "Soft palate.", "Trachea."],
@@ -176,7 +176,7 @@ radial("u09-04", "vet-ckd-management", "Managing CKD",
        "CKD care", [("Renal diet", "less phosphate"), ("Water intake", "wet food, fountains"), ("Treat BP, proteinuria", None),
                     ("Complications", "phosphate, K+, anaemia"), ("Recheck", "bloods, urine, BP")], offset=0)
 # u09-05 Diabetes mellitus
-table("u09-05", "vet-diabetes-species", "Diabetes in dogs and cats compared",
+table("u09-05", "vet-diabetes-compare", "Diabetes in dogs and cats compared",
       "Signs in both: polyuria, polydipsia, polyphagia and weight loss.",
       "Two columns. Dog: like human type 1, beta cells destroyed, insulin for life; linked to dioestrus and pancreatitis; cataracts. Cat: like human type 2, insulin resistance with obesity; diabetic remission possible with early insulin and a low-carbohydrate diet; plantigrade stance.",
       ["Dog: type 1-like.", "Cat: type 2-like.", "Remission in cats."],
@@ -318,7 +318,7 @@ row("u09-09", "vet-imported-disease", "Diseases in imported dogs",
      ("Brucella canis", "report to APHA", "bad")], rowH=90)
 
 # u09-10 Seizures
-row("u09-10", "vet-seizure-causes", "Three kinds of seizure cause",
+row("u09-10", "vet-seizure-origins", "Three kinds of seizure cause",
     "Idiopathic epilepsy typically starts between six months and six years.",
     "Three boxes: reactive (metabolic problem or toxin: low glucose, liver disease, poisoning); structural (tumour, inflammation, trauma); idiopathic epilepsy (presumed genetic or unknown).",
     ["Reactive.", "Structural.", "Idiopathic."],
@@ -349,13 +349,7 @@ table("u09-11", "vet-toxins", "Common household poisons",
       [("Chocolate (theobromine)", "Vomiting, fast heart, seizures"), ("Grapes, raisins", "Acute kidney injury"),
        ("Xylitol", "Hypoglycaemia, liver failure"), ("Rodenticide", "Bleeding days later"), ("Lilies (cats)", "Acute kidney failure")])
 
-chain("u09-11", "vet-rodenticide", "Why rodenticide bleeding is delayed",
-      "A pet that ate rodenticide needs a vet now, even if it looks well.",
-      "A chain: anticoagulant rodenticide stops vitamin K recycling; new clotting factors cannot be activated; existing factors are used up over days; bleeding appears days after ingestion.",
-      ["Vitamin K recycling blocked.", "Factors run down.", "Delayed bleeding."],
-      ["Anticoagulant rodenticides", "vitamin K", "bleeding"],
-      [("Rodenticide eaten", None), ("Vitamin K recycling stops", None), ("Clotting factors run down", "over days")],
-      "Bleeding days later", endColour="bad")
+B.reuse("u09-11", "vet-rodenticide", "Anticoagulant rodenticides stop vitamin K recycling, so bleeding appears days later.")
 
 chain("u09-11", "vet-poison-firstaid", "A possible poisoning: what the owner does",
       "Never make the pet vomit at home: salt and home remedies can be fatal.",
@@ -407,7 +401,7 @@ table("u09-13", "vet-neutering-balance", "Neutering: benefits and risks",
        ("No testicular tumours", "Joint disease: large breeds")], colours=("a1", "good", "a3", "a4"))
 
 # u09-14 GDV
-chain("u09-14", "vet-gdv", "How GDV kills",
+chain("u09-14", "vet-gdv-shock", "How GDV kills",
       "Without treatment, GDV is fatal within hours.",
       "A chain: the stomach fills with gas and twists; trapped gas swells it further; it presses on the caudal vena cava and portal vein; less blood returns to the heart, causing shock; the stomach wall and spleen lose blood supply; reperfusion injury and arrhythmias.",
       ["Twist.", "Swelling.", "Vena cava compressed.", "Shock.", "Necrosis, arrhythmias."],
@@ -514,12 +508,7 @@ chain("u09-18", "vet-hip-dysplasia", "How hip dysplasia develops",
       [("Joint laxity", None), ("Shallow socket", "misshapen femoral head"), ("Abnormal wear", None)],
       "Osteoarthritis, lameness", endColour="bad")
 
-row("u09-18", "vet-elbow-dysplasia", "Elbow dysplasia: four conditions",
-    "Elbow dysplasia causes forelimb lameness, often in young dogs.",
-    "Four boxes: fragmented medial coronoid process (FCP); ununited anconeal process (UAP); osteochondrosis of the humeral condyle; joint incongruity.",
-    ["FCP.", "UAP.", "Osteochondrosis.", "Incongruity."],
-    ["fragmented medial coronoid process", "ununited anconeal process", "osteochondrosis", "joint incongruity"],
-    [("FCP", "coronoid fragment", "a1"), ("UAP", "anconeal process", "a3"), ("OC", "humeral condyle", "a4"), ("Incongruity", "joint mismatch", "a5")], rowH=100)
+B.reuse("u09-18", "vet-elbow-dysplasia", "Elbow dysplasia is a group of four developmental conditions.")
 
 table("u09-18", "vet-bva-schemes", "The BVA/KC hip and elbow schemes",
       "Breeders should choose dogs scoring well below the breed median.",

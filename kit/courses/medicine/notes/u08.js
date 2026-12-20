@@ -61,13 +61,13 @@ H: Choosing an antibiotic
 - Consider the likely organism, site of infection, severity, allergies, renal and liver function, pregnancy and interactions.
 - Prefer **narrow-spectrum** agents where possible; broad-spectrum agents disrupt normal flora and drive resistance.
 - Document the indication, the agent, the route and a review or stop date.
-D: nurs-antibiotic-groups
 D: med-abx-choice
+D: nurs-antibiotic-groups
 D: bio-resistance-selection
 H: Start Smart then Focus
 P: The UKHSA toolkit **Start Smart then Focus** asks prescribers to start appropriate treatment promptly in serious infection, take cultures, and document the plan. At **48–72 hours**, a clinical review should make one of five decisions: **stop**, if there is no infection; switch from **IV to oral**; **change** to a narrower agent based on results; **continue** and set a review date; or move to **outpatient parenteral therapy**. NICE guidance (NG15) supports antimicrobial stewardship teams and audit.
-D: nurs-abx-review
 D: med-ssf
+D: nurs-abx-review
 H: Harms and allergy
 - **Clostridioides difficile** infection is linked especially to broad-spectrum agents such as cephalosporins, co-amoxiclav, clindamycin and quinolones.
 - Around 10% of patients carry a penicillin allergy label, but most are not truly allergic; mislabelling leads to broader, less effective alternatives. History-taking and allergy delabelling pathways help.
@@ -121,8 +121,8 @@ H: Initial management
 - Give **broad-spectrum antibiotics within one hour** for high-risk patients, following local guidelines; do not wait for results.
 - **IV fluid** resuscitation if hypotensive or lactate is raised, with oxygen to target saturations and close monitoring of urine output.
 - Identify and control the **source**, such as draining an abscess.
-D: nurs-sepsis-six
 D: med-sepsis-hour
+D: nurs-sepsis-six
 X: Recognising sepsis on a ward.
 > A 70-year-old woman, two days after hip surgery, becomes confused.
 > Respiratory rate 26, heart rate 118, systolic pressure 88 mmHg, temperature 38.6 °C: NEWS2 is well above 7.
@@ -215,8 +215,8 @@ H: Treatment and prevention
 - **Undetectable = Untransmittable (U=U)**: people on effective treatment with an undetectable viral load do not transmit HIV sexually, as the PARTNER studies showed.
 - **PrEP** (pre-exposure prophylaxis) protects HIV-negative people at higher risk.
 - **PEP** (post-exposure prophylaxis) should start as soon as possible, ideally within 24 hours and no later than 72 hours, after a significant exposure; seek urgent advice from sexual health or the emergency department.
-D: nurs-hiv-prevention
 D: med-hiv-prevention
+D: nurs-hiv-prevention
 X: An indicator condition.
 > A 38-year-old man has a second episode of pneumonia in a year and has lost weight.
 > His clinician offers an HIV test as part of routine investigation.
@@ -259,15 +259,15 @@ H: Common healthcare-associated infections
 D: nurs-mrsa-pathway
 H: C. difficile infection
 P: Suspect C. difficile in anyone with new diarrhoea (three or more loose stools in 24 hours) in hospital or after recent antibiotics, especially older people and those on proton pump inhibitors. **Isolate** the patient in a single room with its own toilet, send a stool sample, and use **soap and water** for hand hygiene, as alcohol gel does not kill spores. Review and, where possible, stop the causative antibiotics, and treat according to NICE guidance (NG199). Severe infection, with a high white cell count, rising creatinine, fever, or signs of colitis or ileus, needs senior and surgical review.
-D: nurs-sight
 D: nurs-cdiff-pathway
+D: nurs-sight
 H: Precautions
 - **Standard precautions** for all patients: hand hygiene at the WHO five moments, appropriate PPE, safe sharps and waste handling, and clean equipment.
 - **Transmission-based precautions**: contact (C. difficile, MRSA), droplet (influenza) and airborne (tuberculosis, measles), with isolation and appropriate masks.
 - **Device care bundles**: insert only when needed, use aseptic technique, review daily and remove as soon as possible.
+D: med-precaution-levels
 D: med-device-bundle
 D: nurs-five-moments
-D: med-precaution-levels
 X: Preventing a line infection.
 > A patient has had a peripheral cannula for four days but is now on oral medication.
 > The site is red and tender.
@@ -356,8 +356,8 @@ H: Classification
 - **Normocytic**: acute blood loss, anaemia of chronic disease, chronic kidney disease, bone marrow failure.
 - **Macrocytic** (high MCV): B12 or folate deficiency, alcohol, liver disease, hypothyroidism, some medicines, myelodysplasia.
 - Symptoms include fatigue, breathlessness and palpitations; signs include pallor and, in iron deficiency, koilonychia and angular stomatitis.
-D: nurs-anaemia-causes
 D: med-anaemia-mcv
+D: nurs-anaemia-causes
 H: Iron deficiency anaemia
 P: A low **ferritin** confirms iron deficiency, though ferritin rises in inflammation. Causes are blood loss (menstrual, gastrointestinal), poor intake, malabsorption (such as coeliac disease) and increased demand, as in pregnancy. The British Society of Gastroenterology recommends testing all adults with iron deficiency anaemia for **coeliac disease** and, in men and postmenopausal women, investigating the upper and lower gastrointestinal tract, because of the risk of **cancer**; NICE NG12 sets referral criteria. Iron is replaced, and haemoglobin is rechecked to confirm a response.
 D: med-iron-causes
@@ -506,9 +506,9 @@ H: Medicines and monitoring
 - **Direct oral anticoagulants (DOACs)**, such as apixaban, rivaroxaban, edoxaban and dabigatran, are first line for most people with AF or VTE; doses depend on indication and kidney function.
 - **Warfarin**, a vitamin K antagonist, needs INR monitoring, usually with a target of 2.5 (range 2–3), and has many drug and food interactions.
 - Review kidney function, weight, interactions and adherence regularly.
+D: med-doac-warfarin
 D: med-inr-range
 D: nurs-anticoagulant-types
-D: med-doac-warfarin
 H: Bleeding and escalation
 - **Major bleeding** (such as gastrointestinal haemorrhage or intracranial bleeding): stop the anticoagulant, resuscitate, seek urgent senior and haematology advice; specific reversal agents exist for warfarin and for each DOAC class.
 - **Head injury** in an anticoagulated patient needs CT imaging promptly, following NICE head injury guidance, even if they seem well.
@@ -561,8 +561,8 @@ H: Reactions
 - **Transfusion-associated circulatory overload (TACO)**: breathlessness and hypertension, especially in older people or those with heart failure.
 - **Transfusion-related acute lung injury (TRALI)**: acute hypoxia within six hours.
 - **Febrile non-haemolytic reactions** are common and usually mild, but serious causes must be excluded.
-D: nurs-transfusion-reaction
 D: med-transfusion-reactions
+D: nurs-transfusion-reaction
 X: A reaction on the ward.
 > Ten minutes into a unit of red cells, a patient develops fever, rigors, back pain and falling blood pressure.
 > The nurse stops the transfusion, calls the doctor and checks the identification details.
@@ -696,8 +696,8 @@ H: CRAB features
 - **A**naemia: fatigue and breathlessness.
 - **B**one disease: lytic lesions, pain and fractures, often in the spine.
 - Recurrent infections are also common because normal antibodies are reduced.
-D: med-calcium-highlow
 D: med-crab
+D: med-calcium-highlow
 H: Investigation and MGUS
 - NICE NG35 recommends **serum protein electrophoresis** and a **serum free light chain assay** when myeloma is suspected, alongside full blood count, calcium, kidney function and imaging.
 - Bone marrow biopsy and whole-body imaging confirm and stage the disease.
@@ -790,9 +790,9 @@ H: Staging and grade
 - TNM categories are combined into **stages I to IV**, with stage IV indicating distant spread.
 - **Grade** describes how abnormal the cells look under the microscope; high-grade tumours tend to grow faster.
 - Staging uses imaging, such as CT, MRI and PET-CT, and pathology from biopsy or surgery.
-D: med-benign-malignant
-D: med-tumour-spread
 D: med-tnm
+D: med-tumour-spread
+D: med-benign-malignant
 H: The patient
 P: **Performance status** describes how a person's daily activity is affected by illness. The ECOG scale runs from 0 (fully active) to 4 (completely disabled, confined to bed or chair), with 5 meaning death. It strongly influences which treatments are safe and helpful. Treatment decisions also consider other illnesses, frailty and, crucially, the patient's own goals. Every cancer is discussed at a **multidisciplinary team (MDT)** meeting.
 D: med-ecog
@@ -848,8 +848,8 @@ H: Common toxicities
 - **Nausea and vomiting**, **mucositis**, **diarrhoea**, **fatigue** and **alopecia**.
 - Agent-specific effects: **anthracyclines** can damage the heart; **cisplatin** affects the kidneys and hearing; **vincristine** causes peripheral neuropathy; **bleomycin** can cause lung fibrosis.
 - **Extravasation**: leakage of some agents into tissue can cause severe damage; stop the infusion and follow local policy.
-D: med-agent-toxicity
 D: med-nadir
+D: med-agent-toxicity
 H: Emergencies
 P: **Neutropenic sepsis**, a neutrophil count of 0.5 × 10^9/L or lower with a temperature above 38 °C or signs of sepsis, is a medical emergency. NICE (CG151) advises treating suspected neutropenic sepsis immediately and giving empirical antibiotics **within one hour** of arrival, without waiting for the blood count. Patients on SACT should have a 24-hour acute oncology helpline. **Immune-related adverse events** from checkpoint inhibitors can affect almost any organ, causing colitis, pneumonitis, hepatitis, skin rashes or endocrine problems such as thyroiditis and hypophysitis; they can occur weeks or months after treatment and need early discussion with oncology, as some are life-threatening.
 D: nurs-febrile-neutropenia
@@ -904,8 +904,8 @@ D: med-tls
 H: Acute oncology
 - Hospitals have **acute oncology services** to support patients presenting acutely with cancer or treatment complications.
 - Metastatic spinal cord compression, covered earlier, is managed following NICE NG234 with urgent MRI.
-D: med-cord-cauda
 D: nurs-oncology-emergencies
+D: med-cord-cauda
 X: Confusion in a patient with lung cancer.
 > A 68-year-old with lung cancer becomes confused, constipated and very thirsty.
 > Adjusted calcium is 3.4 mmol/L, with raised urea and creatinine.
@@ -946,8 +946,8 @@ H: UK cancer screening programmes
 - **Cervical**: HPV testing, with cytology if positive, for women and people with a cervix aged 25 to 64.
 - **Lung**: targeted lung cancer screening for people aged 55 to 74 with a history of smoking, being rolled out across England.
 - There is no national prostate cancer screening programme, because the PSA test does not meet the criteria; men can discuss testing with their GP.
-D: med-fit
 D: med-uk-screening
+D: med-fit
 H: Accuracy and bias
 - **Sensitivity**: the proportion of people with the disease who test positive. **Specificity**: the proportion without it who test negative.
 - **Positive predictive value** depends on prevalence: in low-prevalence screening, many positives are false.
@@ -955,8 +955,8 @@ H: Accuracy and bias
 - **Length bias**: screening detects more slow-growing cancers.
 - **Overdiagnosis**: finding cancers that would never have caused harm, leading to unnecessary treatment.
 D: med-lead-time
-D: nurs-screening-ppv
 D: med-ppv-prevalence
+D: nurs-screening-ppv
 X: Positive predictive value in screening.
 > 10,000 people are screened for a cancer with a prevalence of 1%: 100 have it.
 > The test has 90% sensitivity, so 90 true positives; and 95% specificity, so 5% of 9,900, or 495, false positives.

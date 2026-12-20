@@ -12,8 +12,8 @@ H: Differences in children
 - **Absorption** varies with gastric pH and emptying; **distribution** differs with body water and fat; **metabolism** matures over the first years; **renal clearance** reaches adult levels in infancy.
 - Doses are usually by weight or age bands, sometimes by body surface area; check the BNFC and never exceed the adult dose.
 - Many medicines are used off-label because trials in children are limited.
-D: pha-child-dose-method
 D: nurs-children-differences
+D: pha-child-dose-method
 H: Safe practice
 - Confirm weight (recent and in kg), check the calculation, and watch for tenfold errors.
 - Choose suitable formulations: liquids (check strength and excipients such as alcohol, sugar and propylene glycol), dispersible tablets; supply oral syringes for accurate measuring.
@@ -21,8 +21,8 @@ H: Safe practice
 - Refer unwell children with red flags (non-blanching rash, breathing difficulty, drowsiness, dehydration) for urgent assessment.
 - Medicines to avoid: aspirin under 16 (Reye's syndrome, except specialist use), codeine under 12, and some OTC cough and cold medicines under 6.
 D: pha-child-avoid
-D: pha-tenfold-error
 D: pha-child-safe-supply
+D: pha-tenfold-error
 K: Dose children by weight or age using the BNFC, check for tenfold errors, choose suitable formulations and avoid aspirin, codeine under 12 and some cough remedies.
 !: Using a kitchen teaspoon to measure a child's antibiotic dose.
 Q: Why is aspirin avoided in children under 16? | Because of the risk of Reye's syndrome.
@@ -51,8 +51,8 @@ H: Common medicines and safety
 - **Caffeine citrate** for apnoea of prematurity: caffeine citrate and caffeine base doses differ, so check the product and units.
 - Dose calculations involve very small volumes: double checks, standard concentrations and smart pumps reduce tenfold errors.
 - Use neonatal formularies, the BNFC and local protocols.
-D: pha-neonate-meds
 D: pha-caffeine-salt
+D: pha-neonate-meds
 K: Neonates clear drugs slowly and need doses by gestational and postnatal age; use standard concentrations and double checks to avoid tenfold errors.
 !: Confusing caffeine citrate with caffeine base when calculating a dose.
 Q: Why is vitamin K given at birth? | To prevent haemorrhagic disease of the newborn.
@@ -136,8 +136,8 @@ H: Changes with age
 - Reduced kidney function (estimate with creatinine clearance for narrow-margin drugs), reduced liver metabolism, more body fat and less water.
 - Increased sensitivity to sedatives, anticholinergics, opioids and antihypertensives.
 - More conditions and medicines, so more interactions.
-D: med-older-rx
 D: pha-ageing-pk
+D: med-older-rx
 H: High-risk medicines
 - **Falls**: sedatives, antihypertensives, antipsychotics, opioids.
 - **Confusion**: anticholinergics (oxybutynin, amitriptyline, chlorphenamine), benzodiazepines.
@@ -204,8 +204,8 @@ H: Safer choices
 - Monitor clinical response and liver tests; involve hepatology teams.
 - Check the BNF hepatic impairment section and SPC.
 - Refer people with jaundice, confusion or bleeding urgently; these may signal decompensated liver disease.
-D: pha-hepatic-refer
 D: pha-hepatic-choices
+D: pha-hepatic-refer
 K: No test guides dosing in liver disease; avoid NSAIDs, sedatives and constipating drugs, start opioids low, and use the BNF and specialist advice.
 !: Prescribing naproxen to someone with cirrhosis and ascites.
 Q: Why is liver disease harder to dose for than kidney disease? | There's no single test that predicts drug handling.
@@ -233,9 +233,9 @@ H: Deprescribing
 - Prioritise medicines with high harm and low benefit (sedatives, anticholinergics, long-term PPIs without indication, preventive medicines with limited life expectancy).
 - Taper medicines that cause withdrawal (benzodiazepines, antidepressants, opioids, beta-blockers, gabapentinoids).
 - Agree decisions with the person; monitor and review after changes.
+D: pha-seven-steps
 D: pha-taper-list
 D: nurs-deprescribing
-D: pha-seven-steps
 K: Review polypharmacy with structured approaches, deprescribe high-harm, low-benefit medicines with the person, and taper those causing withdrawal.
 !: Stopping a long-term benzodiazepine abruptly as part of a medication review.
 Q: What is deprescribing? | The planned, supervised reduction or stopping of medicines that may no longer help.
@@ -257,8 +257,8 @@ T: Clinical Frailty Scale | A 9-point scale describing fitness to terminal illne
 H: Recognising frailty
 - Presentations: falls, immobility, delirium, incontinence, and sensitivity to medicines.
 - Tools: Clinical Frailty Scale, electronic frailty index in primary care.
-D: nurs-clinical-frailty-scale
 D: pha-frailty-presentations
+D: nurs-clinical-frailty-scale
 H: Medicines in frailty
 - Reassess goals: preventive medicines with long time to benefit (such as tight glucose or blood pressure targets) may cause more harm than good.
 - Relax targets: avoid hypoglycaemia and low blood pressure.
@@ -290,8 +290,8 @@ H: Reasonable adjustments
 - Check communication needs and capacity (Mental Capacity Act 2005); support supported decision-making.
 - Recognise diagnostic overshadowing: attributing symptoms to the learning disability rather than illness.
 - Annual health checks and the LeDeR programme highlight avoidable deaths.
-D: nurs-avoidable-deaths
 D: pha-ld-adjustments
+D: nurs-avoidable-deaths
 H: STOMP
 - Psychotropic medicines (antipsychotics, antidepressants, sedatives) are often used to manage behaviour without a diagnosed mental illness.
 - STOMP encourages regular review, non-drug approaches (positive behaviour support), and reducing or stopping where appropriate.
@@ -327,9 +327,9 @@ H: Covert administration
 - Requires a best interests meeting (prescriber, care staff, family), documentation, and pharmacist advice on how to give each medicine safely.
 - Never for people with capacity who refuse: they have the right to refuse.
 - Review regularly; follow NICE SC1 and local policy.
-D: med-capacity-tree
-D: nurs-covert-meds
 D: pha-covert-tree
+D: nurs-covert-meds
+D: med-capacity-tree
 K: Find safe alternatives for dysphagia, don't crush modified-release or enteric-coated forms, and use covert administration only after a capacity assessment and best interests decision.
 !: Crushing a modified-release tablet into a yoghurt.
 Q: When can covert administration be used? | Only for people lacking capacity, after a best interests decision.
@@ -360,8 +360,8 @@ H: Pharmacist roles and good practice
 - Training care staff; covert administration processes; medicines reconciliation at transfer.
 - Follow NICE SC1 and CQC guidance; check the BNF for interactions and monitoring.
 - Monitor high-risk medicines (anticoagulants, insulin, antipsychotics) and refer residents with signs of adverse effects.
-D: nurs-ehch
 D: pha-care-home-roles
+D: nurs-ehch
 K: Care homes have high error rates; pharmacists support SMRs, safe ordering and MARs, homely remedy protocols and staff training.
 !: Accepting a hospital discharge letter without reconciling it against the care home MAR.
 Q: What is a MAR chart? | The record of each dose given, refused or omitted.

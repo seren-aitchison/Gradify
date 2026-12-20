@@ -13,8 +13,8 @@ H: Adverse effects
 - **Kidney**: AKI, especially with ACE inhibitors, ARBs and diuretics ("triple whammy") or dehydration.
 - **Cardiovascular**: raised blood pressure, heart failure worsening, increased risk of heart attack and stroke (higher with diclofenac and COX-2 inhibitors; naproxen and low-dose ibuprofen have lower risk).
 - **Asthma**: some people with asthma have NSAID-sensitive bronchospasm.
+D: pha-nsaid-systems
 D: pha-nsaid-cv-rank
-D: pha-nsaid-harms
 H: Using NSAIDs safely
 - Use the lowest effective dose for the shortest time; topical NSAIDs for localised musculoskeletal pain where suitable.
 - Co-prescribe a PPI for people at gastrointestinal risk.
@@ -46,8 +46,8 @@ H: Management (NICE NG226)
 - Don't routinely offer paracetamol or weak opioids alone; don't offer strong opioids; glucosamine and some other supplements aren't recommended.
 - Intra-articular corticosteroid injections for short-term relief; joint replacement for severe symptoms.
 D: pha-oa-do-dont
-D: med-oa-ladder
 D: pha-oa-steps
+D: med-oa-ladder
 H: Counselling
 - Explain that pain doesn't mean damage, and exercise helps.
 - Walking aids, footwear and heat or cold may help.
@@ -76,16 +76,16 @@ H: Features
 - Swollen, painful joints, especially hands and feet, on both sides; morning stiffness lasting over 30 minutes.
 - Fatigue and raised inflammatory markers; extra-articular effects (lungs, eyes, heart).
 - Refer urgently to rheumatology if persistent synovitis is suspected.
-D: med-oa-ra
 D: pha-ra-features
+D: med-oa-ra
 H: Management (NICE NG100)
 - First line: conventional DMARD monotherapy (methotrexate, leflunomide or sulfasalazine) started early; hydroxychloroquine for mild disease.
 - Short-term corticosteroids while DMARDs take effect.
 - Escalate (treat to target) with combinations or biologics and targeted therapies (TNF inhibitors, JAK inhibitors) under specialists.
 - NSAIDs for symptoms with gastroprotection; cardiovascular risk management, as RA increases heart disease risk.
 - Monitoring follows shared care protocols and the BNF.
-D: med-ra-t2t
 D: pha-ra-escalation
+D: med-ra-t2t
 K: Refer suspected RA urgently; start DMARDs early, use short steroid courses, and escalate to biologics to reach remission.
 !: Treating swollen hand joints for months with ibuprofen alone without referral.
 Q: Which DMARD is usually first line in RA? | Methotrexate.
@@ -116,8 +116,8 @@ H: Long-term management
 - Allopurinol interacts with azathioprine and mercaptopurine (serious toxicity); stop and seek help for rash, as severe skin reactions can occur.
 - **Triggers**: thiazide and loop diuretics, low-dose aspirin, ciclosporin, alcohol (especially beer), high-purine foods, sugary drinks, obesity.
 - Check doses with the BNF and SPC.
-D: pha-gout-triggers
 D: pha-urate-t2t
+D: pha-gout-triggers
 K: Treat attacks with NSAIDs, colchicine or steroids; offer allopurinol treat-to-target with flare cover; review diuretics and lifestyle.
 !: Starting allopurinol in someone taking azathioprine without specialist advice.
 Q: Which drug is first-line urate-lowering therapy? | Allopurinol.
@@ -147,8 +147,8 @@ H: Methotrexate safety
 - Use a single tablet strength (2.5 mg only, as illustrative standard practice); record the day of the week; provide a patient booklet and monitoring record.
 - Check blood results before supplying, following shared care and BNF advice.
 - Avoid live vaccines; contraception required because of teratogenicity.
-D: nurs-methotrexate-week
 D: pha-mtx-safety
+D: nurs-methotrexate-week
 K: DMARDs need regular blood monitoring; methotrexate is weekly with folic acid on another day and one tablet strength; check results before supply.
 !: Supplying methotrexate labelled "take 4 tablets daily".
 Q: How often is methotrexate taken for arthritis? | Once a week.
@@ -172,8 +172,8 @@ H: Treatment
 - **Topical corticosteroids**: match potency to severity and site (mild for the face, moderate to potent for the body in flares); apply thinly using fingertip units, typically once or twice daily.
 - **Topical calcineurin inhibitors** (tacrolimus, pimecrolimus) for difficult areas, under specialist or experienced prescribers.
 - **Antihistamines** don't treat eczema itch routinely; sedating ones may help sleep in short courses.
-D: med-steroid-ladder
 D: pha-eczema-steps
+D: med-steroid-ladder
 H: Safety and referral
 - **Fire risk**: emollients soak into fabrics and make them highly flammable, including paraffin-free products (MHRA): don't smoke or go near flames.
 - **Topical steroid withdrawal** reactions can occur after long-term use (MHRA).
@@ -204,8 +204,8 @@ H: Topical treatment (NICE CG153)
 - **Scalp**: potent corticosteroid; shampoos and descaling agents.
 - **Face and flexures**: mild steroids for short periods or calcineurin inhibitors.
 - Coal tar and dithranol in some settings.
-D: med-eczema-psoriasis
 D: pha-psoriasis-site
+D: med-eczema-psoriasis
 H: Beyond topical treatment
 - **Phototherapy** and **systemic treatments** (methotrexate, ciclosporin, acitretin, then biologics) under dermatology specialists.
 - Acitretin is teratogenic: a pregnancy prevention programme applies, and pregnancy must be avoided for 3 years after stopping.
@@ -241,8 +241,8 @@ H: Isotretinoin
 - **Pregnancy prevention programme**: highly teratogenic; pregnancy testing and effective contraception.
 - **Psychiatric effects**: depression, suicidal thoughts; MHRA strengthened monitoring, including two prescriber agreement for under 18s.
 - Dry skin and lips, raised lipids and liver enzymes.
-D: med-teratogens
 D: pha-isotretinoin-risks
+D: med-teratogens
 K: Treat acne stepwise with topical combinations and time-limited oral tetracyclines; isotretinoin is specialist with pregnancy prevention and mental health monitoring.
 !: Supplying an oral antibiotic for acne without a topical agent.
 Q: How long should a course of acne treatment be tried before review? | 12 weeks.
@@ -264,8 +264,8 @@ T: Pediculosis capitis | Head lice infestation
 H: Infestations
 - **Scabies**: permethrin 5% cream to the whole body (including scalp in some groups) from neck down, left on for 8 to 12 hours, repeated after 7 days; treat all household and close contacts at the same time; wash bedding; itching can continue for weeks.
 - **Head lice**: treat only if live lice are found; dimeticone or other physical treatments, or wet combing; repeat as directed.
-D: med-viral-fungal-skin
 D: pha-scabies-plan
+D: med-viral-fungal-skin
 H: Other infections
 - **Cold sores**: aciclovir cream at the first tingle; refer frequent or severe, and in people who are immunocompromised.
 - **Warts and verrucae**: salicylic acid or cryotherapy; avoid on face and in diabetes or poor circulation.
@@ -297,15 +297,15 @@ H: Minor conditions
 - **Dry eye**: lubricants (preservative-free for frequent use).
 - **Applying drops**: wash hands, pull down the lower lid, avoid touching the eye; wait 5 minutes between different drops.
 - **Glaucoma drops**: timolol can be absorbed systemically and worsen asthma or slow the heart.
-D: pha-eye-drop-steps
 D: pha-eye-minor
+D: pha-eye-drop-steps
 H: Red flags
 - Pain, reduced vision, light sensitivity, a red eye in a contact lens wearer, trauma or chemical injury, a fixed or abnormal pupil, or symptoms after eye surgery: urgent referral.
 - **Acute angle-closure glaucoma**: severe pain, red eye, haloes, nausea: emergency.
 - Chloramphenicol OTC isn't for children under 2, people with glaucoma, or after eye surgery: check the product licence.
 - Eye drops are best discarded 4 weeks after opening unless the label says otherwise.
-D: med-red-eye
 D: pha-eye-urgent
+D: med-red-eye
 K: Treat simple conjunctivitis and dry eye; teach drop technique; refer pain, reduced vision, contact lens red eye and trauma urgently.
 !: Selling chloramphenicol to a contact lens wearer with a painful red eye.
 Q: Name three eye red flags. | For example pain, reduced vision and light sensitivity.
@@ -333,8 +333,8 @@ D: pha-ear-conditions
 H: Red flags
 - Sudden hearing loss (urgent referral), discharge with severe pain or fever, swelling behind the ear (mastoiditis), facial weakness, vertigo, or a foreign body.
 - Recurrent or persistent infections, and symptoms in people who are immunocompromised or diabetic (risk of severe otitis externa).
-D: med-hearing-referral
 D: pha-ear-flags
+D: med-hearing-referral
 K: Treat wax with oil drops, mild otitis externa with acetic acid, and otitis media mainly with analgesia; refer sudden hearing loss and severe or complicated infections.
 !: Recommending cotton buds to remove earwax.
 Q: What is first-line OTC treatment for earwax? | Olive oil or sodium bicarbonate drops.

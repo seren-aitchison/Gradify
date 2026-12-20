@@ -12,8 +12,8 @@ H: Ventilation and perfusion
 - Gas exchange works best when V and Q are matched. **Dead space** is ventilated but not perfused (as in pulmonary embolism); **shunt** is perfused but not ventilated (as in pneumonia or collapse).
 - **Hypoxic pulmonary vasoconstriction** diverts blood away from poorly ventilated areas, improving matching.
 P: Carbon dioxide diffuses about 20 times more readily than oxygen, so V/Q mismatch usually lowers PaO_{2} before PaCO_{2} rises; increased breathing can blow off CO_{2} but can't fully correct hypoxaemia from shunt.
-D: bio-alveolus-al
 D: med-vq-spectrum
+D: bio-alveolus-al
 H: Oxygen transport
 P: About 98% of oxygen in blood is bound to **haemoglobin**. The **oxygen–haemoglobin dissociation curve** is sigmoid: on the flat upper part, saturations stay high despite falls in PaO_{2}; on the steep part, small falls in PaO_{2} cause large falls in saturation.
 - **Right shift** (oxygen released more easily): raised CO_{2}, raised H^{+} (acidosis), raised temperature, raised 2,3-DPG. This is the **Bohr effect** and helps unload oxygen in active tissues.
@@ -128,8 +128,8 @@ H: Oxygen therapy (BTS guideline)
 - Most acutely ill patients: **94–98%**.
 - Patients at risk of hypercapnic respiratory failure (such as COPD, obesity hypoventilation, neuromuscular disease): **88–92%**, adjusted by blood gas results.
 - In critical illness (such as cardiac arrest, shock), give high-concentration oxygen immediately and seek senior help.
-D: nurs-oxygen-devices
 D: med-oxygen-targets
+D: nurs-oxygen-devices
 H: Non-invasive ventilation
 P: **NIV** (BiPAP) is recommended for acute hypercapnic respiratory failure in COPD when respiratory acidosis (pH below 7.35 and PaCO_{2} above 6.5 kPa) persists despite optimal initial treatment (BTS/ICS, 2016). A ceiling of treatment and escalation plan should be agreed.
 D: med-niv
@@ -185,8 +185,8 @@ H: Management
 - Further steps include higher-dose MART, adding other agents, and specialist referral for biologics in severe asthma.
 - **SABA alone isn't recommended**: overuse of SABA without ICS is linked to asthma deaths.
 - Check **inhaler technique**, adherence and triggers; give a **personalised action plan**.
-D: nurs-inhaler-devices
 D: med-asthma-steps
+D: nurs-inhaler-devices
 H: Acute asthma (BTS/SIGN)
 - **Moderate**: PEF 50–75% of best or predicted.
 - **Acute severe**: PEF 33–50%, respiratory rate 25 or more, heart rate 110 or more, can't complete sentences.
@@ -246,8 +246,8 @@ H: Management (NICE NG115)
 - **Fundamentals for all**: stopping smoking (the only intervention shown to slow decline in lung function), influenza and pneumococcal vaccination, **pulmonary rehabilitation** for those functionally limited (MRC grade 3 or above), self-management plans and treatment of comorbidities.
 - **Inhaled therapy**: short-acting bronchodilator as needed; then, if no asthmatic or steroid-responsive features, **LAMA + LABA**; if asthmatic features (such as raised eosinophils, previous asthma diagnosis, marked variability), **LABA + ICS**; triple therapy (LAMA + LABA + ICS) for ongoing symptoms or exacerbations.
 - **Long-term oxygen therapy**: assessed for people with a stable PaO_{2} below 7.3 kPa, or below 8 kPa with polycythaemia, peripheral oedema or pulmonary hypertension, who don't smoke.
-D: med-copd-inhaler-tree
 D: med-copd-fundamentals
+D: med-copd-inhaler-tree
 H: Exacerbations
 P: An **exacerbation** is a sustained worsening of breathlessness, cough or sputum. Common triggers are viral and bacterial infections. Treatment includes increased bronchodilators, oral corticosteroids, antibiotics if sputum is purulent or there are signs of pneumonia, controlled oxygen to 88–92%, and NIV for persisting hypercapnic acidosis.
 D: nurs-copd-rising-co2
@@ -832,8 +832,8 @@ H: Types and risks
 - **Non-small cell lung cancer (NSCLC)**, about 85%: **adenocarcinoma** (most common, including in never-smokers), **squamous cell carcinoma**, large cell.
 - **Small cell lung cancer (SCLC)**, about 15%: strongly linked to smoking, fast-growing, often spread at diagnosis.
 - **Risk factors**: smoking (the cause of most cases), second-hand smoke, radon, asbestos, air pollution, family history.
-D: bio-gcse-smoking-scatter
 D: med-lung-cancer-types
+D: bio-gcse-smoking-scatter
 H: Presentation and referral (NICE NG12)
 - **Symptoms**: persistent cough, haemoptysis, breathlessness, chest pain, weight loss, appetite loss, hoarseness, recurrent chest infections, finger clubbing.
 - **Urgent chest X-ray** (within 2 weeks) for people aged 40 and over with two or more unexplained symptoms (cough, fatigue, breathlessness, chest pain, weight loss, appetite loss), or one if they have ever smoked.

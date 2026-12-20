@@ -22,8 +22,8 @@ H: ABCDE and NEWS2
 - **NEWS2** scoring: a total of **5 or 6**, or **3 in any single parameter**, triggers an **urgent** response; a total of **7 or more** triggers an **emergency** response; follow the local escalation policy. Use the scale for SpO2 targets of 88–92% (scale 2) only when prescribed for people with confirmed hypercapnic respiratory failure.
 - New confusion scores 3 in NEWS2: never dismiss it.
 - NEWS2 isn't validated for pregnancy or children, which have their own tools.
-D: nurs-news2-response
 D: nurs-abcde
+D: nurs-news2-response
 H: Adapting assessment
 - **Older adults**: assess cognition (and know the baseline), frailty, falls, continence, nutrition, hearing and vision; illness often presents atypically.
 - **Communication needs**: use interpreters (not family members for clinical information), hearing loops, easy-read materials.
@@ -1162,8 +1162,8 @@ H: Reflective models
 - **Driscoll's model**: What? So what? Now what?
 - **Rolfe and colleagues' framework**: a similar three-stage model.
 - Choose a model that suits the situation; the depth of analysis matters more than the model.
-D: nurs-driscoll
 D: nurs-gibbs-cycle
+D: nurs-driscoll
 H: Writing a case study
 - **Anonymise** completely: no names, dates, ward names, hospital or other identifying details (use a pseudonym and say so), in line with confidentiality and university policy.
 - Describe the person's presentation, assessment and care.

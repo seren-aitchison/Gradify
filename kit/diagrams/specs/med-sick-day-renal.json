@@ -1,0 +1,58 @@
+{
+ "id": "med-sick-day-renal",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Prescribing in renal and hepatic impairment",
+ "title": "Sick day rules",
+ "caption": "Pause during dehydrating illness, as advised, and restart when eating and drinking.",
+ "alt": "Sick day guidance in the centre with six arms: ACE inhibitors; ARBs; diuretics; metformin; NSAIDs; SGLT2 inhibitors.",
+ "description": [
+  "ACE inhibitors.",
+  "ARBs.",
+  "Diuretics.",
+  "Metformin.",
+  "NSAIDs.",
+  "SGLT2 inhibitors."
+ ],
+ "terms": [
+  "Sick day guidance",
+  "ACE inhibitors",
+  "ARBs",
+  "metformin",
+  "SGLT2 inhibitors",
+  "dehydrating illness"
+ ],
+ "count": 7,
+ "inward": false,
+ "centre": {
+  "label": "Sick day",
+  "note": "pause"
+ },
+ "arms": [
+  {
+   "label": "ACE inhibitor",
+   "dir": 0
+  },
+  {
+   "label": "ARB",
+   "dir": 60
+  },
+  {
+   "label": "Diuretic",
+   "dir": 120
+  },
+  {
+   "label": "Metformin",
+   "dir": 180
+  },
+  {
+   "label": "NSAID",
+   "dir": 240
+  },
+  {
+   "label": "SGLT2 inhibitor",
+   "dir": 300
+  }
+ ]
+}

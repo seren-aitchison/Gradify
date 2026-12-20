@@ -288,8 +288,8 @@ H: Patterns of necrosis
 - **Fibrinoid**: immune complexes and fibrin in vessel walls; vasculitis and malignant hypertension.
 - **Gangrene**: a clinical term for necrosis of a limb or bowel, dry (ischaemic) or wet (with infection).
 P: **Apoptosis** is programmed, energy-dependent death of single cells: the cell shrinks, chromatin condenses and fragments are cleared by phagocytes without inflammation. It is triggered by the intrinsic (mitochondrial) pathway, controlled by the BCL-2 family and cytochrome c release, or the extrinsic pathway (Fas ligand, TNF), both converging on caspases. It shapes development, removes self-reactive lymphocytes and kills virus-infected cells; too little contributes to cancer, too much to neurodegeneration.
-D: bio-apoptosis-necrosis
 D: med-necrosis-patterns
+D: bio-apoptosis-necrosis
 X: A 55-year-old has a 6-hour history of chest pain and a raised troponin. Explain the result in terms of cell injury.
 > Occlusion of a coronary artery stops oxygen delivery; ATP falls and myocytes swell (reversible injury).
 > After about 20–30 minutes of severe ischaemia, injury becomes irreversible and coagulative necrosis begins.
@@ -496,8 +496,8 @@ H: Benign or malignant
 - **Benign**: well differentiated, slow-growing, often encapsulated, expansile, no invasion or metastasis. Harm comes from position (a meningioma compressing the brain), hormone production (a pituitary adenoma) or rarely malignant change.
 - **Malignant**: variable differentiation up to **anaplasia** (no resemblance to the tissue of origin), rapid growth, invasion of surrounding tissue and **metastasis**, the defining feature.
 P: Before invasion, epithelium may show **dysplasia**: disordered maturation, nuclear enlargement, increased and abnormal mitoses. Full-thickness dysplasia with an intact basement membrane is **carcinoma in situ**. Once the basement membrane is breached, the cancer is invasive and can reach lymphatics and vessels. Screening for cervical and bowel cancer aims to find and remove these pre-invasive stages.
-D: bio-tumour-progression
 D: med-benign-malignant
+D: bio-tumour-progression
 H: Naming tumours
 - Benign tumours end in **-oma**: adenoma (glandular epithelium), papilloma, lipoma, leiomyoma (a uterine fibroid), chondroma.
 - Malignant epithelial tumours are **carcinomas**: adenocarcinoma, squamous cell carcinoma, urothelial carcinoma.
@@ -555,8 +555,8 @@ H: Oncogenes and tumour suppressors
 - **Proto-oncogenes** promote growth. A gain-of-function change in **one allele** (point mutation, amplification, translocation) makes an oncogene: KRAS mutation in pancreatic and colorectal cancer, HER2 (ERBB2) amplification in breast cancer, the BCR-ABL fusion of chronic myeloid leukaemia, MYC translocation in Burkitt lymphoma.
 - **Tumour suppressor genes** restrain growth or repair DNA. **Both alleles** must be lost: RB1, TP53, APC, BRCA1 and BRCA2, and the mismatch repair genes.
 P: Knudson (1971) noticed that inherited retinoblastoma is often bilateral and early, while sporadic cases are single and later. He proposed that two "hits" are needed: in hereditary cases every cell already carries one, so a single further hit suffices. This explains why inherited cancer syndromes are **autosomal dominant at the level of the family** although the gene behaves recessively in the cell.
-D: bio-oncogene-al
 D: med-two-hit
+D: bio-oncogene-al
 K: Oncogenes are accelerators stuck on (one mutant copy is enough); tumour suppressors are brakes that fail only when both copies are lost. Inherited syndromes usually involve a tumour suppressor: you inherit the first hit.
 H: Carcinogens and inherited syndromes
 - **Chemical**: tobacco smoke (lung, bladder, head and neck), aflatoxin (liver), aromatic amines (bladder).
@@ -828,8 +828,8 @@ H: Drug targets
 - **Kinase-linked receptors** (minutes to hours): the insulin receptor, growth-factor receptors.
 - **Nuclear receptors** (hours): steroid and thyroid hormone receptors, which alter gene transcription.
 - Also **enzymes** (ACE inhibitors, statins, proton pump inhibitors), **transporters** (SSRIs, loop diuretics, digoxin's Na⁺/K⁺-ATPase) and **ion channels** (calcium channel blockers, local anaesthetics).
-D: nurs-drug-targets
 D: med-receptor-families
+D: nurs-drug-targets
 H: Agonists, antagonists and the dose–response curve
 P: **Affinity** is how tightly a drug binds; **efficacy** is how well it activates the receptor once bound. A **full agonist** produces the maximal response; a **partial agonist** (such as buprenorphine at opioid receptors) can't, however high the dose, and can reduce the effect of a full agonist; an **antagonist** has affinity but no efficacy.
 P: On a log dose–response curve, **potency** is shown by the EC₅₀ (the concentration giving half the maximum effect: further left is more potent) and **efficacy** by the maximum (Emax). A **competitive reversible antagonist** shifts the agonist curve to the right without lowering the maximum: enough agonist overcomes it (surmountable). An **irreversible or non-competitive antagonist** lowers the maximum.
@@ -884,8 +884,8 @@ H: Metabolism and excretion
 P: The liver converts drugs to more water-soluble forms. **Phase I** reactions (oxidation, reduction, hydrolysis), largely by **cytochrome P450** enzymes (CYP3A4, 2D6, 2C9 and others), may activate or inactivate a drug. **Phase II** reactions conjugate it (glucuronidation, sulphation, acetylation). The kidneys then excrete water-soluble drugs and metabolites by filtration and tubular secretion; renal impairment lets renally cleared drugs (gentamicin, lithium, metformin, DOACs to varying degrees) accumulate.
 - **Enzyme inducers** (rifampicin, carbamazepine, phenytoin, St John's wort, chronic alcohol) speed metabolism over days to weeks, lowering levels of warfarin, combined hormonal contraceptives and ciclosporin.
 - **Enzyme inhibitors** (clarithromycin, erythromycin, azole antifungals, some HIV protease inhibitors, grapefruit juice for CYP3A4) slow metabolism quickly, raising levels: simvastatin myopathy, warfarin bleeding.
-D: nurs-inducers-inhibitors
 D: nurs-metabolism-phases
+D: nurs-inducers-inhibitors
 H: Half-life, steady state and loading
 D: med-half-life
 E: t½ = 0.693 × Vd / CL :: half-life rises with a larger Vd or lower clearance

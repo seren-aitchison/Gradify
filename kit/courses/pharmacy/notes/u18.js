@@ -105,16 +105,16 @@ H: Models
 - **Neighbour's inner consultation**: connecting, summarising, handing over, safety netting, housekeeping.
 - **Pendleton**: understanding the problem, its effects, the patient's ideas, concerns and expectations.
 - **ICE**: Ideas, Concerns and Expectations.
-D: med-neighbour
 D: pha-consult-models
 D: med-calgary-cambridge
+D: med-neighbour
 H: Skills
 - Open questions first, then focused ones; active listening; summarising.
 - Explore ICE to understand what matters to the person.
 - Share decisions using evidence and preferences; check understanding with teach-back.
 - Always safety net: red flags and when to seek help.
 - Document consultations accurately, following professional and local guidance.
-D: pha-ice
+D: pha-ice-row
 K: Use consultation models (Calgary-Cambridge, Neighbour, ICE) to structure care; listen actively, share decisions and always safety net.
 !: Ending a consultation without telling the person what to do if symptoms worsen.
 Q: What does ICE stand for? | Ideas, Concerns and Expectations.
@@ -139,8 +139,8 @@ H: Structure
 - **Family history** and **social history** (smoking, alcohol, occupation, living situation, driving).
 - **Systems review**: brief questions about other body systems.
 - Pregnancy and breastfeeding status where relevant.
-D: pha-drug-history
 D: pha-history-parts
+D: pha-drug-history
 H: Skills and pitfalls
 - Use open, then closed questions; avoid leading questions.
 - Clarify vague answers ("tablets for my heart").
@@ -171,9 +171,9 @@ H: Principles
 - Systematic approach: general inspection, then the relevant system.
 - Compare both sides; recognise normal before abnormal.
 - Examinations relevant to scope: ears (otoscopy), throat, chest auscultation, skin, abdomen, cardiovascular signs, and peak flow.
+D: pha-exam-principles
 D: pha-exam-scope
 D: med-exam-sequence
-D: pha-exam-principles
 H: Learning and governance
 - Learn through supervised practice, assessed competence and simulation.
 - Know your limits: refer if findings are unclear or outside your competence.
@@ -212,8 +212,8 @@ H: NEWS2 and red flags
 - Red flags vary by presentation: chest pain with breathlessness, new neurological symptoms, sepsis signs, unexplained weight loss, bleeding.
 - Paediatric ranges differ: use age-appropriate tools.
 - Escalate promptly and document; follow NICE and local escalation policies.
-D: med-news2-worked
 D: pha-news2-bands
+D: med-news2-worked
 K: Measure vital signs and use NEWS2 to judge deterioration; respiratory rate is an early warning sign; recognise red flags and escalate promptly.
 !: Ignoring a respiratory rate of 26 because the blood pressure is normal.
 Q: Which vital sign is often the earliest sign of deterioration? | Respiratory rate.
@@ -243,8 +243,8 @@ H: Interpreting results
 - Consider timing (drug levels: trough or peak; lithium 12 hours after dose).
 - Urgent action: very high potassium, very low sodium, low neutrophils on clozapine or DMARDs, high INR, toxic drug levels.
 - Act within your competence and local protocols; check the BNF and SPC for monitoring.
-D: pha-bloods-urgent
 D: pha-lithium-timing
+D: pha-bloods-urgent
 K: Know what common tests show, compare with local ranges and trends, time drug levels correctly, and act on dangerous results quickly.
 !: Interpreting a lithium level taken 2 hours after the dose as toxic.
 Q: When should lithium levels be taken? | 12 hours after the dose.
@@ -276,8 +276,8 @@ H: Biases and safety
 - **Confirmation bias**: looking only for supporting evidence.
 - Strategies: diagnostic timeouts, checklists, asking "what else could this be?", seeking a second opinion, safety netting, and following up.
 - Use NICE CKS and local guidance to support differential diagnosis.
-D: med-biases
 D: pha-bias-fixes
+D: med-biases
 K: Combine pattern recognition with analytical thinking, keep a differential including can't-miss diagnoses, and guard against anchoring and premature closure.
 !: Diagnosing a chest infection and stopping there, missing a pulmonary embolism.
 Q: What is anchoring bias? | Sticking with the first impression despite new information.
@@ -310,8 +310,8 @@ H: Good practice
 - Check allergies, interactions and renal function before signing.
 - Use the BNF prescription-writing guidance and local policies.
 - Dose examples here are illustrative: always check the BNF and SPC.
-D: pha-before-signing
 D: pha-write-well
+D: pha-before-signing
 K: Prescriptions must meet legal requirements; write generically, avoid abbreviations and trailing zeros, and include dose, route, frequency, duration and indication.
 !: Writing "5.0 mg" or "U" for units.
 Q: Why avoid trailing zeros? | They can be misread as a tenfold larger dose.
@@ -368,8 +368,8 @@ H: Deciding
 - Is an antibiotic needed? Many infections are viral or self-limiting.
 - Use scoring tools (FeverPAIN, CRB-65), NICE guidelines and local formularies reflecting resistance.
 - Consider allergy history, interactions, renal function and pregnancy.
-D: med-abx-choice
 D: pha-abx-decide
+D: med-abx-choice
 H: Prescribing well
 - Choose the narrowest effective antibiotic, at the right dose, for the shortest effective duration.
 - Document indication and duration or review date.

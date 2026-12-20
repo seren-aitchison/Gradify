@@ -64,8 +64,8 @@ H: Causes
 - **Pre-renal**: reduced perfusion, such as dehydration, sepsis, bleeding or heart failure.
 - **Intrinsic renal**: damage to the kidney itself, such as acute tubular necrosis, glomerulonephritis or nephrotoxic drugs.
 - **Post-renal**: obstruction to urine flow, such as an enlarged prostate or bilateral ureteric stones.
-D: nurs-triple-whammy
 D: nurs-aki-causes
+D: nurs-triple-whammy
 X: Recognising and managing AKI.
 > An 80-year-old with diarrhoea and vomiting has a creatinine of 210 µmol/L; her baseline was 90.
 > 210 ÷ 90 = 2.3 times baseline: AKI stage 2.
@@ -117,8 +117,8 @@ H: Management
 - **Statin** for cardiovascular protection.
 - Review medicines for dose adjustment and avoid nephrotoxins.
 - Refer to a nephrologist for eGFR below 30, ACR of 70 mg/mmol or more, rapid decline or a 5-year kidney failure risk above 5%.
-D: nurs-kidney-failure-options
 D: med-ckd-management
+D: nurs-kidney-failure-options
 X: Classifying a patient.
 > A 62-year-old with type 2 diabetes has eGFR 52 and ACR 40 mg/mmol on two occasions over 4 months.
 > This is CKD G3a A3.
@@ -298,9 +298,9 @@ H: Management
 - **Glucose monitoring**: NICE recommends offering **continuous glucose monitoring** (real-time or intermittently scanned) to adults with type 1 diabetes; **hybrid closed-loop** systems, which adjust insulin automatically, are recommended for many people.
 - **Structured education**, such as DAFNE, teaches carbohydrate counting and insulin adjustment.
 - **Target HbA1c**: 48 mmol/mol (6.5%) or lower, balanced against hypoglycaemia risk.
+D: med-t1-care
 D: med-basal-bolus
 D: nurs-insulin-types
-D: med-t1-care
 X: Living with type 1 diabetes.
 > A 19-year-old student uses a sensor that shows glucose every few minutes on her phone.
 > She counts carbohydrates and adjusts mealtime insulin using what she learnt on a DAFNE course.
@@ -338,8 +338,8 @@ H: Diagnosis
 - **Fasting plasma glucose 7.0 mmol/L or above**, or random glucose 11.1 mmol/L or above with symptoms.
 - Without symptoms, confirm with a repeat test.
 - **Non-diabetic hyperglycaemia** (prediabetes): HbA1c 42–47 mmol/mol; refer to the **NHS Diabetes Prevention Programme**.
-D: bio-diabetes-types-al
 D: med-hba1c-bands
+D: bio-diabetes-types-al
 H: Management
 - **Lifestyle**: diet, physical activity, weight loss, stopping smoking.
 - **Metformin** is usually first-line.
@@ -528,8 +528,8 @@ H: Pituitary hormones
 - **Anterior pituitary**: growth hormone (GH), prolactin, ACTH, TSH, LH and FSH.
 - **Posterior pituitary**: antidiuretic hormone (vasopressin) and oxytocin.
 P: Hypothalamic hormones regulate anterior pituitary secretion, and target organ hormones feed back to switch it off.
-D: bio-gcse-master-gland
 D: med-pituitary-hormones
+D: bio-gcse-master-gland
 H: Pituitary tumours
 P: Most are benign **adenomas**. They cause problems by:
 - **Hormone excess**: **prolactinoma** (the commonest functioning tumour) causes galactorrhoea, menstrual disturbance and low libido; **acromegaly** (GH excess) causes enlarged hands, feet and facial features; **Cushing's disease** (ACTH excess).
@@ -583,8 +583,8 @@ H: Thyroid function tests
 - **Primary hypothyroidism**: **high TSH**, **low free T4**.
 - **Subclinical hypothyroidism**: high TSH with normal free T4; NICE advises repeating tests and considering treatment depending on TSH level, age and symptoms.
 - **Secondary hypothyroidism**: low or normal TSH with low free T4.
-D: med-thyroid-patterns
 D: nurs-thyroid-tests
+D: med-thyroid-patterns
 H: Treatment
 P: **Levothyroxine** replaces thyroid hormone. The dose is individualised and adjusted to keep TSH in the reference range, with checks every few months after starting or changing treatment, then annually. Older people and those with heart disease start more cautiously.
 D: med-levothyroxine
@@ -638,8 +638,8 @@ H: Treatment
 - **Antithyroid drugs** (such as carbimazole) to reduce hormone production.
 - **Radioactive iodine**: avoided in pregnancy and active thyroid eye disease.
 - **Surgery**: thyroidectomy, such as for large goitres.
-D: nurs-thyroid-medicines
 D: med-hyperthyroid-treatment
+D: nurs-thyroid-medicines
 X: A safety warning.
 > A 30-year-old starts carbimazole for Graves' disease.
 > She is warned that a rare side effect is agranulocytosis, a dangerous fall in white blood cells.
@@ -678,8 +678,8 @@ H: Causes
 - **Primary (Addison's disease)**: adrenal destruction, usually **autoimmune** in the UK; both cortisol and aldosterone are deficient.
 - **Secondary**: pituitary failure reducing ACTH.
 - **Tertiary**: suppression by long-term **glucocorticoid** (steroid) treatment, the commonest cause overall.
-D: nurs-steroid-safety
 D: med-adrenal-levels
+D: nurs-steroid-safety
 H: Features
 P: Fatigue, weight loss, nausea, abdominal pain, dizziness on standing, low blood pressure, and salt craving. In Addison's disease, raised ACTH causes skin and mucosal **hyperpigmentation**, and aldosterone deficiency causes **hyponatraemia** and **hyperkalaemia**.
 H: Diagnosis
@@ -905,12 +905,12 @@ PRE: Type 2 diabetes
 H: The lipid profile
 - **Total cholesterol**, **HDL cholesterol** ("good"), **LDL cholesterol** ("bad"), **triglycerides**.
 - **Non-HDL cholesterol** = total cholesterol − HDL; NICE uses it to monitor treatment.
-D: bio-cholesterol
 D: med-lipid-profile
+D: bio-cholesterol
 H: Risk assessment and treatment
 P: NICE NG238 (2023) recommends **QRISK3** to estimate 10-year cardiovascular risk in people aged 25–84 without CVD. Offer lifestyle advice to all; offer a **statin** to people with a QRISK3 score of **10% or more**, after discussion and shared decision-making, and to people with established CVD, CKD or type 1 diabetes meeting criteria. The aim is a **reduction in non-HDL cholesterol of more than 40%** from baseline.
-D: med-cv-risk-factors
 D: med-statin-tree
+D: med-cv-risk-factors
 X: Monitoring statin response.
 > A 58-year-old has total cholesterol 6.0 mmol/L and HDL 1.2 mmol/L.
 > Non-HDL cholesterol = 6.0 − 1.2 = 4.8 mmol/L.

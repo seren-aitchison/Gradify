@@ -1,6 +1,6 @@
 // veterinary visual plan, u10: written by scripts/diagrams/veterinary/u10.py (see kit/diagrams/plans/veterinary.mjs).
 export const PLAN = [
-  ["u10-01", "blocks", "vet-colic-types", "Kinds of colic"],
+  ["u10-01", "blocks", "vet-colic-kinds", "Kinds of colic"],
   ["u10-01", "radial", "vet-colic-exam", "Assessing a colic case"],
   ["u10-01", "decision-tree", "vet-colic-refer", "Medical or refer?"],
   ["u10-01", "process", "vet-colic-owner", "Colic: what the owner does"],

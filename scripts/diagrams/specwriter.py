@@ -35,8 +35,13 @@ class Batch:
         spec.update(body)
         path = os.path.join(SPECS, f"{id}.json")
         # keep a placement in other lessons and any recorded review when the spec is rewritten
+        # an id is permanent and names one diagram: refuse to overwrite one written by another unit or course,
+        # or one already made earlier in this batch
+        assert not any(r[2] == id and r[1] != "reuse" for r in self.rows), f"{id} is made twice in {self.course} {self.unit}"
         if os.path.exists(path):
             old = json.load(open(path, encoding="utf8"))
+            assert (old.get("course"), old.get("unit")) == (self.course, spec["unit"]), \
+                f"{id} already belongs to {old.get('course')} {old.get('unit')} ({old.get('title')}): choose another id or reuse it"
             for k in ("also", "review"):
                 if k in old and k not in spec:
                     spec[k] = old[k]

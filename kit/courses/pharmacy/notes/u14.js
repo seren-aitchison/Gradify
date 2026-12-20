@@ -14,10 +14,10 @@ H: Types and treatment
 - **B12 deficiency**: hydroxocobalamin injections for pernicious anaemia; oral B12 for dietary causes; urgent treatment if neurological symptoms.
 - **Folate deficiency**: folic acid after B12 deficiency is excluded (folic acid alone can worsen B12 neurological damage).
 - **Anaemia of chronic disease and CKD**: treat the cause; erythropoiesis-stimulating agents in CKD.
-D: med-b12-folate
 D: pha-iron-course
-D: med-anaemia-mcv
 D: pha-anaemia-treat
+D: med-anaemia-mcv
+D: med-b12-folate
 H: Causes, counselling and referral
 - Iron deficiency in men and postmenopausal women needs investigation for gastrointestinal blood loss (possible cancer).
 - Medicines: NSAIDs and anticoagulants (bleeding), PPIs and metformin (B12), methotrexate and trimethoprim (folate), and haemolysis with some drugs.
@@ -47,17 +47,17 @@ H: Blood products
 - **Platelets** for bleeding or very low counts; **fresh frozen plasma** and **cryoprecipitate** for clotting factor deficiencies.
 - Correct patient identification is essential; transfusion reactions (fever, rash, breathlessness, low blood pressure) need the transfusion stopped and urgent assessment.
 - Tranexamic acid reduces bleeding in surgery and trauma.
-D: med-transfusion-reactions
-D: med-transfusion-threshold
 D: pha-blood-products
+D: med-transfusion-threshold
+D: med-transfusion-reactions
 H: Reversal and support
 - **Warfarin reversal**: vitamin K (phytomenadione) and, for major bleeding, PCC.
 - **DOAC reversal**: idarucizumab for dabigatran; andexanet alfa for some factor Xa inhibitors in specific situations, following local protocols.
 - **Heparin reversal**: protamine.
 - **Growth factors**: filgrastim (G-CSF) to shorten neutropenia; erythropoiesis-stimulating agents in CKD and some cancers.
 - Follow local protocols and the BNF; transfusion and reversal are specialist decisions.
-D: med-anticoag-bleed
 D: pha-reversal-agents
+D: med-anticoag-bleed
 K: Use blood products only when needed, identify patients carefully, and know reversal agents: vitamin K and PCC for warfarin, idarucizumab for dabigatran, protamine for heparin.
 !: Delaying vitamin K and PCC for someone on warfarin with a major bleed.
 Q: Which drug reverses dabigatran? | Idarucizumab.
@@ -81,8 +81,8 @@ H: Approaches
 - **Palliative**: controlling disease and symptoms, extending life.
 - Decisions are made by multidisciplinary teams (MDTs) using staging and performance status.
 - Hormone therapies (tamoxifen, aromatase inhibitors, androgen deprivation) treat hormone-sensitive breast and prostate cancers.
-D: med-sact-types
 D: pha-sact-intent
+D: med-sact-types
 H: Pharmacists in cancer care
 - Clinically verify SACT prescriptions against protocols: indication, regimen, dose (often by body surface area), blood results, organ function and cycle timing.
 - Manage interactions, including herbal products and OTC medicines.
@@ -110,8 +110,8 @@ T: Neutropenic sepsis | A life-threatening infection in a person with low neutro
 H: Classes and toxicities
 - **Alkylating agents** (cyclophosphamide), **antimetabolites** (fluorouracil, capecitabine, methotrexate), **anthracyclines** (doxorubicin: cardiotoxicity, cumulative dose limit), **platinum** (cisplatin: nephrotoxicity, ototoxicity), **taxanes** (paclitaxel: neuropathy, hypersensitivity), **vinca alkaloids** (vincristine: neuropathy; **fatal if given intrathecally**).
 - Common toxicities: myelosuppression, nausea and vomiting, mucositis, hair loss, infertility.
-D: med-nadir
 D: pha-cytotoxic-classes
+D: med-nadir
 H: Safety
 - **Neutropenic sepsis**: fever (or feeling unwell) during chemotherapy needs immediate assessment and IV antibiotics within 1 hour; people should call their acute oncology helpline.
 - **DPD deficiency** testing before fluorouracil or capecitabine, as deficiency can cause severe toxicity.
@@ -175,10 +175,10 @@ D: pha-cinv-layers
 H: Oncological emergencies
 - **Neutropenic sepsis**, **hypercalcaemia** (confusion, thirst, constipation), **metastatic spinal cord compression** (back pain, leg weakness, bladder problems: urgent MRI and dexamethasone), **superior vena cava obstruction**, and **tumour lysis syndrome**.
 - Refer urgently via acute oncology services; follow local guidance and the BNF.
-D: med-cord-cauda
-D: med-tls
-D: med-onc-emergencies
 D: pha-onc-emergencies
+D: med-onc-emergencies
+D: med-tls
+D: med-cord-cauda
 K: Use antiemetics by emetic risk, support mouth, bowel and skin care; recognise oncological emergencies such as spinal cord compression and neutropenic sepsis.
 !: Ignoring new back pain and leg weakness in someone with cancer.
 Q: Name three oncological emergencies. | For example neutropenic sepsis, hypercalcaemia and spinal cord compression.
@@ -233,8 +233,8 @@ H: The main drugs
 - **Azathioprine**: TPMT testing; blood monitoring; allopurinol interaction.
 - **Corticosteroids**: steroid card; bone, glucose and infection risks.
 - **Sirolimus and everolimus**: mTOR inhibitors with wound-healing and lung effects.
-D: pha-tac-interactions
 D: pha-immunosuppressant-watch
+D: pha-tac-interactions
 H: Safety
 - Infection risk: report fever or symptoms; vaccination (avoid live vaccines).
 - Skin cancer risk: sun protection and skin checks.

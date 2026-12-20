@@ -74,16 +74,16 @@ H: Assessing significance
 - Check the interaction in the BNF (and Stockley's for detail): severity, evidence and mechanism.
 - Consider the person: dose, duration, kidney and liver function, age, other risk factors (such as low potassium with QT-prolonging drugs).
 - Consider timing: has the person taken the combination safely for years, or is it new?
-D: pha-cyp-table
 D: nurs-interaction-types
+D: pha-cyp-table
 H: Managing interactions
 - **Avoid**: choose an alternative (for example a different antibiotic with simvastatin).
 - **Adjust**: change the dose or timing (for example separating doses of levothyroxine and calcium).
 - **Monitor**: blood tests or symptoms (for example INR when an antibiotic is added to warfarin).
 - **Advise**: tell the person what to look for and when to seek help.
 - High-risk combinations to know well: warfarin with many drugs; serotonergic combinations; QT-prolonging combinations; NSAIDs with anticoagulants, ACE inhibitors or diuretics; strong CYP3A4 inhibitors with simvastatin; methotrexate with trimethoprim.
-D: pha-high-risk-combos
 D: pha-interaction-manage
+D: pha-high-risk-combos
 K: Judge each interaction for this person; then avoid, adjust, monitor or advise, and record what you did.
 !: Contacting the prescriber about every flagged interaction, including trivial ones, so that the important ones lose impact.
 Q: Name four ways to manage an interaction. | Avoid, adjust (dose or timing), monitor, and advise.
@@ -108,8 +108,8 @@ H: Assessing an ADR
 - **Other causes**: could the illness or another drug explain it?
 - **Dechallenge**: did it improve when the drug was stopped or reduced?
 - Tools such as the Naranjo scale give a structured score.
-D: nurs-adr-types
 D: pha-adr-causality
+D: nurs-adr-types
 H: Managing
 - Decide with the prescriber whether to stop, reduce, switch, or continue with monitoring or symptom treatment.
 - Record allergies and intolerances accurately and distinctly: a true allergy (such as anaphylaxis to penicillin) differs from a side effect (such as nausea).
@@ -140,8 +140,8 @@ H: What to report
 - All suspected reactions in children, and to herbal and unlicensed products.
 - Also: defective or falsified medicines, and problems with medical devices, e-cigarettes and some other products.
 - Anyone can report: health professionals, patients and carers, online or through the app.
-D: pha-serious-adr
 D: pha-yellow-card-what
+D: pha-serious-adr
 H: Why it matters
 - Rare and long-term reactions often appear only after a medicine is widely used.
 - Reports are analysed for signals, leading to warnings in the MHRA's Drug Safety Update, changes to SPCs or withdrawal.
@@ -231,8 +231,8 @@ H: Why people don't take medicines
 - **Unintentional**: forgetting, practical problems (opening packs, swallowing, using inhalers), complex regimens, cost, or not understanding instructions.
 - **Intentional**: concerns about side effects or dependence, doubts about need, preferring not to take medicines, or feeling well.
 - Estimates suggest that between a third and a half of medicines for long-term conditions aren't taken as recommended.
-D: nurs-adherence-reasons
 D: pha-nonadherence
+D: nurs-adherence-reasons
 H: Supporting adherence
 - Ask in a non-judgemental way ("Many people miss doses: how often does that happen for you?").
 - Address the reason: simplify regimens, use reminders or apps, fix practical problems, explain the purpose, discuss concerns and side effects.
@@ -293,14 +293,14 @@ H: The steps
 - Explore what matters to the person: their values, preferences and concerns.
 - Decide together, or agree to take time, and record the decision.
 - NICE recommends approaches such as BRAN: Benefits, Risks, Alternatives, and what if I do Nothing?
-D: med-sdm-talk
 D: pha-bran
+D: med-sdm-talk
 H: Communicating risk
 - Use absolute risks and natural frequencies ("of 100 people like you, about 4 will…") rather than relative risks alone.
 - Use the same denominator for comparisons, and pictures (icon arrays) where helpful.
 - NICE patient decision aids exist for several medicines decisions (for example statins for primary prevention).
-D: med-risk-three-ways
 D: pha-risk-framing
+D: med-risk-three-ways
 K: Offer real choices, explain benefits and harms in absolute terms, explore what matters to the person, and decide together.
 !: Saying a medicine "halves your risk" without giving the absolute numbers the person needs to decide.
 Q: What does BRAN stand for? | Benefits, Risks, Alternatives, and what if I do Nothing?
@@ -476,8 +476,8 @@ H: Ward-based roles
 - Antimicrobial stewardship: reviewing indications, route switches from IV to oral, and durations.
 - Advice on administration (for example via feeding tubes) and injectable medicines.
 - Discharge planning, counselling and communication with community services.
-D: med-tdm-drugs
 D: pha-ward-roles
+D: med-tdm-drugs
 H: Specialist and system roles
 - Specialist pharmacists in critical care, oncology, paediatrics, mental health, renal and others.
 - Aseptic services, clinical trials, medicines information and formulary management.
@@ -514,8 +514,8 @@ H: Making transfers safer
 - Counselling the person and carers, and asking them to return medicines that have been stopped.
 - In care homes: clear communication of changes to the home and the GP practice.
 - When someone moves into a care home, the home, GP and pharmacy should agree one up-to-date list and how changes will be communicated.
-D: nurs-discharge-meds
 D: pha-safer-transfer
+D: nurs-discharge-meds
 K: Communicate every change with its reason, reconcile at each step, and help the person understand and remove old supplies.
 !: Leaving a stopped medicine in the person's home, where they may continue taking it alongside its replacement.
 Q: What should a discharge summary include about medicines? | All changes (started, stopped, changed) with reasons.

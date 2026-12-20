@@ -20,6 +20,6 @@ export const PLAN = [
   ["u19-09", "process", "pha-pendleton-rules", "Pendleton's rules for feedback"],
   ["u19-10", "process", "pha-registration-steps", "From trainee to registrant"],
   ["u19-10", "blocks", "pha-new-registrant", "New responsibilities and support"],
-  ["u19-11", "blocks", "pha-revalidation", "Annual revalidation records"],
+  ["u19-11", "blocks", "pha-revalidation-records", "Annual revalidation records"],
   ["u19-11", "blocks", "pha-good-cpd", "Writing records that count"],
 ];

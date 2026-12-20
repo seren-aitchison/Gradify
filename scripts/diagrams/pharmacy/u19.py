@@ -221,7 +221,7 @@ B.mk("u19-10", "pha-new-registrant", "blocks", "New responsibilities and support
              {"label": "Support", "note": "preceptorship · mentors · peers · Pharmacist Support", "col": 1, "row": 0, "colour": "good"}])
 
 # u19-11
-B.mk("u19-11", "pha-revalidation", "blocks", "Annual revalidation records",
+B.mk("u19-11", "pha-revalidation-records", "blocks", "Annual revalidation records",
      "Missing the deadline risks removal from the register.",
      "Each year: four CPD records (at least two planned); one peer discussion; one reflective account.",
      ["4 CPD (2 planned).", "1 peer discussion.", "1 reflective account."],

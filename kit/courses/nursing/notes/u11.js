@@ -870,8 +870,8 @@ H: Nursing care
 - Nausea and vomiting, mucositis, nutrition (sometimes tube feeding), pain, hair loss, and fatigue.
 - **Live vaccines** are avoided during treatment; household contacts should be vaccinated; exposure to chickenpox or measles needs urgent advice.
 - Safe handling of cytotoxic drugs and body fluids.
-D: nurs-oncology-emergencies
 D: nurs-febrile-neutropenia
+D: nurs-oncology-emergencies
 H: Psychosocial support and palliative care
 P: Diagnosis is devastating for families. Provide honest information appropriate to the child's age, use play to explain treatment, support school continuity, and support siblings. Specialist nurses, social workers, psychologists and charities help. When cure isn't possible, children's palliative care and hospices support comfort, family wishes and advance care planning.
 K: Know the common childhood cancers and their warning signs, treat febrile neutropenia as an emergency, care for central lines carefully, and support the whole family.

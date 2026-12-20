@@ -2,46 +2,91 @@
  "id": "vet-seizure-causes",
  "renderer": "blocks",
  "course": "veterinary",
- "unit": "u09",
- "lesson": "Seizures and neurological disease",
- "title": "Three kinds of seizure cause",
- "caption": "Idiopathic epilepsy typically starts between six months and six years.",
- "alt": "Three boxes: reactive (metabolic problem or toxin: low glucose, liver disease, poisoning); structural (tumour, inflammation, trauma); idiopathic epilepsy (presumed genetic or unknown).",
+ "unit": "u05",
+ "lesson": "Pathology of the nervous system",
+ "title": "Seizures and metabolic brain disease",
+ "caption": "A seizure lasting over five minutes (status epilepticus) is an emergency.",
+ "alt": "Five. Idiopathic epilepsy: commonest recurrent cause in dogs, onset 6 months to 6 years. Structural: tumours, inflammation. Toxic and metabolic: hypoglycaemia, hepatic encephalopathy. Ruminant polioencephalomalacia: thiamine or sulphur. Listeriosis: circling.",
  "description": [
-  "Reactive.",
+  "Idiopathic epilepsy.",
   "Structural.",
-  "Idiopathic."
+  "Metabolic.",
+  "PEM.",
+  "Listeriosis."
  ],
  "terms": [
-  "reactive",
-  "structural",
-  "idiopathic epilepsy"
+  "Idiopathic epilepsy",
+  "6 months and 6 years",
+  "status epilepticus",
+  "polioencephalomalacia",
+  "listeriosis"
  ],
- "cols": 3,
- "rows": 1,
+ "cols": 2,
+ "rows": 5,
  "cover": true,
- "rowH": 120,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
  "blocks": [
   {
-   "label": "Reactive",
-   "note": "metabolic or toxin",
+   "label": "Idiopathic epilepsy",
    "col": 0,
    "row": 0,
-   "colour": "a3"
+   "colour": "a1"
+  },
+  {
+   "label": "Dogs; onset 6 months–6 years",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
   },
   {
    "label": "Structural",
-   "note": "tumour, inflammation",
-   "col": 1,
-   "row": 0,
-   "colour": "bad"
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
   },
   {
-   "label": "Idiopathic",
-   "note": "genetic or unknown",
-   "col": 2,
-   "row": 0,
-   "colour": "a1"
+   "label": "Tumour, inflammation",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Metabolic, toxic",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Hypoglycaemia, HE",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Polioencephalomalacia",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Ruminant: thiamine, sulphur",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Listeriosis",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Circling",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
   }
  ]
 }

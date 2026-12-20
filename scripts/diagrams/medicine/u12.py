@@ -77,7 +77,7 @@ B.mk("u12-03", "med-capacity-tree", "decision-tree", "The two-stage capacity tes
             "o2": {"outcome": "Has capacity for this decision", "tone": "good"},
             "o3": {"outcome": "Lacks capacity: best interests", "tone": "warn"}})
 
-B.mk("u12-03", "med-young-consent", "blocks", "Consent by children and young people (England)",
+B.mk("u12-03", "med-young-consent-capacity", "blocks", "Consent by children and young people (England)",
      "Refusal by a young person is different from consent: seek senior and legal advice.",
      "Four boxes. 16 and 17: presumed to have capacity to consent. Under 16: can consent if Gillick competent. Contraception under 16: the Fraser guidelines. Refusal: those with parental responsibility or the court may authorise treatment in best interests; always consider safeguarding.",
      ["16–17: presumed capacity.", "Under 16: Gillick.", "Contraception: Fraser.", "Refusal: legal advice."],
@@ -231,7 +231,7 @@ B.mk("u12-08", "med-renal-drug-groups", "blocks", "Three ways drugs and kidneys 
              {"label": "ACEi, ARB, diuretics", "col": 1, "row": 1, "colour": "a2"},
              {"label": "Metformin, DOACs, LMWH, morphine, lithium", "col": 2, "row": 1, "colour": "a1"}])
 
-B.mk("u12-08", "med-sick-day", "radial", "Sick day rules",
+B.mk("u12-08", "med-sick-day-renal", "radial", "Sick day rules",
      "Pause during dehydrating illness, as advised, and restart when eating and drinking.",
      "Sick day guidance in the centre with six arms: ACE inhibitors; ARBs; diuretics; metformin; NSAIDs; SGLT2 inhibitors.",
      ["ACE inhibitors.", "ARBs.", "Diuretics.", "Metformin.", "NSAIDs.", "SGLT2 inhibitors."],
@@ -411,7 +411,7 @@ B.mk("u12-13", "med-crm", "blocks", "Crew resource management",
              {"label": "Psychological safety", "col": 3, "row": 0, "colour": "a2"}])
 
 # u12-14 Epidemiology
-B.mk("u12-14", "med-two-by-two", "blocks", "A two-by-two table, worked",
+B.mk("u12-14", "med-two-by-two-worked", "blocks", "A two-by-two table, worked",
      "Illustrative cohort: 100 exposed, 100 unexposed.",
      "Exposed: 30 with disease, 70 without, risk 0.30. Unexposed: 10 with, 90 without, risk 0.10. Relative risk 0.30 ÷ 0.10 = 3. Attributable risk 0.30 − 0.10 = 0.20. Odds ratio (30 × 90) ÷ (70 × 10) = 3.9: larger than the RR because the disease is not rare.",
      ["Risk exposed 0.30, unexposed 0.10.", "RR = 3.", "AR = 0.20.", "OR ≈ 3.9."],

@@ -20,8 +20,8 @@ H: Medicines and ageing
 - **Kidney function** declines, so renally cleared drugs (such as some antibiotics, digoxin, DOACs, morphine metabolites) can accumulate; doses may need adjusting using creatinine clearance or eGFR as the guidance specifies.
 - **Increased sensitivity** to some drugs (such as sedatives, anticholinergics and antipsychotics) increases the risk of confusion and falls.
 - "**Start low, go slow**" is a common principle.
-D: nurs-ageing-medicines
 D: nurs-homeostenosis
+D: nurs-ageing-medicines
 H: Senses, sleep and temperature
 - **Hearing loss** (presbycusis) and **vision changes** (cataracts, macular degeneration) affect communication, safety and cognition; make sure hearing aids and glasses are used.
 - **Taste and smell** decline, affecting appetite.
@@ -323,8 +323,8 @@ H: Nutritional support
 - **Mealtime support**: protected mealtimes, sitting upright, hand hygiene, food within reach, help with opening packaging, adapted cutlery, assistance with eating with dignity, and a red tray or similar system to flag those who need help.
 - **Food and fluid charts** that are accurate and acted on.
 - Respect preferences, culture and religious requirements.
-D: nurs-mealtime-support
 D: nurs-food-first
+D: nurs-mealtime-support
 H: Hydration
 - Older people have a reduced sense of thirst and may limit drinking to avoid incontinence.
 - Signs of dehydration: dry mouth, reduced urine output, dark urine, confusion, dizziness, constipation, tachycardia, low blood pressure; skin turgor is unreliable in older people.

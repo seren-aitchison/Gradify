@@ -21,8 +21,8 @@ H: Writing units safely
 - Write "micrograms", "nanograms" and "units" in full. Abbreviations such as µg, mcg, ng and IU are easily misread (µg as mg; U as 0).
 - Use a leading zero for values below 1 (0.5 mg, never .5 mg) and never a trailing zero (5 mg, never 5.0 mg), which can be misread as 50.
 - Change to the smaller unit to avoid decimals where it helps: 500 micrograms is safer than 0.5 mg in many settings.
-D: nurs-insulin-units-error
 D: pha-unit-writing
+D: nurs-insulin-units-error
 K: Check every answer's unit as well as its number. A thousandfold error usually comes from moving between milligrams and micrograms.
 !: Abbreviating micrograms as "mcg" or "µg" on a label or record: the convention in UK practice is to write it in full.
 Q: How many micrograms are in 1 mg? | 1,000
@@ -224,8 +224,8 @@ H: The dilution equation
 - C1 × V1 = C2 × V2: the amount of drug before equals the amount after.
 - To find the volume of stock needed: V1 = C2 × V2 ÷ C1.
 - Use the same concentration units on both sides.
-D: chem-dilution
 D: pha-dilution-worked
+D: chem-dilution
 X: What volume of a 10% w/v stock is needed to make 500 mL of a 2% w/v solution?
 > V1 = 2 × 500 ÷ 10 = 100 mL.
 > Take 100 mL of stock and make up to 500 mL with diluent.
@@ -406,8 +406,8 @@ H: How children's doses are worked out
 - Use the BNFC dose for the child's age band and the indication, by weight (mg/kg) or BSA where stated, and a current measured weight.
 - Don't scale adult doses by age (Young's rule or Clark's rule): they ignore developmental differences in drug handling.
 - Check that a weight-based dose doesn't exceed the adult dose, and that the dose is measurable with the product's strength.
-D: med-paeds-rx-checks
 D: pha-child-dose-method
+D: med-paeds-rx-checks
 X: A 16 kg child is prescribed Medicine F 15 mg/kg; the liquid is 120 mg in 5 mL. What volume?
 > Dose = 15 × 16 = 240 mg.
 > Volume = 240 ÷ 120 × 5 = 10 mL.
@@ -440,8 +440,8 @@ H: Calculating quantities
 - Liquids: volume per dose × doses per day × days. 5 mL four times a day for 7 days is 140 mL.
 - Inhalers: doses per inhaler ÷ puffs per day gives the days each lasts. A 200-dose inhaler used 2 puffs twice a day lasts 50 days.
 - Topicals: fingertip units guide quantities; one FTU (about 0.5 g) covers an area of about two adult palms.
-D: pha-ftu
 D: pha-quantity-worked
+D: pha-ftu
 X: How many days does a 120-dose inhaler last at two puffs twice daily?
 > Puffs a day: 2 × 2 = 4.
 > 120 ÷ 4 = 30 days.
@@ -627,8 +627,8 @@ H: Principles
 - Maintenance doses fall in proportion to clearance for drugs mainly excreted unchanged by the kidney.
 - Dose reduction keeps levels steadier; interval extension keeps peaks higher (useful for some drugs, such as aminoglycosides, where peaks matter).
 - Avoid nephrotoxic drugs where possible, and watch for combinations (an ACE inhibitor, a diuretic and an NSAID together raise the risk of acute kidney injury).
-D: pha-load-maint-renal
 D: pha-reduce-or-extend
+D: pha-load-maint-renal
 X: Illustrative only: a drug entirely cleared by the kidneys is given at 500 mg 12-hourly. If clearance is 40% of normal and the interval is kept, what dose gives similar exposure?
 > Maintenance dose scales with clearance: 500 × 0.4 = 200 mg 12-hourly.
 > In practice, use the dose in the BNF or SPC for that level of renal function, not a proportional estimate.
@@ -636,8 +636,8 @@ H: Where to look
 - The BNF's renal impairment advice and the SPC give specific thresholds and doses.
 - Specialist references (such as the Renal Drug Database) and renal pharmacists help in complex cases.
 - Recheck renal function if the patient's condition changes.
-D: med-renal-drug-groups
 D: pha-triple-whammy
+D: med-renal-drug-groups
 K: Loading doses rarely change; maintenance doses or intervals do. Always use the drug-specific BNF or SPC advice.
 !: Reducing a loading dose in renal impairment and leaving the patient sub-therapeutic for longer.
 Q: Which dose usually stays the same in renal impairment? | The loading dose.
@@ -663,8 +663,8 @@ H: The key equations
 - Loading dose = target concentration × Vd ÷ F (bioavailability).
 - Maintenance dose rate = CL × target steady-state concentration ÷ F.
 - Steady state is reached after about 4 to 5 half-lives.
-D: pha-loading-worked
 D: pha-pk-equations
+D: pha-loading-worked
 X: A drug has a Vd of 50 L. What loading dose gives a plasma concentration of 10 mg/L (F = 1)?
 > Loading dose = 10 mg/L × 50 L = 500 mg.
 H: Exponential decline

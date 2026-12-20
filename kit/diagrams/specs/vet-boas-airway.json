@@ -1,0 +1,47 @@
+{
+ "id": "vet-boas-airway",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Respiratory disease in dogs and cats",
+ "title": "BOAS: three narrow points",
+ "caption": "The Respiratory Function Grading Scheme grades Pugs, French Bulldogs and Bulldogs.",
+ "alt": "Three boxes along the airway: narrow nostrils; long soft palate; narrow trachea. Surgery can widen nostrils and shorten the soft palate. Heatstroke risk is high.",
+ "description": [
+  "Nostrils.",
+  "Soft palate.",
+  "Trachea."
+ ],
+ "terms": [
+  "narrow nostrils",
+  "long soft palate",
+  "narrow trachea",
+  "Respiratory Function Grading Scheme"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Narrow nostrils",
+   "note": "can be widened",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Long soft palate",
+   "note": "can be shortened",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Narrow trachea",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

@@ -2,88 +2,46 @@
  "id": "vet-diabetes-species",
  "renderer": "blocks",
  "course": "veterinary",
- "unit": "u09",
- "lesson": "Diabetes mellitus",
- "title": "Diabetes in dogs and cats compared",
- "caption": "Signs in both: polyuria, polydipsia, polyphagia and weight loss.",
- "alt": "Two columns. Dog: like human type 1, beta cells destroyed, insulin for life; linked to dioestrus and pancreatitis; cataracts. Cat: like human type 2, insulin resistance with obesity; diabetic remission possible with early insulin and a low-carbohydrate diet; plantigrade stance.",
+ "unit": "u02",
+ "lesson": "Thyroid, adrenal and endocrine pancreas",
+ "title": "Diabetes mellitus by species",
+ "caption": "Some diabetic cats go into remission with good control and diet.",
+ "alt": "Three patterns. Dog: like type 1, loss of β cells, insulin-dependent for life. Cat: like type 2, insulin resistance linked to obesity; remission possible. Horse: insulin dysregulation in equine metabolic syndrome, a major risk for laminitis.",
  "description": [
   "Dog: type 1-like.",
   "Cat: type 2-like.",
-  "Remission in cats."
+  "Horse: EMS."
  ],
  "terms": [
-  "beta cells",
-  "insulin for life",
+  "insulin-dependent",
   "insulin resistance",
-  "diabetic remission",
-  "plantigrade stance"
+  "remission",
+  "equine metabolic syndrome"
  ],
- "cols": 2,
- "rows": 5,
+ "cols": 3,
+ "rows": 1,
  "cover": true,
- "rowH": 54,
- "narrowGrid": true,
- "narrowRowH": 66,
+ "rowH": 120,
  "blocks": [
   {
    "label": "Dog",
+   "note": "β cells lost; insulin for life",
    "col": 0,
    "row": 0,
    "colour": "a1"
   },
   {
    "label": "Cat",
+   "note": "insulin resistance; remission possible",
    "col": 1,
    "row": 0,
-   "colour": "a1"
-  },
-  {
-   "label": "Like type 1: beta cells destroyed",
-   "col": 0,
-   "row": 1,
    "colour": "a3"
   },
   {
-   "label": "Like type 2: insulin resistance",
-   "col": 1,
-   "row": 1,
-   "colour": "a3"
-  },
-  {
-   "label": "Insulin for life",
-   "col": 0,
-   "row": 2,
-   "colour": "a4"
-  },
-  {
-   "label": "Remission possible",
-   "col": 1,
-   "row": 2,
-   "colour": "a4"
-  },
-  {
-   "label": "Dioestrus, pancreatitis",
-   "col": 0,
-   "row": 3,
-   "colour": "a5"
-  },
-  {
-   "label": "Obesity, corticosteroids",
-   "col": 1,
-   "row": 3,
-   "colour": "a5"
-  },
-  {
-   "label": "Cataracts",
-   "col": 0,
-   "row": 4,
-   "colour": "a2"
-  },
-  {
-   "label": "Plantigrade stance",
-   "col": 1,
-   "row": 4,
+   "label": "Horse",
+   "note": "EMS: insulin dysregulation → laminitis",
+   "col": 2,
+   "row": 0,
    "colour": "a2"
   }
  ]

@@ -86,7 +86,7 @@ B.mk("u18-03", "pha-prescribing-governance", "blocks", "Prescribing governance s
              {"label": "Peer review", "col": 1, "row": 1, "colour": "a2"}, {"label": "Separate prescribe / supply", "col": 2, "row": 1, "colour": "muted"}])
 
 # u18-04
-row("u18-04", "pha-ice", "ICE: what the person brings",
+row("u18-04", "pha-ice-row", "ICE: what the person brings",
     "Explore ICE early: it shapes what a good outcome looks like.",
     "Three components: Ideas (what they think is wrong); Concerns (what worries them); Expectations (what they hope will happen).",
     ["Ideas.", "Concerns.", "Expectations."],

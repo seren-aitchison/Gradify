@@ -20,8 +20,8 @@ H: Red flags
 - New headache with **focal neurological deficit**, **papilloedema**, or **worse on lying or coughing**: possible raised intracranial pressure.
 - **Age over 50** with new headache, jaw claudication or scalp tenderness: consider **giant cell arteritis**, which can cause sudden blindness; needs same-day assessment and urgent treatment.
 - New headache in immunosuppressed people or those with cancer.
-D: nurs-neuro-red-flags
 D: med-headache-flags
+D: nurs-neuro-red-flags
 X: Applying red flags.
 > A 34-year-old has had recurrent unilateral throbbing headaches with nausea since her teens, with a normal examination: likely migraine.
 > A 45-year-old develops the "worst headache of my life", reaching full intensity within seconds while lifting a box.
@@ -115,9 +115,9 @@ H: First aid and status epilepticus
 - Time the seizure; place in the recovery position afterwards.
 - Call 999 if a seizure lasts **5 minutes or more**, repeats without recovery, or occurs with injury or in water.
 P: A seizure lasting 5 minutes or more is treated as **status epilepticus** with an emergency benzodiazepine, according to local guidance and any individual care plan.
-D: nurs-antiepileptic-safety
-D: nurs-status-epilepticus
 D: med-seizure-firstaid
+D: nurs-status-epilepticus
+D: nurs-antiepileptic-safety
 X: Safety advice after diagnosis.
 > A 25-year-old woman is diagnosed with epilepsy.
 > She is told she must stop driving and inform the DVLA, as required.
@@ -206,9 +206,9 @@ H: Features
 - **Postural instability**: later in the disease.
 - **Non-motor**: loss of smell, constipation, sleep disorders, depression, anxiety and cognitive decline.
 P: It results from loss of **dopamine-producing neurons** in the substantia nigra.
+D: med-parkinson-signs
 D: nurs-parkinsons-mechanism
 D: nurs-parkinsons-symptoms
-D: med-parkinson-signs
 H: Diagnosis and treatment
 P: Diagnosis is clinical, by a specialist. NICE NG71 recommends referral, untreated, to a specialist when Parkinson's is suspected. Treatment includes **levodopa** and other dopaminergic medicines, physiotherapy, speech and language therapy, and management of non-motor symptoms. Medicines that block dopamine, such as some antipsychotics and anti-sickness drugs, can worsen symptoms and should be avoided.
 D: nurs-parkinsons-medicines
@@ -258,8 +258,8 @@ P: Nearly a million people in the UK are estimated to be living with dementia.
 D: nurs-dementia-types
 H: Assessment
 P: NICE NG97 recommends a history from the person and someone who knows them well, cognitive testing with a validated tool, examination and blood tests to exclude reversible causes (such as hypothyroidism, B12 deficiency and depression), and referral to a specialist diagnostic service such as a memory clinic.
-D: nurs-three-ds
 D: med-dementia-workup
+D: nurs-three-ds
 H: Management
 - **Acetylcholinesterase inhibitors** for mild to moderate Alzheimer's disease and dementia with Lewy bodies; memantine for some.
 - **Non-drug approaches**: cognitive stimulation, support for carers, advance care planning.
@@ -441,8 +441,8 @@ H: Meningitis
 D: med-meningitis-signs
 H: Emergency management
 P: Suspected bacterial meningitis or meningococcal disease is an emergency. NICE NG240 advises urgent transfer to hospital; in the community, if meningococcal disease is suspected and transfer would be delayed, parenteral antibiotics should be given without delaying transfer. In hospital, blood cultures, lumbar puncture when safe, intravenous antibiotics and supportive care follow.
-D: nurs-sepsis-six
 D: med-meningitis-actions
+D: nurs-sepsis-six
 H: Encephalitis
 P: **Encephalitis** is inflammation of the brain, often viral. **Herpes simplex encephalitis** causes fever, confusion, behaviour change and seizures. Intravenous antiviral treatment should start promptly, before confirmation, according to guidance.
 X: A student with a rash.
@@ -631,8 +631,8 @@ P: NICE NG222 distinguishes **less severe** from **more severe** depression:
 - **Less severe**: guided self-help, group CBT, behavioural activation, group exercise, mindfulness or counselling; medication is not routinely first choice unless preferred.
 - **More severe**: individual CBT or behavioural activation, antidepressant medication, or a combination.
 - **Severe or psychotic depression**, or high risk: urgent specialist referral; electroconvulsive therapy may be considered for severe, life-threatening depression.
-D: nurs-stepped-care
 D: med-depression-severity
+D: nurs-stepped-care
 H: Antidepressant safety
 - Selective serotonin reuptake inhibitors (SSRIs) are usually first-line medication.
 - **Young people under 25** need closer early review because of a possible increase in suicidal thoughts when starting treatment.
@@ -684,8 +684,8 @@ P: NICE CG185 recommends antipsychotics for acute mania, and **lithium** as firs
 H: Safety
 - **Lithium** has a narrow therapeutic range; levels, kidney and thyroid function must be monitored. **Toxicity**, causing coarse tremor, vomiting, diarrhoea, confusion and ataxia, needs urgent assessment. Dehydration and some medicines, such as NSAIDs, raise levels.
 - **Valproate** must not be used in women of childbearing potential unless strict regulatory conditions are met, because of serious risks to the fetus.
-D: nurs-lithium-safety
 D: med-bipolar-safety
+D: nurs-lithium-safety
 X: Recognising lithium toxicity.
 > A woman on lithium develops diarrhoea and vomiting from gastroenteritis.
 > Two days later she has a coarse tremor, unsteadiness and confusion.
@@ -724,9 +724,9 @@ H: The disorders
 - **Phobias** and **social anxiety disorder**.
 - **Post-traumatic stress disorder (PTSD)**: after trauma, with re-experiencing (flashbacks, nightmares), avoidance, negative changes in mood and thinking, and hyperarousal.
 - **Obsessive-compulsive disorder**: **obsessions** (intrusive, unwanted thoughts, images or urges) and **compulsions** (repetitive behaviours or mental acts to reduce anxiety).
+D: nurs-anxiety-types
 D: nurs-ocd-cycle
 D: nurs-ptsd-clusters
-D: nurs-anxiety-types
 H: Treatment
 - **GAD and panic** (NICE CG113): stepped care, with CBT and, where needed, an SSRI.
 - **PTSD** (NICE NG116): trauma-focused CBT or eye movement desensitisation and reprocessing (EMDR).
@@ -770,8 +770,8 @@ H: Symptoms
 - **Negative**: reduced motivation, emotional flatness, social withdrawal, poverty of speech.
 - **Cognitive**: problems with attention and memory.
 P: Kurt Schneider described **first-rank symptoms**, such as hearing voices discussing the person, thought insertion and delusions of control, though these are not specific to schizophrenia.
-D: nurs-psychosis-symptoms
 D: med-symptom-domains
+D: nurs-psychosis-symptoms
 H: Treatment
 - **Early Intervention in Psychosis** services for first episodes.
 - **Antipsychotic medication**, chosen with the person, considering side effects.
@@ -782,8 +782,8 @@ H: Risks and monitoring
 - **Metabolic effects**: weight gain, diabetes and raised lipids; regular checks are needed.
 - **Movement effects**: parkinsonism, akathisia and tardive dyskinesia.
 - **Clozapine**: risk of **neutropenia and agranulocytosis**, requiring regular blood count monitoring; patients should report sore throat or fever urgently. It can also cause severe constipation and myocarditis.
-D: nurs-clozapine-safety
 D: nurs-antipsychotic-effects
+D: nurs-clozapine-safety
 X: Starting clozapine.
 > A 28-year-old has had persistent hallucinations despite two antipsychotics at adequate doses for adequate periods.
 > His team discusses clozapine, which is more effective in treatment-resistant illness.
@@ -875,8 +875,8 @@ P: The **SCOFF** questionnaire (Morgan, Reid and Lacey, 1999) asks five question
 D: med-meed-flags
 H: Treatment
 P: NICE NG69 recommends eating-disorder-focused psychological therapies: for adults with anorexia, options include CBT-ED, MANTRA or SSCM; for children and young people, **family therapy**; for bulimia and binge eating, guided self-help or CBT-ED. Medical monitoring and safe refeeding are essential in severe cases.
-D: med-refeeding
 D: med-ed-therapy
+D: med-refeeding
 X: Recognising medical risk.
 > A 17-year-old with anorexia nervosa has a BMI of 14, a resting heart rate of 38 and feels faint on standing.
 > Her potassium is low because she has been vomiting.
@@ -914,8 +914,8 @@ P: Use **AUDIT** (10 questions; a score of 20 or more suggests possible dependen
 D: nurs-alcohol-units
 H: Alcohol withdrawal
 P: Withdrawal typically begins 6 to 12 hours after the last drink, with tremor, sweating, anxiety and nausea. **Seizures** may occur, and **delirium tremens** (confusion, hallucinations, autonomic instability) usually appears after 48 to 72 hours and can be fatal. NICE CG100 recommends assessment and medically assisted withdrawal, usually with a benzodiazepine regimen, according to local protocols.
-D: nurs-alcohol-withdrawal
 D: med-withdrawal-timeline
+D: nurs-alcohol-withdrawal
 H: Wernicke's encephalopathy
 P: Thiamine deficiency can cause **Wernicke's encephalopathy**: confusion, ataxia and eye movement abnormalities (though often not all three). It is an emergency treated with **parenteral thiamine** before glucose where possible; untreated, it can progress to Korsakoff syndrome with permanent memory loss.
 D: med-wernicke
@@ -1009,8 +1009,8 @@ P: Often several causes combine: infection, medicines (such as opioids, antichol
 D: med-delirium-causes
 H: Screening
 P: The **4AT** tests **alertness**, **orientation** (four questions), **attention** (months of the year backwards) and **acute change or fluctuation**. A score of **4 or more** suggests possible delirium.
-D: nurs-three-ds
 D: nurs-4at
+D: nurs-three-ds
 X: Spotting hypoactive delirium.
 > An 85-year-old woman with hip fracture is quiet and sleepy on day 2 after surgery.
 > Staff think she is "settling in", but her daughter says she is not herself.
@@ -1053,8 +1053,8 @@ H: Emotional and behavioural disorders
 - Anxiety, depression, self-harm and eating disorders, increasingly common in adolescence.
 - **Conduct disorder** and **oppositional defiant disorder**: parenting programmes are first-line.
 P: About 1 in 5 children and young people aged 8 to 16 in England had a probable mental disorder in 2023, according to NHS England.
-D: nurs-heeadsss
 D: med-child-mh
+D: nurs-heeadsss
 H: Consent and safeguarding
 P: Young people aged 16 and 17 are presumed to have capacity to consent to treatment. Under-16s may consent if they are **Gillick competent**, with enough understanding and intelligence to understand fully what is proposed (Gillick v West Norfolk and Wisbech AHA, 1985). Confidentiality is respected, but must be broken if there is a risk of serious harm. Clinicians have a duty to recognise and act on **safeguarding** concerns.
 D: med-young-consent
@@ -1098,8 +1098,8 @@ H: Key sections (England and Wales)
 - **Section 5(4)**: a nurse's holding power, up to **6 hours**.
 - **Section 136**: police may take a person who appears to have a mental disorder from a public place to a place of safety for assessment, normally up to 24 hours.
 P: Applications usually require two doctors' recommendations and an **approved mental health professional** (AMHP).
-D: nurs-mha-sections
 D: med-mha-durations
+D: nurs-mha-sections
 H: Safeguards
 - The right to appeal to a **Mental Health Tribunal**.
 - Access to an **independent mental health advocate**.
@@ -1109,8 +1109,8 @@ P: The Mental Health Act 1983 is being reformed to strengthen patient choice and
 D: med-mha-safeguards
 H: The Mental Capacity Act 2005
 P: The **Mental Capacity Act** applies to people who lack capacity to make a particular decision, for any reason. Its five principles: presume capacity; support decision-making; unwise decisions do not mean lack of capacity; act in the person's **best interests**; choose the **least restrictive** option. Scotland has its own law, the Mental Health (Care and Treatment) (Scotland) Act 2003.
-D: nurs-mca-or-mha
 D: nurs-mca-principles
+D: nurs-mca-or-mha
 X: Choosing the right legal framework.
 > A man with acute psychosis refuses admission and is at serious risk to himself.
 > Two doctors and an AMHP assess him; he is detained under section 2 for assessment.

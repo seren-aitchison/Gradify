@@ -76,8 +76,8 @@ H: Legal requirements for a POM prescription (Human Medicines Regulations 2012)
 - Particulars of the type of prescriber (for example doctor, dentist, nurse independent prescriber).
 - The patient's name and address, and age if under 12.
 - Prescriptions for Schedule 2 and 3 controlled drugs have extra requirements (see the controlled drugs lessons).
-D: med-rx-anatomy
 D: pha-pom-rx-reqs
+D: med-rx-anatomy
 H: Validity
 - Most POM prescriptions are valid for 6 months from the appropriate date.
 - Prescriptions for Schedule 2, 3 and 4 controlled drugs are valid for 28 days.
@@ -254,8 +254,8 @@ H: The schedules
 - **Schedule 3**: buprenorphine, temazepam, midazolam, phenobarbital, tramadol, gabapentin, pregabalin. Prescription requirements apply; some (buprenorphine, temazepam) need safe custody; no register required.
 - **Schedule 4**: Part 1 includes most benzodiazepines and the z-drugs (zolpidem, zopiclone); Part 2 includes anabolic steroids.
 - **Schedule 5**: low-strength preparations such as some codeine, dihydrocodeine and morphine products; the fewest controls, but invoices kept for 2 years.
-D: nurs-cd-schedules
 D: pha-cd-schedule-table
+D: nurs-cd-schedules
 H: Using the schedules
 - Cannabis-based products for medicinal use moved to Schedule 2 in November 2018 (prescribed only by specialist doctors), and gabapentin and pregabalin became Schedule 3 in April 2019.
 - Check the current schedule in the BNF or the RPS Medicines, Ethics and Practice guide: drugs are added and moved.
@@ -286,8 +286,8 @@ H: Requirements for Schedule 2 and 3 CDs (Misuse of Drugs Regulations 2001)
 - The prescriber's signature, the date, and the prescriber's address (within the UK).
 - For instalment prescriptions: the amount of each instalment and the interval.
 - Dentists must write "for dental treatment only".
-D: med-cd-rx
 D: pha-cd-rx-checklist
+D: med-cd-rx
 H: In practice
 - Validity is 28 days from the appropriate date. Good practice is to prescribe no more than 30 days' supply.
 - Pharmacists may amend some minor typographical errors or add the words or figures where one is missing, if the intention is clear, under the regulations; anything else needs a new prescription. Check the RPS guide for exactly what can be amended.
@@ -463,15 +463,15 @@ T: Designated safeguarding lead | The named person in an organisation who advise
 H: Recognising concerns
 - Types of abuse: physical, emotional, sexual, neglect, financial, domestic abuse, modern slavery, exploitation (including county lines), female genital mutilation and radicalisation.
 - Signs in pharmacy: repeated requests for medicines that could be misused, unexplained injuries, a child buying medicines inappropriately, a carer controlling someone's medicines, or signs of self-neglect.
-D: nurs-adult-abuse-types
 D: pha-safeguard-signs
+D: nurs-adult-abuse-types
 H: Responding
 - Act on concerns: speak to your safeguarding lead and follow local procedures; contact the police or emergency services if someone is in immediate danger.
 - Legal frameworks include the Children Acts 1989 and 2004 and the Care Act 2014 (England), with equivalents in Scotland, Wales and Northern Ireland.
 - Share information appropriately: confidentiality isn't a barrier to sharing to protect someone at risk.
 - Complete safeguarding training at the level required for your role (for example, the Centre for Pharmacy Postgraduate Education's Level 2 in England).
-D: nurs-child-concern-response
 D: pha-safeguard-response
+D: nurs-child-concern-response
 K: If you suspect abuse or neglect, act: follow local procedures, involve the safeguarding lead, and call 999 if someone is in immediate danger.
 !: Not sharing a safeguarding concern because of confidentiality: sharing to protect someone at risk is justified.
 Q: What should you do if someone is in immediate danger? | Contact the police or emergency services.
@@ -496,8 +496,8 @@ H: Components
 - **Audit**: measure practice against standards and improve it.
 - **Staff training and competence**, and **patient feedback and complaints**.
 - **Information governance**: confidentiality and data security.
-D: nurs-incident-cycle
 D: pha-governance-parts
+D: nurs-incident-cycle
 H: A just culture
 - Errors usually reflect system weaknesses. A just, open culture encourages reporting without blame, while holding people accountable for reckless behaviour.
 - Since 2018 (registered pharmacies) and 2022 (hospital and other pharmacy services), pharmacy professionals have a legal defence to the criminal offence for inadvertent dispensing errors made in good faith, to encourage reporting and learning.
@@ -529,7 +529,7 @@ H: Services and charges
 - **Minor illness services**: NHS Pharmacy First in England (including seven common conditions under PGDs, launched 2024); NHS Pharmacy First Scotland; the Common Ailments Service (part of the Clinical Community Pharmacy Service) in Wales; Pharmacy First services in Northern Ireland.
 - **Contracts and services** differ: for example, community pharmacy contractual frameworks and independent prescribing services.
 - **Health boards and trusts**: integrated care boards in England; health boards in Scotland and Wales; health and social care trusts in Northern Ireland.
-D: pha-four-nations
+D: pha-four-nations-table
 K: Law is mostly UK-wide; regulation (GPhC or PSNI), NHS services and prescription charges differ by nation.
 !: Telling a patient in Wales or Scotland that they must pay a prescription charge.
 Q: Where are prescription charges still payable? | England (with exemptions).
@@ -552,8 +552,8 @@ H: Frameworks
 - **Four principles** (Beauchamp and Childress): autonomy, beneficence (doing good), non-maleficence (avoiding harm) and justice (fairness).
 - **The GPhC's Standards for pharmacy professionals**: person-centred care, partnership, communication, professional judgement, honesty and trust, speaking up and leadership.
 - Professional judgement weighs the law, the standards and the circumstances: the law is the minimum, not the whole answer.
-D: med-ethics-steps
 D: pha-four-principles
+D: med-ethics-steps
 H: Personal values
 - The GPhC's guidance on religion, personal values and beliefs allows pharmacy professionals to decline to provide some services, but they must make sure the person can still get care, refer them appropriately and without delay, and not impose their views.
 - Patient care must come first; you can't refuse to help someone because of who they are.

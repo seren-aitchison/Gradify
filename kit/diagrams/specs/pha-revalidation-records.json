@@ -1,0 +1,72 @@
+{
+ "id": "pha-revalidation-records",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u19",
+ "lesson": "GPhC revalidation",
+ "title": "Annual revalidation records",
+ "caption": "Missing the deadline risks removal from the register.",
+ "alt": "Each year: four CPD records (at least two planned); one peer discussion; one reflective account.",
+ "description": [
+  "4 CPD (2 planned).",
+  "1 peer discussion.",
+  "1 reflective account."
+ ],
+ "terms": [
+  "four CPD records",
+  "two planned",
+  "one peer discussion",
+  "one reflective account"
+ ],
+ "cols": 6,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "CPD",
+   "note": "planned",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "CPD",
+   "note": "planned",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "CPD",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "CPD",
+   "col": 3,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Peer discussion",
+   "col": 4,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Reflective account",
+   "col": 5,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "4 CPD (≥ 2 planned) + 1 peer discussion + 1 reflective account, every year",
+   "col": 0,
+   "row": 1,
+   "cs": 6,
+   "colour": "muted"
+  }
+ ]
+}

@@ -6,7 +6,7 @@ export const PLAN = [
   ["u18-02", "blocks", "pha-framework-uses", "Using the framework"],
   ["u18-03", "radial", "pha-scope", "Defining a scope of practice"],
   ["u18-03", "blocks", "pha-prescribing-governance", "Prescribing governance safeguards"],
-  ["u18-04", "blocks", "pha-ice", "ICE: what the person brings"],
+  ["u18-04", "blocks", "pha-ice-row", "ICE: what the person brings"],
   ["u18-04", "blocks", "pha-consult-models", "Three consultation models compared"],
   ["u18-04", "reuse", "med-calgary-cambridge", "Calgary–Cambridge"],
   ["u18-04", "reuse", "med-neighbour", "Neighbour"],

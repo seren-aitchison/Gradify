@@ -143,8 +143,8 @@ H: Routes and absorption
 - **Inhaled**: rapid local action in the lungs.
 - **Subcutaneous and intramuscular**: absorption depends on blood flow; IM is faster than SC.
 - **Intravenous**: no absorption phase; immediate effect.
-D: nurs-routes
 D: nurs-iv-vs-oral
+D: nurs-routes
 H: Factors affecting absorption
 - Food (some medicines must be taken with food, others on an empty stomach, for example levothyroxine).
 - Gut motility, vomiting, diarrhoea, and gut surgery.
@@ -1182,8 +1182,8 @@ H: Antiepileptics
 - Levetiracetam, lamotrigine, carbamazepine, phenytoin, sodium valproate.
 - Never omit or delay doses; seizures can result. Brand consistency matters for some (for example, carbamazepine, phenytoin).
 - **Sodium valproate** carries serious risks in pregnancy (birth defects and developmental disorders); in the UK it must not be started in anyone under 55 unless specific conditions are met, and a pregnancy prevention programme applies. Check current MHRA guidance.
-D: nurs-time-critical-meds
 D: nurs-antiepileptic-safety
+D: nurs-time-critical-meds
 H: Parkinson's medicines
 - Levodopa preparations (co-careldopa, co-beneldopa) and dopamine agonists: **time-critical**; give within the prescribed time window. Missed doses can cause severe rigidity, swallowing problems and a rare, dangerous syndrome.
 D: nurs-parkinsons-medicines
@@ -1314,8 +1314,8 @@ H: Why it happens
 - Prescribing cascades: a side effect treated with another medicine (for example, ankle swelling from amlodipine treated with a diuretic).
 - Medicines started for short-term problems but never stopped.
 - Care across many settings and prescribers.
-D: nurs-prescribing-cascade
 D: nurs-polypharmacy-causes
+D: nurs-prescribing-cascade
 H: Reducing harm
 - **Structured medication reviews** with the person: what matters to them, what each medicine is for, whether it's still needed.
 - Tools such as **STOPP/START** criteria (for older people), the anticholinergic burden scale, and national polypharmacy guidance.

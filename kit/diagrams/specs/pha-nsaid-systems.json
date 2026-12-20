@@ -1,0 +1,49 @@
+{
+ "id": "pha-nsaid-systems",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u13",
+ "lesson": "Non-steroidal anti-inflammatory drugs",
+ "title": "Four systems NSAIDs can harm",
+ "caption": "Lowest effective dose, shortest time; topical where suitable.",
+ "alt": "NSAIDs in the centre with four harms: gut (dyspepsia, ulcers, bleeding); kidney (AKI, triple whammy); cardiovascular (blood pressure, heart failure, heart attack and stroke); asthma (NSAID-sensitive bronchospasm).",
+ "description": [
+  "Gut.",
+  "Kidney.",
+  "Heart.",
+  "Asthma."
+ ],
+ "terms": [
+  "Gastrointestinal",
+  "Kidney",
+  "Cardiovascular",
+  "NSAID-sensitive bronchospasm"
+ ],
+ "count": 5,
+ "inward": false,
+ "centre": {
+  "label": "NSAIDs"
+ },
+ "arms": [
+  {
+   "label": "Gut",
+   "note": "ulcer, bleeding",
+   "dir": 45
+  },
+  {
+   "label": "Kidney",
+   "note": "AKI",
+   "dir": 135
+  },
+  {
+   "label": "Heart",
+   "note": "BP, HF, MI, stroke",
+   "dir": 225
+  },
+  {
+   "label": "Asthma",
+   "note": "bronchospasm",
+   "dir": 315
+  }
+ ]
+}

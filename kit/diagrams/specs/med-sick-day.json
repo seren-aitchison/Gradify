@@ -2,74 +2,46 @@
  "id": "med-sick-day",
  "renderer": "radial",
  "course": "medicine",
- "unit": "u12",
- "lesson": "Prescribing in renal and hepatic impairment",
- "title": "Sick day rules",
- "caption": "Pause during dehydrating illness, as advised, and restart when eating and drinking.",
- "alt": "Sick day guidance in the centre with six arms: ACE inhibitors; ARBs; diuretics; metformin; NSAIDs; SGLT2 inhibitors.",
+ "unit": "u06",
+ "lesson": "Diabetic ketoacidosis and hyperosmolar hyperglycaemic state",
+ "title": "Sick-day rules for insulin users",
+ "caption": "The single most important rule: never stop insulin when unwell.",
+ "alt": "Sick-day rules in the centre with four arms: never stop insulin; check glucose and ketones more often; keep hydrated; seek urgent help if ketones are high or vomiting persists.",
  "description": [
-  "ACE inhibitors.",
-  "ARBs.",
-  "Diuretics.",
-  "Metformin.",
-  "NSAIDs.",
-  "SGLT2 inhibitors."
+  "Never stop insulin.",
+  "Test more often.",
+  "Keep hydrated.",
+  "Get help early."
  ],
  "terms": [
-  "Sick day guidance",
-  "ACE inhibitors",
-  "ARBs",
-  "metformin",
-  "SGLT2 inhibitors",
-  "dehydrating illness"
+  "Sick-day rules",
+  "never stop insulin",
+  "glucose and ketones",
+  "keep hydrated",
+  "vomiting persists"
  ],
- "count": 7,
- "inward": false,
+ "count": 5,
  "centre": {
-  "label": "Sick day",
-  "note": "pause"
+  "label": "Sick-day rules"
  },
  "arms": [
   {
-   "label": "ACE inhibitor",
-   "dir": 0
+   "label": "Never stop insulin",
+   "dir": 315
   },
   {
-   "label": "ARB",
-   "dir": 60
+   "label": "Test glucose, ketones",
+   "note": "more often",
+   "dir": 45
   },
   {
-   "label": "Diuretic",
-   "dir": 120
+   "label": "Keep hydrated",
+   "dir": 225
   },
   {
-   "label": "Metformin",
-   "dir": 180
-  },
-  {
-   "label": "NSAID",
-   "dir": 240
-  },
-  {
-   "label": "SGLT2 inhibitor",
-   "dir": 300
-  }
- ],
- "also": [
-  {
-   "course": "pharmacy",
-   "lesson": "Pharmacokinetics in renal impairment",
-   "unit": "u03"
-  },
-  {
-   "course": "pharmacy",
-   "lesson": "Glucose-lowering drugs",
-   "unit": "u09"
-  },
-  {
-   "course": "pharmacy",
-   "lesson": "Diarrhoea",
-   "unit": "u12"
+   "label": "Seek help",
+   "note": "high ketones, vomiting",
+   "dir": 135
   }
  ]
 }

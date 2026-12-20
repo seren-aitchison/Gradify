@@ -102,8 +102,8 @@ H: The standard of care
 - In **Bolam v Friern Hospital Management Committee [1957] 1 WLR 582**, a professional isn't negligent if they acted in accordance with a practice accepted as proper by a responsible body of professional opinion.
 - In **Bolitho v City and Hackney Health Authority [1998] AC 232**, the House of Lords added that the professional opinion must be capable of withstanding **logical analysis**.
 - The standard relates to the **post**, not the person's experience: in **Wilsher v Essex Area Health Authority [1988] AC 1074** (Court of Appeal stage), an inexperienced doctor was expected to meet the standard of the post they held, while recognising that seeking help from a senior can discharge the duty.
-D: nurs-negligence-elements
 D: nurs-standard-of-care-cases
+D: nurs-negligence-elements
 H: Students and newly qualified nurses
 P: Students practise under supervision, and the supervising registrant is accountable for delegation and supervision. Students must still act within their competence, seek help and not undertake tasks they aren't prepared for. Newly qualified nurses are expected to meet the standard of a registered nurse, and should ask for support when unsure.
 H: Different kinds of duty
@@ -343,8 +343,8 @@ H: Responding
 - **FGM mandatory reporting** (England and Wales): regulated health professionals must report to the police known cases of FGM in girls under 18 (visual confirmation or disclosure).
 - Record facts, the child's words, and who you shared information with.
 - Information sharing to protect a child is lawful and expected; fears about data protection shouldn't stop it.
-D: nurs-child-protection-process
 D: nurs-child-concern-response
+D: nurs-child-protection-process
 K: Know your nation's child protection law, recognise the four main categories of abuse and wider risks, think family, and refer promptly.
 !: Waiting for certainty before raising a child safeguarding concern. Raise and discuss concerns early; assessment is the role of the safeguarding system.
 T: Significant harm | The threshold under the Children Act 1989 for compulsory intervention to protect a child
@@ -597,8 +597,8 @@ H: Roles
 - **Senior Information Risk Owner (SIRO)**: owns the organisation's information risk.
 - **Data Protection Officer (DPO)**: advises on and monitors data protection compliance.
 - Every member of staff is responsible for handling information properly and completing mandatory training.
-D: nurs-caldicott
 D: nurs-ig-roles
+D: nurs-caldicott
 H: Assurance
 P: In England, organisations with access to NHS data complete the **Data Security and Protection Toolkit** each year to show they meet the National Data Guardian's data security standards. The other nations have equivalent frameworks.
 H: Security in practice
@@ -1164,8 +1164,8 @@ P: The question isn't only "what happened?" but "is the registrant's fitness to 
 D: nurs-current-impairment
 H: Self-referral and cooperation
 P: Registrants must tell the NMC promptly if they are charged with or convicted of an offence or cautioned (the Code requires this, and health and character are declared at revalidation). They must cooperate with investigations. Seeking advice from a trade union or professional body early is wise.
-D: nurs-ftp-sanctions
 D: nurs-ftp-stages
+D: nurs-ftp-sanctions
 K: The NMC acts on misconduct, lack of competence, convictions, health and language; panels focus on current impairment, insight and remediation, and dishonesty is treated very seriously.
 !: Thinking a clinical mistake automatically leads to removal from the register. Most errors are handled locally; panels focus on risk, insight and remediation, and honesty after an error matters greatly.
 T: Misconduct | A serious departure from the standards expected of a registered professional

@@ -70,8 +70,8 @@ H: Working through a case
 - Identify **contextual factors**: law, GMC guidance, resources and team views.
 - The four-quadrant approach of Jonsen, Siegler and Winslade groups these as medical indications, patient preferences, quality of life and contextual features.
 - Seek advice from seniors or a **clinical ethics committee** when a decision remains difficult.
-D: nurs-four-quadrants
 D: med-ethics-steps
+D: nurs-four-quadrants
 X: Conflicting principles.
 > A man with capacity and advanced COPD declines admission for pneumonia and wishes to stay at home.
 > Beneficence suggests admission, but respect for autonomy supports his choice.
@@ -124,7 +124,7 @@ H: Children and young people
 - The **Fraser guidelines** apply to contraceptive advice and treatment for under 16s.
 - Where a young person refuses treatment, the law in England can allow those with parental responsibility or the court to authorise treatment in their best interests; seek senior and legal advice.
 - Always consider **safeguarding** concerns.
-D: med-young-consent
+D: med-young-consent-capacity
 X: Assessing capacity before a procedure.
 > An 82-year-old woman with mild dementia needs a hip fracture repair.
 > The doctor explains the operation simply, uses a diagram and returns when she is most alert.
@@ -264,8 +264,8 @@ H: Common errors and how to avoid them
 - Check **renal function**, **liver function**, **weight** and **pregnancy status** where relevant.
 - Review the indication and duration of antibiotics in line with antimicrobial stewardship.
 - Ask a pharmacist or senior when unsure; never guess.
-D: nurs-insulin-units-error
 D: med-rx-write-not
+D: nurs-insulin-units-error
 H: Controlled drugs
 - Prescriptions for Schedule 2 and 3 controlled drugs have extra legal requirements under the **Misuse of Drugs Regulations 2001**.
 - They must state the **form**, **strength**, **dose** and the **total quantity in both words and figures**.
@@ -365,8 +365,8 @@ H: Drugs that need review
 - Drugs that **accumulate**: metformin, some direct oral anticoagulants, low molecular weight heparins, opioids such as morphine, and lithium.
 - **Sick day guidance** advises patients to pause some medicines, such as ACE inhibitors, ARBs, diuretics, metformin, NSAIDs and SGLT2 inhibitors, during dehydrating illness, as advised by their clinician.
 - NICE guideline NG148 on acute kidney injury advises reviewing and stopping nephrotoxic drugs where appropriate.
-D: med-sick-day
 D: med-renal-drug-groups
+D: med-sick-day-renal
 H: Hepatic impairment
 - Unlike kidney function, there is no single test that predicts how well the liver clears drugs.
 - Severity can be judged clinically using markers such as the **Child–Pugh score**, including bilirubin, albumin, INR, ascites and encephalopathy.
@@ -425,8 +425,8 @@ H: Older people and polypharmacy
 - The **Beers criteria** list medicines to avoid or use cautiously in older adults.
 - High **anticholinergic burden** is linked to confusion, falls and constipation.
 - NICE guideline NG5 on medicines optimisation supports **structured medication reviews** with shared decisions about stopping (deprescribing).
-D: nurs-deprescribing
 D: med-older-rx
+D: nurs-deprescribing
 X: A medication review after a fall.
 > An 84-year-old woman falls at home and takes 12 regular medicines.
 > Her list includes a sedating antihistamine, a benzodiazepine and two antihypertensives, with low standing blood pressure.
@@ -469,9 +469,9 @@ H: Commonly monitored drugs
 - **Digoxin**: sampled at least 6 hours after a dose; toxicity causes nausea, visual disturbance, confusion and arrhythmias, made worse by hypokalaemia.
 - **Phenytoin**: shows saturable (zero-order) kinetics, so small changes can cause large rises in level; toxicity causes nystagmus and ataxia.
 - **Ciclosporin and tacrolimus**: monitored after transplantation.
+D: med-tdm-drugs
 D: med-phenytoin-curve
 D: nurs-lithium-safety
-D: med-tdm-drugs
 H: Acting on results
 - Check that the sample timing was correct before acting on a level.
 - Consider factors that change levels: kidney function, interacting drugs, adherence and dehydration.
@@ -512,8 +512,8 @@ O: Explain the Swiss cheese model and the role of human factors
 O: Identify safety tools such as checklists and incident reporting
 H: How errors happen
 P: The landmark report **To Err Is Human** (Institute of Medicine, 1999) estimated that tens of thousands of hospital deaths in the United States each year were caused by preventable errors. James Reason distinguished the **person approach**, which blames individuals, from the **system approach**, which accepts that humans make errors and designs defences to catch them. In his **Swiss cheese model**, each layer of defence has holes. **Active failures** are unsafe acts by people at the sharp end, while **latent conditions**, such as understaffing, poor design or confusing equipment, are built into the system. Harm occurs when holes in several layers line up. **Human factors** is the science of designing systems, equipment and tasks around human strengths and limits. The NHS Patient Safety Strategy (2019) promotes a **just culture** that supports learning rather than blame.
-D: med-person-system
 D: med-swiss-cheese
+D: med-person-system
 H: Types of error and contributors
 - **Slips and lapses**: the right plan done wrongly, such as picking up the wrong ampoule or forgetting a step.
 - **Mistakes**: the wrong plan, from lack of knowledge or misjudgement.
@@ -578,8 +578,8 @@ H: Audit, research and quality improvement
 - **Quality improvement** uses methods such as the Model for Improvement and **Plan-Do-Study-Act (PDSA)** cycles to test small changes rapidly.
 - Run charts show change over time and help distinguish real improvement from chance.
 D: med-run-chart
-D: nurs-pdsa
 D: nurs-research-or-audit
+D: nurs-pdsa
 X: Auditing VTE risk assessment.
 > A team audits whether patients have a venous thromboembolism risk assessment within 24 hours of admission, as NICE recommends.
 > Of 48 patients sampled, 36 had a documented assessment, so compliance is 75%.
@@ -672,7 +672,7 @@ H: Measures of association
 - An RR or OR of **1** means no association; above 1 an increased risk, below 1 a reduced risk.
 - **Attributable (absolute) risk**: risk in the exposed minus risk in the unexposed.
 - **Population attributable fraction**: the proportion of cases in a population that could be prevented by removing the exposure.
-D: med-two-by-two
+D: med-two-by-two-worked
 H: Interpreting associations
 - Always look at **absolute** as well as relative measures: a doubled risk of a rare event may be small in absolute terms.
 - Check the **confidence interval**: if it includes 1, the association may be due to chance.
@@ -766,9 +766,9 @@ O: Evaluate the strength of evidence and the role of guidelines
 PRE: Study design and critical appraisal
 H: What is evidence-based medicine?
 P: Sackett and colleagues described **evidence-based medicine** in 1996 as the conscientious, explicit and judicious use of current best evidence in making decisions about the care of individual patients, integrating **research evidence** with **clinical expertise** and **patient values and preferences**. It follows five steps: **ask** a focused question, often in **PICO** form (Population, Intervention, Comparison, Outcome); **acquire** the evidence; **appraise** it; **apply** it with the patient; and **assess** the outcome. Evidence is often ranked in a **hierarchy**, with systematic reviews of RCTs at the top and expert opinion at the bottom, although the best design depends on the question. In the UK, **NICE** and **SIGN** produce guidelines from systematic reviews of evidence.
-D: nurs-evidence-hierarchy
 D: med-five-as
 D: med-ebm-triad
+D: nurs-evidence-hierarchy
 H: Measuring treatment effects
 - **Control event rate (CER)** and **experimental event rate (EER)** are the proportions with the outcome in each group.
 - **Absolute risk reduction (ARR)** = CER minus EER.
@@ -826,16 +826,16 @@ H: Biases in screening
 - **Overdiagnosis**: detecting disease that would never have caused symptoms or death in a person's lifetime.
 - **Selection (volunteer) bias**: people who attend screening tend to be healthier than those who do not.
 - These biases mean survival figures alone cannot show that screening works; RCTs measuring mortality are needed.
-D: med-lead-time
 D: med-screen-biases
+D: med-lead-time
 H: Benefits and harms
 - Benefits: earlier treatment, fewer deaths and reassurance for those with a true negative result.
 - Harms: **false positives** causing anxiety and further tests, **false negatives** giving false reassurance, overdiagnosis and overtreatment.
 - Positive predictive value falls when the condition is rare in the population screened.
 - Programmes need quality assurance, call and recall systems and equal access.
 - Screening is different from case finding or diagnostic testing of people with symptoms, who should be referred, not screened.
-D: nurs-screening-ppv
 D: med-screen-ledger
+D: nurs-screening-ppv
 X: An apparent survival benefit.
 > Two groups of patients with the same cancer die at the same age.
 > In one group the cancer was found by screening three years before symptoms would have appeared.
@@ -971,8 +971,8 @@ O: Outline how health services are organised and funded in England
 O: Identify the roles of key national bodies and differences between the UK nations
 H: Principles and structure
 P: The **National Health Service** was founded on 5 July 1948, following the **Beveridge Report** (1942), with the principle that care should be **comprehensive**, **universal** and **free at the point of use**, funded mainly from general taxation. The **NHS Constitution for England** sets out the rights and responsibilities of patients and staff. Since the **Health and Care Act 2022**, England has been divided into 42 **integrated care systems (ICSs)**, each with an **integrated care board (ICB)** that plans and funds most local NHS services, working with local authorities and other partners. Care is delivered through **primary care** (general practice, community pharmacy, dentistry and optometry), **secondary care** in hospitals, **tertiary** specialist centres, and community and mental health services. **Public health** responsibilities sit largely with local authorities.
-D: med-care-levels
 D: med-nhs-founding
+D: med-care-levels
 H: Key national bodies
 - **Department of Health and Social Care (DHSC)**: sets policy and the overall budget.
 - **NHS England**: leads the NHS in England.

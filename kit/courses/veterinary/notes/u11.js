@@ -338,7 +338,7 @@ H: Causes of poor fertility
 D: vet-poor-fertility
 H: Herd health planning
 P: A **herd health plan** is a written, proactive plan agreed between the vet and farmer, reviewed regularly. It sets out disease risks, vaccination, parasite control, biosecurity, fertility management, mastitis and lameness control, and monitoring of key performance indicators. Herd health plans are required by farm assurance schemes such as **Red Tractor**. Regular fertility visits allow pregnancy diagnosis and early treatment of problem cows.
-D: vet-herd-health-plan
+D: vet-hhp-contents
 X: Improving pregnancy rate.
 > A dairy herd has a 21-day submission rate of 40% and a conception rate of 35%.
 > Its pregnancy rate is 40% × 35% = 14%.
@@ -564,7 +564,7 @@ H: Biosecurity
 D: vet-pig-biosecurity
 H: Welfare and antibiotics
 P: **Tail biting** is a major welfare problem linked to barren environments, stocking density and health; UK law requires **environmental enrichment**, and tail docking must not be carried out routinely. **Antibiotic use** in UK pigs has fallen considerably through industry targets and the electronic medicine book (**eMB-Pigs**). The use of high-dose **zinc oxide** in feed to prevent post-weaning diarrhoea ended in 2022. Vaccination, better weaning management and biosecurity support lower antibiotic use.
-D: vet-pig-welfare
+D: vet-pig-welfare-amr
 X: Tail biting.
 > A grower unit sees an outbreak of tail biting.
 > The vet notes the pens have little enrichment and are crowded after a delayed sale.

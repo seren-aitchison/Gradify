@@ -11,8 +11,8 @@ H: Digestion
 - **Carbohydrates**: salivary and pancreatic amylase break starch into disaccharides; brush-border enzymes (such as lactase and sucrase) produce monosaccharides.
 - **Proteins**: pepsin in the stomach and pancreatic proteases (trypsin, chymotrypsin) produce peptides; brush-border peptidases complete digestion to amino acids and small peptides.
 - **Fats**: bile salts emulsify fat; pancreatic lipase produces fatty acids and monoglycerides, which form **micelles**, are absorbed and repackaged into **chylomicrons** that enter the lymphatics.
-D: bio-lipid-absorption-al
 D: med-digestion-nutrients
+D: bio-lipid-absorption-al
 H: The absorptive surface
 P: Folds, villi and microvilli give the small intestine a large surface area, estimated at about 30 m² (Helander and Fändriks, 2014), about the size of half a badminton court. Loss of villi, as in coeliac disease, sharply reduces absorption.
 D: bio-gcse-exchange-surfaces
@@ -610,8 +610,8 @@ H: The five viruses
 - **Hepatitis C**: mainly blood-borne, especially through shared injecting equipment; no vaccine.
 - **Hepatitis D**: only infects people with hepatitis B.
 - **Hepatitis E**: in the UK, mostly from undercooked pork; usually acute, but can become chronic in immunosuppressed people.
-D: nurs-bbv-compare
 D: med-hep-viruses
+D: nurs-bbv-compare
 H: Hepatitis B serology
 - **HBsAg** (surface antigen): current infection; present for more than 6 months means **chronic** infection.
 - **Anti-HBc** (core antibody): past or current infection.

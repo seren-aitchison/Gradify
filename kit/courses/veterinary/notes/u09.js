@@ -122,7 +122,7 @@ H: BOAS and emergencies
 - Brachycephalic dogs are at high risk of **heatstroke**, so owners should avoid exercise in heat.
 - Collapse, blue gums or severe effort need an emergency vet straight away.
 - Handle breathless animals gently and give oxygen before stressful tests.
-D: vet-boas
+D: vet-boas-airway
 X: A French Bulldog in summer.
 > A French Bulldog collapses during a walk on a hot day, breathing very noisily.
 > The owner cools the dog with cool water and drives straight to the vet.
@@ -206,7 +206,7 @@ O: Describe diagnosis and monitoring of diabetes
 O: Recognise diabetic emergencies and when to escalate
 H: Dogs and cats compared
 P: **Diabetes mellitus** is persistent **hyperglycaemia** caused by lack of **insulin** or resistance to it. In **dogs**, diabetes resembles human type 1: **beta cells** are destroyed, and dogs need **insulin for life**. It is often linked to entire females in **dioestrus**, when progesterone causes insulin resistance, and to pancreatitis. In **cats**, diabetes resembles human type 2, with **insulin resistance** linked to **obesity**, inactivity and some drugs such as corticosteroids. With early insulin and a **low-carbohydrate diet**, many cats achieve **diabetic remission**. Signs in both species are **polyuria, polydipsia, polyphagia and weight loss**; dogs often develop **cataracts**, and cats may develop a **plantigrade stance** from neuropathy.
-D: vet-diabetes-species
+D: vet-diabetes-compare
 H: Diagnosis and monitoring
 - Diagnosis needs persistent hyperglycaemia and **glucosuria**.
 - Cats can have **stress hyperglycaemia**, so **fructosamine** helps confirm diabetes.
@@ -449,7 +449,7 @@ O: Describe the diagnosis of idiopathic epilepsy
 O: Recognise seizure emergencies and give owner advice
 H: Seizures and their causes
 P: A **seizure** is a sudden, abnormal electrical discharge in the brain, causing loss of awareness, muscle activity or behaviour change. It must be told apart from **syncope** (fainting from poor blood flow) and **vestibular** or movement disorders. The **International Veterinary Epilepsy Task Force (IVETF)** classifies seizures as **focal** (affecting one part of the brain) or **generalised**. Causes are **reactive** (from a metabolic problem or toxin, such as low blood glucose, liver disease or poisoning), **structural** (brain disease such as a tumour, inflammation or trauma) or **idiopathic epilepsy**, which is presumed genetic or of unknown cause. **Idiopathic epilepsy** typically starts between **six months and six years** of age.
-D: vet-seizure-causes
+D: vet-seizure-origins
 H: Diagnosis
 - History: age at onset, description or video of the episode, toxin access and breed.
 - A normal neurological examination between seizures supports idiopathic epilepsy.
@@ -646,7 +646,7 @@ O: Recognise the signs and risk factors of GDV
 O: Outline the emergency management and prevention of GDV
 H: What happens
 P: **Gastric dilatation and volvulus (GDV)** occurs when the stomach fills with gas (**dilatation**) and twists on its axis (**volvulus**), usually clockwise when viewed from behind. The twist traps gas, so the stomach swells further. The swollen stomach presses on the **caudal vena cava** and **portal vein**, reducing blood returning to the heart and causing **shock**. The stomach wall may lose its blood supply and become **necrotic**, and the **spleen** can twist with it. Low blood flow and **reperfusion injury** cause **cardiac arrhythmias**, which are common after surgery. Without treatment, GDV is fatal within hours.
-D: vet-gdv
+D: vet-gdv-shock
 H: Signs and risk factors
 - Signs: **unproductive retching**, a swollen abdomen, restlessness, drooling and collapse.
 - Risk factors: large and giant **deep-chested** breeds such as Great Danes, German Shepherds and Setters.

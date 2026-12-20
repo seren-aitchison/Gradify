@@ -240,8 +240,8 @@ H: Before you touch the patient
 - **Chaperone**: offer one for any intimate examination (breasts, genitalia, rectum) and whenever the patient or you would feel more comfortable; record the offer, the name of the chaperone or the patient's decision.
 - **Position and exposure**: for example 45° for cardiovascular and respiratory examination, flat for the abdomen; expose what you need while preserving dignity.
 - **Pain**: ask about it first and watch the patient's face during palpation.
-D: nurs-five-moments
 D: med-before-exam
+D: nurs-five-moments
 H: The sequence and general signs
 P: Most system examinations follow **inspection, palpation, percussion and auscultation**, often from the hands upwards: general appearance first, then hands, face and neck, then the region itself. Compare sides. At the end of the bed, look for distress, breathlessness, pallor, cyanosis, jaundice, cachexia, oedema, and clues around the bed (oxygen, inhalers, walking aids, catheter bags, sputum pots).
 - **Clubbing**: loss of the angle between nail and nail fold. Causes: lung cancer, bronchiectasis, cystic fibrosis, idiopathic pulmonary fibrosis, cyanotic congenital heart disease, infective endocarditis, inflammatory bowel disease, cirrhosis. Not caused by COPD alone: new clubbing in COPD suggests cancer.
@@ -298,8 +298,8 @@ P: NEWS2 (Royal College of Physicians, 2017) scores six physiological parameters
 - **Pulse** 51–90/min (≤40 or ≥131 scores 3).
 - **Consciousness**: alert scores 0; **new confusion**, or response only to voice or pain, or unresponsive (ACVPU), scores 3.
 - **Temperature** 36.1–38.0 °C (≤35.0 scores 3).
-D: nurs-news2-resp
 D: nurs-news2-parameters
+D: nurs-news2-resp
 H: Scores and responses
 - **0**: routine monitoring, at least 12-hourly.
 - **1–4**: at least 4–6-hourly; the registered nurse assesses and decides on escalation.
@@ -528,8 +528,8 @@ H: Upper or lower motor neurone
 - **Muscle** (myopathy): proximal weakness, normal sensation, reflexes preserved until late.
 - **Cerebellar** signs (**DANISH**): dysdiadochokinesia, ataxia, nystagmus, intention tremor, slurred (scanning) speech, hypotonia; signs are on the same side as the lesion.
 P: Once the site is known, the **tempo** suggests the pathology: sudden onset (minutes) suggests a vascular cause such as stroke; hours to days suggests inflammation, infection or compression; weeks to months suggests a tumour or degeneration; relapsing and remitting episodes suggest demyelination. Gradual symmetrical distal sensory loss in the feet ("glove and stocking") points to a length-dependent peripheral neuropathy, commonly from diabetes, alcohol or vitamin B12 deficiency.
-D: med-tempo
 D: med-umn-lmn
+D: med-tempo
 X: A 45-year-old has weak legs. Tone is increased, power 4/5 with flexors weaker than extensors, knee and ankle reflexes brisk with clonus, plantars upgoing, and a sensory level at the umbilicus. Arms are normal. Localise.
 > Bilateral upper motor neurone signs in the legs only: the lesion is in the spinal cord below the arms' supply, or (less likely, given the sensory level) bilateral cerebral.
 > A sensory level at the umbilicus (T10) places the lesion at or above T10 in the thoracic cord (the level is often a few segments below the lesion).
@@ -684,8 +684,8 @@ P: Reference ranges vary between laboratories; approximate adult values are: hae
 - **Macrocytic anaemia** (MCV over 100): vitamin B12 or folate deficiency (megaloblastic), alcohol, liver disease, hypothyroidism, reticulocytosis (haemolysis, bleeding), drugs (methotrexate, hydroxycarbamide), myelodysplasia.
 - **White cells**: neutrophilia (bacterial infection, steroids, inflammation, tissue necrosis), lymphocytosis (viral infection, chronic lymphocytic leukaemia), eosinophilia (allergy, asthma, parasites, drug reactions), neutropenia (chemotherapy, drugs such as clozapine and carbimazole, viral infection, marrow failure).
 - **Platelets**: thrombocytopenia (immune, marrow failure, sepsis and DIC, liver disease with hypersplenism, heparin-induced); thrombocytosis (reactive to inflammation, bleeding, iron deficiency; or myeloproliferative).
-D: med-white-cells
 D: med-anaemia-mcv
+D: med-white-cells
 H: The renal profile
 P: Approximate adult ranges: sodium 135–145 mmol/L, potassium 3.5–5.3 mmol/L, urea 2.5–7.8 mmol/L, creatinine about 60–110 µmol/L (depends on muscle mass). The **eGFR** is calculated from creatinine, age and sex; it assumes stable function, so it is unreliable in acute kidney injury. **Urea rises disproportionately to creatinine** in dehydration, upper gastrointestinal bleeding (digested blood is a protein load) and high protein intake or catabolism (steroids).
 X: A 68-year-old man has Hb 92 g/L, MCV 71 fL, platelets 480 × 10⁹/L and ferritin 8 µg/L. Interpret and plan.

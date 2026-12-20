@@ -1,6 +1,6 @@
 // pharmacy visual plan, u13: written by scripts/diagrams/pharmacy/u13.py (see kit/diagrams/plans/pharmacy.mjs).
 export const PLAN = [
-  ["u13-01", "radial", "pha-nsaid-harms", "Four systems NSAIDs can harm"],
+  ["u13-01", "radial", "pha-nsaid-systems", "Four systems NSAIDs can harm"],
   ["u13-01", "blocks", "pha-nsaid-cv-rank", "Cardiovascular risk differs between NSAIDs"],
   ["u13-01", "radial", "pha-nsaid-gi-risk", "Who needs a PPI with an NSAID"],
   ["u13-02", "blocks", "pha-oa-do-dont", "Osteoarthritis: offer and don't offer (NICE NG226)"],

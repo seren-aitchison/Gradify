@@ -1,0 +1,46 @@
+{
+ "id": "pha-ice-row",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "Consultation models",
+ "title": "ICE: what the person brings",
+ "caption": "Explore ICE early: it shapes what a good outcome looks like.",
+ "alt": "Three components: Ideas (what they think is wrong); Concerns (what worries them); Expectations (what they hope will happen).",
+ "description": [
+  "Ideas.",
+  "Concerns.",
+  "Expectations."
+ ],
+ "terms": [
+  "Ideas, Concerns and Expectations",
+  "Pendleton"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Ideas",
+   "note": "what they think it is",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Concerns",
+   "note": "what worries them",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Expectations",
+   "note": "what they hope for",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

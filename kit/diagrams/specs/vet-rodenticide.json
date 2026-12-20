@@ -2,34 +2,39 @@
  "id": "vet-rodenticide",
  "renderer": "process",
  "course": "veterinary",
- "unit": "u09",
- "lesson": "Common poisonings",
+ "unit": "u02",
+ "lesson": "Blood: cells, clotting and blood groups in animals",
  "title": "Why rodenticide bleeding is delayed",
- "caption": "A pet that ate rodenticide needs a vet now, even if it looks well.",
- "alt": "A chain: anticoagulant rodenticide stops vitamin K recycling; new clotting factors cannot be activated; existing factors are used up over days; bleeding appears days after ingestion.",
+ "caption": "A poisoned dog often bleeds into the chest.",
+ "alt": "A chain: anticoagulant rodenticide blocks vitamin K recycling; factors II, VII, IX and X cannot be activated; existing factors run out over a few days; the dog bleeds.",
  "description": [
   "Vitamin K recycling blocked.",
-  "Factors run down.",
-  "Delayed bleeding."
+  "II, VII, IX, X not made active.",
+  "Stores run out.",
+  "Bleeding."
  ],
  "terms": [
   "Anticoagulant rodenticides",
   "vitamin K",
-  "bleeding"
+  "II, VII, IX and X",
+  "a few days"
  ],
  "kind": "chain",
- "end": "Bleeding days later",
- "endColour": "bad",
+ "end": "bleeding, often into the chest",
  "steps": [
   {
-   "label": "Rodenticide eaten"
+   "label": "Rodenticide"
   },
   {
-   "label": "Vitamin K recycling stops"
+   "label": "Vitamin K recycling blocked"
   },
   {
-   "label": "Clotting factors run down",
-   "note": "over days"
+   "label": "Factors II, VII, IX, X",
+   "note": "not activated"
+  },
+  {
+   "label": "Existing factors run out",
+   "note": "a few days"
   }
  ]
 }

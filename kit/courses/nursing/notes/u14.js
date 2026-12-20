@@ -131,8 +131,8 @@ H: Key concepts
 - **Inverse care law** (Tudor Hart, 1971): the availability of good medical care tends to vary inversely with the need for it in the population served.
 - **Proportionate universalism**: actions should be universal but with a scale and intensity proportionate to the level of disadvantage.
 - **Health equity**: fairness, not identical treatment.
-D: nurs-equality-equity
 D: nurs-inequality-concepts
+D: nurs-equality-equity
 H: Reducing inequalities
 - **Core20PLUS5** (NHS England): focus on the most deprived 20% of the population, plus locally identified groups, and five clinical areas for adults (maternity, severe mental illness, chronic respiratory disease, early cancer diagnosis, hypertension and lipid management), with a children's version.
 - Data on inequalities, targeted outreach, and making services accessible.
@@ -672,8 +672,8 @@ H: Effective support
 - **Stop smoking services**: behavioural support combined with medicines roughly triples the chance of quitting compared with going it alone.
 - **Medicines**: **nicotine replacement therapy** (combining a long-acting patch with a short-acting product works best), **varenicline** and **bupropion**, and in some areas **cytisine**.
 - **Carbon monoxide monitoring** motivates and checks progress.
-D: nurs-quit-medicines
 D: nurs-quit-odds
+D: nurs-quit-medicines
 H: E-cigarettes
 - NICE recognises **nicotine-containing e-cigarettes** as an option to help adults stop smoking, alongside behavioural support.
 - They are much less harmful than smoking but not risk-free; they aren't recommended for non-smokers or young people.
@@ -770,8 +770,8 @@ H: Healthy eating guidance
 - The **Eatwell Guide** shows proportions of food groups: plenty of fruit and vegetables (at least 5 portions a day), starchy carbohydrates (wholegrain where possible), some protein foods, some dairy or alternatives, and small amounts of unsaturated oils.
 - Limit foods high in fat, salt and sugar; aim for no more than about **6 g of salt** a day for adults; **free sugars** to no more than 5% of energy; and around **30 g of fibre** a day.
 - Drink plenty of fluids (around 6–8 glasses a day).
-D: nurs-daily-targets
 D: nurs-eatwell
+D: nurs-daily-targets
 H: Obesity
 - Measured in adults by **BMI** (25–29.9 overweight, 30 or above obesity; lower thresholds may be used for some ethnic groups) and waist measures; in children by BMI centiles.
 - Linked to type 2 diabetes, heart disease, some cancers and joint problems.

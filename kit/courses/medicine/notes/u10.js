@@ -618,8 +618,8 @@ H: By timing
 - **Immediate** (within 24 hours): bleeding, airway problems, hypotension, pain, nausea and vomiting, urinary retention.
 - **Early** (days): atelectasis and pneumonia, wound infection, anastomotic leak (often days 3 to 7), ileus, delirium, acute kidney injury, VTE.
 - **Late** (weeks to months): incisional hernia, adhesions, chronic pain.
-D: nurs-postop-complications
 D: med-postop-timing
+D: nurs-postop-complications
 H: Postoperative fever
 - **Day 1 to 2**: often physiological inflammatory response or atelectasis.
 - **Day 3 to 5**: urinary tract or chest infection, line infections.
@@ -715,8 +715,8 @@ H: Acute urinary retention
 - Confirm with a **bladder scan**, then insert a **urethral catheter** and record the residual volume.
 - Treat the cause; men with prostatic enlargement are often started on an **alpha-blocker** before a **trial without catheter**.
 - Retention with neurological symptoms raises concern for **cauda equina syndrome**.
-D: nurs-catheter-indications
 D: med-retention-plan
+D: nurs-catheter-indications
 H: Renal colic and obstructed infected kidney
 - **Renal colic**: severe loin-to-groin pain, restlessness and haematuria; **CT KUB** (non-contrast) confirms stones. **NSAIDs** are first-line analgesia unless contraindicated. Small stones often pass spontaneously.
 - An **obstructed, infected kidney** (stone with fever or sepsis) is a urological emergency: give antibiotics and arrange urgent decompression with a nephrostomy or ureteric stent.
@@ -850,8 +850,8 @@ H: Assessing a fall
 - Ask exactly what happened: trip, dizziness, blackout or "legs gave way"; witness account; injuries; time on the floor (a **long lie** can cause pressure damage, dehydration and rhabdomyolysis).
 - Distinguish **syncope** (transient loss of consciousness), which needs cardiovascular assessment including ECG, from mechanical falls.
 - Check for injury, especially hip fracture and head injury in people on anticoagulants.
-D: med-postural-bp
 D: med-fall-or-syncope
+D: med-postural-bp
 H: Multifactorial assessment
 - **Gait, balance and strength**, for example the Timed Up and Go test.
 - **Medicines**: sedatives, antipsychotics, antidepressants, antihypertensives and diuretics; consider deprescribing.
@@ -903,9 +903,9 @@ H: Symptom control
 - **Nausea and vomiting**: choose an antiemetic by likely cause, for example a prokinetic for gastric stasis, haloperidol for chemical or metabolic causes, and cyclizine for raised intracranial pressure or vestibular causes.
 - **Breathlessness**: treat reversible causes; use a fan, positioning and breathing techniques; low-dose opioids can relieve the sensation of breathlessness.
 - Address anxiety, low mood and spiritual distress.
-D: nurs-breathlessness
-D: med-opioid-start
 D: med-antiemetic-choice
+D: med-opioid-start
+D: nurs-breathlessness
 H: Advance care planning
 P: **Advance care planning** is a voluntary process of discussion about future care, recording wishes, preferences and values. It may include a **lasting power of attorney** for health and welfare, an **advance decision to refuse treatment** (legally binding if valid and applicable under the Mental Capacity Act 2005 in England and Wales), a preferred place of care and death, and a **DNACPR** or **ReSPECT** form.
 D: nurs-acp-outputs
@@ -952,8 +952,8 @@ H: Individualised care
 - Prescribe **anticipatory medicines** ("just in case") for the common symptoms of **pain**, **breathlessness**, **nausea and vomiting**, **anxiety and agitation**, and **noisy respiratory secretions**, usually by the subcutaneous route.
 - Support **drinking** if the person wants to and is able; assess whether clinically assisted hydration may help, discussing risks and benefits.
 - Provide **mouth care**, positioning, pressure area care and emotional and spiritual support.
-D: nurs-anticipatory-medicines
 D: med-last-days-care
+D: nurs-anticipatory-medicines
 D: nurs-five-priorities
 H: Lessons and principles
 P: The **Liverpool Care Pathway** was phased out in England by 2014 after the Neuberger review ("More Care, Less Pathway", 2013) found it had too often been applied as a tick-box protocol, with poor communication and inappropriate withdrawal of food, fluids and medicines. The **Five Priorities for Care** (2014) and NICE NG31 now emphasise recognising dying, sensitive communication, involving the person and family, supporting their needs and an **individualised plan of care**. After death, care continues with verification of death, respectful care of the body and support for the bereaved.

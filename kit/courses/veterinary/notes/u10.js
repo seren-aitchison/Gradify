@@ -8,7 +8,7 @@ O: Explain the clinical assessment of a colicking horse
 O: Identify signs that indicate a critical case needing urgent referral
 H: Causes
 P: **Colic** is a sign, not a diagnosis: it means **abdominal pain**, usually from the gut. The horse's long, mobile intestine, small stomach that cannot vomit and large **hindgut** make it prone to problems. **Spasmodic colic** (gut spasm) and **gas colic** are common and usually respond to medical treatment. **Impactions**, often of the **pelvic flexure** of the large colon, follow reduced water intake, poor teeth or a sudden change to stabling. **Displacements** of the large colon may be medical or surgical. **Strangulating lesions**, such as a **pedunculated lipoma** in older horses or **epiploic foramen entrapment**, cut off blood supply and are fatal without surgery. Risk factors include changes in diet, management and exercise, and dental disease.
-D: vet-colic-types
+D: vet-colic-kinds
 H: Assessment
 - Signs: pawing, rolling, flank watching, sweating, lying down and not eating.
 - **Heart rate** is a key indicator: a persistently high rate suggests a severe problem.

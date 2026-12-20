@@ -1,0 +1,79 @@
+{
+ "id": "vet-colic-kinds",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Colic",
+ "title": "Kinds of colic",
+ "caption": "Colic is a sign, not a diagnosis: it means abdominal pain.",
+ "alt": "Four rows. Spasmodic and gas colic: common, usually medical. Impaction, often of the pelvic flexure: reduced water, poor teeth, sudden stabling. Displacement of the large colon: medical or surgical. Strangulating lesions such as a pedunculated lipoma or epiploic foramen entrapment: fatal without surgery.",
+ "description": [
+  "Spasmodic, gas: medical.",
+  "Impaction.",
+  "Displacement.",
+  "Strangulating: surgery."
+ ],
+ "terms": [
+  "Spasmodic colic",
+  "Impactions",
+  "pelvic flexure",
+  "Displacements",
+  "Strangulating lesions"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Spasmodic or gas",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Common; usually medical",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Impaction",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Pelvic flexure; water, teeth, stabling",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Displacement",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Large colon; medical or surgical",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Strangulating",
+   "col": 0,
+   "row": 3,
+   "colour": "bad"
+  },
+  {
+   "label": "Lipoma, entrapment: surgery",
+   "col": 1,
+   "row": 3,
+   "colour": "bad"
+  }
+ ]
+}

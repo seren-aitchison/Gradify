@@ -1,0 +1,57 @@
+{
+ "id": "med-young-consent-capacity",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Consent and capacity",
+ "title": "Consent by children and young people (England)",
+ "caption": "Refusal by a young person is different from consent: seek senior and legal advice.",
+ "alt": "Four boxes. 16 and 17: presumed to have capacity to consent. Under 16: can consent if Gillick competent. Contraception under 16: the Fraser guidelines. Refusal: those with parental responsibility or the court may authorise treatment in best interests; always consider safeguarding.",
+ "description": [
+  "16–17: presumed capacity.",
+  "Under 16: Gillick.",
+  "Contraception: Fraser.",
+  "Refusal: legal advice."
+ ],
+ "terms": [
+  "16 and 17",
+  "Gillick competent",
+  "Fraser guidelines",
+  "parental responsibility",
+  "safeguarding"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "16 and 17",
+   "note": "presumed capacity",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Under 16",
+   "note": "Gillick competent?",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Contraception <16",
+   "note": "Fraser guidelines",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Refusal",
+   "note": "parents or court; legal advice",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  }
+ ]
+}

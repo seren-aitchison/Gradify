@@ -321,7 +321,7 @@ row("u16-17", "pha-dispensing-defence", "The dispensing error defence",
     [("2018", "registered pharmacies", "a1"), ("2022", "hospital and other services", "a4")], rowH=130)
 
 # u16-18
-table("u16-18", "pha-four-nations", "Pharmacy across the four nations",
+table("u16-18", "pha-four-nations-table", "Pharmacy across the four nations",
       "HMR 2012 and MDR 2001 apply UK-wide (some NI CD differences).",
       "Four nations. England: prescription charges (with exemptions); Pharmacy First with seven conditions (2024); ICBs. Scotland: free; Pharmacy First Scotland; health boards. Wales: free; Common Ailments Service; health boards. Northern Ireland: free; Pharmacy First services; PSNI; HSC trusts.",
       ["England.", "Scotland.", "Wales.", "Northern Ireland."],

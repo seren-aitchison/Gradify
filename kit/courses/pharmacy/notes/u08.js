@@ -14,8 +14,8 @@ H: Diagnosis and treatment (BTS/NICE/SIGN NG245)
 - **For people aged 12 and over**: as-needed low-dose ICS/formoterol (AIR therapy) for newly diagnosed asthma; low-dose MART if highly symptomatic or with severe exacerbations.
 - **Step up**: low-dose to moderate-dose MART; if still uncontrolled, check FeNO and eosinophils and refer for specialist care (for example biologics).
 - Short-acting beta-agonist (SABA) alone, without an inhaled corticosteroid, is no longer recommended.
-D: med-asthma-steps
 D: pha-air-mart
+D: med-asthma-steps
 H: Poor control
 - Reliever use more than usual, night waking, limiting activity, or exacerbations needing oral steroids.
 - Overuse of SABA (for example more than 12 reliever inhalers a year) is linked to asthma deaths (National Review of Asthma Deaths).
@@ -53,8 +53,8 @@ H: Approach by age (NG245)
 - **Under 5**: diagnosis is often uncertain; suspected asthma may be treated with a trial of paediatric ICS, then reviewed; refer if uncertain.
 - **5 to 11**: paediatric low-dose ICS with a SABA reliever; then options include MART (if the child can use the device) or adding an LTRA; refer if uncontrolled.
 - **12 and over**: as adults.
-D: med-wheeze-or-asthma
 D: pha-child-asthma-ages
+D: med-wheeze-or-asthma
 H: Practical points
 - Children under about 5 to 7 use a pressurised metered-dose inhaler with a spacer, with a face mask for the youngest.
 - Check technique and that the child and family understand which inhaler is which.
@@ -94,16 +94,16 @@ H: Foundations (NICE NG115)
 - Stop smoking: the single most effective intervention.
 - Pulmonary rehabilitation, vaccinations (influenza, pneumococcal, and others as recommended), and a self-management plan.
 - Optimise other conditions and offer a short-acting bronchodilator for symptoms.
-D: med-copd-fundamentals
 D: pha-copd-foundations
+D: med-copd-fundamentals
 H: Inhaled treatment
 - **Without asthmatic features**: a LAMA plus a LABA if still breathless or having exacerbations.
 - **With asthmatic features**: a LABA plus an ICS.
 - **Triple therapy** (LAMA, LABA and ICS) if symptoms or exacerbations continue, reviewed regularly.
 - ICS increases pneumonia risk in COPD: use it for the right people and review.
 - Theophylline only after trials of inhaled therapy, with level monitoring and interaction checks.
-D: med-copd-inhaler-tree
 D: pha-copd-inhaled
+D: med-copd-inhaler-tree
 K: Smoking cessation, pulmonary rehabilitation and vaccination first; then LAMA plus LABA, or LABA plus ICS if asthmatic features, escalating to triple therapy.
 !: Starting an ICS in COPD without asthmatic features or frequent exacerbations, adding pneumonia risk without clear benefit.
 Q: Which intervention most changes the course of COPD? | Stopping smoking.
@@ -137,8 +137,8 @@ H: Technique by device
 - **DPI**: load, breathe out away from the device, seal lips, breathe in quickly and deeply, hold. Don't shake or breathe into it.
 - **Soft mist inhalers**: slow inhalation, less coordination needed.
 - Rinse the mouth after inhaled corticosteroids to reduce oral thrush and hoarseness.
-D: nurs-inhaler-devices
 D: pha-pmdi-dpi-steps
+D: nurs-inhaler-devices
 H: Choosing and reviewing
 - Choose a device the person can use (inspiratory flow, coordination, dexterity) and prefer one device type for all their inhalers where possible.
 - Prescribe inhalers by brand: devices and doses aren't interchangeable.
@@ -261,8 +261,8 @@ H: COPD exacerbations (NICE NG114 and NG115)
 - Increased breathlessness, cough and sputum; oral prednisolone for 5 days and antibiotics when the sputum is purulent or there are signs of infection, following NICE NG114.
 - Some people keep a rescue pack and tell their clinician when they start it.
 - Oxygen in COPD is given to a lower target (88 to 92%) in people at risk of hypercapnia.
-D: med-oxygen-targets
 D: pha-copd-exac
+D: med-oxygen-targets
 K: Recognise severe and life-threatening features and call 999; treat with bronchodilators, oxygen to target and oral steroids, and follow up promptly.
 !: Advising someone in a severe asthma attack who can't finish sentences to try their inhaler and wait.
 Q: Name three life-threatening features of acute asthma. | For example SpO₂ below 92%, silent chest and confusion or exhaustion.
@@ -337,8 +337,8 @@ H: Recognition and treatment (Resuscitation Council UK)
 - Position: lie flat with legs raised; sit up if breathing is difficult; don't stand or walk.
 - Antihistamines and steroids are not first-line treatment.
 D: pha-anaphylaxis-position
-D: med-paeds-adrenaline
 D: med-anaphylaxis-steps
+D: med-paeds-adrenaline
 H: Auto-injectors
 - People at risk should carry two auto-injectors at all times (MHRA), know how to use them, and check expiry dates.
 - After using one, call 999 and say "anaphylaxis", even if symptoms improve, because symptoms can return.
@@ -417,9 +417,9 @@ H: Treatments (NICE NG209)
 - **Varenicline**: started before the quit date; counsel about nausea and sleep disturbance; ask about mood changes.
 - **Nicotine-containing e-cigarettes**: can help people quit, with behavioural support.
 - Very brief advice (ask, advise, act) and referral to stop smoking services increase quit rates.
-D: nurs-quit-medicines
-D: med-vba
 D: pha-quit-options
+D: med-vba
+D: nurs-quit-medicines
 H: Interactions after stopping
 - Tobacco smoke induces CYP1A2. When someone stops, levels of clozapine, olanzapine and theophylline can rise, sometimes to toxic levels: monitor and adjust doses.
 - Nicotine replacement doesn't induce CYP1A2; the inducers are the hydrocarbons in smoke.

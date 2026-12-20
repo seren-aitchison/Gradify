@@ -13,10 +13,10 @@ H: Management (NICE CG184)
 - **Review medicines** that cause dyspepsia: NSAIDs, bisphosphonates, calcium channel blockers, nitrates, theophylline, corticosteroids.
 - **Antacids and alginates** for occasional symptoms; a **proton pump inhibitor (PPI)** for 4 weeks for uninvestigated dyspepsia or GORD, or an H. pylori test-and-treat approach.
 - Use the lowest effective PPI dose, and review long-term use: risks include C. difficile, fractures, low magnesium and B12 deficiency.
+D: pha-dyspepsia-steps
 D: pha-ppi-longterm
 D: pha-dyspepsia-drugs
 D: med-gord-plan
-D: pha-dyspepsia-steps
 H: Alarm features
 - Difficulty swallowing, unintentional weight loss, persistent vomiting, upper abdominal mass, anaemia or bleeding (black stools, vomiting blood), or new symptoms in people aged 55 and over with weight loss: refer under the NICE NG12 suspected cancer pathways.
 - Chest pain may be cardiac: don't assume it's indigestion.
@@ -42,9 +42,9 @@ T: Eradication therapy | A PPI with two antibiotics for 7 days to clear H. pylor
 H: Causes and testing
 - **H. pylori** and **NSAIDs** (including low-dose aspirin) are the main causes; risk is higher with age, previous ulcers, anticoagulants, SSRIs and corticosteroids.
 - Test with a urea breath test or stool antigen test; stop PPIs for 2 weeks and antibiotics for 4 weeks before testing, as they cause false negatives.
-D: med-pud
-D: med-hpylori-path
 D: pha-hp-test-washout
+D: med-hpylori-path
+D: med-pud
 H: Treatment
 - **Eradication**: a PPI plus two antibiotics (for example amoxicillin with clarithromycin or metronidazole) for 7 days, following NICE and local guidance; penicillin-allergic regimens differ.
 - Explain that completing the course matters and side effects (diarrhoea, taste disturbance) are common.
@@ -76,8 +76,8 @@ H: Matching drug to cause
 - **Motion sickness and vestibular causes**: hyoscine hydrobromide, cyclizine, promethazine.
 - **Chemotherapy and post-operative**: ondansetron (5-HT3 antagonist), with dexamethasone and others.
 - **Pregnancy**: lifestyle first, then antihistamines such as cyclizine or promethazine, following RCOG guidance.
-D: med-antiemetic-choice
 D: pha-antiemetic-cause
+D: med-antiemetic-choice
 H: Cautions and red flags
 - **Metoclopramide**: maximum 5 days in adults, because of extrapyramidal effects; avoid in young people where possible (MHRA).
 - **Domperidone**: QT prolongation; restricted use and doses (MHRA).
@@ -108,8 +108,8 @@ H: Management
 - **Opioid-induced**: an osmotic plus a stimulant; avoid bulk-forming laxatives; peripherally acting opioid antagonists for resistant cases.
 - **Children**: macrogols first line, following NICE CG99.
 - **Medicines causing constipation**: opioids, antimuscarinics, iron, calcium channel blockers, aluminium antacids.
-D: pha-constipation-drugs
 D: pha-laxative-ladder
+D: pha-constipation-drugs
 H: Red flags
 - Refer: change in bowel habit (especially over 40 or with weight loss), rectal bleeding, anaemia, severe pain, or constipation with vomiting (possible obstruction).
 - NICE NG12 sets criteria for suspected colorectal cancer referral; faecal immunochemical testing (FIT) supports decisions.
@@ -137,9 +137,9 @@ H: Management
 - **Loperamide** for adults with uncomplicated diarrhoea; avoid if there's blood, fever or suspected C. difficile; not for young children.
 - Hygiene: hand washing, and staying off work or school until 48 hours after the last episode.
 - **Sick day rules**: people taking metformin, ACE inhibitors, ARBs, diuretics, NSAIDs or SGLT2 inhibitors may need to pause them during dehydrating illness, following local guidance.
-D: med-sick-day
 D: pha-sick-day-pause
 D: pha-loperamide-ok
+D: med-sick-day
 H: Red flags and causes
 - Refer: blood or mucus, high fever, severe pain, signs of dehydration, symptoms lasting more than a few days, recent hospital stay or antibiotics (C. difficile), recent travel, or infants.
 - **Medicines causing diarrhoea**: antibiotics, magnesium antacids, metformin, colchicine, laxative misuse.
@@ -168,8 +168,8 @@ H: Medicines
 - **Corticosteroids** induce remission but aren't for maintenance: bone protection and steroid card where relevant.
 - **Immunomodulators** (azathioprine, mercaptopurine, methotrexate): check TPMT before thiopurines; blood monitoring.
 - **Biologics and small molecules** (infliximab, adalimumab, vedolizumab, ustekinumab, JAK inhibitors) under specialists; infection screening first.
-D: med-ibd-drugs
 D: pha-ibd-monitoring
+D: med-ibd-drugs
 H: Support
 - Flares: refer severe symptoms (bloody diarrhoea more than 6 times a day, fever, fast heart rate) urgently.
 - Avoid NSAIDs where possible; check vaccines (avoid live vaccines on immunosuppression).
@@ -204,8 +204,8 @@ H: When it isn't IBS
 - First diagnosis of IBS in a pharmacy should be confirmed by a GP.
 - Refer: age over 50 with new symptoms, weight loss, rectal bleeding, anaemia, family history of bowel or ovarian cancer, nocturnal symptoms.
 - In women, persistent bloating, especially over 50, may be ovarian cancer: NICE recommends CA125 testing.
-D: med-ibs-flags
 D: pha-ibs-not
+D: med-ibs-flags
 K: IBS is managed with diet, antispasmodics and targeted laxatives or loperamide; refer red flags, new symptoms over 50, and persistent bloating in women.
 !: Selling IBS remedies to a 58-year-old woman with new persistent bloating, without suggesting she see her GP.
 Q: Which laxative should be avoided in IBS? | Lactulose, because it causes bloating.
@@ -238,8 +238,8 @@ H: Medicines
 - Review all medicines on admission; restart those paused when kidneys recover.
 - The "triple whammy" (NSAID with ACE inhibitor or ARB and a diuretic) greatly increases risk.
 - Monitor creatinine, potassium and urine output, and follow NICE and local guidance on medicines to pause and restart.
-D: pha-aki-drug-actions
 D: pha-aki-triple-whammy
+D: pha-aki-drug-actions
 K: AKI often follows illness and medicines; stop or adjust nephrotoxic and renally cleared drugs, avoid the triple whammy, and restart when appropriate.
 !: Selling ibuprofen to someone taking ramipril and furosemide.
 Q: What is the "triple whammy"? | An NSAID with an ACE inhibitor or ARB and a diuretic.
@@ -263,8 +263,8 @@ H: Classification and management (NICE NG203)
 - **Slow progression**: control blood pressure; ACE inhibitor or ARB if albuminuria; **SGLT2 inhibitor** (such as dapagliflozin) for many people with CKD, following NICE criteria.
 - **Cardiovascular protection**: atorvastatin for people with CKD.
 - **Complications**: anaemia (iron, erythropoiesis-stimulating agents), mineral and bone disorder (phosphate binders, vitamin D), acidosis, and hyperkalaemia.
-D: pha-ckd-complications
 D: pha-ckd-protect
+D: pha-ckd-complications
 D: med-ckd-grid
 H: Medicines in CKD
 - Adjust or avoid renally cleared drugs: check the BNF and SPC (they may use creatinine clearance rather than eGFR, especially for narrow-margin drugs).
@@ -293,10 +293,10 @@ H: Potassium and sodium
 - **Hyperkalaemia**: caused by CKD and medicines (ACE inhibitors, ARBs, spironolactone, trimethoprim, potassium supplements). Severe levels are emergencies: calcium gluconate protects the heart; insulin with glucose and salbutamol shift potassium into cells.
 - **Hypokalaemia**: caused by loop and thiazide diuretics, vomiting, diarrhoea; increases digoxin toxicity.
 - **Hyponatraemia**: caused by thiazides, SSRIs, carbamazepine, PPIs and others; correct slowly to avoid brain damage.
-D: med-hyponatraemia-volume
-D: med-hyperk-ecg
-D: pha-hyperk-emergency
 D: pha-electrolyte-drugs
+D: pha-hyperk-emergency
+D: med-hyperk-ecg
+D: med-hyponatraemia-volume
 H: Calcium, magnesium and phosphate
 - **Hypercalcaemia**: thiazides, vitamin D excess, cancer; causes thirst, confusion and constipation.
 - **Hypomagnesaemia**: long-term PPIs and diuretics; may cause low potassium and calcium too.
@@ -357,8 +357,8 @@ H: Effects of liver disease
 - Low albumin increases free drug for highly protein-bound medicines.
 - Clotting factors fall, so bleeding risk rises.
 - Fluid retention (ascites) changes distribution; kidney function often falls too.
-D: pha-hepatic-pk-changes
 D: pha-liver-effects
+D: pha-hepatic-pk-changes
 H: Medicines to use with care
 - **Sedatives and opioids** can precipitate encephalopathy.
 - **NSAIDs**: bleeding, kidney injury and fluid retention.
@@ -366,8 +366,8 @@ H: Medicines to use with care
 - **Hepatotoxic drugs**: avoid where possible.
 - **Paracetamol**: usually preferred analgesic, sometimes at reduced doses in low weight or malnourished people; check the BNF and SPC.
 - Use the BNF hepatic impairment advice and specialist input; Child-Pugh helps grade severity.
-D: med-liver-prescribing
 D: pha-liver-caution-drugs
+D: med-liver-prescribing
 K: Liver disease raises drug levels, lowers albumin and impairs clotting; avoid sedatives, NSAIDs and constipating drugs, and check the BNF.
 !: Giving a person with cirrhosis a sedative and codeine without considering encephalopathy.
 Q: Why are NSAIDs avoided in liver disease? | They increase bleeding, kidney injury and fluid retention.
@@ -390,15 +390,15 @@ H: Common causes
 - **Paracetamol overdose**: dose-dependent; treated with acetylcysteine using the treatment nomogram, following TOXBASE.
 - **Idiosyncratic**: co-amoxiclav (cholestatic, sometimes weeks after stopping), flucloxacillin, isoniazid, methotrexate, statins (rarely serious), valproate, some antiepileptics, nitrofurantoin.
 - **Herbal and dietary supplements**: increasingly recognised causes.
-D: med-paracetamol-line
 D: pha-dili-causes
+D: med-paracetamol-line
 H: Recognition and management
 - Symptoms: jaundice, dark urine, pale stools, itching, nausea, abdominal pain, tiredness.
 - Stop the suspected drug; check liver function tests; refer severe or worsening cases.
 - Monitor LFTs for drugs needing it (methotrexate, valproate, TB drugs, some others) as the SPC and local shared care guidance require.
 - Report suspected DILI through the Yellow Card scheme.
-D: med-lft-patterns
 D: pha-dili-response
+D: med-lft-patterns
 K: Paracetamol, antibiotics (co-amoxiclav, flucloxacillin), TB drugs and supplements cause liver injury; stop the drug, check LFTs and report.
 !: Dismissing jaundice weeks after a course of co-amoxiclav because the course has finished.
 Q: What is the antidote for paracetamol overdose? | Acetylcysteine.
@@ -421,17 +421,17 @@ H: Liver disease
 - Progresses from fatty liver to alcoholic hepatitis to cirrhosis; stopping drinking can reverse early stages.
 - Complications: ascites (spironolactone, salt restriction), varices (beta-blockers, endoscopy), encephalopathy (lactulose, rifaximin), infections.
 - UK low-risk guidance: no more than 14 units a week, spread over 3 or more days.
-D: med-ald-spectrum
 D: pha-ald-progression
+D: med-ald-spectrum
 H: Withdrawal and dependence
 - **Withdrawal** in dependent people should be medically managed: a reducing course of chlordiazepoxide (or another benzodiazepine) following local protocols; stopping suddenly risks seizures.
 - **Thiamine** to prevent Wernicke's encephalopathy (oral, or IV Pabrinex in high risk).
 - **Relapse prevention**: acamprosate, naltrexone, or disulfiram, with psychosocial support (NICE CG115).
 - Pharmacists can give brief interventions using AUDIT.
 - Benzodiazepine and thiamine doses follow local protocols: check the BNF and SPC.
-D: med-wernicke
-D: med-withdrawal-timeline
 D: pha-alcohol-meds
+D: med-withdrawal-timeline
+D: med-wernicke
 K: Alcohol damages the liver progressively; manage withdrawal with benzodiazepines and thiamine, and prevent relapse with acamprosate, naltrexone or disulfiram.
 !: Advising a dependent drinker to stop suddenly without medical support.
 Q: What is the UK low-risk drinking guideline? | No more than 14 units a week, spread over 3 or more days.

@@ -1,0 +1,65 @@
+{
+ "id": "vet-pig-welfare-amr",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Pig health and production",
+ "title": "Welfare and antibiotics in pigs",
+ "caption": "Vaccination, weaning management and biosecurity support lower antibiotic use.",
+ "alt": "Three rows: tail biting, linked to barren pens and density, enrichment required, no routine docking; antibiotic use fallen through targets and eMB-Pigs; high-dose zinc oxide ended in 2022.",
+ "description": [
+  "Tail biting.",
+  "Antibiotics.",
+  "Zinc oxide."
+ ],
+ "terms": [
+  "Tail biting",
+  "environmental enrichment",
+  "eMB-Pigs",
+  "zinc oxide"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Tail biting",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Enrichment; no routine docking",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Antibiotic use",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Falling: targets, eMB-Pigs",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Zinc oxide",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Ended 2022",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

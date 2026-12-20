@@ -1682,8 +1682,8 @@ H: Definition and epidemiology
 H: Recognising frailty
 - **Clinical Frailty Scale** (Rockwood, 1 "very fit" to 9 "terminally ill"), used in hospitals; the electronic Frailty Index in primary care; simple tests such as gait speed.
 - **Frailty syndromes**: falls, immobility, delirium, incontinence, and susceptibility to medicine side effects. These often signal acute illness in a frail person.
-D: nurs-geriatric-syndromes
 D: nurs-clinical-frailty-scale
+D: nurs-geriatric-syndromes
 H: Pathophysiology
 - Loss of muscle mass (sarcopenia), reduced physiological reserve, chronic inflammation and multiple conditions combine.
 H: Management principles

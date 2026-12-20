@@ -26,8 +26,8 @@ H: Health inequalities
 - The **LeDeR** programme (Learning from Lives and Deaths – people with a learning disability and autistic people) reviews deaths in England to identify learning and drive improvement.
 - Common factors in avoidable deaths include delays in recognising illness, diagnostic overshadowing, poor reasonable adjustments and inappropriate DNACPR decisions.
 - The **Oliver McGowan Mandatory Training** on learning disability and autism became a requirement for health and social care staff in England (Health and Care Act 2022).
-D: nurs-ld-health-conditions
 D: nurs-avoidable-deaths
+D: nurs-ld-health-conditions
 K: Learning disability nurses protect rights and health; history teaches the dangers of closed institutions, and LeDeR shows the scale of avoidable early deaths.
 !: Assuming poorer health outcomes are inevitable in learning disability. Many early deaths are avoidable with good, adjusted care.
 T: Learning disability nurse | A registered nurse in the learning disability field
@@ -562,8 +562,8 @@ H: Types of advocacy
 - **Independent professional advocacy**: issue-based support from trained advocates.
 - **Family and carer advocacy**: families often advocate strongly, though their views may differ from the person's.
 - **Statutory advocacy**: IMCAs, IMHAs and Care Act advocates.
-D: nurs-statutory-advocates
 D: nurs-advocacy-types
+D: nurs-statutory-advocates
 H: Statutory advocates
 - **IMCA** (Mental Capacity Act): for serious medical treatment, accommodation changes, and some safeguarding and care review decisions, when a person lacks capacity and has no one appropriate to consult; also for DoLS.
 - **IMHA** (Mental Health Act): for people detained or on community treatment orders.
@@ -783,9 +783,9 @@ H: Seizure records and plans
 - **Epilepsy care plans**: individual descriptions of the person's seizures, what to do, when to call for help.
 - **Rescue medication plans**: for example, **buccal midazolam** given according to an individual protocol (such as after a seizure has lasted a set time); only trained staff should give it.
 - Call an ambulance if a seizure lasts 5 minutes or more without a rescue plan, if rescue medication doesn't work, after injury, or if it is a first seizure.
-D: nurs-seizure-response
-D: nurs-seizure-999
 D: nurs-seizure-record
+D: nurs-seizure-999
+D: nurs-seizure-response
 H: Reducing harm and SUDEP
 - **SUDEP** (sudden unexpected death in epilepsy) is a leading cause of epilepsy-related death; risk is higher with uncontrolled tonic-clonic seizures, especially at night.
 - Measures: optimising seizure control, taking medicines consistently, night-time monitoring where appropriate, safety in bathing, and discussing risks with the person and family.
@@ -1270,8 +1270,8 @@ H: Models and principles
 - **Social model**: people are disabled by barriers in society (attitudes, environments, systems), so removing barriers is key. Most UK disability organisations support this model.
 - **Normalisation** and **social role valorisation** (Wolfensberger): supporting people to live ordinary lives and hold valued social roles.
 - **O'Brien's five accomplishments**: community presence, relationships, choice, respect and competence.
-D: nurs-five-accomplishments
 D: nurs-disability-models
+D: nurs-five-accomplishments
 H: Inclusion in practice
 - Use respectful language and challenge stigma.
 - Involve people in decisions about their lives and in designing services (co-production).
@@ -1319,8 +1319,8 @@ H: Preparation
 - Understand you may be working in **people's homes**: respect their space, routines and choices.
 - Complete mandatory training, including the **Oliver McGowan training**, safeguarding and positive behaviour support or de-escalation training where required.
 - Know how to raise concerns and recognise closed cultures.
-D: nurs-communication-methods
 D: nurs-ld-placement-prep
+D: nurs-communication-methods
 H: Learning goals
 - Examples: using total communication; contributing to a health action plan or annual health check; supporting a reasonable adjustment in hospital; observing a PBS functional assessment; taking part in a capacity assessment or best interests meeting; supporting epilepsy care; observing a dysphagia assessment.
 - Agree goals at the initial interview and link them to your practice assessment document.

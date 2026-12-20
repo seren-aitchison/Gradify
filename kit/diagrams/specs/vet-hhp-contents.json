@@ -1,0 +1,55 @@
+{
+ "id": "vet-hhp-contents",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u11",
+ "lesson": "Fertility and herd health planning",
+ "title": "What a herd health plan covers",
+ "caption": "Required by farm assurance schemes such as Red Tractor; reviewed regularly.",
+ "alt": "A centre, herd health plan (vet and farmer), with six arms: disease risks and vaccination; parasite control; biosecurity; fertility; mastitis and lameness; monitoring key performance indicators.",
+ "description": [
+  "Vaccination.",
+  "Parasites.",
+  "Biosecurity.",
+  "Fertility.",
+  "Mastitis, lameness.",
+  "KPIs."
+ ],
+ "terms": [
+  "herd health plan",
+  "Red Tractor",
+  "key performance indicators"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Herd health plan"
+ },
+ "arms": [
+  {
+   "label": "Vaccination",
+   "dir": 0
+  },
+  {
+   "label": "Parasite control",
+   "dir": 60
+  },
+  {
+   "label": "Biosecurity",
+   "dir": 120
+  },
+  {
+   "label": "Fertility",
+   "dir": 180
+  },
+  {
+   "label": "Mastitis, lameness",
+   "dir": 240
+  },
+  {
+   "label": "KPIs",
+   "note": "monitoring",
+   "dir": 300
+  }
+ ]
+}

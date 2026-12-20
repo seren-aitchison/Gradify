@@ -41,7 +41,7 @@ export const PLAN = [
   ["u16-17", "radial", "pha-governance-parts", "Clinical governance in a pharmacy"],
   ["u16-17", "blocks", "pha-dispensing-defence", "The dispensing error defence"],
   ["u16-17", "reuse", "nurs-incident-cycle", "Incident learning"],
-  ["u16-18", "blocks", "pha-four-nations", "Pharmacy across the four nations"],
+  ["u16-18", "blocks", "pha-four-nations-table", "Pharmacy across the four nations"],
   ["u16-19", "blocks", "pha-four-principles", "The four principles in a pharmacy dilemma"],
   ["u16-19", "process", "pha-conscience", "Declining a service on personal beliefs"],
   ["u16-19", "reuse", "med-ethics-steps", "Working through an ethical case"],

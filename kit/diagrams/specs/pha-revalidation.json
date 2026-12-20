@@ -2,71 +2,48 @@
  "id": "pha-revalidation",
  "renderer": "blocks",
  "course": "pharmacy",
- "unit": "u19",
- "lesson": "GPhC revalidation",
- "title": "Annual revalidation records",
- "caption": "Missing the deadline risks removal from the register.",
- "alt": "Each year: four CPD records (at least two planned); one peer discussion; one reflective account.",
+ "unit": "u01",
+ "lesson": "Reflective practice and CPD",
+ "title": "GPhC revalidation, every year",
+ "caption": "Submitted with annual renewal; keep records anonymised.",
+ "alt": "Three record types: four CPD records, at least two of them planned learning; one peer discussion with someone who understands your practice; one reflective account on how you meet the standards.",
  "description": [
-  "4 CPD (2 planned).",
+  "4 CPD (≥2 planned).",
   "1 peer discussion.",
   "1 reflective account."
  ],
  "terms": [
-  "four CPD records",
-  "two planned",
-  "one peer discussion",
-  "one reflective account"
+  "Four CPD records",
+  "two of them planned",
+  "peer discussion",
+  "reflective account",
+  "annual renewal"
  ],
- "cols": 6,
- "rows": 2,
+ "cols": 3,
+ "rows": 1,
  "cover": true,
- "rowH": 80,
+ "rowH": 130,
  "blocks": [
   {
-   "label": "CPD",
-   "note": "planned",
+   "label": "4 CPD records",
+   "note": "at least 2 planned",
    "col": 0,
    "row": 0,
    "colour": "a1"
   },
   {
-   "label": "CPD",
-   "note": "planned",
+   "label": "1 peer discussion",
+   "note": "someone who knows your practice",
    "col": 1,
-   "row": 0,
-   "colour": "a1"
-  },
-  {
-   "label": "CPD",
-   "col": 2,
-   "row": 0,
-   "colour": "a1"
-  },
-  {
-   "label": "CPD",
-   "col": 3,
-   "row": 0,
-   "colour": "a1"
-  },
-  {
-   "label": "Peer discussion",
-   "col": 4,
    "row": 0,
    "colour": "a3"
   },
   {
-   "label": "Reflective account",
-   "col": 5,
+   "label": "1 reflective account",
+   "note": "against the standards",
+   "col": 2,
    "row": 0,
    "colour": "a4"
-  },
-  {
-   "label": "4 CPD (≥ 2 planned) + 1 peer discussion + 1 reflective account, every year",
-   "col": 0,
-   "row": 1,
-   "cs": 6,
-   "colour": "muted"
   }
  ]
 }

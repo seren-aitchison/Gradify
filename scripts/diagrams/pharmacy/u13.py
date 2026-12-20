@@ -23,7 +23,7 @@ def table(lesson, id, title, caption, alt, desc, terms, rows, colours=("a1", "a3
 
 
 # u13-01
-B.mk("u13-01", "pha-nsaid-harms", "radial", "Four systems NSAIDs can harm",
+B.mk("u13-01", "pha-nsaid-systems", "radial", "Four systems NSAIDs can harm",
      "Lowest effective dose, shortest time; topical where suitable.",
      "NSAIDs in the centre with four harms: gut (dyspepsia, ulcers, bleeding); kidney (AKI, triple whammy); cardiovascular (blood pressure, heart failure, heart attack and stroke); asthma (NSAID-sensitive bronchospasm).",
      ["Gut.", "Kidney.", "Heart.", "Asthma."],

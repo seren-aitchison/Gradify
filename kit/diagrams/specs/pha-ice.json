@@ -2,42 +2,43 @@
  "id": "pha-ice",
  "renderer": "blocks",
  "course": "pharmacy",
- "unit": "u18",
- "lesson": "Consultation models",
- "title": "ICE: what the person brings",
- "caption": "Explore ICE early: it shapes what a good outcome looks like.",
- "alt": "Three components: Ideas (what they think is wrong); Concerns (what worries them); Expectations (what they hope will happen).",
+ "unit": "u01",
+ "lesson": "Communication and consultation skills",
+ "title": "Ideas, concerns, expectations",
+ "caption": "Unspoken concerns are a common reason advice isn't followed.",
+ "alt": "Three questions. Ideas: what do you think is causing this? Concerns: what worries you about it? Expectations: what were you hoping we could do?",
  "description": [
   "Ideas.",
   "Concerns.",
   "Expectations."
  ],
  "terms": [
-  "Ideas, Concerns and Expectations",
-  "Pendleton"
+  "ideas, concerns and expectations",
+  "what the person thinks is wrong",
+  "what worries them"
  ],
  "cols": 3,
  "rows": 1,
  "cover": true,
- "rowH": 130,
+ "rowH": 120,
  "blocks": [
   {
    "label": "Ideas",
-   "note": "what they think it is",
+   "note": "What do you think is going on?",
    "col": 0,
    "row": 0,
    "colour": "a1"
   },
   {
    "label": "Concerns",
-   "note": "what worries them",
+   "note": "What worries you about it?",
    "col": 1,
    "row": 0,
    "colour": "a2"
   },
   {
    "label": "Expectations",
-   "note": "what they hope for",
+   "note": "What were you hoping for?",
    "col": 2,
    "row": 0,
    "colour": "a3"

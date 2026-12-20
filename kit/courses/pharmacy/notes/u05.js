@@ -55,8 +55,8 @@ H: Solubility
 - Pharmacopoeias use terms such as **very soluble** (less than 1 part of solvent per part of solute) to **practically insoluble** (more than 10,000 parts).
 - Solubility depends on the drug's structure, **pH** and pKa, temperature, crystal form (**polymorphs**) and salt form.
 - The **Biopharmaceutics Classification System (BCS)** groups drugs by solubility and permeability: Class I high and high, Class II low solubility, Class III low permeability, Class IV low and low.
-D: pha-bcs
 D: pha-solubility-terms
+D: pha-bcs
 H: Dissolution
 - In the **Noyes-Whitney equation**, D is the diffusion coefficient, A the surface area, Cs the solubility, C the concentration in bulk solution and h the diffusion layer thickness.
 - Dissolution increases with **surface area** (smaller particles), higher **solubility** and stirring, which thins the diffusion layer.
@@ -179,8 +179,8 @@ H: Classes of surfactant
 - **Cationic**: benzalkonium chloride and cetrimide, also used as antimicrobials.
 - **Non-ionic**: polysorbates (Tweens) and sorbitan esters (Spans), widely used as low-irritant emulsifiers.
 - **Amphoteric**: lecithin, with both charges depending on pH.
-D: chem-surfactant-interface
 D: pha-surfactant-classes
+D: chem-surfactant-interface
 H: Micelles and HLB
 - Above the **CMC**, surfactants form **micelles** with tails inward, which can **solubilise** poorly soluble drugs.
 - The **hydrophile-lipophile balance (HLB)** scale ranks surfactants: low HLB (about 3 to 6) favours water-in-oil emulsions; high HLB (about 8 to 18) favours oil-in-water emulsions.
@@ -299,8 +299,8 @@ H: Types and identification
 - **Oil-in-water (o/w)**: oil droplets in water; feels non-greasy and washes off. Examples: aqueous creams and lipid emulsions for intravenous nutrition.
 - **Water-in-oil (w/o)**: water droplets in oil; greasy and occlusive. Examples: oily creams.
 - Tests: **dilution test** (an o/w emulsion mixes with water), **dye test** (a water-soluble dye colours the continuous phase of an o/w emulsion) and **conductivity** (o/w conducts electricity).
-D: chem-colloid
 D: pha-emulsion-tests
+D: chem-colloid
 H: Emulsifiers and instability
 - **Emulsifying agents**: surfactants, hydrophilic colloids such as acacia, and finely divided solids.
 - **Creaming**: droplets rise or sink but can be redispersed by shaking.
@@ -348,8 +348,8 @@ H: Choosing and using
 - The base affects drug penetration: occlusive ointments increase hydration and absorption.
 - **Fingertip units** guide amounts: one fingertip unit covers an area about the size of two adult hands.
 P: Patients use what they find acceptable, so preference matters. People with sensitive skin may react to preservatives or fragrances in creams. The MHRA warns that paraffin-based and other emollients can soak into clothing and bedding and act as fuel, increasing fire risk: patients should not smoke or go near naked flames, and fabrics should be washed often. Corticosteroid creams are applied thinly, while emollients are applied liberally and often.
-D: nurs-topical-safety
 D: pha-emollient-fire
+D: nurs-topical-safety
 X: Choosing a base.
 > A man has very dry, cracked eczema on his hands.
 > The pharmacist recommends an ointment-based emollient, applied often, because it is more occlusive than a cream.
@@ -468,8 +468,8 @@ H: Safe use
 - Osmotic tablet shells may appear intact in stools; this is normal.
 - Some products are not interchangeable, so the **MHRA** advises prescribing some by brand, such as some modified-release nifedipine and diltiazem products, theophylline and lithium.
 P: Modified-release products have clear benefits: once-daily dosing improves adherence, steady levels reduce peak-related side effects, and enteric coats protect drugs and stomachs. But they also have risks. Release depends on transit through the gut, so they may be unsuitable for people with very rapid transit or short bowel. Pharmacists should check that the formulation is right for the patient and that brand continuity is maintained where needed.
-D: pha-keep-brand
 D: pha-mr-crush
+D: pha-keep-brand
 X: A brand switch.
 > A patient's repeat prescription for a modified-release diltiazem product is written generically.
 > The pharmacist notes that different brands have different release profiles.
@@ -591,8 +591,8 @@ H: Sterilisation methods
 - **Ionising radiation**, such as gamma rays, for devices and some heat-sensitive products.
 - **Filtration** through a **0.22 µm** filter for heat-sensitive solutions, followed by aseptic filling.
 - Terminal sterilisation is preferred because it gives the highest **sterility assurance**.
-D: nurs-decontamination-levels
 D: pha-sterilisation-methods
+D: nurs-decontamination-levels
 H: Aseptic processing
 - Used when products cannot be terminally sterilised.
 - Carried out in **Grade A** zones (laminar airflow cabinets or **isolators**) within controlled background rooms.
@@ -674,8 +674,8 @@ H: Devices
 - **DPIs**: breath actuated, needing a **quick, forceful** inhalation; no coordination needed.
 - **Soft mist inhalers**: a slow-moving mist that is easier to inhale.
 - **Nebulisers**: convert solutions into a mist for patients unable to use inhalers.
-D: nurs-inhaler-devices
 D: pha-inhaler-breath
+D: nurs-inhaler-devices
 H: Particle size and deposition
 - Particles of about **1 to 5 µm** reach the lower airways.
 - Larger particles deposit in the mouth and throat and are swallowed.
@@ -723,8 +723,8 @@ H: Patch design and examples
 - Examples: **fentanyl**, **buprenorphine**, **nicotine**, **oestradiol** for HRT, **rivastigmine** and **glyceryl trinitrate**.
 - Benefits: steady levels, avoids first-pass metabolism, useful when swallowing is difficult.
 P: Heat increases absorption, so patients using **fentanyl patches** must avoid hot water bottles, electric blankets, saunas and hot baths, and seek advice if they have a fever; the MHRA has warned about accidental overdose. Patches are applied to clean, dry, hairless skin, with **site rotation**. Used patches still contain drug, so they are **folded in half**, sticky sides together, and disposed of safely, because children and pets have been harmed by exposure.
-D: nurs-patch-steps
 D: pha-fentanyl-patch-heat
+D: nurs-patch-steps
 X: Patch counselling.
 > A patient is starting a 72-hour fentanyl patch for chronic cancer pain.
 > The pharmacist explains to apply it to clean, dry, hairless skin on the upper arm or chest and rotate sites.
@@ -849,9 +849,9 @@ H: Interactions with packaging
 - **Permeation**: moisture or oxygen passes through plastic walls.
 - Glyceryl trinitrate tablets are kept in their original glass bottle.
 P: Storage requirements are set from stability data: "store below 25 °C", "store in a refrigerator (2 to 8 °C)" or "protect from light". Vaccines and many biologics need a strict **cold chain**, with fridge temperatures monitored and recorded daily, and any breach investigated before stock is used. Patients should keep medicines in original packaging, away from heat and moisture, such as bathrooms, and out of the reach and sight of children.
-D: pha-expiry-types
-D: pha-cold-chain
 D: pha-pack-interactions
+D: pha-cold-chain
+D: pha-expiry-types
 X: A cold chain breach.
 > A pharmacy fridge alarm shows the temperature reached 12 °C overnight.
 > The team quarantines the vaccines and other fridge items and labels them "do not use".
@@ -926,8 +926,8 @@ H: QA, QC and GMP
 - **Quality assurance** covers everything that affects quality, including GMP, training, documentation and audit.
 - **ICH Q8** quality by design, **Q9** quality risk management and **Q10** pharmaceutical quality systems guide modern practice.
 - **Process validation** shows a process consistently produces quality products.
-D: pha-batch-release
 D: pha-qa-vs-qc
+D: pha-batch-release
 H: The quality system
 - **Standard operating procedures**, batch records and training.
 - **Deviations** are recorded and investigated, leading to **CAPA**.

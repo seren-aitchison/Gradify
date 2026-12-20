@@ -24,6 +24,7 @@ for (const line of read(process.argv[2]).split("\n").filter((l) => l.trim() && !
   if (hit < 0) { console.log(`✗ ${course} ${lesson} ${diagram}: anchor /${anchor}/ not found`); problems++; continue; }
   let at = hit + 1;
   while (at < end && /^(P:|- |\d+\. |\s)/.test(L[at])) at++;
+  while (at < end && L[at].startsWith("D: ")) at++; // after diagrams already placed here, so a batch keeps its order
   L.splice(at, 0, `D: ${diagram}`);
   writeFileSync(new URL(file, ROOT), L.join("\n"));
   // a diagram from another course's lesson: record this placement in its spec

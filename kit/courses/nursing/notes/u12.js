@@ -21,8 +21,8 @@ H: Models of mental health
 - **Stress-vulnerability model** (Zubin and Spring): people have different vulnerabilities, and illness occurs when stress exceeds a person's threshold; reducing stress and building resilience reduces relapse.
 - The **medical model** focuses on diagnosis and treatment; **social** and **recovery** models emphasise context, meaning and the person's goals.
 - Mental health exists on a continuum: everyone has mental health.
-D: nurs-stress-vulnerability
 D: nurs-biopsychosocial
+D: nurs-stress-vulnerability
 H: Stigma and inequality
 - Stigma and discrimination prevent people seeking help and harm their opportunities.
 - People with serious mental illness die on average **15–20 years earlier** than the general population, mostly from preventable physical illnesses.
@@ -987,8 +987,8 @@ H: Responding
 - Agree the level of support: community follow-up, crisis team, or admission.
 - **Follow-up after discharge**: national guidance in England expects people discharged from inpatient mental health care to be followed up within **72 hours**.
 - Communicate clearly with the team and record your reasoning.
-D: nurs-safety-plan
 D: nurs-suicide-response
+D: nurs-safety-plan
 H: Postvention
 P: Suicide affects families, friends and staff deeply. Bereavement support for those affected ("postvention") is part of suicide prevention.
 K: Ask directly, explore intent, plans, means and protective factors, use judgement rather than scores, agree a safety plan, reduce access to means and follow up within 72 hours of discharge.

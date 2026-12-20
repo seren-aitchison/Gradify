@@ -194,8 +194,8 @@ H: The stages
 - **Second stage**: from full dilatation to the birth of the baby, with a passive and an active (pushing) phase.
 - **Third stage**: from birth of the baby to delivery of the placenta and membranes. **Active management** with oxytocin reduces postpartum haemorrhage.
 - The mechanism of birth includes engagement, descent, flexion, internal rotation, extension, restitution and external rotation.
-D: med-mechanism-birth
 D: med-labour-stages
+D: med-mechanism-birth
 H: Monitoring
 - Progress is recorded on a **partogram**; NICE suggests suspecting delay in established first stage if dilatation is less than 2 cm in 4 hours in a first labour.
 - Low-risk women are offered **intermittent auscultation** of the fetal heart; **cardiotocography (CTG)** is used where there are risk factors.
@@ -238,8 +238,8 @@ H: Postpartum haemorrhage
 - **Primary PPH**: blood loss of 500 mL or more within 24 hours of birth; **major PPH** is more than 1,000 mL.
 - Causes, the **four Ts**: **tone** (uterine atony, the most common), **trauma**, **tissue** (retained placenta) and **thrombin** (clotting problems).
 - Management: call for help, ABC, large-bore IV access, bloods and cross-match, **uterine massage**, **oxytocin**, ergometrine (avoid in hypertension), carboprost (avoid in asthma), misoprostol and **tranexamic acid**; then theatre if bleeding continues.
-D: med-pph-ladder
 D: med-four-ts
+D: med-pph-ladder
 H: Shoulder dystocia and cord prolapse
 - **Shoulder dystocia**: the anterior shoulder impacts behind the pubic symphysis after the head is born; call for help, then **McRoberts manoeuvre** and **suprapubic pressure**, then internal manoeuvres. Avoid excessive traction on the head.
 - **Cord prolapse**: the cord descends below the presenting part after membranes rupture; relieve compression by elevating the presenting part (or filling the bladder), with the woman in knee-chest or left lateral position, and arrange urgent birth, usually by category 1 caesarean.
@@ -287,8 +287,8 @@ H: Complications
 - **Venous thromboembolism**: risk is highest in the weeks after birth, especially after caesarean birth.
 - **Secondary PPH**: abnormal bleeding from 24 hours to 12 weeks, often from infection or retained tissue.
 - Pelvic floor problems and urinary incontinence are common and often under-reported.
-D: nurs-maternal-warning-signs
 D: med-postnatal-complications
+D: nurs-maternal-warning-signs
 H: Perinatal mental health
 P: The **baby blues**, with tearfulness and low mood around days 3 to 10, affect most women and resolve within two weeks. **Postnatal depression** affects around 1 in 10 women; screening questions about low mood and loss of interest are asked at contacts, and treatment includes psychological therapy and, where needed, antidepressants compatible with breastfeeding. **Postpartum psychosis** affects about 1 to 2 in 1,000 women, usually starting within two weeks of birth, with mania, confusion, hallucinations or delusions; it is a **psychiatric emergency**, often needing admission to a mother and baby unit. Women with bipolar disorder are at particularly high risk. MBRRACE-UK reports have repeatedly found suicide to be a leading cause of maternal death in the year after pregnancy.
 D: med-blues-vs-pnd
@@ -380,12 +380,12 @@ H: UK Medical Eligibility Criteria
 - UKMEC grades each method for each condition from **1** (no restriction) to **4** (unacceptable health risk).
 - Combined hormonal contraception is UKMEC 4 for **migraine with aura**, smokers aged 35 or over smoking 15 or more cigarettes a day, history of VTE, and some cardiovascular risks, because oestrogen increases the risk of stroke and thrombosis.
 - Progestogen-only and copper methods are suitable for most people who cannot use oestrogen.
-D: med-chc-ukmec4
 D: med-ukmec
+D: med-chc-ukmec4
 H: Emergency contraception
 P: The **copper IUD** is the most effective emergency contraception and can be fitted up to 5 days after unprotected intercourse or up to 5 days after the earliest likely ovulation. Oral options are **levonorgestrel** (licensed up to 72 hours) and **ulipristal acetate** (up to 120 hours); both work mainly by delaying ovulation and are less effective after ovulation. People under 16 can be given contraception without parental consent if they are competent, using the **Fraser guidelines**, with attention to safeguarding.
-D: nurs-emergency-contraception
 D: med-ec-windows
+D: nurs-emergency-contraception
 X: Choosing a method.
 > A 36-year-old who smokes 20 cigarettes a day asks to start the combined pill.
 > She also has migraines with visual aura.
@@ -422,8 +422,8 @@ H: Definition and causes
 - About 84% of couples conceive within a year and 92% within two years.
 - NICE gives approximate causes: **male factor** about 30%, **unexplained** about 25%, **ovulatory disorders** about 25%, **tubal damage** about 20% and uterine or peritoneal causes about 10%; some couples have more than one cause.
 - Female fertility declines with age, especially after 35.
-D: med-subfertility-causes
 D: med-conception-curve
+D: med-subfertility-causes
 H: Investigations
 - **Female**: mid-luteal (day 21 of a 28-day cycle) **progesterone** to confirm ovulation; rubella status; tests of ovarian reserve such as anti-Müllerian hormone; thyroid and prolactin if indicated.
 - **Tubal patency**: hysterosalpingography or hysterosalpingo-contrast sonography; laparoscopy and dye if there is pelvic disease.
@@ -611,8 +611,8 @@ H: Limit ages and red flags
 - **Median ages** describe when half of children achieve a skill; **limit ages** are when failure to achieve it should prompt assessment, for example not walking by 18 months.
 - Red flags include **loss of previously acquired skills** (regression), no social smile by 8 weeks, asymmetric movements, persistent primitive reflexes and parental concern about hearing or vision.
 - Correct for prematurity until about 2 years by subtracting the weeks born early.
-D: med-corrected-age
 D: med-median-limit
+D: med-corrected-age
 H: Assessment and causes
 P: Developmental assessment combines history, observation of play, structured checks and examination, including growth, head circumference, dysmorphic features, neurology, vision and hearing. The **Healthy Child Programme** includes reviews at the new baby visit, 6 to 8 weeks, 1 year and 2 to 2½ years. Delay may affect one domain (for example speech delay from hearing loss) or several (**global developmental delay**). Causes include genetic conditions such as Down syndrome, cerebral palsy, sensory impairment, autism, neglect and environmental deprivation. Children with concerns are referred to a child development team.
 D: nurs-dev-red-flags
@@ -651,10 +651,10 @@ H: Children are different
 - Normal heart and respiratory rates are **higher** in younger children and fall with age; for example an infant's respiratory rate may be 30 to 40 breaths per minute.
 - Children compensate well, so **hypotension is a late sign** of shock; tachycardia, prolonged capillary refill and reduced urine output come earlier.
 - The ABCDE approach is used with paediatric early warning scores such as the national PEWS system.
-D: nurs-child-compensation
 D: med-child-shock-order
-D: nurs-paeds-abcde
 D: nurs-children-differences
+D: nurs-child-compensation
+D: nurs-paeds-abcde
 H: The traffic light system
 - NICE's traffic light system grades feverish children under 5 for the risk of serious illness.
 - **Red** features include pale, mottled or blue skin; no response to social cues; appearing ill to a healthcare professional; weak, high-pitched or continuous cry; grunting; respiratory rate above 60; reduced skin turgor; **non-blanching rash**; bulging fontanelle; neck stiffness; and focal neurological signs.
@@ -700,8 +700,8 @@ H: Examination and screening
 - The **newborn and infant physical examination (NIPE)** is done within 72 hours and again at 6 to 8 weeks, checking the **eyes** (red reflex for cataract and retinoblastoma), **heart** (murmurs and congenital disease), **hips** (developmental dysplasia) and **testes** (undescended).
 - The **newborn blood spot test**, ideally on day 5, screens for sickle cell disease, cystic fibrosis, congenital hypothyroidism and inherited metabolic diseases such as phenylketonuria and MCADD deficiency.
 - The **newborn hearing screen** uses automated tests, ideally within weeks of birth.
-D: med-blood-spot
 D: med-nipe
+D: med-blood-spot
 D: nurs-newborn-checks
 H: Neonatal jaundice
 - Jaundice is common because newborns break down fetal red cells and have immature liver conjugation; **physiological jaundice** appears after 24 hours and settles within about 2 weeks.
@@ -792,9 +792,9 @@ H: Immunisation
 - **MMR** is given at 1 year with a second dose in early childhood; the schedule is updated from time to time, so always check the current Green Book.
 - **Herd immunity** protects those who cannot be vaccinated; WHO recommends 95% coverage with two doses of MMR to prevent measles outbreaks, and UK uptake is below this.
 - Vaccine hesitancy is best addressed by listening and giving clear, honest information.
-D: nurs-vaccine-types
-D: bio-herd-immunity
 D: med-imms-timeline
+D: bio-herd-immunity
+D: nurs-vaccine-types
 H: Childhood infections
 - **Measles**: fever, cough, coryza and conjunctivitis, Koplik spots, then a rash starting behind the ears; complications include pneumonia and encephalitis. It is **notifiable** and very contagious.
 - **Scarlet fever**: group A streptococcus causing sore throat, a sandpaper-like rash and strawberry tongue; notifiable and treated with **penicillin V for 10 days**.
@@ -844,9 +844,9 @@ H: Faltering growth and short stature
 - NICE defines **faltering growth** in infants as a fall across one or more centile spaces if birth weight was below the 9th centile, two or more if between the 9th and 91st, or three or more if above the 91st, or a weight below the 2nd centile.
 - Causes include inadequate intake, feeding difficulties, malabsorption (such as coeliac disease and cystic fibrosis), chronic disease and neglect.
 - **Short stature** is often **familial** or **constitutional delay**; pathological causes include hypothyroidism, growth hormone deficiency, Turner syndrome, coeliac disease and chronic illness. Slowing height velocity is more worrying than short height alone.
+D: med-faltering-rule
 D: med-short-stature
 D: nurs-growth-flags
-D: med-faltering-rule
 H: Nutrition and obesity
 P: Exclusive **breastfeeding** is recommended for around the first 6 months, with solid foods introduced at about 6 months. Breastfed babies should receive vitamin D supplements. In England, the National Child Measurement Programme has found that more than 1 in 5 children in Year 6 are living with obesity, with higher rates in deprived areas. In UK clinical practice, a BMI on or above the 98th centile indicates obesity. Management is family-based, focusing on diet, physical activity, sleep and screen time, with specialist care for severe obesity and screening for complications such as type 2 diabetes and sleep apnoea.
 X: Dropping centiles.
@@ -892,8 +892,8 @@ H: Presentation
 - **Duct-dependent lesions** (such as transposition or severe coarctation) cause collapse or cyanosis when the ductus arteriosus closes in the first days; **prostaglandin E** is given to keep it open.
 - **Coarctation** may cause weak or absent femoral pulses and upper limb hypertension.
 - **Tetralogy of Fallot** includes VSD, pulmonary stenosis, overriding aorta and right ventricular hypertrophy, causing cyanotic spells.
-D: med-duct-dependent
 D: med-fallot
+D: med-duct-dependent
 H: Murmurs
 P: Most childhood murmurs are **innocent**: soft, systolic, short, heard at the left sternal edge, varying with posture, with no thrill and normal heart sounds in a well child. Features suggesting a pathological murmur include a diastolic or loud (grade 3 or more) murmur, a thrill, symptoms such as breathlessness or poor feeding, cyanosis, abnormal pulses or faltering growth; these need echocardiography and paediatric cardiology review. Untreated large shunts can lead to **Eisenmenger syndrome**, where pulmonary hypertension reverses the shunt. Many children now have corrective surgery or catheter procedures and survive into adulthood, needing lifelong follow-up.
 D: med-murmur-innocent
@@ -944,8 +944,8 @@ H: Features of concern
 D: med-injury-concern
 H: Taking action
 P: The child's welfare is **paramount** under the Children Act 1989. If concerned, listen to the child, record findings accurately with body maps, discuss with a senior colleague or the **named safeguarding lead**, and refer to **children's social care** (or the police if a child is in immediate danger). Sharing information to protect a child is lawful and expected. Investigations may include a skeletal survey and blood tests to exclude bleeding disorders. Consider other children in the household. Doctors should not investigate alone or confront carers in a way that puts the child at risk. Statutory guidance is set out in **Working Together to Safeguard Children 2023**.
-D: nurs-child-protection-process
 D: med-safeguard-steps
+D: nurs-child-protection-process
 X: Bruising in a baby.
 > A 4-month-old who cannot yet roll is brought in with a cough.
 > The doctor notices bruises on the baby's ear and chest; the parents have no explanation.
@@ -989,10 +989,10 @@ H: Anaphylaxis and seizures
 - **Anaphylaxis**: give **intramuscular adrenaline** into the thigh: 150 micrograms for children aged 6 months to 6 years, 300 micrograms for 6 to 12 years and 500 micrograms over 12 (using a 1 mg/mL solution); repeat after 5 minutes if needed, with oxygen and fluids.
 - **Febrile seizures** occur in children aged about 6 months to 5 years with fever; simple febrile seizures are generalised, last under 15 minutes and do not recur within 24 hours.
 - A seizure lasting **5 minutes or more** is treated with buccal midazolam or IV lorazepam, followed by a second dose and then a second-line drug such as levetiracetam, phenytoin or phenobarbital if it continues.
-D: nurs-seizure-response
+D: med-paeds-adrenaline
 D: med-paeds-status
 D: med-febrile-seizure
-D: med-paeds-adrenaline
+D: nurs-seizure-response
 H: Sepsis and surgical emergencies
 P: **Sepsis** in children is recognised by abnormal observations, altered behaviour and poor perfusion; treatment includes oxygen, IV or intraosseous access, cultures, broad-spectrum antibiotics within an hour and careful fluid boluses. **Meningococcal septicaemia** with a non-blanching rash needs immediate antibiotics. **Intussusception** typically affects children aged 3 months to 3 years, with episodes of colicky pain and drawing up the legs, vomiting and later redcurrant jelly stools; it is diagnosed by ultrasound and usually reduced by air enema. **Testicular torsion** causes sudden severe scrotal pain and needs urgent surgical exploration, ideally within 6 hours. **Diabetic ketoacidosis** in children needs cautious fluids because of the risk of cerebral oedema.
 X: A child with anaphylaxis.

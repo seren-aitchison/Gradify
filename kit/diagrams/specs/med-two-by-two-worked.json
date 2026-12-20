@@ -1,0 +1,109 @@
+{
+ "id": "med-two-by-two-worked",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Epidemiology: measures of disease frequency and association",
+ "title": "A two-by-two table, worked",
+ "caption": "Illustrative cohort: 100 exposed, 100 unexposed.",
+ "alt": "Exposed: 30 with disease, 70 without, risk 0.30. Unexposed: 10 with, 90 without, risk 0.10. Relative risk 0.30 ÷ 0.10 = 3. Attributable risk 0.30 − 0.10 = 0.20. Odds ratio (30 × 90) ÷ (70 × 10) = 3.9: larger than the RR because the disease is not rare.",
+ "description": [
+  "Risk exposed 0.30, unexposed 0.10.",
+  "RR = 3.",
+  "AR = 0.20.",
+  "OR ≈ 3.9."
+ ],
+ "terms": [
+  "Relative risk (RR)",
+  "Odds ratio (OR)",
+  "Attributable (absolute) risk",
+  "when the disease is rare"
+ ],
+ "cols": 4,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 64,
+ "blocks": [
+  {
+   "label": "",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Disease",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "No disease",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Risk",
+   "col": 3,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Exposed",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "30",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "70",
+   "col": 2,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "0.30",
+   "col": 3,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Unexposed",
+   "col": 0,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "10",
+   "col": 1,
+   "row": 2,
+   "colour": "a2"
+  },
+  {
+   "label": "90",
+   "col": 2,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "0.10",
+   "col": 3,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "RR 3 · AR 0.20 · OR 3.9",
+   "col": 0,
+   "row": 3,
+   "cs": 4,
+   "colour": "a4"
+  }
+ ]
+}

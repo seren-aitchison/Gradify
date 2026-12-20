@@ -1078,8 +1078,8 @@ H: Care in the last days
 - Stop unnecessary observations and interventions that don't benefit the person.
 - **Psychological, social and spiritual support**, including faith and cultural practices.
 - An individualised care plan, such as the approach in the Priorities for Care of the Dying Person.
-D: nurs-anticipatory-medicines
 D: nurs-five-priorities
+D: nurs-anticipatory-medicines
 H: Advance care planning
 - Conversations about future wishes, values and preferences, including preferred place of care and death.
 - **Advance statements** (wishes, not legally binding but must be considered).

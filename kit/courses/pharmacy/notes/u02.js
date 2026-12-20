@@ -128,8 +128,8 @@ H: Agonists
 - **Full agonist**: produces the maximum response (morphine at μ-opioid receptors).
 - **Partial agonist**: produces less than the maximum even at full occupancy, and can reduce the effect of a full agonist (buprenorphine at μ receptors).
 - **Inverse agonist**: reduces a receptor's background (constitutive) activity.
-D: med-dose-response
 D: pha-agonist-types
+D: med-dose-response
 H: Antagonists
 - **Competitive (reversible)**: competes with the agonist for the same site; enough agonist overcomes it, shifting the dose-response curve to the right. Naloxone at opioid receptors.
 - **Irreversible or non-competitive**: can't be overcome by more agonist, reducing the maximum response. Aspirin irreversibly acetylates cyclo-oxygenase (an enzyme), so its antiplatelet effect lasts the platelet's lifetime.
@@ -172,8 +172,8 @@ H: Therapeutic index
 - The therapeutic index compares the toxic dose with the effective dose. A narrow therapeutic index means the two are close.
 - Narrow therapeutic index drugs include digoxin, lithium, warfarin, phenytoin, theophylline, aminoglycosides and ciclosporin: they need careful dosing and often monitoring of levels.
 - For these drugs, small changes in absorption, interactions or kidney function can cause toxicity or loss of effect.
-D: pha-nti-drugs
 D: pha-therapeutic-index
+D: pha-nti-drugs
 K: The dose-response curve flattens near the maximum, so higher doses add more harm than benefit. Narrow therapeutic index drugs need monitoring.
 !: Increasing a dose that's already near the top of its dose-response curve and expecting more benefit.
 Q: What does EC50 mean? | The concentration producing half the maximum response.
@@ -281,8 +281,8 @@ H: Three main G protein pathways
 - **Gs** stimulates adenylyl cyclase, raising cAMP. β-adrenoceptors use Gs: in airway smooth muscle, more cAMP causes relaxation (bronchodilation).
 - **Gi** inhibits adenylyl cyclase, lowering cAMP. Opioid and α2 receptors use Gi.
 - **Gq** activates phospholipase C, producing IP3 (which releases calcium) and DAG. α1-adrenoceptors and M3 muscarinic receptors use Gq, causing smooth muscle contraction and gland secretion.
-D: bio-second-messenger-al
 D: pha-g-proteins
+D: bio-second-messenger-al
 H: Amplification and drug design
 - One activated receptor activates many G proteins, and each enzyme makes many second messenger molecules, so a small signal has a large effect.
 - Drugs can also act downstream: phosphodiesterase inhibitors (such as sildenafil) slow the breakdown of cyclic nucleotides.
@@ -480,8 +480,8 @@ H: Organisation
 - Parasympathetic nerves release acetylcholine onto **muscarinic** receptors on organs.
 - Sympathetic nerves release noradrenaline onto **adrenoceptors** (α and β); the adrenal medulla releases adrenaline into the blood.
 - Exception: sympathetic nerves to sweat glands use acetylcholine.
-D: nurs-ans-compare
 D: pha-ans-wiring
+D: nurs-ans-compare
 H: Effects on organs
 - Heart: faster and stronger (β1); slower (M2).
 - Airways: dilate (β2); constrict and secrete (M3).
@@ -561,8 +561,8 @@ H: Receptors and drugs
 - **β1**: heart rate and force; cardioselective blockers (bisoprolol) treat angina, heart failure and AF.
 - **β2**: bronchodilation; agonists (salbutamol, formoterol) treat asthma and COPD.
 - **Adrenaline** acts on α and β receptors: the first-line treatment of anaphylaxis, given intramuscularly.
-D: nurs-ans-receptors
 D: pha-adrenoceptors
+D: nurs-ans-receptors
 H: β-blocker cautions
 - Non-selective β-blockers (propranolol) can cause bronchospasm and are avoided in asthma; even cardioselective ones need care.
 - β-blockers can mask the warning signs of hypoglycaemia (tremor, palpitations) and cause bradycardia, fatigue and cold extremities.
@@ -765,8 +765,8 @@ H: Pharmacokinetic interactions
 - **Metabolism**: CYP inhibitors (clarithromycin, fluconazole, grapefruit juice for some drugs) raise levels; inducers (rifampicin, carbamazepine, phenytoin, St John's wort) lower them.
 - **Excretion**: some drugs reduce renal clearance of lithium (NSAIDs, ACE inhibitors, thiazides), raising lithium levels.
 - **Transport**: P-glycoprotein inhibitors raise digoxin levels.
-D: med-p450
 D: nurs-interaction-types
+D: med-p450
 H: Pharmacodynamic interactions
 - **Additive or synergistic**: two sedatives together; two QT-prolonging drugs; an NSAID with an anticoagulant (bleeding).
 - **Antagonistic**: an NSAID reducing the effect of antihypertensives; a β-blocker opposing salbutamol.
@@ -806,8 +806,8 @@ H: Important poisonings
 - **Benzodiazepines**: sedation, worse with alcohol or opioids; flumazenil is rarely used because it can trigger seizures.
 - **Tricyclic antidepressants**: cardiac arrhythmias and seizures; dangerous in overdose.
 - **Iron, digoxin, lithium and anticoagulants** each have specific management.
-D: med-paracetamol-line
 D: pha-napqi
+D: med-paracetamol-line
 H: Getting help
 - TOXBASE and the National Poisons Information Service give up-to-date management advice to healthcare professionals.
 - Members of the public with a suspected overdose need urgent medical help (999 or the emergency department; NHS 111 for advice).
@@ -845,8 +845,8 @@ H: Metabolism
 - **CYP2C19**: activates clopidogrel; poor metabolisers get less antiplatelet effect.
 - **TPMT**: metabolises azathioprine and mercaptopurine. Testing before starting reduces the risk of severe bone marrow toxicity.
 - **DPD** (DPYD gene): breaks down fluorouracil and capecitabine. Testing before treatment is standard in the UK to prevent severe toxicity.
-D: pha-codeine-2d6
 D: pha-pgx
+D: pha-codeine-2d6
 H: Hypersensitivity
 - **HLA-B*57:01** testing before abacavir prevents hypersensitivity reactions.
 - **HLA-B*15:02** (in people of some South-East Asian ancestry) predicts severe skin reactions to carbamazepine.
@@ -885,8 +885,8 @@ H: From discovery to licence
 - **Phase II**: patients with the condition: dose finding and early efficacy.
 - **Phase III**: large randomised controlled trials: efficacy and safety against comparators.
 - **Licensing**: the MHRA reviews quality, safety and efficacy and grants a marketing authorisation with the SPC.
-D: nurs-trial-phases
 D: pha-dev-pipeline
+D: nurs-trial-phases
 H: After licensing
 - **Phase IV and pharmacovigilance**: rare and long-term effects appear only in large populations. New medicines carry the black triangle (▼) for additional monitoring and Yellow Card reporting of all suspected reactions.
 - NICE appraises cost-effectiveness for NHS use in England (with the SMC in Scotland and AWTTC in Wales).

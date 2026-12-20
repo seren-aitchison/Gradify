@@ -683,8 +683,8 @@ H: Communicating in emergencies
 - **SBAR**: situation, background, assessment, recommendation.
 - **Closed-loop communication**: the leader gives a clear instruction to a named person, who repeats it and confirms when done.
 - Speak up with **graded assertiveness** if worried: "I am concerned... I am uncomfortable... This is unsafe."
-D: nurs-graded-assertiveness
 D: nurs-closed-loop
+D: nurs-graded-assertiveness
 H: Preparing for the team
 - Stay with the patient, start ABCDE and basic treatments.
 - Bring the **resuscitation trolley**, defibrillator, suction and monitoring.

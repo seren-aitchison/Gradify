@@ -1,0 +1,47 @@
+{
+ "id": "vet-gdv-shock",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Gastric dilatation and volvulus",
+ "title": "How GDV kills",
+ "caption": "Without treatment, GDV is fatal within hours.",
+ "alt": "A chain: the stomach fills with gas and twists; trapped gas swells it further; it presses on the caudal vena cava and portal vein; less blood returns to the heart, causing shock; the stomach wall and spleen lose blood supply; reperfusion injury and arrhythmias.",
+ "description": [
+  "Twist.",
+  "Swelling.",
+  "Vena cava compressed.",
+  "Shock.",
+  "Necrosis, arrhythmias."
+ ],
+ "terms": [
+  "dilatation",
+  "volvulus",
+  "caudal vena cava",
+  "shock",
+  "necrotic",
+  "reperfusion injury"
+ ],
+ "kind": "chain",
+ "end": "Arrhythmias, death in hours",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Gas and twist"
+  },
+  {
+   "label": "Stomach swells",
+   "note": "gas trapped"
+  },
+  {
+   "label": "Vena cava compressed"
+  },
+  {
+   "label": "Shock"
+  },
+  {
+   "label": "Wall necrosis",
+   "note": "spleen may twist"
+  }
+ ]
+}

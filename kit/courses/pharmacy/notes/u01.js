@@ -98,8 +98,8 @@ H: Delegation and supervision
 - Delegate only to someone with the training and competence for the task, with clear procedures (SOPs).
 - The person delegating remains accountable for the decision to delegate; the person accepting is accountable for doing the task properly.
 - The GPhC's guidance on the education and training of support staff sets the training requirements.
-D: nurs-delegation-checks
 D: pha-delegation-split
+D: nurs-delegation-checks
 K: Delegate to trained, competent people under clear procedures; you remain accountable for the decision to delegate.
 !: Delegating a task to someone who hasn't been trained for it because the pharmacy is busy.
 Q: When did pharmacy technicians become registered professionals in Great Britain? | 2011.
@@ -259,8 +259,8 @@ H: Explaining and checking
 - Give information in small chunks, in plain language, and check understanding with **teach-back**.
 - Use interpreters (not family members, where possible) when needed; adapt for hearing or sight loss, learning disability and low literacy.
 - Safety-net: explain what to watch for and when to seek help.
-D: nurs-teach-back
 D: pha-consult-flow
+D: nurs-teach-back
 K: Structure consultations, explore ideas, concerns and expectations, chunk information, check with teach-back, and safety-net.
 !: Asking "Do you understand?", which usually gets a yes, instead of using teach-back.
 Q: What does ICE stand for? | Ideas, concerns and expectations.
@@ -299,8 +299,8 @@ H: Adapting information
 - Ask about and record communication needs, as the Accessible Information Standard requires in NHS services in England.
 - Check understanding with teach-back.
 - Numbers are especially hard: "take two 5 mL spoonfuls" is clearer than "10 mL", and "every 4 to 6 hours, no more than 4 times in 24 hours" needs checking with the person.
-D: pha-accessible-formats
 D: pha-plain-words
+D: pha-accessible-formats
 K: Assume everyone benefits from plain language; adapt format and check understanding.
 !: Writing "1 bd" or "PRN" on labels or instructions without explaining them in plain words.
 Q: What is health literacy? | The ability to find, understand and use health information.
@@ -339,9 +339,9 @@ H: Capacity and children
 - Adults are presumed to have capacity. Where capacity is in doubt, assess it for the specific decision under the Mental Capacity Act 2005 (England and Wales), the Adults with Incapacity (Scotland) Act 2000 or the Mental Capacity Act (Northern Ireland) 2016; decisions for someone lacking capacity are made in their best interests.
 - Young people aged 16 and 17 are presumed to have capacity (in England, Wales and Northern Ireland).
 - Under-16s can consent if Gillick competent. For contraception and sexual health, the Fraser guidelines apply; safeguarding considerations remain.
-D: med-young-consent
 D: pha-capacity-laws
 D: med-capacity-tree
+D: med-young-consent
 K: Consent must be voluntary, informed and given with capacity; capacity is decision-specific and presumed in adults.
 !: Assuming someone lacks capacity because of a diagnosis such as dementia, without assessing the specific decision.
 Q: What are the three elements of valid consent? | Voluntary, informed, and given by someone with capacity.
@@ -414,14 +414,14 @@ H: The Equality Act 2010
 - Nine protected characteristics: age, disability, gender reassignment, marriage and civil partnership, pregnancy and maternity, race, religion or belief, sex, and sexual orientation.
 - It prohibits direct and indirect discrimination, harassment and victimisation, and requires reasonable adjustments for disabled people.
 - Public bodies have the Public Sector Equality Duty. (Northern Ireland has its own equality legislation.)
-D: nurs-discrimination-types
 D: nurs-protected-characteristics
+D: nurs-discrimination-types
 H: Inclusive practice
 - Reasonable adjustments: large-print labels, easy-read information, longer appointments, accessible premises, compliance aids where appropriate.
 - Health inequalities: people in deprived areas, some ethnic minority groups and people with learning disabilities or serious mental illness have worse outcomes; pharmacies can target support.
 - Consider how medicines and evidence apply across groups (for example skin conditions on different skin tones, or under-representation in trials).
-D: med-inequality-actions
 D: pha-adjustments
+D: med-inequality-actions
 K: Treat everyone fairly, make reasonable adjustments, and use pharmacy's accessibility to reduce health inequalities.
 !: Offering the same format of information to everyone when some people need adjustments to use it.
 Q: How many protected characteristics are there under the Equality Act 2010? | Nine.
@@ -532,15 +532,15 @@ H: Why errors happen
 - People make slips and mistakes, especially when tired, interrupted or under pressure.
 - Systems contain latent weaknesses: look-alike, sound-alike names; similar packaging; unclear prescriptions; poor layout; staffing pressures.
 - Harm occurs when gaps in several defences line up (the Swiss cheese model).
-D: med-slip-mistake
 D: med-swiss-cheese
+D: med-slip-mistake
 H: Reducing errors
 - Separate look-alike and sound-alike medicines, use "tall man" lettering, and check the medicine against the prescription at several points.
 - Reduce interruptions during checking; use barcode scanning where available.
 - Report near misses and incidents; review them for patterns and change the system.
 - Nationally, NHS England's Patient Safety Incident Response Framework (PSIRF) and the Learn from Patient Safety Events service support learning.
-D: pha-tall-man
 D: pha-error-defences
+D: pha-tall-man
 K: Errors come from systems as well as individuals: design out risks, check carefully, report and learn.
 !: Storing look-alike, sound-alike medicines (such as amlodipine and amiloride) side by side on the shelf.
 Q: What does the Swiss cheese model describe? | Harm occurring when gaps in several layers of defence line up.
@@ -581,8 +581,8 @@ H: Types of evidence
 - Systematic reviews and meta-analyses of randomised controlled trials give the strongest evidence for treatment effects; then individual RCTs; then cohort and case-control studies; then case series and expert opinion.
 - Relative risk reductions sound larger than absolute risk reductions: report both, and the number needed to treat (NNT).
 - Guidelines (NICE, SIGN in Scotland) synthesise evidence with cost-effectiveness for the NHS.
-D: med-nnt-worked
 D: nurs-evidence-hierarchy
+D: med-nnt-worked
 K: Ask, acquire, appraise, apply, assess. Prefer systematic reviews and RCTs for treatment questions; report absolute as well as relative effects.
 !: Quoting a relative risk reduction ("halves the risk") without the absolute change, which may be small.
 Q: What does PICO stand for? | Population, Intervention, Comparison, Outcome.
@@ -623,8 +623,8 @@ H: GPhC revalidation (each year)
 - Submitted with annual renewal; records should be anonymised.
 - A planned CPD record starts from a learning need you identified; an unplanned one starts from something that happened in practice. Both should show the impact on your practice.
 - Keep reflections anonymous and focus on what you'll do differently.
-D: pha-planned-unplanned
 D: pha-revalidation
+D: pha-planned-unplanned
 K: Reflect to learn; each year the GPhC requires four CPD records (two planned), a peer discussion and a reflective account.
 !: Writing CPD records that describe what you did without what you learnt or how it changed your practice.
 Q: How many CPD records does GPhC revalidation require each year? | Four, at least two planned.

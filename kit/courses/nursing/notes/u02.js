@@ -186,8 +186,8 @@ H: Bone structure
 H: Joints
 - **Fibrous** (immovable, such as skull sutures), **cartilaginous** (slightly movable, such as intervertebral discs) and **synovial** (freely movable).
 - Synovial joints have articular cartilage, a capsule and synovial fluid. Types include **hinge** (elbow, knee), **ball and socket** (hip, shoulder) and **pivot** (between the first two neck vertebrae).
-D: bio-elbow-joint
 D: nurs-joint-types
+D: bio-elbow-joint
 H: Remodelling, healing and osteoporosis
 P: Bone is constantly remodelled by osteoblasts and osteoclasts, influenced by weight-bearing, calcium, vitamin D and hormones (oestrogen, testosterone, parathyroid hormone). Fractures heal through haematoma, soft callus, hard callus and remodelling over weeks to months. In **osteoporosis**, breakdown exceeds formation, bones become fragile, and a fall from standing height can cause a fracture (a **fragility fracture**), most often of the hip, wrist or vertebrae. Immobility itself causes bone loss, one reason to keep people moving.
 D: nurs-fracture-healing
@@ -379,8 +379,8 @@ H: Structure of the heart
 - The heart muscle is supplied by the **coronary arteries**.
 H: The route of blood
 P: Deoxygenated blood returns through the **venae cavae** to the right atrium, passes through the tricuspid valve to the right ventricle, and is pumped through the pulmonary valve into the **pulmonary arteries** to the lungs. Oxygenated blood returns through the **pulmonary veins** to the left atrium, passes the mitral valve into the left ventricle, and is pumped through the aortic valve into the **aorta** and around the body.
-D: bio-gcse-double-circulation
 D: bio-gcse-heart-path
+D: bio-gcse-double-circulation
 H: Conduction and the cardiac cycle
 - The **sinoatrial (SA) node** in the right atrium is the natural pacemaker.
 - The impulse spreads across the atria, is delayed at the **atrioventricular (AV) node**, then travels down the **bundle of His** and **Purkinje fibres** to the ventricles.

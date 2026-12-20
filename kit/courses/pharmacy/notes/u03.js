@@ -15,8 +15,8 @@ H: The four processes
 - **Metabolism**: chemical change, mainly in the liver, usually to more water-soluble and less active products.
 - **Excretion**: removal from the body, mainly by the kidneys and in bile.
 - Metabolism and excretion together are called **elimination**.
-D: nurs-pk-pd
 D: pha-adme
+D: nurs-pk-pd
 H: Why it matters
 - The concentration at the site of action drives the effect; pharmacokinetics predicts that concentration from the dose.
 - Key parameters (bioavailability, volume of distribution, clearance and half-life) decide the dose, the dosing interval and the time to steady state.
@@ -47,8 +47,8 @@ H: The routes
 - **Intramuscular and subcutaneous**: absorption depends on blood flow; used for vaccines, insulin and some depot preparations.
 - **Rectal**: useful when oral isn't possible; partly avoids first-pass metabolism.
 - **Inhaled, topical and transdermal**: local action with less systemic exposure (inhaled corticosteroids), or steady systemic delivery (fentanyl or nicotine patches).
-D: nurs-routes
 D: pha-routes-table
+D: nurs-routes
 H: Choosing a route
 - Consider how fast an effect is needed, whether the person can swallow, the drug's oral bioavailability, and local versus systemic action.
 - Switching from intravenous to oral when appropriate reduces line infections and shortens hospital stays.
@@ -104,8 +104,8 @@ H: The first-pass effect
 - Orally absorbed drugs enter the hepatic portal vein and pass through the liver first.
 - Drugs with a high hepatic extraction (such as glyceryl trinitrate, lidocaine and morphine) lose much of the dose on the first pass.
 - Gut wall enzymes (CYP3A4) and transporters also contribute.
-D: med-bioavailability
 D: pha-first-pass-route
+D: med-bioavailability
 H: Consequences
 - Low and variable oral bioavailability; larger oral than IV doses (for example oral morphine doses are higher than IV ones).
 - Liver disease or interactions that reduce first-pass metabolism can sharply increase exposure.
@@ -138,8 +138,8 @@ H: Factors and uses
 - Lipid solubility, ionisation, plasma and tissue protein binding, and body composition (obesity, oedema, dehydration) all change Vd.
 - Loading dose = target concentration × Vd ÷ F, so drugs with a large Vd need large loading doses to reach effective levels quickly.
 - Fluid shifts in critical illness can increase the Vd of water-soluble drugs such as aminoglycosides.
-D: nurs-distribution-factors
 D: pha-vd-factors
+D: nurs-distribution-factors
 K: Vd = amount in the body ÷ plasma concentration; a large Vd means tissue binding and a large loading dose.
 !: Expecting a high Vd to mean a high plasma level: it means the opposite, because the drug is in the tissues.
 Q: What does a very large Vd indicate? | Extensive distribution into and binding in tissues.
@@ -190,8 +190,8 @@ H: The two phases
 - **Phase I**: oxidation (mostly by CYP450), reduction and hydrolysis. Products may be more, less or differently active.
 - **Phase II**: conjugation with glucuronic acid, sulfate, glutathione, acetyl or methyl groups, usually producing inactive, water-soluble metabolites.
 - Some drugs go straight to phase II (morphine glucuronidation); some need phase I first.
-D: nurs-metabolism-phases
 D: pha-phase-one-two
+D: nurs-metabolism-phases
 H: Active and toxic metabolites
 - **Prodrugs** are activated by metabolism (codeine to morphine; clopidogrel to its active form; enalapril to enalaprilat).
 - **Active metabolites** can accumulate in renal impairment, such as morphine-6-glucuronide, causing toxicity.
@@ -257,8 +257,8 @@ H: Clinical consequences
 - Drugs mainly excreted unchanged by the kidney accumulate in renal impairment: aminoglycosides, vancomycin, lithium, digoxin, metformin, many DOACs, gabapentin and pregabalin.
 - **Lithium** is handled like sodium: dehydration, diuretics and low sodium intake increase its reabsorption and toxicity.
 - Use creatinine clearance or eGFR as the BNF and SPC advise to adjust doses (School 6).
-D: pha-lithium-sodium
 D: pha-renal-accumulate
+D: pha-lithium-sodium
 K: Filtration, secretion and reabsorption determine renal excretion; renally cleared drugs need dose adjustment as kidney function falls.
 !: Ignoring dehydration in someone on lithium: sodium and water loss increase lithium reabsorption and toxicity.
 Q: Which drug reduces renal secretion of penicillin? | Probenecid.
@@ -346,8 +346,8 @@ H: Using half-life
 - Half-life matters for switching drugs (washout periods) and for overdose duration.
 - Example: a drug with a half-life of 6 hours has k = 0.693 ÷ 6 = 0.116 per hour, so about 11% of the drug in the body is eliminated each hour.
 - Modified-release preparations let drugs with short half-lives be given once or twice daily.
-D: med-half-life
 D: pha-half-lives-left
+D: med-half-life
 K: t½ = 0.693 × Vd ÷ CL; about 4 to 5 half-lives to reach steady state, and to eliminate a drug after stopping.
 !: Thinking a long half-life always means slow clearance: a large volume of distribution also lengthens it.
 Q: How is half-life related to Vd and CL? | t½ = 0.693 × Vd ÷ CL.
@@ -369,8 +369,8 @@ H: Reaching steady state
 - The time to steady state depends only on half-life (about 4 to 5 half-lives), not on the dose or the interval.
 - The average steady-state level depends on the dose rate and clearance (Css = F × dose rate ÷ CL).
 - Doubling the dose doubles the steady-state level (for linear drugs) but doesn't change how long it takes to get there.
-D: nurs-steady-state
 D: pha-accumulation
+D: nurs-steady-state
 H: Fluctuation
 - Giving smaller doses more often, or a modified-release form, reduces the swing between peak and trough.
 - Trough levels are used for monitoring some drugs (for example vancomycin, some immunosuppressants), and timing of samples matters.
@@ -434,8 +434,8 @@ H: Non-linear (saturable)
 - Examples: **phenytoin** (within its therapeutic range), **alcohol** (zero order at most intakes), and high-dose **aspirin**.
 - Phenytoin dose changes should be small and followed by levels once a new steady state is reached, which takes longer at higher levels.
 - At low levels, saturable drugs behave almost linearly; the problem appears as levels approach the enzyme's capacity.
-D: med-phenytoin-curve
 D: pha-linear-nonlinear
+D: med-phenytoin-curve
 K: Most drugs follow linear kinetics; phenytoin saturates in its therapeutic range, so small dose increases can cause toxicity.
 !: Increasing phenytoin by a large step because the level is slightly low, causing toxicity.
 Q: What is zero-order elimination? | Removal of a constant amount per unit time, because elimination is saturated.
@@ -494,8 +494,8 @@ H: Interpreting a level
 - **Patient factors**: renal function, albumin (phenytoin), interacting drugs, symptoms of toxicity.
 - Treat the patient, not the number: a level within range with toxic symptoms still needs action.
 - Target ranges vary by indication and laboratory: use local guidance, the BNF and the SPC.
-D: med-level-action
 D: pha-interpret-level
+D: med-level-action
 K: Monitor narrow-margin drugs, and interpret every level with its timing, steady state, adherence, organ function and symptoms.
 !: Acting on a lithium level without knowing when the last dose was taken.
 Q: When is a lithium level usually taken? | About 12 hours after the dose.
@@ -524,8 +524,8 @@ H: Principles
 - Keep loading doses; reduce maintenance doses or extend intervals per the BNF or SPC.
 - Avoid nephrotoxic drugs where possible; review "sick day" rules for drugs to pause during dehydrating illness (such as metformin, ACE inhibitors, diuretics, NSAIDs and SGLT2 inhibitors), following local guidance.
 - Recheck renal function when the person's condition changes.
-D: med-sick-day
 D: med-cockcroft-gault
+D: med-sick-day
 K: Renal impairment causes accumulation of renally cleared drugs and metabolites: adjust maintenance doses, avoid nephrotoxins and use sick day guidance.
 !: Choosing morphine for pain in severe renal impairment without considering metabolite accumulation.
 Q: Name three drugs that accumulate in renal impairment. | For example gentamicin, lithium and metformin.

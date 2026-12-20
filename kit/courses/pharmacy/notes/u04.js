@@ -15,8 +15,8 @@ H: Common groups and what they do
 - **Esters** and **amides**: hydrogen bond acceptors; esters hydrolyse readily, amides more slowly.
 - **Aromatic rings**: flat, lipophilic, binding by van der Waals and pi-stacking interactions.
 - **Halogens**: increase lipophilicity and can block metabolism at that position.
-D: chem-functional-groups
 D: pha-groups-roles
+D: chem-functional-groups
 H: Why it matters in practice
 - Groups that ionise improve water solubility and allow salt formation, such as sodium or hydrochloride salts.
 - Groups that hydrolyse or oxidise predict storage problems, such as aspirin smelling of vinegar.
@@ -63,8 +63,8 @@ H: The pKa rule of thumb
 - A base is mostly **ionised** when the pH is below its pKa, and mostly un-ionised above it.
 - Each pH unit away from the pKa changes the ratio of ionised to un-ionised forms tenfold.
 P: pKa has direct practical effects. Weak acids such as aspirin are more un-ionised in the acidic stomach, while weak bases are mostly un-ionised in the more alkaline small intestine, although most absorption of both happens in the small intestine because of its large surface area. Salt forms are chosen to improve solubility: sodium salts for weak acids and hydrochloride salts for weak bases. Mixing an acidic and a basic drug in the same infusion can cause precipitation.
-D: chem-half-equivalence
 D: pha-ionisation-curves
+D: chem-half-equivalence
 X: Predicting ionisation.
 > Amitriptyline is a weak base with a pKa of about 9.4.
 > In plasma at pH 7.4, the pH is two units below its pKa.
@@ -97,8 +97,8 @@ H: The equations
 - For a weak base: pKa − pH = log ([BH+] ÷ [B]), so the ratio ionised to un-ionised is 10 to the power (pKa − pH).
 - Example: a weak acid with pKa 5.4 at pH 7.4 has a ratio of 10², so 100 parts ionised to 1 part un-ionised.
 - Only the un-ionised form crosses lipid membranes readily by passive diffusion.
-D: chem-weak-acid-fraction
 D: pha-hh-worked
+D: chem-weak-acid-fraction
 H: Ion trapping in practice
 - At equilibrium, un-ionised concentrations are equal on both sides of a membrane, but total drug is higher where ionisation is greater.
 - Weak acids concentrate in alkaline compartments; weak bases concentrate in acidic ones.
@@ -178,9 +178,9 @@ H: Describing stereochemistry
 - They have identical physical properties except the direction they rotate plane-polarised light, (+) or (−).
 - A **racemate** is a 50:50 mixture of two enantiomers.
 - **Diastereomers** are stereoisomers that are not mirror images and have different physical properties.
-D: chem-optical-activity
-D: chem-chirality
 D: pha-stereo-terms
+D: chem-chirality
+D: chem-optical-activity
 H: Why it matters
 - Receptors and enzymes are chiral, so enantiomers can differ in **potency**, effects and metabolism.
 - The more active enantiomer is the **eutomer**; the less active is the **distomer**.
@@ -421,8 +421,8 @@ H: Structure and action
 - **Penicillins** have a beta-lactam ring fused to a five-membered thiazolidine ring; **cephalosporins** fuse it to a six-membered dihydrothiazine ring.
 - **Carbapenems** and **monobactams** are other members of the family.
 - Ring strain makes the amide reactive: it **acylates** the serine of PBPs, blocking cell wall cross-linking and causing cell lysis.
-D: pha-beta-lactam-action
 D: pha-beta-lactam-family
+D: pha-beta-lactam-action
 H: Resistance, stability and allergy
 - **Beta-lactamases** hydrolyse the ring. Inhibitors such as **clavulanic acid** and tazobactam protect the antibiotic.
 - Bulky side chains, as in flucloxacillin, block staphylococcal penicillinase.
@@ -430,8 +430,8 @@ H: Resistance, stability and allergy
 - Opened beta-lactam rings bind proteins to form the **penicilloyl** groups that trigger allergy.
 - Ampicillin and amoxicillin solutions degrade quickly, so reconstituted suspensions have short expiry.
 P: The chemistry has direct practice consequences. Reconstituted amoxicillin and co-amoxiclav suspensions have short expiry dates and often need refrigeration because the beta-lactam ring hydrolyses in water. Penicillin allergy is linked to the beta-lactam core and side chains; cross-reactivity with cephalosporins is low but higher where side chains are similar, so a careful allergy history matters. Flucloxacillin's bulky side chain explains its use for staphylococcal skin infections.
-D: med-penicillin-label
 D: pha-beta-lactam-practice
+D: med-penicillin-label
 X: Checking stability.
 > A parent asks whether a co-amoxiclav suspension from last month can be used for a new infection.
 > The pharmacist explains that the reconstituted suspension has a short expiry because the antibiotic degrades in water.
@@ -471,8 +471,8 @@ H: Modifying corticosteroids
 - A **16-methyl** group, as in dexamethasone and betamethasone, cancels most mineralocorticoid effects.
 - **Esters** at C17 or C21, such as betamethasone valerate or clobetasol propionate, increase lipophilicity and skin penetration.
 P: Topical corticosteroids in the UK are grouped as mild, moderately potent, potent and very potent. Hydrocortisone 1% is mild; clobetasone butyrate is moderately potent; betamethasone valerate 0.1% is potent; and clobetasol propionate 0.05% is very potent. These differences come mainly from fluorination, methyl groups and esters. Systemic corticosteroids also differ: hydrocortisone has significant mineralocorticoid activity, while dexamethasone has almost none, so they are chosen for different uses.
-D: med-steroid-ladder
 D: pha-steroid-mods
+D: med-steroid-ladder
 X: Choosing a corticosteroid.
 > A patient with adrenal insufficiency needs replacement of both glucocorticoid and mineralocorticoid activity.
 > Hydrocortisone provides glucocorticoid action with some mineralocorticoid action, and fludrocortisone is added if needed.
@@ -626,8 +626,8 @@ H: Kinetics of degradation
 - For first-order reactions, **t90 = 0.105 ÷ k**, where k is the rate constant.
 - Suspensions often show **apparent zero-order** kinetics, as only dissolved drug degrades.
 - The **Arrhenius equation** links rate to temperature, so higher temperatures shorten shelf life.
-D: chem-arrhenius-plot
 D: pha-t90-graph
+D: chem-arrhenius-plot
 H: Stability testing
 - ICH Q1A sets standard conditions: **long-term** testing at 25 °C and 60% relative humidity, and **accelerated** testing at 40 °C and 75% relative humidity for 6 months.
 - Results support the **expiry date** and storage instructions such as "store below 25 °C" or "store in a refrigerator".
@@ -667,8 +667,8 @@ H: What analysis checks
 - **Purity**: related substances, degradation products, residual solvents and heavy metals.
 - **Performance**: dissolution, uniformity of content and disintegration.
 - Classical methods include **acid-base titration**, non-aqueous titration for weak bases, and redox titration.
-D: chem-titration-curves
 D: pha-analysis-questions
+D: chem-titration-curves
 H: Validating methods
 - ICH Q2 lists **accuracy** (closeness to the true value) and **precision** (closeness of repeated results).
 - **Specificity**: measuring the analyte without interference from impurities or excipients.
@@ -709,9 +709,9 @@ H: Main techniques
 - **Infrared (IR)**: shows functional groups, such as C=O near 1700 cm⁻¹ and O-H near 3300 cm⁻¹; the **fingerprint region** gives a unique pattern for identity tests.
 - **Nuclear magnetic resonance (NMR)**: shows the arrangement of hydrogen and carbon atoms; used for structure confirmation.
 - **Mass spectrometry (MS)**: measures mass-to-charge ratios; often linked to chromatography for impurity identification.
-D: chem-mass-spec
-D: chem-ir-ethanoic-acid
 D: pha-spectro-choose
+D: chem-ir-ethanoic-acid
+D: chem-mass-spec
 H: The Beer-Lambert law
 - **A = εcl**: absorbance equals molar absorptivity × concentration (mol/L) × path length (cm).
 - Pharmacopoeias often use **A(1%, 1 cm)**: the absorbance of a 1% w/v solution in a 1 cm cell.
@@ -752,17 +752,17 @@ H: Principles and techniques
 - **Thin-layer chromatography (TLC)**: simple identity and impurity tests, using Rf values.
 - **Gas chromatography (GC)**: for volatile compounds, such as **residual solvents**.
 - Detectors include UV, fluorescence and mass spectrometry.
+D: pha-chrom-techniques
 D: chem-gas-chromatogram
 D: chem-tlc
-D: pha-chrom-techniques
 H: Using HPLC data
 - **Identity**: the retention time matches a reference standard.
 - **Assay**: peak area is proportional to concentration, compared with a standard.
 - **Impurities**: extra peaks are measured against limits.
 - **System suitability**: checks of resolution, peak symmetry and repeatability before analysis.
 P: Reading a chromatogram means looking at retention times for identity, peak areas for amount, and extra peaks for impurities. Good separation needs adequate resolution between neighbouring peaks, usually a resolution of at least 1.5. Changing the mobile phase composition, pH or column alters retention. Methods are validated and checked with system suitability tests each day, and results are compared with reference standards analysed under the same conditions.
-D: chem-hplc
 D: pha-chromatogram-reading
+D: chem-hplc
 X: Reading a chromatogram.
 > An HPLC trace for a tablet shows a main peak at 5.2 minutes and a small peak at 7.8 minutes.
 > The reference standard also elutes at 5.2 minutes, confirming identity.

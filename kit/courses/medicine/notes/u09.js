@@ -70,8 +70,8 @@ H: Treatment
 - **Treat to target**: review monthly and escalate until remission or low disease activity.
 - If disease stays active despite combination conventional DMARDs, add **biological** (such as TNF inhibitors) or **targeted synthetic** DMARDs (JAK inhibitors) under NICE criteria.
 - Methotrexate needs monitoring of blood counts, liver function and renal function, folic acid supplementation and contraception advice, as it is teratogenic.
-D: nurs-methotrexate-week
 D: med-ra-t2t
+D: nurs-methotrexate-week
 X: Early inflammatory arthritis.
 > A 42-year-old woman has six weeks of painful swollen MCP joints in both hands and two hours of morning stiffness.
 > MCP squeeze test is positive; CRP is raised and anti-CCP is positive.
@@ -200,8 +200,8 @@ H: Systemic lupus erythematosus
 - Investigations: **ANA** (sensitive but not specific), **anti-dsDNA** (specific, tracks activity), low complement C3 and C4 in active disease, urinalysis for blood and protein.
 - **Antiphospholipid syndrome** may coexist, causing thrombosis and pregnancy loss.
 - Treatment: **hydroxychloroquine** for almost everyone (with eye screening), sun protection, steroids for flares at the lowest dose, and immunosuppressants or biologics for organ involvement.
-D: med-autoantibodies
 D: med-sle-tests
+D: med-autoantibodies
 H: Other connective tissue diseases
 - **Systemic sclerosis**: skin thickening, Raynaud's, digital ulcers; limited cutaneous form (anti-centromere) with CREST features; diffuse form (anti-Scl-70) with lung fibrosis and **scleroderma renal crisis**.
 - **Sjögren's syndrome**: dry eyes and dry mouth, anti-Ro and anti-La antibodies, raised lymphoma risk.
@@ -341,8 +341,8 @@ H: Red flags
 - **Infection**: fever, injecting drug use, immunosuppression.
 - **Fracture**: osteoporosis, long-term steroids, significant trauma.
 - **Inflammatory**: features of axial spondyloarthritis in a younger adult.
-D: med-cord-cauda
 D: med-back-flags
+D: med-cord-cauda
 H: Assessment
 - Most back pain is **non-specific** (mechanical): no imaging is needed.
 - **Sciatica** is radicular leg pain below the knee in a dermatomal distribution, often with paraesthesia; check power, reflexes, sensation and straight leg raise.
@@ -389,21 +389,21 @@ H: Describing and managing fractures
 - Assess the patient first, with an ABCDE approach in major trauma, then the limb: skin, **neurovascular status** distal to the injury.
 - Principles: **reduce** (if displaced), **hold** (cast, splint or internal fixation) and **rehabilitate**.
 - Healing passes through haematoma, soft callus, hard callus and remodelling.
-D: nurs-fracture-healing
 D: med-fracture-describe
+D: nurs-fracture-healing
 H: Emergencies
 - **Open fracture**: give intravenous antibiotics as soon as possible (ideally within an hour), photograph the wound, cover with a saline-soaked dressing, splint, check tetanus status and arrange surgical debridement.
 - **Compartment syndrome**: rising pressure within a fascial compartment, typically after tibial or forearm fractures. Pain out of proportion to the injury and **pain on passive stretch** are early signs; pulses are often present. Split the cast and dressings, keep the limb at heart level, and arrange urgent **fasciotomy**.
 - Neurovascular compromise needs urgent reduction and senior review.
-D: nurs-neurovascular-obs
 D: med-fracture-emergencies
+D: nurs-neurovascular-obs
 H: Common fractures
 - **Hip fracture**: an older person after a fall, with a shortened, externally rotated leg. Surgery on the day of or after admission; displaced intracapsular fractures are treated with arthroplasty, extracapsular with a sliding hip screw or intramedullary nail, with orthogeriatric care.
 - **Distal radius** (Colles' fracture): dorsal displacement after a fall on an outstretched hand.
 - **Scaphoid**: tenderness in the anatomical snuffbox; X-rays may be normal at first and the blood supply puts the proximal pole at risk of **avascular necrosis**, so immobilise and arrange further imaging.
 - Every fragility fracture should prompt assessment of **bone health**.
-D: nurs-hip-fracture-care
 D: med-common-fractures
+D: nurs-hip-fracture-care
 X: A fall at home.
 > An 84-year-old woman falls and cannot bear weight. Her left leg is shortened and externally rotated.
 > X-ray shows a displaced intracapsular fracture of the femoral neck.
@@ -441,8 +441,8 @@ H: History
 - Triggers: sun, contacts, occupation, new **drugs**, infections; previous treatments and their effect.
 - Personal and family history of atopy, psoriasis and skin cancer; sun exposure and sunburn.
 - Systemic symptoms and the effect on quality of life, sleep and work.
-D: nurs-skin-assessment
 D: nurs-skin-layers
+D: nurs-skin-assessment
 H: Terms
 - **Macule**: a flat area of colour change, small; a large one is a **patch**.
 - **Papule**: a small raised lesion; a larger one is a **nodule**; a **plaque** is a raised flat-topped area, broader than it is high.
@@ -488,8 +488,8 @@ H: Atopic eczema
 - Infants: face and extensor surfaces; older children and adults: **flexures** (elbows, knees, neck). Dry skin, excoriation and lichenification in chronic disease.
 - Treatment: generous **emollients** used as soap substitutes and moisturisers; **topical corticosteroids** matched in potency to severity and site (mild for the face, potent for short periods on the body), measured in fingertip units; topical calcineurin inhibitors for the face or steroid-sparing use.
 - Avoid triggers; treat flares early. Severe disease may need phototherapy, systemic immunosuppressants or biologics.
-D: med-steroid-ladder
 D: med-eczema-psoriasis
+D: med-steroid-ladder
 H: Psoriasis
 - An immune-mediated disease with rapid keratinocyte turnover: well-demarcated **erythematous plaques with silvery scale** on extensor surfaces, scalp and sacrum; nail pitting and onycholysis; the **Koebner phenomenon**.
 - Types: chronic plaque, **guttate** (raindrop lesions after a streptococcal throat infection), flexural, pustular and **erythrodermic**.
@@ -540,8 +540,8 @@ H: Melanoma
 - **Weighted seven-point checklist**: major features (2 points each) are change in size, irregular shape and irregular colour; minor features (1 point each) are diameter 7 mm or more, inflammation, oozing and change in sensation. Refer on the suspected cancer pathway if the score is **3 or more**, or if there is strong concern.
 - **ABCDE**: asymmetry, border irregularity, colour variation, diameter over 6 mm, evolution.
 - Prognosis depends mainly on **Breslow thickness**; treatment is excision with margins, sentinel node biopsy where indicated, and immunotherapy or targeted therapy (such as BRAF inhibitors) for advanced disease.
-D: nurs-melanoma-abcde
 D: med-seven-point
+D: nurs-melanoma-abcde
 H: Prevention
 P: Advise sun protection: shade, clothing and hats, broad-spectrum sunscreen and avoiding sunbeds and sunburn. Encourage people at higher risk to check their skin and report changing lesions.
 X: A changing mole.
@@ -579,8 +579,8 @@ H: Bacterial infections
 - **Impetigo**: Staphylococcus aureus or Streptococcus pyogenes; honey-coloured crusts, often around the mouth in children. For localised non-bullous impetigo, NICE advises hydrogen peroxide cream first, then a topical antibiotic; oral antibiotics for widespread disease.
 - **Cellulitis**: spreading erythema, warmth, swelling and tenderness, usually of one lower leg, with or without fever. Mark the edge, look for an entry point, and treat with an oral antibiotic per local guidance; intravenous treatment if severe or systemically unwell. **Bilateral** red legs are much more often venous eczema or lipodermatosclerosis than cellulitis.
 - **Necrotising fasciitis**: pain out of proportion to the visible signs, rapid spread, systemic toxicity, skin necrosis or crepitus. A surgical emergency: urgent debridement and intravenous antibiotics.
-D: nurs-wound-infection
 D: med-skin-infection-depth
+D: nurs-wound-infection
 H: Viral and fungal infections
 - **Herpes zoster (shingles)**: reactivation of varicella-zoster virus, painful vesicles in a **dermatome** not crossing the midline. Antivirals help most if started within 72 hours; involvement of the tip of the nose (**Hutchinson's sign**) suggests eye involvement and needs ophthalmology review.
 - **Tinea** (dermatophyte infection): annular scaly patches with a raised active edge (tinea corporis), scaling between the toes (tinea pedis), or nail thickening (onychomycosis). Confirm with skin scrapings or nail clippings; treat with topical or, for nails, oral antifungals.
@@ -627,15 +627,15 @@ H: Urticaria and angioedema
 - Treatment: a non-sedating H1 antihistamine; in chronic urticaria, the dose can be increased under specialist guidance, then omalizumab for refractory disease.
 - Angioedema without wheals suggests **ACE inhibitor** induced or hereditary angioedema, which does not respond to antihistamines.
 - Urticaria with airway, breathing or circulation problems is **anaphylaxis**: give intramuscular adrenaline at once.
-D: nurs-allergy-vs-intolerance
 D: med-urticaria-types
+D: nurs-allergy-vs-intolerance
 H: Drug reactions
 - **Morbilliform (exanthematous) eruption**: the commonest, a widespread measles-like rash 4 to 14 days after starting a drug; usually settles when the drug stops.
 - **Stevens-Johnson syndrome (SJS) and toxic epidermal necrolysis (TEN)**: fever and flu-like illness, then painful dusky skin, blisters and **mucosal erosions** (mouth, eyes, genitals) with epidermal detachment: under 10% body surface in SJS, over 30% in TEN. Common culprits include allopurinol, carbamazepine, lamotrigine, phenytoin and sulfonamides.
 - **DRESS** (drug reaction with eosinophilia and systemic symptoms): fever, widespread rash, facial swelling, lymphadenopathy, eosinophilia and organ involvement (often liver), 2 to 8 weeks after starting a drug.
 - **Fixed drug eruption**: a dusky patch that recurs at the same site with each exposure.
-D: med-hypersensitivity
 D: med-drug-rashes
+D: med-hypersensitivity
 H: Management
 P: Stop the suspected drug at once and document it as an allergy. SJS and TEN need urgent specialist care, often in a burns unit or intensive care, with ophthalmology input, as for a severe burn. Report suspected reactions through the **Yellow Card** scheme.
 X: A rash on a new drug.
@@ -781,8 +781,8 @@ H: Diabetic eye disease
 - **Proliferative**: new vessels on the disc or elsewhere, which can bleed or cause retinal detachment; treated with panretinal laser photocoagulation or anti-VEGF.
 - **Maculopathy**: exudates or oedema near the fovea, the main cause of visual loss; treated with anti-VEGF injections.
 - The NHS Diabetic Eye Screening Programme offers retinal photography from age 12; good control of glucose, blood pressure and lipids reduces progression.
-D: bio-retina-al
 D: med-diabetic-retinopathy
+D: bio-retina-al
 X: Screening finds new vessels.
 > A 45-year-old with type 1 diabetes attends retinal screening. Photographs show new vessels on the optic disc.
 > This is proliferative diabetic retinopathy, at high risk of vitreous haemorrhage.
@@ -820,8 +820,8 @@ H: Types and causes
 - **Rinne test**: air conduction louder than bone conduction is normal or sensorineural; bone louder than air means conductive loss in that ear.
 - **Weber test**: sound lateralises to the affected ear in conductive loss and to the better ear in sensorineural loss.
 - Audiometry confirms the type and degree.
-D: med-rinne-weber
 D: med-audiogram
+D: med-rinne-weber
 H: Urgent and specialist referral
 - **Sudden sensorineural hearing loss** (developing over 3 days or less within the past 30 days): refer immediately to be seen within 24 hours, as early treatment may help.
 - **Unilateral** or asymmetrical sensorineural loss needs specialist assessment and **MRI** of the internal auditory meatus to exclude vestibular schwannoma.

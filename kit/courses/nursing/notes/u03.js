@@ -53,8 +53,8 @@ H: Principles
 - Respect culture, beliefs, language and communication needs.
 - Make reasonable adjustments (Equality Act 2010) for disability, including learning disability and autism.
 - Consider the whole person: physical, psychological, social, spiritual and environmental factors.
-D: nurs-holistic-dimensions
 D: nurs-person-centred-principles
+D: nurs-holistic-dimensions
 H: Tools and approaches
 - "What matters to you?" conversations.
 - **Hospital passports** for people with learning disabilities, and "This is me" documents for people living with dementia.
@@ -612,8 +612,8 @@ H: MUST (Malnutrition Universal Screening Tool, BAPEN)
 - **Step 3**: acute disease effect: if the person is acutely ill and has had or is likely to have no nutritional intake for more than 5 days, score 2.
 - **Step 4**: total. 0 = low risk; 1 = medium risk; 2 or more = high risk.
 - **Step 5**: follow the local care plan (for example, monitor intake, refer to a dietitian for high risk).
-D: nurs-must-bmi
 D: nurs-must-steps
+D: nurs-must-bmi
 H: Wider nutritional assessment
 - Appetite, intake (food charts), swallowing difficulties, dentition, ability to eat independently, cultural and religious preferences, food allergies.
 - Signs: loose clothes, muscle wasting, poor wound healing.
@@ -910,8 +910,8 @@ H: Tools
 - **SBAR** (and ISBAR: Identify, Situation, Background, Assessment, Recommendation).
 - **RSVP**: Reason, Story, Vital signs, Plan.
 - Locally designed handover sheets and electronic handover tools.
-D: nurs-rsvp
 D: nurs-sbar
+D: nurs-rsvp
 H: What a good handover includes
 - Identification (name, date of birth, location).
 - Reason for admission and current situation.

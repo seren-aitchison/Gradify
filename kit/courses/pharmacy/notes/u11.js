@@ -54,8 +54,8 @@ T: Beta-lactamase inhibitor | A drug (such as clavulanic acid or tazobactam) pro
 H: The main classes
 - **Penicillins**: amoxicillin, flucloxacillin (staphylococci), phenoxymethylpenicillin; co-amoxiclav and piperacillin-tazobactam include beta-lactamase inhibitors. Allergy is the key caution.
 - **Cephalosporins** (cefalexin, ceftriaxone) and **carbapenems** (meropenem, reserved for resistant infections); a C. difficile risk.
-D: nurs-antibiotic-groups
 D: pha-abx-targets
+D: nurs-antibiotic-groups
 H: Other classes
 - **Macrolides** (clarithromycin, azithromycin): QT prolongation; clarithromycin strongly inhibits CYP3A4.
 - **Tetracyclines** (doxycycline): photosensitivity, oesophageal irritation, chelation with calcium and iron; avoid in pregnancy and under 12s.
@@ -138,8 +138,8 @@ H: Hospital stewardship
 - **Start smart**: don't start without evidence of infection; take cultures; prescribe in line with local guidelines; document indication, duration or review date.
 - **Then focus**: at 48 to 72 hours, review and decide: stop, switch IV to oral, change (de-escalate to narrower spectrum), continue, or outpatient parenteral therapy.
 - Antimicrobial pharmacists audit and feed back use.
-D: nurs-abx-review
 D: pha-start-smart-focus
+D: nurs-abx-review
 H: Primary care and pharmacy
 - Use the TARGET toolkit and NICE antimicrobial guidelines; back-up (delayed) prescriptions where appropriate.
 - Explain to people why antibiotics may not be needed, what to expect and when to seek help.
@@ -179,14 +179,14 @@ H: A systematic approach
 - **Local guidance**: reflects local resistance patterns.
 - **Patient factors**: allergies, renal and hepatic function, pregnancy and breastfeeding, age, interactions, ability to swallow, previous cultures.
 - **Drug factors**: spectrum, penetration to the site, route, dose, duration, cost.
-D: med-abx-choice
 D: pha-abx-choice-factors
+D: med-abx-choice
 H: Penicillin allergy
 - Around 1 in 10 people have a penicillin allergy label, but most aren't truly allergic; mislabelling leads to broader-spectrum, less effective antibiotics.
 - Take a careful history: what happened, when, how severe (rash, swelling, anaphylaxis) and whether penicillins have been tolerated since.
 - People with anaphylaxis or severe reactions avoid all penicillins and need care with other beta-lactams; specialist de-labelling services can test people with low-risk histories.
-D: med-penicillin-label
 D: pha-allergy-history
+D: med-penicillin-label
 K: Choose by infection, local guidelines, patient factors and drug factors; take a careful allergy history, because most penicillin allergy labels are wrong.
 !: Accepting "allergic to penicillin" without asking what happened, when it was nausea or diarrhoea.
 Q: What does empirical treatment mean? | Treatment based on the likely organism before culture results are available.
@@ -221,13 +221,13 @@ H: Treatment (NICE NG109)
 - **Pregnancy**: treat (including asymptomatic bacteriuria) with a suitable antibiotic for 7 days and send a culture; avoid trimethoprim in the first trimester and nitrofurantoin at term.
 - **Children and catheters**: follow specific guidance.
 - In England, Pharmacy First treats uncomplicated UTI in women aged 16 to 64.
-D: med-uti-tree
 D: pha-uti-groups
+D: med-uti-tree
 H: Referral and red flags
 - Signs of upper UTI (fever, loin pain, vomiting), sepsis, recurrent infections, symptoms in men or children, haematuria without infection, or failure to improve: refer.
 - Pyelonephritis needs different antibiotics and longer courses (NICE NG111).
-D: med-uti-pyelo
 D: pha-uti-refer
+D: med-uti-pyelo
 K: Uncomplicated UTI in women: 3 days of nitrofurantoin or trimethoprim; men and pregnancy need 7 days and cultures; refer upper UTI and red flags.
 !: Treating a man's UTI with a 3-day course without sending a sample.
 Q: How long is treatment for an uncomplicated lower UTI in a non-pregnant woman? | 3 days.
@@ -260,8 +260,8 @@ H: Upper respiratory infections
 - **Sore throat** (NICE NG84): FeverPAIN 0 to 1 no antibiotic; 2 to 3 consider no or back-up antibiotic; 4 to 5 consider immediate antibiotic (phenoxymethylpenicillin, or clarithromycin if allergic).
 - **Sinusitis** (NG79): usually viral; antibiotics only if symptoms last more than 10 days or are worsening, with a back-up approach.
 - **Otitis media** (NG91): most resolve in 3 days; antibiotics for some children (for example under 2 with infection in both ears).
-D: med-feverpain
 D: pha-feverpain-action
+D: med-feverpain
 H: Pneumonia
 - **Community-acquired pneumonia** (NG138): assess severity (CRB-65 in the community); amoxicillin first line for low severity, usually for 5 days; macrolide or doxycycline if allergic.
 - Higher scores need hospital assessment.
@@ -342,8 +342,8 @@ H: Management (NICE)
 - Hospitals use NEWS2 and risk criteria; high-risk adults should get IV antibiotics within 1 hour, following local guidelines.
 - Take blood cultures before antibiotics if this doesn't delay them; give fluids; measure lactate and urine output.
 - Pharmacists: ensure prompt antibiotic availability and correct doses (renal function, allergies, levels for gentamicin and vancomycin), and support the 48 to 72 hour review.
-D: med-sepsis-hour
 D: pha-sepsis-pharmacist
+D: med-sepsis-hour
 K: Infection with signs such as confusion, fast breathing, low blood pressure or mottled skin means possible sepsis: get emergency help; hospitals give antibiotics within 1 hour.
 !: Advising someone with an infection, new confusion and fast breathing to see their GP next week.
 Q: How soon should high-risk adults with sepsis receive antibiotics in hospital? | Within 1 hour.
@@ -374,8 +374,8 @@ T: Clostridioides difficile | A spore-forming anaerobic bacterium causing antibi
 T: High-risk antibiotics | Antibiotics most associated with C. difficile: clindamycin, cephalosporins, co-amoxiclav and quinolones
 H: Risk factors
 - Antibiotics, especially broad-spectrum ones; older age; hospital stays; proton pump inhibitors; immunosuppression.
-D: nurs-cdiff-pathway
 D: pha-cdiff-risks
+D: nurs-cdiff-pathway
 H: Treatment (NICE NG199)
 - Review and stop the causing antibiotic where possible; review PPIs; avoid antimotility drugs (such as loperamide) and opioids.
 - **First episode**: oral vancomycin for 10 days; fidaxomicin if vancomycin is ineffective; specialist advice for severe or recurrent infection.
@@ -416,8 +416,8 @@ H: Treatment (NICE NG33)
 - Longer for some forms (such as TB affecting the brain); drug-resistant TB needs specialist regimens.
 - Latent TB infection is treated to prevent active disease in some people.
 - Treatment is free in the UK, and contact tracing protects others.
-D: med-tb-ripe
 D: pha-tb-regimen
+D: med-tb-ripe
 H: Adverse effects and interactions
 - **Rifampicin**: orange-red urine, tears and sweat (stains contact lenses); a powerful enzyme inducer, reducing hormonal contraception, warfarin, many HIV drugs and others.
 - **Isoniazid**: peripheral neuropathy (pyridoxine is given to people at risk) and hepatotoxicity.
@@ -458,8 +458,8 @@ H: Common infections
 - **Vaginal candidiasis**: clotrimazole pessary or cream, or oral fluconazole (OTC within its licence); refer recurrent infections, pregnancy (topical only), under 16s or over 60s, and abnormal symptoms.
 - **Oral candidiasis**: miconazole oral gel or nystatin; check inhaler technique (rinsing after ICS) and denture hygiene.
 - **Nail infections**: confirm before treatment; oral terbinafine is most effective; topical options are less effective.
-D: med-viral-fungal-skin
 D: pha-fungal-treatments
+D: med-viral-fungal-skin
 H: Interactions and cautions
 - **Miconazole oral gel** greatly increases warfarin's effect (contraindicated or needing close INR monitoring).
 - **Fluconazole** inhibits CYP2C9 and 3A4 (warfarin, some statins, others); **itraconazole** is a strong CYP3A4 inhibitor and can worsen heart failure.
@@ -536,8 +536,8 @@ H: Treatment and prevention
 - With effective treatment, viral load becomes undetectable and HIV isn't transmitted sexually (U=U).
 - **PrEP** (pre-exposure prophylaxis) prevents HIV in people at risk; **PEP** (post-exposure prophylaxis) should start as soon as possible, within 72 hours of exposure.
 - Testing: HIV testing in pharmacies and elsewhere; earlier diagnosis improves outcomes.
-D: med-hiv-prevention
 D: pha-prep-pep
+D: med-hiv-prevention
 H: Pharmacy's role
 - **Interactions**: boosted regimens (ritonavir or cobicistat) and some others interact with many drugs, including OTC products (antacids and supplements with some integrase inhibitors); always check with an HIV interaction checker.
 - **Adherence**: missed doses risk resistance; support with routines and reminders.
@@ -584,9 +584,9 @@ H: Hepatitis A and B
 - DAA courses are prescribed by specialist services; check every co-prescribed and OTC medicine with an interaction checker and the SPC.
 - Hepatitis C is often silent for years: people who have ever injected drugs, or had transfusions before 1991 in the UK, should be offered testing.
 - Refer people with abnormal liver tests or symptoms of liver disease to their GP or specialist services.
-D: med-hbv-serology
-D: nurs-bbv-compare
 D: pha-hep-abc
+D: nurs-bbv-compare
+D: med-hbv-serology
 K: DAAs cure most hepatitis C; vaccinate against hepatitis A and B; screen for hepatitis B before immunosuppression.
 !: Starting a biologic without hepatitis B screening.
 Q: How effective are DAAs for hepatitis C? | They cure over 95% of people.
@@ -626,8 +626,8 @@ H: Safety
 - Valid consent, correct product and dose, and record keeping.
 - **Cold chain**: store at 2 to 8°C, monitor fridge temperatures daily and act on breaks.
 - **Anaphylaxis**: staff trained and adrenaline available whenever vaccines are given.
-D: med-vaccine-contra
 D: pha-vaccine-safety
+D: med-vaccine-contra
 K: Follow the Green Book; avoid live vaccines in pregnancy and immunosuppression; keep the cold chain and be ready for anaphylaxis.
 !: Giving a live vaccine to someone on high-dose immunosuppressive treatment.
 Q: What temperature range is the vaccine cold chain? | 2 to 8°C.
@@ -661,8 +661,8 @@ H: Malaria
 - **Bite prevention**: DEET-based repellents, covering up, nets.
 - **Chemoprophylaxis**: atovaquone-proguanil (start 1 to 2 days before, continue 7 days after), doxycycline (1 to 2 days before, 4 weeks after; photosensitivity), mefloquine (2 to 3 weeks before, 4 weeks after; neuropsychiatric effects); take with food as advised; check interactions and contraindications.
 - **Diagnosis**: fever during or up to a year after travel to a malaria area needs urgent testing.
-D: med-travel-fever
 D: pha-antimalarial-timing
+D: med-travel-fever
 H: Other travel health
 - Vaccines: hepatitis A, typhoid, and others depending on destination; yellow fever only from registered centres, with a certificate.
 - Travellers' diarrhoea: food and water hygiene; oral rehydration; carry essential medicines in hand luggage with a copy of the prescription; check rules for controlled drugs abroad.
