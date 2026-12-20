@@ -1,0 +1,65 @@
+{
+ "id": "dent-amalgam-regulation",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Dental amalgam",
+ "title": "Amalgam regulation",
+ "caption": "No good evidence links amalgam to systemic illness; removing sound amalgam is not recommended.",
+ "alt": "Three rows: Minamata Convention 2013, phase down; Regulation (EU) 2017/852, no amalgam in deciduous teeth, under-15s, pregnant or breastfeeding women unless strictly necessary; encapsulation and separators required.",
+ "description": [
+  "Minamata.",
+  "2017/852 limits.",
+  "Capsules, separators."
+ ],
+ "terms": [
+  "Minamata Convention on Mercury",
+  "Regulation (EU) 2017/852",
+  "children under 15",
+  "amalgam separators"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Minamata (2013)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Phase down",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "EU 2017/852 (UK)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Not: primary teeth, <15, pregnancy",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Required",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Capsules, separators",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

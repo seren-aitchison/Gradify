@@ -1,0 +1,65 @@
+{
+ "id": "dent-ceramic-classes",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Dental ceramics",
+ "title": "Ceramics by glass content",
+ "caption": "Ceramics fail from surface flaws under tension, so thickness and support matter.",
+ "alt": "Three rows: predominantly glassy (feldspathic), most translucent, weakest; particle-filled glass-ceramics (leucite, lithium disilicate); polycrystalline (alumina, zirconia), strongest, most opaque.",
+ "description": [
+  "Glassy.",
+  "Glass-ceramic.",
+  "Polycrystalline."
+ ],
+ "terms": [
+  "Predominantly glassy",
+  "glass-ceramics",
+  "Polycrystalline",
+  "feldspathic porcelain"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Predominantly glassy",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Feldspathic: lifelike, weak",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Glass-ceramic",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Leucite, lithium disilicate",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Polycrystalline",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Zirconia: strong, opaque",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

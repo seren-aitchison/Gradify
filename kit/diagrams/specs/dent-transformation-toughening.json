@@ -1,0 +1,34 @@
+{
+ "id": "dent-transformation-toughening",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Dental ceramics",
+ "title": "Transformation toughening in zirconia",
+ "caption": "Monolithic zirconia avoids chipping of veneering porcelain.",
+ "alt": "A chain: a crack reaches yttria-stabilised zirconia; tetragonal grains at the tip transform to monoclinic; the larger monoclinic grains expand; the crack is squeezed closed.",
+ "description": [
+  "Crack.",
+  "Tetragonal to monoclinic.",
+  "Expansion.",
+  "Crack closed."
+ ],
+ "terms": [
+  "transformation toughening",
+  "tetragonal",
+  "monoclinic"
+ ],
+ "kind": "chain",
+ "end": "Crack squeezed closed",
+ "steps": [
+  {
+   "label": "Crack tip"
+  },
+  {
+   "label": "Tetragonal → monoclinic"
+  },
+  {
+   "label": "Grains expand"
+  }
+ ]
+}

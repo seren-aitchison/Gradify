@@ -1,0 +1,92 @@
+{
+ "id": "dent-physical-properties",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Properties of dental materials",
+ "title": "Physical properties that matter",
+ "caption": "Laboratory values do not always predict clinical survival.",
+ "alt": "Five rows: thermal conductivity, amalgam conducts, so protect the pulp; thermal expansion mismatch, percolation at margins; hardness, wear of the opposing tooth; water sorption, dimensional stability; creep, slow deformation under load.",
+ "description": [
+  "Conductivity.",
+  "Expansion.",
+  "Hardness.",
+  "Water sorption.",
+  "Creep."
+ ],
+ "terms": [
+  "Thermal conductivity",
+  "Coefficient of thermal expansion",
+  "Hardness",
+  "Water sorption",
+  "Creep"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Thermal conductivity",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Amalgam: protect pulp",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Thermal expansion",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Mismatch: percolation",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Hardness",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Opposing tooth wear",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Water sorption",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Dimensional change",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Creep",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Older amalgams",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

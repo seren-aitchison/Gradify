@@ -1,0 +1,36 @@
+{
+ "id": "dent-gic-setting",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Glass ionomer cements",
+ "title": "How glass ionomer sets",
+ "caption": "Wilson and Kent, 1972. Protect early from water and drying.",
+ "alt": "A chain: polyalkenoic acid attacks fluoroaluminosilicate glass; calcium, aluminium and fluoride ions released; calcium then aluminium cross-link polyacid chains; salt matrix around unreacted glass; continues for weeks.",
+ "description": [
+  "Acid attacks glass.",
+  "Ions released.",
+  "Cross-linking.",
+  "Salt matrix."
+ ],
+ "terms": [
+  "fluoroaluminosilicate glass",
+  "polyalkenoic acid",
+  "cross-link the polyacid chains",
+  "acid–base reaction"
+ ],
+ "kind": "chain",
+ "end": "Salt matrix; matures for weeks",
+ "steps": [
+  {
+   "label": "Acid attacks glass"
+  },
+  {
+   "label": "Ca, Al, F ions released"
+  },
+  {
+   "label": "Ca then Al cross-link",
+   "note": "polyacid chains"
+  }
+ ]
+}

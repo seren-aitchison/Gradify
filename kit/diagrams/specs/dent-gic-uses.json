@@ -1,0 +1,55 @@
+{
+ "id": "dent-gic-uses",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Glass ionomer cements",
+ "title": "Where glass ionomer is used",
+ "caption": "High-viscosity GICs handle better and are stronger.",
+ "alt": "Centre: GIC. Arms: primary teeth and high caries risk; root caries and cervical lesions; ART; fissure sealants on partly erupted molars; luting and bases (sandwich technique).",
+ "description": [
+  "Primary teeth.",
+  "Root caries.",
+  "ART.",
+  "Sealants.",
+  "Luting, base."
+ ],
+ "terms": [
+  "primary teeth",
+  "Root caries",
+  "Atraumatic restorative treatment",
+  "sandwich technique"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "GIC"
+ },
+ "arms": [
+  {
+   "label": "Primary teeth",
+   "note": "high caries risk",
+   "dir": 0
+  },
+  {
+   "label": "Root, cervical",
+   "note": "poor moisture control",
+   "dir": 72
+  },
+  {
+   "label": "ART",
+   "note": "hand instruments",
+   "dir": 144
+  },
+  {
+   "label": "Sealants",
+   "note": "partly erupted",
+   "dir": 216
+  },
+  {
+   "label": "Luting, base",
+   "note": "sandwich",
+   "dir": 288
+  }
+ ]
+}

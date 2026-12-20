@@ -1,0 +1,65 @@
+{
+ "id": "dent-gypsum-control",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Gypsum products",
+ "title": "Controlling gypsum",
+ "caption": "More water gives a weaker, more porous product.",
+ "alt": "Three rows: lower water to powder ratio, stronger but less working time; accelerators such as potassium sulphate; retarders such as borax or citrate.",
+ "description": [
+  "Lower W:P.",
+  "Accelerators.",
+  "Retarders."
+ ],
+ "terms": [
+  "water to powder ratio",
+  "Accelerators",
+  "Retarders",
+  "potassium sulphate"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Lower water:powder",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Stronger; less time",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Accelerators",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Potassium sulphate, slurry",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Retarders",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Borax, citrate",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

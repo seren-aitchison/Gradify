@@ -1,0 +1,50 @@
+{
+ "id": "dent-calcium-silicate-uses",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Endodontic materials",
+ "title": "Uses of calcium silicate cements",
+ "caption": "Grey MTA can discolour teeth; use tooth-coloured variants anteriorly.",
+ "alt": "Centre: MTA, Biodentine. Arms: pulp capping; pulpotomy; perforation repair; root-end filling; apexification.",
+ "description": [
+  "Pulp capping.",
+  "Pulpotomy.",
+  "Perforation repair.",
+  "Root-end filling.",
+  "Apexification."
+ ],
+ "terms": [
+  "Mineral trioxide aggregate",
+  "pulp capping",
+  "perforation repair",
+  "apexification"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "MTA, Biodentine"
+ },
+ "arms": [
+  {
+   "label": "Pulp capping",
+   "dir": 0
+  },
+  {
+   "label": "Pulpotomy",
+   "dir": 72
+  },
+  {
+   "label": "Perforation repair",
+   "dir": 144
+  },
+  {
+   "label": "Root-end filling",
+   "dir": 216
+  },
+  {
+   "label": "Apexification",
+   "dir": 288
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "id": "dent-stress-strain",
+ "renderer": "graph",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Properties of dental materials",
+ "title": "Stiffness, strength and toughness (illustrative)",
+ "caption": "The slope is the elastic modulus (stiffness); the end of each line is fracture; the area under it is toughness. A stiff, brittle material breaks early; a less stiff one can absorb more energy.",
+ "alt": "Graph of stress against strain in arbitrary units. Material A rises steeply (slope 4) and fractures at strain 1, stress 4. Material B rises more gently (slope 2) and fractures at strain 2.5, stress 5. The area under B is larger.",
+ "description": [
+  "A: steeper slope, stiffer.",
+  "A fractures at strain 1.",
+  "B: gentler slope, less stiff.",
+  "B fractures at strain 2.5 with more area under it: tougher."
+ ],
+ "terms": [
+  "elastic modulus",
+  "stiffness",
+  "toughness",
+  "Brittle",
+  "Ultimate strength"
+ ],
+ "range": {
+  "x": [
+   0,
+   3
+  ],
+  "y": [
+   0,
+   6
+  ]
+ },
+ "ticks": [
+  [
+   1,
+   2,
+   3
+  ],
+  [
+   2,
+   4,
+   6
+  ]
+ ],
+ "height": [
+  340,
+  320
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "strain",
+  "stress / MPa (illustrative)"
+ ],
+ "curves": [
+  {
+   "expr": "4*x",
+   "colour": "a3",
+   "domain": [
+    0,
+    1
+   ],
+   "label": "A: stiff, brittle",
+   "labelAt": [
+    0.15,
+    4.6
+   ]
+  },
+  {
+   "expr": "2*x",
+   "colour": "a1",
+   "domain": [
+    0,
+    2.5
+   ],
+   "label": "B: tougher",
+   "labelAt": [
+    2.05,
+    5.5
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 1,
+   "y": 4
+  },
+  {
+   "x": 2.5,
+   "y": 5
+  }
+ ],
+ "checks": [
+  {
+   "type": "area",
+   "expr": "4*x",
+   "from": 0,
+   "to": 1,
+   "value": 2,
+   "tol": 0.01,
+   "name": "A absorbs energy 2 before fracture"
+  },
+  {
+   "type": "area",
+   "expr": "2*x",
+   "from": 0,
+   "to": 2.5,
+   "value": 6.25,
+   "tol": 0.01,
+   "name": "B absorbs 6.25: it is tougher"
+  },
+  {
+   "type": "slope",
+   "expr": "4*x",
+   "x": 0.5,
+   "value": 4,
+   "name": "A is twice as stiff as B"
+  }
+ ]
+}

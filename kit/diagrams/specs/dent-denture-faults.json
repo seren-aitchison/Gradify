@@ -1,0 +1,78 @@
+{
+ "id": "dent-denture-faults",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Denture base polymers",
+ "title": "Denture faults and causes",
+ "caption": "A denture ulcer not healing within about two weeks of adjustment needs urgent referral (NICE NG12).",
+ "alt": "Four rows: gaseous porosity, flask heated too fast; contraction porosity, too little dough; residual monomer, irritation; fracture, impact or fatigue at the upper midline.",
+ "description": [
+  "Gaseous porosity.",
+  "Contraction porosity.",
+  "Residual monomer.",
+  "Fracture."
+ ],
+ "terms": [
+  "Gaseous porosity",
+  "Contraction porosity",
+  "Residual monomer",
+  "midline"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Gaseous porosity",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Heated too fast",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Contraction porosity",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Too little dough",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Residual monomer",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Mucosal irritation",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Fracture",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Dropped; midline fatigue",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "dent-rmgi-setting",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Resin-modified glass ionomers and compomers",
+ "title": "How an RMGI sets",
+ "caption": "RMGIs contain HEMA, a potential allergen.",
+ "alt": "Two rows: light-activated polymerisation of the resin, immediate initial set; acid–base reaction, continuing afterwards.",
+ "description": [
+  "Light cure.",
+  "Acid–base."
+ ],
+ "terms": [
+  "light-activated polymerisation",
+  "acid–base reaction",
+  "HEMA"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Light-activated polymerisation",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Immediate initial set",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Acid–base reaction",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Continues afterwards",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

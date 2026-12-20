@@ -1,0 +1,76 @@
+{
+ "id": "dent-ceramic-bonding",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Dental ceramics",
+ "title": "Preparing a ceramic for bonding",
+ "caption": "Hydrofluoric acid is highly hazardous: full protection, away from soft tissue.",
+ "alt": "Two columns. Glass-containing: hydrofluoric acid etch, silane, resin cement. Zirconia: cannot be etched, air-abrade, MDP primer or cement, or conventional cementation.",
+ "description": [
+  "Glass: HF, silane.",
+  "Zirconia: abrade, MDP."
+ ],
+ "terms": [
+  "hydrofluoric acid",
+  "silane",
+  "air-abraded",
+  "MDP-containing"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Glass-containing",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Zirconia",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hydrofluoric acid etch",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Cannot be etched",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Silane",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Air-abrade",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Resin cement",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "MDP primer or cement",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

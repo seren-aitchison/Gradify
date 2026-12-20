@@ -1,0 +1,37 @@
+{
+ "id": "dent-pmma-cure",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Denture base polymers",
+ "title": "How PMMA polymerises",
+ "caption": "PMMA is light, cheap, repairable and aesthetic, but has low impact strength and fatigue resistance.",
+ "alt": "A chain: powder (PMMA beads, benzoyl peroxide) mixed with liquid (methyl methacrylate monomer); dough packed; heat or an amine activator splits benzoyl peroxide into free radicals; addition polymerisation.",
+ "description": [
+  "Mix.",
+  "Pack.",
+  "Free radicals.",
+  "Polymerise."
+ ],
+ "terms": [
+  "polymethyl methacrylate",
+  "benzoyl peroxide",
+  "free radicals",
+  "addition polymerisation"
+ ],
+ "kind": "chain",
+ "end": "Addition polymerisation",
+ "steps": [
+  {
+   "label": "Powder + liquid",
+   "note": "beads + monomer"
+  },
+  {
+   "label": "Dough packed"
+  },
+  {
+   "label": "Heat or amine",
+   "note": "benzoyl peroxide → radicals"
+  }
+ ]
+}

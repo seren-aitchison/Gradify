@@ -1,0 +1,59 @@
+{
+ "id": "dent-osseointegration-factors",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Dental implant materials",
+ "title": "Albrektsson's six factors",
+ "caption": "Gentle surgery that avoids overheating bone, and good primary stability, help integration.",
+ "alt": "Centre: osseointegration. Arms: implant material; implant design; surface condition; state of the host bed; surgical technique; loading conditions.",
+ "description": [
+  "Material.",
+  "Design.",
+  "Surface.",
+  "Host bed.",
+  "Surgery.",
+  "Loading."
+ ],
+ "terms": [
+  "Osseointegration",
+  "implant material",
+  "surface condition",
+  "host bed",
+  "loading conditions"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Osseointegration"
+ },
+ "arms": [
+  {
+   "label": "Material",
+   "note": "titanium oxide",
+   "dir": 0
+  },
+  {
+   "label": "Design",
+   "dir": 60
+  },
+  {
+   "label": "Surface",
+   "note": "moderately rough",
+   "dir": 120
+  },
+  {
+   "label": "Host bed",
+   "dir": 180
+  },
+  {
+   "label": "Surgical technique",
+   "note": "no overheating",
+   "dir": 240
+  },
+  {
+   "label": "Loading",
+   "dir": 300
+  }
+ ]
+}

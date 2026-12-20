@@ -1,0 +1,36 @@
+{
+ "id": "dent-enamel-etch",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Adhesion to enamel and dentine",
+ "title": "Bonding to enamel",
+ "caption": "Buonocore, 1955. Saliva or blood after etching means re-etch.",
+ "alt": "A chain: 30–40% phosphoric acid for 15–30 seconds; prisms dissolve selectively, a frosty porous surface; low-viscosity resin flows in; resin tags give micromechanical retention.",
+ "description": [
+  "Etch.",
+  "Frosty surface.",
+  "Resin flows.",
+  "Resin tags."
+ ],
+ "terms": [
+  "Buonocore",
+  "phosphoric acid",
+  "resin tags",
+  "micromechanical retention"
+ ],
+ "kind": "chain",
+ "end": "Resin tags: micromechanical retention",
+ "steps": [
+  {
+   "label": "Etch 30–40% H₃PO₄",
+   "note": "15–30 s"
+  },
+  {
+   "label": "Frosty, porous enamel"
+  },
+  {
+   "label": "Resin flows in"
+  }
+ ]
+}

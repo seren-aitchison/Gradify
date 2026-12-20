@@ -1,0 +1,78 @@
+{
+ "id": "dent-pmma-types",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Denture base polymers",
+ "title": "Processing PMMA",
+ "caption": "Soft liners help patients with thin or sensitive mucosa.",
+ "alt": "Four rows: heat-cured, least residual monomer; self-cured, repairs and trays, more monomer; injection-moulded or milled, less shrinkage and porosity; high-impact, rubber particles.",
+ "description": [
+  "Heat-cured.",
+  "Self-cured.",
+  "Injection, milled.",
+  "High-impact."
+ ],
+ "terms": [
+  "Heat-cured",
+  "Self-cured",
+  "Injection-moulded",
+  "High-impact"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Heat-cured",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Best; least monomer",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Self-cured",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Repairs, trays",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Injection, CAD-CAM",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Less porosity",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "High-impact",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Resists dropping",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

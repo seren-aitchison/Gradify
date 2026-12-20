@@ -1,0 +1,41 @@
+{
+ "id": "dent-hybrid-layer",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Adhesion to enamel and dentine",
+ "title": "Making the hybrid layer",
+ "caption": "Nakabayashi, 1982. Over-drying collapses the collagen.",
+ "alt": "A chain: cutting leaves a smear layer; acid removes it and exposes collagen; primer (HEMA) penetrates; adhesive fills the collagen; the resin-infiltrated hybrid layer.",
+ "description": [
+  "Smear layer.",
+  "Collagen exposed.",
+  "Primer.",
+  "Adhesive.",
+  "Hybrid layer."
+ ],
+ "terms": [
+  "smear layer",
+  "collagen network",
+  "HEMA",
+  "hybrid layer",
+  "Nakabayashi"
+ ],
+ "kind": "chain",
+ "end": "Hybrid layer",
+ "steps": [
+  {
+   "label": "Smear layer",
+   "note": "blocks tubules"
+  },
+  {
+   "label": "Acid exposes collagen"
+  },
+  {
+   "label": "Primer (HEMA) penetrates"
+  },
+  {
+   "label": "Adhesive fills"
+  }
+ ]
+}

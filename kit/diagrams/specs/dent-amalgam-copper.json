@@ -1,0 +1,76 @@
+{
+ "id": "dent-amalgam-copper",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Dental amalgam",
+ "title": "Low- or high-copper amalgam",
+ "caption": "Amalgam is non-adhesive and now comes only in pre-dosed capsules.",
+ "alt": "Two columns. Low copper: weak corrodible gamma-2 tin–mercury phase. High copper, over about 12%: most gamma-2 eliminated, stronger, less creep and marginal breakdown.",
+ "description": [
+  "Low copper: gamma-2.",
+  "High copper: stronger."
+ ],
+ "terms": [
+  "gamma-2 phase",
+  "high-copper",
+  "creep",
+  "pre-dosed capsules"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Low copper",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "High copper (>12%)",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Gamma-2 forms",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Gamma-2 eliminated",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Corrodes, weaker",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Stronger",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "More creep",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Less marginal breakdown",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

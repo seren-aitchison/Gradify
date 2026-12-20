@@ -1,0 +1,65 @@
+{
+ "id": "dent-adhesive-families",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Adhesion to enamel and dentine",
+ "title": "Adhesive families",
+ "caption": "10-MDP also bonds chemically to calcium in hydroxyapatite.",
+ "alt": "Three rows: etch-and-rinse, separate etch, best for enamel; self-etch, acidic primer without rinsing, less sensitivity; universal, either mode, often with selective enamel etching.",
+ "description": [
+  "Etch-and-rinse.",
+  "Self-etch.",
+  "Universal."
+ ],
+ "terms": [
+  "Etch-and-rinse",
+  "Self-etch",
+  "Universal",
+  "10-MDP"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Etch-and-rinse",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Separate etch; best on enamel",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Self-etch",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "No rinse; less sensitivity",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Universal",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Either; etch enamel selectively",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

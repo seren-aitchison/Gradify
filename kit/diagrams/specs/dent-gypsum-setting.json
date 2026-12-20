@@ -1,0 +1,35 @@
+{
+ "id": "dent-gypsum-setting",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Gypsum products",
+ "title": "How gypsum sets",
+ "caption": "Immersion in water gives greater, hygroscopic expansion.",
+ "alt": "A chain: hemihydrate mixed with water dissolves; dihydrate crystals precipitate; crystals grow and interlock; exothermic set with small setting expansion.",
+ "description": [
+  "Dissolves.",
+  "Precipitates.",
+  "Interlocks.",
+  "Expands."
+ ],
+ "terms": [
+  "calcium sulphate hemihydrate",
+  "dihydrate crystals precipitate",
+  "exothermic",
+  "setting expansion"
+ ],
+ "kind": "chain",
+ "end": "Solid: heat, small expansion",
+ "steps": [
+  {
+   "label": "Hemihydrate dissolves"
+  },
+  {
+   "label": "Dihydrate precipitates"
+  },
+  {
+   "label": "Crystals interlock"
+  }
+ ]
+}

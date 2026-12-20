@@ -1,0 +1,45 @@
+{
+ "id": "dent-hypochlorite-safety",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Endodontic materials",
+ "title": "Preventing a hypochlorite accident",
+ "caption": "Extrusion beyond the apex causes severe pain and swelling.",
+ "alt": "Three boxes: rubber dam; side-vented needle that does not bind; gentle irrigation.",
+ "description": [
+  "Rubber dam.",
+  "Side-vented needle.",
+  "Gentle."
+ ],
+ "terms": [
+  "hypochlorite accident",
+  "rubber dam",
+  "side-vented needle"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Rubber dam",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Side-vented needle",
+   "note": "not binding",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Gentle irrigation",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

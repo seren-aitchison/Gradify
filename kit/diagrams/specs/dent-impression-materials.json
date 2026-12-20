@@ -1,0 +1,78 @@
+{
+ "id": "dent-impression-materials",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Impression materials",
+ "title": "Comparing the main elastic materials",
+ "caption": "Latex gloves can inhibit the set of addition silicone.",
+ "alt": "Four rows: alginate, cheap and quick, tears, unstable, cast promptly; addition silicone, accurate, stable, pour more than once; polyether, accurate, hydrophilic, stiff; condensation silicone, releases ethanol, shrinks.",
+ "description": [
+  "Alginate.",
+  "Addition silicone.",
+  "Polyether.",
+  "Condensation silicone."
+ ],
+ "terms": [
+  "Alginate",
+  "Addition silicone",
+  "Polyether",
+  "Condensation silicone"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Alginate",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Tears; cast promptly",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Addition silicone",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Accurate; repour",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Polyether",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Hydrophilic; stiff",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Condensation silicone",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Ethanol; shrinks",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

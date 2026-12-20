@@ -1,0 +1,35 @@
+{
+ "id": "dent-eugenol-resin",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Dental cements and liners",
+ "title": "Why ZOE and resin do not mix",
+ "caption": "Use non-eugenol temporary cement before resin work.",
+ "alt": "A chain: zinc oxide–eugenol placed as a temporary; eugenol remains in the dentine; it inhibits resin polymerisation; the later composite or resin cement bond is weakened.",
+ "description": [
+  "ZOE temporary.",
+  "Eugenol remains.",
+  "Inhibits polymerisation."
+ ],
+ "terms": [
+  "Zinc oxide–eugenol",
+  "inhibits resin polymerisation",
+  "Non-eugenol"
+ ],
+ "kind": "chain",
+ "end": "Weak resin bond",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "ZOE temporary",
+   "note": "soothing"
+  },
+  {
+   "label": "Eugenol remains"
+  },
+  {
+   "label": "Inhibits polymerisation"
+  }
+ ]
+}

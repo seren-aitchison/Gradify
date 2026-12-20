@@ -1,0 +1,75 @@
+{
+ "id": "dent-gic-properties",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Glass ionomer cements",
+ "title": "Glass ionomer: strengths and limits",
+ "caption": "A brief polyacrylic acid conditioner improves the bond.",
+ "alt": "Two columns. Strengths: chemical bond, fluoride release and uptake, expansion close to tooth. Limits: weaker, brittle, less wear-resistant, less aesthetic.",
+ "description": [
+  "Chemical bond, fluoride.",
+  "Weaker, less aesthetic."
+ ],
+ "terms": [
+  "chemically",
+  "fluoride",
+  "less wear-resistant"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Strengths",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Limits",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Chemical bond",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Weaker, brittle",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Releases fluoride",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Less wear-resistant",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Expansion like tooth",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Less aesthetic",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

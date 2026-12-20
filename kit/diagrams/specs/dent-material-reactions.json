@@ -1,0 +1,52 @@
+{
+ "id": "dent-material-reactions",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Biocompatibility of dental materials",
+ "title": "Local and systemic reactions",
+ "caption": "No material is completely inert; freshly mixed materials leach more.",
+ "alt": "Two rows: local, pulpal inflammation, gingival irritation, lichenoid reaction next to amalgam; systemic, allergy.",
+ "description": [
+  "Local.",
+  "Systemic."
+ ],
+ "terms": [
+  "local",
+  "systemic",
+  "oral lichenoid reaction",
+  "leach"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Local",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Pulp, gingiva, lichenoid",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Systemic",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Allergy",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

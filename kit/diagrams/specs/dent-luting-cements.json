@@ -1,0 +1,79 @@
+{
+ "id": "dent-luting-cements",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Dental cements and liners",
+ "title": "Luting cements",
+ "caption": "Film thickness should be no more than about 25 micrometres so restorations seat.",
+ "alt": "Four rows: zinc phosphate, strong, acidic, mechanical only; zinc polycarboxylate, chemical bond, less irritant; GIC and RMGI, chemical bond, fluoride, metal crowns; resin cements, strongest, essential for etchable ceramics.",
+ "description": [
+  "Zinc phosphate.",
+  "Polycarboxylate.",
+  "GIC, RMGI.",
+  "Resin."
+ ],
+ "terms": [
+  "zinc phosphate",
+  "Zinc polycarboxylate",
+  "Resin cements",
+  "etchable ceramics",
+  "25 micrometres"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Zinc phosphate",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Strong; acidic; mechanical",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Zinc polycarboxylate",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Chemical; gentler",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "GIC, RMGI",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Chemical; fluoride",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Resin",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Strongest; for ceramics",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

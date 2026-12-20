@@ -1,0 +1,35 @@
+{
+ "id": "dent-lost-wax",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Dental alloys",
+ "title": "The lost-wax technique",
+ "caption": "CAD-CAM milling and selective laser melting increasingly replace casting.",
+ "alt": "A chain: wax pattern; invested in a refractory mould; wax burned out; molten alloy cast into the space, with investment expansion compensating casting shrinkage.",
+ "description": [
+  "Wax pattern.",
+  "Invest.",
+  "Burn out.",
+  "Cast."
+ ],
+ "terms": [
+  "lost-wax technique",
+  "invested",
+  "casting shrinkage"
+ ],
+ "kind": "chain",
+ "end": "Cast alloy; expansion offsets shrinkage",
+ "steps": [
+  {
+   "label": "Wax pattern"
+  },
+  {
+   "label": "Invest",
+   "note": "refractory mould"
+  },
+  {
+   "label": "Burn out wax"
+  }
+ ]
+}

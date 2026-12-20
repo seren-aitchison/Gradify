@@ -1,0 +1,54 @@
+{
+ "id": "dent-ionomer-spectrum",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Resin-modified glass ionomers and compomers",
+ "title": "From ionomer to composite",
+ "caption": "Fluoride release falls along the spectrum, while strength and aesthetics rise.",
+ "alt": "Four boxes in order: conventional GIC; RMGI; compomer; composite.",
+ "description": [
+  "GIC.",
+  "RMGI.",
+  "Compomer.",
+  "Composite."
+ ],
+ "terms": [
+  "conventional GIC",
+  "RMGI",
+  "compomer",
+  "composite"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Conventional GIC",
+   "note": "most fluoride",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "RMGI",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Compomer",
+   "col": 2,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Composite",
+   "note": "strongest, best looking",
+   "col": 3,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

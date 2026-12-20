@@ -1,0 +1,49 @@
+{
+ "id": "dent-composite-parts",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Resin composites",
+ "title": "What is in a resin composite",
+ "caption": "Camphorquinone absorbs blue light at about 470 nm.",
+ "alt": "Centre: resin composite. Arms: resin matrix (Bis-GMA, UDMA, TEGDMA); filler (silica, barium glass); silane coupling agent; photoinitiator (camphorquinone and amine).",
+ "description": [
+  "Matrix.",
+  "Filler.",
+  "Silane.",
+  "Photoinitiator."
+ ],
+ "terms": [
+  "resin matrix",
+  "filler",
+  "silane coupling agent",
+  "camphorquinone"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Resin composite"
+ },
+ "arms": [
+  {
+   "label": "Resin matrix",
+   "note": "Bis-GMA, UDMA, TEGDMA",
+   "dir": 45
+  },
+  {
+   "label": "Filler",
+   "note": "strength, radiopacity",
+   "dir": 135
+  },
+  {
+   "label": "Silane",
+   "note": "bonds filler to matrix",
+   "dir": 225
+  },
+  {
+   "label": "Photoinitiator",
+   "note": "camphorquinone, 470 nm",
+   "dir": 315
+  }
+ ]
+}

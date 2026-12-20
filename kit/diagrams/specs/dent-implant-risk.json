@@ -1,0 +1,50 @@
+{
+ "id": "dent-implant-risk",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Dental implant materials",
+ "title": "Risks for implant problems",
+ "caption": "Baseline radiographs and probing allow early detection.",
+ "alt": "Centre: implant risk. Arms: smoking; uncontrolled diabetes; history of periodontitis; poor plaque control; antiresorptive medicines.",
+ "description": [
+  "Smoking.",
+  "Diabetes.",
+  "Periodontitis.",
+  "Plaque.",
+  "Antiresorptives."
+ ],
+ "terms": [
+  "Smoking",
+  "uncontrolled diabetes",
+  "history of periodontitis",
+  "antiresorptives"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Implant risk"
+ },
+ "arms": [
+  {
+   "label": "Smoking",
+   "dir": 0
+  },
+  {
+   "label": "Uncontrolled diabetes",
+   "dir": 72
+  },
+  {
+   "label": "Past periodontitis",
+   "dir": 144
+  },
+  {
+   "label": "Poor plaque control",
+   "dir": 216
+  },
+  {
+   "label": "Antiresorptives",
+   "dir": 288
+  }
+ ]
+}

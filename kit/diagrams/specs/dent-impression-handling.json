@@ -1,0 +1,37 @@
+{
+ "id": "dent-impression-handling",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Impression materials",
+ "title": "From mouth to laboratory",
+ "caption": "Intraoral scanners avoid material distortion but struggle with deep margins and bleeding.",
+ "alt": "A chain: correct tray (rigid with adhesive for elastomers, perforated for alginate); rinse; disinfect with a compatible product per HTM 01-05; label the disinfection on the prescription.",
+ "description": [
+  "Tray.",
+  "Rinse.",
+  "Disinfect.",
+  "Label."
+ ],
+ "terms": [
+  "perforated tray",
+  "disinfect",
+  "HTM 01-05",
+  "laboratory prescription"
+ ],
+ "kind": "chain",
+ "end": "Label it on the prescription",
+ "steps": [
+  {
+   "label": "Right tray",
+   "note": "adhesive or perforated"
+  },
+  {
+   "label": "Rinse"
+  },
+  {
+   "label": "Disinfect",
+   "note": "HTM 01-05"
+  }
+ ]
+}

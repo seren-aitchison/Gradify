@@ -1,0 +1,46 @@
+{
+ "id": "dent-alloy-classes",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Dental alloys",
+ "title": "Alloys by noble metal content",
+ "caption": "Gold alloys are also typed by hardness, Type 1 soft to Type 4 extra hard.",
+ "alt": "From top: high noble, at least 60% noble with at least 40% gold; noble, at least 25%; predominantly base metal, under 25%, cobalt–chromium, nickel–chromium, titanium.",
+ "description": [
+  "High noble.",
+  "Noble.",
+  "Base metal."
+ ],
+ "terms": [
+  "High noble",
+  "Noble",
+  "Predominantly base-metal",
+  "cobalt–chromium"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "arrowLabel": "",
+ "expect": [
+  "High noble",
+  "Noble",
+  "Predominantly base metal"
+ ],
+ "items": [
+  {
+   "label": "High noble",
+   "detail": "≥60% noble, ≥40% gold",
+   "colour": "a1"
+  },
+  {
+   "label": "Noble",
+   "detail": "≥25% noble",
+   "colour": "a3"
+  },
+  {
+   "label": "Predominantly base metal",
+   "detail": "<25%: Co–Cr, Ni–Cr, Ti",
+   "colour": "a4"
+  }
+ ]
+}

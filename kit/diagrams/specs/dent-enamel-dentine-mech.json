@@ -1,0 +1,51 @@
+{
+ "id": "dent-enamel-dentine-mech",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Properties of dental materials",
+ "title": "Enamel and dentine compared",
+ "caption": "A material close to dentine in modulus spreads load evenly; cervical restorations need flexibility.",
+ "alt": "Two rows: enamel, high modulus, low toughness; dentine, less stiff, tougher.",
+ "description": [
+  "Enamel: stiff, brittle.",
+  "Dentine: tougher."
+ ],
+ "terms": [
+  "Enamel has a high modulus",
+  "dentine is less stiff but tougher",
+  "cervical restorations"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Enamel",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Stiff, low toughness",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Dentine",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Less stiff, tougher",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

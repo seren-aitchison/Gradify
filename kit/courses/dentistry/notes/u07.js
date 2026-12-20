@@ -8,6 +8,7 @@ O: Explain the thermal and physical properties that matter in the mouth
 O: Relate material properties to clinical performance
 H: Mechanical properties
 P: When a force is applied to a material it produces **stress** (force per unit area, in megapascals) and **strain** (change in length divided by original length). In the elastic region the two are proportional, and the slope of the stress–strain curve is the **elastic modulus** (Young's modulus), a measure of **stiffness**. Beyond the **elastic limit** a material deforms permanently; the stress at which this begins is the **yield strength**. **Ultimate strength** is the stress at fracture, and the area under the curve is **toughness**, the energy absorbed before breaking. **Brittle** materials such as ceramics fracture with little plastic deformation, while **ductile** materials such as gold alloys can be burnished and bent. **Fracture toughness** describes resistance to crack growth, which matters for thin ceramic restorations. Repeated chewing loads below the fracture strength can still cause **fatigue** failure over years.
+D: dent-stress-strain
 H: Thermal and physical properties
 - **Thermal conductivity**: metals such as amalgam conduct heat well, so deep cavities need protection of the pulp; composites and glass ionomers are insulators.
 - **Coefficient of thermal expansion**: a mismatch with tooth tissue causes percolation of fluids at the margin as hot and cold foods change the gap.
@@ -15,12 +16,14 @@ H: Thermal and physical properties
 - **Water sorption and solubility** affect dimensional stability and margin breakdown.
 - **Optical properties** such as translucency, opalescence and fluorescence decide how natural a restoration looks.
 - **Creep** is slow deformation under constant load, seen in older amalgams.
+D: dent-physical-properties
 H: Linking properties to the clinic
 - Enamel has a high modulus and low toughness; dentine is less stiff but tougher.
 - A restorative material close to dentine in modulus spreads load more evenly at the interface.
 - Posterior restorations need high strength and wear resistance; cervical restorations need flexibility as teeth flex.
 - Standards from the International Organization for Standardization (ISO) set test methods so products can be compared.
 - Laboratory values do not always predict clinical survival, so clinical trials remain essential.
+D: dent-enamel-dentine-mech
 X: Choosing a material for a cervical lesion.
 > A 60-year-old has a non-carious cervical lesion on a lower premolar.
 > The tooth flexes under occlusal load, stressing the cervical area.
@@ -53,18 +56,21 @@ O: Describe how dental materials are tested for safety
 O: Recognise allergic and occupational reactions to dental materials
 H: What biocompatibility means
 P: **Biocompatibility** is the ability of a material to perform with an appropriate host response in a specific application. No material is completely inert; what matters is whether the response is acceptable for its use. Reactions may be **local**, such as pulpal inflammation, gingival irritation or an **oral lichenoid reaction** next to an amalgam, or **systemic**, such as allergy. Factors include the chemistry of substances that **leach** from the material, the concentration and duration of contact, and the tissue involved. Freshly mixed materials often release more monomer or acid than set materials, so handling and correct setting are part of safe use.
+D: dent-material-reactions
 H: Testing and regulation
 - **ISO 10993** sets out biological evaluation of medical devices, and **ISO 7405** covers preclinical tests specific to dental materials.
 - Tests move from **cytotoxicity** in cell culture, to **usage tests** in animals, to **clinical studies** in patients.
 - In the UK, dental materials are medical devices regulated by the **Medicines and Healthcare products Regulatory Agency (MHRA)** and must carry the appropriate conformity marking.
 - Suspected adverse incidents with devices should be reported through the MHRA **Yellow Card** scheme.
 - Manufacturers' instructions for use form part of the safety evidence and should be followed.
+D: dent-biocompat-testing
 H: Allergy and occupational risk
 - **Methacrylate monomers** in resins are a recognised cause of **allergic contact dermatitis**, especially on dental staff's fingertips.
 - Monomers pass through ordinary nitrile and latex gloves within minutes, so avoid touching uncured resin.
 - **Nickel** in some base-metal alloys is a common contact allergen.
 - **Latex allergy** can cause reactions up to anaphylaxis; ask about it in every medical history.
 - A patient with signs of anaphylaxis needs the practice emergency protocol and a 999 call, following Resuscitation Council UK guidance.
+D: dent-occupational-allergy
 X: A dental nurse with cracked fingertips.
 > A dental nurse develops itchy, fissured skin on the thumb and index finger.
 > She regularly handles bonding agent bottles and wipes uncured composite from instruments.
@@ -98,6 +104,7 @@ O: Describe the smear layer and the hybrid layer in dentine bonding
 O: Compare etch-and-rinse, self-etch and universal adhesives
 H: Bonding to enamel
 P: In 1955 **Buonocore** showed that treating enamel with phosphoric acid greatly increased the adhesion of acrylic resin. Today **30 to 40% phosphoric acid** is applied for about 15 to 30 seconds, dissolving enamel prisms selectively to give a frosty, porous surface. Low-viscosity resin flows into the pores and polymerises to form **resin tags**, giving reliable **micromechanical retention**. Enamel bonding is strong and durable because enamel is about 96% mineral by weight and can be dried well. Contamination with saliva or blood after etching must be avoided, or the surface re-etched.
+D: dent-enamel-etch
 H: Bonding to dentine
 - Dentine is wetter and more organic than enamel, with tubules containing fluid under pulpal pressure.
 - Cutting leaves a **smear layer** of debris that blocks the tubules.
@@ -105,12 +112,14 @@ H: Bonding to dentine
 - Primer containing hydrophilic monomers such as HEMA penetrates the collagen, and adhesive resin fills it.
 - The resulting resin-infiltrated collagen is the **hybrid layer**, described by Nakabayashi in 1982.
 - Over-drying collapses the collagen and reduces bond strength.
+D: dent-hybrid-layer
 H: Adhesive families
 - **Etch-and-rinse** (total etch): separate phosphoric acid etch and rinse, then primer and adhesive; best for enamel.
 - **Self-etch**: acidic primers that etch and prime at once, without rinsing; less risk of post-operative sensitivity.
 - **Universal** adhesives can be used in either mode, and selective enamel etching is often recommended.
 - Some functional monomers, such as **10-MDP**, also bond chemically to calcium in hydroxyapatite.
 - Hybrid layers can degrade over time through hydrolysis and enzymes, so bond durability is still studied.
+D: dent-adhesive-families
 X: Selective enamel etching.
 > A dentist places a Class II composite using a universal adhesive.
 > Phosphoric acid is applied to the enamel margins only and rinsed after 15 seconds.
@@ -145,6 +154,7 @@ O: Explain the clinical handling and failure modes of amalgam restorations
 O: Apply current UK and European restrictions on amalgam use
 H: Composition and setting
 P: **Dental amalgam** is an alloy of **mercury** with a powder of **silver, tin and copper**, sometimes with zinc. When mixed (triturated), mercury dissolves the surface of the alloy particles and new phases form. In older **low-copper** amalgams the weak, corrodible **gamma-2 phase** (tin–mercury) formed. Modern **high-copper** amalgams, with more than about 12% copper, eliminate most gamma-2, giving better strength, less creep and less marginal breakdown. Amalgam is **non-adhesive**, so it needs a mechanically retentive cavity with undercuts, and it relies on corrosion products slowly sealing the margin. It is now supplied only in **pre-dosed capsules** to control mercury.
+D: dent-amalgam-copper
 H: Handling and failure
 - Condense amalgam firmly in increments to reduce porosity and residual mercury.
 - Carve to anatomy and check occlusion before the patient leaves, then burnish margins.
@@ -152,12 +162,14 @@ H: Handling and failure
 - Common failure modes are **marginal ditching**, bulk fracture, secondary caries and fracture of weakened cusps.
 - Amalgam is thermally conductive, so deep cavities need protection of the pulp.
 - Waste must go in sealed mercury waste containers, with chairside **amalgam separators** fitted.
+D: dent-amalgam-failure
 H: Regulation and use today
 - The **Minamata Convention on Mercury** (2013) requires countries to phase down dental amalgam.
 - **Regulation (EU) 2017/852**, retained in UK law, bans amalgam in deciduous teeth, children under 15 and pregnant or breastfeeding women, unless the dentist judges it strictly necessary for the patient's specific medical needs.
 - It also requires encapsulated amalgam and amalgam separators.
 - There is no good evidence that amalgam fillings cause systemic illness, and removing sound amalgams is not recommended; removal releases mercury vapour.
 - Discuss alternatives, risks and benefits openly as part of valid consent, following GDC standards.
+D: dent-amalgam-regulation
 X: Planning a restoration in a pregnant patient.
 > A 31-year-old who is 20 weeks pregnant has a cavitated lesion in a lower first molar.
 > Under the regulation, amalgam should not be used unless strictly necessary on medical grounds.
@@ -192,6 +204,7 @@ O: Classify composites by filler and explain light curing
 O: Explain polymerisation shrinkage and techniques to reduce its effects
 H: Composition
 P: A **resin composite** has three main parts. The **resin matrix** is usually based on **Bis-GMA** or **UDMA**, diluted with lower-viscosity monomers such as **TEGDMA**. The **filler**, such as silica or barium glass, adds strength, wear resistance and radiopacity and reduces shrinkage. A **silane coupling agent** bonds filler to matrix. Most composites also contain a **photoinitiator**, commonly **camphorquinone** with an amine, which absorbs blue light at around 470 nm to start free-radical polymerisation. Pigments and inhibitors control colour and shelf life. More filler generally means better mechanical properties but a stiffer, less flowable paste.
+D: dent-composite-parts
 H: Types and curing
 - **Microfilled** composites polish well but are weaker; **hybrid** and **nanohybrid** composites balance strength and polish.
 - **Flowable** composites have less filler and lower viscosity, useful as liners and for small cavities.
@@ -199,12 +212,14 @@ H: Types and curing
 - Light-curing units should be checked regularly with a radiometer, held close and perpendicular to the surface.
 - Each increment needs the exposure time in the manufacturer's instructions, typically 10 to 20 seconds per layer.
 - Under-cured composite is weaker and releases more monomer.
+D: dent-composite-types
 H: Shrinkage and placement
 - Composites shrink by about 2 to 3% by volume on polymerisation, producing **shrinkage stress** at the bonded interface.
 - Stress can cause marginal gaps, cusp deflection and post-operative sensitivity.
 - The **C-factor** is the ratio of bonded to unbonded surfaces; high values, as in a Class I cavity, increase stress.
 - **Incremental placement** in oblique layers of about 2 mm reduces stress and ensures full curing.
 - Good **moisture control**, ideally with rubber dam, is essential for a reliable bond.
+D: dent-shrinkage-stress
 X: Restoring a Class I cavity.
 > A lower molar has a small occlusal cavity with five bonded walls and one free surface.
 > The C-factor is five, so shrinkage stress will be high.
@@ -239,6 +254,7 @@ O: Explain chemical adhesion and fluoride release
 O: Identify clinical indications and limitations of glass ionomers
 H: Chemistry and setting
 P: **Glass ionomer cement (GIC)** was introduced by **Wilson and Kent** in 1972. The powder is a **fluoroaluminosilicate glass**; the liquid is an aqueous solution of **polyalkenoic acid**, such as polyacrylic acid, often with tartaric acid to control setting. On mixing, the acid attacks the glass and releases **calcium, aluminium and fluoride ions**. Calcium and then aluminium ions **cross-link the polyacid chains**, forming a salt matrix around the unreacted glass particles. This **acid–base reaction** continues for weeks. Early on the cement is vulnerable both to **water contamination**, which washes out ions, and to **dehydration**, which causes crazing, so it should be protected with a varnish or resin coat after placement.
+D: dent-gic-setting
 H: Key properties
 - GIC bonds **chemically** to enamel and dentine through ionic exchange with calcium in hydroxyapatite.
 - A brief **conditioner** of polyacrylic acid cleans the surface and improves the bond.
@@ -246,12 +262,14 @@ H: Key properties
 - Its thermal expansion is close to that of tooth, so marginal leakage is low.
 - It is weaker, more brittle and less wear-resistant than composite, and less aesthetic.
 - High-viscosity GICs have better strength and handling.
+D: dent-gic-properties
 H: Clinical uses
 - Restorations in **primary teeth** and in patients at high caries risk.
 - **Root caries** and cervical lesions, where moisture control is difficult.
 - **Atraumatic restorative treatment (ART)** with hand instruments.
 - **Fissure sealants** on partly erupted molars.
 - As a **luting cement** and as a **base** under composite (the sandwich technique).
+D: dent-gic-uses
 X: Restoring root caries in an older adult.
 > An 82-year-old care home resident has root caries on several lower teeth and a dry mouth.
 > Rubber dam is impractical and caries risk is very high.
@@ -286,18 +304,21 @@ O: Describe the composition and setting of compomers
 O: Compare hybrid materials with glass ionomer and composite
 H: Resin-modified glass ionomers
 P: **Resin-modified glass ionomers (RMGIs)** contain the usual fluoroaluminosilicate glass and polyacid, plus a water-soluble monomer, usually **HEMA**, and a photoinitiator. They set by two reactions: a **light-activated polymerisation** of the resin gives an immediate initial set, and the **acid–base reaction** continues afterwards. Some products include a chemical (redox) cure as well. RMGIs keep **chemical adhesion** and **fluoride release** while gaining better early strength, less moisture sensitivity, improved handling and better appearance than conventional GIC. They expand slightly from water uptake and contain HEMA, which is a potential allergen.
+D: dent-rmgi-setting
 H: Compomers
 - **Compomers** (polyacid-modified resin composites) are mainly resin composites with acid-functional monomers and reactive glass filler.
 - They set by **light-cured polymerisation**; a limited acid–base reaction occurs later as they absorb water.
 - They need a **bonding agent**, as they lack true self-adhesion.
 - They release less fluoride than GIC and RMGI.
 - They have good handling and appearance and have been used mainly in **primary teeth**.
+D: dent-compomer
 H: Comparing the family
 - From most ionomer-like to most composite-like: conventional GIC, RMGI, compomer, composite.
 - Fluoride release generally falls along this spectrum, while strength and aesthetics rise.
 - RMGIs are popular for cervical lesions, liners and luting crowns.
 - Compomers have largely been displaced by composite and RMGI in many settings.
 - Always follow the manufacturer's instructions for conditioning or bonding.
+D: dent-ionomer-spectrum
 X: Choosing a liner under composite.
 > A deep Class II cavity has an area of dentine close to the pulp but no exposure.
 > The dentist places a thin layer of RMGI over the deepest dentine and light cures it.
@@ -330,17 +351,20 @@ O: Explain the purpose of liners and bases
 O: Select an appropriate cement or liner for a clinical situation
 H: Luting cements
 P: **Luting cements** fill the gap between an indirect restoration and the tooth. The classic **zinc phosphate** cement is mixed from zinc oxide powder and phosphoric acid; it is strong but acidic and retains only mechanically. **Zinc polycarboxylate** uses polyacrylic acid and bonds chemically to tooth, with less pulpal irritation. **Glass ionomer** and **RMGI** luting cements bond chemically and release fluoride, and are widely used for metal and metal-ceramic crowns. **Resin cements** give the strongest bond and are essential for **etchable ceramics** and veneers; they may be **adhesive** (used with a separate bonding system) or **self-adhesive**. The film thickness of a luting cement should be low, typically no more than about 25 micrometres, so restorations seat fully.
+D: dent-luting-cements
 H: Liners and bases
 - A **liner** is a thin layer placed on dentine close to the pulp; a **base** is a thicker layer that replaces lost dentine.
 - **Calcium hydroxide** liners are alkaline and can stimulate tertiary dentine, but they are weak and soluble.
 - **Glass ionomer** or **RMGI** bases are widely used under composite and amalgam.
 - **Calcium silicate** materials such as MTA and Biodentine are used for pulp capping.
 - With well-bonded composites, a separate liner is often unnecessary except in very deep cavities.
+D: dent-liners
 H: Temporary and other cements
 - **Zinc oxide–eugenol (ZOE)** cements are soothing to the pulp and used for temporary restorations.
 - Eugenol **inhibits resin polymerisation**, so avoid ZOE under or before composite or resin cement.
 - Non-eugenol temporary cements are available for provisional crowns.
 - Choose a cement by the restoration material, retention form, moisture control and need for removal.
+D: dent-eugenol-resin
 X: Cementing a lithium disilicate veneer.
 > A dentist is fitting an etchable glass-ceramic veneer on an upper central incisor.
 > The fitting surface is etched with hydrofluoric acid and silanated.
@@ -374,18 +398,21 @@ O: Compare alginate, polyether and addition silicone
 O: Describe correct handling, disinfection and the role of digital impressions
 H: Classification
 P: Impression materials can be **rigid** or **elastic**. Rigid materials such as **impression plaster**, **impression compound** and **zinc oxide–eugenol paste** cannot record undercuts and are now used mainly for edentulous work. **Elastic** materials recover after being withdrawn over undercuts. They include the **hydrocolloids**, mainly **alginate**, and the **elastomers**: **polysulfide**, **condensation silicone**, **addition silicone** (polyvinyl siloxane) and **polyether**. Key properties are **accuracy**, **dimensional stability**, **elastic recovery**, **tear strength**, **hydrophilicity** and working and setting times.
+D: dent-impression-classes
 H: The main materials
 - **Alginate** sets by a reaction of sodium alginate with calcium sulphate; it is cheap and quick but tears easily and is dimensionally unstable through loss or uptake of water, so it should be cast promptly.
 - **Addition silicone** has excellent accuracy and stability and can be poured more than once; latex gloves can inhibit its setting.
 - **Polyether** is accurate and naturally hydrophilic but stiff, which can make removal difficult.
 - **Condensation silicone** releases ethanol as it sets and shrinks over time.
 - Elastomers come in different viscosities for one-stage or two-stage techniques.
+D: dent-impression-materials
 H: Handling, disinfection and digital
 - Use a rigid tray with adhesive for elastomers and a perforated tray for alginate.
 - Rinse and **disinfect** impressions before they leave the surgery, using a product compatible with the material, as set out in HTM 01-05.
 - Label the disinfection on the laboratory prescription.
 - **Intraoral scanners** produce digital impressions, avoid material distortion and are increasingly used for crowns and aligners.
 - Scanners struggle with deep subgingival margins and bleeding, so soft tissue management still matters.
+D: dent-impression-handling
 X: A distorted alginate.
 > A study model poured the next morning from an alginate taken in the afternoon does not fit the teeth.
 > The alginate lost water overnight and shrank (syneresis).
@@ -419,18 +446,21 @@ O: Distinguish the types of gypsum used in dentistry
 O: Explain how mixing ratio and additives affect properties
 H: The setting reaction
 P: Dental gypsum products are forms of **calcium sulphate hemihydrate**, made by heating gypsum (**calcium sulphate dihydrate**) to drive off water. When mixed with water, hemihydrate dissolves and **dihydrate crystals precipitate**, growing and interlocking to form a solid. The reaction is **exothermic**. As the crystals grow and push against each other, the mass shows a small **setting expansion**. If the setting material is immersed in water, expansion is greater (**hygroscopic expansion**), which is used deliberately in some investment materials. The **water to powder ratio** is a key variable: more water gives a weaker, more porous product.
+D: dent-gypsum-setting
 H: Types of gypsum
 - **Impression plaster** (Type 1), now rarely used.
 - **Model plaster** (Type 2, beta-hemihydrate): porous, irregular particles, needs more water, and is weak; used for study models.
 - **Dental stone** (Type 3, alpha-hemihydrate): denser particles, less water and stronger; used for working models for dentures.
 - **Die stone** (Types 4 and 5): highest strength and abrasion resistance, used for crown and bridge dies; Type 5 has higher expansion.
 - Gypsum-bonded **investments** are used for casting lower-melting gold alloys.
+D: dent-gypsum-types
 H: Controlling properties
 - A **lower water to powder ratio** gives higher strength and hardness but less working time.
 - **Accelerators** such as potassium sulphate or slurry of set gypsum speed setting.
 - **Retarders** such as borax or citrate slow setting.
 - Mix with a vacuum mixer to reduce air bubbles.
 - Do not pour gypsum into an impression until it has been disinfected and rinsed.
+D: dent-gypsum-control
 X: A weak study model.
 > A student mixes model plaster with extra water to make it flow more easily into an alginate.
 > The model sets but chips and breaks when trimmed.
@@ -463,18 +493,22 @@ O: Compare feldspathic porcelain, lithium disilicate and zirconia
 O: Explain surface treatment and cementation of different ceramics
 H: Classification and structure
 P: Dental ceramics are inorganic, non-metallic materials that are **strong in compression but brittle in tension**. They can be grouped by how much **glass** they contain. **Predominantly glassy** ceramics, such as **feldspathic porcelain**, are the most translucent and lifelike but the weakest, and are used for veneers and for layering over metal or zirconia cores. **Particle-filled glasses**, or **glass-ceramics**, contain crystals within glass that stop cracks; **leucite-reinforced** and **lithium disilicate** ceramics are examples. **Polycrystalline** ceramics, such as **alumina** and **zirconia**, contain no glass, giving high strength but more opacity. Because ceramics fail from small surface flaws under tension, restoration thickness, design and support are crucial.
+D: dent-ceramic-classes
 H: Key materials
 - **Lithium disilicate** has a flexural strength around 350 to 400 MPa and good translucency, suitable for single crowns, veneers and onlays.
 - **Zirconia** stabilised with yttria shows **transformation toughening**: at a crack tip, tetragonal grains change to the larger monoclinic phase, squeezing the crack closed.
 - Zirconia strengths can exceed 900 MPa, allowing posterior crowns and bridges; newer high-translucency zirconias are less strong.
 - **Monolithic** zirconia avoids chipping of veneering porcelain, a common failure of layered zirconia.
 - **Metal-ceramic** crowns, with porcelain fused to a metal coping, remain a durable option.
+D: dent-ceramic-strength
+D: dent-transformation-toughening
 H: Surface treatment and cementation
 - **Glass-containing** ceramics are etched with **hydrofluoric acid** and treated with **silane**, then bonded with resin cement.
 - **Zirconia** cannot be etched by hydrofluoric acid; it is air-abraded and bonded with an **MDP-containing** primer or cement, or cemented conventionally on retentive preparations.
 - Hydrofluoric acid is highly hazardous and must be handled with full protection and kept away from soft tissues.
 - Ceramics can wear opposing enamel if rough, so glaze or polish after adjustment.
 - CAD-CAM milling allows single-visit ceramic restorations.
+D: dent-ceramic-bonding
 X: Choosing a ceramic for a posterior bridge.
 > A patient needs a three-unit bridge replacing a lower first molar.
 > Connector areas are under high tensile stress.
@@ -508,18 +542,21 @@ O: Compare the properties and uses of noble and base-metal alloys
 O: Describe the lost-wax casting process and causes of casting defects
 H: Classification
 P: Dental alloys are mixtures of metals chosen for strength, corrosion resistance, castability and biocompatibility. They are classified by noble metal content. **High noble** alloys contain at least 60% noble metals (gold, platinum, palladium) with at least 40% gold. **Noble** alloys contain at least 25% noble metal. **Predominantly base-metal** alloys contain less than 25% noble metal and are based on **cobalt–chromium**, **nickel–chromium** or **titanium**. **Gold alloys** are classified by hardness from Type 1 (soft, small inlays) to Type 4 (extra hard, frameworks). Alloys used under porcelain must form a thin **oxide layer** for porcelain bonding and have a thermal expansion slightly higher than the porcelain.
+D: dent-alloy-classes
 H: Base-metal alloys
 - **Cobalt–chromium** is stiff, strong and light, used for removable partial denture frameworks.
 - Its high modulus allows thin connectors and clasps, but clasps need careful design as it is less flexible than gold.
 - **Chromium** forms a passive oxide film that gives **corrosion resistance**.
 - **Nickel–chromium** is used for metal-ceramic crowns but nickel can cause allergy, so ask about it.
 - **Stainless steel** and **nickel–titanium** are used for orthodontic wires; nickel–titanium shows **superelasticity** and **shape memory**.
+D: dent-base-alloys
 H: Casting
 - In the **lost-wax technique**, a wax pattern is invested in a refractory mould, the wax is burned out, and molten alloy is cast into the space.
 - Investment expansion compensates for the alloy's **casting shrinkage** on cooling.
 - **Porosity** can come from trapped gases, shrinkage or incomplete fill.
 - An incomplete casting can result from a cold mould or too little metal.
 - **CAD-CAM** milling and **selective laser melting** increasingly replace casting for frameworks.
+D: dent-lost-wax
 X: A partial denture framework.
 > A patient needs a lower removable partial denture replacing several posterior teeth.
 > The laboratory designs a cobalt–chromium framework with a lingual bar and cast clasps.
@@ -553,12 +590,14 @@ O: Compare heat-cured, self-cured and alternative denture base materials
 O: Explain common denture base faults and how to prevent them
 H: Polymethyl methacrylate
 P: The usual denture base material is **polymethyl methacrylate (PMMA)**. It is supplied as a **powder** of pre-polymerised PMMA beads with an **initiator**, **benzoyl peroxide**, and pigments, and a **liquid** of **methyl methacrylate monomer** with an inhibitor and sometimes a cross-linking agent. Mixing gives a dough that is packed into a mould. Heat, or a chemical **activator** such as a tertiary amine in self-cure resins, breaks down benzoyl peroxide into **free radicals**, which start **addition polymerisation** of the monomer. PMMA is light, cheap, easy to repair and aesthetic, but it has low impact strength and fatigue resistance.
+D: dent-pmma-cure
 H: Processing types
 - **Heat-cured** PMMA is processed in a flask and water bath; it has the lowest residual monomer and best properties.
 - **Self-cured** (cold-cure) PMMA is activated chemically; it is used for repairs, relines and special trays but has more residual monomer.
 - **Injection-moulded** and **CAD-CAM milled** bases reduce shrinkage and porosity.
 - **High-impact** PMMA contains rubber particles to resist fracture if dropped.
 - **Soft liners** made of silicone or plasticised acrylic help patients with thin or sensitive mucosa.
+D: dent-pmma-types
 H: Faults and patient care
 - **Gaseous porosity** occurs if the flask is heated too fast and monomer boils.
 - **Contraction porosity** occurs if too little dough is packed.
@@ -566,6 +605,7 @@ H: Faults and patient care
 - **Fracture** follows impact (dropping) or fatigue from flexing, often at the midline of an upper denture.
 - Advise cleaning with a soft brush and soaking as the manufacturer instructs, removing dentures at night and attending regular checks.
 - A persistent ulcer under a denture that does not heal within about two weeks of adjustment should be referred urgently to exclude oral cancer, following NICE NG12.
+D: dent-denture-faults
 X: A cracked upper denture.
 > A 74-year-old reports that her upper complete denture has cracked down the midline.
 > It has been relined twice and she has a large palatal torus.
@@ -599,6 +639,8 @@ O: Explain obturation with gutta-percha and sealers
 O: Describe the uses and properties of calcium silicate cements
 H: Irrigants and medicaments
 P: Shaping files cannot reach all of the complex canal system, so **irrigation** is essential to disinfect it. **Sodium hypochlorite** is the main irrigant: it is antimicrobial and **dissolves organic tissue**. **EDTA** chelates calcium and removes the **inorganic smear layer** after instrumentation. **Chlorhexidine** is antimicrobial but does not dissolve tissue and forms a precipitate with hypochlorite, so canals should be flushed between them. Between visits, **non-setting calcium hydroxide** is the usual **intracanal medicament**; it is strongly alkaline and antibacterial. Hypochlorite is caustic, and extrusion beyond the apex causes a **hypochlorite accident** with severe pain and swelling, so use rubber dam, a side-vented needle that does not bind, and gentle irrigation.
+D: dent-irrigants
+D: dent-hypochlorite-safety
 H: Obturation
 - **Gutta-percha** is the core filling material, mostly zinc oxide with a small amount of gutta-percha polymer.
 - It is used with a **sealer** to fill gaps between the cone and canal wall.
@@ -612,6 +654,7 @@ H: Calcium silicate cements
 - Uses include **pulp capping**, **pulpotomy**, **perforation repair**, **root-end filling** and **apexification**.
 - Grey MTA can discolour teeth, so tooth-coloured variants are preferred in anterior teeth.
 - The ESE position statement on deep caries recommends calcium silicate cements for direct pulp capping.
+D: dent-calcium-silicate-uses
 X: A hypochlorite accident.
 > During irrigation of a lower premolar, a patient suddenly reports severe pain and the cheek starts to swell.
 > The dentist stops at once and flushes the canal gently with sterile saline.
@@ -646,18 +689,21 @@ O: Compare titanium and zirconia implant materials and surfaces
 O: Evaluate risks to implant success, including peri-implantitis
 H: Osseointegration
 P: **Osseointegration** is the direct structural and functional connection between living bone and the surface of a load-bearing implant, first described by **Brånemark** in work on titanium in the 1960s and 1970s. **Albrektsson and colleagues** in 1981 identified six factors: **implant material**, **implant design**, **surface condition**, **state of the host bed**, **surgical technique** and **loading conditions**. Commercially pure **titanium** and **titanium alloys** such as Ti-6Al-4V form a stable **titanium oxide** layer on their surface, which is highly biocompatible and allows bone to grow in close contact. Gentle surgery that avoids overheating bone, and good **primary stability**, help integration.
+D: dent-osseointegration-factors
 H: Materials and surfaces
 - **Commercially pure titanium** (grades 1 to 4) and **titanium–zirconium** alloys are the most widely used implant materials.
 - **Moderately rough** surfaces, made by grit blasting and acid etching, speed and strengthen bone contact compared with machined surfaces.
 - **Zirconia** implants are tooth-coloured and avoid a grey show-through in thin gingiva, but long-term evidence is more limited.
 - **Abutments** may be titanium, zirconia or gold, and crowns may be screw-retained or cemented.
 - Excess cement left at the margin of cemented crowns is a recognised cause of peri-implant inflammation.
+D: dent-implant-materials
 H: Risks and peri-implant disease
 - Smoking, uncontrolled diabetes, a history of periodontitis, poor plaque control and some medications such as antiresorptives increase risk.
 - **Peri-implant mucositis** is reversible inflammation of the soft tissue without bone loss.
 - **Peri-implantitis** is inflammation with **progressive bone loss**, as defined at the 2017 World Workshop.
 - Regular maintenance, plaque control and probing with baseline radiographs allow early detection.
 - Patients considering implants must give valid consent after discussing alternatives, costs, risks and maintenance, in line with GDC standards.
+D: dent-implant-risk
 X: Bone loss around an implant.
 > A 58-year-old with a history of periodontitis has bleeding and suppuration around a lower molar implant.
 > Probing depths have increased from 4 mm to 7 mm since the baseline.

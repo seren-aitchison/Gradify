@@ -1,0 +1,65 @@
+{
+ "id": "dent-liners",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Dental cements and liners",
+ "title": "Liners, bases and capping",
+ "caption": "With well-bonded composite, a separate liner is often unnecessary except very deep.",
+ "alt": "Three rows: calcium hydroxide liner, alkaline, stimulates tertiary dentine, weak and soluble; GIC or RMGI base, replaces dentine; calcium silicate (MTA, Biodentine), pulp capping.",
+ "description": [
+  "Calcium hydroxide.",
+  "GIC base.",
+  "Calcium silicate."
+ ],
+ "terms": [
+  "liner",
+  "base",
+  "Calcium hydroxide",
+  "Calcium silicate"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Calcium hydroxide liner",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Alkaline; weak, soluble",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "GIC/RMGI base",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Replaces dentine",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Calcium silicate",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Pulp capping",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

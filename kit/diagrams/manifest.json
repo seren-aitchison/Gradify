@@ -252572,5 +252572,2367 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "dent-adhesive-families": {
+  "title": "Adhesive families",
+  "caption": "10-MDP also bonds chemically to calcium in hydroxyapatite.",
+  "alt": "Three rows: etch-and-rinse, separate etch, best for enamel; self-etch, acidic primer without rinsing, less sensitivity; universal, either mode, often with selective enamel etching.",
+  "description": [
+   "Etch-and-rinse.",
+   "Self-etch.",
+   "Universal."
+  ],
+  "course": "dentistry",
+  "lesson": "Adhesion to enamel and dentine",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Adhesion to enamel and dentine"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-alloy-classes": {
+  "title": "Alloys by noble metal content",
+  "caption": "Gold alloys are also typed by hardness, Type 1 soft to Type 4 extra hard.",
+  "alt": "From top: high noble, at least 60% noble with at least 40% gold; noble, at least 25%; predominantly base metal, under 25%, cobalt–chromium, nickel–chromium, titanium.",
+  "description": [
+   "High noble.",
+   "Noble.",
+   "Base metal."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental alloys",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Dental alloys"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "High noble > Noble > Predominantly base metal"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-amalgam-copper": {
+  "title": "Low- or high-copper amalgam",
+  "caption": "Amalgam is non-adhesive and now comes only in pre-dosed capsules.",
+  "alt": "Two columns. Low copper: weak corrodible gamma-2 tin–mercury phase. High copper, over about 12%: most gamma-2 eliminated, stronger, less creep and marginal breakdown.",
+  "description": [
+   "Low copper: gamma-2.",
+   "High copper: stronger."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental amalgam",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Dental amalgam"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-amalgam-failure": {
+  "title": "How amalgam restorations fail",
+  "caption": "Margins need a butt joint of about 90 degrees: amalgam is weak in thin edges.",
+  "alt": "Centre: amalgam failure. Arms: marginal ditching; bulk fracture; secondary caries; fracture of weakened cusps.",
+  "description": [
+   "Ditching.",
+   "Bulk fracture.",
+   "Secondary caries.",
+   "Cusp fracture."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental amalgam",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Dental amalgam"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Marginal ditching, Bulk fracture, Secondary caries, Cusp fracture"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-amalgam-regulation": {
+  "title": "Amalgam regulation",
+  "caption": "No good evidence links amalgam to systemic illness; removing sound amalgam is not recommended.",
+  "alt": "Three rows: Minamata Convention 2013, phase down; Regulation (EU) 2017/852, no amalgam in deciduous teeth, under-15s, pregnant or breastfeeding women unless strictly necessary; encapsulation and separators required.",
+  "description": [
+   "Minamata.",
+   "2017/852 limits.",
+   "Capsules, separators."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental amalgam",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Dental amalgam"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-base-alloys": {
+  "title": "Base-metal and wire alloys",
+  "caption": "Chromium's passive oxide film gives corrosion resistance.",
+  "alt": "Three rows: cobalt–chromium, stiff, partial denture frameworks; nickel–chromium, metal-ceramic crowns, nickel allergy; nickel–titanium, orthodontic wires, superelastic, shape memory.",
+  "description": [
+   "Co–Cr.",
+   "Ni–Cr.",
+   "NiTi."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental alloys",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Dental alloys"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-biocompat-testing": {
+  "title": "How biocompatibility is tested",
+  "caption": "ISO 10993 and ISO 7405 set the methods.",
+  "alt": "A sequence: cytotoxicity in cell culture; usage tests in animals; clinical studies in patients; then post-market reporting through MHRA Yellow Card.",
+  "description": [
+   "Cytotoxicity.",
+   "Usage tests.",
+   "Clinical studies.",
+   "Yellow Card."
+  ],
+  "course": "dentistry",
+  "lesson": "Biocompatibility of dental materials",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Biocompatibility of dental materials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-calcium-silicate-uses": {
+  "title": "Uses of calcium silicate cements",
+  "caption": "Grey MTA can discolour teeth; use tooth-coloured variants anteriorly.",
+  "alt": "Centre: MTA, Biodentine. Arms: pulp capping; pulpotomy; perforation repair; root-end filling; apexification.",
+  "description": [
+   "Pulp capping.",
+   "Pulpotomy.",
+   "Perforation repair.",
+   "Root-end filling.",
+   "Apexification."
+  ],
+  "course": "dentistry",
+  "lesson": "Endodontic materials",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Endodontic materials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Pulp capping, Pulpotomy, Perforation repair, Root-end filling, Apexification"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-ceramic-bonding": {
+  "title": "Preparing a ceramic for bonding",
+  "caption": "Hydrofluoric acid is highly hazardous: full protection, away from soft tissue.",
+  "alt": "Two columns. Glass-containing: hydrofluoric acid etch, silane, resin cement. Zirconia: cannot be etched, air-abrade, MDP primer or cement, or conventional cementation.",
+  "description": [
+   "Glass: HF, silane.",
+   "Zirconia: abrade, MDP."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental ceramics",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Dental ceramics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-ceramic-classes": {
+  "title": "Ceramics by glass content",
+  "caption": "Ceramics fail from surface flaws under tension, so thickness and support matter.",
+  "alt": "Three rows: predominantly glassy (feldspathic), most translucent, weakest; particle-filled glass-ceramics (leucite, lithium disilicate); polycrystalline (alumina, zirconia), strongest, most opaque.",
+  "description": [
+   "Glassy.",
+   "Glass-ceramic.",
+   "Polycrystalline."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental ceramics",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Dental ceramics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-ceramic-strength": {
+  "title": "Flexural strength of glass-ceramic and zirconia",
+  "caption": "High-translucency zirconias are less strong. Feldspathic porcelain is the weakest and most lifelike.",
+  "alt": "Bar chart of approximate flexural strength: lithium disilicate about 400 MPa; zirconia over 900 MPa.",
+  "description": [
+   "Lithium disilicate about 350–400 MPa.",
+   "Zirconia over 900 MPa."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental ceramics",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Dental ceramics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "zirconia is the strongest",
+    "ok": true,
+    "detail": "computed zirconia"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "8 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "8 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "dent-compomer": {
+  "title": "Compomers in brief",
+  "caption": "Largely displaced by composite and RMGI.",
+  "alt": "Four rows: mainly resin with acid-functional monomers; light-cured, limited later acid–base; need a bonding agent; less fluoride than GIC or RMGI.",
+  "description": [
+   "Resin-based.",
+   "Light-cured.",
+   "Bonding agent.",
+   "Less fluoride."
+  ],
+  "course": "dentistry",
+  "lesson": "Resin-modified glass ionomers and compomers",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Resin-modified glass ionomers and compomers"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-composite-parts": {
+  "title": "What is in a resin composite",
+  "caption": "Camphorquinone absorbs blue light at about 470 nm.",
+  "alt": "Centre: resin composite. Arms: resin matrix (Bis-GMA, UDMA, TEGDMA); filler (silica, barium glass); silane coupling agent; photoinitiator (camphorquinone and amine).",
+  "description": [
+   "Matrix.",
+   "Filler.",
+   "Silane.",
+   "Photoinitiator."
+  ],
+  "course": "dentistry",
+  "lesson": "Resin composites",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Resin composites"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Resin matrix, Filler, Silane, Photoinitiator"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-composite-types": {
+  "title": "Types of composite",
+  "caption": "Under-cured composite is weaker and releases more monomer.",
+  "alt": "Four rows: microfilled, polishes well, weaker; hybrid and nanohybrid, balanced; flowable, less filler, liners and small cavities; bulk-fill, layers of about 4 mm.",
+  "description": [
+   "Microfilled.",
+   "Nanohybrid.",
+   "Flowable.",
+   "Bulk-fill."
+  ],
+  "course": "dentistry",
+  "lesson": "Resin composites",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Resin composites"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-denture-faults": {
+  "title": "Denture faults and causes",
+  "caption": "A denture ulcer not healing within about two weeks of adjustment needs urgent referral (NICE NG12).",
+  "alt": "Four rows: gaseous porosity, flask heated too fast; contraction porosity, too little dough; residual monomer, irritation; fracture, impact or fatigue at the upper midline.",
+  "description": [
+   "Gaseous porosity.",
+   "Contraction porosity.",
+   "Residual monomer.",
+   "Fracture."
+  ],
+  "course": "dentistry",
+  "lesson": "Denture base polymers",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Denture base polymers"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-enamel-dentine-mech": {
+  "title": "Enamel and dentine compared",
+  "caption": "A material close to dentine in modulus spreads load evenly; cervical restorations need flexibility.",
+  "alt": "Two rows: enamel, high modulus, low toughness; dentine, less stiff, tougher.",
+  "description": [
+   "Enamel: stiff, brittle.",
+   "Dentine: tougher."
+  ],
+  "course": "dentistry",
+  "lesson": "Properties of dental materials",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Properties of dental materials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-enamel-etch": {
+  "title": "Bonding to enamel",
+  "caption": "Buonocore, 1955. Saliva or blood after etching means re-etch.",
+  "alt": "A chain: 30–40% phosphoric acid for 15–30 seconds; prisms dissolve selectively, a frosty porous surface; low-viscosity resin flows in; resin tags give micromechanical retention.",
+  "description": [
+   "Etch.",
+   "Frosty surface.",
+   "Resin flows.",
+   "Resin tags."
+  ],
+  "course": "dentistry",
+  "lesson": "Adhesion to enamel and dentine",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Adhesion to enamel and dentine"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-eugenol-resin": {
+  "title": "Why ZOE and resin do not mix",
+  "caption": "Use non-eugenol temporary cement before resin work.",
+  "alt": "A chain: zinc oxide–eugenol placed as a temporary; eugenol remains in the dentine; it inhibits resin polymerisation; the later composite or resin cement bond is weakened.",
+  "description": [
+   "ZOE temporary.",
+   "Eugenol remains.",
+   "Inhibits polymerisation."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental cements and liners",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Dental cements and liners"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-gic-properties": {
+  "title": "Glass ionomer: strengths and limits",
+  "caption": "A brief polyacrylic acid conditioner improves the bond.",
+  "alt": "Two columns. Strengths: chemical bond, fluoride release and uptake, expansion close to tooth. Limits: weaker, brittle, less wear-resistant, less aesthetic.",
+  "description": [
+   "Chemical bond, fluoride.",
+   "Weaker, less aesthetic."
+  ],
+  "course": "dentistry",
+  "lesson": "Glass ionomer cements",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Glass ionomer cements"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-gic-setting": {
+  "title": "How glass ionomer sets",
+  "caption": "Wilson and Kent, 1972. Protect early from water and drying.",
+  "alt": "A chain: polyalkenoic acid attacks fluoroaluminosilicate glass; calcium, aluminium and fluoride ions released; calcium then aluminium cross-link polyacid chains; salt matrix around unreacted glass; continues for weeks.",
+  "description": [
+   "Acid attacks glass.",
+   "Ions released.",
+   "Cross-linking.",
+   "Salt matrix."
+  ],
+  "course": "dentistry",
+  "lesson": "Glass ionomer cements",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Glass ionomer cements"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-gic-uses": {
+  "title": "Where glass ionomer is used",
+  "caption": "High-viscosity GICs handle better and are stronger.",
+  "alt": "Centre: GIC. Arms: primary teeth and high caries risk; root caries and cervical lesions; ART; fissure sealants on partly erupted molars; luting and bases (sandwich technique).",
+  "description": [
+   "Primary teeth.",
+   "Root caries.",
+   "ART.",
+   "Sealants.",
+   "Luting, base."
+  ],
+  "course": "dentistry",
+  "lesson": "Glass ionomer cements",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Glass ionomer cements"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Primary teeth, Root, cervical, ART, Sealants, Luting, base"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-gypsum-control": {
+  "title": "Controlling gypsum",
+  "caption": "More water gives a weaker, more porous product.",
+  "alt": "Three rows: lower water to powder ratio, stronger but less working time; accelerators such as potassium sulphate; retarders such as borax or citrate.",
+  "description": [
+   "Lower W:P.",
+   "Accelerators.",
+   "Retarders."
+  ],
+  "course": "dentistry",
+  "lesson": "Gypsum products",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Gypsum products"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-gypsum-setting": {
+  "title": "How gypsum sets",
+  "caption": "Immersion in water gives greater, hygroscopic expansion.",
+  "alt": "A chain: hemihydrate mixed with water dissolves; dihydrate crystals precipitate; crystals grow and interlock; exothermic set with small setting expansion.",
+  "description": [
+   "Dissolves.",
+   "Precipitates.",
+   "Interlocks.",
+   "Expands."
+  ],
+  "course": "dentistry",
+  "lesson": "Gypsum products",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Gypsum products"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-gypsum-types": {
+  "title": "Types of gypsum",
+  "caption": "Type 5 die stone has higher expansion.",
+  "alt": "Four rows: Type 1 impression plaster; Type 2 model plaster, beta, weak, study models; Type 3 dental stone, alpha, stronger, denture working models; Types 4 and 5 die stone, strongest, crown and bridge dies.",
+  "description": [
+   "Type 1.",
+   "Type 2.",
+   "Type 3.",
+   "Types 4, 5."
+  ],
+  "course": "dentistry",
+  "lesson": "Gypsum products",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Gypsum products"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-hybrid-layer": {
+  "title": "Making the hybrid layer",
+  "caption": "Nakabayashi, 1982. Over-drying collapses the collagen.",
+  "alt": "A chain: cutting leaves a smear layer; acid removes it and exposes collagen; primer (HEMA) penetrates; adhesive fills the collagen; the resin-infiltrated hybrid layer.",
+  "description": [
+   "Smear layer.",
+   "Collagen exposed.",
+   "Primer.",
+   "Adhesive.",
+   "Hybrid layer."
+  ],
+  "course": "dentistry",
+  "lesson": "Adhesion to enamel and dentine",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Adhesion to enamel and dentine"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-hypochlorite-safety": {
+  "title": "Preventing a hypochlorite accident",
+  "caption": "Extrusion beyond the apex causes severe pain and swelling.",
+  "alt": "Three boxes: rubber dam; side-vented needle that does not bind; gentle irrigation.",
+  "description": [
+   "Rubber dam.",
+   "Side-vented needle.",
+   "Gentle."
+  ],
+  "course": "dentistry",
+  "lesson": "Endodontic materials",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Endodontic materials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-implant-materials": {
+  "title": "Implant materials and surfaces",
+  "caption": "Excess cement at cemented crown margins causes peri-implant inflammation.",
+  "alt": "Three rows: commercially pure titanium and titanium–zirconium, most used; moderately rough surfaces, faster stronger bone contact; zirconia implants, tooth-coloured, less long-term evidence.",
+  "description": [
+   "Titanium.",
+   "Rough surfaces.",
+   "Zirconia."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental implant materials",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Dental implant materials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-implant-risk": {
+  "title": "Risks for implant problems",
+  "caption": "Baseline radiographs and probing allow early detection.",
+  "alt": "Centre: implant risk. Arms: smoking; uncontrolled diabetes; history of periodontitis; poor plaque control; antiresorptive medicines.",
+  "description": [
+   "Smoking.",
+   "Diabetes.",
+   "Periodontitis.",
+   "Plaque.",
+   "Antiresorptives."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental implant materials",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Dental implant materials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Smoking, Uncontrolled diabetes, Past periodontitis, Poor plaque control, Antiresorptives"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-impression-classes": {
+  "title": "Rigid or elastic impression materials",
+  "caption": "Rigid materials cannot record undercuts.",
+  "alt": "Two rows: rigid, plaster, compound and ZOE paste, mainly edentulous; elastic, hydrocolloids (alginate) and elastomers (polysulfide, condensation and addition silicone, polyether).",
+  "description": [
+   "Rigid.",
+   "Elastic."
+  ],
+  "course": "dentistry",
+  "lesson": "Impression materials",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Impression materials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-impression-handling": {
+  "title": "From mouth to laboratory",
+  "caption": "Intraoral scanners avoid material distortion but struggle with deep margins and bleeding.",
+  "alt": "A chain: correct tray (rigid with adhesive for elastomers, perforated for alginate); rinse; disinfect with a compatible product per HTM 01-05; label the disinfection on the prescription.",
+  "description": [
+   "Tray.",
+   "Rinse.",
+   "Disinfect.",
+   "Label."
+  ],
+  "course": "dentistry",
+  "lesson": "Impression materials",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Impression materials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-impression-materials": {
+  "title": "Comparing the main elastic materials",
+  "caption": "Latex gloves can inhibit the set of addition silicone.",
+  "alt": "Four rows: alginate, cheap and quick, tears, unstable, cast promptly; addition silicone, accurate, stable, pour more than once; polyether, accurate, hydrophilic, stiff; condensation silicone, releases ethanol, shrinks.",
+  "description": [
+   "Alginate.",
+   "Addition silicone.",
+   "Polyether.",
+   "Condensation silicone."
+  ],
+  "course": "dentistry",
+  "lesson": "Impression materials",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Impression materials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-ionomer-spectrum": {
+  "title": "From ionomer to composite",
+  "caption": "Fluoride release falls along the spectrum, while strength and aesthetics rise.",
+  "alt": "Four boxes in order: conventional GIC; RMGI; compomer; composite.",
+  "description": [
+   "GIC.",
+   "RMGI.",
+   "Compomer.",
+   "Composite."
+  ],
+  "course": "dentistry",
+  "lesson": "Resin-modified glass ionomers and compomers",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Resin-modified glass ionomers and compomers"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-irrigants": {
+  "title": "Endodontic irrigants and medicament",
+  "caption": "Flush between chlorhexidine and hypochlorite: they form a precipitate.",
+  "alt": "Four rows: sodium hypochlorite, antimicrobial, dissolves tissue; EDTA, removes inorganic smear layer; chlorhexidine, antimicrobial, no tissue dissolution; calcium hydroxide, interappointment medicament.",
+  "description": [
+   "Hypochlorite.",
+   "EDTA.",
+   "Chlorhexidine.",
+   "Calcium hydroxide."
+  ],
+  "course": "dentistry",
+  "lesson": "Endodontic materials",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Endodontic materials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-liners": {
+  "title": "Liners, bases and capping",
+  "caption": "With well-bonded composite, a separate liner is often unnecessary except very deep.",
+  "alt": "Three rows: calcium hydroxide liner, alkaline, stimulates tertiary dentine, weak and soluble; GIC or RMGI base, replaces dentine; calcium silicate (MTA, Biodentine), pulp capping.",
+  "description": [
+   "Calcium hydroxide.",
+   "GIC base.",
+   "Calcium silicate."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental cements and liners",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Dental cements and liners"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-lost-wax": {
+  "title": "The lost-wax technique",
+  "caption": "CAD-CAM milling and selective laser melting increasingly replace casting.",
+  "alt": "A chain: wax pattern; invested in a refractory mould; wax burned out; molten alloy cast into the space, with investment expansion compensating casting shrinkage.",
+  "description": [
+   "Wax pattern.",
+   "Invest.",
+   "Burn out.",
+   "Cast."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental alloys",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Dental alloys"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-luting-cements": {
+  "title": "Luting cements",
+  "caption": "Film thickness should be no more than about 25 micrometres so restorations seat.",
+  "alt": "Four rows: zinc phosphate, strong, acidic, mechanical only; zinc polycarboxylate, chemical bond, less irritant; GIC and RMGI, chemical bond, fluoride, metal crowns; resin cements, strongest, essential for etchable ceramics.",
+  "description": [
+   "Zinc phosphate.",
+   "Polycarboxylate.",
+   "GIC, RMGI.",
+   "Resin."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental cements and liners",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Dental cements and liners"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-material-reactions": {
+  "title": "Local and systemic reactions",
+  "caption": "No material is completely inert; freshly mixed materials leach more.",
+  "alt": "Two rows: local, pulpal inflammation, gingival irritation, lichenoid reaction next to amalgam; systemic, allergy.",
+  "description": [
+   "Local.",
+   "Systemic."
+  ],
+  "course": "dentistry",
+  "lesson": "Biocompatibility of dental materials",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Biocompatibility of dental materials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-occupational-allergy": {
+  "title": "Allergens in the surgery",
+  "caption": "Ask about latex allergy in every medical history; anaphylaxis needs the emergency protocol and 999.",
+  "alt": "Three rows: methacrylate monomers, allergic contact dermatitis on fingertips, pass through gloves in minutes; nickel in base-metal alloys; latex, up to anaphylaxis.",
+  "description": [
+   "Methacrylates.",
+   "Nickel.",
+   "Latex."
+  ],
+  "course": "dentistry",
+  "lesson": "Biocompatibility of dental materials",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Biocompatibility of dental materials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-osseointegration-factors": {
+  "title": "Albrektsson's six factors",
+  "caption": "Gentle surgery that avoids overheating bone, and good primary stability, help integration.",
+  "alt": "Centre: osseointegration. Arms: implant material; implant design; surface condition; state of the host bed; surgical technique; loading conditions.",
+  "description": [
+   "Material.",
+   "Design.",
+   "Surface.",
+   "Host bed.",
+   "Surgery.",
+   "Loading."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental implant materials",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Dental implant materials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Material, Design, Surface, Host bed, Surgical technique, Loading"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-physical-properties": {
+  "title": "Physical properties that matter",
+  "caption": "Laboratory values do not always predict clinical survival.",
+  "alt": "Five rows: thermal conductivity, amalgam conducts, so protect the pulp; thermal expansion mismatch, percolation at margins; hardness, wear of the opposing tooth; water sorption, dimensional stability; creep, slow deformation under load.",
+  "description": [
+   "Conductivity.",
+   "Expansion.",
+   "Hardness.",
+   "Water sorption.",
+   "Creep."
+  ],
+  "course": "dentistry",
+  "lesson": "Properties of dental materials",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Properties of dental materials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-pmma-cure": {
+  "title": "How PMMA polymerises",
+  "caption": "PMMA is light, cheap, repairable and aesthetic, but has low impact strength and fatigue resistance.",
+  "alt": "A chain: powder (PMMA beads, benzoyl peroxide) mixed with liquid (methyl methacrylate monomer); dough packed; heat or an amine activator splits benzoyl peroxide into free radicals; addition polymerisation.",
+  "description": [
+   "Mix.",
+   "Pack.",
+   "Free radicals.",
+   "Polymerise."
+  ],
+  "course": "dentistry",
+  "lesson": "Denture base polymers",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Denture base polymers"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-pmma-types": {
+  "title": "Processing PMMA",
+  "caption": "Soft liners help patients with thin or sensitive mucosa.",
+  "alt": "Four rows: heat-cured, least residual monomer; self-cured, repairs and trays, more monomer; injection-moulded or milled, less shrinkage and porosity; high-impact, rubber particles.",
+  "description": [
+   "Heat-cured.",
+   "Self-cured.",
+   "Injection, milled.",
+   "High-impact."
+  ],
+  "course": "dentistry",
+  "lesson": "Denture base polymers",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Denture base polymers"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-rmgi-setting": {
+  "title": "How an RMGI sets",
+  "caption": "RMGIs contain HEMA, a potential allergen.",
+  "alt": "Two rows: light-activated polymerisation of the resin, immediate initial set; acid–base reaction, continuing afterwards.",
+  "description": [
+   "Light cure.",
+   "Acid–base."
+  ],
+  "course": "dentistry",
+  "lesson": "Resin-modified glass ionomers and compomers",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Resin-modified glass ionomers and compomers"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-shrinkage-stress": {
+  "title": "Why polymerisation shrinkage matters",
+  "caption": "Incremental oblique layers of about 2 mm reduce stress and ensure full cure.",
+  "alt": "A chain: composite shrinks 2–3% by volume; stress builds at the bonded interface, worse with a high C-factor; marginal gaps, cusp deflection, post-operative sensitivity.",
+  "description": [
+   "Shrinkage.",
+   "Interface stress.",
+   "High C-factor.",
+   "Gaps and sensitivity."
+  ],
+  "course": "dentistry",
+  "lesson": "Resin composites",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Resin composites"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-stress-strain": {
+  "title": "Stiffness, strength and toughness (illustrative)",
+  "caption": "The slope is the elastic modulus (stiffness); the end of each line is fracture; the area under it is toughness. A stiff, brittle material breaks early; a less stiff one can absorb more energy.",
+  "alt": "Graph of stress against strain in arbitrary units. Material A rises steeply (slope 4) and fractures at strain 1, stress 4. Material B rises more gently (slope 2) and fractures at strain 2.5, stress 5. The area under B is larger.",
+  "description": [
+   "A: steeper slope, stiffer.",
+   "A fractures at strain 1.",
+   "B: gentler slope, less stiff.",
+   "B fractures at strain 2.5 with more area under it: tougher."
+  ],
+  "course": "dentistry",
+  "lesson": "Properties of dental materials",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Properties of dental materials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "A absorbs energy 2 before fracture",
+    "ok": true,
+    "detail": "area 2.0000"
+   },
+   {
+    "name": "B absorbs 6.25: it is tougher",
+    "ok": true,
+    "detail": "area 6.2500"
+   },
+   {
+    "name": "A is twice as stiff as B",
+    "ok": true,
+    "detail": "gradient 4.0000"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "dent-transformation-toughening": {
+  "title": "Transformation toughening in zirconia",
+  "caption": "Monolithic zirconia avoids chipping of veneering porcelain.",
+  "alt": "A chain: a crack reaches yttria-stabilised zirconia; tetragonal grains at the tip transform to monoclinic; the larger monoclinic grains expand; the crack is squeezed closed.",
+  "description": [
+   "Crack.",
+   "Tetragonal to monoclinic.",
+   "Expansion.",
+   "Crack closed."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental ceramics",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u07.js: Dental ceramics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

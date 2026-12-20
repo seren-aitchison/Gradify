@@ -1,0 +1,52 @@
+{
+ "id": "dent-impression-classes",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Impression materials",
+ "title": "Rigid or elastic impression materials",
+ "caption": "Rigid materials cannot record undercuts.",
+ "alt": "Two rows: rigid, plaster, compound and ZOE paste, mainly edentulous; elastic, hydrocolloids (alginate) and elastomers (polysulfide, condensation and addition silicone, polyether).",
+ "description": [
+  "Rigid.",
+  "Elastic."
+ ],
+ "terms": [
+  "rigid",
+  "elastic",
+  "hydrocolloids",
+  "elastomers"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Rigid",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Plaster, compound, ZOE: edentulous",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Elastic",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Alginate; silicones, polyether",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

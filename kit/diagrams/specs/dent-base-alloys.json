@@ -1,0 +1,65 @@
+{
+ "id": "dent-base-alloys",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Dental alloys",
+ "title": "Base-metal and wire alloys",
+ "caption": "Chromium's passive oxide film gives corrosion resistance.",
+ "alt": "Three rows: cobalt–chromium, stiff, partial denture frameworks; nickel–chromium, metal-ceramic crowns, nickel allergy; nickel–titanium, orthodontic wires, superelastic, shape memory.",
+ "description": [
+  "Co–Cr.",
+  "Ni–Cr.",
+  "NiTi."
+ ],
+ "terms": [
+  "Cobalt–chromium",
+  "Nickel–chromium",
+  "nickel–titanium",
+  "superelasticity"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cobalt–chromium",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Stiff; denture frameworks",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Nickel–chromium",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Crowns; nickel allergy",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Nickel–titanium",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Wires; superelastic",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

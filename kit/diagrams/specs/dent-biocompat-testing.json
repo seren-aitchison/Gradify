@@ -1,0 +1,38 @@
+{
+ "id": "dent-biocompat-testing",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Biocompatibility of dental materials",
+ "title": "How biocompatibility is tested",
+ "caption": "ISO 10993 and ISO 7405 set the methods.",
+ "alt": "A sequence: cytotoxicity in cell culture; usage tests in animals; clinical studies in patients; then post-market reporting through MHRA Yellow Card.",
+ "description": [
+  "Cytotoxicity.",
+  "Usage tests.",
+  "Clinical studies.",
+  "Yellow Card."
+ ],
+ "terms": [
+  "cytotoxicity",
+  "usage tests",
+  "clinical studies",
+  "Yellow Card"
+ ],
+ "kind": "sequence",
+ "end": "Post-market: MHRA Yellow Card",
+ "steps": [
+  {
+   "label": "Cytotoxicity",
+   "note": "cell culture"
+  },
+  {
+   "label": "Usage tests",
+   "note": "animals"
+  },
+  {
+   "label": "Clinical studies",
+   "note": "patients"
+  }
+ ]
+}

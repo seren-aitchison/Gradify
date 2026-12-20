@@ -1,0 +1,51 @@
+{
+ "id": "dent-ceramic-strength",
+ "renderer": "barchart",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Dental ceramics",
+ "title": "Flexural strength of glass-ceramic and zirconia",
+ "caption": "High-translucency zirconias are less strong. Feldspathic porcelain is the weakest and most lifelike.",
+ "alt": "Bar chart of approximate flexural strength: lithium disilicate about 400 MPa; zirconia over 900 MPa.",
+ "description": [
+  "Lithium disilicate about 350–400 MPa.",
+  "Zirconia over 900 MPa."
+ ],
+ "terms": [
+  "Lithium disilicate",
+  "flexural strength",
+  "Zirconia",
+  "900 MPa"
+ ],
+ "categories": [
+  "lithium disilicate",
+  "zirconia"
+ ],
+ "values": [
+  400,
+  900
+ ],
+ "range": {
+  "y": [
+   0,
+   1000
+  ]
+ },
+ "ticks": [
+  250,
+  500,
+  750,
+  1000
+ ],
+ "axisLabels": [
+  "ceramic",
+  "flexural strength / MPa"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "zirconia",
+   "name": "zirconia is the strongest"
+  }
+ ]
+}

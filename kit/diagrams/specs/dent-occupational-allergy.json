@@ -1,0 +1,65 @@
+{
+ "id": "dent-occupational-allergy",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Biocompatibility of dental materials",
+ "title": "Allergens in the surgery",
+ "caption": "Ask about latex allergy in every medical history; anaphylaxis needs the emergency protocol and 999.",
+ "alt": "Three rows: methacrylate monomers, allergic contact dermatitis on fingertips, pass through gloves in minutes; nickel in base-metal alloys; latex, up to anaphylaxis.",
+ "description": [
+  "Methacrylates.",
+  "Nickel.",
+  "Latex."
+ ],
+ "terms": [
+  "Methacrylate monomers",
+  "allergic contact dermatitis",
+  "Nickel",
+  "Latex allergy"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Methacrylate monomers",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Through gloves: no touching",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Nickel",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Base-metal alloys",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Latex",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Up to anaphylaxis",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

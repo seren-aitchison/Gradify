@@ -1,0 +1,45 @@
+{
+ "id": "dent-amalgam-failure",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Dental amalgam",
+ "title": "How amalgam restorations fail",
+ "caption": "Margins need a butt joint of about 90 degrees: amalgam is weak in thin edges.",
+ "alt": "Centre: amalgam failure. Arms: marginal ditching; bulk fracture; secondary caries; fracture of weakened cusps.",
+ "description": [
+  "Ditching.",
+  "Bulk fracture.",
+  "Secondary caries.",
+  "Cusp fracture."
+ ],
+ "terms": [
+  "marginal ditching",
+  "bulk fracture",
+  "secondary caries",
+  "90 degrees"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Amalgam failure"
+ },
+ "arms": [
+  {
+   "label": "Marginal ditching",
+   "dir": 45
+  },
+  {
+   "label": "Bulk fracture",
+   "dir": 135
+  },
+  {
+   "label": "Secondary caries",
+   "dir": 225
+  },
+  {
+   "label": "Cusp fracture",
+   "dir": 315
+  }
+ ]
+}

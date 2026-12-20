@@ -1,0 +1,78 @@
+{
+ "id": "dent-composite-types",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Resin composites",
+ "title": "Types of composite",
+ "caption": "Under-cured composite is weaker and releases more monomer.",
+ "alt": "Four rows: microfilled, polishes well, weaker; hybrid and nanohybrid, balanced; flowable, less filler, liners and small cavities; bulk-fill, layers of about 4 mm.",
+ "description": [
+  "Microfilled.",
+  "Nanohybrid.",
+  "Flowable.",
+  "Bulk-fill."
+ ],
+ "terms": [
+  "Microfilled",
+  "nanohybrid",
+  "Flowable",
+  "Bulk-fill"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Microfilled",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Polishes well; weaker",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hybrid, nanohybrid",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Strength and polish",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Flowable",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Low filler; liners",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Bulk-fill",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "~4 mm layers",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

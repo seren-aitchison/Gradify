@@ -1,0 +1,37 @@
+{
+ "id": "dent-shrinkage-stress",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u07",
+ "lesson": "Resin composites",
+ "title": "Why polymerisation shrinkage matters",
+ "caption": "Incremental oblique layers of about 2 mm reduce stress and ensure full cure.",
+ "alt": "A chain: composite shrinks 2–3% by volume; stress builds at the bonded interface, worse with a high C-factor; marginal gaps, cusp deflection, post-operative sensitivity.",
+ "description": [
+  "Shrinkage.",
+  "Interface stress.",
+  "High C-factor.",
+  "Gaps and sensitivity."
+ ],
+ "terms": [
+  "shrinkage stress",
+  "C-factor",
+  "Incremental placement",
+  "cusp deflection"
+ ],
+ "kind": "chain",
+ "end": "Gaps, cusp deflection, sensitivity",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Shrinks 2–3% by volume"
+  },
+  {
+   "label": "Stress at bonded interface"
+  },
+  {
+   "label": "High C-factor (Class I)",
+   "note": "more bonded walls"
+  }
+ ]
+}
