@@ -1,0 +1,77 @@
+{
+ "id": "dent-epi-designs",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Epidemiology of oral disease",
+ "title": "Which design answers what",
+ "caption": "Cross-sectional surveys underpin national programmes.",
+ "alt": "Three rows: cross-sectional surveys, prevalence; cohort studies, incidence and risk factors; case–control studies and trials.",
+ "description": [
+  "Cross-sectional.",
+  "Cohort.",
+  "Case–control, trials."
+ ],
+ "terms": [
+  "cross-sectional",
+  "cohort",
+  "case–control",
+  "trials"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cross-sectional",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Prevalence",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cohort",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Incidence, risk factors",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Case–control",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Rare outcomes",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Trial",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Effect of an intervention",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

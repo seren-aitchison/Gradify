@@ -1,0 +1,52 @@
+{
+ "id": "dent-ottawa",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Oral health promotion",
+ "title": "Ottawa Charter: five action areas",
+ "caption": "Health education is only one part.",
+ "alt": "Centre: health promotion. Arms: build healthy public policy; create supportive environments; strengthen community action; develop personal skills; reorient health services.",
+ "description": [
+  "Policy.",
+  "Environments.",
+  "Community.",
+  "Skills.",
+  "Services."
+ ],
+ "terms": [
+  "Ottawa Charter",
+  "healthy public policy",
+  "supportive environments",
+  "community action",
+  "personal skills",
+  "reorient health services"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Health promotion"
+ },
+ "arms": [
+  {
+   "label": "Healthy public policy",
+   "dir": 0
+  },
+  {
+   "label": "Supportive environments",
+   "dir": 72
+  },
+  {
+   "label": "Community action",
+   "dir": 144
+  },
+  {
+   "label": "Personal skills",
+   "dir": 216
+  },
+  {
+   "label": "Reorient services",
+   "dir": 288
+  }
+ ]
+}

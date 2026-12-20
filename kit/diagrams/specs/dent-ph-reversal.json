@@ -1,0 +1,45 @@
+{
+ "id": "dent-ph-reversal",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "The ecological plaque hypothesis",
+ "title": "Reversing the selection",
+ "caption": "A dry mouth removes saliva's buffering, so pH stays low for longer.",
+ "alt": "Three boxes that restore a neutral pH: less frequent sugar; more saliva; sugar substitutes.",
+ "description": [
+  "Less frequent sugar.",
+  "More saliva.",
+  "Sugar substitutes."
+ ],
+ "terms": [
+  "less frequent sugar",
+  "more saliva",
+  "sugar substitutes"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Less frequent sugar",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "More saliva",
+   "note": "buffering",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sugar substitutes",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

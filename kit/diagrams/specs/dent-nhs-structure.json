@@ -1,0 +1,79 @@
+{
+ "id": "dent-nhs-structure",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "NHS dental services",
+ "title": "NHS dental services in England",
+ "caption": "Primary care has been commissioned by ICBs since 2023.",
+ "alt": "Four rows: general dental services, high-street practices; community dental services, for people who cannot be treated in general practice; secondary care, hospital specialties on referral; urgent care via NHS 111.",
+ "description": [
+  "General.",
+  "Community.",
+  "Secondary.",
+  "Urgent."
+ ],
+ "terms": [
+  "General dental services",
+  "Community dental services",
+  "Secondary care",
+  "NHS 111",
+  "integrated care boards"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "General dental services",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Practices; ICBs commission",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Community dental services",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Complex needs",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Secondary care",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Hospital, on referral",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Urgent care",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Via NHS 111",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

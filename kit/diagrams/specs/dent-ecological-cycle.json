@@ -1,0 +1,43 @@
+{
+ "id": "dent-ecological-cycle",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "The ecological plaque hypothesis",
+ "title": "How frequent sugar shifts the biofilm",
+ "caption": "Most resident bacteria grow poorly below about pH 5.5.",
+ "alt": "A chain: frequent sugar; repeated low pH; acidogenic and aciduric bacteria gain an advantage; more acid is made; a cariogenic biofilm.",
+ "description": [
+  "Frequent sugar.",
+  "Low pH.",
+  "Acid-tolerant bacteria favoured.",
+  "More acid.",
+  "Cariogenic biofilm."
+ ],
+ "terms": [
+  "frequent sugar",
+  "low pH",
+  "acidogenic",
+  "aciduric",
+  "cariogenic"
+ ],
+ "kind": "chain",
+ "end": "Cariogenic biofilm",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Frequent sugar"
+  },
+  {
+   "label": "Repeated low pH",
+   "note": "below about 5.5"
+  },
+  {
+   "label": "Acidogenic, aciduric favoured",
+   "note": "mutans strep., lactobacilli"
+  },
+  {
+   "label": "More acid made"
+  }
+ ]
+}

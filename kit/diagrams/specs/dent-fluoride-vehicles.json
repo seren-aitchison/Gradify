@@ -1,0 +1,78 @@
+{
+ "id": "dent-fluoride-vehicles",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Fluoride toothpaste, varnish and other vehicles",
+ "title": "Other fluoride vehicles",
+ "caption": "Fluoridated salt is used in some countries but not the UK.",
+ "alt": "Four rows: varnish, 22,600 ppm, at least twice a year from age 3; mouthrinse, daily or weekly from age 8, at a different time from brushing; water fluoridation; fluoridated milk in some schools.",
+ "description": [
+  "Varnish.",
+  "Mouthrinse.",
+  "Water.",
+  "Milk."
+ ],
+ "terms": [
+  "Fluoride varnish",
+  "22,600 ppm",
+  "fluoride mouthrinses",
+  "fluoridated milk"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Varnish 22,600 ppm",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "≥2× a year, age 3+",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Mouthrinse",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Age 8+, not at brushing",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Water fluoridation",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Population",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Fluoridated milk",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Some schools",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

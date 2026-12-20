@@ -1,0 +1,54 @@
+{
+ "id": "dent-dmft-example",
+ "renderer": "barchart",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Measuring oral disease: indices",
+ "title": "A DMFT, counted (illustrative)",
+ "caption": "This child: DMFT = 1 + 0 + 3 = 4. Care index = 3 ÷ 4 × 100 = 75%: most caries experience has been restored. Each tooth is counted once, in its most severe category.",
+ "alt": "Bar chart of an illustrative child's permanent teeth: decayed 1, missing due to caries 0, filled 3.",
+ "description": [
+  "Decayed 1.",
+  "Missing 0.",
+  "Filled 3.",
+  "DMFT 4; care index 75%."
+ ],
+ "terms": [
+  "DMFT",
+  "Decayed, Missing (due to caries) or Filled",
+  "Care index"
+ ],
+ "categories": [
+  "D",
+  "M",
+  "F"
+ ],
+ "values": [
+  1,
+  0,
+  3
+ ],
+ "range": {
+  "y": [
+   0,
+   4
+  ]
+ },
+ "ticks": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "axisLabels": [
+  "component",
+  "teeth"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "F",
+   "name": "filled teeth make up most of this DMFT"
+  }
+ ]
+}

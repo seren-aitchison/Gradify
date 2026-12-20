@@ -1,0 +1,35 @@
+{
+ "id": "dent-dboh-delivery",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Delivering Better Oral Health",
+ "title": "Giving advice people can act on",
+ "caption": "Advice is recorded in the notes so the team can follow it up.",
+ "alt": "A chain: ask about the patient's own goals; agree a specific plan; review it; record it in the clinical notes.",
+ "description": [
+  "Goals.",
+  "Plan.",
+  "Review.",
+  "Record."
+ ],
+ "terms": [
+  "patient's own goals",
+  "specific plans",
+  "reviewing",
+  "clinical notes"
+ ],
+ "kind": "chain",
+ "end": "Record in the notes",
+ "steps": [
+  {
+   "label": "Ask their goals"
+  },
+  {
+   "label": "Agree a specific plan"
+  },
+  {
+   "label": "Review it"
+  }
+ ]
+}

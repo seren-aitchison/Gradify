@@ -1,0 +1,54 @@
+{
+ "id": "dent-root-caries-risks",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Root caries",
+ "title": "Root caries risk factors",
+ "caption": "In care homes, daily mouth care depends on carers.",
+ "alt": "Centre: root caries. Arms: exposed roots; reduced saliva from medicines, radiotherapy or Sjögren's; frequent sugars including sugary medicines; difficulty with hygiene; living in a care home.",
+ "description": [
+  "Exposed roots.",
+  "Reduced saliva.",
+  "Frequent sugars.",
+  "Hygiene difficulty.",
+  "Care homes."
+ ],
+ "terms": [
+  "Exposed roots",
+  "Reduced saliva",
+  "Frequent sugars",
+  "care homes"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Root caries"
+ },
+ "arms": [
+  {
+   "label": "Exposed roots",
+   "dir": 0
+  },
+  {
+   "label": "Reduced saliva",
+   "note": "medicines",
+   "dir": 72
+  },
+  {
+   "label": "Frequent sugars",
+   "note": "incl. medicines",
+   "dir": 144
+  },
+  {
+   "label": "Hygiene difficulty",
+   "note": "frailty",
+   "dir": 216
+  },
+  {
+   "label": "Care home",
+   "note": "carer-dependent",
+   "dir": 288
+  }
+ ]
+}

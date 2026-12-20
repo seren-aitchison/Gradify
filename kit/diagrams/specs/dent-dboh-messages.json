@@ -1,0 +1,68 @@
+{
+ "id": "dent-dboh-messages",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Delivering Better Oral Health",
+ "title": "DBOH key messages (2021)",
+ "caption": "One consistent evidence-based message from the whole team.",
+ "alt": "Centre: DBOH. Arms: fluoride toothpaste; fluoride varnish; diet and free sugars; babies and cups; fissure sealants; periodontal health; very brief advice on smoking and alcohol.",
+ "description": [
+  "Toothpaste.",
+  "Varnish.",
+  "Diet.",
+  "Babies.",
+  "Sealants.",
+  "Periodontal.",
+  "Very brief advice."
+ ],
+ "terms": [
+  "Fluoride toothpaste",
+  "Fluoride varnish",
+  "free-flow cup",
+  "Fissure sealants",
+  "Very brief advice"
+ ],
+ "count": 8,
+ "inward": true,
+ "centre": {
+  "label": "DBOH"
+ },
+ "arms": [
+  {
+   "label": "Toothpaste",
+   "note": "spit, don't rinse",
+   "dir": 0
+  },
+  {
+   "label": "Varnish",
+   "note": "2× a year",
+   "dir": 51
+  },
+  {
+   "label": "Diet",
+   "note": "no sugar at bedtime",
+   "dir": 103
+  },
+  {
+   "label": "Babies",
+   "note": "free-flow cup",
+   "dir": 154
+  },
+  {
+   "label": "Sealants",
+   "note": "increased risk",
+   "dir": 206
+  },
+  {
+   "label": "Periodontal",
+   "note": "interdental, smoking",
+   "dir": 257
+  },
+  {
+   "label": "Very brief advice",
+   "note": "smoking, alcohol",
+   "dir": 309
+  }
+ ]
+}

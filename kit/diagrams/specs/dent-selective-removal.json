@@ -1,0 +1,65 @@
+{
+ "id": "dent-selective-removal",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Minimal intervention dentistry",
+ "title": "Selective caries removal",
+ "caption": "The seal starves remaining bacteria of sugar, and the risk of pulp exposure falls.",
+ "alt": "Three rows: peripheral dentine at the margins, cleaned to hard dentine for a seal; outer infected dentine, removed; inner affected dentine near the pulp, may be left in deep lesions.",
+ "description": [
+  "Periphery: hard.",
+  "Infected: removed.",
+  "Affected: may stay."
+ ],
+ "terms": [
+  "infected",
+  "affected",
+  "Peripheral dentine",
+  "pulp exposure"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Peripheral dentine",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Clean to hard: seal",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Outer, infected",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Remove",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Inner, affected (near pulp)",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "May leave",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

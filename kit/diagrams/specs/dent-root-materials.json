@@ -1,0 +1,65 @@
+{
+ "id": "dent-root-materials",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Root caries",
+ "title": "Managing root lesions",
+ "caption": "Choose by moisture control.",
+ "alt": "Three rows: glass ionomer, fluoride release and moisture tolerance; resin composite, where moisture control is good; silver diamine fluoride, arrests lesions but stains black.",
+ "description": [
+  "Glass ionomer.",
+  "Composite.",
+  "SDF."
+ ],
+ "terms": [
+  "glass ionomer cements",
+  "resin composites",
+  "Silver diamine fluoride",
+  "black staining"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Glass ionomer",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Fluoride; tolerates moisture",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Resin composite",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Good moisture control",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Silver diamine fluoride",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Arrests; stains black",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

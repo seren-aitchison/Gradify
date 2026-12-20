@@ -1,0 +1,51 @@
+{
+ "id": "dent-dboh-editions",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Delivering Better Oral Health",
+ "title": "Where DBOH came from",
+ "caption": "Recommendations are graded by strength of evidence.",
+ "alt": "Two rows: 2007, first edition from the Department of Health and BASCD; 2021, fourth edition from OHID, an online toolkit.",
+ "description": [
+  "2007 first.",
+  "2021 fourth."
+ ],
+ "terms": [
+  "2007",
+  "fourth edition (2021)",
+  "Office for Health Improvement and Disparities"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "2007",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "1st: DH and BASCD",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "2021",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "4th: OHID online toolkit",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

@@ -5,6 +5,7 @@
 import { PLAN as U01 } from "./dentistry/u01.mjs";
 import { PLAN as U02 } from "./dentistry/u02.mjs";
 import { PLAN as U03 } from "./dentistry/u03.mjs";
+import { PLAN as U04 } from "./dentistry/u04.mjs";
 import { PLAN as U06 } from "./dentistry/u06.mjs";
 export const NAME = "Dentistry";
-export const PLAN = [...U01, ...U02, ...U03, ...U06];
+export const PLAN = [...U01, ...U02, ...U03, ...U04, ...U06];

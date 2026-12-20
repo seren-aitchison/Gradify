@@ -13,12 +13,15 @@ O: Evaluate why controlling the process, rather than restoring cavities, is the 
 H: A modern definition
 P: Dental caries is a **biofilm-mediated, sugar-driven, multifactorial, dynamic disease** that results in the phasic demineralisation and remineralisation of the dental hard tissues. Bacteria in the dental biofilm ferment dietary sugars to organic acids (mainly lactic acid), which lower the pH at the tooth surface and dissolve mineral. When the pH rises again, saliva and fluoride allow mineral to be regained. If loss outweighs gain over months, a **caries lesion** forms; if it continues, the surface may break down into a **cavity**.
 P: Four factors interact: a cariogenic **biofilm**, frequent **fermentable carbohydrate** (especially free sugars), a susceptible **host** (tooth surface, saliva, fluoride exposure) and **time**. Social and behavioural determinants, such as income, education and access to fluoride, act on all of them.
+D: dent-caries-factors
 K: The lesion is the sign; the disease is the imbalance between demineralisation and remineralisation in the biofilm. Filling a cavity removes a sign but does not treat the disease.
 H: Stages of a lesion
 - **Initial (non-cavitated) lesion**: subsurface mineral loss under an intact surface, seen as a white spot on dried enamel; it can arrest or remineralise.
 - **Moderate lesion**: localised enamel breakdown or a shadow from dentine involvement.
 - **Extensive lesion**: a cavity with visible dentine.
 - **Active** lesions are chalky, rough and near plaque; **arrested** lesions are shiny, hard and often stained.
+D: dent-lesion-stages
+D: dent-active-arrested
 X: Why does a white spot lesion near the gingival margin of a lower molar sometimes disappear after a patient improves brushing?
 > Plaque that sat at the margin produced repeated acid challenges, causing subsurface demineralisation.
 > Removing the biofilm stops the challenges; saliva and fluoride supply calcium, phosphate and fluoride to the porous surface layer.
@@ -63,10 +66,13 @@ H: Three hypotheses
 - **Specific plaque hypothesis**: caries is caused by particular pathogens, notably **mutans streptococci** (*Streptococcus mutans* and *S. sobrinus*) and **lactobacilli**. Supported by their association with lesions, but caries occurs without them and they occur without caries.
 - **Non-specific plaque hypothesis**: disease reflects the total amount of plaque, regardless of composition. It explains why plaque control helps but not why some heavy plaque does not cause caries.
 - **Ecological plaque hypothesis** (Marsh, 1994): the resident biofilm is normally in balance with the host. A change in the environment, especially **frequent sugar** and repeated **low pH**, favours **acidogenic** (acid-making) and **aciduric** (acid-tolerating) bacteria, which make more acid, driving the community further towards a cariogenic composition.
+D: dent-plaque-hypotheses
+D: dent-ecological-cycle
 K: Under the ecological hypothesis disease results from an environmental shift that changes the whole community, so prevention targets the drivers (sugar frequency, low pH, low saliva) rather than trying to eliminate a single species.
 P: The same logic applies in reverse: a biofilm exposed to sugar only occasionally, bathed in saliva and fluoride, returns towards a balanced community dominated by less acid-tolerant species. The resident microbiota also protects the host, for example by excluding exogenous pathogens, so the goal is a healthy biofilm rather than a sterile mouth.
 H: Selection by pH
 P: Each sugar intake drops plaque pH within minutes. Most resident bacteria grow poorly below about pH 5.5, whereas mutans streptococci, lactobacilli, some non-mutans streptococci, *Actinomyces* and *Bifidobacterium* tolerate it. With frequent sugar, these acid-tolerant organisms gain a competitive advantage, the proportion of acidogenic bacteria rises and the biofilm becomes more cariogenic. Restoring a neutral pH (less frequent sugar, more saliva, sugar substitutes) reverses the selection.
+D: dent-ph-reversal
 X: Why do people with very dry mouths after head and neck radiotherapy develop rapid caries?
 > Saliva normally clears sugars and buffers acid, keeping plaque pH high.
 > Without it, pH stays low for long periods after each intake.
@@ -107,8 +113,11 @@ O: Interpret a Stephan curve and relate it to the frequency of sugar intake
 O: Describe the zones of an early enamel lesion and why its surface stays intact
 H: The chemistry
 P: Enamel mineral is mainly carbonated **hydroxyapatite**, Ca10(PO4)6(OH)2. Whether it dissolves depends on the saturation of the surrounding fluid (plaque fluid and saliva) with respect to calcium and phosphate. As pH falls, phosphate and hydroxyl ions are protonated, the fluid becomes **undersaturated** and mineral dissolves. The **critical pH** is the pH below which the fluid is undersaturated: about **5.5** for enamel hydroxyapatite (varying with the calcium and phosphate concentrations of the person's saliva and plaque), and higher, about 6.2 to 6.7, for **root dentine and cementum**, which is why root caries progresses at a pH enamel would tolerate. **Fluorapatite** has a lower critical pH, about 4.5.
+D: dent-critical-ph
 H: The Stephan curve
 P: In 1944 **Stephan** showed that plaque pH falls within minutes of a sugar rinse, often below the critical pH, then recovers to resting levels over about 30 to 60 minutes as acids are buffered by saliva and diffuse away. The area of the curve below the critical pH represents time spent demineralising.
+D: dent-stephan
+D: dent-intake-frequency
 E: Daily time below the critical pH rises with the number of sugar intakes :: each intake adds its own period of demineralisation
 X: Compare two illustrative diets with the same total sugar.
 > Diet A: sugar at three meals. If each intake keeps plaque below the critical pH for about 20 minutes, that is about 60 minutes a day of demineralisation.
@@ -117,6 +126,7 @@ X: Compare two illustrative diets with the same total sugar.
 K: Frequency of sugar intake matters as much as amount: each intake starts a new acid challenge, and constant sipping or grazing never lets the pH recover.
 H: The early enamel lesion
 P: A white spot lesion has four histological zones, from the advancing front outward: the **translucent zone**, the **dark zone** (some remineralisation in small pores), the **body of the lesion** (greatest mineral loss, often 25% or more) and an apparently intact **surface zone**. The surface zone stays relatively well mineralised because ions diffusing out from the body reprecipitate at the surface, helped by fluoride in saliva. This is why the lesion is subsurface and can remineralise, and why probing with a sharp explorer, which can break the surface, is avoided.
+D: dent-white-spot-zones
 !: Using a sharp probe to "stick" in fissures to diagnose caries. It can cavitate the fragile surface zone of an early lesion and transfer bacteria; caries is assessed visually on clean, dry teeth with radiographs as needed.
 EV: established | Plaque pH falls rapidly after sugar intake and recovers over 30 to 60 minutes, as first shown by Stephan.
 EV: contested | The critical pH is not a fixed number: it varies between individuals and sites with calcium and phosphate concentrations, so 5.5 is an approximation.
@@ -153,10 +163,13 @@ O: Summarise the evidence relating sugar amount and frequency to caries, includi
 O: Apply current recommendations to dietary advice for a patient
 H: Free sugars
 P: **Free sugars** are all sugars added to foods and drinks by manufacturers, cooks or consumers, plus sugars naturally present in **honey, syrups and unsweetened fruit juices and smoothies**. They exclude sugars within the cellular structure of intact fruit and vegetables and those naturally present in milk (lactose). Sucrose, glucose and fructose are all readily fermented; lactose is less cariogenic. Starches are fermented more slowly, but processed, sticky starches eaten with sugar add to the risk.
+D: dent-free-sugars
 H: The evidence
 P: The **Vipeholm study** (published 1954), carried out on adults in a Swedish institution, showed that sugar taken at meals caused little caries increase, while sticky sugars between meals (toffees) caused a large increase, which fell when the between-meal sugar was stopped. The study would be unethical today, but its findings on **frequency and stickiness** have been confirmed by later observational research. Systematic reviews for the WHO found a dose–response relationship between free sugars intake and caries, with lower caries where free sugars are below 10% of energy and further benefit below 5%.
 - **WHO (2015)**: free sugars below 10% of total energy intake, with a conditional recommendation for below 5%.
 - **SACN (2015)**, adopted in UK policy: free sugars should not exceed **5%** of total dietary energy for everyone aged 2 and over.
+D: dent-vipeholm
+D: dent-sugar-limits
 K: Dietary advice targets both **amount** and **frequency**: reduce free sugars overall and confine them to mealtimes; water and plain milk are the safe drinks between meals.
 X: A 6-year-old has new lesions; a 3-day diet diary shows juice in a beaker through the morning, biscuits after school and a sweetened yoghurt at bedtime after brushing.
 > Identify the sugar exposures and their frequency: several, including one after brushing at night when saliva flow is lowest.
@@ -209,8 +222,11 @@ P: The **International Caries Detection and Assessment System (ICDAS)** grades c
 - **5**: distinct cavity with visible dentine.
 - **6**: extensive cavity with visible dentine.
 P: **Activity** is judged separately: active lesions are matt, rough and in plaque-stagnation areas; arrested ones are shiny and hard.
+D: dent-icdas
 H: Radiographs and adjuncts
 P: **Bitewing radiographs** detect approximal lesions hidden behind contact points and occlusal lesions in dentine that look sound clinically. Radiographs underestimate depth: a lesion visible in the outer dentine on a bitewing is usually deeper histologically. Selection and frequency follow risk and current guidance (Faculty of General Dental Practice radiography guidance; see School 8). Adjuncts include **fibre-optic transillumination (FOTI)**, near-infrared transillumination, **laser fluorescence** and **electrical conductance**; they help monitor lesions but can give false positives, especially on stained fissures.
+D: dent-bitewing-why
+D: dent-caries-adjuncts
 K: Detection asks "is there a lesion?", assessment asks "how deep and is it active?", and diagnosis integrates these with the patient's history and risk to decide management.
 X: A 15-year-old has no visible approximal lesions, but bitewings show a radiolucency in the outer half of enamel on the distal of a lower second premolar.
 > The surface is likely intact: enamel-only approximal lesions are rarely cavitated.
@@ -255,10 +271,13 @@ H: Risk factors
 - **Saliva**: low flow, from medication, radiotherapy or Sjögren's syndrome.
 - **Behavioural**: frequent free sugars, irregular toothbrushing, little fluoride exposure, irregular attendance.
 - **Social and medical**: socioeconomic deprivation, a family with high caries experience, disability or medical conditions that make oral care difficult, medicines containing sugar.
+D: dent-risk-domains
 K: **Past caries experience** is the best single predictor of future caries, because it reflects the combined effect of all the other factors over time.
 P: In children, caries in the primary teeth predicts caries in the permanent teeth, and lesions in a young child signal high risk for the whole family. Social risk factors are recorded sensitively: they guide the level of support offered, not judgements about the family.
 H: Using risk
 P: Risk is categorised (for example low, medium or high, or "standard" and "increased" as in Delivering Better Oral Health) and **reviewed at each visit**. It guides the intensity of prevention (fluoride concentration, varnish frequency, fissure sealants), the **recall interval** (NICE CG19 recommends intervals from 3 to 12 months for under-18s and 3 to 24 months for adults, set by risk) and the frequency of **bitewing radiographs**. Tools include the **Caries Management by Risk Assessment (CAMBRA)** approach and the **Cariogram**, though in UK practice structured clinical judgement is common.
+D: dent-risk-uses
+D: dent-recall-intervals
 X: A 30-year-old with no restorations, no lesions, good plaque control and fluoride toothpaste use attends after starting a medicine that causes dry mouth.
 > Past experience is low, but a new risk factor (reduced saliva) has appeared.
 > Risk is reassessed upwards for root and smooth-surface caries.
@@ -299,12 +318,14 @@ O: Identify risk factors for root caries, especially in older adults
 O: Describe the non-operative and operative management of root caries
 H: Why roots are vulnerable
 P: Root surfaces become exposed by **gingival recession** and periodontal disease or treatment. Cementum and root dentine have less mineral, smaller crystals and more organic matrix than enamel, and a **higher critical pH (about 6.2 to 6.7)**, so they demineralise in milder acid. Once mineral is lost, bacterial enzymes degrade the collagen. Lesions spread around the root along the cemento-enamel junction rather than deeply, and may encircle the tooth.
+D: dent-root-caries-path
 H: Risk factors
 - Exposed roots from recession or periodontal disease.
 - **Reduced saliva**, from medicines (antidepressants, antihypertensives and many others in combination), radiotherapy or Sjögren's syndrome.
 - Frequent sugars, including sugary medicines and sweets for dry mouth.
 - Difficulty with oral hygiene, through frailty, arthritis or cognitive impairment; partial dentures.
 - Living in care homes, where daily mouth care depends on carers.
+D: dent-root-caries-risks
 K: For adults at high risk of root caries, Delivering Better Oral Health advises a high-fluoride toothpaste (5,000 ppm, prescribed) as part of prevention; fluoride varnish is also used. Both are prescribed or applied by the dental team according to current guidance.
 X: An 82-year-old in a care home, taking several medicines that dry the mouth, has soft brown lesions along the cervical margins of four lower teeth.
 > Recession, dry mouth, frequent sugary drinks and dependence on carers explain the pattern.
@@ -313,6 +334,7 @@ X: An 82-year-old in a care home, taking several medicines that dry the mouth, h
 !: Restoring every root lesion. Many root lesions can be **arrested** non-operatively by plaque control and fluoride; restorations at the root surface are difficult to place and to keep dry.
 H: Restoration
 P: When restoration is needed, **glass ionomer cements** are often chosen for their fluoride release and tolerance of moisture; resin composites are used where moisture control is good. Silver diamine fluoride is an option to arrest lesions in some patients, at the cost of black staining.
+D: dent-root-materials
 EV: established | Root caries is more common in older adults with gingival recession and reduced salivary flow.
 EV: contested | The comparative effectiveness of high-fluoride toothpaste, varnish and silver diamine fluoride for arresting root caries is not settled.
 T: Root caries | Caries of the exposed root surface of a tooth, usually after gingival recession
@@ -351,11 +373,14 @@ H: Mechanisms
 - **Enhances remineralisation**: fluoride speeds the redeposition of mineral when pH rises, forming **fluorapatite-like** mineral, which is less soluble (critical pH about 4.5).
 - **Reservoirs**: high-concentration products deposit **calcium fluoride-like** material on teeth and plaque, which releases fluoride during acid challenges.
 - **Antibacterial**: at the low pH of active plaque, fluoride enters bacteria as hydrogen fluoride and inhibits enzymes such as **enolase**, reducing acid production; this is a minor effect at the concentrations in toothpaste.
+D: dent-fluoride-mechanisms
 K: Fluoride works chiefly **topically**, after eruption, by being present in the oral fluids frequently and at low concentration: twice-daily brushing with fluoride toothpaste, spitting not rinsing, keeps it there.
 H: Pre-eruptive versus post-eruptive
 P: It was once thought that fluoride swallowed during tooth formation made enamel resistant by incorporation into the crystals. The amount incorporated is small and has a minor protective effect; most benefit comes from fluoride in the mouth after eruption. Even water fluoridation is now thought to act mainly through constant low-level topical fluoride in saliva.
+D: dent-pre-post-eruptive
 H: Excess fluoride
 P: Swallowing too much fluoride while enamel is forming (up to about 8 years for most permanent teeth visible in the smile) can cause **dental fluorosis**, from fine white lines to, in severe cases, brown staining and pitting. In the UK most fluorosis is mild. Swallowing a large amount at once can cause acute toxicity, mainly gastrointestinal; young children are most at risk because toxicity depends on body weight. Toothpaste is kept out of children's reach, use is supervised, and concerns about ingestion are directed to NHS 111.
+D: dent-fluoride-excess
 X: Why are young children advised to use a smear or pea-sized amount of toothpaste, supervised?
 > Young children swallow much of their toothpaste.
 > Their permanent incisors are forming, so chronic excess raises the risk of visible fluorosis.
@@ -401,8 +426,10 @@ P: Fluoride toothpaste is the main reason caries declined in many countries from
 - Children 7 and over and adults: toothpaste containing 1,350 to 1,500 ppm fluoride.
 - Brush last thing at night and on one other occasion; **spit, don't rinse**.
 - Higher-concentration pastes (2,800 ppm from age 10, 5,000 ppm from age 16) are **prescribed** by a dentist for people at high risk.
+D: dent-toothpaste-dboh
 H: Varnish and other vehicles
 P: **Fluoride varnish** (commonly 22,600 ppm fluoride, as 5% sodium fluoride) is painted on teeth by the dental team; it sets on contact with saliva and releases fluoride over hours. DBOH advises application at least twice a year for all children aged 3 and over, and more often for those at higher risk, and for adults at increased risk. Cochrane reviews have found substantial caries reductions in children's teeth from varnish. Other vehicles include **daily or weekly fluoride mouthrinses** (for people aged 8 and over at higher risk, used at a different time from brushing), **water fluoridation**, and **fluoridated milk** in some school schemes; fluoridated salt is used in some countries but not the UK.
+D: dent-fluoride-vehicles
 K: Toothpaste is the foundation for everyone; varnish, prescribed high-fluoride pastes and mouthrinses are added according to age and risk. All concentrations quoted here describe products and population guidance, not instructions for a particular patient.
 X: Plan fluoride measures for an 11-year-old with fixed orthodontic braces and two new white spot lesions (following DBOH as written in 2021).
 > Toothpaste: 1,350 to 1,500 ppm twice daily, spit don't rinse; the treating dentist may prescribe 2,800 ppm because the child is over 10 and at high risk.
@@ -444,10 +471,12 @@ O: Compare resin-based and glass ionomer sealants
 O: Describe the indications for sealants and the steps that make them succeed
 H: Why fissures decay
 P: Occlusal fissures are narrow, deep and often hard to clean; newly erupting molars are below the occlusal plane, so chewing does not clean them, and their enamel is not yet fully mature. Plaque stagnates in the fissure, making the first permanent molars the teeth most often affected by caries in children.
+D: dent-fissure-risk
 H: Sealants
 - **Resin-based sealants**: bonded to acid-etched enamel; best retention and the strongest evidence. They require good moisture control.
 - **Glass ionomer sealants**: chemically adhesive, release fluoride and tolerate some moisture, so they are useful in partly erupted teeth or when isolation is difficult; they are lost more often, though some protection may persist from material left deep in the fissure.
 P: A Cochrane review found that resin-based sealants on permanent molars substantially reduced occlusal caries in children compared with no sealant, with the effect persisting for years when sealants are retained. DBOH recommends fissure sealants on the permanent molars of children at increased risk of caries, using resin where moisture control allows.
+D: dent-sealant-types
 K: A sealant works only while it is retained, so each is checked at recall and repaired or replaced if lost. Sealing over an early enamel lesion is acceptable: deprived of sugars, the bacteria beneath stop producing acid and the lesion arrests.
 X: Outline the steps that make a resin sealant succeed.
 > Clean the fissures (brush or pumice) and isolate the tooth from saliva, ideally with cotton rolls and suction or rubber dam.
@@ -489,6 +518,7 @@ O: Summarise its key preventive messages for children and adults
 O: Apply DBOH to plan prevention for patients of different ages and risk
 H: What it is
 P: DBOH was first published by the Department of Health and the British Association for the Study of Community Dentistry in 2007. The **fourth edition (2021)**, from the **Office for Health Improvement and Disparities (OHID)** and partners, is an online toolkit. It grades recommendations by the strength of evidence and covers caries, periodontal disease, oral cancer, tooth wear, diet, fluoride, smoking, alcohol and behaviour change. It aims for a consistent, evidence-based preventive message from all members of the dental team.
+D: dent-dboh-editions
 H: Key messages (as written in the 2021 edition)
 - **Fluoride toothpaste** at the right concentration and amount for age, twice daily, last thing at night and once more, **spit, don't rinse**.
 - **Fluoride varnish** at least twice a year for children aged 3 and over and for higher-risk adults.
@@ -497,6 +527,8 @@ H: Key messages (as written in the 2021 edition)
 - **Fissure sealants** for permanent molars of children at increased risk.
 - **Periodontal health**: effective plaque removal, interdental cleaning, smoking cessation and managing diabetes.
 - **Very brief advice** on smoking and alcohol, with referral to support services.
+D: dent-dboh-messages
+D: dent-dboh-delivery
 K: DBOH separates advice for **everyone** from extra measures for those at **increased risk**, so prevention is universal but proportionate.
 P: DBOH also covers how advice is given: it recommends behaviour change methods, such as asking about the patient's own goals, agreeing specific plans and reviewing them, so that evidence-based messages are delivered in a way people can act on. Advice is recorded in the clinical notes so the whole team can follow it up.
 X: Plan DBOH-based prevention for a 2-year-old who goes to bed with a bottle of juice and has early white spot lesions.
@@ -543,9 +575,12 @@ H: Principles
 - **Remineralise** non-cavitated lesions and monitor them.
 - **Minimally invasive operative care**: remove only what is necessary, use adhesive materials, and **repair rather than replace** defective restorations.
 - **Recall** intervals according to risk.
+D: dent-mid-principles
 H: Selective caries removal
 P: The **outer, infected** (highly demineralised, soft, bacteria-laden) dentine is removed, while the **inner, affected** (partly demineralised but repairable) dentine near the pulp may be left in deep lesions. Peripheral dentine at the margins is cleaned to hard dentine so a sealed restoration can be placed. The seal deprives the remaining bacteria of sugars, and the lesion arrests. This reduces the risk of **pulp exposure** compared with removing all soft dentine.
 P: The **Hall technique** seals caries in primary molars under a **preformed metal crown** cemented without local anaesthetic, caries removal or tooth preparation. Trials have shown good outcomes compared with conventional fillings in primary molars.
+D: dent-selective-removal
+D: dent-hall-technique
 K: In MID the restoration's job is to seal the lesion and restore function; the disease is controlled by prevention. Carious tissue removal stops when a durable seal can be achieved and the pulp is protected.
 X: A deep lesion in a vital, symptom-free lower molar extends close to the pulp on the radiograph.
 > Remove soft dentine at the periphery to hard dentine so the restoration margins seal.
@@ -590,8 +625,11 @@ H: Basic measures
 - **Incidence**: the number of new cases over a period in a population at risk.
 - **Severity**: how much disease affected people have, often as mean DMFT (see the next lesson).
 - Study designs: **cross-sectional** surveys (prevalence), **cohort** studies (incidence and risk factors), **case–control** studies and **trials**.
+D: dent-epi-measures
+D: dent-epi-designs
 H: UK data
 P: In England, the **National Dental Epidemiology Programme (NDEP)** surveys children, notably 5-year-olds, every few years using standard methods; in recent surveys, around a quarter of 5-year-olds had experience of obvious decay. Scotland's **National Dental Inspection Programme** covers primary 1 and primary 7 children. The decennial **Adult Dental Health Survey** (last full UK-wide survey 2009, covering England, Wales and Northern Ireland) described adults; newer national surveys continue this work. Global data come from the **Global Burden of Disease** studies.
+D: dent-uk-surveys
 H: Patterns
 - Caries in children fell markedly from the 1970s, largely attributed to fluoride toothpaste, but has plateaued, and inequalities remain wide.
 - More adults keep their teeth into old age (the proportion of edentulous adults has fallen sharply), shifting disease towards root caries, periodontal disease and complex restorations in older people.
@@ -637,6 +675,7 @@ O: Describe other common oral health indices and what they measure
 O: Evaluate the limitations of the DMF index
 H: The DMF index
 P: **DMFT** counts the permanent teeth that are **Decayed, Missing (due to caries) or Filled**; **dmft** does the same for primary teeth. **DMFS** counts surfaces, which is more sensitive. A tooth is counted once, in its most severe category. In UK surveys of children, decay is usually recorded at the dentine (obvious decay) threshold, so early enamel lesions are not counted.
+D: dent-dmft-example
 E: DMFT = D + M + F :: per person; the survey mean is the total divided by the number examined
 E: Care index (%) = F ÷ DMFT × 100 :: the share of caries experience that has been restored
 X: An illustrative child has 2 decayed, 1 missing due to caries and 3 filled permanent teeth.
@@ -649,10 +688,12 @@ H: Other indices
 - **Plaque** and **gingival indices** (for example the Silness and Löe plaque index and the Löe and Silness gingival index).
 - **Basic Periodontal Examination (BPE)** in UK practice and the **Community Periodontal Index** in surveys (School 5).
 - **Dean's index** and the **Thylstrup–Fejerskov index** for fluorosis; the **Index of Orthodontic Treatment Need (IOTN)** for orthodontic need (School 10).
+D: dent-other-indices
 K: DMF measures lifetime caries **experience**, not current activity or need: the M and F components record past disease, and treatment decisions change the score.
 !: Counting teeth missing for orthodontic reasons or trauma as "M". Only teeth lost because of caries count; recording rules must be applied consistently, which is why survey examiners are trained and calibrated.
 H: Limitations of DMF
 P: DMF is irreversible (once counted, a tooth stays counted); it weights a small filling the same as an extraction; it ignores early lesions at a dentine threshold; M is hard to judge in adults; and it says nothing about activity, quality of life or the need for care. It remains widely used because it is simple, cheap and comparable over decades.
+D: dent-dmf-limits
 EV: established | The DMF index has been used worldwide for decades and allows comparison between populations and over time.
 EV: contested | Whether DMF should be replaced in surveys by ICDAS-based recording, which captures early lesions, is debated because of cost, training and comparability with past data.
 T: DMFT | The number of decayed, missing (due to caries) and filled permanent teeth
@@ -690,6 +731,8 @@ H: The social gradient
 P: Oral health inequalities are **systematic, avoidable and unjust** differences in oral health between groups. They follow a **gradient** across the whole of society, not just a gap between the poorest and everyone else. In England, 5-year-olds in the most deprived areas are far more likely to have decay experience than those in the least deprived. Groups with poorer oral health also include people who are homeless, in prison, in care homes, with learning disabilities, with severe mental illness, some ethnic minority groups and refugees and asylum seekers, often with poorer access to care.
 H: Causes
 P: The **social determinants of health**, such as income, education, housing, work and environment, shape exposure to risks (sugar, tobacco, alcohol), access to protective factors (fluoride, healthy food) and use of services. Behaviours are strongly influenced by circumstances, so explaining inequalities by "lifestyle choices" alone is inadequate. The **common risk factor approach** (Sheiham and Watt) notes that oral diseases share risk factors with other chronic diseases, such as sugar with obesity and diabetes, and tobacco with cancer and heart disease, so action on these factors improves both oral and general health.
+D: dent-social-determinants
+D: dent-common-risk
 K: Inequalities arise mainly from the conditions in which people live; health education alone tends to benefit the better-off most and can widen inequalities, whereas measures that change environments reach everyone.
 X: Why might a dental health education leaflet campaign widen inequalities?
 > People with more education, time and resources are more likely to read, understand and act on the leaflet.
@@ -701,6 +744,7 @@ H: Strategies
 - **Upstream** policy: sugar reduction, fluoride, tobacco control, affordable healthy food.
 - **Targeted programmes**: supervised toothbrushing and fluoride varnish schemes in deprived areas (for example **Childsmile** in Scotland and **Designed to Smile** in Wales).
 - **Accessible services**: outreach, community dental services and removal of cost and practical barriers.
+D: dent-inequality-strategies
 EV: established | Oral health follows a social gradient, worse at each step down the socioeconomic scale.
 EV: contested | How far targeted programmes have narrowed, rather than simply improved, inequalities is debated; evaluations of Childsmile suggest benefit but attribution is complex.
 T: Social gradient | The stepwise worsening of health with lower social position across the whole population
@@ -736,8 +780,10 @@ O: Summarise the evidence on its benefits and risks
 O: Evaluate the ethical arguments for and against fluoridation
 H: Fluoridation in the UK
 P: In fluoridation schemes, fluoride is adjusted to a target of about **1 milligram per litre (1 ppm)**, the level used in England. About one in ten people in England receive fluoridated water, mainly in the West Midlands and the North East; some areas have naturally fluoridated water at similar levels. Under the **Health and Care Act 2022**, the Secretary of State for Health and Social Care can directly introduce, vary or end schemes in England after public consultation, a power previously held by local authorities. Northern Ireland, Scotland and Wales have no current schemes.
+D: dent-fluoridation-uk
 H: The evidence
 P: A **Cochrane review (2015)** found that fluoridation reduced caries in children in studies mostly carried out before the widespread use of fluoride toothpaste, but that there was little high-quality contemporary evidence, and limited evidence on whether it reduces inequalities. Public Health England's **monitoring reports** found fewer hospital admissions for caries-related extractions in children in fluoridated areas, with larger differences in deprived areas. More recent UK studies have found smaller benefits than older studies, as expected when fluoride toothpaste is universal. The main recognised adverse effect at around 1 ppm is **mild dental fluorosis**, usually of little aesthetic concern. Claims of harm to bones, cancer and other conditions have not been supported by reviews at UK levels.
+D: dent-fluoridation-evidence
 K: Fluoridation is a population measure: it works without individual effort and so has potential to reduce inequalities, though the size of its benefit today is smaller and more uncertain than in older studies.
 X: Weigh the case for introducing a new scheme in a deprived coastal town.
 > Benefit: child caries rates are high, many children do not brush twice daily with fluoride toothpaste, and fluoridation reaches all of them.
@@ -746,6 +792,7 @@ X: Weigh the case for introducing a new scheme in a deprived coastal town.
 !: Claiming water fluoridation is "mass medication without consent" as a settled fact, or that it is free of any downside. Both positions oversimplify a genuine public health trade-off.
 H: The ethical debate
 P: Supporters argue from **effectiveness**, **equity** (benefit regardless of income or behaviour) and the precedent of other public health measures. Opponents raise **autonomy** (people cannot easily choose), the **availability of alternatives** such as toothpaste, and uncertainty about benefits. The Nuffield Council on Bioethics (2007) used a "stewardship" model, accepting such measures where benefits are clear and there is democratic decision-making.
+D: dent-fluoridation-ethics
 EV: established | Fluoride at around 1 ppm in water causes mild dental fluorosis in a proportion of children.
 EV: contested | The size of the caries benefit of water fluoridation where fluoride toothpaste is widely used is uncertain, and whether it reduces inequalities is debated.
 T: Community water fluoridation | Adjusting fluoride in public water supplies to a level that helps prevent caries, about 1 mg/L in England
@@ -781,8 +828,10 @@ O: Distinguish health education from wider health promotion and explain behaviou
 O: Evaluate oral health promotion programmes using evidence of effectiveness
 H: Frameworks
 P: The WHO **Ottawa Charter for Health Promotion (1986)** defines health promotion as the process of enabling people to increase control over, and to improve, their health. It sets out five action areas: **build healthy public policy**, **create supportive environments**, **strengthen community action**, **develop personal skills** and **reorient health services** towards prevention. Health education (developing personal skills) is only one part.
+D: dent-ottawa
 H: In the clinic
 P: Advice changes behaviour best when it is personalised, specific and supported. Dental teams use approaches such as **motivational interviewing** (exploring the person's own reasons for change), **goal setting** with specific plans ("brush last thing at night before bed, with the toothpaste beside the toothbrush"), and **review**. The **COM-B model** frames behaviour as depending on Capability, Opportunity and Motivation. Very brief advice on smoking and alcohol takes under a minute and links people to support services.
+D: dent-com-b
 K: Telling people what to do is rarely enough; behaviour change is more likely when advice builds capability, creates opportunity and uses the person's own motivation, and when environments make the healthy choice easy.
 X: Apply COM-B to a parent who does not brush their toddler's teeth at night.
 > Capability: does the parent know how and why, and how much toothpaste to use? Demonstrate it.
@@ -791,6 +840,7 @@ X: Apply COM-B to a parent who does not brush their toddler's teeth at night.
 !: Equating oral health promotion with giving out leaflets. Leaflets alone produce little lasting behaviour change; structural and supported interventions do more.
 H: Programmes and evidence
 P: Effective programmes include **supervised toothbrushing** in nurseries and schools in high-need areas, **fluoride varnish** programmes, free toothbrush and toothpaste distribution with health visitor contact, and policies on sugar (for example in schools and hospitals). Reviews show that one-off education improves knowledge and plaque scores briefly, but sustained benefits come from programmes that deliver fluoride and change environments.
+D: dent-promotion-evidence
 EV: established | Supervised toothbrushing programmes with fluoride toothpaste reduce caries in children.
 EV: contested | The long-term effect of chairside oral health education on behaviour and disease is uncertain because many studies are short and use surrogate outcomes such as plaque scores.
 T: Health promotion | The process of enabling people to increase control over, and to improve, their health (Ottawa Charter)
@@ -829,8 +879,11 @@ H: Structure in England
 - **Community dental services**: care for people who cannot be treated in general practice, such as people with severe disabilities, complex medical needs or severe anxiety, often with sedation or general anaesthesia access.
 - **Secondary care**: hospital specialties such as oral surgery, orthodontics, restorative dentistry, paediatric dentistry and oral medicine, usually on referral.
 - **Urgent care**: patients with urgent dental problems are directed through **NHS 111** to urgent dental services out of hours.
+D: dent-nhs-structure
 H: The contract and charges
 P: The **2006 NHS dental contract** in England pays practices for **units of dental activity (UDAs)**, with each course of treatment assigned to a **charge band**: **Band 1** (examination, diagnosis, advice, radiographs, scale and polish if needed), **Band 2** (Band 1 plus fillings, root canal treatment and extractions) and **Band 3** (Band 2 plus crowns, dentures and bridges), with a separate **urgent** band. Patient charges for each band are set nationally and change, usually annually. Exemptions include people **under 18**, under 19 in full-time education, those **pregnant or who have had a baby in the last 12 months**, NHS hospital dental patients and people receiving certain benefits.
+D: dent-charge-bands
+D: dent-charge-exemptions
 K: The four UK nations organise NHS dentistry differently: Scotland and Northern Ireland use item-of-service style fee scales, and Wales has moved to contracts focused on prevention and access; the rules described here are England's.
 X: A 17-year-old in England needs two fillings and a crown under the NHS. How is this classed?
 > The course of treatment includes a crown, so it is a Band 3 course.

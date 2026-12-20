@@ -1,0 +1,49 @@
+{
+ "id": "dent-caries-factors",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "What dental caries is",
+ "title": "Four factors in caries",
+ "caption": "Social and behavioural determinants, such as income and access to fluoride, act on all four.",
+ "alt": "Centre: caries lesion. Arms: a cariogenic biofilm; frequent fermentable carbohydrate; a susceptible host (tooth, saliva, fluoride); time.",
+ "description": [
+  "Biofilm.",
+  "Fermentable carbohydrate.",
+  "Host.",
+  "Time."
+ ],
+ "terms": [
+  "biofilm",
+  "fermentable carbohydrate",
+  "host",
+  "time"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Caries lesion"
+ },
+ "arms": [
+  {
+   "label": "Biofilm",
+   "note": "cariogenic",
+   "dir": 45
+  },
+  {
+   "label": "Free sugars",
+   "note": "frequent",
+   "dir": 135
+  },
+  {
+   "label": "Host",
+   "note": "tooth, saliva, fluoride",
+   "dir": 225
+  },
+  {
+   "label": "Time",
+   "note": "months",
+   "dir": 315
+  }
+ ]
+}

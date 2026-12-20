@@ -1,0 +1,118 @@
+{
+ "id": "dent-icdas",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Caries detection and diagnosis",
+ "title": "ICDAS codes for coronal caries",
+ "caption": "Activity is judged separately: matt and rough, or shiny and hard.",
+ "alt": "Seven rows: 0 sound; 1 change seen only after drying; 2 change visible wet; 3 enamel breakdown without visible dentine; 4 dark dentine shadow; 5 distinct cavity with visible dentine; 6 extensive cavity.",
+ "description": [
+  "0.",
+  "1.",
+  "2.",
+  "3.",
+  "4.",
+  "5.",
+  "6."
+ ],
+ "terms": [
+  "ICDAS",
+  "only after drying",
+  "visible when wet",
+  "dark shadow",
+  "extensive cavity"
+ ],
+ "cols": 2,
+ "rows": 7,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "0",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sound",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "1",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Change seen only when dried",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "2",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Change visible wet",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "3",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Enamel breakdown, no dentine seen",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "4",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Dark dentine shadow",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "5",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Cavity, dentine visible",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "6",
+   "col": 0,
+   "row": 6,
+   "colour": "a1"
+  },
+  {
+   "label": "Extensive cavity",
+   "col": 1,
+   "row": 6,
+   "colour": "a1"
+  }
+ ]
+}

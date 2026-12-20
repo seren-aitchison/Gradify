@@ -1,0 +1,52 @@
+{
+ "id": "dent-sugar-limits",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Diet, sugars and caries",
+ "title": "Free sugars limits",
+ "caption": "Systematic reviews found a dose–response relationship.",
+ "alt": "Two rows. WHO 2015: below 10% of energy, conditionally below 5%. SACN 2015, UK policy: no more than 5% for everyone aged 2 and over.",
+ "description": [
+  "WHO: under 10%, ideally 5%.",
+  "SACN: 5%."
+ ],
+ "terms": [
+  "WHO (2015)",
+  "SACN (2015)",
+  "10%",
+  "5%"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "WHO (2015)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "<10% energy; ideally <5%",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "SACN (2015), UK",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "≤5% energy, age 2+",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "id": "dent-intake-frequency",
+ "renderer": "barchart",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Demineralisation and remineralisation",
+ "title": "Same sugar, different frequency",
+ "caption": "Illustrative: each intake on the curve above spends about 13 minutes below pH 5.5, so it is how often, not how much, that sets the total.",
+ "alt": "Bar chart of daily minutes below the critical pH: 3 intakes, about 39 minutes; 7 intakes, about 91 minutes.",
+ "description": [
+  "3 intakes: 39 minutes.",
+  "7 intakes: 91 minutes."
+ ],
+ "terms": [
+  "number of sugar intakes",
+  "critical pH"
+ ],
+ "categories": [
+  "3 intakes",
+  "7 intakes"
+ ],
+ "values": [
+  39,
+  91
+ ],
+ "range": {
+  "y": [
+   0,
+   100
+  ]
+ },
+ "ticks": [
+  25,
+  50,
+  75,
+  100
+ ],
+ "axisLabels": [
+  "sugar intakes a day",
+  "minutes below pH 5.5"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "7 intakes",
+   "name": "more intakes means more time demineralising"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "dent-vipeholm",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Diet, sugars and caries",
+ "title": "What Vipeholm showed",
+ "caption": "Unethical today, but its findings on frequency and stickiness have been confirmed.",
+ "alt": "Three rows: sugar at meals, little caries increase; sticky sugar between meals (toffees), large increase; between-meal sugar stopped, increase fell.",
+ "description": [
+  "At meals: little.",
+  "Sticky between meals: large.",
+  "Stopped: fell."
+ ],
+ "terms": [
+  "Vipeholm study",
+  "frequency and stickiness",
+  "toffees"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Sugar at meals",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Little increase",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Toffees between meals",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Large increase",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Between-meal sugar stopped",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Increase fell",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

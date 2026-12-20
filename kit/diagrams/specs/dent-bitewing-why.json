@@ -1,0 +1,47 @@
+{
+ "id": "dent-bitewing-why",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Caries detection and diagnosis",
+ "title": "What bitewings add",
+ "caption": "Selection and frequency follow risk and current guidance.",
+ "alt": "Three boxes: approximal lesions hidden behind contacts; occlusal dentine lesions that look sound; but depth is underestimated.",
+ "description": [
+  "Approximal.",
+  "Hidden occlusal.",
+  "Underestimate depth."
+ ],
+ "terms": [
+  "Bitewing radiographs",
+  "approximal lesions",
+  "underestimate depth"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Approximal lesions",
+   "note": "behind contacts",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Occlusal dentine",
+   "note": "looks sound",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Depth underestimated",
+   "note": "deeper on histology",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

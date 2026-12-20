@@ -1,0 +1,53 @@
+{
+ "id": "dent-white-spot-zones",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Demineralisation and remineralisation",
+ "title": "Four zones of a white spot lesion",
+ "caption": "The surface stays mineralised because ions from the body reprecipitate there, so avoid sharp probing.",
+ "alt": "From the surface inwards: surface zone, apparently intact; body of the lesion, greatest mineral loss (25% or more); dark zone, some remineralisation; translucent zone at the advancing front.",
+ "description": [
+  "Surface zone.",
+  "Body.",
+  "Dark zone.",
+  "Translucent zone."
+ ],
+ "terms": [
+  "surface zone",
+  "body of the lesion",
+  "dark zone",
+  "translucent zone"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "",
+ "expect": [
+  "Surface zone",
+  "Body of the lesion",
+  "Dark zone",
+  "Translucent zone"
+ ],
+ "items": [
+  {
+   "label": "Surface zone",
+   "detail": "apparently intact",
+   "colour": "a1"
+  },
+  {
+   "label": "Body of the lesion",
+   "detail": "greatest loss, 25%+",
+   "colour": "a3"
+  },
+  {
+   "label": "Dark zone",
+   "detail": "some remineralisation",
+   "colour": "a4"
+  },
+  {
+   "label": "Translucent zone",
+   "detail": "advancing front",
+   "colour": "a5"
+  }
+ ]
+}

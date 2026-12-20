@@ -1,0 +1,41 @@
+{
+ "id": "dent-root-caries-path",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Root caries",
+ "title": "How root caries progresses",
+ "caption": "Lesions spread around the root along the CEJ rather than deeply.",
+ "alt": "A chain: recession exposes the root; less mineral and a higher critical pH (6.2–6.7); demineralises in milder acid; bacterial enzymes degrade collagen; lesions spread around and may encircle the tooth.",
+ "description": [
+  "Exposed root.",
+  "Higher critical pH.",
+  "Mild acid dissolves.",
+  "Collagen degraded.",
+  "Encircles."
+ ],
+ "terms": [
+  "gingival recession",
+  "higher critical pH",
+  "collagen",
+  "encircle"
+ ],
+ "kind": "chain",
+ "end": "Spreads round the CEJ",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Recession exposes root"
+  },
+  {
+   "label": "Critical pH 6.2–6.7",
+   "note": "less mineral"
+  },
+  {
+   "label": "Dissolves in milder acid"
+  },
+  {
+   "label": "Enzymes degrade collagen"
+  }
+ ]
+}

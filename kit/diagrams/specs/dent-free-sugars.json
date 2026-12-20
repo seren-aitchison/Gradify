@@ -1,0 +1,75 @@
+{
+ "id": "dent-free-sugars",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Diet, sugars and caries",
+ "title": "What counts as free sugars",
+ "caption": "Lactose in milk is less cariogenic; sticky starches eaten with sugar add risk.",
+ "alt": "Two columns. Free sugars: added by manufacturers, cooks or consumers; honey and syrups; unsweetened fruit juices and smoothies. Not free: sugars within intact fruit and vegetables; lactose naturally in milk.",
+ "description": [
+  "Added; honey; juice.",
+  "Not: intact fruit; milk."
+ ],
+ "terms": [
+  "Free sugars",
+  "honey, syrups and unsweetened fruit juices and smoothies",
+  "lactose"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Free sugars",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Not free sugars",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Added sugars",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Sugars in intact fruit, veg",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Honey, syrups",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Lactose in milk",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Fruit juice, smoothies",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Starches (not sugars)",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

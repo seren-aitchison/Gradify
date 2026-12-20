@@ -1,0 +1,92 @@
+{
+ "id": "dent-other-indices",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Measuring oral disease: indices",
+ "title": "Other indices and what they measure",
+ "caption": "SiC exposes polarisation that a mean hides.",
+ "alt": "Five rows: Significant Caries Index, mean DMFT of the worst third; ICDAS recording, includes early lesions; plaque and gingival indices; BPE and Community Periodontal Index; Dean's and Thylstrup–Fejerskov for fluorosis, IOTN for orthodontic need.",
+ "description": [
+  "SiC.",
+  "ICDAS.",
+  "Plaque, gingival.",
+  "BPE, CPI.",
+  "Fluorosis, IOTN."
+ ],
+ "terms": [
+  "Significant Caries Index",
+  "ICDAS",
+  "Basic Periodontal Examination",
+  "Dean's index",
+  "Index of Orthodontic Treatment Need"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "SiC",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Worst-affected third",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "ICDAS",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Includes early lesions",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Plaque, gingival",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Silness and Löe",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "BPE, CPI",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Periodontal",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Dean's, TF; IOTN",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Fluorosis; orthodontic need",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

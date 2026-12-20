@@ -1,0 +1,41 @@
+{
+ "id": "dent-common-risk",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Oral health inequalities",
+ "title": "The common risk factor approach",
+ "caption": "Sheiham and Watt: acting on shared risks improves oral and general health together.",
+ "alt": "Centre: shared risk factors. Arms: sugar, linked to caries, obesity and diabetes; tobacco, linked to oral cancer and heart disease; alcohol.",
+ "description": [
+  "Sugar.",
+  "Tobacco.",
+  "Alcohol."
+ ],
+ "terms": [
+  "common risk factor approach",
+  "obesity and diabetes",
+  "cancer and heart disease"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "Shared risk factors"
+ },
+ "arms": [
+  {
+   "label": "Sugar",
+   "note": "caries, obesity, diabetes",
+   "dir": 90
+  },
+  {
+   "label": "Tobacco",
+   "note": "cancer, heart disease",
+   "dir": 210
+  },
+  {
+   "label": "Alcohol",
+   "dir": 330
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": "dent-critical-ph",
+ "renderer": "barchart",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Demineralisation and remineralisation",
+ "title": "Critical pH of three tissues",
+ "caption": "Root dentine and cementum dissolve at about 6.2 to 6.7, a pH enamel would tolerate. Values vary with saliva and plaque calcium and phosphate.",
+ "alt": "Bar chart of critical pH: fluorapatite about 4.5; enamel hydroxyapatite about 5.5; root dentine and cementum about 6.2 (lower end of 6.2–6.7).",
+ "description": [
+  "Fluorapatite 4.5.",
+  "Enamel 5.5.",
+  "Root dentine 6.2 to 6.7."
+ ],
+ "terms": [
+  "critical pH",
+  "Fluorapatite",
+  "hydroxyapatite",
+  "root dentine and cementum"
+ ],
+ "categories": [
+  "fluorapatite",
+  "enamel",
+  "root dentine"
+ ],
+ "values": [
+  4.5,
+  5.5,
+  6.2
+ ],
+ "range": {
+  "y": [
+   0,
+   7
+  ]
+ },
+ "ticks": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "axisLabels": [
+  "mineral",
+  "critical pH"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "root dentine",
+   "name": "root dentine has the highest critical pH"
+  }
+ ]
+}

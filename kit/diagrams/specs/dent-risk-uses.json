@@ -1,0 +1,45 @@
+{
+ "id": "dent-risk-uses",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Caries risk assessment",
+ "title": "What risk decides",
+ "caption": "Risk is reviewed at each visit.",
+ "alt": "Three boxes: intensity of prevention (fluoride, varnish, sealants); recall interval; bitewing frequency.",
+ "description": [
+  "Prevention.",
+  "Recall.",
+  "Bitewings."
+ ],
+ "terms": [
+  "intensity of prevention",
+  "recall interval",
+  "bitewing radiographs"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Prevention intensity",
+   "note": "fluoride, varnish, sealants",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Recall interval",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Bitewing frequency",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

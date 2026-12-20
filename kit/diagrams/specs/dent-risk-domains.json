@@ -1,0 +1,49 @@
+{
+ "id": "dent-risk-domains",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Caries risk assessment",
+ "title": "Domains of caries risk",
+ "caption": "Caries in primary teeth predicts caries in permanent teeth.",
+ "alt": "Centre: caries risk. Arms: clinical (past caries, plaque, fissures, appliances); saliva (low flow); behavioural (sugar, brushing, fluoride, attendance); social and medical (deprivation, family, disability, sugary medicines).",
+ "description": [
+  "Clinical.",
+  "Saliva.",
+  "Behavioural.",
+  "Social and medical."
+ ],
+ "terms": [
+  "Clinical",
+  "Saliva",
+  "Behavioural",
+  "Social and medical"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Caries risk"
+ },
+ "arms": [
+  {
+   "label": "Clinical",
+   "note": "past caries, plaque",
+   "dir": 45
+  },
+  {
+   "label": "Saliva",
+   "note": "low flow",
+   "dir": 135
+  },
+  {
+   "label": "Behavioural",
+   "note": "sugar, brushing",
+   "dir": 225
+  },
+  {
+   "label": "Social, medical",
+   "note": "deprivation, medicines",
+   "dir": 315
+  }
+ ]
+}

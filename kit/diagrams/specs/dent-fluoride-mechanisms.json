@@ -1,0 +1,48 @@
+{
+ "id": "dent-fluoride-mechanisms",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "How fluoride works",
+ "title": "How fluoride works",
+ "caption": "Most benefit comes from fluoride in the mouth after eruption.",
+ "alt": "Centre: fluoride. Arms: inhibits demineralisation; enhances remineralisation as fluorapatite-like mineral; reservoirs of calcium fluoride-like material; antibacterial (enolase), a minor effect.",
+ "description": [
+  "Inhibits demineralisation.",
+  "Enhances remineralisation.",
+  "Reservoirs.",
+  "Antibacterial."
+ ],
+ "terms": [
+  "Inhibits demineralisation",
+  "Enhances remineralisation",
+  "calcium fluoride-like",
+  "enolase"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Fluoride"
+ },
+ "arms": [
+  {
+   "label": "Inhibits demineralisation",
+   "dir": 45
+  },
+  {
+   "label": "Enhances remineralisation",
+   "note": "fluorapatite-like",
+   "dir": 135
+  },
+  {
+   "label": "Reservoirs",
+   "note": "CaF₂-like",
+   "dir": 225
+  },
+  {
+   "label": "Antibacterial",
+   "note": "enolase; minor",
+   "dir": 315
+  }
+ ]
+}

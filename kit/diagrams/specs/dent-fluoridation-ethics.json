@@ -1,0 +1,76 @@
+{
+ "id": "dent-fluoridation-ethics",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Community water fluoridation",
+ "title": "The ethical debate",
+ "caption": "Nuffield Council (2007): a stewardship model, with democratic decision-making.",
+ "alt": "Two columns. For: effectiveness, equity, precedent. Against: autonomy, alternatives such as toothpaste, uncertain benefit.",
+ "description": [
+  "For.",
+  "Against."
+ ],
+ "terms": [
+  "effectiveness",
+  "equity",
+  "autonomy",
+  "stewardship"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "For",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Against",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Effectiveness",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Autonomy",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Equity",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Alternatives exist",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Precedent",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Uncertain benefit",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

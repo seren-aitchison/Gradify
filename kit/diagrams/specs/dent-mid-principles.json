@@ -1,0 +1,43 @@
+{
+ "id": "dent-mid-principles",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Minimal intervention dentistry",
+ "title": "Minimal intervention dentistry",
+ "caption": "Repair rather than replace defective restorations.",
+ "alt": "A sequence: early detection and risk assessment; control the disease; remineralise non-cavitated lesions; minimally invasive operative care; recall by risk.",
+ "description": [
+  "Detect.",
+  "Control.",
+  "Remineralise.",
+  "Minimal operative.",
+  "Recall."
+ ],
+ "terms": [
+  "Early detection",
+  "Control the disease",
+  "Remineralise",
+  "repair rather than replace",
+  "Recall"
+ ],
+ "kind": "sequence",
+ "end": "Recall by risk",
+ "steps": [
+  {
+   "label": "Detect early, assess risk"
+  },
+  {
+   "label": "Control disease",
+   "note": "diet, plaque, fluoride"
+  },
+  {
+   "label": "Remineralise",
+   "note": "non-cavitated"
+  },
+  {
+   "label": "Minimal operative care",
+   "note": "repair, not replace"
+  }
+ ]
+}

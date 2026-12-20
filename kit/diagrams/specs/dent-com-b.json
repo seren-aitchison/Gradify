@@ -1,0 +1,40 @@
+{
+ "id": "dent-com-b",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Oral health promotion",
+ "title": "The COM-B model",
+ "caption": "Advice works best when personalised, specific and reviewed.",
+ "alt": "Centre: behaviour. Arms: capability, opportunity, motivation, each feeding behaviour.",
+ "description": [
+  "Capability.",
+  "Opportunity.",
+  "Motivation."
+ ],
+ "terms": [
+  "COM-B",
+  "Capability",
+  "Opportunity",
+  "Motivation"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "Behaviour"
+ },
+ "arms": [
+  {
+   "label": "Capability",
+   "dir": 90
+  },
+  {
+   "label": "Opportunity",
+   "dir": 210
+  },
+  {
+   "label": "Motivation",
+   "dir": 330
+  }
+ ]
+}

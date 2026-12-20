@@ -1,0 +1,49 @@
+{
+ "id": "dent-charge-exemptions",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "NHS dental services",
+ "title": "Who pays no NHS dental charge",
+ "caption": "Charges change, usually annually.",
+ "alt": "Centre: exempt. Arms: under 18; under 19 in full-time education; pregnant or had a baby in the last 12 months; NHS hospital dental patients; certain benefits.",
+ "description": [
+  "Under 18.",
+  "Under 19 in education.",
+  "Pregnancy.",
+  "Hospital patients.",
+  "Benefits."
+ ],
+ "terms": [
+  "under 18",
+  "pregnant or who have had a baby in the last 12 months",
+  "certain benefits"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Exempt"
+ },
+ "arms": [
+  {
+   "label": "Under 18",
+   "dir": 0
+  },
+  {
+   "label": "Under 19, full-time education",
+   "dir": 72
+  },
+  {
+   "label": "Pregnant or baby < 12 months",
+   "dir": 144
+  },
+  {
+   "label": "Hospital dental patient",
+   "dir": 216
+  },
+  {
+   "label": "Certain benefits",
+   "dir": 288
+  }
+ ]
+}

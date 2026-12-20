@@ -1,0 +1,52 @@
+{
+ "id": "dent-fluoride-excess",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "How fluoride works",
+ "title": "Too much fluoride",
+ "caption": "Toothpaste is kept out of reach and use supervised; ingestion concerns go to NHS 111.",
+ "alt": "Two rows. Chronic, while enamel forms (to about 8 years): dental fluorosis, mostly mild in the UK. Acute, a large amount at once: mainly gastrointestinal toxicity, worst in young children because it depends on body weight.",
+ "description": [
+  "Chronic: fluorosis.",
+  "Acute: toxicity."
+ ],
+ "terms": [
+  "dental fluorosis",
+  "acute toxicity",
+  "body weight",
+  "NHS 111"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Chronic, to ~8 years",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Fluorosis, usually mild",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Acute, large dose",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "GI toxicity; by body weight",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

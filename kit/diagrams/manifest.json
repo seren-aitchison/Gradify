@@ -247346,5 +247346,2785 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "dent-active-arrested": {
+  "title": "Active or arrested?",
+  "caption": "Judge activity separately from severity.",
+  "alt": "Two columns. Active: chalky, rough, near plaque. Arrested: shiny, hard, often stained.",
+  "description": [
+   "Active: chalky, rough.",
+   "Arrested: shiny, hard."
+  ],
+  "course": "dentistry",
+  "lesson": "What dental caries is",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: What dental caries is"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-bitewing-why": {
+  "title": "What bitewings add",
+  "caption": "Selection and frequency follow risk and current guidance.",
+  "alt": "Three boxes: approximal lesions hidden behind contacts; occlusal dentine lesions that look sound; but depth is underestimated.",
+  "description": [
+   "Approximal.",
+   "Hidden occlusal.",
+   "Underestimate depth."
+  ],
+  "course": "dentistry",
+  "lesson": "Caries detection and diagnosis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Caries detection and diagnosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-caries-adjuncts": {
+  "title": "Detection adjuncts",
+  "caption": "Useful for monitoring, but stained fissures give false positives.",
+  "alt": "Four rows: fibre-optic transillumination; near-infrared transillumination; laser fluorescence; electrical conductance. All help monitor; false positives possible.",
+  "description": [
+   "FOTI.",
+   "NIR.",
+   "Laser fluorescence.",
+   "Conductance."
+  ],
+  "course": "dentistry",
+  "lesson": "Caries detection and diagnosis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Caries detection and diagnosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-caries-factors": {
+  "title": "Four factors in caries",
+  "caption": "Social and behavioural determinants, such as income and access to fluoride, act on all four.",
+  "alt": "Centre: caries lesion. Arms: a cariogenic biofilm; frequent fermentable carbohydrate; a susceptible host (tooth, saliva, fluoride); time.",
+  "description": [
+   "Biofilm.",
+   "Fermentable carbohydrate.",
+   "Host.",
+   "Time."
+  ],
+  "course": "dentistry",
+  "lesson": "What dental caries is",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: What dental caries is"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Biofilm, Free sugars, Host, Time"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-charge-bands": {
+  "title": "NHS charge bands",
+  "caption": "Each band includes everything in the one below it.",
+  "alt": "From top: Band 3, Band 2 plus crowns, dentures, bridges; Band 2, Band 1 plus fillings, root canal treatment and extractions; Band 1, examination, diagnosis, advice, radiographs, scale and polish.",
+  "description": [
+   "Band 3.",
+   "Band 2.",
+   "Band 1."
+  ],
+  "course": "dentistry",
+  "lesson": "NHS dental services",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: NHS dental services"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Band 3 > Band 2 > Band 1"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-charge-exemptions": {
+  "title": "Who pays no NHS dental charge",
+  "caption": "Charges change, usually annually.",
+  "alt": "Centre: exempt. Arms: under 18; under 19 in full-time education; pregnant or had a baby in the last 12 months; NHS hospital dental patients; certain benefits.",
+  "description": [
+   "Under 18.",
+   "Under 19 in education.",
+   "Pregnancy.",
+   "Hospital patients.",
+   "Benefits."
+  ],
+  "course": "dentistry",
+  "lesson": "NHS dental services",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: NHS dental services"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Under 18, Under 19, full-time education, Pregnant or baby < 12 months, Hospital dental patient, Certain benefits"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-com-b": {
+  "title": "The COM-B model",
+  "caption": "Advice works best when personalised, specific and reviewed.",
+  "alt": "Centre: behaviour. Arms: capability, opportunity, motivation, each feeding behaviour.",
+  "description": [
+   "Capability.",
+   "Opportunity.",
+   "Motivation."
+  ],
+  "course": "dentistry",
+  "lesson": "Oral health promotion",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Oral health promotion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Capability, Opportunity, Motivation"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-common-risk": {
+  "title": "The common risk factor approach",
+  "caption": "Sheiham and Watt: acting on shared risks improves oral and general health together.",
+  "alt": "Centre: shared risk factors. Arms: sugar, linked to caries, obesity and diabetes; tobacco, linked to oral cancer and heart disease; alcohol.",
+  "description": [
+   "Sugar.",
+   "Tobacco.",
+   "Alcohol."
+  ],
+  "course": "dentistry",
+  "lesson": "Oral health inequalities",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Oral health inequalities"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Sugar, Tobacco, Alcohol"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-critical-ph": {
+  "title": "Critical pH of three tissues",
+  "caption": "Root dentine and cementum dissolve at about 6.2 to 6.7, a pH enamel would tolerate. Values vary with saliva and plaque calcium and phosphate.",
+  "alt": "Bar chart of critical pH: fluorapatite about 4.5; enamel hydroxyapatite about 5.5; root dentine and cementum about 6.2 (lower end of 6.2–6.7).",
+  "description": [
+   "Fluorapatite 4.5.",
+   "Enamel 5.5.",
+   "Root dentine 6.2 to 6.7."
+  ],
+  "course": "dentistry",
+  "lesson": "Demineralisation and remineralisation",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Demineralisation and remineralisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "root dentine has the highest critical pH",
+    "ok": true,
+    "detail": "computed root dentine"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "12 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "12 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "dent-dboh-delivery": {
+  "title": "Giving advice people can act on",
+  "caption": "Advice is recorded in the notes so the team can follow it up.",
+  "alt": "A chain: ask about the patient's own goals; agree a specific plan; review it; record it in the clinical notes.",
+  "description": [
+   "Goals.",
+   "Plan.",
+   "Review.",
+   "Record."
+  ],
+  "course": "dentistry",
+  "lesson": "Delivering Better Oral Health",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Delivering Better Oral Health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-dboh-editions": {
+  "title": "Where DBOH came from",
+  "caption": "Recommendations are graded by strength of evidence.",
+  "alt": "Two rows: 2007, first edition from the Department of Health and BASCD; 2021, fourth edition from OHID, an online toolkit.",
+  "description": [
+   "2007 first.",
+   "2021 fourth."
+  ],
+  "course": "dentistry",
+  "lesson": "Delivering Better Oral Health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Delivering Better Oral Health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-dboh-messages": {
+  "title": "DBOH key messages (2021)",
+  "caption": "One consistent evidence-based message from the whole team.",
+  "alt": "Centre: DBOH. Arms: fluoride toothpaste; fluoride varnish; diet and free sugars; babies and cups; fissure sealants; periodontal health; very brief advice on smoking and alcohol.",
+  "description": [
+   "Toothpaste.",
+   "Varnish.",
+   "Diet.",
+   "Babies.",
+   "Sealants.",
+   "Periodontal.",
+   "Very brief advice."
+  ],
+  "course": "dentistry",
+  "lesson": "Delivering Better Oral Health",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Delivering Better Oral Health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "8 elements including the hub",
+    "ok": true,
+    "detail": "7 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Toothpaste, Varnish, Diet, Babies, Sealants, Periodontal, Very brief advice"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-dmf-limits": {
+  "title": "Limits of DMF",
+  "caption": "It stays in use because it is simple, cheap and comparable over decades.",
+  "alt": "Centre: DMF. Arms: irreversible; a small filling weighs the same as an extraction; misses early lesions at a dentine threshold; M hard to judge in adults; says nothing about activity, quality of life or need.",
+  "description": [
+   "Irreversible.",
+   "Equal weights.",
+   "Misses early lesions.",
+   "M unclear.",
+   "No activity or need."
+  ],
+  "course": "dentistry",
+  "lesson": "Measuring oral disease: indices",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Measuring oral disease: indices"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Irreversible, Filling = extraction, Misses early lesions, M hard in adults, No activity or need"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-dmft-example": {
+  "title": "A DMFT, counted (illustrative)",
+  "caption": "This child: DMFT = 1 + 0 + 3 = 4. Care index = 3 ÷ 4 × 100 = 75%: most caries experience has been restored. Each tooth is counted once, in its most severe category.",
+  "alt": "Bar chart of an illustrative child's permanent teeth: decayed 1, missing due to caries 0, filled 3.",
+  "description": [
+   "Decayed 1.",
+   "Missing 0.",
+   "Filled 3.",
+   "DMFT 4; care index 75%."
+  ],
+  "course": "dentistry",
+  "lesson": "Measuring oral disease: indices",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Measuring oral disease: indices"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "filled teeth make up most of this DMFT",
+    "ok": true,
+    "detail": "computed F"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "9 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "9 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "dent-ecological-cycle": {
+  "title": "How frequent sugar shifts the biofilm",
+  "caption": "Most resident bacteria grow poorly below about pH 5.5.",
+  "alt": "A chain: frequent sugar; repeated low pH; acidogenic and aciduric bacteria gain an advantage; more acid is made; a cariogenic biofilm.",
+  "description": [
+   "Frequent sugar.",
+   "Low pH.",
+   "Acid-tolerant bacteria favoured.",
+   "More acid.",
+   "Cariogenic biofilm."
+  ],
+  "course": "dentistry",
+  "lesson": "The ecological plaque hypothesis",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: The ecological plaque hypothesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-epi-designs": {
+  "title": "Which design answers what",
+  "caption": "Cross-sectional surveys underpin national programmes.",
+  "alt": "Three rows: cross-sectional surveys, prevalence; cohort studies, incidence and risk factors; case–control studies and trials.",
+  "description": [
+   "Cross-sectional.",
+   "Cohort.",
+   "Case–control, trials."
+  ],
+  "course": "dentistry",
+  "lesson": "Epidemiology of oral disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Epidemiology of oral disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-epi-measures": {
+  "title": "Three basic measures",
+  "caption": "Severity is often given as mean DMFT.",
+  "alt": "Three rows: prevalence, the proportion with a condition at a point in time; incidence, new cases over a period; severity, how much disease affected people have.",
+  "description": [
+   "Prevalence.",
+   "Incidence.",
+   "Severity."
+  ],
+  "course": "dentistry",
+  "lesson": "Epidemiology of oral disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Epidemiology of oral disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-fissure-risk": {
+  "title": "Why first molars decay first",
+  "caption": "Plaque stagnates where the brush and chewing cannot reach.",
+  "alt": "A chain: narrow, deep fissures; the erupting molar is below the occlusal plane, so chewing does not clean it; enamel not fully mature; plaque stagnates.",
+  "description": [
+   "Deep fissures.",
+   "Below occlusal plane.",
+   "Immature enamel.",
+   "Stagnation."
+  ],
+  "course": "dentistry",
+  "lesson": "Fissure sealants",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Fissure sealants"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-fluoridation-ethics": {
+  "title": "The ethical debate",
+  "caption": "Nuffield Council (2007): a stewardship model, with democratic decision-making.",
+  "alt": "Two columns. For: effectiveness, equity, precedent. Against: autonomy, alternatives such as toothpaste, uncertain benefit.",
+  "description": [
+   "For.",
+   "Against."
+  ],
+  "course": "dentistry",
+  "lesson": "Community water fluoridation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Community water fluoridation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-fluoridation-evidence": {
+  "title": "Weighing the evidence",
+  "caption": "Smaller recent benefits are expected now fluoride toothpaste is universal.",
+  "alt": "Four rows: Cochrane 2015, caries reduced in older studies, little contemporary evidence; PHE monitoring, fewer extraction admissions, more so in deprived areas; recent UK studies, smaller benefits; adverse effect, mild fluorosis.",
+  "description": [
+   "Cochrane.",
+   "PHE monitoring.",
+   "Recent studies.",
+   "Adverse effect."
+  ],
+  "course": "dentistry",
+  "lesson": "Community water fluoridation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Community water fluoridation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-fluoridation-uk": {
+  "title": "Water fluoridation in the UK",
+  "caption": "About one in ten people in England receive fluoridated water.",
+  "alt": "Four rows: target about 1 mg per litre; mainly the West Midlands and North East; since the Health and Care Act 2022 the Secretary of State decides after consultation; no schemes in Northern Ireland, Scotland or Wales.",
+  "description": [
+   "1 mg/L.",
+   "Where.",
+   "Who decides.",
+   "Devolved nations."
+  ],
+  "course": "dentistry",
+  "lesson": "Community water fluoridation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Community water fluoridation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-fluoride-excess": {
+  "title": "Too much fluoride",
+  "caption": "Toothpaste is kept out of reach and use supervised; ingestion concerns go to NHS 111.",
+  "alt": "Two rows. Chronic, while enamel forms (to about 8 years): dental fluorosis, mostly mild in the UK. Acute, a large amount at once: mainly gastrointestinal toxicity, worst in young children because it depends on body weight.",
+  "description": [
+   "Chronic: fluorosis.",
+   "Acute: toxicity."
+  ],
+  "course": "dentistry",
+  "lesson": "How fluoride works",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: How fluoride works"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-fluoride-mechanisms": {
+  "title": "How fluoride works",
+  "caption": "Most benefit comes from fluoride in the mouth after eruption.",
+  "alt": "Centre: fluoride. Arms: inhibits demineralisation; enhances remineralisation as fluorapatite-like mineral; reservoirs of calcium fluoride-like material; antibacterial (enolase), a minor effect.",
+  "description": [
+   "Inhibits demineralisation.",
+   "Enhances remineralisation.",
+   "Reservoirs.",
+   "Antibacterial."
+  ],
+  "course": "dentistry",
+  "lesson": "How fluoride works",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: How fluoride works"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Inhibits demineralisation, Enhances remineralisation, Reservoirs, Antibacterial"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-fluoride-vehicles": {
+  "title": "Other fluoride vehicles",
+  "caption": "Fluoridated salt is used in some countries but not the UK.",
+  "alt": "Four rows: varnish, 22,600 ppm, at least twice a year from age 3; mouthrinse, daily or weekly from age 8, at a different time from brushing; water fluoridation; fluoridated milk in some schools.",
+  "description": [
+   "Varnish.",
+   "Mouthrinse.",
+   "Water.",
+   "Milk."
+  ],
+  "course": "dentistry",
+  "lesson": "Fluoride toothpaste, varnish and other vehicles",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Fluoride toothpaste, varnish and other vehicles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-free-sugars": {
+  "title": "What counts as free sugars",
+  "caption": "Lactose in milk is less cariogenic; sticky starches eaten with sugar add risk.",
+  "alt": "Two columns. Free sugars: added by manufacturers, cooks or consumers; honey and syrups; unsweetened fruit juices and smoothies. Not free: sugars within intact fruit and vegetables; lactose naturally in milk.",
+  "description": [
+   "Added; honey; juice.",
+   "Not: intact fruit; milk."
+  ],
+  "course": "dentistry",
+  "lesson": "Diet, sugars and caries",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Diet, sugars and caries"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-hall-technique": {
+  "title": "The Hall technique",
+  "caption": "Trials show good outcomes compared with conventional fillings in primary molars.",
+  "alt": "A chain: carious primary molar; preformed metal crown cemented with no local anaesthetic, caries removal or preparation; caries sealed in; lesion arrests.",
+  "description": [
+   "Primary molar.",
+   "Crown cemented.",
+   "Sealed.",
+   "Arrests."
+  ],
+  "course": "dentistry",
+  "lesson": "Minimal intervention dentistry",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Minimal intervention dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-icdas": {
+  "title": "ICDAS codes for coronal caries",
+  "caption": "Activity is judged separately: matt and rough, or shiny and hard.",
+  "alt": "Seven rows: 0 sound; 1 change seen only after drying; 2 change visible wet; 3 enamel breakdown without visible dentine; 4 dark dentine shadow; 5 distinct cavity with visible dentine; 6 extensive cavity.",
+  "description": [
+   "0.",
+   "1.",
+   "2.",
+   "3.",
+   "4.",
+   "5.",
+   "6."
+  ],
+  "course": "dentistry",
+  "lesson": "Caries detection and diagnosis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Caries detection and diagnosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "14 of 14 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-inequality-strategies": {
+  "title": "Strategies to reduce inequalities",
+  "caption": "Leaflet campaigns reach the already advantaged first, so they can widen gaps.",
+  "alt": "Four rows: proportionate universalism (Marmot 2010); upstream policy on sugar, fluoride and tobacco; targeted programmes such as Childsmile and Designed to Smile; accessible services.",
+  "description": [
+   "Proportionate universalism.",
+   "Upstream.",
+   "Targeted.",
+   "Accessible."
+  ],
+  "course": "dentistry",
+  "lesson": "Oral health inequalities",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Oral health inequalities"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-intake-frequency": {
+  "title": "Same sugar, different frequency",
+  "caption": "Illustrative: each intake on the curve above spends about 13 minutes below pH 5.5, so it is how often, not how much, that sets the total.",
+  "alt": "Bar chart of daily minutes below the critical pH: 3 intakes, about 39 minutes; 7 intakes, about 91 minutes.",
+  "description": [
+   "3 intakes: 39 minutes.",
+   "7 intakes: 91 minutes."
+  ],
+  "course": "dentistry",
+  "lesson": "Demineralisation and remineralisation",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Demineralisation and remineralisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "more intakes means more time demineralising",
+    "ok": true,
+    "detail": "computed 7 intakes"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "8 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "8 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "dent-lesion-stages": {
+  "title": "Stages of a caries lesion",
+  "caption": "An initial lesion can arrest or remineralise.",
+  "alt": "A sequence: initial non-cavitated lesion, subsurface loss under an intact surface (white spot); moderate, localised enamel breakdown or dentine shadow; extensive, a cavity with visible dentine.",
+  "description": [
+   "Initial.",
+   "Moderate.",
+   "Extensive."
+  ],
+  "course": "dentistry",
+  "lesson": "What dental caries is",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: What dental caries is"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-mid-principles": {
+  "title": "Minimal intervention dentistry",
+  "caption": "Repair rather than replace defective restorations.",
+  "alt": "A sequence: early detection and risk assessment; control the disease; remineralise non-cavitated lesions; minimally invasive operative care; recall by risk.",
+  "description": [
+   "Detect.",
+   "Control.",
+   "Remineralise.",
+   "Minimal operative.",
+   "Recall."
+  ],
+  "course": "dentistry",
+  "lesson": "Minimal intervention dentistry",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Minimal intervention dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-nhs-structure": {
+  "title": "NHS dental services in England",
+  "caption": "Primary care has been commissioned by ICBs since 2023.",
+  "alt": "Four rows: general dental services, high-street practices; community dental services, for people who cannot be treated in general practice; secondary care, hospital specialties on referral; urgent care via NHS 111.",
+  "description": [
+   "General.",
+   "Community.",
+   "Secondary.",
+   "Urgent."
+  ],
+  "course": "dentistry",
+  "lesson": "NHS dental services",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: NHS dental services"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-other-indices": {
+  "title": "Other indices and what they measure",
+  "caption": "SiC exposes polarisation that a mean hides.",
+  "alt": "Five rows: Significant Caries Index, mean DMFT of the worst third; ICDAS recording, includes early lesions; plaque and gingival indices; BPE and Community Periodontal Index; Dean's and Thylstrup–Fejerskov for fluorosis, IOTN for orthodontic need.",
+  "description": [
+   "SiC.",
+   "ICDAS.",
+   "Plaque, gingival.",
+   "BPE, CPI.",
+   "Fluorosis, IOTN."
+  ],
+  "course": "dentistry",
+  "lesson": "Measuring oral disease: indices",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Measuring oral disease: indices"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-ottawa": {
+  "title": "Ottawa Charter: five action areas",
+  "caption": "Health education is only one part.",
+  "alt": "Centre: health promotion. Arms: build healthy public policy; create supportive environments; strengthen community action; develop personal skills; reorient health services.",
+  "description": [
+   "Policy.",
+   "Environments.",
+   "Community.",
+   "Skills.",
+   "Services."
+  ],
+  "course": "dentistry",
+  "lesson": "Oral health promotion",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Oral health promotion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Healthy public policy, Supportive environments, Community action, Personal skills, Reorient services"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-ph-reversal": {
+  "title": "Reversing the selection",
+  "caption": "A dry mouth removes saliva's buffering, so pH stays low for longer.",
+  "alt": "Three boxes that restore a neutral pH: less frequent sugar; more saliva; sugar substitutes.",
+  "description": [
+   "Less frequent sugar.",
+   "More saliva.",
+   "Sugar substitutes."
+  ],
+  "course": "dentistry",
+  "lesson": "The ecological plaque hypothesis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: The ecological plaque hypothesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-plaque-hypotheses": {
+  "title": "Three plaque hypotheses",
+  "caption": "The aim is a healthy biofilm, not a sterile mouth.",
+  "alt": "Three rows. Specific: particular pathogens such as mutans streptococci and lactobacilli. Non-specific: the total amount of plaque. Ecological (Marsh, 1994): environmental change such as frequent sugar selects acidogenic, aciduric bacteria.",
+  "description": [
+   "Specific.",
+   "Non-specific.",
+   "Ecological."
+  ],
+  "course": "dentistry",
+  "lesson": "The ecological plaque hypothesis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: The ecological plaque hypothesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-pre-post-eruptive": {
+  "title": "Pre-eruptive or post-eruptive?",
+  "caption": "Even water fluoridation is now thought to work mainly topically.",
+  "alt": "Two rows. Pre-eruptive, swallowed during tooth formation: small incorporation, minor effect. Post-eruptive, in the mouth: the main benefit.",
+  "description": [
+   "Pre-eruptive: minor.",
+   "Post-eruptive: main."
+  ],
+  "course": "dentistry",
+  "lesson": "How fluoride works",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: How fluoride works"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-promotion-evidence": {
+  "title": "What lasts",
+  "caption": "Programmes that deliver fluoride and change environments sustain benefit.",
+  "alt": "Two rows. One-off education: knowledge and plaque improve briefly. Supervised brushing, varnish, sugar policies: sustained benefit.",
+  "description": [
+   "Education: brief.",
+   "Programmes: sustained."
+  ],
+  "course": "dentistry",
+  "lesson": "Oral health promotion",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Oral health promotion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-recall-intervals": {
+  "title": "NICE CG19 recall intervals",
+  "caption": "The interval is set by risk, not by a fixed six months.",
+  "alt": "Two rows: under-18s, 3 to 12 months; adults, 3 to 24 months.",
+  "description": [
+   "Under 18: 3–12.",
+   "Adults: 3–24."
+  ],
+  "course": "dentistry",
+  "lesson": "Caries risk assessment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Caries risk assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-risk-domains": {
+  "title": "Domains of caries risk",
+  "caption": "Caries in primary teeth predicts caries in permanent teeth.",
+  "alt": "Centre: caries risk. Arms: clinical (past caries, plaque, fissures, appliances); saliva (low flow); behavioural (sugar, brushing, fluoride, attendance); social and medical (deprivation, family, disability, sugary medicines).",
+  "description": [
+   "Clinical.",
+   "Saliva.",
+   "Behavioural.",
+   "Social and medical."
+  ],
+  "course": "dentistry",
+  "lesson": "Caries risk assessment",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Caries risk assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Clinical, Saliva, Behavioural, Social, medical"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-risk-uses": {
+  "title": "What risk decides",
+  "caption": "Risk is reviewed at each visit.",
+  "alt": "Three boxes: intensity of prevention (fluoride, varnish, sealants); recall interval; bitewing frequency.",
+  "description": [
+   "Prevention.",
+   "Recall.",
+   "Bitewings."
+  ],
+  "course": "dentistry",
+  "lesson": "Caries risk assessment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Caries risk assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-root-caries-path": {
+  "title": "How root caries progresses",
+  "caption": "Lesions spread around the root along the CEJ rather than deeply.",
+  "alt": "A chain: recession exposes the root; less mineral and a higher critical pH (6.2–6.7); demineralises in milder acid; bacterial enzymes degrade collagen; lesions spread around and may encircle the tooth.",
+  "description": [
+   "Exposed root.",
+   "Higher critical pH.",
+   "Mild acid dissolves.",
+   "Collagen degraded.",
+   "Encircles."
+  ],
+  "course": "dentistry",
+  "lesson": "Root caries",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Root caries"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-root-caries-risks": {
+  "title": "Root caries risk factors",
+  "caption": "In care homes, daily mouth care depends on carers.",
+  "alt": "Centre: root caries. Arms: exposed roots; reduced saliva from medicines, radiotherapy or Sjögren's; frequent sugars including sugary medicines; difficulty with hygiene; living in a care home.",
+  "description": [
+   "Exposed roots.",
+   "Reduced saliva.",
+   "Frequent sugars.",
+   "Hygiene difficulty.",
+   "Care homes."
+  ],
+  "course": "dentistry",
+  "lesson": "Root caries",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Root caries"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Exposed roots, Reduced saliva, Frequent sugars, Hygiene difficulty, Care home"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-root-materials": {
+  "title": "Managing root lesions",
+  "caption": "Choose by moisture control.",
+  "alt": "Three rows: glass ionomer, fluoride release and moisture tolerance; resin composite, where moisture control is good; silver diamine fluoride, arrests lesions but stains black.",
+  "description": [
+   "Glass ionomer.",
+   "Composite.",
+   "SDF."
+  ],
+  "course": "dentistry",
+  "lesson": "Root caries",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Root caries"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-sealant-types": {
+  "title": "Resin or glass ionomer sealant?",
+  "caption": "DBOH recommends sealants for children at increased risk, resin where moisture control allows.",
+  "alt": "Two columns. Resin: bonded to etched enamel, best retention and evidence, needs good moisture control. Glass ionomer: chemically adhesive, releases fluoride, tolerates moisture, lost more often.",
+  "description": [
+   "Resin: retention.",
+   "GI: moisture tolerant."
+  ],
+  "course": "dentistry",
+  "lesson": "Fissure sealants",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Fissure sealants"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-selective-removal": {
+  "title": "Selective caries removal",
+  "caption": "The seal starves remaining bacteria of sugar, and the risk of pulp exposure falls.",
+  "alt": "Three rows: peripheral dentine at the margins, cleaned to hard dentine for a seal; outer infected dentine, removed; inner affected dentine near the pulp, may be left in deep lesions.",
+  "description": [
+   "Periphery: hard.",
+   "Infected: removed.",
+   "Affected: may stay."
+  ],
+  "course": "dentistry",
+  "lesson": "Minimal intervention dentistry",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Minimal intervention dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-social-determinants": {
+  "title": "How circumstances shape oral health",
+  "caption": "Explaining inequalities by lifestyle choices alone is inadequate.",
+  "alt": "A chain: social determinants (income, education, housing, work); exposure to risks such as sugar and tobacco; access to fluoride and healthy food; use of services; a social gradient in oral health.",
+  "description": [
+   "Determinants.",
+   "Risk exposure.",
+   "Protection.",
+   "Services.",
+   "Gradient."
+  ],
+  "course": "dentistry",
+  "lesson": "Oral health inequalities",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Oral health inequalities"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-stephan": {
+  "title": "The Stephan curve (illustrative)",
+  "caption": "Plaque pH falls within minutes of a sugar rinse, then recovers over about 30 to 60 minutes. Time below the critical pH is time spent demineralising.",
+  "alt": "A curve of plaque pH against minutes after a sugar rinse: resting about 6.8, falling to about 5.0 at 8 minutes, crossing below the dashed critical pH 5.5 for roughly 13 minutes, and recovering to near rest by 60 minutes.",
+  "description": [
+   "Resting pH about 6.8.",
+   "Lowest about 5.0 at 8 minutes.",
+   "Below 5.5 for about 13 minutes.",
+   "Back near rest by 60 minutes."
+  ],
+  "course": "dentistry",
+  "lesson": "Demineralisation and remineralisation",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Demineralisation and remineralisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the lowest pH, 5.0, is reached about 8 minutes after the sugar",
+    "ok": true,
+    "detail": "found (8.001, 5)"
+   },
+   {
+    "name": "by 60 minutes the pH is back near its resting level",
+    "ok": true,
+    "detail": "y(60) = 6.7797"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "dent-sugar-limits": {
+  "title": "Free sugars limits",
+  "caption": "Systematic reviews found a dose–response relationship.",
+  "alt": "Two rows. WHO 2015: below 10% of energy, conditionally below 5%. SACN 2015, UK policy: no more than 5% for everyone aged 2 and over.",
+  "description": [
+   "WHO: under 10%, ideally 5%.",
+   "SACN: 5%."
+  ],
+  "course": "dentistry",
+  "lesson": "Diet, sugars and caries",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Diet, sugars and caries"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-toothpaste-dboh": {
+  "title": "Toothpaste by age (DBOH 2021)",
+  "caption": "Brush last thing at night and once more; spit, don't rinse. Always check the current edition.",
+  "alt": "Four rows: under 3, smear, at least 1,000 ppm; 3 to 6, pea-sized, more than 1,000 ppm; 7 and over, 1,350 to 1,500 ppm; high risk, prescribed 2,800 ppm from 10 or 5,000 ppm from 16.",
+  "description": [
+   "Under 3.",
+   "3 to 6.",
+   "7 and over.",
+   "High risk."
+  ],
+  "course": "dentistry",
+  "lesson": "Fluoride toothpaste, varnish and other vehicles",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Fluoride toothpaste, varnish and other vehicles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-uk-surveys": {
+  "title": "UK oral health surveys",
+  "caption": "Recent surveys find about a quarter of 5-year-olds with obvious decay experience.",
+  "alt": "Four rows: NDEP in England, 5-year-olds; National Dental Inspection Programme in Scotland, primary 1 and 7; Adult Dental Health Survey, last full 2009; Global Burden of Disease, worldwide.",
+  "description": [
+   "NDEP.",
+   "NDIP.",
+   "ADHS.",
+   "GBD."
+  ],
+  "course": "dentistry",
+  "lesson": "Epidemiology of oral disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Epidemiology of oral disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-vipeholm": {
+  "title": "What Vipeholm showed",
+  "caption": "Unethical today, but its findings on frequency and stickiness have been confirmed.",
+  "alt": "Three rows: sugar at meals, little caries increase; sticky sugar between meals (toffees), large increase; between-meal sugar stopped, increase fell.",
+  "description": [
+   "At meals: little.",
+   "Sticky between meals: large.",
+   "Stopped: fell."
+  ],
+  "course": "dentistry",
+  "lesson": "Diet, sugars and caries",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Diet, sugars and caries"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-white-spot-zones": {
+  "title": "Four zones of a white spot lesion",
+  "caption": "The surface stays mineralised because ions from the body reprecipitate there, so avoid sharp probing.",
+  "alt": "From the surface inwards: surface zone, apparently intact; body of the lesion, greatest mineral loss (25% or more); dark zone, some remineralisation; translucent zone at the advancing front.",
+  "description": [
+   "Surface zone.",
+   "Body.",
+   "Dark zone.",
+   "Translucent zone."
+  ],
+  "course": "dentistry",
+  "lesson": "Demineralisation and remineralisation",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u04.js: Demineralisation and remineralisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Surface zone > Body of the lesion > Dark zone > Translucent zone"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

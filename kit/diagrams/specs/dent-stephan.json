@@ -1,0 +1,89 @@
+{
+ "id": "dent-stephan",
+ "renderer": "graph",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Demineralisation and remineralisation",
+ "title": "The Stephan curve (illustrative)",
+ "caption": "Plaque pH falls within minutes of a sugar rinse, then recovers over about 30 to 60 minutes. Time below the critical pH is time spent demineralising.",
+ "alt": "A curve of plaque pH against minutes after a sugar rinse: resting about 6.8, falling to about 5.0 at 8 minutes, crossing below the dashed critical pH 5.5 for roughly 13 minutes, and recovering to near rest by 60 minutes.",
+ "description": [
+  "Resting pH about 6.8.",
+  "Lowest about 5.0 at 8 minutes.",
+  "Below 5.5 for about 13 minutes.",
+  "Back near rest by 60 minutes."
+ ],
+ "terms": [
+  "Stephan",
+  "critical pH",
+  "30 to 60 minutes",
+  "buffered by saliva"
+ ],
+ "range": {
+  "x": [
+   0,
+   60
+  ],
+  "y": [
+   4.5,
+   7.2
+  ]
+ },
+ "ticks": [
+  [
+   10,
+   20,
+   30,
+   40,
+   50,
+   60
+  ],
+  [
+   5,
+   5.5,
+   6,
+   6.5,
+   7
+  ]
+ ],
+ "height": [
+  340,
+  320
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "minutes after sugar",
+  "plaque pH (dashed: critical pH 5.5)"
+ ],
+ "curves": [
+  {
+   "expr": "6.8-1.8*(x/8)*exp(1-x/8)",
+   "colour": "a1"
+  }
+ ],
+ "marks": [
+  {
+   "y": 5.5
+  }
+ ],
+ "checks": [
+  {
+   "type": "min",
+   "expr": "6.8-1.8*(x/8)*exp(1-x/8)",
+   "domain": [
+    0,
+    60
+   ],
+   "x": 8,
+   "y": 5.0,
+   "name": "the lowest pH, 5.0, is reached about 8 minutes after the sugar"
+  },
+  {
+   "type": "point",
+   "expr": "6.8-1.8*(x/8)*exp(1-x/8)",
+   "x": 60,
+   "y": 6.7797,
+   "name": "by 60 minutes the pH is back near its resting level"
+  }
+ ]
+}

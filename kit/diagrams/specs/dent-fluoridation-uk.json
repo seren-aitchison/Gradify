@@ -1,0 +1,78 @@
+{
+ "id": "dent-fluoridation-uk",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Community water fluoridation",
+ "title": "Water fluoridation in the UK",
+ "caption": "About one in ten people in England receive fluoridated water.",
+ "alt": "Four rows: target about 1 mg per litre; mainly the West Midlands and North East; since the Health and Care Act 2022 the Secretary of State decides after consultation; no schemes in Northern Ireland, Scotland or Wales.",
+ "description": [
+  "1 mg/L.",
+  "Where.",
+  "Who decides.",
+  "Devolved nations."
+ ],
+ "terms": [
+  "1 milligram per litre",
+  "West Midlands",
+  "Health and Care Act 2022",
+  "Secretary of State"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Target",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "~1 mg/L (1 ppm)",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Where",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "West Midlands, North East",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Decides (since 2022)",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Secretary of State",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "NI, Scotland, Wales",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "No schemes",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

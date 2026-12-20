@@ -1,0 +1,42 @@
+{
+ "id": "dent-social-determinants",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Oral health inequalities",
+ "title": "How circumstances shape oral health",
+ "caption": "Explaining inequalities by lifestyle choices alone is inadequate.",
+ "alt": "A chain: social determinants (income, education, housing, work); exposure to risks such as sugar and tobacco; access to fluoride and healthy food; use of services; a social gradient in oral health.",
+ "description": [
+  "Determinants.",
+  "Risk exposure.",
+  "Protection.",
+  "Services.",
+  "Gradient."
+ ],
+ "terms": [
+  "social determinants of health",
+  "gradient",
+  "lifestyle choices"
+ ],
+ "kind": "chain",
+ "end": "A social gradient in oral health",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Social determinants",
+   "note": "income, education, housing"
+  },
+  {
+   "label": "Exposure to risks",
+   "note": "sugar, tobacco, alcohol"
+  },
+  {
+   "label": "Access to protection",
+   "note": "fluoride, healthy food"
+  },
+  {
+   "label": "Use of services"
+  }
+ ]
+}

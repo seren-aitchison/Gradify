@@ -1,0 +1,51 @@
+{
+ "id": "dent-promotion-evidence",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Oral health promotion",
+ "title": "What lasts",
+ "caption": "Programmes that deliver fluoride and change environments sustain benefit.",
+ "alt": "Two rows. One-off education: knowledge and plaque improve briefly. Supervised brushing, varnish, sugar policies: sustained benefit.",
+ "description": [
+  "Education: brief.",
+  "Programmes: sustained."
+ ],
+ "terms": [
+  "supervised toothbrushing",
+  "one-off education",
+  "sustained"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "One-off education",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Brief gains",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Supervised brushing, varnish",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Sustained benefit",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

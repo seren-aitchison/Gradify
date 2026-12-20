@@ -1,0 +1,46 @@
+{
+ "id": "dent-charge-bands",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "NHS dental services",
+ "title": "NHS charge bands",
+ "caption": "Each band includes everything in the one below it.",
+ "alt": "From top: Band 3, Band 2 plus crowns, dentures, bridges; Band 2, Band 1 plus fillings, root canal treatment and extractions; Band 1, examination, diagnosis, advice, radiographs, scale and polish.",
+ "description": [
+  "Band 3.",
+  "Band 2.",
+  "Band 1."
+ ],
+ "terms": [
+  "Band 1",
+  "Band 2",
+  "Band 3",
+  "units of dental activity"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "arrowLabel": "",
+ "expect": [
+  "Band 3",
+  "Band 2",
+  "Band 1"
+ ],
+ "items": [
+  {
+   "label": "Band 3",
+   "detail": "+ crowns, dentures, bridges",
+   "colour": "a1"
+  },
+  {
+   "label": "Band 2",
+   "detail": "+ fillings, RCT, extractions",
+   "colour": "a3"
+  },
+  {
+   "label": "Band 1",
+   "detail": "exam, radiographs, scale",
+   "colour": "a4"
+  }
+ ]
+}

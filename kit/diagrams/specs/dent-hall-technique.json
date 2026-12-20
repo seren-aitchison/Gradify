@@ -1,0 +1,35 @@
+{
+ "id": "dent-hall-technique",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Minimal intervention dentistry",
+ "title": "The Hall technique",
+ "caption": "Trials show good outcomes compared with conventional fillings in primary molars.",
+ "alt": "A chain: carious primary molar; preformed metal crown cemented with no local anaesthetic, caries removal or preparation; caries sealed in; lesion arrests.",
+ "description": [
+  "Primary molar.",
+  "Crown cemented.",
+  "Sealed.",
+  "Arrests."
+ ],
+ "terms": [
+  "Hall technique",
+  "preformed metal crown",
+  "without local anaesthetic"
+ ],
+ "kind": "chain",
+ "end": "Lesion arrests",
+ "steps": [
+  {
+   "label": "Carious primary molar"
+  },
+  {
+   "label": "Preformed metal crown",
+   "note": "no LA, no prep"
+  },
+  {
+   "label": "Caries sealed in"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "id": "dent-sealant-types",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Fissure sealants",
+ "title": "Resin or glass ionomer sealant?",
+ "caption": "DBOH recommends sealants for children at increased risk, resin where moisture control allows.",
+ "alt": "Two columns. Resin: bonded to etched enamel, best retention and evidence, needs good moisture control. Glass ionomer: chemically adhesive, releases fluoride, tolerates moisture, lost more often.",
+ "description": [
+  "Resin: retention.",
+  "GI: moisture tolerant."
+ ],
+ "terms": [
+  "Resin-based sealants",
+  "Glass ionomer sealants",
+  "moisture control"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Resin",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Glass ionomer",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Acid-etched bond",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Chemical adhesion",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Best retention",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Lost more often",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Needs dry field",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Tolerates moisture",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Strongest evidence",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Releases fluoride",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

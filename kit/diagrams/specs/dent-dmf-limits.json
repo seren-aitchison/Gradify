@@ -1,0 +1,50 @@
+{
+ "id": "dent-dmf-limits",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Measuring oral disease: indices",
+ "title": "Limits of DMF",
+ "caption": "It stays in use because it is simple, cheap and comparable over decades.",
+ "alt": "Centre: DMF. Arms: irreversible; a small filling weighs the same as an extraction; misses early lesions at a dentine threshold; M hard to judge in adults; says nothing about activity, quality of life or need.",
+ "description": [
+  "Irreversible.",
+  "Equal weights.",
+  "Misses early lesions.",
+  "M unclear.",
+  "No activity or need."
+ ],
+ "terms": [
+  "irreversible",
+  "early lesions",
+  "quality of life",
+  "need for care"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "DMF"
+ },
+ "arms": [
+  {
+   "label": "Irreversible",
+   "dir": 0
+  },
+  {
+   "label": "Filling = extraction",
+   "dir": 72
+  },
+  {
+   "label": "Misses early lesions",
+   "dir": 144
+  },
+  {
+   "label": "M hard in adults",
+   "dir": 216
+  },
+  {
+   "label": "No activity or need",
+   "dir": 288
+  }
+ ]
+}

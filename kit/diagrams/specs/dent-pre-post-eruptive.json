@@ -1,0 +1,51 @@
+{
+ "id": "dent-pre-post-eruptive",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "How fluoride works",
+ "title": "Pre-eruptive or post-eruptive?",
+ "caption": "Even water fluoridation is now thought to work mainly topically.",
+ "alt": "Two rows. Pre-eruptive, swallowed during tooth formation: small incorporation, minor effect. Post-eruptive, in the mouth: the main benefit.",
+ "description": [
+  "Pre-eruptive: minor.",
+  "Post-eruptive: main."
+ ],
+ "terms": [
+  "Pre-eruptive",
+  "post-eruptive",
+  "topical"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Pre-eruptive (swallowed)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Minor effect",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Post-eruptive (topical)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Main benefit",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

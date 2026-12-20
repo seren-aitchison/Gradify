@@ -1,0 +1,65 @@
+{
+ "id": "dent-plaque-hypotheses",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "The ecological plaque hypothesis",
+ "title": "Three plaque hypotheses",
+ "caption": "The aim is a healthy biofilm, not a sterile mouth.",
+ "alt": "Three rows. Specific: particular pathogens such as mutans streptococci and lactobacilli. Non-specific: the total amount of plaque. Ecological (Marsh, 1994): environmental change such as frequent sugar selects acidogenic, aciduric bacteria.",
+ "description": [
+  "Specific.",
+  "Non-specific.",
+  "Ecological."
+ ],
+ "terms": [
+  "Specific plaque hypothesis",
+  "Non-specific plaque hypothesis",
+  "Ecological plaque hypothesis",
+  "mutans streptococci"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Specific",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Named pathogens",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Non-specific",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Total plaque amount",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Ecological (Marsh)",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Environment shifts the balance",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

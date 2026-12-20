@@ -1,0 +1,76 @@
+{
+ "id": "dent-active-arrested",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "What dental caries is",
+ "title": "Active or arrested?",
+ "caption": "Judge activity separately from severity.",
+ "alt": "Two columns. Active: chalky, rough, near plaque. Arrested: shiny, hard, often stained.",
+ "description": [
+  "Active: chalky, rough.",
+  "Arrested: shiny, hard."
+ ],
+ "terms": [
+  "Active",
+  "arrested",
+  "chalky",
+  "shiny"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Active",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Arrested",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Chalky (matt)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Shiny",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Rough",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Hard",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Near plaque",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Often stained",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

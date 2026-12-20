@@ -1,0 +1,37 @@
+{
+ "id": "dent-lesion-stages",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "What dental caries is",
+ "title": "Stages of a caries lesion",
+ "caption": "An initial lesion can arrest or remineralise.",
+ "alt": "A sequence: initial non-cavitated lesion, subsurface loss under an intact surface (white spot); moderate, localised enamel breakdown or dentine shadow; extensive, a cavity with visible dentine.",
+ "description": [
+  "Initial.",
+  "Moderate.",
+  "Extensive."
+ ],
+ "terms": [
+  "Initial (non-cavitated) lesion",
+  "Moderate lesion",
+  "Extensive lesion",
+  "white spot"
+ ],
+ "kind": "sequence",
+ "end": "Cavity with visible dentine",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Initial (non-cavitated)",
+   "note": "white spot; can arrest"
+  },
+  {
+   "label": "Moderate",
+   "note": "enamel breakdown or shadow"
+  },
+  {
+   "label": "Extensive"
+  }
+ ]
+}

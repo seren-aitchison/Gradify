@@ -1,0 +1,78 @@
+{
+ "id": "dent-toothpaste-dboh",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Fluoride toothpaste, varnish and other vehicles",
+ "title": "Toothpaste by age (DBOH 2021)",
+ "caption": "Brush last thing at night and once more; spit, don't rinse. Always check the current edition.",
+ "alt": "Four rows: under 3, smear, at least 1,000 ppm; 3 to 6, pea-sized, more than 1,000 ppm; 7 and over, 1,350 to 1,500 ppm; high risk, prescribed 2,800 ppm from 10 or 5,000 ppm from 16.",
+ "description": [
+  "Under 3.",
+  "3 to 6.",
+  "7 and over.",
+  "High risk."
+ ],
+ "terms": [
+  "smear",
+  "pea-sized",
+  "1,350 to 1,500 ppm",
+  "spit, don't rinse"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Under 3",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Smear, ≥1,000 ppm",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "3–6",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Pea-sized, >1,000 ppm",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "7+ and adults",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "1,350–1,500 ppm",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "High risk",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Rx 2,800 (10+), 5,000 (16+)",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

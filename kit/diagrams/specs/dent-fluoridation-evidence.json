@@ -1,0 +1,77 @@
+{
+ "id": "dent-fluoridation-evidence",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Community water fluoridation",
+ "title": "Weighing the evidence",
+ "caption": "Smaller recent benefits are expected now fluoride toothpaste is universal.",
+ "alt": "Four rows: Cochrane 2015, caries reduced in older studies, little contemporary evidence; PHE monitoring, fewer extraction admissions, more so in deprived areas; recent UK studies, smaller benefits; adverse effect, mild fluorosis.",
+ "description": [
+  "Cochrane.",
+  "PHE monitoring.",
+  "Recent studies.",
+  "Adverse effect."
+ ],
+ "terms": [
+  "Cochrane review (2015)",
+  "monitoring reports",
+  "mild dental fluorosis"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cochrane 2015",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Benefit, mostly pre-toothpaste",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "PHE monitoring",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Fewer extraction admissions",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Recent UK studies",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Smaller benefits",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Adverse effect",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Mild fluorosis",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "dent-fissure-risk",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Fissure sealants",
+ "title": "Why first molars decay first",
+ "caption": "Plaque stagnates where the brush and chewing cannot reach.",
+ "alt": "A chain: narrow, deep fissures; the erupting molar is below the occlusal plane, so chewing does not clean it; enamel not fully mature; plaque stagnates.",
+ "description": [
+  "Deep fissures.",
+  "Below occlusal plane.",
+  "Immature enamel.",
+  "Stagnation."
+ ],
+ "terms": [
+  "narrow, deep",
+  "below the occlusal plane",
+  "not yet fully mature",
+  "stagnates"
+ ],
+ "kind": "chain",
+ "end": "Plaque stagnates: occlusal caries",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Narrow, deep fissures"
+  },
+  {
+   "label": "Below occlusal plane",
+   "note": "not cleaned by chewing"
+  },
+  {
+   "label": "Immature enamel"
+  }
+ ]
+}

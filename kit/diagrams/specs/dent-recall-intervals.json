@@ -1,0 +1,51 @@
+{
+ "id": "dent-recall-intervals",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u04",
+ "lesson": "Caries risk assessment",
+ "title": "NICE CG19 recall intervals",
+ "caption": "The interval is set by risk, not by a fixed six months.",
+ "alt": "Two rows: under-18s, 3 to 12 months; adults, 3 to 24 months.",
+ "description": [
+  "Under 18: 3–12.",
+  "Adults: 3–24."
+ ],
+ "terms": [
+  "NICE CG19",
+  "3 to 12 months",
+  "3 to 24 months"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Under 18",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "3–12 months",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Adults",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "3–24 months",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}
