@@ -1,0 +1,56 @@
+{
+ "id": "vet-cert-types",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "Certification",
+ "title": "Certificates vets sign",
+ "caption": "Demand for export health certificates has grown since the UK left the EU.",
+ "alt": "Four boxes: export health certificates (Official Veterinarians); pet travel animal health certificates; fitness, vaccination and insurance certificates; equine passport and food chain certificates.",
+ "description": [
+  "Export.",
+  "Pet travel.",
+  "Fitness, vaccination.",
+  "Equine."
+ ],
+ "terms": [
+  "Export health certificates",
+  "animal health certificates",
+  "vaccination certificates",
+  "equine passports"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Export health",
+   "note": "Official Vets",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Pet travel",
+   "note": "animal health cert.",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Fitness, vaccination",
+   "note": "insurance",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Equine passport",
+   "note": "food chain",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

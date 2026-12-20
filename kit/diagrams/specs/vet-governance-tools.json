@@ -1,0 +1,65 @@
+{
+ "id": "vet-governance-tools",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "Clinical governance and evidence-based veterinary medicine",
+ "title": "Clinical governance tools",
+ "caption": "The RCVS Practice Standards Scheme promotes standards through voluntary accreditation.",
+ "alt": "Three rows: surgical safety checklists adapted from the WHO checklist; morbidity and mortality rounds and significant event analysis, learning without blame; monitoring outcomes such as post-operative infection rates.",
+ "description": [
+  "Checklists.",
+  "M&M, SEA.",
+  "Outcomes."
+ ],
+ "terms": [
+  "Surgical safety checklists",
+  "Morbidity and mortality",
+  "significant event analysis",
+  "post-operative infection rates"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Safety checklist",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Adapted from WHO",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "M&M, significant events",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Learn without blame",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Outcome monitoring",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "e.g. infection rates",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

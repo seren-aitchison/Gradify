@@ -1,0 +1,51 @@
+{
+ "id": "vet-schedule-3",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "The RCVS and the regulation of the profession",
+ "title": "Who may do veterinary surgery?",
+ "caption": "The 1966 Act is widely seen as outdated; reform has been discussed.",
+ "alt": "Two rows. Registered veterinary surgeons: veterinary surgery. Registered veterinary nurses under Schedule 3: certain medical treatment and minor surgery, not entering a body cavity, under a vet's direction.",
+ "description": [
+  "Vets.",
+  "RVNs: Schedule 3."
+ ],
+ "terms": [
+  "Veterinary Surgeons Act 1966",
+  "Schedule 3",
+  "body cavity"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Registered vet",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Veterinary surgery",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "RVN (Schedule 3)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Minor surgery, no body cavity; vet directs",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

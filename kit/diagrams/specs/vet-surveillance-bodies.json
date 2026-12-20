@@ -1,0 +1,47 @@
+{
+ "id": "vet-surveillance-bodies",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "Surveillance and the role of APHA",
+ "title": "Who runs surveillance",
+ "caption": "SRUC Veterinary Services does scanning surveillance in Scotland.",
+ "alt": "Three boxes: APHA, an executive agency of Defra, with Veterinary Investigation Centres and post-mortem services; SRUC Veterinary Services in Scotland; the Veterinary Medicines Directorate, publishing UK-VARSS on antibiotic sales and resistance.",
+ "description": [
+  "APHA.",
+  "SRUC.",
+  "VMD: UK-VARSS."
+ ],
+ "terms": [
+  "Veterinary Investigation Centres",
+  "SRUC Veterinary Services",
+  "UK-VARSS"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "APHA",
+   "note": "Investigation Centres",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "SRUC",
+   "note": "Scotland",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "VMD",
+   "note": "UK-VARSS report",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

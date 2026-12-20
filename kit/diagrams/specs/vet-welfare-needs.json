@@ -1,0 +1,62 @@
+{
+ "id": "vet-welfare-needs",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "Animal welfare and the law",
+ "title": "The five welfare needs (duty of care)",
+ "caption": "The Animal Welfare Act 2006 applies in England and Wales.",
+ "alt": "Five boxes: a suitable environment; a suitable diet; ability to exhibit normal behaviour; housing with or apart from other animals; protection from pain, suffering, injury and disease.",
+ "description": [
+  "Environment.",
+  "Diet.",
+  "Behaviour.",
+  "Company.",
+  "Protection."
+ ],
+ "terms": [
+  "duty of care",
+  "five welfare needs",
+  "suitable environment",
+  "suitable diet",
+  "normal behaviour"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Environment",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Diet",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Normal behaviour",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "With or apart",
+   "note": "other animals",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Protection",
+   "note": "pain, injury, disease",
+   "col": 4,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

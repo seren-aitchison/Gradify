@@ -1,0 +1,106 @@
+{
+ "id": "vet-zoonoses-table",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "Zoonoses",
+ "title": "Important zoonoses and their sources",
+ "caption": "Pregnant women should avoid lambing ewes and cat litter trays.",
+ "alt": "Six rows: Campylobacter and Salmonella, poultry and food; E. coli O157, cattle and farm visits; toxoplasmosis, cat faeces and undercooked meat; ringworm, cattle and cats; leptospirosis, rat or cattle urine; Q fever and chlamydial abortion, lambing ewes.",
+ "description": [
+  "Campylobacter.",
+  "E. coli O157.",
+  "Toxoplasmosis.",
+  "Ringworm.",
+  "Leptospirosis.",
+  "Q fever."
+ ],
+ "terms": [
+  "Campylobacter",
+  "E. coli O157",
+  "Toxoplasmosis",
+  "Ringworm",
+  "Leptospirosis",
+  "Q fever"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Campylobacter, Salmonella",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Poultry, food",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "E. coli O157",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Cattle, farm visits",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Toxoplasmosis",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cat faeces, undercooked meat",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Ringworm",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Cattle, cats",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Leptospirosis",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Rat or cattle urine",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Q fever, chlamydia",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Lambing ewes",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

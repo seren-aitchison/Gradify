@@ -1,0 +1,45 @@
+{
+ "id": "vet-outbreak-control",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "Notifiable diseases and disease control",
+ "title": "Controlling an outbreak",
+ "caption": "Defra sets policy; APHA investigates and controls in Great Britain.",
+ "alt": "A chain: restrictions on the suspect premises; confirmation; culling of infected and in-contact animals with compensation for healthy ones; zones, standstills and licensing; vaccination where used; cleansing, disinfection and surveillance to prove freedom.",
+ "description": [
+  "Restrict.",
+  "Confirm.",
+  "Cull.",
+  "Zones.",
+  "Prove freedom."
+ ],
+ "terms": [
+  "Restrictions",
+  "Culling",
+  "compensation",
+  "Movement standstills",
+  "prove freedom"
+ ],
+ "kind": "chain",
+ "end": "Cleanse, surveil, prove freedom",
+ "steps": [
+  {
+   "label": "Restrict suspect premises"
+  },
+  {
+   "label": "Confirm"
+  },
+  {
+   "label": "Cull",
+   "note": "compensation"
+  },
+  {
+   "label": "Zones, standstills"
+  },
+  {
+   "label": "Vaccinate?",
+   "note": "sometimes"
+  }
+ ]
+}

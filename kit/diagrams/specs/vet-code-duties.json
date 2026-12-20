@@ -1,0 +1,64 @@
+{
+ "id": "vet-code-duties",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "The RCVS Code of Professional Conduct",
+ "title": "Key duties under the Code",
+ "caption": "Animal welfare is the vet's primary consideration.",
+ "alt": "Three rows: provide 24-hour emergency first aid and pain relief, possibly through arrangements; prescribe POM-V only for animals under the vet's care (remote prescribing allowed in some cases since 2023); never certify anything that cannot be verified.",
+ "description": [
+  "24-hour first aid.",
+  "Under care.",
+  "Honest certification."
+ ],
+ "terms": [
+  "24-hour emergency first aid and pain relief",
+  "under the care",
+  "POM-V"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "24-hour cover",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "First aid, pain relief",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "POM-V",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Animal under your care",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Certify",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Only what you can verify",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

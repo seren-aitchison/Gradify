@@ -30,7 +30,7 @@ export const PLAN = [
   ["u11-10", "decision-tree", "vet-cold-lamb", "A cold lamb"],
   ["u11-10", "process", "vet-twin-lamb", "Twin lamb disease"],
   ["u11-11", "blocks", "vet-scab-strike", "Sheep scab and blowfly strike"],
-  ["u11-11", "blocks", "vet-five-point", "The Five Point Plan for lameness"],
+  ["u11-11", "reuse", "vet-five-point-plan", "The Five Point Plan reduces lameness: cull, quarantine, treat, avoid, vaccinate."],
   ["u11-12", "blocks", "vet-goat-diseases", "Important goat diseases"],
   ["u11-12", "process", "vet-goat-cascade", "Prescribing for goats"],
   ["u11-13", "blocks", "vet-pig-diseases", "Pig diseases: endemic and exotic"],

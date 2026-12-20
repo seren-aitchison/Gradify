@@ -1,0 +1,48 @@
+{
+ "id": "vet-zones",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "Notifiable diseases and disease control",
+ "title": "Zones around an infected premises",
+ "caption": "Avian influenza example; distances are set for each outbreak.",
+ "alt": "Nested zones: the infected premises at the centre; a protection zone of around 3 km; a surveillance zone of around 10 km.",
+ "description": [
+  "Infected premises.",
+  "3 km protection.",
+  "10 km surveillance."
+ ],
+ "terms": [
+  "Protection",
+  "surveillance zones",
+  "3 km and 10 km"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "narrowGrid": true,
+ "blocks": [
+  {
+   "label": "Infected premises",
+   "note": "restrictions, cull",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Protection zone",
+   "note": "around 3 km",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Surveillance zone",
+   "note": "around 10 km",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "vet-surveillance-types",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "Surveillance and the role of APHA",
+ "title": "Three kinds of surveillance",
+ "caption": "Good surveillance depends on the willingness of vets and farmers to report.",
+ "alt": "Three rows: passive (scanning), vets and farmers report and submit samples or carcasses; active, planned testing such as TB testing or wild bird sampling; syndromic, patterns such as rising abortion or mortality before diagnosis.",
+ "description": [
+  "Passive.",
+  "Active.",
+  "Syndromic."
+ ],
+ "terms": [
+  "Passive (scanning) surveillance",
+  "Active surveillance",
+  "Syndromic surveillance"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Passive (scanning)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Reports, samples, carcasses",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Active",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Planned tests: TB, wild birds",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Syndromic",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Patterns before a diagnosis",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

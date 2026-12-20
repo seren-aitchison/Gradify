@@ -1,0 +1,44 @@
+{
+ "id": "vet-one-health",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "One Health",
+ "title": "One Health",
+ "caption": "Defined by the quadripartite One Health High-Level Expert Panel in 2021.",
+ "alt": "A centre, One Health, linking three interdependent parts: people; animals, domestic and wild; ecosystems and the environment. The quadripartite partners are WHO, FAO, WOAH and UNEP.",
+ "description": [
+  "People.",
+  "Animals.",
+  "Ecosystems."
+ ],
+ "terms": [
+  "One Health",
+  "people",
+  "animals",
+  "ecosystems",
+  "quadripartite"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "One Health"
+ },
+ "arms": [
+  {
+   "label": "People",
+   "note": "WHO",
+   "dir": 0
+  },
+  {
+   "label": "Animals",
+   "note": "WOAH, FAO",
+   "dir": 120
+  },
+  {
+   "label": "Ecosystems",
+   "note": "UNEP",
+   "dir": 240
+  }
+ ]
+}

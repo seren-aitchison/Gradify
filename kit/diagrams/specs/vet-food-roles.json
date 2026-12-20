@@ -1,0 +1,78 @@
+{
+ "id": "vet-food-roles",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "Food safety and meat inspection",
+ "title": "Who keeps meat safe",
+ "caption": "CCTV has been mandatory in slaughterhouses in England since 2018.",
+ "alt": "Four rows: the Food Standards Agency runs meat hygiene official controls; official veterinarians and meat hygiene inspectors inspect and enforce; food business operators use HACCP; the Veterinary Medicines Directorate runs residue surveillance.",
+ "description": [
+  "FSA.",
+  "OVs.",
+  "HACCP.",
+  "VMD residues."
+ ],
+ "terms": [
+  "Food Standards Agency",
+  "Official veterinarians",
+  "HACCP",
+  "Veterinary Medicines Directorate"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Food Standards Agency",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Official controls",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Official vets, inspectors",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Inspect, enforce",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Food businesses",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "HACCP",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "VMD",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Residue surveillance",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

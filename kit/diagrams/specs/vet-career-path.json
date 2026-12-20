@@ -1,0 +1,41 @@
+{
+ "id": "vet-career-path",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "The Day One Competences",
+ "title": "From student to experienced vet",
+ "caption": "The RCVS requires 35 hours of CPD a year, recorded with reflection.",
+ "alt": "A chain: degree with extra-mural studies, accredited against the Day One Competences; graduate; VetGDP with a workplace adviser; lifelong CPD, 35 hours a year; advanced practitioner or specialist.",
+ "description": [
+  "Degree, EMS.",
+  "Day One.",
+  "VetGDP.",
+  "CPD."
+ ],
+ "terms": [
+  "Extra-mural studies",
+  "Day One Competences",
+  "VetGDP",
+  "35 hours"
+ ],
+ "kind": "chain",
+ "end": "Advanced practitioner, specialist",
+ "steps": [
+  {
+   "label": "Degree + EMS"
+  },
+  {
+   "label": "Day One Competences",
+   "note": "safe on day one"
+  },
+  {
+   "label": "VetGDP",
+   "note": "workplace adviser"
+  },
+  {
+   "label": "CPD",
+   "note": "35 hours a year"
+  }
+ ]
+}

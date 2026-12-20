@@ -1,0 +1,51 @@
+{
+ "id": "vet-zoonosis-prevention",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "Zoonoses",
+ "title": "Preventing zoonoses",
+ "caption": "People with weakened immunity need extra care.",
+ "alt": "A centre, prevention, with five arms: hand washing; protective clothing; farm hygiene and handwashing facilities at open farms; cooking meat properly; rodent control and vaccinating animals.",
+ "description": [
+  "Hand washing.",
+  "Protective clothing.",
+  "Farm hygiene.",
+  "Cooking.",
+  "Rodents, vaccination."
+ ],
+ "terms": [
+  "hand washing",
+  "protective clothing",
+  "cooking meat properly",
+  "controlling rodents"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Prevent zoonoses"
+ },
+ "arms": [
+  {
+   "label": "Hand washing",
+   "dir": 0
+  },
+  {
+   "label": "Protective clothing",
+   "dir": 72
+  },
+  {
+   "label": "Farm hygiene",
+   "note": "open farm facilities",
+   "dir": 144
+  },
+  {
+   "label": "Cook meat",
+   "dir": 216
+  },
+  {
+   "label": "Rodents, vaccines",
+   "dir": 288
+  }
+ ]
+}

@@ -113,6 +113,11 @@
    "course": "medicine",
    "lesson": "Cancer screening programmes",
    "unit": "u08"
+  },
+  {
+   "course": "veterinary",
+   "lesson": "Epidemiology for veterinarians",
+   "unit": "u12"
   }
  ]
 }

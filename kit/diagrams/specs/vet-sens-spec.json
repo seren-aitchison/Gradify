@@ -1,0 +1,52 @@
+{
+ "id": "vet-sens-spec",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "Epidemiology for veterinarians",
+ "title": "Sensitivity and specificity",
+ "caption": "No test is perfect; combining tests or repeat herd testing improves accuracy.",
+ "alt": "Two rows. Sensitivity: proportion of truly diseased animals that test positive. Specificity: proportion of truly healthy animals that test negative.",
+ "description": [
+  "Sensitivity.",
+  "Specificity."
+ ],
+ "terms": [
+  "Sensitivity",
+  "Specificity",
+  "truly diseased",
+  "truly healthy"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Sensitivity",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Diseased animals testing positive",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Specificity",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Healthy animals testing negative",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

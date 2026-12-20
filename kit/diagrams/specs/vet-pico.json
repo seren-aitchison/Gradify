@@ -1,0 +1,55 @@
+{
+ "id": "vet-pico",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "Clinical governance and evidence-based veterinary medicine",
+ "title": "PICO: a veterinary example",
+ "caption": "RCVS Knowledge supports EBVM with critically appraised topics.",
+ "alt": "Four boxes with an illustrative question. Patient: dogs with cruciate rupture. Intervention: TPLO. Comparison: lateral suture. Outcome: return to normal function.",
+ "description": [
+  "Patient.",
+  "Intervention.",
+  "Comparison.",
+  "Outcome."
+ ],
+ "terms": [
+  "PICO",
+  "Patient, Intervention, Comparison, Outcome",
+  "critically appraised topics"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Patient",
+   "note": "dogs, cruciate rupture",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Intervention",
+   "note": "TPLO",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Comparison",
+   "note": "lateral suture",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Outcome",
+   "note": "normal function",
+   "col": 3,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

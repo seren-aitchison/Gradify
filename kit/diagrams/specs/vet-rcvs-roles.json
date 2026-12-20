@@ -1,0 +1,55 @@
+{
+ "id": "vet-rcvs-roles",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "The RCVS and the regulation of the profession",
+ "title": "What the RCVS does",
+ "caption": "Established by Royal Charter in 1844.",
+ "alt": "Four boxes: keeps the register; sets standards for education and conduct; accredits degrees; investigates concerns.",
+ "description": [
+  "Register.",
+  "Standards.",
+  "Accredits.",
+  "Investigates."
+ ],
+ "terms": [
+  "Royal College of Veterinary Surgeons",
+  "register",
+  "accredits degrees",
+  "investigates concerns"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Register",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Standards",
+   "note": "education, conduct",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Accredits",
+   "note": "degrees",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Investigates",
+   "note": "concerns",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

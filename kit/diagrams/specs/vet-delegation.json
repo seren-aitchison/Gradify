@@ -1,0 +1,45 @@
+{
+ "id": "vet-delegation",
+ "renderer": "decision-tree",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "Working with veterinary nurses and the wider team",
+ "title": "Can I delegate this task?",
+ "caption": "Handovers, checklists and briefings reduce errors.",
+ "alt": "Is the task within the person's competence? If no, do not delegate. Is it permitted by law for them (for example Schedule 3 for RVNs)? If no, do not delegate. If yes to both, delegate with clear communication.",
+ "description": [
+  "Competent?",
+  "Legal?",
+  "Delegate clearly."
+ ],
+ "terms": [
+  "delegating",
+  "competence",
+  "permitted by law"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Within their competence?",
+   "yes": "b",
+   "no": "x1"
+  },
+  "x1": {
+   "outcome": "Do not delegate",
+   "tone": "bad"
+  },
+  "b": {
+   "q": "Permitted by law for them?",
+   "yes": "ok",
+   "no": "x2"
+  },
+  "x2": {
+   "outcome": "Do not delegate",
+   "tone": "bad"
+  },
+  "ok": {
+   "outcome": "Delegate, with a clear handover",
+   "tone": "good"
+  }
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "id": "vet-code-principles",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "The RCVS Code of Professional Conduct",
+ "title": "The five principles of practice",
+ "caption": "Supporting guidance covers consent, prescribing and certification.",
+ "alt": "A centre, the RCVS Code, with five principles: professional competence; honesty and integrity; independence and impartiality; client confidentiality and trust; professional accountability.",
+ "description": [
+  "Competence.",
+  "Honesty.",
+  "Independence.",
+  "Confidentiality.",
+  "Accountability."
+ ],
+ "terms": [
+  "professional competence",
+  "honesty and integrity",
+  "independence and impartiality",
+  "client confidentiality and trust",
+  "professional accountability"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "RCVS Code"
+ },
+ "arms": [
+  {
+   "label": "Competence",
+   "dir": 0
+  },
+  {
+   "label": "Honesty, integrity",
+   "dir": 72
+  },
+  {
+   "label": "Independence",
+   "note": "impartiality",
+   "dir": 144
+  },
+  {
+   "label": "Confidentiality",
+   "note": "and trust",
+   "dir": 216
+  },
+  {
+   "label": "Accountability",
+   "dir": 288
+  }
+ ]
+}

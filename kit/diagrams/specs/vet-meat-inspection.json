@@ -1,0 +1,42 @@
+{
+ "id": "vet-meat-inspection",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "Food safety and meat inspection",
+ "title": "Checks from farm to carcass",
+ "caption": "Findings are fed back to farmers and vets to improve herd health.",
+ "alt": "A chain: food chain information on medicines and health; ante-mortem inspection of live animals; slaughter; post-mortem inspection of carcass and organs; decision on fitness for human consumption.",
+ "description": [
+  "Food chain information.",
+  "Ante-mortem.",
+  "Slaughter.",
+  "Post-mortem.",
+  "Fit or not."
+ ],
+ "terms": [
+  "Food chain information",
+  "Ante-mortem inspection",
+  "Post-mortem inspection",
+  "fit for human consumption"
+ ],
+ "kind": "chain",
+ "end": "Fit for human consumption?",
+ "steps": [
+  {
+   "label": "Food chain information",
+   "note": "medicines, health"
+  },
+  {
+   "label": "Ante-mortem",
+   "note": "live animal"
+  },
+  {
+   "label": "Slaughter"
+  },
+  {
+   "label": "Post-mortem",
+   "note": "carcass, organs"
+  }
+ ]
+}

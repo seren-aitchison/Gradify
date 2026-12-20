@@ -66,6 +66,11 @@
    "course": "medicine",
    "lesson": "Clinical governance and audit",
    "unit": "u12"
+  },
+  {
+   "course": "veterinary",
+   "lesson": "Clinical governance and evidence-based veterinary medicine",
+   "unit": "u12"
   }
  ]
 }

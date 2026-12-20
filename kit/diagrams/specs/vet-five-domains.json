@@ -60,5 +60,12 @@
    "cs": 4,
    "colour": "a2"
   }
+ ],
+ "also": [
+  {
+   "course": "veterinary",
+   "lesson": "Animal welfare and the law",
+   "unit": "u12"
+  }
  ]
 }

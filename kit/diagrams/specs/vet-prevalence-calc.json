@@ -1,0 +1,48 @@
+{
+ "id": "vet-prevalence-calc",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "Epidemiology for veterinarians",
+ "title": "Calculating prevalence",
+ "caption": "Incidence counts new cases over a period instead.",
+ "alt": "30 lame cows in a herd of 200: 30 divided by 200 is 0.15, a prevalence of 15% at that point in time.",
+ "description": [
+  "30 lame.",
+  "200 in herd.",
+  "15%."
+ ],
+ "terms": [
+  "Prevalence",
+  "30 lame cows in a herd of 200",
+  "15%"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "narrowGrid": true,
+ "blocks": [
+  {
+   "label": "30 lame",
+   "note": "cases now",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "÷ 200 cows",
+   "note": "herd",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "= 15%",
+   "note": "prevalence",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

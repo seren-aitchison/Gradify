@@ -1,0 +1,56 @@
+{
+ "id": "vet-record-contents",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "Clinical records and confidentiality",
+ "title": "What a clinical record contains",
+ "caption": "Records should be clear, accurate, contemporaneous and complete.",
+ "alt": "A centre, clinical record, with six arms: history; examination findings; diagnoses and tests; treatments and medicines with doses and batch numbers; consent; advice and client communications.",
+ "description": [
+  "History.",
+  "Findings.",
+  "Tests.",
+  "Medicines.",
+  "Consent.",
+  "Communications."
+ ],
+ "terms": [
+  "contemporaneous",
+  "batch numbers",
+  "consent",
+  "communications"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Clinical record"
+ },
+ "arms": [
+  {
+   "label": "History",
+   "dir": 0
+  },
+  {
+   "label": "Examination",
+   "dir": 60
+  },
+  {
+   "label": "Diagnoses, tests",
+   "dir": 120
+  },
+  {
+   "label": "Medicines",
+   "note": "doses, batch",
+   "dir": 180
+  },
+  {
+   "label": "Consent",
+   "dir": 240
+  },
+  {
+   "label": "Advice, calls",
+   "dir": 300
+  }
+ ]
+}

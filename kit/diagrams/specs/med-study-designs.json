@@ -101,5 +101,12 @@
    "row": 3,
    "colour": "a4"
   }
+ ],
+ "also": [
+  {
+   "course": "veterinary",
+   "lesson": "Epidemiology for veterinarians",
+   "unit": "u12"
+  }
  ]
 }

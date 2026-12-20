@@ -218508,7 +218508,13 @@
   ],
   "course": "veterinary",
   "lesson": "The Five Freedoms and the Five Domains",
-  "also": [],
+  "also": [
+   {
+    "course": "veterinary",
+    "lesson": "Animal welfare and the law",
+    "unit": "u12"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -218521,6 +218527,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in veterinary: Animal welfare and the law",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -220295,7 +220306,13 @@
   ],
   "course": "veterinary",
   "lesson": "The Animal Welfare Act 2006",
-  "also": [],
+  "also": [
+   {
+    "course": "veterinary",
+    "lesson": "Animal welfare and the law",
+    "unit": "u12"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -220308,6 +220325,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in veterinary: Animal welfare and the law",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -235381,6 +235403,1792 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-career-path": {
+  "title": "From student to experienced vet",
+  "caption": "The RCVS requires 35 hours of CPD a year, recorded with reflection.",
+  "alt": "A chain: degree with extra-mural studies, accredited against the Day One Competences; graduate; VetGDP with a workplace adviser; lifelong CPD, 35 hours a year; advanced practitioner or specialist.",
+  "description": [
+   "Degree, EMS.",
+   "Day One.",
+   "VetGDP.",
+   "CPD."
+  ],
+  "course": "veterinary",
+  "lesson": "The Day One Competences",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: The Day One Competences"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cert-principles": {
+  "title": "Principles of certification",
+  "caption": "Dishonest or careless certification is serious professional misconduct.",
+  "alt": "Four rows: certify only facts you know to be true; be clear and not misleading; never sign blank certificates or ones for others to complete; understand what you certify and keep records.",
+  "description": [
+   "Know it's true.",
+   "Clear.",
+   "No blanks.",
+   "Keep records."
+  ],
+  "course": "veterinary",
+  "lesson": "Certification",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: Certification"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cert-types": {
+  "title": "Certificates vets sign",
+  "caption": "Demand for export health certificates has grown since the UK left the EU.",
+  "alt": "Four boxes: export health certificates (Official Veterinarians); pet travel animal health certificates; fitness, vaccination and insurance certificates; equine passport and food chain certificates.",
+  "description": [
+   "Export.",
+   "Pet travel.",
+   "Fitness, vaccination.",
+   "Equine."
+  ],
+  "course": "veterinary",
+  "lesson": "Certification",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: Certification"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-code-duties": {
+  "title": "Key duties under the Code",
+  "caption": "Animal welfare is the vet's primary consideration.",
+  "alt": "Three rows: provide 24-hour emergency first aid and pain relief, possibly through arrangements; prescribe POM-V only for animals under the vet's care (remote prescribing allowed in some cases since 2023); never certify anything that cannot be verified.",
+  "description": [
+   "24-hour first aid.",
+   "Under care.",
+   "Honest certification."
+  ],
+  "course": "veterinary",
+  "lesson": "The RCVS Code of Professional Conduct",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: The RCVS Code of Professional Conduct"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-code-principles": {
+  "title": "The five principles of practice",
+  "caption": "Supporting guidance covers consent, prescribing and certification.",
+  "alt": "A centre, the RCVS Code, with five principles: professional competence; honesty and integrity; independence and impartiality; client confidentiality and trust; professional accountability.",
+  "description": [
+   "Competence.",
+   "Honesty.",
+   "Independence.",
+   "Confidentiality.",
+   "Accountability."
+  ],
+  "course": "veterinary",
+  "lesson": "The RCVS Code of Professional Conduct",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: The RCVS Code of Professional Conduct"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Competence, Honesty, integrity, Independence, Confidentiality, Accountability"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-consent-elements": {
+  "title": "What informed consent needs",
+  "caption": "Consent can be withdrawn.",
+  "alt": "Four boxes: given by the owner or authorised agent with capacity; informed of procedure, risks and benefits; told the alternatives; told the likely costs. Recorded, usually on a signed form for anaesthesia.",
+  "description": [
+   "Owner or agent.",
+   "Risks, benefits.",
+   "Alternatives.",
+   "Costs."
+  ],
+  "course": "veterinary",
+  "lesson": "Consent and communication with clients",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: Consent and communication with clients"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-control-tradeoffs": {
+  "title": "The trade-offs of disease control",
+  "caption": "Speed is critical: rapid detection and reporting limit spread.",
+  "alt": "Two columns. Benefits: protects national herds, trade and public health. Costs: animals slaughtered, economic losses for farms and rural businesses, emotional distress. Vaccination reduces culling but may affect trade.",
+  "description": [
+   "Benefits.",
+   "Costs.",
+   "Vaccination trade-off."
+  ],
+  "course": "veterinary",
+  "lesson": "Notifiable diseases and disease control",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: Notifiable diseases and disease control"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-day-one": {
+  "title": "What the Day One Competences cover",
+  "caption": "UK veterinary degrees are accredited against these standards.",
+  "alt": "Three boxes: professional skills (communication, ethics, teamwork, welfare); clinical skills (examination, diagnosis, treatment, emergency care); underpinning knowledge.",
+  "description": [
+   "Professional.",
+   "Clinical.",
+   "Knowledge."
+  ],
+  "course": "veterinary",
+  "lesson": "The Day One Competences",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: The Day One Competences"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-delegation": {
+  "title": "Can I delegate this task?",
+  "caption": "Handovers, checklists and briefings reduce errors.",
+  "alt": "Is the task within the person's competence? If no, do not delegate. Is it permitted by law for them (for example Schedule 3 for RVNs)? If no, do not delegate. If yes to both, delegate with clear communication.",
+  "description": [
+   "Competent?",
+   "Legal?",
+   "Delegate clearly."
+  ],
+  "course": "veterinary",
+  "lesson": "Working with veterinary nurses and the wider team",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: Working with veterinary nurses and the wider team"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "vet-disclosure": {
+  "title": "Can I disclose without consent?",
+  "caption": "Document the decision and disclose only what is necessary.",
+  "alt": "Has the client consented? If yes, disclose. If no, is there a serious risk to animal welfare or public health, a legal requirement or a public interest? If no, keep confidential. If yes, disclose only what is needed, and document it.",
+  "description": [
+   "Consent: disclose.",
+   "Serious risk or law: limited disclosure.",
+   "Otherwise confidential."
+  ],
+  "course": "veterinary",
+  "lesson": "Clinical records and confidentiality",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: Clinical records and confidentiality"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "vet-food-roles": {
+  "title": "Who keeps meat safe",
+  "caption": "CCTV has been mandatory in slaughterhouses in England since 2018.",
+  "alt": "Four rows: the Food Standards Agency runs meat hygiene official controls; official veterinarians and meat hygiene inspectors inspect and enforce; food business operators use HACCP; the Veterinary Medicines Directorate runs residue surveillance.",
+  "description": [
+   "FSA.",
+   "OVs.",
+   "HACCP.",
+   "VMD residues."
+  ],
+  "course": "veterinary",
+  "lesson": "Food safety and meat inspection",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: Food safety and meat inspection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-governance-tools": {
+  "title": "Clinical governance tools",
+  "caption": "The RCVS Practice Standards Scheme promotes standards through voluntary accreditation.",
+  "alt": "Three rows: surgical safety checklists adapted from the WHO checklist; morbidity and mortality rounds and significant event analysis, learning without blame; monitoring outcomes such as post-operative infection rates.",
+  "description": [
+   "Checklists.",
+   "M&M, SEA.",
+   "Outcomes."
+  ],
+  "course": "veterinary",
+  "lesson": "Clinical governance and evidence-based veterinary medicine",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: Clinical governance and evidence-based veterinary medicine"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-meat-inspection": {
+  "title": "Checks from farm to carcass",
+  "caption": "Findings are fed back to farmers and vets to improve herd health.",
+  "alt": "A chain: food chain information on medicines and health; ante-mortem inspection of live animals; slaughter; post-mortem inspection of carcass and organs; decision on fitness for human consumption.",
+  "description": [
+   "Food chain information.",
+   "Ante-mortem.",
+   "Slaughter.",
+   "Post-mortem.",
+   "Fit or not."
+  ],
+  "course": "veterinary",
+  "lesson": "Food safety and meat inspection",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: Food safety and meat inspection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-one-health": {
+  "title": "One Health",
+  "caption": "Defined by the quadripartite One Health High-Level Expert Panel in 2021.",
+  "alt": "A centre, One Health, linking three interdependent parts: people; animals, domestic and wild; ecosystems and the environment. The quadripartite partners are WHO, FAO, WOAH and UNEP.",
+  "description": [
+   "People.",
+   "Animals.",
+   "Ecosystems."
+  ],
+  "course": "veterinary",
+  "lesson": "One Health",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: One Health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "People, Animals, Ecosystems"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-outbreak-control": {
+  "title": "Controlling an outbreak",
+  "caption": "Defra sets policy; APHA investigates and controls in Great Britain.",
+  "alt": "A chain: restrictions on the suspect premises; confirmation; culling of infected and in-contact animals with compensation for healthy ones; zones, standstills and licensing; vaccination where used; cleansing, disinfection and surveillance to prove freedom.",
+  "description": [
+   "Restrict.",
+   "Confirm.",
+   "Cull.",
+   "Zones.",
+   "Prove freedom."
+  ],
+  "course": "veterinary",
+  "lesson": "Notifiable diseases and disease control",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: Notifiable diseases and disease control"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-pico": {
+  "title": "PICO: a veterinary example",
+  "caption": "RCVS Knowledge supports EBVM with critically appraised topics.",
+  "alt": "Four boxes with an illustrative question. Patient: dogs with cruciate rupture. Intervention: TPLO. Comparison: lateral suture. Outcome: return to normal function.",
+  "description": [
+   "Patient.",
+   "Intervention.",
+   "Comparison.",
+   "Outcome."
+  ],
+  "course": "veterinary",
+  "lesson": "Clinical governance and evidence-based veterinary medicine",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: Clinical governance and evidence-based veterinary medicine"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-practice-team": {
+  "title": "The practice team",
+  "caption": "Vets remain responsible for delegating within competence and the law.",
+  "alt": "Four rows: registered veterinary nurses, nursing care, anaesthesia monitoring, Schedule 3 procedures; student veterinary nurses, under supervision; SQPs, prescribe and supply POM-VPS and NFA-VPS medicines; care assistants, receptionists, managers and others.",
+  "description": [
+   "RVNs.",
+   "Students.",
+   "SQPs.",
+   "Wider team."
+  ],
+  "course": "veterinary",
+  "lesson": "Working with veterinary nurses and the wider team",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: Working with veterinary nurses and the wider team"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-pressures": {
+  "title": "Pressures on vets",
+  "caption": "Vets in the UK had a suicide rate about four times the general population (Bartram and Baldwin, 2010).",
+  "alt": "A centre, pressures, with five arms: long hours and out-of-hours work; moral stress from euthanasia and financial limits; fear of mistakes and complaints; difficult clients; workforce shortages.",
+  "description": [
+   "Hours.",
+   "Moral stress.",
+   "Fear.",
+   "Clients.",
+   "Shortages."
+  ],
+  "course": "veterinary",
+  "lesson": "Wellbeing and professional life",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: Wellbeing and professional life"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Long hours, Moral stress, Fear of mistakes, Difficult clients, Shortages"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-prevalence-calc": {
+  "title": "Calculating prevalence",
+  "caption": "Incidence counts new cases over a period instead.",
+  "alt": "30 lame cows in a herd of 200: 30 divided by 200 is 0.15, a prevalence of 15% at that point in time.",
+  "description": [
+   "30 lame.",
+   "200 in herd.",
+   "15%."
+  ],
+  "course": "veterinary",
+  "lesson": "Epidemiology for veterinarians",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: Epidemiology for veterinarians"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-rcvs-concerns": {
+  "title": "How a concern is handled",
+  "caption": "Most concerns are resolved without a hearing.",
+  "alt": "A chain: a concern about serious professional misconduct, a conviction or fraudulent registration; investigation; most resolved without a hearing; serious cases go to the Disciplinary Committee, which can warn or reprimand, suspend, or remove from the register.",
+  "description": [
+   "Concern.",
+   "Investigation.",
+   "Hearing if serious.",
+   "Sanction."
+  ],
+  "course": "veterinary",
+  "lesson": "The RCVS and the regulation of the profession",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: The RCVS and the regulation of the profession"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-rcvs-roles": {
+  "title": "What the RCVS does",
+  "caption": "Established by Royal Charter in 1844.",
+  "alt": "Four boxes: keeps the register; sets standards for education and conduct; accredits degrees; investigates concerns.",
+  "description": [
+   "Register.",
+   "Standards.",
+   "Accredits.",
+   "Investigates."
+  ],
+  "course": "veterinary",
+  "lesson": "The RCVS and the regulation of the profession",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: The RCVS and the regulation of the profession"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-record-contents": {
+  "title": "What a clinical record contains",
+  "caption": "Records should be clear, accurate, contemporaneous and complete.",
+  "alt": "A centre, clinical record, with six arms: history; examination findings; diagnoses and tests; treatments and medicines with doses and batch numbers; consent; advice and client communications.",
+  "description": [
+   "History.",
+   "Findings.",
+   "Tests.",
+   "Medicines.",
+   "Consent.",
+   "Communications."
+  ],
+  "course": "veterinary",
+  "lesson": "Clinical records and confidentiality",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: Clinical records and confidentiality"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "History, Examination, Diagnoses, tests, Medicines, Consent, Advice, calls"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-schedule-3": {
+  "title": "Who may do veterinary surgery?",
+  "caption": "The 1966 Act is widely seen as outdated; reform has been discussed.",
+  "alt": "Two rows. Registered veterinary surgeons: veterinary surgery. Registered veterinary nurses under Schedule 3: certain medical treatment and minor surgery, not entering a body cavity, under a vet's direction.",
+  "description": [
+   "Vets.",
+   "RVNs: Schedule 3."
+  ],
+  "course": "veterinary",
+  "lesson": "The RCVS and the regulation of the profession",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: The RCVS and the regulation of the profession"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-sens-spec": {
+  "title": "Sensitivity and specificity",
+  "caption": "No test is perfect; combining tests or repeat herd testing improves accuracy.",
+  "alt": "Two rows. Sensitivity: proportion of truly diseased animals that test positive. Specificity: proportion of truly healthy animals that test negative.",
+  "description": [
+   "Sensitivity.",
+   "Specificity."
+  ],
+  "course": "veterinary",
+  "lesson": "Epidemiology for veterinarians",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: Epidemiology for veterinarians"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-spectrum-care": {
+  "title": "A spectrum of care",
+  "caption": "Contextualised care fits the animal, the client's circumstances and the evidence.",
+  "alt": "Three levels for one problem: basic care; intermediate options; advanced (gold standard) care. Each has benefits and limitations to explain, while protecting welfare.",
+  "description": [
+   "Basic.",
+   "Intermediate.",
+   "Advanced."
+  ],
+  "course": "veterinary",
+  "lesson": "Consent and communication with clients",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: Consent and communication with clients"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Advanced > Intermediate > Basic"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-spillover": {
+  "title": "How spillover happens",
+  "caption": "About 60% of emerging infectious disease events in people were zoonotic (Jones and colleagues, 2008).",
+  "alt": "A chain: changes in land use, farming, trade and climate; more contact between wildlife, livestock and people; a pathogen crosses species; an emerging disease in people, such as avian influenza, Ebola or SARS-CoV-2.",
+  "description": [
+   "Drivers.",
+   "More contact.",
+   "Species jump.",
+   "Emerging disease."
+  ],
+  "course": "veterinary",
+  "lesson": "One Health",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: One Health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-surveillance-bodies": {
+  "title": "Who runs surveillance",
+  "caption": "SRUC Veterinary Services does scanning surveillance in Scotland.",
+  "alt": "Three boxes: APHA, an executive agency of Defra, with Veterinary Investigation Centres and post-mortem services; SRUC Veterinary Services in Scotland; the Veterinary Medicines Directorate, publishing UK-VARSS on antibiotic sales and resistance.",
+  "description": [
+   "APHA.",
+   "SRUC.",
+   "VMD: UK-VARSS."
+  ],
+  "course": "veterinary",
+  "lesson": "Surveillance and the role of APHA",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: Surveillance and the role of APHA"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-surveillance-types": {
+  "title": "Three kinds of surveillance",
+  "caption": "Good surveillance depends on the willingness of vets and farmers to report.",
+  "alt": "Three rows: passive (scanning), vets and farmers report and submit samples or carcasses; active, planned testing such as TB testing or wild bird sampling; syndromic, patterns such as rising abortion or mortality before diagnosis.",
+  "description": [
+   "Passive.",
+   "Active.",
+   "Syndromic."
+  ],
+  "course": "veterinary",
+  "lesson": "Surveillance and the role of APHA",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: Surveillance and the role of APHA"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-welfare-needs": {
+  "title": "The five welfare needs (duty of care)",
+  "caption": "The Animal Welfare Act 2006 applies in England and Wales.",
+  "alt": "Five boxes: a suitable environment; a suitable diet; ability to exhibit normal behaviour; housing with or apart from other animals; protection from pain, suffering, injury and disease.",
+  "description": [
+   "Environment.",
+   "Diet.",
+   "Behaviour.",
+   "Company.",
+   "Protection."
+  ],
+  "course": "veterinary",
+  "lesson": "Animal welfare and the law",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: Animal welfare and the law"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-wellbeing-support": {
+  "title": "Where support comes from",
+  "caption": "Seek professional help early.",
+  "alt": "Three rows: Mind Matters Initiative (RCVS, 2015); Vetlife, confidential helpline and health support; practices, manageable rotas, supportive leadership, debriefs, mentoring.",
+  "description": [
+   "Mind Matters.",
+   "Vetlife.",
+   "Practice culture."
+  ],
+  "course": "veterinary",
+  "lesson": "Wellbeing and professional life",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: Wellbeing and professional life"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-zones": {
+  "title": "Zones around an infected premises",
+  "caption": "Avian influenza example; distances are set for each outbreak.",
+  "alt": "Nested zones: the infected premises at the centre; a protection zone of around 3 km; a surveillance zone of around 10 km.",
+  "description": [
+   "Infected premises.",
+   "3 km protection.",
+   "10 km surveillance."
+  ],
+  "course": "veterinary",
+  "lesson": "Notifiable diseases and disease control",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: Notifiable diseases and disease control"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-zoonoses-table": {
+  "title": "Important zoonoses and their sources",
+  "caption": "Pregnant women should avoid lambing ewes and cat litter trays.",
+  "alt": "Six rows: Campylobacter and Salmonella, poultry and food; E. coli O157, cattle and farm visits; toxoplasmosis, cat faeces and undercooked meat; ringworm, cattle and cats; leptospirosis, rat or cattle urine; Q fever and chlamydial abortion, lambing ewes.",
+  "description": [
+   "Campylobacter.",
+   "E. coli O157.",
+   "Toxoplasmosis.",
+   "Ringworm.",
+   "Leptospirosis.",
+   "Q fever."
+  ],
+  "course": "veterinary",
+  "lesson": "Zoonoses",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: Zoonoses"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-zoonosis-prevention": {
+  "title": "Preventing zoonoses",
+  "caption": "People with weakened immunity need extra care.",
+  "alt": "A centre, prevention, with five arms: hand washing; protective clothing; farm hygiene and handwashing facilities at open farms; cooking meat properly; rodent control and vaccinating animals.",
+  "description": [
+   "Hand washing.",
+   "Protective clothing.",
+   "Farm hygiene.",
+   "Cooking.",
+   "Rodents, vaccination."
+  ],
+  "course": "veterinary",
+  "lesson": "Zoonoses",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: Zoonoses"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Hand washing, Protective clothing, Farm hygiene, Cook meat, Rodents, vaccines"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-zoonosis-routes": {
+  "title": "Four routes from animals to people",
+  "caption": "Q fever spreads by inhalation of dust and aerosols.",
+  "alt": "Four boxes: direct contact with skin, saliva or birth products; faecal-oral, including food and water; inhalation of dust or aerosols; vectors such as ticks.",
+  "description": [
+   "Direct contact.",
+   "Faecal-oral.",
+   "Inhalation.",
+   "Vectors."
+  ],
+  "course": "veterinary",
+  "lesson": "Zoonoses",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u12.js: Zoonoses"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",

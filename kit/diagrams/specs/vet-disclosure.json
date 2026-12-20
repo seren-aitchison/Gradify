@@ -1,0 +1,46 @@
+{
+ "id": "vet-disclosure",
+ "renderer": "decision-tree",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "Clinical records and confidentiality",
+ "title": "Can I disclose without consent?",
+ "caption": "Document the decision and disclose only what is necessary.",
+ "alt": "Has the client consented? If yes, disclose. If no, is there a serious risk to animal welfare or public health, a legal requirement or a public interest? If no, keep confidential. If yes, disclose only what is needed, and document it.",
+ "description": [
+  "Consent: disclose.",
+  "Serious risk or law: limited disclosure.",
+  "Otherwise confidential."
+ ],
+ "terms": [
+  "consent",
+  "animal welfare",
+  "public health",
+  "public interest"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Sharing without the client's consent?",
+   "yes": "b",
+   "no": "ok"
+  },
+  "ok": {
+   "outcome": "With consent: disclose",
+   "tone": "good"
+  },
+  "b": {
+   "q": "Serious welfare or public health risk, or legal duty?",
+   "yes": "y",
+   "no": "x"
+  },
+  "x": {
+   "outcome": "Keep confidential",
+   "tone": "a1"
+  },
+  "y": {
+   "outcome": "Disclose only what is needed; record why",
+   "tone": "a3"
+  }
+ }
+}

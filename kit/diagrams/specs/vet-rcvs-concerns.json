@@ -1,0 +1,37 @@
+{
+ "id": "vet-rcvs-concerns",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "The RCVS and the regulation of the profession",
+ "title": "How a concern is handled",
+ "caption": "Most concerns are resolved without a hearing.",
+ "alt": "A chain: a concern about serious professional misconduct, a conviction or fraudulent registration; investigation; most resolved without a hearing; serious cases go to the Disciplinary Committee, which can warn or reprimand, suspend, or remove from the register.",
+ "description": [
+  "Concern.",
+  "Investigation.",
+  "Hearing if serious.",
+  "Sanction."
+ ],
+ "terms": [
+  "serious professional misconduct",
+  "Disciplinary Committee",
+  "suspend",
+  "remove"
+ ],
+ "kind": "chain",
+ "end": "Warn, suspend or remove",
+ "steps": [
+  {
+   "label": "Concern raised"
+  },
+  {
+   "label": "RCVS investigates",
+   "note": "most resolved"
+  },
+  {
+   "label": "Disciplinary Committee",
+   "note": "serious cases"
+  }
+ ]
+}

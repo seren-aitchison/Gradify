@@ -1,0 +1,56 @@
+{
+ "id": "vet-zoonosis-routes",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "Zoonoses",
+ "title": "Four routes from animals to people",
+ "caption": "Q fever spreads by inhalation of dust and aerosols.",
+ "alt": "Four boxes: direct contact with skin, saliva or birth products; faecal-oral, including food and water; inhalation of dust or aerosols; vectors such as ticks.",
+ "description": [
+  "Direct contact.",
+  "Faecal-oral.",
+  "Inhalation.",
+  "Vectors."
+ ],
+ "terms": [
+  "Direct contact",
+  "Faecal-oral",
+  "Inhalation",
+  "Vectors"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Direct contact",
+   "note": "birth products",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Faecal-oral",
+   "note": "food, water",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Inhalation",
+   "note": "dust, aerosols",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Vectors",
+   "note": "ticks: Lyme",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

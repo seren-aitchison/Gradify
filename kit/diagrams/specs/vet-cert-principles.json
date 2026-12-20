@@ -1,0 +1,78 @@
+{
+ "id": "vet-cert-principles",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "Certification",
+ "title": "Principles of certification",
+ "caption": "Dishonest or careless certification is serious professional misconduct.",
+ "alt": "Four rows: certify only facts you know to be true; be clear and not misleading; never sign blank certificates or ones for others to complete; understand what you certify and keep records.",
+ "description": [
+  "Know it's true.",
+  "Clear.",
+  "No blanks.",
+  "Keep records."
+ ],
+ "terms": [
+  "know",
+  "unambiguous",
+  "blank",
+  "keep copies"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Only what you know",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Own knowledge or reliable evidence",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Clear",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Not misleading",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Never blank",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Or for others to finish",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Understand it",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Keep copies",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

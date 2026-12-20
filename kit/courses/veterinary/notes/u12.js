@@ -11,12 +11,15 @@ H: What One Health means
 - **One Health** is an integrated approach that aims to sustainably balance and optimise the health of **people**, **animals** and **ecosystems**, as defined by the quadripartite One Health High-Level Expert Panel in 2021.
 - It recognises that the health of people, domestic and wild animals, plants and the wider environment are closely linked and interdependent.
 - The quadripartite partners are the **WHO**, **FAO**, **WOAH** (World Organisation for Animal Health) and **UNEP**.
+D: vet-one-health
 H: Why it matters
 - A study by Jones and colleagues (2008) found that about **60%** of emerging infectious disease events in people were **zoonotic**, most from wildlife.
 - Examples include avian influenza, Ebola and SARS-CoV-2, whose likely animal origins shaped the response.
 - Changes in land use, farming, trade and climate drive spillover between species.
+D: vet-spillover
 H: The vet's role
 P: Vets contribute through disease **surveillance**, controlling zoonoses in animals, **food safety**, protecting animal welfare, and **antimicrobial stewardship**. **Antimicrobial resistance (AMR)** is a major One Health issue: resistant bacteria and resistance genes can move between animals, people and the environment. The UK's national action plan on AMR sets targets for both human and veterinary medicine, and veterinary antibiotic sales for food-producing animals have more than halved since 2014.
+D: bio-resistance-selection
 X: Avian influenza spillover.
 > Highly pathogenic avian influenza spreads through wild birds and poultry.
 > Some mammals, including foxes and seals, become infected.
@@ -57,13 +60,16 @@ H: Important zoonoses
 - **Leptospirosis**: from rat or cattle urine; can cause severe illness.
 - **Q fever** (*Coxiella burnetii*) and **chlamydial abortion**: risks from lambing ewes.
 - **Psittacosis** from birds and **bovine TB** from cattle.
+D: vet-zoonoses-table
 H: Routes
 - **Direct contact** with animals, skin, saliva or birth products.
 - **Faecal-oral** spread, including from contaminated food and water.
 - **Inhalation** of dust or aerosols, such as Q fever.
 - **Vectors**, such as ticks spreading Lyme disease.
+D: vet-zoonosis-routes
 H: Prevention
 P: Prevention includes **hand washing**, protective clothing, good farm hygiene and handwashing facilities at open farms, cooking meat properly, controlling rodents and vaccinating animals where possible. **Pregnant women** should avoid lambing ewes and cat litter trays, and people with weakened immunity need extra care. Vets should advise owners about zoonotic risks and protect themselves and their teams.
+D: vet-zoonosis-prevention
 X: An open farm visit.
 > After a school visit to an open farm, several children develop bloody diarrhoea.
 > E. coli O157 is identified, linked to contact with animals and poor handwashing.
@@ -99,11 +105,13 @@ H: The food chain
 - In England and Wales, the **Food Standards Agency (FSA)** is responsible for meat hygiene official controls in slaughterhouses.
 - **Official veterinarians (OVs)** and meat hygiene inspectors carry out inspections and enforce standards.
 - Food business operators use **HACCP** (hazard analysis and critical control points) to manage hazards.
+D: vet-food-roles
 H: Inspection
 - **Ante-mortem inspection** checks live animals for disease, injury, contamination and welfare problems before slaughter.
 - **Food chain information** from farms on medicines and health supports the risk assessment.
 - **Post-mortem inspection** examines carcasses and organs for signs of disease, such as abscesses or TB lesions, and decides whether meat is fit for human consumption.
 - Findings are fed back to farmers and vets to improve herd health.
+D: vet-meat-inspection
 H: Welfare and residues
 P: Animals must be spared avoidable pain, distress or suffering at slaughter under the **Welfare of Animals at the Time of Killing (England) Regulations 2015**. **CCTV** has been mandatory in slaughterhouses in England since **2018**. The **Veterinary Medicines Directorate** runs surveillance for residues of veterinary medicines in food, and farmers must observe **withdrawal periods** after treatment so that residues do not enter the food chain.
 X: A lame lamb at the abattoir.
@@ -148,8 +156,11 @@ H: Control measures
 - **Culling** infected and in-contact animals, with **compensation** for healthy animals.
 - **Vaccination**, sometimes as "vaccinate to live" or emergency vaccination.
 - Cleansing, disinfection and surveillance to prove freedom.
+D: vet-zones
+D: vet-outbreak-control
 H: Trade-offs
 P: Control measures protect national herds, trade and public health, but have large costs: the slaughter of animals, economic losses for farmers and rural businesses, and emotional distress. Vaccination can reduce culling but may affect trade if vaccinated and infected animals cannot be distinguished. Speed is critical: rapid detection and reporting limit spread. Lessons from the 2001 foot-and-mouth outbreak led to stronger contingency planning and greater consideration of vaccination.
+D: vet-control-tradeoffs
 X: An avian influenza case.
 > HPAI is confirmed on a broiler farm.
 > APHA culls the birds, sets up a 3 km protection zone and a 10 km surveillance zone.
@@ -185,11 +196,13 @@ H: Types of surveillance
 - **Passive (scanning) surveillance**: relies on vets and farmers reporting disease and submitting samples or carcasses for investigation.
 - **Active surveillance**: planned testing of animals, such as bovine TB testing or wild bird sampling.
 - **Syndromic surveillance** looks for patterns, such as rising abortion or mortality, before a diagnosis is made.
+D: vet-surveillance-types
 H: APHA and partners
 - The **Animal and Plant Health Agency (APHA)** is an executive agency of Defra.
 - It runs **Veterinary Investigation Centres** and post-mortem services, working with partners, to detect new and re-emerging threats.
 - It responds to notifiable disease reports and supports trade through certification.
 - **SRUC Veterinary Services** carries out scanning surveillance in Scotland.
+D: vet-surveillance-bodies
 H: Medicines surveillance
 P: The **Veterinary Medicines Directorate (VMD)** regulates veterinary medicines and publishes the annual **UK-VARSS** report on antibiotic sales and resistance in animals. Sales of antibiotics for food-producing animals have more than halved since 2014, supported by industry targets and stewardship. Practising vets support surveillance by submitting samples, reporting unusual disease and recording medicine use. Good surveillance depends on the willingness of vets and farmers to report.
 X: Unusual deaths.
@@ -227,13 +240,17 @@ H: Measures of disease
 - **Prevalence**: the proportion of a population with a disease at a point in time; for example, 30 lame cows in a herd of 200 is a prevalence of 15%.
 - **Incidence**: the number of new cases in a population over a period.
 - **Herd-level** measures, such as the proportion of herds infected, matter for many livestock diseases.
+D: vet-prevalence-calc
 H: Diagnostic tests
 - **Sensitivity**: the proportion of truly diseased animals that test positive.
 - **Specificity**: the proportion of truly healthy animals that test negative.
 - **Positive predictive value** depends on prevalence: when disease is rare, many positives may be false.
 - No test is perfect; combining tests or testing herds repeatedly improves accuracy.
+D: vet-sens-spec
+D: med-ppv-prevalence
 H: Study designs
 P: **Cross-sectional studies** measure disease and risk factors at one time. **Cohort studies** follow exposed and unexposed animals to compare outcomes. **Case-control studies** compare animals with and without a disease to look back at exposures, useful for rare diseases. **Randomised controlled trials** test treatments or interventions. Measures of association include **relative risk** and **odds ratios**. Epidemiology underpins herd health planning, disease control and evidence-based veterinary medicine.
+D: med-study-designs
 X: Interpreting a positive test.
 > A test with 95% specificity is used in a region where a disease is rare.
 > Of 1,000 healthy animals tested, about 50 test positive falsely.
@@ -269,12 +286,15 @@ H: The RCVS
 - The **Royal College of Veterinary Surgeons** was established by Royal Charter in **1844**.
 - It is the **regulator** of veterinary surgeons under the **Veterinary Surgeons Act 1966**, and regulates veterinary nurses through its Royal Charter.
 - It keeps the **register**, sets standards for education and conduct, accredits degrees and investigates concerns.
+D: vet-rcvs-roles
 H: The Veterinary Surgeons Act 1966
 - The Act restricts the practice of **veterinary surgery** to registered veterinary surgeons, with some exceptions.
 - **Schedule 3** allows registered veterinary nurses to carry out certain medical treatment and minor surgery, not involving entry into a body cavity, under the direction of a vet.
 - The Act is widely seen as outdated, and the profession and government have discussed reform to regulate practices and the wider team.
+D: vet-schedule-3
 H: Handling concerns
 P: The RCVS investigates concerns about **serious professional misconduct**, criminal convictions and fraudulent registration. Most concerns are resolved without a hearing, but serious cases go to the **Disciplinary Committee**, which can reprimand or warn, **suspend** a registrant or **remove** them from the register. The RCVS also operates a **Practice Standards Scheme**, a voluntary accreditation for practices. In 2024 and 2025, the Competition and Markets Authority's market investigation into veterinary services focused attention on pricing transparency and choice for consumers.
+D: vet-rcvs-concerns
 X: A complaint about a vet.
 > A client complains to the RCVS that a vet prescribed a medicine without examining the animal and gave misleading information.
 > The RCVS investigates and finds the vet's records do not support the treatment decision.
@@ -310,10 +330,12 @@ H: The principles
 - Registrants make a **declaration** on admission that their constant endeavour will be to ensure the **health and welfare of animals** committed to their care.
 - The Code's five principles of practice are **professional competence**, **honesty and integrity**, **independence and impartiality**, **client confidentiality and trust**, and **professional accountability**.
 - Supporting guidance gives detail on topics such as consent, prescribing and certification.
+D: vet-code-principles
 H: Key responsibilities
 - Vets must take steps to provide **24-hour emergency first aid and pain relief** to animals of species they treat, which may be through arrangements with other providers.
 - Prescribing **POM-V** medicines requires the animal to be **under the care** of the vet; RCVS guidance changed in 2023 to allow remote prescribing without a physical examination in some cases, with conditions.
 - Vets must not cause animals unnecessary suffering and should make **animal welfare** their primary consideration.
+D: vet-code-duties
 H: Applying the Code
 P: The Code guides decisions in difficult situations: a vet asked by an owner to keep an animal alive while it is suffering must weigh owner wishes against welfare and may recommend euthanasia; a vet must be honest about fees and give estimates; and they must not certify anything they cannot verify. Breaches can lead to disciplinary action. The Code is updated regularly, so registrants should check the current version.
 X: An out-of-hours call.
@@ -352,12 +374,14 @@ H: Informed consent
 - It must be **informed**: the client must understand the procedure, risks, benefits, alternatives and likely **costs**.
 - Consent should be recorded, usually on a signed form for procedures under anaesthesia.
 - Consent can be withdrawn.
+D: vet-consent-elements
 H: Costs and options
 - Vets should give **estimates** of fees, explain what could change them and update clients as costs rise.
 - Clients should be told about **alternatives**, including referral, less intensive options and euthanasia where appropriate.
 - Clear, honest communication about costs reduces complaints.
 H: Contextualised care
 P: **Contextualised care** means offering options that suit the animal, the client's circumstances and resources, and the evidence, rather than a single "gold standard". A **spectrum of care** ranges from basic to advanced treatment. Vets should explain the benefits and limitations of each option, respecting clients' choices while protecting animal welfare. The Competition and Markets Authority's investigation of the veterinary market highlighted the importance of clear pricing information and choice.
+D: vet-spectrum-care
 X: A dog with a cruciate injury.
 > A lame dog is diagnosed with a cruciate ligament rupture.
 > The vet explains three options: surgery with referral, surgery in practice, or conservative management with rest and pain relief.
@@ -393,12 +417,14 @@ H: Clinical records
 - Records should be clear, accurate, **contemporaneous** and complete.
 - They include history, examination findings, diagnoses, tests, treatments, medicines with doses and batch numbers where required, consent, advice and communications with clients.
 - Records belong to the **practice**, but clients and other vets may need copies for referral or continuity of care.
+D: vet-record-contents
 H: Confidentiality
 - **Client confidentiality** is a principle of the RCVS Code.
 - Information about clients and their animals should not be disclosed without the client's **consent**.
 - Client personal data are protected under the **UK GDPR**, and clients can make subject access requests.
 H: When disclosure is justified
 P: Disclosure without consent may be justified in limited cases, such as when **animal welfare** or **public health** is at serious risk, when required by **law** (for example, notifiable disease reporting), or in the public interest. Vets who suspect non-accidental injury or animal abuse may report concerns to the RSPCA or police, and RCVS guidance supports this where justified. Decisions to disclose should be considered carefully, documented and limited to what is necessary.
+D: vet-disclosure
 X: A suspected abuse case.
 > A puppy is brought in with multiple fractures of different ages, and the owner's explanation does not fit.
 > The vet suspects non-accidental injury.
@@ -435,11 +461,13 @@ H: Types of certificate
 - **Pet travel** documents, such as **animal health certificates** for travel to the EU.
 - Certificates of fitness, vaccination certificates and insurance forms.
 - Certificates relating to **equine passports** and food chain information.
+D: vet-cert-types
 H: Principles
 - The RCVS sets out principles of certification, including that vets should only certify facts they **know** to be true, through their own knowledge or reliable evidence.
 - Certificates must be **clear**, unambiguous and not misleading.
 - Vets must not sign **blank** certificates or certificates for others to complete.
 - They must understand what they are certifying and keep copies or records.
+D: vet-cert-principles
 H: Consequences
 P: Certification underpins **trade**, public health and animal health: importing countries rely on certificates to protect against disease. Dishonest or careless certification can spread disease, damage trade and harm public confidence, and is treated as serious professional misconduct by the RCVS. Since the UK left the EU, demand for export health certificates has grown, increasing the workload and responsibility of Official Veterinarians.
 X: A pet travel certificate.
@@ -479,10 +507,13 @@ H: The Animal Welfare Act 2006
 - It is an offence to cause **unnecessary suffering**.
 - The **Animal Welfare (Sentencing) Act 2021** raised the maximum penalty for the most serious offences to **five years' imprisonment**.
 - The **Animal Welfare (Sentience) Act 2022** created an Animal Sentience Committee to consider government policy.
+D: vet-welfare-needs
+D: vet-welfare-law
 H: Welfare frameworks
 - The **Five Freedoms** (from the Farm Animal Welfare Council, 1979) focus on freedom from hunger, discomfort, pain, fear and the freedom to express normal behaviour.
 - The **Five Domains** model (Mellor) considers nutrition, physical environment, health and behavioural interactions, and how these shape the animal's **mental state**.
 - Modern welfare science stresses **positive experiences**, not only avoiding suffering.
+D: vet-five-domains
 H: The vet's role
 P: Vets protect welfare by treating disease and pain, advising owners, assessing welfare on farms and in other settings, recognising neglect and abuse, and giving evidence in welfare cases. Under the RCVS Code, animal welfare is a vet's primary consideration. Vets also contribute to policy on issues such as brachycephalic breeding and farm animal housing.
 X: A neglected horse.
@@ -525,8 +556,10 @@ H: The wider team
 - **Suitably qualified persons (SQPs)** can prescribe and supply certain medicines (POM-VPS and NFA-VPS).
 - Animal care assistants, receptionists, practice managers and client care teams.
 - Specialists, physiotherapists and behaviourists may also be involved.
+D: vet-practice-team
 H: Delegation and teamwork
 P: Vets remain responsible for delegating appropriately: tasks must be within the person's competence and permitted by law. Clear communication, such as handovers, checklists and team briefings, reduces errors. Nurse clinics for weight management, dental care and chronic disease free vets for other work and improve client engagement. Respecting each team member's skills and supporting their development improves morale and patient outcomes.
+D: vet-delegation
 X: Anaesthesia monitoring.
 > A vet performs a spay while a registered veterinary nurse monitors anaesthesia.
 > The RVN notices falling blood pressure and alerts the vet, adjusting fluids as agreed.
@@ -563,12 +596,15 @@ H: Clinical governance
 - The RCVS Code requires vets to engage in clinical governance.
 - **Clinical audit** compares practice with standards, makes changes and **re-audits**.
 - The RCVS **Practice Standards Scheme** promotes standards through voluntary accreditation.
+D: nurs-audit-cycle
 H: Tools
 - **Surgical safety checklists**, adapted from the WHO checklist, reduce errors in anaesthesia and surgery.
 - **Morbidity and mortality (M&M) rounds** and **significant event analysis** review complications and deaths to learn lessons, without blame.
 - Monitoring outcomes such as post-operative infection rates.
+D: vet-governance-tools
 H: Evidence-based veterinary medicine
 P: **Evidence-based veterinary medicine (EBVM)** integrates the best available research evidence with clinical expertise, the animal's circumstances and the client's values. Clinical questions are framed using **PICO**: Patient, Intervention, Comparison, Outcome. **RCVS Knowledge** supports EBVM through resources such as **critically appraised topics** (BestBETs for Vets and Knowledge Summaries). Veterinary evidence is often limited, so vets must weigh weaker evidence carefully.
+D: vet-pico
 X: An audit of surgical infections.
 > A practice audits post-operative infection rates after neutering and finds 6% of wounds infected.
 > The team introduces a surgical checklist and stricter aseptic technique.
@@ -606,12 +642,14 @@ H: Pressures
 - Fear of mistakes and complaints.
 - Difficult client interactions and, sometimes, abuse.
 - Workforce shortages and recruitment problems.
+D: vet-pressures
 H: The evidence
 - Research by Bartram and Baldwin (2010) found that vets in the UK had a suicide rate about **four times** that of the general population.
 - Access to the means of euthanasia and professional pressures may contribute.
 - Burnout and leaving the profession are significant concerns.
 H: Support
 P: The RCVS's **Mind Matters Initiative**, launched in 2015, works to improve mental health and wellbeing in the profession. **Vetlife** offers a confidential helpline and health support for veterinary professionals. Practices can support wellbeing through manageable rotas, supportive leadership, debriefs after difficult cases, mentoring and a culture where people can ask for help. Individuals benefit from rest, boundaries, peer support and seeking professional help early.
+D: vet-wellbeing-support
 X: After a difficult week.
 > A young vet has had several euthanasias and an upset client complaint in one week.
 > Her mentor notices she seems withdrawn and invites her to talk.
@@ -647,10 +685,12 @@ H: Day One Competences
 - The RCVS **Day One Competences** describe the knowledge, skills and attributes a new graduate must have to practise safely and independently on their first day.
 - They cover professional skills (communication, ethics, teamwork, welfare), clinical skills (examination, diagnosis, treatment, emergency care) and underpinning knowledge.
 - UK veterinary degrees are accredited against these standards.
+D: vet-day-one
 H: The early career
 - **Extra-mural studies (EMS)** during the degree give practical experience in practices and farms.
 - The **Veterinary Graduate Development Programme (VetGDP)**, introduced in 2021, supports new graduates with a trained **adviser** in their workplace as they consolidate skills.
 - New graduates should be supported, not expected to work alone without help.
+D: vet-career-path
 H: Lifelong learning
 P: Vets must undertake **continuing professional development (CPD)** throughout their careers: the RCVS requires **35 hours** of CPD a year, recorded with reflection. CPD should be planned around the vet's role and gaps in knowledge, not just collected. Lifelong learning helps vets keep up with advances, guidance and law, and supports progression to advanced practitioner and specialist status.
 X: A new graduate.

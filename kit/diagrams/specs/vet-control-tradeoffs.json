@@ -1,0 +1,77 @@
+{
+ "id": "vet-control-tradeoffs",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "Notifiable diseases and disease control",
+ "title": "The trade-offs of disease control",
+ "caption": "Speed is critical: rapid detection and reporting limit spread.",
+ "alt": "Two columns. Benefits: protects national herds, trade and public health. Costs: animals slaughtered, economic losses for farms and rural businesses, emotional distress. Vaccination reduces culling but may affect trade.",
+ "description": [
+  "Benefits.",
+  "Costs.",
+  "Vaccination trade-off."
+ ],
+ "terms": [
+  "trade",
+  "economic losses",
+  "emotional distress",
+  "Vaccination can reduce culling"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Benefits",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Costs",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Protects herds",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Animals slaughtered",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Protects trade",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Losses for farms, rural business",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Protects public health",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Distress; vaccination can hit trade",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

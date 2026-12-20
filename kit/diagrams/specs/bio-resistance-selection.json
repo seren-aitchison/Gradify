@@ -38,6 +38,11 @@
    "course": "veterinary",
    "lesson": "Antimicrobial resistance",
    "unit": "u06"
+  },
+  {
+   "course": "veterinary",
+   "lesson": "One Health",
+   "unit": "u12"
   }
  ],
  "layout": "line",

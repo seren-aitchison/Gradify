@@ -1,0 +1,54 @@
+{
+ "id": "vet-pressures",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "Wellbeing and professional life",
+ "title": "Pressures on vets",
+ "caption": "Vets in the UK had a suicide rate about four times the general population (Bartram and Baldwin, 2010).",
+ "alt": "A centre, pressures, with five arms: long hours and out-of-hours work; moral stress from euthanasia and financial limits; fear of mistakes and complaints; difficult clients; workforce shortages.",
+ "description": [
+  "Hours.",
+  "Moral stress.",
+  "Fear.",
+  "Clients.",
+  "Shortages."
+ ],
+ "terms": [
+  "Moral stress",
+  "out-of-hours",
+  "Fear of mistakes",
+  "Workforce shortages"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Pressures"
+ },
+ "arms": [
+  {
+   "label": "Long hours",
+   "note": "out-of-hours",
+   "dir": 0
+  },
+  {
+   "label": "Moral stress",
+   "note": "euthanasia, cost limits",
+   "dir": 72
+  },
+  {
+   "label": "Fear of mistakes",
+   "note": "complaints",
+   "dir": 144
+  },
+  {
+   "label": "Difficult clients",
+   "dir": 216
+  },
+  {
+   "label": "Shortages",
+   "note": "workforce",
+   "dir": 288
+  }
+ ]
+}

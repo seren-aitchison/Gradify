@@ -1,0 +1,47 @@
+{
+ "id": "vet-day-one",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "The Day One Competences",
+ "title": "What the Day One Competences cover",
+ "caption": "UK veterinary degrees are accredited against these standards.",
+ "alt": "Three boxes: professional skills (communication, ethics, teamwork, welfare); clinical skills (examination, diagnosis, treatment, emergency care); underpinning knowledge.",
+ "description": [
+  "Professional.",
+  "Clinical.",
+  "Knowledge."
+ ],
+ "terms": [
+  "professional skills",
+  "clinical skills",
+  "underpinning knowledge"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Professional",
+   "note": "communication, ethics",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Clinical",
+   "note": "exam, diagnosis, emergencies",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Knowledge",
+   "note": "underpinning",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

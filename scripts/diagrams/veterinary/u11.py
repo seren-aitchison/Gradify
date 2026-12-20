@@ -298,13 +298,7 @@ table("u11-11", "vet-scab-strike", "Sheep scab and blowfly strike",
       [("Sheep scab", "Blowfly strike"), ("Psoroptes ovis mite", "Lucilia maggots"), ("Itch, wool loss", "Warm, humid, dirty fleece"),
        ("Scrape or ELISA; MLs or dip", "Dag, worm control, IGRs")])
 
-row("u11-11", "vet-five-point", "The Five Point Plan for lameness",
-    "Routine foot trimming is no longer recommended for footrot.",
-    "Five boxes: cull repeatedly lame sheep; quarantine bought-in sheep; treat lame sheep promptly; avoid spreading infection at gathering points; vaccinate against footrot.",
-    ["Cull.", "Quarantine.", "Treat.", "Avoid.", "Vaccinate."],
-    ["Five Point Plan", "cull", "quarantine", "vaccinate", "footrot"],
-    [("Cull", "repeat cases", "a1"), ("Quarantine", "bought-in", "a3"), ("Treat", "promptly", "a4"), ("Avoid", "spread at gathering", "a5"),
-     ("Vaccinate", "footrot", "good")], rowH=100)
+B.reuse("u11-11", "vet-five-point-plan", "The Five Point Plan reduces lameness: cull, quarantine, treat, avoid, vaccinate.")
 
 # u11-12 Goats
 table("u11-12", "vet-goat-diseases", "Important goat diseases",

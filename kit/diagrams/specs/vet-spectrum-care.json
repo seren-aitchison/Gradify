@@ -1,0 +1,45 @@
+{
+ "id": "vet-spectrum-care",
+ "renderer": "layers",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "Consent and communication with clients",
+ "title": "A spectrum of care",
+ "caption": "Contextualised care fits the animal, the client's circumstances and the evidence.",
+ "alt": "Three levels for one problem: basic care; intermediate options; advanced (gold standard) care. Each has benefits and limitations to explain, while protecting welfare.",
+ "description": [
+  "Basic.",
+  "Intermediate.",
+  "Advanced."
+ ],
+ "terms": [
+  "spectrum of care",
+  "Contextualised care",
+  "gold standard"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "arrowLabel": "more intensive",
+ "expect": [
+  "Advanced",
+  "Intermediate",
+  "Basic"
+ ],
+ "items": [
+  {
+   "label": "Advanced",
+   "detail": "most intensive, most costly",
+   "colour": "a1"
+  },
+  {
+   "label": "Intermediate",
+   "detail": "fewer tests or simpler treatment",
+   "colour": "a3"
+  },
+  {
+   "label": "Basic",
+   "detail": "essential care, lowest cost",
+   "colour": "a4"
+  }
+ ]
+}

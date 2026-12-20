@@ -474,7 +474,7 @@ H: Blowfly strike
 - Strike causes severe suffering and can kill quickly.
 H: Lameness
 P: Common causes include **footrot** (*Dichelobacter nodosus*), **scald**, and **contagious ovine digital dermatitis (CODD)**. The **Five Point Plan** reduces lameness: **cull** repeatedly lame sheep, **quarantine** bought-in sheep, **treat** lame sheep promptly with appropriate antibiotics, **avoid** spreading infection at gathering points, and **vaccinate** against footrot. Routine foot trimming is no longer recommended for footrot, as it can delay healing and spread infection.
-D: vet-five-point
+D: vet-five-point-plan
 X: Itchy sheep.
 > In autumn, several ewes are rubbing against fences and have patches of wool loss.
 > Skin scrapings confirm Psoroptes ovis.

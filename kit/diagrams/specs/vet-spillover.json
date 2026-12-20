@@ -1,0 +1,37 @@
+{
+ "id": "vet-spillover",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u12",
+ "lesson": "One Health",
+ "title": "How spillover happens",
+ "caption": "About 60% of emerging infectious disease events in people were zoonotic (Jones and colleagues, 2008).",
+ "alt": "A chain: changes in land use, farming, trade and climate; more contact between wildlife, livestock and people; a pathogen crosses species; an emerging disease in people, such as avian influenza, Ebola or SARS-CoV-2.",
+ "description": [
+  "Drivers.",
+  "More contact.",
+  "Species jump.",
+  "Emerging disease."
+ ],
+ "terms": [
+  "land use",
+  "spillover",
+  "zoonotic",
+  "60%"
+ ],
+ "kind": "chain",
+ "end": "Emerging disease in people",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Land use, farming, trade, climate"
+  },
+  {
+   "label": "More contact",
+   "note": "wildlife, livestock, people"
+  },
+  {
+   "label": "Pathogen jumps species"
+  }
+ ]
+}
