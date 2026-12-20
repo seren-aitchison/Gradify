@@ -1,0 +1,79 @@
+{
+ "id": "dent-oral-landmarks",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The oral cavity: anatomy and landmarks",
+ "title": "Landmarks of the mouth",
+ "caption": "The pterygomandibular raphe is the landmark for the inferior alveolar nerve block.",
+ "alt": "Four rows: cheek, parotid papilla opposite the upper second molar, linea alba; palate, incisive papilla, rugae, fovea palatinae, tonsils between the arches; floor, lingual frenum, sublingual papillae; behind the molars, retromolar pad and pterygomandibular raphe.",
+ "description": [
+  "Cheek.",
+  "Palate.",
+  "Floor.",
+  "Retromolar."
+ ],
+ "terms": [
+  "parotid papilla",
+  "palatine rugae",
+  "fovea palatinae",
+  "sublingual papillae",
+  "pterygomandibular raphe"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cheek",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Parotid papilla; linea alba",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Palate",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Incisive papilla, rugae, fovea",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Floor of mouth",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Frenum; sublingual papillae",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Behind molars",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Retromolar pad; raphe",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

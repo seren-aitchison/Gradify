@@ -1,0 +1,40 @@
+{
+ "id": "dent-swallow",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The pharynx and larynx",
+ "title": "The pharyngeal phase of swallowing",
+ "caption": "The bolus passes behind the larynx into the oesophagus.",
+ "alt": "A chain: the soft palate rises and closes the nasopharynx; the larynx is pulled up and forward; the epiglottis tips back; the vocal folds close; the bolus passes into the oesophagus.",
+ "description": [
+  "Palate rises.",
+  "Larynx up.",
+  "Epiglottis tips.",
+  "Folds close.",
+  "Into oesophagus."
+ ],
+ "terms": [
+  "pharyngeal phase of swallowing",
+  "soft palate",
+  "epiglottis",
+  "vocal folds"
+ ],
+ "kind": "chain",
+ "end": "Bolus into oesophagus",
+ "steps": [
+  {
+   "label": "Soft palate rises",
+   "note": "closes nasopharynx"
+  },
+  {
+   "label": "Larynx pulled up, forward"
+  },
+  {
+   "label": "Epiglottis tips back"
+  },
+  {
+   "label": "Vocal folds close"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "id": "dent-salivary-glands",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The salivary glands",
+ "title": "The three major salivary glands",
+ "caption": "Minor glands, mainly mucous, lie in the lips, cheeks, palate and tongue.",
+ "alt": "Three rows: parotid, largest, serous, duct opens at the parotid papilla opposite the upper second molar; submandibular, mixed, duct opens at the sublingual papilla; sublingual, smallest, mainly mucous, many small ducts.",
+ "description": [
+  "Parotid: serous.",
+  "Submandibular: mixed.",
+  "Sublingual: mucous."
+ ],
+ "terms": [
+  "Parotid",
+  "Submandibular",
+  "Sublingual",
+  "serous",
+  "mucous"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Parotid",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Serous; opens opposite upper 7",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Submandibular",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Mixed; sublingual papilla",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Sublingual",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Mucous; many small ducts",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "dent-facial-nerve-course",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The facial nerve and other cranial nerves in dentistry",
+ "title": "The course of the facial nerve",
+ "caption": "Five motor branches: temporal, zygomatic, buccal, marginal mandibular and cervical.",
+ "alt": "A chain: brainstem; internal acoustic meatus; facial canal (greater petrosal, nerve to stapedius, chorda tympani); stylomastoid foramen; divides in the parotid into five motor branches.",
+ "description": [
+  "Brainstem.",
+  "Facial canal branches.",
+  "Stylomastoid foramen.",
+  "Parotid: five branches."
+ ],
+ "terms": [
+  "internal acoustic meatus",
+  "greater petrosal",
+  "chorda tympani",
+  "stylomastoid foramen"
+ ],
+ "kind": "chain",
+ "end": "Parotid: 5 motor branches",
+ "steps": [
+  {
+   "label": "Internal acoustic meatus"
+  },
+  {
+   "label": "Facial canal",
+   "note": "greater petrosal, chorda tympani"
+  },
+  {
+   "label": "Stylomastoid foramen"
+  }
+ ]
+}

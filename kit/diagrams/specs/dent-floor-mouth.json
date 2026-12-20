@@ -1,0 +1,53 @@
+{
+ "id": "dent-floor-mouth",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The tongue and floor of the mouth",
+ "title": "Layers of the floor of the mouth",
+ "caption": "The submandibular duct opens at the sublingual papilla beside the lingual frenum.",
+ "alt": "From above: mucosa; sublingual glands, the deep part of the submandibular gland and its duct, the lingual and hypoglossal nerves; the mylohyoid diaphragm; below, the superficial part of the submandibular gland.",
+ "description": [
+  "Mucosa.",
+  "Sublingual space contents.",
+  "Mylohyoid.",
+  "Below mylohyoid."
+ ],
+ "terms": [
+  "mylohyoid",
+  "sublingual glands",
+  "submandibular gland",
+  "lingual nerve"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "",
+ "expect": [
+  "Mucosa",
+  "Above mylohyoid",
+  "Mylohyoid",
+  "Below mylohyoid"
+ ],
+ "items": [
+  {
+   "label": "Mucosa",
+   "detail": "sublingual folds",
+   "colour": "a1"
+  },
+  {
+   "label": "Above mylohyoid",
+   "detail": "sublingual gland, duct, lingual and XII nerves",
+   "colour": "a3"
+  },
+  {
+   "label": "Mylohyoid",
+   "detail": "diaphragm",
+   "colour": "a4"
+  },
+  {
+   "label": "Below mylohyoid",
+   "detail": "superficial submandibular gland",
+   "colour": "a5"
+  }
+ ]
+}

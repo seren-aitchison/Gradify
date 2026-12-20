@@ -1,0 +1,79 @@
+{
+ "id": "dent-reference-positions",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "Mandibular movements",
+ "title": "Reference positions of the mandible",
+ "caption": "In most people RCP is about 1 mm behind ICP.",
+ "alt": "Four rows: intercuspal position, maximum intercuspation, the usual bite; retruded contact position, first contact on the retruded hinge axis (centric relation); rest position, muscles relaxed, teeth apart; freeway space, the gap at rest, about 2–4 mm.",
+ "description": [
+  "ICP.",
+  "RCP.",
+  "Rest.",
+  "Freeway space."
+ ],
+ "terms": [
+  "Intercuspal position",
+  "Retruded contact position",
+  "centric relation",
+  "Freeway space",
+  "2–4 mm"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "ICP",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Maximum intercuspation",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "RCP",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Centric relation; ~1 mm behind ICP",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Rest position",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Muscles relaxed; teeth apart",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Freeway space",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "About 2–4 mm",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

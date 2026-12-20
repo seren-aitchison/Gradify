@@ -1,0 +1,55 @@
+{
+ "id": "dent-airway-protection",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The pharynx and larynx",
+ "title": "Protecting the airway in the chair",
+ "caption": "Upright positioning helps patients who cannot protect their airway well.",
+ "alt": "Four boxes: rubber dam; throat packs during surgery; floss ligatures on files and clamps; careful positioning.",
+ "description": [
+  "Rubber dam.",
+  "Throat pack.",
+  "Floss ligatures.",
+  "Positioning."
+ ],
+ "terms": [
+  "Rubber dam",
+  "throat packs",
+  "floss ligatures",
+  "positioning"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Rubber dam",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Throat pack",
+   "note": "surgery",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Floss ligature",
+   "note": "files, clamps",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Positioning",
+   "note": "upright if needed",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

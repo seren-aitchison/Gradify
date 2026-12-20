@@ -1,0 +1,41 @@
+{
+ "id": "dent-v3-branches",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The trigeminal nerve",
+ "title": "Branches of the mandibular nerve",
+ "caption": "The posterior division is large; the anterior is mainly motor.",
+ "alt": "Two groups. Anterior division: masseteric, deep temporal, lateral pterygoid (motor) and the buccal nerve (sensory). Posterior division: auriculotemporal, lingual and inferior alveolar (with the nerve to mylohyoid).",
+ "description": [
+  "Anterior: motor + buccal.",
+  "Posterior: auriculotemporal, lingual, IAN."
+ ],
+ "terms": [
+  "anterior division",
+  "posterior division",
+  "buccal",
+  "auriculotemporal",
+  "inferior alveolar"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Anterior division",
+   "note": "motor + buccal nerve",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Posterior division",
+   "note": "auriculotemporal, lingual, IAN",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

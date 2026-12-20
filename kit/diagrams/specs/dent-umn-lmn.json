@@ -1,0 +1,52 @@
+{
+ "id": "dent-umn-lmn",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "Muscles of facial expression",
+ "title": "Facial weakness: upper or lower motor neurone?",
+ "caption": "Sudden facial weakness with arm or speech problems: call 999.",
+ "alt": "Two rows. Lower motor neurone (Bell's palsy, parotid tumour): whole side weak, including the forehead. Upper motor neurone (stroke): forehead largely spared, because it receives input from both hemispheres.",
+ "description": [
+  "LMN: forehead weak.",
+  "UMN: forehead spared."
+ ],
+ "terms": [
+  "lower motor neurone",
+  "upper motor neurone",
+  "forehead",
+  "Bell's palsy"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Lower motor neurone",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Whole side incl. forehead",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Upper motor neurone",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Forehead spared (stroke)",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

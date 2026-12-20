@@ -1,0 +1,55 @@
+{
+ "id": "dent-pterygomasseteric-sling",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "Muscles of mastication",
+ "title": "The pterygomasseteric sling",
+ "caption": "Masseter and medial pterygoid form a sling around the angle of the mandible.",
+ "alt": "The ramus in section between two elevators: masseter on the lateral surface and medial pterygoid on the medial surface, meeting below the angle as a sling.",
+ "description": [
+  "Masseter outside.",
+  "Medial pterygoid inside.",
+  "Sling at the angle."
+ ],
+ "terms": [
+  "sling",
+  "masseter",
+  "medial pterygoid",
+  "angle"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "narrowGrid": true,
+ "blocks": [
+  {
+   "label": "Masseter",
+   "note": "lateral",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ramus",
+   "col": 1,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Medial pterygoid",
+   "note": "medial",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Sling around the angle",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "a4"
+  }
+ ]
+}

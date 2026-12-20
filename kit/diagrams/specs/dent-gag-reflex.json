@@ -1,0 +1,66 @@
+{
+ "id": "dent-gag-reflex",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The facial nerve and other cranial nerves in dentistry",
+ "title": "The gag reflex and other cranial nerves",
+ "caption": "A vagus lesion makes the uvula deviate away from the affected side.",
+ "alt": "Three rows: glossopharyngeal (IX), afferent limb of the gag reflex, posterior tongue and oropharynx, secretomotor to parotid; vagus (X), efferent limb, soft palate, pharynx, larynx; III, IV, VI, double vision if anaesthetic spreads into the orbit.",
+ "description": [
+  "IX afferent.",
+  "X efferent.",
+  "III, IV, VI."
+ ],
+ "terms": [
+  "Glossopharyngeal (IX)",
+  "afferent",
+  "Vagus (X)",
+  "efferent",
+  "double vision"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "IX: afferent",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Back of tongue, oropharynx",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "X: efferent",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Palate, pharynx, larynx",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "III, IV, VI",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Diplopia if LA reaches orbit",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "id": "dent-lip-muscles",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "Muscles of facial expression",
+ "title": "Muscles around the mouth",
+ "caption": "Many converge at the modiolus, lateral to the corner of the mouth.",
+ "alt": "Orbicularis oris in the centre, closing the lips, with dilators radiating out: levator labii superioris; zygomaticus major and minor; levator anguli oris; risorius; depressor anguli oris; depressor labii inferioris; mentalis.",
+ "description": [
+  "Orbicularis oris.",
+  "Elevators.",
+  "Risorius.",
+  "Depressors.",
+  "Mentalis."
+ ],
+ "terms": [
+  "Orbicularis oris",
+  "zygomaticus major",
+  "risorius",
+  "depressor anguli oris",
+  "mentalis",
+  "modiolus"
+ ],
+ "count": 8,
+ "inward": true,
+ "centre": {
+  "label": "Orbicularis oris"
+ },
+ "arms": [
+  {
+   "label": "Levator labii sup.",
+   "dir": 0
+  },
+  {
+   "label": "Zygomaticus",
+   "note": "major, minor",
+   "dir": 51
+  },
+  {
+   "label": "Levator anguli oris",
+   "dir": 103
+  },
+  {
+   "label": "Risorius",
+   "dir": 154
+  },
+  {
+   "label": "Depressor anguli oris",
+   "dir": 206
+  },
+  {
+   "label": "Depressor labii inf.",
+   "dir": 257
+  },
+  {
+   "label": "Mentalis",
+   "dir": 309
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "dent-vertical-dimension",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "Mandibular movements",
+ "title": "Vertical dimensions",
+ "caption": "Freeway space is the difference between them.",
+ "alt": "Rest vertical dimension (face height at rest) equals occlusal vertical dimension (face height with teeth together) plus the freeway space, about 2 to 4 mm.",
+ "description": [
+  "Rest VD.",
+  "= Occlusal VD.",
+  "+ freeway space."
+ ],
+ "terms": [
+  "rest vertical dimension",
+  "Occlusal vertical dimension",
+  "Freeway space"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "narrowGrid": true,
+ "blocks": [
+  {
+   "label": "Rest VD",
+   "note": "face height at rest",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "= Occlusal VD",
+   "note": "teeth together",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "+ Freeway space",
+   "note": "about 2–4 mm",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

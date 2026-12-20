@@ -1,0 +1,66 @@
+{
+ "id": "dent-lymph-nodes",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "Blood supply and lymphatic drainage of the head and neck",
+ "title": "Lymphatic drainage of the mouth",
+ "caption": "The tongue tip and midline drain to both sides; a hard, fixed, painless node is a red flag.",
+ "alt": "Three rows: submental, tongue tip, centre of lower lip, anterior floor of mouth, lower incisors; submandibular, most other teeth and gingivae, upper lip, lateral lower lip; deep cervical (jugulodigastric, jugulo-omohyoid), all lymph eventually.",
+ "description": [
+  "Submental.",
+  "Submandibular.",
+  "Deep cervical."
+ ],
+ "terms": [
+  "Submental nodes",
+  "Submandibular nodes",
+  "Deep cervical nodes",
+  "jugulodigastric",
+  "bilaterally"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Submental",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Tongue tip, lower incisors",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Submandibular",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Most teeth, upper lip",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Deep cervical",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "All lymph, finally",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

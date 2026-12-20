@@ -1,0 +1,58 @@
+{
+ "id": "dent-tongue-nerves",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The tongue and floor of the mouth",
+ "title": "Nerves of the tongue",
+ "caption": "The sulcus terminalis divides the anterior two-thirds from the posterior third.",
+ "alt": "Three regions. Anterior two-thirds: general sensation, lingual nerve (V3); taste, chorda tympani (VII). Posterior third: sensation and taste, glossopharyngeal (IX). Near the epiglottis: internal laryngeal branch of the vagus (X).",
+ "description": [
+  "Front: V3 + VII.",
+  "Back: IX.",
+  "Epiglottis area: X."
+ ],
+ "terms": [
+  "lingual nerve",
+  "chorda tympani",
+  "glossopharyngeal",
+  "sulcus terminalis"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 62,
+ "narrowGrid": true,
+ "blocks": [
+  {
+   "label": "Anterior ⅔: touch",
+   "note": "lingual (V3)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Anterior ⅔: taste",
+   "note": "chorda tympani (VII)",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Posterior ⅓: touch and taste",
+   "note": "glossopharyngeal (IX)",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Near epiglottis",
+   "note": "internal laryngeal (X)",
+   "col": 0,
+   "row": 2,
+   "cs": 2,
+   "colour": "a5"
+  }
+ ]
+}

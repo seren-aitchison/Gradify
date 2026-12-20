@@ -1,0 +1,65 @@
+{
+ "id": "dent-trigeminal-divisions",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The trigeminal nerve",
+ "title": "Three divisions of the trigeminal nerve",
+ "caption": "V3 is the only division with a motor component.",
+ "alt": "Three rows: ophthalmic (V1), sensory, superior orbital fissure, forehead, eyelid, cornea, nose; maxillary (V2), sensory, foramen rotundum, upper teeth, palate, cheek; mandibular (V3), sensory and motor, foramen ovale, lower teeth, tongue, muscles of mastication.",
+ "description": [
+  "V1.",
+  "V2.",
+  "V3."
+ ],
+ "terms": [
+  "Ophthalmic (V1)",
+  "Maxillary (V2)",
+  "Mandibular (V3)",
+  "foramen ovale"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "V1 Ophthalmic",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "SOF; forehead, cornea",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "V2 Maxillary",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Rotundum; upper teeth, palate",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "V3 Mandibular",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Ovale; lower teeth; motor",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

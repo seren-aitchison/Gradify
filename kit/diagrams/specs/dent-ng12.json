@@ -1,0 +1,65 @@
+{
+ "id": "dent-ng12",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The oral cavity: anatomy and landmarks",
+ "title": "When to refer for suspected oral cancer",
+ "caption": "NICE NG12; the dentist is often first to see early oral cancer.",
+ "alt": "Three rows: unexplained oral ulceration for more than 3 weeks, consider a suspected cancer pathway referral; persistent unexplained neck lump, the same; a lump or a red or red-white patch, urgent dental assessment.",
+ "description": [
+  "Ulcer > 3 weeks: refer.",
+  "Neck lump: refer.",
+  "Lump or patch: urgent assessment."
+ ],
+ "terms": [
+  "NG12",
+  "more than 3 weeks",
+  "lump in the neck",
+  "suspected cancer pathway"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Ulcer > 3 weeks, unexplained",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Suspected cancer referral",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Persistent neck lump",
+   "col": 0,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Suspected cancer referral",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Lump; red or red-white patch",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Urgent dental assessment",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  }
+ ]
+}

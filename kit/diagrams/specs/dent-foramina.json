@@ -1,0 +1,92 @@
+{
+ "id": "dent-foramina",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The skull and facial skeleton",
+ "title": "Foramina and what passes through them",
+ "caption": "The face also has the infraorbital, mental, incisive and greater palatine foramina.",
+ "alt": "Five rows: superior orbital fissure, V1 and III, IV, VI; foramen rotundum, V2; foramen ovale, V3 (spinosum: middle meningeal artery); stylomastoid foramen, VII; jugular foramen, IX, X, XI and internal jugular vein (hypoglossal canal: XII).",
+ "description": [
+  "SOF: V1.",
+  "Rotundum: V2.",
+  "Ovale: V3.",
+  "Stylomastoid: VII.",
+  "Jugular: IX–XI."
+ ],
+ "terms": [
+  "Superior orbital fissure",
+  "Foramen rotundum",
+  "Foramen ovale",
+  "Stylomastoid foramen",
+  "Jugular foramen"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Superior orbital fissure",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "V1; III, IV, VI",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Foramen rotundum",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "V2",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Foramen ovale",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "V3",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Stylomastoid",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "VII",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Jugular foramen",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "IX, X, XI; IJV",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

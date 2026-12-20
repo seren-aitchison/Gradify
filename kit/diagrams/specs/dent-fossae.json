@@ -1,0 +1,52 @@
+{
+ "id": "dent-fossae",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The skull and facial skeleton",
+ "title": "Two fossae deep to the face",
+ "caption": "A posterior superior alveolar block can cause a haematoma in the infratemporal fossa.",
+ "alt": "Two rows. Infratemporal fossa: pterygoid muscles, maxillary artery, pterygoid venous plexus, branches of V3; site of the inferior alveolar block. Pterygopalatine fossa: pterygopalatine ganglion, V2 and the third part of the maxillary artery.",
+ "description": [
+  "Infratemporal.",
+  "Pterygopalatine."
+ ],
+ "terms": [
+  "infratemporal fossa",
+  "pterygopalatine fossa",
+  "pterygoid venous plexus",
+  "pterygopalatine ganglion"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Infratemporal fossa",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Pterygoids, maxillary artery, V3, plexus",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Pterygopalatine fossa",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Ganglion, V2, maxillary artery (3rd)",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

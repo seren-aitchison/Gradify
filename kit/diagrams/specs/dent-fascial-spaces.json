@@ -1,0 +1,79 @@
+{
+ "id": "dent-fascial-spaces",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "Fascial spaces of the head and neck",
+ "title": "Fascial spaces by region",
+ "caption": "Normally collapsed, these potential spaces can fill with pus.",
+ "alt": "Four rows: around the face, canine and buccal; below the mandible, sublingual, submandibular, submental; around the ramus, submasseteric, pterygomandibular, infratemporal; deep neck, parapharyngeal, retropharyngeal, danger space to the mediastinum.",
+ "description": [
+  "Face.",
+  "Below mandible.",
+  "Ramus.",
+  "Deep neck."
+ ],
+ "terms": [
+  "canine",
+  "buccal",
+  "sublingual",
+  "submandibular",
+  "retropharyngeal"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Face",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Canine, buccal",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Below mandible",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Sublingual, submandibular, submental",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Around ramus",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Submasseteric, pterygomandibular",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Deep neck",
+   "col": 0,
+   "row": 3,
+   "colour": "bad"
+  },
+  {
+   "label": "Parapharyngeal, retropharyngeal",
+   "col": 1,
+   "row": 3,
+   "colour": "bad"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "dent-external-carotid",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "Blood supply and lymphatic drainage of the head and neck",
+ "title": "Branches of the external carotid",
+ "caption": "The internal carotid has no branches in the neck.",
+ "alt": "A chain from below: superior thyroid; lingual; facial; ascending pharyngeal; occipital; posterior auricular; maxillary; superficial temporal.",
+ "description": [
+  "Superior thyroid, lingual, facial.",
+  "Ascending pharyngeal, occipital, posterior auricular.",
+  "Maxillary, superficial temporal."
+ ],
+ "terms": [
+  "external carotid",
+  "superior thyroid",
+  "lingual",
+  "facial",
+  "maxillary",
+  "superficial temporal"
+ ],
+ "kind": "chain",
+ "end": "Superficial temporal",
+ "steps": [
+  {
+   "label": "Superior thyroid"
+  },
+  {
+   "label": "Lingual"
+  },
+  {
+   "label": "Facial"
+  },
+  {
+   "label": "Ascending pharyngeal"
+  },
+  {
+   "label": "Occipital"
+  },
+  {
+   "label": "Posterior auricular"
+  },
+  {
+   "label": "Maxillary"
+  }
+ ]
+}

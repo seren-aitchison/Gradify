@@ -1,0 +1,38 @@
+{
+ "id": "dent-oroantral",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The maxilla and palate",
+ "title": "How an oroantral communication happens",
+ "caption": "Air bubbling through the socket on nose-blowing suggests a communication.",
+ "alt": "A chain: the sinus floor lies close to the upper molar and second premolar roots; after tooth loss the sinus expands into the alveolus (pneumatisation); extraction can open the sinus; air passes between the mouth and the sinus.",
+ "description": [
+  "Roots near sinus.",
+  "Pneumatisation.",
+  "Extraction opens floor.",
+  "Communication."
+ ],
+ "terms": [
+  "maxillary sinus",
+  "pneumatisation",
+  "ostium",
+  "middle meatus"
+ ],
+ "kind": "chain",
+ "end": "Oroantral communication",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Roots near sinus floor",
+   "note": "upper molars, 2nd premolar"
+  },
+  {
+   "label": "Thin or no bone",
+   "note": "pneumatisation"
+  },
+  {
+   "label": "Extraction"
+  }
+ ]
+}

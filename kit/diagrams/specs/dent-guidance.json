@@ -1,0 +1,64 @@
+{
+ "id": "dent-guidance",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "Mandibular movements",
+ "title": "Guidance in lateral excursion",
+ "caption": "Non-working-side contacts are avoided in restorations.",
+ "alt": "Three rows: canine guidance, only working-side canines touch; group function, several working-side teeth share contact; non-working-side contacts, interferences that can overload teeth.",
+ "description": [
+  "Canine guidance.",
+  "Group function.",
+  "Interferences."
+ ],
+ "terms": [
+  "Canine guidance",
+  "Group function",
+  "Non-working-side contacts"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Canine guidance",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Only working canines touch",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Group function",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Several working teeth share",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Non-working contact",
+   "col": 0,
+   "row": 2,
+   "colour": "bad"
+  },
+  {
+   "label": "Interference: avoid",
+   "col": 1,
+   "row": 2,
+   "colour": "bad"
+  }
+ ]
+}

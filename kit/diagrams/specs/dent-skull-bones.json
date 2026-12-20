@@ -1,0 +1,76 @@
+{
+ "id": "dent-skull-bones",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The skull and facial skeleton",
+ "title": "The 22 bones of the skull",
+ "caption": "Only the mandible is freely movable, at the temporomandibular joint.",
+ "alt": "Two groups. Neurocranium, 8 bones: frontal, occipital, sphenoid, ethmoid (single); parietal and temporal (paired). Viscerocranium, 14 bones: paired maxillae, zygomatic, nasal, lacrimal, palatine and inferior nasal conchae; single vomer and mandible.",
+ "description": [
+  "Neurocranium 8.",
+  "Viscerocranium 14."
+ ],
+ "terms": [
+  "neurocranium",
+  "viscerocranium",
+  "22 bones",
+  "mandible"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Neurocranium: 8",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Viscerocranium: 14",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Frontal, occipital",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Maxillae, zygomatic (paired)",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Sphenoid, ethmoid",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Nasal, lacrimal, palatine (paired)",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Parietal ×2, temporal ×2",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Conchae ×2; vomer; mandible",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

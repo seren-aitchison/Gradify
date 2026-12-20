@@ -1,0 +1,46 @@
+{
+ "id": "dent-pharynx",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The pharynx and larynx",
+ "title": "The three parts of the pharynx",
+ "caption": "The superior constrictor attaches to the pterygomandibular raphe, alongside buccinator.",
+ "alt": "From above: nasopharynx, with the auditory tube openings and adenoids; oropharynx, with the palatine tonsils; laryngopharynx, leading to the oesophagus at C6.",
+ "description": [
+  "Nasopharynx.",
+  "Oropharynx.",
+  "Laryngopharynx."
+ ],
+ "terms": [
+  "nasopharynx",
+  "oropharynx",
+  "laryngopharynx",
+  "constrictors"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "arrowLabel": "",
+ "expect": [
+  "Nasopharynx",
+  "Oropharynx",
+  "Laryngopharynx"
+ ],
+ "items": [
+  {
+   "label": "Nasopharynx",
+   "detail": "auditory tubes, adenoids",
+   "colour": "a1"
+  },
+  {
+   "label": "Oropharynx",
+   "detail": "palatine tonsils",
+   "colour": "a3"
+  },
+  {
+   "label": "Laryngopharynx",
+   "detail": "to oesophagus at C6",
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "dent-mandible-fractures",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The mandible",
+ "title": "Where the mandible breaks",
+ "caption": "The mandible behaves like a ring, so a blow to one side often fractures the other too.",
+ "alt": "Three common sites: condylar neck; angle, weakened by an unerupted third molar; parasymphysis, beside the long canine root.",
+ "description": [
+  "Condylar neck.",
+  "Angle.",
+  "Parasymphysis."
+ ],
+ "terms": [
+  "condylar neck",
+  "angle",
+  "parasymphysis"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Condylar neck",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Angle",
+   "note": "unerupted 3rd molar",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Parasymphysis",
+   "note": "beside canine root",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

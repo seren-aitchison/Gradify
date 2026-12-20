@@ -1,0 +1,64 @@
+{
+ "id": "dent-tmj-ligaments",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The temporomandibular joint",
+ "title": "Ligaments and nerves of the TMJ",
+ "caption": "Fibres of the superior head of lateral pterygoid insert into the disc and capsule.",
+ "alt": "Three rows: lateral (temporomandibular) ligament, strengthens the capsule and limits backward and downward movement; sphenomandibular and stylomandibular ligaments, accessory, little effect; nerve supply, auriculotemporal and masseteric nerves (V3).",
+ "description": [
+  "Lateral ligament.",
+  "Accessory ligaments.",
+  "Nerves."
+ ],
+ "terms": [
+  "Lateral (temporomandibular) ligament",
+  "Sphenomandibular ligament",
+  "auriculotemporal"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Lateral ligament",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Limits posterior, inferior movement",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Spheno-, stylomandibular",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Accessory; little effect",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Nerves (V3)",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Auriculotemporal, masseteric",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

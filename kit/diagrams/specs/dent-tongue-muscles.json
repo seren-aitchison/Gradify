@@ -1,0 +1,79 @@
+{
+ "id": "dent-tongue-muscles",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The tongue and floor of the mouth",
+ "title": "Extrinsic muscles of the tongue",
+ "caption": "All are supplied by the hypoglossal nerve except palatoglossus (vagus).",
+ "alt": "Four rows: genioglossus protrudes; hyoglossus depresses; styloglossus retracts and elevates; palatoglossus elevates the back of the tongue, supplied by the vagus.",
+ "description": [
+  "Genioglossus.",
+  "Hyoglossus.",
+  "Styloglossus.",
+  "Palatoglossus."
+ ],
+ "terms": [
+  "genioglossus",
+  "hyoglossus",
+  "styloglossus",
+  "palatoglossus",
+  "hypoglossal nerve"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Genioglossus",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Protrudes (XII)",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hyoglossus",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Depresses (XII)",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Styloglossus",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Retracts, elevates (XII)",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Palatoglossus",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Elevates back (vagus)",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

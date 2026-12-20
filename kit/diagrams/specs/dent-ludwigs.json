@@ -1,0 +1,58 @@
+{
+ "id": "dent-ludwigs",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "Fascial spaces of the head and neck",
+ "title": "Ludwig's angina: airway danger signs",
+ "caption": "Bilateral submandibular, sublingual and submental cellulitis, usually from lower molars.",
+ "alt": "A centre, airway at risk, with six signs: difficulty swallowing; difficulty breathing; drooling; muffled hot-potato voice; trismus; raised floor of mouth with the patient sitting forward.",
+ "description": [
+  "Dysphagia.",
+  "Breathing.",
+  "Drooling.",
+  "Muffled voice.",
+  "Trismus.",
+  "Raised floor."
+ ],
+ "terms": [
+  "Ludwig's angina",
+  "dysphagia",
+  "drooling",
+  "hot potato",
+  "trismus"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Airway at risk"
+ },
+ "arms": [
+  {
+   "label": "Dysphagia",
+   "dir": 0
+  },
+  {
+   "label": "Hard to breathe",
+   "dir": 60
+  },
+  {
+   "label": "Drooling",
+   "dir": 120
+  },
+  {
+   "label": "Muffled voice",
+   "note": "hot potato",
+   "dir": 180
+  },
+  {
+   "label": "Trismus",
+   "dir": 240
+  },
+  {
+   "label": "Raised floor of mouth",
+   "note": "sitting forward",
+   "dir": 300
+  }
+ ]
+}

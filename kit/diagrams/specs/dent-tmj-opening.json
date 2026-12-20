@@ -1,0 +1,38 @@
+{
+ "id": "dent-tmj-opening",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The temporomandibular joint",
+ "title": "Opening the mouth",
+ "caption": "Normal maximum opening in adults is about 40–50 mm interincisally.",
+ "alt": "A chain: rotation of the condyle in the lower compartment, a hinge, to about 20–25 mm; then the condyle and disc translate forward onto the articular eminence in the upper compartment; maximum opening about 40–50 mm.",
+ "description": [
+  "Rotation.",
+  "Translation.",
+  "Maximum opening."
+ ],
+ "terms": [
+  "rotation",
+  "translate",
+  "20–25 mm",
+  "40–50 mm",
+  "ginglymoarthrodial"
+ ],
+ "kind": "chain",
+ "end": "Maximum: about 40–50 mm",
+ "steps": [
+  {
+   "label": "Rotation",
+   "note": "lower compartment: hinge"
+  },
+  {
+   "label": "About 20–25 mm",
+   "note": "rotation ends"
+  },
+  {
+   "label": "Translation",
+   "note": "upper compartment, onto eminence"
+  }
+ ]
+}

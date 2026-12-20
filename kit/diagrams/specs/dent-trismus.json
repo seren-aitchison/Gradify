@@ -1,0 +1,35 @@
+{
+ "id": "dent-trismus",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "Muscles of mastication",
+ "title": "Trismus after an inferior alveolar block",
+ "caption": "Usually temporary.",
+ "alt": "A chain: the needle passes through or near the medial pterygoid; trauma, bleeding or infection there; spasm or inflammation of the elevator; restricted opening (trismus).",
+ "description": [
+  "Needle near muscle.",
+  "Trauma or bleeding.",
+  "Spasm.",
+  "Trismus."
+ ],
+ "terms": [
+  "Trismus",
+  "medial pterygoid",
+  "inferior alveolar nerve block"
+ ],
+ "kind": "chain",
+ "end": "Restricted opening",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Needle via medial pterygoid"
+  },
+  {
+   "label": "Trauma, bleeding, infection"
+  },
+  {
+   "label": "Elevator spasm"
+  }
+ ]
+}

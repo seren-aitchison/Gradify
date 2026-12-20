@@ -1,0 +1,61 @@
+{
+ "id": "dent-tmj-layers",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The temporomandibular joint",
+ "title": "The TMJ in section",
+ "caption": "Articular surfaces are fibrocartilage, not hyaline cartilage.",
+ "alt": "From above: articular fossa and eminence of the temporal bone; upper compartment (translation); articular disc; lower compartment (rotation); condyle. The lateral pterygoid inserts in front; the retrodiscal tissue lies behind.",
+ "description": [
+  "Temporal bone.",
+  "Upper compartment.",
+  "Disc.",
+  "Lower compartment.",
+  "Condyle."
+ ],
+ "terms": [
+  "articular disc",
+  "upper compartment",
+  "lower compartment",
+  "fibrocartilage",
+  "retrodiscal tissue"
+ ],
+ "shape": "stack",
+ "count": 5,
+ "arrowLabel": "",
+ "expect": [
+  "Fossa and eminence",
+  "Upper compartment",
+  "Articular disc",
+  "Lower compartment",
+  "Condyle"
+ ],
+ "items": [
+  {
+   "label": "Fossa and eminence",
+   "detail": "temporal bone",
+   "colour": "a1"
+  },
+  {
+   "label": "Upper compartment",
+   "detail": "translation",
+   "colour": "a3"
+  },
+  {
+   "label": "Articular disc",
+   "detail": "biconcave",
+   "colour": "a4"
+  },
+  {
+   "label": "Lower compartment",
+   "detail": "rotation",
+   "colour": "a5"
+  },
+  {
+   "label": "Condyle",
+   "detail": "mandible",
+   "colour": "a2"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "dent-neutral-zone",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "Muscles of facial expression",
+ "title": "The neutral zone",
+ "caption": "Teeth set outside it are displaced by the muscles.",
+ "alt": "Three bands across: buccinator and orbicularis oris pushing inward from outside; the neutral zone where the forces balance, where denture teeth belong; the tongue pushing outward from inside.",
+ "description": [
+  "Cheek and lips push in.",
+  "Neutral zone.",
+  "Tongue pushes out."
+ ],
+ "terms": [
+  "neutral zone",
+  "buccinator",
+  "orbicularis oris",
+  "tongue"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "narrowGrid": true,
+ "blocks": [
+  {
+   "label": "Cheeks, lips →",
+   "note": "buccinator, orbicularis",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Neutral zone",
+   "note": "set teeth here",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "← Tongue",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

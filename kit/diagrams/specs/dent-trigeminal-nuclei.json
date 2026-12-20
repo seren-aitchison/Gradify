@@ -1,0 +1,78 @@
+{
+ "id": "dent-trigeminal-nuclei",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The trigeminal nerve",
+ "title": "Trigeminal nuclei",
+ "caption": "The sensory cell bodies lie in the trigeminal ganglion in Meckel's cave.",
+ "alt": "Four nuclei: principal sensory, touch; spinal, pain and temperature; mesencephalic, proprioception from muscles and periodontal ligament (cell bodies inside the brainstem); motor, first-arch muscles.",
+ "description": [
+  "Principal: touch.",
+  "Spinal: pain.",
+  "Mesencephalic: proprioception.",
+  "Motor."
+ ],
+ "terms": [
+  "principal sensory nucleus",
+  "spinal nucleus",
+  "mesencephalic nucleus",
+  "motor nucleus"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Principal sensory",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Touch",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Spinal",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Pain, temperature",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Mesencephalic",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Proprioception, PDL",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Motor",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "First-arch muscles",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

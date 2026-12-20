@@ -1,0 +1,58 @@
+{
+ "id": "dent-hard-palate",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The maxilla and palate",
+ "title": "The hard palate",
+ "caption": "The soft palate attaches to the posterior border.",
+ "alt": "The hard palate seen from below: the palatine processes of the maxillae form the anterior two-thirds, with the incisive foramen behind the central incisors (nasopalatine nerves); the horizontal plates of the palatine bones form the posterior third, with the greater palatine foramen opposite the second or third molar.",
+ "description": [
+  "Anterior two-thirds: maxillae.",
+  "Posterior third: palatine bones.",
+  "Incisive and greater palatine foramina."
+ ],
+ "terms": [
+  "palatine processes",
+  "horizontal plates",
+  "incisive foramen",
+  "greater palatine foramen"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 70,
+ "narrowGrid": true,
+ "blocks": [
+  {
+   "label": "Incisive foramen",
+   "note": "nasopalatine nerves",
+   "col": 0,
+   "row": 0,
+   "cs": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Palatine processes of maxillae",
+   "note": "anterior two-thirds",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Palatine bones",
+   "note": "posterior third",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Greater palatine foramen",
+   "note": "opposite 2nd/3rd molar",
+   "col": 1,
+   "row": 2,
+   "colour": "a5"
+  }
+ ]
+}

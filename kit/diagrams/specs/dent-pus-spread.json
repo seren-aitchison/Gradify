@@ -1,0 +1,78 @@
+{
+ "id": "dent-pus-spread",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "Fascial spaces of the head and neck",
+ "title": "Where pus from a lower tooth goes",
+ "caption": "Pus perforates the thinnest cortical plate nearest the apex; the muscle attachment then decides.",
+ "alt": "Four rows: buccal plate above buccinator's attachment, vestibule; buccal plate below it, buccal space; lingual plate above mylohyoid, sublingual space; lingual plate below mylohyoid, submandibular space.",
+ "description": [
+  "Buccal, above buccinator: vestibule.",
+  "Below: buccal space.",
+  "Lingual, above mylohyoid: sublingual.",
+  "Below: submandibular."
+ ],
+ "terms": [
+  "thinnest cortical plate",
+  "muscle attachment",
+  "buccinator",
+  "mylohyoid"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Buccal, above buccinator",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Vestibule (in mouth)",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Buccal, below buccinator",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Buccal space",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lingual, above mylohyoid",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Sublingual space",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Lingual, below mylohyoid",
+   "col": 0,
+   "row": 3,
+   "colour": "bad"
+  },
+  {
+   "label": "Submandibular space",
+   "col": 1,
+   "row": 3,
+   "colour": "bad"
+  }
+ ]
+}

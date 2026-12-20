@@ -1,0 +1,79 @@
+{
+ "id": "dent-mastication-muscles",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "Muscles of mastication",
+ "title": "The four muscles of mastication",
+ "caption": "All are supplied by the mandibular nerve (V3).",
+ "alt": "Four rows: masseter, zygomatic arch to lateral ramus and angle, elevates; temporalis, temporal fossa to coronoid process, elevates and its posterior fibres retrude; medial pterygoid, lateral pterygoid plate and tuberosity to medial ramus and angle, elevates and protrudes; lateral pterygoid, to the condylar neck and disc, protrudes and assists opening.",
+ "description": [
+  "Masseter.",
+  "Temporalis.",
+  "Medial pterygoid.",
+  "Lateral pterygoid."
+ ],
+ "terms": [
+  "Masseter",
+  "Temporalis",
+  "Medial pterygoid",
+  "Lateral pterygoid",
+  "mandibular nerve (V3)"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Masseter",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Elevates",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Temporalis",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Elevates; back fibres retrude",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Medial pterygoid",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Elevates; protrudes, side shift",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Lateral pterygoid",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Protrudes; helps opening",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

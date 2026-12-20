@@ -1,0 +1,37 @@
+{
+ "id": "dent-cavernous-spread",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "Blood supply and lymphatic drainage of the head and neck",
+ "title": "How infection reaches the cavernous sinus",
+ "caption": "Rare but life-threatening.",
+ "alt": "A chain: infection in the upper face, upper teeth or deep spaces; spreads via the facial vein to the ophthalmic veins, or via the pterygoid venous plexus and emissary veins; reaches the cavernous sinus; cavernous sinus thrombosis.",
+ "description": [
+  "Infection.",
+  "Valveless veins.",
+  "Cavernous sinus.",
+  "Thrombosis."
+ ],
+ "terms": [
+  "pterygoid venous plexus",
+  "cavernous sinus",
+  "ophthalmic veins",
+  "cavernous sinus thrombosis"
+ ],
+ "kind": "chain",
+ "end": "Cavernous sinus thrombosis",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Upper face, teeth, deep spaces"
+  },
+  {
+   "label": "Facial–ophthalmic veins",
+   "note": "or pterygoid plexus"
+  },
+  {
+   "label": "Cavernous sinus"
+  }
+ ]
+}

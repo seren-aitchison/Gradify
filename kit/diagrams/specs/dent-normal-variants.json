@@ -1,0 +1,92 @@
+{
+ "id": "dent-normal-variants",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The oral cavity: anatomy and landmarks",
+ "title": "Normal variants, not disease",
+ "caption": "Recognising them avoids needless worry and referral.",
+ "alt": "Five rows: Fordyce spots, ectopic sebaceous glands; tori, bony lumps in palate or lingual mandible; leukoedema, grey-white film that fades on stretching; geographic and fissured tongue; lingual varicosities in older people.",
+ "description": [
+  "Fordyce spots.",
+  "Tori.",
+  "Leukoedema.",
+  "Geographic tongue.",
+  "Varicosities."
+ ],
+ "terms": [
+  "Fordyce spots",
+  "Tori",
+  "Leukoedema",
+  "Geographic tongue",
+  "Lingual varicosities"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Fordyce spots",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Sebaceous glands",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Tori",
+   "col": 0,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Bony lumps",
+   "col": 1,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Leukoedema",
+   "col": 0,
+   "row": 2,
+   "colour": "good"
+  },
+  {
+   "label": "Fades when stretched",
+   "col": 1,
+   "row": 2,
+   "colour": "good"
+  },
+  {
+   "label": "Geographic, fissured tongue",
+   "col": 0,
+   "row": 3,
+   "colour": "good"
+  },
+  {
+   "label": "Benign",
+   "col": 1,
+   "row": 3,
+   "colour": "good"
+  },
+  {
+   "label": "Lingual varicosities",
+   "col": 0,
+   "row": 4,
+   "colour": "good"
+  },
+  {
+   "label": "Older people",
+   "col": 1,
+   "row": 4,
+   "colour": "good"
+  }
+ ]
+}

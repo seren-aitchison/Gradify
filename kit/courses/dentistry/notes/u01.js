@@ -13,6 +13,7 @@ O: Explain how the structure of the facial skeleton shapes patterns of fracture 
 H: Neurocranium and viscerocranium
 P: The adult skull has 22 bones (excluding the ear ossicles). Eight form the **neurocranium** around the brain: frontal, occipital, sphenoid and ethmoid (single), and the paired parietal and temporal bones. Fourteen form the **viscerocranium** (facial skeleton): the paired maxillae, zygomatic, nasal, lacrimal and palatine bones and inferior nasal conchae, and the single vomer and mandible. Only the mandible is freely movable, at the temporomandibular joint.
 P: Most skull bones are joined by fibrous **sutures**; at birth the vault bones are separated by **fontanelles**, the anterior closing in the second year. The vault and face form largely by intramembranous ossification; the cranial base forms in cartilage (endochondral ossification), which is why base and face grow at different rates and why facial growth continues into adolescence.
+D: dent-skull-bones
 H: Foramina that matter in dentistry
 - **Superior orbital fissure**: the ophthalmic nerve (V1) and the nerves to the eye muscles (III, IV, VI).
 - **Foramen rotundum**: the maxillary nerve (V2), into the pterygopalatine fossa.
@@ -20,6 +21,7 @@ H: Foramina that matter in dentistry
 - **Stylomastoid foramen**: the facial nerve (VII) leaving the skull just behind the parotid gland.
 - **Jugular foramen**: IX, X and XI and the internal jugular vein; the **hypoglossal canal** carries XII.
 - On the face: the **infraorbital foramen** (infraorbital nerve), the **mental foramen** (mental nerve) and the **incisive** and **greater palatine foramina** on the palate.
+D: dent-foramina
 K: The branches of the trigeminal nerve leave the skull through three openings, in order front to back: V1 the superior orbital fissure, V2 foramen rotundum, V3 foramen ovale ("Standing Room Only").
 X: Why does a blow to the cheek so often fracture the zygomatic complex rather than the zygomatic bone alone?
 > The zygomatic bone articulates with the frontal, temporal, sphenoid and maxillary bones.
@@ -28,6 +30,7 @@ X: Why does a blow to the cheek so often fracture the zygomatic complex rather t
 !: Thinking the facial skeleton is uniformly strong. It is built of strong vertical buttresses (nasomaxillary, zygomaticomaxillary, pterygomaxillary) with thin bone between, including the walls of the maxillary sinus, which fracture easily.
 H: Fossae deep to the face
 P: The **infratemporal fossa**, below the zygomatic arch and behind the maxilla, holds the pterygoid muscles, the maxillary artery, the pterygoid venous plexus and the branches of V3. It is where the inferior alveolar nerve block is given and where a posterior superior alveolar block can cause a haematoma. The **pterygopalatine fossa**, a small space between the maxilla and the pterygoid plates, holds the pterygopalatine ganglion, V2 and the third part of the maxillary artery: a junction box for the nose, palate and upper teeth.
+D: dent-fossae
 EV: established | The trigeminal divisions leave the skull through the superior orbital fissure, foramen rotundum and foramen ovale.
 EV: contested | Classical counts of skull bones differ between sources depending on whether the hyoid and ossicles are included, and the position of the mental foramen varies between populations.
 T: Viscerocranium | The facial skeleton: the 14 bones that form the face and jaws
@@ -64,11 +67,14 @@ O: Apply this anatomy to oroantral communication and referred pain from the sinu
 H: The maxilla
 P: Each maxilla has a **body**, containing the maxillary sinus, and four processes: **frontal** (to the frontal bone), **zygomatic**, **alveolar** (bearing the tooth sockets) and **palatine**. The anterior surface carries the **infraorbital foramen** and the **canine eminence** over the long canine root; the posterior surface ends in the **maxillary tuberosity** behind the last molar. The maxillae meet in the midline at the intermaxillary suture.
 P: The alveolar bone of the maxilla is relatively thin and porous on the buccal side, which is why buccal infiltration anaesthesia works reliably for upper teeth: the solution diffuses through the cortical plate to the apical nerves.
+D: dent-maxilla
 H: The hard palate
 P: The **hard palate** is formed by the palatine processes of the maxillae (anterior two-thirds) and the horizontal plates of the palatine bones (posterior third). The **incisive foramen** behind the central incisors transmits the nasopalatine nerves and vessels; the **greater palatine foramen**, usually opposite the second or third molar, transmits the greater palatine nerve and vessels, which run forward in a groove to the canine region. The soft palate attaches to the posterior border.
+D: dent-hard-palate
 K: The palatal mucoperiosteum is bound tightly to bone, so injections there are uncomfortable and only small volumes can be given; the greater palatine vessels run forward from the molar region, so palatal incisions are planned to avoid them.
 H: The maxillary sinus
 P: The **maxillary sinus** is a pyramidal air space lined by respiratory (pseudostratified ciliated) epithelium. It drains through its **ostium** high on the medial wall into the middle meatus of the nose, so drainage depends on cilia rather than gravity. In adults the floor usually lies close to the roots of the upper molars and second premolar, sometimes separated only by mucosa as the sinus expands into the alveolus after tooth loss (pneumatisation).
+D: dent-oroantral
 X: A dentist extracts an upper first molar and the patient notices air bubbling through the socket when blowing their nose with the nostrils pinched.
 > The thin bone between the palatal or mesiobuccal root and the sinus floor has been lost.
 > The socket now connects mouth and sinus: an **oroantral communication**.
@@ -112,8 +118,10 @@ P: The **body** carries the lower teeth in its alveolar part; the **ramus** rise
 - **Lateral surface**: the **mental foramen**, usually below the apex of the second premolar or between the premolars, and the **external oblique ridge** running up into the anterior ramus.
 - **Medial surface**: the **mandibular foramen** at the centre of the ramus, guarded by the **lingula** (attachment of the sphenomandibular ligament); the **mylohyoid groove** below it; the **mylohyoid line** running down and forward; the **genial tubercles** behind the symphysis.
 - **Retromolar triangle**: behind the last molar, where the buccal nerve crosses.
+D: dent-mandible-landmarks
 H: The inferior alveolar nerve
 P: The inferior alveolar nerve (a branch of V3) enters the **mandibular foramen** with its artery and vein, runs in the **mandibular canal** below the tooth apices, gives branches to all lower teeth and divides into the **mental nerve** (emerging at the mental foramen to supply the lower lip, chin and labial gingiva) and the **incisive nerve** (continuing to the canine and incisors).
+D: dent-ian-course
 K: The thick buccal cortical plate of the adult mandible, especially in the molar region, is why lower molars usually need an inferior alveolar nerve block rather than buccal infiltration alone.
 X: Why does an infection from a lower third molar usually swell below the jaw, while one from a lower incisor swells in the floor of the mouth or chin?
 > The **mylohyoid** muscle attaches along the mylohyoid line, which slopes down from back to front.
@@ -121,6 +129,7 @@ X: Why does an infection from a lower third molar usually swell below the jaw, w
 > The apices of the anterior teeth and premolars lie above it, so pus enters the **sublingual space** (or, from incisors, may point labially towards the chin).
 H: Age and fracture
 P: After tooth loss the alveolar bone resorbs, and in a long-edentulous mandible the mental foramen and canal can come to lie near the crest, so a denture can press on the mental nerve. The angle of the mandible widens slightly with age and tooth loss. Fractures commonly involve the **condylar neck**, the **angle** (weakened by an unerupted third molar) and the **parasymphysis** (beside the long canine root); a blow to one side often fractures the other side too, because the mandible behaves like a ring.
+D: dent-mandible-fractures
 !: Placing the needle for an inferior alveolar block too low. The mandibular foramen lies roughly level with the occlusal plane in adults (higher than in children), so a low injection misses the nerve before it enters the canal.
 EV: established | The mental foramen most often lies near the apex of the lower second premolar, though its position varies.
 EV: contested | Bifid mandibular canals are reported far more often on cone beam CT than on panoramic radiographs; their true prevalence and contribution to failed anaesthesia are debated.
@@ -161,8 +170,11 @@ P: A biconcave **articular disc** of dense fibrous tissue divides the joint into
 - **Lateral (temporomandibular) ligament**: strengthens the capsule and limits posterior and inferior movement of the condyle.
 - **Sphenomandibular ligament** (to the lingula) and **stylomandibular ligament**: accessory ligaments with little effect on movement.
 - Nerve supply: mainly the **auriculotemporal** and **masseteric** nerves (V3).
+D: dent-tmj-layers
+D: dent-tmj-ligaments
 H: Movement
 P: Opening begins with **rotation** of the condyle in the **lower compartment** (a hinge). Beyond about 20–25 mm interincisal opening the condyle and disc **translate** forward together onto the articular eminence in the **upper compartment**. Normal maximum opening in adults is typically about 40–50 mm interincisally. The joint is therefore described as **ginglymoarthrodial**: hinge plus gliding.
+D: dent-tmj-opening
 K: Rotation happens in the lower compartment, translation in the upper: the disc moves with the condyle, so a displaced disc disturbs the smooth sequence.
 X: A patient's jaw clicks on opening and again, more softly, on closing; opening is otherwise full.
 > The disc is displaced forward when the mouth is closed (anterior disc displacement).
@@ -210,9 +222,12 @@ H: The four muscles
 - **Medial pterygoid**: deep head from the medial surface of the lateral pterygoid plate, superficial head from the maxillary tuberosity, to the medial surface of the ramus and angle. **Elevates**, and with the lateral pterygoid **protrudes** and moves the jaw to the opposite side. It forms a sling with masseter around the angle.
 - **Lateral pterygoid**: superior head from the infratemporal surface of the greater wing of the sphenoid, inferior head from the lateral surface of the lateral pterygoid plate, to the **pterygoid fovea** on the condylar neck and the TMJ disc and capsule. **Protrudes** and assists **opening**; acting on one side it swings the jaw to the opposite side.
 P: All four are supplied by the **mandibular nerve (V3)**, as are the other first-arch muscles: mylohyoid, the anterior belly of digastric, tensor veli palatini and tensor tympani.
+D: dent-mastication-muscles
+D: dent-pterygomasseteric-sling
 K: Lateral pterygoid is the only muscle of mastication that helps open the mouth; the other three close it. Depression is completed by the suprahyoid muscles (digastric, mylohyoid, geniohyoid) and gravity.
 H: Muscles and the clinic
 P: **Trismus** is restricted opening caused by spasm or inflammation of the elevators. The inferior alveolar nerve block passes through or close to the **medial pterygoid**; trauma, bleeding or infection there causes trismus, usually temporary. Infection from a lower third molar can spread into the pterygomandibular and submasseteric spaces, where swelling of medial pterygoid and masseter limits opening.
+D: dent-trismus
 X: A patient cannot open beyond 15 mm two days after an inferior alveolar nerve block, with tenderness deep to the ramus.
 > The needle passes the medial pterygoid on its way to the pterygomandibular space.
 > Bleeding or minor muscle injury causes painful spasm of this elevator.
@@ -258,14 +273,18 @@ H: Reference positions
 - **Retruded contact position (RCP)**: the first tooth contact when the mandible is guided along its retruded hinge axis with the condyles in their most superior, reproducible position (**centric relation**). In most people RCP is about 1 mm behind ICP.
 - **Rest position**: the position the mandible adopts at rest, upright, with the muscles relaxed; the teeth are apart.
 - **Freeway space**: the gap between the teeth at rest, typically about 2–4 mm. **Occlusal vertical dimension** is the face height with the teeth together; **rest vertical dimension** is face height at rest.
+D: dent-reference-positions
+D: dent-vertical-dimension
 K: Rest vertical dimension minus occlusal vertical dimension equals freeway space. Losing it (for example by making dentures too tall) makes the teeth meet constantly, causing soreness.
 H: Excursions
 P: In **protrusion** both condyles move forward and down the articular eminences; the incisors guide the mandible (**anterior guidance**) so that the back teeth separate. In **lateral excursion** the **working-side** condyle (the side the jaw moves towards) rotates with a small sideways shift, while the **non-working-side** (balancing) condyle moves forward, down and medially. The sideways shift of the mandible is the **Bennett movement**.
 P: **Posselt's envelope** plots the limits of incisor movement in the sagittal plane, from RCP down the hinge arc, then to maximum opening, protrusion and back to ICP.
+D: dent-excursions
 H: Guidance
 - **Canine guidance**: in lateral excursion only the working-side canines touch, separating all other teeth.
 - **Group function**: several working-side teeth (canine and premolars, sometimes molars) share contact.
 - **Non-working-side contacts** (interferences) on the balancing side can overload teeth and are avoided in restorations.
+D: dent-guidance
 X: A dentist checks a new crown on a lower left first molar by asking the patient to slide the jaw to the right.
 > Moving right makes the left the non-working (balancing) side.
 > Any contact on the new crown during this movement is a non-working-side interference.
@@ -307,9 +326,11 @@ O: Apply this anatomy to denture stability and to facial palsy after local anaes
 H: The muscles of the mouth
 P: **Orbicularis oris** encircles the mouth and closes the lips. Dilator muscles radiate from it: **levator labii superioris**, **zygomaticus major and minor**, **levator anguli oris**, **risorius**, **depressor anguli oris**, **depressor labii inferioris** and **mentalis** (which raises and protrudes the lower lip and wrinkles the chin). Many converge at the **modiolus**, a fibromuscular knot lateral to the corner of the mouth.
 P: **Buccinator** forms the muscular layer of the cheek, from the outer alveolar bone opposite the molars and the **pterygomandibular raphe** to the modiolus. It keeps food on the occlusal table during chewing and is pierced by the **parotid duct** opposite the upper second molar.
+D: dent-lip-muscles
 K: All the muscles of facial expression, including buccinator and platysma, are supplied by the **facial nerve (VII)**; they derive from second-arch mesoderm. Buccinator's sensory supply is different: the **buccal nerve (V3)**.
 H: Muscles and the clinic
 P: Complete dentures must sit in the **neutral zone**, where the outward force of the tongue balances the inward force of buccinator and orbicularis oris; teeth set outside it are displaced by the muscles. A strongly active **mentalis** can lift a lower denture. Lip support from the teeth affects the appearance of the nasolabial folds.
+D: dent-neutral-zone
 X: A patient's face droops on one side minutes after an inferior alveolar nerve block, and they cannot close the eye on that side.
 > The needle was placed too far back, through the ramus margin into the **parotid gland**, where the facial nerve divides.
 > Anaesthetic blocks the motor branches: a **transient facial palsy**.
@@ -317,6 +338,7 @@ X: A patient's face droops on one side minutes after an inferior alveolar nerve 
 !: Confusing facial numbness with facial palsy. Numbness is sensory (trigeminal); inability to move the face is motor (facial nerve).
 H: Upper and lower motor neurone lesions
 P: In a **lower motor neurone** lesion (for example Bell's palsy or a parotid tumour) the whole of one side of the face is weak, including the forehead. In an **upper motor neurone** lesion (for example a stroke) the forehead is largely spared, because its motor neurones receive input from both hemispheres. Sudden facial weakness with arm or speech problems is a stroke warning sign: call 999.
+D: dent-umn-lmn
 EV: established | Transient facial palsy after an inferior alveolar nerve block is a recognised complication caused by anaesthetic reaching the parotid gland.
 EV: contested | How far the modiolus and buccinator activity determine complete denture retention in individual patients is debated; the neutral zone technique is supported mainly by clinical experience.
 T: Buccinator | The cheek muscle from the pterygomandibular raphe and alveolar bone to the modiolus, keeping food between the teeth
@@ -352,14 +374,17 @@ O: Explain the sensory and taste supply of the tongue in relation to its develop
 O: Describe the relations of the lingual nerve and submandibular duct in the floor of the mouth
 H: Muscles
 P: The **intrinsic muscles** (longitudinal, transverse and vertical) change the tongue's shape. The **extrinsic muscles** move it: **genioglossus** (protrudes; from the superior genial tubercle), **hyoglossus** (depresses), **styloglossus** (retracts and elevates) and **palatoglossus** (elevates the back of the tongue). All are supplied by the **hypoglossal nerve (XII)** except palatoglossus, supplied by the **vagus** through the pharyngeal plexus.
+D: dent-tongue-muscles
 K: A hypoglossal nerve lesion makes the protruded tongue deviate **towards** the weak side, because the healthy genioglossus pushes the tongue across.
 H: Sensation and taste
 P: The anterior two-thirds of the tongue develops from the first pharyngeal arch; the posterior third from the third (with a contribution from the fourth). The boundary is the V-shaped **sulcus terminalis**, at whose apex lies the **foramen caecum**, the origin of the thyroid gland.
 - Anterior two-thirds: general sensation by the **lingual nerve (V3)**; taste by the **chorda tympani (VII)**, which travels with the lingual nerve.
 - Posterior third: general sensation and taste by the **glossopharyngeal nerve (IX)**, including the circumvallate papillae just in front of the sulcus.
 - The small area near the epiglottis: the **internal laryngeal branch of the vagus (X)**.
+D: dent-tongue-nerves
 H: The floor of the mouth
 P: The **mylohyoid** muscles form a diaphragm between the mandible and hyoid. Above them lie the **sublingual glands**, the deep part of the **submandibular gland** and its duct, the lingual nerve and the hypoglossal nerve. The submandibular duct runs forward to open at the **sublingual papilla** beside the lingual frenum.
+D: dent-floor-mouth
 X: Why is the lingual nerve at risk during lower third molar surgery and floor-of-mouth procedures?
 > The lingual nerve runs close to the lingual cortical plate opposite the third molar, sometimes at or above the crest.
 > It then crosses the submandibular duct, passing lateral to it, then below, then medial (a "double crossing").
@@ -400,10 +425,13 @@ O: Trace the main branches of the maxillary and mandibular divisions
 O: Relate trigeminal anatomy to facial sensation testing, referred pain and trigeminal neuralgia
 H: Origin and nuclei
 P: The trigeminal nerve leaves the pons as a large sensory root and a small motor root. The sensory cell bodies lie in the **trigeminal (Gasserian) ganglion**, in a dural pocket (Meckel's cave) on the petrous temporal bone. Centrally, the **principal sensory nucleus** handles touch, the **spinal nucleus** pain and temperature, and the **mesencephalic nucleus** proprioception from the masticatory muscles and periodontal ligament (unusually, its cell bodies lie inside the brainstem). The **motor nucleus** supplies the first-arch muscles.
+D: dent-trigeminal-nuclei
 H: The three divisions
 - **Ophthalmic (V1)**, sensory, through the superior orbital fissure: frontal, lacrimal and nasociliary nerves to the forehead, upper eyelid, cornea and nose. It carries the corneal reflex afferent.
 - **Maxillary (V2)**, sensory, through foramen rotundum into the pterygopalatine fossa: the **zygomatic** nerve, the **posterior superior alveolar** nerve to the upper molars, the **infraorbital** nerve (giving the middle and anterior superior alveolar nerves before emerging at the infraorbital foramen to supply the cheek, side of nose and upper lip), and, through the pterygopalatine ganglion, the **greater and lesser palatine** and **nasopalatine** nerves.
 - **Mandibular (V3)**, sensory and motor, through foramen ovale into the infratemporal fossa. A small **anterior division** is mainly motor (masseteric, deep temporal, lateral pterygoid) plus the sensory **buccal** nerve; a large **posterior division** gives the **auriculotemporal**, **lingual** and **inferior alveolar** nerves (with the nerve to mylohyoid).
+D: dent-trigeminal-divisions
+D: dent-v3-branches
 K: V1 and V2 are purely sensory; V3 is the only mixed division, carrying motor fibres to the muscles of mastication, mylohyoid, anterior digastric and the two tensors.
 X: A patient reports brief, electric-shock pains in the right lower lip and teeth triggered by brushing, lasting seconds, with normal teeth on examination.
 > The pain is paroxysmal, unilateral, in one division (V3) and triggered by light touch.
@@ -451,11 +479,13 @@ H: Upper teeth
 - **Anterior superior alveolar (ASA) nerve**: the canine and incisors and their labial gingiva.
 - **Greater palatine nerve**: the palatal gingiva and mucosa from the molars forward to the canine.
 - **Nasopalatine nerve**: the palatal gingiva of the incisors and canines, through the incisive foramen.
+D: dent-upper-nerves
 H: Lower teeth
 - **Inferior alveolar nerve**: all the lower teeth; its **incisive** branch continues to the canine and incisors.
 - **Mental nerve**: the labial gingiva from the premolars forward, the lower lip and chin.
 - **Buccal nerve**: the buccal gingiva of the lower molars.
 - **Lingual nerve**: all the lingual gingiva, the floor of the mouth and the anterior two-thirds of the tongue.
+D: dent-lower-nerves
 K: An inferior alveolar nerve block anaesthetises the lower teeth on that side, the lip and (usually with the lingual nerve) the tongue, but not the buccal gingiva of the molars: a separate buccal infiltration is needed for extractions.
 X: Which soft-tissue anaesthesia is needed to extract a lower left first molar?
 > The tooth itself: inferior alveolar nerve (block).
@@ -464,6 +494,7 @@ X: Which soft-tissue anaesthesia is needed to extract a lower left first molar?
 SAFE: This lesson teaches the anatomy behind anaesthesia, not how to give it. Local anaesthesia is administered only by registered clinicians trained and competent in it, after a medical history, with consent and following current guidance and local protocols.
 H: Why anaesthesia fails
 P: Failure is often anatomical: the mandibular foramen may be higher or further back than expected; the nerve may be bifid; **accessory innervation** from the nerve to mylohyoid, the cervical plexus or the buccal nerve may reach the teeth; and at the midline, lower incisors receive **cross-innervation** from the opposite incisive nerve. Inflammation (for example an acute abscess) lowers tissue pH and makes anaesthesia less effective.
+D: dent-la-failure
 !: Expecting a lower incisor to be fully numb after a block on one side only. Fibres cross the midline, so the contralateral incisive nerve may still supply it.
 EV: established | The inferior alveolar nerve block has a recognised rate of failure to achieve pulpal anaesthesia, higher than for maxillary infiltrations.
 EV: contested | Reported prevalence of the middle superior alveolar nerve varies widely between dissection studies.
@@ -500,12 +531,14 @@ O: State the dental relevance of cranial nerves IX, X and XII
 O: Recognise cranial nerve signs that need urgent referral
 H: The facial nerve
 P: The **facial nerve (VII)** leaves the brainstem, passes through the internal acoustic meatus and the facial canal in the temporal bone and leaves the skull through the **stylomastoid foramen**. Within the temporal bone it gives the **greater petrosal** nerve (secretomotor to the lacrimal gland and to nasal and palatal glands via the pterygopalatine ganglion), the nerve to stapedius and the **chorda tympani** (taste from the anterior two-thirds of the tongue and secretomotor to the submandibular and sublingual glands via the submandibular ganglion). In the parotid it divides into five motor branches: **temporal, zygomatic, buccal, marginal mandibular and cervical**.
+D: dent-facial-nerve-course
 K: The marginal mandibular branch runs near the lower border of the mandible; incisions below the jaw are placed well below it to avoid weakness of the lower lip.
 H: Other cranial nerves
 - **Glossopharyngeal (IX)**: taste and sensation from the posterior third of the tongue and the oropharynx (the **afferent** limb of the gag reflex); secretomotor to the **parotid** via the lesser petrosal nerve and otic ganglion.
 - **Vagus (X)**: motor to the soft palate, pharynx and larynx (the **efferent** limb of the gag reflex); a lesion makes the uvula deviate away from the affected side.
 - **Hypoglossal (XII)**: motor to the tongue.
 - **Abducens, oculomotor and trochlear (III, IV, VI)**: eye movements; occasionally affected transiently when anaesthetic spreads into the orbit after a posterior superior alveolar or an intravascular injection, causing double vision.
+D: dent-gag-reflex
 X: During an impression a patient gags strongly. Which nerves are involved?
 > Touching the posterior tongue or soft palate stimulates sensory endings of IX.
 > Signals pass to the brainstem and out through X to the pharyngeal and palatal muscles.
@@ -549,9 +582,12 @@ O: State the lymphatic drainage of the teeth, lips and tongue and apply it to th
 H: Arteries
 P: The **common carotid** divides at about the level of the upper border of the thyroid cartilage into the internal carotid (no branches in the neck; supplies the brain and orbit) and the **external carotid**, whose branches are the superior thyroid, **lingual**, **facial**, ascending pharyngeal, occipital, posterior auricular, **maxillary** and superficial temporal.
 P: The **maxillary artery** runs through the infratemporal fossa in three parts. The first (mandibular) part gives the **inferior alveolar** artery and the middle meningeal artery; the second (pterygoid) part supplies the muscles of mastication and buccal region; the third (pterygopalatine) part gives the **posterior superior alveolar**, **infraorbital** (with anterior superior alveolar branches), **descending (greater) palatine** and **sphenopalatine** arteries.
+D: dent-external-carotid
+D: dent-maxillary-artery
 K: The teeth are supplied by alveolar branches of the maxillary artery; the greater palatine artery runs forward from the greater palatine foramen and is the main vessel to avoid in palatal surgery.
 H: Veins and the cavernous sinus
 P: The **pterygoid venous plexus** in the infratemporal fossa drains the deep face and connects through emissary veins with the **cavernous sinus**, and through the deep facial vein with the facial vein. The facial vein links with the ophthalmic veins at the medial angle of the eye. These connections let infection from the upper face, upper teeth or deep spaces reach the cavernous sinus, causing rare but life-threatening **cavernous sinus thrombosis**.
+D: dent-cavernous-spread
 X: A posterior superior alveolar injection is followed within a minute by a rapidly enlarging swelling of the cheek.
 > The needle has punctured the pterygoid venous plexus (or the PSA vessels) high in the infratemporal fossa.
 > Blood spreads into the loose tissues: a **haematoma**.
@@ -562,6 +598,7 @@ H: Lymphatic drainage
 - **Submandibular nodes**: most other teeth and gingivae, the upper lip and lateral lower lip, and the side of the anterior tongue.
 - **Deep cervical nodes** along the internal jugular vein, including the **jugulodigastric** (tonsil and posterior tongue) and **jugulo-omohyoid** (tongue) nodes, receive all lymph from the head and neck, directly or through the superficial groups.
 P: The tongue tip and midline structures drain **bilaterally**, so a cancer there can spread to both sides of the neck. Palpating these groups is part of every extraoral examination; a hard, fixed, painless node is a red flag.
+D: dent-lymph-nodes
 EV: established | All lymph from the head and neck ultimately reaches the deep cervical nodes.
 EV: contested | Whether facial veins contain functional valves has been disputed; anatomical studies report valves in many specimens, contradicting older teaching.
 T: Maxillary artery | Terminal branch of the external carotid, supplying the jaws, teeth, muscles of mastication and palate
@@ -602,12 +639,14 @@ P: The mouth is divided into the **vestibule** (between the lips and cheeks and 
 - Palate: the **incisive papilla**, the **palatine rugae**, the junction of hard and soft palate and the **fovea palatinae** (a posterior denture landmark); the uvula and palatoglossal and palatopharyngeal arches with the **palatine tonsils** between.
 - Floor of mouth: the lingual frenum, **sublingual papillae** (submandibular duct openings) and sublingual folds.
 - Behind the last molars: the **retromolar pad** and the **pterygomandibular raphe**, the landmark for the inferior alveolar nerve block.
+D: dent-oral-landmarks
 H: Normal variants
 - **Fordyce spots**: yellowish ectopic sebaceous glands in the buccal mucosa and lips.
 - **Tori**: bony lumps in the midline palate (**torus palatinus**) or lingual mandible (**torus mandibularis**).
 - **Leukoedema**: a grey-white filmy appearance of the buccal mucosa that fades when stretched.
 - **Geographic tongue** (erythema migrans) and **fissured tongue**: benign patterns of the dorsum.
 - **Lingual varicosities**: dilated veins under the tongue in older people.
+D: dent-normal-variants
 K: Knowing the normal variants prevents unnecessary alarm and biopsy, but a lesion that does not fit a normal pattern, or persists, must be recorded and followed up.
 X: How might a dentist examine the mouth systematically?
 > Extraoral first: face, skin, TMJs, muscles of mastication and lymph nodes of the head and neck.
@@ -617,6 +656,7 @@ X: How might a dentist examine the mouth systematically?
 !: Missing the lateral borders and ventral tongue and floor of mouth. These are among the commonest sites of oral cancer in the UK, so they are inspected at every examination.
 H: Oral cancer awareness
 P: The dentist is often the clinician most likely to see early oral cancer. NICE guideline NG12 recommends considering a suspected cancer pathway referral for people with unexplained ulceration in the oral cavity lasting more than 3 weeks, or a persistent unexplained lump in the neck, and urgent dental assessment for lumps or red and red-white patches.
+D: dent-ng12
 EV: established | Fordyce spots, tori, leukoedema and geographic tongue are benign variants requiring no treatment.
 EV: contested | Whether opportunistic oral cancer screening by visual examination reduces mortality at population level remains uncertain; the evidence for screening programmes is limited.
 T: Vestibule | The space between the lips and cheeks and the teeth and alveolar processes
@@ -655,8 +695,10 @@ H: The major glands
 - **Submandibular**: **mixed** (mainly serous), with a large superficial part below the mandible and a deep part above mylohyoid, joined around mylohyoid's posterior border. Its duct runs forward in the floor of the mouth, crossed by the lingual nerve, to open at the **sublingual papilla**.
 - **Sublingual**: the smallest major gland, mainly **mucous**, under the sublingual folds, opening by many small ducts into the floor of the mouth (some joining the submandibular duct).
 P: **Minor salivary glands**, mainly mucous, lie in the lips, cheeks, palate and tongue; the serous **von Ebner's glands** open into the trenches of the circumvallate papillae.
+D: dent-salivary-glands
 H: Nerve supply
 P: Secretion is driven mainly by **parasympathetic** nerves. The **parotid** is supplied by **IX**, via the lesser petrosal nerve, the **otic ganglion** and the auriculotemporal nerve. The **submandibular and sublingual** glands are supplied by **VII**, via the chorda tympani, the lingual nerve and the **submandibular ganglion**. Sympathetic fibres from the superior cervical ganglion travel with the arteries and mainly alter the composition of saliva (more protein-rich and viscous).
+D: dent-salivary-nerves
 K: Parasympathetic: parotid = IX via the otic ganglion; submandibular and sublingual = VII via the submandibular ganglion.
 X: Why do most salivary stones form in the submandibular gland?
 > Submandibular saliva is more mucous and alkaline and richer in calcium than parotid saliva.
@@ -665,6 +707,7 @@ X: Why do most salivary stones form in the submandibular gland?
 !: Calling every lower-lip swelling a tumour. A soft, bluish, fluctuant swelling of the lower lip after trauma is usually a **mucocele** from a damaged minor gland duct; a similar swelling in the floor of the mouth from the sublingual gland is a **ranula**.
 H: Parotid swellings
 P: Most salivary gland tumours arise in the parotid, and most parotid tumours are benign (the commonest is the **pleomorphic adenoma**). Facial weakness with a parotid lump suggests malignancy and needs urgent referral. Parotid swelling also occurs with mumps, sialadenitis, Sjögren's syndrome and dehydration.
+D: dent-parotid-lump
 EV: established | Most salivary calculi occur in the submandibular gland.
 EV: established | The parotid is the commonest site of salivary gland tumours, and most are benign.
 T: Otic ganglion | The parasympathetic ganglion below foramen ovale relaying IX fibres to the parotid
@@ -701,8 +744,10 @@ O: Apply this anatomy to inhaled or swallowed dental objects and airway protecti
 H: The pharynx
 P: The pharynx is a fibromuscular tube from the skull base to the level of the sixth cervical vertebra, divided into the **nasopharynx** (behind the nose, with the openings of the auditory tubes and the adenoids), the **oropharynx** (behind the mouth, with the palatine tonsils) and the **laryngopharynx** (behind the larynx, leading to the oesophagus). Its wall contains the **superior, middle and inferior constrictors**; the superior constrictor attaches to the pterygomandibular raphe, alongside buccinator.
 P: The soft palate is moved by **levator veli palatini**, **tensor veli palatini** (the only one supplied by V3), palatoglossus, palatopharyngeus and the musculus uvulae; all except tensor are supplied by the vagus via the pharyngeal plexus.
+D: dent-pharynx
 H: The larynx and swallowing
 P: The larynx is a cartilaginous box (thyroid, cricoid, arytenoid cartilages and the epiglottis) containing the vocal folds. During the **pharyngeal phase of swallowing**, the soft palate rises to close the nasopharynx, the larynx is pulled up and forward under the tongue base, the epiglottis tips back and the vocal folds close, so the bolus passes behind the larynx into the oesophagus.
+D: dent-swallow
 K: Swallowing is voluntary only in its oral phase; once the bolus reaches the oropharynx, the pharyngeal phase is a reflex, which is why a supine, sedated or anaesthetised patient is at greater risk of aspiration.
 X: A crown slips from the dentist's fingers into the back of the mouth of a reclined patient, who coughs and then swallows.
 > The object may have been swallowed into the oesophagus or inhaled into the trachea; coughing does not prove which.
@@ -711,6 +756,7 @@ X: A crown slips from the dentist's fingers into the back of the mouth of a recl
 !: Assuming a swallowed object is harmless because the patient seems well. An inhaled object may cause few symptoms at first and later pneumonia or collapse of a lung segment; it must be located.
 H: Protecting the airway
 P: Rubber dam, throat packs during surgery, floss ligatures on small items such as endodontic files and clamps, and careful positioning all reduce the risk. Upright positioning is used for patients who cannot protect their airway well.
+D: dent-airway-protection
 EV: established | Aspirated foreign bodies more often lodge in the right main bronchus because of its wider, more vertical course.
 EV: contested | The size of the gag reflex varies hugely between people, and how much of an exaggerated gag is learned anxiety rather than reflex sensitivity is debated.
 T: Oropharynx | The part of the pharynx behind the mouth, from the soft palate to the epiglottis, containing the palatine tonsils
@@ -750,8 +796,10 @@ P: The **deep cervical fascia** has an investing layer (enclosing the neck and s
 - Below the mandible: **sublingual** (above mylohyoid), **submandibular** (below mylohyoid), **submental** (between the anterior bellies of digastric).
 - Around the ramus: **submasseteric**, **pterygomandibular** and **infratemporal**.
 - Deep neck: **parapharyngeal (lateral pharyngeal)**, **retropharyngeal**, and the danger space reaching the mediastinum.
+D: dent-fascial-spaces
 H: Predicting spread
 P: Pus from a periapical abscess perforates the thinnest cortical plate nearest the apex. Whether it then appears in the mouth or in a fascial space depends on the **muscle attachment** it emerges above or below: buccinator for buccal spread, mylohyoid for lingual spread in the mandible.
+D: dent-pus-spread
 K: Below the attachment of a muscle, pus enters a fascial space and swells the face or neck; above it, pus points into the mouth as a sulcus swelling.
 X: Predict the spread of pus from three lower teeth.
 > A lower incisor perforating labially below mentalis: the submental region or chin.
@@ -759,6 +807,7 @@ X: Predict the spread of pus from three lower teeth.
 > A lower third molar perforating lingually below mylohyoid: the **submandibular space** (swelling below the angle of the jaw), with possible spread to the pterygomandibular and parapharyngeal spaces.
 H: Ludwig's angina and the airway
 P: **Ludwig's angina** is a rapidly spreading cellulitis involving the submandibular, sublingual and submental spaces on both sides, usually from lower molar infection. The floor of the mouth and tongue are pushed up and back, threatening the airway. Signs of airway risk include difficulty swallowing (dysphagia) or breathing, drooling, a muffled ("hot potato") voice, trismus, a raised floor of mouth, and the patient sitting forward.
+D: dent-ludwigs
 !: Treating a spreading facial swelling with antibiotics alone and sending the patient home. Swelling with difficulty breathing or swallowing, trismus or systemic illness needs emergency hospital care: call 999. Definitive treatment is drainage of the infection and removal of its source, in hospital.
 EV: established | The position of the root apex relative to the buccinator and mylohyoid attachments largely determines the route of spread of odontogenic infection.
 EV: established | Ludwig's angina is a potentially fatal emergency because swelling of the floor of the mouth can obstruct the airway.

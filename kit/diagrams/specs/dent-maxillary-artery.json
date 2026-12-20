@@ -1,0 +1,65 @@
+{
+ "id": "dent-maxillary-artery",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "Blood supply and lymphatic drainage of the head and neck",
+ "title": "The maxillary artery in three parts",
+ "caption": "It runs through the infratemporal fossa.",
+ "alt": "Three rows: first (mandibular) part, inferior alveolar and middle meningeal arteries; second (pterygoid) part, muscles of mastication and buccal region; third (pterygopalatine) part, posterior superior alveolar, infraorbital, descending palatine, sphenopalatine.",
+ "description": [
+  "1st: inferior alveolar.",
+  "2nd: muscles.",
+  "3rd: PSA, infraorbital, palatine."
+ ],
+ "terms": [
+  "maxillary artery",
+  "inferior alveolar",
+  "middle meningeal",
+  "sphenopalatine"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "1st: mandibular",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Inferior alveolar, middle meningeal",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "2nd: pterygoid",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Muscles of mastication",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "3rd: pterygopalatine",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "PSA, infraorbital, palatine",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

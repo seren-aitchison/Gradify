@@ -242319,5 +242319,2521 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "dent-airway-protection": {
+  "title": "Protecting the airway in the chair",
+  "caption": "Upright positioning helps patients who cannot protect their airway well.",
+  "alt": "Four boxes: rubber dam; throat packs during surgery; floss ligatures on files and clamps; careful positioning.",
+  "description": [
+   "Rubber dam.",
+   "Throat pack.",
+   "Floss ligatures.",
+   "Positioning."
+  ],
+  "course": "dentistry",
+  "lesson": "The pharynx and larynx",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The pharynx and larynx"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-cavernous-spread": {
+  "title": "How infection reaches the cavernous sinus",
+  "caption": "Rare but life-threatening.",
+  "alt": "A chain: infection in the upper face, upper teeth or deep spaces; spreads via the facial vein to the ophthalmic veins, or via the pterygoid venous plexus and emissary veins; reaches the cavernous sinus; cavernous sinus thrombosis.",
+  "description": [
+   "Infection.",
+   "Valveless veins.",
+   "Cavernous sinus.",
+   "Thrombosis."
+  ],
+  "course": "dentistry",
+  "lesson": "Blood supply and lymphatic drainage of the head and neck",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: Blood supply and lymphatic drainage of the head and neck"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-excursions": {
+  "title": "Working and non-working sides",
+  "caption": "The sideways shift of the mandible is the Bennett movement.",
+  "alt": "Two rows. Working-side condyle (side the jaw moves towards): rotates with a small sideways shift. Non-working (balancing) condyle: moves forward, down and medially.",
+  "description": [
+   "Working: rotates.",
+   "Non-working: forward, down, medial."
+  ],
+  "course": "dentistry",
+  "lesson": "Mandibular movements",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: Mandibular movements"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-external-carotid": {
+  "title": "Branches of the external carotid",
+  "caption": "The internal carotid has no branches in the neck.",
+  "alt": "A chain from below: superior thyroid; lingual; facial; ascending pharyngeal; occipital; posterior auricular; maxillary; superficial temporal.",
+  "description": [
+   "Superior thyroid, lingual, facial.",
+   "Ascending pharyngeal, occipital, posterior auricular.",
+   "Maxillary, superficial temporal."
+  ],
+  "course": "dentistry",
+  "lesson": "Blood supply and lymphatic drainage of the head and neck",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: Blood supply and lymphatic drainage of the head and neck"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "7 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-facial-nerve-course": {
+  "title": "The course of the facial nerve",
+  "caption": "Five motor branches: temporal, zygomatic, buccal, marginal mandibular and cervical.",
+  "alt": "A chain: brainstem; internal acoustic meatus; facial canal (greater petrosal, nerve to stapedius, chorda tympani); stylomastoid foramen; divides in the parotid into five motor branches.",
+  "description": [
+   "Brainstem.",
+   "Facial canal branches.",
+   "Stylomastoid foramen.",
+   "Parotid: five branches."
+  ],
+  "course": "dentistry",
+  "lesson": "The facial nerve and other cranial nerves in dentistry",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The facial nerve and other cranial nerves in dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-fascial-spaces": {
+  "title": "Fascial spaces by region",
+  "caption": "Normally collapsed, these potential spaces can fill with pus.",
+  "alt": "Four rows: around the face, canine and buccal; below the mandible, sublingual, submandibular, submental; around the ramus, submasseteric, pterygomandibular, infratemporal; deep neck, parapharyngeal, retropharyngeal, danger space to the mediastinum.",
+  "description": [
+   "Face.",
+   "Below mandible.",
+   "Ramus.",
+   "Deep neck."
+  ],
+  "course": "dentistry",
+  "lesson": "Fascial spaces of the head and neck",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: Fascial spaces of the head and neck"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-floor-mouth": {
+  "title": "Layers of the floor of the mouth",
+  "caption": "The submandibular duct opens at the sublingual papilla beside the lingual frenum.",
+  "alt": "From above: mucosa; sublingual glands, the deep part of the submandibular gland and its duct, the lingual and hypoglossal nerves; the mylohyoid diaphragm; below, the superficial part of the submandibular gland.",
+  "description": [
+   "Mucosa.",
+   "Sublingual space contents.",
+   "Mylohyoid.",
+   "Below mylohyoid."
+  ],
+  "course": "dentistry",
+  "lesson": "The tongue and floor of the mouth",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The tongue and floor of the mouth"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Mucosa > Above mylohyoid > Mylohyoid > Below mylohyoid"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-foramina": {
+  "title": "Foramina and what passes through them",
+  "caption": "The face also has the infraorbital, mental, incisive and greater palatine foramina.",
+  "alt": "Five rows: superior orbital fissure, V1 and III, IV, VI; foramen rotundum, V2; foramen ovale, V3 (spinosum: middle meningeal artery); stylomastoid foramen, VII; jugular foramen, IX, X, XI and internal jugular vein (hypoglossal canal: XII).",
+  "description": [
+   "SOF: V1.",
+   "Rotundum: V2.",
+   "Ovale: V3.",
+   "Stylomastoid: VII.",
+   "Jugular: IX–XI."
+  ],
+  "course": "dentistry",
+  "lesson": "The skull and facial skeleton",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The skull and facial skeleton"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-fossae": {
+  "title": "Two fossae deep to the face",
+  "caption": "A posterior superior alveolar block can cause a haematoma in the infratemporal fossa.",
+  "alt": "Two rows. Infratemporal fossa: pterygoid muscles, maxillary artery, pterygoid venous plexus, branches of V3; site of the inferior alveolar block. Pterygopalatine fossa: pterygopalatine ganglion, V2 and the third part of the maxillary artery.",
+  "description": [
+   "Infratemporal.",
+   "Pterygopalatine."
+  ],
+  "course": "dentistry",
+  "lesson": "The skull and facial skeleton",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The skull and facial skeleton"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-gag-reflex": {
+  "title": "The gag reflex and other cranial nerves",
+  "caption": "A vagus lesion makes the uvula deviate away from the affected side.",
+  "alt": "Three rows: glossopharyngeal (IX), afferent limb of the gag reflex, posterior tongue and oropharynx, secretomotor to parotid; vagus (X), efferent limb, soft palate, pharynx, larynx; III, IV, VI, double vision if anaesthetic spreads into the orbit.",
+  "description": [
+   "IX afferent.",
+   "X efferent.",
+   "III, IV, VI."
+  ],
+  "course": "dentistry",
+  "lesson": "The facial nerve and other cranial nerves in dentistry",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The facial nerve and other cranial nerves in dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-guidance": {
+  "title": "Guidance in lateral excursion",
+  "caption": "Non-working-side contacts are avoided in restorations.",
+  "alt": "Three rows: canine guidance, only working-side canines touch; group function, several working-side teeth share contact; non-working-side contacts, interferences that can overload teeth.",
+  "description": [
+   "Canine guidance.",
+   "Group function.",
+   "Interferences."
+  ],
+  "course": "dentistry",
+  "lesson": "Mandibular movements",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: Mandibular movements"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-hard-palate": {
+  "title": "The hard palate",
+  "caption": "The soft palate attaches to the posterior border.",
+  "alt": "The hard palate seen from below: the palatine processes of the maxillae form the anterior two-thirds, with the incisive foramen behind the central incisors (nasopalatine nerves); the horizontal plates of the palatine bones form the posterior third, with the greater palatine foramen opposite the second or third molar.",
+  "description": [
+   "Anterior two-thirds: maxillae.",
+   "Posterior third: palatine bones.",
+   "Incisive and greater palatine foramina."
+  ],
+  "course": "dentistry",
+  "lesson": "The maxilla and palate",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The maxilla and palate"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-ian-course": {
+  "title": "The course of the inferior alveolar nerve",
+  "caption": "The mental nerve supplies the lower lip, chin and labial gingiva.",
+  "alt": "A chain: V3; enters the mandibular foramen; runs in the mandibular canal below the tooth apices, supplying the lower teeth; divides into the mental nerve (out of the mental foramen) and the incisive nerve (canine and incisors).",
+  "description": [
+   "V3.",
+   "Mandibular foramen.",
+   "Canal.",
+   "Mental and incisive."
+  ],
+  "course": "dentistry",
+  "lesson": "The mandible",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The mandible"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-la-failure": {
+  "title": "Why anaesthesia fails",
+  "caption": "Inflammation lowers tissue pH and makes anaesthesia less effective.",
+  "alt": "A centre, failed anaesthesia, with five arms: mandibular foramen higher or further back; bifid nerve; accessory innervation (mylohyoid, cervical plexus, buccal); cross-innervation at the midline; inflammation lowering pH.",
+  "description": [
+   "Foramen position.",
+   "Bifid nerve.",
+   "Accessory supply.",
+   "Cross-innervation.",
+   "Inflammation."
+  ],
+  "course": "dentistry",
+  "lesson": "Nerve supply of the teeth and gingivae",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: Nerve supply of the teeth and gingivae"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Foramen position, Bifid nerve, Accessory supply, Cross-innervation, Inflammation"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-lip-muscles": {
+  "title": "Muscles around the mouth",
+  "caption": "Many converge at the modiolus, lateral to the corner of the mouth.",
+  "alt": "Orbicularis oris in the centre, closing the lips, with dilators radiating out: levator labii superioris; zygomaticus major and minor; levator anguli oris; risorius; depressor anguli oris; depressor labii inferioris; mentalis.",
+  "description": [
+   "Orbicularis oris.",
+   "Elevators.",
+   "Risorius.",
+   "Depressors.",
+   "Mentalis."
+  ],
+  "course": "dentistry",
+  "lesson": "Muscles of facial expression",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: Muscles of facial expression"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "8 elements including the hub",
+    "ok": true,
+    "detail": "7 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Levator labii sup., Zygomaticus, Levator anguli oris, Risorius, Depressor anguli oris, Depressor labii inf., Mentalis"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-lower-nerves": {
+  "title": "Nerve supply of the lower teeth and gingivae",
+  "caption": "To extract a lower first molar: inferior alveolar, lingual and buccal nerves.",
+  "alt": "Four rows: inferior alveolar, all lower teeth (incisive branch to canine and incisors); mental, labial gingiva premolars forward, lip, chin; buccal, buccal gingiva of the molars; lingual, all lingual gingiva, floor of mouth, anterior tongue.",
+  "description": [
+   "IAN.",
+   "Mental.",
+   "Buccal.",
+   "Lingual."
+  ],
+  "course": "dentistry",
+  "lesson": "Nerve supply of the teeth and gingivae",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: Nerve supply of the teeth and gingivae"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-ludwigs": {
+  "title": "Ludwig's angina: airway danger signs",
+  "caption": "Bilateral submandibular, sublingual and submental cellulitis, usually from lower molars.",
+  "alt": "A centre, airway at risk, with six signs: difficulty swallowing; difficulty breathing; drooling; muffled hot-potato voice; trismus; raised floor of mouth with the patient sitting forward.",
+  "description": [
+   "Dysphagia.",
+   "Breathing.",
+   "Drooling.",
+   "Muffled voice.",
+   "Trismus.",
+   "Raised floor."
+  ],
+  "course": "dentistry",
+  "lesson": "Fascial spaces of the head and neck",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: Fascial spaces of the head and neck"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Dysphagia, Hard to breathe, Drooling, Muffled voice, Trismus, Raised floor of mouth"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-lymph-nodes": {
+  "title": "Lymphatic drainage of the mouth",
+  "caption": "The tongue tip and midline drain to both sides; a hard, fixed, painless node is a red flag.",
+  "alt": "Three rows: submental, tongue tip, centre of lower lip, anterior floor of mouth, lower incisors; submandibular, most other teeth and gingivae, upper lip, lateral lower lip; deep cervical (jugulodigastric, jugulo-omohyoid), all lymph eventually.",
+  "description": [
+   "Submental.",
+   "Submandibular.",
+   "Deep cervical."
+  ],
+  "course": "dentistry",
+  "lesson": "Blood supply and lymphatic drainage of the head and neck",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: Blood supply and lymphatic drainage of the head and neck"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-mandible-fractures": {
+  "title": "Where the mandible breaks",
+  "caption": "The mandible behaves like a ring, so a blow to one side often fractures the other too.",
+  "alt": "Three common sites: condylar neck; angle, weakened by an unerupted third molar; parasymphysis, beside the long canine root.",
+  "description": [
+   "Condylar neck.",
+   "Angle.",
+   "Parasymphysis."
+  ],
+  "course": "dentistry",
+  "lesson": "The mandible",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The mandible"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-mandible-landmarks": {
+  "title": "Landmarks of the mandible",
+  "caption": "The ramus meets the body at the angle; the halves fuse at the symphysis in the first year.",
+  "alt": "Two columns. Lateral: mental foramen below the second premolar, external oblique ridge, coronoid process (temporalis), condylar process. Medial: mandibular foramen with the lingula, mylohyoid groove and line, genial tubercles, retromolar triangle.",
+  "description": [
+   "Lateral.",
+   "Medial."
+  ],
+  "course": "dentistry",
+  "lesson": "The mandible",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The mandible"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-mastication-muscles": {
+  "title": "The four muscles of mastication",
+  "caption": "All are supplied by the mandibular nerve (V3).",
+  "alt": "Four rows: masseter, zygomatic arch to lateral ramus and angle, elevates; temporalis, temporal fossa to coronoid process, elevates and its posterior fibres retrude; medial pterygoid, lateral pterygoid plate and tuberosity to medial ramus and angle, elevates and protrudes; lateral pterygoid, to the condylar neck and disc, protrudes and assists opening.",
+  "description": [
+   "Masseter.",
+   "Temporalis.",
+   "Medial pterygoid.",
+   "Lateral pterygoid."
+  ],
+  "course": "dentistry",
+  "lesson": "Muscles of mastication",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: Muscles of mastication"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-maxilla": {
+  "title": "The maxilla: body and four processes",
+  "caption": "Thin, porous buccal bone is why buccal infiltration works for upper teeth.",
+  "alt": "A centre, the body of the maxilla containing the maxillary sinus, with four processes: frontal; zygomatic; alveolar, bearing the tooth sockets; palatine.",
+  "description": [
+   "Frontal.",
+   "Zygomatic.",
+   "Alveolar.",
+   "Palatine."
+  ],
+  "course": "dentistry",
+  "lesson": "The maxilla and palate",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The maxilla and palate"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Frontal, Zygomatic, Alveolar, Palatine"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-maxillary-artery": {
+  "title": "The maxillary artery in three parts",
+  "caption": "It runs through the infratemporal fossa.",
+  "alt": "Three rows: first (mandibular) part, inferior alveolar and middle meningeal arteries; second (pterygoid) part, muscles of mastication and buccal region; third (pterygopalatine) part, posterior superior alveolar, infraorbital, descending palatine, sphenopalatine.",
+  "description": [
+   "1st: inferior alveolar.",
+   "2nd: muscles.",
+   "3rd: PSA, infraorbital, palatine."
+  ],
+  "course": "dentistry",
+  "lesson": "Blood supply and lymphatic drainage of the head and neck",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: Blood supply and lymphatic drainage of the head and neck"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-neutral-zone": {
+  "title": "The neutral zone",
+  "caption": "Teeth set outside it are displaced by the muscles.",
+  "alt": "Three bands across: buccinator and orbicularis oris pushing inward from outside; the neutral zone where the forces balance, where denture teeth belong; the tongue pushing outward from inside.",
+  "description": [
+   "Cheek and lips push in.",
+   "Neutral zone.",
+   "Tongue pushes out."
+  ],
+  "course": "dentistry",
+  "lesson": "Muscles of facial expression",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: Muscles of facial expression"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-ng12": {
+  "title": "When to refer for suspected oral cancer",
+  "caption": "NICE NG12; the dentist is often first to see early oral cancer.",
+  "alt": "Three rows: unexplained oral ulceration for more than 3 weeks, consider a suspected cancer pathway referral; persistent unexplained neck lump, the same; a lump or a red or red-white patch, urgent dental assessment.",
+  "description": [
+   "Ulcer > 3 weeks: refer.",
+   "Neck lump: refer.",
+   "Lump or patch: urgent assessment."
+  ],
+  "course": "dentistry",
+  "lesson": "The oral cavity: anatomy and landmarks",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The oral cavity: anatomy and landmarks"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-normal-variants": {
+  "title": "Normal variants, not disease",
+  "caption": "Recognising them avoids needless worry and referral.",
+  "alt": "Five rows: Fordyce spots, ectopic sebaceous glands; tori, bony lumps in palate or lingual mandible; leukoedema, grey-white film that fades on stretching; geographic and fissured tongue; lingual varicosities in older people.",
+  "description": [
+   "Fordyce spots.",
+   "Tori.",
+   "Leukoedema.",
+   "Geographic tongue.",
+   "Varicosities."
+  ],
+  "course": "dentistry",
+  "lesson": "The oral cavity: anatomy and landmarks",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The oral cavity: anatomy and landmarks"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-oral-landmarks": {
+  "title": "Landmarks of the mouth",
+  "caption": "The pterygomandibular raphe is the landmark for the inferior alveolar nerve block.",
+  "alt": "Four rows: cheek, parotid papilla opposite the upper second molar, linea alba; palate, incisive papilla, rugae, fovea palatinae, tonsils between the arches; floor, lingual frenum, sublingual papillae; behind the molars, retromolar pad and pterygomandibular raphe.",
+  "description": [
+   "Cheek.",
+   "Palate.",
+   "Floor.",
+   "Retromolar."
+  ],
+  "course": "dentistry",
+  "lesson": "The oral cavity: anatomy and landmarks",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The oral cavity: anatomy and landmarks"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-oroantral": {
+  "title": "How an oroantral communication happens",
+  "caption": "Air bubbling through the socket on nose-blowing suggests a communication.",
+  "alt": "A chain: the sinus floor lies close to the upper molar and second premolar roots; after tooth loss the sinus expands into the alveolus (pneumatisation); extraction can open the sinus; air passes between the mouth and the sinus.",
+  "description": [
+   "Roots near sinus.",
+   "Pneumatisation.",
+   "Extraction opens floor.",
+   "Communication."
+  ],
+  "course": "dentistry",
+  "lesson": "The maxilla and palate",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The maxilla and palate"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-parotid-lump": {
+  "title": "A parotid lump",
+  "caption": "Most parotid tumours are benign; the commonest is the pleomorphic adenoma.",
+  "alt": "A chain: most salivary tumours arise in the parotid; most are benign (pleomorphic adenoma); a lump with facial weakness suggests malignancy; urgent referral.",
+  "description": [
+   "Parotid.",
+   "Mostly benign.",
+   "Facial weakness: malignant?",
+   "Refer urgently."
+  ],
+  "course": "dentistry",
+  "lesson": "The salivary glands",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The salivary glands"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-pharynx": {
+  "title": "The three parts of the pharynx",
+  "caption": "The superior constrictor attaches to the pterygomandibular raphe, alongside buccinator.",
+  "alt": "From above: nasopharynx, with the auditory tube openings and adenoids; oropharynx, with the palatine tonsils; laryngopharynx, leading to the oesophagus at C6.",
+  "description": [
+   "Nasopharynx.",
+   "Oropharynx.",
+   "Laryngopharynx."
+  ],
+  "course": "dentistry",
+  "lesson": "The pharynx and larynx",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The pharynx and larynx"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Nasopharynx > Oropharynx > Laryngopharynx"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-pterygomasseteric-sling": {
+  "title": "The pterygomasseteric sling",
+  "caption": "Masseter and medial pterygoid form a sling around the angle of the mandible.",
+  "alt": "The ramus in section between two elevators: masseter on the lateral surface and medial pterygoid on the medial surface, meeting below the angle as a sling.",
+  "description": [
+   "Masseter outside.",
+   "Medial pterygoid inside.",
+   "Sling at the angle."
+  ],
+  "course": "dentistry",
+  "lesson": "Muscles of mastication",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: Muscles of mastication"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-pus-spread": {
+  "title": "Where pus from a lower tooth goes",
+  "caption": "Pus perforates the thinnest cortical plate nearest the apex; the muscle attachment then decides.",
+  "alt": "Four rows: buccal plate above buccinator's attachment, vestibule; buccal plate below it, buccal space; lingual plate above mylohyoid, sublingual space; lingual plate below mylohyoid, submandibular space.",
+  "description": [
+   "Buccal, above buccinator: vestibule.",
+   "Below: buccal space.",
+   "Lingual, above mylohyoid: sublingual.",
+   "Below: submandibular."
+  ],
+  "course": "dentistry",
+  "lesson": "Fascial spaces of the head and neck",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: Fascial spaces of the head and neck"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-reference-positions": {
+  "title": "Reference positions of the mandible",
+  "caption": "In most people RCP is about 1 mm behind ICP.",
+  "alt": "Four rows: intercuspal position, maximum intercuspation, the usual bite; retruded contact position, first contact on the retruded hinge axis (centric relation); rest position, muscles relaxed, teeth apart; freeway space, the gap at rest, about 2–4 mm.",
+  "description": [
+   "ICP.",
+   "RCP.",
+   "Rest.",
+   "Freeway space."
+  ],
+  "course": "dentistry",
+  "lesson": "Mandibular movements",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: Mandibular movements"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-salivary-glands": {
+  "title": "The three major salivary glands",
+  "caption": "Minor glands, mainly mucous, lie in the lips, cheeks, palate and tongue.",
+  "alt": "Three rows: parotid, largest, serous, duct opens at the parotid papilla opposite the upper second molar; submandibular, mixed, duct opens at the sublingual papilla; sublingual, smallest, mainly mucous, many small ducts.",
+  "description": [
+   "Parotid: serous.",
+   "Submandibular: mixed.",
+   "Sublingual: mucous."
+  ],
+  "course": "dentistry",
+  "lesson": "The salivary glands",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The salivary glands"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-salivary-nerves": {
+  "title": "Parasympathetic supply of the salivary glands",
+  "caption": "Sympathetic fibres mainly make saliva more protein-rich and viscous.",
+  "alt": "Two rows. Parotid: glossopharyngeal (IX), lesser petrosal nerve, otic ganglion, auriculotemporal nerve. Submandibular and sublingual: facial (VII), chorda tympani, lingual nerve, submandibular ganglion.",
+  "description": [
+   "Parotid: IX via otic ganglion.",
+   "Submandibular, sublingual: VII via submandibular ganglion."
+  ],
+  "course": "dentistry",
+  "lesson": "The salivary glands",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The salivary glands"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-skull-bones": {
+  "title": "The 22 bones of the skull",
+  "caption": "Only the mandible is freely movable, at the temporomandibular joint.",
+  "alt": "Two groups. Neurocranium, 8 bones: frontal, occipital, sphenoid, ethmoid (single); parietal and temporal (paired). Viscerocranium, 14 bones: paired maxillae, zygomatic, nasal, lacrimal, palatine and inferior nasal conchae; single vomer and mandible.",
+  "description": [
+   "Neurocranium 8.",
+   "Viscerocranium 14."
+  ],
+  "course": "dentistry",
+  "lesson": "The skull and facial skeleton",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The skull and facial skeleton"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-swallow": {
+  "title": "The pharyngeal phase of swallowing",
+  "caption": "The bolus passes behind the larynx into the oesophagus.",
+  "alt": "A chain: the soft palate rises and closes the nasopharynx; the larynx is pulled up and forward; the epiglottis tips back; the vocal folds close; the bolus passes into the oesophagus.",
+  "description": [
+   "Palate rises.",
+   "Larynx up.",
+   "Epiglottis tips.",
+   "Folds close.",
+   "Into oesophagus."
+  ],
+  "course": "dentistry",
+  "lesson": "The pharynx and larynx",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The pharynx and larynx"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-tmj-layers": {
+  "title": "The TMJ in section",
+  "caption": "Articular surfaces are fibrocartilage, not hyaline cartilage.",
+  "alt": "From above: articular fossa and eminence of the temporal bone; upper compartment (translation); articular disc; lower compartment (rotation); condyle. The lateral pterygoid inserts in front; the retrodiscal tissue lies behind.",
+  "description": [
+   "Temporal bone.",
+   "Upper compartment.",
+   "Disc.",
+   "Lower compartment.",
+   "Condyle."
+  ],
+  "course": "dentistry",
+  "lesson": "The temporomandibular joint",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The temporomandibular joint"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Fossa and eminence > Upper compartment > Articular disc > Lower compartment > Condyle"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "5 layers"
+   },
+   {
+    "name": "the lesson names 5 layers",
+    "ok": true,
+    "detail": "5 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-tmj-ligaments": {
+  "title": "Ligaments and nerves of the TMJ",
+  "caption": "Fibres of the superior head of lateral pterygoid insert into the disc and capsule.",
+  "alt": "Three rows: lateral (temporomandibular) ligament, strengthens the capsule and limits backward and downward movement; sphenomandibular and stylomandibular ligaments, accessory, little effect; nerve supply, auriculotemporal and masseteric nerves (V3).",
+  "description": [
+   "Lateral ligament.",
+   "Accessory ligaments.",
+   "Nerves."
+  ],
+  "course": "dentistry",
+  "lesson": "The temporomandibular joint",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The temporomandibular joint"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-tmj-opening": {
+  "title": "Opening the mouth",
+  "caption": "Normal maximum opening in adults is about 40–50 mm interincisally.",
+  "alt": "A chain: rotation of the condyle in the lower compartment, a hinge, to about 20–25 mm; then the condyle and disc translate forward onto the articular eminence in the upper compartment; maximum opening about 40–50 mm.",
+  "description": [
+   "Rotation.",
+   "Translation.",
+   "Maximum opening."
+  ],
+  "course": "dentistry",
+  "lesson": "The temporomandibular joint",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The temporomandibular joint"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-tongue-muscles": {
+  "title": "Extrinsic muscles of the tongue",
+  "caption": "All are supplied by the hypoglossal nerve except palatoglossus (vagus).",
+  "alt": "Four rows: genioglossus protrudes; hyoglossus depresses; styloglossus retracts and elevates; palatoglossus elevates the back of the tongue, supplied by the vagus.",
+  "description": [
+   "Genioglossus.",
+   "Hyoglossus.",
+   "Styloglossus.",
+   "Palatoglossus."
+  ],
+  "course": "dentistry",
+  "lesson": "The tongue and floor of the mouth",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The tongue and floor of the mouth"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-tongue-nerves": {
+  "title": "Nerves of the tongue",
+  "caption": "The sulcus terminalis divides the anterior two-thirds from the posterior third.",
+  "alt": "Three regions. Anterior two-thirds: general sensation, lingual nerve (V3); taste, chorda tympani (VII). Posterior third: sensation and taste, glossopharyngeal (IX). Near the epiglottis: internal laryngeal branch of the vagus (X).",
+  "description": [
+   "Front: V3 + VII.",
+   "Back: IX.",
+   "Epiglottis area: X."
+  ],
+  "course": "dentistry",
+  "lesson": "The tongue and floor of the mouth",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The tongue and floor of the mouth"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-trigeminal-divisions": {
+  "title": "Three divisions of the trigeminal nerve",
+  "caption": "V3 is the only division with a motor component.",
+  "alt": "Three rows: ophthalmic (V1), sensory, superior orbital fissure, forehead, eyelid, cornea, nose; maxillary (V2), sensory, foramen rotundum, upper teeth, palate, cheek; mandibular (V3), sensory and motor, foramen ovale, lower teeth, tongue, muscles of mastication.",
+  "description": [
+   "V1.",
+   "V2.",
+   "V3."
+  ],
+  "course": "dentistry",
+  "lesson": "The trigeminal nerve",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The trigeminal nerve"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-trigeminal-nuclei": {
+  "title": "Trigeminal nuclei",
+  "caption": "The sensory cell bodies lie in the trigeminal ganglion in Meckel's cave.",
+  "alt": "Four nuclei: principal sensory, touch; spinal, pain and temperature; mesencephalic, proprioception from muscles and periodontal ligament (cell bodies inside the brainstem); motor, first-arch muscles.",
+  "description": [
+   "Principal: touch.",
+   "Spinal: pain.",
+   "Mesencephalic: proprioception.",
+   "Motor."
+  ],
+  "course": "dentistry",
+  "lesson": "The trigeminal nerve",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The trigeminal nerve"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-trismus": {
+  "title": "Trismus after an inferior alveolar block",
+  "caption": "Usually temporary.",
+  "alt": "A chain: the needle passes through or near the medial pterygoid; trauma, bleeding or infection there; spasm or inflammation of the elevator; restricted opening (trismus).",
+  "description": [
+   "Needle near muscle.",
+   "Trauma or bleeding.",
+   "Spasm.",
+   "Trismus."
+  ],
+  "course": "dentistry",
+  "lesson": "Muscles of mastication",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: Muscles of mastication"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-umn-lmn": {
+  "title": "Facial weakness: upper or lower motor neurone?",
+  "caption": "Sudden facial weakness with arm or speech problems: call 999.",
+  "alt": "Two rows. Lower motor neurone (Bell's palsy, parotid tumour): whole side weak, including the forehead. Upper motor neurone (stroke): forehead largely spared, because it receives input from both hemispheres.",
+  "description": [
+   "LMN: forehead weak.",
+   "UMN: forehead spared."
+  ],
+  "course": "dentistry",
+  "lesson": "Muscles of facial expression",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: Muscles of facial expression"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-upper-nerves": {
+  "title": "Nerve supply of the upper teeth and gingivae",
+  "caption": "The middle superior alveolar nerve is present in only some people.",
+  "alt": "Five rows: PSA, upper molars (not always the mesiobuccal root of the first) and buccal gingiva; MSA, premolars and first molar mesiobuccal root; ASA, canine and incisors; greater palatine, palatal gingiva molars to canine; nasopalatine, palatal gingiva of incisors and canines.",
+  "description": [
+   "PSA.",
+   "MSA.",
+   "ASA.",
+   "Greater palatine.",
+   "Nasopalatine."
+  ],
+  "course": "dentistry",
+  "lesson": "Nerve supply of the teeth and gingivae",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: Nerve supply of the teeth and gingivae"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-v3-branches": {
+  "title": "Branches of the mandibular nerve",
+  "caption": "The posterior division is large; the anterior is mainly motor.",
+  "alt": "Two groups. Anterior division: masseteric, deep temporal, lateral pterygoid (motor) and the buccal nerve (sensory). Posterior division: auriculotemporal, lingual and inferior alveolar (with the nerve to mylohyoid).",
+  "description": [
+   "Anterior: motor + buccal.",
+   "Posterior: auriculotemporal, lingual, IAN."
+  ],
+  "course": "dentistry",
+  "lesson": "The trigeminal nerve",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: The trigeminal nerve"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-vertical-dimension": {
+  "title": "Vertical dimensions",
+  "caption": "Freeway space is the difference between them.",
+  "alt": "Rest vertical dimension (face height at rest) equals occlusal vertical dimension (face height with teeth together) plus the freeway space, about 2 to 4 mm.",
+  "description": [
+   "Rest VD.",
+   "= Occlusal VD.",
+   "+ freeway space."
+  ],
+  "course": "dentistry",
+  "lesson": "Mandibular movements",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u01.js: Mandibular movements"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

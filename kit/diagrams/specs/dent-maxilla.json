@@ -1,0 +1,47 @@
+{
+ "id": "dent-maxilla",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The maxilla and palate",
+ "title": "The maxilla: body and four processes",
+ "caption": "Thin, porous buccal bone is why buccal infiltration works for upper teeth.",
+ "alt": "A centre, the body of the maxilla containing the maxillary sinus, with four processes: frontal; zygomatic; alveolar, bearing the tooth sockets; palatine.",
+ "description": [
+  "Frontal.",
+  "Zygomatic.",
+  "Alveolar.",
+  "Palatine."
+ ],
+ "terms": [
+  "maxillary sinus",
+  "frontal",
+  "zygomatic",
+  "alveolar",
+  "palatine"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Body (sinus)"
+ },
+ "arms": [
+  {
+   "label": "Frontal",
+   "dir": 45
+  },
+  {
+   "label": "Zygomatic",
+   "dir": 135
+  },
+  {
+   "label": "Alveolar",
+   "note": "tooth sockets",
+   "dir": 225
+  },
+  {
+   "label": "Palatine",
+   "dir": 315
+  }
+ ]
+}

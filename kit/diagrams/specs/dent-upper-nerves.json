@@ -1,0 +1,92 @@
+{
+ "id": "dent-upper-nerves",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "Nerve supply of the teeth and gingivae",
+ "title": "Nerve supply of the upper teeth and gingivae",
+ "caption": "The middle superior alveolar nerve is present in only some people.",
+ "alt": "Five rows: PSA, upper molars (not always the mesiobuccal root of the first) and buccal gingiva; MSA, premolars and first molar mesiobuccal root; ASA, canine and incisors; greater palatine, palatal gingiva molars to canine; nasopalatine, palatal gingiva of incisors and canines.",
+ "description": [
+  "PSA.",
+  "MSA.",
+  "ASA.",
+  "Greater palatine.",
+  "Nasopalatine."
+ ],
+ "terms": [
+  "Posterior superior alveolar",
+  "Middle superior alveolar",
+  "Anterior superior alveolar",
+  "Greater palatine nerve",
+  "Nasopalatine nerve"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "PSA",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Upper molars",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "MSA (if present)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Premolars; 6 MB root",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "ASA",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Canine, incisors",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Greater palatine",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Palatal gingiva 7–3",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Nasopalatine",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Palatal gingiva 3–3",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

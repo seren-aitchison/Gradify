@@ -1,0 +1,54 @@
+{
+ "id": "dent-la-failure",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "Nerve supply of the teeth and gingivae",
+ "title": "Why anaesthesia fails",
+ "caption": "Inflammation lowers tissue pH and makes anaesthesia less effective.",
+ "alt": "A centre, failed anaesthesia, with five arms: mandibular foramen higher or further back; bifid nerve; accessory innervation (mylohyoid, cervical plexus, buccal); cross-innervation at the midline; inflammation lowering pH.",
+ "description": [
+  "Foramen position.",
+  "Bifid nerve.",
+  "Accessory supply.",
+  "Cross-innervation.",
+  "Inflammation."
+ ],
+ "terms": [
+  "bifid",
+  "accessory innervation",
+  "cross-innervation",
+  "tissue pH"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Failed anaesthesia"
+ },
+ "arms": [
+  {
+   "label": "Foramen position",
+   "note": "higher, further back",
+   "dir": 0
+  },
+  {
+   "label": "Bifid nerve",
+   "dir": 72
+  },
+  {
+   "label": "Accessory supply",
+   "note": "mylohyoid, cervical",
+   "dir": 144
+  },
+  {
+   "label": "Cross-innervation",
+   "note": "midline",
+   "dir": 216
+  },
+  {
+   "label": "Inflammation",
+   "note": "low pH",
+   "dir": 288
+  }
+ ]
+}

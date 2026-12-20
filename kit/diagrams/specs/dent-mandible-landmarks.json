@@ -1,0 +1,77 @@
+{
+ "id": "dent-mandible-landmarks",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The mandible",
+ "title": "Landmarks of the mandible",
+ "caption": "The ramus meets the body at the angle; the halves fuse at the symphysis in the first year.",
+ "alt": "Two columns. Lateral: mental foramen below the second premolar, external oblique ridge, coronoid process (temporalis), condylar process. Medial: mandibular foramen with the lingula, mylohyoid groove and line, genial tubercles, retromolar triangle.",
+ "description": [
+  "Lateral.",
+  "Medial."
+ ],
+ "terms": [
+  "mental foramen",
+  "external oblique ridge",
+  "mandibular foramen",
+  "lingula",
+  "genial tubercles"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Lateral surface",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Medial surface",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Mental foramen",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Mandibular foramen + lingula",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "External oblique ridge",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Mylohyoid groove and line",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Coronoid, condyle",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Genial tubercles",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

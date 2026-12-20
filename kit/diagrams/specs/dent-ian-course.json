@@ -1,0 +1,37 @@
+{
+ "id": "dent-ian-course",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The mandible",
+ "title": "The course of the inferior alveolar nerve",
+ "caption": "The mental nerve supplies the lower lip, chin and labial gingiva.",
+ "alt": "A chain: V3; enters the mandibular foramen; runs in the mandibular canal below the tooth apices, supplying the lower teeth; divides into the mental nerve (out of the mental foramen) and the incisive nerve (canine and incisors).",
+ "description": [
+  "V3.",
+  "Mandibular foramen.",
+  "Canal.",
+  "Mental and incisive."
+ ],
+ "terms": [
+  "mandibular foramen",
+  "mandibular canal",
+  "mental nerve",
+  "incisive nerve"
+ ],
+ "kind": "chain",
+ "end": "Mental + incisive nerves",
+ "steps": [
+  {
+   "label": "Mandibular nerve (V3)"
+  },
+  {
+   "label": "Mandibular foramen",
+   "note": "with artery, vein"
+  },
+  {
+   "label": "Mandibular canal",
+   "note": "below apices"
+  }
+ ]
+}

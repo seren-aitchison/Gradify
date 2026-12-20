@@ -1,0 +1,37 @@
+{
+ "id": "dent-parotid-lump",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "The salivary glands",
+ "title": "A parotid lump",
+ "caption": "Most parotid tumours are benign; the commonest is the pleomorphic adenoma.",
+ "alt": "A chain: most salivary tumours arise in the parotid; most are benign (pleomorphic adenoma); a lump with facial weakness suggests malignancy; urgent referral.",
+ "description": [
+  "Parotid.",
+  "Mostly benign.",
+  "Facial weakness: malignant?",
+  "Refer urgently."
+ ],
+ "terms": [
+  "pleomorphic adenoma",
+  "Facial weakness",
+  "urgent referral"
+ ],
+ "kind": "chain",
+ "end": "Urgent referral",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Parotid lump"
+  },
+  {
+   "label": "Usually benign",
+   "note": "pleomorphic adenoma"
+  },
+  {
+   "label": "With facial weakness?",
+   "note": "suggests malignancy"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "dent-lower-nerves",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u01",
+ "lesson": "Nerve supply of the teeth and gingivae",
+ "title": "Nerve supply of the lower teeth and gingivae",
+ "caption": "To extract a lower first molar: inferior alveolar, lingual and buccal nerves.",
+ "alt": "Four rows: inferior alveolar, all lower teeth (incisive branch to canine and incisors); mental, labial gingiva premolars forward, lip, chin; buccal, buccal gingiva of the molars; lingual, all lingual gingiva, floor of mouth, anterior tongue.",
+ "description": [
+  "IAN.",
+  "Mental.",
+  "Buccal.",
+  "Lingual."
+ ],
+ "terms": [
+  "Inferior alveolar nerve",
+  "Mental nerve",
+  "Buccal nerve",
+  "Lingual nerve"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Inferior alveolar",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "All lower teeth",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Mental",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Labial gingiva 5–1, lip",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Buccal",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Buccal gingiva of molars",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Lingual",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "All lingual gingiva",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}
