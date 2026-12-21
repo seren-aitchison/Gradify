@@ -1,3 +1,4 @@
+import { markSchemeScript } from "../ai/mark-voice.js";
 import { printHtml } from "../native/bridge.js";
 // Gradify AI study tools in the app (kit/ai/tools.js, kit/ai/voice.js):
 //   #/ai                the tools: summariser, exam predictor and plan, practice exam, revision podcast, notes assistant,
@@ -99,9 +100,11 @@ function renderHub(view) {
   view.innerHTML = `<section class="sup ai-hub" aria-labelledby="ai-h">${head("Gradify AI study tools", "Turn what you have (lectures, slides, notes, past papers) into things you can revise from. Everything answers from your material, not from memory.", "#/cards")}<div class="grid">${TOOLS.map((t) => `<a class="panel glass" href="#/ai/${t.mode}"><h3>${esc(t.name)}</h3><p class="sub">${esc(t.blurb)}</p></a>`).join("")}<a class="panel glass" href="#/ai/voice"><h3>Voice quiz</h3><p class="sub">Have your flashcards read to you, answer out loud and hear the right answer. Free, and runs in your browser.</p></a></div></section>`;
 }
 
+let markVoice = null;
 function drawExam(out, exam) {
+  markVoice?.pause(); markVoice = null;
   const answers = {}; let lastGot = null, timer = null;
-  out.innerHTML = `<h3>${esc(exam.title)}</h3><p class="sub">${exam.questions.length} questions · ${exam.totalMarks} marks</p><p class="ex-time"><label><input type="checkbox" id="ex-timed"> Time it: ${minutesFor(exam.totalMarks)} minutes (about a mark a minute)</label> <b id="ex-clock" aria-live="off"></b></p><ol>${exam.questions.map((q, i) => `<li><p><b>${esc(q.question)}</b> <small>[${q.marks}]</small></p>${q.options?.length ? q.options.map((o) => `<label style="display:block"><input type="radio" name="q${i}" value="${esc(o)}"> ${esc(o)}</label>`).join("") : `<textarea rows="${q.kind === "extended" ? 6 : 3}" style="width:100%" data-w="${i}" placeholder="Write your answer"></textarea>`}<div class="mark" data-m="${i}" hidden></div></li>`).join("")}</ol><p>${btn("Check my answers", 'data-act="check"', true)} ${btn("Print the test", 'data-act="print"')} ${btn("Print with mark scheme", 'data-act="printms"')}</p><div id="score" aria-live="polite"></div><details class="ex-grade"><summary>Turn my marks into a grade</summary><p class="sub">Paste your exam board's grade boundaries for the paper you're practising, e.g. <code>9: 168, 8: 150, 7: 132</code>, and what the real paper is out of. Gradify doesn't guess boundaries: they change every year.</p><label>Boundaries <input id="ex-bounds" placeholder="9: 168, 8: 150, 7: 132, 6: 114, 5: 96, 4: 78"></label> <label>Real paper marks <input id="ex-total" type="number" min="1" value="" style="width:5em"></label><div id="ex-grade" aria-live="polite"></div></details>`;
+  out.innerHTML = `<h3>${esc(exam.title)}</h3><p class="sub">${exam.questions.length} questions · ${exam.totalMarks} marks</p><p class="ex-time"><label><input type="checkbox" id="ex-timed"> Time it: ${minutesFor(exam.totalMarks)} minutes (about a mark a minute)</label> <b id="ex-clock" aria-live="off"></b></p><ol>${exam.questions.map((q, i) => `<li><p><b>${esc(q.question)}</b> <small>[${q.marks}]</small></p>${q.options?.length ? q.options.map((o) => `<label style="display:block"><input type="radio" name="q${i}" value="${esc(o)}"> ${esc(o)}</label>`).join("") : `<textarea rows="${q.kind === "extended" ? 6 : 3}" style="width:100%" data-w="${i}" placeholder="Write your answer"></textarea>`}<div class="mark" data-m="${i}" hidden></div></li>`).join("")}</ol><p>${btn("Check my answers", 'data-act="check"', true)} ${btn("Print the test", 'data-act="print"')} ${btn("Print with mark scheme", 'data-act="printms"')} ${canSpeak() ? btn("Listen to the mark scheme", 'data-act="listen"') : ""}</p><div id="score" aria-live="polite"></div><details class="ex-grade"><summary>Turn my marks into a grade</summary><p class="sub">Paste your exam board's grade boundaries for the paper you're practising, e.g. <code>9: 168, 8: 150, 7: 132</code>, and what the real paper is out of. Gradify doesn't guess boundaries: they change every year.</p><label>Boundaries <input id="ex-bounds" placeholder="9: 168, 8: 150, 7: 132, 6: 114, 5: 96, 4: 78"></label> <label>Real paper marks <input id="ex-total" type="number" min="1" value="" style="width:5em"></label><div id="ex-grade" aria-live="polite"></div></details>`;
   const pr = (ms) => { printHtml(`<!doctype html><title>${esc(exam.title)}</title><body style="font:15px system-ui;max-width:720px;margin:24px auto">${examHtml(exam, { markScheme: ms })}`, { title: exam.title }); };
   const showGrade = () => {
     const box = out.querySelector("#ex-grade"); if (!box || lastGot == null) return;
@@ -120,6 +123,12 @@ function drawExam(out, exam) {
   out.addEventListener("click", (e) => {
     const act = e.target.closest("[data-act]")?.dataset.act;
     if (act === "print") pr(false); if (act === "printms") pr(true);
+    if (act === "listen") {   // Mark Scheme Voice (kit/ai/mark-voice.js): the phone's own voice reads the paper's mark scheme
+      const btnEl = e.target.closest("[data-act]");
+      if (markVoice) { markVoice.pause(); markVoice = null; btnEl.textContent = "Listen to the mark scheme"; return; }
+      markVoice = new Podcast(markSchemeScript(exam), { onEnd: () => { markVoice = null; btnEl.textContent = "Listen to the mark scheme"; } });
+      btnEl.textContent = "Stop listening"; markVoice.play();
+    }
     if (act === "check") {
       clearInterval(timer);
       exam.questions.forEach((q, i) => { if (q.kind === "multiple_choice") answers[i] = out.querySelector(`input[name=q${i}]:checked`)?.value ?? ""; });

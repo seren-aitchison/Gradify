@@ -215,6 +215,7 @@ export async function renderFitness(view, c) {
       <div class="sup-row">${r.kind === "sleep" ? link(esc(r.cta), "#/today?wind", true) : r.href ? link(esc(r.cta), r.href, true) : btn(esc(r.cta), "data-walk", true)}${btn("Not now", "data-skip")}</div></div>`
       : `<div class="panel glass sup-card"><h1 id="fit-h" class="sup-h">Nothing to recover from right now</h1><p class="sup-sub">This card speaks up when a study day runs past ${4} hours, your accuracy slips late in a session, a mock is close, or you've been away a while before an exam.</p></div>`}
     <p class="sup-sub">Today: ${today.hours ? `${today.hours} hours of studying` : "no study yet"}.${resets ? ` ${resets} recovery ${resets === 1 ? "reset" : "resets"} this week.` : ""}</p>
+    <p>${link("Count a set with the tempo timer", "#/tempo")}</p>
   </section>`;
   const mark = async () => {
     const fitness = { ...(x.learner.fitness || {}), done: [...(x.learner.fitness?.done || []), `${key(Date.now())}:${r.kind}`].slice(-60) };

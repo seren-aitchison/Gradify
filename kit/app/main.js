@@ -84,6 +84,8 @@ const { renderPrint } = lazyModule(() => import("./print-views.js"), ["renderPri
 const { renderLive } = lazyModule(() => import("./live-views.js"), ["renderLive"]);
 const { renderRoom } = lazyModule(() => import("./room-views.js"), ["renderRoom"]);
 const { renderExplainBack } = lazyModule(() => import("./explain-back-views.js"), ["renderExplainBack"]);
+const { renderTempo } = lazyModule(() => import("./tempo-views.js"), ["renderTempo"]);
+const { renderPass } = lazyModule(() => import("./pass-views.js"), ["renderPass"]);
 const { renderClasses, renderClassStudent } = lazyModule(() => import("./class-views.js"), ["renderClasses", "renderClassStudent"]);
 const { renderAiTools } = lazyModule(() => import("./ai-views.js"), ["renderAiTools"]);
 const { renderStudio, renderVision, firstMinute } = lazyModule(() => import("./studio-views.js"), ["renderStudio", "renderVision", "firstMinute"]);
@@ -305,6 +307,10 @@ const routes = { invite: renderInvite, library: renderLibraryRoute, review: rend
   room: (a) => renderSupport((v, c) => renderRoom(v, c, a)),
   // explain it back, teach a classmate, write a question (kit/app/explain-back-views.js): checked against your own notes, on the device
   explainback: () => renderSupport(renderExplainBack),
+  // tempo timer, time under tension and range of motion (kit/app/tempo-views.js, kit/sport/tempo.js)
+  tempo: () => renderSupport(renderTempo),
+  // the offline pass: show or check a signed QR credential with no internet (kit/app/pass-views.js, kit/wallet/pass.js)
+  pass: () => renderSupport(renderPass),
   // teacher classes (kit/app/class-views.js): a teacher sets flashcard sets as tasks; students join with a code and a nickname
   classes: (a) => renderSupport((v, c) => renderClasses(v, c, a)),
   class: (a, more) => renderSupport((v) => renderClassStudent(v, a, more)),

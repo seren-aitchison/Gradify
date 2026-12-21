@@ -29,11 +29,11 @@ list's full wording. "Not found" means no module or word for it anywhere in `kit
 
 ## Not found: can be built here (web and app, no new native code)
 1. ~~Explain It Back, Teach a Classmate, Question Author mode.~~ **Built** (`kit/learning/explain-back.js`, `kit/app/explain-back-views.js`, route `#/explainback`, Account › AI study tools). It checks your words against your own flashcard set, on the device, with no AI; it cannot judge understanding and says so. Only the empty state was viewed on screen; the logic is unit-tested.
-2. Mark Scheme Voice (read a mark scheme aloud with the phone's speech voice).
+2. ~~Mark Scheme Voice~~ **Built** (`kit/ai/mark-voice.js`; a "Listen to the mark scheme" button on the AI practice exam). It reads only the paper's own answer and mark points, using the phone's voice.
 3. ~~Study Rooms~~ **Built** (`kit/live/room.js`, `kit/app/room-views.js`, route `#/room`, Account › Live quiz tile). Anonymous symbols, focus or break, up to 12, nothing saved, no chat or scores. The room logic is unit-tested over an in-page network; the live view needs Supabase Realtime and was not run end to end here.
-4. Range-of-motion and time-under-tension tracking (a tempo timer on the set log).
+4. ~~Range-of-motion and time-under-tension tracking~~ **Built** as a tempo timer (`kit/sport/tempo.js`, `kit/app/tempo-views.js`, `#/tempo`, linked from Fitness). Time under tension is calculated from the tempo; range of motion is the learner's own rating (no camera or sensor).
 5. Photo food logger (camera or gallery photo plus manual entry; the AI step needs the AI switched on).
-6. Equity Bridge offline QR credentials (`kit/wallet/qr.js` and `vc.js` are the base).
+6. ~~Equity Bridge offline QR credentials~~ **Built, but not usable yet** (`kit/wallet/pass.js`, `kit/app/pass-views.js`, `#/pass`, linked from the wallet): a signed one-line pass that fits one QR code and verifies offline with only a public key. Gradify cannot issue passes and phones cannot verify them until Gradify's signing key exists (`PASS_KEYS` is empty on purpose; same key as `/.well-known/did.json`). Tested with a throwaway key.
 
 ## Not found: needs native code, hardware or accounts (not started)
 - Live Activity and lock-screen timer, alternate app icons, home-screen widgets: Swift extensions in Xcode.
