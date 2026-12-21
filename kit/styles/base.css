@@ -1262,3 +1262,32 @@ html[data-native] body { -webkit-touch-callout: none; overscroll-behavior-y: non
 html[data-native] { padding-top: env(safe-area-inset-top); }
 /* the website's "Open Gradify" button is for people who are not in the app yet */
 html[data-native] .hub-open { display: none !important; }
+
+/* A website page opened inside the app gets an app's top bar (title and back) in place of the website's header and footer (kit/native/bridge.js adds .native-bar). */
+.native-bar, [data-noiap-only] { display: none; }
+html[data-native] .hub-bar, html[data-native] .hub-foot { display: none !important; }
+html[data-native] .native-bar { display: flex; align-items: center; gap: 4px; position: sticky; top: 0; z-index: 60; padding: 6px 8px; margin: 0 -2px 6px; background: var(--bar-bg, var(--bg)); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); border-bottom: 1px solid var(--line); }
+html[data-native] .native-bar .nb-back { flex: none; width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 12px; background: transparent; color: var(--fg); cursor: pointer; }
+html[data-native] .native-bar .nb-back svg { width: 22px; height: 22px; }
+html[data-native] .native-bar .nb-title { flex: 1; min-width: 0; margin-right: 44px; text-align: center; font: 700 17px/1.2 var(--sans); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* Subscriptions in the app: a compact list of plans, with no prices while the store's are not on (they replace the website's once purchases are on) */
+html[data-native]:not([data-iap]) [data-noiap-only] { display: block; }
+.app-soon { margin: 4px 0 14px; padding: 14px 16px; border-radius: 14px; border: 1px solid var(--line-strong); background: var(--panel); font: 500 14px/1.5 var(--sans); color: var(--mute); }
+.app-soon b { display: block; margin-bottom: 2px; color: var(--fg); font-size: 15px; }
+html[data-native] body:has(#plus-cta) .hero { padding: 10px 0 6px; text-align: left; }
+html[data-native] body:has(#plus-cta) .hero .badge, html[data-native] body:has(#plus-cta) .hero p { display: none; }
+html[data-native] body:has(#plus-cta) .hero h1 { font-size: 28px; line-height: 1.12; margin: 0; }
+html[data-native] body:has(#plus-cta) .plans { grid-template-columns: 1fr; gap: 14px; }
+html[data-native] body:has(#plus-cta) .plan { padding: 18px; gap: 12px; }
+html[data-native] body:has(#plus-cta) .plan-after .share-parent, html[data-native] body:has(#plus-cta) .plan-after .share-msg { display: none; }
+html[data-native] body:has(#plus-cta) section.more:not([data-iap-only]), html[data-native] body:has(#plus-cta) #season { display: none; }
+html[data-native]:not([data-iap]) .plan.plus .price, html[data-native]:not([data-iap]) #pro-plan .price, html[data-native]:not([data-iap]) .plan.plus .price-note, html[data-native]:not([data-iap]) #pro-plan .price-note { display: none; }
+html[data-native] body:has(#plus-cta) .plan.fold ul, html[data-native] body:has(#plus-cta) .plan.fold #plus-list { max-height: 9.5em; overflow: hidden; -webkit-mask-image: linear-gradient(#000 60%, transparent); mask-image: linear-gradient(#000 60%, transparent); }
+html[data-native] body:has(#plus-cta) .plan.fold.open ul, html[data-native] body:has(#plus-cta) .plan.fold.open #plus-list { max-height: none; -webkit-mask-image: none; mask-image: none; }
+.plan-fold { display: none; }
+html[data-native] body:has(#plus-cta) .plan-fold { display: inline-flex; align-self: flex-start; min-height: 40px; align-items: center; padding: 0 14px; border-radius: 12px; border: 1px solid var(--line-strong); background: transparent; color: var(--fg); font: 600 14px var(--sans); cursor: pointer; }
+
+/* Gradify Ultra isn't sold yet: in the app it shows no price at all (a "coming soon" plan with a Stripe-era number would mislead) */
+html[data-native] body:has(#plus-cta) #pro-plan .price, html[data-native] body:has(#plus-cta) #pro-plan .price-note { display: none !important; }
+/* A website's breadcrumb and "last updated" line aren't part of an app screen: the top bar's back arrow does that job */
+html[data-native] nav.crumbs, html[data-native] .hub-main > .updated, html[data-native] main > .updated { display: none; }

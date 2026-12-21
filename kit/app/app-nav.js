@@ -140,6 +140,15 @@ export function matchActions(list, raw) {
 // ---------- the page ----------
 const P = "app";   // prefs scope
 
+/** A row of chips that scrolls sideways: bring the current chip into view, and fade the edge(s) that have more, so a cut-off label reads as "scroll" */
+export function fadeRow(row) {
+  const edge = () => { row.classList.toggle("more-left", row.scrollLeft > 4); row.classList.toggle("more-right", row.scrollLeft + row.clientWidth < row.scrollWidth - 4); };
+  if (!row.dataset.fade) { row.dataset.fade = "1"; row.addEventListener("scroll", edge, { passive: true }); }
+  const now = row.querySelector('[aria-current="page"]');
+  if (now && row.scrollWidth > row.clientWidth) row.scrollLeft = Math.max(0, now.offsetLeft - (row.clientWidth - now.offsetWidth) / 2);
+  edge();
+}
+
 export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, haptic = () => {}, home = "#/today", appName = "Gradify", afterPaint = () => {}, advanced = new Set(), store = null }) {
   ensureStyles();
   const view = document.querySelector("#view"), shell = view?.parentElement;
@@ -227,6 +236,7 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
     const sec = sections.find(([id]) => id === section), screen = screenOf(currentRoute());
     row.hidden = !sec || sec[3].length < 2;
     row.innerHTML = sec ? sec[3].map(([r, label]) => `<a class="chip" href="#/${r}" data-route="${r}" aria-current="${r === screen ? "page" : "false"}">${esc(label)}</a>`).join("") : "";
+    fadeRow(row);
   }
 
   side.addEventListener("click", (e) => {

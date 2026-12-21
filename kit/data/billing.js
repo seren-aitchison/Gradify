@@ -99,6 +99,7 @@ export function describePlan(row, now = Date.now()) {
 export const clientStore = (client) => ({
   mode: "cloud", db: client,
   async session() { return (await client.auth.getSession()).data.session; },
+  async user() { return (await client.auth.getSession()).data.session?.user ?? null; },   // buyInApp names the store account after this learner
   async refreshSession() { const { data, error } = await client.auth.refreshSession(); return error ? null : data.session; },
 });
 

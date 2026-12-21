@@ -49,7 +49,9 @@ test("the iPhone project: Sign in with Apple is wired end to end, and Stripe nev
   // links back into the app, and the two things the web view can't do: Google sign-in and file downloads
   assert.match(f("ios/App/App/App.entitlements"), /applinks:getgradify\.com/); assert.match(f(".github/workflows/native.yml"), /@capacitor\/app@/);
   assert.match(f("kit/core/site.js"), /markNative\(\)/); assert.match(f("kit/data/store.js"), /authBack = \(\) => publicOrigin\(\)/); assert.ok(!/emailRedirectTo: location\.origin/.test(f("kit/data/store.js")));
-  assert.equal((f("kit/app/main.js").match(/id="(save-)?google" data-web-only/g) || []).length, 2);
+  // Google and Microsoft now open in the secure browser window (kit/native/browser.js), so they are no longer web-only
+  assert.equal((f("kit/app/main.js").match(/id="(save-)?google" data-web-only/g) || []).length, 0);
+  assert.equal((f("kit/app/main.js").match(/id="(save-)?microsoft"/g) || []).length, 2);
 });
 
 test("in the phone app, checkout and the billing portal refuse instead of opening Stripe", async () => {
@@ -90,11 +92,12 @@ test("the in-app pricing page tells the store's billing story, not Stripe's, and
   assert.match(css, /html:not\(\[data-iap\]\) \[data-iap-only\]/, "hidden unless purchases are on");
 });
 
-test("the sign-up step of the first-run setup follows the same in-app rules as Account: no Google, Apple where it's on", () => {
+test("the sign-up step of the first-run setup follows the same in-app rules as Account: Google and Microsoft in the secure window, Apple where it's on", () => {
   const v = readFileSync("kit/app/welcome-view.js", "utf8");
-  assert.match(v, /id="wel-google" data-web-only/, "Google blocks sign-in inside an app's web view");
+  assert.doesNotMatch(v, /id="wel-google" data-web-only/, "Google opens in the secure browser window, not the web view");
+  assert.match(v, /id="wel-microsoft"/); assert.match(v, /store\.signInWithMicrosoft\(\)/);
   assert.match(v, /id="wel-apple" data-ios-only hidden/, "Apple's button starts hidden");
-  assert.match(v, /authProviders\(\)\.then\(\(pr\) => \{ if \(pr\.apple\)/, "and shows only when Supabase's Apple provider is on");
+  assert.match(v, /authProviders\(\)\.then\(\(pr\) => \{\s*if \(pr\.apple\)/, "and shows only when Supabase's Apple provider is on");
   assert.match(v, /store\.signInWithApple\(\)/);
 });
 

@@ -35,12 +35,18 @@ jobs:
         with: { distribution: temurin, java-version: 21 }
       - run: npm ci --no-audit --no-fund
       - run: node scripts/build-app.mjs
-      - run: npm i --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/android@$CAP @capacitor/haptics@$CAP @capacitor/share@$CAP @capacitor/status-bar@$CAP @capacitor/keyboard@$CAP @capacitor/app@$CAP @capacitor/push-notifications@$CAP @capacitor-community/speech-recognition@7 @revenuecat/purchases-capacitor@11.3.3
+      - run: npm i --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/android@$CAP @capacitor/haptics@$CAP @capacitor/share@$CAP @capacitor/status-bar@$CAP @capacitor/keyboard@$CAP @capacitor/app@$CAP @capacitor/browser@$CAP @capacitor/push-notifications@$CAP @capacitor-community/speech-recognition@7 @revenuecat/purchases-capacitor@11.3.3
       - run: npx cap add android
       - name: Declare microphone and camera
         run: |
           f=android/app/src/main/AndroidManifest.xml
           for p in RECORD_AUDIO MODIFY_AUDIO_SETTINGS CAMERA; do grep -q "android.permission.$p" $f || sed -i "s|</manifest>|    <uses-permission android:name=\"android.permission.$p\" />\n</manifest>|" $f; done
+      # the link the provider's browser window returns to (Google, Microsoft sign-in): com.getgradify.app://auth
+      - name: Declare the sign-in return link
+        run: |
+          f=android/app/src/main/AndroidManifest.xml
+          grep -q 'android:scheme="com.getgradify.app"' $f || sed -i 's|</activity>|        <intent-filter>\n            <action android:name="android.intent.action.VIEW" />\n            <category android:name="android.intent.category.DEFAULT" />\n            <category android:name="android.intent.category.BROWSABLE" />\n            <data android:scheme="com.getgradify.app" android:host="auth" />\n        </intent-filter>\n    </activity>|' $f
+          grep -c 'com.getgradify.app' $f
       - name: Firebase (push notifications), if the file is set
         run: |
           if [ -n "$GOOGLE_SERVICES_B64" ]; then echo "$GOOGLE_SERVICES_B64" | base64 -d > android/app/google-services.json; else echo "::warning::No google-services.json, so this build cannot receive push notifications"; fi
@@ -82,7 +88,7 @@ jobs:
         with: { node-version: 22 }
       - run: npm ci --no-audit --no-fund
       - run: node scripts/build-app.mjs
-      - run: npm i --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/ios@$CAP @capacitor/haptics@$CAP @capacitor/share@$CAP @capacitor/status-bar@$CAP @capacitor/keyboard@$CAP @capacitor/app@$CAP @capacitor/push-notifications@$CAP @capacitor-community/speech-recognition@7 @revenuecat/purchases-capacitor@11.3.3 @capacitor-community/apple-sign-in@7
+      - run: npm i --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/ios@$CAP @capacitor/haptics@$CAP @capacitor/share@$CAP @capacitor/status-bar@$CAP @capacitor/keyboard@$CAP @capacitor/app@$CAP @capacitor/browser@$CAP @capacitor/push-notifications@$CAP @capacitor-community/speech-recognition@7 @revenuecat/purchases-capacitor@11.3.3 @capacitor-community/apple-sign-in@7
       - run: npx cap sync ios
       - name: Install the certificate and provisioning profile
         run: |

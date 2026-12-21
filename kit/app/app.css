@@ -3073,3 +3073,22 @@ html.onb .app-body main#view, html.onb body.app-body main#view { background: non
 :root:not(#gl) .pc { grid-template-columns: minmax(0, 1fr); }
 :root:not(#gl) .pc > * { min-width: 0; }
 :root:not(#gl) .pc-bar { flex-wrap: wrap; }
+
+/* The first-run setup's fixed Continue bar must never sit on top of what you are typing: leave room under the content and keep a focused field in view */
+html.onb #view { padding-bottom: calc(170px + env(safe-area-inset-bottom, 0px)); }
+html.onb input, html.onb textarea { scroll-margin-bottom: 200px; }
+/* Rows of chips that scroll sideways (Today, Search, MyGradify, ...): snap to a chip, and fade the edge that has more, so a cut-off label reads as "scroll" and not as a mistake (kit/app/app-nav.js sets .more-left / .more-right) */
+.sec-screens { scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch; scroll-padding: 0 24px; }
+.sec-screens .chip { scroll-snap-align: start; }
+.sec-screens.more-right { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 36px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 36px), transparent); }
+.sec-screens.more-left { -webkit-mask-image: linear-gradient(270deg, #000 calc(100% - 36px), transparent); mask-image: linear-gradient(270deg, #000 calc(100% - 36px), transparent); }
+.sec-screens.more-left.more-right { -webkit-mask-image: linear-gradient(90deg, transparent, #000 36px, #000 calc(100% - 36px), transparent); mask-image: linear-gradient(90deg, transparent, #000 36px, #000 calc(100% - 36px), transparent); }
+/* The strip of open screens (a desktop idea) crowds a phone: in the app it goes, and the tab bar and the top bar do its job */
+@media (max-width: 640px) { html[data-native] .lo-tabs { display: none !important; } }
+/* An empty screen is an invitation: a little more air and a clear first step */
+.lo-empty { padding: 22px 20px; }
+.lo-empty h3 { font-size: 20px; letter-spacing: -.01em; }
+.lo-empty .sub { line-height: 1.55; }
+
+/* The first question has to fit a phone with its text field clear of the Continue button: tighter chips and a shorter speech bubble */
+@media (max-width: 430px) { html.onb .wel-chips-solo { gap: 6px; } html.onb .wel-chips-solo .wel-chip { min-height: 38px; padding: 5px 14px; } html.onb .onb-say { padding: 10px 14px; } html.onb .onb-say h1, html.onb .onb-say h2 { font-size: 22px; line-height: 1.2; margin: 0 0 4px; } html.onb .wel-own { margin-top: 10px; } }

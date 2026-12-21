@@ -1,6 +1,7 @@
 import { available as purchasesOn } from "./purchases.js";
 import { onOpen as onNotificationOpen } from "./push.js";
 import { install as installSpeech } from "./speech.js";
+import { isAuthReturn } from "./browser.js";
 // What the phone app can do that a web page can't, with a sensible fallback on the web, so every screen asks for the
 // same thing and the app and the website behave alike. Capacitor plugins are used when they're there (the wrapper adds
 // @capacitor/haptics, @capacitor/share, @capacitor/status-bar, @capacitor/keyboard); nothing here needs them.
@@ -87,13 +88,38 @@ function wireNative() {
     if (local !== null && !a.target) { e.preventDefault(); location.assign(local); }
   }, true);
   // a getgradify.com link opened from outside (a sign-in email, a class invite) arrives as a universal link: show it here
-  plug("App")?.addListener?.("appUrlOpen", ({ url }) => { const l = localPath(url); if (l !== null) location.assign(l); });
+  plug("App")?.addListener?.("appUrlOpen", ({ url }) => {
+    if (isAuthReturn(url)) { globalThis.__gradifyOauthUrl = url; document.dispatchEvent(new CustomEvent("gradify:oauth", { detail: { url } })); return; }   // back from Google or Microsoft: the store finishes the sign-in
+    const l = localPath(url); if (l !== null) location.assign(l);
+  });
   // a tap on a notification (kit/native/push.js) goes to the page it names
   onNotificationOpen((url) => { const l = localPath(url) ?? (/^\/[^/]/.test(url) ? appPath(url) : null); if (l !== null) location.assign(l); });
 }
 
+/** A website page inside the app (pricing, subjects, a course) is shown with an app's top bar: back, and the page's title. The website's own header and footer are hidden by CSS (kit/styles/base.css). */
+export function nativeBar(doc = document) {
+  if (doc.querySelector(".native-bar") || !doc.querySelector(".hub-bar")) return false;
+  const bar = doc.createElement("div"); bar.className = "native-bar";
+  const back = doc.createElement("button"); back.type = "button"; back.className = "nb-back"; back.setAttribute("aria-label", "Back");
+  back.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>';
+  back.addEventListener("click", () => { if (globalThis.history?.length > 1) globalThis.history.back(); else globalThis.location.assign("/app.html#/today"); });
+  const title = doc.createElement("div"); title.className = "nb-title";
+  title.textContent = (doc.querySelector("main h1")?.textContent || doc.title || "Gradify").replace(/\s+/g, " ").trim().split(/[.:|]/)[0].slice(0, 40);
+  if (doc.querySelector("main #plus-cta")) title.textContent = "Plans";
+  bar.append(back, title); doc.body.prepend(bar);
+  // each plan folds its long list behind a button, so the plans fit a phone
+  doc.querySelectorAll("main .plan").forEach((plan) => {
+    if (plan.querySelector(".plan-fold") || !plan.querySelector("ul")) return;
+    plan.classList.add("fold");
+    const b = doc.createElement("button"); b.type = "button"; b.className = "plan-fold"; b.textContent = "See everything included"; b.setAttribute("aria-expanded", "false");
+    b.addEventListener("click", () => { const open = plan.classList.toggle("open"); b.textContent = open ? "Show less" : "See everything included"; b.setAttribute("aria-expanded", String(open)); });
+    (plan.querySelector(".cta") ?? plan.lastElementChild).before(b);
+  });
+  return true;
+}
+
 /** the "app" look: the page is told it's in the app (the CSS hides website-only chrome, adds safe-area padding) */
-export function markNative() { if (native()) { document.documentElement.dataset.native = "1"; document.documentElement.dataset.platform = String(cap()?.getPlatform?.() || ""); if (purchasesOn()) document.documentElement.dataset.iap = "1"; wireNative(); const S = plug("StatusBar"); try { S?.setStyle?.({ style: "DARK" }); } catch { /* optional */ } } }
+export function markNative() { if (native()) { document.documentElement.dataset.native = "1"; document.documentElement.dataset.platform = String(cap()?.getPlatform?.() || ""); if (purchasesOn()) document.documentElement.dataset.iap = "1"; wireNative(); try { nativeBar(); } catch { /* optional */ } const S = plug("StatusBar"); try { S?.setStyle?.({ style: "DARK" }); } catch { /* optional */ } } }
 
 /** Sign in with Apple, the phone's own sheet (App Store rule 4.8: offered wherever Google sign-in is). Resolves { idToken, nonce }
  *  for supabase.auth.signInWithIdToken, or null if the person cancelled. The nonce Apple signs is the SHA-256 of a random one;

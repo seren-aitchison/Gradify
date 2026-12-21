@@ -85,7 +85,8 @@ export async function renderWelcome(stepArg, d) {
     account: ["Keep your progress safe", "Create your free account so today's win, and everything after it, is kept.",
       `<div class="panel glass wel-account">
         <form id="wel-signin" class="signin"><label class="sr-only" for="wel-email">Email</label><input id="wel-email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn btn-primary lg" type="submit"><span>Create my free account</span></button></form>
-        <button type="button" class="btn btn-light lg" id="wel-google" data-web-only><span>Continue with Google</span></button>
+        <button type="button" class="btn btn-light lg" id="wel-google"><span>Continue with Google</span></button>
+        <button type="button" class="btn btn-light lg" id="wel-microsoft"><span>Continue with Microsoft</span></button>
         <button type="button" class="btn btn-light lg" id="wel-apple" data-ios-only hidden><span>Continue with Apple</span></button>
         ${passwordFormHtml("wel", { esc })}
         <ul class="wel-fine">
@@ -180,7 +181,12 @@ export async function renderWelcome(stepArg, d) {
     onStart: () => { try { localStorage.setItem(RESUME, String(at("first"))); } catch { /* storage blocked */ } ga("welcome_account", { method: "password" }); },
     onConfirm: (email) => { wp.innerHTML = `<h3>Check your email</h3><p class="sub">We've sent a message to ${esc(email)}. Open it on this device to confirm your account, then sign in. Your study space is saved here meanwhile.</p><a class="btn btn-light lg" href="#/welcome/${at("first")}"><span>Carry on while I wait</span></a>`; } });
   // Sign in with Apple (the app, iPhone only) shows once Supabase's Apple provider is on, like Account's button
-  if (view.querySelector("#wel-apple")) authProviders().then((pr) => { if (pr.apple) view.querySelector("#wel-apple").hidden = false; }).catch(() => {});
+  if (view.querySelector("#wel-apple, #wel-google")) authProviders().then((pr) => {
+    if (pr.apple) { const a = view.querySelector("#wel-apple"); if (a) a.hidden = false; }
+    if (!pr.google) view.querySelector("#wel-google")?.setAttribute("hidden", "");   // each provider shows only once it is switched on
+    if (!pr.azure) view.querySelector("#wel-microsoft")?.setAttribute("hidden", "");
+  }).catch(() => {});
+  view.querySelector("#wel-microsoft")?.addEventListener("click", () => { ga("welcome_account", { method: "microsoft" }); store.signInWithMicrosoft().catch((err) => d.toast(esc(err.message))); });
   view.querySelector("#wel-apple")?.addEventListener("click", () => { ga("welcome_account", { method: "apple" }); store.signInWithApple().catch((err) => d.toast(esc(err.message))); });
   view.querySelector("#wel-google")?.addEventListener("click", () => {
     ga("welcome_account", { method: "google" });
