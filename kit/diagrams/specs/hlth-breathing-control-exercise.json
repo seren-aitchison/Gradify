@@ -1,0 +1,34 @@
+{
+ "id": "hlth-breathing-control-exercise",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Short-term responses to exercise",
+ "title": "Why breathing speeds up",
+ "caption": "Lactate may accumulate during intense exercise.",
+ "alt": "A sequence: muscles produce more carbon dioxide; blood becomes more acidic; chemoreceptors detect it; medulla increases rate and depth.",
+ "description": [
+  "CO2.",
+  "Acid.",
+  "Chemoreceptors.",
+  "Medulla."
+ ],
+ "terms": [
+  "chemoreceptors",
+  "medulla",
+  "carbon dioxide"
+ ],
+ "kind": "chain",
+ "end": "Medulla: faster, deeper breathing",
+ "steps": [
+  {
+   "label": "More CO₂"
+  },
+  {
+   "label": "Blood more acidic"
+  },
+  {
+   "label": "Chemoreceptors detect"
+  }
+ ]
+}

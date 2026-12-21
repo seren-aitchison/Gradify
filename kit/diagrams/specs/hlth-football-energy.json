@@ -1,0 +1,76 @@
+{
+ "id": "hlth-football-energy",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Energy systems",
+ "title": "Energy systems in football",
+ "caption": "A match uses all three, shifting moment to moment.",
+ "alt": "Rows: sprint to the ball, ATP–PC; a long repeated attack, anaerobic glycolysis; jogging and walking most of the match, aerobic; recovery between sprints, aerobic restores phosphocreatine in 2 to 3 minutes.",
+ "description": [
+  "Sprint.",
+  "Attack.",
+  "Jogging.",
+  "Recovery."
+ ],
+ "terms": [
+  "ATP–PC",
+  "2–3 minutes"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Short sprint",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "ATP–PC",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sustained attack",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Glycolysis",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Jogging most of game",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Aerobic",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Recovery",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "PC rebuilt in 2–3 min",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

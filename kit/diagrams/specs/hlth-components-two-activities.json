@@ -1,0 +1,74 @@
+{
+ "id": "hlth-components-two-activities",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Components of fitness",
+ "title": "Components in two activities",
+ "caption": "Different activities demand different components.",
+ "alt": "Two columns. Marathon: cardiorespiratory endurance, muscular endurance, body composition. Tennis: agility, reaction time, power, coordination.",
+ "description": [
+  "Marathon.",
+  "Tennis."
+ ],
+ "terms": [
+  "Muscular endurance",
+  "Reaction time"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Marathon",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Tennis",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cardiorespiratory",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Agility",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Muscular endurance",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Reaction time",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Body composition",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Power, coordination",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

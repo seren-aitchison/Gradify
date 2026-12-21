@@ -1,0 +1,51 @@
+{
+ "id": "hlth-training-principles",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Long-term adaptations to training",
+ "title": "Principles of training",
+ "caption": "Adaptation happens during rest.",
+ "alt": "Centre: training. Arms: specificity; progressive overload; reversibility; individual differences; recovery.",
+ "description": [
+  "Specificity.",
+  "Overload.",
+  "Reversibility.",
+  "Individual.",
+  "Recovery."
+ ],
+ "terms": [
+  "Specificity",
+  "Progressive overload",
+  "Reversibility",
+  "Recovery"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Training"
+ },
+ "arms": [
+  {
+   "label": "Specificity",
+   "dir": 45
+  },
+  {
+   "label": "Progressive overload",
+   "dir": 117
+  },
+  {
+   "label": "Reversibility",
+   "note": "use it or lose it",
+   "dir": 189
+  },
+  {
+   "label": "Individual differences",
+   "dir": 261
+  },
+  {
+   "label": "Recovery",
+   "dir": 333
+  }
+ ]
+}

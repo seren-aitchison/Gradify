@@ -1,0 +1,42 @@
+{
+ "id": "hlth-cv-response",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Short-term responses to exercise",
+ "title": "Heart and vessels in exercise",
+ "caption": "Coordinated by the sympathetic nervous system and adrenaline.",
+ "alt": "A sequence: anticipatory rise from adrenaline; heart rate and stroke volume rise; cardiac output up several-fold; vascular shunt to muscles; systolic pressure rises.",
+ "description": [
+  "Anticipatory.",
+  "HR, SV.",
+  "Output.",
+  "Shunt.",
+  "Systolic."
+ ],
+ "terms": [
+  "anticipatory rise",
+  "vascular shunt",
+  "Stroke volume",
+  "Systolic blood pressure"
+ ],
+ "kind": "sequence",
+ "end": "Systolic BP rises",
+ "steps": [
+  {
+   "label": "Anticipatory rise",
+   "note": "adrenaline"
+  },
+  {
+   "label": "Heart rate, stroke volume up",
+   "note": "Starling's law"
+  },
+  {
+   "label": "Cardiac output up"
+  },
+  {
+   "label": "Vascular shunt",
+   "note": "to muscles"
+  }
+ ]
+}

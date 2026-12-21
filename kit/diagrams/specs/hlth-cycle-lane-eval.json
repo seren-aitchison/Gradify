@@ -1,0 +1,89 @@
+{
+ "id": "hlth-cycle-lane-eval",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Active environments and active travel",
+ "title": "Evaluating a cycle lane",
+ "caption": "Mini-Holland areas saw people become more active (Aldred et al., 2019).",
+ "alt": "Rows: compare with a control area; measure before and after; allow time; judge the network, not one route; engage the community.",
+ "description": [
+  "Control.",
+  "Before-after.",
+  "Time.",
+  "Network.",
+  "Engagement."
+ ],
+ "terms": [
+  "mini-Holland",
+  "networks"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Control area",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Compare change",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Before and after",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Count, survey",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Time",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Benefits build slowly",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Network",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Not isolated routes",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Community",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Engage early",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

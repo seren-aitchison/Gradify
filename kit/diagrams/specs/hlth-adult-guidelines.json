@@ -1,0 +1,64 @@
+{
+ "id": "hlth-adult-guidelines",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "The UK physical activity guidelines",
+ "title": "Adult guidelines (19–64)",
+ "caption": "Some activity is better than none.",
+ "alt": "Rows: aerobic, 150 minutes moderate or 75 vigorous a week; strength, 2 days a week; sitting, break it up.",
+ "description": [
+  "Aerobic.",
+  "Strength.",
+  "Sitting."
+ ],
+ "terms": [
+  "150 minutes of moderate",
+  "75 minutes of vigorous",
+  "Strength"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Aerobic",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "150 min moderate or 75 vigorous",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Strength",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "2 days a week",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Sitting",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Minimise, break up",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "hlth-sedentary-vs-inactive",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Sedentary behaviour",
+ "title": "Sedentary is not the same as inactive",
+ "caption": "A person can meet the guidelines yet sit for most of the day.",
+ "alt": "Two rows: sedentary behaviour, waking time at 1.5 METs or less sitting or lying; physical inactivity, not meeting the guidelines.",
+ "description": [
+  "Sedentary.",
+  "Inactive."
+ ],
+ "terms": [
+  "Sedentary behaviour",
+  "physical inactivity",
+  "1.5 METs or less"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Sedentary",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sitting, ≤1.5 METs",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Inactive",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Not meeting guidelines",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

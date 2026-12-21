@@ -11,16 +11,19 @@ H: Definitions
 - **Physical activity**: any bodily movement produced by skeletal muscles that uses energy, including walking to work, gardening and housework (Caspersen et al., 1985).
 - **Exercise**: physical activity that is planned, structured and repeated to improve or maintain fitness.
 - **Physical fitness**: a set of attributes, such as cardiorespiratory endurance and strength, that affect the ability to perform activity.
+D: hlth-activity-exercise-fitness
 H: Intensity
 P: A **MET** (metabolic equivalent) is the energy used at rest. Moderate activities use about 3–6 METs; vigorous activities more than 6.
 - **Light**: slow walking, standing work.
 - **Moderate**: brisk walking, cycling on flat ground: breathing faster but you can still talk (the **talk test**).
 - **Vigorous**: running, fast cycling, swimming lengths: hard to say more than a few words.
+D: hlth-intensity-mets
 H: FITT
 - **Frequency**: how often.
 - **Intensity**: how hard.
 - **Time**: how long.
 - **Type**: what kind of activity.
+D: hlth-fitt
 X: Describing a week's activity with FITT.
 > Frequency: five days a week.
 > Intensity: moderate (brisk walking, can talk but not sing).
@@ -67,6 +70,8 @@ H: Adults (19–64)
 - At least **150 minutes of moderate** activity a week, or **75 minutes of vigorous**, or an equivalent combination; spread across the week.
 - **Strength** activities on at least **2 days** a week, working all major muscle groups.
 - **Minimise sedentary time**, breaking up long periods of sitting.
+D: hlth-adult-guidelines
+D: hlth-mod-vig-tradeoff
 H: Other groups
 - **Children and young people (5–18)**: an average of **at least 60 minutes a day** of moderate to vigorous activity across the week, plus activities that build strength and bones.
 - **Under-5s**: for children of 1–4, at least **180 minutes a day** of activity, including at least 60 minutes of moderate to vigorous activity for 3–4-year-olds. Infants should be active several times a day, including tummy time.
@@ -74,6 +79,7 @@ H: Other groups
 - **Pregnancy**: aim for 150 minutes of moderate activity a week; **after birth**, return gradually.
 - **Disabled adults**: 150 minutes of moderate activity and strength on 2 days a week, adapted to ability.
 P: The guidelines stress that **some activity is better than none**, and that the biggest benefits come from moving the least active people to doing a little more.
+D: hlth-other-groups-guidelines
 X: Is she active enough?
 > A 40-year-old woman cycles to work (20 minutes each way) three days a week.
 > That is 120 minutes of moderate activity.
@@ -118,14 +124,17 @@ O: Suggest practical ways of reducing sedentary time
 PRE: The UK physical activity guidelines
 H: What it is
 P: **Sedentary behaviour** is any waking behaviour with energy expenditure of **1.5 METs or less** while sitting, reclining or lying: watching TV, desk work, driving, screen use. It is different from **physical inactivity** (not meeting activity guidelines). A person can meet the guidelines yet still sit for most of the day.
+D: hlth-sedentary-vs-inactive
 H: Health effects
 - Long sitting time is linked to higher risks of type 2 diabetes, cardiovascular disease and early death, partly independent of activity.
 - Ekelund and colleagues (2016) found that about 60–75 minutes a day of moderate activity appeared to remove the extra mortality risk of high sitting time, though few people reach this.
 - In children, high screen time is linked to poorer sleep and fitness.
+D: hlth-ekelund
 H: Reducing it
 - Break up long periods of sitting: stand or move every 30–60 minutes.
 - Standing desks, walking meetings, taking stairs.
 - Reduce recreational screen time, especially in the evening.
+D: hlth-break-sitting
 X: An office worker's day.
 > Commute by car: 1 hour seated. Desk work: 7 hours seated. Evening TV: 3 hours.
 > Total: around 11 hours sedentary, despite a 30-minute gym session.
@@ -175,13 +184,16 @@ P: Meeting the guidelines is associated with substantially lower risk of:
 - Several **cancers**, especially colon and breast cancer.
 - **Osteoporosis** and falls, through stronger bones and muscles.
 - It also helps with weight management, though diet matters more for weight loss.
+D: hlth-activity-physical-benefits
 H: Mental and social health
 - Lower risk of **depression**; exercise can be as effective as some other treatments for mild to moderate depression.
 - Reduced **anxiety**, better **sleep**, improved mood and self-esteem.
 - Lower risk of **dementia** and better cognitive function in older age.
 - Social contact through clubs and groups.
+D: hlth-activity-mental-benefits
 H: The cost of inactivity
 P: The CMOs' 2019 report notes that if physical activity were a drug, it would be regarded as a "miracle cure". Physical inactivity is associated with around 1 in 6 deaths in the UK (Public Health England) and costs the UK billions of pounds a year in health care and lost productivity.
+D: hlth-inactivity-cost
 X: Explaining benefits to a patient.
 > A 55-year-old with raised blood pressure asks why activity matters.
 > Regular brisk walking can lower blood pressure, improve cholesterol and blood glucose and reduce stroke and heart disease risk.
@@ -231,11 +243,14 @@ H: Cardiovascular responses
 - **Blood flow redistributes**: vessels in muscles dilate while those to the gut constrict (the **vascular shunt**).
 - **Systolic blood pressure** rises; diastolic changes little.
 P: These changes are coordinated by the sympathetic nervous system and adrenaline, and they settle after exercise. How quickly heart rate returns to resting level (heart rate recovery) is a useful sign of fitness.
+D: hlth-cv-response
 H: Respiratory and other responses
 - **Breathing rate** and **tidal volume** increase, raising **minute ventilation** (breathing rate × tidal volume).
 - Rising carbon dioxide and acidity are detected by chemoreceptors, which signal the respiratory centre in the medulla.
 - **Body temperature** rises; sweating and vasodilation in the skin increase heat loss.
 - Muscles use more oxygen, and lactate may accumulate during intense exercise.
+D: hlth-minute-ventilation
+D: hlth-breathing-control-exercise
 X: Calculating cardiac output and ventilation.
 > At rest: heart rate 70 bpm × stroke volume 70 ml = 4.9 L/min.
 > During jogging: 150 bpm × 110 ml = 16.5 L/min.
@@ -284,12 +299,15 @@ H: Adaptations
 - **Muscular**: aerobic training increases mitochondria and enzymes; resistance training increases muscle size (**hypertrophy**) and strength.
 - **Skeletal**: weight-bearing and resistance exercise increase **bone density**.
 P: These adaptations explain the health benefits of regular activity: lower resting blood pressure and heart rate, better glucose control and stronger bones all reduce disease risk.
+D: hlth-training-adaptations
 H: Principles of training
 - **Specificity**: adaptations match the type of training.
 - **Progressive overload**: gradually increasing the demand (FITT).
 - **Reversibility**: fitness gains are lost when training stops ("use it or lose it").
 - **Individual differences**: people respond differently, partly because of genetics.
 - **Recovery**: adaptation happens during rest; too little rest leads to overtraining.
+D: hlth-training-principles
+D: hlth-beginner-progression
 X: Planning a beginner's progression.
 > Week 1–2: walk briskly 20 minutes, three times a week.
 > Week 3–4: 30 minutes, four times a week, adding short jogging intervals.
@@ -339,6 +357,9 @@ H: The three systems
 - **Anaerobic glycolysis** (lactate system): breaks down glucose without oxygen, producing ATP quickly and **lactate** and hydrogen ions, which contribute to fatigue. Dominant in high-intensity efforts of about **10 seconds to 2 minutes**, such as a 400 m run.
 - **Aerobic system**: uses oxygen to break down carbohydrates and fats in the mitochondria, producing large amounts of ATP slowly, with carbon dioxide and water as by-products. Dominant in activities lasting more than about **2–3 minutes**, such as a marathon.
 P: The systems always work together; the **energy continuum** describes how their contributions change with intensity and duration.
+D: hlth-energy-system-duration
+D: hlth-energy-systems
+D: hlth-football-energy
 X: Energy systems in a football match.
 > A sprint to the ball (5 seconds): mainly ATP–PC.
 > A 45-second burst of repeated high-intensity running: mainly anaerobic glycolysis.
@@ -387,6 +408,7 @@ H: Health-related components
 - **Muscular endurance**: the ability of muscles to work repeatedly without tiring.
 - **Flexibility**: the range of movement at a joint.
 - **Body composition**: the proportions of fat and fat-free mass.
+D: hlth-health-fitness
 H: Skill-related components
 - **Agility**: changing direction quickly while keeping control.
 - **Balance**: keeping the body stable, either still (static) or moving (dynamic).
@@ -395,6 +417,8 @@ H: Skill-related components
 - **Reaction time**: the time between a stimulus and the start of a response.
 - **Speed**: moving the body or a part of it quickly.
 P: Health-related components are most linked to reduced disease risk and everyday function; skill-related components matter more for sport performance, though balance is also vital for preventing falls in older age.
+D: hlth-skill-fitness
+D: hlth-components-two-activities
 X: Components in two activities.
 > A marathon runner relies mainly on cardiorespiratory endurance and muscular endurance.
 > A tennis player needs agility, reaction time, power and coordination, as well as endurance.
@@ -445,12 +469,15 @@ H: Common tests
 - **Power**: vertical jump, standing long jump.
 - **Speed and agility**: 30 m sprint, Illinois agility run.
 - **Body composition**: BMI, waist circumference, skinfold callipers, bioelectrical impedance.
+D: hlth-fitness-tests
 H: Validity and reliability
 - **Validity**: does the test measure what it claims to? A treadmill VO_{2} max test is more valid for aerobic fitness than a sit-up test.
 - **Reliability**: does it give consistent results when repeated? Standardised procedures, the same tester, warm-up, time of day and conditions improve reliability.
 - **Practicality**: cost, time and equipment.
+D: hlth-validity-reliability
 H: Heart rate and safety
 P: Maximum heart rate is often estimated as **220 − age**, though this is only an approximation with wide individual variation. Training zones are set as percentages of it. Before maximal tests, people should be screened (for example with a pre-activity questionnaire) and anyone with chest pain, dizziness or a heart condition should seek medical advice first.
+D: hlth-max-hr
 X: Using a test to track progress.
 > A 16-year-old scores level 7 on the multistage fitness test in September.
 > After 8 weeks of training, they score level 9 under the same conditions.
@@ -498,14 +525,17 @@ H: Benefits
 - **Psychological**: better mood, self-esteem and sleep; lower anxiety and depression.
 - **Cognitive and social**: better concentration and learning; teamwork and friendships.
 - Activity habits formed in childhood often continue into adulthood.
+D: hlth-child-activity-benefits
 H: How active are children?
 P: Sport England's **Active Lives Children and Young People** survey finds that fewer than half of children in England meet the guideline of an average of 60 minutes a day, and around 3 in 10 are less active (under 30 minutes a day). Activity falls with age, especially among teenage girls, and children from less affluent families are less likely to be active.
+D: hlth-active-lives-children
 H: What helps
 - **Schools**: high-quality PE, active playtimes, the Daily Mile, active lessons.
 - **Active travel**: walking, scooting or cycling to school.
 - **Community sport and play** opportunities that are affordable and inclusive.
 - **Families**: parents' activity and support.
 - Reducing recreational screen time.
+D: hlth-child-activity-helps
 X: A primary school introduces the Daily Mile.
 > Pupils run or walk for 15 minutes each day outdoors.
 > It is free, needs no kit and includes every child.
@@ -553,13 +583,16 @@ H: Benefits
 - Protects **bone density**, reducing fracture risk.
 - Lowers risk of heart disease, stroke, type 2 diabetes and dementia.
 - Supports **independence**, mood and social connection.
+D: hlth-older-activity-benefits
 H: Guidelines and falls prevention
 P: The UK guidelines recommend that older adults do 150 minutes of moderate activity a week, with activities to improve **strength, balance and flexibility** on at least 2 days, and break up long periods of sitting. Programmes such as **Otago** and **FaME** (Falls Management Exercise) reduce falls when delivered over several months. NICE NG249 (2025) on falls recommends strength and balance programmes as part of falls prevention.
+D: hlth-falls-programmes
 H: Making it accessible
 - Start low and progress gradually, especially after illness.
 - Chair-based exercise for frail people.
 - Walking groups, swimming, tai chi, dancing and gardening.
 - Address fear of falling, transport, cost and social isolation.
+D: hlth-after-a-fall
 X: A 78-year-old who has had a fall.
 > She is afraid of falling again and has become less active, weakening her further.
 > A falls service assesses her and recommends a strength and balance programme.
@@ -609,15 +642,18 @@ H: Benefits for long-term conditions
 - **Osteoarthritis**: exercise reduces pain and improves function; NICE recommends it as a core treatment.
 - **Depression and anxiety**: activity improves symptoms.
 - **Cancer**: activity during and after treatment improves fatigue and quality of life.
+D: hlth-ltc-activity
 H: Support and programmes
 - **Exercise referral schemes**: GPs refer people to supervised programmes in leisure centres.
 - **Cardiac and pulmonary rehabilitation**: structured, supervised programmes.
 - **Moving Medicine** (Faculty of Sport and Exercise Medicine) provides guidance for health professionals on talking about activity.
+D: hlth-activity-support
 H: Safety
 - Most people with long-term conditions benefit from activity and the risks are low.
 - People should start gradually and follow advice from their healthcare team.
 - **Stop and seek help** for chest pain, severe breathlessness, dizziness or palpitations. Call 999 for chest pain that doesn't settle.
 - People with diabetes on insulin or some tablets should know how to prevent hypoglycaemia.
+D: hlth-stop-signs
 X: A man with type 2 diabetes and knee osteoarthritis.
 > He worries exercise will worsen his knee pain.
 > NICE recommends exercise as a core treatment for osteoarthritis.
@@ -665,14 +701,17 @@ H: Barriers
 - **Social**: lack of support, caring responsibilities, cultural norms, fear of judgement.
 - **Environmental**: unsafe streets, lack of parks or facilities, poor weather, traffic.
 - **Economic**: cost of facilities, kit and transport.
+D: hlth-activity-barriers
 H: The COM-B model
 P: Michie, van Stralen and West (2011) proposed that **behaviour** (B) depends on three factors:
 - **Capability**: physical and psychological ability (skills, knowledge, fitness).
 - **Opportunity**: physical and social opportunity (facilities, time, support).
 - **Motivation**: reflective (beliefs, plans) and automatic (habits, emotions).
 P: Interventions work best when they target the factors that are actually limiting a person or group.
+D: hlth-com-b
 H: Inequalities
 P: Active Lives data show that people with lower incomes, disabled people, people with long-term conditions, some ethnic minority groups and women are less likely to be active. Around a quarter of adults in England are inactive, doing less than 30 minutes of moderate activity a week.
+D: hlth-com-b-parent
 X: Using COM-B for a busy single parent.
 > Capability: knows activity is good but lacks confidence in exercise.
 > Opportunity: no time or childcare; the local gym is expensive.
@@ -721,8 +760,10 @@ P: Individual advice reaches only some people; changing environments can make ac
 - **Green spaces** and parks.
 - **Lower traffic speeds**, such as 20 mph zones.
 - **Accessible public transport**, which usually involves walking at each end.
+D: hlth-active-environment
 H: Active travel
 P: **Active travel** means walking, wheeling (including wheelchairs) and cycling for everyday journeys. It builds activity into daily routines, reduces car use, air pollution and carbon emissions, and saves money. In England, **Active Travel England** (set up in 2022) funds and inspects active travel schemes. NICE NG90 (2018) recommends designing environments that encourage walking and cycling.
+D: hlth-active-travel-benefits
 X: Evaluating a new protected cycle lane.
 > A council builds a protected cycle lane on a busy road to a town centre.
 > Cycle counts on the route rise substantially in the following year.
@@ -732,6 +773,7 @@ H: The evidence
 - Studies of London's mini-Holland schemes found people in intervention areas became more active (Aldred et al., 2019).
 - Changes take time; benefits depend on networks, not isolated routes.
 - Schemes can be controversial; engagement with communities matters.
+D: hlth-cycle-lane-eval
 K: Environments that are walkable, connected, green and safe make activity easier for everyone; active travel builds activity into daily life and brings wider benefits for air quality and climate.
 !: Assuming a single cycle lane will transform activity levels. Connected networks, safety and wider policies such as lower speeds are needed for large changes.
 EV: established | Built environment features such as walkability and green space are associated with higher activity levels.

@@ -1,0 +1,50 @@
+{
+ "id": "hlth-beginner-progression",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Long-term adaptations to training",
+ "title": "A beginner's progression (illustrative)",
+ "caption": "Progressive overload: change one FITT element at a time.",
+ "alt": "Stages, illustrative: weeks 1 to 2, walk 10 minutes 3 times; weeks 3 to 4, 20 minutes; weeks 5 to 6, 30 minutes brisk 5 times; then add strength on 2 days.",
+ "description": [
+  "Start.",
+  "Longer.",
+  "More often.",
+  "Add strength."
+ ],
+ "terms": [
+  "Progressive overload"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "harder",
+ "expect": [
+  "Weeks 1–2",
+  "Weeks 3–4",
+  "Weeks 5–6",
+  "Then"
+ ],
+ "items": [
+  {
+   "label": "Weeks 1–2",
+   "detail": "10 min walk, 3×/week",
+   "colour": "a1"
+  },
+  {
+   "label": "Weeks 3–4",
+   "detail": "20 min",
+   "colour": "a3"
+  },
+  {
+   "label": "Weeks 5–6",
+   "detail": "30 min brisk, 5×/week",
+   "colour": "a4"
+  },
+  {
+   "label": "Then",
+   "detail": "add strength, 2 days",
+   "colour": "a5"
+  }
+ ]
+}

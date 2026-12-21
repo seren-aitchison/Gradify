@@ -1,0 +1,100 @@
+{
+ "id": "hlth-mod-vig-tradeoff",
+ "renderer": "graph",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "The UK physical activity guidelines",
+ "title": "Mixing moderate and vigorous",
+ "caption": "One vigorous minute counts as about two moderate minutes.",
+ "alt": "Graph of vigorous minutes against moderate minutes needed to meet the guideline: a straight line from 75 vigorous with no moderate down to 150 moderate with no vigorous; 90 moderate plus 30 vigorous lies on it.",
+ "description": [
+  "All vigorous: 75 minutes.",
+  "All moderate: 150 minutes.",
+  "90 moderate + 30 vigorous meets it."
+ ],
+ "terms": [
+  "equivalent combination",
+  "150 minutes of moderate",
+  "75 minutes of vigorous"
+ ],
+ "range": {
+  "x": [
+   0,
+   160
+  ],
+  "y": [
+   0,
+   80
+  ]
+ },
+ "ticks": [
+  [
+   30,
+   60,
+   90,
+   120,
+   150
+  ],
+  [
+   15,
+   30,
+   45,
+   60,
+   75
+  ]
+ ],
+ "height": [
+  340,
+  320
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "moderate minutes per week",
+  "vigorous minutes per week"
+ ],
+ "curves": [
+  {
+   "expr": "75-x/2",
+   "colour": "a1",
+   "domain": [
+    0,
+    150
+   ],
+   "label": "meets the guideline",
+   "labelAt": [
+    60,
+    62
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 90,
+   "y": 30,
+   "label": "90 + 30"
+  }
+ ],
+ "checks": [
+  {
+   "type": "point",
+   "expr": "75-x/2",
+   "x": 0,
+   "y": 75,
+   "name": "75 vigorous minutes alone meets it"
+  },
+  {
+   "type": "point",
+   "expr": "75-x/2",
+   "x": 150,
+   "y": 0,
+   "name": "150 moderate minutes alone meets it"
+  },
+  {
+   "type": "point",
+   "expr": "75-x/2",
+   "x": 90,
+   "y": 30,
+   "name": "90 moderate plus 30 vigorous meets it"
+  }
+ ]
+}

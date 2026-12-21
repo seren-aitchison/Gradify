@@ -1,0 +1,49 @@
+{
+ "id": "hlth-active-travel-benefits",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Active environments and active travel",
+ "title": "Benefits of active travel",
+ "caption": "Active Travel England (2022) funds and inspects schemes.",
+ "alt": "Centre: walking, wheeling, cycling. Arms: daily activity; less car use; cleaner air; lower carbon; saves money.",
+ "description": [
+  "Activity.",
+  "Less driving.",
+  "Air.",
+  "Carbon.",
+  "Money."
+ ],
+ "terms": [
+  "Active travel",
+  "wheeling",
+  "carbon emissions"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Active travel"
+ },
+ "arms": [
+  {
+   "label": "Daily activity",
+   "dir": 45
+  },
+  {
+   "label": "Fewer car trips",
+   "dir": 117
+  },
+  {
+   "label": "Cleaner air",
+   "dir": 189
+  },
+  {
+   "label": "Lower carbon",
+   "dir": 261
+  },
+  {
+   "label": "Saves money",
+   "dir": 333
+  }
+ ]
+}

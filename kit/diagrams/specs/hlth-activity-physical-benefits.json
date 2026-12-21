@@ -1,0 +1,51 @@
+{
+ "id": "hlth-activity-physical-benefits",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "The benefits of physical activity",
+ "title": "Physical benefits",
+ "caption": "Diet matters more than activity for weight loss.",
+ "alt": "Centre: meeting the guidelines. Arms: early death; cardiovascular disease and stroke; type 2 diabetes; colon and breast cancer; osteoporosis and falls.",
+ "description": [
+  "Death.",
+  "CVD.",
+  "Diabetes.",
+  "Cancer.",
+  "Bones."
+ ],
+ "terms": [
+  "Early death",
+  "Cardiovascular disease",
+  "Type 2 diabetes",
+  "Osteoporosis"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Lower risk of"
+ },
+ "arms": [
+  {
+   "label": "Early death",
+   "dir": 45
+  },
+  {
+   "label": "CVD, stroke",
+   "dir": 117
+  },
+  {
+   "label": "Type 2 diabetes",
+   "note": "insulin sensitivity",
+   "dir": 189
+  },
+  {
+   "label": "Colon, breast cancer",
+   "dir": 261
+  },
+  {
+   "label": "Osteoporosis, falls",
+   "dir": 333
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": "hlth-intensity-mets",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Physical activity, exercise and fitness",
+ "title": "Intensity in METs",
+ "caption": "Talk test: moderate, you can still talk; vigorous, only a few words.",
+ "alt": "From highest: vigorous, more than 6 METs, running; moderate, 3 to 6 METs, brisk walking; light, slow walking; sedentary, 1.5 METs or less.",
+ "description": [
+  "Vigorous.",
+  "Moderate.",
+  "Light.",
+  "Sedentary."
+ ],
+ "terms": [
+  "MET",
+  "talk test",
+  "Vigorous",
+  "Moderate"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "less energy",
+ "expect": [
+  "Vigorous > 6 METs",
+  "Moderate 3–6 METs",
+  "Light",
+  "Sedentary ≤ 1.5"
+ ],
+ "items": [
+  {
+   "label": "Vigorous > 6 METs",
+   "detail": "running: a few words",
+   "colour": "a1"
+  },
+  {
+   "label": "Moderate 3–6 METs",
+   "detail": "brisk walk: can talk",
+   "colour": "a3"
+  },
+  {
+   "label": "Light",
+   "detail": "slow walking",
+   "colour": "a4"
+  },
+  {
+   "label": "Sedentary ≤ 1.5",
+   "detail": "sitting",
+   "colour": "a5"
+  }
+ ]
+}

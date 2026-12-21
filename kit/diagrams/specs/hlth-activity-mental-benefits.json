@@ -1,0 +1,49 @@
+{
+ "id": "hlth-activity-mental-benefits",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "The benefits of physical activity",
+ "title": "Mental and social benefits",
+ "caption": "Exercise can match some treatments for mild to moderate depression.",
+ "alt": "Centre: activity. Arms: lower depression risk; less anxiety; better sleep; lower dementia risk; social contact.",
+ "description": [
+  "Depression.",
+  "Anxiety.",
+  "Sleep.",
+  "Dementia.",
+  "Social."
+ ],
+ "terms": [
+  "depression",
+  "anxiety",
+  "dementia"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Activity"
+ },
+ "arms": [
+  {
+   "label": "Less depression",
+   "dir": 45
+  },
+  {
+   "label": "Less anxiety",
+   "dir": 117
+  },
+  {
+   "label": "Better sleep",
+   "dir": 189
+  },
+  {
+   "label": "Lower dementia risk",
+   "dir": 261
+  },
+  {
+   "label": "Social contact",
+   "dir": 333
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "hlth-child-activity-helps",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Physical activity in children and young people",
+ "title": "What helps children move more",
+ "caption": "The Daily Mile adds activity during the school day.",
+ "alt": "Centre: more activity. Arms: high-quality PE and active playtimes; the Daily Mile; active travel to school; affordable community sport; family support; less screen time.",
+ "description": [
+  "PE.",
+  "Daily Mile.",
+  "Travel.",
+  "Community.",
+  "Family.",
+  "Screens."
+ ],
+ "terms": [
+  "Daily Mile",
+  "Active travel",
+  "Families"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "More activity"
+ },
+ "arms": [
+  {
+   "label": "PE, playtimes",
+   "dir": 45
+  },
+  {
+   "label": "Daily Mile",
+   "dir": 105
+  },
+  {
+   "label": "Active travel",
+   "dir": 165
+  },
+  {
+   "label": "Community sport",
+   "dir": 225
+  },
+  {
+   "label": "Families",
+   "dir": 285
+  },
+  {
+   "label": "Less screen time",
+   "dir": 345
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "hlth-validity-reliability",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Measuring fitness",
+ "title": "Judging a test",
+ "caption": "Standardised procedures improve reliability.",
+ "alt": "Rows: validity, measures what it claims; reliability, consistent on repeat; practicality, cost, time, equipment.",
+ "description": [
+  "Validity.",
+  "Reliability.",
+  "Practicality."
+ ],
+ "terms": [
+  "Validity",
+  "Reliability",
+  "Practicality"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Validity",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Measures what it claims",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Reliability",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Same result when repeated",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Practicality",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cost, time, kit",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

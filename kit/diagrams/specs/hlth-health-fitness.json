@@ -1,0 +1,91 @@
+{
+ "id": "hlth-health-fitness",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Components of fitness",
+ "title": "Health-related fitness",
+ "caption": "Most linked to disease risk and everyday function.",
+ "alt": "Rows: cardiorespiratory endurance; muscular strength; muscular endurance; flexibility; body composition.",
+ "description": [
+  "Endurance.",
+  "Strength.",
+  "Muscular endurance.",
+  "Flexibility.",
+  "Body composition."
+ ],
+ "terms": [
+  "Cardiorespiratory (aerobic) endurance",
+  "Muscular strength",
+  "Flexibility",
+  "Body composition"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cardiorespiratory",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Oxygen supply",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Strength",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Maximum force",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Muscular endurance",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Repeated work",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Flexibility",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Range of movement",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Body composition",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Fat vs fat-free",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

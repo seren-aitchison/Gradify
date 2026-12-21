@@ -1,0 +1,90 @@
+{
+ "id": "hlth-other-groups-guidelines",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "The UK physical activity guidelines",
+ "title": "Guidelines for other groups",
+ "caption": "The biggest gains come from moving the least active a little more.",
+ "alt": "Rows: 1 to 4 years, 180 minutes a day; 5 to 18, average 60 minutes a day moderate to vigorous; over 65, as adults plus balance and strength; pregnancy, 150 minutes; disabled adults, 150 minutes adapted.",
+ "description": [
+  "1–4.",
+  "5–18.",
+  "65+.",
+  "Pregnancy.",
+  "Disabled."
+ ],
+ "terms": [
+  "at least 60 minutes a day",
+  "180 minutes a day",
+  "balance and strength"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Ages 1–4",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "180 min a day",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ages 5–18",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Average 60 min/day MVPA",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Over 65",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Plus balance, strength",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Pregnancy",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "150 min a week",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Disabled adults",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "150 min, adapted",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

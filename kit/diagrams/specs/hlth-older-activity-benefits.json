@@ -1,0 +1,51 @@
+{
+ "id": "hlth-older-activity-benefits",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Physical activity in older adults",
+ "title": "Activity in older age",
+ "caption": "Falls are a leading cause of injury and hospital admission.",
+ "alt": "Centre: older adults. Arms: muscle strength and slower sarcopenia; balance and fewer falls; bone density; lower heart disease, diabetes and dementia risk; independence and mood.",
+ "description": [
+  "Strength.",
+  "Balance.",
+  "Bones.",
+  "Disease.",
+  "Independence."
+ ],
+ "terms": [
+  "sarcopenia",
+  "falls",
+  "independence"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Older adults"
+ },
+ "arms": [
+  {
+   "label": "Strength",
+   "note": "slows sarcopenia",
+   "dir": 45
+  },
+  {
+   "label": "Balance",
+   "note": "fewer falls",
+   "dir": 117
+  },
+  {
+   "label": "Bone density",
+   "dir": 189
+  },
+  {
+   "label": "Less disease",
+   "dir": 261
+  },
+  {
+   "label": "Independence",
+   "dir": 333
+  }
+ ]
+}

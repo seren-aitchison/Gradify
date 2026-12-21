@@ -1,0 +1,78 @@
+{
+ "id": "hlth-training-adaptations",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Long-term adaptations to training",
+ "title": "Long-term adaptations",
+ "caption": "They explain the health benefits of regular activity.",
+ "alt": "Rows: cardiovascular, bigger heart, higher stroke volume, lower resting heart rate, more capillaries; respiratory, VO2 max up; muscular, more mitochondria or hypertrophy; skeletal, denser bone.",
+ "description": [
+  "CV.",
+  "Respiratory.",
+  "Muscle.",
+  "Bone."
+ ],
+ "terms": [
+  "cardiac hypertrophy",
+  "lower resting heart rate",
+  "VO_{2} max",
+  "bone density"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Heart",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Bigger SV, lower resting HR",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Lungs",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "VO₂ max rises",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Muscle",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Mitochondria or hypertrophy",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Bone",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Higher density",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

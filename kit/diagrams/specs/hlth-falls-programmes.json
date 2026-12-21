@@ -1,0 +1,63 @@
+{
+ "id": "hlth-falls-programmes",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Physical activity in older adults",
+ "title": "Falls prevention exercise",
+ "caption": "NICE NG249 (2025) recommends strength and balance programmes.",
+ "alt": "Rows: Otago, home-based strength and balance; FaME, falls management exercise in groups; both need several months.",
+ "description": [
+  "Otago.",
+  "FaME."
+ ],
+ "terms": [
+  "Otago",
+  "FaME",
+  "NICE NG249"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Otago",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Strength, balance at home",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "FaME",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Group falls exercise",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Duration",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Several months",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

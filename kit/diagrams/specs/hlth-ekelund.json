@@ -1,0 +1,50 @@
+{
+ "id": "hlth-ekelund",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Sedentary behaviour",
+ "title": "Can activity offset sitting?",
+ "caption": "Ekelund et al., 2016: few people reach this level.",
+ "alt": "Rows: high sitting, low activity, higher mortality; high sitting with 60 to 75 minutes a day of moderate activity, extra risk appears removed.",
+ "description": [
+  "Low activity.",
+  "60–75 minutes."
+ ],
+ "terms": [
+  "Ekelund",
+  "60–75 minutes a day"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "High sitting, low activity",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Higher death risk",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "High sitting + 60–75 min/day",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Extra risk removed",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "hlth-activity-exercise-fitness",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Physical activity, exercise and fitness",
+ "title": "Activity, exercise, fitness",
+ "caption": "Caspersen et al., 1985.",
+ "alt": "Rows: physical activity, any movement using energy, gardening, walking to work; exercise, planned, structured, repeated; fitness, attributes such as endurance and strength.",
+ "description": [
+  "Activity.",
+  "Exercise.",
+  "Fitness."
+ ],
+ "terms": [
+  "Physical activity",
+  "Exercise",
+  "Physical fitness"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Physical activity",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Any movement using energy",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Exercise",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Planned, structured, repeated",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Fitness",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Endurance, strength…",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

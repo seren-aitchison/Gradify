@@ -1,0 +1,104 @@
+{
+ "id": "hlth-fitness-tests",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Measuring fitness",
+ "title": "Matching tests to components",
+ "caption": "Choose a test that measures the component you care about.",
+ "alt": "Rows: endurance, bleep test, Cooper run; strength, handgrip, 1RM; muscular endurance, press-ups; flexibility, sit-and-reach; power, vertical jump; body composition, skinfolds, waist.",
+ "description": [
+  "Endurance.",
+  "Strength.",
+  "Muscular endurance.",
+  "Flexibility.",
+  "Power.",
+  "Body composition."
+ ],
+ "terms": [
+  "multistage fitness test",
+  "handgrip dynamometer",
+  "sit-and-reach",
+  "vertical jump"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Endurance",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Bleep test, Cooper run",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Strength",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Handgrip, 1RM",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Muscular endurance",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Press-ups in set time",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Flexibility",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Sit-and-reach",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Power",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Vertical jump",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Body composition",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Skinfolds, waist",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

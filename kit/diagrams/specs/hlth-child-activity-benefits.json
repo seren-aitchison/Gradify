@@ -1,0 +1,49 @@
+{
+ "id": "hlth-child-activity-benefits",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Physical activity in children and young people",
+ "title": "Why activity matters for children",
+ "caption": "Habits formed in childhood often continue into adulthood.",
+ "alt": "Centre: active children. Arms: healthy growth, bones and muscles; fitness and weight; mood, self-esteem, sleep; concentration and learning; teamwork and friendships.",
+ "description": [
+  "Growth.",
+  "Fitness.",
+  "Mood.",
+  "Learning.",
+  "Friendships."
+ ],
+ "terms": [
+  "Psychological",
+  "concentration",
+  "self-esteem"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Active children"
+ },
+ "arms": [
+  {
+   "label": "Growth, bones",
+   "dir": 45
+  },
+  {
+   "label": "Fitness, weight",
+   "dir": 117
+  },
+  {
+   "label": "Mood, sleep",
+   "dir": 189
+  },
+  {
+   "label": "Concentration",
+   "dir": 261
+  },
+  {
+   "label": "Friendships",
+   "dir": 333
+  }
+ ]
+}

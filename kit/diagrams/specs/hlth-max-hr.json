@@ -1,0 +1,85 @@
+{
+ "id": "hlth-max-hr",
+ "renderer": "graph",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Measuring fitness",
+ "title": "Estimated maximum heart rate",
+ "caption": "220 − age is only an approximation with wide individual variation.",
+ "alt": "Graph of estimated maximum heart rate against age: a falling straight line, 200 at 20, 180 at 40, 160 at 60.",
+ "description": [
+  "Falls 1 beat a year.",
+  "Age 40: 180.",
+  "Age 60: 160."
+ ],
+ "terms": [
+  "220 − age",
+  "Training zones"
+ ],
+ "range": {
+  "x": [
+   10,
+   80
+  ],
+  "y": [
+   120,
+   220
+  ]
+ },
+ "ticks": [
+  [
+   20,
+   30,
+   40,
+   50,
+   60,
+   70,
+   80
+  ],
+  [
+   140,
+   160,
+   180,
+   200,
+   220
+  ]
+ ],
+ "height": [
+  340,
+  320
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "age / years",
+  "max heart rate / bpm"
+ ],
+ "curves": [
+  {
+   "expr": "220-x",
+   "colour": "a1"
+  }
+ ],
+ "points": [
+  {
+   "x": 40,
+   "y": 180,
+   "label": "40: 180"
+  }
+ ],
+ "checks": [
+  {
+   "type": "point",
+   "expr": "220-x",
+   "x": 40,
+   "y": 180,
+   "name": "a 40-year-old's estimate is 180"
+  },
+  {
+   "type": "point",
+   "expr": "220-x",
+   "x": 60,
+   "y": 160,
+   "name": "a 60-year-old's estimate is 160"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "hlth-stop-signs",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Activity with long-term conditions",
+ "title": "When to stop and seek help",
+ "caption": "Call 999 for chest pain that doesn't settle.",
+ "alt": "Rows: chest pain; severe breathlessness; dizziness; palpitations; on insulin, hypoglycaemia symptoms.",
+ "description": [
+  "Chest pain.",
+  "Breathless.",
+  "Dizzy.",
+  "Palpitations.",
+  "Hypo."
+ ],
+ "terms": [
+  "Stop and seek help",
+  "chest pain",
+  "palpitations",
+  "hypoglycaemia"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Chest pain",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "999 if it doesn't settle",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Severe breathlessness",
+   "col": 0,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Stop",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Dizziness",
+   "col": 0,
+   "row": 2,
+   "colour": "bad"
+  },
+  {
+   "label": "Stop",
+   "col": 1,
+   "row": 2,
+   "colour": "bad"
+  },
+  {
+   "label": "Palpitations",
+   "col": 0,
+   "row": 3,
+   "colour": "bad"
+  },
+  {
+   "label": "Stop",
+   "col": 1,
+   "row": 3,
+   "colour": "bad"
+  },
+  {
+   "label": "Hypo signs",
+   "col": 0,
+   "row": 4,
+   "colour": "a3"
+  },
+  {
+   "label": "Treat with sugar",
+   "col": 1,
+   "row": 4,
+   "colour": "a3"
+  }
+ ]
+}

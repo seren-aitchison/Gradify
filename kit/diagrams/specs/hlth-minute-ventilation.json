@@ -1,0 +1,51 @@
+{
+ "id": "hlth-minute-ventilation",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Short-term responses to exercise",
+ "title": "Ventilation at rest and in exercise (illustrative)",
+ "caption": "Minute ventilation = breathing rate × tidal volume.",
+ "alt": "Rows, illustrative: rest, 12 breaths times 0.5 litres, 6 litres a minute; exercise, 40 breaths times 2.5 litres, 100 litres a minute.",
+ "description": [
+  "Rest 6.",
+  "Exercise 100."
+ ],
+ "terms": [
+  "minute ventilation",
+  "tidal volume",
+  "Breathing rate"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Rest",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "12 × 0.5 L = 6 L/min",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hard exercise",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "40 × 2.5 L = 100 L/min",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

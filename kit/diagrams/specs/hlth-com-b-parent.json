@@ -1,0 +1,64 @@
+{
+ "id": "hlth-com-b-parent",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Barriers to physical activity",
+ "title": "COM-B for a busy single parent",
+ "caption": "Opportunity, not motivation, is often the limit.",
+ "alt": "Rows: capability, unsure what counts, give simple guidance; opportunity, no time or childcare, active play with children, walking school run; motivation, tired, build small habits.",
+ "description": [
+  "Capability.",
+  "Opportunity.",
+  "Motivation."
+ ],
+ "terms": [
+  "Capability",
+  "Opportunity",
+  "Motivation"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Capability",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Show what counts",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Opportunity",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Walk the school run",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Motivation",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Small habits",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

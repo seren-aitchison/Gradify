@@ -1,0 +1,50 @@
+{
+ "id": "hlth-active-environment",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Active environments and active travel",
+ "title": "An active environment",
+ "caption": "Changing environments makes activity the easy choice for everyone.",
+ "alt": "Centre: active environment. Arms: walkable connected streets; separated cycle routes; green spaces; 20 mph zones; accessible public transport.",
+ "description": [
+  "Walkable.",
+  "Cycle routes.",
+  "Green space.",
+  "20 mph.",
+  "Transport."
+ ],
+ "terms": [
+  "walkable streets",
+  "Safe cycle routes",
+  "Green spaces",
+  "20 mph zones"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Active place"
+ },
+ "arms": [
+  {
+   "label": "Walkable streets",
+   "dir": 45
+  },
+  {
+   "label": "Safe cycle routes",
+   "dir": 117
+  },
+  {
+   "label": "Green spaces",
+   "dir": 189
+  },
+  {
+   "label": "20 mph zones",
+   "dir": 261
+  },
+  {
+   "label": "Public transport",
+   "dir": 333
+  }
+ ]
+}

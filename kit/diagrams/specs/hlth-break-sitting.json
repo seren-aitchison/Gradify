@@ -1,0 +1,35 @@
+{
+ "id": "hlth-break-sitting",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Sedentary behaviour",
+ "title": "An office worker's day, rebuilt",
+ "caption": "Stand or move every 30–60 minutes.",
+ "alt": "A sequence: walk or cycle part of the commute; stand or move every 30 to 60 minutes; walking meetings and stairs; less evening screen time.",
+ "description": [
+  "Commute.",
+  "Break.",
+  "Meetings.",
+  "Evening."
+ ],
+ "terms": [
+  "Standing desks",
+  "walking meetings",
+  "every 30–60 minutes"
+ ],
+ "kind": "chain",
+ "end": "Less evening screen time",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "Active commute"
+  },
+  {
+   "label": "Move every 30–60 min"
+  },
+  {
+   "label": "Walking meetings, stairs"
+  }
+ ]
+}

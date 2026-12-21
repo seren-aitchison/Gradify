@@ -1,0 +1,78 @@
+{
+ "id": "hlth-activity-barriers",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Barriers to physical activity",
+ "title": "Barriers to activity",
+ "caption": "Around a quarter of adults in England are inactive.",
+ "alt": "Rows: personal, time, motivation, confidence, health; social, support, caring, norms; environmental, safety, parks, weather; economic, cost of facilities and kit.",
+ "description": [
+  "Personal.",
+  "Social.",
+  "Environmental.",
+  "Economic."
+ ],
+ "terms": [
+  "Personal",
+  "Social",
+  "Environmental",
+  "Economic"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Personal",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Time, confidence, health",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Social",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Caring, norms, support",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Environmental",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Unsafe, no parks",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Economic",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Cost of kit, facilities",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

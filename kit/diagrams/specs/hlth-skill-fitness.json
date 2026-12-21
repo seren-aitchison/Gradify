@@ -1,0 +1,104 @@
+{
+ "id": "hlth-skill-fitness",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Components of fitness",
+ "title": "Skill-related fitness",
+ "caption": "Balance is vital for preventing falls in older age.",
+ "alt": "Rows: agility; balance; coordination; power; reaction time; speed.",
+ "description": [
+  "Agility.",
+  "Balance.",
+  "Coordination.",
+  "Power.",
+  "Reaction.",
+  "Speed."
+ ],
+ "terms": [
+  "Agility",
+  "Balance",
+  "Coordination",
+  "Reaction time"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Agility",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Change direction",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Balance",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Static, dynamic",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Coordination",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Smooth together",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Power",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Strength × speed",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Reaction time",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Stimulus to response",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Speed",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Move quickly",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

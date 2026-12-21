@@ -1,0 +1,53 @@
+{
+ "id": "hlth-energy-system-duration",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Energy systems",
+ "title": "The energy continuum",
+ "caption": "The systems always work together; the dominant one shifts with duration and intensity.",
+ "alt": "By effort length: 0 to 3 seconds, stored ATP; up to about 10 seconds, ATP–PC; 10 seconds to 2 minutes, anaerobic glycolysis; beyond 2 to 3 minutes, aerobic.",
+ "description": [
+  "Stored ATP.",
+  "ATP–PC.",
+  "Glycolysis.",
+  "Aerobic."
+ ],
+ "terms": [
+  "energy continuum",
+  "ATP–phosphocreatine",
+  "Anaerobic glycolysis",
+  "Aerobic system"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "longer, less intense",
+ "expect": [
+  "0–3 s",
+  "Up to ~10 s",
+  "10 s – 2 min",
+  "> 2–3 min"
+ ],
+ "items": [
+  {
+   "label": "0–3 s",
+   "detail": "stored ATP",
+   "colour": "a1"
+  },
+  {
+   "label": "Up to ~10 s",
+   "detail": "ATP–PC: maximal sprint",
+   "colour": "a3"
+  },
+  {
+   "label": "10 s – 2 min",
+   "detail": "anaerobic glycolysis: 400 m",
+   "colour": "a4"
+  },
+  {
+   "label": "> 2–3 min",
+   "detail": "aerobic: marathon",
+   "colour": "a5"
+  }
+ ]
+}

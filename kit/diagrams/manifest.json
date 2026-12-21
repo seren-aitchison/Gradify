@@ -276330,5 +276330,2222 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "hlth-active-environment": {
+  "title": "An active environment",
+  "caption": "Changing environments makes activity the easy choice for everyone.",
+  "alt": "Centre: active environment. Arms: walkable connected streets; separated cycle routes; green spaces; 20 mph zones; accessible public transport.",
+  "description": [
+   "Walkable.",
+   "Cycle routes.",
+   "Green space.",
+   "20 mph.",
+   "Transport."
+  ],
+  "course": "health",
+  "lesson": "Active environments and active travel",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Active environments and active travel"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Walkable streets, Safe cycle routes, Green spaces, 20 mph zones, Public transport"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-active-lives-children": {
+  "title": "How active are children?",
+  "caption": "Activity falls with age, especially among teenage girls.",
+  "alt": "Rows: meet 60 minutes a day, fewer than half; less active, under 30 minutes a day, about 3 in 10; less affluent families, less likely to be active.",
+  "description": [
+   "Fewer than half.",
+   "3 in 10.",
+   "Affluence."
+  ],
+  "course": "health",
+  "lesson": "Physical activity in children and young people",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Physical activity in children and young people"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-active-travel-benefits": {
+  "title": "Benefits of active travel",
+  "caption": "Active Travel England (2022) funds and inspects schemes.",
+  "alt": "Centre: walking, wheeling, cycling. Arms: daily activity; less car use; cleaner air; lower carbon; saves money.",
+  "description": [
+   "Activity.",
+   "Less driving.",
+   "Air.",
+   "Carbon.",
+   "Money."
+  ],
+  "course": "health",
+  "lesson": "Active environments and active travel",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Active environments and active travel"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Daily activity, Fewer car trips, Cleaner air, Lower carbon, Saves money"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-activity-barriers": {
+  "title": "Barriers to activity",
+  "caption": "Around a quarter of adults in England are inactive.",
+  "alt": "Rows: personal, time, motivation, confidence, health; social, support, caring, norms; environmental, safety, parks, weather; economic, cost of facilities and kit.",
+  "description": [
+   "Personal.",
+   "Social.",
+   "Environmental.",
+   "Economic."
+  ],
+  "course": "health",
+  "lesson": "Barriers to physical activity",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Barriers to physical activity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-activity-exercise-fitness": {
+  "title": "Activity, exercise, fitness",
+  "caption": "Caspersen et al., 1985.",
+  "alt": "Rows: physical activity, any movement using energy, gardening, walking to work; exercise, planned, structured, repeated; fitness, attributes such as endurance and strength.",
+  "description": [
+   "Activity.",
+   "Exercise.",
+   "Fitness."
+  ],
+  "course": "health",
+  "lesson": "Physical activity, exercise and fitness",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Physical activity, exercise and fitness"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-activity-mental-benefits": {
+  "title": "Mental and social benefits",
+  "caption": "Exercise can match some treatments for mild to moderate depression.",
+  "alt": "Centre: activity. Arms: lower depression risk; less anxiety; better sleep; lower dementia risk; social contact.",
+  "description": [
+   "Depression.",
+   "Anxiety.",
+   "Sleep.",
+   "Dementia.",
+   "Social."
+  ],
+  "course": "health",
+  "lesson": "The benefits of physical activity",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: The benefits of physical activity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Less depression, Less anxiety, Better sleep, Lower dementia risk, Social contact"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-activity-physical-benefits": {
+  "title": "Physical benefits",
+  "caption": "Diet matters more than activity for weight loss.",
+  "alt": "Centre: meeting the guidelines. Arms: early death; cardiovascular disease and stroke; type 2 diabetes; colon and breast cancer; osteoporosis and falls.",
+  "description": [
+   "Death.",
+   "CVD.",
+   "Diabetes.",
+   "Cancer.",
+   "Bones."
+  ],
+  "course": "health",
+  "lesson": "The benefits of physical activity",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: The benefits of physical activity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Early death, CVD, stroke, Type 2 diabetes, Colon, breast cancer, Osteoporosis, falls"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-activity-support": {
+  "title": "Support to be active",
+  "caption": "Moving Medicine helps professionals talk about activity.",
+  "alt": "Rows: exercise referral, GP to supervised leisure centre programme; cardiac and pulmonary rehabilitation, structured and supervised; Moving Medicine, guidance for professionals.",
+  "description": [
+   "Referral.",
+   "Rehab.",
+   "Moving Medicine."
+  ],
+  "course": "health",
+  "lesson": "Activity with long-term conditions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Activity with long-term conditions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-adult-guidelines": {
+  "title": "Adult guidelines (19–64)",
+  "caption": "Some activity is better than none.",
+  "alt": "Rows: aerobic, 150 minutes moderate or 75 vigorous a week; strength, 2 days a week; sitting, break it up.",
+  "description": [
+   "Aerobic.",
+   "Strength.",
+   "Sitting."
+  ],
+  "course": "health",
+  "lesson": "The UK physical activity guidelines",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: The UK physical activity guidelines"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-after-a-fall": {
+  "title": "A 78-year-old after a fall",
+  "caption": "Address fear of falling, transport, cost and isolation.",
+  "alt": "A sequence: assess and address fear of falling; start low, chair-based if frail; strength and balance programme over months; walking group or tai chi for the long term.",
+  "description": [
+   "Fear.",
+   "Start low.",
+   "Programme.",
+   "Maintain."
+  ],
+  "course": "health",
+  "lesson": "Physical activity in older adults",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Physical activity in older adults"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-beginner-progression": {
+  "title": "A beginner's progression (illustrative)",
+  "caption": "Progressive overload: change one FITT element at a time.",
+  "alt": "Stages, illustrative: weeks 1 to 2, walk 10 minutes 3 times; weeks 3 to 4, 20 minutes; weeks 5 to 6, 30 minutes brisk 5 times; then add strength on 2 days.",
+  "description": [
+   "Start.",
+   "Longer.",
+   "More often.",
+   "Add strength."
+  ],
+  "course": "health",
+  "lesson": "Long-term adaptations to training",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Long-term adaptations to training"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Weeks 1–2 > Weeks 3–4 > Weeks 5–6 > Then"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "1 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-break-sitting": {
+  "title": "An office worker's day, rebuilt",
+  "caption": "Stand or move every 30–60 minutes.",
+  "alt": "A sequence: walk or cycle part of the commute; stand or move every 30 to 60 minutes; walking meetings and stairs; less evening screen time.",
+  "description": [
+   "Commute.",
+   "Break.",
+   "Meetings.",
+   "Evening."
+  ],
+  "course": "health",
+  "lesson": "Sedentary behaviour",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Sedentary behaviour"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-breathing-control-exercise": {
+  "title": "Why breathing speeds up",
+  "caption": "Lactate may accumulate during intense exercise.",
+  "alt": "A sequence: muscles produce more carbon dioxide; blood becomes more acidic; chemoreceptors detect it; medulla increases rate and depth.",
+  "description": [
+   "CO2.",
+   "Acid.",
+   "Chemoreceptors.",
+   "Medulla."
+  ],
+  "course": "health",
+  "lesson": "Short-term responses to exercise",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Short-term responses to exercise"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-child-activity-benefits": {
+  "title": "Why activity matters for children",
+  "caption": "Habits formed in childhood often continue into adulthood.",
+  "alt": "Centre: active children. Arms: healthy growth, bones and muscles; fitness and weight; mood, self-esteem, sleep; concentration and learning; teamwork and friendships.",
+  "description": [
+   "Growth.",
+   "Fitness.",
+   "Mood.",
+   "Learning.",
+   "Friendships."
+  ],
+  "course": "health",
+  "lesson": "Physical activity in children and young people",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Physical activity in children and young people"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Growth, bones, Fitness, weight, Mood, sleep, Concentration, Friendships"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-child-activity-helps": {
+  "title": "What helps children move more",
+  "caption": "The Daily Mile adds activity during the school day.",
+  "alt": "Centre: more activity. Arms: high-quality PE and active playtimes; the Daily Mile; active travel to school; affordable community sport; family support; less screen time.",
+  "description": [
+   "PE.",
+   "Daily Mile.",
+   "Travel.",
+   "Community.",
+   "Family.",
+   "Screens."
+  ],
+  "course": "health",
+  "lesson": "Physical activity in children and young people",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Physical activity in children and young people"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "PE, playtimes, Daily Mile, Active travel, Community sport, Families, Less screen time"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-com-b-parent": {
+  "title": "COM-B for a busy single parent",
+  "caption": "Opportunity, not motivation, is often the limit.",
+  "alt": "Rows: capability, unsure what counts, give simple guidance; opportunity, no time or childcare, active play with children, walking school run; motivation, tired, build small habits.",
+  "description": [
+   "Capability.",
+   "Opportunity.",
+   "Motivation."
+  ],
+  "course": "health",
+  "lesson": "Barriers to physical activity",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Barriers to physical activity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-com-b": {
+  "title": "The COM-B model",
+  "caption": "Michie et al. (2011): target the factor that is actually limiting.",
+  "alt": "Centre: behaviour. Arms: capability, physical and psychological; opportunity, physical and social; motivation, reflective and automatic.",
+  "description": [
+   "Capability.",
+   "Opportunity.",
+   "Motivation."
+  ],
+  "course": "health",
+  "lesson": "Barriers to physical activity",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Barriers to physical activity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Capability, Opportunity, Motivation"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-components-two-activities": {
+  "title": "Components in two activities",
+  "caption": "Different activities demand different components.",
+  "alt": "Two columns. Marathon: cardiorespiratory endurance, muscular endurance, body composition. Tennis: agility, reaction time, power, coordination.",
+  "description": [
+   "Marathon.",
+   "Tennis."
+  ],
+  "course": "health",
+  "lesson": "Components of fitness",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Components of fitness"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-cv-response": {
+  "title": "Heart and vessels in exercise",
+  "caption": "Coordinated by the sympathetic nervous system and adrenaline.",
+  "alt": "A sequence: anticipatory rise from adrenaline; heart rate and stroke volume rise; cardiac output up several-fold; vascular shunt to muscles; systolic pressure rises.",
+  "description": [
+   "Anticipatory.",
+   "HR, SV.",
+   "Output.",
+   "Shunt.",
+   "Systolic."
+  ],
+  "course": "health",
+  "lesson": "Short-term responses to exercise",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Short-term responses to exercise"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-cycle-lane-eval": {
+  "title": "Evaluating a cycle lane",
+  "caption": "Mini-Holland areas saw people become more active (Aldred et al., 2019).",
+  "alt": "Rows: compare with a control area; measure before and after; allow time; judge the network, not one route; engage the community.",
+  "description": [
+   "Control.",
+   "Before-after.",
+   "Time.",
+   "Network.",
+   "Engagement."
+  ],
+  "course": "health",
+  "lesson": "Active environments and active travel",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Active environments and active travel"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-ekelund": {
+  "title": "Can activity offset sitting?",
+  "caption": "Ekelund et al., 2016: few people reach this level.",
+  "alt": "Rows: high sitting, low activity, higher mortality; high sitting with 60 to 75 minutes a day of moderate activity, extra risk appears removed.",
+  "description": [
+   "Low activity.",
+   "60–75 minutes."
+  ],
+  "course": "health",
+  "lesson": "Sedentary behaviour",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Sedentary behaviour"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-energy-system-duration": {
+  "title": "The energy continuum",
+  "caption": "The systems always work together; the dominant one shifts with duration and intensity.",
+  "alt": "By effort length: 0 to 3 seconds, stored ATP; up to about 10 seconds, ATP–PC; 10 seconds to 2 minutes, anaerobic glycolysis; beyond 2 to 3 minutes, aerobic.",
+  "description": [
+   "Stored ATP.",
+   "ATP–PC.",
+   "Glycolysis.",
+   "Aerobic."
+  ],
+  "course": "health",
+  "lesson": "Energy systems",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Energy systems"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "0–3 s > Up to ~10 s > 10 s – 2 min > > 2–3 min"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-energy-systems": {
+  "title": "The three energy systems",
+  "caption": "Muscles store only 2–3 seconds of ATP.",
+  "alt": "Rows: ATP–PC, no oxygen, very fast, about 10 seconds, 100 m sprint; anaerobic glycolysis, lactate, 10 seconds to 2 minutes, 400 m; aerobic, oxygen, carbohydrate and fat, slow but large, marathon.",
+  "description": [
+   "ATP–PC.",
+   "Glycolysis.",
+   "Aerobic."
+  ],
+  "course": "health",
+  "lesson": "Energy systems",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Energy systems"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-falls-programmes": {
+  "title": "Falls prevention exercise",
+  "caption": "NICE NG249 (2025) recommends strength and balance programmes.",
+  "alt": "Rows: Otago, home-based strength and balance; FaME, falls management exercise in groups; both need several months.",
+  "description": [
+   "Otago.",
+   "FaME."
+  ],
+  "course": "health",
+  "lesson": "Physical activity in older adults",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Physical activity in older adults"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-fitness-tests": {
+  "title": "Matching tests to components",
+  "caption": "Choose a test that measures the component you care about.",
+  "alt": "Rows: endurance, bleep test, Cooper run; strength, handgrip, 1RM; muscular endurance, press-ups; flexibility, sit-and-reach; power, vertical jump; body composition, skinfolds, waist.",
+  "description": [
+   "Endurance.",
+   "Strength.",
+   "Muscular endurance.",
+   "Flexibility.",
+   "Power.",
+   "Body composition."
+  ],
+  "course": "health",
+  "lesson": "Measuring fitness",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Measuring fitness"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-fitt": {
+  "title": "FITT",
+  "caption": "Changing any letter changes the training load.",
+  "alt": "Rows: frequency, how often; intensity, how hard; time, how long; type, what kind.",
+  "description": [
+   "F.",
+   "I.",
+   "T.",
+   "T."
+  ],
+  "course": "health",
+  "lesson": "Physical activity, exercise and fitness",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Physical activity, exercise and fitness"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-football-energy": {
+  "title": "Energy systems in football",
+  "caption": "A match uses all three, shifting moment to moment.",
+  "alt": "Rows: sprint to the ball, ATP–PC; a long repeated attack, anaerobic glycolysis; jogging and walking most of the match, aerobic; recovery between sprints, aerobic restores phosphocreatine in 2 to 3 minutes.",
+  "description": [
+   "Sprint.",
+   "Attack.",
+   "Jogging.",
+   "Recovery."
+  ],
+  "course": "health",
+  "lesson": "Energy systems",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Energy systems"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-health-fitness": {
+  "title": "Health-related fitness",
+  "caption": "Most linked to disease risk and everyday function.",
+  "alt": "Rows: cardiorespiratory endurance; muscular strength; muscular endurance; flexibility; body composition.",
+  "description": [
+   "Endurance.",
+   "Strength.",
+   "Muscular endurance.",
+   "Flexibility.",
+   "Body composition."
+  ],
+  "course": "health",
+  "lesson": "Components of fitness",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Components of fitness"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-inactivity-cost": {
+  "title": "The cost of inactivity",
+  "caption": "If activity were a drug, it would be a 'miracle cure' (CMOs, 2019).",
+  "alt": "Rows: deaths, inactivity associated with about 1 in 6 UK deaths; money, billions a year in care and lost productivity.",
+  "description": [
+   "Deaths.",
+   "Cost."
+  ],
+  "course": "health",
+  "lesson": "The benefits of physical activity",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: The benefits of physical activity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-intensity-mets": {
+  "title": "Intensity in METs",
+  "caption": "Talk test: moderate, you can still talk; vigorous, only a few words.",
+  "alt": "From highest: vigorous, more than 6 METs, running; moderate, 3 to 6 METs, brisk walking; light, slow walking; sedentary, 1.5 METs or less.",
+  "description": [
+   "Vigorous.",
+   "Moderate.",
+   "Light.",
+   "Sedentary."
+  ],
+  "course": "health",
+  "lesson": "Physical activity, exercise and fitness",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Physical activity, exercise and fitness"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Vigorous > 6 METs > Moderate 3–6 METs > Light > Sedentary ≤ 1.5"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-ltc-activity": {
+  "title": "Activity for long-term conditions",
+  "caption": "Most people benefit and the risks are low.",
+  "alt": "Rows: type 2 diabetes, glucose control; heart disease, cardiac rehabilitation; COPD, pulmonary rehabilitation; osteoarthritis, less pain; depression, fewer symptoms; cancer, less fatigue.",
+  "description": [
+   "Diabetes.",
+   "Heart.",
+   "COPD.",
+   "OA.",
+   "Depression.",
+   "Cancer."
+  ],
+  "course": "health",
+  "lesson": "Activity with long-term conditions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Activity with long-term conditions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-max-hr": {
+  "title": "Estimated maximum heart rate",
+  "caption": "220 − age is only an approximation with wide individual variation.",
+  "alt": "Graph of estimated maximum heart rate against age: a falling straight line, 200 at 20, 180 at 40, 160 at 60.",
+  "description": [
+   "Falls 1 beat a year.",
+   "Age 40: 180.",
+   "Age 60: 160."
+  ],
+  "course": "health",
+  "lesson": "Measuring fitness",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Measuring fitness"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "a 40-year-old's estimate is 180",
+    "ok": true,
+    "detail": "y(40) = 180"
+   },
+   {
+    "name": "a 60-year-old's estimate is 160",
+    "ok": true,
+    "detail": "y(60) = 160"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "hlth-minute-ventilation": {
+  "title": "Ventilation at rest and in exercise (illustrative)",
+  "caption": "Minute ventilation = breathing rate × tidal volume.",
+  "alt": "Rows, illustrative: rest, 12 breaths times 0.5 litres, 6 litres a minute; exercise, 40 breaths times 2.5 litres, 100 litres a minute.",
+  "description": [
+   "Rest 6.",
+   "Exercise 100."
+  ],
+  "course": "health",
+  "lesson": "Short-term responses to exercise",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Short-term responses to exercise"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-mod-vig-tradeoff": {
+  "title": "Mixing moderate and vigorous",
+  "caption": "One vigorous minute counts as about two moderate minutes.",
+  "alt": "Graph of vigorous minutes against moderate minutes needed to meet the guideline: a straight line from 75 vigorous with no moderate down to 150 moderate with no vigorous; 90 moderate plus 30 vigorous lies on it.",
+  "description": [
+   "All vigorous: 75 minutes.",
+   "All moderate: 150 minutes.",
+   "90 moderate + 30 vigorous meets it."
+  ],
+  "course": "health",
+  "lesson": "The UK physical activity guidelines",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: The UK physical activity guidelines"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "75 vigorous minutes alone meets it",
+    "ok": true,
+    "detail": "y(0) = 75"
+   },
+   {
+    "name": "150 moderate minutes alone meets it",
+    "ok": true,
+    "detail": "y(150) = 0"
+   },
+   {
+    "name": "90 moderate plus 30 vigorous meets it",
+    "ok": true,
+    "detail": "y(90) = 30"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "hlth-older-activity-benefits": {
+  "title": "Activity in older age",
+  "caption": "Falls are a leading cause of injury and hospital admission.",
+  "alt": "Centre: older adults. Arms: muscle strength and slower sarcopenia; balance and fewer falls; bone density; lower heart disease, diabetes and dementia risk; independence and mood.",
+  "description": [
+   "Strength.",
+   "Balance.",
+   "Bones.",
+   "Disease.",
+   "Independence."
+  ],
+  "course": "health",
+  "lesson": "Physical activity in older adults",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Physical activity in older adults"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Strength, Balance, Bone density, Less disease, Independence"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-other-groups-guidelines": {
+  "title": "Guidelines for other groups",
+  "caption": "The biggest gains come from moving the least active a little more.",
+  "alt": "Rows: 1 to 4 years, 180 minutes a day; 5 to 18, average 60 minutes a day moderate to vigorous; over 65, as adults plus balance and strength; pregnancy, 150 minutes; disabled adults, 150 minutes adapted.",
+  "description": [
+   "1–4.",
+   "5–18.",
+   "65+.",
+   "Pregnancy.",
+   "Disabled."
+  ],
+  "course": "health",
+  "lesson": "The UK physical activity guidelines",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: The UK physical activity guidelines"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-sedentary-vs-inactive": {
+  "title": "Sedentary is not the same as inactive",
+  "caption": "A person can meet the guidelines yet sit for most of the day.",
+  "alt": "Two rows: sedentary behaviour, waking time at 1.5 METs or less sitting or lying; physical inactivity, not meeting the guidelines.",
+  "description": [
+   "Sedentary.",
+   "Inactive."
+  ],
+  "course": "health",
+  "lesson": "Sedentary behaviour",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Sedentary behaviour"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-skill-fitness": {
+  "title": "Skill-related fitness",
+  "caption": "Balance is vital for preventing falls in older age.",
+  "alt": "Rows: agility; balance; coordination; power; reaction time; speed.",
+  "description": [
+   "Agility.",
+   "Balance.",
+   "Coordination.",
+   "Power.",
+   "Reaction.",
+   "Speed."
+  ],
+  "course": "health",
+  "lesson": "Components of fitness",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Components of fitness"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-stop-signs": {
+  "title": "When to stop and seek help",
+  "caption": "Call 999 for chest pain that doesn't settle.",
+  "alt": "Rows: chest pain; severe breathlessness; dizziness; palpitations; on insulin, hypoglycaemia symptoms.",
+  "description": [
+   "Chest pain.",
+   "Breathless.",
+   "Dizzy.",
+   "Palpitations.",
+   "Hypo."
+  ],
+  "course": "health",
+  "lesson": "Activity with long-term conditions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Activity with long-term conditions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-training-adaptations": {
+  "title": "Long-term adaptations",
+  "caption": "They explain the health benefits of regular activity.",
+  "alt": "Rows: cardiovascular, bigger heart, higher stroke volume, lower resting heart rate, more capillaries; respiratory, VO2 max up; muscular, more mitochondria or hypertrophy; skeletal, denser bone.",
+  "description": [
+   "CV.",
+   "Respiratory.",
+   "Muscle.",
+   "Bone."
+  ],
+  "course": "health",
+  "lesson": "Long-term adaptations to training",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Long-term adaptations to training"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-training-principles": {
+  "title": "Principles of training",
+  "caption": "Adaptation happens during rest.",
+  "alt": "Centre: training. Arms: specificity; progressive overload; reversibility; individual differences; recovery.",
+  "description": [
+   "Specificity.",
+   "Overload.",
+   "Reversibility.",
+   "Individual.",
+   "Recovery."
+  ],
+  "course": "health",
+  "lesson": "Long-term adaptations to training",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Long-term adaptations to training"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Specificity, Progressive overload, Reversibility, Individual differences, Recovery"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-validity-reliability": {
+  "title": "Judging a test",
+  "caption": "Standardised procedures improve reliability.",
+  "alt": "Rows: validity, measures what it claims; reliability, consistent on repeat; practicality, cost, time, equipment.",
+  "description": [
+   "Validity.",
+   "Reliability.",
+   "Practicality."
+  ],
+  "course": "health",
+  "lesson": "Measuring fitness",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u04.js: Measuring fitness"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

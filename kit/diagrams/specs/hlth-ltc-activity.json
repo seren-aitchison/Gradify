@@ -1,0 +1,104 @@
+{
+ "id": "hlth-ltc-activity",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Activity with long-term conditions",
+ "title": "Activity for long-term conditions",
+ "caption": "Most people benefit and the risks are low.",
+ "alt": "Rows: type 2 diabetes, glucose control; heart disease, cardiac rehabilitation; COPD, pulmonary rehabilitation; osteoarthritis, less pain; depression, fewer symptoms; cancer, less fatigue.",
+ "description": [
+  "Diabetes.",
+  "Heart.",
+  "COPD.",
+  "OA.",
+  "Depression.",
+  "Cancer."
+ ],
+ "terms": [
+  "Type 2 diabetes",
+  "cardiac rehabilitation",
+  "pulmonary rehabilitation",
+  "Osteoarthritis"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Type 2 diabetes",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Better glucose",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Heart disease",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Cardiac rehab",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "COPD",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Pulmonary rehab",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Osteoarthritis",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Less pain",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Depression",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Fewer symptoms",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Cancer",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Less fatigue",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

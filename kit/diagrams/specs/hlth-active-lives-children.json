@@ -1,0 +1,64 @@
+{
+ "id": "hlth-active-lives-children",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Physical activity in children and young people",
+ "title": "How active are children?",
+ "caption": "Activity falls with age, especially among teenage girls.",
+ "alt": "Rows: meet 60 minutes a day, fewer than half; less active, under 30 minutes a day, about 3 in 10; less affluent families, less likely to be active.",
+ "description": [
+  "Fewer than half.",
+  "3 in 10.",
+  "Affluence."
+ ],
+ "terms": [
+  "Active Lives Children and Young People",
+  "fewer than half",
+  "3 in 10"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Meet 60 min/day",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Fewer than half",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Under 30 min/day",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "About 3 in 10",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Less affluent",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Less active",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

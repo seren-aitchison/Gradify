@@ -1,0 +1,65 @@
+{
+ "id": "hlth-energy-systems",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Energy systems",
+ "title": "The three energy systems",
+ "caption": "Muscles store only 2–3 seconds of ATP.",
+ "alt": "Rows: ATP–PC, no oxygen, very fast, about 10 seconds, 100 m sprint; anaerobic glycolysis, lactate, 10 seconds to 2 minutes, 400 m; aerobic, oxygen, carbohydrate and fat, slow but large, marathon.",
+ "description": [
+  "ATP–PC.",
+  "Glycolysis.",
+  "Aerobic."
+ ],
+ "terms": [
+  "phosphocreatine",
+  "lactate",
+  "mitochondria",
+  "100 m sprint"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "ATP–PC",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "~10 s: 100 m sprint",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Anaerobic glycolysis",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "10 s–2 min: 400 m",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Aerobic",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "> 2–3 min: marathon",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

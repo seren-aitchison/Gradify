@@ -1,0 +1,43 @@
+{
+ "id": "hlth-com-b",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u04",
+ "lesson": "Barriers to physical activity",
+ "title": "The COM-B model",
+ "caption": "Michie et al. (2011): target the factor that is actually limiting.",
+ "alt": "Centre: behaviour. Arms: capability, physical and psychological; opportunity, physical and social; motivation, reflective and automatic.",
+ "description": [
+  "Capability.",
+  "Opportunity.",
+  "Motivation."
+ ],
+ "terms": [
+  "COM-B",
+  "Capability",
+  "Opportunity",
+  "Motivation"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "Behaviour"
+ },
+ "arms": [
+  {
+   "label": "Capability",
+   "note": "skills, fitness",
+   "dir": 0
+  },
+  {
+   "label": "Opportunity",
+   "note": "time, facilities, support",
+   "dir": 120
+  },
+  {
+   "label": "Motivation",
+   "note": "beliefs, habits",
+   "dir": 240
+  }
+ ]
+}
