@@ -4,7 +4,9 @@
 // Secrets: REVENUECAT_WEBHOOK_SECRET (the Authorization header RevenueCat is told to send), and the product ids:
 //   STORE_PRODUCTS_PLUS / STORE_PRODUCTS_PRO, comma separated (defaults below). Google's ids look like "subscription:baseplan",
 //   so a product matches when it equals an id or starts with "<id>:".
-export const DEFAULT_PRODUCTS = { plus: ["com.getgradify.app.plus.monthly"], pro: ["com.getgradify.app.pro.monthly"] };
+export const DEFAULT_PRODUCTS = { plus: ["com.getgradify.app.plus.monthly", "com.getgradify.app.plus.yearly"], pro: ["com.getgradify.app.pro.monthly", "com.getgradify.app.pro.yearly"] };
+/** "year" for a yearly store product (its id ends .yearly or .annual, or Google's "subscription:baseplan" names one), otherwise "month" */
+export const intervalForProduct = (productId) => (/(^|[.:_-])(yearly|annual|year)([.:_-]|$)/i.test(String(productId ?? "")) ? "year" : "month");
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const LIVE = new Set(["active", "trialing", "past_due", "incomplete", "unpaid", "paused"]);
 const STORES = { APP_STORE: "apple", MAC_APP_STORE: "apple", PLAY_STORE: "google" };
@@ -48,7 +50,7 @@ export function storeRow(e, env = {}, now = Date.now()) {
     plan, status, store,
     store_product_id: e.product_id, store_transaction_id: e.original_transaction_id ?? e.transaction_id ?? null, store_event_ms: e.event_timestamp_ms ?? now,
     stripe_subscription_id: null,   // any earlier Stripe subscription has finished (shouldApply): this row is now managed in the store
-    price_id: null, billing_interval: "month",
+    price_id: null, billing_interval: intervalForProduct(e.product_id),
     current_period_start: iso(e.purchased_at_ms), current_period_end: iso(end),
     cancel_at_period_end: e.type === "CANCELLATION" && !expired,   // cancelled but paid up to the end of the period
     updated_at: new Date(now).toISOString(),

@@ -100,6 +100,39 @@
     .plan .trust svg { flex: none; width: 18px; height: 18px; margin: 0; color: #2fb67c; }
     @media (min-width: 761px) { .plans { align-items: stretch; } .plan.plus { box-shadow: 0 40px 90px -40px rgba(240, 85, 221, .6); } }
     @media (max-width: 760px) { .plan.plus { order: -1; } .plan .ribbon { left: 18px; } .plan.plus .price .amt { font-size: 50px; } }
+
+    /* the Monthly / Yearly switch */
+    .bill-toggle { display: flex; width: max-content; max-width: 100%; margin: 0 auto 26px; padding: 5px; gap: 4px; border-radius: 99px; border: 1px solid var(--line-strong); background: var(--panel); }
+    .bill-toggle[hidden] { display: none; }
+    .bill-toggle button { min-height: 44px; padding: 0 20px; border: 0; border-radius: 99px; background: transparent; color: var(--mute); font: 700 15px var(--sans); cursor: pointer; display: inline-flex; align-items: center; gap: 8px; transition: background .2s, color .2s; }
+    .bill-toggle button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+    .bill-toggle .save { font: 800 11px var(--sans); letter-spacing: .04em; padding: 3px 8px; border-radius: 99px; background: #19b36b; color: #04170d; }
+    .price .was { color: var(--mute); font-size: 18px; font-weight: 600; margin-left: 2px; }
+    .plan .bill-note { margin: -8px 0 0; font-size: 14px; font-weight: 700; color: #138a55; }
+    :root[data-theme="dark"] .plan .bill-note { color: #5fe3a1; }
+    .restore { margin: 4px 0 26px; padding: 0 2px; }
+    html[data-native] .restore { margin: 10px 0 24px; }
+    /* Free: the best features, in the room under its list */
+    .plan .best { margin: 4px 0 0; padding: 18px 14px 14px; flex: 1 1 auto; display: flex; flex-direction: column; justify-content: center; gap: 12px; border-radius: 16px; background: radial-gradient(120% 90% at 50% 0%, color-mix(in srgb, var(--g-accent, #4641ff) 14%, transparent), transparent 70%), color-mix(in srgb, var(--fg) 3%, transparent); border: 1px solid var(--line); }
+    .plan .best img { width: 100%; height: auto; display: block; }
+    .plan .best figcaption { text-align: center; font-size: 13.5px; font-weight: 600; color: var(--mute); line-height: 1.45; }
+    @media (max-width: 760px) { .plan .best { display: none; } }
+    /* Gradify Ultra: the premium card */
+    :root .plan.glass.later { position: relative; overflow: hidden; border: 1px solid transparent !important; color: #f4f2ff; background: radial-gradient(90% 120% at 100% 0%, rgba(240, 85, 221, .35), transparent 60%), radial-gradient(80% 100% at 0% 100%, rgba(70, 65, 255, .45), transparent 60%), linear-gradient(160deg, #15122e, #0b0a1c) padding-box, linear-gradient(120deg, #4641ff, #f055dd 50%, #ffb43c) border-box !important; box-shadow: 0 40px 90px -40px rgba(240, 85, 221, .7) !important; }
+    .plan.later::after { content: ""; position: absolute; inset: 0; pointer-events: none; background-image: radial-gradient(1.5px 1.5px at 12% 22%, rgba(255, 255, 255, .85), transparent), radial-gradient(1.5px 1.5px at 78% 14%, rgba(255, 255, 255, .7), transparent), radial-gradient(2px 2px at 90% 70%, rgba(255, 255, 255, .6), transparent), radial-gradient(1.5px 1.5px at 40% 88%, rgba(255, 255, 255, .6), transparent), radial-gradient(1.5px 1.5px at 60% 40%, rgba(255, 255, 255, .5), transparent); }
+    .plan.later h2, .plan.later .amt { color: #fff; }
+    .plan.later .tag, .plan.later .price .per, .plan.later .price-note, .plan.later .price .was, .plan.later li small { color: rgba(236, 232, 255, .72); }
+    .plan.later .ai-tag { margin-bottom: 10px; align-self: start; width: max-content; max-width: 100%; padding: 6px 12px; border-radius: 99px; background: rgba(255, 255, 255, .1); border: 1px solid rgba(255, 255, 255, .18); letter-spacing: .06em; }
+    .plan.later .soon { border-color: rgba(255, 255, 255, .3); color: #ffd9f8; background: rgba(240, 85, 221, .18); }
+    .plan.later .bill-note { color: #8ff0bf; }
+    .plan.later .amt { font-size: 44px; background: linear-gradient(120deg, #fff, #ffd9f8 60%, #ffcf85); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .plan.later li { color: #f4f2ff; }
+    .plan.later .btn { background: linear-gradient(120deg, #4641ff, #f055dd 60%, #ff8a3c) !important; color: #fff !important; border: 0 !important; min-height: 56px; border-radius: 16px; font-size: 17px; box-shadow: 0 16px 36px -14px rgba(240, 85, 221, .8); }
+    .plan.later .cta p, .plan.later .notify label, .plan.later .notify p, .plan.later .notify p a { color: rgba(236, 232, 255, .75); }
+    .plan.later .notify-row input { background: rgba(255, 255, 255, .08); border-color: rgba(255, 255, 255, .22); color: #fff; }
+    .plan.later .notify-row input::placeholder { color: rgba(236, 232, 255, .55); }
+    .plan.later .plan-fold { color: #fff !important; border-color: rgba(255, 255, 255, .35) !important; background: rgba(255, 255, 255, .08) !important; }
+    @media (max-width: 760px) { .plan.later { display: flex; } .plan.later .amt { font-size: 40px; } }
     section.more { max-width: 980px; margin: 56px auto 0; }
     section.more h2 { font-size: 26px; letter-spacing: -.02em; margin: 0 0 6px; }
     section.more > p { color: var(--mute); margin: 0 0 18px; line-height: 1.55; }
@@ -208,6 +241,10 @@
       <p class="app-soon" data-noiap-only><b>Subscriptions are coming to the app</b>Gradify Pro and Gradify Ultra can't be bought in the app yet. Everything in Free works here, and a plan from the website carries over when you sign in.</p>
       <p class="restore" data-restore><button class="btn btn-ghost lg" id="restore-purchases" type="button">Restore purchases</button></p>
 
+      <div class="bill-toggle" id="bill-toggle" role="group" aria-label="Billing period" hidden>
+        <button type="button" data-bill="month" aria-pressed="true">Monthly</button>
+        <button type="button" data-bill="year" aria-pressed="false">Yearly <span class="save" id="bill-save"></span></button>
+      </div>
       <div class="plans">
         <article class="plan glass" aria-labelledby="free-h">
           <div>
@@ -217,6 +254,10 @@
           <div class="price"><span class="amt">£0</span><span class="per">forever</span></div>
           <p class="price-note">No card needed.</p>
           <ul id="free-list"><!-- pricing:free --><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>10 lessons in each course you start<small>On every Gradify site, with their worked examples, labs and practice questions</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>5 flashcard sets<small>With spaced repetition</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>5 mind maps</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Tools: each 5 times<small>Lesson search, the mind map and flashcard creators, and the notes converter</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Basic revision and progress<small>Due cards, Momentum, personal bests, XP and the Gradify road</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Manual study planning</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>One study device<small>Your work is kept in your account and you can look at it anywhere; you study on one device at a time, and can move it once a week</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#f055dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg><span>A taste of Gradify AI, when it launches<small>5 AI tutor conversations · 5 explanations · 1 study pack from your notes · 2 AI-written quizzes · 2 AI study tool uses a month</small></span></li><!-- /pricing:free --></ul>
+          <figure class="best" aria-label="Some of the best features in Gradify">
+            <img src="/assets/pricing/best-features.png" width="968" height="733" alt="Gradify on a phone: the revision queue ranked best first, today's command centre, and the Smart Plan calendar" decoding="async">
+            <figcaption>Free includes all of this: the daily plan, the revision queue and 10 lessons in every course.</figcaption>
+          </figure>
           <div class="cta" id="free-cta"></div>
         </article>
 
@@ -226,7 +267,8 @@
             <span class="tag">Gradify organises, optimises and manages your learning</span>
             <h2 id="plus-h">Gradify Pro <span class="current" id="plus-current" hidden>Your plan</span></h2>
           </div>
-          <div class="price"><span class="amt" id="plus-amt"><!-- pricing:plus-amt -->£10<!-- /pricing:plus-amt --></span><span class="per">a month</span></div>
+          <div class="price"><span class="amt" id="plus-amt"><!-- pricing:plus-amt -->£10<!-- /pricing:plus-amt --></span><span class="per" data-per>a month</span><s class="was" data-was hidden></s></div>
+          <p class="bill-note" data-bill-note hidden></p>
           <p class="price-note">Everything in Free, plus:</p>
           <div id="plus-list"><!-- pricing:plus --><h3>No limits</h3><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Every lesson in every course</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Every flashcard set and mind map</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Every tool, as often as you like<small>Lesson search, the mind map and flashcard creators, and the notes converter</small></span></li></ul><h3>Gradify Intelligence</h3><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Smart Plan autopilot<small>Your week planned and kept on track for you</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Readiness forecasts</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Cards ordered by Gradify<small>What matters most and is fading comes first</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Adaptive card suggestions and revision recommendations</span></li></ul><h3>Exam preparation</h3><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Timed exams<small>Over each part of a course and the whole course, with weak areas identified</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>The complete question bank for every course</span></li></ul><h3>Calendar and productivity</h3><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Calendar import<small>Plan around a calendar file from Google, Apple, Outlook or your timetable, and export your plan to them</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Reminders, even when Gradify is closed</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Automatic study-block scheduling</span></li></ul><h3>Every device</h3><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Study on all your devices<small>Notes, flashcards, mind maps, progress and revision history, up to date everywhere</small></span></li></ul><!-- /pricing:plus --></div>
           <div class="cta" id="plus-cta"></div>
@@ -245,10 +287,11 @@
 
         <article class="plan glass later" id="pro-plan" aria-labelledby="pro-h">
           <div>
-            <span class="tag">Coming next: everything in Pro, with Gradify AI</span>
+            <span class="tag ai-tag">Coming next · Everything in Pro, with Gradify AI</span>
             <h2 id="pro-h">Gradify Ultra <span class="soon" id="pro-soon">Coming soon</span><span class="current" id="pro-current" hidden>Your plan</span></h2>
           </div>
-          <div class="price"><span class="amt" id="pro-amt"><!-- pricing:pro-amt -->£15<!-- /pricing:pro-amt --></span><span class="per">a month</span></div>
+          <div class="price"><span class="amt" id="pro-amt"><!-- pricing:pro-amt -->£15<!-- /pricing:pro-amt --></span><span class="per" data-per>a month</span><s class="was" data-was hidden></s></div>
+          <p class="bill-note" data-bill-note hidden></p>
           <p class="price-note">Everything in Pro, plus:</p>
           <ul id="pro-list"><!-- pricing:pro --><li><svg viewBox="0 0 24 24" fill="none" stroke="#f055dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg><span>Gradify AI<small>Coming soon</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#f055dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg><span>40 AI tutor conversations<small>a month, instead of 5</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#f055dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg><span>25 explanations<small>a month, instead of 5</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#f055dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg><span>5 study packs from your notes<small>a month, instead of 1</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#f055dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg><span>8 AI-written quizzes<small>a month, instead of 2</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#f055dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg><span>20 AI study tool uses<small>a month, instead of 2</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#f055dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg><span>More AI-powered learning as it arrives</span></li><!-- /pricing:pro --></ul>
           <div class="cta" id="pro-cta"></div>
@@ -289,8 +332,8 @@
       <!-- the app only (html[data-iap]): what Apple and Google require a subscription screen to say, in place of the Stripe wording above -->
       <section class="more" data-iap-only aria-labelledby="store-h">
         <h2 id="store-h">Subscriptions in the app</h2>
-        <p>Gradify Pro and Gradify Ultra are monthly subscriptions. Payment is charged to your Apple Account or Google Play account when you confirm the purchase. The subscription renews automatically every month at the price shown, unless you cancel at least 24 hours before the end of the current month. Your account is charged for the next month up to 24 hours before it begins.</p>
-        <p>Manage or cancel any time in your phone's settings: on iPhone, Settings, your name, then Subscriptions; on Android, the Play Store, your profile, Payments and subscriptions, then Subscriptions. Deleting the app doesn't cancel it. If you cancel, you keep your plan until the end of the month you've paid for, then move to Free. Nothing you've made is deleted. To change between Pro and Ultra, use Manage billing above, which opens your phone's subscription settings. Refunds are handled by Apple or Google.</p>
+        <p>Gradify Pro and Gradify Ultra are subscriptions, billed monthly or yearly as you choose. Payment is charged to your Apple Account or Google Play account when you confirm the purchase. The subscription renews automatically at the end of each month or year (whichever you chose) at the price shown, unless you cancel at least 24 hours before the end of the current period. Your account is charged for the next period up to 24 hours before it begins.</p>
+        <p>Manage or cancel any time in your phone's settings: on iPhone, Settings, your name, then Subscriptions; on Android, the Play Store, your profile, Payments and subscriptions, then Subscriptions. Deleting the app doesn't cancel it. If you cancel, you keep your plan until the end of the period you've paid for, then move to Free. Nothing you've made is deleted. To change between Pro and Ultra, use Manage billing above, which opens your phone's subscription settings. Refunds are handled by Apple or Google.</p>
         <p>Already subscribed on another phone? Use Restore purchases above. <a href="/terms.html">Terms of Use</a> and <a href="/privacy.html">Privacy Policy</a>.</p>
       </section>
 
@@ -318,7 +361,7 @@
   <script type="module">
     import { SUPABASE_URL, SUPABASE_ANON_KEY } from "/gradify.config.js";
     import { joinWaitlist, PRO_LIST, PLUS_LIST } from "/kit/data/waitlist.js";
-    import { PLAN_PRICES, PLUS_ON_SALE, PRO_ON_SALE, planOf, describePlan, clientStore, mySubscription, startCheckout, openPortal, trialFor, PLUS_YEAR_PENCE, inAppPurchases, storePrices, restorePurchases } from "/kit/data/billing.js";
+    import { PLAN_PRICES, PLUS_ON_SALE, PRO_ON_SALE, planOf, describePlan, clientStore, mySubscription, startCheckout, openPortal, trialFor, PLUS_YEAR_PENCE, YEAR_PRICES, YEARLY_ON, yearlySaving, inAppPurchases, storePrices, restorePurchases } from "/kit/data/billing.js";
     import { track } from "/kit/core/analytics.js";
     // the Plus funnel: this page opened (anonymous count; kit/core/analytics.js)
     track("pricing_view", "Gradify");
@@ -334,7 +377,7 @@
     const canBuy = { plus: PLUS_ON_SALE || tester, pro: PRO_ON_SALE || tester };
     let store = null, sub = null, signedIn = false, examDate = null;
     // in the iPhone and Android apps the plans are bought in the App Store or Google Play, at the price the store gives (never the website's)
-    const iap = inAppPurchases(); let storePrice = {};
+    const iap = inAppPurchases(); let storePrice = {}, storeYear = {}, billing = "month";   // billing: "month" or "year" (the Monthly / Yearly switch)
     // where this visitor came from (utm_* tags), kept until they make an account (kit/core/attribution.js)
     captureFirstTouch();
     // an anonymous page-view count (kit/core/analytics.js): no cookie, no identifier, nothing after ? or #
@@ -370,12 +413,12 @@
       const trial = plan === "plus" ? trialFor(sub) : 0;
       if (!signedIn) return `<a class="btn ${plan === "plus" ? "btn-primary" : "btn-ghost"} lg" data-signin-back href="/app.html#/account">${trial ? `Sign in to start your ${trial}-day free trial` : `Sign in to get ${name}`}</a><p>Sign in first so ${name} is added to your account.</p>`;
       if (iap) {   // the App Store or Google Play: their price, their billing, no Stripe, no yearly Stripe price
-        const price = storePrice[plan] || pounds(PLAN_PRICES[plan].month);   // the store's own price once it answers; until then the plan's listed price, so the button never reads "Loading"
-        return `<button class="btn ${plan === "plus" ? "btn-primary" : "btn-ghost"} lg" data-buy="${plan}" type="button">Get ${name} · ${esc(price)} a month</button><p>Billed monthly to your Apple or Google account. Cancel any time in your device's subscription settings.</p>`;
+        const yr = billing === "year", price = yr ? (storeYear[plan] || pounds(YEAR_PRICES[plan])) : (storePrice[plan] || pounds(PLAN_PRICES[plan].month));   // the store's own price once it answers; until then the plan's listed price, so the button never reads "Loading"
+        return `<button class="btn ${plan === "plus" ? "btn-primary" : "btn-ghost"} lg" data-buy="${plan}" data-interval="${billing}" type="button">Get ${name} · ${esc(price)} a ${yr ? "year" : "month"}</button><p>Billed ${yr ? "yearly" : "monthly"} to your Apple or Google account. Cancel any time in your device's subscription settings.</p>`;
       }
       const yearly = plan === "plus" && PLUS_YEAR_PENCE ? `<button class="btn btn-ghost lg" data-buy="plus" data-interval="year" type="button">Or ${pounds(PLUS_YEAR_PENCE)} a year${PLAN_PRICES.plus.month * 12 > PLUS_YEAR_PENCE ? ` (save ${pounds(PLAN_PRICES.plus.month * 12 - PLUS_YEAR_PENCE)})` : ""}</button>` : "";
       if (trial) return `<button class="btn btn-primary lg" data-buy="plus" type="button">Start your ${trial}-day free trial</button>${yearly}<p>Free for ${trial} days, then ${pounds(PLAN_PRICES.plus.month)} a month. Stripe asks for a card; cancel before the trial ends and you won't be charged.</p>`;
-      return `<button class="btn ${plan === "plus" ? "btn-primary" : "btn-ghost"} lg" data-buy="${plan}" type="button">Get ${name} · ${pounds(PLAN_PRICES[plan].month)} a month</button>${yearly}<p>Secure checkout by Stripe. Cancel any time.</p>`;
+      return `<button class="btn ${plan === "plus" ? "btn-primary" : "btn-ghost"} lg" data-buy="${plan}" data-interval="${billing}" type="button">Get ${name} · ${billing === "year" ? `${pounds(YEAR_PRICES[plan])} a year` : `${pounds(PLAN_PRICES[plan].month)} a month`}</button>${yearly}<p>Secure checkout by Stripe. Cancel any time.</p>`;
     }
     // Exam season, for a signed-in learner on Free: named from the exam date in their own profile, never a countdown
     // to a sale (the same rule as the card on Today, kit/app/pro-preview.js)
@@ -384,7 +427,24 @@
       box.hidden = !e;
       box.innerHTML = e ? `<div class="notice info" role="note"><span class="ic" aria-hidden="true">i</span><p><b>${esc(e.title)}.</b> ${esc(e.dateLine)} ${esc(e.line)}</p></div>` : "";
     }
+    // the Monthly / Yearly switch: the big number becomes the yearly price (with the twelve months crossed out), and the buttons buy that interval
+    function renderBilling() {
+      const yearsOn = YEARLY_ON && (!iap || Object.keys(storeYear).length > 0);
+      const tg = $("#bill-toggle"); tg.hidden = !yearsOn || !(canBuy.plus || canBuy.pro);
+      if (!yearsOn) billing = "month";
+      tg.querySelectorAll("[data-bill]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.bill === billing)));
+      const pct = yearlySaving("plus").percent; $("#bill-save").textContent = `Save ${pct}%`;
+      for (const [plan, id] of [["plus", "#plus-amt"], ["pro", "#pro-amt"]]) {
+        const card = $(id).closest(".plan"), yr = billing === "year", sv = yearlySaving(plan);
+        $(id).textContent = yr ? (storeYear[plan] || pounds(YEAR_PRICES[plan])) : (storePrice[plan] || pounds(PLAN_PRICES[plan].month));
+        card.querySelector("[data-per]").textContent = yr ? "a year" : "a month";
+        const was = card.querySelector("[data-was]"); was.hidden = !yr; was.textContent = yr ? pounds(sv.twelve) : "";
+        const note = card.querySelector("[data-bill-note]"); note.hidden = !yr;
+        note.textContent = yr ? `That's ${pounds(Math.round(YEAR_PRICES[plan] / 12))} a month: ${sv.monthsFree} months free, so you save ${pounds(sv.saved)}.` : "";
+      }
+    }
     function renderCta() {
+      renderBilling();
       renderSeason();
       const plan = planOf(sub);
       $("#free-current").hidden = !signedIn || plan !== "free";
@@ -411,6 +471,8 @@
       document.querySelectorAll("[data-buy]").forEach((b) => b.addEventListener("click", (e) => go(e.currentTarget, () => (track("checkout_start", "Gradify", { path: `/plus/checkout/${b.dataset.buy}` }), startCheckout(store, b.dataset.buy, b.dataset.interval === "year" ? "year" : "month", "/pricing.html")))));
       document.querySelectorAll("[data-manage]").forEach((b) => b.addEventListener("click", (e) => go(e.currentTarget, () => openPortal(store, "/pricing.html"))));
     }
+
+    document.querySelectorAll("[data-bill]").forEach((b) => b.addEventListener("click", () => { billing = b.dataset.bill; track("billing_switch", "Gradify", { path: `/pricing/${billing}` }); renderCta(); }));
 
     async function go(btn, fn) {
       const was = btn.textContent;
@@ -458,7 +520,7 @@
     renderCta();
     await loadLearner();
     renderCta();
-    if (iap) storePrices().then((p) => { storePrice = p; renderCta(); });   // the App Store's or Google Play's own prices, in the learner's currency
+    if (iap) Promise.all([storePrices("month"), storePrices("year")]).then(([m, y]) => { storePrice = m; storeYear = y; renderCta(); });   // the App Store's or Google Play's own prices, in the learner's currency
     document.getElementById("restore-purchases")?.addEventListener("click", (e) => go(e.currentTarget, () => restorePurchases(store)));
     if (store) await afterCheckout();
   </script>
