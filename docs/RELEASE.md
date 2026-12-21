@@ -3,6 +3,15 @@
 How a build gets from `main` to testers. The unsigned build check is `.github/workflows/native.yml`; signed builds are `.github/workflows/release-native.yml`
 ("Release the phone apps", run by hand). The release workflow has **not been run**: it needs the secrets below, and expect to fix a detail the first time.
 
+## While the Apple Developer membership is pending
+
+Nothing needs Apple to be ready except the iPhone signing, TestFlight and Sign in with Apple. So now:
+
+- **Android beta can start today.** Run "Build the phone apps" and install the debug APK on any Android phone (Settings, allow installs from this source) to try the app and work through the device checklist. For testers who aren't in the room, a Play Console account ($25, no Apple involved) gives Internal testing through the signed bundle from "Release the phone apps".
+- **iPhone: the simulator build** (also from "Build the phone apps") runs on a Mac with Xcode, for checking layout and flows. Without the account there is no installing on a real iPhone.
+- **No upload is attempted.** The release workflow's TestFlight upload defaults to off, and the iPhone job stops at its first step naming any missing Apple secret.
+- **Ready for the day it activates:** the signing steps, App ID capabilities list, profile and API-key instructions above, the device checklist, and the store listing drafts. Then the order is: create the App ID and distribution certificate, make the App Store profile, add the secrets, run "Release the phone apps" with the iPhone build and upload switched on, and add testers in App Store Connect.
+
 ## Repository secrets (Settings, Secrets and variables, Actions)
 
 | Secret | What it is |
@@ -23,6 +32,18 @@ How a build gets from `main` to testers. The unsigned build check is `.github/wo
 3. Google Play Console (one-off $25): create the app; the same two subscriptions; upload the first bundle by hand to Internal testing, then add testers.
 4. RevenueCat: both stores connected, entitlements for Pro and Ultra, the webhook (docs/BILLING.md), the public SDK keys into `gradify.config.js`.
 5. Supabase and push credentials: docs/MOBILE-COMPLETION.md items 1, 2 and 6.
+
+## Supabase, in order (owner; nothing here was or will be done without approval)
+
+I can't see or change production from a cloud session, so none of this has been applied. It follows docs/BACKEND-STATUS.md: a verified backup and a rehearsal first.
+
+1. **Back up and rehearse** with the usual commands in `scripts/supabase-admin.mjs` (the CI test suite already rehearses every migration on real PostgreSQL).
+2. **Check two renumbered migrations first.** To avoid a clash with `main`, `study_tools` and `classes` were renumbered from `20261231120000` and `20261231130000` to `20261231120001` and `20261231130001`. If either was ever applied to production under its old number, record the new number in `supabase_migrations.schema_migrations` instead of running it again. To check: `select version, name from supabase_migrations.schema_migrations where name in ('study_tools','classes')`. Nothing in the repository says they were applied.
+3. **Apply the pending migrations**, in version order. Those from the phone-app work are `20261231220000_delete_my_account.sql` (the delete-my-account function) and `20261231230000_store_subscriptions.sql` (four columns on `subscriptions`). Both are additive; the second only adds nullable columns. Push notifications need no migration.
+4. **Deploy the functions.** `delete-account` is new: `supabase functions deploy delete-account` (leave JWT checking on: the learner is signed in). For the existing ones use `node scripts/deploy-functions.mjs billing-webhook billing-portal push-send`, which keeps each function's current JWT setting, so `billing-webhook` and `push-send` stay open to the callers that can't send a login token (RevenueCat, Stripe, the scheduler).
+5. **Secrets** (`supabase secrets set`): `REVENUECAT_WEBHOOK_SECRET`; `APNS_KEY_P8`, `APNS_KEY_ID`, `APNS_TEAM_ID` once Apple activates the account; `FCM_SERVICE_ACCOUNT` for Android push; `STORE_PRODUCTS_PLUS` and `STORE_PRODUCTS_PRO` only if the product ids differ.
+6. **Auth settings:** enable the Apple provider; add the app's origins to `GRADIFY_ALLOWED_ORIGINS` (`capacitor://localhost` on iPhone and `https://localhost` on Android, plus `https://getgradify.com`).
+7. Check afterwards: delete a test account (its rows go and sign-in fails); send a RevenueCat TEST event to the webhook (it answers 200).
 
 ## Making a build
 

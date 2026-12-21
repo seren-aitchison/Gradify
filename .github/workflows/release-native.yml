@@ -8,7 +8,7 @@ on:
     inputs:
       platform: { description: "Which to build", type: choice, options: [both, ios, android], default: both }
       version: { description: "Version shown in the stores (the build number is this run's number)", type: string, default: "1.0.0" }
-      upload_testflight: { description: "Upload the iPhone build to TestFlight", type: boolean, default: true }
+      upload_testflight: { description: "Upload the iPhone build to TestFlight (leave off until the Apple account is active)", type: boolean, default: false }
 permissions: { contents: read }
 env: { CAP: "7" }
 
@@ -94,10 +94,21 @@ jobs:
           security list-keychains -d user -s "$kc" login.keychain
           mkdir -p ~/Library/MobileDevice/Provisioning\ Profiles
           echo "$PROFILE_B64" | base64 -d > ~/Library/MobileDevice/Provisioning\ Profiles/gradify.mobileprovision
+      # Manual signing is set on the App target only (in this runner's copy of the project): passing it to xcodebuild would also apply it
+      # to every CocoaPods target, and those refuse provisioning profiles.
+      - name: Sign the app target with the distribution profile
+        run: |
+          sudo gem install xcodeproj --no-document
+          ruby -rxcodeproj -e '
+            proj = Xcodeproj::Project.open("ios/App/App.xcodeproj")
+            proj.targets.find { |t| t.name == "App" }.build_configurations.each do |c|
+              next unless c.name == "Release"
+              c.build_settings.merge!("CODE_SIGN_STYLE" => "Manual", "DEVELOPMENT_TEAM" => ENV["TEAM_ID"], "CODE_SIGN_IDENTITY" => "Apple Distribution", "PROVISIONING_PROFILE_SPECIFIER" => ENV["PROFILE_NAME"])
+            end
+            proj.save'
       - name: Archive
         run: |
           xcodebuild archive -workspace ios/App/App.xcworkspace -scheme App -configuration Release -destination "generic/platform=iOS" -archivePath "$RUNNER_TEMP/App.xcarchive" \
-            DEVELOPMENT_TEAM="$TEAM_ID" CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY="Apple Distribution" PROVISIONING_PROFILE_SPECIFIER="$PROFILE_NAME" \
             MARKETING_VERSION="${{ inputs.version }}" CURRENT_PROJECT_VERSION="${{ github.run_number }}"
       - name: Export the .ipa
         run: |

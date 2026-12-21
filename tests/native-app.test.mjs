@@ -82,6 +82,8 @@ test("the in-app pricing page tells the store's billing story, not Stripe's, and
   const store = html.slice(html.indexOf("data-iap-only"));
   assert.match(store, /renews automatically/); assert.match(store, /24 hours before/); assert.match(store, /Settings, your name, then Subscriptions/);
   assert.match(store, /Play Store/); assert.match(store, /href="\/terms\.html"/); assert.match(store, /href="\/privacy\.html"/); assert.match(store, /Restore purchases/);
+  assert.match(store, /use Manage billing above, which opens your phone's subscription settings/, "describes how switching plans actually works in the app");
+  assert.doesNotMatch(store, /choose the other plan/, "the app has no in-page plan switch for a subscriber (ctaFor shows Manage billing)");
   assert.match(html, /<section class="more" data-web-only aria-labelledby="faq-h">/, "the Stripe billing FAQ is website-only");
   assert.match(html, /<p data-web-only><b>Cancel any time/, "so is the Stripe refund line");
   const css = readFileSync("kit/styles/components.css", "utf8");
