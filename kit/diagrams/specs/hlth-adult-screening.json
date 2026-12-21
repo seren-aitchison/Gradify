@@ -1,0 +1,92 @@
+{
+ "id": "hlth-adult-screening",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Adult health checks",
+ "title": "Adult screening programmes",
+ "caption": "Eligibility ages and intervals change; check current NHS guidance.",
+ "alt": "Rows: cervical, 25 to 64, HPV test; breast, women 50 to 71 every three years; bowel, FIT every two years 50 to 74; AAA, men at 65; diabetic eye, diabetes from 12.",
+ "description": [
+  "Cervical.",
+  "Breast.",
+  "Bowel.",
+  "AAA.",
+  "Diabetic eye."
+ ],
+ "terms": [
+  "Cervical screening",
+  "Breast screening",
+  "Bowel screening",
+  "Abdominal aortic aneurysm",
+  "Diabetic eye screening"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cervical",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "25–64: HPV",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Breast",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "50–71: 3-yearly",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Bowel",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "50–74: FIT, 2-yearly",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "AAA",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Men at 65",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Diabetic eye",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Diabetes, 12+",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

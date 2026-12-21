@@ -1,0 +1,37 @@
+{
+ "id": "hlth-frailty-decline",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Frailty and falls",
+ "title": "Why frailty matters",
+ "caption": "Frailty is not inevitable and can sometimes be improved.",
+ "alt": "Steps: reduced reserve across body systems; minor illness or change; big decline in function; loss of independence.",
+ "description": [
+  "Low reserve.",
+  "Minor trigger.",
+  "Big decline.",
+  "Dependence."
+ ],
+ "terms": [
+  "Frailty",
+  "reduced reserve",
+  "Clinical Frailty Scale"
+ ],
+ "kind": "chain",
+ "end": "Loss of independence",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Low reserve",
+   "note": "weakness, weight loss"
+  },
+  {
+   "label": "Minor illness",
+   "note": "e.g. UTI"
+  },
+  {
+   "label": "Big decline"
+  }
+ ]
+}

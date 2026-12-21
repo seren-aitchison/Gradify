@@ -1,0 +1,92 @@
+{
+ "id": "hlth-falls-prevention",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Frailty and falls",
+ "title": "Causes and prevention",
+ "caption": "Personal alarms and teaching how to get up reduce the harm of a long lie.",
+ "alt": "Rows: weak muscles and poor balance, strength and balance exercise; sedatives, medication review; poor eyesight, eye tests and cataract surgery; home hazards, occupational therapy; fractures, treat osteoporosis.",
+ "description": [
+  "Exercise.",
+  "Medicines.",
+  "Eyes.",
+  "Home.",
+  "Bones."
+ ],
+ "terms": [
+  "strength and balance",
+  "medication review",
+  "cataract surgery",
+  "osteoporosis",
+  "long lie"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Weak, unsteady",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Strength and balance",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sedatives",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Medication review",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Poor eyesight",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Eye test, cataracts",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Home hazards",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Occupational therapy",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Fracture risk",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Treat osteoporosis",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

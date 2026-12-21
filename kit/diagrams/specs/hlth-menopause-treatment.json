@@ -1,0 +1,91 @@
+{
+ "id": "hlth-menopause-treatment",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Menopause",
+ "title": "Treatment and support",
+ "caption": "An HRT prescription prepayment certificate began in England in 2023.",
+ "alt": "Rows: HRT, most effective for many symptoms, discuss benefits and risks; CBT; lifestyle; non-hormonal medicines; workplace support and Equality Act protection.",
+ "description": [
+  "HRT.",
+  "CBT.",
+  "Lifestyle.",
+  "Non-hormonal.",
+  "Work."
+ ],
+ "terms": [
+  "Hormone replacement therapy (HRT)",
+  "CBT",
+  "non-hormonal medicines",
+  "Equality Act 2010"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "HRT",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Most effective; discuss risks",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "CBT",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Mood, flushes",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lifestyle",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Activity, sleep",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Non-hormonal",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Medicines",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Work",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Support; Equality Act",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "hlth-teen-consent",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Adolescent health",
+ "title": "Young people's rights",
+ "caption": "Information is shared only with consent unless there is serious risk of harm.",
+ "alt": "Rows: 16 and 17, can consent to own treatment; under 16, if Gillick competent; confidentiality, offered by default; services, school nurses, Mental Health Support Teams.",
+ "description": [
+  "16–17.",
+  "Under 16.",
+  "Confidential.",
+  "Services."
+ ],
+ "terms": [
+  "Gillick competent",
+  "confidential",
+  "Mental Health Support Teams"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Aged 16–17",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Can consent",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Under 16",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "If Gillick competent",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Confidentiality",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Unless serious risk",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Services",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "School nurses, MHSTs",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

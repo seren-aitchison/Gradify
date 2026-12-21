@@ -1,0 +1,37 @@
+{
+ "id": "hlth-antenatal-timeline",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Preconception and pregnancy",
+ "title": "Antenatal care timeline",
+ "caption": "Screening is a choice: parents decide on each test.",
+ "alt": "Steps: book by about 10 weeks; dating scan 11 to 14 weeks; anomaly scan 18 to 21 weeks; ongoing checks of blood pressure, urine, growth and mental health.",
+ "description": [
+  "Booking.",
+  "Dating scan.",
+  "Anomaly scan.",
+  "Monitoring."
+ ],
+ "terms": [
+  "dating scan",
+  "anomaly scan",
+  "10 weeks"
+ ],
+ "kind": "sequence",
+ "end": "Ongoing checks: BP, urine, growth",
+ "steps": [
+  {
+   "label": "Booking",
+   "note": "by ~10 weeks"
+  },
+  {
+   "label": "Dating scan",
+   "note": "11–14 weeks"
+  },
+  {
+   "label": "Anomaly scan",
+   "note": "18–21 weeks"
+  }
+ ]
+}

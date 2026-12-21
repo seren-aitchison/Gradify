@@ -1,0 +1,37 @@
+{
+ "id": "hlth-menopause-stages",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Menopause",
+ "title": "Stages of menopause",
+ "caption": "Premature ovarian insufficiency, before 40, affects about 1 in 100.",
+ "alt": "Steps: perimenopause, fluctuating hormones and symptoms; menopause, no period for 12 months, average age 51; postmenopause, higher risk of osteoporosis and cardiovascular disease.",
+ "description": [
+  "Perimenopause.",
+  "Menopause.",
+  "Postmenopause."
+ ],
+ "terms": [
+  "Perimenopause",
+  "12 months",
+  "51",
+  "Premature ovarian insufficiency"
+ ],
+ "kind": "sequence",
+ "end": "Higher osteoporosis, CVD risk",
+ "steps": [
+  {
+   "label": "Perimenopause",
+   "note": "hormones fluctuate"
+  },
+  {
+   "label": "Menopause",
+   "note": "12 months no period; ~51"
+  },
+  {
+   "label": "Postmenopause",
+   "note": "lower oestrogen"
+  }
+ ]
+}

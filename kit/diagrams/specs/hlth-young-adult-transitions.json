@@ -1,0 +1,50 @@
+{
+ "id": "hlth-young-adult-transitions",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Young adults and health",
+ "title": "Transitions in young adulthood",
+ "caption": "Habits formed now often persist.",
+ "alt": "Centre: young adult. Arms: leaving home; education or training; starting work; relationships; financial independence.",
+ "description": [
+  "Home.",
+  "Education.",
+  "Work.",
+  "Relationships.",
+  "Money."
+ ],
+ "terms": [
+  "Leaving home",
+  "financial independence",
+  "NEET"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Young adult"
+ },
+ "arms": [
+  {
+   "label": "Leaving home",
+   "dir": 0
+  },
+  {
+   "label": "Education, training",
+   "dir": 72
+  },
+  {
+   "label": "Starting work",
+   "dir": 144
+  },
+  {
+   "label": "Relationships",
+   "dir": 216
+  },
+  {
+   "label": "Money",
+   "note": "independence",
+   "dir": 288
+  }
+ ]
+}

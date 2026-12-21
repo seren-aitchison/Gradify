@@ -1,0 +1,64 @@
+{
+ "id": "hlth-young-adult-deaths",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Young adults and health",
+ "title": "Leading causes of death in young adults",
+ "caption": "Mental health problems often begin in the late teens and early twenties.",
+ "alt": "Rows: suicide; accidents, especially road traffic collisions; drug poisoning.",
+ "description": [
+  "Suicide.",
+  "Accidents.",
+  "Drugs."
+ ],
+ "terms": [
+  "suicide",
+  "accidents",
+  "drug poisoning"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Suicide",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Mental health",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Accidents",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Road collisions",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Drug poisoning",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Drug use",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "hlth-menopause-symptoms",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Menopause",
+ "title": "Common symptoms",
+ "caption": "Experiences vary widely.",
+ "alt": "Centre: menopause. Arms: hot flushes and night sweats; sleep problems; low mood or anxiety; poor concentration; joint aches; vaginal dryness.",
+ "description": [
+  "Flushes.",
+  "Sleep.",
+  "Mood.",
+  "Concentration.",
+  "Joints.",
+  "Dryness."
+ ],
+ "terms": [
+  "hot flushes",
+  "night sweats",
+  "vaginal dryness"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Menopause"
+ },
+ "arms": [
+  {
+   "label": "Hot flushes, sweats",
+   "dir": 0
+  },
+  {
+   "label": "Sleep problems",
+   "dir": 60
+  },
+  {
+   "label": "Low mood, anxiety",
+   "dir": 120
+  },
+  {
+   "label": "Poor concentration",
+   "dir": 180
+  },
+  {
+   "label": "Joint aches",
+   "dir": 240
+  },
+  {
+   "label": "Vaginal dryness",
+   "dir": 300
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "hlth-palliative-vs-eol",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "End of life care",
+ "title": "Palliative and end of life care",
+ "caption": "Most people say they would prefer to die at home, though many die in hospital.",
+ "alt": "Two columns. Palliative care: life-limiting illness, quality of life, physical, psychological, social, spiritual needs. End of life care: usually the last year of life, including the last days.",
+ "description": [
+  "Palliative.",
+  "End of life."
+ ],
+ "terms": [
+  "Palliative care",
+  "End of life care",
+  "hospices",
+  "last year of life"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Palliative care",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "End of life care",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Life-limiting illness",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Last year of life",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Quality of life",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Including last days",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Whole person",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Home, hospice, hospital",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

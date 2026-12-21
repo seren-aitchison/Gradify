@@ -294196,5 +294196,2016 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "hlth-adult-screening": {
+  "title": "Adult screening programmes",
+  "caption": "Eligibility ages and intervals change; check current NHS guidance.",
+  "alt": "Rows: cervical, 25 to 64, HPV test; breast, women 50 to 71 every three years; bowel, FIT every two years 50 to 74; AAA, men at 65; diabetic eye, diabetes from 12.",
+  "description": [
+   "Cervical.",
+   "Breast.",
+   "Bowel.",
+   "AAA.",
+   "Diabetic eye."
+  ],
+  "course": "health",
+  "lesson": "Adult health checks",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Adult health checks"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-advance-planning": {
+  "title": "Planning ahead",
+  "caption": "An advance decision to refuse treatment is legally binding if valid and applicable.",
+  "alt": "Rows: advance care planning, record wishes and preferred place; lasting power of attorney for health and welfare; advance decision to refuse treatment; DNACPR and ReSPECT forms.",
+  "description": [
+   "ACP.",
+   "LPA.",
+   "ADRT.",
+   "DNACPR."
+  ],
+  "course": "health",
+  "lesson": "End of life care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: End of life care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-ageing-modifiable": {
+  "title": "What helps people age well",
+  "caption": "Loneliness is linked to poorer health.",
+  "alt": "Rows: strength and balance at least two days a week; good nutrition; not smoking, moderate alcohol; social connection; mental stimulation.",
+  "description": [
+   "Strength.",
+   "Nutrition.",
+   "Smoking.",
+   "Connection.",
+   "Stimulation."
+  ],
+  "course": "health",
+  "lesson": "Healthy ageing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Healthy ageing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-antenatal-timeline": {
+  "title": "Antenatal care timeline",
+  "caption": "Screening is a choice: parents decide on each test.",
+  "alt": "Steps: book by about 10 weeks; dating scan 11 to 14 weeks; anomaly scan 18 to 21 weeks; ongoing checks of blood pressure, urine, growth and mental health.",
+  "description": [
+   "Booking.",
+   "Dating scan.",
+   "Anomaly scan.",
+   "Monitoring."
+  ],
+  "course": "health",
+  "lesson": "Preconception and pregnancy",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Preconception and pregnancy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-apgar": {
+  "title": "The Apgar score",
+  "caption": "Scored 0 to 10 at 1 and 5 minutes.",
+  "alt": "Rows: appearance, colour; pulse; grimace, reflexes; activity; respiration. Each scores 0 to 2.",
+  "description": [
+   "Appearance.",
+   "Pulse.",
+   "Grimace.",
+   "Activity.",
+   "Respiration."
+  ],
+  "course": "health",
+  "lesson": "Birth and the newborn",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Birth and the newborn"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-assisted-dying-debate": {
+  "title": "The assisted dying debate",
+  "caption": "Assisted dying is illegal in the UK at present; check the current legal position.",
+  "alt": "Two columns. Supporters: autonomy, relief of suffering. Opponents: protecting vulnerable people, need for better palliative care.",
+  "description": [
+   "Supporters.",
+   "Opponents."
+  ],
+  "course": "health",
+  "lesson": "End of life care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: End of life care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-back-to-sleep": {
+  "title": "Safe sleep",
+  "caption": "SIDS rates fell sharply in the UK after Back to Sleep began in 1991.",
+  "alt": "Graph of SIDS rate, indexed to 100 in 1990, falling steeply after the 1991 campaign then levelling (illustrative shape).",
+  "description": [
+   "Steep fall after 1991.",
+   "Levels off."
+  ],
+  "course": "health",
+  "lesson": "Infant health and development",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Infant health and development"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "fall starts at the 1991 campaign",
+    "ok": true,
+    "detail": "y(1991) = 100"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "hlth-carer-rights": {
+  "title": "Carers' rights",
+  "caption": "GPs can record carers and offer health checks and flu vaccines.",
+  "alt": "Rows: Care Act 2014, carer's assessment; Carer's Allowance, 35 hours a week or more; Carer's Leave Act 2023, unpaid leave from April 2024; local carers' centres, advice and peer support.",
+  "description": [
+   "Assessment.",
+   "Allowance.",
+   "Leave.",
+   "Centres."
+  ],
+  "course": "health",
+  "lesson": "Carers and caring",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Carers and caring"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-caring-impact": {
+  "title": "The impact of caring",
+  "caption": "Carers' own health is often neglected.",
+  "alt": "Two columns. Positive: meaning, closeness. Negative: stress, fatigue, depression, physical strain, isolation, reduced work, young carers missing school.",
+  "description": [
+   "Positive.",
+   "Negative."
+  ],
+  "course": "health",
+  "lesson": "Carers and caring",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Carers and caring"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-check-limits": {
+  "title": "Benefits and limits",
+  "caption": "Lower uptake in deprived groups can widen inequalities.",
+  "alt": "Two columns. Benefits: detect high blood pressure early, fewer deaths from bowel, breast and cervical cancer. Limits: low uptake where risk is high, false positives, overdiagnosis, anxiety.",
+  "description": [
+   "Benefits.",
+   "Limits."
+  ],
+  "course": "health",
+  "lesson": "Adult health checks",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Adult health checks"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-child-health-issues": {
+  "title": "Child health priorities",
+  "caption": "About one in five Year 6 children are living with obesity, more in deprived areas.",
+  "alt": "Rows: obesity, National Child Measurement Programme in Reception and Year 6; oral health, decay is a common reason for admission, less sugar and fluoride toothpaste; other, mental health, accidents, asthma, immunisation, child poverty.",
+  "description": [
+   "Obesity.",
+   "Teeth.",
+   "Others."
+  ],
+  "course": "health",
+  "lesson": "Child health and the Healthy Child Programme",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Child health and the Healthy Child Programme"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-contraception-effectiveness": {
+  "title": "Contraception: most to least effective",
+  "caption": "Only condoms also protect against STIs.",
+  "alt": "From most effective: LARC such as implant, IUD, IUS; pill and injection with correct use; condoms in typical use.",
+  "description": [
+   "LARC.",
+   "Pill, injection.",
+   "Condoms."
+  ],
+  "course": "health",
+  "lesson": "Sexual and reproductive health",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Sexual and reproductive health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "LARC > Pill, injection > Condoms"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-development-domains": {
+  "title": "Four areas of development",
+  "caption": "Milestones give typical ages, not deadlines.",
+  "alt": "Rows: gross motor, head up, sit, walk; fine motor, grasp then pincer grip; language, cooing, babbling, first words around 12 months; social, smile at 6 weeks, stranger wariness.",
+  "description": [
+   "Gross.",
+   "Fine.",
+   "Language.",
+   "Social."
+  ],
+  "course": "health",
+  "lesson": "Infant health and development",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Infant health and development"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-emergency-contraception": {
+  "title": "Emergency contraception",
+  "caption": "Contraception is free from NHS sexual health clinics and GPs.",
+  "alt": "Rows: pills, most effective the sooner taken; copper IUD, the most effective option, up to five days.",
+  "description": [
+   "Pills.",
+   "Copper IUD."
+  ],
+  "course": "health",
+  "lesson": "Sexual and reproductive health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Sexual and reproductive health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-falls-prevention": {
+  "title": "Causes and prevention",
+  "caption": "Personal alarms and teaching how to get up reduce the harm of a long lie.",
+  "alt": "Rows: weak muscles and poor balance, strength and balance exercise; sedatives, medication review; poor eyesight, eye tests and cataract surgery; home hazards, occupational therapy; fractures, treat osteoporosis.",
+  "description": [
+   "Exercise.",
+   "Medicines.",
+   "Eyes.",
+   "Home.",
+   "Bones."
+  ],
+  "course": "health",
+  "lesson": "Frailty and falls",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Frailty and falls"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-falls-rates": {
+  "title": "Falls by age",
+  "caption": "Around one in three over 65 fall each year, about half of those over 80.",
+  "alt": "Bar chart of share falling each year: over 65 about 33%; over 80 about 50%.",
+  "description": [
+   "Over 65: 33.",
+   "Over 80: 50."
+  ],
+  "course": "health",
+  "lesson": "Frailty and falls",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Frailty and falls"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "falls rise with age",
+    "ok": true,
+    "detail": "computed over 80"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "7 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "7 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-first-1001": {
+  "title": "The first 1,001 days",
+  "caption": "Adverse childhood experiences are linked to poorer adult health.",
+  "alt": "Centre: conception to age two. Arms: brain development; parental support; early education; reducing child poverty; preventing ACEs.",
+  "description": [
+   "Brain.",
+   "Parents.",
+   "Education.",
+   "Poverty.",
+   "ACEs."
+  ],
+  "course": "health",
+  "lesson": "Child health and the Healthy Child Programme",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Child health and the Healthy Child Programme"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Brain development, Parent support, Early education, Less child poverty, Prevent ACEs"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-frailty-decline": {
+  "title": "Why frailty matters",
+  "caption": "Frailty is not inevitable and can sometimes be improved.",
+  "alt": "Steps: reduced reserve across body systems; minor illness or change; big decline in function; loss of independence.",
+  "description": [
+   "Low reserve.",
+   "Minor trigger.",
+   "Big decline.",
+   "Dependence."
+  ],
+  "course": "health",
+  "lesson": "Frailty and falls",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Frailty and falls"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-functional-ability": {
+  "title": "Healthy ageing",
+  "caption": "The UN Decade of Healthy Ageing runs 2021 to 2030.",
+  "alt": "Centre: functional ability. Arms: intrinsic capacity, physical and mental; environment, homes, transport, services, attitudes.",
+  "description": [
+   "Intrinsic capacity.",
+   "Environment."
+  ],
+  "course": "health",
+  "lesson": "Healthy ageing",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Healthy ageing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Intrinsic capacity, Environment, Free of ageism"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-health-check-flow": {
+  "title": "The NHS Health Check",
+  "caption": "Every five years for adults aged 40 to 74 without existing heart disease or diabetes.",
+  "alt": "Steps: measure blood pressure, cholesterol, BMI; ask about smoking, alcohol, activity; estimate 10-year risk of heart disease and stroke; advice, referral or treatment such as statins.",
+  "description": [
+   "Measure.",
+   "Ask.",
+   "Risk.",
+   "Act."
+  ],
+  "course": "health",
+  "lesson": "Adult health checks",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Adult health checks"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-hv-reviews": {
+  "title": "Five mandated health visitor reviews",
+  "caption": "Health visitors for 0 to 5, school nurses for 5 to 19.",
+  "alt": "Steps: antenatal contact; new birth visit at 10 to 14 days; 6 to 8 week review; 9 to 12 month review; 2 to 2½ year review.",
+  "description": [
+   "Antenatal.",
+   "New birth.",
+   "6–8 weeks.",
+   "9–12 months.",
+   "2–2½ years."
+  ],
+  "course": "health",
+  "lesson": "Child health and the Healthy Child Programme",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Child health and the Healthy Child Programme"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-labour-stages": {
+  "title": "Three stages of labour",
+  "caption": "Birth can be at home, a midwife-led unit or an obstetric unit, depending on risk.",
+  "alt": "Steps: first stage, cervix dilates to about 10 cm; second stage, baby born; third stage, placenta delivered.",
+  "description": [
+   "Dilation.",
+   "Birth.",
+   "Placenta."
+  ],
+  "course": "health",
+  "lesson": "Birth and the newborn",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Birth and the newborn"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-le-vs-hle": {
+  "title": "Life expectancy and healthy life expectancy",
+  "caption": "Both are much lower in deprived areas.",
+  "alt": "Rows: life expectancy, total years, rose for a century, slowed after 2011; healthy life expectancy, years in good health, much lower; gap, last 15 to 20 years in poorer health.",
+  "description": [
+   "Life expectancy.",
+   "Healthy LE.",
+   "Gap."
+  ],
+  "course": "health",
+  "lesson": "Healthy ageing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Healthy ageing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-menopause-stages": {
+  "title": "Stages of menopause",
+  "caption": "Premature ovarian insufficiency, before 40, affects about 1 in 100.",
+  "alt": "Steps: perimenopause, fluctuating hormones and symptoms; menopause, no period for 12 months, average age 51; postmenopause, higher risk of osteoporosis and cardiovascular disease.",
+  "description": [
+   "Perimenopause.",
+   "Menopause.",
+   "Postmenopause."
+  ],
+  "course": "health",
+  "lesson": "Menopause",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Menopause"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-menopause-symptoms": {
+  "title": "Common symptoms",
+  "caption": "Experiences vary widely.",
+  "alt": "Centre: menopause. Arms: hot flushes and night sweats; sleep problems; low mood or anxiety; poor concentration; joint aches; vaginal dryness.",
+  "description": [
+   "Flushes.",
+   "Sleep.",
+   "Mood.",
+   "Concentration.",
+   "Joints.",
+   "Dryness."
+  ],
+  "course": "health",
+  "lesson": "Menopause",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Menopause"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Hot flushes, sweats, Sleep problems, Low mood, anxiety, Poor concentration, Joint aches, Vaginal dryness"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-menopause-treatment": {
+  "title": "Treatment and support",
+  "caption": "An HRT prescription prepayment certificate began in England in 2023.",
+  "alt": "Rows: HRT, most effective for many symptoms, discuss benefits and risks; CBT; lifestyle; non-hormonal medicines; workplace support and Equality Act protection.",
+  "description": [
+   "HRT.",
+   "CBT.",
+   "Lifestyle.",
+   "Non-hormonal.",
+   "Work."
+  ],
+  "course": "health",
+  "lesson": "Menopause",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Menopause"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-mh-onset": {
+  "title": "Mental illness starts young",
+  "caption": "Half of lifetime mental illness starts by about age 14.",
+  "alt": "Graph of cumulative share of lifetime mental illness that has started, by age: reaches 50% at about 14 and rises more slowly after (illustrative).",
+  "description": [
+   "Steep in childhood and teens.",
+   "50% by 14."
+  ],
+  "course": "health",
+  "lesson": "Adolescent health",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Adolescent health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "half by age 14",
+    "ok": true,
+    "detail": "y(14) = 49.9926"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "hlth-milestones": {
+  "title": "Typical motor milestones",
+  "caption": "Children vary widely; professionals look for patterns, not single late skills.",
+  "alt": "Bar chart of typical age in months: head up 3; sitting 7; pincer grip 10; walking 12.",
+  "description": [
+   "Head 3.",
+   "Sit 7.",
+   "Pincer 10.",
+   "Walk 12."
+  ],
+  "course": "health",
+  "lesson": "Infant health and development",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Infant health and development"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "walking comes last",
+    "ok": true,
+    "detail": "computed walks"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "13 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "13 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-newborn-checks": {
+  "title": "A newborn's first week",
+  "caption": "Premature is before 37 weeks; low birth weight under 2,500 g.",
+  "alt": "Steps: birth, Apgar and vitamin K; within 72 hours, physical examination of eyes, heart, hips, testes; hearing screen; about day 5, heel prick blood spot for nine conditions.",
+  "description": [
+   "Apgar.",
+   "72-hour check.",
+   "Hearing.",
+   "Heel prick."
+  ],
+  "course": "health",
+  "lesson": "Birth and the newborn",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Birth and the newborn"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-palliative-vs-eol": {
+  "title": "Palliative and end of life care",
+  "caption": "Most people say they would prefer to die at home, though many die in hospital.",
+  "alt": "Two columns. Palliative care: life-limiting illness, quality of life, physical, psychological, social, spiritual needs. End of life care: usually the last year of life, including the last days.",
+  "description": [
+   "Palliative.",
+   "End of life."
+  ],
+  "course": "health",
+  "lesson": "End of life care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: End of life care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-preconception": {
+  "title": "Before conception",
+  "caption": "Partners' health, such as smoking, also matters.",
+  "alt": "Rows: folic acid 400 micrograms a day until 12 weeks, prevents neural tube defects; stop smoking; avoid alcohol; healthy weight; review medicines; check rubella immunity.",
+  "description": [
+   "Folic acid.",
+   "Smoking.",
+   "Alcohol.",
+   "Weight.",
+   "Medicines."
+  ],
+  "course": "health",
+  "lesson": "Preconception and pregnancy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Preconception and pregnancy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-pregnancy-risks": {
+  "title": "Risks in pregnancy",
+  "caption": "Outcomes are worse in deprived areas and for some Black and Asian women.",
+  "alt": "Centre: pregnancy. Arms: smoking, low birth weight and stillbirth; alcohol, fetal alcohol spectrum disorder; gestational diabetes; pre-eclampsia; perinatal mental illness.",
+  "description": [
+   "Smoking.",
+   "Alcohol.",
+   "Gestational diabetes.",
+   "Pre-eclampsia.",
+   "Mental illness."
+  ],
+  "course": "health",
+  "lesson": "Preconception and pregnancy",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Preconception and pregnancy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Smoking, Alcohol, Gestational diabetes, Pre-eclampsia, Perinatal mental illness"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-sti-table": {
+  "title": "Key STIs",
+  "caption": "Testing, condoms, vaccination and partner notification reduce spread.",
+  "alt": "Rows: chlamydia, often no symptoms, infertility; gonorrhoea, antibiotic resistance; syphilis, rising; HPV, warts and cervical cancer, vaccine at 12 to 13; HIV, undetectable equals untransmittable, PrEP.",
+  "description": [
+   "Chlamydia.",
+   "Gonorrhoea.",
+   "Syphilis.",
+   "HPV.",
+   "HIV."
+  ],
+  "course": "health",
+  "lesson": "Sexual and reproductive health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Sexual and reproductive health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-teen-brain": {
+  "title": "Why teenagers take risks",
+  "caption": "The prefrontal cortex develops into the mid-twenties.",
+  "alt": "Two columns. Reward-seeking systems: mature earlier, strong peer influence. Prefrontal cortex: planning and impulse control, matures into mid-twenties.",
+  "description": [
+   "Reward early.",
+   "Control later."
+  ],
+  "course": "health",
+  "lesson": "Adolescent health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Adolescent health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-teen-consent": {
+  "title": "Young people's rights",
+  "caption": "Information is shared only with consent unless there is serious risk of harm.",
+  "alt": "Rows: 16 and 17, can consent to own treatment; under 16, if Gillick competent; confidentiality, offered by default; services, school nurses, Mental Health Support Teams.",
+  "description": [
+   "16–17.",
+   "Under 16.",
+   "Confidential.",
+   "Services."
+  ],
+  "course": "health",
+  "lesson": "Adolescent health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Adolescent health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-transition-services": {
+  "title": "Moving to adult services",
+  "caption": "Poorly managed transitions lead to disengagement.",
+  "alt": "Steps: plan early from about 13 to 14; named worker; involve the young person; flexible timing around 18; adult service.",
+  "description": [
+   "Plan early.",
+   "Named worker.",
+   "Involve.",
+   "Flexible."
+  ],
+  "course": "health",
+  "lesson": "Young adults and health",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Young adults and health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-who-carers": {
+  "title": "Who carers are",
+  "caption": "Around 5 million in England and Wales provided unpaid care in the 2021 Census.",
+  "alt": "Centre: unpaid carer. Arms: young carers under 18; parents of disabled children; partners; adult children of older parents; older carers.",
+  "description": [
+   "Young.",
+   "Parents.",
+   "Partners.",
+   "Adult children.",
+   "Older carers."
+  ],
+  "course": "health",
+  "lesson": "Carers and caring",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Carers and caring"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Young carers, Parents, Partners, Adult children, Older carers"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-young-adult-deaths": {
+  "title": "Leading causes of death in young adults",
+  "caption": "Mental health problems often begin in the late teens and early twenties.",
+  "alt": "Rows: suicide; accidents, especially road traffic collisions; drug poisoning.",
+  "description": [
+   "Suicide.",
+   "Accidents.",
+   "Drugs."
+  ],
+  "course": "health",
+  "lesson": "Young adults and health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Young adults and health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-young-adult-transitions": {
+  "title": "Transitions in young adulthood",
+  "caption": "Habits formed now often persist.",
+  "alt": "Centre: young adult. Arms: leaving home; education or training; starting work; relationships; financial independence.",
+  "description": [
+   "Home.",
+   "Education.",
+   "Work.",
+   "Relationships.",
+   "Money."
+  ],
+  "course": "health",
+  "lesson": "Young adults and health",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u11.js: Young adults and health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Leaving home, Education, training, Starting work, Relationships, Money"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

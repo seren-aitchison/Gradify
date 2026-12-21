@@ -1,0 +1,78 @@
+{
+ "id": "hlth-carer-rights",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Carers and caring",
+ "title": "Carers' rights",
+ "caption": "GPs can record carers and offer health checks and flu vaccines.",
+ "alt": "Rows: Care Act 2014, carer's assessment; Carer's Allowance, 35 hours a week or more; Carer's Leave Act 2023, unpaid leave from April 2024; local carers' centres, advice and peer support.",
+ "description": [
+  "Assessment.",
+  "Allowance.",
+  "Leave.",
+  "Centres."
+ ],
+ "terms": [
+  "carer's assessment",
+  "Carer's Allowance",
+  "35 hours",
+  "Carer's Leave Act 2023"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Care Act 2014",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Carer's assessment",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Carer's Allowance",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "35+ hours a week",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Carer's Leave Act",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Unpaid leave, 2024",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Carers' centres",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Advice, peer support",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

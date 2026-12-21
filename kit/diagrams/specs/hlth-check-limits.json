@@ -1,0 +1,75 @@
+{
+ "id": "hlth-check-limits",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Adult health checks",
+ "title": "Benefits and limits",
+ "caption": "Lower uptake in deprived groups can widen inequalities.",
+ "alt": "Two columns. Benefits: detect high blood pressure early, fewer deaths from bowel, breast and cervical cancer. Limits: low uptake where risk is high, false positives, overdiagnosis, anxiety.",
+ "description": [
+  "Benefits.",
+  "Limits."
+ ],
+ "terms": [
+  "false positives",
+  "overdiagnosis",
+  "uptake is lower in deprived groups"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Benefits",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Limits",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Early high BP",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Low uptake if deprived",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Fewer cancer deaths",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "False positives",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Risk advice",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Overdiagnosis, anxiety",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

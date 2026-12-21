@@ -1,0 +1,37 @@
+{
+ "id": "hlth-newborn-checks",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Birth and the newborn",
+ "title": "A newborn's first week",
+ "caption": "Premature is before 37 weeks; low birth weight under 2,500 g.",
+ "alt": "Steps: birth, Apgar and vitamin K; within 72 hours, physical examination of eyes, heart, hips, testes; hearing screen; about day 5, heel prick blood spot for nine conditions.",
+ "description": [
+  "Apgar.",
+  "72-hour check.",
+  "Hearing.",
+  "Heel prick."
+ ],
+ "terms": [
+  "Vitamin K",
+  "newborn physical examination",
+  "newborn blood spot",
+  "72 hours"
+ ],
+ "kind": "sequence",
+ "end": "Day 5: heel prick, 9 conditions",
+ "steps": [
+  {
+   "label": "Birth",
+   "note": "Apgar, vitamin K"
+  },
+  {
+   "label": "Within 72 hours",
+   "note": "eyes, heart, hips"
+  },
+  {
+   "label": "Hearing screen"
+  }
+ ]
+}

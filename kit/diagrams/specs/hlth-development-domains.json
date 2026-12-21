@@ -1,0 +1,78 @@
+{
+ "id": "hlth-development-domains",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Infant health and development",
+ "title": "Four areas of development",
+ "caption": "Milestones give typical ages, not deadlines.",
+ "alt": "Rows: gross motor, head up, sit, walk; fine motor, grasp then pincer grip; language, cooing, babbling, first words around 12 months; social, smile at 6 weeks, stranger wariness.",
+ "description": [
+  "Gross.",
+  "Fine.",
+  "Language.",
+  "Social."
+ ],
+ "terms": [
+  "Gross motor",
+  "Fine motor",
+  "Language",
+  "social smile"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Gross motor",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Head, sit, walk",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Fine motor",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Grasp → pincer",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Language",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Coo, babble, words",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Social",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Smile ~6 weeks",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

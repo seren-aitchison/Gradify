@@ -1,0 +1,75 @@
+{
+ "id": "hlth-caring-impact",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Carers and caring",
+ "title": "The impact of caring",
+ "caption": "Carers' own health is often neglected.",
+ "alt": "Two columns. Positive: meaning, closeness. Negative: stress, fatigue, depression, physical strain, isolation, reduced work, young carers missing school.",
+ "description": [
+  "Positive.",
+  "Negative."
+ ],
+ "terms": [
+  "meaning and closeness",
+  "stress",
+  "isolation"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Can bring",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Can cost",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Meaning",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Stress, depression",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Closeness",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Isolation, strain",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Purpose",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Work, money, school",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

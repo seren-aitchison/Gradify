@@ -1,0 +1,48 @@
+{
+ "id": "hlth-falls-rates",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Frailty and falls",
+ "title": "Falls by age",
+ "caption": "Around one in three over 65 fall each year, about half of those over 80.",
+ "alt": "Bar chart of share falling each year: over 65 about 33%; over 80 about 50%.",
+ "description": [
+  "Over 65: 33.",
+  "Over 80: 50."
+ ],
+ "terms": [
+  "one in three",
+  "about half of those over 80"
+ ],
+ "categories": [
+  "over 65",
+  "over 80"
+ ],
+ "values": [
+  33,
+  50
+ ],
+ "range": {
+  "y": [
+   0,
+   60
+  ]
+ },
+ "ticks": [
+  20,
+  40,
+  60
+ ],
+ "axisLabels": [
+  "age",
+  "% falling each year"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "over 80",
+   "name": "falls rise with age"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "id": "hlth-milestones",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Infant health and development",
+ "title": "Typical motor milestones",
+ "caption": "Children vary widely; professionals look for patterns, not single late skills.",
+ "alt": "Bar chart of typical age in months: head up 3; sitting 7; pincer grip 10; walking 12.",
+ "description": [
+  "Head 3.",
+  "Sit 7.",
+  "Pincer 10.",
+  "Walk 12."
+ ],
+ "terms": [
+  "Gross motor",
+  "pincer grip",
+  "walking"
+ ],
+ "categories": [
+  "head up",
+  "sits",
+  "pincer grip",
+  "walks"
+ ],
+ "values": [
+  3,
+  7,
+  10,
+  12
+ ],
+ "range": {
+  "y": [
+   0,
+   14
+  ]
+ },
+ "ticks": [
+  2,
+  4,
+  6,
+  8,
+  10,
+  12,
+  14
+ ],
+ "axisLabels": [
+  "milestone",
+  "typical age (months)"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "walks",
+   "name": "walking comes last"
+  }
+ ]
+}

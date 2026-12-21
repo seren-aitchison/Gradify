@@ -1,0 +1,78 @@
+{
+ "id": "hlth-advance-planning",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "End of life care",
+ "title": "Planning ahead",
+ "caption": "An advance decision to refuse treatment is legally binding if valid and applicable.",
+ "alt": "Rows: advance care planning, record wishes and preferred place; lasting power of attorney for health and welfare; advance decision to refuse treatment; DNACPR and ReSPECT forms.",
+ "description": [
+  "ACP.",
+  "LPA.",
+  "ADRT.",
+  "DNACPR."
+ ],
+ "terms": [
+  "Advance care planning",
+  "lasting power of attorney",
+  "advance decision to refuse treatment",
+  "ReSPECT"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Advance care plan",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Wishes, place of care",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "LPA (health)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Trusted decision-maker",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "ADRT",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Legally binding refusal",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "DNACPR, ReSPECT",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Emergency treatment",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

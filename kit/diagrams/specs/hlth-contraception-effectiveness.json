@@ -1,0 +1,45 @@
+{
+ "id": "hlth-contraception-effectiveness",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Sexual and reproductive health",
+ "title": "Contraception: most to least effective",
+ "caption": "Only condoms also protect against STIs.",
+ "alt": "From most effective: LARC such as implant, IUD, IUS; pill and injection with correct use; condoms in typical use.",
+ "description": [
+  "LARC.",
+  "Pill, injection.",
+  "Condoms."
+ ],
+ "terms": [
+  "Long-acting reversible contraception (LARC)",
+  "condoms",
+  "intrauterine device (IUD)"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "arrowLabel": "less effective",
+ "expect": [
+  "LARC",
+  "Pill, injection",
+  "Condoms"
+ ],
+ "items": [
+  {
+   "label": "LARC",
+   "detail": "implant, IUD, IUS",
+   "colour": "a1"
+  },
+  {
+   "label": "Pill, injection",
+   "detail": "correct use",
+   "colour": "a3"
+  },
+  {
+   "label": "Condoms",
+   "detail": "+ STI protection",
+   "colour": "a4"
+  }
+ ]
+}

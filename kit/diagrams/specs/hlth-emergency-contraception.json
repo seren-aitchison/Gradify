@@ -1,0 +1,51 @@
+{
+ "id": "hlth-emergency-contraception",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Sexual and reproductive health",
+ "title": "Emergency contraception",
+ "caption": "Contraception is free from NHS sexual health clinics and GPs.",
+ "alt": "Rows: pills, most effective the sooner taken; copper IUD, the most effective option, up to five days.",
+ "description": [
+  "Pills.",
+  "Copper IUD."
+ ],
+ "terms": [
+  "Emergency contraception",
+  "copper IUD",
+  "five days"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Pills",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sooner = better",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Copper IUD",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Most effective, ≤ 5 days",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "hlth-preconception",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Preconception and pregnancy",
+ "title": "Before conception",
+ "caption": "Partners' health, such as smoking, also matters.",
+ "alt": "Rows: folic acid 400 micrograms a day until 12 weeks, prevents neural tube defects; stop smoking; avoid alcohol; healthy weight; review medicines; check rubella immunity.",
+ "description": [
+  "Folic acid.",
+  "Smoking.",
+  "Alcohol.",
+  "Weight.",
+  "Medicines."
+ ],
+ "terms": [
+  "folic acid",
+  "400 micrograms",
+  "neural tube defects",
+  "rubella"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Folic acid",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "400 µg/day to 12 weeks",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Smoking",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Stop",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Alcohol",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Avoid",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Weight",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Healthy",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Medicines, rubella",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Review, check immunity",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

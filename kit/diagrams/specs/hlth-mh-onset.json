@@ -1,0 +1,72 @@
+{
+ "id": "hlth-mh-onset",
+ "renderer": "graph",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Adolescent health",
+ "title": "Mental illness starts young",
+ "caption": "Half of lifetime mental illness starts by about age 14.",
+ "alt": "Graph of cumulative share of lifetime mental illness that has started, by age: reaches 50% at about 14 and rises more slowly after (illustrative).",
+ "description": [
+  "Steep in childhood and teens.",
+  "50% by 14."
+ ],
+ "terms": [
+  "half of lifetime mental illness starts by about age 14"
+ ],
+ "range": {
+  "x": [
+   0,
+   40
+  ],
+  "y": [
+   0,
+   100
+  ]
+ },
+ "ticks": [
+  [
+   10,
+   20,
+   30,
+   40
+  ],
+  [
+   25,
+   50,
+   75,
+   100
+  ]
+ ],
+ "height": [
+  340,
+  320
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "age",
+  "% of lifetime cases begun (illustrative)"
+ ],
+ "curves": [
+  {
+   "expr": "100*(1-exp(-x*0.0495))",
+   "colour": "a1"
+  }
+ ],
+ "points": [
+  {
+   "x": 14,
+   "y": 50,
+   "label": "14"
+  }
+ ],
+ "checks": [
+  {
+   "type": "point",
+   "expr": "100*(1-exp(-x*0.0495))",
+   "x": 14,
+   "y": 50.0,
+   "name": "half by age 14"
+  }
+ ]
+}

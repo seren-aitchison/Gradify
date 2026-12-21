@@ -1,0 +1,51 @@
+{
+ "id": "hlth-pregnancy-risks",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Preconception and pregnancy",
+ "title": "Risks in pregnancy",
+ "caption": "Outcomes are worse in deprived areas and for some Black and Asian women.",
+ "alt": "Centre: pregnancy. Arms: smoking, low birth weight and stillbirth; alcohol, fetal alcohol spectrum disorder; gestational diabetes; pre-eclampsia; perinatal mental illness.",
+ "description": [
+  "Smoking.",
+  "Alcohol.",
+  "Gestational diabetes.",
+  "Pre-eclampsia.",
+  "Mental illness."
+ ],
+ "terms": [
+  "gestational diabetes",
+  "pre-eclampsia",
+  "fetal alcohol spectrum disorder"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Pregnancy"
+ },
+ "arms": [
+  {
+   "label": "Smoking",
+   "note": "low birth weight",
+   "dir": 0
+  },
+  {
+   "label": "Alcohol",
+   "note": "FASD",
+   "dir": 72
+  },
+  {
+   "label": "Gestational diabetes",
+   "dir": 144
+  },
+  {
+   "label": "Pre-eclampsia",
+   "dir": 216
+  },
+  {
+   "label": "Perinatal mental illness",
+   "dir": 288
+  }
+ ]
+}

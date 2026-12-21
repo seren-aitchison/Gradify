@@ -1,0 +1,63 @@
+{
+ "id": "hlth-teen-brain",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Adolescent health",
+ "title": "Why teenagers take risks",
+ "caption": "The prefrontal cortex develops into the mid-twenties.",
+ "alt": "Two columns. Reward-seeking systems: mature earlier, strong peer influence. Prefrontal cortex: planning and impulse control, matures into mid-twenties.",
+ "description": [
+  "Reward early.",
+  "Control later."
+ ],
+ "terms": [
+  "prefrontal cortex",
+  "reward-seeking",
+  "mid-twenties"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Reward systems",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Prefrontal cortex",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Mature earlier",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Matures mid-20s",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Seek thrills, peers",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Plan, control impulses",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

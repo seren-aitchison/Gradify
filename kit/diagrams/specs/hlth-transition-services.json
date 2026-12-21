@@ -1,0 +1,36 @@
+{
+ "id": "hlth-transition-services",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Young adults and health",
+ "title": "Moving to adult services",
+ "caption": "Poorly managed transitions lead to disengagement.",
+ "alt": "Steps: plan early from about 13 to 14; named worker; involve the young person; flexible timing around 18; adult service.",
+ "description": [
+  "Plan early.",
+  "Named worker.",
+  "Involve.",
+  "Flexible."
+ ],
+ "terms": [
+  "planned transition",
+  "named worker",
+  "13 to 14"
+ ],
+ "kind": "sequence",
+ "end": "Flexible move to adult care",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "Start at 13–14",
+   "note": "plan"
+  },
+  {
+   "label": "Named worker"
+  },
+  {
+   "label": "Involve the young person"
+  }
+ ]
+}

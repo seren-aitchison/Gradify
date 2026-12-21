@@ -12,14 +12,17 @@ H: Before conception
 - Stopping **smoking**, avoiding **alcohol**, reaching a healthy weight and reviewing medicines with a doctor improve outcomes.
 - Vaccinations, such as rubella immunity, protect the baby.
 - Partners' health, such as smoking, also matters.
+D: hlth-preconception
 H: Antenatal care and screening
 - Women are encouraged to book antenatal care by about 10 weeks.
 - A **dating scan** at about 11 to 14 weeks and an **anomaly scan** at about 18 to 21 weeks.
 - Screening is offered for infectious diseases (HIV, hepatitis B, syphilis), sickle cell and thalassaemia, and for Down's, Edwards' and Patau's syndromes.
 - Midwives monitor blood pressure, urine and the baby's growth, and screen for mental health problems.
 - Screening is a choice: parents decide whether to have each test.
+D: hlth-antenatal-timeline
 H: Risks in pregnancy
 P: **Smoking** increases the risk of low birth weight, premature birth and stillbirth. The UK Chief Medical Officers advise that the safest approach is not to drink **alcohol** at all in pregnancy, as it can cause fetal alcohol spectrum disorder. Medical risks include **gestational diabetes**, **pre-eclampsia** (high blood pressure with signs of organ strain) and perinatal mental illness. Outcomes are worse for women in deprived areas and for some Black and Asian women, reflecting health inequalities.
+D: hlth-pregnancy-risks
 X: Planning a pregnancy.
 > A couple plans to try for a baby.
 > The woman starts folic acid and checks her vaccinations with her GP; both stop smoking with NHS support.
@@ -68,14 +71,17 @@ H: Labour and birth
 - **Third stage**: the placenta is delivered.
 - Women can choose to give birth at home, in a midwife-led unit or in an obstetric unit, depending on risk.
 - **Premature** birth is before 37 weeks; **low birth weight** is under 2,500 g.
+D: hlth-labour-stages
 H: Newborn checks
 - The **Apgar score** at 1 and 5 minutes rates appearance (colour), pulse, grimace (reflexes), activity and respiration, from 0 to 10.
 - A **newborn physical examination** within 72 hours checks the eyes, heart, hips and, in boys, testes.
 - The **newborn blood spot** (heel prick) test at about 5 days screens for nine rare conditions, including sickle cell disease, cystic fibrosis and congenital hypothyroidism.
 - A **newborn hearing** screen is offered.
 - **Vitamin K** is offered to prevent a rare bleeding disorder.
+D: hlth-apgar
 H: Early care
 P: **Skin-to-skin** contact soon after birth helps regulate the baby's temperature and heart rate and supports bonding and breastfeeding. The WHO recommends **exclusive breastfeeding** for the first six months. Breastfeeding reduces infections in babies and lowers the mother's risk of breast and ovarian cancer. Mothers who cannot or choose not to breastfeed should be supported without judgement. Midwives and health visitors check mother and baby at home in the first weeks.
+D: hlth-newborn-checks
 X: A newborn's first week.
 > At birth the baby's Apgar scores are 8 and then 9, showing good adaptation.
 > She has skin-to-skin contact and her first feed.
@@ -123,12 +129,15 @@ H: Development
 - **Language**: cooing, babbling, then first words around 12 months.
 - **Social**: a social smile at about 6 weeks, wariness of strangers later in the first year.
 - Children vary widely; milestones give typical ages, and professionals look for patterns and delays rather than single late skills.
+D: hlth-milestones
+D: hlth-development-domains
 H: Growth and immunisation
 - Weight, length and head circumference are plotted on **UK-WHO growth charts** in the personal child health record ("red book").
 - The routine **immunisation** programme starts at 8 weeks, protecting against diseases such as diphtheria, tetanus, whooping cough, polio, Hib, hepatitis B, rotavirus, meningococcal B and pneumococcal infection, with MMR from one year. Details of the schedule change over time.
 - High uptake protects individuals and the community through herd immunity.
 H: Feeding and safe sleep
 P: The NHS advises introducing solid foods (**weaning**) at around 6 months. Safe sleep advice to reduce the risk of **sudden infant death syndrome (SIDS)** includes placing babies on their **back** to sleep, in a clear cot in the parents' room for the first six months, with a smoke-free environment. Rates of SIDS fell sharply in the UK after the "Back to Sleep" campaign began in 1991. Warm, responsive care supports secure **attachment** and healthy development.
+D: hlth-back-to-sleep
 X: Reading a growth chart.
 > A baby's weight has followed the 50th centile line since birth.
 > At 8 months, it has dropped to the 9th centile.
@@ -176,12 +185,15 @@ H: The Healthy Child Programme
 - Delivered by **health visitors** for 0 to 5 years and **school nurses** for 5 to 19 years, commissioned by local authorities.
 - Five mandated health visitor reviews in England: antenatal contact, new birth visit (10 to 14 days), 6 to 8 week review, 9 to 12 month review and 2 to 2½ year review.
 - Reviews cover growth, development, feeding, safety, immunisation, parental mental health and safeguarding.
+D: hlth-hv-reviews
 H: Child health issues
 - **Obesity**: the **National Child Measurement Programme** weighs and measures children in Reception and Year 6; about one in five Year 6 children are living with obesity, with much higher rates in deprived areas.
 - **Oral health**: tooth decay is a common reason for hospital admission in young children, and is largely preventable through less sugar, brushing with fluoride toothpaste and dental visits.
 - **Mental health**, **accidents**, **asthma**, **immunisation** uptake and **child poverty** are other priorities.
+D: hlth-child-health-issues
 H: Early years matter
 P: The first 1,001 days, from conception to age two, are a critical period for brain development and lifelong health. **Adverse childhood experiences (ACEs)**, such as abuse, neglect or household problems, are linked to poorer health in adulthood. Support for parents, early education and reducing child poverty are among the most effective public health investments.
+D: hlth-first-1001
 X: The 2 to 2½ year review.
 > A health visitor sees a two-year-old and his parents.
 > She checks his development with a structured questionnaire, his growth and his teeth.
@@ -227,13 +239,16 @@ H: Physical and brain changes
 - **Puberty** usually begins between about 8 and 13 in girls and 9 and 14 in boys, driven by hormones; growth spurts, sexual maturation and changes in sleep patterns follow.
 - The **prefrontal cortex**, involved in planning and impulse control, continues to develop into the mid-twenties, while reward-seeking systems mature earlier, which may help explain risk-taking.
 - Teenagers' body clocks shift later, so early school starts can cause sleep deprivation.
+D: hlth-teen-brain
 H: Mental health and risk
 - Many mental health problems begin in adolescence: half of lifetime mental illness starts by about age 14, according to widely cited research.
 - Common issues include anxiety, depression, eating disorders and self-harm.
 - Risk behaviours include smoking, vaping, alcohol, drugs and unsafe sex; peer influence is strong.
 - Social media can offer connection and support but is linked with sleep disruption, comparison and online harms; evidence on overall effects is debated.
+D: hlth-mh-onset
 H: Rights and services
 P: Young people aged 16 and 17 can consent to their own treatment, and younger children can if they are **Gillick competent**. Health professionals should offer **confidential** care, sharing information only with consent unless there is a serious risk of harm. Youth-friendly services, school nurses, Mental Health Support Teams in schools and children and young people's mental health services provide help, though waiting times can be long.
+D: hlth-teen-consent
 X: Why teenagers take risks.
 > A 15-year-old knows that vaping is harmful but tries it with friends.
 > Reward systems in the teenage brain respond strongly to peer approval and novelty.
@@ -280,12 +295,15 @@ H: Contraception
 - The pill and injection are effective with correct use; **condoms** are less effective at preventing pregnancy in typical use but are the only method that also protects against STIs.
 - **Emergency contraception** includes pills (most effective the sooner taken) and the copper IUD, the most effective option, up to five days after unprotected sex.
 - Contraception is free from NHS sexual health clinics and GPs.
+D: hlth-contraception-effectiveness
+D: hlth-emergency-contraception
 H: Sexually transmitted infections
 - **Chlamydia** is the most commonly diagnosed bacterial STI in England and often has no symptoms; untreated, it can cause infertility.
 - **Gonorrhoea** is increasingly resistant to antibiotics; **syphilis** diagnoses have risen in recent years.
 - **HPV** causes genital warts and most cervical cancers; HPV vaccination is offered to all pupils at 12 to 13.
 - **HIV** is treatable: people on effective treatment with an undetectable viral load cannot pass it on sexually (undetectable equals untransmittable), and **PrEP** prevents infection.
 - Testing, condoms, vaccination and partner notification reduce spread.
+D: hlth-sti-table
 H: Services and law
 P: Free, confidential sexual health clinics and online testing are available. **Relationships and sex education** has been statutory in English secondary schools since 2020. Abortion is legal in Great Britain under the Abortion Act 1967, usually up to 24 weeks with two doctors' agreement, and in Northern Ireland since 2020 under separate regulations. Healthy relationships, consent and respect are central to sexual health.
 X: Choosing contraception.
@@ -335,13 +353,16 @@ H: Transitions
 - These bring opportunities and stresses: loneliness, money worries, insecure work or housing.
 - Young people not in education, employment or training (**NEET**) have worse health outcomes.
 - Habits formed now, such as diet, activity, drinking and smoking, often persist.
+D: hlth-young-adult-transitions
 H: Risks
 - Leading causes of death in young adults include **suicide**, **accidents** (especially road traffic collisions) and **drug poisoning**.
 - Mental health problems often peak in onset in the late teens and early twenties.
 - **Binge drinking**, drug use and risky driving are more common at this age.
 - Sexual health needs continue, as STI diagnoses are highest in young adults.
+D: hlth-young-adult-deaths
 H: Transition to adult services
 P: Young people with long-term conditions, such as diabetes, cystic fibrosis or mental health problems, must move from children's to adult services, often around age 18. Poorly managed transitions can lead to disengagement, missed appointments and worse control of conditions. NICE recommends planned transition starting early (from about age 13 to 14), a named worker, involving the young person, and flexibility over timing.
+D: hlth-transition-services
 X: A difficult transition.
 > A 17-year-old with type 1 diabetes has been cared for by a paediatric team since childhood.
 > At 18 she is moved to a busy adult clinic where she knows no one.
@@ -388,6 +409,7 @@ H: The NHS Health Check
 - Measures blood pressure, cholesterol, body mass index and, where indicated, blood sugar; asks about smoking, alcohol and physical activity.
 - Estimates the risk of heart disease and stroke over the next ten years and gives advice, referrals or treatment, such as support to stop smoking or statins.
 - People aged 65 to 74 are also given information about dementia.
+D: hlth-health-check-flow
 H: Screening programmes
 - **Cervical screening**: people with a cervix aged 25 to 64, testing for high-risk HPV.
 - **Breast screening**: women aged 50 to 71, every three years.
@@ -395,8 +417,10 @@ H: Screening programmes
 - **Abdominal aortic aneurysm** screening: men in the year they turn 65.
 - **Diabetic eye screening** for people with diabetes aged 12 and over.
 - Eligibility ages and intervals change over time; check current NHS guidance.
+D: hlth-adult-screening
 H: Benefits and limits
 P: Health checks can detect high blood pressure and raised risk early, and screening reduces deaths from bowel, breast and cervical cancer. But uptake is lower in deprived groups who are often at higher risk, which can widen inequalities. Screening also brings false positives, overdiagnosis and anxiety. Evidence on the overall impact of general health checks is mixed, so programmes must be evaluated and targeted carefully.
+D: hlth-check-limits
 X: A Health Check.
 > A 52-year-old man attends his NHS Health Check. His blood pressure is 152/94 and he smokes.
 > His ten-year cardiovascular risk is raised.
@@ -443,12 +467,15 @@ H: Stages and timing
 - **Perimenopause** is the transition before, when hormone levels fluctuate and symptoms often start.
 - **Premature ovarian insufficiency** is menopause before 40, affecting about 1 in 100 women.
 - Menopause can also be caused by surgery or cancer treatment.
+D: hlth-menopause-stages
 H: Symptoms and effects
 - Common symptoms include **hot flushes**, night sweats, sleep problems, low mood or anxiety, poor concentration, joint aches and vaginal dryness.
 - Lower oestrogen increases the risk of **osteoporosis** and **cardiovascular disease** over time.
 - Experiences vary widely; some people have few symptoms, others severe ones.
+D: hlth-menopause-symptoms
 H: Treatment and support
 P: **Hormone replacement therapy (HRT)** replaces oestrogen (with progestogen if the womb is present) and is the most effective treatment for many symptoms; benefits and risks, such as a small increase in breast cancer risk with some types, should be discussed individually. **CBT**, lifestyle changes and non-hormonal medicines can also help. Employers increasingly offer menopause support, and severe symptoms may be protected under the Equality Act 2010 through sex, age or disability discrimination. In England, an HRT prescription prepayment certificate was introduced in 2023.
+D: hlth-menopause-treatment
 X: Recognising perimenopause.
 > A 47-year-old has irregular periods, night sweats and poor sleep, and struggles to concentrate at work.
 > Her GP recognises symptoms of perimenopause; blood tests are usually not needed at her age.
@@ -495,13 +522,16 @@ H: Living longer
 - **Life expectancy** has risen greatly over the past century, though improvements in the UK slowed after about 2011.
 - **Healthy life expectancy** (years lived in good health) is much lower: in England, people can expect to live roughly their last 15 to 20 years in poorer health.
 - Both are much lower in deprived areas: the gap in healthy life expectancy between the most and least deprived areas is large.
+D: hlth-le-vs-hle
 H: Healthy ageing
 - The WHO defines **healthy ageing** as developing and maintaining the **functional ability** that enables wellbeing in older age.
 - Functional ability depends on **intrinsic capacity** (physical and mental capacities) and the **environment** (homes, transport, services, attitudes).
 - The UN declared 2021 to 2030 the **Decade of Healthy Ageing**.
 - **Ageism** affects how older people are treated and can harm health.
+D: hlth-functional-ability
 H: Modifiable factors
 P: Physical activity, including **strength and balance** exercises on at least two days a week, maintains function. Good nutrition, not smoking, moderate alcohol, social connection and mental stimulation all help. **Loneliness** is linked to poorer health. The 2024 Lancet Commission estimated that nearly half of dementia cases could theoretically be prevented or delayed by tackling modifiable risk factors such as hearing loss, high blood pressure, physical inactivity, smoking and social isolation.
+D: hlth-ageing-modifiable
 X: Two 75-year-olds.
 > Both have arthritis and high blood pressure.
 > One lives in an accessible home near a bus route and a community centre, and attends a strength class.
@@ -549,12 +579,15 @@ H: Frailty
 - Signs include weight loss, tiredness, weakness, slow walking and low activity.
 - The **Clinical Frailty Scale** grades people from very fit to severely frail.
 - Frailty is not inevitable with age and can sometimes be improved by exercise, good nutrition and reviewing medicines.
+D: hlth-frailty-decline
 H: Falls
 - Around **one in three** people aged over 65 falls each year, rising to about half of those over 80.
 - Causes include weak muscles, poor balance, some medicines (such as sedatives), low blood pressure on standing, poor eyesight, foot problems, confusion and home hazards.
 - Consequences include fractures (especially hip fractures), head injuries, a **long lie** on the floor, loss of confidence, **fear of falling** and moving into care.
+D: hlth-falls-rates
 H: Prevention
 P: Evidence-based measures include **strength and balance** exercise programmes, medication review, eye tests and cataract surgery, removing home hazards (with occupational therapy), suitable footwear and treating osteoporosis to reduce fracture risk. Personal alarms and teaching people how to get up reduce the harm of a long lie. Falls prevention combines individual assessment with community action.
+D: hlth-falls-prevention
 X: Preventing a second fall.
 > An 82-year-old falls at home and lies on the floor for three hours.
 > A falls assessment finds weak legs, a sedative medicine and a loose rug.
@@ -601,13 +634,16 @@ H: Who carers are
 - Around 5 million people in England and Wales reported providing unpaid care in the 2021 Census, with many caring for 50 or more hours a week.
 - Carers include **young carers** (under 18), parents of disabled children, partners and adult children of older people, and many carers who are themselves older.
 - Women are more likely to provide care, especially in mid-life.
+D: hlth-who-carers
 H: The impact of caring
 - Caring can bring meaning and closeness, but also stress, fatigue, depression, physical strain and isolation.
 - Carers may reduce work or give it up, causing financial hardship.
 - Young carers may miss school and opportunities.
 - Carers' own health is often neglected.
+D: hlth-caring-impact
 H: Rights and support
 P: Under the **Care Act 2014**, adult carers in England have a right to a **carer's assessment** of their own needs, and councils must meet eligible needs, for example through respite breaks. **Carer's Allowance** is a benefit for people caring for at least 35 hours a week who meet the conditions. The **Carer's Leave Act 2023** gives employees in Great Britain a right to unpaid leave for caring from April 2024. GPs can record carers and offer health checks and flu vaccines; local carers' centres give advice and peer support.
+D: hlth-carer-rights
 X: A young carer.
 > A 14-year-old helps care for her mother, who has multiple sclerosis, before and after school.
 > She is often late and tired, and her grades fall.
@@ -655,13 +691,16 @@ H: Palliative and end of life care
 - **End of life care** usually refers to the last year of life, including the last days.
 - Care is given at home, in hospitals, care homes and **hospices**, by GPs, district nurses and specialist palliative care teams.
 - Most people say they would prefer to die at home, though many die in hospital.
+D: hlth-palliative-vs-eol
 H: Planning ahead
 - **Advance care planning** helps people record their wishes, values and preferred place of care.
 - A **lasting power of attorney** for health and welfare lets a trusted person make decisions if capacity is lost.
 - An **advance decision to refuse treatment** is legally binding in England and Wales if valid and applicable.
 - **DNACPR** decisions and **ReSPECT** forms record recommendations about emergency treatment.
+D: hlth-advance-planning
 H: Dying, grief and debate
 P: In the last days of life, care focuses on comfort, dignity and supporting family, in line with the Five Priorities for Care. **Bereavement** brings grief, which varies greatly; models such as the dual process model describe moving between focusing on loss and on rebuilding life. **Assisted dying** is illegal in the UK at present, though legislation has been debated in the UK and Scottish Parliaments since 2024; supporters stress autonomy and relief of suffering, opponents stress protection of vulnerable people and the need for better palliative care. Check the current legal position.
+D: hlth-assisted-dying-debate
 X: Planning for the end of life.
 > A 78-year-old with advanced heart failure discusses his wishes with his GP and family.
 > He wants to stay at home and avoid hospital admission if possible.

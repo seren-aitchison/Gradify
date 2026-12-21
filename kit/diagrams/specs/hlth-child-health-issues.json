@@ -1,0 +1,65 @@
+{
+ "id": "hlth-child-health-issues",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Child health and the Healthy Child Programme",
+ "title": "Child health priorities",
+ "caption": "About one in five Year 6 children are living with obesity, more in deprived areas.",
+ "alt": "Rows: obesity, National Child Measurement Programme in Reception and Year 6; oral health, decay is a common reason for admission, less sugar and fluoride toothpaste; other, mental health, accidents, asthma, immunisation, child poverty.",
+ "description": [
+  "Obesity.",
+  "Teeth.",
+  "Others."
+ ],
+ "terms": [
+  "National Child Measurement Programme",
+  "tooth decay",
+  "fluoride toothpaste",
+  "child poverty"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Obesity",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "NCMP: Reception, Year 6",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Tooth decay",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Less sugar, fluoride",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Also",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Mental health, accidents, poverty",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

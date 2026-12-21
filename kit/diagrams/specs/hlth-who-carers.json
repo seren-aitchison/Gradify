@@ -1,0 +1,51 @@
+{
+ "id": "hlth-who-carers",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Carers and caring",
+ "title": "Who carers are",
+ "caption": "Around 5 million in England and Wales provided unpaid care in the 2021 Census.",
+ "alt": "Centre: unpaid carer. Arms: young carers under 18; parents of disabled children; partners; adult children of older parents; older carers.",
+ "description": [
+  "Young.",
+  "Parents.",
+  "Partners.",
+  "Adult children.",
+  "Older carers."
+ ],
+ "terms": [
+  "young carers",
+  "5 million",
+  "2021 Census"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Unpaid carer"
+ },
+ "arms": [
+  {
+   "label": "Young carers",
+   "note": "under 18",
+   "dir": 0
+  },
+  {
+   "label": "Parents",
+   "note": "disabled children",
+   "dir": 72
+  },
+  {
+   "label": "Partners",
+   "dir": 144
+  },
+  {
+   "label": "Adult children",
+   "dir": 216
+  },
+  {
+   "label": "Older carers",
+   "dir": 288
+  }
+ ]
+}

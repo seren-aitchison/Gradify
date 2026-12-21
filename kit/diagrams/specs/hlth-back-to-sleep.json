@@ -1,0 +1,87 @@
+{
+ "id": "hlth-back-to-sleep",
+ "renderer": "graph",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Infant health and development",
+ "title": "Safe sleep",
+ "caption": "SIDS rates fell sharply in the UK after Back to Sleep began in 1991.",
+ "alt": "Graph of SIDS rate, indexed to 100 in 1990, falling steeply after the 1991 campaign then levelling (illustrative shape).",
+ "description": [
+  "Steep fall after 1991.",
+  "Levels off."
+ ],
+ "terms": [
+  "sudden infant death syndrome (SIDS)",
+  "Back to Sleep",
+  "1991"
+ ],
+ "range": {
+  "x": [
+   1988,
+   2010
+  ],
+  "y": [
+   0,
+   110
+  ]
+ },
+ "ticks": [
+  [
+   1990,
+   1995,
+   2000,
+   2005,
+   2010
+  ],
+  [
+   25,
+   50,
+   75,
+   100
+  ]
+ ],
+ "height": [
+  340,
+  320
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "year",
+  "SIDS rate (1990 = 100, illustrative)"
+ ],
+ "curves": [
+  {
+   "expr": "100",
+   "colour": "a2",
+   "domain": [
+    1988,
+    1991
+   ]
+  },
+  {
+   "expr": "25+75*exp(-(x-1991)/1.5)",
+   "colour": "a1",
+   "domain": [
+    1991,
+    2010
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 1991,
+   "y": 100,
+   "label": "campaign"
+  }
+ ],
+ "checks": [
+  {
+   "type": "point",
+   "expr": "25+75*exp(-(x-1991)/1.5)",
+   "x": 1991,
+   "y": 100,
+   "name": "fall starts at the 1991 campaign"
+  }
+ ]
+}

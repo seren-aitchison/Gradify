@@ -1,0 +1,39 @@
+{
+ "id": "hlth-hv-reviews",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Child health and the Healthy Child Programme",
+ "title": "Five mandated health visitor reviews",
+ "caption": "Health visitors for 0 to 5, school nurses for 5 to 19.",
+ "alt": "Steps: antenatal contact; new birth visit at 10 to 14 days; 6 to 8 week review; 9 to 12 month review; 2 to 2½ year review.",
+ "description": [
+  "Antenatal.",
+  "New birth.",
+  "6–8 weeks.",
+  "9–12 months.",
+  "2–2½ years."
+ ],
+ "terms": [
+  "health visitors",
+  "new birth visit",
+  "2 to 2½ year review"
+ ],
+ "kind": "sequence",
+ "end": "2–2½ years",
+ "steps": [
+  {
+   "label": "Antenatal contact"
+  },
+  {
+   "label": "New birth visit",
+   "note": "10–14 days"
+  },
+  {
+   "label": "6–8 weeks"
+  },
+  {
+   "label": "9–12 months"
+  }
+ ]
+}

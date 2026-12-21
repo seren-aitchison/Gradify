@@ -1,0 +1,49 @@
+{
+ "id": "hlth-first-1001",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Child health and the Healthy Child Programme",
+ "title": "The first 1,001 days",
+ "caption": "Adverse childhood experiences are linked to poorer adult health.",
+ "alt": "Centre: conception to age two. Arms: brain development; parental support; early education; reducing child poverty; preventing ACEs.",
+ "description": [
+  "Brain.",
+  "Parents.",
+  "Education.",
+  "Poverty.",
+  "ACEs."
+ ],
+ "terms": [
+  "first 1,001 days",
+  "Adverse childhood experiences (ACEs)",
+  "child poverty"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "First 1,001 days"
+ },
+ "arms": [
+  {
+   "label": "Brain development",
+   "dir": 0
+  },
+  {
+   "label": "Parent support",
+   "dir": 72
+  },
+  {
+   "label": "Early education",
+   "dir": 144
+  },
+  {
+   "label": "Less child poverty",
+   "dir": 216
+  },
+  {
+   "label": "Prevent ACEs",
+   "dir": 288
+  }
+ ]
+}

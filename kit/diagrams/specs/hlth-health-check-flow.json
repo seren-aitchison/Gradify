@@ -1,0 +1,38 @@
+{
+ "id": "hlth-health-check-flow",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Adult health checks",
+ "title": "The NHS Health Check",
+ "caption": "Every five years for adults aged 40 to 74 without existing heart disease or diabetes.",
+ "alt": "Steps: measure blood pressure, cholesterol, BMI; ask about smoking, alcohol, activity; estimate 10-year risk of heart disease and stroke; advice, referral or treatment such as statins.",
+ "description": [
+  "Measure.",
+  "Ask.",
+  "Risk.",
+  "Act."
+ ],
+ "terms": [
+  "40 to 74",
+  "every five years",
+  "statins"
+ ],
+ "kind": "sequence",
+ "end": "Advice, referral, treatment",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "Measure",
+   "note": "BP, cholesterol, BMI"
+  },
+  {
+   "label": "Ask",
+   "note": "smoking, alcohol, activity"
+  },
+  {
+   "label": "10-year risk",
+   "note": "heart, stroke"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "hlth-apgar",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Birth and the newborn",
+ "title": "The Apgar score",
+ "caption": "Scored 0 to 10 at 1 and 5 minutes.",
+ "alt": "Rows: appearance, colour; pulse; grimace, reflexes; activity; respiration. Each scores 0 to 2.",
+ "description": [
+  "Appearance.",
+  "Pulse.",
+  "Grimace.",
+  "Activity.",
+  "Respiration."
+ ],
+ "terms": [
+  "Apgar score",
+  "appearance",
+  "grimace",
+  "respiration"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "A: appearance",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Colour",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "P: pulse",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Heart rate",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "G: grimace",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Reflexes",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "A: activity",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Muscle tone",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "R: respiration",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Breathing",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

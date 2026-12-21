@@ -1,0 +1,37 @@
+{
+ "id": "hlth-labour-stages",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Birth and the newborn",
+ "title": "Three stages of labour",
+ "caption": "Birth can be at home, a midwife-led unit or an obstetric unit, depending on risk.",
+ "alt": "Steps: first stage, cervix dilates to about 10 cm; second stage, baby born; third stage, placenta delivered.",
+ "description": [
+  "Dilation.",
+  "Birth.",
+  "Placenta."
+ ],
+ "terms": [
+  "First stage",
+  "Second stage",
+  "Third stage",
+  "10 cm"
+ ],
+ "kind": "sequence",
+ "end": "Third stage: placenta",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "Contractions strengthen"
+  },
+  {
+   "label": "First stage",
+   "note": "cervix to ~10 cm"
+  },
+  {
+   "label": "Second stage",
+   "note": "baby born"
+  }
+ ]
+}

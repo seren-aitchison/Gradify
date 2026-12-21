@@ -1,0 +1,63 @@
+{
+ "id": "hlth-assisted-dying-debate",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "End of life care",
+ "title": "The assisted dying debate",
+ "caption": "Assisted dying is illegal in the UK at present; check the current legal position.",
+ "alt": "Two columns. Supporters: autonomy, relief of suffering. Opponents: protecting vulnerable people, need for better palliative care.",
+ "description": [
+  "Supporters.",
+  "Opponents."
+ ],
+ "terms": [
+  "Assisted dying",
+  "autonomy",
+  "vulnerable people"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Supporters",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Opponents",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Autonomy",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Protect the vulnerable",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Relieve suffering",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Better palliative care first",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

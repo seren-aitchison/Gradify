@@ -1,0 +1,41 @@
+{
+ "id": "hlth-functional-ability",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Healthy ageing",
+ "title": "Healthy ageing",
+ "caption": "The UN Decade of Healthy Ageing runs 2021 to 2030.",
+ "alt": "Centre: functional ability. Arms: intrinsic capacity, physical and mental; environment, homes, transport, services, attitudes.",
+ "description": [
+  "Intrinsic capacity.",
+  "Environment."
+ ],
+ "terms": [
+  "functional ability",
+  "intrinsic capacity",
+  "environment",
+  "Decade of Healthy Ageing"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "Functional ability"
+ },
+ "arms": [
+  {
+   "label": "Intrinsic capacity",
+   "note": "body and mind",
+   "dir": 0
+  },
+  {
+   "label": "Environment",
+   "note": "homes, transport, attitudes",
+   "dir": 120
+  },
+  {
+   "label": "Free of ageism",
+   "dir": 240
+  }
+ ]
+}

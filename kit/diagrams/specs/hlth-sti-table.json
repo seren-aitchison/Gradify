@@ -1,0 +1,92 @@
+{
+ "id": "hlth-sti-table",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u11",
+ "lesson": "Sexual and reproductive health",
+ "title": "Key STIs",
+ "caption": "Testing, condoms, vaccination and partner notification reduce spread.",
+ "alt": "Rows: chlamydia, often no symptoms, infertility; gonorrhoea, antibiotic resistance; syphilis, rising; HPV, warts and cervical cancer, vaccine at 12 to 13; HIV, undetectable equals untransmittable, PrEP.",
+ "description": [
+  "Chlamydia.",
+  "Gonorrhoea.",
+  "Syphilis.",
+  "HPV.",
+  "HIV."
+ ],
+ "terms": [
+  "Chlamydia",
+  "Gonorrhoea",
+  "syphilis",
+  "undetectable equals untransmittable",
+  "PrEP"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Chlamydia",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Silent; infertility",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Gonorrhoea",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Resistance",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Syphilis",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Rising",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "HPV",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Vaccine at 12–13",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "HIV",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "U = U; PrEP",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}
