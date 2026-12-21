@@ -3100,7 +3100,8 @@ html.onb input, html.onb textarea { scroll-margin-bottom: 200px; }
 .gsi-host { width: 100%; max-width: 400px; justify-content: flex-start !important; margin: 2px 0; }
 /* Account: the whole content width. The save-your-progress card on top (with the shiny border of the "All caught up" box), "Your course" and
    "Your plan" as thin full-width boxes, then four equal tiles (a symbol before each larger title, text, buttons centred at the foot). */
-:root section.account { max-width: none; display: flex; flex-direction: column; gap: 18px; align-items: stretch; }
+:root section.account { max-width: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; align-items: stretch; }
+:root section.account > * { grid-column: 1 / -1; }
 :root section.account > * { margin: 0; max-width: none; width: auto; }
 :root section.account h3 { display: flex; align-items: center; gap: 10px; font-size: 21px; letter-spacing: -.01em; margin: 0 0 12px; line-height: 1.25; }
 :root section.account h3 .ico { width: 24px; height: 24px; color: var(--accent, #6a5bff); flex: none; }
@@ -3137,3 +3138,18 @@ html.onb input, html.onb textarea { scroll-margin-bottom: 200px; }
 .acct-signin .pw-wrap input { flex: 1; min-width: 0; width: auto; }
 .acct-signin .pw-wrap .btn { flex: none; width: auto; white-space: nowrap; }
 .acct-signin form, .acct-signin label { min-width: 0; max-width: 100%; }
+
+/* Less scrolling on a wide screen: Your plan and Your course share a row (signed in), and the hero's quick sign-in sits beside the password form */
+@media (min-width: 900px) {
+  :root section.account:has(.plan-panel) > .plan-panel, :root section.account:has(.plan-panel) > #your-course { grid-column: span 1; }
+  .acct-signin { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 900px; column-gap: 48px; align-content: start; grid-auto-rows: min-content; }
+  .acct-signin > .pw-form { grid-column: 2; grid-row: 1 / span 8; padding-left: 48px; border-left: 1px solid rgba(var(--ink-rgb), .12); }
+  .acct-signin > :not(.pw-form) { grid-column: 1; }
+}
+@media (max-width: 899px) { .acct-hero { padding: 22px 16px; } .acct-hero-head h3 { font-size: 22px; } }
+.acct-wide .panel-head > * { min-width: 0; }
+.acct-wide .row-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+@media (max-width: 640px) {
+  .acct-wide .row-actions { width: 100%; } .acct-wide .row-actions .btn { flex: 1 1 140px; justify-content: center; white-space: nowrap; }
+  .acct-perks { gap: 6px; margin-bottom: 18px; } .acct-perks li { padding: 5px 10px; font-size: 13px; }
+}
