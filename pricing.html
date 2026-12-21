@@ -379,7 +379,7 @@
     const canBuy = { plus: PLUS_ON_SALE || tester, pro: PRO_ON_SALE || tester };
     let store = null, sub = null, signedIn = false, examDate = null;
     // in the iPhone and Android apps the plans are bought in the App Store or Google Play, at the price the store gives (never the website's)
-    const tidy = (o) => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, String(v).replace(/([.,])00(?!\d)/, "")]));   // "£10.00" reads "£10"
+    const tidy = (o) => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, String(v).replace(/([.,])00(?!\d)/, "")]));   // drops a trailing .00 from the store's price
     const iap = inAppPurchases(); let storePrice = {}, storeYear = {}, billing = "month";   // billing: "month" or "year" (the Monthly / Yearly switch)
     // where this visitor came from (utm_* tags), kept until they make an account (kit/core/attribution.js)
     captureFirstTouch();
