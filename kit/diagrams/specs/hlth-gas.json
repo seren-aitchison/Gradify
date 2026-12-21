@@ -1,0 +1,45 @@
+{
+ "id": "hlth-gas",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "What stress is",
+ "title": "Selye's general adaptation syndrome",
+ "caption": "Exhaustion increases the risk of illness.",
+ "alt": "In order: alarm, fight or flight; resistance, coping, resources used up; exhaustion, resources depleted.",
+ "description": [
+  "Alarm.",
+  "Resistance.",
+  "Exhaustion."
+ ],
+ "terms": [
+  "Alarm",
+  "Resistance",
+  "Exhaustion"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "arrowLabel": "over time",
+ "expect": [
+  "Alarm",
+  "Resistance",
+  "Exhaustion"
+ ],
+ "items": [
+  {
+   "label": "Alarm",
+   "detail": "mobilise: fight or flight",
+   "colour": "a1"
+  },
+  {
+   "label": "Resistance",
+   "detail": "cope; resources used",
+   "colour": "a3"
+  },
+  {
+   "label": "Exhaustion",
+   "detail": "depleted: illness risk",
+   "colour": "a4"
+  }
+ ]
+}

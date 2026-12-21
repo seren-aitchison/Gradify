@@ -1,0 +1,98 @@
+{
+ "id": "hlth-sleep-ranges",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "How much sleep we need",
+ "title": "Sleep ranges",
+ "caption": "Needs vary; a small minority genuinely need less.",
+ "alt": "Rows: newborns 14 to 17 hours; toddlers 11 to 14; 6 to 13 years 9 to 11; teenagers 8 to 10; adults 7 to 9; 65 plus 7 to 8.",
+ "description": [
+  "Ranges."
+ ],
+ "terms": [
+  "11–14 hours",
+  "9–11 hours",
+  "7–8 hours"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Newborn",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "14–17 h",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Toddler",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "11–14 h",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "School-age",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "9–11 h",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Teenager",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "8–10 h",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Adult",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "7–9 h",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Older adult",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "7–8 h",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

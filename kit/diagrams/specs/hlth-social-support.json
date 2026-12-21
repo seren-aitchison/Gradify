@@ -1,0 +1,49 @@
+{
+ "id": "hlth-social-support",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Coping and stress management",
+ "title": "Kinds of social support",
+ "caption": "Strong social support buffers the effects of stress.",
+ "alt": "Centre: support. Arms: emotional; practical; informational; appraisal.",
+ "description": [
+  "Emotional.",
+  "Practical.",
+  "Informational.",
+  "Appraisal."
+ ],
+ "terms": [
+  "emotional",
+  "practical",
+  "informational",
+  "appraisal"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Support"
+ },
+ "arms": [
+  {
+   "label": "Emotional",
+   "note": "care, empathy",
+   "dir": 45
+  },
+  {
+   "label": "Practical",
+   "note": "help with tasks",
+   "dir": 135
+  },
+  {
+   "label": "Informational",
+   "note": "advice",
+   "dir": 225
+  },
+  {
+   "label": "Appraisal",
+   "note": "feedback",
+   "dir": 315
+  }
+ ]
+}

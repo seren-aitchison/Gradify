@@ -278547,5 +278547,2220 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "hlth-3p-model": {
+  "title": "The 3P model of insomnia",
+  "caption": "Perpetuating factors keep insomnia going after the trigger has passed.",
+  "alt": "Rows: predisposing, anxious temperament, family history, female, older; precipitating, stress, illness, bereavement, shift work; perpetuating, long time awake in bed, napping, worry, alcohol.",
+  "description": [
+   "Predisposing.",
+   "Precipitating.",
+   "Perpetuating."
+  ],
+  "course": "health",
+  "lesson": "Insomnia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Insomnia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-allostatic-load": {
+  "title": "Allostatic load",
+  "caption": "McEwen (1998): wear and tear from repeated stress responses.",
+  "alt": "Centre: allostatic load. Arms: raised blood pressure; inflammation; insulin resistance; disturbed sleep.",
+  "description": [
+   "BP.",
+   "Inflammation.",
+   "Insulin resistance.",
+   "Sleep."
+  ],
+  "course": "health",
+  "lesson": "Stress and health",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Stress and health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Raised BP, Inflammation, Insulin resistance, Poor sleep"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-body-clock": {
+  "title": "How light sets the clock",
+  "caption": "Without time cues the clock runs slightly longer than 24 hours.",
+  "alt": "A sequence: light reaches the eyes; suprachiasmatic nucleus resets; in darkness the pineal gland releases melatonin; biological night.",
+  "description": [
+   "Light.",
+   "SCN.",
+   "Melatonin.",
+   "Night."
+  ],
+  "course": "health",
+  "lesson": "Circadian rhythms",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Circadian rhythms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-burnout": {
+  "title": "Burnout (ICD-11)",
+  "caption": "An occupational phenomenon, not a medical condition.",
+  "alt": "Centre: burnout. Arms: exhaustion; mental distance or cynicism; reduced professional efficacy.",
+  "description": [
+   "Exhaustion.",
+   "Distance.",
+   "Efficacy."
+  ],
+  "course": "health",
+  "lesson": "Work-related stress and burnout",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Work-related stress and burnout"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Exhaustion, Mental distance, Reduced efficacy"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-caffeine-decay": {
+  "title": "Caffeine left after a 3 pm coffee",
+  "caption": "Half-life about 5 hours: a third is still there at 11 pm.",
+  "alt": "Graph of caffeine in mg against hours after a 200 mg coffee: halving every 5 hours, 100 at 5 hours, about 66 at 8 hours (11 pm), 50 at 10 hours.",
+  "description": [
+   "Starts at 200 mg.",
+   "100 mg at 5 hours.",
+   "About 66 mg at 8 hours, 11 pm."
+  ],
+  "course": "health",
+  "lesson": "Improving sleep",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Improving sleep"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "half is left after 5 hours",
+    "ok": true,
+    "detail": "y(5) = 100"
+   },
+   {
+    "name": "about 66 mg remains at 11 pm",
+    "ok": true,
+    "detail": "y(8) = 65.9754"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "hlth-cbt-i": {
+  "title": "What CBT-I involves",
+  "caption": "First-line for chronic insomnia (NICE); digital CBT-I is an option.",
+  "alt": "Components: stimulus control; sleep restriction; cognitive techniques for worry; relaxation; sleep hygiene.",
+  "description": [
+   "Stimulus control.",
+   "Restriction.",
+   "Cognitive.",
+   "Relaxation.",
+   "Hygiene."
+  ],
+  "course": "health",
+  "lesson": "Insomnia",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Insomnia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Stimulus control > Sleep restriction > Cognitive > Relaxation > Sleep hygiene"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "5 layers"
+   },
+   {
+    "name": "the lesson names 5 layers",
+    "ok": true,
+    "detail": "5 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-chronic-insomnia": {
+  "title": "When is insomnia chronic?",
+  "caption": "About 1 in 10 adults has chronic insomnia.",
+  "alt": "Rows: problem, difficulty falling or staying asleep or waking early; despite adequate opportunity; daytime effects; at least 3 nights a week for 3 months.",
+  "description": [
+   "Problem.",
+   "Opportunity.",
+   "Daytime.",
+   "3 and 3."
+  ],
+  "course": "health",
+  "lesson": "Insomnia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Insomnia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-coping-types": {
+  "title": "Types of coping",
+  "caption": "Match the strategy to whether the situation can change.",
+  "alt": "Rows: problem-focused, tackle the cause, when it can be changed; emotion-focused, manage feelings, when it cannot; avoidance, denial, alcohol, worsens problems.",
+  "description": [
+   "Problem.",
+   "Emotion.",
+   "Avoidance."
+  ],
+  "course": "health",
+  "lesson": "Coping and stress management",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Coping and stress management"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-demand-control": {
+  "title": "Karasek's demand–control model",
+  "caption": "Whitehall II: low job control linked to higher heart disease risk.",
+  "alt": "A two by two: high demand, low control, high strain; high demand, high control, active; low demand, low control, passive; low demand, high control, low strain.",
+  "description": [
+   "High strain.",
+   "Active.",
+   "Passive.",
+   "Low strain."
+  ],
+  "course": "health",
+  "lesson": "Stress and health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Stress and health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-enough-sleep": {
+  "title": "Am I getting enough?",
+  "caption": "Signs of adequate sleep.",
+  "alt": "Centre: enough sleep. Arms: wake without an alarm; alert all day without caffeine; no long weekend lie-ins; no unintended dozing.",
+  "description": [
+   "Alarm.",
+   "Alert.",
+   "Lie-ins.",
+   "Dozing."
+  ],
+  "course": "health",
+  "lesson": "How much sleep we need",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: How much sleep we need"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Wake without alarm, Alert without caffeine, No catch-up lie-ins, No unintended dozing"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-five-ways": {
+  "title": "Five Ways to Wellbeing",
+  "caption": "New Economics Foundation, 2008.",
+  "alt": "Centre: wellbeing. Arms: connect; be active; take notice; keep learning; give.",
+  "description": [
+   "Connect.",
+   "Active.",
+   "Notice.",
+   "Learn.",
+   "Give."
+  ],
+  "course": "health",
+  "lesson": "Coping and stress management",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Coping and stress management"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Connect, Be active, Take notice, Keep learning, Give"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-forward-rotation": {
+  "title": "Forward rotation",
+  "caption": "Forward rotation is easier than backward because the clock runs long.",
+  "alt": "A sequence: morning shifts; afternoon shifts; night shifts; rest days.",
+  "description": [
+   "Morning.",
+   "Afternoon.",
+   "Night.",
+   "Rest."
+  ],
+  "course": "health",
+  "lesson": "Shift work and sleep",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Shift work and sleep"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-gas": {
+  "title": "Selye's general adaptation syndrome",
+  "caption": "Exhaustion increases the risk of illness.",
+  "alt": "In order: alarm, fight or flight; resistance, coping, resources used up; exhaustion, resources depleted.",
+  "description": [
+   "Alarm.",
+   "Resistance.",
+   "Exhaustion."
+  ],
+  "course": "health",
+  "lesson": "What stress is",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: What stress is"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Alarm > Resistance > Exhaustion"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-hpa": {
+  "title": "The HPA axis",
+  "caption": "Rising cortisol inhibits CRH and ACTH: negative feedback.",
+  "alt": "A sequence: hypothalamus releases CRH; pituitary releases ACTH; adrenal cortex releases cortisol; cortisol raises glucose and suppresses inflammation; feedback switches it off.",
+  "description": [
+   "CRH.",
+   "ACTH.",
+   "Cortisol.",
+   "Effects."
+  ],
+  "course": "health",
+  "lesson": "The stress response",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: The stress response"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-hse-stress-scale": {
+  "title": "Work-related stress in Great Britain",
+  "caption": "HSE, 2023/24: about half of all work-related ill health.",
+  "alt": "Rows: workers affected, about 776,000; working days lost, about 16.4 million; share of work-related ill health, about half.",
+  "description": [
+   "776,000.",
+   "16.4 million.",
+   "Half."
+  ],
+  "course": "health",
+  "lesson": "Work-related stress and burnout",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Work-related stress and burnout"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-hygiene-limits": {
+  "title": "Sleep hygiene or more?",
+  "caption": "Hygiene alone rarely treats chronic insomnia.",
+  "alt": "Rows: occasional poor sleep, sleep hygiene; chronic insomnia, CBT-I; loud snoring, gasping, extreme sleepiness, assess for a sleep disorder.",
+  "description": [
+   "Occasional.",
+   "Chronic.",
+   "Snoring."
+  ],
+  "course": "health",
+  "lesson": "Improving sleep",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Improving sleep"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-jet-lag": {
+  "title": "London to New York: jet lag",
+  "caption": "Light is the strongest signal to reset the clock.",
+  "alt": "Rows: clock is 5 hours ahead of local time; wakes very early, sleepy in the evening; get evening light and stay up to local bedtime; adjust over several days.",
+  "description": [
+   "5 hours.",
+   "Early waking.",
+   "Evening light.",
+   "Days."
+  ],
+  "course": "health",
+  "lesson": "Circadian rhythms",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Circadian rhythms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-kiecolt-glaser": {
+  "title": "Carers and wound healing",
+  "caption": "Kiecolt-Glaser et al. (1995).",
+  "alt": "Rows: carers of people with dementia vs controls; standard small wound; carers healed more slowly; chronic stress impairs immunity.",
+  "description": [
+   "Groups.",
+   "Wound.",
+   "Result.",
+   "Meaning."
+  ],
+  "course": "health",
+  "lesson": "Stress and health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Stress and health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-management-standards": {
+  "title": "HSE Management Standards",
+  "caption": "Employers must assess risks to workers' health, including stress.",
+  "alt": "Centre: work stress. Arms: demands; control; support; relationships; role; change.",
+  "description": [
+   "Demands.",
+   "Control.",
+   "Support.",
+   "Relationships.",
+   "Role.",
+   "Change."
+  ],
+  "course": "health",
+  "lesson": "Work-related stress and burnout",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Work-related stress and burnout"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Demands, Control, Support, Relationships, Role, Change"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-night-cycles": {
+  "title": "A typical 8-hour night",
+  "caption": "Each cycle lasts about 90 minutes; 4–6 a night.",
+  "alt": "Rows: early cycles, more deep N3; late cycles, more REM; between cycles, brief awakenings, normal.",
+  "description": [
+   "Early.",
+   "Late.",
+   "Between."
+  ],
+  "course": "health",
+  "lesson": "Sleep stages and cycles",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Sleep stages and cycles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-night-nurse": {
+  "title": "A nurse on four nights",
+  "caption": "Employers should limit consecutive nights and assess fatigue (HSE).",
+  "alt": "Rows: before, nap; during, bright light, caffeine early only, short breaks; after, dark glasses home, dark quiet bedroom; employer, limit runs of nights, plan rest.",
+  "description": [
+   "Before.",
+   "During.",
+   "After.",
+   "Employer."
+  ],
+  "course": "health",
+  "lesson": "Shift work and sleep",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Shift work and sleep"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-osa-cycle": {
+  "title": "Obstructive sleep apnoea",
+  "caption": "Treated with CPAP and weight loss.",
+  "alt": "A cycle: airway collapses in sleep; breathing pauses and oxygen falls; brief arousal reopens the airway; fragmented sleep, daytime sleepiness.",
+  "description": [
+   "Collapse.",
+   "Pause.",
+   "Arousal.",
+   "Sleepiness."
+  ],
+  "course": "health",
+  "lesson": "Sleep disorders beyond insomnia",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Sleep disorders beyond insomnia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-parasomnias": {
+  "title": "NREM or REM parasomnia",
+  "caption": "Acting out dreams can be an early sign of Parkinson's disease.",
+  "alt": "Two columns. NREM: from deep sleep early in the night, sleepwalking, sleep terrors, children, not remembered. REM: nightmares, REM sleep behaviour disorder, atonia lost.",
+  "description": [
+   "NREM.",
+   "REM."
+  ],
+  "course": "health",
+  "lesson": "Sleep disorders beyond insomnia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Sleep disorders beyond insomnia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-polysomnography": {
+  "title": "Polysomnography",
+  "caption": "Stages are scored using AASM criteria.",
+  "alt": "Rows: EEG, brain waves; EOG, eye movements; EMG, muscle activity; also breathing, oxygen and heart rate.",
+  "description": [
+   "EEG.",
+   "EOG.",
+   "EMG.",
+   "Others."
+  ],
+  "course": "health",
+  "lesson": "Sleep stages and cycles",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Sleep stages and cycles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-safe-sleep": {
+  "title": "Safe sleep for babies",
+  "caption": "NHS advice to reduce the risk of sudden infant death.",
+  "alt": "A checklist: on their back; in a clear cot; in the parents' room for the first 6 months; smoke-free.",
+  "description": [
+   "Back.",
+   "Clear cot.",
+   "Same room.",
+   "Smoke-free."
+  ],
+  "course": "health",
+  "lesson": "Sleep across the lifespan",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Sleep across the lifespan"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "On their back > Clear cot > Parents' room > Smoke-free"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-sam-vs-hpa": {
+  "title": "Fast and slow responses",
+  "caption": "A job interview triggers both.",
+  "alt": "Two columns. SAM: seconds, adrenaline, heart and breathing up. HPA: minutes to hours, cortisol, glucose up, immune suppression.",
+  "description": [
+   "SAM.",
+   "HPA."
+  ],
+  "course": "health",
+  "lesson": "The stress response",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: The stress response"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-sam": {
+  "title": "The SAM pathway",
+  "caption": "Within seconds: fight or flight.",
+  "alt": "A sequence: hypothalamus; sympathetic nervous system; adrenal medulla; adrenaline and noradrenaline, faster heart, glucose released, blood to muscles.",
+  "description": [
+   "Hypothalamus.",
+   "Sympathetic.",
+   "Medulla.",
+   "Adrenaline."
+  ],
+  "course": "health",
+  "lesson": "The stress response",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: The stress response"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-shift-effects": {
+  "title": "Effects of night work",
+  "caption": "IARC (2019): night shift work is probably carcinogenic (Group 2A).",
+  "alt": "Centre: night work. Arms: sleepiness and accidents, worst 3 to 6 am; obesity and diabetes; cardiovascular disease; gut and mood problems; cancer, Group 2A; family and social life.",
+  "description": [
+   "Accidents.",
+   "Metabolic.",
+   "CVD.",
+   "Gut, mood.",
+   "Cancer.",
+   "Social."
+  ],
+  "course": "health",
+  "lesson": "Shift work and sleep",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Shift work and sleep"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Accidents, Obesity, diabetes, Heart disease, Gut, mood, Cancer, Family life"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-short-sleep-risks": {
+  "title": "Long-term short sleep",
+  "caption": "Drowsy driving is a major cause of road crashes.",
+  "alt": "Centre: short sleep. Arms: obesity; type 2 diabetes; hypertension; cardiovascular disease; depression; accidents.",
+  "description": [
+   "Obesity.",
+   "Diabetes.",
+   "Hypertension.",
+   "CVD.",
+   "Depression.",
+   "Accidents."
+  ],
+  "course": "health",
+  "lesson": "Why we sleep",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Why we sleep"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Obesity, Type 2 diabetes, Hypertension, Heart disease, Depression, Accidents"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-sleep-disorders": {
+  "title": "Sleep disorders",
+  "caption": "See a GP for snoring with pauses, falling asleep driving or acting out dreams.",
+  "alt": "Rows: obstructive sleep apnoea, airway collapse, snoring, CPAP; narcolepsy, sleep attacks, cataplexy, lost orexin; restless legs, urge to move, iron deficiency; circadian disorders, delayed phase in teenagers.",
+  "description": [
+   "OSA.",
+   "Narcolepsy.",
+   "RLS.",
+   "Circadian."
+  ],
+  "course": "health",
+  "lesson": "Sleep disorders beyond insomnia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Sleep disorders beyond insomnia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-sleep-functions": {
+  "title": "What sleep is for",
+  "caption": "Short sleep is linked to more infections and more accidents.",
+  "alt": "Centre: sleep. Arms: restoration and growth hormone; memory consolidation; brain waste clearance; immune function; emotional regulation.",
+  "description": [
+   "Restoration.",
+   "Memory.",
+   "Clearance.",
+   "Immunity.",
+   "Emotion."
+  ],
+  "course": "health",
+  "lesson": "Why we sleep",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Why we sleep"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Restoration, Memory, Waste clearance, Immunity, Emotion"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-sleep-habits": {
+  "title": "Help or limit",
+  "caption": "Same wake time every day anchors the body clock.",
+  "alt": "Two columns. Helps: regular wake time, morning light, wind-down, cool dark room, exercise. Limit: caffeine, alcohol, nicotine, late screens, heavy late meals.",
+  "description": [
+   "Helps.",
+   "Limit."
+  ],
+  "course": "health",
+  "lesson": "Improving sleep",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Improving sleep"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-sleep-lifespan": {
+  "title": "Sleep across the lifespan",
+  "caption": "Older people have less deep sleep and wake earlier.",
+  "alt": "Rows: newborns, short periods around the clock, half active sleep; adolescents, clock shifts later; adults, work, caring and stress cut sleep; menopause, night sweats; older age, less N3, advanced phase, naps.",
+  "description": [
+   "Newborn.",
+   "Teen.",
+   "Adult.",
+   "Menopause.",
+   "Older."
+  ],
+  "course": "health",
+  "lesson": "Sleep across the lifespan",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Sleep across the lifespan"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-sleep-need-age": {
+  "title": "Recommended sleep by age",
+  "caption": "US National Sleep Foundation (2015); bars show the lower end of each range.",
+  "alt": "Bar chart of minimum recommended hours: newborns 14; toddlers 11; school-age 9; teenagers 8; adults 7; older adults 7.",
+  "description": [
+   "14.",
+   "11.",
+   "9.",
+   "8.",
+   "7.",
+   "7."
+  ],
+  "course": "health",
+  "lesson": "How much sleep we need",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: How much sleep we need"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "newborns need the most sleep",
+    "ok": true,
+    "detail": "computed newborn"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "12 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "12 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-sleep-ranges": {
+  "title": "Sleep ranges",
+  "caption": "Needs vary; a small minority genuinely need less.",
+  "alt": "Rows: newborns 14 to 17 hours; toddlers 11 to 14; 6 to 13 years 9 to 11; teenagers 8 to 10; adults 7 to 9; 65 plus 7 to 8.",
+  "description": [
+   "Ranges."
+  ],
+  "course": "health",
+  "lesson": "How much sleep we need",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: How much sleep we need"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-sleep-stages": {
+  "title": "Stages of sleep",
+  "caption": "N2 makes up about half of adult sleep.",
+  "alt": "From lightest: N1, transition; N2, spindles and K-complexes; N3, slow-wave delta sleep, hardest to wake; REM, dreams, atonia.",
+  "description": [
+   "N1.",
+   "N2.",
+   "N3.",
+   "REM."
+  ],
+  "course": "health",
+  "lesson": "Sleep stages and cycles",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Sleep stages and cycles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "N1 > N2 > N3 > REM"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-social-support": {
+  "title": "Kinds of social support",
+  "caption": "Strong social support buffers the effects of stress.",
+  "alt": "Centre: support. Arms: emotional; practical; informational; appraisal.",
+  "description": [
+   "Emotional.",
+   "Practical.",
+   "Informational.",
+   "Appraisal."
+  ],
+  "course": "health",
+  "lesson": "Coping and stress management",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Coping and stress management"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Emotional, Practical, Informational, Appraisal"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-stressor-types": {
+  "title": "Types of stressor",
+  "caption": "Daily hassles may predict health problems as well as life events.",
+  "alt": "Rows: life events, bereavement, divorce, moving house, Holmes and Rahe; daily hassles, minor irritations, Kanner; chronic stressors, caring, poverty, illness.",
+  "description": [
+   "Life events.",
+   "Hassles.",
+   "Chronic."
+  ],
+  "course": "health",
+  "lesson": "What stress is",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: What stress is"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-transactional": {
+  "title": "The transactional model",
+  "caption": "Lazarus and Folkman (1984): stress depends on appraisal.",
+  "alt": "A sequence: the event; primary appraisal, threat, challenge or irrelevant; secondary appraisal, do I have resources; threat with too few resources, stress.",
+  "description": [
+   "Event.",
+   "Primary.",
+   "Secondary.",
+   "Stress."
+  ],
+  "course": "health",
+  "lesson": "What stress is",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: What stress is"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-two-process": {
+  "title": "The two-process model",
+  "caption": "Borbély (1982): sleep comes easiest when S is high and C is low.",
+  "alt": "Two columns. Process S: sleep pressure, builds while awake through adenosine, caffeine blocks it, falls in sleep. Process C: circadian alerting, rises by day, falls at night.",
+  "description": [
+   "S.",
+   "C."
+  ],
+  "course": "health",
+  "lesson": "Circadian rhythms",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Circadian rhythms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-van-dongen": {
+  "title": "Chronic short sleep (Van Dongen, 2003)",
+  "caption": "People restricted to 6 hours felt only slightly sleepy.",
+  "alt": "Rows: 6 hours a night for two weeks; attention as bad as one or two nights awake; felt only slightly sleepy, so they underestimated the effect.",
+  "description": [
+   "6 h for 2 weeks.",
+   "As bad as no sleep.",
+   "Felt fine."
+  ],
+  "course": "health",
+  "lesson": "Why we sleep",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Why we sleep"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-waking-4am": {
+  "title": "An 80-year-old waking at 4 am",
+  "caption": "Earlier timing is normal with age; disorders and pain should be checked.",
+  "alt": "Rows: advanced phase is normal; evening light helps delay the clock; limit long daytime naps; check pain, nocturia, medicines and sleep apnoea.",
+  "description": [
+   "Normal.",
+   "Evening light.",
+   "Naps.",
+   "Check causes."
+  ],
+  "course": "health",
+  "lesson": "Sleep across the lifespan",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u05.js: Sleep across the lifespan"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

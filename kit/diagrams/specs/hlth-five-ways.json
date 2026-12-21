@@ -1,0 +1,49 @@
+{
+ "id": "hlth-five-ways",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Coping and stress management",
+ "title": "Five Ways to Wellbeing",
+ "caption": "New Economics Foundation, 2008.",
+ "alt": "Centre: wellbeing. Arms: connect; be active; take notice; keep learning; give.",
+ "description": [
+  "Connect.",
+  "Active.",
+  "Notice.",
+  "Learn.",
+  "Give."
+ ],
+ "terms": [
+  "Five Ways to Wellbeing",
+  "take notice",
+  "keep learning"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Wellbeing"
+ },
+ "arms": [
+  {
+   "label": "Connect",
+   "dir": 45
+  },
+  {
+   "label": "Be active",
+   "dir": 117
+  },
+  {
+   "label": "Take notice",
+   "dir": 189
+  },
+  {
+   "label": "Keep learning",
+   "dir": 261
+  },
+  {
+   "label": "Give",
+   "dir": 333
+  }
+ ]
+}

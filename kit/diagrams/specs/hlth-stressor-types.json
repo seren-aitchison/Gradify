@@ -1,0 +1,64 @@
+{
+ "id": "hlth-stressor-types",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "What stress is",
+ "title": "Types of stressor",
+ "caption": "Daily hassles may predict health problems as well as life events.",
+ "alt": "Rows: life events, bereavement, divorce, moving house, Holmes and Rahe; daily hassles, minor irritations, Kanner; chronic stressors, caring, poverty, illness.",
+ "description": [
+  "Life events.",
+  "Hassles.",
+  "Chronic."
+ ],
+ "terms": [
+  "Life events",
+  "Daily hassles",
+  "Chronic stressors"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Life events",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Bereavement, divorce",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Daily hassles",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Minor irritations",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Chronic stressors",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Caring, poverty",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

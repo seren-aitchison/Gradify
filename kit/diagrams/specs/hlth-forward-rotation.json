@@ -1,0 +1,33 @@
+{
+ "id": "hlth-forward-rotation",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Shift work and sleep",
+ "title": "Forward rotation",
+ "caption": "Forward rotation is easier than backward because the clock runs long.",
+ "alt": "A sequence: morning shifts; afternoon shifts; night shifts; rest days.",
+ "description": [
+  "Morning.",
+  "Afternoon.",
+  "Night.",
+  "Rest."
+ ],
+ "terms": [
+  "forward-rotating",
+  "Rotation"
+ ],
+ "kind": "sequence",
+ "end": "Rest days",
+ "steps": [
+  {
+   "label": "Mornings"
+  },
+  {
+   "label": "Afternoons"
+  },
+  {
+   "label": "Nights"
+  }
+ ]
+}

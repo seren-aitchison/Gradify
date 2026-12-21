@@ -1,0 +1,52 @@
+{
+ "id": "hlth-safe-sleep",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Sleep across the lifespan",
+ "title": "Safe sleep for babies",
+ "caption": "NHS advice to reduce the risk of sudden infant death.",
+ "alt": "A checklist: on their back; in a clear cot; in the parents' room for the first 6 months; smoke-free.",
+ "description": [
+  "Back.",
+  "Clear cot.",
+  "Same room.",
+  "Smoke-free."
+ ],
+ "terms": [
+  "safe sleep",
+  "sudden infant death",
+  "first 6 months"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "every sleep",
+ "expect": [
+  "On their back",
+  "Clear cot",
+  "Parents' room",
+  "Smoke-free"
+ ],
+ "items": [
+  {
+   "label": "On their back",
+   "detail": null,
+   "colour": "a1"
+  },
+  {
+   "label": "Clear cot",
+   "detail": null,
+   "colour": "a3"
+  },
+  {
+   "label": "Parents' room",
+   "detail": "first 6 months",
+   "colour": "a4"
+  },
+  {
+   "label": "Smoke-free",
+   "detail": null,
+   "colour": "a5"
+  }
+ ]
+}

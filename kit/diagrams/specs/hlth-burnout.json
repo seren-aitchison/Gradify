@@ -1,0 +1,41 @@
+{
+ "id": "hlth-burnout",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Work-related stress and burnout",
+ "title": "Burnout (ICD-11)",
+ "caption": "An occupational phenomenon, not a medical condition.",
+ "alt": "Centre: burnout. Arms: exhaustion; mental distance or cynicism; reduced professional efficacy.",
+ "description": [
+  "Exhaustion.",
+  "Distance.",
+  "Efficacy."
+ ],
+ "terms": [
+  "burnout",
+  "occupational phenomenon",
+  "Mental distance",
+  "Reduced professional efficacy"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "Burnout"
+ },
+ "arms": [
+  {
+   "label": "Exhaustion",
+   "dir": 0
+  },
+  {
+   "label": "Mental distance",
+   "note": "cynicism",
+   "dir": 120
+  },
+  {
+   "label": "Reduced efficacy",
+   "dir": 240
+  }
+ ]
+}

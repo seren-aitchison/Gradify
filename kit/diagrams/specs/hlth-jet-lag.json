@@ -1,0 +1,76 @@
+{
+ "id": "hlth-jet-lag",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Circadian rhythms",
+ "title": "London to New York: jet lag",
+ "caption": "Light is the strongest signal to reset the clock.",
+ "alt": "Rows: clock is 5 hours ahead of local time; wakes very early, sleepy in the evening; get evening light and stay up to local bedtime; adjust over several days.",
+ "description": [
+  "5 hours.",
+  "Early waking.",
+  "Evening light.",
+  "Days."
+ ],
+ "terms": [
+  "Chronotype",
+  "zeitgeber"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Body clock",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "5 h ahead of local",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Symptom",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Early waking, evening sleepiness",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Help",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Evening light, local bedtime",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Time",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Adjusts over days",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

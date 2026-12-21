@@ -1,0 +1,54 @@
+{
+ "id": "hlth-short-sleep-risks",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Why we sleep",
+ "title": "Long-term short sleep",
+ "caption": "Drowsy driving is a major cause of road crashes.",
+ "alt": "Centre: short sleep. Arms: obesity; type 2 diabetes; hypertension; cardiovascular disease; depression; accidents.",
+ "description": [
+  "Obesity.",
+  "Diabetes.",
+  "Hypertension.",
+  "CVD.",
+  "Depression.",
+  "Accidents."
+ ],
+ "terms": [
+  "obesity",
+  "hypertension",
+  "accidents"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Short sleep"
+ },
+ "arms": [
+  {
+   "label": "Obesity",
+   "dir": 45
+  },
+  {
+   "label": "Type 2 diabetes",
+   "dir": 105
+  },
+  {
+   "label": "Hypertension",
+   "dir": 165
+  },
+  {
+   "label": "Heart disease",
+   "dir": 225
+  },
+  {
+   "label": "Depression",
+   "dir": 285
+  },
+  {
+   "label": "Accidents",
+   "dir": 345
+  }
+ ]
+}

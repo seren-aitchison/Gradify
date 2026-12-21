@@ -1,0 +1,77 @@
+{
+ "id": "hlth-chronic-insomnia",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Insomnia",
+ "title": "When is insomnia chronic?",
+ "caption": "About 1 in 10 adults has chronic insomnia.",
+ "alt": "Rows: problem, difficulty falling or staying asleep or waking early; despite adequate opportunity; daytime effects; at least 3 nights a week for 3 months.",
+ "description": [
+  "Problem.",
+  "Opportunity.",
+  "Daytime.",
+  "3 and 3."
+ ],
+ "terms": [
+  "Insomnia",
+  "at least 3 nights a week",
+  "3 months"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Problem",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Falling, staying asleep",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Despite",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Adequate opportunity",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Daytime",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Fatigue, low mood",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Chronic",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "≥3 nights/week, ≥3 months",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

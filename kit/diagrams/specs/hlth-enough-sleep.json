@@ -1,0 +1,44 @@
+{
+ "id": "hlth-enough-sleep",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "How much sleep we need",
+ "title": "Am I getting enough?",
+ "caption": "Signs of adequate sleep.",
+ "alt": "Centre: enough sleep. Arms: wake without an alarm; alert all day without caffeine; no long weekend lie-ins; no unintended dozing.",
+ "description": [
+  "Alarm.",
+  "Alert.",
+  "Lie-ins.",
+  "Dozing."
+ ],
+ "terms": [
+  "without an alarm",
+  "caffeine",
+  "lie-ins"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Enough sleep?"
+ },
+ "arms": [
+  {
+   "label": "Wake without alarm",
+   "dir": 45
+  },
+  {
+   "label": "Alert without caffeine",
+   "dir": 135
+  },
+  {
+   "label": "No catch-up lie-ins",
+   "dir": 225
+  },
+  {
+   "label": "No unintended dozing",
+   "dir": 315
+  }
+ ]
+}

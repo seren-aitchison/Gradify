@@ -1,0 +1,35 @@
+{
+ "id": "hlth-hpa",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "The stress response",
+ "title": "The HPA axis",
+ "caption": "Rising cortisol inhibits CRH and ACTH: negative feedback.",
+ "alt": "A sequence: hypothalamus releases CRH; pituitary releases ACTH; adrenal cortex releases cortisol; cortisol raises glucose and suppresses inflammation; feedback switches it off.",
+ "description": [
+  "CRH.",
+  "ACTH.",
+  "Cortisol.",
+  "Effects."
+ ],
+ "terms": [
+  "CRH",
+  "ACTH",
+  "adrenal cortex",
+  "cortisol"
+ ],
+ "kind": "chain",
+ "end": "Glucose up; feedback switches off",
+ "steps": [
+  {
+   "label": "Hypothalamus: CRH"
+  },
+  {
+   "label": "Pituitary: ACTH"
+  },
+  {
+   "label": "Adrenal cortex: cortisol"
+  }
+ ]
+}

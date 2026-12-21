@@ -1,0 +1,77 @@
+{
+ "id": "hlth-demand-control",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Stress and health",
+ "title": "Karasek's demand–control model",
+ "caption": "Whitehall II: low job control linked to higher heart disease risk.",
+ "alt": "A two by two: high demand, low control, high strain; high demand, high control, active; low demand, low control, passive; low demand, high control, low strain.",
+ "description": [
+  "High strain.",
+  "Active.",
+  "Passive.",
+  "Low strain."
+ ],
+ "terms": [
+  "demand–control model",
+  "job control",
+  "Whitehall II"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "High demand + low control",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "High strain",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "High demand + high control",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Active",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Low demand + low control",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Passive",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Low demand + high control",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Low strain",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

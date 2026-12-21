@@ -13,10 +13,13 @@ H: Functions of sleep
 - **Brain maintenance**: the glymphatic system appears to clear waste products from the brain more actively during sleep (Xie et al., 2013).
 - **Immune function**: sleep supports immune responses; short sleep is linked to more infections.
 - **Emotional regulation**: sleep loss increases irritability and emotional reactivity.
+D: hlth-sleep-functions
 H: Effects of sleep loss
 P: After one night without sleep, attention, reaction time and mood worsen. Chronic short sleep accumulates: in one study, adults restricted to 6 hours a night for two weeks performed as badly on attention tests as people kept awake for one or two nights, yet felt only slightly sleepy (Van Dongen et al., 2003).
 - Long-term short sleep is associated with obesity, type 2 diabetes, hypertension, cardiovascular disease, depression and accidents.
 - Drowsy driving is a major cause of road crashes.
+D: hlth-van-dongen
+D: hlth-short-sleep-risks
 X: A student revising for exams.
 > She sleeps 5 hours a night for a week to study more.
 > Her concentration and memory decline, and she makes more mistakes.
@@ -54,12 +57,15 @@ H: The stages
 - **N2**: true sleep; slower brain waves with **sleep spindles** and **K-complexes**; about half of adult sleep.
 - **N3**: deep or **slow-wave sleep**; large, slow delta waves; hardest to wake; growth hormone release.
 - **REM sleep**: rapid eye movements, vivid dreams, brain activity similar to waking, and near-paralysis of most muscles (atonia).
+D: hlth-sleep-stages
 H: Measuring sleep
 P: **Polysomnography** records brain waves (EEG), eye movements (EOG) and muscle activity (EMG), with breathing, oxygen and heart rate. Stages are scored using criteria from the American Academy of Sleep Medicine.
+D: hlth-polysomnography
 H: Cycles through the night
 - A cycle of N1, N2, N3 and REM lasts about **90 minutes**; adults have about 4–6 cycles a night.
 - **Early cycles** contain more deep N3 sleep; **later cycles** contain more REM.
 - Brief awakenings between cycles are normal and usually not remembered.
+D: hlth-night-cycles
 X: A typical 8-hour night.
 > 11 pm: falls asleep through N1 into N2, then N3 within about 30 minutes.
 > First REM period around 90 minutes after sleep onset, lasting a few minutes.
@@ -97,14 +103,17 @@ H: The body clock
 - **Light** reaching the eyes is the main **zeitgeber** (time-giver) that resets it each day; meal times and activity also help.
 - In darkness, the **pineal gland** releases **melatonin**, signalling biological night.
 - Without time cues, the human clock runs slightly longer than 24 hours.
+D: hlth-body-clock
 H: The two-process model
 P: Borbély (1982) proposed that sleep is regulated by two processes:
 - **Process S** (sleep pressure): builds the longer we are awake, partly through adenosine, and falls during sleep. Caffeine blocks adenosine receptors.
 - **Process C** (circadian): the body clock's alerting signal, which rises during the day and falls at night.
 P: We fall asleep most easily when sleep pressure is high and the circadian alerting signal is low.
+D: hlth-two-process
 H: Chronotypes and adolescents
 - **Chronotype**: a person's natural preference for earlier ("larks") or later ("owls") timing.
 - In **adolescence**, the clock shifts later, so teenagers naturally fall asleep and wake later, conflicting with early school starts.
+D: hlth-jet-lag
 X: Jet lag after flying from London to New York (5 hours behind).
 > At 10 pm New York time, the body clock thinks it is 3 am.
 > The traveller wakes very early and feels sleepy in the afternoon.
@@ -146,11 +155,14 @@ P: The US National Sleep Foundation (2015) recommends:
 - **Adults** (18–64): 7–9 hours.
 - **Older adults** (65+): 7–8 hours.
 P: Sleep needs also vary between people; a small minority genuinely need less.
+D: hlth-sleep-need-age
+D: hlth-sleep-ranges
 H: Judging adequacy
 - Waking naturally without an alarm on most days.
 - Feeling alert through the day, without needing caffeine to function.
 - Not catching up with long lie-ins at weekends.
 - Not falling asleep unintentionally when inactive.
+D: hlth-enough-sleep
 X: Interpreting a survey result.
 > A survey finds people sleeping under 6 hours and over 9 hours both have higher mortality than those sleeping 7–8 hours.
 > This U-shaped pattern doesn't mean long sleep causes harm.
@@ -187,15 +199,18 @@ H: Infancy and childhood
 - About half of newborn sleep is **active sleep** (an early form of REM).
 - NHS advice for safe sleep to reduce the risk of sudden infant death: baby on their back, in a clear cot, in the same room as parents for the first 6 months, smoke-free.
 - **Children** benefit from regular routines; night waking and bedtime resistance are common.
+D: hlth-safe-sleep
 H: Adolescence and adulthood
 - **Adolescents**: body clock shifts later, sleep need stays high, and early school starts cause chronic sleep loss.
 - **Adults**: work, caring responsibilities, stress and parenthood often reduce sleep.
 - **Menopause**: hot flushes and night sweats can disrupt sleep.
+D: hlth-sleep-lifespan
 H: Older age
 - **Less deep (N3) sleep**, more awakenings and lighter sleep.
 - **Earlier timing**: going to bed and waking earlier (advanced phase).
 - More **daytime napping**.
 - Higher rates of sleep disorders such as sleep apnoea and restless legs, and sleep disruption from pain, nocturia and medicines.
+D: hlth-waking-4am
 X: Advising an 80-year-old who wakes at 4 am.
 > Her body clock has shifted earlier with age.
 > She naps for two hours in the afternoon, reducing night-time sleep pressure.
@@ -230,13 +245,16 @@ O: Describe evidence-based treatment, including CBT-I
 PRE: Sleep stages and cycles
 H: Definition
 P: **Insomnia** is difficulty falling asleep, staying asleep or waking too early, despite adequate opportunity, causing daytime problems such as fatigue, poor concentration or low mood. It is **chronic** when it occurs at least 3 nights a week for at least 3 months. About 1 in 10 adults has chronic insomnia; many more have short-term episodes.
+D: hlth-chronic-insomnia
 H: Causes: the 3P model
 - **Predisposing** factors: anxious temperament, family history, female sex, older age.
 - **Precipitating** factors: stress, illness, bereavement, shift work.
 - **Perpetuating** factors: spending long periods awake in bed, napping, worry about sleep, alcohol, irregular schedules. These keep insomnia going after the trigger has passed (Spielman et al., 1987).
+D: hlth-3p-model
 H: Treatment
 - **CBT-I** is the recommended first-line treatment for chronic insomnia (NICE). It includes **stimulus control** (using the bed only for sleep, getting up if unable to sleep), **sleep restriction** (limiting time in bed to build sleep pressure), cognitive techniques to address worry about sleep, relaxation and sleep hygiene. **Digital CBT-I** (such as Sleepio) is recommended by NICE as an option.
 - **Medicines**: short-term only, for severe short-term insomnia; NICE (TA922, 2023) recommends daridorexant for some people with chronic insomnia when CBT-I hasn't worked or isn't suitable. Prescribing decisions are made by clinicians.
+D: hlth-cbt-i
 X: A man lies awake for hours since a stressful period at work.
 > The stress has passed, but he now dreads bedtime and spends 10 hours in bed to "catch up".
 > Perpetuating factors: long time in bed, worry about sleep.
@@ -276,12 +294,14 @@ H: Habits that help
 - **Wind-down routine** before bed; dim lights in the evening.
 - **Bedroom**: cool, dark and quiet.
 - **Exercise**: regular activity improves sleep quality, ideally not very close to bedtime for some people.
+D: hlth-sleep-habits
 H: Things to limit
 - **Caffeine**: its half-life is about 5 hours, so an afternoon coffee can still affect sleep at bedtime.
 - **Alcohol**: may help people fall asleep but fragments sleep and suppresses REM later in the night.
 - **Nicotine**: a stimulant.
 - **Bright screens** late at night: blue-rich light can delay melatonin, and content can be arousing.
 - **Heavy meals** late in the evening.
+D: hlth-caffeine-decay
 X: Calculating caffeine at bedtime.
 > A strong coffee at 4 pm contains about 150 mg of caffeine.
 > With a half-life of about 5 hours, about 75 mg remains at 9 pm.
@@ -289,6 +309,7 @@ X: Calculating caffeine at bedtime.
 > Cutting caffeine after midday reduces its effect on sleep.
 H: Limits of sleep hygiene
 P: Sleep hygiene supports good sleep but, on its own, is usually not enough to treat chronic insomnia; CBT-I is more effective. Persistent snoring, gasping or extreme sleepiness should be assessed for sleep disorders.
+D: hlth-hygiene-limits
 K: Regular wake times, morning light, a calm dark bedroom, exercise and limiting caffeine, alcohol and late screens support sleep, but sleep hygiene alone rarely cures chronic insomnia.
 !: Believing a nightcap improves sleep. Alcohol may speed sleep onset but disrupts sleep later in the night and suppresses REM.
 EV: established | Caffeine's effects on sleep can persist for many hours; caffeine 6 hours before bed reduced total sleep time in a controlled study (Drake et al., 2013).
@@ -322,12 +343,15 @@ H: Effects
 - **Health**: higher risks of obesity, type 2 diabetes, cardiovascular disease, gastrointestinal problems and mood disorders.
 - **Cancer**: the International Agency for Research on Cancer (2019) classified night shift work as **probably carcinogenic** (Group 2A).
 - **Social effects**: disruption to family and social life.
+D: hlth-shift-effects
 H: Strategies
 - **Rotation**: forward-rotating shifts (morning → afternoon → night) are easier to adapt to than backward rotation.
 - **Napping** before a night shift and short breaks during it.
 - **Light**: bright light during the shift; dark glasses on the way home; a dark, quiet bedroom.
 - **Caffeine** early in the shift, not near the end.
 - Employers: limit consecutive night shifts, plan rest between shifts, and assess fatigue risks (HSE guidance).
+D: hlth-forward-rotation
+D: hlth-night-nurse
 X: A nurse working four night shifts in a row.
 > She naps for 90 minutes before her first shift.
 > She uses caffeine at the start of the shift, not after 3 am.
@@ -365,9 +389,12 @@ H: Disorders
 - **Narcolepsy**: excessive daytime sleepiness with sudden sleep attacks; type 1 includes **cataplexy** (sudden muscle weakness triggered by emotion) and is caused by loss of hypocretin (orexin) neurons.
 - **Restless legs syndrome**: an urge to move the legs with unpleasant sensations, worse in the evening and at rest; linked to iron deficiency, pregnancy and kidney disease.
 - **Circadian rhythm disorders**: delayed sleep phase (common in teenagers), advanced sleep phase, irregular patterns.
+D: hlth-sleep-disorders
+D: hlth-osa-cycle
 H: Parasomnias
 - **NREM parasomnias** (from deep sleep, usually early in the night): sleepwalking, sleep terrors and confusional arousals; common in children; the person usually doesn't remember.
 - **REM parasomnias**: nightmares; **REM sleep behaviour disorder** (acting out dreams because atonia is lost), which can be an early sign of Parkinson's disease or related conditions.
+D: hlth-parasomnias
 X: A 65-year-old man punches and kicks in his sleep while dreaming of being chased.
 > Acting out vivid dreams suggests REM sleep behaviour disorder.
 > It can injure him or his partner.
@@ -407,15 +434,18 @@ P: A **stressor** is any demand or event that challenges a person. **Stress** is
 - **Life events**: major changes such as bereavement, divorce or moving house. Holmes and Rahe's Social Readjustment Rating Scale (1967) gave each a score.
 - **Daily hassles**: minor everyday irritations, which may predict health problems as well as or better than major life events (Kanner et al., 1981).
 - **Chronic stressors**: ongoing problems such as caring, poverty or long-term illness.
+D: hlth-stressor-types
 H: Selye's general adaptation syndrome
 - **Alarm**: the body mobilises resources (fight or flight).
 - **Resistance**: the body tries to cope with continued stress; resources are used up.
 - **Exhaustion**: resources are depleted, increasing the risk of illness.
+D: hlth-gas
 H: The transactional model
 P: Lazarus and Folkman (1984) argued that stress depends on **appraisal**:
 - **Primary appraisal**: is this situation a threat, a challenge or irrelevant?
 - **Secondary appraisal**: do I have the resources to cope?
 P: Stress occurs when a situation is appraised as threatening and resources seem inadequate.
+D: hlth-transactional
 X: Two students facing the same exam.
 > One sees it as a challenge and feels well prepared.
 > The other sees it as a threat and doubts their revision.
@@ -454,11 +484,14 @@ P: The **hypothalamus** activates the **sympathetic nervous system**, which stim
 - Glucose released for energy; blood diverted to muscles.
 - Pupils dilate; digestion slows.
 P: This prepares the body for **fight or flight**.
+D: hlth-sam
 H: The slower response: HPA axis
 - The hypothalamus releases **CRH**, which stimulates the **pituitary** to release **ACTH**.
 - ACTH stimulates the **adrenal cortex** to release **cortisol**.
 - Cortisol raises blood glucose, mobilises energy and suppresses some immune and inflammatory responses.
 P: **Negative feedback**: rising cortisol inhibits CRH and ACTH release, turning the response off when the stressor passes.
+D: hlth-hpa
+D: hlth-sam-vs-hpa
 X: Facing a job interview.
 > Minutes before: heart pounds and hands sweat (SAM pathway, adrenaline).
 > Over the next half hour: cortisol rises, keeping energy available (HPA axis).
@@ -493,13 +526,16 @@ O: Evaluate evidence on stress and health, including job strain
 PRE: The stress response
 H: Allostatic load
 P: **Allostasis** is the body's ability to adapt to stress. **Allostatic load** (McEwen, 1998) is the wear and tear from repeated or prolonged stress responses: raised blood pressure, inflammation, insulin resistance and disturbed sleep.
+D: hlth-allostatic-load
 H: Health effects
 - **Cardiovascular**: chronic stress is associated with hypertension and heart disease.
 - **Immune**: stress can slow wound healing and increase susceptibility to infections; Kiecolt-Glaser et al. (1995) found wounds healed more slowly in carers of people with dementia.
 - **Mental health**: stress contributes to anxiety and depression.
 - **Behaviour**: stress can lead to smoking, drinking, poor diet and less sleep, adding further risk.
+D: hlth-kiecolt-glaser
 H: Work and inequality
 P: The **Whitehall II** study of British civil servants (Marmot et al., 1997) found that low **job control** was linked to higher heart disease risk, helping explain the social gradient in health. Karasek's **demand–control model** (1979) predicts the greatest strain from high demands combined with low control.
+D: hlth-demand-control
 X: Interpreting a study of carers.
 > Carers of relatives with dementia have small wounds made on the arm.
 > Their wounds take longer to heal than those of matched controls.
@@ -536,8 +572,10 @@ H: Coping strategies
 - **Problem-focused coping**: tackling the cause, such as planning, time management or solving the problem. Most useful when the situation can be changed.
 - **Emotion-focused coping**: managing feelings, such as relaxation, reframing or talking. Useful when the situation can't be changed.
 - **Avoidance or maladaptive coping**: denial, alcohol, drugs or withdrawal; may help short term but often worsens problems.
+D: hlth-coping-types
 H: Social support
 P: Support from family, friends and colleagues can be **emotional** (care and empathy), **practical** (help with tasks), **informational** (advice) or **appraisal** (feedback). Strong social support buffers the effects of stress.
+D: hlth-social-support
 H: Techniques
 - **Physical activity**: reduces stress hormones and improves mood.
 - **Mindfulness**: attending to the present moment without judgement; mindfulness-based cognitive therapy (MBCT) is recommended by NICE for preventing relapse of depression.
@@ -545,6 +583,7 @@ H: Techniques
 - **Relaxation**: breathing exercises, progressive muscle relaxation.
 - **Time management** and setting boundaries.
 - The **Five Ways to Wellbeing** (New Economics Foundation, 2008): connect, be active, take notice, keep learning, give.
+D: hlth-five-ways
 X: Choosing a coping strategy.
 > A student is stressed by a heavy coursework deadline: problem-focused coping (making a plan, asking for an extension) fits.
 > A student is grieving a relative: emotion-focused coping (talking to friends, support services) fits.
@@ -580,6 +619,7 @@ O: Describe burnout and approaches to prevention
 PRE: Stress and health
 H: The scale
 P: The Health and Safety Executive estimates that in 2023/24 about **776,000 workers** in Great Britain had work-related stress, depression or anxiety, accounting for about **16.4 million working days lost**: around half of all work-related ill health. Employers have a legal duty to assess risks to workers' health, including stress.
+D: hlth-hse-stress-scale
 H: The HSE Management Standards
 - **Demands**: workload, work patterns and environment.
 - **Control**: how much say people have in how they work.
@@ -587,11 +627,13 @@ H: The HSE Management Standards
 - **Relationships**: managing conflict and unacceptable behaviour.
 - **Role**: understanding roles and avoiding conflicting roles.
 - **Change**: how organisational change is managed and communicated.
+D: hlth-management-standards
 H: Burnout
 P: The WHO's ICD-11 (2019) describes **burnout** as an **occupational phenomenon**, not a medical condition, resulting from chronic workplace stress that hasn't been managed, with three features:
 - **Exhaustion** or energy depletion.
 - **Mental distance** from the job, or cynicism.
 - **Reduced professional efficacy**.
+D: hlth-burnout
 X: A team with rising sickness absence.
 > A survey using the Management Standards shows high demands and low control.
 > Managers redistribute workload, involve staff in planning and improve support.

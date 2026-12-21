@@ -1,0 +1,75 @@
+{
+ "id": "hlth-parasomnias",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Sleep disorders beyond insomnia",
+ "title": "NREM or REM parasomnia",
+ "caption": "Acting out dreams can be an early sign of Parkinson's disease.",
+ "alt": "Two columns. NREM: from deep sleep early in the night, sleepwalking, sleep terrors, children, not remembered. REM: nightmares, REM sleep behaviour disorder, atonia lost.",
+ "description": [
+  "NREM.",
+  "REM."
+ ],
+ "terms": [
+  "NREM parasomnias",
+  "REM sleep behaviour disorder",
+  "sleepwalking"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "NREM",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "REM",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Early night, deep sleep",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Later, dreaming",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Sleepwalking, terrors",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Nightmares, RBD",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Not remembered",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Atonia lost in RBD",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

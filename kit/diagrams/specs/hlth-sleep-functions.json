@@ -1,0 +1,54 @@
+{
+ "id": "hlth-sleep-functions",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Why we sleep",
+ "title": "What sleep is for",
+ "caption": "Short sleep is linked to more infections and more accidents.",
+ "alt": "Centre: sleep. Arms: restoration and growth hormone; memory consolidation; brain waste clearance; immune function; emotional regulation.",
+ "description": [
+  "Restoration.",
+  "Memory.",
+  "Clearance.",
+  "Immunity.",
+  "Emotion."
+ ],
+ "terms": [
+  "Restoration",
+  "Memory and learning",
+  "glymphatic system",
+  "Emotional regulation"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Sleep"
+ },
+ "arms": [
+  {
+   "label": "Restoration",
+   "note": "growth hormone",
+   "dir": 45
+  },
+  {
+   "label": "Memory",
+   "note": "consolidation",
+   "dir": 117
+  },
+  {
+   "label": "Waste clearance",
+   "note": "glymphatic",
+   "dir": 189
+  },
+  {
+   "label": "Immunity",
+   "dir": 261
+  },
+  {
+   "label": "Emotion",
+   "note": "regulation",
+   "dir": 333
+  }
+ ]
+}

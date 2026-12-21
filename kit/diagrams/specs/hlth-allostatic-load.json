@@ -1,0 +1,44 @@
+{
+ "id": "hlth-allostatic-load",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Stress and health",
+ "title": "Allostatic load",
+ "caption": "McEwen (1998): wear and tear from repeated stress responses.",
+ "alt": "Centre: allostatic load. Arms: raised blood pressure; inflammation; insulin resistance; disturbed sleep.",
+ "description": [
+  "BP.",
+  "Inflammation.",
+  "Insulin resistance.",
+  "Sleep."
+ ],
+ "terms": [
+  "Allostatic load",
+  "inflammation",
+  "insulin resistance"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Allostatic load"
+ },
+ "arms": [
+  {
+   "label": "Raised BP",
+   "dir": 45
+  },
+  {
+   "label": "Inflammation",
+   "dir": 135
+  },
+  {
+   "label": "Insulin resistance",
+   "dir": 225
+  },
+  {
+   "label": "Poor sleep",
+   "dir": 315
+  }
+ ]
+}

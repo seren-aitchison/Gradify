@@ -1,0 +1,64 @@
+{
+ "id": "hlth-3p-model",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Insomnia",
+ "title": "The 3P model of insomnia",
+ "caption": "Perpetuating factors keep insomnia going after the trigger has passed.",
+ "alt": "Rows: predisposing, anxious temperament, family history, female, older; precipitating, stress, illness, bereavement, shift work; perpetuating, long time awake in bed, napping, worry, alcohol.",
+ "description": [
+  "Predisposing.",
+  "Precipitating.",
+  "Perpetuating."
+ ],
+ "terms": [
+  "Predisposing",
+  "Precipitating",
+  "Perpetuating"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Predisposing",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Temperament, age",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Precipitating",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Stress, illness",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Perpetuating",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Lying awake, napping, worry",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

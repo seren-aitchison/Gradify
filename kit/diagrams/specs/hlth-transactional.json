@@ -1,0 +1,38 @@
+{
+ "id": "hlth-transactional",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "What stress is",
+ "title": "The transactional model",
+ "caption": "Lazarus and Folkman (1984): stress depends on appraisal.",
+ "alt": "A sequence: the event; primary appraisal, threat, challenge or irrelevant; secondary appraisal, do I have resources; threat with too few resources, stress.",
+ "description": [
+  "Event.",
+  "Primary.",
+  "Secondary.",
+  "Stress."
+ ],
+ "terms": [
+  "Primary appraisal",
+  "Secondary appraisal",
+  "appraisal"
+ ],
+ "kind": "chain",
+ "end": "Threat + too few resources: stress",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Event",
+   "note": "e.g. an exam"
+  },
+  {
+   "label": "Primary appraisal",
+   "note": "threat or challenge?"
+  },
+  {
+   "label": "Secondary appraisal",
+   "note": "can I cope?"
+  }
+ ]
+}

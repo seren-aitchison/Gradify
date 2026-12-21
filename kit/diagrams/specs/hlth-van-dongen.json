@@ -1,0 +1,63 @@
+{
+ "id": "hlth-van-dongen",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Why we sleep",
+ "title": "Chronic short sleep (Van Dongen, 2003)",
+ "caption": "People restricted to 6 hours felt only slightly sleepy.",
+ "alt": "Rows: 6 hours a night for two weeks; attention as bad as one or two nights awake; felt only slightly sleepy, so they underestimated the effect.",
+ "description": [
+  "6 h for 2 weeks.",
+  "As bad as no sleep.",
+  "Felt fine."
+ ],
+ "terms": [
+  "Van Dongen",
+  "6 hours a night"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Restriction",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "6 h a night, 2 weeks",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Attention",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Like 1–2 nights awake",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Felt",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Only slightly sleepy",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

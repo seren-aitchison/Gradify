@@ -1,0 +1,91 @@
+{
+ "id": "hlth-sleep-lifespan",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Sleep across the lifespan",
+ "title": "Sleep across the lifespan",
+ "caption": "Older people have less deep sleep and wake earlier.",
+ "alt": "Rows: newborns, short periods around the clock, half active sleep; adolescents, clock shifts later; adults, work, caring and stress cut sleep; menopause, night sweats; older age, less N3, advanced phase, naps.",
+ "description": [
+  "Newborn.",
+  "Teen.",
+  "Adult.",
+  "Menopause.",
+  "Older."
+ ],
+ "terms": [
+  "active sleep",
+  "Adolescents",
+  "Menopause",
+  "advanced phase"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Newborn",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Around the clock",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Adolescent",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Clock shifts later",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Adult",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Work, caring cut sleep",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Menopause",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Night sweats",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Older age",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Less deep; earlier",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

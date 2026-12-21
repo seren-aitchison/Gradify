@@ -1,0 +1,53 @@
+{
+ "id": "hlth-sleep-stages",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Sleep stages and cycles",
+ "title": "Stages of sleep",
+ "caption": "N2 makes up about half of adult sleep.",
+ "alt": "From lightest: N1, transition; N2, spindles and K-complexes; N3, slow-wave delta sleep, hardest to wake; REM, dreams, atonia.",
+ "description": [
+  "N1.",
+  "N2.",
+  "N3.",
+  "REM."
+ ],
+ "terms": [
+  "sleep spindles",
+  "slow-wave sleep",
+  "REM sleep",
+  "atonia"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "cycle",
+ "expect": [
+  "N1",
+  "N2",
+  "N3",
+  "REM"
+ ],
+ "items": [
+  {
+   "label": "N1",
+   "detail": "light; easily woken",
+   "colour": "a1"
+  },
+  {
+   "label": "N2",
+   "detail": "spindles, K-complexes",
+   "colour": "a3"
+  },
+  {
+   "label": "N3",
+   "detail": "deep, delta waves",
+   "colour": "a4"
+  },
+  {
+   "label": "REM",
+   "detail": "dreams; muscles still",
+   "colour": "a5"
+  }
+ ]
+}

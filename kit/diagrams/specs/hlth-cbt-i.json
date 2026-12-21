@@ -1,0 +1,60 @@
+{
+ "id": "hlth-cbt-i",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Insomnia",
+ "title": "What CBT-I involves",
+ "caption": "First-line for chronic insomnia (NICE); digital CBT-I is an option.",
+ "alt": "Components: stimulus control; sleep restriction; cognitive techniques for worry; relaxation; sleep hygiene.",
+ "description": [
+  "Stimulus control.",
+  "Restriction.",
+  "Cognitive.",
+  "Relaxation.",
+  "Hygiene."
+ ],
+ "terms": [
+  "CBT-I",
+  "stimulus control",
+  "sleep restriction",
+  "Digital CBT-I"
+ ],
+ "shape": "stack",
+ "count": 5,
+ "arrowLabel": "together",
+ "expect": [
+  "Stimulus control",
+  "Sleep restriction",
+  "Cognitive",
+  "Relaxation",
+  "Sleep hygiene"
+ ],
+ "items": [
+  {
+   "label": "Stimulus control",
+   "detail": "bed only for sleep",
+   "colour": "a1"
+  },
+  {
+   "label": "Sleep restriction",
+   "detail": "build sleep pressure",
+   "colour": "a3"
+  },
+  {
+   "label": "Cognitive",
+   "detail": "tackle worry",
+   "colour": "a4"
+  },
+  {
+   "label": "Relaxation",
+   "detail": null,
+   "colour": "a5"
+  },
+  {
+   "label": "Sleep hygiene",
+   "detail": null,
+   "colour": "a2"
+  }
+ ]
+}

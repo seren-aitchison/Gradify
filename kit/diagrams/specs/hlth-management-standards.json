@@ -1,0 +1,55 @@
+{
+ "id": "hlth-management-standards",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Work-related stress and burnout",
+ "title": "HSE Management Standards",
+ "caption": "Employers must assess risks to workers' health, including stress.",
+ "alt": "Centre: work stress. Arms: demands; control; support; relationships; role; change.",
+ "description": [
+  "Demands.",
+  "Control.",
+  "Support.",
+  "Relationships.",
+  "Role.",
+  "Change."
+ ],
+ "terms": [
+  "Management Standards",
+  "Demands",
+  "Relationships",
+  "Change"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Standards"
+ },
+ "arms": [
+  {
+   "label": "Demands",
+   "dir": 45
+  },
+  {
+   "label": "Control",
+   "dir": 105
+  },
+  {
+   "label": "Support",
+   "dir": 165
+  },
+  {
+   "label": "Relationships",
+   "dir": 225
+  },
+  {
+   "label": "Role",
+   "dir": 285
+  },
+  {
+   "label": "Change",
+   "dir": 345
+  }
+ ]
+}

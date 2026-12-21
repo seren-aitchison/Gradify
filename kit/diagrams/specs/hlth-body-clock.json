@@ -1,0 +1,37 @@
+{
+ "id": "hlth-body-clock",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Circadian rhythms",
+ "title": "How light sets the clock",
+ "caption": "Without time cues the clock runs slightly longer than 24 hours.",
+ "alt": "A sequence: light reaches the eyes; suprachiasmatic nucleus resets; in darkness the pineal gland releases melatonin; biological night.",
+ "description": [
+  "Light.",
+  "SCN.",
+  "Melatonin.",
+  "Night."
+ ],
+ "terms": [
+  "suprachiasmatic nucleus",
+  "zeitgeber",
+  "melatonin",
+  "pineal gland"
+ ],
+ "kind": "chain",
+ "end": "Melatonin: biological night",
+ "steps": [
+  {
+   "label": "Light at the eyes",
+   "note": "main zeitgeber"
+  },
+  {
+   "label": "SCN resets",
+   "note": "master clock"
+  },
+  {
+   "label": "Darkness: pineal"
+  }
+ ]
+}

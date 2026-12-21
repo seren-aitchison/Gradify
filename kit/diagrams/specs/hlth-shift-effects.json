@@ -1,0 +1,56 @@
+{
+ "id": "hlth-shift-effects",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Shift work and sleep",
+ "title": "Effects of night work",
+ "caption": "IARC (2019): night shift work is probably carcinogenic (Group 2A).",
+ "alt": "Centre: night work. Arms: sleepiness and accidents, worst 3 to 6 am; obesity and diabetes; cardiovascular disease; gut and mood problems; cancer, Group 2A; family and social life.",
+ "description": [
+  "Accidents.",
+  "Metabolic.",
+  "CVD.",
+  "Gut, mood.",
+  "Cancer.",
+  "Social."
+ ],
+ "terms": [
+  "probably carcinogenic",
+  "3–6 am",
+  "Social effects"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Night work"
+ },
+ "arms": [
+  {
+   "label": "Accidents",
+   "note": "3–6 am low",
+   "dir": 45
+  },
+  {
+   "label": "Obesity, diabetes",
+   "dir": 105
+  },
+  {
+   "label": "Heart disease",
+   "dir": 165
+  },
+  {
+   "label": "Gut, mood",
+   "dir": 225
+  },
+  {
+   "label": "Cancer",
+   "note": "Group 2A",
+   "dir": 285
+  },
+  {
+   "label": "Family life",
+   "dir": 345
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "hlth-osa-cycle",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Sleep disorders beyond insomnia",
+ "title": "Obstructive sleep apnoea",
+ "caption": "Treated with CPAP and weight loss.",
+ "alt": "A cycle: airway collapses in sleep; breathing pauses and oxygen falls; brief arousal reopens the airway; fragmented sleep, daytime sleepiness.",
+ "description": [
+  "Collapse.",
+  "Pause.",
+  "Arousal.",
+  "Sleepiness."
+ ],
+ "terms": [
+  "Obstructive sleep apnoea",
+  "CPAP",
+  "daytime sleepiness"
+ ],
+ "kind": "chain",
+ "end": "Daytime sleepiness",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Airway collapses"
+  },
+  {
+   "label": "Breathing pauses",
+   "note": "oxygen falls"
+  },
+  {
+   "label": "Brief arousal",
+   "note": "airway reopens"
+  }
+ ]
+}

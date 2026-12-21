@@ -1,0 +1,63 @@
+{
+ "id": "hlth-hse-stress-scale",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Work-related stress and burnout",
+ "title": "Work-related stress in Great Britain",
+ "caption": "HSE, 2023/24: about half of all work-related ill health.",
+ "alt": "Rows: workers affected, about 776,000; working days lost, about 16.4 million; share of work-related ill health, about half.",
+ "description": [
+  "776,000.",
+  "16.4 million.",
+  "Half."
+ ],
+ "terms": [
+  "776,000 workers",
+  "16.4 million working days lost"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Workers affected",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "~776,000",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Days lost",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "~16.4 million",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Share of ill health",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "About half",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "hlth-sam-vs-hpa",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "The stress response",
+ "title": "Fast and slow responses",
+ "caption": "A job interview triggers both.",
+ "alt": "Two columns. SAM: seconds, adrenaline, heart and breathing up. HPA: minutes to hours, cortisol, glucose up, immune suppression.",
+ "description": [
+  "SAM.",
+  "HPA."
+ ],
+ "terms": [
+  "SAM pathway",
+  "HPA axis",
+  "cortisol"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "SAM",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "HPA",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Seconds",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Minutes–hours",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Adrenaline",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cortisol",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Heart, breathing up",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Glucose up, immunity down",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

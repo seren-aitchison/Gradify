@@ -1,0 +1,88 @@
+{
+ "id": "hlth-caffeine-decay",
+ "renderer": "graph",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Improving sleep",
+ "title": "Caffeine left after a 3 pm coffee",
+ "caption": "Half-life about 5 hours: a third is still there at 11 pm.",
+ "alt": "Graph of caffeine in mg against hours after a 200 mg coffee: halving every 5 hours, 100 at 5 hours, about 66 at 8 hours (11 pm), 50 at 10 hours.",
+ "description": [
+  "Starts at 200 mg.",
+  "100 mg at 5 hours.",
+  "About 66 mg at 8 hours, 11 pm."
+ ],
+ "terms": [
+  "half-life is about 5 hours",
+  "Caffeine"
+ ],
+ "range": {
+  "x": [
+   0,
+   12
+  ],
+  "y": [
+   0,
+   220
+  ]
+ },
+ "ticks": [
+  [
+   2,
+   4,
+   6,
+   8,
+   10,
+   12
+  ],
+  [
+   50,
+   100,
+   150,
+   200
+  ]
+ ],
+ "height": [
+  340,
+  320
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "hours after 3 pm",
+  "caffeine / mg"
+ ],
+ "curves": [
+  {
+   "expr": "200*exp(-0.1386294*x)",
+   "colour": "a1"
+  }
+ ],
+ "points": [
+  {
+   "x": 5,
+   "y": 100,
+   "label": "8 pm: 100"
+  },
+  {
+   "x": 8,
+   "y": 66,
+   "label": "11 pm: 66"
+  }
+ ],
+ "checks": [
+  {
+   "type": "point",
+   "expr": "200*exp(-0.1386294*x)",
+   "x": 5,
+   "y": 100,
+   "name": "half is left after 5 hours"
+  },
+  {
+   "type": "point",
+   "expr": "200*exp(-0.1386294*x)",
+   "x": 8,
+   "y": 65.98,
+   "name": "about 66 mg remains at 11 pm"
+  }
+ ]
+}

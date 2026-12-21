@@ -1,0 +1,78 @@
+{
+ "id": "hlth-sleep-disorders",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Sleep disorders beyond insomnia",
+ "title": "Sleep disorders",
+ "caption": "See a GP for snoring with pauses, falling asleep driving or acting out dreams.",
+ "alt": "Rows: obstructive sleep apnoea, airway collapse, snoring, CPAP; narcolepsy, sleep attacks, cataplexy, lost orexin; restless legs, urge to move, iron deficiency; circadian disorders, delayed phase in teenagers.",
+ "description": [
+  "OSA.",
+  "Narcolepsy.",
+  "RLS.",
+  "Circadian."
+ ],
+ "terms": [
+  "Obstructive sleep apnoea",
+  "Narcolepsy",
+  "Restless legs syndrome",
+  "cataplexy"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Sleep apnoea",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Snoring, pauses: CPAP",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Narcolepsy",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Sleep attacks, cataplexy",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Restless legs",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Urge to move; iron",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Circadian",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Delayed phase in teens",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

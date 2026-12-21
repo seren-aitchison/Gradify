@@ -1,0 +1,77 @@
+{
+ "id": "hlth-waking-4am",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Sleep across the lifespan",
+ "title": "An 80-year-old waking at 4 am",
+ "caption": "Earlier timing is normal with age; disorders and pain should be checked.",
+ "alt": "Rows: advanced phase is normal; evening light helps delay the clock; limit long daytime naps; check pain, nocturia, medicines and sleep apnoea.",
+ "description": [
+  "Normal.",
+  "Evening light.",
+  "Naps.",
+  "Check causes."
+ ],
+ "terms": [
+  "advanced phase",
+  "nocturia",
+  "daytime napping"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Advanced phase",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Normal with age",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Evening light",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Delays clock",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Naps",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Keep short",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Check",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Pain, nocturia, apnoea",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

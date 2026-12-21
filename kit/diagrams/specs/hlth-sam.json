@@ -1,0 +1,34 @@
+{
+ "id": "hlth-sam",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "The stress response",
+ "title": "The SAM pathway",
+ "caption": "Within seconds: fight or flight.",
+ "alt": "A sequence: hypothalamus; sympathetic nervous system; adrenal medulla; adrenaline and noradrenaline, faster heart, glucose released, blood to muscles.",
+ "description": [
+  "Hypothalamus.",
+  "Sympathetic.",
+  "Medulla.",
+  "Adrenaline."
+ ],
+ "terms": [
+  "sympathetic nervous system",
+  "adrenal medulla",
+  "adrenaline"
+ ],
+ "kind": "chain",
+ "end": "Adrenaline: fight or flight",
+ "steps": [
+  {
+   "label": "Hypothalamus"
+  },
+  {
+   "label": "Sympathetic nerves"
+  },
+  {
+   "label": "Adrenal medulla"
+  }
+ ]
+}

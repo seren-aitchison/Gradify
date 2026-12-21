@@ -1,0 +1,76 @@
+{
+ "id": "hlth-night-cycles",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Sleep stages and cycles",
+ "title": "A typical 8-hour night",
+ "caption": "Each cycle lasts about 90 minutes; 4–6 a night.",
+ "alt": "Rows: early cycles, more deep N3; late cycles, more REM; between cycles, brief awakenings, normal.",
+ "description": [
+  "Early.",
+  "Late.",
+  "Between."
+ ],
+ "terms": [
+  "90 minutes",
+  "Early cycles",
+  "later cycles"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cycles",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "~5 × 90 min",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Early night",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "More deep N3",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Late night",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "More REM",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Between cycles",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Brief waking: normal",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "hlth-kiecolt-glaser",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Stress and health",
+ "title": "Carers and wound healing",
+ "caption": "Kiecolt-Glaser et al. (1995).",
+ "alt": "Rows: carers of people with dementia vs controls; standard small wound; carers healed more slowly; chronic stress impairs immunity.",
+ "description": [
+  "Groups.",
+  "Wound.",
+  "Result.",
+  "Meaning."
+ ],
+ "terms": [
+  "Kiecolt-Glaser",
+  "wound healing"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Groups",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Dementia carers vs controls",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Test",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Standard small wound",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Result",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Carers healed slower",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Meaning",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Stress slows immunity",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

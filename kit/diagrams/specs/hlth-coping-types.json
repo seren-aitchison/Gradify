@@ -1,0 +1,64 @@
+{
+ "id": "hlth-coping-types",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Coping and stress management",
+ "title": "Types of coping",
+ "caption": "Match the strategy to whether the situation can change.",
+ "alt": "Rows: problem-focused, tackle the cause, when it can be changed; emotion-focused, manage feelings, when it cannot; avoidance, denial, alcohol, worsens problems.",
+ "description": [
+  "Problem.",
+  "Emotion.",
+  "Avoidance."
+ ],
+ "terms": [
+  "Problem-focused coping",
+  "Emotion-focused coping",
+  "Avoidance"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Problem-focused",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Situation can change",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Emotion-focused",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Situation can't change",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Avoidance",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Short relief, worse later",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

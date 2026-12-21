@@ -1,0 +1,78 @@
+{
+ "id": "hlth-polysomnography",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "Sleep stages and cycles",
+ "title": "Polysomnography",
+ "caption": "Stages are scored using AASM criteria.",
+ "alt": "Rows: EEG, brain waves; EOG, eye movements; EMG, muscle activity; also breathing, oxygen and heart rate.",
+ "description": [
+  "EEG.",
+  "EOG.",
+  "EMG.",
+  "Others."
+ ],
+ "terms": [
+  "Polysomnography",
+  "EEG",
+  "EOG",
+  "EMG"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "EEG",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Brain waves",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "EOG",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Eye movements",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "EMG",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Muscle tone",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Plus",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Breathing, O₂, heart",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

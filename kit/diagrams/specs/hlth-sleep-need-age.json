@@ -1,0 +1,62 @@
+{
+ "id": "hlth-sleep-need-age",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u05",
+ "lesson": "How much sleep we need",
+ "title": "Recommended sleep by age",
+ "caption": "US National Sleep Foundation (2015); bars show the lower end of each range.",
+ "alt": "Bar chart of minimum recommended hours: newborns 14; toddlers 11; school-age 9; teenagers 8; adults 7; older adults 7.",
+ "description": [
+  "14.",
+  "11.",
+  "9.",
+  "8.",
+  "7.",
+  "7."
+ ],
+ "terms": [
+  "14–17 hours",
+  "7–9 hours",
+  "8–10 hours"
+ ],
+ "categories": [
+  "newborn",
+  "toddler",
+  "6–13",
+  "14–17",
+  "adult",
+  "65+"
+ ],
+ "values": [
+  14,
+  11,
+  9,
+  8,
+  7,
+  7
+ ],
+ "range": {
+  "y": [
+   0,
+   16
+  ]
+ },
+ "ticks": [
+  4,
+  8,
+  12,
+  16
+ ],
+ "axisLabels": [
+  "age",
+  "minimum hours"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "newborn",
+   "name": "newborns need the most sleep"
+  }
+ ]
+}
