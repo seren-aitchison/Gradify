@@ -32,6 +32,7 @@ used on one phrase per page at most.
 `.ds-eyebrow`, `.ds-hero`, `.ds-title`, `.ds-heading`, `.ds-lead`, `.ds-spectrum`, `.ds-actions`, `.ds-btn`
 (`.secondary`), `.ds-more` ("Learn more ›"), `.ds-tiles` / `.ds-tile`, `.ds-shot` (`.ds-zoom` opens up as it
 scrolls), `.ds-stats`, and `.ds-reveal` (a calm fade-up, `kit/ui/reveal.js`). Everything still for reduced motion.
+The "Continue with Google / Microsoft / Apple" buttons carry each provider's own mark from `kit/ui/provider-icons.js`, in one column of equal-width buttons.
 
 **Interface components** (same file, plain class names that work on any page, with or without `body.ds`):
 `.ds-header` (translucent sticky bar; on phones the links get their own scrolling row), `.ds-footer`, `.ds-card` /

@@ -30,7 +30,7 @@ export const REVENUECAT_ANDROID_KEY = "";
 // the Web client's id, and an iOS client's id (docs/RELEASE.md, "Google sign-in"). They are public ids, not secrets. Until the Web id is set,
 // the app falls back to Google's page in the system browser window.
 export const GOOGLE_WEB_CLIENT_ID = "455929211438-tga0rn3gaqcumbqmpn3j28i3r5hdavh2.apps.googleusercontent.com";
-export const GOOGLE_IOS_CLIENT_ID = "";
+export const GOOGLE_IOS_CLIENT_ID = "455929211438-lksv1n1nmnqmuu21qe2qql6ag3qt0egv.apps.googleusercontent.com";
 export const APP_STORE = { ios: "", mac: "" };
 
 // Microsoft Clarity (free heatmaps and session replays) on the free tools, guides and topic pages (docs/SEO.md). Paste

@@ -1291,3 +1291,6 @@ html[data-native] body:has(#plus-cta) .plan-fold { display: inline-flex; align-s
 html[data-native] nav.crumbs, html[data-native] .hub-main > .updated, html[data-native] main > .updated { display: none; }
 /* Subject picker on a phone: two columns that never run past the screen edge; long names wrap */
 @media (max-width: 560px) { .sp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } :root .sp-opt { min-width: 0; padding-right: 36px; } .sp-opt, .sp-opt * { overflow-wrap: anywhere; } :root .sp-lv { grid-template-columns: 28px minmax(0, 1fr); gap: 8px; } }
+/* An icon with no size of its own from its surroundings is text-sized, never the full width of its card (a few cards, such as the exam line in
+   Your plan and the swipe entry on Today, left theirs unsized and drew it huge). :where keeps it weaker than every rule that does size one. */
+:where(svg.ico) { width: 1.15em; height: 1.15em; flex: none; vertical-align: -.2em; }
