@@ -79,9 +79,14 @@ test("the website's Google button is Google's own: it replaces ours, passes a ha
   const btn = { hidden: false, after(el) { this.host = el; } }, calls = {};
   const doc = { createElement: () => ({ style: {}, set onload(f) { f(); } }), head: { append() {} } };
   globalThis.google = { accounts: { id: { initialize: (o) => { calls.init = o; }, renderButton: (h, o) => { calls.render = o; } } } };
-  assert.equal(await w.mount(btn, () => {}, { doc }), false, "no client id yet: the old button stays");
   const cfg = await import("../gradify.config.js"); assert.equal(w.webClientId(), cfg.GOOGLE_WEB_CLIENT_ID || "");
-  assert.equal(w.available(), Boolean(cfg.GOOGLE_WEB_CLIENT_ID));
+  if (cfg.GOOGLE_WEB_CLIENT_ID) {
+    const got = []; const host = { style: {}, parentElement: { clientWidth: 300 } };
+    const doc2 = { createElement: () => host, head: { append() {} } };
+    assert.equal(await w.mount(btn, (t, n) => got.push([t, n]), { doc: doc2 }), true); assert.equal(btn.hidden, true, "Google's button replaces ours");
+    assert.equal(calls.init.client_id, cfg.GOOGLE_WEB_CLIENT_ID); assert.equal(calls.init.ux_mode, "popup"); assert.match(calls.init.nonce, /^[0-9a-f]{64}$/);
+    calls.init.callback({ credential: "tok" }); assert.equal(got[0][0], "tok"); assert.match(got[0][1], /^[0-9a-f]{48}$/);
+  } else assert.equal(await w.mount(btn, () => {}, { doc }), false, "no client id yet: the old button stays");
   delete globalThis.google;
   const s = readFileSync(new URL("../kit/data/google-web.js", import.meta.url), "utf8");
   assert.match(s, /ux_mode: "popup"/); assert.match(s, /renderButton/); assert.match(s, /nonce: n\.hashed/);
