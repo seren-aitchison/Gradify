@@ -31,8 +31,15 @@ jobs:
       - run: npm ci --no-audit --no-fund
       - run: node scripts/build-app.mjs
       # a normal install, not --no-save: `cap sync` only links plugins listed in package.json (the runner's copy only; nothing is committed)
-      - run: npm i --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/android@$CAP @capacitor/haptics@$CAP @capacitor/share@$CAP @capacitor/status-bar@$CAP @capacitor/keyboard@$CAP @capacitor/app@$CAP @revenuecat/purchases-capacitor@11.3.3
+      - run: npm i --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/android@$CAP @capacitor/haptics@$CAP @capacitor/share@$CAP @capacitor/status-bar@$CAP @capacitor/keyboard@$CAP @capacitor/app@$CAP @capacitor/push-notifications@$CAP @capacitor-community/speech-recognition@7 @revenuecat/purchases-capacitor@11.3.3
       - run: npx cap add android
+      # the web features that ask the phone for the microphone (recording a lecture) and the camera (scanning notes): Android only
+      # lets the web view ask if the app declares it
+      - name: Declare microphone and camera
+        run: |
+          f=android/app/src/main/AndroidManifest.xml
+          for p in RECORD_AUDIO MODIFY_AUDIO_SETTINGS CAMERA; do grep -q "android.permission.$p" $f || sed -i "s|</manifest>|    <uses-permission android:name=\"android.permission.$p\" />\n</manifest>|" $f; done
+          grep -c "uses-permission" $f
       - run: npx cap sync android
       - name: Build the debug APK
         working-directory: android
@@ -53,7 +60,7 @@ jobs:
       - run: npm ci --no-audit --no-fund
       - run: node scripts/build-app.mjs
       # a normal install (not --no-save): `cap sync` only links plugins listed in package.json. This changes the runner's copy only; nothing is committed.
-      - run: npm i --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/ios@$CAP @capacitor/haptics@$CAP @capacitor/share@$CAP @capacitor/status-bar@$CAP @capacitor/keyboard@$CAP @capacitor/app@$CAP @revenuecat/purchases-capacitor@11.3.3 @capacitor-community/apple-sign-in@7
+      - run: npm i --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/ios@$CAP @capacitor/haptics@$CAP @capacitor/share@$CAP @capacitor/status-bar@$CAP @capacitor/keyboard@$CAP @capacitor/app@$CAP @capacitor/push-notifications@$CAP @capacitor-community/speech-recognition@7 @revenuecat/purchases-capacitor@11.3.3 @capacitor-community/apple-sign-in@7
       # the Xcode project is committed (ios/), with its entitlement and privacy manifest; only add it if it's missing
       - run: test -d ios || npx cap add ios
       - run: npx cap sync ios
