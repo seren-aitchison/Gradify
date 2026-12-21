@@ -1,0 +1,45 @@
+{
+ "id": "dent-scope-limits",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "The dental team and scope of practice",
+ "title": "Two limits on what you do",
+ "caption": "A task within the group's scope still needs personal training and competence.",
+ "alt": "Nested limits: the group's Scope of Practice; within it, the individual's own training and competence; some tasks also need a dentist's prescription.",
+ "description": [
+  "Scope.",
+  "Competence.",
+  "Prescription."
+ ],
+ "terms": [
+  "Scope of Practice",
+  "training and competence",
+  "prescription"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "arrowLabel": "narrower",
+ "expect": [
+  "Scope of Practice",
+  "Own competence",
+  "Prescription"
+ ],
+ "items": [
+  {
+   "label": "Scope of Practice",
+   "detail": "what the group may do",
+   "colour": "a1"
+  },
+  {
+   "label": "Own competence",
+   "detail": "what you are trained for",
+   "colour": "a3"
+  },
+  {
+   "label": "Prescription",
+   "detail": "needed for some tasks",
+   "colour": "a4"
+  }
+ ]
+}

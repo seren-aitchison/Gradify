@@ -1,0 +1,76 @@
+{
+ "id": "dent-complaint-routes",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Complaints",
+ "title": "Complaint routes",
+ "caption": "Serious fitness to practise concerns go to the GDC.",
+ "alt": "Two columns. NHS in England: practice or commissioner, acknowledged in 3 working days, made within 12 months, then Parliamentary and Health Service Ombudsman. Private: practice, then Dental Complaints Service.",
+ "description": [
+  "NHS.",
+  "Private."
+ ],
+ "terms": [
+  "Parliamentary and Health Service Ombudsman",
+  "Dental Complaints Service",
+  "3 working days",
+  "12 months"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "NHS (England)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Private",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Practice or commissioner",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Practice first",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Acknowledge in 3 working days",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Local resolution",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Then the Ombudsman",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Dental Complaints Service",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

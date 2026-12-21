@@ -1,0 +1,60 @@
+{
+ "id": "dent-governance-parts",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Clinical governance and audit",
+ "title": "Parts of clinical governance",
+ "caption": "Scally and Donaldson (1998): accountable for continuously improving quality.",
+ "alt": "Centre: clinical governance. Arms: clinical audit; risk management; training and CPD; evidence-based practice; patient involvement; information governance; complaints.",
+ "description": [
+  "Audit.",
+  "Risk.",
+  "CPD.",
+  "Evidence.",
+  "Patients.",
+  "Information.",
+  "Complaints."
+ ],
+ "terms": [
+  "clinical audit",
+  "risk management",
+  "evidence-based practice",
+  "information governance"
+ ],
+ "count": 8,
+ "inward": true,
+ "centre": {
+  "label": "Clinical governance"
+ },
+ "arms": [
+  {
+   "label": "Audit",
+   "dir": 45
+  },
+  {
+   "label": "Risk management",
+   "dir": 96
+  },
+  {
+   "label": "Training, CPD",
+   "dir": 148
+  },
+  {
+   "label": "Evidence-based",
+   "dir": 199
+  },
+  {
+   "label": "Patient involvement",
+   "dir": 251
+  },
+  {
+   "label": "Information",
+   "dir": 302
+  },
+  {
+   "label": "Complaints",
+   "dir": 354
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "dent-reasonable-adjustments",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Equality, diversity and inclusion",
+ "title": "Reasonable adjustments",
+ "caption": "Oral disease is more common in deprived areas and other disadvantaged groups.",
+ "alt": "Rows pairing need and adjustment: wheelchair, step-free access; anxiety or disability, longer appointment; autism, quieter time; hearing loss, hearing loop; limited English, professional interpreter.",
+ "description": [
+  "Access.",
+  "Time.",
+  "Quiet.",
+  "Loop.",
+  "Interpreter."
+ ],
+ "terms": [
+  "step-free access",
+  "longer appointments",
+  "hearing loops",
+  "interpreters"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Wheelchair user",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Step-free access",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Needs more time",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Longer appointment",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Autistic patient",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Quieter time",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Hearing loss",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Hearing loop",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Limited English",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Professional interpreter",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

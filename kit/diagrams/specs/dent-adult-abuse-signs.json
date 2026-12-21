@@ -1,0 +1,90 @@
+{
+ "id": "dent-adult-abuse-signs",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Safeguarding adults",
+ "title": "Signs a dental team may see",
+ "caption": "Record what is said and seen; avoid leading questions.",
+ "alt": "Rows: unexplained facial or oral injuries, physical abuse; poor hygiene in a dependent person, neglect; missed appointments; denture loss; carer refuses to leave, controlling behaviour.",
+ "description": [
+  "Injuries.",
+  "Poor hygiene.",
+  "Missed visits.",
+  "Denture loss.",
+  "Carer stays."
+ ],
+ "terms": [
+  "unexplained facial or oral injuries",
+  "missed appointments",
+  "denture loss"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Unexplained injuries",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Physical abuse?",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Poor hygiene, dependent",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Neglect?",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Missed appointments",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Pattern",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Denture loss",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Neglect?",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Carer won't leave",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Control?",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

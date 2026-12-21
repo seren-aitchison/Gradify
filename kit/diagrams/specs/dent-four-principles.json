@@ -1,0 +1,78 @@
+{
+ "id": "dent-four-principles",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Ethics in dental practice",
+ "title": "Four ethical principles",
+ "caption": "Beauchamp and Childress.",
+ "alt": "Rows: autonomy, informed decisions; beneficence, act in best interests; non-maleficence, avoid harm; justice, fair distribution.",
+ "description": [
+  "Autonomy.",
+  "Beneficence.",
+  "Non-maleficence.",
+  "Justice."
+ ],
+ "terms": [
+  "Autonomy",
+  "Beneficence",
+  "Non-maleficence",
+  "Justice"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Autonomy",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Informed choice",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Beneficence",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Best interests",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Non-maleficence",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Avoid harm",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Justice",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Fair resources",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

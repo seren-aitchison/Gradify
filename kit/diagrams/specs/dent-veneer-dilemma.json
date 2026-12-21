@@ -1,0 +1,77 @@
+{
+ "id": "dent-veneer-dilemma",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Ethics in dental practice",
+ "title": "Veneers on healthy teeth",
+ "caption": "Autonomy does not oblige a dentist to cause unjustified harm.",
+ "alt": "Rows: autonomy, the patient wants them; non-maleficence, sound enamel destroyed; beneficence, less invasive options such as whitening; resolution, explain honestly and record reasoning.",
+ "description": [
+  "Autonomy.",
+  "Harm.",
+  "Alternatives.",
+  "Resolution."
+ ],
+ "terms": [
+  "veneers",
+  "less invasive",
+  "documenting reasoning"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Autonomy",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Patient asks",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Non-maleficence",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Healthy enamel lost",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Beneficence",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Less invasive options",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Resolve",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Explain, document",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

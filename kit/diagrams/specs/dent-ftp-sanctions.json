@@ -1,0 +1,60 @@
+{
+ "id": "dent-ftp-sanctions",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Fitness to practise",
+ "title": "Practice Committee sanctions",
+ "caption": "Sanctions must be proportionate and chosen to protect the public.",
+ "alt": "Increasing severity: no action; reprimand; conditions on practice; suspension; erasure from the register.",
+ "description": [
+  "No action.",
+  "Reprimand.",
+  "Conditions.",
+  "Suspension.",
+  "Erasure."
+ ],
+ "terms": [
+  "reprimand",
+  "conditions",
+  "suspend",
+  "erase"
+ ],
+ "shape": "stack",
+ "count": 5,
+ "arrowLabel": "more severe",
+ "expect": [
+  "No action",
+  "Reprimand",
+  "Conditions",
+  "Suspension",
+  "Erasure"
+ ],
+ "items": [
+  {
+   "label": "No action",
+   "detail": null,
+   "colour": "a1"
+  },
+  {
+   "label": "Reprimand",
+   "detail": null,
+   "colour": "a3"
+  },
+  {
+   "label": "Conditions",
+   "detail": "on practice",
+   "colour": "a4"
+  },
+  {
+   "label": "Suspension",
+   "detail": null,
+   "colour": "a5"
+  },
+  {
+   "label": "Erasure",
+   "detail": "removed from register",
+   "colour": "a2"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "dent-raising-concerns",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Raising concerns and the duty of candour",
+ "title": "Where to raise a concern",
+ "caption": "The duty overrides personal or professional loyalties.",
+ "alt": "A sequence of escalation: manager or practice owner; commissioners; Care Quality Commission; General Dental Council.",
+ "description": [
+  "Manager.",
+  "Commissioner.",
+  "CQC.",
+  "GDC."
+ ],
+ "terms": [
+  "raise concerns",
+  "Care Quality Commission",
+  "practice owner"
+ ],
+ "kind": "sequence",
+ "end": "GDC",
+ "steps": [
+  {
+   "label": "Manager or practice owner",
+   "note": "first where appropriate"
+  },
+  {
+   "label": "Commissioners"
+  },
+  {
+   "label": "CQC"
+  }
+ ]
+}

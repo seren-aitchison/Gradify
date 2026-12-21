@@ -1,0 +1,51 @@
+{
+ "id": "dent-good-records",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Record keeping and data protection",
+ "title": "Good records are",
+ "caption": "Alterations are clearly marked and dated, never erased.",
+ "alt": "Centre: good records. Arms: accurate; contemporaneous; legible; dated; attributable.",
+ "description": [
+  "Accurate.",
+  "Contemporaneous.",
+  "Legible.",
+  "Dated.",
+  "Attributable."
+ ],
+ "terms": [
+  "accurate",
+  "contemporaneous",
+  "legible",
+  "attributable"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Records"
+ },
+ "arms": [
+  {
+   "label": "Accurate",
+   "dir": 45
+  },
+  {
+   "label": "Contemporaneous",
+   "note": "made at the time",
+   "dir": 117
+  },
+  {
+   "label": "Legible",
+   "dir": 189
+  },
+  {
+   "label": "Dated",
+   "dir": 261
+  },
+  {
+   "label": "Attributable",
+   "dir": 333
+  }
+ ]
+}

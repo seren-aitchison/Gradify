@@ -12,5 +12,6 @@ import { PLAN as U08 } from "./dentistry/u08.mjs";
 import { PLAN as U09 } from "./dentistry/u09.mjs";
 import { PLAN as U10 } from "./dentistry/u10.mjs";
 import { PLAN as U11 } from "./dentistry/u11.mjs";
+import { PLAN as U12 } from "./dentistry/u12.mjs";
 export const NAME = "Dentistry";
-export const PLAN = [...U01, ...U02, ...U03, ...U04, ...U05, ...U06, ...U07, ...U08, ...U09, ...U10, ...U11];
+export const PLAN = [...U01, ...U02, ...U03, ...U04, ...U05, ...U06, ...U07, ...U08, ...U09, ...U10, ...U11, ...U12];

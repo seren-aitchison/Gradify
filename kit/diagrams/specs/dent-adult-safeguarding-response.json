@@ -1,0 +1,36 @@
+{
+ "id": "dent-adult-safeguarding-response",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Safeguarding adults",
+ "title": "Responding to adult abuse",
+ "caption": "Sharing without consent is justified if others are at risk or the adult lacks capacity.",
+ "alt": "A sequence: listen and record; discuss with the safeguarding lead; immediate risk means police; otherwise refer to adult social care, ideally with consent.",
+ "description": [
+  "Listen, record.",
+  "Lead.",
+  "Police if immediate.",
+  "Adult social care."
+ ],
+ "terms": [
+  "safeguarding lead",
+  "police",
+  "adult social care"
+ ],
+ "kind": "chain",
+ "end": "Refer to adult social care",
+ "steps": [
+  {
+   "label": "Listen, record",
+   "note": "no leading questions"
+  },
+  {
+   "label": "Safeguarding lead"
+  },
+  {
+   "label": "Immediate risk?",
+   "note": "police or 999"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "dent-cpd-hours",
+ "renderer": "barchart",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Continuing professional development",
+ "title": "Verifiable CPD hours per five-year cycle",
+ "caption": "At least 10 hours must be done in every two consecutive years.",
+ "alt": "Bar chart: dentists 100 hours; hygienists (with therapists, orthodontic therapists and clinical dental technicians) 75; nurses (with dental technicians) 50.",
+ "description": [
+  "Dentists 100.",
+  "Hygienists and therapists 75.",
+  "Nurses and technicians 50."
+ ],
+ "terms": [
+  "verifiable CPD",
+  "100 hours",
+  "75 hours",
+  "50 hours"
+ ],
+ "categories": [
+  "dentist",
+  "hygienist",
+  "nurse"
+ ],
+ "values": [
+  100,
+  75,
+  50
+ ],
+ "range": {
+  "y": [
+   0,
+   100
+  ]
+ },
+ "ticks": [
+  25,
+  50,
+  75,
+  100
+ ],
+ "axisLabels": [
+  "registrant group",
+  "hours"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "dentist",
+   "name": "dentists need the most hours"
+  }
+ ]
+}

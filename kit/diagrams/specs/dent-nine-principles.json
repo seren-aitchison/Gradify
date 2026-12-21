@@ -1,0 +1,134 @@
+{
+ "id": "dent-nine-principles",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "The GDC and its Standards for the Dental Team",
+ "title": "The nine principles",
+ "caption": "Standards for the Dental Team (2013): each principle has standards and guidance beneath it.",
+ "alt": "Nine rows pairing number and principle: patients' interests first; communicate; consent; information; complaints; colleagues; knowledge and skills; raise concerns; personal behaviour.",
+ "description": [
+  "Principles 1 to 9."
+ ],
+ "terms": [
+  "Put patients' interests first",
+  "Obtain valid consent",
+  "Raise concerns"
+ ],
+ "cols": 2,
+ "rows": 9,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "1 Patients' interests",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "First",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "2 Communicate",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Effectively",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "3 Consent",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Valid",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "4 Information",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Protect it",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "5 Complaints",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Clear procedure",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "6 Colleagues",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "In patients' interests",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "7 Skills",
+   "col": 0,
+   "row": 6,
+   "colour": "a1"
+  },
+  {
+   "label": "Within knowledge",
+   "col": 1,
+   "row": 6,
+   "colour": "a1"
+  },
+  {
+   "label": "8 Concerns",
+   "col": 0,
+   "row": 7,
+   "colour": "a3"
+  },
+  {
+   "label": "Raise if at risk",
+   "col": 1,
+   "row": 7,
+   "colour": "a3"
+  },
+  {
+   "label": "9 Behaviour",
+   "col": 0,
+   "row": 8,
+   "colour": "a4"
+  },
+  {
+   "label": "Keep confidence",
+   "col": 1,
+   "row": 8,
+   "colour": "a4"
+  }
+ ]
+}

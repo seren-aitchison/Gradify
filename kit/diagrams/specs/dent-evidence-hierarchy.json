@@ -1,0 +1,67 @@
+{
+ "id": "dent-evidence-hierarchy",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Evidence-based dentistry",
+ "title": "Strength of evidence for treatment",
+ "caption": "Critical appraisal checks whether studies are valid and applicable.",
+ "alt": "From strongest: systematic reviews and meta-analyses of RCTs; randomised controlled trials; cohort studies; case-control studies; case series; expert opinion.",
+ "description": [
+  "Reviews.",
+  "RCTs.",
+  "Cohort.",
+  "Case-control.",
+  "Case series.",
+  "Opinion."
+ ],
+ "terms": [
+  "Systematic reviews and meta-analyses",
+  "randomised controlled trials",
+  "cohort studies",
+  "expert opinion"
+ ],
+ "shape": "stack",
+ "count": 6,
+ "arrowLabel": "weaker",
+ "expect": [
+  "Systematic reviews",
+  "RCTs",
+  "Cohort studies",
+  "Case-control",
+  "Case series",
+  "Expert opinion"
+ ],
+ "items": [
+  {
+   "label": "Systematic reviews",
+   "detail": "meta-analyses of RCTs",
+   "colour": "a1"
+  },
+  {
+   "label": "RCTs",
+   "detail": null,
+   "colour": "a3"
+  },
+  {
+   "label": "Cohort studies",
+   "detail": null,
+   "colour": "a4"
+  },
+  {
+   "label": "Case-control",
+   "detail": null,
+   "colour": "a5"
+  },
+  {
+   "label": "Case series",
+   "detail": null,
+   "colour": "a2"
+  },
+  {
+   "label": "Expert opinion",
+   "detail": null,
+   "colour": "muted"
+  }
+ ]
+}

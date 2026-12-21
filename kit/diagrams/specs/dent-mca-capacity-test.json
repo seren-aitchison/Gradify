@@ -1,0 +1,35 @@
+{
+ "id": "dent-mca-capacity-test",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Mental capacity and consent",
+ "title": "The capacity test",
+ "caption": "Capacity is decision-specific and time-specific.",
+ "alt": "A sequence: is there an impairment of the mind or brain; can the person understand, retain, use or weigh, and communicate; failing any one because of the impairment means they lack capacity for this decision.",
+ "description": [
+  "Impairment?",
+  "Four abilities.",
+  "Fails one: lacks capacity."
+ ],
+ "terms": [
+  "understand",
+  "retain",
+  "communicate",
+  "decision-specific"
+ ],
+ "kind": "chain",
+ "end": "Fails any one: lacks capacity for this decision",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Impairment of mind or brain?"
+  },
+  {
+   "label": "Understand, retain"
+  },
+  {
+   "label": "Use or weigh, communicate"
+  }
+ ]
+}

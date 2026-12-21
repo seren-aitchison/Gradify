@@ -1,0 +1,75 @@
+{
+ "id": "dent-candour-types",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Raising concerns and the duty of candour",
+ "title": "Two duties of candour",
+ "caption": "Saying sorry is not an admission of legal liability.",
+ "alt": "Two columns. Professional duty: all registrants, when something goes wrong, explain, apologise, put right. Statutory duty: CQC-registered providers in England, regulation 20, notifiable safety incident, apology and written follow-up.",
+ "description": [
+  "Professional.",
+  "Statutory."
+ ],
+ "terms": [
+  "professional duty of candour",
+  "statutory duty of candour",
+  "notifiable safety incident"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Professional",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Statutory",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "All registrants",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "CQC-registered providers",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Explain, apologise",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Regulation 20 notification",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Put right",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Written follow-up",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

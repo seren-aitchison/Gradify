@@ -1,0 +1,45 @@
+{
+ "id": "dent-gdc-roles",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "The GDC and its Standards for the Dental Team",
+ "title": "What the GDC does",
+ "caption": "Its purpose is to protect patients and maintain public confidence.",
+ "alt": "Centre: General Dental Council. Arms: sets standards; quality-assures education; keeps the register; investigates fitness to practise.",
+ "description": [
+  "Standards.",
+  "Education.",
+  "Register.",
+  "Fitness to practise."
+ ],
+ "terms": [
+  "General Dental Council",
+  "protect patients",
+  "registered"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "GDC"
+ },
+ "arms": [
+  {
+   "label": "Sets standards",
+   "dir": 45
+  },
+  {
+   "label": "Quality-assures education",
+   "dir": 135
+  },
+  {
+   "label": "Keeps the register",
+   "dir": 225
+  },
+  {
+   "label": "Investigates concerns",
+   "note": "fitness to practise",
+   "dir": 315
+  }
+ ]
+}

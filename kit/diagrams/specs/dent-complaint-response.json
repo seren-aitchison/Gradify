@@ -1,0 +1,38 @@
+{
+ "id": "dent-complaint-response",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Complaints",
+ "title": "Responding to a complaint",
+ "caption": "Avoid defensiveness; seek indemnity advice for serious complaints.",
+ "alt": "A sequence: listen and acknowledge feelings; investigate facts and records; respond in writing, explain and apologise where appropriate; say what will be done and learn as a team.",
+ "description": [
+  "Listen.",
+  "Investigate.",
+  "Respond.",
+  "Learn."
+ ],
+ "terms": [
+  "Listen",
+  "investigate",
+  "respond in writing",
+  "apologise"
+ ],
+ "kind": "chain",
+ "end": "Say what will change; learn",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "Listen, acknowledge"
+  },
+  {
+   "label": "Investigate",
+   "note": "facts, records"
+  },
+  {
+   "label": "Respond in writing",
+   "note": "explain, apologise"
+  }
+ ]
+}

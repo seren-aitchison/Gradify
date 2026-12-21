@@ -1,0 +1,36 @@
+{
+ "id": "dent-candour-steps",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Raising concerns and the duty of candour",
+ "title": "When something goes wrong",
+ "caption": "Be open and honest when treatment causes, or could cause, harm or distress.",
+ "alt": "A sequence: tell the patient; explain what happened; apologise; put matters right where possible.",
+ "description": [
+  "Tell.",
+  "Explain.",
+  "Apologise.",
+  "Put right."
+ ],
+ "terms": [
+  "explain what happened",
+  "apologise",
+  "put matters right"
+ ],
+ "kind": "chain",
+ "end": "Put matters right",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "Tell the patient"
+  },
+  {
+   "label": "Explain what happened"
+  },
+  {
+   "label": "Apologise",
+   "note": "not admitting liability"
+  }
+ ]
+}

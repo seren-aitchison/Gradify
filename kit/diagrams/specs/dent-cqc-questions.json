@@ -1,0 +1,50 @@
+{
+ "id": "dent-cqc-questions",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Clinical governance and audit",
+ "title": "CQC's five key questions",
+ "caption": "Practices in England register with the CQC and are inspected against fundamental standards.",
+ "alt": "Centre: is the service. Arms: safe; effective; caring; responsive; well-led.",
+ "description": [
+  "Safe.",
+  "Effective.",
+  "Caring.",
+  "Responsive.",
+  "Well-led."
+ ],
+ "terms": [
+  "Care Quality Commission",
+  "safe",
+  "responsive",
+  "well-led"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Is it…"
+ },
+ "arms": [
+  {
+   "label": "Safe",
+   "dir": 45
+  },
+  {
+   "label": "Effective",
+   "dir": 117
+  },
+  {
+   "label": "Caring",
+   "dir": 189
+  },
+  {
+   "label": "Responsive",
+   "dir": 261
+  },
+  {
+   "label": "Well-led",
+   "dir": 333
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "dent-decontamination-cycle",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Health and safety in dental practice",
+ "title": "Instrument decontamination",
+ "caption": "HTM 01-05 sets the standards in England.",
+ "alt": "A sequence: cleaning; inspection; sterilisation; storage, before reuse.",
+ "description": [
+  "Clean.",
+  "Inspect.",
+  "Sterilise.",
+  "Store."
+ ],
+ "terms": [
+  "decontamination",
+  "sterilisation",
+  "inspection"
+ ],
+ "kind": "chain",
+ "end": "Store for reuse",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "Clean"
+  },
+  {
+   "label": "Inspect"
+  },
+  {
+   "label": "Sterilise"
+  }
+ ]
+}

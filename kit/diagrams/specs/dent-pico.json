@@ -1,0 +1,78 @@
+{
+ "id": "dent-pico",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Evidence-based dentistry",
+ "title": "Framing a question with PICO",
+ "caption": "Example: does fluoride varnish reduce caries in children?",
+ "alt": "Rows: P, patient or problem; I, intervention; C, comparison; O, outcome.",
+ "description": [
+  "P.",
+  "I.",
+  "C.",
+  "O."
+ ],
+ "terms": [
+  "PICO",
+  "Intervention",
+  "Comparison",
+  "Outcome"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "P: Patient",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Children",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "I: Intervention",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Fluoride varnish",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "C: Comparison",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "No varnish",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "O: Outcome",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "New caries",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

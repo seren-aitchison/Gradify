@@ -1,0 +1,55 @@
+{
+ "id": "dent-safeguarding-principles",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Safeguarding adults",
+ "title": "Six safeguarding principles",
+ "caption": "Care Act 2014; Making Safeguarding Personal involves the adult.",
+ "alt": "Centre: adult safeguarding. Arms: empowerment; prevention; proportionality; protection; partnership; accountability.",
+ "description": [
+  "Empowerment.",
+  "Prevention.",
+  "Proportionality.",
+  "Protection.",
+  "Partnership.",
+  "Accountability."
+ ],
+ "terms": [
+  "empowerment",
+  "proportionality",
+  "partnership",
+  "accountability"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Care Act 2014"
+ },
+ "arms": [
+  {
+   "label": "Empowerment",
+   "dir": 0
+  },
+  {
+   "label": "Prevention",
+   "dir": 60
+  },
+  {
+   "label": "Proportionality",
+   "dir": 120
+  },
+  {
+   "label": "Protection",
+   "dir": 180
+  },
+  {
+   "label": "Partnership",
+   "dir": 240
+  },
+  {
+   "label": "Accountability",
+   "dir": 300
+  }
+ ]
+}

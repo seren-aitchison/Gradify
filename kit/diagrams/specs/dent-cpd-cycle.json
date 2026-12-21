@@ -1,0 +1,37 @@
+{
+ "id": "dent-cpd-cycle",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Continuing professional development",
+ "title": "Planning meaningful CPD",
+ "caption": "Reflect on learning rather than collecting hours.",
+ "alt": "A sequence: personal development plan; activities linked to development outcomes; reflect on change to practice; annual statement of hours.",
+ "description": [
+  "PDP.",
+  "Activities.",
+  "Reflect.",
+  "Annual statement."
+ ],
+ "terms": [
+  "personal development plan",
+  "development outcomes",
+  "annual statement",
+  "reflect"
+ ],
+ "kind": "chain",
+ "end": "Annual statement",
+ "steps": [
+  {
+   "label": "Personal development plan"
+  },
+  {
+   "label": "Linked activities",
+   "note": "development outcomes"
+  },
+  {
+   "label": "Reflect",
+   "note": "how practice changes"
+  }
+ ]
+}

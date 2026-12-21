@@ -1,0 +1,60 @@
+{
+ "id": "dent-mca-principles",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Mental capacity and consent",
+ "title": "Five principles of the MCA",
+ "caption": "Mental Capacity Act 2005, England and Wales, age 16 and over.",
+ "alt": "A list: assume capacity; give all practicable help; an unwise decision is not incapacity; act in best interests; choose the least restrictive option.",
+ "description": [
+  "Assume.",
+  "Help.",
+  "Unwise.",
+  "Best interests.",
+  "Least restrictive."
+ ],
+ "terms": [
+  "Mental Capacity Act 2005",
+  "assume capacity",
+  "unwise decision",
+  "least restrictive"
+ ],
+ "shape": "stack",
+ "count": 5,
+ "arrowLabel": "in order",
+ "expect": [
+  "Assume capacity",
+  "Practicable help",
+  "Unwise ≠ incapable",
+  "Best interests",
+  "Least restrictive"
+ ],
+ "items": [
+  {
+   "label": "Assume capacity",
+   "detail": "unless shown otherwise",
+   "colour": "a1"
+  },
+  {
+   "label": "Practicable help",
+   "detail": "before deciding they cannot",
+   "colour": "a3"
+  },
+  {
+   "label": "Unwise ≠ incapable",
+   "detail": null,
+   "colour": "a4"
+  },
+  {
+   "label": "Best interests",
+   "detail": "if capacity lacking",
+   "colour": "a5"
+  },
+  {
+   "label": "Least restrictive",
+   "detail": null,
+   "colour": "a2"
+  }
+ ]
+}

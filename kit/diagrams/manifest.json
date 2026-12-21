@@ -265896,5 +265896,2394 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "dent-adult-abuse-signs": {
+  "title": "Signs a dental team may see",
+  "caption": "Record what is said and seen; avoid leading questions.",
+  "alt": "Rows: unexplained facial or oral injuries, physical abuse; poor hygiene in a dependent person, neglect; missed appointments; denture loss; carer refuses to leave, controlling behaviour.",
+  "description": [
+   "Injuries.",
+   "Poor hygiene.",
+   "Missed visits.",
+   "Denture loss.",
+   "Carer stays."
+  ],
+  "course": "dentistry",
+  "lesson": "Safeguarding adults",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Safeguarding adults"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-adult-safeguarding-response": {
+  "title": "Responding to adult abuse",
+  "caption": "Sharing without consent is justified if others are at risk or the adult lacks capacity.",
+  "alt": "A sequence: listen and record; discuss with the safeguarding lead; immediate risk means police; otherwise refer to adult social care, ideally with consent.",
+  "description": [
+   "Listen, record.",
+   "Lead.",
+   "Police if immediate.",
+   "Adult social care."
+  ],
+  "course": "dentistry",
+  "lesson": "Safeguarding adults",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Safeguarding adults"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-audit-loop": {
+  "title": "The audit loop",
+  "caption": "Re-auditing closes the loop.",
+  "alt": "A sequence: choose a topic; set standards; collect data; compare with the standard; make changes; re-audit.",
+  "description": [
+   "Topic.",
+   "Standards.",
+   "Data.",
+   "Compare.",
+   "Change.",
+   "Re-audit."
+  ],
+  "course": "dentistry",
+  "lesson": "Clinical governance and audit",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Clinical governance and audit"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-best-interests": {
+  "title": "Deciding in best interests",
+  "caption": "Decisions and reasoning should be recorded.",
+  "alt": "Centre: best interests. Arms: past and present wishes; beliefs and values; consult carers and family; a lasting power of attorney if it covers the decision; an IMCA for serious treatment with no one to consult.",
+  "description": [
+   "Wishes.",
+   "Values.",
+   "Consult.",
+   "LPA.",
+   "IMCA."
+  ],
+  "course": "dentistry",
+  "lesson": "Mental capacity and consent",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Mental capacity and consent"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Wishes, Beliefs, values, Carers, family, LPA, IMCA"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-candour-steps": {
+  "title": "When something goes wrong",
+  "caption": "Be open and honest when treatment causes, or could cause, harm or distress.",
+  "alt": "A sequence: tell the patient; explain what happened; apologise; put matters right where possible.",
+  "description": [
+   "Tell.",
+   "Explain.",
+   "Apologise.",
+   "Put right."
+  ],
+  "course": "dentistry",
+  "lesson": "Raising concerns and the duty of candour",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Raising concerns and the duty of candour"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-candour-types": {
+  "title": "Two duties of candour",
+  "caption": "Saying sorry is not an admission of legal liability.",
+  "alt": "Two columns. Professional duty: all registrants, when something goes wrong, explain, apologise, put right. Statutory duty: CQC-registered providers in England, regulation 20, notifiable safety incident, apology and written follow-up.",
+  "description": [
+   "Professional.",
+   "Statutory."
+  ],
+  "course": "dentistry",
+  "lesson": "Raising concerns and the duty of candour",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Raising concerns and the duty of candour"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-complaint-causes": {
+  "title": "Why complaints arise",
+  "caption": "Most complaints arise from communication problems.",
+  "alt": "Centre: complaints. Arms: communication problems; unexpected costs; unexpected outcomes.",
+  "description": [
+   "Communication.",
+   "Costs.",
+   "Outcomes."
+  ],
+  "course": "dentistry",
+  "lesson": "Complaints",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Complaints"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Communication, Unexpected costs, Unexpected outcomes"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-complaint-response": {
+  "title": "Responding to a complaint",
+  "caption": "Avoid defensiveness; seek indemnity advice for serious complaints.",
+  "alt": "A sequence: listen and acknowledge feelings; investigate facts and records; respond in writing, explain and apologise where appropriate; say what will be done and learn as a team.",
+  "description": [
+   "Listen.",
+   "Investigate.",
+   "Respond.",
+   "Learn."
+  ],
+  "course": "dentistry",
+  "lesson": "Complaints",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Complaints"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-complaint-routes": {
+  "title": "Complaint routes",
+  "caption": "Serious fitness to practise concerns go to the GDC.",
+  "alt": "Two columns. NHS in England: practice or commissioner, acknowledged in 3 working days, made within 12 months, then Parliamentary and Health Service Ombudsman. Private: practice, then Dental Complaints Service.",
+  "description": [
+   "NHS.",
+   "Private."
+  ],
+  "course": "dentistry",
+  "lesson": "Complaints",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Complaints"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-consent-elements": {
+  "title": "Valid consent",
+  "caption": "Consent is an ongoing process: patients can withdraw it at any time.",
+  "alt": "Centre: valid consent. Arms: voluntary, free from pressure; informed; capacity; ongoing, can be withdrawn.",
+  "description": [
+   "Voluntary.",
+   "Informed.",
+   "Capacity.",
+   "Ongoing."
+  ],
+  "course": "dentistry",
+  "lesson": "Communication and consent",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Communication and consent"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Voluntary, Informed, Capacity, Ongoing"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-cpd-cycle": {
+  "title": "Planning meaningful CPD",
+  "caption": "Reflect on learning rather than collecting hours.",
+  "alt": "A sequence: personal development plan; activities linked to development outcomes; reflect on change to practice; annual statement of hours.",
+  "description": [
+   "PDP.",
+   "Activities.",
+   "Reflect.",
+   "Annual statement."
+  ],
+  "course": "dentistry",
+  "lesson": "Continuing professional development",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Continuing professional development"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-cpd-hours": {
+  "title": "Verifiable CPD hours per five-year cycle",
+  "caption": "At least 10 hours must be done in every two consecutive years.",
+  "alt": "Bar chart: dentists 100 hours; hygienists (with therapists, orthodontic therapists and clinical dental technicians) 75; nurses (with dental technicians) 50.",
+  "description": [
+   "Dentists 100.",
+   "Hygienists and therapists 75.",
+   "Nurses and technicians 50."
+  ],
+  "course": "dentistry",
+  "lesson": "Continuing professional development",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Continuing professional development"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "dentists need the most hours",
+    "ok": true,
+    "detail": "computed dentist"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "9 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "9 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "dent-cpd-topics": {
+  "title": "Recommended CPD topics",
+  "caption": "CPD should also address gaps found through audit, feedback or complaints.",
+  "alt": "Centre: recommended topics. Arms: medical emergencies; decontamination; radiography; legal and ethical; complaints handling; oral cancer detection; safeguarding.",
+  "description": [
+   "Seven topics."
+  ],
+  "course": "dentistry",
+  "lesson": "Continuing professional development",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Continuing professional development"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "8 elements including the hub",
+    "ok": true,
+    "detail": "7 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Medical emergencies, Decontamination, Radiography, Legal, ethical, Complaints, Oral cancer, Safeguarding"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-cqc-questions": {
+  "title": "CQC's five key questions",
+  "caption": "Practices in England register with the CQC and are inspected against fundamental standards.",
+  "alt": "Centre: is the service. Arms: safe; effective; caring; responsive; well-led.",
+  "description": [
+   "Safe.",
+   "Effective.",
+   "Caring.",
+   "Responsive.",
+   "Well-led."
+  ],
+  "course": "dentistry",
+  "lesson": "Clinical governance and audit",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Clinical governance and audit"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Safe, Effective, Caring, Responsive, Well-led"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-data-deadlines": {
+  "title": "Data protection deadlines",
+  "caption": "Health data are special category personal data under the UK GDPR.",
+  "alt": "Two rows: subject access request, answered within one month, usually free; serious breach with risk to individuals, report to the ICO within 72 hours.",
+  "description": [
+   "SAR one month.",
+   "Breach 72 hours."
+  ],
+  "course": "dentistry",
+  "lesson": "Record keeping and data protection",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Record keeping and data protection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-decontamination-cycle": {
+  "title": "Instrument decontamination",
+  "caption": "HTM 01-05 sets the standards in England.",
+  "alt": "A sequence: cleaning; inspection; sterilisation; storage, before reuse.",
+  "description": [
+   "Clean.",
+   "Inspect.",
+   "Sterilise.",
+   "Store."
+  ],
+  "course": "dentistry",
+  "lesson": "Health and safety in dental practice",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Health and safety in dental practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-direct-access": {
+  "title": "A direct access visit",
+  "caption": "Since 2013 patients can see hygienists and therapists without seeing a dentist first.",
+  "alt": "A sequence: patient books a hygienist or therapist directly; treatment within their scope; anything outside scope; refer to a dentist.",
+  "description": [
+   "Book directly.",
+   "Treat in scope.",
+   "Outside scope.",
+   "Refer."
+  ],
+  "course": "dentistry",
+  "lesson": "The dental team and scope of practice",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: The dental team and scope of practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-discrimination-types": {
+  "title": "Direct or indirect",
+  "caption": "Service providers must also make reasonable adjustments for disabled people.",
+  "alt": "Two rows: direct, treating someone less favourably because of a characteristic; indirect, a policy for everyone that disadvantages a group without justification.",
+  "description": [
+   "Direct.",
+   "Indirect."
+  ],
+  "course": "dentistry",
+  "lesson": "Equality, diversity and inclusion",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Equality, diversity and inclusion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-ebd-triad": {
+  "title": "Evidence-based dentistry",
+  "caption": "Sackett (1996): conscientious, explicit, judicious use of current best evidence.",
+  "alt": "Centre: the decision. Arms: best research evidence; clinical expertise; patients' values and preferences.",
+  "description": [
+   "Evidence.",
+   "Expertise.",
+   "Patient values."
+  ],
+  "course": "dentistry",
+  "lesson": "Evidence-based dentistry",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Evidence-based dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Research evidence, Clinical expertise, Patient values"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-ethical-pressures": {
+  "title": "Pressures on ethical care",
+  "caption": "GDC principle 1: put patients' interests first.",
+  "alt": "Centre: ethical pressures. Arms: cosmetic and social media demand; business pressure to overtreat; steering towards private care; requests for harmful treatment.",
+  "description": [
+   "Cosmetic.",
+   "Business.",
+   "Private steering.",
+   "Harmful requests."
+  ],
+  "course": "dentistry",
+  "lesson": "Ethics in dental practice",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Ethics in dental practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Social media, Business, Private steering, Harmful requests"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-evidence-hierarchy": {
+  "title": "Strength of evidence for treatment",
+  "caption": "Critical appraisal checks whether studies are valid and applicable.",
+  "alt": "From strongest: systematic reviews and meta-analyses of RCTs; randomised controlled trials; cohort studies; case-control studies; case series; expert opinion.",
+  "description": [
+   "Reviews.",
+   "RCTs.",
+   "Cohort.",
+   "Case-control.",
+   "Case series.",
+   "Opinion."
+  ],
+  "course": "dentistry",
+  "lesson": "Evidence-based dentistry",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Evidence-based dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Systematic reviews > RCTs > Cohort studies > Case-control > Case series > Expert opinion"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "6 layers"
+   },
+   {
+    "name": "the lesson names 6 layers",
+    "ok": true,
+    "detail": "6 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-fit-to-practise": {
+  "title": "Fit to practise",
+  "caption": "The purpose is to protect the public, not to punish.",
+  "alt": "Centre: fitness to practise. Arms: skills; knowledge; health; character.",
+  "description": [
+   "Skills.",
+   "Knowledge.",
+   "Health.",
+   "Character."
+  ],
+  "course": "dentistry",
+  "lesson": "Fitness to practise",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Fitness to practise"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Skills, Knowledge, Health, Character"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-four-principles": {
+  "title": "Four ethical principles",
+  "caption": "Beauchamp and Childress.",
+  "alt": "Rows: autonomy, informed decisions; beneficence, act in best interests; non-maleficence, avoid harm; justice, fair distribution.",
+  "description": [
+   "Autonomy.",
+   "Beneficence.",
+   "Non-maleficence.",
+   "Justice."
+  ],
+  "course": "dentistry",
+  "lesson": "Ethics in dental practice",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Ethics in dental practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-ftp-process": {
+  "title": "The fitness to practise process",
+  "caption": "Interim orders can restrict practice during an investigation if the public is at risk.",
+  "alt": "A sequence: concern received; initial assessment; investigation; case examiners close, advise, warn, agree undertakings or refer; Practice Committee hearing.",
+  "description": [
+   "Concern.",
+   "Assessment.",
+   "Investigation.",
+   "Case examiners.",
+   "Hearing."
+  ],
+  "course": "dentistry",
+  "lesson": "Fitness to practise",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Fitness to practise"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-ftp-sanctions": {
+  "title": "Practice Committee sanctions",
+  "caption": "Sanctions must be proportionate and chosen to protect the public.",
+  "alt": "Increasing severity: no action; reprimand; conditions on practice; suspension; erasure from the register.",
+  "description": [
+   "No action.",
+   "Reprimand.",
+   "Conditions.",
+   "Suspension.",
+   "Erasure."
+  ],
+  "course": "dentistry",
+  "lesson": "Fitness to practise",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Fitness to practise"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "No action > Reprimand > Conditions > Suspension > Erasure"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "5 layers"
+   },
+   {
+    "name": "the lesson names 5 layers",
+    "ok": true,
+    "detail": "5 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-gdc-roles": {
+  "title": "What the GDC does",
+  "caption": "Its purpose is to protect patients and maintain public confidence.",
+  "alt": "Centre: General Dental Council. Arms: sets standards; quality-assures education; keeps the register; investigates fitness to practise.",
+  "description": [
+   "Standards.",
+   "Education.",
+   "Register.",
+   "Fitness to practise."
+  ],
+  "course": "dentistry",
+  "lesson": "The GDC and its Standards for the Dental Team",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: The GDC and its Standards for the Dental Team"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Sets standards, Quality-assures education, Keeps the register, Investigates concerns"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-good-records": {
+  "title": "Good records are",
+  "caption": "Alterations are clearly marked and dated, never erased.",
+  "alt": "Centre: good records. Arms: accurate; contemporaneous; legible; dated; attributable.",
+  "description": [
+   "Accurate.",
+   "Contemporaneous.",
+   "Legible.",
+   "Dated.",
+   "Attributable."
+  ],
+  "course": "dentistry",
+  "lesson": "Record keeping and data protection",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Record keeping and data protection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Accurate, Contemporaneous, Legible, Dated, Attributable"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-governance-parts": {
+  "title": "Parts of clinical governance",
+  "caption": "Scally and Donaldson (1998): accountable for continuously improving quality.",
+  "alt": "Centre: clinical governance. Arms: clinical audit; risk management; training and CPD; evidence-based practice; patient involvement; information governance; complaints.",
+  "description": [
+   "Audit.",
+   "Risk.",
+   "CPD.",
+   "Evidence.",
+   "Patients.",
+   "Information.",
+   "Complaints."
+  ],
+  "course": "dentistry",
+  "lesson": "Clinical governance and audit",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Clinical governance and audit"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "8 elements including the hub",
+    "ok": true,
+    "detail": "7 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Audit, Risk management, Training, CPD, Evidence-based, Patient involvement, Information, Complaints"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-hs-laws": {
+  "title": "Health and safety law in practice",
+  "caption": "Employers must protect staff and others so far as reasonably practicable.",
+  "alt": "Rows: Health and Safety at Work Act 1974, general duty; COSHH 2002, disinfectants, mercury; RIDDOR 2013, reporting injuries; IRR17 and IR(ME)R, radiation; HTM 01-05, decontamination; Sharps Regulations 2013.",
+  "description": [
+   "HSWA.",
+   "COSHH.",
+   "RIDDOR.",
+   "IRR17.",
+   "HTM 01-05.",
+   "Sharps."
+  ],
+  "course": "dentistry",
+  "lesson": "Health and safety in dental practice",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Health and safety in dental practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-mca-capacity-test": {
+  "title": "The capacity test",
+  "caption": "Capacity is decision-specific and time-specific.",
+  "alt": "A sequence: is there an impairment of the mind or brain; can the person understand, retain, use or weigh, and communicate; failing any one because of the impairment means they lack capacity for this decision.",
+  "description": [
+   "Impairment?",
+   "Four abilities.",
+   "Fails one: lacks capacity."
+  ],
+  "course": "dentistry",
+  "lesson": "Mental capacity and consent",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Mental capacity and consent"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-mca-principles": {
+  "title": "Five principles of the MCA",
+  "caption": "Mental Capacity Act 2005, England and Wales, age 16 and over.",
+  "alt": "A list: assume capacity; give all practicable help; an unwise decision is not incapacity; act in best interests; choose the least restrictive option.",
+  "description": [
+   "Assume.",
+   "Help.",
+   "Unwise.",
+   "Best interests.",
+   "Least restrictive."
+  ],
+  "course": "dentistry",
+  "lesson": "Mental capacity and consent",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Mental capacity and consent"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Assume capacity > Practicable help > Unwise ≠ incapable > Best interests > Least restrictive"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "5 layers"
+   },
+   {
+    "name": "the lesson names 5 layers",
+    "ok": true,
+    "detail": "5 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-montgomery-ruling": {
+  "title": "Montgomery v Lanarkshire (2015)",
+  "caption": "This shifted consent from what doctors thought appropriate to what patients need to know.",
+  "alt": "Two rows: material risks, which a reasonable person or this patient would think significant; reasonable alternatives, including no treatment.",
+  "description": [
+   "Material risks.",
+   "Alternatives."
+  ],
+  "course": "dentistry",
+  "lesson": "Communication and consent",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Communication and consent"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-needlestick": {
+  "title": "After a needlestick injury",
+  "caption": "Staff exposed to blood should be vaccinated against hepatitis B.",
+  "alt": "A sequence: encourage bleeding; wash; report; urgent occupational health advice.",
+  "description": [
+   "Bleed.",
+   "Wash.",
+   "Report.",
+   "Occupational health."
+  ],
+  "course": "dentistry",
+  "lesson": "Health and safety in dental practice",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Health and safety in dental practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-nine-principles": {
+  "title": "The nine principles",
+  "caption": "Standards for the Dental Team (2013): each principle has standards and guidance beneath it.",
+  "alt": "Nine rows pairing number and principle: patients' interests first; communicate; consent; information; complaints; colleagues; knowledge and skills; raise concerns; personal behaviour.",
+  "description": [
+   "Principles 1 to 9."
+  ],
+  "course": "dentistry",
+  "lesson": "The GDC and its Standards for the Dental Team",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: The GDC and its Standards for the Dental Team"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "18 of 18 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-options-discussion": {
+  "title": "What to explain",
+  "caption": "Use plain language, check understanding and record the decision.",
+  "alt": "Centre: the options discussion. Arms: options including no treatment; benefits; risks; likely outcomes; costs, NHS or private.",
+  "description": [
+   "Options.",
+   "Benefits.",
+   "Risks.",
+   "Outcomes.",
+   "Costs."
+  ],
+  "course": "dentistry",
+  "lesson": "Communication and consent",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Communication and consent"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Options, Benefits, Risks, Likely outcomes, Costs"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-pico": {
+  "title": "Framing a question with PICO",
+  "caption": "Example: does fluoride varnish reduce caries in children?",
+  "alt": "Rows: P, patient or problem; I, intervention; C, comparison; O, outcome.",
+  "description": [
+   "P.",
+   "I.",
+   "C.",
+   "O."
+  ],
+  "course": "dentistry",
+  "lesson": "Evidence-based dentistry",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Evidence-based dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-protected-characteristics": {
+  "title": "Nine protected characteristics",
+  "caption": "Equality Act 2010.",
+  "alt": "Centre: protected characteristics. Arms: age; disability; gender reassignment; marriage and civil partnership; pregnancy and maternity; race; religion or belief; sex; sexual orientation.",
+  "description": [
+   "Nine characteristics."
+  ],
+  "course": "dentistry",
+  "lesson": "Equality, diversity and inclusion",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Equality, diversity and inclusion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "10 elements including the hub",
+    "ok": true,
+    "detail": "9 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Age, Disability, Gender reassignment, Marriage, partnership, Pregnancy, maternity, Race, Religion, belief, Sex, Sexual orientation"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-raising-concerns": {
+  "title": "Where to raise a concern",
+  "caption": "The duty overrides personal or professional loyalties.",
+  "alt": "A sequence of escalation: manager or practice owner; commissioners; Care Quality Commission; General Dental Council.",
+  "description": [
+   "Manager.",
+   "Commissioner.",
+   "CQC.",
+   "GDC."
+  ],
+  "course": "dentistry",
+  "lesson": "Raising concerns and the duty of candour",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Raising concerns and the duty of candour"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-reasonable-adjustments": {
+  "title": "Reasonable adjustments",
+  "caption": "Oral disease is more common in deprived areas and other disadvantaged groups.",
+  "alt": "Rows pairing need and adjustment: wheelchair, step-free access; anxiety or disability, longer appointment; autism, quieter time; hearing loss, hearing loop; limited English, professional interpreter.",
+  "description": [
+   "Access.",
+   "Time.",
+   "Quiet.",
+   "Loop.",
+   "Interpreter."
+  ],
+  "course": "dentistry",
+  "lesson": "Equality, diversity and inclusion",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Equality, diversity and inclusion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-record-contents": {
+  "title": "What goes in the record",
+  "caption": "Poor records are a frequent weakness in complaints and fitness to practise cases.",
+  "alt": "Rows: medical and dental history; examination and radiographs with reports; diagnosis and options discussed; consent; treatment, materials and local anaesthetic; advice and recall interval.",
+  "description": [
+   "History.",
+   "Findings.",
+   "Options.",
+   "Consent.",
+   "Treatment.",
+   "Recall."
+  ],
+  "course": "dentistry",
+  "lesson": "Record keeping and data protection",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Record keeping and data protection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-registrant-groups": {
+  "title": "The registrant groups",
+  "caption": "Each group has a defined scope; every member is accountable for their own practice.",
+  "alt": "Rows: dental nurses, support care and decontamination; hygienists, periodontal disease and oral health education; therapists, as hygienists plus restorations and primary extractions; orthodontic therapists, orthodontics on prescription; technicians, appliances; clinical dental technicians, complete dentures to patients.",
+  "description": [
+   "Nurse.",
+   "Hygienist.",
+   "Therapist.",
+   "Ortho therapist.",
+   "Technician.",
+   "Clinical technician."
+  ],
+  "course": "dentistry",
+  "lesson": "The dental team and scope of practice",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: The dental team and scope of practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-safeguarding-principles": {
+  "title": "Six safeguarding principles",
+  "caption": "Care Act 2014; Making Safeguarding Personal involves the adult.",
+  "alt": "Centre: adult safeguarding. Arms: empowerment; prevention; proportionality; protection; partnership; accountability.",
+  "description": [
+   "Empowerment.",
+   "Prevention.",
+   "Proportionality.",
+   "Protection.",
+   "Partnership.",
+   "Accountability."
+  ],
+  "course": "dentistry",
+  "lesson": "Safeguarding adults",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Safeguarding adults"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Empowerment, Prevention, Proportionality, Protection, Partnership, Accountability"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-scope-limits": {
+  "title": "Two limits on what you do",
+  "caption": "A task within the group's scope still needs personal training and competence.",
+  "alt": "Nested limits: the group's Scope of Practice; within it, the individual's own training and competence; some tasks also need a dentist's prescription.",
+  "description": [
+   "Scope.",
+   "Competence.",
+   "Prescription."
+  ],
+  "course": "dentistry",
+  "lesson": "The dental team and scope of practice",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: The dental team and scope of practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Scope of Practice > Own competence > Prescription"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-standards-structure": {
+  "title": "How the standards are built",
+  "caption": "Registrants must use their judgement to apply them.",
+  "alt": "A stack: nine principles at the top; standards beneath each principle; guidance beneath the standards; the GDC uses them when judging fitness to practise.",
+  "description": [
+   "Principles.",
+   "Standards.",
+   "Guidance."
+  ],
+  "course": "dentistry",
+  "lesson": "The GDC and its Standards for the Dental Team",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: The GDC and its Standards for the Dental Team"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Principles > Standards > Guidance"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-veneer-dilemma": {
+  "title": "Veneers on healthy teeth",
+  "caption": "Autonomy does not oblige a dentist to cause unjustified harm.",
+  "alt": "Rows: autonomy, the patient wants them; non-maleficence, sound enamel destroyed; beneficence, less invasive options such as whitening; resolution, explain honestly and record reasoning.",
+  "description": [
+   "Autonomy.",
+   "Harm.",
+   "Alternatives.",
+   "Resolution."
+  ],
+  "course": "dentistry",
+  "lesson": "Ethics in dental practice",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u12.js: Ethics in dental practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

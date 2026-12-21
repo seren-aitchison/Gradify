@@ -1,0 +1,45 @@
+{
+ "id": "dent-standards-structure",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "The GDC and its Standards for the Dental Team",
+ "title": "How the standards are built",
+ "caption": "Registrants must use their judgement to apply them.",
+ "alt": "A stack: nine principles at the top; standards beneath each principle; guidance beneath the standards; the GDC uses them when judging fitness to practise.",
+ "description": [
+  "Principles.",
+  "Standards.",
+  "Guidance."
+ ],
+ "terms": [
+  "Standards for the Dental Team",
+  "fitness to practise",
+  "judgement"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "arrowLabel": "more detail",
+ "expect": [
+  "Principles",
+  "Standards",
+  "Guidance"
+ ],
+ "items": [
+  {
+   "label": "Principles",
+   "detail": "nine, what patients can expect",
+   "colour": "a1"
+  },
+  {
+   "label": "Standards",
+   "detail": "must be met",
+   "colour": "a3"
+  },
+  {
+   "label": "Guidance",
+   "detail": "how to meet them",
+   "colour": "a4"
+  }
+ ]
+}

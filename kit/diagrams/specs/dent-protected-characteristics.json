@@ -1,0 +1,61 @@
+{
+ "id": "dent-protected-characteristics",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Equality, diversity and inclusion",
+ "title": "Nine protected characteristics",
+ "caption": "Equality Act 2010.",
+ "alt": "Centre: protected characteristics. Arms: age; disability; gender reassignment; marriage and civil partnership; pregnancy and maternity; race; religion or belief; sex; sexual orientation.",
+ "description": [
+  "Nine characteristics."
+ ],
+ "terms": [
+  "Equality Act 2010",
+  "protected characteristics",
+  "gender reassignment"
+ ],
+ "count": 10,
+ "inward": true,
+ "centre": {
+  "label": "Equality Act"
+ },
+ "arms": [
+  {
+   "label": "Age",
+   "dir": 0
+  },
+  {
+   "label": "Disability",
+   "dir": 40
+  },
+  {
+   "label": "Gender reassignment",
+   "dir": 80
+  },
+  {
+   "label": "Marriage, partnership",
+   "dir": 120
+  },
+  {
+   "label": "Pregnancy, maternity",
+   "dir": 160
+  },
+  {
+   "label": "Race",
+   "dir": 200
+  },
+  {
+   "label": "Religion, belief",
+   "dir": 240
+  },
+  {
+   "label": "Sex",
+   "dir": 280
+  },
+  {
+   "label": "Sexual orientation",
+   "dir": 320
+  }
+ ]
+}

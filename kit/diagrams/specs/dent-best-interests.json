@@ -1,0 +1,53 @@
+{
+ "id": "dent-best-interests",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Mental capacity and consent",
+ "title": "Deciding in best interests",
+ "caption": "Decisions and reasoning should be recorded.",
+ "alt": "Centre: best interests. Arms: past and present wishes; beliefs and values; consult carers and family; a lasting power of attorney if it covers the decision; an IMCA for serious treatment with no one to consult.",
+ "description": [
+  "Wishes.",
+  "Values.",
+  "Consult.",
+  "LPA.",
+  "IMCA."
+ ],
+ "terms": [
+  "best interests",
+  "lasting power of attorney",
+  "Independent Mental Capacity Advocate"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Best interests"
+ },
+ "arms": [
+  {
+   "label": "Wishes",
+   "note": "past and present",
+   "dir": 45
+  },
+  {
+   "label": "Beliefs, values",
+   "dir": 117
+  },
+  {
+   "label": "Carers, family",
+   "note": "consult",
+   "dir": 189
+  },
+  {
+   "label": "LPA",
+   "note": "if it covers it",
+   "dir": 261
+  },
+  {
+   "label": "IMCA",
+   "note": "no one to consult",
+   "dir": 333
+  }
+ ]
+}

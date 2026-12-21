@@ -1,0 +1,39 @@
+{
+ "id": "dent-complaint-causes",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Complaints",
+ "title": "Why complaints arise",
+ "caption": "Most complaints arise from communication problems.",
+ "alt": "Centre: complaints. Arms: communication problems; unexpected costs; unexpected outcomes.",
+ "description": [
+  "Communication.",
+  "Costs.",
+  "Outcomes."
+ ],
+ "terms": [
+  "communication",
+  "unexpected costs"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "Complaints"
+ },
+ "arms": [
+  {
+   "label": "Communication",
+   "note": "the most common",
+   "dir": 0
+  },
+  {
+   "label": "Unexpected costs",
+   "dir": 120
+  },
+  {
+   "label": "Unexpected outcomes",
+   "dir": 240
+  }
+ ]
+}

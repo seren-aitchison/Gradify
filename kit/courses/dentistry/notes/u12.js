@@ -12,6 +12,7 @@ H: The GDC
 - Its purpose is to **protect patients** and maintain public confidence in dental services.
 - Everyone who practises as a dentist or dental care professional must be **registered**.
 - The GDC sets standards, quality-assures education, keeps the register and investigates concerns about fitness to practise.
+D: dent-gdc-roles
 H: The nine principles
 - 1. Put patients' interests first.
 - 2. Communicate effectively with patients.
@@ -22,8 +23,10 @@ H: The nine principles
 - 7. Maintain, develop and work within your professional knowledge and skills.
 - 8. Raise concerns if patients are at risk.
 - 9. Make sure your personal behaviour maintains patients' confidence in you and the dental profession.
+D: dent-nine-principles
 H: Using the standards
 P: The **Standards for the Dental Team** (2013) apply to all registrants and set out what patients can expect. The GDC uses them when deciding whether a registrant's fitness to practise is impaired. They are written as principles, with standards and guidance beneath each, and registrants must use their judgement to apply them. The GDC has consulted on updated standards, so registrants should keep up to date with the current version.
+D: dent-standards-structure
 X: A busy clinic.
 > A dentist running late is tempted to skip explaining treatment options to a patient.
 > Principle 2 and principle 3 require effective communication and valid consent.
@@ -63,12 +66,15 @@ H: The registrant groups
 - **Orthodontic therapists**: carry out parts of orthodontic treatment under prescription.
 - **Dental technicians**: make appliances such as dentures and crowns.
 - **Clinical dental technicians**: provide complete dentures directly to patients.
+D: dent-registrant-groups
 H: Scope of practice
 - The GDC's **Scope of Practice** document describes what each group can do with appropriate training and competence.
 - Registrants must work only within their **training and competence**, even if a task is within their group's scope.
 - Some tasks need a **prescription** from a dentist.
+D: dent-scope-limits
 H: Direct access
 P: Since **2013**, patients can see **dental hygienists** and **dental therapists** without first seeing a dentist (**direct access**), for treatment within their scope. They must refer to a dentist when something is outside their scope. Team working with clear roles improves access and efficiency, but each member is professionally accountable for their own practice. Additional skills, such as taking radiographs or applying fluoride varnish on prescription, may be developed by dental nurses with training.
+D: dent-direct-access
 X: A direct access appointment.
 > A patient books directly with a dental hygienist for a scale and polish.
 > During the appointment, the hygienist notices a broken filling.
@@ -105,12 +111,15 @@ H: Valid consent
 - It can be **written**, **verbal** or **implied**, but should be recorded in the notes; written consent is advisable for complex or high-risk treatment.
 - Consent is an **ongoing process**: patients can withdraw it at any time.
 - GDC principle 3 requires registrants to obtain valid consent.
+D: dent-consent-elements
 H: Montgomery
 - In **Montgomery v Lanarkshire Health Board** (2015), the UK Supreme Court held that clinicians must take reasonable care to ensure patients are aware of any **material risks** and of reasonable **alternatives**.
 - A risk is material if a reasonable person in the patient's position would attach significance to it, or if the clinician knows this patient would.
 - This shifted consent from what doctors thought appropriate to what patients need to know.
+D: dent-montgomery-ruling
 H: Communicating well
 P: Explain options, including **no treatment**, benefits, risks, likely outcomes and **costs** (NHS or private) in plain language, checking understanding. Give time for questions and written information for complex treatment. Use interpreters when needed rather than relying on family members. Record the discussion, the options considered and the patient's decision. Good communication reduces complaints and builds trust.
+D: dent-options-discussion
 X: A crown or an extraction.
 > A patient has a broken molar that could be crowned or extracted.
 > The dentist explains both options, the costs, the risk that the crown could later fail and the option of doing nothing.
@@ -146,13 +155,16 @@ H: The principles
 - The **Mental Capacity Act 2005** applies in England and Wales to people aged 16 and over.
 - Five principles: **assume capacity** unless shown otherwise; give **all practicable help** to make a decision; an **unwise decision** does not mean lack of capacity; decisions made for a person who lacks capacity must be in their **best interests**; and choose the **least restrictive** option.
 - Scotland has the Adults with Incapacity (Scotland) Act 2000.
+D: dent-mca-principles
 H: Assessing capacity
 - Capacity is **decision-specific** and **time-specific**.
 - Is there an impairment of, or disturbance in, the functioning of the mind or brain?
 - Can the person **understand** the information, **retain** it, **use or weigh** it, and **communicate** a decision?
 - If they cannot do one or more of these because of the impairment, they lack capacity for that decision.
+D: dent-mca-capacity-test
 H: Best interests
 P: If a person lacks capacity, the clinician must act in their **best interests**, considering their past and present wishes, beliefs and values, and consulting carers and family. A person with a **lasting power of attorney** for health and welfare may make decisions if the LPA covers them. If there is no one appropriate to consult for serious treatment, an **Independent Mental Capacity Advocate (IMCA)** may be needed. Decisions and reasoning should be recorded.
+D: dent-best-interests
 X: A patient with dementia.
 > A patient with moderate dementia needs an extraction of a painful tooth.
 > The dentist explains the treatment simply, with pictures, but the patient cannot retain the information.
@@ -188,11 +200,14 @@ H: Raising concerns
 - GDC principle 8 requires registrants to **raise concerns** if patients are at risk, for example from a colleague's poor practice, health, behaviour, unsafe equipment or environment.
 - The duty overrides personal or professional loyalties.
 - Raise concerns with a manager or practice owner first where appropriate, then with commissioners, the **Care Quality Commission (CQC)** or the **GDC** if needed.
+D: dent-raising-concerns
 H: Whistleblowing protection
 - The **Public Interest Disclosure Act 1998** protects workers who make certain disclosures in the public interest from detriment or dismissal.
 - Practices should have a clear raising concerns policy.
 H: The duty of candour
 P: The **professional duty of candour** requires registrants to be open and honest with patients when something goes wrong with their treatment that causes, or could cause, harm or distress: explain what happened, apologise and put matters right where possible. The **statutory duty of candour** under regulation 20 of the Health and Social Care Act 2008 (Regulated Activities) Regulations 2014 applies to CQC-registered providers in England and requires notification of a **notifiable safety incident**, an apology and written follow-up. Saying sorry is not an admission of legal liability.
+D: dent-candour-types
+D: dent-candour-steps
 X: A wrong tooth.
 > A dentist extracts the wrong premolar during an orthodontic extraction.
 > She tells the patient immediately, apologises and explains what happened.
@@ -228,13 +243,16 @@ H: What it means
 - A registrant is **fit to practise** if they have the **skills**, **knowledge**, **health** and **character** to practise safely and effectively.
 - Concerns may relate to **clinical performance**, **conduct** (such as dishonesty), **health** or criminal convictions.
 - The purpose is to **protect the public**, maintain confidence in the profession and uphold standards, not to punish.
+D: dent-fit-to-practise
 H: The process
 - Concerns are received from patients, colleagues, employers or the police.
 - The GDC carries out initial **assessment**, then investigation where needed.
 - **Case examiners** decide whether to close the case, issue advice or a warning, agree undertakings or refer to a **Practice Committee** hearing.
 - **Interim orders** can restrict practice while a case is investigated if there is a risk to the public.
+D: dent-ftp-process
 H: Sanctions
 P: If a Practice Committee finds fitness to practise impaired, it can take no action, issue a **reprimand**, impose **conditions** on practice, **suspend** registration or **erase** the registrant from the register. Sanctions are chosen to protect the public and must be proportionate. Registrants can reduce their risk by keeping good records, communicating well, staying within competence, handling complaints effectively and seeking advice from indemnity providers early.
+D: dent-ftp-sanctions
 X: A records concern.
 > A patient complains that a dentist did not diagnose obvious caries over several years.
 > The GDC reviews the records and finds no evidence of radiographs or caries assessment.
@@ -270,12 +288,15 @@ H: Good records
 - Records should be **accurate**, **contemporaneous** (made at the time), **legible**, **dated** and attributable.
 - Contents: medical and dental history, examination findings, radiographs and reports, diagnosis, treatment options discussed, **consent**, treatment provided, materials, local anaesthetic used, advice given and recall interval.
 - Alterations must be clearly marked and dated, never erased.
+D: dent-good-records
+D: dent-record-contents
 H: Data protection
 - Health data are **special category** personal data under the **UK GDPR** and **Data Protection Act 2018**.
 - Practices must process data lawfully, keep it **secure**, limit access, and keep it for appropriate periods set out in guidance such as the NHS Records Management Code of Practice.
 - **Confidentiality** is also a professional duty under GDC principle 4; information should be shared only with consent, or where the law or public interest requires it.
 H: Patients' rights
 P: Patients have the right of **access** to their records through a **subject access request**, which should normally be answered within **one month** and usually free of charge. They can ask for inaccurate information to be corrected. Serious data breaches must be reported to the **Information Commissioner's Office** within 72 hours if there is a risk to individuals. Poor records are a frequent weakness in complaints and fitness to practise cases.
+D: dent-data-deadlines
 X: A records request.
 > A patient moving abroad asks for a copy of her dental records and radiographs.
 > The practice verifies her identity and provides copies within a month, free of charge.
@@ -315,8 +336,11 @@ H: Routes
 - **NHS dental care in England**: complaints can be made to the practice or to the commissioner; under the 2009 regulations, complaints should be acknowledged within **3 working days**, and normally made within **12 months**. If unresolved, patients can go to the **Parliamentary and Health Service Ombudsman**.
 - **Private dental care**: if local resolution fails, patients can contact the **Dental Complaints Service**, funded by the GDC.
 - Serious concerns about fitness to practise go to the GDC.
+D: dent-complaint-routes
 H: Responding well
 P: Listen, acknowledge the patient's feelings, investigate the facts and records, respond in writing, explain what happened, apologise where appropriate and say what will be done. Avoid defensiveness. Most complaints arise from **communication** problems, unexpected costs or outcomes. Seek advice from an indemnity provider for serious complaints. Learning from complaints, for example through team meetings, can prevent repeats.
+D: dent-complaint-response
+D: dent-complaint-causes
 X: A cost complaint.
 > A patient complains that she was charged more than she expected for a crown.
 > The practice acknowledges the complaint within two working days.
@@ -351,12 +375,15 @@ PRE: Evidence-based dentistry
 H: Clinical governance
 - Scally and Donaldson (1998) defined clinical governance as a framework through which organisations are accountable for continuously improving the quality of their services and safeguarding high standards of care.
 - Components include **clinical audit**, **risk management**, **staff training and CPD**, **evidence-based practice**, **patient involvement**, **information governance** and handling of complaints.
+D: dent-governance-parts
 H: Clinical audit and significant events
 - **Clinical audit** compares practice against agreed standards: choose a topic, set standards, collect data, compare, make changes and **re-audit** to close the loop.
 - Common dental audits include radiograph quality, record keeping and infection control.
 - **Significant event analysis** reviews incidents or near misses to learn lessons and prevent recurrence.
+D: dent-audit-loop
 H: Regulation of practices
 P: In England, dental practices providing regulated activities must register with the **Care Quality Commission (CQC)**, which inspects them against **fundamental standards** and asks five key questions: are services **safe**, **effective**, **caring**, **responsive** and **well-led**? Other UK nations have their own systems, such as Healthcare Inspectorate Wales. Good governance supports patient safety and continuous improvement.
+D: dent-cqc-questions
 X: A radiograph audit.
 > A practice sets a standard that at least 90% of radiographs should be of diagnostically acceptable quality.
 > An audit of 100 radiographs finds 82% acceptable.
@@ -391,11 +418,14 @@ PRE: Clinical governance and audit
 H: Definition
 - David Sackett and colleagues (1996) defined evidence-based medicine as the conscientious, explicit and judicious use of current best evidence in making decisions about the care of individual patients.
 - **Evidence-based dentistry** integrates **best research evidence**, **clinical expertise** and **patients' values and preferences**.
+D: dent-ebd-triad
 H: Evidence
 - **Systematic reviews and meta-analyses** of randomised controlled trials usually provide the strongest evidence for treatment effects.
 - Then **randomised controlled trials**, **cohort studies**, **case-control studies**, case series and expert opinion.
 - Clinical questions can be framed with **PICO**: Patient or problem, Intervention, Comparison, Outcome.
 - Critical appraisal checks whether studies are valid and applicable.
+D: dent-evidence-hierarchy
+D: dent-pico
 H: Sources
 P: Key sources include **Cochrane Oral Health** reviews, **NICE** guidance, the **Scottish Dental Clinical Effectiveness Programme (SDCEP)** and the government toolkit **Delivering Better Oral Health**, which gives evidence-based prevention advice such as fluoride concentrations and varnish frequency. Evidence should be combined with clinical judgement and the patient's circumstances, and guidance is updated as new evidence emerges.
 X: Fluoride varnish.
@@ -434,11 +464,14 @@ H: Principles
 - Six principles: **empowerment**, **prevention**, **proportionality**, **protection**, **partnership** and **accountability**.
 - **Making Safeguarding Personal** means involving the adult and respecting their wishes where possible.
 - Safeguarding duties apply to adults with care and support needs who are at risk of abuse and cannot protect themselves.
+D: dent-safeguarding-principles
 H: Types and signs
 - Types include **physical**, **sexual**, **psychological**, **financial**, **domestic** abuse, **neglect and acts of omission**, **self-neglect**, **discriminatory**, **organisational** abuse and **modern slavery**.
 - Dental signs may include unexplained facial or oral injuries, poor oral hygiene in someone dependent on carers, missed appointments, denture loss or a carer refusing to leave the patient alone.
+D: dent-adult-abuse-signs
 H: Responding
 P: Listen to the adult, avoid leading questions and record what is said and seen. Discuss with the practice's **safeguarding lead**. If an adult is at immediate risk, call the **police** or emergency services. Otherwise, refer to the local authority adult social care team, ideally with the adult's consent, although sharing information without consent is justified if others are at risk or the adult lacks capacity. Dental teams should complete safeguarding training as part of CPD.
+D: dent-adult-safeguarding-response
 X: A worrying appointment.
 > An older woman attends with bruises on her cheek and a broken denture, accompanied by her son, who answers for her.
 > When the son leaves the room, she says he gets angry and pushes her.
@@ -475,10 +508,13 @@ H: The law
 - **Direct discrimination**: treating someone less favourably because of a protected characteristic.
 - **Indirect discrimination**: a policy that applies to everyone but disadvantages a group without justification.
 - Service providers must make **reasonable adjustments** for disabled people.
+D: dent-protected-characteristics
+D: dent-discrimination-types
 H: Inclusive care
 - Reasonable adjustments may include step-free access, longer appointments, quieter appointment times for autistic patients, hearing loops and accessible information.
 - Use professional **interpreters** for patients who do not speak English well.
 - GDC principle 1 requires registrants to treat patients fairly and respect diversity.
+D: dent-reasonable-adjustments
 H: Oral health inequalities
 P: Oral disease is more common among people in **deprived areas**, some minority ethnic groups, people experiencing homelessness, people with learning disabilities and older people in care. Barriers include cost, access to NHS dentists, transport, language and fear. Dental teams can reduce inequalities by making care accessible, targeting prevention, working with community services and avoiding assumptions about patients.
 X: An autistic patient.
@@ -517,12 +553,15 @@ H: The law
 - **COSHH** (Control of Substances Hazardous to Health) Regulations 2002 cover chemicals such as disinfectants and mercury.
 - **RIDDOR** 2013 requires reporting of certain injuries, diseases and dangerous occurrences.
 - **IRR17** and **IR(ME)R** cover radiation safety.
+D: dent-hs-laws
 H: Infection control
 - **HTM 01-05** in England sets standards for decontamination of dental instruments, including cleaning, inspection, sterilisation and storage.
 - Standard precautions include hand hygiene, personal protective equipment and safe handling of sharps.
 - Dental staff exposed to blood should be vaccinated against **hepatitis B**.
+D: dent-decontamination-cycle
 H: Sharps, substances and waste
 P: The **Health and Safety (Sharp Instruments in Healthcare) Regulations 2013** require employers to reduce sharps injuries, for example by using safer sharps where practicable and not recapping needles by hand unless a safe device is used. After a needlestick injury, encourage bleeding, wash, report and seek urgent occupational health advice. Hazardous waste, including amalgam, must be segregated and disposed of correctly, with **amalgam separators** fitted. Under the Minamata Convention, amalgam use has been restricted, including for children under 15 and pregnant or breastfeeding women except when strictly necessary.
+D: dent-needlestick
 X: A needlestick injury.
 > A dental nurse pricks her finger with a used needle while clearing a tray.
 > She encourages bleeding, washes the wound with soap and water and reports it.
@@ -560,10 +599,13 @@ H: Enhanced CPD
 - Minimum **verifiable CPD** hours per cycle: **100 hours** for dentists; **75 hours** for dental hygienists, therapists, orthodontic therapists and clinical dental technicians; **50 hours** for dental nurses and dental technicians.
 - At least **10 hours** must be completed in every two consecutive years.
 - Registrants make an **annual statement** of hours completed.
+D: dent-cpd-hours
 H: Planning
 - Each registrant needs a **personal development plan (PDP)** linked to their field of practice.
 - Activities must link to GDC **development outcomes**, such as communication, management, maintaining skills and keeping professional knowledge up to date.
 - Recommended topics include **medical emergencies**, **disinfection and decontamination**, **radiography and radiation protection**, **legal and ethical issues**, **complaints handling**, **oral cancer early detection** and **safeguarding**.
+D: dent-cpd-cycle
+D: dent-cpd-topics
 H: Meaningful CPD
 P: Verifiable CPD must have clear aims, objectives and outcomes, quality controls and documentary evidence. Registrants should **reflect** on what they learned and how it will change their practice, rather than collecting hours. CPD should address gaps identified through audit, feedback, complaints or new guidance. Keeping good records of CPD is essential, as the GDC can audit them.
 X: A hygienist's plan.
@@ -603,13 +645,16 @@ H: Four principles
 - **Beneficence**: acting in the patient's best interests.
 - **Non-maleficence**: avoiding harm ("first do no harm").
 - **Justice**: fairness in the distribution of care and resources.
+D: dent-four-principles
 H: Common dilemmas
 - A patient requests treatment the dentist believes is harmful, such as extracting healthy teeth for cosmetic reasons.
 - **Cosmetic** pressures and social media influence demand for aggressive treatments, such as extensive veneers on healthy teeth.
 - **Business pressures** may encourage overtreatment or steering patients towards private care.
 - Balancing NHS and private options fairly, and being honest about both.
+D: dent-ethical-pressures
 H: Resolving dilemmas
 P: Ethical decisions weigh the principles in context: autonomy does not oblige a dentist to provide treatment that would cause unjustified harm, but patients' informed choices should be respected. Dentists should explain options honestly, including less invasive ones, and avoid recommending treatment for financial gain. GDC principle 1 requires putting patients' interests first. Discussing dilemmas with colleagues, indemnity providers and ethics resources helps, and documenting reasoning protects both patient and professional.
+D: dent-veneer-dilemma
 X: Veneers on healthy teeth.
 > A 20-year-old with healthy but slightly uneven teeth asks for ten porcelain veneers she has seen online.
 > The dentist explains that veneers would remove healthy enamel and need replacing over a lifetime.

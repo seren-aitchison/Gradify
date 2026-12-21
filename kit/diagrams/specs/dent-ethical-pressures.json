@@ -1,0 +1,46 @@
+{
+ "id": "dent-ethical-pressures",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Ethics in dental practice",
+ "title": "Pressures on ethical care",
+ "caption": "GDC principle 1: put patients' interests first.",
+ "alt": "Centre: ethical pressures. Arms: cosmetic and social media demand; business pressure to overtreat; steering towards private care; requests for harmful treatment.",
+ "description": [
+  "Cosmetic.",
+  "Business.",
+  "Private steering.",
+  "Harmful requests."
+ ],
+ "terms": [
+  "Cosmetic",
+  "Business pressures",
+  "overtreatment"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Pressures"
+ },
+ "arms": [
+  {
+   "label": "Social media",
+   "note": "cosmetic demand",
+   "dir": 45
+  },
+  {
+   "label": "Business",
+   "note": "overtreatment",
+   "dir": 135
+  },
+  {
+   "label": "Private steering",
+   "dir": 225
+  },
+  {
+   "label": "Harmful requests",
+   "dir": 315
+  }
+ ]
+}

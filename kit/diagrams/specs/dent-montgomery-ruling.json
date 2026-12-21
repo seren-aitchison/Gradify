@@ -1,0 +1,51 @@
+{
+ "id": "dent-montgomery-ruling",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Communication and consent",
+ "title": "Montgomery v Lanarkshire (2015)",
+ "caption": "This shifted consent from what doctors thought appropriate to what patients need to know.",
+ "alt": "Two rows: material risks, which a reasonable person or this patient would think significant; reasonable alternatives, including no treatment.",
+ "description": [
+  "Material risks.",
+  "Alternatives."
+ ],
+ "terms": [
+  "Montgomery v Lanarkshire Health Board",
+  "material risks",
+  "alternatives"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Material risks",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Significant to a reasonable person or this patient",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Alternatives",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Reasonable options, incl. none",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

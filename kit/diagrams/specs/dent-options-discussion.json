@@ -1,0 +1,51 @@
+{
+ "id": "dent-options-discussion",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Communication and consent",
+ "title": "What to explain",
+ "caption": "Use plain language, check understanding and record the decision.",
+ "alt": "Centre: the options discussion. Arms: options including no treatment; benefits; risks; likely outcomes; costs, NHS or private.",
+ "description": [
+  "Options.",
+  "Benefits.",
+  "Risks.",
+  "Outcomes.",
+  "Costs."
+ ],
+ "terms": [
+  "no treatment",
+  "costs",
+  "plain language"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Discuss"
+ },
+ "arms": [
+  {
+   "label": "Options",
+   "note": "incl. no treatment",
+   "dir": 45
+  },
+  {
+   "label": "Benefits",
+   "dir": 117
+  },
+  {
+   "label": "Risks",
+   "dir": 189
+  },
+  {
+   "label": "Likely outcomes",
+   "dir": 261
+  },
+  {
+   "label": "Costs",
+   "note": "NHS or private",
+   "dir": 333
+  }
+ ]
+}

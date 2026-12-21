@@ -1,0 +1,39 @@
+{
+ "id": "dent-ftp-process",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Fitness to practise",
+ "title": "The fitness to practise process",
+ "caption": "Interim orders can restrict practice during an investigation if the public is at risk.",
+ "alt": "A sequence: concern received; initial assessment; investigation; case examiners close, advise, warn, agree undertakings or refer; Practice Committee hearing.",
+ "description": [
+  "Concern.",
+  "Assessment.",
+  "Investigation.",
+  "Case examiners.",
+  "Hearing."
+ ],
+ "terms": [
+  "Case examiners",
+  "Practice Committee",
+  "Interim orders"
+ ],
+ "kind": "sequence",
+ "end": "Practice Committee hearing",
+ "steps": [
+  {
+   "label": "Concern received"
+  },
+  {
+   "label": "Initial assessment"
+  },
+  {
+   "label": "Investigation"
+  },
+  {
+   "label": "Case examiners",
+   "note": "close, advise, warn, undertakings"
+  }
+ ]
+}

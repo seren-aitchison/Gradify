@@ -1,0 +1,39 @@
+{
+ "id": "dent-ebd-triad",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Evidence-based dentistry",
+ "title": "Evidence-based dentistry",
+ "caption": "Sackett (1996): conscientious, explicit, judicious use of current best evidence.",
+ "alt": "Centre: the decision. Arms: best research evidence; clinical expertise; patients' values and preferences.",
+ "description": [
+  "Evidence.",
+  "Expertise.",
+  "Patient values."
+ ],
+ "terms": [
+  "best research evidence",
+  "clinical expertise",
+  "patients' values and preferences"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "Decision"
+ },
+ "arms": [
+  {
+   "label": "Research evidence",
+   "dir": 0
+  },
+  {
+   "label": "Clinical expertise",
+   "dir": 120
+  },
+  {
+   "label": "Patient values",
+   "dir": 240
+  }
+ ]
+}

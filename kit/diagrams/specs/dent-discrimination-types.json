@@ -1,0 +1,51 @@
+{
+ "id": "dent-discrimination-types",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Equality, diversity and inclusion",
+ "title": "Direct or indirect",
+ "caption": "Service providers must also make reasonable adjustments for disabled people.",
+ "alt": "Two rows: direct, treating someone less favourably because of a characteristic; indirect, a policy for everyone that disadvantages a group without justification.",
+ "description": [
+  "Direct.",
+  "Indirect."
+ ],
+ "terms": [
+  "Direct discrimination",
+  "Indirect discrimination",
+  "reasonable adjustments"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Direct",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Less favourable treatment",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Indirect",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Blanket policy, group disadvantaged",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "dent-record-contents",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Record keeping and data protection",
+ "title": "What goes in the record",
+ "caption": "Poor records are a frequent weakness in complaints and fitness to practise cases.",
+ "alt": "Rows: medical and dental history; examination and radiographs with reports; diagnosis and options discussed; consent; treatment, materials and local anaesthetic; advice and recall interval.",
+ "description": [
+  "History.",
+  "Findings.",
+  "Options.",
+  "Consent.",
+  "Treatment.",
+  "Recall."
+ ],
+ "terms": [
+  "medical and dental history",
+  "consent",
+  "recall interval"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "History",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Medical and dental",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Findings",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Exam, radiograph reports",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Diagnosis",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Options discussed",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Consent",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Recorded",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Treatment",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Materials, LA used",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Advice",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Recall interval",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

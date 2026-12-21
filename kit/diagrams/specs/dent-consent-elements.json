@@ -1,0 +1,47 @@
+{
+ "id": "dent-consent-elements",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Communication and consent",
+ "title": "Valid consent",
+ "caption": "Consent is an ongoing process: patients can withdraw it at any time.",
+ "alt": "Centre: valid consent. Arms: voluntary, free from pressure; informed; capacity; ongoing, can be withdrawn.",
+ "description": [
+  "Voluntary.",
+  "Informed.",
+  "Capacity.",
+  "Ongoing."
+ ],
+ "terms": [
+  "voluntary",
+  "informed",
+  "capacity",
+  "ongoing process"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Valid consent"
+ },
+ "arms": [
+  {
+   "label": "Voluntary",
+   "note": "no pressure",
+   "dir": 45
+  },
+  {
+   "label": "Informed",
+   "dir": 135
+  },
+  {
+   "label": "Capacity",
+   "dir": 225
+  },
+  {
+   "label": "Ongoing",
+   "note": "can withdraw",
+   "dir": 315
+  }
+ ]
+}

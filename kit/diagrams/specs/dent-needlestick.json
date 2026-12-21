@@ -1,0 +1,35 @@
+{
+ "id": "dent-needlestick",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Health and safety in dental practice",
+ "title": "After a needlestick injury",
+ "caption": "Staff exposed to blood should be vaccinated against hepatitis B.",
+ "alt": "A sequence: encourage bleeding; wash; report; urgent occupational health advice.",
+ "description": [
+  "Bleed.",
+  "Wash.",
+  "Report.",
+  "Occupational health."
+ ],
+ "terms": [
+  "needlestick",
+  "encourage bleeding",
+  "occupational health"
+ ],
+ "kind": "chain",
+ "end": "Urgent occupational health advice",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Encourage bleeding"
+  },
+  {
+   "label": "Wash"
+  },
+  {
+   "label": "Report"
+  }
+ ]
+}

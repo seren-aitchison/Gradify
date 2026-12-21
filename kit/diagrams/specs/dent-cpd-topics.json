@@ -1,0 +1,53 @@
+{
+ "id": "dent-cpd-topics",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Continuing professional development",
+ "title": "Recommended CPD topics",
+ "caption": "CPD should also address gaps found through audit, feedback or complaints.",
+ "alt": "Centre: recommended topics. Arms: medical emergencies; decontamination; radiography; legal and ethical; complaints handling; oral cancer detection; safeguarding.",
+ "description": [
+  "Seven topics."
+ ],
+ "terms": [
+  "medical emergencies",
+  "oral cancer early detection",
+  "safeguarding"
+ ],
+ "count": 8,
+ "inward": true,
+ "centre": {
+  "label": "Recommended"
+ },
+ "arms": [
+  {
+   "label": "Medical emergencies",
+   "dir": 45
+  },
+  {
+   "label": "Decontamination",
+   "dir": 96
+  },
+  {
+   "label": "Radiography",
+   "dir": 148
+  },
+  {
+   "label": "Legal, ethical",
+   "dir": 199
+  },
+  {
+   "label": "Complaints",
+   "dir": 251
+  },
+  {
+   "label": "Oral cancer",
+   "dir": 302
+  },
+  {
+   "label": "Safeguarding",
+   "dir": 354
+  }
+ ]
+}

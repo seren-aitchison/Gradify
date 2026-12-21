@@ -1,0 +1,44 @@
+{
+ "id": "dent-fit-to-practise",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Fitness to practise",
+ "title": "Fit to practise",
+ "caption": "The purpose is to protect the public, not to punish.",
+ "alt": "Centre: fitness to practise. Arms: skills; knowledge; health; character.",
+ "description": [
+  "Skills.",
+  "Knowledge.",
+  "Health.",
+  "Character."
+ ],
+ "terms": [
+  "fit to practise",
+  "skills",
+  "character"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Fit to practise"
+ },
+ "arms": [
+  {
+   "label": "Skills",
+   "dir": 45
+  },
+  {
+   "label": "Knowledge",
+   "dir": 135
+  },
+  {
+   "label": "Health",
+   "dir": 225
+  },
+  {
+   "label": "Character",
+   "dir": 315
+  }
+ ]
+}

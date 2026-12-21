@@ -1,0 +1,35 @@
+{
+ "id": "dent-direct-access",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "The dental team and scope of practice",
+ "title": "A direct access visit",
+ "caption": "Since 2013 patients can see hygienists and therapists without seeing a dentist first.",
+ "alt": "A sequence: patient books a hygienist or therapist directly; treatment within their scope; anything outside scope; refer to a dentist.",
+ "description": [
+  "Book directly.",
+  "Treat in scope.",
+  "Outside scope.",
+  "Refer."
+ ],
+ "terms": [
+  "direct access",
+  "outside their scope",
+  "refer to a dentist"
+ ],
+ "kind": "chain",
+ "end": "Refer to a dentist",
+ "steps": [
+  {
+   "label": "Book hygienist or therapist",
+   "note": "no dentist first"
+  },
+  {
+   "label": "Treat within scope"
+  },
+  {
+   "label": "Finds something outside scope"
+  }
+ ]
+}

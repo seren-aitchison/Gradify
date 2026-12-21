@@ -1,0 +1,104 @@
+{
+ "id": "dent-hs-laws",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Health and safety in dental practice",
+ "title": "Health and safety law in practice",
+ "caption": "Employers must protect staff and others so far as reasonably practicable.",
+ "alt": "Rows: Health and Safety at Work Act 1974, general duty; COSHH 2002, disinfectants, mercury; RIDDOR 2013, reporting injuries; IRR17 and IR(ME)R, radiation; HTM 01-05, decontamination; Sharps Regulations 2013.",
+ "description": [
+  "HSWA.",
+  "COSHH.",
+  "RIDDOR.",
+  "IRR17.",
+  "HTM 01-05.",
+  "Sharps."
+ ],
+ "terms": [
+  "COSHH",
+  "RIDDOR",
+  "HTM 01-05",
+  "Sharp Instruments"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "HSWA 1974",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "General duty",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "COSHH 2002",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Chemicals, mercury",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "RIDDOR 2013",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Report injuries",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "IRR17, IR(ME)R",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Radiation",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "HTM 01-05",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Decontamination",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Sharps Regs 2013",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Safer sharps",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

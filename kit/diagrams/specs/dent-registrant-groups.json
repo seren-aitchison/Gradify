@@ -1,0 +1,105 @@
+{
+ "id": "dent-registrant-groups",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "The dental team and scope of practice",
+ "title": "The registrant groups",
+ "caption": "Each group has a defined scope; every member is accountable for their own practice.",
+ "alt": "Rows: dental nurses, support care and decontamination; hygienists, periodontal disease and oral health education; therapists, as hygienists plus restorations and primary extractions; orthodontic therapists, orthodontics on prescription; technicians, appliances; clinical dental technicians, complete dentures to patients.",
+ "description": [
+  "Nurse.",
+  "Hygienist.",
+  "Therapist.",
+  "Ortho therapist.",
+  "Technician.",
+  "Clinical technician."
+ ],
+ "terms": [
+  "Dental nurses",
+  "Dental hygienists",
+  "Dental therapists",
+  "Orthodontic therapists",
+  "Clinical dental technicians"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Dental nurse",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Support care, decontamination",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hygienist",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Periodontal care, education",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Therapist",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Plus fillings, primary extractions",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Orthodontic therapist",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Ortho on prescription",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Dental technician",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Makes appliances",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Clinical technician",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Complete dentures direct",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

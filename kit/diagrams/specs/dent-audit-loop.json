@@ -1,0 +1,44 @@
+{
+ "id": "dent-audit-loop",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u12",
+ "lesson": "Clinical governance and audit",
+ "title": "The audit loop",
+ "caption": "Re-auditing closes the loop.",
+ "alt": "A sequence: choose a topic; set standards; collect data; compare with the standard; make changes; re-audit.",
+ "description": [
+  "Topic.",
+  "Standards.",
+  "Data.",
+  "Compare.",
+  "Change.",
+  "Re-audit."
+ ],
+ "terms": [
+  "Clinical audit",
+  "set standards",
+  "re-audit"
+ ],
+ "kind": "chain",
+ "end": "Re-audit: close the loop",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "Choose topic",
+   "note": "e.g. radiograph quality"
+  },
+  {
+   "label": "Set standards"
+  },
+  {
+   "label": "Collect data"
+  },
+  {
+   "label": "Compare"
+  },
+  {
+   "label": "Make changes"
+  }
+ ]
+}
