@@ -1,0 +1,77 @@
+{
+ "id": "hlth-handwashing-comb",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "The COM-B model and the behaviour change wheel",
+ "title": "COM-B for hospital handwashing",
+ "caption": "Match the intervention to the missing component.",
+ "alt": "Rows: capability, training on technique; physical opportunity, gel at every bedside; social opportunity, senior staff model it; automatic motivation, prompts at the door.",
+ "description": [
+  "Training.",
+  "Gel.",
+  "Modelling.",
+  "Prompts."
+ ],
+ "terms": [
+  "Capability",
+  "Opportunity",
+  "modelling"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Capability",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Training in technique",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Physical opportunity",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Gel at every bed",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Social opportunity",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Seniors model it",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Automatic motivation",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Prompts at the door",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

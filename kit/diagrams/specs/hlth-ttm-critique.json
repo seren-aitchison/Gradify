@@ -1,0 +1,63 @@
+{
+ "id": "hlth-ttm-critique",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "The transtheoretical model",
+ "title": "West's critique",
+ "caption": "Still useful for thinking about readiness.",
+ "alt": "Rows: stages are arbitrary time categories; change is often sudden; stage-matching is not clearly better.",
+ "description": [
+  "Arbitrary.",
+  "Sudden.",
+  "Not better."
+ ],
+ "terms": [
+  "Robert West",
+  "arbitrary"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Stages",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Arbitrary time cut-offs",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Change",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Often sudden",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Matching",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Not clearly better",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

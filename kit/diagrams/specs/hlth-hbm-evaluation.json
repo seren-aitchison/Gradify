@@ -1,0 +1,74 @@
+{
+ "id": "hlth-hbm-evaluation",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "The health belief model",
+ "title": "Evaluating the HBM",
+ "caption": "Components predict behaviour only modestly.",
+ "alt": "Two columns. Strengths: intuitive, useful for screening and vaccination messages. Limits: weak on social influence and emotion, assumes rational decisions.",
+ "description": [
+  "Strengths.",
+  "Limits."
+ ],
+ "terms": [
+  "Strengths",
+  "Limitations"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Strengths",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Limitations",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Intuitive",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Ignores social influence",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Shapes messages",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Little on emotion",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Screening, vaccines",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Assumes rationality",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

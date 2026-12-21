@@ -1,0 +1,75 @@
+{
+ "id": "hlth-nudge-vs-regulation",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Nudges and choice architecture",
+ "title": "Nudges or regulation",
+ "caption": "Many argue nudges should complement, not replace, regulation.",
+ "alt": "Two columns. Nudges: cheap, preserve choice, modest effects. Regulation: taxes, ad bans, smoke-free laws, sugar levy, larger effects.",
+ "description": [
+  "Nudges.",
+  "Regulation."
+ ],
+ "terms": [
+  "Nudges",
+  "smoke-free laws",
+  "Soft Drinks Industry Levy"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Nudges",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Regulation",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cheap",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Taxes, levies",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Preserve choice",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Bans, laws",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Modest effect",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Larger effect",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

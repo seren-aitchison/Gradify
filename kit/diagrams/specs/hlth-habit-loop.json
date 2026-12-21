@@ -1,0 +1,36 @@
+{
+ "id": "hlth-habit-loop",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Habits",
+ "title": "An activity habit",
+ "caption": "Link the new behaviour to a stable cue.",
+ "alt": "A sequence: cue, after I brush my teeth; behaviour, ten squats; repeat daily; becomes automatic.",
+ "description": [
+  "Cue.",
+  "Behaviour.",
+  "Repeat.",
+  "Automatic."
+ ],
+ "terms": [
+  "habit",
+  "context cue"
+ ],
+ "kind": "chain",
+ "end": "Automatic",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "Cue",
+   "note": "after brushing teeth"
+  },
+  {
+   "label": "Behaviour",
+   "note": "ten squats"
+  },
+  {
+   "label": "Repeat daily"
+  }
+ ]
+}

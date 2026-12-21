@@ -1,0 +1,63 @@
+{
+ "id": "hlth-implementation-intentions",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "The theory of planned behaviour",
+ "title": "Closing the gap: if–then plans",
+ "caption": "Gollwitzer (1999): implementation intentions help.",
+ "alt": "Rows: vague intention, I'll exercise more; if–then plan, if it is Monday at 6 pm, I will go to the gym; why it works, the cue triggers the action.",
+ "description": [
+  "Vague.",
+  "If–then.",
+  "Why."
+ ],
+ "terms": [
+  "Implementation intentions",
+  "if–then"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Vague",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "“I'll exercise more”",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "If–then",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Monday 6 pm → gym",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Why it works",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cue triggers action",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

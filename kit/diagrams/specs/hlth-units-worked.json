@@ -1,0 +1,63 @@
+{
+ "id": "hlth-units-worked",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Alcohol",
+ "title": "Counting units",
+ "caption": "Units = ABV % × volume (ml) ÷ 1,000.",
+ "alt": "Rows: pint of 5% beer, 5 times 568 divided by 1,000, about 2.8 units; 175 ml of 12% wine, 2.1 units; 25 ml of 40% spirit, 1 unit.",
+ "description": [
+  "Pint 2.8.",
+  "Wine 2.1.",
+  "Spirit 1."
+ ],
+ "terms": [
+  "ABV",
+  "10 ml or 8 g"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Pint, 5% beer",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "5 × 568 ÷ 1,000 ≈ 2.8",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "175 ml, 12% wine",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "12 × 175 ÷ 1,000 = 2.1",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "25 ml, 40% spirit",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "40 × 25 ÷ 1,000 = 1",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

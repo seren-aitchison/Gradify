@@ -1,0 +1,46 @@
+{
+ "id": "hlth-nutbeam",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Health literacy",
+ "title": "Nutbeam's levels of health literacy",
+ "caption": "Health literacy is skills, knowledge and confidence to use information.",
+ "alt": "From basic: functional, reading and numeracy; interactive, communicating in conversations; critical, evaluating information and taking control.",
+ "description": [
+  "Functional.",
+  "Interactive.",
+  "Critical."
+ ],
+ "terms": [
+  "Functional",
+  "Interactive",
+  "Critical",
+  "Health literacy"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "arrowLabel": "more advanced",
+ "expect": [
+  "Functional",
+  "Interactive",
+  "Critical"
+ ],
+ "items": [
+  {
+   "label": "Functional",
+   "detail": "read a leaflet",
+   "colour": "a1"
+  },
+  {
+   "label": "Interactive",
+   "detail": "ask, discuss",
+   "colour": "a3"
+  },
+  {
+   "label": "Critical",
+   "detail": "evaluate, take control",
+   "colour": "a4"
+  }
+ ]
+}

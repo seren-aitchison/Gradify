@@ -1,0 +1,63 @@
+{
+ "id": "hlth-vaping-advice",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Vaping",
+ "title": "Different advice for different people",
+ "caption": "Vaping is substantially less harmful than smoking, but not risk-free.",
+ "alt": "Rows: adult smoker, switching to vaping helps quitting; non-smoker, don't start, nicotine is addictive; under 18, illegal to sell to them.",
+ "description": [
+  "Smoker.",
+  "Non-smoker.",
+  "Under 18."
+ ],
+ "terms": [
+  "substantially less harmful than smoking",
+  "Swap to Stop"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Adult smoker",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Vaping helps quitting",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Non-smoker",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Don't start",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Under 18",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Sale illegal",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

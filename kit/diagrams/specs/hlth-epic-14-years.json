@@ -1,0 +1,89 @@
+{
+ "id": "hlth-epic-14-years",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Why health behaviours matter",
+ "title": "Four behaviours, 14 years",
+ "caption": "Khaw et al. (2008), about 20,000 adults.",
+ "alt": "Rows: not smoking; physically active; moderate drinking; five a day; all four versus none, risk of death like being 14 years younger.",
+ "description": [
+  "No smoking.",
+  "Active.",
+  "Moderate drinking.",
+  "Five a day.",
+  "14 years."
+ ],
+ "terms": [
+  "EPIC-Norfolk",
+  "14 years younger"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Not smoking",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "✓",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Physically active",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "✓",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Moderate drinking",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "✓",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Five a day",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "✓",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "All four vs none",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Like 14 years younger",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

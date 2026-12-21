@@ -1,0 +1,75 @@
+{
+ "id": "hlth-build-break-habits",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Habits",
+ "title": "Build or break a habit",
+ "caption": "Missing an occasional day did not derail habit formation.",
+ "alt": "Two columns. Build: simple behaviour, stable cue, repeat, make it easy. Break: avoid triggers, change environment, disrupt routines, substitute.",
+ "description": [
+  "Build.",
+  "Break."
+ ],
+ "terms": [
+  "stable cue",
+  "triggers",
+  "substitute"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Build",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Break",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Simple behaviour",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Avoid triggers",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Stable cue",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Change environment",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Repeat, make easy",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Substitute behaviour",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

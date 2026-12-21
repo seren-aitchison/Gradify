@@ -283141,5 +283141,2716 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "hlth-alcohol-harms": {
+  "title": "Harms of alcohol",
+  "caption": "Alcohol-specific deaths reached record levels in the early 2020s.",
+  "alt": "Centre: alcohol. Arms: liver disease; seven cancers; heart disease and stroke; mental health and dependence; violence and accidents; family harm.",
+  "description": [
+   "Liver.",
+   "Cancer.",
+   "CVD.",
+   "Mental health.",
+   "Violence.",
+   "Family."
+  ],
+  "course": "health",
+  "lesson": "Alcohol",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Alcohol"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Liver disease, 7 cancers, Heart, stroke, Dependence, Violence, accidents, Family harm"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-alcohol-support-policy": {
+  "title": "Screening and policy",
+  "caption": "Dependent drinkers should not stop suddenly without medical advice.",
+  "alt": "Rows: AUDIT-C, three questions, then full AUDIT; support, GP, local services, Drinkline; minimum unit pricing in Scotland, 50p 2018, 65p 2024.",
+  "description": [
+   "AUDIT-C.",
+   "Support.",
+   "MUP."
+  ],
+  "course": "health",
+  "lesson": "Alcohol",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Alcohol"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-bct-weight": {
+  "title": "Combining techniques for weight",
+  "caption": "Self-monitoring with goals and feedback is among the most effective.",
+  "alt": "A sequence: set a goal; plan meals and walks; self-monitor; feedback; problem solve barriers.",
+  "description": [
+   "Goal.",
+   "Plan.",
+   "Monitor.",
+   "Feedback.",
+   "Problem solve."
+  ],
+  "course": "health",
+  "lesson": "Behaviour change techniques",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Behaviour change techniques"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-bct-why": {
+  "title": "Why a taxonomy helps",
+  "caption": "Effects depend on delivery and matching to barriers.",
+  "alt": "Rows: describe interventions precisely; compare across studies; replicate what works.",
+  "description": [
+   "Describe.",
+   "Compare.",
+   "Replicate."
+  ],
+  "course": "health",
+  "lesson": "Behaviour change techniques",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Behaviour change techniques"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-bcts": {
+  "title": "Common behaviour change techniques",
+  "caption": "BCT Taxonomy v1: 93 techniques in 16 groups.",
+  "alt": "Rows: goal setting; action planning; self-monitoring; feedback on behaviour; social support; prompts; problem solving; rewards.",
+  "description": [
+   "Goals.",
+   "Plans.",
+   "Monitoring.",
+   "Feedback.",
+   "Support.",
+   "Prompts."
+  ],
+  "course": "health",
+  "lesson": "Behaviour change techniques",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Behaviour change techniques"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-bcw": {
+  "title": "The behaviour change wheel",
+  "caption": "Nine intervention functions, seven policy categories.",
+  "alt": "Rings from the centre: COM-B sources of behaviour; intervention functions such as education, persuasion, incentives, restriction, environmental restructuring; policy categories such as guidelines, fiscal measures, regulation, legislation.",
+  "description": [
+   "COM-B.",
+   "Functions.",
+   "Policies."
+  ],
+  "course": "health",
+  "lesson": "The COM-B model and the behaviour change wheel",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: The COM-B model and the behaviour change wheel"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "COM-B > 9 intervention functions > 7 policy categories"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-behaviour-context": {
+  "title": "Behaviour in context",
+  "caption": "Smoking rates are much higher in the most deprived areas.",
+  "alt": "Centre: health behaviours. Arms: deprivation; stress; advertising; prices; availability of healthy options; social norms.",
+  "description": [
+   "Deprivation.",
+   "Stress.",
+   "Advertising.",
+   "Prices.",
+   "Availability.",
+   "Norms."
+  ],
+  "course": "health",
+  "lesson": "Why health behaviours matter",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Why health behaviours matter"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Deprivation, Stress, Advertising, Prices, Healthy options nearby, Social norms"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-behavioural-risks": {
+  "title": "The main behavioural risks",
+  "caption": "Smoking is the leading preventable cause of death in England.",
+  "alt": "Centre: behavioural risks. Arms: smoking; poor diet and obesity; physical inactivity; harmful alcohol use; drugs, unsafe sex and gambling.",
+  "description": [
+   "Smoking.",
+   "Diet.",
+   "Inactivity.",
+   "Alcohol.",
+   "Others."
+  ],
+  "course": "health",
+  "lesson": "Why health behaviours matter",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Why health behaviours matter"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Smoking, Poor diet, obesity, Inactivity, Harmful alcohol, Drugs, sex, gambling"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-build-break-habits": {
+  "title": "Build or break a habit",
+  "caption": "Missing an occasional day did not derail habit formation.",
+  "alt": "Two columns. Build: simple behaviour, stable cue, repeat, make it easy. Break: avoid triggers, change environment, disrupt routines, substitute.",
+  "description": [
+   "Build.",
+   "Break."
+  ],
+  "course": "health",
+  "lesson": "Habits",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Habits"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-change-talk": {
+  "title": "Change talk and sustain talk",
+  "caption": "Avoid the righting reflex, which provokes resistance.",
+  "alt": "Two columns. Change talk: desire, ability, reasons, need, strengthen it. Sustain talk: reasons not to change, reflect rather than argue.",
+  "description": [
+   "Change.",
+   "Sustain."
+  ],
+  "course": "health",
+  "lesson": "Motivational interviewing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Motivational interviewing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-com-b-detail": {
+  "title": "COM-B in detail",
+  "caption": "Michie, van Stralen and West (2011).",
+  "alt": "Centre: behaviour. Arms: physical and psychological capability; physical and social opportunity; reflective and automatic motivation.",
+  "description": [
+   "Capability.",
+   "Opportunity.",
+   "Motivation."
+  ],
+  "course": "health",
+  "lesson": "The COM-B model and the behaviour change wheel",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: The COM-B model and the behaviour change wheel"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Capability, Opportunity, Motivation"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-drug-patterns": {
+  "title": "Drug use in numbers",
+  "caption": "FRANK: 0300 123 6600.",
+  "alt": "Rows: most used illegal drug, cannabis, then cocaine; drug poisoning deaths 2023, 5,448, highest since 1993; opioids involved in many.",
+  "description": [
+   "Cannabis.",
+   "5,448.",
+   "Opioids."
+  ],
+  "course": "health",
+  "lesson": "Drugs and harm reduction",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Drugs and harm reduction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-east": {
+  "title": "The EAST framework",
+  "caption": "Behavioural Insights Team, set up in 2010.",
+  "alt": "Centre: EAST. Arms: easy, simplify and defaults; attractive, draw attention; social, show what others do; timely, prompt when receptive.",
+  "description": [
+   "Easy.",
+   "Attractive.",
+   "Social.",
+   "Timely."
+  ],
+  "course": "health",
+  "lesson": "Nudges and choice architecture",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Nudges and choice architecture"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Easy, Attractive, Social, Timely"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-epic-14-years": {
+  "title": "Four behaviours, 14 years",
+  "caption": "Khaw et al. (2008), about 20,000 adults.",
+  "alt": "Rows: not smoking; physically active; moderate drinking; five a day; all four versus none, risk of death like being 14 years younger.",
+  "description": [
+   "No smoking.",
+   "Active.",
+   "Moderate drinking.",
+   "Five a day.",
+   "14 years."
+  ],
+  "course": "health",
+  "lesson": "Why health behaviours matter",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Why health behaviours matter"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-gambling-harms": {
+  "title": "Gambling harms",
+  "caption": "Affected others include partners and children.",
+  "alt": "Centre: gambling harms. Arms: debt and money problems; relationship breakdown; mental ill health; suicide in some cases; affected others.",
+  "description": [
+   "Debt.",
+   "Relationships.",
+   "Mental health.",
+   "Suicide.",
+   "Others."
+  ],
+  "course": "health",
+  "lesson": "Gambling harms",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Gambling harms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Debt, Relationships, Mental ill health, Suicide, Affected others"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-gambling-regulation": {
+  "title": "Regulating gambling",
+  "caption": "National Gambling Helpline: 0808 8020 133.",
+  "alt": "Rows: Gambling Act 2005 and Gambling Commission; online slot stake limits, £5, £2 for 18 to 24; statutory levy on operators; self-exclusion, GAMSTOP; bank blocks.",
+  "description": [
+   "Act.",
+   "Stakes.",
+   "Levy.",
+   "GAMSTOP."
+  ],
+  "course": "health",
+  "lesson": "Gambling harms",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Gambling harms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-habit-curve": {
+  "title": "How habits form (illustrative)",
+  "caption": "Lally et al. (2010): automaticity plateaued after a median of 66 days (range 18–254).",
+  "alt": "Graph of automaticity against days of repetition: rising quickly then levelling off, near its plateau at about 66 days.",
+  "description": [
+   "Rises fast at first.",
+   "Gains slow down.",
+   "Near plateau about day 66."
+  ],
+  "course": "health",
+  "lesson": "Habits",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Habits"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "about 95% of the plateau by day 66",
+    "ok": true,
+    "detail": "y(66) = 95.0213"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "hlth-habit-loop": {
+  "title": "An activity habit",
+  "caption": "Link the new behaviour to a stable cue.",
+  "alt": "A sequence: cue, after I brush my teeth; behaviour, ten squats; repeat daily; becomes automatic.",
+  "description": [
+   "Cue.",
+   "Behaviour.",
+   "Repeat.",
+   "Automatic."
+  ],
+  "course": "health",
+  "lesson": "Habits",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Habits"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-handwashing-comb": {
+  "title": "COM-B for hospital handwashing",
+  "caption": "Match the intervention to the missing component.",
+  "alt": "Rows: capability, training on technique; physical opportunity, gel at every bedside; social opportunity, senior staff model it; automatic motivation, prompts at the door.",
+  "description": [
+   "Training.",
+   "Gel.",
+   "Modelling.",
+   "Prompts."
+  ],
+  "course": "health",
+  "lesson": "The COM-B model and the behaviour change wheel",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: The COM-B model and the behaviour change wheel"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-harm-reduction": {
+  "title": "Harm reduction interventions",
+  "caption": "Keep people alive and connected to services.",
+  "alt": "Rows: naloxone, reverses opioid overdose; needle and syringe programmes, cut HIV and hepatitis C; opioid substitution, methadone or buprenorphine; drug checking and safer consumption facilities.",
+  "description": [
+   "Naloxone.",
+   "Needles.",
+   "OST.",
+   "Checking."
+  ],
+  "course": "health",
+  "lesson": "Drugs and harm reduction",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Drugs and harm reduction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-hbm-bowel": {
+  "title": "HBM and bowel screening",
+  "caption": "Each component suggests a message or change.",
+  "alt": "Rows: susceptibility, risk rises with age; severity, bowel cancer is serious; benefits, early detection; barriers, embarrassment, mess; cue, the kit arriving in the post; self-efficacy, clear instructions.",
+  "description": [
+   "Susceptibility.",
+   "Severity.",
+   "Benefits.",
+   "Barriers.",
+   "Cue.",
+   "Self-efficacy."
+  ],
+  "course": "health",
+  "lesson": "The health belief model",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: The health belief model"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-hbm-evaluation": {
+  "title": "Evaluating the HBM",
+  "caption": "Components predict behaviour only modestly.",
+  "alt": "Two columns. Strengths: intuitive, useful for screening and vaccination messages. Limits: weak on social influence and emotion, assumes rational decisions.",
+  "description": [
+   "Strengths.",
+   "Limits."
+  ],
+  "course": "health",
+  "lesson": "The health belief model",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: The health belief model"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-hbm": {
+  "title": "The health belief model",
+  "caption": "Developed in the 1950s to explain low TB screening uptake.",
+  "alt": "Centre: action. Arms: perceived susceptibility; perceived severity; perceived benefits; perceived barriers; cues to action; self-efficacy.",
+  "description": [
+   "Susceptibility.",
+   "Severity.",
+   "Benefits.",
+   "Barriers.",
+   "Cues.",
+   "Self-efficacy."
+  ],
+  "course": "health",
+  "lesson": "The health belief model",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: The health belief model"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Susceptibility, Severity, Benefits, Barriers, Cues to action, Self-efficacy"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-healthy-conversation": {
+  "title": "A healthy conversation",
+  "caption": "MECC: use routine contacts to raise healthy behaviours.",
+  "alt": "A sequence: pick up a cue; ask permission; open questions and listen; signpost or refer.",
+  "description": [
+   "Cue.",
+   "Permission.",
+   "Listen.",
+   "Signpost."
+  ],
+  "course": "health",
+  "lesson": "Making Every Contact Count",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Making Every Contact Count"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-implementation-intentions": {
+  "title": "Closing the gap: if–then plans",
+  "caption": "Gollwitzer (1999): implementation intentions help.",
+  "alt": "Rows: vague intention, I'll exercise more; if–then plan, if it is Monday at 6 pm, I will go to the gym; why it works, the cue triggers the action.",
+  "description": [
+   "Vague.",
+   "If–then.",
+   "Why."
+  ],
+  "course": "health",
+  "lesson": "The theory of planned behaviour",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: The theory of planned behaviour"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-intention-gap": {
+  "title": "The intention–behaviour gap",
+  "caption": "Sheeran (2002): intentions explain about 28% of variance in behaviour.",
+  "alt": "Bar chart of variance in behaviour: explained by intention about 28%; not explained about 72%.",
+  "description": [
+   "Explained 28.",
+   "Not explained 72."
+  ],
+  "course": "health",
+  "lesson": "The theory of planned behaviour",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: The theory of planned behaviour"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "most variance is not explained by intention",
+    "ok": true,
+    "detail": "computed not explained"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "8 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "8 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-literacy-scale": {
+  "title": "Adults who struggle with health information",
+  "caption": "Rowlands et al. (2015), working-age adults in England.",
+  "alt": "Bar chart: cannot adequately use everyday health information, 43%; when numeracy is also needed, 61%.",
+  "description": [
+   "Text: 43.",
+   "With numbers: 61."
+  ],
+  "course": "health",
+  "lesson": "Health literacy",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Health literacy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "numbers make it harder",
+    "ok": true,
+    "detail": "computed text and numbers"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "8 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "8 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-mecc-topics": {
+  "title": "MECC topics",
+  "caption": "Developed by PHE, NHS England and HEE.",
+  "alt": "Rows: smoking; alcohol; diet; physical activity; signpost each to local support.",
+  "description": [
+   "Smoking.",
+   "Alcohol.",
+   "Diet.",
+   "Activity."
+  ],
+  "course": "health",
+  "lesson": "Making Every Contact Count",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Making Every Contact Count"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-mi-spirit": {
+  "title": "The spirit of MI",
+  "caption": "Miller and Rollnick: resolve ambivalence by drawing out the person's own reasons.",
+  "alt": "Centre: MI spirit. Arms: partnership; acceptance; compassion; evocation.",
+  "description": [
+   "Partnership.",
+   "Acceptance.",
+   "Compassion.",
+   "Evocation."
+  ],
+  "course": "health",
+  "lesson": "Motivational interviewing",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Motivational interviewing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Partnership, Acceptance, Compassion, Evocation"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-nudge-vs-regulation": {
+  "title": "Nudges or regulation",
+  "caption": "Many argue nudges should complement, not replace, regulation.",
+  "alt": "Two columns. Nudges: cheap, preserve choice, modest effects. Regulation: taxes, ad bans, smoke-free laws, sugar levy, larger effects.",
+  "description": [
+   "Nudges.",
+   "Regulation."
+  ],
+  "course": "health",
+  "lesson": "Nudges and choice architecture",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Nudges and choice architecture"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-nutbeam": {
+  "title": "Nutbeam's levels of health literacy",
+  "caption": "Health literacy is skills, knowledge and confidence to use information.",
+  "alt": "From basic: functional, reading and numeracy; interactive, communicating in conversations; critical, evaluating information and taking control.",
+  "description": [
+   "Functional.",
+   "Interactive.",
+   "Critical."
+  ],
+  "course": "health",
+  "lesson": "Health literacy",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Health literacy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Functional > Interactive > Critical"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-oars": {
+  "title": "OARS skills",
+  "caption": "Open questions, affirmations, reflections, summaries.",
+  "alt": "Rows: open questions, what concerns you about your drinking; affirmations, recognise effort; reflections, rephrase to show understanding; summaries, draw it together.",
+  "description": [
+   "O.",
+   "A.",
+   "R.",
+   "S."
+  ],
+  "course": "health",
+  "lesson": "Motivational interviewing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Motivational interviewing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-opioid-overdose": {
+  "title": "Suspected opioid overdose",
+  "caption": "Naloxone kits are available for people at risk and their families.",
+  "alt": "A sequence: call 999; give naloxone if available; recovery position and monitor breathing; stay until help arrives, naloxone can wear off.",
+  "description": [
+   "999.",
+   "Naloxone.",
+   "Recovery position.",
+   "Stay."
+  ],
+  "course": "health",
+  "lesson": "Drugs and harm reduction",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Drugs and harm reduction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-pgsi": {
+  "title": "PGSI risk bands",
+  "caption": "Nine questions scored 0–3, total 0 to 27.",
+  "alt": "From highest: 8 or more, problem gambling; 3 to 7, moderate risk; 1 to 2, low risk; 0, no problem.",
+  "description": [
+   "Problem.",
+   "Moderate.",
+   "Low.",
+   "None."
+  ],
+  "course": "health",
+  "lesson": "Gambling harms",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Gambling harms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "8+ > 3–7 > 1–2 > 0"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-quit-methods": {
+  "title": "Chances of quitting",
+  "caption": "Behavioural support plus medication or a vape: about three times more likely to succeed.",
+  "alt": "Bar chart of relative chance of quitting: alone 1; stop smoking service with medication or vape about 3.",
+  "description": [
+   "Alone 1.",
+   "Supported 3."
+  ],
+  "course": "health",
+  "lesson": "Smoking",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Smoking"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "supported quitting works best",
+    "ok": true,
+    "detail": "computed service + medication/vape"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "7 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "7 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-smoking-trend": {
+  "title": "Adult smoking in the UK",
+  "caption": "Rates remain much higher in deprived groups and among people with mental illness.",
+  "alt": "Bar chart of adult smoking prevalence: 1970s about 45%; 2023 about 12%.",
+  "description": [
+   "1970s about 45.",
+   "2023 about 12."
+  ],
+  "course": "health",
+  "lesson": "Smoking",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Smoking"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "smoking has fallen",
+    "ok": true,
+    "detail": "computed 1970s"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "9 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "9 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-stage-matched": {
+  "title": "Stage-matched support",
+  "caption": "Stage-matched interventions are not clearly more effective (West, 2005).",
+  "alt": "Rows: precontemplation, raise awareness gently; contemplation, explore ambivalence with MI; preparation, set a quit date and plan; action and maintenance, coping and relapse prevention.",
+  "description": [
+   "Raise awareness.",
+   "Ambivalence.",
+   "Plan.",
+   "Relapse prevention."
+  ],
+  "course": "health",
+  "lesson": "The transtheoretical model",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: The transtheoretical model"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-sti-numbers": {
+  "title": "STI diagnoses in England, 2023",
+  "caption": "About 400,000 new STI diagnoses in total.",
+  "alt": "Bar chart of 2023 diagnoses: gonorrhoea about 85,000, highest on record; infectious syphilis about 9,500, highest since 1948.",
+  "description": [
+   "Gonorrhoea 85,000.",
+   "Syphilis 9,500."
+  ],
+  "course": "health",
+  "lesson": "Sexual health",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Sexual health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "gonorrhoea is far commoner",
+    "ok": true,
+    "detail": "computed gonorrhoea"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "9 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "9 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-sti-prevention": {
+  "title": "Preventing STIs",
+  "caption": "Young people and GBMSM are most affected.",
+  "alt": "Centre: prevention. Arms: condoms; HIV PrEP; vaccination, HPV, hepatitis B, MenB against gonorrhoea; regular testing and partner notification.",
+  "description": [
+   "Condoms.",
+   "PrEP.",
+   "Vaccines.",
+   "Testing."
+  ],
+  "course": "health",
+  "lesson": "Sexual health",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Sexual health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Condoms, PrEP, Vaccines, Testing"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-teach-back": {
+  "title": "Teach-back",
+  "caption": "Use plain English and two or three key messages.",
+  "alt": "A sequence: explain in plain English; ask the person to explain in their own words; correct gaps; check again.",
+  "description": [
+   "Explain.",
+   "Ask back.",
+   "Clarify.",
+   "Check."
+  ],
+  "course": "health",
+  "lesson": "Health literacy",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Health literacy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-tobacco-control": {
+  "title": "Tobacco control",
+  "caption": "Doll (2004): about half of persistent smokers are killed by their habit.",
+  "alt": "Centre: tobacco control. Arms: high taxes; standardised packaging 2016; smoke-free laws 2007; advertising bans; smoke-free generation proposal.",
+  "description": [
+   "Tax.",
+   "Packaging.",
+   "Smoke-free.",
+   "Ad bans.",
+   "Generation."
+  ],
+  "course": "health",
+  "lesson": "Smoking",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Smoking"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "High taxes, Plain packs, Smoke-free law, Ad bans, Smoke-free generation"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-tpb": {
+  "title": "The theory of planned behaviour",
+  "caption": "Ajzen (1991): control can also act on behaviour directly.",
+  "alt": "A sequence: attitudes, subjective norms and perceived behavioural control; intention; behaviour.",
+  "description": [
+   "Attitudes.",
+   "Norms.",
+   "Control.",
+   "Intention.",
+   "Behaviour."
+  ],
+  "course": "health",
+  "lesson": "The theory of planned behaviour",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: The theory of planned behaviour"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-ttm-critique": {
+  "title": "West's critique",
+  "caption": "Still useful for thinking about readiness.",
+  "alt": "Rows: stages are arbitrary time categories; change is often sudden; stage-matching is not clearly better.",
+  "description": [
+   "Arbitrary.",
+   "Sudden.",
+   "Not better."
+  ],
+  "course": "health",
+  "lesson": "The transtheoretical model",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: The transtheoretical model"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-ttm-stages": {
+  "title": "Stages of change",
+  "caption": "Relapse is common; people may cycle through stages several times.",
+  "alt": "In order: precontemplation; contemplation within six months; preparation; action under six months; maintenance six months or more.",
+  "description": [
+   "Precontemplation.",
+   "Contemplation.",
+   "Preparation.",
+   "Action.",
+   "Maintenance."
+  ],
+  "course": "health",
+  "lesson": "The transtheoretical model",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: The transtheoretical model"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Precontemplation > Contemplation > Preparation > Action > Maintenance"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "5 layers"
+   },
+   {
+    "name": "the lesson names 5 layers",
+    "ok": true,
+    "detail": "5 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-u-equals-u": {
+  "title": "Undetectable = Untransmittable",
+  "caption": "Confirmed by large studies such as PARTNER.",
+  "alt": "A sequence: HIV diagnosis through testing; effective treatment; undetectable viral load; cannot pass HIV to sexual partners.",
+  "description": [
+   "Test.",
+   "Treat.",
+   "Undetectable.",
+   "Untransmittable."
+  ],
+  "course": "health",
+  "lesson": "Sexual health",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Sexual health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-uk-nudges": {
+  "title": "UK examples",
+  "caption": "A nudge alters behaviour without forbidding options (Thaler and Sunstein).",
+  "alt": "Rows: organ donation opt-out, May 2020, a default; checkout placement limits for HFSS foods, October 2022; social norm letters to high antibiotic prescribers.",
+  "description": [
+   "Opt-out.",
+   "Placement.",
+   "Letters."
+  ],
+  "course": "health",
+  "lesson": "Nudges and choice architecture",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Nudges and choice architecture"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-units-worked": {
+  "title": "Counting units",
+  "caption": "Units = ABV % × volume (ml) ÷ 1,000.",
+  "alt": "Rows: pint of 5% beer, 5 times 568 divided by 1,000, about 2.8 units; 175 ml of 12% wine, 2.1 units; 25 ml of 40% spirit, 1 unit.",
+  "description": [
+   "Pint 2.8.",
+   "Wine 2.1.",
+   "Spirit 1."
+  ],
+  "course": "health",
+  "lesson": "Alcohol",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Alcohol"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-vape-evidence": {
+  "title": "Vapes as a quit aid",
+  "caption": "Cochrane (Lindson et al., 2024): high-certainty evidence.",
+  "alt": "Rows: nicotine vapes beat nicotine replacement therapy; NHS includes vapes in support; Swap to Stop gave free kits.",
+  "description": [
+   "Beat NRT.",
+   "NHS.",
+   "Swap to Stop."
+  ],
+  "course": "health",
+  "lesson": "Vaping",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Vaping"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-vaping-advice": {
+  "title": "Different advice for different people",
+  "caption": "Vaping is substantially less harmful than smoking, but not risk-free.",
+  "alt": "Rows: adult smoker, switching to vaping helps quitting; non-smoker, don't start, nicotine is addictive; under 18, illegal to sell to them.",
+  "description": [
+   "Smoker.",
+   "Non-smoker.",
+   "Under 18."
+  ],
+  "course": "health",
+  "lesson": "Vaping",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Vaping"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-vba": {
+  "title": "Very brief advice on smoking",
+  "caption": "Takes about 30 seconds (NCSCT).",
+  "alt": "A sequence: ask, establish and record smoking status; advise the best way to stop; act, offer referral and record the response.",
+  "description": [
+   "Ask.",
+   "Advise.",
+   "Act."
+  ],
+  "course": "health",
+  "lesson": "Making Every Contact Count",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Making Every Contact Count"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-youth-vaping-rules": {
+  "title": "Rules on youth vaping",
+  "caption": "Disposables were banned partly for environmental reasons.",
+  "alt": "Measures: sale to under-18s illegal; disposable vapes banned from 1 June 2025; proposed limits on flavours and marketing.",
+  "description": [
+   "Under 18.",
+   "Disposables.",
+   "Flavours."
+  ],
+  "course": "health",
+  "lesson": "Vaping",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u07.js: Vaping"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Under-18 sales > Disposables > Flavours, marketing"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

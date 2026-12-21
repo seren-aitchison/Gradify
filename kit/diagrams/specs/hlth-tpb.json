@@ -1,0 +1,42 @@
+{
+ "id": "hlth-tpb",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "The theory of planned behaviour",
+ "title": "The theory of planned behaviour",
+ "caption": "Ajzen (1991): control can also act on behaviour directly.",
+ "alt": "A sequence: attitudes, subjective norms and perceived behavioural control; intention; behaviour.",
+ "description": [
+  "Attitudes.",
+  "Norms.",
+  "Control.",
+  "Intention.",
+  "Behaviour."
+ ],
+ "terms": [
+  "Attitudes",
+  "Subjective norms",
+  "Perceived behavioural control",
+  "intention"
+ ],
+ "kind": "sequence",
+ "end": "Behaviour",
+ "steps": [
+  {
+   "label": "Attitudes",
+   "note": "good or bad?"
+  },
+  {
+   "label": "Subjective norms",
+   "note": "do others approve?"
+  },
+  {
+   "label": "Perceived control",
+   "note": "how easy?"
+  },
+  {
+   "label": "Intention"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "hlth-quit-methods",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Smoking",
+ "title": "Chances of quitting",
+ "caption": "Behavioural support plus medication or a vape: about three times more likely to succeed.",
+ "alt": "Bar chart of relative chance of quitting: alone 1; stop smoking service with medication or vape about 3.",
+ "description": [
+  "Alone 1.",
+  "Supported 3."
+ ],
+ "terms": [
+  "three times more likely",
+  "Stop smoking services"
+ ],
+ "categories": [
+  "going it alone",
+  "service + medication/vape"
+ ],
+ "values": [
+  1,
+  3
+ ],
+ "range": {
+  "y": [
+   0,
+   3.5
+  ]
+ },
+ "ticks": [
+  1,
+  2,
+  3
+ ],
+ "axisLabels": [
+  "method",
+  "relative chance"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "service + medication/vape",
+   "name": "supported quitting works best"
+  }
+ ]
+}

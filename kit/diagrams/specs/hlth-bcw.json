@@ -1,0 +1,45 @@
+{
+ "id": "hlth-bcw",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "The COM-B model and the behaviour change wheel",
+ "title": "The behaviour change wheel",
+ "caption": "Nine intervention functions, seven policy categories.",
+ "alt": "Rings from the centre: COM-B sources of behaviour; intervention functions such as education, persuasion, incentives, restriction, environmental restructuring; policy categories such as guidelines, fiscal measures, regulation, legislation.",
+ "description": [
+  "COM-B.",
+  "Functions.",
+  "Policies."
+ ],
+ "terms": [
+  "intervention functions",
+  "policy categories",
+  "environmental restructuring"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "arrowLabel": "outer rings",
+ "expect": [
+  "COM-B",
+  "9 intervention functions",
+  "7 policy categories"
+ ],
+ "items": [
+  {
+   "label": "COM-B",
+   "detail": "the hub",
+   "colour": "a1"
+  },
+  {
+   "label": "9 intervention functions",
+   "detail": "education, persuasion, restriction…",
+   "colour": "a3"
+  },
+  {
+   "label": "7 policy categories",
+   "detail": "fiscal, regulation, legislation…",
+   "colour": "a4"
+  }
+ ]
+}

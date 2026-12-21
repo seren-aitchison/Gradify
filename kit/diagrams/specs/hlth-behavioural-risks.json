@@ -1,0 +1,49 @@
+{
+ "id": "hlth-behavioural-risks",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Why health behaviours matter",
+ "title": "The main behavioural risks",
+ "caption": "Smoking is the leading preventable cause of death in England.",
+ "alt": "Centre: behavioural risks. Arms: smoking; poor diet and obesity; physical inactivity; harmful alcohol use; drugs, unsafe sex and gambling.",
+ "description": [
+  "Smoking.",
+  "Diet.",
+  "Inactivity.",
+  "Alcohol.",
+  "Others."
+ ],
+ "terms": [
+  "Smoking",
+  "Physical inactivity",
+  "Harmful alcohol use"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Risks"
+ },
+ "arms": [
+  {
+   "label": "Smoking",
+   "dir": 45
+  },
+  {
+   "label": "Poor diet, obesity",
+   "dir": 117
+  },
+  {
+   "label": "Inactivity",
+   "dir": 189
+  },
+  {
+   "label": "Harmful alcohol",
+   "dir": 261
+  },
+  {
+   "label": "Drugs, sex, gambling",
+   "dir": 333
+  }
+ ]
+}

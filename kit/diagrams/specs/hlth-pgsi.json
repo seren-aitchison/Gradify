@@ -1,0 +1,52 @@
+{
+ "id": "hlth-pgsi",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Gambling harms",
+ "title": "PGSI risk bands",
+ "caption": "Nine questions scored 0–3, total 0 to 27.",
+ "alt": "From highest: 8 or more, problem gambling; 3 to 7, moderate risk; 1 to 2, low risk; 0, no problem.",
+ "description": [
+  "Problem.",
+  "Moderate.",
+  "Low.",
+  "None."
+ ],
+ "terms": [
+  "Problem Gambling Severity Index",
+  "8 or more",
+  "3–7 moderate risk"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "lower score",
+ "expect": [
+  "8+",
+  "3–7",
+  "1–2",
+  "0"
+ ],
+ "items": [
+  {
+   "label": "8+",
+   "detail": "problem gambling",
+   "colour": "a1"
+  },
+  {
+   "label": "3–7",
+   "detail": "moderate risk",
+   "colour": "a3"
+  },
+  {
+   "label": "1–2",
+   "detail": "low risk",
+   "colour": "a4"
+  },
+  {
+   "label": "0",
+   "detail": "no problem",
+   "colour": "a5"
+  }
+ ]
+}

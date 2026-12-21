@@ -1,0 +1,76 @@
+{
+ "id": "hlth-mecc-topics",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Making Every Contact Count",
+ "title": "MECC topics",
+ "caption": "Developed by PHE, NHS England and HEE.",
+ "alt": "Rows: smoking; alcohol; diet; physical activity; signpost each to local support.",
+ "description": [
+  "Smoking.",
+  "Alcohol.",
+  "Diet.",
+  "Activity."
+ ],
+ "terms": [
+  "Making Every Contact Count",
+  "signpost"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Smoking",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Stop smoking service",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Alcohol",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Alcohol service",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Diet",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Weight services",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Activity",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Local schemes",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

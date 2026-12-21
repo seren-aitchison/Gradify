@@ -1,0 +1,35 @@
+{
+ "id": "hlth-u-equals-u",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Sexual health",
+ "title": "Undetectable = Untransmittable",
+ "caption": "Confirmed by large studies such as PARTNER.",
+ "alt": "A sequence: HIV diagnosis through testing; effective treatment; undetectable viral load; cannot pass HIV to sexual partners.",
+ "description": [
+  "Test.",
+  "Treat.",
+  "Undetectable.",
+  "Untransmittable."
+ ],
+ "terms": [
+  "Undetectable = Untransmittable",
+  "PARTNER",
+  "viral load"
+ ],
+ "kind": "chain",
+ "end": "Untransmittable",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "Test"
+  },
+  {
+   "label": "Effective treatment"
+  },
+  {
+   "label": "Undetectable viral load"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "hlth-behaviour-context",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Why health behaviours matter",
+ "title": "Behaviour in context",
+ "caption": "Smoking rates are much higher in the most deprived areas.",
+ "alt": "Centre: health behaviours. Arms: deprivation; stress; advertising; prices; availability of healthy options; social norms.",
+ "description": [
+  "Deprivation.",
+  "Stress.",
+  "Advertising.",
+  "Prices.",
+  "Availability.",
+  "Norms."
+ ],
+ "terms": [
+  "deprivation",
+  "advertising",
+  "social norms"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Behaviours"
+ },
+ "arms": [
+  {
+   "label": "Deprivation",
+   "dir": 45
+  },
+  {
+   "label": "Stress",
+   "dir": 105
+  },
+  {
+   "label": "Advertising",
+   "dir": 165
+  },
+  {
+   "label": "Prices",
+   "dir": 225
+  },
+  {
+   "label": "Healthy options nearby",
+   "dir": 285
+  },
+  {
+   "label": "Social norms",
+   "dir": 345
+  }
+ ]
+}

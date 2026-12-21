@@ -14,10 +14,13 @@ H: The main behavioural risks
 - **Harmful alcohol use**.
 - Also: drug use, unsafe sex and gambling harms.
 P: These behaviours contribute substantially to heart disease, cancer, stroke, diabetes, lung and liver disease.
+D: hlth-behavioural-risks
 H: Combined effects
 P: In the EPIC-Norfolk study, Kay-Tee Khaw and colleagues (2008) followed about 20,000 adults. Those who did not smoke, were physically active, drank moderately and ate at least five portions of fruit and vegetables a day had a risk of death equivalent to being **14 years younger** than people with none of these behaviours.
+D: hlth-epic-14-years
 H: Behaviour in context
 P: Health behaviours are not only individual choices. They cluster with deprivation, stress, advertising, prices, the availability of healthy options and social norms. Smoking rates, for example, are much higher in the most deprived areas than in the least deprived. Effective approaches combine support for individuals with changes to environments and policy.
+D: hlth-behaviour-context
 X: Clustering of behaviours.
 > A survey of adults finds that people who smoke are more likely also to drink heavily and be inactive.
 > Smoking rates are several times higher in routine and manual occupations than in managerial and professional ones.
@@ -58,6 +61,8 @@ P: The health belief model was developed by US Public Health Service researchers
 - **Perceived barriers** to taking action.
 - **Cues to action**: triggers, such as a reminder letter or symptoms.
 - **Self-efficacy**: confidence in being able to act, added later.
+D: hlth-hbm
+D: hlth-hbm-bowel
 X: Applying the model to bowel cancer screening.
 > Susceptibility: a 60-year-old thinks bowel cancer is unlikely for him.
 > Severity: he knows it can be fatal.
@@ -66,6 +71,7 @@ X: Applying the model to bowel cancer screening.
 H: Evaluation
 - **Strengths**: intuitive; useful for designing messages, especially for screening and vaccination.
 - **Limitations**: does not include social influences or emotions well; assumes rational decisions; components predict behaviour only modestly.
+D: hlth-hbm-evaluation
 K: The health belief model links behaviour to perceived susceptibility, severity, benefits, barriers, cues to action and self-efficacy; it helps design health messages but underplays social and emotional influences.
 !: Assuming that increasing fear always changes behaviour. Without lowering barriers and building self-efficacy, threat messages can backfire.
 EV: established | The health belief model is one of the most widely used models in health promotion.
@@ -99,6 +105,7 @@ P: Icek Ajzen (1991) proposed that **intention** is the main predictor of behavi
 - **Subjective norms**: whether important others approve.
 - **Perceived behavioural control**: how easy or hard the person believes the behaviour is.
 P: Perceived behavioural control can also influence behaviour directly when it reflects real control.
+D: hlth-tpb
 X: Applying the theory to exercise.
 > Attitude: a student thinks regular exercise is good for mood and fitness.
 > Subjective norm: friends go to the gym and encourage her.
@@ -106,6 +113,8 @@ X: Applying the theory to exercise.
 > She forms a strong intention to exercise three times a week.
 H: The intention–behaviour gap
 P: Intentions predict behaviour only partly. Paschal Sheeran's review (2002) found that intentions explained, on average, about 28% of the variance in behaviour, and many people with good intentions do not act. **Implementation intentions**, specific "if–then" plans, such as "If it is Monday at 6 p.m., I will go to the gym", help close the gap (Gollwitzer, 1999).
+D: hlth-intention-gap
+D: hlth-implementation-intentions
 K: The theory of planned behaviour predicts intentions from attitudes, subjective norms and perceived behavioural control; intentions predict behaviour only partly, and implementation intentions help close the intention–behaviour gap.
 !: Assuming strong intentions guarantee behaviour. Many people intend to act but do not, so planning and support are needed.
 EV: established | The theory of planned behaviour predicts intentions well across many behaviours.
@@ -141,11 +150,13 @@ P: James Prochaska and Carlo DiClemente (1983), studying people who quit smoking
 - **Action**: actively changing, for under six months.
 - **Maintenance**: sustaining change for six months or more.
 - **Relapse** is common, and people may cycle through stages several times.
+D: hlth-ttm-stages
 H: Stage-matched support
 - **Precontemplation**: raise awareness gently, without pressure.
 - **Contemplation**: explore ambivalence, such as with motivational interviewing.
 - **Preparation**: help set a quit date and plan.
 - **Action and maintenance**: support coping strategies and relapse prevention.
+D: hlth-stage-matched
 X: A smoker's journey.
 > In precontemplation, Sam does not think smoking is a problem.
 > A health check showing high blood pressure moves him to contemplation.
@@ -153,6 +164,7 @@ X: A smoker's journey.
 > He quits with support (action) and, after a relapse, quits again and stays smoke-free (maintenance).
 H: Criticism
 P: Robert West (2005) argued that the stages are arbitrary time-based categories, that people often change suddenly without passing through stages, and that stage-matched interventions are not clearly more effective. The model is still useful for thinking about readiness.
+D: hlth-ttm-critique
 K: The transtheoretical model describes precontemplation, contemplation, preparation, action and maintenance, with frequent relapse; it suggests matching support to readiness, but critics question whether the stages are real and stage-matching works.
 !: Refusing to help people who are not "ready". Many people make sudden, unplanned quit attempts that succeed.
 EV: established | The model has been influential in smoking cessation and health promotion.
@@ -185,8 +197,11 @@ P: Susan Michie, Maartje van Stralen and Robert West (2011) proposed that **Beha
 - **Capability**: physical (skills, strength) and psychological (knowledge, memory).
 - **Opportunity**: physical (time, resources, environment) and social (norms, culture).
 - **Motivation**: reflective (plans, beliefs) and automatic (habits, emotions, impulses).
+D: hlth-com-b-detail
 H: The behaviour change wheel
 P: Around COM-B sit nine **intervention functions**: education, persuasion, incentivisation, coercion, training, restriction, environmental restructuring, modelling and enablement. Around these sit seven **policy categories**: communication and marketing, guidelines, fiscal measures, regulation, legislation, environmental and social planning, and service provision.
+D: hlth-bcw
+D: hlth-handwashing-comb
 X: Using COM-B to increase handwashing in a hospital.
 > Capability: staff know when to wash hands, but forget at busy moments (psychological capability: memory).
 > Opportunity: sinks are far from bedsides (physical opportunity).
@@ -221,11 +236,14 @@ O: Apply strategies to build and break habits
 PRE: The COM-B model and the behaviour change wheel
 H: What habits are
 P: A **habit** is a behaviour triggered automatically by a context cue, learned through repetition. Once formed, habits need little conscious thought, so they persist even when intentions change. This is why good intentions often fail against old habits.
+D: hlth-habit-loop
 H: How long habits take
 P: Phillippa Lally and colleagues (2010) asked volunteers to repeat a new behaviour, such as drinking water after breakfast, daily. Automaticity rose gradually, reaching a plateau after a **median of 66 days**, with a wide range of **18 to 254 days**. Missing an occasional day did not derail habit formation.
+D: hlth-habit-curve
 H: Building and breaking habits
 - **Build**: choose a simple behaviour, link it to a stable cue ("after I brush my teeth"), repeat consistently, and make it easy.
 - **Break**: identify and avoid triggers, change the environment, disrupt routines (such as after moving house), and substitute a new behaviour.
+D: hlth-build-break-habits
 X: Building an activity habit.
 > A worker wants to walk more but keeps forgetting.
 > She forms the plan: "After I finish lunch, I will walk around the block."
@@ -260,6 +278,7 @@ O: Select techniques to support a specific behaviour change
 PRE: The COM-B model and the behaviour change wheel
 H: The BCT Taxonomy
 P: Susan Michie and colleagues (2013) published the **BCT Taxonomy v1**, listing **93 techniques** in **16 groups**, so interventions can be described, compared and replicated precisely.
+D: hlth-bct-why
 H: Common techniques
 - **Goal setting**: agreeing a specific behaviour target.
 - **Action planning**: detailed plans of when, where and how.
@@ -269,6 +288,7 @@ H: Common techniques
 - **Prompts and cues**: reminders.
 - **Problem solving**: identifying barriers and ways around them.
 - **Rewards**: incentives for progress.
+D: hlth-bcts
 X: Combining techniques for weight management.
 > Goal setting: lose 5% of body weight over six months.
 > Action planning: walk 30 minutes after lunch and replace sugary drinks with water.
@@ -276,6 +296,7 @@ X: Combining techniques for weight management.
 > Feedback and social support: monthly reviews with a coach and a group programme.
 H: What works
 P: Reviews suggest that **self-monitoring**, particularly combined with goal setting and feedback, is among the most effective techniques for diet and physical activity. Effects depend on how well techniques are delivered and matched to barriers.
+D: hlth-bct-weight
 K: BCTs are the active ingredients of interventions, catalogued in a 93-item taxonomy; goal setting, action planning, self-monitoring, feedback, social support and problem solving are common and effective, especially in combination.
 !: Describing interventions vaguely as "education" or "support". Specifying BCTs allows interventions to be replicated and evaluated.
 EV: established | Self-monitoring combined with other self-regulation techniques is effective for diet and activity change.
@@ -310,13 +331,16 @@ H: The spirit
 - **Acceptance**: respecting autonomy and worth.
 - **Compassion**: prioritising the person's welfare.
 - **Evocation**: drawing out the person's own motivation.
+D: hlth-mi-spirit
 H: OARS skills
 - **Open questions**: "What concerns you about your drinking?"
 - **Affirmations**: recognising strengths and efforts.
 - **Reflections**: repeating or rephrasing to show understanding.
 - **Summaries**: drawing together what has been said.
+D: hlth-oars
 H: Change talk
 P: **Change talk** is the person's own statements about desire, ability, reasons and need to change ("I want to be healthier for my kids"). Practitioners listen for and strengthen it. **Sustain talk** (reasons not to change) is met with reflection rather than argument, to avoid the "righting reflex" that provokes resistance.
+D: hlth-change-talk
 X: An MI exchange.
 > Patient: "I know I should stop smoking, but it's the only thing that helps with stress."
 > Practitioner (reflection): "Smoking feels like a way to cope, and part of you wants to stop."
@@ -356,10 +380,12 @@ H: The EAST framework
 - **Attractive**: draw attention, use rewards.
 - **Social**: show what others do.
 - **Timely**: prompt people when they are most receptive.
+D: hlth-east
 H: UK examples
 - **Organ donation opt-out** in England (May 2020): adults are presumed to consent unless they opt out or are in an excluded group.
 - **Restrictions on placing** foods high in fat, sugar or salt at checkouts and store entrances (from October 2022), a regulation that changes choice architecture.
 - **Social norm letters**: telling GPs that they prescribed more antibiotics than most practices reduced prescribing.
+D: hlth-uk-nudges
 X: A default nudge.
 > A workplace canteen puts salad on every plate by default, with chips available on request.
 > No option is removed, and prices are unchanged.
@@ -367,6 +393,7 @@ X: A default nudge.
 > Some critics argue such defaults should be transparent.
 H: Nudges versus regulation
 P: Nudges are cheap and preserve choice, but their effects are often modest. Larger changes, such as smoking reduction, have come from **taxes**, **advertising bans** and **smoke-free laws**. The **Soft Drinks Industry Levy** (2018) led manufacturers to reformulate drinks to reduce sugar. Many argue nudges should complement, not replace, regulation.
+D: hlth-nudge-vs-regulation
 K: Nudges alter choice architecture to make healthy choices easier without removing options; the EAST framework guides their design; UK examples include organ donation opt-out and social norm letters, but larger effects usually need regulation and taxes.
 !: Treating nudges as a substitute for regulation. Evidence suggests their effects are typically smaller than those of fiscal and legal measures.
 EV: established | Defaults and social norm messages can change behaviour reliably.
@@ -399,8 +426,10 @@ P: **Health literacy** is the personal skills, knowledge and confidence to acces
 - **Functional**: basic reading and numeracy, such as understanding a leaflet.
 - **Interactive**: communicating and extracting information in conversations.
 - **Critical**: evaluating information and taking control of health.
+D: hlth-nutbeam
 H: The scale
 P: Research by Rowlands and colleagues (2015) estimated that about **43%** of working-age adults in England could not adequately understand and use everyday health information, rising to about **61%** when numeracy was also needed. Low health literacy is more common in older people, those with lower income or education, and some minority groups.
+D: hlth-literacy-scale
 H: Consequences
 - Poorer understanding of conditions and medicines.
 - Lower uptake of screening and vaccination.
@@ -410,6 +439,7 @@ H: Clear communication
 - Prioritise two or three key messages.
 - Use pictures and real examples.
 - **Teach-back**: ask the person to explain in their own words.
+D: hlth-teach-back
 X: Using teach-back.
 > A nurse explains how to use an inhaler.
 > She asks: "To check I've explained it clearly, can you show me how you'll use it?"
@@ -444,16 +474,19 @@ O: Plan a short behaviour change conversation
 PRE: Motivational interviewing
 H: What MECC is
 P: **Making Every Contact Count** is an approach, developed by Public Health England, NHS England and Health Education England, that encourages staff in health, care and other public services to use routine contacts to raise healthy behaviours, such as smoking, alcohol, diet and physical activity, and signpost to support.
+D: hlth-mecc-topics
 H: Very brief advice
 P: For smoking, the National Centre for Smoking Cessation and Training's **very brief advice** takes about 30 seconds:
 - **Ask**: establish and record smoking status.
 - **Advise**: give advice on the best way to stop, with support and medication or a vape.
 - **Act**: offer referral to a stop smoking service and record the response.
+D: hlth-vba
 H: Healthy conversations
 - Pick up on cues, such as a patient mentioning breathlessness.
 - Ask permission: "Would it be OK to talk about...?"
 - Use open questions and listen.
 - Signpost or refer to local services.
+D: hlth-healthy-conversation
 X: A MECC conversation at a pharmacy.
 > A customer buying cough medicine mentions she smokes.
 > The pharmacist asks if she has thought about stopping, and she says she has tried before.
@@ -487,6 +520,7 @@ O: Describe the health and social harms of alcohol
 O: Evaluate policies to reduce alcohol harm
 PRE: Why health behaviours matter
 H: Units and guidelines
+D: hlth-units-worked
 E: Units = strength (ABV %) × volume (ml) ÷ 1,000 :: one UK unit is 10 ml or 8 g of pure alcohol
 P: The UK Chief Medical Officers' low-risk guideline (2016) advises not regularly drinking more than **14 units a week**, spread over three or more days, with several drink-free days. There is no completely safe level.
 X: Counting units.
@@ -498,8 +532,10 @@ H: Harms
 - **Health**: liver disease, seven types of cancer including breast and bowel, heart disease, stroke, pancreatitis, mental health problems and dependence.
 - **Social**: violence, accidents, drink-driving, family harm.
 P: Alcohol-specific deaths in the UK reached record levels in the early 2020s, according to the ONS.
+D: hlth-alcohol-harms
 H: Screening and support
 P: **AUDIT-C** is a three-question screening tool; higher scores lead to the full AUDIT and brief advice or referral. Support is available from GPs, local alcohol services and Drinkline (0300 123 1110). People who are physically dependent should not stop suddenly without medical advice, because withdrawal can be dangerous.
+D: hlth-alcohol-support-policy
 H: Policy
 P: Scotland introduced **minimum unit pricing** in 2018 (50p, raised to 65p in 2024); evaluation by Public Health Scotland estimated it reduced alcohol-related deaths. Other policies include taxation, licensing and marketing restrictions.
 K: Units equal ABV × ml ÷ 1,000; the guideline is no more than 14 units a week spread over several days; alcohol causes cancers, liver disease and social harm; AUDIT-C screens risk, and price policies such as minimum unit pricing reduce harm.
@@ -533,15 +569,18 @@ H: Health effects
 P: Smoking causes lung and many other cancers, COPD, heart disease, stroke, and harms in pregnancy. Richard Doll and colleagues' 50-year study of British doctors (2004) found that about **half of all persistent smokers** are eventually killed by their habit, and that stopping at any age brings benefits, with quitting by 30 avoiding almost all excess risk.
 H: Trends
 P: Adult smoking in the UK has fallen from around 45% in the 1970s to about 12% in 2023, according to the ONS, but rates remain much higher in deprived groups and among people with mental illness.
+D: hlth-smoking-trend
 H: Stopping smoking
 - **Stop smoking services**: behavioural support combined with **medication** or a **vape** makes people about three times more likely to succeed than going it alone.
 - **Very brief advice** from any professional prompts quit attempts.
 - NHS stop smoking services and the NHS Quit Your Way resources offer free support.
+D: hlth-quit-methods
 H: Tobacco control
 - **High taxes** and **standardised packaging** (2016).
 - **Smoke-free laws** in enclosed public places (2007 in England).
 - **Advertising bans** and display restrictions.
 - The UK government has proposed legislation to stop the sale of tobacco to anyone born on or after 1 January 2009, creating a "smoke-free generation".
+D: hlth-tobacco-control
 X: Comparing quit methods.
 > Out of 100 people trying to quit alone with willpower, only a small minority are still smoke-free after a year.
 > With a stop smoking service, behavioural support and medication or a vape, success rates are around three times higher.
@@ -576,10 +615,13 @@ O: Evaluate policies on youth vaping
 PRE: Smoking
 H: Relative harm
 P: Vapes heat a liquid, usually containing nicotine, into an aerosol without burning tobacco. Burning produces most of the toxic chemicals in cigarette smoke. Reviews for the UK government have concluded that vaping is **substantially less harmful than smoking**, though not risk-free, and its long-term effects are still being studied.
+D: hlth-vaping-advice
 H: Stop-smoking aid
 P: The Cochrane review by Lindson and colleagues (2024) found **high-certainty evidence** that nicotine e-cigarettes help more people stop smoking than nicotine replacement therapy. The NHS includes vapes in stop smoking support, and the government's "Swap to Stop" scheme offered free vape kits to adult smokers.
+D: hlth-vape-evidence
 H: Young people
 P: Vaping among children rose sharply with cheap, brightly packaged **disposable** vapes. In England, the sale of **disposable vapes was banned from 1 June 2025**, partly for environmental reasons. It is illegal to sell vapes to under-18s, and further restrictions on flavours and marketing have been proposed. Nicotine is addictive, and the advice is that people who do not smoke should not vape.
+D: hlth-youth-vaping-rules
 X: Different advice for different people.
 > To an adult smoker: switching completely to vaping is much less harmful than continuing to smoke.
 > To a 15-year-old who has never smoked: vaping is not recommended, as nicotine is addictive and long-term effects are uncertain.
@@ -614,6 +656,7 @@ O: Describe evidence-based harm reduction interventions
 PRE: Why health behaviours matter
 H: Patterns
 P: Cannabis is the most commonly used illegal drug in England and Wales, followed by cocaine. Drug poisoning deaths in England and Wales reached 5,448 registrations in 2023, the highest since records began in 1993, with opioids such as heroin and methadone involved in many. Scotland has one of the highest drug death rates in Europe.
+D: hlth-drug-patterns
 H: Harm reduction
 P: **Harm reduction** aims to reduce the health and social harms of drug use without requiring abstinence first. It meets people where they are, treats them with respect, and keeps them alive and connected to services.
 H: Interventions
@@ -622,6 +665,8 @@ H: Interventions
 - **Opioid substitution therapy**: prescribed methadone or buprenorphine reduces illicit use and deaths.
 - **Drug checking** services and **safer consumption facilities**; Glasgow opened the UK's first sanctioned facility in 2025.
 - Testing and treatment for blood-borne viruses.
+D: hlth-harm-reduction
+D: hlth-opioid-overdose
 X: Responding to a suspected opioid overdose.
 > A person is unresponsive with slow breathing and pinpoint pupils.
 > Call 999, then give naloxone if available, following its instructions.
@@ -658,13 +703,16 @@ O: Explain the importance of testing and the U=U message
 PRE: Why health behaviours matter
 H: STI trends
 P: The UK Health Security Agency reported about **400,000** new STI diagnoses in England in 2023. **Gonorrhoea** diagnoses (about 85,000) were the highest since records began, and **infectious syphilis** (about 9,500) the highest since 1948. Young people aged 15–24 and gay, bisexual and other men who have sex with men are most affected.
+D: hlth-sti-numbers
 H: Prevention
 - **Condoms** protect against most STIs and pregnancy.
 - **HIV pre-exposure prophylaxis (PrEP)**: medication taken by HIV-negative people that is highly effective at preventing HIV; routinely available from sexual health clinics in England since 2020.
 - **Vaccination**: HPV vaccine for adolescents; hepatitis B; and, from 2025, a world-first vaccination programme against gonorrhoea using the MenB vaccine for those at highest risk.
 - **Regular testing**, partner notification and treatment.
+D: hlth-sti-prevention
 H: U=U
 P: **Undetectable = Untransmittable**: people living with HIV who take effective treatment and maintain an undetectable viral load cannot pass HIV on to sexual partners. Large studies such as PARTNER confirmed this.
+D: hlth-u-equals-u
 X: Why testing matters.
 > Chlamydia often causes no symptoms, especially in women.
 > Untreated, it can cause pelvic inflammatory disease and infertility.
@@ -699,8 +747,10 @@ O: Evaluate regulation and support for gambling harms
 PRE: Why health behaviours matter
 H: Gambling harms
 P: Harms include financial problems, debt, relationship breakdown, mental ill health and, in some cases, suicide. They affect **affected others**, such as partners and children, as well as gamblers. Online casino games and slots are among the highest-risk products.
+D: hlth-gambling-harms
 H: Measuring problem gambling
 P: The **Problem Gambling Severity Index (PGSI)** has 9 questions, each scored 0–3, giving 0 to 27. Scores of **8 or more** indicate problem gambling; 3–7 moderate risk; 1–2 low risk.
+D: hlth-pgsi
 X: Scoring the PGSI.
 > A person answers the nine questions with scores of 1, 2, 1, 1, 2, 0, 1, 1 and 1.
 > Total = 10.
@@ -710,6 +760,7 @@ H: Regulation
 - The **Gambling Act 2005** and the **Gambling Commission** regulate gambling in Great Britain.
 - Reforms following the 2023 white paper introduced **stake limits** for online slots (£5 per spin, and £2 for 18–24-year-olds) and a **statutory levy** on operators to fund research, prevention and treatment.
 - Self-exclusion schemes such as GAMSTOP allow people to block themselves from online gambling.
+D: hlth-gambling-regulation
 H: Support
 P: Support is available through the National Gambling Helpline (0808 8020 133), NHS specialist gambling clinics, and banking tools that block gambling transactions.
 K: Gambling harms affect gamblers and those around them; the PGSI scores 0 to 27, with 8 or more indicating problem gambling; regulation includes the Gambling Act 2005, stake limits and a statutory levy, and support includes helplines, NHS clinics and self-exclusion.

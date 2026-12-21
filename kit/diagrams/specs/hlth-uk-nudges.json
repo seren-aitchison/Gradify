@@ -1,0 +1,64 @@
+{
+ "id": "hlth-uk-nudges",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Nudges and choice architecture",
+ "title": "UK examples",
+ "caption": "A nudge alters behaviour without forbidding options (Thaler and Sunstein).",
+ "alt": "Rows: organ donation opt-out, May 2020, a default; checkout placement limits for HFSS foods, October 2022; social norm letters to high antibiotic prescribers.",
+ "description": [
+  "Opt-out.",
+  "Placement.",
+  "Letters."
+ ],
+ "terms": [
+  "Organ donation opt-out",
+  "Social norm letters",
+  "choice architecture"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Organ donation opt-out",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Default (2020)",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "HFSS placement rules",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Checkouts (2022)",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Norm letters to GPs",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Fewer antibiotics",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

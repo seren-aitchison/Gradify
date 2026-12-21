@@ -1,0 +1,50 @@
+{
+ "id": "hlth-gambling-harms",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Gambling harms",
+ "title": "Gambling harms",
+ "caption": "Affected others include partners and children.",
+ "alt": "Centre: gambling harms. Arms: debt and money problems; relationship breakdown; mental ill health; suicide in some cases; affected others.",
+ "description": [
+  "Debt.",
+  "Relationships.",
+  "Mental health.",
+  "Suicide.",
+  "Others."
+ ],
+ "terms": [
+  "affected others",
+  "debt",
+  "suicide"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Harms"
+ },
+ "arms": [
+  {
+   "label": "Debt",
+   "dir": 45
+  },
+  {
+   "label": "Relationships",
+   "dir": 117
+  },
+  {
+   "label": "Mental ill health",
+   "dir": 189
+  },
+  {
+   "label": "Suicide",
+   "note": "some cases",
+   "dir": 261
+  },
+  {
+   "label": "Affected others",
+   "dir": 333
+  }
+ ]
+}

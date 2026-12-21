@@ -1,0 +1,60 @@
+{
+ "id": "hlth-ttm-stages",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "The transtheoretical model",
+ "title": "Stages of change",
+ "caption": "Relapse is common; people may cycle through stages several times.",
+ "alt": "In order: precontemplation; contemplation within six months; preparation; action under six months; maintenance six months or more.",
+ "description": [
+  "Precontemplation.",
+  "Contemplation.",
+  "Preparation.",
+  "Action.",
+  "Maintenance."
+ ],
+ "terms": [
+  "Precontemplation",
+  "Contemplation",
+  "Preparation",
+  "Maintenance"
+ ],
+ "shape": "stack",
+ "count": 5,
+ "arrowLabel": "towards change",
+ "expect": [
+  "Precontemplation",
+  "Contemplation",
+  "Preparation",
+  "Action",
+  "Maintenance"
+ ],
+ "items": [
+  {
+   "label": "Precontemplation",
+   "detail": "not considering",
+   "colour": "a1"
+  },
+  {
+   "label": "Contemplation",
+   "detail": "next 6 months, ambivalent",
+   "colour": "a3"
+  },
+  {
+   "label": "Preparation",
+   "detail": "small steps",
+   "colour": "a4"
+  },
+  {
+   "label": "Action",
+   "detail": "< 6 months",
+   "colour": "a5"
+  },
+  {
+   "label": "Maintenance",
+   "detail": "≥ 6 months",
+   "colour": "a2"
+  }
+ ]
+}

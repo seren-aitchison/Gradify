@@ -1,0 +1,104 @@
+{
+ "id": "hlth-bcts",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Behaviour change techniques",
+ "title": "Common behaviour change techniques",
+ "caption": "BCT Taxonomy v1: 93 techniques in 16 groups.",
+ "alt": "Rows: goal setting; action planning; self-monitoring; feedback on behaviour; social support; prompts; problem solving; rewards.",
+ "description": [
+  "Goals.",
+  "Plans.",
+  "Monitoring.",
+  "Feedback.",
+  "Support.",
+  "Prompts."
+ ],
+ "terms": [
+  "Goal setting",
+  "Action planning",
+  "Self-monitoring",
+  "93 techniques"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Goal setting",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Specific target",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Action planning",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "When, where, how",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Self-monitoring",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Record behaviour",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Feedback",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "On performance",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Social support",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Practical, emotional",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Prompts, rewards",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Cues, incentives",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

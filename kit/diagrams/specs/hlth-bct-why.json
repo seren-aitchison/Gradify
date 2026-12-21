@@ -1,0 +1,63 @@
+{
+ "id": "hlth-bct-why",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Behaviour change techniques",
+ "title": "Why a taxonomy helps",
+ "caption": "Effects depend on delivery and matching to barriers.",
+ "alt": "Rows: describe interventions precisely; compare across studies; replicate what works.",
+ "description": [
+  "Describe.",
+  "Compare.",
+  "Replicate."
+ ],
+ "terms": [
+  "BCT Taxonomy v1",
+  "replicated"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Describe",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Precise labels",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Compare",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Across studies",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Replicate",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "What works",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

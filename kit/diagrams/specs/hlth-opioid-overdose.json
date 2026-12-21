@@ -1,0 +1,35 @@
+{
+ "id": "hlth-opioid-overdose",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Drugs and harm reduction",
+ "title": "Suspected opioid overdose",
+ "caption": "Naloxone kits are available for people at risk and their families.",
+ "alt": "A sequence: call 999; give naloxone if available; recovery position and monitor breathing; stay until help arrives, naloxone can wear off.",
+ "description": [
+  "999.",
+  "Naloxone.",
+  "Recovery position.",
+  "Stay."
+ ],
+ "terms": [
+  "Naloxone",
+  "opioid overdose"
+ ],
+ "kind": "chain",
+ "end": "Stay: naloxone wears off",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Call 999"
+  },
+  {
+   "label": "Give naloxone"
+  },
+  {
+   "label": "Recovery position",
+   "note": "watch breathing"
+  }
+ ]
+}

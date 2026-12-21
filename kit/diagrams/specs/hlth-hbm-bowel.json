@@ -1,0 +1,102 @@
+{
+ "id": "hlth-hbm-bowel",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "The health belief model",
+ "title": "HBM and bowel screening",
+ "caption": "Each component suggests a message or change.",
+ "alt": "Rows: susceptibility, risk rises with age; severity, bowel cancer is serious; benefits, early detection; barriers, embarrassment, mess; cue, the kit arriving in the post; self-efficacy, clear instructions.",
+ "description": [
+  "Susceptibility.",
+  "Severity.",
+  "Benefits.",
+  "Barriers.",
+  "Cue.",
+  "Self-efficacy."
+ ],
+ "terms": [
+  "Perceived barriers",
+  "Cues to action"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Susceptibility",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Risk rises with age",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Severity",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Serious cancer",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Benefits",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Early detection",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Barriers",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Embarrassment, mess",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Cue",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Kit in the post",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Self-efficacy",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Clear instructions",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

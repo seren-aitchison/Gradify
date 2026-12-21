@@ -1,0 +1,63 @@
+{
+ "id": "hlth-change-talk",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Motivational interviewing",
+ "title": "Change talk and sustain talk",
+ "caption": "Avoid the righting reflex, which provokes resistance.",
+ "alt": "Two columns. Change talk: desire, ability, reasons, need, strengthen it. Sustain talk: reasons not to change, reflect rather than argue.",
+ "description": [
+  "Change.",
+  "Sustain."
+ ],
+ "terms": [
+  "Change talk",
+  "Sustain talk",
+  "righting reflex"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Change talk",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sustain talk",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "“I want to be healthier”",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "“It helps me relax”",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Strengthen it",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Reflect, don't argue",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "hlth-vape-evidence",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Vaping",
+ "title": "Vapes as a quit aid",
+ "caption": "Cochrane (Lindson et al., 2024): high-certainty evidence.",
+ "alt": "Rows: nicotine vapes beat nicotine replacement therapy; NHS includes vapes in support; Swap to Stop gave free kits.",
+ "description": [
+  "Beat NRT.",
+  "NHS.",
+  "Swap to Stop."
+ ],
+ "terms": [
+  "high-certainty evidence",
+  "nicotine replacement therapy"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Vapes vs NRT",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "More quit with vapes",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "NHS",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Part of support",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Swap to Stop",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Free starter kits",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

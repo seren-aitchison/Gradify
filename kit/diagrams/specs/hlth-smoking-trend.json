@@ -1,0 +1,50 @@
+{
+ "id": "hlth-smoking-trend",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Smoking",
+ "title": "Adult smoking in the UK",
+ "caption": "Rates remain much higher in deprived groups and among people with mental illness.",
+ "alt": "Bar chart of adult smoking prevalence: 1970s about 45%; 2023 about 12%.",
+ "description": [
+  "1970s about 45.",
+  "2023 about 12."
+ ],
+ "terms": [
+  "45%",
+  "12%"
+ ],
+ "categories": [
+  "1970s",
+  "2023"
+ ],
+ "values": [
+  45,
+  12
+ ],
+ "range": {
+  "y": [
+   0,
+   50
+  ]
+ },
+ "ticks": [
+  10,
+  20,
+  30,
+  40,
+  50
+ ],
+ "axisLabels": [
+  "year",
+  "% of adults who smoke"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "1970s",
+   "name": "smoking has fallen"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "hlth-bct-weight",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Behaviour change techniques",
+ "title": "Combining techniques for weight",
+ "caption": "Self-monitoring with goals and feedback is among the most effective.",
+ "alt": "A sequence: set a goal; plan meals and walks; self-monitor; feedback; problem solve barriers.",
+ "description": [
+  "Goal.",
+  "Plan.",
+  "Monitor.",
+  "Feedback.",
+  "Problem solve."
+ ],
+ "terms": [
+  "self-monitoring",
+  "goal setting",
+  "feedback"
+ ],
+ "kind": "sequence",
+ "end": "Problem solving",
+ "steps": [
+  {
+   "label": "Goal setting"
+  },
+  {
+   "label": "Action plan"
+  },
+  {
+   "label": "Self-monitoring"
+  },
+  {
+   "label": "Feedback"
+  }
+ ]
+}

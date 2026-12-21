@@ -1,0 +1,64 @@
+{
+ "id": "hlth-alcohol-support-policy",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Alcohol",
+ "title": "Screening and policy",
+ "caption": "Dependent drinkers should not stop suddenly without medical advice.",
+ "alt": "Rows: AUDIT-C, three questions, then full AUDIT; support, GP, local services, Drinkline; minimum unit pricing in Scotland, 50p 2018, 65p 2024.",
+ "description": [
+  "AUDIT-C.",
+  "Support.",
+  "MUP."
+ ],
+ "terms": [
+  "AUDIT-C",
+  "minimum unit pricing",
+  "65p"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "AUDIT-C",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "3 questions → full AUDIT",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Support",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "GP, services, Drinkline",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Scotland MUP",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "50p (2018) → 65p (2024)",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

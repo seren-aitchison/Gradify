@@ -1,0 +1,43 @@
+{
+ "id": "hlth-com-b-detail",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "The COM-B model and the behaviour change wheel",
+ "title": "COM-B in detail",
+ "caption": "Michie, van Stralen and West (2011).",
+ "alt": "Centre: behaviour. Arms: physical and psychological capability; physical and social opportunity; reflective and automatic motivation.",
+ "description": [
+  "Capability.",
+  "Opportunity.",
+  "Motivation."
+ ],
+ "terms": [
+  "Capability",
+  "Opportunity",
+  "Motivation",
+  "reflective"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "Behaviour"
+ },
+ "arms": [
+  {
+   "label": "Capability",
+   "note": "physical, psychological",
+   "dir": 0
+  },
+  {
+   "label": "Opportunity",
+   "note": "physical, social",
+   "dir": 120
+  },
+  {
+   "label": "Motivation",
+   "note": "reflective, automatic",
+   "dir": 240
+  }
+ ]
+}

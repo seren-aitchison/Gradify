@@ -1,0 +1,49 @@
+{
+ "id": "hlth-east",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Nudges and choice architecture",
+ "title": "The EAST framework",
+ "caption": "Behavioural Insights Team, set up in 2010.",
+ "alt": "Centre: EAST. Arms: easy, simplify and defaults; attractive, draw attention; social, show what others do; timely, prompt when receptive.",
+ "description": [
+  "Easy.",
+  "Attractive.",
+  "Social.",
+  "Timely."
+ ],
+ "terms": [
+  "Easy",
+  "Attractive",
+  "Social",
+  "Timely"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "EAST"
+ },
+ "arms": [
+  {
+   "label": "Easy",
+   "note": "defaults",
+   "dir": 45
+  },
+  {
+   "label": "Attractive",
+   "note": "rewards",
+   "dir": 135
+  },
+  {
+   "label": "Social",
+   "note": "others do it",
+   "dir": 225
+  },
+  {
+   "label": "Timely",
+   "note": "right moment",
+   "dir": 315
+  }
+ ]
+}

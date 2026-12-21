@@ -1,0 +1,58 @@
+{
+ "id": "hlth-hbm",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "The health belief model",
+ "title": "The health belief model",
+ "caption": "Developed in the 1950s to explain low TB screening uptake.",
+ "alt": "Centre: action. Arms: perceived susceptibility; perceived severity; perceived benefits; perceived barriers; cues to action; self-efficacy.",
+ "description": [
+  "Susceptibility.",
+  "Severity.",
+  "Benefits.",
+  "Barriers.",
+  "Cues.",
+  "Self-efficacy."
+ ],
+ "terms": [
+  "Perceived susceptibility",
+  "Perceived severity",
+  "Cues to action",
+  "Self-efficacy"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Take action?"
+ },
+ "arms": [
+  {
+   "label": "Susceptibility",
+   "note": "will I get it?",
+   "dir": 45
+  },
+  {
+   "label": "Severity",
+   "note": "how bad?",
+   "dir": 105
+  },
+  {
+   "label": "Benefits",
+   "dir": 165
+  },
+  {
+   "label": "Barriers",
+   "dir": 225
+  },
+  {
+   "label": "Cues to action",
+   "note": "reminder letter",
+   "dir": 285
+  },
+  {
+   "label": "Self-efficacy",
+   "dir": 345
+  }
+ ]
+}

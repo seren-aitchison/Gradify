@@ -1,0 +1,37 @@
+{
+ "id": "hlth-vba",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Making Every Contact Count",
+ "title": "Very brief advice on smoking",
+ "caption": "Takes about 30 seconds (NCSCT).",
+ "alt": "A sequence: ask, establish and record smoking status; advise the best way to stop; act, offer referral and record the response.",
+ "description": [
+  "Ask.",
+  "Advise.",
+  "Act."
+ ],
+ "terms": [
+  "very brief advice",
+  "Ask",
+  "Advise",
+  "Act"
+ ],
+ "kind": "sequence",
+ "end": "Recorded",
+ "steps": [
+  {
+   "label": "Ask",
+   "note": "record status"
+  },
+  {
+   "label": "Advise",
+   "note": "support + medication or vape"
+  },
+  {
+   "label": "Act",
+   "note": "offer referral"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "hlth-teach-back",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Health literacy",
+ "title": "Teach-back",
+ "caption": "Use plain English and two or three key messages.",
+ "alt": "A sequence: explain in plain English; ask the person to explain in their own words; correct gaps; check again.",
+ "description": [
+  "Explain.",
+  "Ask back.",
+  "Clarify.",
+  "Check."
+ ],
+ "terms": [
+  "Teach-back",
+  "plain English"
+ ],
+ "kind": "chain",
+ "end": "Understanding confirmed",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "Explain simply"
+  },
+  {
+   "label": "Ask them to explain back"
+  },
+  {
+   "label": "Clarify gaps"
+  }
+ ]
+}

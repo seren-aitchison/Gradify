@@ -1,0 +1,48 @@
+{
+ "id": "hlth-mi-spirit",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Motivational interviewing",
+ "title": "The spirit of MI",
+ "caption": "Miller and Rollnick: resolve ambivalence by drawing out the person's own reasons.",
+ "alt": "Centre: MI spirit. Arms: partnership; acceptance; compassion; evocation.",
+ "description": [
+  "Partnership.",
+  "Acceptance.",
+  "Compassion.",
+  "Evocation."
+ ],
+ "terms": [
+  "Partnership",
+  "Acceptance",
+  "Compassion",
+  "Evocation"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "MI spirit"
+ },
+ "arms": [
+  {
+   "label": "Partnership",
+   "note": "with, not on",
+   "dir": 45
+  },
+  {
+   "label": "Acceptance",
+   "note": "autonomy",
+   "dir": 135
+  },
+  {
+   "label": "Compassion",
+   "dir": 225
+  },
+  {
+   "label": "Evocation",
+   "note": "draw out",
+   "dir": 315
+  }
+ ]
+}

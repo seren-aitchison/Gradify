@@ -1,0 +1,52 @@
+{
+ "id": "hlth-tobacco-control",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Smoking",
+ "title": "Tobacco control",
+ "caption": "Doll (2004): about half of persistent smokers are killed by their habit.",
+ "alt": "Centre: tobacco control. Arms: high taxes; standardised packaging 2016; smoke-free laws 2007; advertising bans; smoke-free generation proposal.",
+ "description": [
+  "Tax.",
+  "Packaging.",
+  "Smoke-free.",
+  "Ad bans.",
+  "Generation."
+ ],
+ "terms": [
+  "standardised packaging",
+  "Smoke-free laws",
+  "smoke-free generation"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Tobacco control"
+ },
+ "arms": [
+  {
+   "label": "High taxes",
+   "dir": 45
+  },
+  {
+   "label": "Plain packs",
+   "note": "2016",
+   "dir": 117
+  },
+  {
+   "label": "Smoke-free law",
+   "note": "2007",
+   "dir": 189
+  },
+  {
+   "label": "Ad bans",
+   "dir": 261
+  },
+  {
+   "label": "Smoke-free generation",
+   "note": "born ≥2009",
+   "dir": 333
+  }
+ ]
+}

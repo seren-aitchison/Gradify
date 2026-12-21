@@ -1,0 +1,44 @@
+{
+ "id": "hlth-youth-vaping-rules",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Vaping",
+ "title": "Rules on youth vaping",
+ "caption": "Disposables were banned partly for environmental reasons.",
+ "alt": "Measures: sale to under-18s illegal; disposable vapes banned from 1 June 2025; proposed limits on flavours and marketing.",
+ "description": [
+  "Under 18.",
+  "Disposables.",
+  "Flavours."
+ ],
+ "terms": [
+  "disposable vapes was banned",
+  "under-18s"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "arrowLabel": "tighter",
+ "expect": [
+  "Under-18 sales",
+  "Disposables",
+  "Flavours, marketing"
+ ],
+ "items": [
+  {
+   "label": "Under-18 sales",
+   "detail": "illegal",
+   "colour": "a1"
+  },
+  {
+   "label": "Disposables",
+   "detail": "banned from June 2025",
+   "colour": "a3"
+  },
+  {
+   "label": "Flavours, marketing",
+   "detail": "further limits proposed",
+   "colour": "a4"
+  }
+ ]
+}

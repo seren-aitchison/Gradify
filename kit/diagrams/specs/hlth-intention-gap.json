@@ -1,0 +1,49 @@
+{
+ "id": "hlth-intention-gap",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "The theory of planned behaviour",
+ "title": "The intention–behaviour gap",
+ "caption": "Sheeran (2002): intentions explain about 28% of variance in behaviour.",
+ "alt": "Bar chart of variance in behaviour: explained by intention about 28%; not explained about 72%.",
+ "description": [
+  "Explained 28.",
+  "Not explained 72."
+ ],
+ "terms": [
+  "28%",
+  "intention–behaviour gap"
+ ],
+ "categories": [
+  "explained by intention",
+  "not explained"
+ ],
+ "values": [
+  28,
+  72
+ ],
+ "range": {
+  "y": [
+   0,
+   80
+  ]
+ },
+ "ticks": [
+  20,
+  40,
+  60,
+  80
+ ],
+ "axisLabels": [
+  "share",
+  "% of variance"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "not explained",
+   "name": "most variance is not explained by intention"
+  }
+ ]
+}

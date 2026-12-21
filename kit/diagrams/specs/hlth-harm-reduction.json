@@ -1,0 +1,78 @@
+{
+ "id": "hlth-harm-reduction",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Drugs and harm reduction",
+ "title": "Harm reduction interventions",
+ "caption": "Keep people alive and connected to services.",
+ "alt": "Rows: naloxone, reverses opioid overdose; needle and syringe programmes, cut HIV and hepatitis C; opioid substitution, methadone or buprenorphine; drug checking and safer consumption facilities.",
+ "description": [
+  "Naloxone.",
+  "Needles.",
+  "OST.",
+  "Checking."
+ ],
+ "terms": [
+  "Naloxone",
+  "Needle and syringe programmes",
+  "Opioid substitution therapy",
+  "safer consumption facilities"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Naloxone",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Reverses overdose",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Needle exchange",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Less HIV, hep C",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Opioid substitution",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Methadone, buprenorphine",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Safer consumption",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Glasgow, 2025",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

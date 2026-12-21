@@ -1,0 +1,50 @@
+{
+ "id": "hlth-literacy-scale",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Health literacy",
+ "title": "Adults who struggle with health information",
+ "caption": "Rowlands et al. (2015), working-age adults in England.",
+ "alt": "Bar chart: cannot adequately use everyday health information, 43%; when numeracy is also needed, 61%.",
+ "description": [
+  "Text: 43.",
+  "With numbers: 61."
+ ],
+ "terms": [
+  "43%",
+  "61%",
+  "numeracy"
+ ],
+ "categories": [
+  "text only",
+  "text and numbers"
+ ],
+ "values": [
+  43,
+  61
+ ],
+ "range": {
+  "y": [
+   0,
+   80
+  ]
+ },
+ "ticks": [
+  20,
+  40,
+  60,
+  80
+ ],
+ "axisLabels": [
+  "information type",
+  "% who struggle"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "text and numbers",
+   "name": "numbers make it harder"
+  }
+ ]
+}

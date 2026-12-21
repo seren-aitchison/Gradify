@@ -1,0 +1,64 @@
+{
+ "id": "hlth-drug-patterns",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Drugs and harm reduction",
+ "title": "Drug use in numbers",
+ "caption": "FRANK: 0300 123 6600.",
+ "alt": "Rows: most used illegal drug, cannabis, then cocaine; drug poisoning deaths 2023, 5,448, highest since 1993; opioids involved in many.",
+ "description": [
+  "Cannabis.",
+  "5,448.",
+  "Opioids."
+ ],
+ "terms": [
+  "Cannabis",
+  "5,448",
+  "opioids"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Most used",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cannabis, then cocaine",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Deaths 2023",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "5,448: record",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Often involved",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Opioids",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

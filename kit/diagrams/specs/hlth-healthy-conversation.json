@@ -1,0 +1,36 @@
+{
+ "id": "hlth-healthy-conversation",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Making Every Contact Count",
+ "title": "A healthy conversation",
+ "caption": "MECC: use routine contacts to raise healthy behaviours.",
+ "alt": "A sequence: pick up a cue; ask permission; open questions and listen; signpost or refer.",
+ "description": [
+  "Cue.",
+  "Permission.",
+  "Listen.",
+  "Signpost."
+ ],
+ "terms": [
+  "Making Every Contact Count",
+  "Ask permission",
+  "Signpost"
+ ],
+ "kind": "chain",
+ "end": "Signpost or refer",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "Pick up a cue",
+   "note": "breathlessness"
+  },
+  {
+   "label": "Ask permission"
+  },
+  {
+   "label": "Open questions"
+  }
+ ]
+}

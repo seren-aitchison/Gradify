@@ -1,0 +1,47 @@
+{
+ "id": "hlth-sti-prevention",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Sexual health",
+ "title": "Preventing STIs",
+ "caption": "Young people and GBMSM are most affected.",
+ "alt": "Centre: prevention. Arms: condoms; HIV PrEP; vaccination, HPV, hepatitis B, MenB against gonorrhoea; regular testing and partner notification.",
+ "description": [
+  "Condoms.",
+  "PrEP.",
+  "Vaccines.",
+  "Testing."
+ ],
+ "terms": [
+  "Condoms",
+  "pre-exposure prophylaxis",
+  "Regular testing"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Prevention"
+ },
+ "arms": [
+  {
+   "label": "Condoms",
+   "dir": 45
+  },
+  {
+   "label": "PrEP",
+   "note": "HIV",
+   "dir": 135
+  },
+  {
+   "label": "Vaccines",
+   "note": "HPV, hep B, MenB",
+   "dir": 225
+  },
+  {
+   "label": "Testing",
+   "note": "partner notification",
+   "dir": 315
+  }
+ ]
+}

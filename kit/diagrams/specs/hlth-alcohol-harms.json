@@ -1,0 +1,54 @@
+{
+ "id": "hlth-alcohol-harms",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u07",
+ "lesson": "Alcohol",
+ "title": "Harms of alcohol",
+ "caption": "Alcohol-specific deaths reached record levels in the early 2020s.",
+ "alt": "Centre: alcohol. Arms: liver disease; seven cancers; heart disease and stroke; mental health and dependence; violence and accidents; family harm.",
+ "description": [
+  "Liver.",
+  "Cancer.",
+  "CVD.",
+  "Mental health.",
+  "Violence.",
+  "Family."
+ ],
+ "terms": [
+  "liver disease",
+  "seven types of cancer",
+  "dependence"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Alcohol harms"
+ },
+ "arms": [
+  {
+   "label": "Liver disease",
+   "dir": 45
+  },
+  {
+   "label": "7 cancers",
+   "dir": 105
+  },
+  {
+   "label": "Heart, stroke",
+   "dir": 165
+  },
+  {
+   "label": "Dependence",
+   "dir": 225
+  },
+  {
+   "label": "Violence, accidents",
+   "dir": 285
+  },
+  {
+   "label": "Family harm",
+   "dir": 345
+  }
+ ]
+}
