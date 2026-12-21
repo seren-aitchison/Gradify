@@ -82,6 +82,8 @@ const { renderWork } = lazyModule(() => import("./work-views.js"), ["renderWork"
 const { renderSocial, renderId, renderConnect, renderPeople, renderCircles, renderProofOfDay, renderSwipe } = lazyModule(() => import("./social-views.js"), ["renderSocial", "renderId", "renderConnect", "renderPeople", "renderCircles", "renderProofOfDay", "renderSwipe"]);
 const { renderPrint } = lazyModule(() => import("./print-views.js"), ["renderPrint"]);
 const { renderLive } = lazyModule(() => import("./live-views.js"), ["renderLive"]);
+const { renderRoom } = lazyModule(() => import("./room-views.js"), ["renderRoom"]);
+const { renderExplainBack } = lazyModule(() => import("./explain-back-views.js"), ["renderExplainBack"]);
 const { renderClasses, renderClassStudent } = lazyModule(() => import("./class-views.js"), ["renderClasses", "renderClassStudent"]);
 const { renderAiTools } = lazyModule(() => import("./ai-views.js"), ["renderAiTools"]);
 const { renderStudio, renderVision, firstMinute } = lazyModule(() => import("./studio-views.js"), ["renderStudio", "renderVision", "firstMinute"]);
@@ -299,6 +301,10 @@ const routes = { invite: renderInvite, library: renderLibraryRoute, review: rend
   ai: (a) => renderSupport((v, c) => renderAiTools(v, c, a)),
   // live quiz game (kit/app/live-views.js, kit/live/): host from a flashcard set, players join with a code
   live: (a, more) => renderSupport((v, c) => renderLive(v, c, a, more)),
+  // study rooms (kit/app/room-views.js, kit/live/room.js): work alongside others, anonymous symbols, no scores
+  room: (a) => renderSupport((v, c) => renderRoom(v, c, a)),
+  // explain it back, teach a classmate, write a question (kit/app/explain-back-views.js): checked against your own notes, on the device
+  explainback: () => renderSupport(renderExplainBack),
   // teacher classes (kit/app/class-views.js): a teacher sets flashcard sets as tasks; students join with a code and a nickname
   classes: (a) => renderSupport((v, c) => renderClasses(v, c, a)),
   class: (a, more) => renderSupport((v) => renderClassStudent(v, a, more)),
@@ -2415,9 +2421,9 @@ async function renderAccount() {
     ${user ? `<article class="panel glass plan-panel acct-wide" id="plan-panel" aria-live="polite"><h3>${icon("award")}<span>Your plan</span></h3><p class="sub">Checking your plan…</p></article>` : ""}
     ${academicPanelHtml(learnerOf(profile), { site: SITE || profile.site })}
     <div class="acct-tiles">
-      <article class="panel glass acct-tile"><h3>${icon("trophy")}<span>Live quiz</span></h3><p class="sub">Run a quiz from a flashcard set. Everyone joins on their own phone with a code and sees the leaderboard. No accounts needed.</p><div class="acct-btns"><a class="btn btn-ghost pp-btn" href="#/live">${icon("people")}<span>Host or join</span></a></div></article>
+      <article class="panel glass acct-tile"><h3>${icon("trophy")}<span>Live quiz</span></h3><p class="sub">Run a quiz from a flashcard set. Everyone joins on their own phone with a code and sees the leaderboard. No accounts needed.</p><div class="acct-btns"><a class="btn btn-ghost pp-btn" href="#/live">${icon("people")}<span>Host or join</span></a><a class="btn btn-ghost pp-btn" href="#/room">${icon("clock")}<span>Study room</span></a></div></article>
       <article class="panel glass acct-tile"><h3>${icon("people")}<span>Classes</span></h3><p class="sub">Make a class and set flashcards as a task. Students join with a code.</p><div class="acct-btns"><a class="btn btn-primary pp-btn" href="#/classes">${icon("people")}<span>Your classes</span></a><a class="btn btn-ghost pp-btn" href="#/class">${icon("book")}<span>My tasks</span></a></div></article>
-      <article class="panel glass acct-tile"><h3>${icon("sparkles")}<span>AI study tools</span></h3><p class="sub">Summarise a lecture, predict your exam, make a practice exam or podcast, and check your notes against your syllabus. A free voice quiz reads your flashcards aloud.</p><div class="acct-btns"><a class="btn btn-ghost pp-btn" href="#/ai">${icon("sparkles")}<span>Open</span></a></div></article>
+      <article class="panel glass acct-tile"><h3>${icon("sparkles")}<span>AI study tools</span></h3><p class="sub">Summarise a lecture, predict your exam, make a practice exam or podcast, and check your notes against your syllabus. A free voice quiz reads your flashcards aloud.</p><div class="acct-btns"><a class="btn btn-ghost pp-btn" href="#/ai">${icon("sparkles")}<span>Open</span></a><a class="btn btn-ghost pp-btn" href="#/explainback">${icon("mic")}<span>Explain it back</span></a></div></article>
       <article class="panel glass acct-tile"><h3>${icon("palette")}<span>Studio</span></h3><p class="sub">Colours, app icon, notification sound and widgets for your cards, plus a setup to share or remix. All free.</p><div class="acct-btns"><a class="btn btn-ghost pp-btn" href="#/studio">${icon("palette")}<span>Studio</span></a></div></article>
     </div>
     ${user && !/^JuniorGradify$/.test(SITE || profile.site || "") ? `<article class="panel glass acct-wide"><div class="panel-head"><div><h3>${icon("lock")}<span>Visibility and people</span></h3><p class="sub">Solo by default. Connect with people you choose by Gradify ID, give props, join a circle. No counts, no rankings, no directory.</p></div><a class="btn btn-ghost pp-btn" href="#/social">${icon("lock")}<span>Visibility</span></a></div></article>` : ""}

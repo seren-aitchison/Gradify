@@ -28,9 +28,9 @@ list's full wording. "Not found" means no module or word for it anywhere in `kit
 | Social: masks, rules, props, circles, Gradify ID card | `kit/social/`, `kit/app/social-views.js`, `kit/app/community.js` |
 
 ## Not found: can be built here (web and app, no new native code)
-1. Explain It Back, Teach a Classmate, Question Author mode.
+1. ~~Explain It Back, Teach a Classmate, Question Author mode.~~ **Built** (`kit/learning/explain-back.js`, `kit/app/explain-back-views.js`, route `#/explainback`, Account › AI study tools). It checks your words against your own flashcard set, on the device, with no AI; it cannot judge understanding and says so. Only the empty state was viewed on screen; the logic is unit-tested.
 2. Mark Scheme Voice (read a mark scheme aloud with the phone's speech voice).
-3. Study Rooms (shared live focus sessions; Duels and live quizzes exist, rooms don't).
+3. ~~Study Rooms~~ **Built** (`kit/live/room.js`, `kit/app/room-views.js`, route `#/room`, Account › Live quiz tile). Anonymous symbols, focus or break, up to 12, nothing saved, no chat or scores. The room logic is unit-tested over an in-page network; the live view needs Supabase Realtime and was not run end to end here.
 4. Range-of-motion and time-under-tension tracking (a tempo timer on the set log).
 5. Photo food logger (camera or gallery photo plus manual entry; the AI step needs the AI switched on).
 6. Equity Bridge offline QR credentials (`kit/wallet/qr.js` and `vc.js` are the base).
