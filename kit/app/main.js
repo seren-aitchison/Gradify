@@ -497,6 +497,7 @@ async function route() {
   // Google sign-in is offered only when the project has it switched on (see authProviders in kit/data/store.js)
   if (view.querySelector("#google, #save-google, #microsoft, #save-microsoft, #apple, #save-apple")) authProviders().then((p) => {
     if (!p.google) view.querySelectorAll("#google, #save-google").forEach((b) => { b.hidden = true; });
+    else import("../data/google-web.js").then((g) => view.querySelectorAll("#google, #save-google").forEach((b) => g.mount(b, (t, n) => store.signInWithGoogleToken(t, n).catch((err) => toast(esc(err.message)))))).catch(() => {});   // the website: Google's own button and account popup
     if (!p.azure) view.querySelectorAll("#microsoft, #save-microsoft").forEach((b) => { b.hidden = true; });   // Microsoft (Outlook, Hotmail, work and school accounts)
     if (!p.apple) view.querySelectorAll("#apple, #save-apple").forEach((b) => { b.hidden = true; });   // hidden until Supabase's Apple provider is on
   });
@@ -2751,7 +2752,7 @@ async function start() {
     cloudP = null;   // let the next try load it again
     throw new Error("Couldn't reach sign-in. Check your connection and try again.");
   }));
-  store = user ? cloud : (cloudConfigured() ? Object.assign(local, { signInWithEmail: (e) => signIn().then((c) => c.signInWithEmail(e)), signInWithGoogle: () => signIn().then((c) => c.signInWithGoogle()), signInWithMicrosoft: () => signIn().then((c) => c.signInWithMicrosoft()), signInWithApple: () => signIn().then((c) => c.signInWithApple()), signUpWithPassword: (e, p) => signIn().then((c) => c.signUpWithPassword(e, p)), signInWithPassword: (e, p) => signIn().then((c) => c.signInWithPassword(e, p)), resetPassword: (e) => signIn().then((c) => c.resetPassword(e)) }) : local);
+  store = user ? cloud : (cloudConfigured() ? Object.assign(local, { signInWithEmail: (e) => signIn().then((c) => c.signInWithEmail(e)), signInWithGoogle: () => signIn().then((c) => c.signInWithGoogle()), signInWithGoogleToken: (t, n) => signIn().then((c) => c.signInWithGoogleToken(t, n)), signInWithMicrosoft: () => signIn().then((c) => c.signInWithMicrosoft()), signInWithApple: () => signIn().then((c) => c.signInWithApple()), signUpWithPassword: (e, p) => signIn().then((c) => c.signUpWithPassword(e, p)), signInWithPassword: (e, p) => signIn().then((c) => c.signInWithPassword(e, p)), resetPassword: (e) => signIn().then((c) => c.resetPassword(e)) }) : local);
   // Free studies on one active device: on any other, everything stays readable and nothing is changed (kit/data/plan.js)
   const device = user ? await within(deviceStatus(cloud), 8000, "Checking this device").catch(() => ({ active: true })) : { active: true };
   if (user && device.active && local.hasData() && !localStorage.getItem(`gradify.moved.${user.id}`)) {

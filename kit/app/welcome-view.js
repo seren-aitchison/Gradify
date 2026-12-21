@@ -184,6 +184,7 @@ export async function renderWelcome(stepArg, d) {
   if (view.querySelector("#wel-apple, #wel-google")) authProviders().then((pr) => {
     if (pr.apple) { const a = view.querySelector("#wel-apple"); if (a) a.hidden = false; }
     if (!pr.google) view.querySelector("#wel-google")?.setAttribute("hidden", "");   // each provider shows only once it is switched on
+    else import("../data/google-web.js").then((g) => g.mount(view.querySelector("#wel-google"), (t, n) => store.signInWithGoogleToken(t, n).catch((err) => d.toast(esc(err.message))))).catch(() => {});
     if (!pr.azure) view.querySelector("#wel-microsoft")?.setAttribute("hidden", "");
   }).catch(() => {});
   view.querySelector("#wel-microsoft")?.addEventListener("click", () => { ga("welcome_account", { method: "microsoft" }); store.signInWithMicrosoft().catch((err) => d.toast(esc(err.message))); });

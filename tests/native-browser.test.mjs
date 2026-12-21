@@ -67,3 +67,24 @@ test("Google's own account sheet: used only when the build has the plugin and th
   assert.match(f(".github/workflows/native.yml"), /capacitor-social-login@7/); assert.match(f("ios/App/Podfile"), /CapgoCapacitorSocialLogin/);
   assert.equal(JSON.parse(f("capacitor.config.json")).plugins.SocialLogin.providers.facebook, false, "only Google's part of the plugin is built");
 });
+
+test("one subscription per account: the website refuses a second one for someone already billed by the App Store or Google Play", () => {
+  const f = readFileSync(new URL("../supabase/functions/billing-checkout/index.ts", import.meta.url), "utf8");
+  assert.match(f, /already paying through the App Store or Google Play/); assert.match(f, /viaStore: true \}, 409/);
+});
+
+test("the website's Google button is Google's own: it replaces ours, passes a hashed nonce, and hands the token on", async () => {
+  const w = await import("../kit/data/google-web.js");
+  globalThis.Capacitor = undefined; w._reset();
+  const btn = { hidden: false, after(el) { this.host = el; } }, calls = {};
+  const doc = { createElement: () => ({ style: {}, set onload(f) { f(); } }), head: { append() {} } };
+  globalThis.google = { accounts: { id: { initialize: (o) => { calls.init = o; }, renderButton: (h, o) => { calls.render = o; } } } };
+  assert.equal(await w.mount(btn, () => {}, { doc }), false, "no client id yet: the old button stays");
+  const cfg = await import("../gradify.config.js"); assert.equal(w.webClientId(), cfg.GOOGLE_WEB_CLIENT_ID || "");
+  assert.equal(w.available(), Boolean(cfg.GOOGLE_WEB_CLIENT_ID));
+  delete globalThis.google;
+  const s = readFileSync(new URL("../kit/data/google-web.js", import.meta.url), "utf8");
+  assert.match(s, /ux_mode: "popup"/); assert.match(s, /renderButton/); assert.match(s, /nonce: n\.hashed/);
+  const st = readFileSync(new URL("../kit/data/store.js", import.meta.url), "utf8");
+  assert.match(st, /signInWithGoogleToken\(token, nonce\)/); assert.match(st, /signInWithIdToken\(\{ provider: "google", token, nonce \}\)/);
+});

@@ -85,3 +85,10 @@ Google refuses to sign anyone in inside an app's embedded web view (error `403 d
 3. Supabase, Authentication, Providers, Google: enable it with the **Web** client id and secret, add the iOS and Android client ids to "Authorized Client IDs", and switch on **Skip nonce checks** (Google's native iOS sheet doesn't pass Supabase's nonce).
 
 Until the Web client id is set the app falls back to Google's page in the system browser window, which still shows Google's account chooser.
+
+**On the website** the same Web client id drives Google's own "Continue with Google" button (Google Identity Services): it opens Google's real account chooser in a popup and the page signs in without navigating away. In the Web client's settings add `https://getgradify.com` (and `https://www.getgradify.com`) under **Authorised JavaScript origins**. Nothing is simulated: it needs the real Web client id and the Supabase Google provider, and until they are set the old redirect button stays.
+
+## One subscription per account
+
+Apple, Google Play and Stripe all write the same `subscriptions` row for the account (the store ones through RevenueCat's webhook, Stripe through its own), so the plan follows the person to every device and to the website. The website's checkout refuses to start a second subscription for someone already billed by the App Store or Google Play (`billing-checkout` answers 409 and says where to manage it), and sends a Stripe subscriber to Stripe's billing portal instead of a new checkout. Pro and Ultra are not offered for purchase in the apps until the RevenueCat keys are set and the store products exist.
+

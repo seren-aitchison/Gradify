@@ -258,6 +258,13 @@ export class CloudStore {
     if (error) throw error;
     return "redirected";
   }
+  // the token Google's own web button returns (kit/data/google-web.js): signs in without leaving the page
+  async signInWithGoogleToken(token, nonce) {
+    globalThis.gradifyConsent?.event("signup_started", { method: "google" });
+    const { error } = await this.db.auth.signInWithIdToken({ provider: "google", token, nonce });
+    if (error) throw error;
+    location.hash = "#/account"; location.reload();
+  }
   signInWithGoogle() { return this.signInWithProvider("google"); }
   signInWithMicrosoft() { return this.signInWithProvider("azure"); }
   // The provider sent the person back to the app (com.getgradify.app://auth?...): turn what it carries into a signed-in session.
