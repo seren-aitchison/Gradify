@@ -1,0 +1,37 @@
+{
+ "id": "dent-swelling-urgency",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Pulp and periapical diagnosis",
+ "title": "Dental swelling: how urgent?",
+ "caption": "Antibiotics only for spreading infection or systemic involvement (SDCEP).",
+ "alt": "A chain: assess the swelling; airway compromise, call 999; spreading swelling, trismus, difficulty swallowing or fever with illness, same-day assessment and possible hospital referral; localised abscess, drain and remove the cause.",
+ "description": [
+  "Assess.",
+  "Airway: 999.",
+  "Spreading: same day.",
+  "Localised: drain."
+ ],
+ "terms": [
+  "same-day",
+  "999",
+  "drainage",
+  "trismus"
+ ],
+ "kind": "chain",
+ "end": "Drain and remove the cause",
+ "steps": [
+  {
+   "label": "Airway compromised?",
+   "note": "→ 999"
+  },
+  {
+   "label": "Spreading, trismus, fever?",
+   "note": "→ same day, hospital"
+  },
+  {
+   "label": "Localised"
+  }
+ ]
+}

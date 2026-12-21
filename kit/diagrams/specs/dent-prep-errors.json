@@ -1,0 +1,51 @@
+{
+ "id": "dent-prep-errors",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Access and canal preparation",
+ "title": "Canal preparation errors",
+ "caption": "Recapitulate and irrigate; inspect files and follow limits.",
+ "alt": "Centre: errors. Arms: ledge; zip; perforation; transportation; instrument separation.",
+ "description": [
+  "Ledge.",
+  "Zip.",
+  "Perforation.",
+  "Transportation.",
+  "Separation."
+ ],
+ "terms": [
+  "ledges",
+  "zips",
+  "perforations",
+  "transportation",
+  "instrument separation"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Preparation errors"
+ },
+ "arms": [
+  {
+   "label": "Ledge",
+   "dir": 0
+  },
+  {
+   "label": "Zip",
+   "dir": 72
+  },
+  {
+   "label": "Perforation",
+   "dir": 144
+  },
+  {
+   "label": "Transportation",
+   "dir": 216
+  },
+  {
+   "label": "Separated file",
+   "dir": 288
+  }
+ ]
+}

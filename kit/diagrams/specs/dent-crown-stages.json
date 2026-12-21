@@ -1,0 +1,41 @@
+{
+ "id": "dent-crown-stages",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Crowns and onlays",
+ "title": "Clinical stages of a crown",
+ "caption": "A good provisional protects the pulp, position and gingiva.",
+ "alt": "A sequence: assess and plan with consent; prepare with putty indices; impression or scan with retraction, occlusion and shade; provisional; fit, check margins, contacts, occlusion and appearance, then cement.",
+ "description": [
+  "Assess.",
+  "Prepare.",
+  "Impression.",
+  "Provisional.",
+  "Fit."
+ ],
+ "terms": [
+  "restorability",
+  "putty indices",
+  "provisional restoration",
+  "fit stage"
+ ],
+ "kind": "sequence",
+ "end": "Fit, check, cement",
+ "steps": [
+  {
+   "label": "Assess, consent"
+  },
+  {
+   "label": "Prepare",
+   "note": "putty indices"
+  },
+  {
+   "label": "Impression or scan",
+   "note": "occlusion, shade"
+  },
+  {
+   "label": "Provisional"
+  }
+ ]
+}

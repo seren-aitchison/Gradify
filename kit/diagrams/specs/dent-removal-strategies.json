@@ -1,0 +1,64 @@
+{
+ "id": "dent-removal-strategies",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Managing deep caries and the pulp",
+ "title": "Caries removal in deep lesions",
+ "caption": "A well-sealed restoration is essential to arrest remaining caries.",
+ "alt": "Three rows: selective to soft, one visit, ESE recommended; stepwise, two visits months apart, second visit risks exposure; non-selective to hard, avoid, exposure risk.",
+ "description": [
+  "Selective.",
+  "Stepwise.",
+  "Non-selective."
+ ],
+ "terms": [
+  "Selective removal to soft dentine",
+  "Stepwise removal",
+  "Non-selective removal"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Selective to soft",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Recommended; one visit",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Stepwise",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Two visits; exposure risk",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Non-selective",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Avoid in deep lesions",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

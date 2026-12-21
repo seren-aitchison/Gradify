@@ -1,0 +1,78 @@
+{
+ "id": "dent-bridge-designs",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Fixed bridges",
+ "title": "Bridge designs",
+ "caption": "Single-retainer cantilever resin-bonded bridges debond less anteriorly.",
+ "alt": "Four rows: fixed–fixed, retainers both ends; cantilever, one side; fixed–movable, with a joint; spring cantilever.",
+ "description": [
+  "Fixed–fixed.",
+  "Cantilever.",
+  "Fixed–movable.",
+  "Spring."
+ ],
+ "terms": [
+  "fixed–fixed",
+  "cantilever",
+  "fixed–movable",
+  "spring"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Fixed–fixed",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Rigid, both ends",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cantilever",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "One side only",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Fixed–movable",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "With a joint",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Spring cantilever",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Long arm",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

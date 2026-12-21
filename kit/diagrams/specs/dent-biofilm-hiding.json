@@ -1,0 +1,45 @@
+{
+ "id": "dent-biofilm-hiding",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Irrigation and disinfection",
+ "title": "Where bacteria escape instruments",
+ "caption": "Micro-CT shows instruments leave much of the canal wall untouched.",
+ "alt": "Centre: root canal biofilm. Arms: canal walls; isthmuses; lateral canals; dentinal tubules.",
+ "description": [
+  "Walls.",
+  "Isthmuses.",
+  "Lateral canals.",
+  "Tubules."
+ ],
+ "terms": [
+  "biofilms",
+  "isthmuses",
+  "lateral canals",
+  "dentinal tubules"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Canal biofilm"
+ },
+ "arms": [
+  {
+   "label": "Untouched walls",
+   "dir": 45
+  },
+  {
+   "label": "Isthmuses",
+   "dir": 135
+  },
+  {
+   "label": "Lateral canals",
+   "dir": 225
+  },
+  {
+   "label": "Dentinal tubules",
+   "dir": 315
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "dent-denture-stages",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Complete dentures",
+ "title": "Complete denture stages",
+ "caption": "Review after about a week to ease sore spots.",
+ "alt": "A sequence: primary impressions in stock trays; secondary impressions in special trays with border moulding; registration of vertical dimension and jaw relation; try-in in wax; fit; review.",
+ "description": [
+  "Primary.",
+  "Secondary.",
+  "Registration.",
+  "Try-in.",
+  "Fit.",
+  "Review."
+ ],
+ "terms": [
+  "Primary impressions",
+  "Secondary (working) impressions",
+  "Registration",
+  "Try-in",
+  "occlusal vertical dimension"
+ ],
+ "kind": "sequence",
+ "end": "Review at ~1 week",
+ "steps": [
+  {
+   "label": "Primary impressions",
+   "note": "stock trays"
+  },
+  {
+   "label": "Secondary impressions",
+   "note": "special trays, border moulding"
+  },
+  {
+   "label": "Registration",
+   "note": "OVD, jaw relation"
+  },
+  {
+   "label": "Try-in in wax"
+  },
+  {
+   "label": "Fit"
+  }
+ ]
+}

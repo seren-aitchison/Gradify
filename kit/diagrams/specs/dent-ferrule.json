@@ -1,0 +1,78 @@
+{
+ "id": "dent-ferrule",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Restoring the endodontically treated tooth",
+ "title": "Building up a root-filled tooth",
+ "caption": "A ferrule of 1.5–2 mm of sound dentine improves fracture resistance; posts do not strengthen teeth.",
+ "alt": "Layers from crown to apex: crown with ferrule gripping 1.5–2 mm of sound dentine; core; post only if needed; at least 4–5 mm of gutta-percha apically.",
+ "description": [
+  "Crown and ferrule.",
+  "Core.",
+  "Post if needed.",
+  "4–5 mm gutta-percha."
+ ],
+ "terms": [
+  "ferrule",
+  "1.5 to 2 mm",
+  "core",
+  "4 to 5 mm of gutta-percha"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Crown",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ferrule: 1.5–2 mm sound dentine",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Core",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Replaces lost coronal tooth",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Post (only if needed)",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Retains core; does not strengthen",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Gutta-percha",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Keep ≥4–5 mm apical seal",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

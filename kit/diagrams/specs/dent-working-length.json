@@ -1,0 +1,36 @@
+{
+ "id": "dent-working-length",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Access and canal preparation",
+ "title": "Establishing working length",
+ "caption": "Record the length and reference point for each canal.",
+ "alt": "A chain: glide path; electronic apex locator; radiograph with a file in place; working length 0.5–2 mm short of the radiographic apex, near the apical constriction.",
+ "description": [
+  "Glide path.",
+  "Apex locator.",
+  "Radiograph.",
+  "Length set."
+ ],
+ "terms": [
+  "Working length",
+  "electronic apex locator",
+  "apical constriction",
+  "glide path"
+ ],
+ "kind": "chain",
+ "end": "0.5–2 mm short: apical constriction",
+ "steps": [
+  {
+   "label": "Glide path"
+  },
+  {
+   "label": "Electronic apex locator"
+  },
+  {
+   "label": "Radiograph with file",
+   "note": "confirm path"
+  }
+ ]
+}

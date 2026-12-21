@@ -1,0 +1,48 @@
+{
+ "id": "dent-history-parts",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "History, examination and treatment planning",
+ "title": "Taking a dental history",
+ "caption": "The medical history is updated at every course of treatment.",
+ "alt": "Centre: history. Arms: presenting complaint; dental history (attendance, anxiety, habits, expectations); medical history (conditions, medicines, allergies); social history (smoking, alcohol, diet, occupation).",
+ "description": [
+  "Complaint.",
+  "Dental.",
+  "Medical.",
+  "Social."
+ ],
+ "terms": [
+  "presenting complaint",
+  "dental history",
+  "medical history",
+  "social history"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "History"
+ },
+ "arms": [
+  {
+   "label": "Presenting complaint",
+   "dir": 45
+  },
+  {
+   "label": "Dental history",
+   "note": "attendance, anxiety",
+   "dir": 135
+  },
+  {
+   "label": "Medical history",
+   "note": "medicines, allergies",
+   "dir": 225
+  },
+  {
+   "label": "Social history",
+   "note": "smoking, diet",
+   "dir": 315
+  }
+ ]
+}

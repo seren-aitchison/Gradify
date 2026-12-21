@@ -8,6 +8,7 @@ O: Describe a systematic extraoral and intraoral examination with special tests
 O: Sequence a phased restorative treatment plan
 H: History and examination
 P: Assessment begins with the **presenting complaint** and its history, followed by the **dental history** (attendance, previous treatment, anxiety, oral hygiene habits and expectations), the **medical history** (conditions, medicines and allergies, updated at every course of treatment) and the **social history** (smoking, alcohol, diet and occupation). The **extraoral examination** checks the face for asymmetry and swellings, the lymph nodes, the temporomandibular joints and muscles of mastication. The **intraoral examination** covers the soft tissues, including screening for oral cancer, then the periodontal tissues with a **Basic Periodontal Examination**, and the teeth, charting caries, restorations, wear, fractures and mobility. The **FGDP** guidance on clinical examination and record-keeping sets out what should be recorded.
+D: dent-history-parts
 H: Special tests
 - **Sensibility tests**: cold (for example ethyl chloride or refrigerant spray) and electric pulp testing.
 - **Percussion** and **palpation** for periapical or periodontal inflammation.
@@ -15,6 +16,7 @@ H: Special tests
 - **Study models** or scans and photographs for complex cases.
 - **Tooth Slooth** or bite tests for suspected cracked teeth.
 - Occlusal examination, including contacts in intercuspal position and guidance.
+D: dent-special-tests
 H: Phased treatment planning
 - **Emergency or urgent phase**: relieve pain and manage infection.
 - **Stabilisation phase**: oral hygiene instruction, diet advice, fluoride, periodontal therapy, caries removal and provisional restorations.
@@ -22,6 +24,7 @@ H: Phased treatment planning
 - **Definitive phase**: endodontics, crowns, bridges, dentures or implants as appropriate.
 - **Maintenance phase**: recall interval set by risk, in line with NICE CG19.
 - Present options, including no treatment, with costs and the likely outcome of each.
+D: dent-treatment-phases
 X: Planning care for a new patient.
 > A 45-year-old attends with toothache from a lower molar, several carious lesions and bleeding gums.
 > The painful tooth is managed first by pulp extirpation and dressing.
@@ -55,6 +58,8 @@ O: Explain the significance of the Montgomery ruling for material risks
 O: Apply shared decision-making, including when capacity is in doubt
 H: Valid consent
 P: For consent to be **valid** the patient must be **informed**, have **capacity** and give consent **voluntarily**, without pressure. The **GDC Standards for the Dental Team** require dentists to obtain valid consent before starting treatment and to explain options, risks, benefits and costs, including the option of **no treatment**. Consent is a **process**, not a signature, and can be withdrawn at any time. In the **Montgomery v Lanarkshire Health Board** judgment (2015), the UK Supreme Court held that clinicians must disclose any **material risk**: a risk a reasonable person in the patient's position would think significant, or one the clinician knows this patient would consider significant. Written consent and a written treatment plan with costs are expected for complex or NHS courses of treatment.
+D: dent-valid-consent
+D: dent-montgomery
 H: Capacity
 - Adults are presumed to have **capacity** unless shown otherwise, under the **Mental Capacity Act 2005** in England and Wales.
 - Capacity is decision-specific: the person must understand, retain, weigh the information and communicate a decision.
@@ -62,6 +67,7 @@ H: Capacity
 - If capacity is lacking, treatment must be in the person's **best interests**, consulting carers or an attorney.
 - Young people under 16 may consent if they are **Gillick competent**; involve parents where appropriate.
 - Scotland uses the Adults with Incapacity (Scotland) Act 2000.
+D: dent-capacity-test
 H: Shared decision-making
 - Present all reasonable options, including no treatment, with their likely outcomes.
 - Use plain language, diagrams or models and check understanding.
@@ -101,18 +107,21 @@ O: Examine and record the occlusion before restorative treatment
 O: Choose between a conformative and a reorganised approach
 H: Positions and contacts
 P: The **intercuspal position (ICP)** is where the teeth fit together most fully, regardless of jaw position. The **retruded contact position (RCP)**, also called centric relation contact, is the first tooth contact when the mandible is guided into its most retruded, reproducible hinge position. In most people there is a small **slide** from RCP to ICP. During lateral movements, the side the jaw moves towards is the **working side** and the other is the **non-working side**. Guidance may come from the canines alone (**canine guidance**) or from several teeth together (**group function**). **Interferences** are contacts that stop smooth movement, and non-working side contacts are generally the most damaging.
+D: dent-occlusion-terms
 H: Examining occlusion
 - Check the stability of ICP and whether there are enough posterior stops.
 - Mark contacts with articulating paper and shim stock (thin foil).
 - Assess lateral and protrusive guidance and any interferences.
 - Note signs of parafunction: wear facets, fractured cusps, muscle tenderness.
 - Use mounted study models on an articulator for complex cases.
+D: dent-occlusal-exam
 H: Conformative and reorganised approaches
 - The **conformative approach** keeps the existing ICP and guidance, making new restorations fit the existing occlusion.
 - It is used for most simple restorative work.
 - A **reorganised approach** creates a new occlusion, often in RCP, when the existing ICP is unsuitable or many teeth are restored.
 - Reorganisation is complex and usually planned with articulated models and diagnostic wax-ups.
 - Restorations should not introduce interferences or leave a tooth "high".
+D: dent-conformative-reorganised
 X: A high crown.
 > A patient returns a week after a new crown, with pain on biting and a sensitive tooth.
 > Shim stock is held on all teeth except those next to the crown.
@@ -146,6 +155,7 @@ O: Explain the principles of minimally invasive cavity design
 O: Apply selective caries removal depending on lesion depth
 H: Classic principles
 P: In 1908 **G. V. Black** set out principles of cavity design for amalgam, including **outline form**, **resistance form**, **retention form**, **convenience form** and removal of caries, along with "**extension for prevention**" into fissures. His **classification** of cavities is still used: **Class I** pits and fissures, **Class II** approximal surfaces of posterior teeth, **Class III** approximal surfaces of anterior teeth not involving the incisal edge, **Class IV** anterior approximal involving the incisal edge, **Class V** cervical, and later **Class VI** cusp tips. Today, with adhesive materials and effective prevention, cavities are kept as small as possible, but resistance and retention remain important for non-adhesive materials.
+D: dent-black-classes
 H: Minimally invasive design
 - Preparation is dictated by the extent of caries and the material, not by fixed shapes.
 - Preserve **marginal ridges** and sound enamel where possible.
@@ -153,6 +163,7 @@ H: Minimally invasive design
 - Bevels can improve enamel bonding for composites, but are not used with amalgam.
 - Protect adjacent teeth with matrix bands or wedges when cutting Class II cavities.
 - Seal non-cavitated lesions rather than drilling them where suitable.
+D: dent-old-new-prep
 H: Selective caries removal
 - Caries removal aims to create a sealable surface and preserve the pulp, not to remove all stained dentine.
 - At the periphery, remove to **hard dentine** so the restoration seals well.
@@ -160,6 +171,7 @@ H: Selective caries removal
 - **Non-selective (complete) removal** to hard dentine everywhere is no longer recommended for deep lesions.
 - A good **seal** of the restoration arrests remaining bacteria.
 - This follows international consensus and the ESE position statement on deep caries.
+D: dent-selective-zones
 X: A deep occlusal lesion.
 > A radiograph shows caries extending into the inner quarter of dentine in a vital, symptom-free molar.
 > The dentist removes caries to hard dentine at the enamel–dentine junction and walls.
@@ -193,6 +205,7 @@ O: Explain the benefits and placement of rubber dam
 O: Apply isolation choices to different clinical procedures
 H: Moisture control methods
 P: Saliva, blood and gingival fluid contaminate bonded restorations and canals. Moisture control combines **aspiration** (high-volume and saliva ejectors), **absorbent materials** such as cotton rolls and dry guards, **retraction** of the tongue and cheeks, and **rubber dam**. **Gingival retraction cord** and haemostatic agents control crevicular fluid for impressions and cervical restorations. **Rubber dam** is a sheet of latex or non-latex material held by a clamp, stretched over the teeth so that only the working teeth protrude. It gives the best isolation, protects the airway from small instruments and irrigants, retracts soft tissues and improves visibility.
+D: dent-moisture-methods
 H: Placing rubber dam
 - Choose a **clamp** to fit the tooth and tie floss to it as a safety line.
 - Punch holes to match the teeth, spaced to avoid tearing.
@@ -200,12 +213,14 @@ H: Placing rubber dam
 - Floss the dam through the contact points and invert it at the margins.
 - Use **non-latex dam** for patients with latex allergy.
 - Check the patient can breathe comfortably and use a dam frame.
+D: dent-rubber-dam-steps
 H: When to use it
 - **Rubber dam is mandatory for root canal treatment**, as set out in the ESE quality guidelines.
 - It is strongly recommended for adhesive restorations, especially posterior composites.
 - Split-dam and multiple-tooth isolation help with anterior and bridge work.
 - Where rubber dam is genuinely impossible, record why and use alternatives carefully.
 - Lack of rubber dam during root canal treatment has led to inhaled or swallowed instruments; an inhaled object needs urgent hospital referral for a chest X-ray.
+D: dent-dam-when
 X: An instrument dropped without dam.
 > During root treatment without dam, a file slips and the patient swallows, then coughs.
 > The dentist cannot see the file and sends the patient urgently to hospital for imaging.
@@ -239,6 +254,7 @@ O: Describe matrix systems and how to achieve contacts in Class II restorations
 O: Recognise and avoid common causes of posterior restoration failure
 H: Choosing a material
 P: The main direct posterior materials are **resin composite**, **amalgam** and **glass ionomer** or **high-viscosity glass ionomer**. **Composite** is now the default for most patients because of its appearance, minimal preparation and the restrictions on amalgam. Its success depends on **isolation**, technique and the patient's caries risk; very large cavities, poor moisture control and high caries risk reduce its survival. **Amalgam** remains durable and less technique sensitive where permitted. **Glass ionomer** suits high-risk patients, primary teeth and temporary or intermediate restorations, but wears and fractures in large load-bearing cavities. **Bulk-fill** composites can speed placement.
+D: dent-posterior-materials
 H: Class II technique
 - Isolate, ideally with rubber dam, and protect the adjacent tooth.
 - Use a **sectional matrix** with a ring and a **wedge** to give a tight, anatomical contact.
@@ -246,12 +262,14 @@ H: Class II technique
 - Build the marginal ridge first to turn a Class II into a Class I.
 - Check contacts with floss and remove **overhangs**.
 - Adjust the occlusion and polish.
+D: dent-class-ii-steps
 H: Failure and its causes
 - Common causes of failure are **secondary caries** and **fracture** of the restoration or tooth.
 - Overhangs trap plaque and cause gingival inflammation and bone loss.
 - Open contacts lead to food packing and periodontal problems.
 - High caries risk and bruxism increase failure.
 - Repair rather than replacement of partly failed restorations saves tooth tissue.
+D: dent-restoration-failure
 X: Food packing after a new filling.
 > A patient complains of food packing between a lower premolar and molar after a Class II composite.
 > Floss passes through the contact with no resistance.
@@ -285,18 +303,21 @@ O: Describe techniques for Class III, IV and V restorations
 O: Evaluate the use of composite for aesthetic improvements
 H: Shade and layering
 P: Natural teeth are **polychromatic**, with a more opaque dentine core and translucent enamel, especially at the incisal edge. **Shade selection** should be done at the start, before the teeth dry out and lighten, in natural light and quickly. Composite systems provide **dentine shades**, **enamel shades** and sometimes **effect** shades. In a **layering technique**, a thin **palatal enamel shell** is built first, often with a silicone **palatal key** made from a wax-up or putty impression, then dentine shades recreate the core and enamel shades the surface. Finishing and **polishing** with discs and strips produce surface texture and gloss that match neighbouring teeth.
+D: dent-layering
 H: Cavity classes
 - **Class III**: approach from the palatal side where possible to preserve labial enamel.
 - **Class IV**: use a palatal key and a short bevel on the labial enamel to blend the margin.
 - **Class V**: control moisture with retraction cord or a clamp; consider RMGI or composite.
 - Non-carious cervical lesions may not need restoration unless sensitive, progressing or unsightly.
 - Matrix strips and wedges shape the approximal surfaces.
+D: dent-anterior-classes
 H: Aesthetic bonding
 - Composite can close diastemas, reshape teeth and mask discolouration with little or no preparation.
 - It is reversible and repairable, but may stain and chip over time.
 - Discuss realistic expectations, maintenance and costs as part of consent.
 - Whitening first, if wanted, sets the shade of new composite.
 - Tooth whitening can legally be provided only by registered dental professionals in the UK, as the GDC states.
+D: dent-aesthetic-bonding
 X: A fractured incisor.
 > A 19-year-old fractures the incisal corner of an upper central incisor, with no pulp involvement.
 > A putty palatal key is made after building the shape on the tooth.
@@ -329,18 +350,21 @@ O: Compare selective, stepwise and non-selective caries removal
 O: Choose between pulp capping, pulpotomy and pulpectomy after exposure
 H: Assessing the pulp
 P: Before treating a **deep carious lesion** the dentist must judge whether the pulp is healthy or **reversibly inflamed**, and so worth preserving, or **irreversibly inflamed** or necrotic. This uses the history of pain (provoked and short-lived, or spontaneous and lingering), **sensibility tests**, **percussion**, and a **periapical radiograph** to judge lesion depth and periapical status. The **European Society of Endodontology (ESE) position statement** of 2019 defines a **deep lesion** as reaching the inner quarter of dentine with a zone of hard or firm dentine between caries and pulp, and an **extremely deep lesion** as penetrating the entire thickness of dentine. Preserving pulp vitality avoids root canal treatment and keeps the tooth's defences.
+D: dent-deep-lesion-ese
 H: Caries removal strategies
 - **Selective removal to soft dentine**, in one visit, is recommended by the ESE for deep lesions in teeth with healthy or reversibly inflamed pulps.
 - **Stepwise removal** removes caries in two visits months apart, letting tertiary dentine form; it is an alternative but the second visit risks exposure.
 - **Non-selective removal** to hard dentine increases the risk of pulp exposure and should be avoided in deep lesions.
 - A well-sealed restoration is essential to arrest the remaining caries.
 - Rubber dam isolation should be used where possible.
+D: dent-removal-strategies
 H: After a pulp exposure
 - A small exposure in a pulp without signs of irreversible pulpitis may be managed by **direct pulp capping** with a calcium silicate cement.
 - **Partial or full pulpotomy** removes inflamed coronal pulp and caps the remaining pulp; it is increasingly used even in mature teeth.
 - Bleeding should be controlled with sodium hypochlorite on a cotton pledget; uncontrollable bleeding suggests deeper inflammation.
 - Irreversible pulpitis traditionally needs **pulpectomy** and root canal treatment, though pulpotomy is an emerging option.
 - Antibiotics are not indicated for pulpitis, as SDCEP guidance makes clear.
+D: dent-exposure-management
 X: An exposure during caries removal.
 > While removing caries from a symptom-free lower molar, the dentist creates a 1 mm pulp exposure under rubber dam.
 > Bleeding stops within a few minutes with a hypochlorite-soaked pledget.
@@ -375,12 +399,14 @@ O: Assess tooth wear using the Basic Erosive Wear Examination
 O: Plan preventive and restorative management of tooth wear
 H: Types and causes
 P: **Tooth wear** is the loss of tooth tissue not caused by caries or trauma. **Erosion** is chemical dissolution by acids not from bacteria: **extrinsic** acids from diet, such as fizzy drinks, fruit juices and citrus, and **intrinsic** acid from **gastro-oesophageal reflux** or vomiting in **eating disorders**. **Attrition** is tooth-to-tooth wear, often linked to **bruxism**. **Abrasion** is wear by external objects, such as aggressive toothbrushing. **Abfraction** is a proposed loss at the cervical area from flexural stress. Most wear is **multifactorial**, with erosion softening the surface and mechanical forces removing it. Palatal erosion of upper anteriors suggests an intrinsic cause, which may need referral to the GP.
+D: dent-wear-types
 H: The BEWE
 - The **Basic Erosive Wear Examination (BEWE)** scores the most severely affected surface in each sextant.
 - Score **0** no wear, **1** initial loss of surface texture, **2** distinct defect with hard tissue loss under 50% of the surface, **3** hard tissue loss over 50% of the surface.
 - The sextant scores are added to give a **cumulative score** that guides management.
 - Photographs and study models help to monitor progression over time.
 - Record diet, reflux symptoms, medical history and habits.
+D: dent-bewe
 H: Management
 - Start with **prevention**: diet advice, reduce frequency of acidic drinks, use a straw, avoid brushing straight after acid, use high-fluoride toothpaste where indicated.
 - Refer to the GP if reflux or an eating disorder is suspected, handling this sensitively.
@@ -388,6 +414,7 @@ H: Management
 - Restore when there is sensitivity, function or appearance problems, or rapid progression.
 - The **Dahl concept**: placing restorations on worn anterior teeth that hold posterior teeth apart, which then over-erupt to re-establish contact, creates space for restorations.
 - Additive composite is often the first restorative choice as it is conservative and repairable.
+D: dent-wear-management
 X: Palatal erosion in a young adult.
 > A 22-year-old has smooth, glassy palatal surfaces of the upper incisors with exposed dentine.
 > She reports frequent heartburn but no vomiting.
@@ -422,6 +449,8 @@ O: Interpret sensibility, percussion and radiographic findings
 O: Combine history and tests into a pulpal and periapical diagnosis
 H: Diagnostic categories
 P: A full diagnosis has a **pulpal** and a **periapical** part. Pulpal diagnoses are **normal pulp**, **reversible pulpitis** (sharp, short pain to stimuli that stops when the stimulus is removed), **symptomatic irreversible pulpitis** (lingering pain after stimuli, spontaneous pain, pain that may be referred or worse lying down), **asymptomatic irreversible pulpitis**, **pulp necrosis** (no response to sensibility tests) and **previously treated** or **previously initiated** therapy. Periapical diagnoses are **normal apical tissues**, **symptomatic apical periodontitis** (tender to biting or percussion), **asymptomatic apical periodontitis** (radiolucency without symptoms), **acute apical abscess** (rapid onset, pain and swelling), **chronic apical abscess** (with a draining sinus) and **condensing osteitis**.
+D: dent-pulpal-dx
+D: dent-periapical-dx
 H: Tests and their limits
 - **Cold tests** are quick and reliable for vital teeth; **electric pulp tests** check nerve response but not blood supply.
 - Sensibility tests can give **false negatives** in recently traumatised, young or heavily restored teeth, and **false positives** in anxious patients or multi-rooted teeth with partial necrosis.
@@ -429,11 +458,13 @@ H: Tests and their limits
 - **Radiographs** show periapical changes only after bone is lost.
 - A sinus can be traced with a gutta-percha point and a radiograph to find the source tooth.
 - Always compare with control teeth.
+D: dent-sensibility-errors
 H: Urgent situations
 - Spreading facial swelling, trismus, difficulty swallowing or breathing, or a raised temperature with systemic illness need **same-day** assessment and possibly hospital referral; airway compromise needs a 999 call.
 - For localised abscesses, **drainage** and removing the cause are the main treatment.
 - Antibiotics are reserved for spreading infection or systemic involvement, as SDCEP advises.
 - Record the diagnosis clearly before treatment.
+D: dent-swelling-urgency
 X: Making a diagnosis.
 > A patient has spontaneous throbbing pain in a lower molar, worse at night, lasting minutes after cold drinks.
 > The tooth responds strongly to cold with lingering pain and is tender to percussion.
@@ -467,12 +498,14 @@ O: Explain how working length is determined
 O: Describe the principles of mechanical canal preparation and its errors
 H: Access and anatomy
 P: The **access cavity** removes the pulp chamber roof to give **straight-line access** to the canals, while preserving as much sound dentine as possible. It is shaped by the anatomy of the pulp chamber: triangular in upper molars, oval in lower premolars, trapezoid in lower molars. Clinicians must know typical **canal numbers**: upper first molars often have a **second mesiobuccal canal (MB2)**, lower incisors may have two canals, and lower first molars usually have two mesial and one or two distal canals. All caries and unsupported restorations should be removed first, so the tooth is assessed for **restorability** before root treatment begins. Magnification and good lighting help find canals.
+D: dent-access-shapes
 H: Working length
 - **Working length** is the distance from a coronal reference point to where preparation and filling should end.
 - It is usually 0.5 to 2 mm short of the radiographic apex, near the **apical constriction**.
 - An **electronic apex locator** measures length accurately and reduces radiographs.
 - A radiograph with a file in place confirms length and canal path.
 - Record the length and reference point for each canal.
+D: dent-working-length
 H: Preparation principles
 - Create a continuously **tapering** shape, narrow apically and wide coronally, following the original canal.
 - Use **glide path** files before larger instruments.
@@ -480,6 +513,7 @@ H: Preparation principles
 - Irrigate frequently and **recapitulate** with a small file to avoid blockage.
 - Errors include **ledges**, **zips**, **perforations**, **transportation** and **instrument separation**.
 - Inspect files before use and follow the manufacturer's limits to reduce fracture.
+D: dent-prep-errors
 X: Finding MB2.
 > During root treatment of an upper first molar, only three canals are found.
 > Under magnification, a groove runs from the mesiobuccal orifice towards the palatal canal.
@@ -513,6 +547,7 @@ O: Describe a safe and effective irrigation protocol
 O: Describe the use of interappointment medicaments and temporary seals
 H: Why disinfection matters
 P: **Apical periodontitis** is caused by bacteria in the root canal system, as shown in classic germ-free animal studies in which pulp exposures healed without bacteria. Bacteria live as **biofilms** on canal walls and in **isthmuses**, **lateral canals** and **dentinal tubules**. Studies with micro-CT show that instruments leave a large proportion of canal walls untouched, so **chemical disinfection** with irrigants is essential. Irrigants must be delivered to working length, refreshed often and given **time** and **volume** to act. **Activation** with sonic, ultrasonic or manual agitation improves irrigant penetration and the removal of debris.
+D: dent-biofilm-hiding
 H: A typical protocol
 - Use rubber dam and a **side-vented needle** placed loosely, 1 to 2 mm short of working length.
 - Irrigate with **sodium hypochlorite** throughout shaping.
@@ -520,12 +555,14 @@ H: A typical protocol
 - Give a final hypochlorite rinse with activation.
 - Avoid mixing hypochlorite and chlorhexidine in the canal.
 - Dry canals with paper points before obturation or dressing.
+D: dent-irrigation-protocol
 H: Between visits
 - If treatment is not completed in one visit, place **non-setting calcium hydroxide** as a dressing.
 - Seal the access with a sterile spacer and a **double seal**, for example a glass ionomer over a temporary material, at least 3 to 4 mm thick.
 - Coronal leakage between visits allows re-infection.
 - One-visit and two-visit treatment have broadly similar healing outcomes.
 - Systemic antibiotics are not a substitute for canal disinfection.
+D: dent-double-seal
 X: Planning disinfection for a necrotic tooth.
 > A lower premolar has pulp necrosis and a periapical radiolucency.
 > At the first visit the canal is shaped with frequent hypochlorite irrigation and ultrasonic activation.
@@ -560,18 +597,21 @@ O: Compare cold lateral condensation and warm vertical techniques
 O: Assess the radiographic quality of a root filling
 H: Aims and readiness
 P: **Obturation** aims to fill the prepared canal system in three dimensions, entombing any surviving bacteria and preventing fluid and bacteria from entering from the crown or apex. A canal is ready to fill when it is **shaped**, **disinfected**, **dry** and free of symptoms such as persistent exudate. The standard core material is **gutta-percha** with a **sealer** that fills irregularities and the gap between cone and wall. A **master cone** is chosen to fit at working length with slight resistance to removal (**tug-back**), confirmed radiographically. The filling must be followed by a good **coronal seal**, since leakage from the crown is a major cause of failure.
+D: dent-obturation-ready
 H: Techniques
 - **Cold lateral condensation**: a master cone and accessory cones compacted sideways with a spreader; simple and well studied.
 - **Warm vertical compaction**: gutta-percha is heated and compacted apically, then backfilled, filling irregularities well.
 - **Single-cone techniques** with a matched cone and calcium silicate sealer are increasingly used.
 - **Carrier-based** systems deliver heated gutta-percha on a core.
 - No technique has been clearly shown to give better clinical outcomes when performed well.
+D: dent-obturation-techniques
 H: Judging quality
 - The root filling should end **0.5 to 2 mm** from the radiographic apex.
 - It should be **dense**, with no voids, and follow the canal shape with a continuous taper.
 - **Short** fillings may leave infected canal; **overextended** fillings can irritate tissues, especially near the inferior alveolar canal.
 - Two radiographic angles may be needed to see all canals.
 - Record the quality and arrange review, usually at one year.
+D: dent-obturation-quality
 X: Reviewing a root filling.
 > A post-operative periapical shows a lower molar root filling 1 mm short of the apex in all canals.
 > The filling is dense with no voids and tapers smoothly.
@@ -604,18 +644,21 @@ O: Identify the factors that affect the success of root canal treatment
 O: Evaluate options for a failing root-filled tooth
 H: Assessing outcome
 P: Outcome is judged clinically and radiographically, usually at **one year** and later if healing is incomplete. The ESE classifies outcome as **favourable** (no symptoms and a normal periodontal ligament space), **uncertain** (a lesion that has stayed the same size or got smaller but not healed) and **unfavourable** (signs or symptoms of infection, a new lesion or a lesion that has grown). Healing can take up to four years, as noted in the classic studies of **Strindberg**. Survival, meaning the tooth is still present and functional, is higher than strict healing. Studies such as **Ng and colleagues** found that teeth without pre-operative periapical lesions heal more often.
+D: dent-endo-outcome
 H: Factors affecting success
 - **Pre-operative**: presence and size of a periapical lesion.
 - **Intra-operative**: root filling length and density, absence of voids, patency and no procedural errors such as perforation.
 - **Post-operative**: a good **coronal restoration**, and cuspal coverage for posterior teeth.
 - Missed canals, such as MB2, cause persistent infection.
 - Vertical root fractures lead to failure and usually extraction.
+D: dent-endo-success-factors
 H: Options for failure
 - **Monitor** an uncertain lesion that is shrinking.
 - **Non-surgical retreatment**: remove the old filling, find missed canals, disinfect and refill; usually the first choice.
 - **Surgical endodontics** (apicectomy with root-end filling) where retreatment is impossible or has failed, such as with a well-fitting post.
 - **Extraction** with replacement by an implant, bridge or denture, or no replacement.
 - Refer to a specialist endodontist for complex cases, in line with the NHS England guide for commissioning endodontics.
+D: dent-endo-failure-options
 X: A failing root filling.
 > A patient has a root-filled upper premolar with a short, poorly condensed filling and a new periapical radiolucency.
 > The crown is sound with no post.
@@ -650,6 +693,7 @@ O: Classify dental fractures and luxation injuries
 O: Describe emergency management of fractures, luxations and avulsion
 H: Assessment
 P: Begin with the **whole patient**. Any **head injury**, loss of consciousness, vomiting, neck pain or suspected jaw or facial fracture needs **urgent hospital assessment** in an emergency department, and airway problems need a **999 call**. Record **how, when and where** the injury happened, as these affect prognosis and may be needed for legal or safeguarding reasons; check tetanus status and refer to the GP if needed. Examine soft tissues for lacerations and embedded fragments, then each tooth for fractures, mobility, displacement, tenderness and occlusion. **Sensibility tests** give a baseline but are unreliable soon after trauma. Radiographs, often periapicals at different angles and an occlusal, are justified to show root fractures and displacement. Photographs help monitoring.
+D: dent-trauma-red-flags
 H: Types of injury
 - **Enamel** and **enamel–dentine fractures** without pulp exposure: restore or reattach the fragment.
 - **Complicated crown fracture** with pulp exposure: pulp capping or partial pulpotomy is preferred in vital teeth.
@@ -657,12 +701,14 @@ H: Types of injury
 - **Concussion** and **subluxation**: tender or slightly mobile without displacement; monitor.
 - **Extrusive**, **lateral** and **intrusive luxation**: reposition and splint as the IADT advises.
 - **Avulsion**: the tooth is completely out of its socket.
+D: dent-injury-types
 H: Avulsion and follow-up
 - Advise immediate **replantation** at the scene if possible, holding the tooth by the crown and rinsing briefly if dirty.
 - If replantation is not possible, store the tooth in milk, saline or the patient's saliva, not water, and attend at once.
 - Splint with a **flexible splint** for about two weeks.
 - Root canal treatment is usually needed for mature avulsed teeth, started within about two weeks.
 - Review clinically and radiographically at set intervals, as IADT recommends, for necrosis, resorption and ankylosis.
+D: dent-avulsion
 X: An avulsed incisor.
 > A 24-year-old is hit by a hockey stick and an upper central incisor is knocked out; he has no head injury.
 > A teammate replants it within ten minutes and he attends the practice.
@@ -695,6 +741,7 @@ O: Explain the principles of tooth preparation for indirect restorations
 O: Describe the clinical stages of providing an indirect restoration
 H: Indications
 P: Indirect restorations are used when a tooth is too damaged for a durable direct restoration, when cusps need protection, to restore appearance or to support a bridge or denture. **Onlays** and **partial-coverage** restorations protect cusps while preserving more tooth tissue than a **full-coverage crown**; a full crown may remove a large proportion of the coronal tooth structure, as Edelhoff and Sorensen showed. Options include **metal**, **metal-ceramic**, **all-ceramic** such as lithium disilicate and zirconia, and **composite** onlays. Preparing a vital tooth for a crown carries a risk of **loss of pulp vitality** over time, which should be explained as a material risk during consent.
+D: dent-coverage-options
 H: Preparation principles
 - **Preservation of tooth structure** and of the pulp, using water cooling.
 - **Retention and resistance form**: near-parallel walls with a small total taper, adequate height.
@@ -702,12 +749,14 @@ H: Preparation principles
 - **Marginal integrity**: a clear, smooth margin, ideally supragingival or at the gingival margin where possible.
 - **Periodontal health**: avoid invading the biological width (supracrestal tissue attachment).
 - Adhesive restorations such as bonded onlays need less retention form.
+D: dent-prep-principles
 H: Clinical stages
 - Assess restorability, pulp and periodontal status, and occlusion; plan with consent.
 - Prepare the tooth, using putty indices to guide reduction.
 - Take an impression or digital scan with retraction, and record the occlusion and shade.
 - Place a well-fitting **provisional restoration** to protect the pulp, maintain position and gingival health.
 - At the fit stage, check margins, contacts, occlusion and appearance before cementing or bonding.
+D: dent-crown-stages
 X: Choosing an onlay.
 > A lower molar has a large amalgam with a cracked, undermined lingual cusp but healthy buccal walls.
 > A full crown would remove sound buccal enamel.
@@ -740,12 +789,15 @@ O: Compare resin-bonded and conventional bridges
 O: Assess abutment teeth and plan a bridge
 H: Components and designs
 P: A **bridge** has **retainers** fixed to **abutment** teeth and a **pontic** replacing the missing tooth, joined by **connectors**. Designs include **fixed–fixed** (retainers at both ends, rigid), **cantilever** (a retainer on one side only), **fixed–movable** (with a joint) and **spring** cantilevers. **Resin-bonded bridges** use a thin metal or ceramic wing bonded to the palatal or lingual surface of an abutment with minimal preparation. **Conventional bridges** use crown retainers on prepared abutments. **Cantilever resin-bonded bridges** with a single retainer are now often preferred for anterior teeth because they debond less than two-retainer designs.
+D: dent-bridge-parts
+D: dent-bridge-designs
 H: Resin-bonded versus conventional
 - Resin-bonded bridges are **minimally invasive**, cheaper and reversible, and suit young patients and unrestored abutments.
 - Their main failure is **debonding**, which can often be recemented.
 - Conventional bridges are more retentive but need substantial tooth reduction, with a risk to pulp vitality.
 - Conventional bridges suit heavily restored abutments that need crowns anyway.
 - Long-span and multiple-pontic bridges have higher failure rates.
+D: dent-rbb-vs-conventional
 H: Assessing abutments
 - Check periodontal health, bone support and mobility.
 - Assess pulp status and root canal treatment quality.
@@ -785,6 +837,7 @@ O: Describe the clinical stages of complete denture construction
 O: Manage common problems after fitting and recognise when to refer
 H: Retention, support and stability
 P: **Retention** is resistance to displacement away from the tissues, from the **peripheral seal**, adhesion and cohesion of saliva, and muscular control. **Support** is resistance to movement towards the tissues, from the hard palate and residual ridges. **Stability** is resistance to sideways movement, influenced by ridge shape, the **neutral zone** (where tongue and cheek forces balance) and a balanced occlusion. Lower complete dentures are much less stable than upper ones because of smaller support areas, tongue movement and ridge resorption. **Implant-retained overdentures**, with two implants, greatly improve lower denture function, as the McGill consensus stated.
+D: dent-retention-support-stability
 H: Clinical stages
 - **Primary impressions** in stock trays, often alginate or compound.
 - **Secondary (working) impressions** in special trays with border moulding.
@@ -792,12 +845,14 @@ H: Clinical stages
 - **Try-in** of teeth in wax to check appearance, occlusion and speech.
 - **Fit**: check comfort, occlusion and extension; give care instructions.
 - **Review** after about a week to ease sore spots.
+D: dent-denture-stages
 H: Problems and referral
 - **Denture-related stomatitis**: a red palate under the denture, linked to Candida and night wear; advise removal at night and cleaning.
 - **Angular cheilitis** may indicate reduced vertical dimension or Candida.
 - **Ulcers** are eased by adjusting the denture.
 - An ulcer or lump that does not heal within about two weeks after adjustment needs **urgent referral** under NICE NG12.
 - Excessive vertical dimension causes clicking teeth and sore ridges; insufficient causes a collapsed appearance.
+D: dent-denture-problems
 X: A lower denture that will not stay in.
 > A 78-year-old's lower complete denture lifts when she speaks.
 > The ridge is very resorbed and the flanges are overextended into the floor of the mouth.
@@ -831,6 +886,7 @@ O: Describe the components of a removable partial denture
 O: Apply principles of partial denture design that protect remaining teeth
 H: Classification
 P: The **Kennedy classification** describes the pattern of edentulous areas. **Class I** has **bilateral free-end** saddles behind the remaining teeth; **Class II** has a **unilateral free-end** saddle; **Class III** has a **unilateral bounded** saddle with teeth in front and behind; **Class IV** has a single bounded saddle **crossing the midline** at the front. Additional saddles are **modifications**. Bounded saddles can be **tooth-supported**, while free-end saddles are **tooth-and-mucosa supported** and tend to rotate. Partial dentures can be **acrylic** (cheaper, often transitional, more coverage) or **cobalt–chromium** (stronger, thinner, better support from rests).
+D: dent-kennedy
 H: Components
 - **Saddles** carry the artificial teeth.
 - **Rests** sit on prepared tooth surfaces and transmit load down the long axis of the teeth.
@@ -838,12 +894,14 @@ H: Components
 - **Connectors** join the parts, such as a palatal plate or lingual bar.
 - **Indirect retainers** resist rotation of free-end saddles.
 - Guide planes help define the path of insertion.
+D: dent-rpd-components
 H: Design principles
 - Design on surveyed study models, step by step: saddles, support, retention, bracing, connectors.
 - Keep the gingival margins as free as possible to reduce plaque.
 - Provide support from rests to avoid sinking into the gums.
 - Consider a **shortened dental arch**: replacing missing molars is not always needed if premolar contacts remain.
 - Partial dentures can increase plaque and caries, so prevention and recall are essential.
+D: dent-rpd-design
 X: Designing a lower partial denture.
 > A 60-year-old has lost all lower molars on both sides but has the premolars and anterior teeth.
 > This is a Kennedy Class I arch with bilateral free-end saddles.
@@ -876,12 +934,14 @@ O: Describe the stages of implant planning and treatment
 O: Evaluate risks, complications and maintenance needs
 H: Assessment
 P: Implant treatment should be planned as part of a **comprehensive** restorative assessment. Key questions are whether the gap needs filling, what the alternatives are (no replacement, a bridge or a denture) and whether the patient is suitable. **Medical factors** include uncontrolled diabetes, smoking, previous head and neck radiotherapy and **antiresorptive or antiangiogenic** medicines, which carry a risk of **medication-related osteonecrosis of the jaw**. **Dental factors** include periodontal disease, which must be treated first, oral hygiene, bone volume, the space available and the occlusion. Patients must understand the cost, time, risks and need for lifelong maintenance. The **FGDP Training Standards in Implant Dentistry** set out the training dentists need before placing implants.
+D: dent-implant-assessment
 H: Stages of treatment
 - Clinical and radiographic assessment, often with CBCT for bone volume and vital structures.
 - Restoratively driven planning, using a diagnostic wax-up and a **surgical guide**.
 - **Implant placement**, with or without bone grafting, then a healing period for osseointegration.
 - **Restoration** with an abutment and a crown, bridge or overdenture, screw-retained or cemented.
 - Maintenance, with professional review, probing and radiographs as needed.
+D: dent-implant-stages
 H: Risks and complications
 - Surgical: nerve injury, sinus perforation, bleeding and infection.
 - Early failure from lack of osseointegration.
@@ -889,6 +949,7 @@ H: Risks and complications
 - **Mechanical**: screw loosening, fractured porcelain, worn attachments.
 - **Aesthetic**: recession and grey show-through in the anterior region.
 - Altered sensation after lower implant surgery needs prompt review, as early action may help.
+D: dent-implant-complications
 X: An implant for a missing premolar.
 > A 45-year-old non-smoker with treated, stable periodontitis wants to replace a lower premolar.
 > CBCT shows adequate bone above the mental foramen.
@@ -930,11 +991,14 @@ H: Posts and cores
 - **Fibre posts** have a modulus closer to dentine; **cast** and **prefabricated metal posts** are stiffer.
 - Over-preparing the post space weakens the root and risks perforation or fracture.
 - In molars, the pulp chamber can often retain a core without a post.
+D: dent-post-types
 H: The ferrule
 - A **ferrule** is a collar of crown encircling sound dentine above the margin.
 - A ferrule of at least **1.5 to 2 mm** height of sound tooth improves fracture resistance.
 - Without a ferrule, consider **crown lengthening** or **orthodontic extrusion**, or reconsider the tooth's prognosis.
 - Place the definitive restoration promptly after root treatment to reduce leakage and fracture.
+D: dent-ferrule
+D: dent-no-ferrule
 X: A root-filled molar.
 > A lower first molar has just been root treated; mesial and distal marginal ridges have been lost.
 > The pulp chamber gives good retention for a bonded composite core without a post.

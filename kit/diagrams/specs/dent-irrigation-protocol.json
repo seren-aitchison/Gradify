@@ -1,0 +1,42 @@
+{
+ "id": "dent-irrigation-protocol",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Irrigation and disinfection",
+ "title": "A typical irrigation protocol",
+ "caption": "Never mix hypochlorite and chlorhexidine in the canal.",
+ "alt": "A sequence: rubber dam, side-vented needle loose 1–2 mm short; hypochlorite throughout shaping; EDTA after shaping for the smear layer; final hypochlorite with activation; dry with paper points.",
+ "description": [
+  "Set up.",
+  "Hypochlorite.",
+  "EDTA.",
+  "Final activated rinse.",
+  "Dry."
+ ],
+ "terms": [
+  "side-vented needle",
+  "sodium hypochlorite",
+  "EDTA",
+  "Activation",
+  "paper points"
+ ],
+ "kind": "sequence",
+ "end": "Dry with paper points",
+ "steps": [
+  {
+   "label": "Dam, side-vented needle",
+   "note": "1–2 mm short"
+  },
+  {
+   "label": "Hypochlorite throughout"
+  },
+  {
+   "label": "EDTA after shaping",
+   "note": "smear layer"
+  },
+  {
+   "label": "Final NaOCl, activated"
+  }
+ ]
+}

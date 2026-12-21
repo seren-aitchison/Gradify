@@ -1,0 +1,55 @@
+{
+ "id": "dent-prep-principles",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Crowns and onlays",
+ "title": "Principles of crown preparation",
+ "caption": "Use water cooling and putty indices to guide reduction.",
+ "alt": "Centre: preparation. Arms: preserve tooth and pulp; retention and resistance form; structural durability; marginal integrity; periodontal health.",
+ "description": [
+  "Preservation.",
+  "Retention.",
+  "Durability.",
+  "Margins.",
+  "Periodontium."
+ ],
+ "terms": [
+  "Preservation of tooth structure",
+  "Retention and resistance form",
+  "Structural durability",
+  "Marginal integrity",
+  "Periodontal health"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Crown preparation"
+ },
+ "arms": [
+  {
+   "label": "Preserve tooth, pulp",
+   "note": "water cooling",
+   "dir": 0
+  },
+  {
+   "label": "Retention, resistance",
+   "note": "small taper",
+   "dir": 72
+  },
+  {
+   "label": "Durability",
+   "note": "enough reduction",
+   "dir": 144
+  },
+  {
+   "label": "Marginal integrity",
+   "dir": 216
+  },
+  {
+   "label": "Periodontal health",
+   "note": "supracrestal",
+   "dir": 288
+  }
+ ]
+}

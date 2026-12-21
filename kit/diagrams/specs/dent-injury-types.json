@@ -1,0 +1,92 @@
+{
+ "id": "dent-injury-types",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Dental trauma in adults",
+ "title": "Injuries and first management",
+ "caption": "Follow IADT guidance.",
+ "alt": "Five rows: enamel–dentine fracture, restore or reattach; complicated crown fracture, pulp cap or partial pulpotomy; root fracture, reposition and splint; concussion or subluxation, monitor; luxation, reposition and splint.",
+ "description": [
+  "Crown fracture.",
+  "Complicated.",
+  "Root fracture.",
+  "Concussion.",
+  "Luxation."
+ ],
+ "terms": [
+  "enamel–dentine fractures",
+  "Complicated crown fracture",
+  "Root fractures",
+  "Concussion",
+  "luxation"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Enamel–dentine fracture",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Restore, reattach",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Complicated crown fracture",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Cap or partial pulpotomy",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Root fracture",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Reposition, splint",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Concussion, subluxation",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Monitor",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Luxation",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Reposition, splint",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

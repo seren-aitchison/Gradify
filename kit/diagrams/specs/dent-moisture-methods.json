@@ -1,0 +1,55 @@
+{
+ "id": "dent-moisture-methods",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Moisture control and rubber dam",
+ "title": "Moisture control methods",
+ "caption": "Retraction cord and haemostatics control crevicular fluid.",
+ "alt": "Centre: dry field. Arms: aspiration; absorbent materials; retraction of tongue and cheeks; retraction cord; rubber dam.",
+ "description": [
+  "Aspiration.",
+  "Absorbents.",
+  "Retraction.",
+  "Cord.",
+  "Rubber dam."
+ ],
+ "terms": [
+  "aspiration",
+  "absorbent materials",
+  "retraction",
+  "Gingival retraction cord",
+  "rubber dam"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Dry field"
+ },
+ "arms": [
+  {
+   "label": "Aspiration",
+   "note": "high-volume",
+   "dir": 0
+  },
+  {
+   "label": "Absorbents",
+   "note": "cotton rolls",
+   "dir": 72
+  },
+  {
+   "label": "Soft tissue retraction",
+   "dir": 144
+  },
+  {
+   "label": "Retraction cord",
+   "note": "crevicular fluid",
+   "dir": 216
+  },
+  {
+   "label": "Rubber dam",
+   "note": "best isolation",
+   "dir": 288
+  }
+ ]
+}

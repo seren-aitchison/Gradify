@@ -1,0 +1,44 @@
+{
+ "id": "dent-treatment-phases",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "History, examination and treatment planning",
+ "title": "Phased treatment planning",
+ "caption": "Present options, including no treatment, with costs and likely outcomes.",
+ "alt": "A sequence: emergency phase, pain and infection; stabilisation, prevention, periodontal therapy, caries control; reassessment; definitive phase, endodontics, crowns, bridges, dentures, implants; maintenance, recall by risk (NICE CG19).",
+ "description": [
+  "Emergency.",
+  "Stabilisation.",
+  "Reassessment.",
+  "Definitive.",
+  "Maintenance."
+ ],
+ "terms": [
+  "Emergency or urgent phase",
+  "Stabilisation phase",
+  "Reassessment",
+  "Definitive phase",
+  "Maintenance phase"
+ ],
+ "kind": "sequence",
+ "end": "Maintenance: recall by risk",
+ "steps": [
+  {
+   "label": "Emergency",
+   "note": "pain, infection"
+  },
+  {
+   "label": "Stabilisation",
+   "note": "prevention, perio, caries"
+  },
+  {
+   "label": "Reassess",
+   "note": "response, commitment"
+  },
+  {
+   "label": "Definitive",
+   "note": "endo, crowns, prostheses"
+  }
+ ]
+}

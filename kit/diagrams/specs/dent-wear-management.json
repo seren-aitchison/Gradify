@@ -1,0 +1,38 @@
+{
+ "id": "dent-wear-management",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Managing tooth wear",
+ "title": "Managing tooth wear",
+ "caption": "Palatal erosion of upper anteriors suggests an intrinsic cause: refer to the GP sensitively.",
+ "alt": "A sequence: prevention (diet, straws, no brushing straight after acid, fluoride); refer if reflux or eating disorder suspected; monitor mild wear; restore for symptoms, function, appearance or rapid progression, often additive composite with the Dahl concept.",
+ "description": [
+  "Prevent.",
+  "Refer.",
+  "Monitor.",
+  "Restore."
+ ],
+ "terms": [
+  "prevention",
+  "Monitor",
+  "Dahl concept",
+  "Additive composite"
+ ],
+ "kind": "sequence",
+ "end": "Restore: additive composite, Dahl",
+ "steps": [
+  {
+   "label": "Prevention",
+   "note": "diet, fluoride"
+  },
+  {
+   "label": "Refer if intrinsic",
+   "note": "reflux, eating disorder"
+  },
+  {
+   "label": "Monitor",
+   "note": "photos, models"
+  }
+ ]
+}

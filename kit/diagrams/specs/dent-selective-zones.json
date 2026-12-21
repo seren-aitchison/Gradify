@@ -1,0 +1,51 @@
+{
+ "id": "dent-selective-zones",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Principles of cavity preparation",
+ "title": "Where to stop removing caries",
+ "caption": "A good seal arrests the remaining bacteria.",
+ "alt": "Two rows: periphery, remove to hard dentine for a seal; over the pulp in deep lesions, selective removal to soft or leathery dentine.",
+ "description": [
+  "Periphery: hard.",
+  "Over pulp: soft or leathery."
+ ],
+ "terms": [
+  "hard dentine",
+  "selective removal to soft or leathery dentine",
+  "Non-selective (complete) removal"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Periphery",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "To hard dentine: seal",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Over pulp (deep)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Leave soft/leathery",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

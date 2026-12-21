@@ -1,0 +1,65 @@
+{
+ "id": "dent-obturation-quality",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Root canal obturation",
+ "title": "Judging a root filling",
+ "caption": "Review usually at one year.",
+ "alt": "Three rows: length, 0.5–2 mm from radiographic apex; density, no voids, continuous taper; extension errors, short leaves infection, overextended irritates.",
+ "description": [
+  "Length.",
+  "Density.",
+  "Errors."
+ ],
+ "terms": [
+  "0.5 to 2 mm",
+  "dense",
+  "Short",
+  "overextended"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Length",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "0.5–2 mm short of apex",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Density",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "No voids, tapered",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Short / over",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Infection / irritation",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

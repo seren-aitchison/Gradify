@@ -1,0 +1,88 @@
+{
+ "id": "dent-rbb-vs-conventional",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Fixed bridges",
+ "title": "Resin-bonded or conventional bridge",
+ "caption": "Long spans and multiple pontics fail more often.",
+ "alt": "Two columns. Resin-bonded: minimal preparation, cheaper, reversible, main failure debonding. Conventional: more retentive, heavy reduction, risk to pulp, suits heavily restored abutments.",
+ "description": [
+  "Resin-bonded.",
+  "Conventional."
+ ],
+ "terms": [
+  "Resin-bonded bridges",
+  "Conventional bridges",
+  "debonding",
+  "minimally invasive"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Resin-bonded",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Conventional",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Minimal prep",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Heavy reduction",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Reversible, cheaper",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "More retentive",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Fails by debonding",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Pulp risk",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Unrestored abutments",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Restored abutments",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "id": "dent-retention-support-stability",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Complete dentures",
+ "title": "Retention, support and stability",
+ "caption": "Two implants greatly improve a lower denture (McGill consensus).",
+ "alt": "Three rows: retention, resists displacement away, peripheral seal and saliva; support, resists movement towards, palate and ridges; stability, resists sideways movement, ridge shape and neutral zone.",
+ "description": [
+  "Retention.",
+  "Support.",
+  "Stability."
+ ],
+ "terms": [
+  "Retention",
+  "Support",
+  "Stability",
+  "peripheral seal",
+  "neutral zone"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Retention",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Away: seal, saliva",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Support",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Towards: palate, ridges",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Stability",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Sideways: neutral zone",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

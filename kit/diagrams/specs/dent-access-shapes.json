@@ -1,0 +1,65 @@
+{
+ "id": "dent-access-shapes",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Access and canal preparation",
+ "title": "Access cavity shapes and canals",
+ "caption": "Assess restorability before root treatment begins.",
+ "alt": "Three rows: upper molar, triangular, look for MB2; lower premolar, oval; lower molar, trapezoid, two mesial and one or two distal canals.",
+ "description": [
+  "Upper molar.",
+  "Lower premolar.",
+  "Lower molar."
+ ],
+ "terms": [
+  "straight-line access",
+  "second mesiobuccal canal (MB2)",
+  "trapezoid",
+  "triangular"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Upper molar",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Triangular; find MB2",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Lower premolar",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Oval",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lower molar",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Trapezoid; 2 mesial, 1–2 distal",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

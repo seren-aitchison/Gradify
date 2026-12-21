@@ -1,0 +1,53 @@
+{
+ "id": "dent-double-seal",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Irrigation and disinfection",
+ "title": "The interappointment seal",
+ "caption": "Coronal leakage between visits allows reinfection.",
+ "alt": "From top: glass ionomer outer seal; temporary material; sterile spacer; non-setting calcium hydroxide dressing in the canal. At least 3 to 4 mm thick.",
+ "description": [
+  "Glass ionomer.",
+  "Temporary.",
+  "Spacer.",
+  "Calcium hydroxide."
+ ],
+ "terms": [
+  "double seal",
+  "sterile spacer",
+  "non-setting calcium hydroxide",
+  "3 to 4 mm"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "",
+ "expect": [
+  "Glass ionomer",
+  "Temporary material",
+  "Sterile spacer",
+  "Calcium hydroxide"
+ ],
+ "items": [
+  {
+   "label": "Glass ionomer",
+   "detail": "outer seal",
+   "colour": "a1"
+  },
+  {
+   "label": "Temporary material",
+   "detail": "≥3–4 mm total",
+   "colour": "a3"
+  },
+  {
+   "label": "Sterile spacer",
+   "detail": null,
+   "colour": "a4"
+  },
+  {
+   "label": "Calcium hydroxide",
+   "detail": "in canal",
+   "colour": "a5"
+  }
+ ]
+}

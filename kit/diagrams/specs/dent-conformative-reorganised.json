@@ -1,0 +1,75 @@
+{
+ "id": "dent-conformative-reorganised",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Occlusion in restorative dentistry",
+ "title": "Conformative or reorganised?",
+ "caption": "Restorations should not introduce interferences or leave a tooth high.",
+ "alt": "Two columns. Conformative: keep existing ICP and guidance, most simple work. Reorganised: new occlusion, often in RCP, when ICP is unsuitable or many teeth are restored, planned on articulated models.",
+ "description": [
+  "Conformative.",
+  "Reorganised."
+ ],
+ "terms": [
+  "conformative approach",
+  "reorganised approach",
+  "diagnostic wax-ups"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Conformative",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Reorganised",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Keep existing ICP",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "New occlusion, often RCP",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Most simple work",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Many teeth restored",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Chairside check",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Articulator, wax-up",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "dent-rpd-design",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Removable partial dentures",
+ "title": "Designing a partial denture",
+ "caption": "Keep gingival margins free; consider a shortened dental arch.",
+ "alt": "A sequence on surveyed models: saddles; support; retention; bracing; connectors.",
+ "description": [
+  "Saddles.",
+  "Support.",
+  "Retention.",
+  "Bracing.",
+  "Connectors."
+ ],
+ "terms": [
+  "surveyed study models",
+  "support",
+  "retention",
+  "bracing",
+  "shortened dental arch"
+ ],
+ "kind": "sequence",
+ "end": "Connectors",
+ "steps": [
+  {
+   "label": "Saddles"
+  },
+  {
+   "label": "Support",
+   "note": "rests"
+  },
+  {
+   "label": "Retention",
+   "note": "clasps"
+  },
+  {
+   "label": "Bracing",
+   "note": "reciprocal arms"
+  }
+ ]
+}

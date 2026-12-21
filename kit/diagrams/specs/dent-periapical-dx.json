@@ -1,0 +1,92 @@
+{
+ "id": "dent-periapical-dx",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Pulp and periapical diagnosis",
+ "title": "Periapical diagnoses",
+ "caption": "Trace a sinus with a gutta-percha point and a radiograph.",
+ "alt": "Five rows: symptomatic apical periodontitis, tender to bite; asymptomatic, radiolucency only; acute apical abscess, rapid swelling; chronic apical abscess, draining sinus; condensing osteitis.",
+ "description": [
+  "Symptomatic AP.",
+  "Asymptomatic AP.",
+  "Acute abscess.",
+  "Chronic abscess.",
+  "Condensing osteitis."
+ ],
+ "terms": [
+  "symptomatic apical periodontitis",
+  "asymptomatic apical periodontitis",
+  "acute apical abscess",
+  "chronic apical abscess",
+  "condensing osteitis"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Symptomatic AP",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Tender to bite",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Asymptomatic AP",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Radiolucency, no pain",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Acute apical abscess",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Rapid pain, swelling",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Chronic apical abscess",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Draining sinus",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Condensing osteitis",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Radiopacity",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

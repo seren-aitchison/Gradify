@@ -1,0 +1,78 @@
+{
+ "id": "dent-pulpal-dx",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Pulp and periapical diagnosis",
+ "title": "Pulpal diagnoses",
+ "caption": "Always compare sensibility responses with control teeth.",
+ "alt": "Four rows: reversible pulpitis, sharp short pain that stops with the stimulus; symptomatic irreversible, lingering or spontaneous pain, worse lying down; asymptomatic irreversible; necrosis, no response.",
+ "description": [
+  "Reversible.",
+  "Symptomatic irreversible.",
+  "Asymptomatic irreversible.",
+  "Necrosis."
+ ],
+ "terms": [
+  "reversible pulpitis",
+  "symptomatic irreversible pulpitis",
+  "pulp necrosis",
+  "lingering"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Reversible pulpitis",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Short; stops with stimulus",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Symptomatic irreversible",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lingers; spontaneous",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Asymptomatic irreversible",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Deep caries, no pain",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Necrosis",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "No sensibility response",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

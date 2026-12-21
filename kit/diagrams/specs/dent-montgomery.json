@@ -1,0 +1,51 @@
+{
+ "id": "dent-montgomery",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Consent and shared decision-making in treatment",
+ "title": "Material risk (Montgomery, 2015)",
+ "caption": "Disclose any risk that is material in either sense.",
+ "alt": "Two rows: a risk a reasonable person in the patient's position would think significant; a risk the clinician knows this patient would think significant.",
+ "description": [
+  "Reasonable person.",
+  "This patient."
+ ],
+ "terms": [
+  "Montgomery v Lanarkshire Health Board",
+  "material risk",
+  "reasonable person"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Reasonable person test",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Would they think it significant?",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Particular patient test",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Would this patient?",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

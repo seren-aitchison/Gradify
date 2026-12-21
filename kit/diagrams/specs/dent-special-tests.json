@@ -1,0 +1,92 @@
+{
+ "id": "dent-special-tests",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "History, examination and treatment planning",
+ "title": "Special tests and what they show",
+ "caption": "Tests are chosen from the history and examination findings.",
+ "alt": "Five rows: sensibility tests, pulp response; percussion and palpation, periapical or periodontal inflammation; radiographs, by selection criteria; bite test, cracked tooth; study models and photographs, complex cases.",
+ "description": [
+  "Sensibility.",
+  "Percussion.",
+  "Radiographs.",
+  "Bite test.",
+  "Models."
+ ],
+ "terms": [
+  "Sensibility tests",
+  "Percussion",
+  "Radiographs",
+  "Tooth Slooth",
+  "Study models"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cold, electric",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Pulp sensibility",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Percussion, palpation",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Apical/periodontal",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Radiographs",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "By selection criteria",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Bite test",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Cracked tooth",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Models, photos",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Complex cases",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

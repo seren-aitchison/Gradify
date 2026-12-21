@@ -1,0 +1,56 @@
+{
+ "id": "dent-occlusal-exam",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Occlusion in restorative dentistry",
+ "title": "Examining the occlusion",
+ "caption": "Mounted models on an articulator help in complex cases.",
+ "alt": "Four boxes: stability of ICP and posterior stops; contacts with articulating paper and shim stock; guidance and interferences; signs of parafunction.",
+ "description": [
+  "ICP stops.",
+  "Contacts.",
+  "Guidance.",
+  "Parafunction."
+ ],
+ "terms": [
+  "articulating paper",
+  "shim stock",
+  "interferences",
+  "parafunction"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "ICP stability",
+   "note": "posterior stops",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Mark contacts",
+   "note": "paper, shim stock",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Guidance",
+   "note": "interferences?",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Parafunction",
+   "note": "facets, cusps",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

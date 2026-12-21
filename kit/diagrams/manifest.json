@@ -257618,5 +257618,3305 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "dent-access-shapes": {
+  "title": "Access cavity shapes and canals",
+  "caption": "Assess restorability before root treatment begins.",
+  "alt": "Three rows: upper molar, triangular, look for MB2; lower premolar, oval; lower molar, trapezoid, two mesial and one or two distal canals.",
+  "description": [
+   "Upper molar.",
+   "Lower premolar.",
+   "Lower molar."
+  ],
+  "course": "dentistry",
+  "lesson": "Access and canal preparation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Access and canal preparation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-aesthetic-bonding": {
+  "title": "Composite bonding: pros and cons",
+  "caption": "In the UK only registered dental professionals may provide whitening.",
+  "alt": "Two columns. Pros: little or no preparation, reversible, repairable, closes diastemas. Cons: stains, chips, needs maintenance; whiten first to set the shade.",
+  "description": [
+   "Pros.",
+   "Cons."
+  ],
+  "course": "dentistry",
+  "lesson": "Direct anterior restorations",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Direct anterior restorations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-anterior-classes": {
+  "title": "Anterior cavity tips",
+  "caption": "Non-carious cervical lesions may not need restoration.",
+  "alt": "Three rows: Class III, palatal approach to keep labial enamel; Class IV, palatal key and short labial bevel; Class V, retraction cord or clamp, RMGI or composite.",
+  "description": [
+   "Class III.",
+   "Class IV.",
+   "Class V."
+  ],
+  "course": "dentistry",
+  "lesson": "Direct anterior restorations",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Direct anterior restorations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-avulsion": {
+  "title": "An avulsed permanent tooth",
+  "caption": "Review at set intervals for necrosis, resorption and ankylosis.",
+  "alt": "A chain: replant at the scene, holding the crown, brief rinse if dirty; if not, store in milk, saline or saliva, not water; flexible splint about two weeks; root canal treatment for mature teeth within about two weeks.",
+  "description": [
+   "Replant.",
+   "Or store.",
+   "Splint.",
+   "RCT."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental trauma in adults",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Dental trauma in adults"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-bewe": {
+  "title": "BEWE scores",
+  "caption": "Sextant scores are summed into a cumulative score that guides management.",
+  "alt": "From 3 down to 0: 3, hard tissue loss over half the surface; 2, distinct defect under half; 1, initial loss of surface texture; 0, no wear.",
+  "description": [
+   "3.",
+   "2.",
+   "1.",
+   "0."
+  ],
+  "course": "dentistry",
+  "lesson": "Managing tooth wear",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Managing tooth wear"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "3 > 2 > 1 > 0"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-biofilm-hiding": {
+  "title": "Where bacteria escape instruments",
+  "caption": "Micro-CT shows instruments leave much of the canal wall untouched.",
+  "alt": "Centre: root canal biofilm. Arms: canal walls; isthmuses; lateral canals; dentinal tubules.",
+  "description": [
+   "Walls.",
+   "Isthmuses.",
+   "Lateral canals.",
+   "Tubules."
+  ],
+  "course": "dentistry",
+  "lesson": "Irrigation and disinfection",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Irrigation and disinfection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Untouched walls, Isthmuses, Lateral canals, Dentinal tubules"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-black-classes": {
+  "title": "G. V. Black's classification",
+  "caption": "Black (1908) also set outline, resistance, retention and convenience form.",
+  "alt": "Six rows: Class I pits and fissures; II approximal posterior; III approximal anterior, not incisal edge; IV approximal anterior with incisal edge; V cervical; VI cusp tips.",
+  "description": [
+   "I.",
+   "II.",
+   "III.",
+   "IV.",
+   "V.",
+   "VI."
+  ],
+  "course": "dentistry",
+  "lesson": "Principles of cavity preparation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Principles of cavity preparation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-bridge-designs": {
+  "title": "Bridge designs",
+  "caption": "Single-retainer cantilever resin-bonded bridges debond less anteriorly.",
+  "alt": "Four rows: fixed–fixed, retainers both ends; cantilever, one side; fixed–movable, with a joint; spring cantilever.",
+  "description": [
+   "Fixed–fixed.",
+   "Cantilever.",
+   "Fixed–movable.",
+   "Spring."
+  ],
+  "course": "dentistry",
+  "lesson": "Fixed bridges",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Fixed bridges"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-bridge-parts": {
+  "title": "Parts of a bridge",
+  "caption": "Clean under the pontic with floss threaders or interdental brushes.",
+  "alt": "Centre: bridge. Arms: abutment, the supporting tooth; retainer, fixed to the abutment; pontic, the replacement tooth; connector, joining them.",
+  "description": [
+   "Abutment.",
+   "Retainer.",
+   "Pontic.",
+   "Connector."
+  ],
+  "course": "dentistry",
+  "lesson": "Fixed bridges",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Fixed bridges"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Abutment, Retainer, Pontic, Connector"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-capacity-test": {
+  "title": "Assessing capacity (MCA 2005)",
+  "caption": "An unwise decision does not by itself show lack of capacity. Under-16s may be Gillick competent.",
+  "alt": "A chain: presume capacity; for this decision can the person understand, retain, weigh and communicate? If not, act in best interests, consulting carers or an attorney.",
+  "description": [
+   "Presume.",
+   "Four abilities.",
+   "Best interests."
+  ],
+  "course": "dentistry",
+  "lesson": "Consent and shared decision-making in treatment",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Consent and shared decision-making in treatment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-class-ii-steps": {
+  "title": "Restoring a Class II cavity",
+  "caption": "Building the marginal ridge first turns a Class II into a Class I.",
+  "alt": "A sequence: isolate and protect the adjacent tooth; sectional matrix, ring and wedge; build the marginal ridge; fill the Class I remainder; check contact with floss and remove overhangs; adjust occlusion, polish.",
+  "description": [
+   "Isolate.",
+   "Matrix.",
+   "Marginal ridge.",
+   "Fill.",
+   "Check.",
+   "Polish."
+  ],
+  "course": "dentistry",
+  "lesson": "Direct posterior restorations",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Direct posterior restorations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-conformative-reorganised": {
+  "title": "Conformative or reorganised?",
+  "caption": "Restorations should not introduce interferences or leave a tooth high.",
+  "alt": "Two columns. Conformative: keep existing ICP and guidance, most simple work. Reorganised: new occlusion, often in RCP, when ICP is unsuitable or many teeth are restored, planned on articulated models.",
+  "description": [
+   "Conformative.",
+   "Reorganised."
+  ],
+  "course": "dentistry",
+  "lesson": "Occlusion in restorative dentistry",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Occlusion in restorative dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-coverage-options": {
+  "title": "How much tooth to cover",
+  "caption": "Crowning a vital tooth risks loss of vitality: a material risk.",
+  "alt": "Two columns. Onlay or partial coverage: protects cusps, preserves tissue, bonded. Full crown: maximal retention, removes a large proportion of coronal tooth.",
+  "description": [
+   "Onlay: conservative.",
+   "Crown: more removal."
+  ],
+  "course": "dentistry",
+  "lesson": "Crowns and onlays",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Crowns and onlays"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-crown-stages": {
+  "title": "Clinical stages of a crown",
+  "caption": "A good provisional protects the pulp, position and gingiva.",
+  "alt": "A sequence: assess and plan with consent; prepare with putty indices; impression or scan with retraction, occlusion and shade; provisional; fit, check margins, contacts, occlusion and appearance, then cement.",
+  "description": [
+   "Assess.",
+   "Prepare.",
+   "Impression.",
+   "Provisional.",
+   "Fit."
+  ],
+  "course": "dentistry",
+  "lesson": "Crowns and onlays",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Crowns and onlays"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-dam-when": {
+  "title": "When rubber dam is used",
+  "caption": "An inhaled object needs urgent hospital referral for a chest X-ray.",
+  "alt": "Three rows: root canal treatment, mandatory; adhesive restorations, strongly recommended; impossible, record why and use alternatives carefully.",
+  "description": [
+   "Mandatory for RCT.",
+   "Recommended for adhesives.",
+   "Record if impossible."
+  ],
+  "course": "dentistry",
+  "lesson": "Moisture control and rubber dam",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Moisture control and rubber dam"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-deep-lesion-ese": {
+  "title": "Deep and extremely deep (ESE 2019)",
+  "caption": "Preserving vitality avoids root canal treatment.",
+  "alt": "Two rows: deep, inner quarter of dentine with hard or firm dentine between caries and pulp; extremely deep, through the entire dentine thickness.",
+  "description": [
+   "Deep.",
+   "Extremely deep."
+  ],
+  "course": "dentistry",
+  "lesson": "Managing deep caries and the pulp",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Managing deep caries and the pulp"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-denture-problems": {
+  "title": "Denture problems",
+  "caption": "A non-healing ulcer two weeks after adjustment needs urgent referral (NICE NG12).",
+  "alt": "Four rows: denture stomatitis, red palate, Candida, night wear; angular cheilitis, reduced vertical dimension or Candida; excessive vertical dimension, clicking teeth and sore ridges; insufficient, collapsed appearance.",
+  "description": [
+   "Stomatitis.",
+   "Cheilitis.",
+   "OVD too high.",
+   "OVD too low."
+  ],
+  "course": "dentistry",
+  "lesson": "Complete dentures",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Complete dentures"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-denture-stages": {
+  "title": "Complete denture stages",
+  "caption": "Review after about a week to ease sore spots.",
+  "alt": "A sequence: primary impressions in stock trays; secondary impressions in special trays with border moulding; registration of vertical dimension and jaw relation; try-in in wax; fit; review.",
+  "description": [
+   "Primary.",
+   "Secondary.",
+   "Registration.",
+   "Try-in.",
+   "Fit.",
+   "Review."
+  ],
+  "course": "dentistry",
+  "lesson": "Complete dentures",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Complete dentures"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-double-seal": {
+  "title": "The interappointment seal",
+  "caption": "Coronal leakage between visits allows reinfection.",
+  "alt": "From top: glass ionomer outer seal; temporary material; sterile spacer; non-setting calcium hydroxide dressing in the canal. At least 3 to 4 mm thick.",
+  "description": [
+   "Glass ionomer.",
+   "Temporary.",
+   "Spacer.",
+   "Calcium hydroxide."
+  ],
+  "course": "dentistry",
+  "lesson": "Irrigation and disinfection",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Irrigation and disinfection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Glass ionomer > Temporary material > Sterile spacer > Calcium hydroxide"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-endo-failure-options": {
+  "title": "Options for a failing root filling",
+  "caption": "Refer complex cases to a specialist endodontist.",
+  "alt": "A sequence of options: monitor an uncertain shrinking lesion; non-surgical retreatment, usually first; surgical endodontics where retreatment is impossible or failed; extraction with or without replacement.",
+  "description": [
+   "Monitor.",
+   "Retreat.",
+   "Surgery.",
+   "Extract."
+  ],
+  "course": "dentistry",
+  "lesson": "Endodontic outcomes and retreatment",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Endodontic outcomes and retreatment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-endo-outcome": {
+  "title": "ESE outcome categories",
+  "caption": "Healing can take up to four years (Strindberg).",
+  "alt": "From best: favourable, no symptoms and normal PDL space; uncertain, lesion same size or smaller but not healed; unfavourable, signs of infection, new or larger lesion.",
+  "description": [
+   "Favourable.",
+   "Uncertain.",
+   "Unfavourable."
+  ],
+  "course": "dentistry",
+  "lesson": "Endodontic outcomes and retreatment",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Endodontic outcomes and retreatment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Favourable > Uncertain > Unfavourable"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-endo-success-factors": {
+  "title": "What affects success",
+  "caption": "Missed canals such as MB2 cause persistent infection.",
+  "alt": "Three rows: pre-operative, periapical lesion presence and size; intra-operative, length, density, patency, no errors; post-operative, coronal restoration and cuspal coverage.",
+  "description": [
+   "Pre-op.",
+   "Intra-op.",
+   "Post-op."
+  ],
+  "course": "dentistry",
+  "lesson": "Endodontic outcomes and retreatment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Endodontic outcomes and retreatment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-exposure-management": {
+  "title": "After a pulp exposure",
+  "caption": "Antibiotics are not indicated for pulpitis.",
+  "alt": "A chain: exposure; control bleeding with hypochlorite on a pledget; if controlled and no irreversible pulpitis, direct pulp cap or partial pulpotomy with calcium silicate; uncontrollable bleeding suggests deeper inflammation, full pulpotomy or pulpectomy.",
+  "description": [
+   "Exposure.",
+   "Haemostasis.",
+   "Cap or pulpotomy.",
+   "Else pulpectomy."
+  ],
+  "course": "dentistry",
+  "lesson": "Managing deep caries and the pulp",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Managing deep caries and the pulp"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-ferrule": {
+  "title": "Building up a root-filled tooth",
+  "caption": "A ferrule of 1.5–2 mm of sound dentine improves fracture resistance; posts do not strengthen teeth.",
+  "alt": "Layers from crown to apex: crown with ferrule gripping 1.5–2 mm of sound dentine; core; post only if needed; at least 4–5 mm of gutta-percha apically.",
+  "description": [
+   "Crown and ferrule.",
+   "Core.",
+   "Post if needed.",
+   "4–5 mm gutta-percha."
+  ],
+  "course": "dentistry",
+  "lesson": "Restoring the endodontically treated tooth",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Restoring the endodontically treated tooth"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-history-parts": {
+  "title": "Taking a dental history",
+  "caption": "The medical history is updated at every course of treatment.",
+  "alt": "Centre: history. Arms: presenting complaint; dental history (attendance, anxiety, habits, expectations); medical history (conditions, medicines, allergies); social history (smoking, alcohol, diet, occupation).",
+  "description": [
+   "Complaint.",
+   "Dental.",
+   "Medical.",
+   "Social."
+  ],
+  "course": "dentistry",
+  "lesson": "History, examination and treatment planning",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: History, examination and treatment planning"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Presenting complaint, Dental history, Medical history, Social history"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-implant-assessment": {
+  "title": "Implant suitability",
+  "caption": "Treat periodontal disease first; explain cost, time and lifelong maintenance.",
+  "alt": "Two columns. Medical: uncontrolled diabetes, smoking, head and neck radiotherapy, antiresorptives (MRONJ risk). Dental: periodontal disease, hygiene, bone volume, space, occlusion.",
+  "description": [
+   "Medical.",
+   "Dental."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental implants",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Dental implants"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-implant-complications": {
+  "title": "Implant complications",
+  "caption": "Peri-implantitis is the main biological threat.",
+  "alt": "Five rows: surgical, nerve injury, sinus perforation, bleeding; early failure, no osseointegration; biological, mucositis and peri-implantitis; mechanical, screw loosening, porcelain fracture; aesthetic, recession, grey show-through.",
+  "description": [
+   "Surgical.",
+   "Early failure.",
+   "Biological.",
+   "Mechanical.",
+   "Aesthetic."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental implants",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Dental implants"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-implant-stages": {
+  "title": "Stages of implant treatment",
+  "caption": "Altered sensation after lower implant surgery needs prompt review.",
+  "alt": "A sequence: assessment, often CBCT; restoratively driven planning with wax-up and surgical guide; placement and osseointegration; restoration, screw-retained or cemented; maintenance.",
+  "description": [
+   "Assess.",
+   "Plan.",
+   "Place.",
+   "Restore.",
+   "Maintain."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental implants",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Dental implants"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-injury-types": {
+  "title": "Injuries and first management",
+  "caption": "Follow IADT guidance.",
+  "alt": "Five rows: enamel–dentine fracture, restore or reattach; complicated crown fracture, pulp cap or partial pulpotomy; root fracture, reposition and splint; concussion or subluxation, monitor; luxation, reposition and splint.",
+  "description": [
+   "Crown fracture.",
+   "Complicated.",
+   "Root fracture.",
+   "Concussion.",
+   "Luxation."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental trauma in adults",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Dental trauma in adults"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-irrigation-protocol": {
+  "title": "A typical irrigation protocol",
+  "caption": "Never mix hypochlorite and chlorhexidine in the canal.",
+  "alt": "A sequence: rubber dam, side-vented needle loose 1–2 mm short; hypochlorite throughout shaping; EDTA after shaping for the smear layer; final hypochlorite with activation; dry with paper points.",
+  "description": [
+   "Set up.",
+   "Hypochlorite.",
+   "EDTA.",
+   "Final activated rinse.",
+   "Dry."
+  ],
+  "course": "dentistry",
+  "lesson": "Irrigation and disinfection",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Irrigation and disinfection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-kennedy": {
+  "title": "Kennedy classification",
+  "caption": "Extra saddles are modifications; free-end saddles tend to rotate.",
+  "alt": "Four rows: Class I, bilateral free-end; Class II, unilateral free-end; Class III, unilateral bounded; Class IV, single bounded saddle crossing the midline anteriorly.",
+  "description": [
+   "I.",
+   "II.",
+   "III.",
+   "IV."
+  ],
+  "course": "dentistry",
+  "lesson": "Removable partial dentures",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Removable partial dentures"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-layering": {
+  "title": "Layering an anterior composite",
+  "caption": "Take the shade first, before teeth dry and lighten.",
+  "alt": "From the palate outwards: palatal enamel shell on a silicone key; dentine shades recreating the core; enamel shades for the surface; finish and polish for texture and gloss.",
+  "description": [
+   "Palatal shell.",
+   "Dentine.",
+   "Enamel.",
+   "Polish."
+  ],
+  "course": "dentistry",
+  "lesson": "Direct anterior restorations",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Direct anterior restorations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Palatal enamel shell > Dentine shades > Enamel shades > Finish and polish"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-moisture-methods": {
+  "title": "Moisture control methods",
+  "caption": "Retraction cord and haemostatics control crevicular fluid.",
+  "alt": "Centre: dry field. Arms: aspiration; absorbent materials; retraction of tongue and cheeks; retraction cord; rubber dam.",
+  "description": [
+   "Aspiration.",
+   "Absorbents.",
+   "Retraction.",
+   "Cord.",
+   "Rubber dam."
+  ],
+  "course": "dentistry",
+  "lesson": "Moisture control and rubber dam",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Moisture control and rubber dam"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Aspiration, Absorbents, Soft tissue retraction, Retraction cord, Rubber dam"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-montgomery": {
+  "title": "Material risk (Montgomery, 2015)",
+  "caption": "Disclose any risk that is material in either sense.",
+  "alt": "Two rows: a risk a reasonable person in the patient's position would think significant; a risk the clinician knows this patient would think significant.",
+  "description": [
+   "Reasonable person.",
+   "This patient."
+  ],
+  "course": "dentistry",
+  "lesson": "Consent and shared decision-making in treatment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Consent and shared decision-making in treatment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-no-ferrule": {
+  "title": "When there is no ferrule",
+  "caption": "Place the definitive restoration promptly after root treatment.",
+  "alt": "Three options when too little sound dentine stands above the margin: crown lengthening; orthodontic extrusion; reconsider the prognosis.",
+  "description": [
+   "Crown lengthening.",
+   "Extrusion.",
+   "Reconsider."
+  ],
+  "course": "dentistry",
+  "lesson": "Restoring the endodontically treated tooth",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Restoring the endodontically treated tooth"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-obturation-quality": {
+  "title": "Judging a root filling",
+  "caption": "Review usually at one year.",
+  "alt": "Three rows: length, 0.5–2 mm from radiographic apex; density, no voids, continuous taper; extension errors, short leaves infection, overextended irritates.",
+  "description": [
+   "Length.",
+   "Density.",
+   "Errors."
+  ],
+  "course": "dentistry",
+  "lesson": "Root canal obturation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Root canal obturation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-obturation-ready": {
+  "title": "Ready to obturate?",
+  "caption": "The master cone fits at working length with tug-back.",
+  "alt": "Four boxes: shaped; disinfected; dry; symptom-free with no persistent exudate.",
+  "description": [
+   "Shaped.",
+   "Disinfected.",
+   "Dry.",
+   "Symptom-free."
+  ],
+  "course": "dentistry",
+  "lesson": "Root canal obturation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Root canal obturation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-obturation-techniques": {
+  "title": "Obturation techniques",
+  "caption": "None has clearly better outcomes when done well.",
+  "alt": "Four rows: cold lateral condensation; warm vertical compaction; single cone with calcium silicate sealer; carrier-based.",
+  "description": [
+   "Cold lateral.",
+   "Warm vertical.",
+   "Single cone.",
+   "Carrier."
+  ],
+  "course": "dentistry",
+  "lesson": "Root canal obturation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Root canal obturation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-occlusal-exam": {
+  "title": "Examining the occlusion",
+  "caption": "Mounted models on an articulator help in complex cases.",
+  "alt": "Four boxes: stability of ICP and posterior stops; contacts with articulating paper and shim stock; guidance and interferences; signs of parafunction.",
+  "description": [
+   "ICP stops.",
+   "Contacts.",
+   "Guidance.",
+   "Parafunction."
+  ],
+  "course": "dentistry",
+  "lesson": "Occlusion in restorative dentistry",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Occlusion in restorative dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-occlusion-terms": {
+  "title": "Occlusal positions and guidance",
+  "caption": "Non-working side contacts are generally the most damaging interferences.",
+  "alt": "Five rows: ICP, maximum intercuspation; RCP, first contact in the retruded hinge position; slide from RCP to ICP; canine guidance; group function.",
+  "description": [
+   "ICP.",
+   "RCP.",
+   "Slide.",
+   "Canine guidance.",
+   "Group function."
+  ],
+  "course": "dentistry",
+  "lesson": "Occlusion in restorative dentistry",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Occlusion in restorative dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-old-new-prep": {
+  "title": "Then and now",
+  "caption": "Resistance and retention still matter for non-adhesive materials.",
+  "alt": "Two columns. Black (amalgam): extension for prevention, fixed outline shapes, undercuts. Minimally invasive: shape set by caries and material, preserve marginal ridges, no undercuts for adhesives, seal non-cavitated lesions.",
+  "description": [
+   "Black.",
+   "Minimally invasive."
+  ],
+  "course": "dentistry",
+  "lesson": "Principles of cavity preparation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Principles of cavity preparation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-periapical-dx": {
+  "title": "Periapical diagnoses",
+  "caption": "Trace a sinus with a gutta-percha point and a radiograph.",
+  "alt": "Five rows: symptomatic apical periodontitis, tender to bite; asymptomatic, radiolucency only; acute apical abscess, rapid swelling; chronic apical abscess, draining sinus; condensing osteitis.",
+  "description": [
+   "Symptomatic AP.",
+   "Asymptomatic AP.",
+   "Acute abscess.",
+   "Chronic abscess.",
+   "Condensing osteitis."
+  ],
+  "course": "dentistry",
+  "lesson": "Pulp and periapical diagnosis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Pulp and periapical diagnosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-post-types": {
+  "title": "Fibre or metal post",
+  "caption": "Over-preparing the post space risks perforation or fracture.",
+  "alt": "Two rows: fibre posts, modulus closer to dentine; cast and prefabricated metal posts, stiffer.",
+  "description": [
+   "Fibre.",
+   "Metal."
+  ],
+  "course": "dentistry",
+  "lesson": "Restoring the endodontically treated tooth",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Restoring the endodontically treated tooth"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-posterior-materials": {
+  "title": "Choosing a posterior material",
+  "caption": "Composite is the default, but very large cavities, poor isolation and high risk reduce its survival.",
+  "alt": "Three rows: composite, appearance, minimal prep, technique sensitive; amalgam, durable, less sensitive, where permitted; glass ionomer, high risk, primary teeth, intermediate, wears in large load-bearing cavities.",
+  "description": [
+   "Composite.",
+   "Amalgam.",
+   "Glass ionomer."
+  ],
+  "course": "dentistry",
+  "lesson": "Direct posterior restorations",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Direct posterior restorations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-prep-errors": {
+  "title": "Canal preparation errors",
+  "caption": "Recapitulate and irrigate; inspect files and follow limits.",
+  "alt": "Centre: errors. Arms: ledge; zip; perforation; transportation; instrument separation.",
+  "description": [
+   "Ledge.",
+   "Zip.",
+   "Perforation.",
+   "Transportation.",
+   "Separation."
+  ],
+  "course": "dentistry",
+  "lesson": "Access and canal preparation",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Access and canal preparation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Ledge, Zip, Perforation, Transportation, Separated file"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-prep-principles": {
+  "title": "Principles of crown preparation",
+  "caption": "Use water cooling and putty indices to guide reduction.",
+  "alt": "Centre: preparation. Arms: preserve tooth and pulp; retention and resistance form; structural durability; marginal integrity; periodontal health.",
+  "description": [
+   "Preservation.",
+   "Retention.",
+   "Durability.",
+   "Margins.",
+   "Periodontium."
+  ],
+  "course": "dentistry",
+  "lesson": "Crowns and onlays",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Crowns and onlays"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Preserve tooth, pulp, Retention, resistance, Durability, Marginal integrity, Periodontal health"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-pulpal-dx": {
+  "title": "Pulpal diagnoses",
+  "caption": "Always compare sensibility responses with control teeth.",
+  "alt": "Four rows: reversible pulpitis, sharp short pain that stops with the stimulus; symptomatic irreversible, lingering or spontaneous pain, worse lying down; asymptomatic irreversible; necrosis, no response.",
+  "description": [
+   "Reversible.",
+   "Symptomatic irreversible.",
+   "Asymptomatic irreversible.",
+   "Necrosis."
+  ],
+  "course": "dentistry",
+  "lesson": "Pulp and periapical diagnosis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Pulp and periapical diagnosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-rbb-vs-conventional": {
+  "title": "Resin-bonded or conventional bridge",
+  "caption": "Long spans and multiple pontics fail more often.",
+  "alt": "Two columns. Resin-bonded: minimal preparation, cheaper, reversible, main failure debonding. Conventional: more retentive, heavy reduction, risk to pulp, suits heavily restored abutments.",
+  "description": [
+   "Resin-bonded.",
+   "Conventional."
+  ],
+  "course": "dentistry",
+  "lesson": "Fixed bridges",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Fixed bridges"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-removal-strategies": {
+  "title": "Caries removal in deep lesions",
+  "caption": "A well-sealed restoration is essential to arrest remaining caries.",
+  "alt": "Three rows: selective to soft, one visit, ESE recommended; stepwise, two visits months apart, second visit risks exposure; non-selective to hard, avoid, exposure risk.",
+  "description": [
+   "Selective.",
+   "Stepwise.",
+   "Non-selective."
+  ],
+  "course": "dentistry",
+  "lesson": "Managing deep caries and the pulp",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Managing deep caries and the pulp"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-restoration-failure": {
+  "title": "Why posterior restorations fail",
+  "caption": "Repair rather than replace partly failed restorations.",
+  "alt": "Four rows: secondary caries; fracture of restoration or tooth; overhangs, plaque and bone loss; open contacts, food packing.",
+  "description": [
+   "Secondary caries.",
+   "Fracture.",
+   "Overhang.",
+   "Open contact."
+  ],
+  "course": "dentistry",
+  "lesson": "Direct posterior restorations",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Direct posterior restorations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-retention-support-stability": {
+  "title": "Retention, support and stability",
+  "caption": "Two implants greatly improve a lower denture (McGill consensus).",
+  "alt": "Three rows: retention, resists displacement away, peripheral seal and saliva; support, resists movement towards, palate and ridges; stability, resists sideways movement, ridge shape and neutral zone.",
+  "description": [
+   "Retention.",
+   "Support.",
+   "Stability."
+  ],
+  "course": "dentistry",
+  "lesson": "Complete dentures",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Complete dentures"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-rpd-components": {
+  "title": "Components of a partial denture",
+  "caption": "Guide planes define the path of insertion.",
+  "alt": "Centre: partial denture. Arms: saddles; rests (support); clasps with reciprocal arms (retention, bracing); connectors; indirect retainers.",
+  "description": [
+   "Saddles.",
+   "Rests.",
+   "Clasps.",
+   "Connectors.",
+   "Indirect retainers."
+  ],
+  "course": "dentistry",
+  "lesson": "Removable partial dentures",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Removable partial dentures"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Saddles, Rests, Clasps, Connectors, Indirect retainers"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-rpd-design": {
+  "title": "Designing a partial denture",
+  "caption": "Keep gingival margins free; consider a shortened dental arch.",
+  "alt": "A sequence on surveyed models: saddles; support; retention; bracing; connectors.",
+  "description": [
+   "Saddles.",
+   "Support.",
+   "Retention.",
+   "Bracing.",
+   "Connectors."
+  ],
+  "course": "dentistry",
+  "lesson": "Removable partial dentures",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Removable partial dentures"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-rubber-dam-steps": {
+  "title": "Placing rubber dam",
+  "caption": "Use non-latex dam for latex allergy; check the patient can breathe comfortably.",
+  "alt": "A sequence: choose a clamp and tie floss to it; punch holes to match; place clamp and dam; floss through contacts and invert at margins; dam frame.",
+  "description": [
+   "Clamp, floss.",
+   "Punch.",
+   "Place.",
+   "Floss, invert.",
+   "Frame."
+  ],
+  "course": "dentistry",
+  "lesson": "Moisture control and rubber dam",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Moisture control and rubber dam"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-selective-zones": {
+  "title": "Where to stop removing caries",
+  "caption": "A good seal arrests the remaining bacteria.",
+  "alt": "Two rows: periphery, remove to hard dentine for a seal; over the pulp in deep lesions, selective removal to soft or leathery dentine.",
+  "description": [
+   "Periphery: hard.",
+   "Over pulp: soft or leathery."
+  ],
+  "course": "dentistry",
+  "lesson": "Principles of cavity preparation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Principles of cavity preparation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-sensibility-errors": {
+  "title": "When sensibility tests mislead",
+  "caption": "Electric tests check nerve response, not blood supply.",
+  "alt": "Two columns. False negative: recent trauma, young teeth, heavily restored. False positive: anxious patient, multi-rooted tooth with partial necrosis.",
+  "description": [
+   "False negative.",
+   "False positive."
+  ],
+  "course": "dentistry",
+  "lesson": "Pulp and periapical diagnosis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Pulp and periapical diagnosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-special-tests": {
+  "title": "Special tests and what they show",
+  "caption": "Tests are chosen from the history and examination findings.",
+  "alt": "Five rows: sensibility tests, pulp response; percussion and palpation, periapical or periodontal inflammation; radiographs, by selection criteria; bite test, cracked tooth; study models and photographs, complex cases.",
+  "description": [
+   "Sensibility.",
+   "Percussion.",
+   "Radiographs.",
+   "Bite test.",
+   "Models."
+  ],
+  "course": "dentistry",
+  "lesson": "History, examination and treatment planning",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: History, examination and treatment planning"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-swelling-urgency": {
+  "title": "Dental swelling: how urgent?",
+  "caption": "Antibiotics only for spreading infection or systemic involvement (SDCEP).",
+  "alt": "A chain: assess the swelling; airway compromise, call 999; spreading swelling, trismus, difficulty swallowing or fever with illness, same-day assessment and possible hospital referral; localised abscess, drain and remove the cause.",
+  "description": [
+   "Assess.",
+   "Airway: 999.",
+   "Spreading: same day.",
+   "Localised: drain."
+  ],
+  "course": "dentistry",
+  "lesson": "Pulp and periapical diagnosis",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Pulp and periapical diagnosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-trauma-red-flags": {
+  "title": "Send to the emergency department",
+  "caption": "Airway problems need a 999 call. Record how, when and where.",
+  "alt": "Four boxes: head injury or loss of consciousness; vomiting; neck pain; suspected jaw or facial fracture.",
+  "description": [
+   "Head injury.",
+   "Vomiting.",
+   "Neck pain.",
+   "Facial fracture."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental trauma in adults",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Dental trauma in adults"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-treatment-phases": {
+  "title": "Phased treatment planning",
+  "caption": "Present options, including no treatment, with costs and likely outcomes.",
+  "alt": "A sequence: emergency phase, pain and infection; stabilisation, prevention, periodontal therapy, caries control; reassessment; definitive phase, endodontics, crowns, bridges, dentures, implants; maintenance, recall by risk (NICE CG19).",
+  "description": [
+   "Emergency.",
+   "Stabilisation.",
+   "Reassessment.",
+   "Definitive.",
+   "Maintenance."
+  ],
+  "course": "dentistry",
+  "lesson": "History, examination and treatment planning",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: History, examination and treatment planning"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-valid-consent": {
+  "title": "Three conditions for valid consent",
+  "caption": "Consent is a process, not a signature, and can be withdrawn at any time.",
+  "alt": "Centre: valid consent. Arms: informed, including options, risks, benefits, costs and no treatment; capacity; voluntary.",
+  "description": [
+   "Informed.",
+   "Capacity.",
+   "Voluntary."
+  ],
+  "course": "dentistry",
+  "lesson": "Consent and shared decision-making in treatment",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Consent and shared decision-making in treatment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Informed, Capacity, Voluntary"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-wear-management": {
+  "title": "Managing tooth wear",
+  "caption": "Palatal erosion of upper anteriors suggests an intrinsic cause: refer to the GP sensitively.",
+  "alt": "A sequence: prevention (diet, straws, no brushing straight after acid, fluoride); refer if reflux or eating disorder suspected; monitor mild wear; restore for symptoms, function, appearance or rapid progression, often additive composite with the Dahl concept.",
+  "description": [
+   "Prevent.",
+   "Refer.",
+   "Monitor.",
+   "Restore."
+  ],
+  "course": "dentistry",
+  "lesson": "Managing tooth wear",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Managing tooth wear"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-wear-types": {
+  "title": "Four types of tooth wear",
+  "caption": "Most wear is multifactorial: erosion softens, mechanics remove.",
+  "alt": "Four rows: erosion, non-bacterial acid, extrinsic or intrinsic; attrition, tooth on tooth, bruxism; abrasion, external objects such as brushing; abfraction, proposed cervical flexural loss.",
+  "description": [
+   "Erosion.",
+   "Attrition.",
+   "Abrasion.",
+   "Abfraction."
+  ],
+  "course": "dentistry",
+  "lesson": "Managing tooth wear",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Managing tooth wear"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-working-length": {
+  "title": "Establishing working length",
+  "caption": "Record the length and reference point for each canal.",
+  "alt": "A chain: glide path; electronic apex locator; radiograph with a file in place; working length 0.5–2 mm short of the radiographic apex, near the apical constriction.",
+  "description": [
+   "Glide path.",
+   "Apex locator.",
+   "Radiograph.",
+   "Length set."
+  ],
+  "course": "dentistry",
+  "lesson": "Access and canal preparation",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u09.js: Access and canal preparation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

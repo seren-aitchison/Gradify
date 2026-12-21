@@ -1,0 +1,49 @@
+{
+ "id": "dent-bridge-parts",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Fixed bridges",
+ "title": "Parts of a bridge",
+ "caption": "Clean under the pontic with floss threaders or interdental brushes.",
+ "alt": "Centre: bridge. Arms: abutment, the supporting tooth; retainer, fixed to the abutment; pontic, the replacement tooth; connector, joining them.",
+ "description": [
+  "Abutment.",
+  "Retainer.",
+  "Pontic.",
+  "Connector."
+ ],
+ "terms": [
+  "abutment",
+  "retainers",
+  "pontic",
+  "connectors"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Bridge"
+ },
+ "arms": [
+  {
+   "label": "Abutment",
+   "note": "supporting tooth",
+   "dir": 45
+  },
+  {
+   "label": "Retainer",
+   "note": "on abutment",
+   "dir": 135
+  },
+  {
+   "label": "Pontic",
+   "note": "replaces tooth",
+   "dir": 225
+  },
+  {
+   "label": "Connector",
+   "note": "joins",
+   "dir": 315
+  }
+ ]
+}

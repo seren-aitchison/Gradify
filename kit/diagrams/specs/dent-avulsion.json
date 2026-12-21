@@ -1,0 +1,38 @@
+{
+ "id": "dent-avulsion",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Dental trauma in adults",
+ "title": "An avulsed permanent tooth",
+ "caption": "Review at set intervals for necrosis, resorption and ankylosis.",
+ "alt": "A chain: replant at the scene, holding the crown, brief rinse if dirty; if not, store in milk, saline or saliva, not water; flexible splint about two weeks; root canal treatment for mature teeth within about two weeks.",
+ "description": [
+  "Replant.",
+  "Or store.",
+  "Splint.",
+  "RCT."
+ ],
+ "terms": [
+  "replantation",
+  "milk, saline",
+  "flexible splint",
+  "Avulsion"
+ ],
+ "kind": "chain",
+ "end": "RCT for mature teeth within ~2 weeks",
+ "steps": [
+  {
+   "label": "Replant at scene",
+   "note": "hold the crown"
+  },
+  {
+   "label": "Else store",
+   "note": "milk, saline, saliva; not water"
+  },
+  {
+   "label": "Flexible splint",
+   "note": "~2 weeks"
+  }
+ ]
+}

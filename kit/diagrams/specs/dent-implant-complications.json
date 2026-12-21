@@ -1,0 +1,92 @@
+{
+ "id": "dent-implant-complications",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Dental implants",
+ "title": "Implant complications",
+ "caption": "Peri-implantitis is the main biological threat.",
+ "alt": "Five rows: surgical, nerve injury, sinus perforation, bleeding; early failure, no osseointegration; biological, mucositis and peri-implantitis; mechanical, screw loosening, porcelain fracture; aesthetic, recession, grey show-through.",
+ "description": [
+  "Surgical.",
+  "Early failure.",
+  "Biological.",
+  "Mechanical.",
+  "Aesthetic."
+ ],
+ "terms": [
+  "nerve injury",
+  "Early failure",
+  "Biological",
+  "Mechanical",
+  "Aesthetic"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Surgical",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Nerve, sinus, bleeding",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Early failure",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "No osseointegration",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Biological",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Mucositis, peri-implantitis",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Mechanical",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Screws, porcelain",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Aesthetic",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Recession, grey show",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

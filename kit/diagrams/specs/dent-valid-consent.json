@@ -1,0 +1,42 @@
+{
+ "id": "dent-valid-consent",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Consent and shared decision-making in treatment",
+ "title": "Three conditions for valid consent",
+ "caption": "Consent is a process, not a signature, and can be withdrawn at any time.",
+ "alt": "Centre: valid consent. Arms: informed, including options, risks, benefits, costs and no treatment; capacity; voluntary.",
+ "description": [
+  "Informed.",
+  "Capacity.",
+  "Voluntary."
+ ],
+ "terms": [
+  "valid",
+  "informed",
+  "capacity",
+  "voluntarily"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "Valid consent"
+ },
+ "arms": [
+  {
+   "label": "Informed",
+   "note": "options, risks, costs",
+   "dir": 90
+  },
+  {
+   "label": "Capacity",
+   "dir": 210
+  },
+  {
+   "label": "Voluntary",
+   "note": "no pressure",
+   "dir": 330
+  }
+ ]
+}

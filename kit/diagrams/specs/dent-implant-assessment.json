@@ -1,0 +1,88 @@
+{
+ "id": "dent-implant-assessment",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Dental implants",
+ "title": "Implant suitability",
+ "caption": "Treat periodontal disease first; explain cost, time and lifelong maintenance.",
+ "alt": "Two columns. Medical: uncontrolled diabetes, smoking, head and neck radiotherapy, antiresorptives (MRONJ risk). Dental: periodontal disease, hygiene, bone volume, space, occlusion.",
+ "description": [
+  "Medical.",
+  "Dental."
+ ],
+ "terms": [
+  "Medical factors",
+  "Dental factors",
+  "medication-related osteonecrosis of the jaw",
+  "antiresorptive"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Medical",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Dental",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Uncontrolled diabetes",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Periodontal disease",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Smoking",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Oral hygiene",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Radiotherapy",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Bone volume, space",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Antiresorptives (MRONJ)",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Occlusion",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

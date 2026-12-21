@@ -1,0 +1,37 @@
+{
+ "id": "dent-exposure-management",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Managing deep caries and the pulp",
+ "title": "After a pulp exposure",
+ "caption": "Antibiotics are not indicated for pulpitis.",
+ "alt": "A chain: exposure; control bleeding with hypochlorite on a pledget; if controlled and no irreversible pulpitis, direct pulp cap or partial pulpotomy with calcium silicate; uncontrollable bleeding suggests deeper inflammation, full pulpotomy or pulpectomy.",
+ "description": [
+  "Exposure.",
+  "Haemostasis.",
+  "Cap or pulpotomy.",
+  "Else pulpectomy."
+ ],
+ "terms": [
+  "direct pulp capping",
+  "pulpotomy",
+  "sodium hypochlorite",
+  "pulpectomy"
+ ],
+ "kind": "chain",
+ "end": "No: deeper pulpotomy or pulpectomy",
+ "steps": [
+  {
+   "label": "Exposure"
+  },
+  {
+   "label": "Hypochlorite pledget",
+   "note": "bleeding stops?"
+  },
+  {
+   "label": "Yes: cap or partial pulpotomy",
+   "note": "calcium silicate"
+  }
+ ]
+}

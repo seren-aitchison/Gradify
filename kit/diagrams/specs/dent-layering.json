@@ -1,0 +1,54 @@
+{
+ "id": "dent-layering",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Direct anterior restorations",
+ "title": "Layering an anterior composite",
+ "caption": "Take the shade first, before teeth dry and lighten.",
+ "alt": "From the palate outwards: palatal enamel shell on a silicone key; dentine shades recreating the core; enamel shades for the surface; finish and polish for texture and gloss.",
+ "description": [
+  "Palatal shell.",
+  "Dentine.",
+  "Enamel.",
+  "Polish."
+ ],
+ "terms": [
+  "palatal enamel shell",
+  "palatal key",
+  "dentine shades",
+  "enamel shades",
+  "polishing"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "",
+ "expect": [
+  "Palatal enamel shell",
+  "Dentine shades",
+  "Enamel shades",
+  "Finish and polish"
+ ],
+ "items": [
+  {
+   "label": "Palatal enamel shell",
+   "detail": "silicone key",
+   "colour": "a1"
+  },
+  {
+   "label": "Dentine shades",
+   "detail": "opaque core",
+   "colour": "a3"
+  },
+  {
+   "label": "Enamel shades",
+   "detail": "translucent surface",
+   "colour": "a4"
+  },
+  {
+   "label": "Finish and polish",
+   "detail": "texture, gloss",
+   "colour": "a5"
+  }
+ ]
+}

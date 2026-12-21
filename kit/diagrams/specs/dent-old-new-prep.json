@@ -1,0 +1,75 @@
+{
+ "id": "dent-old-new-prep",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Principles of cavity preparation",
+ "title": "Then and now",
+ "caption": "Resistance and retention still matter for non-adhesive materials.",
+ "alt": "Two columns. Black (amalgam): extension for prevention, fixed outline shapes, undercuts. Minimally invasive: shape set by caries and material, preserve marginal ridges, no undercuts for adhesives, seal non-cavitated lesions.",
+ "description": [
+  "Black.",
+  "Minimally invasive."
+ ],
+ "terms": [
+  "extension for prevention",
+  "marginal ridges",
+  "Minimally invasive"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Black (amalgam)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Minimally invasive",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Extension for prevention",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Seal, don't drill, where suitable",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Fixed outline",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Set by caries extent",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Undercuts",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "None for adhesives",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

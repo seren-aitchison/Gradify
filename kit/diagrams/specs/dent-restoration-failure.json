@@ -1,0 +1,78 @@
+{
+ "id": "dent-restoration-failure",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Direct posterior restorations",
+ "title": "Why posterior restorations fail",
+ "caption": "Repair rather than replace partly failed restorations.",
+ "alt": "Four rows: secondary caries; fracture of restoration or tooth; overhangs, plaque and bone loss; open contacts, food packing.",
+ "description": [
+  "Secondary caries.",
+  "Fracture.",
+  "Overhang.",
+  "Open contact."
+ ],
+ "terms": [
+  "secondary caries",
+  "fracture",
+  "Overhangs",
+  "Open contacts"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Secondary caries",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "High caries risk",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Fracture",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Bruxism, large cavity",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Overhang",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Plaque, bone loss",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Open contact",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Food packing",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

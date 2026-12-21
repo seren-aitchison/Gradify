@@ -1,0 +1,105 @@
+{
+ "id": "dent-black-classes",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Principles of cavity preparation",
+ "title": "G. V. Black's classification",
+ "caption": "Black (1908) also set outline, resistance, retention and convenience form.",
+ "alt": "Six rows: Class I pits and fissures; II approximal posterior; III approximal anterior, not incisal edge; IV approximal anterior with incisal edge; V cervical; VI cusp tips.",
+ "description": [
+  "I.",
+  "II.",
+  "III.",
+  "IV.",
+  "V.",
+  "VI."
+ ],
+ "terms": [
+  "G. V. Black",
+  "Class I",
+  "Class II",
+  "Class V",
+  "Class VI"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Class I",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Pits and fissures",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Class II",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Approximal, posterior",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Class III",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Approximal, anterior",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Class IV",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Anterior + incisal edge",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Class V",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Cervical",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Class VI",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Cusp tips",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

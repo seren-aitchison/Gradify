@@ -1,0 +1,47 @@
+{
+ "id": "dent-class-ii-steps",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Direct posterior restorations",
+ "title": "Restoring a Class II cavity",
+ "caption": "Building the marginal ridge first turns a Class II into a Class I.",
+ "alt": "A sequence: isolate and protect the adjacent tooth; sectional matrix, ring and wedge; build the marginal ridge; fill the Class I remainder; check contact with floss and remove overhangs; adjust occlusion, polish.",
+ "description": [
+  "Isolate.",
+  "Matrix.",
+  "Marginal ridge.",
+  "Fill.",
+  "Check.",
+  "Polish."
+ ],
+ "terms": [
+  "sectional matrix",
+  "wedge",
+  "marginal ridge",
+  "overhangs"
+ ],
+ "kind": "sequence",
+ "end": "Adjust occlusion, polish",
+ "steps": [
+  {
+   "label": "Isolate",
+   "note": "protect neighbour"
+  },
+  {
+   "label": "Sectional matrix, wedge",
+   "note": "tight contact"
+  },
+  {
+   "label": "Build marginal ridge",
+   "note": "Class II → I"
+  },
+  {
+   "label": "Fill remainder"
+  },
+  {
+   "label": "Floss contact",
+   "note": "remove overhangs"
+  }
+ ]
+}

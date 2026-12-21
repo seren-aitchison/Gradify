@@ -1,0 +1,38 @@
+{
+ "id": "dent-endo-failure-options",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Endodontic outcomes and retreatment",
+ "title": "Options for a failing root filling",
+ "caption": "Refer complex cases to a specialist endodontist.",
+ "alt": "A sequence of options: monitor an uncertain shrinking lesion; non-surgical retreatment, usually first; surgical endodontics where retreatment is impossible or failed; extraction with or without replacement.",
+ "description": [
+  "Monitor.",
+  "Retreat.",
+  "Surgery.",
+  "Extract."
+ ],
+ "terms": [
+  "Non-surgical retreatment",
+  "Surgical endodontics",
+  "apicectomy",
+  "Extraction"
+ ],
+ "kind": "sequence",
+ "end": "Extraction ± replacement",
+ "steps": [
+  {
+   "label": "Monitor",
+   "note": "shrinking lesion"
+  },
+  {
+   "label": "Non-surgical retreatment",
+   "note": "usually first"
+  },
+  {
+   "label": "Surgical endodontics",
+   "note": "apicectomy"
+  }
+ ]
+}

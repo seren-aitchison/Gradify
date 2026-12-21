@@ -1,0 +1,76 @@
+{
+ "id": "dent-aesthetic-bonding",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Direct anterior restorations",
+ "title": "Composite bonding: pros and cons",
+ "caption": "In the UK only registered dental professionals may provide whitening.",
+ "alt": "Two columns. Pros: little or no preparation, reversible, repairable, closes diastemas. Cons: stains, chips, needs maintenance; whiten first to set the shade.",
+ "description": [
+  "Pros.",
+  "Cons."
+ ],
+ "terms": [
+  "diastemas",
+  "reversible and repairable",
+  "stain and chip",
+  "Whitening"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Pros",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cons",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Little or no prep",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Stains over time",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Reversible, repairable",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Chips",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Closes diastemas",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Maintenance, cost",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

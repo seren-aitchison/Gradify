@@ -1,0 +1,65 @@
+{
+ "id": "dent-anterior-classes",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Direct anterior restorations",
+ "title": "Anterior cavity tips",
+ "caption": "Non-carious cervical lesions may not need restoration.",
+ "alt": "Three rows: Class III, palatal approach to keep labial enamel; Class IV, palatal key and short labial bevel; Class V, retraction cord or clamp, RMGI or composite.",
+ "description": [
+  "Class III.",
+  "Class IV.",
+  "Class V."
+ ],
+ "terms": [
+  "Class III",
+  "Class IV",
+  "Class V",
+  "palatal key"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Class III",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Palatal approach",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Class IV",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Palatal key, labial bevel",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Class V",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cord or clamp; RMGI/composite",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

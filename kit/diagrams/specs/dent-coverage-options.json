@@ -1,0 +1,76 @@
+{
+ "id": "dent-coverage-options",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Crowns and onlays",
+ "title": "How much tooth to cover",
+ "caption": "Crowning a vital tooth risks loss of vitality: a material risk.",
+ "alt": "Two columns. Onlay or partial coverage: protects cusps, preserves tissue, bonded. Full crown: maximal retention, removes a large proportion of coronal tooth.",
+ "description": [
+  "Onlay: conservative.",
+  "Crown: more removal."
+ ],
+ "terms": [
+  "Onlays",
+  "partial-coverage",
+  "full-coverage crown",
+  "loss of pulp vitality"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Onlay / partial",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Full crown",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Protects cusps",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Covers all",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Preserves tissue",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Removes much tooth",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Bonded",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Retentive form",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

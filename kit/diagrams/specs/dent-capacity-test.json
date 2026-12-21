@@ -1,0 +1,35 @@
+{
+ "id": "dent-capacity-test",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Consent and shared decision-making in treatment",
+ "title": "Assessing capacity (MCA 2005)",
+ "caption": "An unwise decision does not by itself show lack of capacity. Under-16s may be Gillick competent.",
+ "alt": "A chain: presume capacity; for this decision can the person understand, retain, weigh and communicate? If not, act in best interests, consulting carers or an attorney.",
+ "description": [
+  "Presume.",
+  "Four abilities.",
+  "Best interests."
+ ],
+ "terms": [
+  "Mental Capacity Act 2005",
+  "understand, retain, weigh",
+  "best interests",
+  "Gillick competent"
+ ],
+ "kind": "chain",
+ "end": "If lacking: best interests",
+ "steps": [
+  {
+   "label": "Presume capacity"
+  },
+  {
+   "label": "Decision-specific test",
+   "note": "understand, retain"
+  },
+  {
+   "label": "Weigh, communicate"
+  }
+ ]
+}

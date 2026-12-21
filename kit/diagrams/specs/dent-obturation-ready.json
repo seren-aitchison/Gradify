@@ -1,0 +1,53 @@
+{
+ "id": "dent-obturation-ready",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Root canal obturation",
+ "title": "Ready to obturate?",
+ "caption": "The master cone fits at working length with tug-back.",
+ "alt": "Four boxes: shaped; disinfected; dry; symptom-free with no persistent exudate.",
+ "description": [
+  "Shaped.",
+  "Disinfected.",
+  "Dry.",
+  "Symptom-free."
+ ],
+ "terms": [
+  "shaped",
+  "disinfected",
+  "dry",
+  "tug-back"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Shaped",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Disinfected",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Dry",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "No exudate",
+   "note": "symptom-free",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

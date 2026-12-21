@@ -1,0 +1,52 @@
+{
+ "id": "dent-bewe",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Managing tooth wear",
+ "title": "BEWE scores",
+ "caption": "Sextant scores are summed into a cumulative score that guides management.",
+ "alt": "From 3 down to 0: 3, hard tissue loss over half the surface; 2, distinct defect under half; 1, initial loss of surface texture; 0, no wear.",
+ "description": [
+  "3.",
+  "2.",
+  "1.",
+  "0."
+ ],
+ "terms": [
+  "Basic Erosive Wear Examination (BEWE)",
+  "cumulative score",
+  "initial loss of surface texture"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "",
+ "expect": [
+  "3",
+  "2",
+  "1",
+  "0"
+ ],
+ "items": [
+  {
+   "label": "3",
+   "detail": ">50% of surface",
+   "colour": "a1"
+  },
+  {
+   "label": "2",
+   "detail": "Defect <50%",
+   "colour": "a3"
+  },
+  {
+   "label": "1",
+   "detail": "Surface texture lost",
+   "colour": "a4"
+  },
+  {
+   "label": "0",
+   "detail": "No wear",
+   "colour": "a5"
+  }
+ ]
+}

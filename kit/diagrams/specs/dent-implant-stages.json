@@ -1,0 +1,43 @@
+{
+ "id": "dent-implant-stages",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Dental implants",
+ "title": "Stages of implant treatment",
+ "caption": "Altered sensation after lower implant surgery needs prompt review.",
+ "alt": "A sequence: assessment, often CBCT; restoratively driven planning with wax-up and surgical guide; placement and osseointegration; restoration, screw-retained or cemented; maintenance.",
+ "description": [
+  "Assess.",
+  "Plan.",
+  "Place.",
+  "Restore.",
+  "Maintain."
+ ],
+ "terms": [
+  "CBCT",
+  "surgical guide",
+  "osseointegration",
+  "screw-retained"
+ ],
+ "kind": "sequence",
+ "end": "Maintenance for life",
+ "steps": [
+  {
+   "label": "Assess",
+   "note": "CBCT"
+  },
+  {
+   "label": "Plan",
+   "note": "wax-up, guide"
+  },
+  {
+   "label": "Place",
+   "note": "osseointegration"
+  },
+  {
+   "label": "Restore",
+   "note": "screw or cement"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "dent-no-ferrule",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Restoring the endodontically treated tooth",
+ "title": "When there is no ferrule",
+ "caption": "Place the definitive restoration promptly after root treatment.",
+ "alt": "Three options when too little sound dentine stands above the margin: crown lengthening; orthodontic extrusion; reconsider the prognosis.",
+ "description": [
+  "Crown lengthening.",
+  "Extrusion.",
+  "Reconsider."
+ ],
+ "terms": [
+  "crown lengthening",
+  "orthodontic extrusion",
+  "prognosis"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Crown lengthening",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Expose more dentine",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Orthodontic extrusion",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Bring root up",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Reconsider prognosis",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Extraction options",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "dent-kennedy",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Removable partial dentures",
+ "title": "Kennedy classification",
+ "caption": "Extra saddles are modifications; free-end saddles tend to rotate.",
+ "alt": "Four rows: Class I, bilateral free-end; Class II, unilateral free-end; Class III, unilateral bounded; Class IV, single bounded saddle crossing the midline anteriorly.",
+ "description": [
+  "I.",
+  "II.",
+  "III.",
+  "IV."
+ ],
+ "terms": [
+  "Kennedy classification",
+  "bilateral free-end",
+  "unilateral free-end",
+  "unilateral bounded",
+  "crossing the midline"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Class I",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Bilateral free-end",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Class II",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Unilateral free-end",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Class III",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Unilateral bounded",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Class IV",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Anterior, crosses midline",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

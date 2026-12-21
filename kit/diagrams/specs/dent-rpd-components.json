@@ -1,0 +1,56 @@
+{
+ "id": "dent-rpd-components",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Removable partial dentures",
+ "title": "Components of a partial denture",
+ "caption": "Guide planes define the path of insertion.",
+ "alt": "Centre: partial denture. Arms: saddles; rests (support); clasps with reciprocal arms (retention, bracing); connectors; indirect retainers.",
+ "description": [
+  "Saddles.",
+  "Rests.",
+  "Clasps.",
+  "Connectors.",
+  "Indirect retainers."
+ ],
+ "terms": [
+  "Saddles",
+  "Rests",
+  "Clasps",
+  "Connectors",
+  "Indirect retainers"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Partial denture"
+ },
+ "arms": [
+  {
+   "label": "Saddles",
+   "note": "carry teeth",
+   "dir": 0
+  },
+  {
+   "label": "Rests",
+   "note": "support",
+   "dir": 72
+  },
+  {
+   "label": "Clasps",
+   "note": "retention, reciprocation",
+   "dir": 144
+  },
+  {
+   "label": "Connectors",
+   "note": "plate, bar",
+   "dir": 216
+  },
+  {
+   "label": "Indirect retainers",
+   "note": "resist rotation",
+   "dir": 288
+  }
+ ]
+}

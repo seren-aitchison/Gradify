@@ -1,0 +1,39 @@
+{
+ "id": "dent-rubber-dam-steps",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Moisture control and rubber dam",
+ "title": "Placing rubber dam",
+ "caption": "Use non-latex dam for latex allergy; check the patient can breathe comfortably.",
+ "alt": "A sequence: choose a clamp and tie floss to it; punch holes to match; place clamp and dam; floss through contacts and invert at margins; dam frame.",
+ "description": [
+  "Clamp, floss.",
+  "Punch.",
+  "Place.",
+  "Floss, invert.",
+  "Frame."
+ ],
+ "terms": [
+  "clamp",
+  "Punch holes",
+  "invert",
+  "non-latex dam"
+ ],
+ "kind": "sequence",
+ "end": "Frame; check breathing",
+ "steps": [
+  {
+   "label": "Clamp + floss safety line"
+  },
+  {
+   "label": "Punch holes"
+  },
+  {
+   "label": "Place clamp and dam"
+  },
+  {
+   "label": "Floss contacts, invert"
+  }
+ ]
+}

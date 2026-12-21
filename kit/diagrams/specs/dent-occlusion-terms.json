@@ -1,0 +1,92 @@
+{
+ "id": "dent-occlusion-terms",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Occlusion in restorative dentistry",
+ "title": "Occlusal positions and guidance",
+ "caption": "Non-working side contacts are generally the most damaging interferences.",
+ "alt": "Five rows: ICP, maximum intercuspation; RCP, first contact in the retruded hinge position; slide from RCP to ICP; canine guidance; group function.",
+ "description": [
+  "ICP.",
+  "RCP.",
+  "Slide.",
+  "Canine guidance.",
+  "Group function."
+ ],
+ "terms": [
+  "intercuspal position (ICP)",
+  "retruded contact position (RCP)",
+  "slide",
+  "canine guidance",
+  "group function"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "ICP",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Teeth fit most fully",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "RCP",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Retruded hinge contact",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Slide",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "RCP → ICP, usually small",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Canine guidance",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Canines alone",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Group function",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Several teeth",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

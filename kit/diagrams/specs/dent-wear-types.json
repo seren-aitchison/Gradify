@@ -1,0 +1,78 @@
+{
+ "id": "dent-wear-types",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Managing tooth wear",
+ "title": "Four types of tooth wear",
+ "caption": "Most wear is multifactorial: erosion softens, mechanics remove.",
+ "alt": "Four rows: erosion, non-bacterial acid, extrinsic or intrinsic; attrition, tooth on tooth, bruxism; abrasion, external objects such as brushing; abfraction, proposed cervical flexural loss.",
+ "description": [
+  "Erosion.",
+  "Attrition.",
+  "Abrasion.",
+  "Abfraction."
+ ],
+ "terms": [
+  "Erosion",
+  "Attrition",
+  "Abrasion",
+  "Abfraction"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Erosion",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Acid: diet or reflux",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Attrition",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Tooth on tooth",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Abrasion",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Brushing, objects",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Abfraction",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Cervical flexure (proposed)",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

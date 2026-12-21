@@ -1,0 +1,65 @@
+{
+ "id": "dent-endo-success-factors",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Endodontic outcomes and retreatment",
+ "title": "What affects success",
+ "caption": "Missed canals such as MB2 cause persistent infection.",
+ "alt": "Three rows: pre-operative, periapical lesion presence and size; intra-operative, length, density, patency, no errors; post-operative, coronal restoration and cuspal coverage.",
+ "description": [
+  "Pre-op.",
+  "Intra-op.",
+  "Post-op."
+ ],
+ "terms": [
+  "Pre-operative",
+  "Intra-operative",
+  "Post-operative",
+  "coronal restoration"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Pre-operative",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Periapical lesion?",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Intra-operative",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Length, density, no errors",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Post-operative",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Coronal seal, cusp cover",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

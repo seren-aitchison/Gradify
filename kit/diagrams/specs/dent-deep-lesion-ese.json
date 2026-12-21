@@ -1,0 +1,51 @@
+{
+ "id": "dent-deep-lesion-ese",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Managing deep caries and the pulp",
+ "title": "Deep and extremely deep (ESE 2019)",
+ "caption": "Preserving vitality avoids root canal treatment.",
+ "alt": "Two rows: deep, inner quarter of dentine with hard or firm dentine between caries and pulp; extremely deep, through the entire dentine thickness.",
+ "description": [
+  "Deep.",
+  "Extremely deep."
+ ],
+ "terms": [
+  "deep lesion",
+  "extremely deep lesion",
+  "inner quarter of dentine"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Deep",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Inner ¼ dentine; firm zone left",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Extremely deep",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Through whole dentine",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

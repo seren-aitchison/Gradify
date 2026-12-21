@@ -1,0 +1,75 @@
+{
+ "id": "dent-sensibility-errors",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Pulp and periapical diagnosis",
+ "title": "When sensibility tests mislead",
+ "caption": "Electric tests check nerve response, not blood supply.",
+ "alt": "Two columns. False negative: recent trauma, young teeth, heavily restored. False positive: anxious patient, multi-rooted tooth with partial necrosis.",
+ "description": [
+  "False negative.",
+  "False positive."
+ ],
+ "terms": [
+  "false negatives",
+  "false positives",
+  "electric pulp tests"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "False negative",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "False positive",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Recent trauma",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Anxious patient",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Young, immature teeth",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Partial necrosis",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Heavily restored",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Multi-rooted teeth",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

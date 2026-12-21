@@ -1,0 +1,46 @@
+{
+ "id": "dent-endo-outcome",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Endodontic outcomes and retreatment",
+ "title": "ESE outcome categories",
+ "caption": "Healing can take up to four years (Strindberg).",
+ "alt": "From best: favourable, no symptoms and normal PDL space; uncertain, lesion same size or smaller but not healed; unfavourable, signs of infection, new or larger lesion.",
+ "description": [
+  "Favourable.",
+  "Uncertain.",
+  "Unfavourable."
+ ],
+ "terms": [
+  "favourable",
+  "uncertain",
+  "unfavourable",
+  "Strindberg"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "arrowLabel": "",
+ "expect": [
+  "Favourable",
+  "Uncertain",
+  "Unfavourable"
+ ],
+ "items": [
+  {
+   "label": "Favourable",
+   "detail": "no symptoms, normal PDL",
+   "colour": "a1"
+  },
+  {
+   "label": "Uncertain",
+   "detail": "lesion same or smaller",
+   "colour": "a3"
+  },
+  {
+   "label": "Unfavourable",
+   "detail": "infection, lesion new or larger",
+   "colour": "a4"
+  }
+ ]
+}

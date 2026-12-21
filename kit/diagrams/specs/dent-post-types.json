@@ -1,0 +1,51 @@
+{
+ "id": "dent-post-types",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Restoring the endodontically treated tooth",
+ "title": "Fibre or metal post",
+ "caption": "Over-preparing the post space risks perforation or fracture.",
+ "alt": "Two rows: fibre posts, modulus closer to dentine; cast and prefabricated metal posts, stiffer.",
+ "description": [
+  "Fibre.",
+  "Metal."
+ ],
+ "terms": [
+  "Fibre posts",
+  "prefabricated metal posts",
+  "modulus"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Fibre post",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Modulus near dentine",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cast / metal post",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Stiffer",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "dent-trauma-red-flags",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Dental trauma in adults",
+ "title": "Send to the emergency department",
+ "caption": "Airway problems need a 999 call. Record how, when and where.",
+ "alt": "Four boxes: head injury or loss of consciousness; vomiting; neck pain; suspected jaw or facial fracture.",
+ "description": [
+  "Head injury.",
+  "Vomiting.",
+  "Neck pain.",
+  "Facial fracture."
+ ],
+ "terms": [
+  "head injury",
+  "urgent hospital assessment",
+  "999 call"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Head injury, LOC",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Vomiting",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Neck pain",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Jaw/facial fracture",
+   "col": 3,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

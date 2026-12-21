@@ -1,0 +1,78 @@
+{
+ "id": "dent-obturation-techniques",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u09",
+ "lesson": "Root canal obturation",
+ "title": "Obturation techniques",
+ "caption": "None has clearly better outcomes when done well.",
+ "alt": "Four rows: cold lateral condensation; warm vertical compaction; single cone with calcium silicate sealer; carrier-based.",
+ "description": [
+  "Cold lateral.",
+  "Warm vertical.",
+  "Single cone.",
+  "Carrier."
+ ],
+ "terms": [
+  "Cold lateral condensation",
+  "Warm vertical compaction",
+  "Single-cone",
+  "Carrier-based"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cold lateral",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Spreader; well studied",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Warm vertical",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Fills irregularities",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Single cone",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Calcium silicate sealer",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Carrier-based",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Heated GP on core",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}
