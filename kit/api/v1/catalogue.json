@@ -112,6 +112,18 @@
    "syllabus": "/kit/api/v1/courses/ecology.json"
   },
   {
+   "slug": "economics",
+   "name": "Economics",
+   "site": "EconGradify",
+   "status": "soon",
+   "accent": "#2f7f6f",
+   "page": "/econgradify/course/",
+   "units": 18,
+   "lessons": 120,
+   "lessonsWritten": 0,
+   "syllabus": "/kit/api/v1/courses/economics.json"
+  },
+  {
    "slug": "engineering",
    "name": "Engineering",
    "site": "EngineerGradify",

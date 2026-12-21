@@ -1,0 +1,954 @@
+{
+ "api": 1,
+ "slug": "economics",
+ "name": "Economics",
+ "site": "EconGradify",
+ "unitWord": "School",
+ "levels": [
+  "Foundation",
+  "Application",
+  "Evaluation"
+ ],
+ "notice": "<b>Study material, not financial or investment advice.</b> EconGradify explains how economists think about markets, policy and the economy. No lesson is written yet. When they are, they are drafted with AI assistance and are not reviewed by subject experts until each school says so, so check important points against your course materials and the exam board's specification.",
+ "notes": "/kit/courses/economics/notes/{unit}.js",
+ "tracks": [
+  {
+   "name": "Stage 1 · Microeconomics",
+   "units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "from": "#2f7f6f",
+   "to": "#22d3ee"
+  },
+  {
+   "name": "Stage 2 · Macroeconomics",
+   "units": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "from": "#22d3ee",
+   "to": "#6366f1"
+  },
+  {
+   "name": "Stage 3 · Beyond the specification",
+   "units": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "from": "#6366f1",
+   "to": "#f59e0b"
+  }
+ ],
+ "paths": [
+  {
+   "id": "alevel",
+   "name": "A level core",
+   "sub": "Every school that follows the AQA A level specification, in order.",
+   "units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "select": null
+  },
+  {
+   "id": "micro",
+   "name": "Microeconomics",
+   "sub": "Choices, markets, firms, labour and market failure.",
+   "units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "select": null
+  },
+  {
+   "id": "macro",
+   "name": "Macroeconomics",
+   "sub": "Growth, inflation, jobs, money, policy and the world economy.",
+   "units": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "select": null
+  },
+  {
+   "id": "thinking",
+   "name": "Thinking like an economist",
+   "sub": "Data skills, behaviour, development and the history of ideas.",
+   "units": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "select": null
+  }
+ ],
+ "exams": [
+  {
+   "id": "stage-1",
+   "title": "Stage 1 · Microeconomics",
+   "sub": "Mixed questions from every written school in this stage.",
+   "units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "path": null,
+   "count": 20,
+   "minutes": 30,
+   "pass": 0.7,
+   "format": "science"
+  },
+  {
+   "id": "stage-2",
+   "title": "Stage 2 · Macroeconomics",
+   "sub": "Mixed questions from every written school in this stage.",
+   "units": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "path": null,
+   "count": 20,
+   "minutes": 30,
+   "pass": 0.7,
+   "format": "science"
+  },
+  {
+   "id": "stage-3",
+   "title": "Stage 3 · Beyond the specification",
+   "sub": "Mixed questions from every written school in this stage.",
+   "units": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "path": null,
+   "count": 20,
+   "minutes": 30,
+   "pass": 0.7,
+   "format": "science"
+  },
+  {
+   "id": "whole",
+   "title": "Whole course",
+   "sub": "Forty mixed questions from every written school.",
+   "units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "path": null,
+   "count": 40,
+   "minutes": 60,
+   "pass": 0.7,
+   "format": "science"
+  }
+ ],
+ "units": [
+  {
+   "id": "u01",
+   "n": 1,
+   "title": "Economic methodology and the economic problem",
+   "written": false,
+   "lessons": [
+    {
+     "id": "u01-01",
+     "title": "Economic methodology",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u01-02",
+     "title": "The nature and purpose of economic activity",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u01-03",
+     "title": "Economic resources",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u01-04",
+     "title": "Scarcity, choice and the allocation of resources",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u01-05",
+     "title": "Production possibility diagrams",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u01-06",
+     "title": "Economic systems compared",
+     "module": "Application and evaluation"
+    }
+   ]
+  },
+  {
+   "id": "u02",
+   "n": 2,
+   "title": "Individual economic decision making",
+   "written": false,
+   "lessons": [
+    {
+     "id": "u02-01",
+     "title": "Consumer behaviour",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u02-02",
+     "title": "Imperfect information",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u02-03",
+     "title": "Aspects of behavioural economic theory",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u02-04",
+     "title": "Behavioural economics and economic policy",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u02-05",
+     "title": "Consumer surplus and willingness to pay",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u02-06",
+     "title": "Evaluating the rational consumer model",
+     "module": "Application and evaluation"
+    }
+   ]
+  },
+  {
+   "id": "u03",
+   "n": 3,
+   "title": "Price determination in a competitive market",
+   "written": false,
+   "lessons": [
+    {
+     "id": "u03-01",
+     "title": "The determinants of the demand for goods and services",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u03-02",
+     "title": "Price, income and cross elasticities of demand",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u03-03",
+     "title": "The determinants of the supply of goods and services",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u03-04",
+     "title": "Price elasticity of supply",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u03-05",
+     "title": "The determination of equilibrium market prices",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u03-06",
+     "title": "The interrelationship between markets",
+     "module": "Application and evaluation"
+    }
+   ]
+  },
+  {
+   "id": "u04",
+   "n": 4,
+   "title": "Production, costs and revenue",
+   "written": false,
+   "lessons": [
+    {
+     "id": "u04-01",
+     "title": "Production and productivity",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u04-02",
+     "title": "Specialisation, division of labour and exchange",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u04-03",
+     "title": "The law of diminishing returns and returns to scale",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u04-04",
+     "title": "Costs of production",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u04-05",
+     "title": "Economies and diseconomies of scale",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u04-06",
+     "title": "Marginal, average and total revenue",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u04-07",
+     "title": "Profit",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u04-08",
+     "title": "Technological change",
+     "module": "Application and evaluation"
+    }
+   ]
+  },
+  {
+   "id": "u05",
+   "n": 5,
+   "title": "Perfect competition, imperfectly competitive markets and monopoly",
+   "written": false,
+   "lessons": [
+    {
+     "id": "u05-01",
+     "title": "Market structures",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u05-02",
+     "title": "The objectives of firms",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u05-03",
+     "title": "Perfect competition",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u05-04",
+     "title": "Monopolistic competition",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u05-05",
+     "title": "Oligopoly",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u05-06",
+     "title": "Monopoly and monopoly power",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u05-07",
+     "title": "Price discrimination",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u05-08",
+     "title": "The dynamics of competition and competitive market processes",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u05-09",
+     "title": "Contestable and non-contestable markets",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u05-10",
+     "title": "Market structure, static efficiency, dynamic efficiency and resource allocation",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u05-11",
+     "title": "Consumer and producer surplus",
+     "module": "Application and evaluation"
+    }
+   ]
+  },
+  {
+   "id": "u06",
+   "n": 6,
+   "title": "The labour market",
+   "written": false,
+   "lessons": [
+    {
+     "id": "u06-01",
+     "title": "The demand for labour, marginal productivity theory",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u06-02",
+     "title": "Influences upon the supply of labour to different markets",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u06-03",
+     "title": "The determination of relative wage rates and levels of employment in perfectly competitive labour markets",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u06-04",
+     "title": "The determination of relative wage rates and levels of employment in imperfectly competitive labour markets",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u06-05",
+     "title": "The Influence of trade unions in determining wages and levels of employment",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u06-06",
+     "title": "The National Minimum Wage",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u06-07",
+     "title": "Discrimination in the labour market",
+     "module": "Application and evaluation"
+    }
+   ]
+  },
+  {
+   "id": "u07",
+   "n": 7,
+   "title": "The distribution of income and wealth: poverty and inequality",
+   "written": false,
+   "lessons": [
+    {
+     "id": "u07-01",
+     "title": "The distribution of income and wealth",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u07-02",
+     "title": "The problem of poverty",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u07-03",
+     "title": "Government policies to alleviate poverty and to influence the distribution of income and wealth",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u07-04",
+     "title": "Measuring inequality: Lorenz curves and the Gini coefficient",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u07-05",
+     "title": "Taxes, benefits and redistribution",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u07-06",
+     "title": "Evaluating policies against poverty",
+     "module": "Application and evaluation"
+    }
+   ]
+  },
+  {
+   "id": "u08",
+   "n": 8,
+   "title": "The market mechanism, market failure and government intervention in markets",
+   "written": false,
+   "lessons": [
+    {
+     "id": "u08-01",
+     "title": "How markets and prices allocate resources",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u08-02",
+     "title": "The meaning of market failure",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u08-03",
+     "title": "Public goods, private goods and quasi-public goods",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u08-04",
+     "title": "Positive and negative externalities in consumption and production",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u08-05",
+     "title": "Merit and demerit goods",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u08-06",
+     "title": "Market imperfections",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u08-07",
+     "title": "Competition policy",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u08-08",
+     "title": "Public ownership, privatisation, regulation and deregulation of markets",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u08-09",
+     "title": "Government intervention in markets",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u08-10",
+     "title": "Government failure",
+     "module": "Application and evaluation"
+    }
+   ]
+  },
+  {
+   "id": "u09",
+   "n": 9,
+   "title": "The measurement of macroeconomic performance",
+   "written": false,
+   "lessons": [
+    {
+     "id": "u09-01",
+     "title": "The objectives of government economic policy",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u09-02",
+     "title": "Macroeconomic indicators",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u09-03",
+     "title": "Uses of index numbers",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u09-04",
+     "title": "Uses of national income data",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u09-05",
+     "title": "Real and nominal GDP",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u09-06",
+     "title": "Comparing living standards between countries",
+     "module": "Application and evaluation"
+    }
+   ]
+  },
+  {
+   "id": "u10",
+   "n": 10,
+   "title": "How the macroeconomy works: the circular flow of income, aggregate demand/aggregate supply analysis and related concepts",
+   "written": false,
+   "lessons": [
+    {
+     "id": "u10-01",
+     "title": "The circular flow of income",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u10-02",
+     "title": "Aggregate demand and aggregate supply analysis",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u10-03",
+     "title": "The determinants of aggregate demand",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u10-04",
+     "title": "Aggregate demand and the level of economic activity",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u10-05",
+     "title": "Determinants of short-run aggregate supply",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u10-06",
+     "title": "Determinants of long-run aggregate supply",
+     "module": "Application and evaluation"
+    }
+   ]
+  },
+  {
+   "id": "u11",
+   "n": 11,
+   "title": "Economic performance",
+   "written": false,
+   "lessons": [
+    {
+     "id": "u11-01",
+     "title": "Economic growth and the economic cycle",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u11-02",
+     "title": "Employment and unemployment",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u11-03",
+     "title": "Inflation and deflation",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u11-04",
+     "title": "Possible conflicts between macroeconomic policy objectives",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u11-05",
+     "title": "The output gap and the cycle in practice",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u11-06",
+     "title": "The Phillips curve",
+     "module": "Application and evaluation"
+    }
+   ]
+  },
+  {
+   "id": "u12",
+   "n": 12,
+   "title": "Financial markets and monetary policy",
+   "written": false,
+   "lessons": [
+    {
+     "id": "u12-01",
+     "title": "The structure of financial markets and financial assets",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u12-02",
+     "title": "Commercial banks and investment banks",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u12-03",
+     "title": "Central banks and monetary policy",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u12-04",
+     "title": "The regulation of the financial system",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u12-05",
+     "title": "Money, credit and the money supply",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u12-06",
+     "title": "The 2008 financial crisis",
+     "module": "Application and evaluation"
+    }
+   ]
+  },
+  {
+   "id": "u13",
+   "n": 13,
+   "title": "Fiscal policy and supply-side policies",
+   "written": false,
+   "lessons": [
+    {
+     "id": "u13-01",
+     "title": "Fiscal policy",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u13-02",
+     "title": "Supply-side policies",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u13-03",
+     "title": "The multiplier and crowding out",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u13-04",
+     "title": "Budget deficits and national debt",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u13-05",
+     "title": "Taxation: types and incidence",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u13-06",
+     "title": "Evaluating supply-side policies",
+     "module": "Application and evaluation"
+    }
+   ]
+  },
+  {
+   "id": "u14",
+   "n": 14,
+   "title": "The international economy",
+   "written": false,
+   "lessons": [
+    {
+     "id": "u14-01",
+     "title": "Globalisation",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u14-02",
+     "title": "Trade",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u14-03",
+     "title": "The balance of payments",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u14-04",
+     "title": "Exchange rate systems",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u14-05",
+     "title": "Economic growth and development",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u14-06",
+     "title": "Multinational companies and global value chains",
+     "module": "Application and evaluation"
+    }
+   ]
+  },
+  {
+   "id": "u15",
+   "n": 15,
+   "title": "Quantitative and data skills for economists",
+   "written": false,
+   "lessons": [
+    {
+     "id": "u15-01",
+     "title": "Index numbers and real versus nominal values",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u15-02",
+     "title": "Reading and drawing economic graphs",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u15-03",
+     "title": "Averages, spread and quantiles in economic data",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u15-04",
+     "title": "Percentage changes, growth rates and elasticities",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u15-05",
+     "title": "Sources of economic data and their limits",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u15-06",
+     "title": "Correlation, causation and economic evidence",
+     "module": "Application and evaluation"
+    }
+   ]
+  },
+  {
+   "id": "u16",
+   "n": 16,
+   "title": "Behavioural economics",
+   "written": false,
+   "lessons": [
+    {
+     "id": "u16-01",
+     "title": "Bounded rationality and heuristics",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u16-02",
+     "title": "Biases in decision making",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u16-03",
+     "title": "Nudges and choice architecture",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u16-04",
+     "title": "Social norms and fairness",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u16-05",
+     "title": "Time inconsistency and self-control",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u16-06",
+     "title": "Evaluating behavioural policy",
+     "module": "Application and evaluation"
+    }
+   ]
+  },
+  {
+   "id": "u17",
+   "n": 17,
+   "title": "Development economics",
+   "written": false,
+   "lessons": [
+    {
+     "id": "u17-01",
+     "title": "Measuring development",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u17-02",
+     "title": "Poverty traps and growth in poorer countries",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u17-03",
+     "title": "Aid, trade and investment",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u17-04",
+     "title": "Institutions and governance",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u17-05",
+     "title": "Health, education and human capital",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u17-06",
+     "title": "Debt, finance and development policy",
+     "module": "Application and evaluation"
+    }
+   ]
+  },
+  {
+   "id": "u18",
+   "n": 18,
+   "title": "Economic history and thought",
+   "written": false,
+   "lessons": [
+    {
+     "id": "u18-01",
+     "title": "Classical economics and the invisible hand",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u18-02",
+     "title": "Marx, Keynes and Hayek",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u18-03",
+     "title": "The Great Depression and its lessons",
+     "module": "Core ideas"
+    },
+    {
+     "id": "u18-04",
+     "title": "Post-war growth and the end of the gold standard",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u18-05",
+     "title": "Inflation and stagflation in the 1970s",
+     "module": "Application and evaluation"
+    },
+    {
+     "id": "u18-06",
+     "title": "The 2008 financial crisis and its aftermath",
+     "module": "Application and evaluation"
+    }
+   ]
+  }
+ ],
+ "interactives": []
+}

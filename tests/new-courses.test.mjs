@@ -59,7 +59,9 @@ for (const { c, dir } of found) {
   test(`${c.name}: the written list, the notes files and the quality record agree`, async () => {
     const files = (await readdir(new URL(`kit/courses/${dir}/notes/`, root))).filter((f) => /^u\d\d\.js$/.test(f)).map((f) => f.slice(0, 3)).sort();
     assert.deepEqual([...c.written].sort(), files);
-    assert.ok(c.written.length >= 1, "at least one school is written");
+    // a course whose lessons are still to come from the external writer (docs/CONTENT-ENGINE.md) is a "soon" site with none written:
+    // tests/sites-status.test.mjs keeps that honest, and says when the site must leave "soon"
+    if (SITES.find((s) => s.n === c.site)?.status !== "soon") assert.ok(c.written.length >= 1, "at least one school is written");
     for (const id of c.written) { assert.ok(c.qa[id], `${id} has a QA record`); assert.match(c.writtenOn[id] || "", /^\d{4}-\d\d-\d\d$/, `${id} has a written date`); }
     for (const [id, r] of Object.entries(c.qa)) {
       assert.ok(c.written.includes(id), `${id}: QA record for a school that isn't written`);

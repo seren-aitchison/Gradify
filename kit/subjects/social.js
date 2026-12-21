@@ -33,3 +33,13 @@ export const sociology = {
   id: "sociology", name: "Sociology", defaults, questionTypes: [],
   qa: { expert: "a university sociology lecturer", rules: socRules, flags: () => [] },
 };
+// Economics (EconGradify): the same evidence-status and three-level rules, and a statistic must say its year.
+function econRules(unit, L, text) {
+  const w = standard2Rules(unit, L);
+  if (/\d+(\.\d+)?\s?(%|per cent)/.test(text) && !/(19|20)\d\d/.test(text) && !/illustrative|invented|hypothetical/i.test(text)) w.push("a statistic without a year");
+  return w;
+}
+export const economics = {
+  id: "economics", name: "Economics", defaults, questionTypes: [],
+  qa: { expert: "a university economics lecturer", rules: econRules, flags: () => [] },
+};

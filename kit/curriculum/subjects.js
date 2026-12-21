@@ -38,9 +38,7 @@ export const SUBJECTS = [
   { id: "law", name: "Law", courses: ["law"], aliases: ["legal"] },
   { id: "business", name: "Business and management", courses: ["business"] },
   { id: "finance", name: "Accounting and finance", courses: ["finance"], aliases: ["accounting"] },
-  // Placeholder: Gradify has no Economics course yet. BusinessGradify has a "Finance and economics" section, so learners who start from
-  // Economics are pointed there until an Economics course exists (then change `courses` to it). Not a claim that it covers A level Economics.
-  { id: "economics", name: "Economics", courses: ["business"], aliases: ["econ"] },
+  { id: "economics", name: "Economics", courses: ["economics"], aliases: ["econ"] },
   { id: "investing", name: "Investing", courses: ["investing"], aliases: ["investment"] },
   { id: "art", name: "Art and design", courses: ["art"] },
   { id: "design", name: "Design thinking and creativity", courses: ["design"] },
