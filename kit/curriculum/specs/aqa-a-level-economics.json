@@ -1,0 +1,2694 @@
+{
+ "spec": "aqa-a-level-economics",
+ "title": "AQA A level Economics",
+ "code": "7136",
+ "version": "1.3",
+ "versionDate": "2022-06-29",
+ "published": "2022-06-29",
+ "applies": {
+  "from": "2015",
+  "to": null
+ },
+ "source": "https://filestore.aqa.org.uk/resources/economics/specifications/AQA-7135-7136-SP-2015.PDF",
+ "sha1": "69c95a7fa0c7e68538e8d8f2c6a584f305a9b633",
+ "checkedOn": "2026-12-21",
+ "pages": 72,
+ "extractedBy": "scripts/curriculum/aqa.mjs from the PDF's layout (pdftotext -bbox-layout)",
+ "licence": "Statement text is the awarding body's copyright and is not in this repository: rebuild it with `engine.mjs fetch` and `import`. Sections carry the document's own headings; refs ending in a letter are Gradify's subdivision of a numbered section.",
+ "counts": {
+  "statements": 146,
+  "content": 146,
+  "higherTier": 0,
+  "biologyOnly": 0,
+  "sections": 95
+ },
+ "sections": [
+  {
+   "ref": "4.1",
+   "title": "Individuals, firms, markets and market failure",
+   "page": 31
+  },
+  {
+   "ref": "4.1.1",
+   "title": "Economic methodology and the economic problem",
+   "page": 32
+  },
+  {
+   "ref": "4.1.1.1",
+   "title": "Economic methodology",
+   "page": 32
+  },
+  {
+   "ref": "4.1.1.2",
+   "title": "The nature and purpose of economic activity",
+   "page": 32
+  },
+  {
+   "ref": "4.1.1.3",
+   "title": "Economic resources",
+   "page": 32
+  },
+  {
+   "ref": "4.1.1.4",
+   "title": "Scarcity, choice and the allocation of resources",
+   "page": 33
+  },
+  {
+   "ref": "4.1.1.5",
+   "title": "Production possibility diagrams",
+   "page": 33
+  },
+  {
+   "ref": "4.1.2",
+   "title": "Individual economic decision making",
+   "page": 33
+  },
+  {
+   "ref": "4.1.2.1",
+   "title": "Consumer behaviour",
+   "page": 33
+  },
+  {
+   "ref": "4.1.2.2",
+   "title": "Imperfect information",
+   "page": 33
+  },
+  {
+   "ref": "4.1.2.3",
+   "title": "Aspects of behavioural economic theory",
+   "page": 34
+  },
+  {
+   "ref": "4.1.2.4",
+   "title": "Behavioural economics and economic policy",
+   "page": 34
+  },
+  {
+   "ref": "4.1.3",
+   "title": "Price determination in a competitive market",
+   "page": 34
+  },
+  {
+   "ref": "4.1.3.1",
+   "title": "The determinants of the demand for goods and services",
+   "page": 34
+  },
+  {
+   "ref": "4.1.3.2",
+   "title": "Price, income and cross elasticities of demand",
+   "page": 35
+  },
+  {
+   "ref": "4.1.3.3",
+   "title": "The determinants of the supply of goods and services",
+   "page": 35
+  },
+  {
+   "ref": "4.1.3.4",
+   "title": "Price elasticity of supply",
+   "page": 35
+  },
+  {
+   "ref": "4.1.3.5",
+   "title": "The determination of equilibrium market prices",
+   "page": 35
+  },
+  {
+   "ref": "4.1.3.6",
+   "title": "The interrelationship between markets",
+   "page": 36
+  },
+  {
+   "ref": "4.1.4",
+   "title": "Production, costs and revenue",
+   "page": 36
+  },
+  {
+   "ref": "4.1.4.1",
+   "title": "Production and productivity",
+   "page": 36
+  },
+  {
+   "ref": "4.1.4.2",
+   "title": "Specialisation, division of labour and exchange",
+   "page": 36
+  },
+  {
+   "ref": "4.1.4.3",
+   "title": "The law of diminishing returns and returns to scale",
+   "page": 36
+  },
+  {
+   "ref": "4.1.4.4",
+   "title": "Costs of production",
+   "page": 37
+  },
+  {
+   "ref": "4.1.4.5",
+   "title": "Economies and diseconomies of scale",
+   "page": 37
+  },
+  {
+   "ref": "4.1.4.6",
+   "title": "Marginal, average and total revenue",
+   "page": 37
+  },
+  {
+   "ref": "4.1.4.7",
+   "title": "Profit",
+   "page": 37
+  },
+  {
+   "ref": "4.1.4.8",
+   "title": "Technological change",
+   "page": 38
+  },
+  {
+   "ref": "4.1.5",
+   "title": "Perfect competition, imperfectly competitive markets and monopoly",
+   "page": 38
+  },
+  {
+   "ref": "4.1.5.1",
+   "title": "Market structures",
+   "page": 38
+  },
+  {
+   "ref": "4.1.5.2",
+   "title": "The objectives of firms",
+   "page": 38
+  },
+  {
+   "ref": "4.1.5.3",
+   "title": "Perfect competition",
+   "page": 39
+  },
+  {
+   "ref": "4.1.5.4",
+   "title": "Monopolistic competition",
+   "page": 39
+  },
+  {
+   "ref": "4.1.5.5",
+   "title": "Oligopoly",
+   "page": 40
+  },
+  {
+   "ref": "4.1.5.6",
+   "title": "Monopoly and monopoly power",
+   "page": 40
+  },
+  {
+   "ref": "4.1.5.7",
+   "title": "Price discrimination",
+   "page": 40
+  },
+  {
+   "ref": "4.1.5.8",
+   "title": "The dynamics of competition and competitive market processes",
+   "page": 41
+  },
+  {
+   "ref": "4.1.5.9",
+   "title": "Contestable and non-contestable markets",
+   "page": 41
+  },
+  {
+   "ref": "4.1.5.10",
+   "title": "Market structure, static efficiency, dynamic efficiency and resource allocation",
+   "page": 41
+  },
+  {
+   "ref": "4.1.5.11",
+   "title": "Consumer and producer surplus",
+   "page": 41
+  },
+  {
+   "ref": "4.1.6",
+   "title": "The labour market",
+   "page": 42
+  },
+  {
+   "ref": "4.1.6.1",
+   "title": "The demand for labour, marginal productivity theory",
+   "page": 42
+  },
+  {
+   "ref": "4.1.6.2",
+   "title": "Influences upon the supply of labour to different markets",
+   "page": 42
+  },
+  {
+   "ref": "4.1.6.3",
+   "title": "The determination of relative wage rates and levels of employment in perfectly competitive labour markets",
+   "page": 42
+  },
+  {
+   "ref": "4.1.6.4",
+   "title": "The determination of relative wage rates and levels of employment in imperfectly competitive labour markets",
+   "page": 42
+  },
+  {
+   "ref": "4.1.6.5",
+   "title": "The Influence of trade unions in determining wages and levels of employment",
+   "page": 43
+  },
+  {
+   "ref": "4.1.6.6",
+   "title": "The National Minimum Wage",
+   "page": 43
+  },
+  {
+   "ref": "4.1.6.7",
+   "title": "Discrimination in the labour market",
+   "page": 43
+  },
+  {
+   "ref": "4.1.7",
+   "title": "The distribution of income and wealth: poverty and inequality",
+   "page": 44
+  },
+  {
+   "ref": "4.1.7.1",
+   "title": "The distribution of income and wealth",
+   "page": 44
+  },
+  {
+   "ref": "4.1.7.2",
+   "title": "The problem of poverty",
+   "page": 44
+  },
+  {
+   "ref": "4.1.7.3",
+   "title": "Government policies to alleviate poverty and to influence the distribution of income and wealth",
+   "page": 45
+  },
+  {
+   "ref": "4.1.8",
+   "title": "The market mechanism, market failure and government intervention in markets",
+   "page": 45
+  },
+  {
+   "ref": "4.1.8.1",
+   "title": "How markets and prices allocate resources",
+   "page": 45
+  },
+  {
+   "ref": "4.1.8.2",
+   "title": "The meaning of market failure",
+   "page": 46
+  },
+  {
+   "ref": "4.1.8.3",
+   "title": "Public goods, private goods and quasi-public goods",
+   "page": 46
+  },
+  {
+   "ref": "4.1.8.4",
+   "title": "Positive and negative externalities in consumption and production",
+   "page": 46
+  },
+  {
+   "ref": "4.1.8.5",
+   "title": "Merit and demerit goods",
+   "page": 47
+  },
+  {
+   "ref": "4.1.8.6",
+   "title": "Market imperfections",
+   "page": 47
+  },
+  {
+   "ref": "4.1.8.7",
+   "title": "Competition policy",
+   "page": 47
+  },
+  {
+   "ref": "4.1.8.8",
+   "title": "Public ownership, privatisation, regulation and deregulation of markets",
+   "page": 48
+  },
+  {
+   "ref": "4.1.8.9",
+   "title": "Government intervention in markets",
+   "page": 48
+  },
+  {
+   "ref": "4.1.8.10",
+   "title": "Government failure",
+   "page": 48
+  },
+  {
+   "ref": "4.2",
+   "title": "The national and international economy",
+   "page": 49
+  },
+  {
+   "ref": "4.2.1",
+   "title": "The measurement of macroeconomic performance",
+   "page": 49
+  },
+  {
+   "ref": "4.2.1.1",
+   "title": "The objectives of government economic policy",
+   "page": 49
+  },
+  {
+   "ref": "4.2.1.2",
+   "title": "Macroeconomic indicators",
+   "page": 49
+  },
+  {
+   "ref": "4.2.1.3",
+   "title": "Uses of index numbers",
+   "page": 50
+  },
+  {
+   "ref": "4.2.1.4",
+   "title": "Uses of national income data",
+   "page": 50
+  },
+  {
+   "ref": "4.2.2",
+   "title": "How the macroeconomy works: the circular flow of income, aggregate demand/aggregate supply analysis and related concepts",
+   "page": 50
+  },
+  {
+   "ref": "4.2.2.1",
+   "title": "The circular flow of income",
+   "page": 50
+  },
+  {
+   "ref": "4.2.2.2",
+   "title": "Aggregate demand and aggregate supply analysis",
+   "page": 51
+  },
+  {
+   "ref": "4.2.2.3",
+   "title": "The determinants of aggregate demand",
+   "page": 51
+  },
+  {
+   "ref": "4.2.2.4",
+   "title": "Aggregate demand and the level of economic activity",
+   "page": 51
+  },
+  {
+   "ref": "4.2.2.5",
+   "title": "Determinants of short-run aggregate supply",
+   "page": 52
+  },
+  {
+   "ref": "4.2.2.6",
+   "title": "Determinants of long-run aggregate supply",
+   "page": 52
+  },
+  {
+   "ref": "4.2.3",
+   "title": "Economic performance",
+   "page": 53
+  },
+  {
+   "ref": "4.2.3.1",
+   "title": "Economic growth and the economic cycle",
+   "page": 53
+  },
+  {
+   "ref": "4.2.3.2",
+   "title": "Employment and unemployment",
+   "page": 54
+  },
+  {
+   "ref": "4.2.3.3",
+   "title": "Inflation and deflation",
+   "page": 54
+  },
+  {
+   "ref": "4.2.3.4",
+   "title": "Possible conflicts between macroeconomic policy objectives",
+   "page": 55
+  },
+  {
+   "ref": "4.2.4",
+   "title": "Financial markets and monetary policy",
+   "page": 55
+  },
+  {
+   "ref": "4.2.4.1",
+   "title": "The structure of financial markets and financial assets",
+   "page": 55
+  },
+  {
+   "ref": "4.2.4.2",
+   "title": "Commercial banks and investment banks",
+   "page": 56
+  },
+  {
+   "ref": "4.2.4.3",
+   "title": "Central banks and monetary policy",
+   "page": 57
+  },
+  {
+   "ref": "4.2.4.4",
+   "title": "The regulation of the financial system",
+   "page": 57
+  },
+  {
+   "ref": "4.2.5",
+   "title": "Fiscal policy and supply-side policies",
+   "page": 58
+  },
+  {
+   "ref": "4.2.5.1",
+   "title": "Fiscal policy",
+   "page": 58
+  },
+  {
+   "ref": "4.2.5.2",
+   "title": "Supply-side policies",
+   "page": 59
+  },
+  {
+   "ref": "4.2.6",
+   "title": "The international economy",
+   "page": 59
+  },
+  {
+   "ref": "4.2.6.1",
+   "title": "Globalisation",
+   "page": 59
+  },
+  {
+   "ref": "4.2.6.2",
+   "title": "Trade",
+   "page": 60
+  },
+  {
+   "ref": "4.2.6.3",
+   "title": "The balance of payments",
+   "page": 60
+  },
+  {
+   "ref": "4.2.6.4",
+   "title": "Exchange rate systems",
+   "page": 61
+  },
+  {
+   "ref": "4.2.6.5",
+   "title": "Economic growth and development",
+   "page": 61
+  }
+ ],
+ "statements": [
+  {
+   "ref": "4.1.1.1.a",
+   "section": "4.1.1.1",
+   "kind": "content",
+   "page": 32,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.1",
+    "4.1.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "09e4c5b3c83df953"
+  },
+  {
+   "ref": "4.1.1.1.b",
+   "section": "4.1.1.1",
+   "kind": "content",
+   "page": 32,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.1",
+    "4.1.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1a532b0163d459bf"
+  },
+  {
+   "ref": "4.1.1.2.a",
+   "section": "4.1.1.2",
+   "kind": "content",
+   "page": 32,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.1",
+    "4.1.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c25836e9637146f4"
+  },
+  {
+   "ref": "4.1.1.3.a",
+   "section": "4.1.1.3",
+   "kind": "content",
+   "page": 32,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.1",
+    "4.1.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5174f5f78102a158"
+  },
+  {
+   "ref": "4.1.1.3.b",
+   "section": "4.1.1.3",
+   "kind": "content",
+   "page": 32,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.1",
+    "4.1.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9c3487427f9f5dfa"
+  },
+  {
+   "ref": "4.1.1.4.a",
+   "section": "4.1.1.4",
+   "kind": "content",
+   "page": 33,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.1",
+    "4.1.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7d61f0456962dcd5"
+  },
+  {
+   "ref": "4.1.1.5.a",
+   "section": "4.1.1.5",
+   "kind": "content",
+   "page": 33,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.1",
+    "4.1.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4a5fa59869879826"
+  },
+  {
+   "ref": "4.1.1.5.b",
+   "section": "4.1.1.5",
+   "kind": "content",
+   "page": 33,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.1",
+    "4.1.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7ca0c71dbd1e277e"
+  },
+  {
+   "ref": "4.1.2.1.a",
+   "section": "4.1.2.1",
+   "kind": "content",
+   "page": 33,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.2",
+    "4.1.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e0f8c6032b8dde91"
+  },
+  {
+   "ref": "4.1.2.1.b",
+   "section": "4.1.2.1",
+   "kind": "content",
+   "page": 33,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.2",
+    "4.1.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8e6928f85fc402e9"
+  },
+  {
+   "ref": "4.1.2.2.a",
+   "section": "4.1.2.2",
+   "kind": "content",
+   "page": 33,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.2",
+    "4.1.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b7f95861060c8c21"
+  },
+  {
+   "ref": "4.1.2.2.b",
+   "section": "4.1.2.2",
+   "kind": "content",
+   "page": 33,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.2",
+    "4.1.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2898db04eee89ebe"
+  },
+  {
+   "ref": "4.1.2.3.a",
+   "section": "4.1.2.3",
+   "kind": "content",
+   "page": 34,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.2",
+    "4.1.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "240d7de992d17a37"
+  },
+  {
+   "ref": "4.1.2.3.b",
+   "section": "4.1.2.3",
+   "kind": "content",
+   "page": 34,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.2",
+    "4.1.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "17896ce7a1e78986"
+  },
+  {
+   "ref": "4.1.2.4.a",
+   "section": "4.1.2.4",
+   "kind": "content",
+   "page": 34,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.2",
+    "4.1.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "21ec92d797e8d6e2"
+  },
+  {
+   "ref": "4.1.2.4.b",
+   "section": "4.1.2.4",
+   "kind": "content",
+   "page": 34,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.2",
+    "4.1.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5b80faa854b81910"
+  },
+  {
+   "ref": "4.1.3.1.a",
+   "section": "4.1.3.1",
+   "kind": "content",
+   "page": 34,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.3",
+    "4.1.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1de45fcd75b7594c"
+  },
+  {
+   "ref": "4.1.3.1.b",
+   "section": "4.1.3.1",
+   "kind": "content",
+   "page": 34,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.3",
+    "4.1.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9c3487427f9f5dfa"
+  },
+  {
+   "ref": "4.1.3.2.a",
+   "section": "4.1.3.2",
+   "kind": "content",
+   "page": 35,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.3",
+    "4.1.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4e72aba031d041da"
+  },
+  {
+   "ref": "4.1.3.2.b",
+   "section": "4.1.3.2",
+   "kind": "content",
+   "page": 35,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.3",
+    "4.1.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6e6e76c8c09705bf"
+  },
+  {
+   "ref": "4.1.3.3.a",
+   "section": "4.1.3.3",
+   "kind": "content",
+   "page": 35,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.3",
+    "4.1.3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "51e355f2412eedaa"
+  },
+  {
+   "ref": "4.1.3.3.b",
+   "section": "4.1.3.3",
+   "kind": "content",
+   "page": 35,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.3",
+    "4.1.3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e208bd489288af37"
+  },
+  {
+   "ref": "4.1.3.4.a",
+   "section": "4.1.3.4",
+   "kind": "content",
+   "page": 35,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.3",
+    "4.1.3.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "fca28cadabbd9db5"
+  },
+  {
+   "ref": "4.1.3.4.b",
+   "section": "4.1.3.4",
+   "kind": "content",
+   "page": 35,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.3",
+    "4.1.3.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1fadb1982a04de15"
+  },
+  {
+   "ref": "4.1.3.5.a",
+   "section": "4.1.3.5",
+   "kind": "content",
+   "page": 35,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.3",
+    "4.1.3.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "40a42162083a95ae"
+  },
+  {
+   "ref": "4.1.3.5.b",
+   "section": "4.1.3.5",
+   "kind": "content",
+   "page": 35,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.3",
+    "4.1.3.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f45c4107c9d3f91a"
+  },
+  {
+   "ref": "4.1.3.5.c",
+   "section": "4.1.3.5",
+   "kind": "content",
+   "page": 35,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.3",
+    "4.1.3.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4648f4a7a1cc33b2"
+  },
+  {
+   "ref": "4.1.3.6.a",
+   "section": "4.1.3.6",
+   "kind": "content",
+   "page": 36,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.3",
+    "4.1.3.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "662e8393f9e7712f"
+  },
+  {
+   "ref": "4.1.3.6.b",
+   "section": "4.1.3.6",
+   "kind": "content",
+   "page": 36,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.3",
+    "4.1.3.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b8b472ae55fe26bc"
+  },
+  {
+   "ref": "4.1.4.1.a",
+   "section": "4.1.4.1",
+   "kind": "content",
+   "page": 36,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.4",
+    "4.1.4.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f7e088b37be55545"
+  },
+  {
+   "ref": "4.1.4.2.a",
+   "section": "4.1.4.2",
+   "kind": "content",
+   "page": 36,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.4",
+    "4.1.4.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5c481e78e461d602"
+  },
+  {
+   "ref": "4.1.4.3.a",
+   "section": "4.1.4.3",
+   "kind": "content",
+   "page": 36,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.4",
+    "4.1.4.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "088c7078a30c1f8f"
+  },
+  {
+   "ref": "4.1.4.3.b",
+   "section": "4.1.4.3",
+   "kind": "content",
+   "page": 36,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.4",
+    "4.1.4.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "04b59f17c0c7dbca"
+  },
+  {
+   "ref": "4.1.4.4.a",
+   "section": "4.1.4.4",
+   "kind": "content",
+   "page": 37,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.4",
+    "4.1.4.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9a0cce0b7ae764a2"
+  },
+  {
+   "ref": "4.1.4.5.a",
+   "section": "4.1.4.5",
+   "kind": "content",
+   "page": 37,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.4",
+    "4.1.4.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bbb668098560405f"
+  },
+  {
+   "ref": "4.1.4.5.b",
+   "section": "4.1.4.5",
+   "kind": "content",
+   "page": 37,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.4",
+    "4.1.4.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d4d0687598658e49"
+  },
+  {
+   "ref": "4.1.4.6.a",
+   "section": "4.1.4.6",
+   "kind": "content",
+   "page": 37,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.4",
+    "4.1.4.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ba9e8932a546ce34"
+  },
+  {
+   "ref": "4.1.4.6.b",
+   "section": "4.1.4.6",
+   "kind": "content",
+   "page": 37,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.4",
+    "4.1.4.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d1f8e1372c1b3cd6"
+  },
+  {
+   "ref": "4.1.4.7.a",
+   "section": "4.1.4.7",
+   "kind": "content",
+   "page": 37,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.4",
+    "4.1.4.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "28c5d189bb8aeb14"
+  },
+  {
+   "ref": "4.1.4.8.a",
+   "section": "4.1.4.8",
+   "kind": "content",
+   "page": 38,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.4",
+    "4.1.4.8"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ad1798cf42f8fc1b"
+  },
+  {
+   "ref": "4.1.5.1.a",
+   "section": "4.1.5.1",
+   "kind": "content",
+   "page": 38,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.5",
+    "4.1.5.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "06edc27a9c6d97a8"
+  },
+  {
+   "ref": "4.1.5.2.a",
+   "section": "4.1.5.2",
+   "kind": "content",
+   "page": 38,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.5",
+    "4.1.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "677b05c04d86490a"
+  },
+  {
+   "ref": "4.1.5.2.b",
+   "section": "4.1.5.2",
+   "kind": "content",
+   "page": 38,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.5",
+    "4.1.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e4b15d745287fee0"
+  },
+  {
+   "ref": "4.1.5.3.a",
+   "section": "4.1.5.3",
+   "kind": "content",
+   "page": 39,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.5",
+    "4.1.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bda15e95b3d3ebdf"
+  },
+  {
+   "ref": "4.1.5.3.b",
+   "section": "4.1.5.3",
+   "kind": "content",
+   "page": 39,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.5",
+    "4.1.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "807c05766e79e469"
+  },
+  {
+   "ref": "4.1.5.4.a",
+   "section": "4.1.5.4",
+   "kind": "content",
+   "page": 39,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.5",
+    "4.1.5.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a6544cf9ecf6aaad"
+  },
+  {
+   "ref": "4.1.5.5.a",
+   "section": "4.1.5.5",
+   "kind": "content",
+   "page": 40,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.5",
+    "4.1.5.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "176dcb9a860308c4"
+  },
+  {
+   "ref": "4.1.5.5.b",
+   "section": "4.1.5.5",
+   "kind": "content",
+   "page": 40,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.5",
+    "4.1.5.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ef782d8f25989dc0"
+  },
+  {
+   "ref": "4.1.5.6.a",
+   "section": "4.1.5.6",
+   "kind": "content",
+   "page": 40,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.5",
+    "4.1.5.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a167940c5a5d9638"
+  },
+  {
+   "ref": "4.1.5.6.b",
+   "section": "4.1.5.6",
+   "kind": "content",
+   "page": 40,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.5",
+    "4.1.5.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c08995c0ac11833f"
+  },
+  {
+   "ref": "4.1.5.7.a",
+   "section": "4.1.5.7",
+   "kind": "content",
+   "page": 40,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.5",
+    "4.1.5.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3286db16e80057bd"
+  },
+  {
+   "ref": "4.1.5.7.b",
+   "section": "4.1.5.7",
+   "kind": "content",
+   "page": 40,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.5",
+    "4.1.5.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "21c8e744c94a731b"
+  },
+  {
+   "ref": "4.1.5.8.a",
+   "section": "4.1.5.8",
+   "kind": "content",
+   "page": 41,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.5",
+    "4.1.5.8"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bcfa3df9930d06c5"
+  },
+  {
+   "ref": "4.1.5.8.b",
+   "section": "4.1.5.8",
+   "kind": "content",
+   "page": 41,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.5",
+    "4.1.5.8"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d2f0af89475bc3ad"
+  },
+  {
+   "ref": "4.1.5.9.a",
+   "section": "4.1.5.9",
+   "kind": "content",
+   "page": 41,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.5",
+    "4.1.5.9"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "46b8f2d87d6d5816"
+  },
+  {
+   "ref": "4.1.5.10.a",
+   "section": "4.1.5.10",
+   "kind": "content",
+   "page": 41,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.5",
+    "4.1.5.10"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "998c0ed591005b04"
+  },
+  {
+   "ref": "4.1.5.10.b",
+   "section": "4.1.5.10",
+   "kind": "content",
+   "page": 41,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.5",
+    "4.1.5.10"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4ba9c62de5c410b0"
+  },
+  {
+   "ref": "4.1.5.11.a",
+   "section": "4.1.5.11",
+   "kind": "content",
+   "page": 41,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.5",
+    "4.1.5.11"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "65541f461458d7fc"
+  },
+  {
+   "ref": "4.1.5.11.b",
+   "section": "4.1.5.11",
+   "kind": "content",
+   "page": 41,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.5",
+    "4.1.5.11"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a5b4e8ba35cddd6a"
+  },
+  {
+   "ref": "4.1.6.1.a",
+   "section": "4.1.6.1",
+   "kind": "content",
+   "page": 42,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.6",
+    "4.1.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cf68a44cef1ccd2e"
+  },
+  {
+   "ref": "4.1.6.2.a",
+   "section": "4.1.6.2",
+   "kind": "content",
+   "page": 42,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.6",
+    "4.1.6.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "27d2994b92ca2db0"
+  },
+  {
+   "ref": "4.1.6.2.b",
+   "section": "4.1.6.2",
+   "kind": "content",
+   "page": 42,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.6",
+    "4.1.6.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "350f65e7f49ceb63"
+  },
+  {
+   "ref": "4.1.6.3.a",
+   "section": "4.1.6.3",
+   "kind": "content",
+   "page": 42,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.6",
+    "4.1.6.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3a2bcc39f7d12a02"
+  },
+  {
+   "ref": "4.1.6.3.b",
+   "section": "4.1.6.3",
+   "kind": "content",
+   "page": 42,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.6",
+    "4.1.6.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3ac7e744f817706e"
+  },
+  {
+   "ref": "4.1.6.4.a",
+   "section": "4.1.6.4",
+   "kind": "content",
+   "page": 42,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.6",
+    "4.1.6.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "41e38f62713cec0c"
+  },
+  {
+   "ref": "4.1.6.4.b",
+   "section": "4.1.6.4",
+   "kind": "content",
+   "page": 42,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.6",
+    "4.1.6.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d8300d9823fac927"
+  },
+  {
+   "ref": "4.1.6.5.a",
+   "section": "4.1.6.5",
+   "kind": "content",
+   "page": 43,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.6",
+    "4.1.6.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "24d9f366a798f965"
+  },
+  {
+   "ref": "4.1.6.6.a",
+   "section": "4.1.6.6",
+   "kind": "content",
+   "page": 43,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.6",
+    "4.1.6.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2c1d82571c1b4168"
+  },
+  {
+   "ref": "4.1.6.7.a",
+   "section": "4.1.6.7",
+   "kind": "content",
+   "page": 43,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.6",
+    "4.1.6.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "88970778ae70701c"
+  },
+  {
+   "ref": "4.1.6.7.b",
+   "section": "4.1.6.7",
+   "kind": "content",
+   "page": 43,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.6",
+    "4.1.6.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "849ed6edaeef5380"
+  },
+  {
+   "ref": "4.1.6.7.c",
+   "section": "4.1.6.7",
+   "kind": "content",
+   "page": 43,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.6",
+    "4.1.6.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b53b9c57620a3eca"
+  },
+  {
+   "ref": "4.1.7.1.a",
+   "section": "4.1.7.1",
+   "kind": "content",
+   "page": 44,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.7",
+    "4.1.7.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ecc0c9fc7164e3e0"
+  },
+  {
+   "ref": "4.1.7.1.b",
+   "section": "4.1.7.1",
+   "kind": "content",
+   "page": 44,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.7",
+    "4.1.7.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "916fbcf20aa2fa0f"
+  },
+  {
+   "ref": "4.1.7.1.c",
+   "section": "4.1.7.1",
+   "kind": "content",
+   "page": 44,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.7",
+    "4.1.7.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5a2b794f0b7aa57e"
+  },
+  {
+   "ref": "4.1.7.2.a",
+   "section": "4.1.7.2",
+   "kind": "content",
+   "page": 44,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.7",
+    "4.1.7.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "75a493b102d90e02"
+  },
+  {
+   "ref": "4.1.7.2.b",
+   "section": "4.1.7.2",
+   "kind": "content",
+   "page": 44,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.7",
+    "4.1.7.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9c3487427f9f5dfa"
+  },
+  {
+   "ref": "4.1.7.3.a",
+   "section": "4.1.7.3",
+   "kind": "content",
+   "page": 45,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.7",
+    "4.1.7.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d915760ed4eb34c9"
+  },
+  {
+   "ref": "4.1.7.3.b",
+   "section": "4.1.7.3",
+   "kind": "content",
+   "page": 45,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.7",
+    "4.1.7.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2957ea1d9430de82"
+  },
+  {
+   "ref": "4.1.8.1.a",
+   "section": "4.1.8.1",
+   "kind": "content",
+   "page": 45,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.8",
+    "4.1.8.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f263afa865a99d81"
+  },
+  {
+   "ref": "4.1.8.1.b",
+   "section": "4.1.8.1",
+   "kind": "content",
+   "page": 45,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.8",
+    "4.1.8.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7617960f74603eaf"
+  },
+  {
+   "ref": "4.1.8.1.c",
+   "section": "4.1.8.1",
+   "kind": "content",
+   "page": 45,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.8",
+    "4.1.8.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9795e090135f24b0"
+  },
+  {
+   "ref": "4.1.8.2.a",
+   "section": "4.1.8.2",
+   "kind": "content",
+   "page": 46,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.8",
+    "4.1.8.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cb75dcd29485f19d"
+  },
+  {
+   "ref": "4.1.8.2.b",
+   "section": "4.1.8.2",
+   "kind": "content",
+   "page": 46,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.8",
+    "4.1.8.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3267cf37183425b0"
+  },
+  {
+   "ref": "4.1.8.3.a",
+   "section": "4.1.8.3",
+   "kind": "content",
+   "page": 46,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.8",
+    "4.1.8.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "809a237f0737732c"
+  },
+  {
+   "ref": "4.1.8.3.b",
+   "section": "4.1.8.3",
+   "kind": "content",
+   "page": 46,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.8",
+    "4.1.8.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "75ba4dcd2c0e2c82"
+  },
+  {
+   "ref": "4.1.8.4.a",
+   "section": "4.1.8.4",
+   "kind": "content",
+   "page": 46,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.8",
+    "4.1.8.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "74fb57b5e5826713"
+  },
+  {
+   "ref": "4.1.8.4.b",
+   "section": "4.1.8.4",
+   "kind": "content",
+   "page": 46,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.8",
+    "4.1.8.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "06b6149494a3f83e"
+  },
+  {
+   "ref": "4.1.8.5.a",
+   "section": "4.1.8.5",
+   "kind": "content",
+   "page": 47,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.8",
+    "4.1.8.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "569a701d9c3fdb5b"
+  },
+  {
+   "ref": "4.1.8.5.b",
+   "section": "4.1.8.5",
+   "kind": "content",
+   "page": 47,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.8",
+    "4.1.8.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9d481fb09e660b1c"
+  },
+  {
+   "ref": "4.1.8.6.a",
+   "section": "4.1.8.6",
+   "kind": "content",
+   "page": 47,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.8",
+    "4.1.8.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "193ea2b3aa8b2d1c"
+  },
+  {
+   "ref": "4.1.8.7.a",
+   "section": "4.1.8.7",
+   "kind": "content",
+   "page": 47,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.8",
+    "4.1.8.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6346cde47ea9bbe9"
+  },
+  {
+   "ref": "4.1.8.7.b",
+   "section": "4.1.8.7",
+   "kind": "content",
+   "page": 47,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.8",
+    "4.1.8.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a933baa36b61677d"
+  },
+  {
+   "ref": "4.1.8.8.a",
+   "section": "4.1.8.8",
+   "kind": "content",
+   "page": 48,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.8",
+    "4.1.8.8"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5a2145bab05ded10"
+  },
+  {
+   "ref": "4.1.8.8.b",
+   "section": "4.1.8.8",
+   "kind": "content",
+   "page": 48,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.8",
+    "4.1.8.8"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "daf12bb9f13827e6"
+  },
+  {
+   "ref": "4.1.8.9.a",
+   "section": "4.1.8.9",
+   "kind": "content",
+   "page": 48,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.8",
+    "4.1.8.9"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0e680d65c72bae92"
+  },
+  {
+   "ref": "4.1.8.10.a",
+   "section": "4.1.8.10",
+   "kind": "content",
+   "page": 48,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.8",
+    "4.1.8.10"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "87667ec2571c0a85"
+  },
+  {
+   "ref": "4.1.8.10.b",
+   "section": "4.1.8.10",
+   "kind": "content",
+   "page": 48,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.8",
+    "4.1.8.10"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "62dc4258b67a550e"
+  },
+  {
+   "ref": "4.2.1.1.a",
+   "section": "4.2.1.1",
+   "kind": "content",
+   "page": 49,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b7b33f9a9a71eb33"
+  },
+  {
+   "ref": "4.2.1.1.b",
+   "section": "4.2.1.1",
+   "kind": "content",
+   "page": 49,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "539dca0536ff33b9"
+  },
+  {
+   "ref": "4.2.1.2.a",
+   "section": "4.2.1.2",
+   "kind": "content",
+   "page": 49,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "96dbc0e289b14efb"
+  },
+  {
+   "ref": "4.2.1.3.a",
+   "section": "4.2.1.3",
+   "kind": "content",
+   "page": 50,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6bfeb14087a62682"
+  },
+  {
+   "ref": "4.2.1.4.a",
+   "section": "4.2.1.4",
+   "kind": "content",
+   "page": 50,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2dc2712a6ff6f1a1"
+  },
+  {
+   "ref": "4.2.2.1.a",
+   "section": "4.2.2.1",
+   "kind": "content",
+   "page": 50,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.2",
+    "4.2.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5187d8de824b8132"
+  },
+  {
+   "ref": "4.2.2.1.b",
+   "section": "4.2.2.1",
+   "kind": "content",
+   "page": 50,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.2",
+    "4.2.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bbdcedb45ebb56a8"
+  },
+  {
+   "ref": "4.2.2.2.a",
+   "section": "4.2.2.2",
+   "kind": "content",
+   "page": 51,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.2",
+    "4.2.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "06f635654f6f22f7"
+  },
+  {
+   "ref": "4.2.2.3.a",
+   "section": "4.2.2.3",
+   "kind": "content",
+   "page": 51,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.2",
+    "4.2.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b98db2ed366b9e74"
+  },
+  {
+   "ref": "4.2.2.3.b",
+   "section": "4.2.2.3",
+   "kind": "content",
+   "page": 51,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.2",
+    "4.2.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e1d1ad82bd22e816"
+  },
+  {
+   "ref": "4.2.2.3.c",
+   "section": "4.2.2.3",
+   "kind": "content",
+   "page": 51,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.2",
+    "4.2.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bd9e45471d3d7727"
+  },
+  {
+   "ref": "4.2.2.4.a",
+   "section": "4.2.2.4",
+   "kind": "content",
+   "page": 51,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.2",
+    "4.2.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8a370c09a9540da8"
+  },
+  {
+   "ref": "4.2.2.4.b",
+   "section": "4.2.2.4",
+   "kind": "content",
+   "page": 51,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.2",
+    "4.2.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cc180accc91b69a9"
+  },
+  {
+   "ref": "4.2.2.4.c",
+   "section": "4.2.2.4",
+   "kind": "content",
+   "page": 51,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.2",
+    "4.2.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d1735ed45893d4b0"
+  },
+  {
+   "ref": "4.2.2.5.a",
+   "section": "4.2.2.5",
+   "kind": "content",
+   "page": 52,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.2",
+    "4.2.2.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a618d4a10f2092f0"
+  },
+  {
+   "ref": "4.2.2.6.a",
+   "section": "4.2.2.6",
+   "kind": "content",
+   "page": 52,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.2",
+    "4.2.2.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "107ccbb5b0e3d139"
+  },
+  {
+   "ref": "4.2.2.6.b",
+   "section": "4.2.2.6",
+   "kind": "content",
+   "page": 52,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.2",
+    "4.2.2.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9c3487427f9f5dfa"
+  },
+  {
+   "ref": "4.2.3.1.a",
+   "section": "4.2.3.1",
+   "kind": "content",
+   "page": 53,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.3",
+    "4.2.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5db5d7da34a9b47c"
+  },
+  {
+   "ref": "4.2.3.1.b",
+   "section": "4.2.3.1",
+   "kind": "content",
+   "page": 53,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.3",
+    "4.2.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "72eecfa5889ea9d9"
+  },
+  {
+   "ref": "4.2.3.1.c",
+   "section": "4.2.3.1",
+   "kind": "content",
+   "page": 53,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.3",
+    "4.2.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a1b5e748d2d0a137"
+  },
+  {
+   "ref": "4.2.3.2.a",
+   "section": "4.2.3.2",
+   "kind": "content",
+   "page": 54,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.3",
+    "4.2.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "beb61bc2d80d3223"
+  },
+  {
+   "ref": "4.2.3.2.b",
+   "section": "4.2.3.2",
+   "kind": "content",
+   "page": 54,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.3",
+    "4.2.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "93ec7e4e4f02ebf3"
+  },
+  {
+   "ref": "4.2.3.3.a",
+   "section": "4.2.3.3",
+   "kind": "content",
+   "page": 54,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.3",
+    "4.2.3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7954264e3e3323d4"
+  },
+  {
+   "ref": "4.2.3.3.b",
+   "section": "4.2.3.3",
+   "kind": "content",
+   "page": 54,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.3",
+    "4.2.3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7fbc2e5324eff141"
+  },
+  {
+   "ref": "4.2.3.4.a",
+   "section": "4.2.3.4",
+   "kind": "content",
+   "page": 55,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.3",
+    "4.2.3.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "03905c757c653510"
+  },
+  {
+   "ref": "4.2.3.4.b",
+   "section": "4.2.3.4",
+   "kind": "content",
+   "page": 55,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.3",
+    "4.2.3.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7bf78c1a78d6aef8"
+  },
+  {
+   "ref": "4.2.3.4.c",
+   "section": "4.2.3.4",
+   "kind": "content",
+   "page": 55,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.3",
+    "4.2.3.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bbe7da788b8eab08"
+  },
+  {
+   "ref": "4.2.4.1.a",
+   "section": "4.2.4.1",
+   "kind": "content",
+   "page": 55,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.4",
+    "4.2.4.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d2c3b024019286cc"
+  },
+  {
+   "ref": "4.2.4.1.b",
+   "section": "4.2.4.1",
+   "kind": "content",
+   "page": 55,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.4",
+    "4.2.4.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6f8f4f46d5d84e89"
+  },
+  {
+   "ref": "4.2.4.1.c",
+   "section": "4.2.4.1",
+   "kind": "content",
+   "page": 55,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.4",
+    "4.2.4.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "38d6a869e6c1cdbf"
+  },
+  {
+   "ref": "4.2.4.2.a",
+   "section": "4.2.4.2",
+   "kind": "content",
+   "page": 56,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.4",
+    "4.2.4.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "520c4e2d58ab4955"
+  },
+  {
+   "ref": "4.2.4.2.b",
+   "section": "4.2.4.2",
+   "kind": "content",
+   "page": 56,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.4",
+    "4.2.4.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "aa1eb6a6c063114b"
+  },
+  {
+   "ref": "4.2.4.3.a",
+   "section": "4.2.4.3",
+   "kind": "content",
+   "page": 57,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.4",
+    "4.2.4.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "63de898bbdd5915c"
+  },
+  {
+   "ref": "4.2.4.3.b",
+   "section": "4.2.4.3",
+   "kind": "content",
+   "page": 57,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.4",
+    "4.2.4.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a777f94ae0e89e47"
+  },
+  {
+   "ref": "4.2.4.4.a",
+   "section": "4.2.4.4",
+   "kind": "content",
+   "page": 57,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.4",
+    "4.2.4.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "01e8b6e6642c15f5"
+  },
+  {
+   "ref": "4.2.4.4.b",
+   "section": "4.2.4.4",
+   "kind": "content",
+   "page": 57,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.4",
+    "4.2.4.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "22f450185a07ffbd"
+  },
+  {
+   "ref": "4.2.5.1.a",
+   "section": "4.2.5.1",
+   "kind": "content",
+   "page": 58,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.5",
+    "4.2.5.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3bddcc40e67e46f2"
+  },
+  {
+   "ref": "4.2.5.1.b",
+   "section": "4.2.5.1",
+   "kind": "content",
+   "page": 58,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.5",
+    "4.2.5.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ed320582401290c2"
+  },
+  {
+   "ref": "4.2.5.1.c",
+   "section": "4.2.5.1",
+   "kind": "content",
+   "page": 58,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.5",
+    "4.2.5.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "460ccb16f94a1dbf"
+  },
+  {
+   "ref": "4.2.5.2.a",
+   "section": "4.2.5.2",
+   "kind": "content",
+   "page": 59,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.5",
+    "4.2.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bfcf3057018c2a24"
+  },
+  {
+   "ref": "4.2.5.2.b",
+   "section": "4.2.5.2",
+   "kind": "content",
+   "page": 59,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.5",
+    "4.2.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bc445f2b667a4575"
+  },
+  {
+   "ref": "4.2.6.1.a",
+   "section": "4.2.6.1",
+   "kind": "content",
+   "page": 59,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.6",
+    "4.2.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "763a56b6af75884e"
+  },
+  {
+   "ref": "4.2.6.2.a",
+   "section": "4.2.6.2",
+   "kind": "content",
+   "page": 60,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.6",
+    "4.2.6.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a9a28579e8b69af0"
+  },
+  {
+   "ref": "4.2.6.2.b",
+   "section": "4.2.6.2",
+   "kind": "content",
+   "page": 60,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.6",
+    "4.2.6.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "01e6ae4d386662f7"
+  },
+  {
+   "ref": "4.2.6.2.c",
+   "section": "4.2.6.2",
+   "kind": "content",
+   "page": 60,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.6",
+    "4.2.6.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c7013cfe70b8847f"
+  },
+  {
+   "ref": "4.2.6.3.a",
+   "section": "4.2.6.3",
+   "kind": "content",
+   "page": 60,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.6",
+    "4.2.6.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ac4d327787cd233a"
+  },
+  {
+   "ref": "4.2.6.3.b",
+   "section": "4.2.6.3",
+   "kind": "content",
+   "page": 60,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.6",
+    "4.2.6.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bfb13cb95b5a3c8d"
+  },
+  {
+   "ref": "4.2.6.4.a",
+   "section": "4.2.6.4",
+   "kind": "content",
+   "page": 61,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.6",
+    "4.2.6.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "eb9e3dda3654540c"
+  },
+  {
+   "ref": "4.2.6.5.a",
+   "section": "4.2.6.5",
+   "kind": "content",
+   "page": 61,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.6",
+    "4.2.6.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "55fd2bf4ee1fd530"
+  }
+ ]
+}

@@ -133,6 +133,14 @@ export const SPECS = [
   spec({ id: "aqa-a-level-maths", subject: "maths", body: "aqa", qual: "a-level", title: "AQA A level Mathematics", code: "7357", firstTeaching: 2017, firstExams: 2018,
     confirmed: true, version: "1.3", source: "https://filestore.aqa.org.uk/resources/mathematics/specifications/AQA-7357-SP-2017.PDF", checkedOn: "2026-12-09", statements: "imported", applies: { from: "2017", to: null },
     document: { url: "https://filestore.aqa.org.uk/resources/mathematics/specifications/AQA-7357-SP-2017.PDF", sha1: "746cb551bd31654dd1297ad272acd3605010a543", version: "1.3", versionDate: "2018-01-31", pages: 50, checkedOn: "2026-12-09" } }),
+  // Checked 2026-12-21 against the PDF on AQA's file host: "AS AND A-LEVEL ECONOMICS Specification ... Version 1.3
+  // 29 June 2022", for teaching from September 2015, exams from 2016. The SHA-1 is the file's own (AQA's page wasn't
+  // compared). The AS (7135) and A-level (7136) subject content are in one document; only the A-level content (section 4)
+  // is imported here.
+  spec({ id: "aqa-a-level-economics", subject: "economics", body: "aqa", qual: "a-level", title: "AQA A level Economics", code: "7136", firstTeaching: 2015, firstExams: 2016,
+    confirmed: true, version: "1.3", source: "https://filestore.aqa.org.uk/resources/economics/specifications/AQA-7135-7136-SP-2015.PDF", checkedOn: "2026-12-21", statements: "imported", applies: { from: "2015", to: null },
+    content: { first: "4.1", stop: "^5\\s+Scheme", split: true, modules: 2 },
+    document: { url: "https://filestore.aqa.org.uk/resources/economics/specifications/AQA-7135-7136-SP-2015.PDF", sha1: "69c95a7fa0c7e68538e8d8f2c6a584f305a9b633", version: "1.3", versionDate: "2022-06-29", pages: 72, checkedOn: "2026-12-21" } }),
   spec({ id: "aqa-gcse-physics", subject: "physics", body: "aqa", qual: "gcse", title: "AQA GCSE Physics", code: "8463", firstTeaching: 2016, firstExams: 2018,
     confirmed: true, version: "1.1", source: "https://filestore.aqa.org.uk/resources/physics/specifications/AQA-8463-SP-2016.PDF", checkedOn: "2026-12-09", statements: "imported", applies: { from: "2016", to: null },
     document: { url: "https://filestore.aqa.org.uk/resources/physics/specifications/AQA-8463-SP-2016.PDF", sha1: "e96b2cef624c0970b0f90d9678a438580aed0f65", version: "1.1", versionDate: "2019-09-30", pages: 104, checkedOn: "2026-12-09" } }),

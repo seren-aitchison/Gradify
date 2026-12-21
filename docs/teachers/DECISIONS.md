@@ -188,3 +188,10 @@ The activity log records task, student, feedback, setting and assistant changes 
 - Safeguards chosen: Gradify staff set the domain (not school admins), only while the licence runs, never a public domain, one school per domain; only a real school sign-in (`sso:` in the token) with a matching email joins, as a teacher, within seats.
 - Not built or tested: the Supabase and identity-provider setup (needs a Supabase plan with SAML, and a real school to try it with), SCIM removal, group-to-role mapping, students.
 - New migration `20261231430000_school_sso.sql` (additive; not applied to your Supabase yet). The newest migration is now `20261231430000_school_sso.sql`.
+
+## AQA A level Economics (imported, no point list yet)
+
+- Registered in `kit/curriculum/uk.js` and imported from AQA's published PDF (version 1.3, 29 June 2022): 146 statements in 79 numbered sections of the A-level content (4.1 and 4.2). Only the index is committed (headings, section numbers, page numbers and a fingerprint of each statement), never AQA's text; the text stays in `data/` on a machine that ran `engine.mjs fetch` and `import`. The file's SHA-1 is its own; AQA's page hash was not compared.
+- **No teacher-facing specification (point list) yet.** The other seven have one because they have a course. Gradify has no Economics course, so there is nothing to show points against. You chose to stop at register and import.
+- **Placeholder:** the graph requires every subject to be taught by a course, so the Economics subject is pointed at the Business course (which has a "Finance and economics" section). That is a placeholder, not a claim that Business covers A level Economics. Change `courses` in `kit/curriculum/subjects.js` when an Economics course exists.
+- Next steps if wanted: an Economics course, then a view in `kit/specs/` built the way the Chemistry and Physics ones were.
