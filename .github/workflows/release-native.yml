@@ -1,0 +1,121 @@
+# Signed builds for TestFlight and Google Play internal testing. Run by hand from the Actions tab (Release the phone apps),
+# choosing which store(s). It needs the owner's signing secrets (docs/RELEASE.md lists every one); with any missing it stops at
+# the first step and names them, so a run can never half-publish. NOT YET RUN: it has only been written, because the secrets
+# are the owner's. Expect to fix a certificate or profile detail the first time. The unsigned build check stays in native.yml.
+name: Release the phone apps
+on:
+  workflow_dispatch:
+    inputs:
+      platform: { description: "Which to build", type: choice, options: [both, ios, android], default: both }
+      version: { description: "Version shown in the stores (the build number is this run's number)", type: string, default: "1.0.0" }
+      upload_testflight: { description: "Upload the iPhone build to TestFlight", type: boolean, default: true }
+permissions: { contents: read }
+env: { CAP: "7" }
+
+jobs:
+  android:
+    if: inputs.platform != 'ios'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+      KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+      KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+      KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+      GOOGLE_SERVICES_B64: ${{ secrets.ANDROID_GOOGLE_SERVICES_JSON_B64 }}
+    steps:
+      - name: Check the signing secrets are there
+        run: |
+          missing=""; for v in KEYSTORE_B64 KEYSTORE_PASSWORD KEY_ALIAS KEY_PASSWORD; do [ -n "${!v}" ] || missing="$missing ANDROID_$v"; done
+          if [ -n "$missing" ]; then echo "::error::Missing repository secrets (see docs/RELEASE.md):$missing"; exit 1; fi
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22 }
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: 21 }
+      - run: npm ci --no-audit --no-fund
+      - run: node scripts/build-app.mjs
+      - run: npm i --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/android@$CAP @capacitor/haptics@$CAP @capacitor/share@$CAP @capacitor/status-bar@$CAP @capacitor/keyboard@$CAP @capacitor/app@$CAP @capacitor/push-notifications@$CAP @capacitor-community/speech-recognition@7 @revenuecat/purchases-capacitor@11.3.3
+      - run: npx cap add android
+      - name: Declare microphone and camera
+        run: |
+          f=android/app/src/main/AndroidManifest.xml
+          for p in RECORD_AUDIO MODIFY_AUDIO_SETTINGS CAMERA; do grep -q "android.permission.$p" $f || sed -i "s|</manifest>|    <uses-permission android:name=\"android.permission.$p\" />\n</manifest>|" $f; done
+      - name: Firebase (push notifications), if the file is set
+        run: |
+          if [ -n "$GOOGLE_SERVICES_B64" ]; then echo "$GOOGLE_SERVICES_B64" | base64 -d > android/app/google-services.json; else echo "::warning::No google-services.json, so this build cannot receive push notifications"; fi
+      - run: npx cap sync android
+      - name: Version
+        run: |
+          sed -i "s/versionCode [0-9]*/versionCode ${{ github.run_number }}/; s/versionName \"[^\"]*\"/versionName \"${{ inputs.version }}\"/" android/app/build.gradle
+          grep -E "versionCode|versionName" android/app/build.gradle
+      - name: Build the signed bundle
+        working-directory: android
+        run: |
+          echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/release.jks"
+          ./gradlew bundleRelease --no-daemon -Pandroid.injected.signing.store.file="$RUNNER_TEMP/release.jks" -Pandroid.injected.signing.store.password="$KEYSTORE_PASSWORD" -Pandroid.injected.signing.key.alias="$KEY_ALIAS" -Pandroid.injected.signing.key.password="$KEY_PASSWORD"
+      - uses: actions/upload-artifact@v4
+        with: { name: gradify-android-release-aab, path: android/app/build/outputs/bundle/release/app-release.aab }
+      # Google Play needs the very first bundle uploaded by hand (Play Console, Testing, Internal testing); after that this file is what you upload each time.
+
+  ios:
+    if: inputs.platform != 'android'
+    runs-on: macos-latest
+    timeout-minutes: 60
+    env:
+      CERT_B64: ${{ secrets.IOS_DISTRIBUTION_CERT_P12_B64 }}
+      CERT_PASSWORD: ${{ secrets.IOS_DISTRIBUTION_CERT_PASSWORD }}
+      PROFILE_B64: ${{ secrets.IOS_PROVISIONING_PROFILE_B64 }}
+      PROFILE_NAME: ${{ secrets.IOS_PROVISIONING_PROFILE_NAME }}
+      TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+      ASC_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+      ASC_ISSUER: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+      ASC_KEY_P8: ${{ secrets.APP_STORE_CONNECT_KEY_P8 }}
+    steps:
+      - name: Check the signing secrets are there
+        run: |
+          missing=""; for v in CERT_B64 CERT_PASSWORD PROFILE_B64 PROFILE_NAME TEAM_ID; do [ -n "${!v}" ] || missing="$missing $v"; done
+          if [ "${{ inputs.upload_testflight }}" = "true" ]; then for v in ASC_KEY_ID ASC_ISSUER ASC_KEY_P8; do [ -n "${!v}" ] || missing="$missing $v"; done; fi
+          if [ -n "$missing" ]; then echo "::error::Missing repository secrets (names in docs/RELEASE.md):$missing"; exit 1; fi
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22 }
+      - run: npm ci --no-audit --no-fund
+      - run: node scripts/build-app.mjs
+      - run: npm i --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/ios@$CAP @capacitor/haptics@$CAP @capacitor/share@$CAP @capacitor/status-bar@$CAP @capacitor/keyboard@$CAP @capacitor/app@$CAP @capacitor/push-notifications@$CAP @capacitor-community/speech-recognition@7 @revenuecat/purchases-capacitor@11.3.3 @capacitor-community/apple-sign-in@7
+      - run: npx cap sync ios
+      - name: Install the certificate and provisioning profile
+        run: |
+          kc="$RUNNER_TEMP/build.keychain"; pw=$(uuidgen)
+          security create-keychain -p "$pw" "$kc"; security set-keychain-settings -lut 21600 "$kc"; security unlock-keychain -p "$pw" "$kc"
+          echo "$CERT_B64" | base64 -d > "$RUNNER_TEMP/cert.p12"
+          security import "$RUNNER_TEMP/cert.p12" -P "$CERT_PASSWORD" -A -t cert -f pkcs12 -k "$kc"
+          security set-key-partition-list -S apple-tool:,apple: -k "$pw" "$kc" >/dev/null
+          security list-keychains -d user -s "$kc" login.keychain
+          mkdir -p ~/Library/MobileDevice/Provisioning\ Profiles
+          echo "$PROFILE_B64" | base64 -d > ~/Library/MobileDevice/Provisioning\ Profiles/gradify.mobileprovision
+      - name: Archive
+        run: |
+          xcodebuild archive -workspace ios/App/App.xcworkspace -scheme App -configuration Release -destination "generic/platform=iOS" -archivePath "$RUNNER_TEMP/App.xcarchive" \
+            DEVELOPMENT_TEAM="$TEAM_ID" CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY="Apple Distribution" PROVISIONING_PROFILE_SPECIFIER="$PROFILE_NAME" \
+            MARKETING_VERSION="${{ inputs.version }}" CURRENT_PROJECT_VERSION="${{ github.run_number }}"
+      - name: Export the .ipa
+        run: |
+          cat > "$RUNNER_TEMP/export.plist" <<PLIST
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict>
+            <key>method</key><string>app-store-connect</string>
+            <key>teamID</key><string>$TEAM_ID</string>
+            <key>signingStyle</key><string>manual</string>
+            <key>provisioningProfiles</key><dict><key>com.getgradify.app</key><string>$PROFILE_NAME</string></dict>
+          </dict></plist>
+          PLIST
+          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/App.xcarchive" -exportPath "$RUNNER_TEMP/ipa" -exportOptionsPlist "$RUNNER_TEMP/export.plist"
+      - uses: actions/upload-artifact@v4
+        with: { name: gradify-ios-release-ipa, path: "${{ runner.temp }}/ipa/*.ipa" }
+      - name: Upload to TestFlight
+        if: inputs.upload_testflight
+        run: |
+          mkdir -p ~/.appstoreconnect/private_keys; printf '%s' "$ASC_KEY_P8" > ~/.appstoreconnect/private_keys/AuthKey_$ASC_KEY_ID.p8
+          xcrun altool --upload-app --type ios -f "$RUNNER_TEMP"/ipa/*.ipa --apiKey "$ASC_KEY_ID" --apiIssuer "$ASC_ISSUER"

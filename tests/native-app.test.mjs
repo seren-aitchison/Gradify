@@ -75,3 +75,15 @@ test("both phone builds install the plugins the site uses, and Sign in with Appl
   const m = readFileSync(new URL("../kit/app/main.js", import.meta.url), "utf8"); assert.equal((m.match(/id="(save-)?apple" data-ios-only/g) || []).length, 2);
   assert.match(readFileSync(new URL("../kit/styles/components.css", import.meta.url), "utf8"), /html:not\(\[data-platform="ios"\]\) \[data-ios-only\]/);
 });
+
+test("the in-app pricing page tells the store's billing story, not Stripe's, and carries what the stores require", async () => {
+  const { readFileSync } = await import("node:fs");
+  const html = readFileSync("pricing.html", "utf8");
+  const store = html.slice(html.indexOf("data-iap-only"));
+  assert.match(store, /renews automatically/); assert.match(store, /24 hours before/); assert.match(store, /Settings, your name, then Subscriptions/);
+  assert.match(store, /Play Store/); assert.match(store, /href="\/terms\.html"/); assert.match(store, /href="\/privacy\.html"/); assert.match(store, /Restore purchases/);
+  assert.match(html, /<section class="more" data-web-only aria-labelledby="faq-h">/, "the Stripe billing FAQ is website-only");
+  assert.match(html, /<p data-web-only><b>Cancel any time/, "so is the Stripe refund line");
+  const css = readFileSync("kit/styles/components.css", "utf8");
+  assert.match(css, /html:not\(\[data-iap\]\) \[data-iap-only\]/, "hidden unless purchases are on");
+});
