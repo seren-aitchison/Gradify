@@ -4365,9 +4365,9 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
 /* The road is the subject site's own colour (each course page sets --accent): the tarmac a deep shade of it, the edge a soft glow, the lesson
    buttons and the stretch already driven in the same hue. Dark enough in both themes for the white centre line and icons to read. */
 .co-road { --ra: var(--accent, #4641ff); --a: var(--ra); --b: color-mix(in srgb, var(--ra) 62%, #fff); }
-.co-road .co-r-edge { stroke: color-mix(in srgb, var(--ra) 30%, transparent); }
-.co-road .co-r-top { stroke: color-mix(in srgb, var(--ra) 68%, #121218); }
-.co-road .co-r-done { stroke: color-mix(in srgb, var(--ra) 35%, #fff); filter: drop-shadow(0 0 6px color-mix(in srgb, var(--ra) 70%, transparent)); }
-.co-road .co-node:not(.done):not(.cur):not(.chest):not(.quiz) { background: color-mix(in srgb, var(--ra) 42%, #1b1b22); box-shadow: 0 6px 0 color-mix(in srgb, var(--ra) 42%, #000), inset 0 2px 0 rgba(255, 255, 255, .14); }
-.co-road .co-node.cur { box-shadow: 0 7px 0 color-mix(in srgb, var(--ra) 30%, #b9b9c4), 0 0 0 8px color-mix(in srgb, var(--ra) 28%, transparent), 0 0 40px color-mix(in srgb, var(--ra) 45%, transparent); }
-.co-road .co-node.done { box-shadow: 0 6px 0 color-mix(in srgb, var(--ra) 60%, #000), inset 0 2px 0 rgba(255, 255, 255, .3); }
+:root .co-road .co-r-edge { stroke: color-mix(in srgb, var(--ra) 30%, transparent); }
+:root .co-road .co-r-top { stroke: color-mix(in srgb, var(--ra) 68%, #121218); }
+:root .co-road .co-r-done { stroke: color-mix(in srgb, var(--ra) 35%, #fff); filter: drop-shadow(0 0 6px color-mix(in srgb, var(--ra) 70%, transparent)); }
+:root .co-road .co-node:not(.done):not(.cur):not(.chest):not(.quiz) { background: color-mix(in srgb, var(--ra) 42%, #1b1b22); box-shadow: 0 6px 0 color-mix(in srgb, var(--ra) 42%, #000), inset 0 2px 0 rgba(255, 255, 255, .14); }
+:root .co-road .co-node.cur { box-shadow: 0 7px 0 color-mix(in srgb, var(--ra) 30%, #b9b9c4), 0 0 0 8px color-mix(in srgb, var(--ra) 28%, transparent), 0 0 40px color-mix(in srgb, var(--ra) 45%, transparent); }
+:root .co-road .co-node.done { box-shadow: 0 6px 0 color-mix(in srgb, var(--ra) 60%, #000), inset 0 2px 0 rgba(255, 255, 255, .3); }
