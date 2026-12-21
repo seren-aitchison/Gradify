@@ -1,0 +1,77 @@
+{
+ "id": "hlth-health-data-law",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Confidentiality and health data",
+ "title": "Health data and the law",
+ "caption": "The national data opt-out lets people in England choose.",
+ "alt": "Rows: UK GDPR and DPA 2018, health is special category data; security, keep data secure; rights, access to records; opt-out, research and planning.",
+ "description": [
+  "Special category.",
+  "Secure.",
+  "Access.",
+  "Opt-out."
+ ],
+ "terms": [
+  "UK GDPR",
+  "special category",
+  "national data opt-out"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "UK GDPR, DPA 2018",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Special category data",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Duty",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Keep it secure",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Rights",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Access to records",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Choice",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "National data opt-out",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

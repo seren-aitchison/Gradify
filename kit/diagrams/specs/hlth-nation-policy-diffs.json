@@ -1,0 +1,64 @@
+{
+ "id": "hlth-nation-policy-diffs",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Health care across the four UK nations",
+ "title": "Policy differences",
+ "caption": "Minimum unit pricing for alcohol came in Scotland (2018) and Wales (2020).",
+ "alt": "Rows: prescriptions, free in Scotland, Wales, NI, charged in England; personal care, free in Scotland, means-tested in England; alcohol, minimum unit pricing in Scotland and Wales.",
+ "description": [
+  "Prescriptions.",
+  "Personal care.",
+  "Alcohol."
+ ],
+ "terms": [
+  "Prescriptions",
+  "free personal care",
+  "minimum unit pricing"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Prescriptions",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Charged only in England",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Personal care",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Free in Scotland",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Alcohol",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Min. unit price: Scot., Wales",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

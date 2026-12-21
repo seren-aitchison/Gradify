@@ -1,0 +1,42 @@
+{
+ "id": "hlth-capacity-test",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Consent and mental capacity",
+ "title": "The two-stage capacity test",
+ "caption": "Capacity is decision-specific and time-specific.",
+ "alt": "Steps: is there an impairment of mind or brain; can the person understand; retain; use or weigh; communicate a decision. Failing any one means lacking capacity for that decision.",
+ "description": [
+  "Impairment?",
+  "Understand.",
+  "Retain.",
+  "Weigh.",
+  "Communicate."
+ ],
+ "terms": [
+  "Two-stage test",
+  "understand",
+  "retain",
+  "use or weigh",
+  "communicate"
+ ],
+ "kind": "sequence",
+ "end": "Communicate a decision?",
+ "steps": [
+  {
+   "label": "Impairment of mind or brain?",
+   "note": "stage 1"
+  },
+  {
+   "label": "Understand?",
+   "note": "stage 2"
+  },
+  {
+   "label": "Retain?"
+  },
+  {
+   "label": "Use or weigh?"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "id": "hlth-ethical-theories",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Ethical principles in health care",
+ "title": "Three ethical theories",
+ "caption": "Consequentialism underpins much public health and resource allocation.",
+ "alt": "Rows: consequentialism, judge by outcomes, greatest good; deontology, some acts right or wrong in themselves, Kant; virtue ethics, what would a good professional do.",
+ "description": [
+  "Consequences.",
+  "Duty.",
+  "Virtue."
+ ],
+ "terms": [
+  "Consequentialism",
+  "Deontology",
+  "Virtue ethics",
+  "utilitarianism"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Consequentialism",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Outcomes: greatest good",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Deontology",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Duties: truth, promises",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Virtue ethics",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "What would a good professional do?",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

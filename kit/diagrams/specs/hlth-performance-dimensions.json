@@ -1,0 +1,54 @@
+{
+ "id": "hlth-performance-dimensions",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Comparing health systems",
+ "title": "Comparing performance",
+ "caption": "The Commonwealth Fund often ranks the USA last despite the highest spending.",
+ "alt": "Centre: system performance. Arms: health outcomes; access; equity; efficiency; patient experience.",
+ "description": [
+  "Outcomes.",
+  "Access.",
+  "Equity.",
+  "Efficiency.",
+  "Experience."
+ ],
+ "terms": [
+  "health outcomes",
+  "access",
+  "equity",
+  "efficiency",
+  "Commonwealth Fund"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Performance"
+ },
+ "arms": [
+  {
+   "label": "Outcomes",
+   "note": "avoidable mortality",
+   "dir": 0
+  },
+  {
+   "label": "Access",
+   "note": "waits",
+   "dir": 72
+  },
+  {
+   "label": "Equity",
+   "dir": 144
+  },
+  {
+   "label": "Efficiency",
+   "note": "spend per person",
+   "dir": 216
+  },
+  {
+   "label": "Patient experience",
+   "dir": 288
+  }
+ ]
+}

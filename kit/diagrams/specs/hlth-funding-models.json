@@ -1,0 +1,78 @@
+{
+ "id": "hlth-funding-models",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Funding health care",
+ "title": "Four funding models",
+ "caption": "Out-of-pocket payments cause financial hardship.",
+ "alt": "Rows: tax-funded Beveridge, UK and Nordic countries; social insurance Bismarck, Germany, France; private insurance, USA with Medicare and Medicaid; out-of-pocket, common in low-income countries.",
+ "description": [
+  "Beveridge.",
+  "Bismarck.",
+  "Private.",
+  "Out-of-pocket."
+ ],
+ "terms": [
+  "Beveridge model",
+  "Bismarck model",
+  "Private insurance",
+  "Out-of-pocket payments"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Beveridge (tax)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "UK, Spain, Nordics",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Bismarck (insurance)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Germany, France",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Private insurance",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "USA",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Out-of-pocket",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Low-income countries",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

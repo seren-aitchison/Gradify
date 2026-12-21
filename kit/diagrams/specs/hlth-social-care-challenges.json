@@ -1,0 +1,50 @@
+{
+ "id": "hlth-social-care-challenges",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Social care",
+ "title": "Social care under pressure",
+ "caption": "The lifetime care cost cap was cancelled in 2024.",
+ "alt": "Centre: social care. Arms: rising demand; council funding pressures; over 100,000 vacancies; low pay and high turnover; delayed hospital discharges.",
+ "description": [
+  "Demand.",
+  "Funding.",
+  "Vacancies.",
+  "Pay.",
+  "Discharges."
+ ],
+ "terms": [
+  "100,000 vacancies",
+  "delayed hospital discharges",
+  "low pay"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Social care"
+ },
+ "arms": [
+  {
+   "label": "Rising demand",
+   "dir": 0
+  },
+  {
+   "label": "Council funding",
+   "dir": 72
+  },
+  {
+   "label": "100,000+ vacancies",
+   "dir": 144
+  },
+  {
+   "label": "Low pay, turnover",
+   "dir": 216
+  },
+  {
+   "label": "Delayed discharges",
+   "note": "knock-on",
+   "dir": 288
+  }
+ ]
+}

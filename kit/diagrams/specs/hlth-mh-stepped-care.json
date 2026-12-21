@@ -1,0 +1,60 @@
+{
+ "id": "hlth-mh-stepped-care",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Mental health services",
+ "title": "Stepped care in mental health",
+ "caption": "Offer the least intensive effective treatment first.",
+ "alt": "Steps up: GP in primary care; NHS Talking Therapies; community mental health team; crisis resolution and home treatment; inpatient care.",
+ "description": [
+  "GP.",
+  "Talking Therapies.",
+  "CMHT.",
+  "Crisis.",
+  "Inpatient."
+ ],
+ "terms": [
+  "Stepped care",
+  "NHS Talking Therapies",
+  "Community mental health teams",
+  "Crisis resolution and home treatment"
+ ],
+ "shape": "stack",
+ "count": 5,
+ "arrowLabel": "more intensive",
+ "expect": [
+  "GP",
+  "Talking Therapies",
+  "Community MH team",
+  "Crisis team",
+  "Inpatient"
+ ],
+ "items": [
+  {
+   "label": "GP",
+   "detail": "common problems",
+   "colour": "a1"
+  },
+  {
+   "label": "Talking Therapies",
+   "detail": "CBT, self-referral",
+   "colour": "a3"
+  },
+  {
+   "label": "Community MH team",
+   "detail": "complex",
+   "colour": "a4"
+  },
+  {
+   "label": "Crisis team",
+   "detail": "home treatment",
+   "colour": "a5"
+  },
+  {
+   "label": "Inpatient",
+   "detail": "unsafe at home",
+   "colour": "a2"
+  }
+ ]
+}

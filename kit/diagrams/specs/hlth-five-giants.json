@@ -1,0 +1,53 @@
+{
+ "id": "hlth-five-giants",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "The founding of the NHS",
+ "title": "Beveridge's five giants",
+ "caption": "The Beveridge Report (1942) proposed a welfare state; the NHS tackled disease.",
+ "alt": "Centre: welfare state. Arms: want; disease; ignorance; squalor; idleness.",
+ "description": [
+  "Want.",
+  "Disease.",
+  "Ignorance.",
+  "Squalor.",
+  "Idleness."
+ ],
+ "terms": [
+  "Beveridge Report",
+  "want, disease, ignorance, squalor and idleness"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Welfare state"
+ },
+ "arms": [
+  {
+   "label": "Want",
+   "note": "poverty",
+   "dir": 0
+  },
+  {
+   "label": "Disease",
+   "note": "→ NHS",
+   "dir": 72
+  },
+  {
+   "label": "Ignorance",
+   "note": "education",
+   "dir": 144
+  },
+  {
+   "label": "Squalor",
+   "note": "housing",
+   "dir": 216
+  },
+  {
+   "label": "Idleness",
+   "note": "unemployment",
+   "dir": 288
+  }
+ ]
+}

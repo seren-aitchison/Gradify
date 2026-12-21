@@ -1,0 +1,46 @@
+{
+ "id": "hlth-pooling-risk",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Funding health care",
+ "title": "Pooling risk",
+ "caption": "Most NHS funding comes from general taxation; total UK health spending is about 11% of GDP.",
+ "alt": "Three blocks: everyone pays in through taxes; most people need little care in a year; the pool pays for the few with high costs.",
+ "description": [
+  "Everyone pays.",
+  "Most need little.",
+  "Pool covers the few."
+ ],
+ "terms": [
+  "general taxation",
+  "11% of GDP"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Everyone pays in",
+   "note": "taxation, NI",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Most need little",
+   "note": "in any year",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Pool covers the few",
+   "note": "high costs",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

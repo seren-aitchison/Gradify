@@ -1,0 +1,78 @@
+{
+ "id": "hlth-disclosure-grounds",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Confidentiality and health data",
+ "title": "When information may be shared",
+ "caption": "Disclose the minimum necessary and record the reasons.",
+ "alt": "Rows: consent; required by law, such as notifiable diseases or a court order; public interest, such as W v Egdell; safeguarding.",
+ "description": [
+  "Consent.",
+  "Law.",
+  "Public interest.",
+  "Safeguarding."
+ ],
+ "terms": [
+  "consent",
+  "required by law",
+  "public interest",
+  "W v Egdell"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Consent",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Person agrees",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Required by law",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Notifiable disease, court",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Public interest",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "W v Egdell (1990)",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Safeguarding",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Child or adult at risk",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

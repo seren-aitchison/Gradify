@@ -1,0 +1,35 @@
+{
+ "id": "hlth-gatekeeper",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Primary care",
+ "title": "The GP as gatekeeper",
+ "caption": "Continuity of care is associated with better outcomes and fewer admissions.",
+ "alt": "Steps: patient sees GP; GP manages or refers; hospital specialist; back to GP for ongoing care.",
+ "description": [
+  "GP.",
+  "Refer.",
+  "Specialist.",
+  "Back to GP."
+ ],
+ "terms": [
+  "gatekeepers",
+  "referral",
+  "Continuity of care"
+ ],
+ "kind": "sequence",
+ "end": "Ongoing care back with GP",
+ "steps": [
+  {
+   "label": "Patient sees GP"
+  },
+  {
+   "label": "GP manages most"
+  },
+  {
+   "label": "Referral if needed",
+   "note": "hospital specialist"
+  }
+ ]
+}

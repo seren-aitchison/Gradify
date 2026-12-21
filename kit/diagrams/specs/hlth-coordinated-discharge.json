@@ -1,0 +1,36 @@
+{
+ "id": "hlth-coordinated-discharge",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Integrated care",
+ "title": "A coordinated discharge",
+ "caption": "Some integration schemes reduce delayed discharges; evidence on admissions and costs is mixed.",
+ "alt": "Steps: medically fit; multidisciplinary team plans; intermediate care or virtual ward; home with social care and social prescribing.",
+ "description": [
+  "Fit.",
+  "MDT plan.",
+  "Intermediate care.",
+  "Home."
+ ],
+ "terms": [
+  "intermediate care",
+  "virtual wards",
+  "social prescribing"
+ ],
+ "kind": "sequence",
+ "end": "Home with support",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "Medically fit"
+  },
+  {
+   "label": "MDT plans discharge"
+  },
+  {
+   "label": "Intermediate care",
+   "note": "or virtual ward"
+  }
+ ]
+}

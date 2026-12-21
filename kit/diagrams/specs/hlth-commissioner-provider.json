@@ -1,0 +1,76 @@
+{
+ "id": "hlth-commissioner-provider",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "How the NHS in England is organised",
+ "title": "Plan and pay, or deliver?",
+ "caption": "The distinction remains important even as bodies work more closely.",
+ "alt": "Two columns. Commissioners: integrated care boards, plan and pay. Providers: NHS trusts and foundation trusts, GP practices in primary care networks, pharmacies, dentists, voluntary sector.",
+ "description": [
+  "Commissioners.",
+  "Providers."
+ ],
+ "terms": [
+  "commissioners",
+  "NHS trusts",
+  "foundation trusts",
+  "primary care networks"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Commissioners",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Providers",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Plan and pay",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Deliver care",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "ICBs",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Trusts, foundation trusts",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Set strategy",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "GPs, pharmacies, dentists",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "hlth-integration-types",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Integrated care",
+ "title": "Ways of integrating",
+ "caption": "So that people tell their story once.",
+ "alt": "Rows: structural, joint organisations such as ICSs; financial, pooled budgets such as the Better Care Fund; clinical, multidisciplinary teams; digital, shared care records.",
+ "description": [
+  "Structural.",
+  "Financial.",
+  "Clinical.",
+  "Digital."
+ ],
+ "terms": [
+  "Structural",
+  "Better Care Fund",
+  "multidisciplinary teams",
+  "shared care records"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Structural",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "ICSs, HSC trusts",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Financial",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Better Care Fund",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Clinical",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Multidisciplinary teams",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Digital",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Shared care records",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

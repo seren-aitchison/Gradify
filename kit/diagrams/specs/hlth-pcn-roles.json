@@ -1,0 +1,90 @@
+{
+ "id": "hlth-pcn-roles",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Primary care",
+ "title": "Primary care networks",
+ "caption": "Pharmacy First (2024) lets pharmacists treat several common conditions.",
+ "alt": "Rows: size, 30,000 to 50,000 people; clinical pharmacists; physiotherapists; paramedics; social prescribing link workers.",
+ "description": [
+  "Size.",
+  "Pharmacists.",
+  "Physios.",
+  "Paramedics.",
+  "Link workers."
+ ],
+ "terms": [
+  "primary care networks (PCNs)",
+  "30,000 to 50,000",
+  "Pharmacy First"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Serves",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "30,000–50,000 people",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Clinical pharmacists",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Medicines",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Physiotherapists",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "First contact MSK",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Paramedics",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Home visits",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Link workers",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Social prescribing",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

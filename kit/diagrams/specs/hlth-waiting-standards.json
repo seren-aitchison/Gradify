@@ -1,0 +1,65 @@
+{
+ "id": "hlth-waiting-standards",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Secondary and tertiary care",
+ "title": "Waiting time standards",
+ "caption": "Performance has been below these standards in recent years.",
+ "alt": "Rows: planned care, start consultant-led treatment within 18 weeks of referral, target 92%; emergency department, admitted, transferred or discharged within four hours, original target 95%; cancer, diagnosis or ruled out within 28 days of urgent referral.",
+ "description": [
+  "18 weeks.",
+  "Four hours.",
+  "28 days."
+ ],
+ "terms": [
+  "18 weeks",
+  "four-hour",
+  "faster diagnosis standard",
+  "28 days"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Planned care",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "18 weeks (92%)",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Emergency dept",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "4 hours (95% originally)",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Suspected cancer",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "28-day diagnosis",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "hlth-care-levels",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Secondary and tertiary care",
+ "title": "Levels of care",
+ "caption": "Tertiary care is usually reached by referral from secondary care.",
+ "alt": "From most common: primary, GP and pharmacy; secondary, specialist hospital care such as outpatients, elective surgery, A&E; tertiary, highly specialised regional care such as neurosurgery and transplants.",
+ "description": [
+  "Primary.",
+  "Secondary.",
+  "Tertiary."
+ ],
+ "terms": [
+  "Secondary care",
+  "Tertiary care",
+  "elective"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "arrowLabel": "more specialised",
+ "expect": [
+  "Primary",
+  "Secondary",
+  "Tertiary"
+ ],
+ "items": [
+  {
+   "label": "Primary",
+   "detail": "GP, pharmacy",
+   "colour": "a1"
+  },
+  {
+   "label": "Secondary",
+   "detail": "outpatients, surgery, A&E",
+   "colour": "a3"
+  },
+  {
+   "label": "Tertiary",
+   "detail": "neurosurgery, transplants",
+   "colour": "a4"
+  }
+ ]
+}

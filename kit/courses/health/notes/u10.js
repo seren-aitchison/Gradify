@@ -12,13 +12,16 @@ H: Background
 - The **Beveridge Report** (1942) proposed a welfare state to tackle five "giants": **want, disease, ignorance, squalor and idleness**.
 - The wartime Emergency Medical Service showed that national organisation of hospitals could work.
 - Health Minister **Aneurin Bevan** steered the **National Health Service Act 1946** through Parliament, negotiating with doctors who feared losing independence.
+D: hlth-five-giants
 H: Founding principles
 - **Comprehensive**: available to all.
 - **Free at the point of use**: funded mainly through general taxation.
 - **Based on clinical need**, not ability to pay.
 - These principles appear in the **NHS Constitution for England** (first published 2009), which sets out seven principles and the rights and responsibilities of patients and staff.
+D: hlth-nhs-principles
 H: Early challenges
 P: Demand was much higher than expected: people who had gone without glasses, dentures and treatment came forward. Costs rose quickly, and in 1951 charges were introduced for dentures and glasses, leading Bevan to resign. **Prescription charges** followed in 1952. Charges remain in England, with many exemptions, but were abolished in Wales (2007), Northern Ireland (2010) and Scotland (2011). The tension between demand, funding and the free-at-the-point-of-use principle has continued throughout the NHS's history.
+D: hlth-nhs-charges
 X: Applying the founding principles today.
 > A person without savings needs a hip replacement.
 > In 1938, they might have waited for a charity hospital or gone without.
@@ -65,12 +68,15 @@ H: National level
 - The **Department of Health and Social Care (DHSC)**, led by the Secretary of State, sets policy and funding.
 - **NHS England** has overseen the NHS's day-to-day running and commissioning. In 2025 the government announced that NHS England would be merged into the DHSC, so national arrangements are changing; check the current position.
 - Other national bodies include the **Care Quality Commission** (regulation), **NICE** (guidance), the **UK Health Security Agency** and professional regulators.
+D: hlth-nhs-england-structure
 H: Local level
 - The **Health and Care Act 2022** created **42 integrated care systems (ICSs)** in England from July 2022, replacing clinical commissioning groups.
 - Each ICS has an **integrated care board (ICB)**, which plans and pays for most NHS services in its area, and an **integrated care partnership (ICP)**, bringing together the NHS, local authorities and others to set a strategy for health and care.
 - The aim is to move from competition to **collaboration** between organisations.
+D: hlth-icb-icp
 H: Providers
 P: Care is delivered by **providers**: hospital, mental health, community and ambulance services run by **NHS trusts** and **foundation trusts**; **GP practices**, often grouped in **primary care networks**; community pharmacies, dentists and optometrists; and some independent and voluntary sector organisations working under NHS contracts. The difference between bodies that **plan and pay** (commissioners) and those that **deliver** (providers) remains important, even as they work more closely together.
+D: hlth-commissioner-provider
 X: Following the money.
 > Parliament votes funding for the DHSC.
 > The DHSC allocates most NHS funding through national bodies to the 42 ICBs.
@@ -115,15 +121,18 @@ O: Identify key policy differences, such as prescription charges and personal ca
 PRE: How the NHS in England is organised
 H: Devolution
 P: Since devolution in 1999, the **Scottish Parliament**, **Senedd Cymru** (Welsh Parliament) and **Northern Ireland Assembly** have been responsible for health and social care in their nations, funded mainly through a block grant from the UK government. The UK Parliament and DHSC are responsible for England. Each nation keeps the founding NHS principles but organises services differently.
+D: hlth-devolution-funding
 H: The four systems
 - **England**: integrated care systems, NHS trusts and foundation trusts, with a history of separating commissioners and providers.
 - **Scotland**: 14 territorial **NHS boards** plan and deliver care, with integration authorities linking health and social care; no internal market.
 - **Wales**: 7 **local health boards** plan and deliver care, with national NHS trusts such as the Welsh Ambulance Service.
 - **Northern Ireland**: an integrated system of **Health and Social Care (HSC)**, combining health and social care since 1973, delivered by five HSC trusts plus the ambulance trust.
+D: hlth-four-nations
 H: Policy differences
 - **Prescriptions**: free in Scotland, Wales and Northern Ireland; charged in England with many exemptions.
 - **Personal care**: Scotland provides free personal care for adults assessed as needing it; England's social care is means-tested.
 - Waiting time standards, workforce policies and public health measures, such as minimum unit pricing for alcohol in Scotland (2018) and Wales (2020), also differ.
+D: hlth-nation-policy-diffs
 X: Two patients, two nations.
 > A 45-year-old in Cardiff and another in Manchester are each prescribed three medicines a month.
 > In Wales the prescriptions are free.
@@ -170,13 +179,16 @@ H: What primary care includes
 - **Community pharmacy**: dispensing, advice, vaccinations and treatment of minor illnesses.
 - **Dentistry** and **optometry** (eye care).
 - Most NHS patient contacts happen in primary care.
+D: hlth-primary-care-parts
 H: General practice
 - Most GP practices are independent businesses that hold NHS contracts.
 - GPs act as **gatekeepers**: patients usually need a GP referral to see a hospital specialist, which helps manage demand and coordinate care.
 - **Continuity of care** (seeing the same clinician) is associated with better outcomes and fewer hospital admissions.
 - Practices also run screening, immunisation and management of long-term conditions such as diabetes and asthma.
+D: hlth-gatekeeper
 H: Recent developments
 P: Since 2019, practices in England have been grouped into **primary care networks (PCNs)**, usually serving 30,000 to 50,000 people, which employ additional roles such as clinical pharmacists, physiotherapists, paramedics and social prescribing link workers. **Pharmacy First** (2024) allows community pharmacists in England to treat several common conditions, such as sinusitis and uncomplicated urinary tract infections in women, including supplying some prescription medicines. Primary care faces pressures from rising demand, workforce shortages and difficulty getting appointments.
+D: hlth-pcn-roles
 X: A patient journey through primary care.
 > A woman has a sore throat and visits her community pharmacist, who assesses her and gives self-care advice.
 > Later she develops a persistent cough and books a GP appointment.
@@ -221,12 +233,15 @@ PRE: Primary care
 H: Levels of care
 - **Secondary care**: specialist assessment and treatment, usually after referral, such as outpatient clinics, planned (elective) surgery, maternity care and emergency departments. Provided mainly by acute hospital trusts, mental health trusts and community services.
 - **Tertiary care**: highly specialised care for complex conditions, usually in regional centres, such as neurosurgery, transplant surgery, specialist cancer care and paediatric intensive care. Often accessed through referral from secondary care.
+D: hlth-care-levels
 H: Waiting time standards
 - The NHS Constitution sets a standard that patients should start consultant-led treatment within **18 weeks** of referral, with a target that 92% do.
 - The **four-hour** standard aims for patients in emergency departments to be admitted, transferred or discharged within four hours; the original target was 95%, and interim targets have been lower in recent years.
 - Cancer waiting time standards include the **faster diagnosis standard** (diagnosis or ruling out of cancer within 28 days of urgent referral).
+D: hlth-waiting-standards
 H: Pressures
 P: The waiting list for elective treatment in England grew sharply during and after the COVID-19 pandemic, reaching over 7 million in 2023 and 2024. Pressures include an ageing population with more long-term conditions, workforce shortages, limited bed numbers, delayed discharges of patients who are medically fit but need social care, and strikes. Responses include surgical hubs, use of independent sector capacity, community diagnostic centres and "virtual wards" at home.
+D: hlth-elective-pressures
 X: Three levels of care.
 > A man sees his GP with chest pain on exertion: primary care.
 > He is referred to a cardiology outpatient clinic at the local hospital for tests: secondary care.
@@ -272,13 +287,16 @@ H: How the NHS is funded
 - Most NHS funding comes from **general taxation**, with a smaller share from National Insurance contributions and a small amount from user charges, such as prescription charges in England.
 - Funding is set by government spending decisions; health is the largest area of UK public service spending.
 - Total UK health spending, public and private, was around 11% of GDP in recent ONS estimates.
+D: hlth-pooling-risk
 H: Funding models
 - **Tax-funded (Beveridge model)**: UK, Spain and Nordic countries; universal coverage, government controls total spending.
 - **Social health insurance (Bismarck model)**: Germany, France and the Netherlands; compulsory insurance through employers and employees, often with many insurers.
 - **Private insurance**: important in the USA, where coverage is linked to employment, with public programmes (Medicare for older people, Medicaid for some people on low incomes).
 - **Out-of-pocket payments**: patients pay directly; common in low-income countries and a cause of financial hardship.
+D: hlth-funding-models
 H: Spending pressures
 P: Health spending tends to rise faster than the economy because of an **ageing population** with more long-term conditions, **new technologies and medicines**, rising **expectations**, and the **labour-intensive** nature of care, where productivity gains are hard to achieve. Governments respond by increasing funding, improving efficiency, setting priorities (for example through NICE) and investing in prevention.
+D: hlth-spending-pressures
 X: Pooling risk.
 > Illness is unpredictable: in a given year most people need little care, but a few need very expensive treatment.
 > Under tax funding, everyone contributes according to income, and those who become ill are treated.
@@ -324,13 +342,16 @@ H: What social care is
 - **Adult social care** includes personal care (help with washing, dressing and eating), home care, day services, residential and nursing homes, equipment and adaptations, and support for carers.
 - Users include older people, people with learning disabilities, physical disabilities or mental health problems.
 - Most care is provided by **independent** (private and voluntary) providers, commissioned by local authorities or paid for privately; much more is provided unpaid by family **carers**.
+D: hlth-social-care-types
 H: The Care Act 2014
 - Local authorities in England must promote individual **wellbeing**, prevent needs from developing, provide information and advice, and assess anyone who appears to need care, applying **national eligibility criteria**.
 - Carers have a right to their own **carer's assessment**.
 - Local authorities have a duty to make enquiries when an adult may be at risk of abuse or neglect (**safeguarding**).
 - Care is **means-tested**: people with savings and assets above an upper limit usually pay the full cost.
+D: hlth-care-act-path
 H: Challenges
 P: Social care faces rising demand from an ageing population and more people with complex needs, funding pressures on councils, and workforce problems: low pay, high turnover and over 100,000 vacancies in recent Skills for Care estimates. A cap on lifetime care costs was legislated but repeatedly delayed and then cancelled in 2024. Shortages of social care also cause **delayed hospital discharges**. Scotland provides free personal care, and funding arrangements differ across the UK.
+D: hlth-social-care-challenges
 X: Assessment under the Care Act.
 > An 82-year-old man living alone struggles to wash and cook after a stroke.
 > The council carries out a needs assessment and finds he meets the national eligibility criteria.
@@ -376,14 +397,17 @@ H: Why integration matters
 - Many people, especially older people with several long-term conditions, use health and social care at the same time.
 - Fragmented services lead to repeated assessments, gaps, delays, duplicated tests and confusing journeys.
 - Integrated care aims to give people coordinated care, planned with them, so that they "tell their story once".
+D: hlth-fragmented-vs-integrated
 H: Ways of integrating
 - **Structural**: joint organisations, such as integrated care systems in England and Health and Social Care trusts in Northern Ireland.
 - **Financial**: pooled budgets, such as the **Better Care Fund** linking NHS and council spending.
 - **Clinical and service**: **multidisciplinary teams** of doctors, nurses, social workers and therapists; shared care plans; single points of access; care coordinators.
 - **Digital**: shared care records across organisations.
 - Examples include **virtual wards** (hospital-level care at home), **intermediate care** after hospital discharge, and **social prescribing** linking people with community activities.
+D: hlth-integration-types
 H: Evidence
 P: Integration can improve people's experience and coordination, and some schemes reduce delayed discharges. But evidence that integration consistently cuts hospital admissions or costs is mixed, and structural changes take years and can distract from frontline improvements. Integration works best when it focuses on relationships, shared goals and the needs of specific groups, rather than on reorganisation alone.
+D: hlth-coordinated-discharge
 X: A coordinated discharge.
 > An 86-year-old woman with heart failure is ready to leave hospital but needs help at home.
 > A multidisciplinary team, including a ward nurse, physiotherapist and social worker, plans her discharge with her.
@@ -431,12 +455,15 @@ H: The services
 - **Emergency departments (A&E)**: for serious and life-threatening emergencies.
 - **999 ambulance service**, triaging calls into categories.
 - **Same day emergency care (SDEC)**: assessment and treatment without overnight admission.
+D: hlth-uec-services
 H: Standards
 - **Category 1** ambulance calls (life-threatening, such as cardiac arrest) have a mean response target of **7 minutes**; **category 2** (emergencies such as stroke or heart attack) a mean of **18 minutes**.
 - The **four-hour** emergency department standard measures time from arrival to admission, transfer or discharge.
 - Performance against these standards has been well below target in recent years.
+D: hlth-ambulance-targets
 H: Pressures
 P: Pressures arise across the whole system. Rising demand from an ageing population and people struggling to get GP appointments increases attendances. Inside hospitals, high bed occupancy and **delayed discharges** mean patients waiting in the emergency department for a ward bed, leading to crowding and **corridor care**. Ambulances then queue outside, unable to **hand over** patients, so fewer are available for new calls. Long waits are associated with worse outcomes, so solutions focus on flow through the whole system, not just the emergency department.
+D: hlth-flow-problem
 X: The flow problem.
 > A hospital's wards are full; several patients are medically fit but waiting for care home places.
 > New emergency patients needing admission wait hours in the emergency department.
@@ -486,12 +513,15 @@ H: The range of services
 - **Urgent treatment centre**: urgent problems such as minor injuries and infections.
 - **Emergency department or 999**: life-threatening emergencies, such as chest pain, severe breathing difficulty, signs of stroke, major injury or loss of consciousness.
 - **Mental health**: in England, people in crisis can call NHS 111 and choose the mental health option, or contact local crisis teams.
+D: hlth-right-service
 H: Making the choice
 - Consider how serious and urgent the problem is.
 - Use **FAST** for stroke (face, arms, speech, time to call 999).
 - If unsure, use NHS 111, which can direct people to the right place.
+D: hlth-service-ladder
 H: Benefits and barriers
 P: Using services appropriately can mean quicker care and frees emergency services for those who need them most. But people may go to A&E because they cannot get a GP appointment, do not know other options, distrust phone advice, or face language, digital or disability barriers. Clear information, accessible services and reliable primary care help people make good choices.
+D: hlth-ae-barriers
 X: Matching problems to services.
 > A child with a cold and mild fever: self-care and pharmacy advice.
 > A woman with burning on passing urine: community pharmacy under Pharmacy First, or GP.
@@ -541,12 +571,15 @@ H: Services and stepped care
 - **Crisis resolution and home treatment teams** for people in crisis, as an alternative to admission.
 - **Inpatient** care for those who cannot be treated safely in the community.
 - **Children and young people's mental health services** and school-based Mental Health Support Teams.
+D: hlth-mh-stepped-care
 H: Mental health law
 P: The **Mental Health Act 1983** (England and Wales) allows people to be detained in hospital for assessment or treatment of a mental disorder when necessary for their health or safety or to protect others ("sectioning"), with safeguards such as the right to appeal to a tribunal and access to an independent mental health advocate. The Act has been under reform to strengthen patient choice and reduce detentions; check the current law. Scotland and Northern Ireland have separate mental health legislation.
+D: hlth-mha-1983
 H: Parity of esteem
 - **Parity of esteem** means valuing mental health equally with physical health, a duty for NHS bodies introduced by the Health and Social Care Act 2012.
 - Mental health services have historically received a smaller share of funding than the burden of mental illness would suggest.
 - People with severe mental illness die on average much earlier than the general population, often from preventable physical illness.
+D: hlth-parity-esteem
 X: Stepped care for anxiety.
 > A student with anxiety first uses online self-help recommended by her GP.
 > When this is not enough, she self-refers to NHS Talking Therapies for a course of CBT.
@@ -592,12 +625,15 @@ H: Defining quality
 - The US Institute of Medicine (2001) defined six domains: care should be **safe, effective, patient-centred, timely, efficient and equitable**.
 - In the UK, Lord Darzi's review (2008) emphasised safety, effectiveness and patient experience.
 - **Clinical governance** is the framework through which NHS organisations are accountable for continuously improving quality.
+D: hlth-quality-domains
 H: Patient safety
 P: Most errors arise from **system** failures rather than individual carelessness. James Reason's **Swiss cheese model** shows harm occurring when holes in several layers of defence line up. A **just culture** encourages staff to report incidents and near misses without fear of unfair blame, so that organisations can learn. **Never events** are serious incidents that should be wholly preventable, such as wrong-site surgery. The NHS **Patient Safety Incident Response Framework** (introduced 2022 to 2024) focuses on learning and improvement rather than blame.
+D: hlth-swiss-cheese
 H: Lessons from inquiries
 - The **Mid Staffordshire NHS Foundation Trust Public Inquiry** (Robert Francis, 2013) found appalling care linked to a focus on targets and finances, and a culture that ignored patients and staff concerns. It made 290 recommendations, including a culture of openness and a **statutory duty of candour**.
 - The **duty of candour** requires providers to be open and honest with patients and families when things go wrong that cause harm, and to apologise.
 - Later reviews, such as the Ockenden review of maternity care in Shrewsbury and Telford (2022), repeated themes of not listening to families and poor culture.
+D: hlth-safety-culture
 X: The Swiss cheese model in action.
 > A patient receives a medicine he is allergic to.
 > The allergy was not recorded on admission (hole 1), the prescriber did not check (hole 2), the pharmacist was too busy to review (hole 3), and the nurse did not ask the patient (hole 4).
@@ -645,12 +681,15 @@ H: The Care Quality Commission
 - Providers must **register** and meet fundamental standards.
 - Inspections ask five **key questions**: are services **safe**, **effective**, **caring**, **responsive** and **well-led**?
 - Services are rated **outstanding**, **good**, **requires improvement** or **inadequate**, and the CQC can take enforcement action, including closing services. A 2024 independent review found serious problems with the CQC's own operations, and changes are being made.
+D: hlth-cqc-questions
 H: Professional regulators
 - Regulators keep **registers** of qualified professionals, set standards of education and conduct, and investigate **fitness to practise** concerns.
 - Examples: the **General Medical Council** (doctors), **Nursing and Midwifery Council** (nurses, midwives and nursing associates), **Health and Care Professions Council** (allied health professions such as physiotherapists and paramedics), **General Pharmaceutical Council** and **General Dental Council**; **Social Work England** for social workers in England.
 - The **Professional Standards Authority** oversees the professional regulators.
+D: hlth-prof-regulators
 H: Across the UK
 P: Service regulation differs by nation: **Healthcare Improvement Scotland** and the **Care Inspectorate** in Scotland; **Healthcare Inspectorate Wales** and **Care Inspectorate Wales**; and the **Regulation and Quality Improvement Authority** in Northern Ireland. Most professional regulators work UK-wide.
+D: hlth-service-regulators-uk
 X: Two kinds of regulation.
 > A care home is inspected by the CQC and rated "requires improvement" for safety because medicines are poorly managed.
 > The CQC requires an action plan and re-inspects.
@@ -696,14 +735,17 @@ H: Valid consent
 - Consent must be **voluntary** (without pressure), **informed** (the person understands the nature, purpose, risks and alternatives) and given by someone with **capacity**.
 - Consent can be given verbally, in writing or by actions, and can be withdrawn at any time.
 - Since *Montgomery v Lanarkshire Health Board* (2015), professionals must discuss **material risks** that matter to the individual person.
+D: hlth-valid-consent
 H: The Mental Capacity Act 2005
 - Applies to people aged 16 and over in **England and Wales**.
 - **Five principles**: assume capacity unless shown otherwise; give all practicable help to make a decision; an **unwise decision** does not by itself mean lack of capacity; decisions for someone lacking capacity must be in their **best interests**; choose the **least restrictive** option.
 - **Two-stage test**: is there an impairment of, or disturbance in the functioning of, the mind or brain? Does it mean the person cannot **understand**, **retain**, **use or weigh** the information, or **communicate** a decision?
 - Capacity is **decision-specific** and **time-specific**.
 - **Best interests** decisions consider the person's past and present wishes, beliefs and values and consult others close to them.
+D: hlth-capacity-test
 H: Children and other nations
 P: Young people aged 16 and 17 are presumed able to consent to treatment. Children under 16 can consent if they are **Gillick competent**: they have enough understanding and intelligence to understand fully what is proposed (*Gillick v West Norfolk and Wisbech AHA*, 1985). The **Fraser guidelines** apply to contraceptive advice. Scotland (Adults with Incapacity (Scotland) Act 2000) and Northern Ireland (Mental Capacity Act (Northern Ireland) 2016) have separate laws.
+D: hlth-mca-principles
 X: A capacity assessment.
 > An 80-year-old with dementia refuses a hip operation after a fall.
 > The doctor explains the operation simply, with pictures, and gives time: she understands she has a broken hip and that without surgery she may not walk again.
@@ -750,13 +792,16 @@ H: The duty of confidentiality
 - Health and care professionals have a legal and professional duty to keep information about people **confidential**.
 - Confidentiality builds **trust**, encouraging people to seek help and share sensitive information.
 - Information may be shared within the care team to provide care, as people would reasonably expect.
+D: hlth-caldicott-eight
 H: Caldicott principles and data protection
 - The **Caldicott principles** (first set out in 1997, now eight) guide the use of identifiable information: justify the purpose; use it only when necessary; use the minimum necessary; access on a need-to-know basis; everyone must understand their responsibilities; comply with the law; the duty to share can be as important as the duty to protect; and inform patients about how their information is used.
 - Every NHS organisation and local authority has a **Caldicott Guardian**.
 - Under the **UK GDPR** and **Data Protection Act 2018**, health data is **special category** data needing extra protection. Organisations must keep data secure, use it lawfully and respect rights such as access to records.
 - The **national data opt-out** lets people in England choose not to have their data used for research and planning.
+D: hlth-disclosure-grounds
 H: When information may be shared
 P: Information may be disclosed with the person's **consent**; when **required by law** (for example notifiable diseases or a court order); or in the **public interest**, such as to prevent serious harm to others, as in *W v Egdell* (1990). **Safeguarding** concerns about children or adults at risk can justify sharing. Any disclosure should be the minimum necessary, and the reasons recorded.
+D: hlth-health-data-law
 X: A difficult decision.
 > A patient tells his GP he has epilepsy with recent seizures but intends to keep driving.
 > The GP explains the risk and that he must inform the DVLA.
@@ -806,12 +851,15 @@ H: The four principles
 - **Non-maleficence**: avoiding harm ("first, do no harm").
 - **Justice**: fairness in the distribution of resources and treatment.
 - The principles can conflict, and they must be weighed in each situation.
+D: hlth-four-principles
 H: Ethical theories
 - **Consequentialism** (such as utilitarianism) judges actions by their outcomes, seeking the greatest good for the greatest number. It underpins much public health and resource allocation.
 - **Deontology** (duty-based ethics, associated with Kant) holds that some actions are right or wrong in themselves, such as telling the truth or keeping promises.
 - **Virtue ethics** asks what a good, compassionate and honest professional would do.
+D: hlth-ethical-theories
 H: Using ethics in practice
 P: Ethical dilemmas include respecting a person's refusal of treatment, balancing confidentiality against risk to others, allocating scarce resources, and caring for people at the end of life. Professionals use the principles, professional codes (such as the NMC Code and GMC guidance), the law and discussion with colleagues or **clinical ethics committees** to reach justified decisions.
+D: hlth-ethics-in-practice
 X: Autonomy against beneficence.
 > A woman with capacity refuses a blood transfusion because of her religious beliefs, though she may die without it.
 > Beneficence suggests giving blood to save her life.
@@ -862,9 +910,12 @@ H: Measuring value
 - A **quality-adjusted life year (QALY)** combines length and quality of life: one year in full health equals one QALY.
 - The **incremental cost-effectiveness ratio (ICER)** is the extra cost per extra QALY of a new treatment compared with current care.
 - NICE generally considers treatments costing below about **£20,000 to £30,000 per QALY** as cost-effective, with flexibility in some circumstances, such as a "severity modifier" for very serious conditions.
+D: hlth-icer-threshold
+D: hlth-icer-calc
 E: ICER = (cost of new − cost of old) ÷ (QALYs of new − QALYs of old) :: extra cost per extra QALY gained
 H: Debates
 P: Supporters argue that QALYs make decisions transparent and consistent, maximising health from a fixed budget. Critics argue that QALYs can disadvantage older and disabled people, rare diseases and treatments with small benefits, and that numbers cannot capture everything people value. Priority setting is also shaped by public consultation, a **citizens' council** and procedural fairness ("accountability for reasonableness"). Before NICE, access to treatments varied by area: a so-called **postcode lottery**.
+D: hlth-qaly-debate
 X: Calculating an ICER.
 > A new drug costs £30,000 per patient and gives 2.0 QALYs; current treatment costs £10,000 and gives 1.0 QALY.
 > Extra cost = £30,000 − £10,000 = £20,000. Extra benefit = 2.0 − 1.0 = 1.0 QALY.
@@ -908,13 +959,16 @@ O: Evaluate ways of measuring and comparing health system performance
 PRE: Funding health care
 H: Building blocks
 P: The World Health Organization (2007) described six **building blocks** of a health system: **service delivery**, the **health workforce**, **health information systems**, access to **medicines and technologies**, **financing**, and **leadership and governance**. Strong systems need all six.
+D: hlth-building-blocks
 H: Four systems
 - **United Kingdom**: tax-funded NHS, universal coverage, free at the point of use, strong primary care and gatekeeping; long waiting times in recent years.
 - **Germany**: social health insurance with many competing sickness funds, universal coverage, high numbers of hospital beds and doctors, and choice of providers.
 - **United States**: mixed system with employer-based private insurance, public programmes (Medicare and Medicaid), very high spending, advanced specialist care, but gaps in coverage and high costs for individuals; the Affordable Care Act (2010) expanded coverage.
 - **Canada**: single-payer public insurance run by provinces, free at the point of use for hospital and doctor services, with private providers and long waits for some care.
+D: hlth-four-systems
 H: Comparing performance
 P: Systems are compared on **health outcomes** (life expectancy, avoidable mortality), **access** (waiting times, unmet need), **equity**, **efficiency** (spending per person) and **patient experience**. The Commonwealth Fund has ranked high-income countries, often placing the UK well on equity and protection from cost but less well on outcomes, and the USA last overall despite the highest spending. Comparisons are difficult because populations, data and wider determinants of health differ.
+D: hlth-performance-dimensions
 X: Spending and outcomes.
 > The USA spends far more per person on health care than other high-income countries.
 > Yet its life expectancy is lower than in the UK, Germany and Canada.

@@ -1,0 +1,75 @@
+{
+ "id": "hlth-fragmented-vs-integrated",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Integrated care",
+ "title": "Fragmented or integrated?",
+ "caption": "Integration works best when it focuses on relationships and shared goals.",
+ "alt": "Two columns. Fragmented: repeated assessments, gaps and delays, duplicated tests, confusing journey. Integrated: tell story once, care coordinator, shared plan, single point of access.",
+ "description": [
+  "Fragmented.",
+  "Integrated."
+ ],
+ "terms": [
+  "repeated assessments",
+  "tell their story once",
+  "care coordinators"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Fragmented",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Integrated",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Repeated assessments",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Tell story once",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Gaps, delays",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Care coordinator",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Duplicated tests",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Shared care plan",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

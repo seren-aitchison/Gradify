@@ -1,0 +1,53 @@
+{
+ "id": "hlth-nhs-england-structure",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "How the NHS in England is organised",
+ "title": "How the NHS in England is organised",
+ "caption": "National arrangements are changing as NHS England merges into DHSC.",
+ "alt": "Tiers from top: DHSC sets policy and funding; NHS England and national bodies; 42 integrated care systems with ICBs; providers such as trusts and GP practices.",
+ "description": [
+  "DHSC.",
+  "National bodies.",
+  "ICSs.",
+  "Providers."
+ ],
+ "terms": [
+  "Department of Health and Social Care (DHSC)",
+  "NHS England",
+  "integrated care board (ICB)",
+  "providers"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "money and policy flow down",
+ "expect": [
+  "DHSC",
+  "NHS England, CQC, NICE",
+  "42 ICSs",
+  "Providers"
+ ],
+ "items": [
+  {
+   "label": "DHSC",
+   "detail": "policy, funding",
+   "colour": "a1"
+  },
+  {
+   "label": "NHS England, CQC, NICE",
+   "detail": "national bodies",
+   "colour": "a3"
+  },
+  {
+   "label": "42 ICSs",
+   "detail": "ICB plans and pays",
+   "colour": "a4"
+  },
+  {
+   "label": "Providers",
+   "detail": "trusts, GPs, pharmacies",
+   "colour": "a5"
+  }
+ ]
+}

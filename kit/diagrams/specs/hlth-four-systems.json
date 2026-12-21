@@ -1,0 +1,79 @@
+{
+ "id": "hlth-four-systems",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Comparing health systems",
+ "title": "Four health systems compared",
+ "caption": "Comparisons are difficult because populations and data differ.",
+ "alt": "Rows: UK, tax-funded NHS, strong primary care, long waits; Germany, competing sickness funds, many beds; USA, mixed, highest spending, coverage gaps; Canada, provincial single payer, long waits for some care.",
+ "description": [
+  "UK.",
+  "Germany.",
+  "USA.",
+  "Canada."
+ ],
+ "terms": [
+  "United Kingdom",
+  "Germany",
+  "United States",
+  "Canada",
+  "single-payer"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "UK",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Tax-funded; waits",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Germany",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Sickness funds; many beds",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "USA",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Mixed; highest spending",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Canada",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Provincial single payer",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

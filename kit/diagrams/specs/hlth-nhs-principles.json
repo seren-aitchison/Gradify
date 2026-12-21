@@ -1,0 +1,47 @@
+{
+ "id": "hlth-nhs-principles",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "The founding of the NHS",
+ "title": "Founding principles of the NHS",
+ "caption": "The NHS Constitution for England (2009) sets out seven principles.",
+ "alt": "Three blocks: comprehensive, available to all; free at the point of use, funded by taxation; based on clinical need, not ability to pay.",
+ "description": [
+  "Comprehensive.",
+  "Free.",
+  "Need."
+ ],
+ "terms": [
+  "Comprehensive",
+  "Free at the point of use",
+  "Based on clinical need"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Comprehensive",
+   "note": "available to all",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Free at point of use",
+   "note": "general taxation",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Clinical need",
+   "note": "not ability to pay",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

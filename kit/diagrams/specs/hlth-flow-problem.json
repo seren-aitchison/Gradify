@@ -1,0 +1,42 @@
+{
+ "id": "hlth-flow-problem",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Urgent and emergency care",
+ "title": "The flow problem",
+ "caption": "Solutions focus on flow through the whole system.",
+ "alt": "Steps: delayed discharges; no ward beds; patients wait in the emergency department, corridor care; ambulances cannot hand over; fewer ambulances for new 999 calls.",
+ "description": [
+  "Discharges.",
+  "No beds.",
+  "Crowding.",
+  "Handover delays.",
+  "Slow response."
+ ],
+ "terms": [
+  "delayed discharges",
+  "corridor care",
+  "hand over"
+ ],
+ "kind": "chain",
+ "end": "Slower 999 response",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Delayed discharges"
+  },
+  {
+   "label": "No ward beds",
+   "note": "high occupancy"
+  },
+  {
+   "label": "ED crowding",
+   "note": "corridor care"
+  },
+  {
+   "label": "Ambulances queue",
+   "note": "can't hand over"
+  }
+ ]
+}

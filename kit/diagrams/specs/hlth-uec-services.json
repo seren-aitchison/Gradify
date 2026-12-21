@@ -1,0 +1,60 @@
+{
+ "id": "hlth-uec-services",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Urgent and emergency care",
+ "title": "Urgent and emergency services",
+ "caption": "Same day emergency care avoids overnight admission.",
+ "alt": "From least to most urgent: NHS 111; urgent treatment centre; same day emergency care; emergency department; 999 ambulance.",
+ "description": [
+  "111.",
+  "UTC.",
+  "SDEC.",
+  "ED.",
+  "999."
+ ],
+ "terms": [
+  "NHS 111",
+  "Urgent treatment centres",
+  "Same day emergency care (SDEC)",
+  "Emergency departments (A&E)"
+ ],
+ "shape": "stack",
+ "count": 5,
+ "arrowLabel": "more urgent",
+ "expect": [
+  "NHS 111",
+  "Urgent treatment centre",
+  "SDEC",
+  "Emergency department",
+  "999 ambulance"
+ ],
+ "items": [
+  {
+   "label": "NHS 111",
+   "detail": "advice",
+   "colour": "a1"
+  },
+  {
+   "label": "Urgent treatment centre",
+   "detail": "minor injuries",
+   "colour": "a3"
+  },
+  {
+   "label": "SDEC",
+   "detail": "same day",
+   "colour": "a4"
+  },
+  {
+   "label": "Emergency department",
+   "detail": "serious",
+   "colour": "a5"
+  },
+  {
+   "label": "999 ambulance",
+   "detail": "life-threatening",
+   "colour": "a2"
+  }
+ ]
+}

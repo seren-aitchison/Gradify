@@ -1,0 +1,37 @@
+{
+ "id": "hlth-nhs-charges",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "The founding of the NHS",
+ "title": "Charges and the founding ideal",
+ "caption": "Prescription charges remain in England, with many exemptions.",
+ "alt": "Timeline: 1948 NHS founded; 1951 charges for dentures and glasses, Bevan resigns; 1952 prescription charges; 2007 to 2011 prescription charges abolished in Wales, Northern Ireland and Scotland.",
+ "description": [
+  "1948.",
+  "1951.",
+  "1952.",
+  "2007–2011."
+ ],
+ "terms": [
+  "Aneurin Bevan",
+  "Prescription charges",
+  "1952"
+ ],
+ "kind": "sequence",
+ "end": "2007–11: free in Wales, NI, Scotland",
+ "steps": [
+  {
+   "label": "1948",
+   "note": "NHS founded"
+  },
+  {
+   "label": "1951",
+   "note": "dentures, glasses; Bevan resigns"
+  },
+  {
+   "label": "1952",
+   "note": "prescription charges"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "hlth-right-service",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Choosing the right NHS service",
+ "title": "Matching problems to services",
+ "caption": "If unsure, use NHS 111.",
+ "alt": "Rows: cold, self-care; sinusitis, pharmacy; ongoing problem, GP; sprained ankle, urgent treatment centre; chest pain or stroke signs, 999.",
+ "description": [
+  "Self-care.",
+  "Pharmacy.",
+  "GP.",
+  "UTC.",
+  "999."
+ ],
+ "terms": [
+  "Self-care",
+  "Community pharmacy",
+  "Urgent treatment centre",
+  "Emergency department or 999"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cold",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Self-care",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sinusitis",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Pharmacy First",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Long-term condition",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "GP",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Sprained ankle",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Urgent treatment centre",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Chest pain, stroke",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "999",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

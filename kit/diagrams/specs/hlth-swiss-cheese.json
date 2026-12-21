@@ -1,0 +1,42 @@
+{
+ "id": "hlth-swiss-cheese",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Quality and safety in health care",
+ "title": "The Swiss cheese model",
+ "caption": "Most errors arise from system failures rather than individual carelessness.",
+ "alt": "Steps: hazard; hole in policy layer; hole in checking layer; hole in staffing layer; holes line up and harm reaches the patient.",
+ "description": [
+  "Hazard.",
+  "Policy hole.",
+  "Check hole.",
+  "Staffing hole.",
+  "Harm."
+ ],
+ "terms": [
+  "Swiss cheese model",
+  "James Reason",
+  "system"
+ ],
+ "kind": "chain",
+ "end": "Harm: holes line up",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Hazard"
+  },
+  {
+   "label": "Policy layer",
+   "note": "hole"
+  },
+  {
+   "label": "Checking layer",
+   "note": "hole"
+  },
+  {
+   "label": "Staffing layer",
+   "note": "hole"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "hlth-cqc-questions",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Regulation of health and social care",
+ "title": "CQC's five key questions",
+ "caption": "Ratings: outstanding, good, requires improvement, inadequate.",
+ "alt": "Centre: is the service. Arms: safe; effective; caring; responsive; well-led.",
+ "description": [
+  "Safe.",
+  "Effective.",
+  "Caring.",
+  "Responsive.",
+  "Well-led."
+ ],
+ "terms": [
+  "key questions",
+  "caring",
+  "responsive",
+  "well-led"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Is the service…"
+ },
+ "arms": [
+  {
+   "label": "Safe?",
+   "dir": 0
+  },
+  {
+   "label": "Effective?",
+   "dir": 72
+  },
+  {
+   "label": "Caring?",
+   "dir": 144
+  },
+  {
+   "label": "Responsive?",
+   "dir": 216
+  },
+  {
+   "label": "Well-led?",
+   "dir": 288
+  }
+ ]
+}

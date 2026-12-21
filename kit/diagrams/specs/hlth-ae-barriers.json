@@ -1,0 +1,44 @@
+{
+ "id": "hlth-ae-barriers",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Choosing the right NHS service",
+ "title": "Why people go to A&E anyway",
+ "caption": "Clear information and reliable primary care help people choose well.",
+ "alt": "Centre: A&E attendance. Arms: no GP appointment; unaware of options; distrust phone advice; language, digital or disability barriers.",
+ "description": [
+  "No GP.",
+  "Unaware.",
+  "Distrust.",
+  "Barriers."
+ ],
+ "terms": [
+  "cannot get a GP appointment",
+  "distrust phone advice",
+  "language, digital or disability barriers"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Goes to A&E"
+ },
+ "arms": [
+  {
+   "label": "No GP appointment",
+   "dir": 45
+  },
+  {
+   "label": "Unaware of options",
+   "dir": 135
+  },
+  {
+   "label": "Distrusts phone advice",
+   "dir": 225
+  },
+  {
+   "label": "Language, digital barriers",
+   "dir": 315
+  }
+ ]
+}

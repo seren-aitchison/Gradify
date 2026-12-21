@@ -1,0 +1,44 @@
+{
+ "id": "hlth-ethics-in-practice",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Ethical principles in health care",
+ "title": "Reaching a justified decision",
+ "caption": "Dilemmas include refusals, confidentiality, scarce resources and end of life.",
+ "alt": "Steps: identify the dilemma; weigh the four principles; check codes such as the NMC Code and GMC guidance; check the law; discuss with colleagues or a clinical ethics committee; decide and record.",
+ "description": [
+  "Dilemma.",
+  "Principles.",
+  "Codes.",
+  "Law.",
+  "Discuss."
+ ],
+ "terms": [
+  "clinical ethics committees",
+  "NMC Code",
+  "GMC guidance"
+ ],
+ "kind": "sequence",
+ "end": "Justified decision",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "Identify dilemma"
+  },
+  {
+   "label": "Weigh principles"
+  },
+  {
+   "label": "Professional codes",
+   "note": "NMC, GMC"
+  },
+  {
+   "label": "The law"
+  },
+  {
+   "label": "Discuss",
+   "note": "ethics committee"
+  }
+ ]
+}

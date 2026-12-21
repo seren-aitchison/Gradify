@@ -1,0 +1,45 @@
+{
+ "id": "hlth-spending-pressures",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Funding health care",
+ "title": "Why health spending rises",
+ "caption": "Productivity gains are hard to achieve in labour-intensive care.",
+ "alt": "Centre: rising spending. Arms: ageing population; new technologies and medicines; rising expectations; labour-intensive care.",
+ "description": [
+  "Ageing.",
+  "Technology.",
+  "Expectations.",
+  "Labour."
+ ],
+ "terms": [
+  "ageing population",
+  "new technologies and medicines",
+  "expectations",
+  "labour-intensive"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Spending rises"
+ },
+ "arms": [
+  {
+   "label": "Ageing",
+   "dir": 45
+  },
+  {
+   "label": "New tech, medicines",
+   "dir": 135
+  },
+  {
+   "label": "Expectations",
+   "dir": 225
+  },
+  {
+   "label": "Labour-intensive",
+   "dir": 315
+  }
+ ]
+}

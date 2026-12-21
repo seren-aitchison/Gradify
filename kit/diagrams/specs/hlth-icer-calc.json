@@ -1,0 +1,38 @@
+{
+ "id": "hlth-icer-calc",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "NICE and priority setting",
+ "title": "Calculating an ICER",
+ "caption": "ICER = extra cost ÷ extra QALYs.",
+ "alt": "Steps: new treatment costs £30,000, old £10,000: extra £20,000; new gives 3 QALYs, old 2: extra 1 QALY; ICER £20,000 per QALY; within NICE range.",
+ "description": [
+  "Extra cost.",
+  "Extra QALYs.",
+  "ICER.",
+  "Decision."
+ ],
+ "terms": [
+  "ICER",
+  "extra cost per extra QALY gained",
+  "quality-adjusted life year (QALY)"
+ ],
+ "kind": "sequence",
+ "end": "Within NICE range",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "Extra cost",
+   "note": "£30k − £10k = £20k"
+  },
+  {
+   "label": "Extra QALYs",
+   "note": "3 − 2 = 1"
+  },
+  {
+   "label": "ICER",
+   "note": "£20,000 per QALY"
+  }
+ ]
+}

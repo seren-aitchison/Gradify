@@ -1,0 +1,104 @@
+{
+ "id": "hlth-prof-regulators",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Regulation of health and social care",
+ "title": "Professional regulators",
+ "caption": "The Professional Standards Authority oversees them.",
+ "alt": "Rows: doctors, GMC; nurses and midwives, NMC; allied health professions, HCPC; pharmacists, GPhC; dentists, GDC; social workers, Social Work England.",
+ "description": [
+  "GMC.",
+  "NMC.",
+  "HCPC.",
+  "GPhC.",
+  "GDC.",
+  "SWE."
+ ],
+ "terms": [
+  "General Medical Council",
+  "Nursing and Midwifery Council",
+  "Health and Care Professions Council",
+  "Professional Standards Authority"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Doctors",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "GMC",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Nurses, midwives",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "NMC",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Physios, paramedics",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "HCPC",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Pharmacists",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "GPhC",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Dentists",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "GDC",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Social workers",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Social Work England",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

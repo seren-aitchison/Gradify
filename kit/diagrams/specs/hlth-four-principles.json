@@ -1,0 +1,49 @@
+{
+ "id": "hlth-four-principles",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Ethical principles in health care",
+ "title": "Four principles of health care ethics",
+ "caption": "Beauchamp and Childress; the principles can conflict.",
+ "alt": "Centre: ethical decision. Arms: respect for autonomy; beneficence; non-maleficence; justice.",
+ "description": [
+  "Autonomy.",
+  "Beneficence.",
+  "Non-maleficence.",
+  "Justice."
+ ],
+ "terms": [
+  "Respect for autonomy",
+  "Beneficence",
+  "Non-maleficence",
+  "Justice"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Ethical decision"
+ },
+ "arms": [
+  {
+   "label": "Autonomy",
+   "note": "own decisions",
+   "dir": 45
+  },
+  {
+   "label": "Beneficence",
+   "note": "do good",
+   "dir": 135
+  },
+  {
+   "label": "Non-maleficence",
+   "note": "do no harm",
+   "dir": 225
+  },
+  {
+   "label": "Justice",
+   "note": "fairness",
+   "dir": 315
+  }
+ ]
+}

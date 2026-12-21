@@ -1,0 +1,78 @@
+{
+ "id": "hlth-safety-culture",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Quality and safety in health care",
+ "title": "Learning from harm",
+ "caption": "Francis (2013) made 290 recommendations.",
+ "alt": "Rows: just culture, report without fear of blame; never events, wholly preventable, such as wrong-site surgery; duty of candour, be open and apologise; PSIRF, learning not blame.",
+ "description": [
+  "Just culture.",
+  "Never events.",
+  "Candour.",
+  "PSIRF."
+ ],
+ "terms": [
+  "just culture",
+  "Never events",
+  "duty of candour",
+  "Patient Safety Incident Response Framework"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Just culture",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Report without blame",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Never events",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Wrong-site surgery",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Duty of candour",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Be open, apologise",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "PSIRF",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Learning, not blame",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

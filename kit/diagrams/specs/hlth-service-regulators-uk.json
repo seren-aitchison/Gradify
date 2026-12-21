@@ -1,0 +1,77 @@
+{
+ "id": "hlth-service-regulators-uk",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Regulation of health and social care",
+ "title": "Service regulators across the UK",
+ "caption": "Most professional regulators work UK-wide.",
+ "alt": "Rows: England, Care Quality Commission; Scotland, Healthcare Improvement Scotland and Care Inspectorate; Wales, Healthcare Inspectorate Wales and Care Inspectorate Wales; Northern Ireland, RQIA.",
+ "description": [
+  "England.",
+  "Scotland.",
+  "Wales.",
+  "NI."
+ ],
+ "terms": [
+  "Healthcare Improvement Scotland",
+  "Healthcare Inspectorate Wales",
+  "Regulation and Quality Improvement Authority"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "England",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "CQC",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Scotland",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "HIS, Care Inspectorate",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Wales",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "HIW, CIW",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Northern Ireland",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "RQIA",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

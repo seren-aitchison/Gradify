@@ -1,0 +1,36 @@
+{
+ "id": "hlth-devolution-funding",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Health care across the four UK nations",
+ "title": "Devolution of health",
+ "caption": "The UK Parliament and DHSC are responsible for England.",
+ "alt": "Steps: 1999 devolution; UK government gives a block grant; Scottish Parliament, Senedd and NI Assembly decide health spending; each nation organises its own NHS.",
+ "description": [
+  "1999.",
+  "Block grant.",
+  "Decide.",
+  "Organise."
+ ],
+ "terms": [
+  "devolution",
+  "block grant",
+  "Senedd Cymru"
+ ],
+ "kind": "sequence",
+ "end": "Four different NHS systems",
+ "steps": [
+  {
+   "label": "1999 devolution"
+  },
+  {
+   "label": "Block grant",
+   "note": "from UK government"
+  },
+  {
+   "label": "Devolved parliaments",
+   "note": "set priorities"
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "id": "hlth-caldicott-eight",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Confidentiality and health data",
+ "title": "The eight Caldicott principles",
+ "caption": "Every NHS organisation has a Caldicott Guardian.",
+ "alt": "Rows: justify the purpose; only when necessary; minimum necessary; need-to-know access; everyone understands responsibilities; comply with the law; duty to share matters too; inform patients.",
+ "description": [
+  "Justify.",
+  "Necessary.",
+  "Minimum.",
+  "Need to know.",
+  "Responsibilities.",
+  "Law.",
+  "Share.",
+  "Inform."
+ ],
+ "terms": [
+  "Caldicott principles",
+  "Caldicott Guardian",
+  "minimum necessary",
+  "need-to-know"
+ ],
+ "cols": 2,
+ "rows": 8,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "1",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Justify the purpose",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "2",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Only when necessary",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "3",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Minimum necessary",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "4",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Need-to-know access",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "5",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Know responsibilities",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "6",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Comply with law",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "7",
+   "col": 0,
+   "row": 6,
+   "colour": "a1"
+  },
+  {
+   "label": "Duty to share too",
+   "col": 1,
+   "row": 6,
+   "colour": "a1"
+  },
+  {
+   "label": "8",
+   "col": 0,
+   "row": 7,
+   "colour": "a3"
+  },
+  {
+   "label": "Inform patients",
+   "col": 1,
+   "row": 7,
+   "colour": "a3"
+  }
+ ]
+}

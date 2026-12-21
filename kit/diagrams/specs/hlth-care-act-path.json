@@ -1,0 +1,42 @@
+{
+ "id": "hlth-care-act-path",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Social care",
+ "title": "Assessment under the Care Act 2014",
+ "caption": "Local authorities must promote individual wellbeing.",
+ "alt": "Steps: person appears to need care; needs assessment; national eligibility criteria; financial assessment, means-tested; care and support plan.",
+ "description": [
+  "Need.",
+  "Assess.",
+  "Eligibility.",
+  "Means test.",
+  "Plan."
+ ],
+ "terms": [
+  "Care Act 2014",
+  "national eligibility criteria",
+  "means-tested",
+  "carer's assessment"
+ ],
+ "kind": "sequence",
+ "end": "Care and support plan",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "Appears to need care"
+  },
+  {
+   "label": "Needs assessment"
+  },
+  {
+   "label": "Eligibility criteria",
+   "note": "national"
+  },
+  {
+   "label": "Financial assessment",
+   "note": "means-tested"
+  }
+ ]
+}

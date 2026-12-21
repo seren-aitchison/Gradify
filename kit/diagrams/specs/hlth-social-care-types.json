@@ -1,0 +1,56 @@
+{
+ "id": "hlth-social-care-types",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Social care",
+ "title": "What adult social care includes",
+ "caption": "Much more care is provided unpaid by family carers.",
+ "alt": "Centre: adult social care. Arms: personal care; home care; day services; residential and nursing homes; equipment and adaptations; carer support.",
+ "description": [
+  "Personal care.",
+  "Home care.",
+  "Day services.",
+  "Homes.",
+  "Equipment.",
+  "Carers."
+ ],
+ "terms": [
+  "personal care",
+  "home care",
+  "nursing homes",
+  "carers"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Adult social care"
+ },
+ "arms": [
+  {
+   "label": "Personal care",
+   "note": "washing, dressing",
+   "dir": 0
+  },
+  {
+   "label": "Home care",
+   "dir": 60
+  },
+  {
+   "label": "Day services",
+   "dir": 120
+  },
+  {
+   "label": "Care homes",
+   "dir": 180
+  },
+  {
+   "label": "Equipment, adaptations",
+   "dir": 240
+  },
+  {
+   "label": "Carer support",
+   "dir": 300
+  }
+ ]
+}

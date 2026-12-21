@@ -1,0 +1,51 @@
+{
+ "id": "hlth-ambulance-targets",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Urgent and emergency care",
+ "title": "Ambulance response targets",
+ "caption": "Performance has been well below target in recent years.",
+ "alt": "Bar chart of mean response targets in minutes: category 1, 7; category 2, 18.",
+ "description": [
+  "Category 1: 7 minutes.",
+  "Category 2: 18 minutes."
+ ],
+ "terms": [
+  "Category 1",
+  "7 minutes",
+  "category 2",
+  "18 minutes"
+ ],
+ "categories": [
+  "cat 1 (cardiac arrest)",
+  "cat 2 (stroke, MI)"
+ ],
+ "values": [
+  7,
+  18
+ ],
+ "range": {
+  "y": [
+   0,
+   20
+  ]
+ },
+ "ticks": [
+  5,
+  10,
+  15,
+  20
+ ],
+ "axisLabels": [
+  "call category",
+  "mean target (minutes)"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "cat 2 (stroke, MI)",
+   "name": "category 2 target is longer"
+  }
+ ]
+}

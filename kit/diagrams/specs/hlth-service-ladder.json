@@ -1,0 +1,66 @@
+{
+ "id": "hlth-service-ladder",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Choosing the right NHS service",
+ "title": "From self-care to 999",
+ "caption": "Using services appropriately frees emergency services for those who need them most.",
+ "alt": "Rising seriousness: self-care; pharmacy; NHS 111; GP; urgent treatment centre; emergency department or 999.",
+ "description": [
+  "Self-care.",
+  "Pharmacy.",
+  "111.",
+  "GP.",
+  "UTC.",
+  "999."
+ ],
+ "terms": [
+  "Self-care",
+  "NHS 111",
+  "GP practice"
+ ],
+ "shape": "stack",
+ "count": 6,
+ "arrowLabel": "more serious",
+ "expect": [
+  "Self-care",
+  "Pharmacy",
+  "NHS 111",
+  "GP",
+  "UTC",
+  "A&E or 999"
+ ],
+ "items": [
+  {
+   "label": "Self-care",
+   "detail": "rest, fluids",
+   "colour": "a1"
+  },
+  {
+   "label": "Pharmacy",
+   "detail": "minor illness",
+   "colour": "a3"
+  },
+  {
+   "label": "NHS 111",
+   "detail": "unsure",
+   "colour": "a4"
+  },
+  {
+   "label": "GP",
+   "detail": "ongoing",
+   "colour": "a5"
+  },
+  {
+   "label": "UTC",
+   "detail": "urgent",
+   "colour": "a2"
+  },
+  {
+   "label": "A&E or 999",
+   "detail": "life-threatening",
+   "colour": "muted"
+  }
+ ]
+}

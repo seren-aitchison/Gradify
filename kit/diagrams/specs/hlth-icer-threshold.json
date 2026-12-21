@@ -1,0 +1,63 @@
+{
+ "id": "hlth-icer-threshold",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "NICE and priority setting",
+ "title": "Is it cost-effective?",
+ "caption": "NICE generally accepts treatments below about £20,000 to £30,000 per QALY.",
+ "alt": "Bar chart of ICERs in thousands of pounds per QALY: drug A 12; drug B 26; drug C 48, against a threshold band of 20 to 30.",
+ "description": [
+  "A 12: below.",
+  "B 26: in band.",
+  "C 48: above."
+ ],
+ "terms": [
+  "incremental cost-effectiveness ratio (ICER)",
+  "£20,000 to £30,000 per QALY"
+ ],
+ "categories": [
+  "drug A",
+  "drug B",
+  "drug C"
+ ],
+ "values": [
+  12,
+  26,
+  48
+ ],
+ "range": {
+  "y": [
+   0,
+   50
+  ]
+ },
+ "ticks": [
+  10,
+  20,
+  30,
+  40,
+  50
+ ],
+ "axisLabels": [
+  "treatment",
+  "£k per QALY"
+ ],
+ "marks": [
+  {
+   "y": 20,
+   "label": "£20k"
+  },
+  {
+   "y": 30,
+   "label": "£30k"
+  }
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "drug C",
+   "name": "drug C is above the threshold"
+  }
+ ]
+}

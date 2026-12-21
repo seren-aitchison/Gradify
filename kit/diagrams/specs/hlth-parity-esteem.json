@@ -1,0 +1,47 @@
+{
+ "id": "hlth-parity-esteem",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Mental health services",
+ "title": "Parity of esteem",
+ "caption": "A duty from the Health and Social Care Act 2012.",
+ "alt": "Three blocks: mental and physical health valued equally; mental health historically underfunded; people with severe mental illness die much earlier.",
+ "description": [
+  "Equal value.",
+  "Underfunded.",
+  "Early death."
+ ],
+ "terms": [
+  "Parity of esteem",
+  "smaller share of funding",
+  "severe mental illness"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Equal value",
+   "note": "mind and body",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Underfunded",
+   "note": "vs burden",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Earlier deaths",
+   "note": "severe mental illness",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

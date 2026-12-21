@@ -1,0 +1,64 @@
+{
+ "id": "hlth-icb-icp",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "How the NHS in England is organised",
+ "title": "ICB and ICP",
+ "caption": "The Health and Care Act 2022 created 42 integrated care systems.",
+ "alt": "Rows: integrated care board, plans and pays for NHS services; integrated care partnership, NHS plus local authorities, sets strategy; aim, collaboration not competition.",
+ "description": [
+  "ICB.",
+  "ICP.",
+  "Aim."
+ ],
+ "terms": [
+  "integrated care board (ICB)",
+  "integrated care partnership (ICP)",
+  "collaboration"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "ICB",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Plans and pays",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "ICP",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "NHS + councils: strategy",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Aim",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Collaboration, not competition",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

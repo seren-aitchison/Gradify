@@ -1,0 +1,55 @@
+{
+ "id": "hlth-building-blocks",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Comparing health systems",
+ "title": "WHO building blocks",
+ "caption": "Strong systems need all six (WHO, 2007).",
+ "alt": "Centre: health system. Arms: service delivery; health workforce; health information systems; medicines and technologies; financing; leadership and governance.",
+ "description": [
+  "Delivery.",
+  "Workforce.",
+  "Information.",
+  "Medicines.",
+  "Financing.",
+  "Leadership."
+ ],
+ "terms": [
+  "building blocks",
+  "service delivery",
+  "health workforce",
+  "leadership and governance"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Health system"
+ },
+ "arms": [
+  {
+   "label": "Service delivery",
+   "dir": 0
+  },
+  {
+   "label": "Workforce",
+   "dir": 60
+  },
+  {
+   "label": "Information systems",
+   "dir": 120
+  },
+  {
+   "label": "Medicines, technology",
+   "dir": 180
+  },
+  {
+   "label": "Financing",
+   "dir": 240
+  },
+  {
+   "label": "Leadership, governance",
+   "dir": 300
+  }
+ ]
+}

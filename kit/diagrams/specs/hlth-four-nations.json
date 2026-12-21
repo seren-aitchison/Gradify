@@ -1,0 +1,77 @@
+{
+ "id": "hlth-four-nations",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Health care across the four UK nations",
+ "title": "Four health systems",
+ "caption": "Each nation keeps the founding NHS principles but organises services differently.",
+ "alt": "Rows: England, integrated care systems and trusts; Scotland, 14 NHS boards; Wales, 7 local health boards; Northern Ireland, integrated Health and Social Care with five trusts.",
+ "description": [
+  "England.",
+  "Scotland.",
+  "Wales.",
+  "NI."
+ ],
+ "terms": [
+  "NHS boards",
+  "local health boards",
+  "Health and Social Care (HSC)"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "England",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "ICSs, trusts",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Scotland",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "14 NHS boards",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Wales",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "7 local health boards",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Northern Ireland",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "HSC: 5 trusts",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

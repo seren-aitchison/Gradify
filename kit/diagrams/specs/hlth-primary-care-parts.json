@@ -1,0 +1,47 @@
+{
+ "id": "hlth-primary-care-parts",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Primary care",
+ "title": "What primary care includes",
+ "caption": "Most NHS patient contacts happen in primary care.",
+ "alt": "Centre: primary care. Arms: general practice; community pharmacy; dentistry; optometry.",
+ "description": [
+  "GP.",
+  "Pharmacy.",
+  "Dentistry.",
+  "Optometry."
+ ],
+ "terms": [
+  "General practice",
+  "Community pharmacy",
+  "Dentistry",
+  "optometry"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Primary care"
+ },
+ "arms": [
+  {
+   "label": "General practice",
+   "dir": 45
+  },
+  {
+   "label": "Community pharmacy",
+   "note": "Pharmacy First",
+   "dir": 135
+  },
+  {
+   "label": "Dentistry",
+   "dir": 225
+  },
+  {
+   "label": "Optometry",
+   "note": "eye care",
+   "dir": 315
+  }
+ ]
+}

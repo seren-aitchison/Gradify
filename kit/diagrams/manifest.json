@@ -291322,5 +291322,2879 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "hlth-ae-barriers": {
+  "title": "Why people go to A&E anyway",
+  "caption": "Clear information and reliable primary care help people choose well.",
+  "alt": "Centre: A&E attendance. Arms: no GP appointment; unaware of options; distrust phone advice; language, digital or disability barriers.",
+  "description": [
+   "No GP.",
+   "Unaware.",
+   "Distrust.",
+   "Barriers."
+  ],
+  "course": "health",
+  "lesson": "Choosing the right NHS service",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Choosing the right NHS service"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "No GP appointment, Unaware of options, Distrusts phone advice, Language, digital barriers"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-ambulance-targets": {
+  "title": "Ambulance response targets",
+  "caption": "Performance has been well below target in recent years.",
+  "alt": "Bar chart of mean response targets in minutes: category 1, 7; category 2, 18.",
+  "description": [
+   "Category 1: 7 minutes.",
+   "Category 2: 18 minutes."
+  ],
+  "course": "health",
+  "lesson": "Urgent and emergency care",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Urgent and emergency care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "category 2 target is longer",
+    "ok": true,
+    "detail": "computed cat 2 (stroke, MI)"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "8 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "8 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-building-blocks": {
+  "title": "WHO building blocks",
+  "caption": "Strong systems need all six (WHO, 2007).",
+  "alt": "Centre: health system. Arms: service delivery; health workforce; health information systems; medicines and technologies; financing; leadership and governance.",
+  "description": [
+   "Delivery.",
+   "Workforce.",
+   "Information.",
+   "Medicines.",
+   "Financing.",
+   "Leadership."
+  ],
+  "course": "health",
+  "lesson": "Comparing health systems",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Comparing health systems"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Service delivery, Workforce, Information systems, Medicines, technology, Financing, Leadership, governance"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-caldicott-eight": {
+  "title": "The eight Caldicott principles",
+  "caption": "Every NHS organisation has a Caldicott Guardian.",
+  "alt": "Rows: justify the purpose; only when necessary; minimum necessary; need-to-know access; everyone understands responsibilities; comply with the law; duty to share matters too; inform patients.",
+  "description": [
+   "Justify.",
+   "Necessary.",
+   "Minimum.",
+   "Need to know.",
+   "Responsibilities.",
+   "Law.",
+   "Share.",
+   "Inform."
+  ],
+  "course": "health",
+  "lesson": "Confidentiality and health data",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Confidentiality and health data"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "16 of 16 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-capacity-test": {
+  "title": "The two-stage capacity test",
+  "caption": "Capacity is decision-specific and time-specific.",
+  "alt": "Steps: is there an impairment of mind or brain; can the person understand; retain; use or weigh; communicate a decision. Failing any one means lacking capacity for that decision.",
+  "description": [
+   "Impairment?",
+   "Understand.",
+   "Retain.",
+   "Weigh.",
+   "Communicate."
+  ],
+  "course": "health",
+  "lesson": "Consent and mental capacity",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Consent and mental capacity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-care-act-path": {
+  "title": "Assessment under the Care Act 2014",
+  "caption": "Local authorities must promote individual wellbeing.",
+  "alt": "Steps: person appears to need care; needs assessment; national eligibility criteria; financial assessment, means-tested; care and support plan.",
+  "description": [
+   "Need.",
+   "Assess.",
+   "Eligibility.",
+   "Means test.",
+   "Plan."
+  ],
+  "course": "health",
+  "lesson": "Social care",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Social care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-care-levels": {
+  "title": "Levels of care",
+  "caption": "Tertiary care is usually reached by referral from secondary care.",
+  "alt": "From most common: primary, GP and pharmacy; secondary, specialist hospital care such as outpatients, elective surgery, A&E; tertiary, highly specialised regional care such as neurosurgery and transplants.",
+  "description": [
+   "Primary.",
+   "Secondary.",
+   "Tertiary."
+  ],
+  "course": "health",
+  "lesson": "Secondary and tertiary care",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Secondary and tertiary care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Primary > Secondary > Tertiary"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-commissioner-provider": {
+  "title": "Plan and pay, or deliver?",
+  "caption": "The distinction remains important even as bodies work more closely.",
+  "alt": "Two columns. Commissioners: integrated care boards, plan and pay. Providers: NHS trusts and foundation trusts, GP practices in primary care networks, pharmacies, dentists, voluntary sector.",
+  "description": [
+   "Commissioners.",
+   "Providers."
+  ],
+  "course": "health",
+  "lesson": "How the NHS in England is organised",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: How the NHS in England is organised"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-coordinated-discharge": {
+  "title": "A coordinated discharge",
+  "caption": "Some integration schemes reduce delayed discharges; evidence on admissions and costs is mixed.",
+  "alt": "Steps: medically fit; multidisciplinary team plans; intermediate care or virtual ward; home with social care and social prescribing.",
+  "description": [
+   "Fit.",
+   "MDT plan.",
+   "Intermediate care.",
+   "Home."
+  ],
+  "course": "health",
+  "lesson": "Integrated care",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Integrated care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-cqc-questions": {
+  "title": "CQC's five key questions",
+  "caption": "Ratings: outstanding, good, requires improvement, inadequate.",
+  "alt": "Centre: is the service. Arms: safe; effective; caring; responsive; well-led.",
+  "description": [
+   "Safe.",
+   "Effective.",
+   "Caring.",
+   "Responsive.",
+   "Well-led."
+  ],
+  "course": "health",
+  "lesson": "Regulation of health and social care",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Regulation of health and social care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Safe?, Effective?, Caring?, Responsive?, Well-led?"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-devolution-funding": {
+  "title": "Devolution of health",
+  "caption": "The UK Parliament and DHSC are responsible for England.",
+  "alt": "Steps: 1999 devolution; UK government gives a block grant; Scottish Parliament, Senedd and NI Assembly decide health spending; each nation organises its own NHS.",
+  "description": [
+   "1999.",
+   "Block grant.",
+   "Decide.",
+   "Organise."
+  ],
+  "course": "health",
+  "lesson": "Health care across the four UK nations",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Health care across the four UK nations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-disclosure-grounds": {
+  "title": "When information may be shared",
+  "caption": "Disclose the minimum necessary and record the reasons.",
+  "alt": "Rows: consent; required by law, such as notifiable diseases or a court order; public interest, such as W v Egdell; safeguarding.",
+  "description": [
+   "Consent.",
+   "Law.",
+   "Public interest.",
+   "Safeguarding."
+  ],
+  "course": "health",
+  "lesson": "Confidentiality and health data",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Confidentiality and health data"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-elective-pressures": {
+  "title": "Pressures on hospitals",
+  "caption": "The waiting list passed 7 million in 2023 and 2024.",
+  "alt": "Centre: elective waiting list. Arms: ageing population; workforce shortages; limited beds; delayed discharges; strikes.",
+  "description": [
+   "Ageing.",
+   "Workforce.",
+   "Beds.",
+   "Discharges.",
+   "Strikes."
+  ],
+  "course": "health",
+  "lesson": "Secondary and tertiary care",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Secondary and tertiary care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Ageing population, Workforce shortages, Limited beds, Delayed discharges, Strikes"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-ethical-theories": {
+  "title": "Three ethical theories",
+  "caption": "Consequentialism underpins much public health and resource allocation.",
+  "alt": "Rows: consequentialism, judge by outcomes, greatest good; deontology, some acts right or wrong in themselves, Kant; virtue ethics, what would a good professional do.",
+  "description": [
+   "Consequences.",
+   "Duty.",
+   "Virtue."
+  ],
+  "course": "health",
+  "lesson": "Ethical principles in health care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Ethical principles in health care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-ethics-in-practice": {
+  "title": "Reaching a justified decision",
+  "caption": "Dilemmas include refusals, confidentiality, scarce resources and end of life.",
+  "alt": "Steps: identify the dilemma; weigh the four principles; check codes such as the NMC Code and GMC guidance; check the law; discuss with colleagues or a clinical ethics committee; decide and record.",
+  "description": [
+   "Dilemma.",
+   "Principles.",
+   "Codes.",
+   "Law.",
+   "Discuss."
+  ],
+  "course": "health",
+  "lesson": "Ethical principles in health care",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Ethical principles in health care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-five-giants": {
+  "title": "Beveridge's five giants",
+  "caption": "The Beveridge Report (1942) proposed a welfare state; the NHS tackled disease.",
+  "alt": "Centre: welfare state. Arms: want; disease; ignorance; squalor; idleness.",
+  "description": [
+   "Want.",
+   "Disease.",
+   "Ignorance.",
+   "Squalor.",
+   "Idleness."
+  ],
+  "course": "health",
+  "lesson": "The founding of the NHS",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: The founding of the NHS"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Want, Disease, Ignorance, Squalor, Idleness"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-flow-problem": {
+  "title": "The flow problem",
+  "caption": "Solutions focus on flow through the whole system.",
+  "alt": "Steps: delayed discharges; no ward beds; patients wait in the emergency department, corridor care; ambulances cannot hand over; fewer ambulances for new 999 calls.",
+  "description": [
+   "Discharges.",
+   "No beds.",
+   "Crowding.",
+   "Handover delays.",
+   "Slow response."
+  ],
+  "course": "health",
+  "lesson": "Urgent and emergency care",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Urgent and emergency care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-four-nations": {
+  "title": "Four health systems",
+  "caption": "Each nation keeps the founding NHS principles but organises services differently.",
+  "alt": "Rows: England, integrated care systems and trusts; Scotland, 14 NHS boards; Wales, 7 local health boards; Northern Ireland, integrated Health and Social Care with five trusts.",
+  "description": [
+   "England.",
+   "Scotland.",
+   "Wales.",
+   "NI."
+  ],
+  "course": "health",
+  "lesson": "Health care across the four UK nations",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Health care across the four UK nations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-four-principles": {
+  "title": "Four principles of health care ethics",
+  "caption": "Beauchamp and Childress; the principles can conflict.",
+  "alt": "Centre: ethical decision. Arms: respect for autonomy; beneficence; non-maleficence; justice.",
+  "description": [
+   "Autonomy.",
+   "Beneficence.",
+   "Non-maleficence.",
+   "Justice."
+  ],
+  "course": "health",
+  "lesson": "Ethical principles in health care",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Ethical principles in health care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Autonomy, Beneficence, Non-maleficence, Justice"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-four-systems": {
+  "title": "Four health systems compared",
+  "caption": "Comparisons are difficult because populations and data differ.",
+  "alt": "Rows: UK, tax-funded NHS, strong primary care, long waits; Germany, competing sickness funds, many beds; USA, mixed, highest spending, coverage gaps; Canada, provincial single payer, long waits for some care.",
+  "description": [
+   "UK.",
+   "Germany.",
+   "USA.",
+   "Canada."
+  ],
+  "course": "health",
+  "lesson": "Comparing health systems",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Comparing health systems"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-fragmented-vs-integrated": {
+  "title": "Fragmented or integrated?",
+  "caption": "Integration works best when it focuses on relationships and shared goals.",
+  "alt": "Two columns. Fragmented: repeated assessments, gaps and delays, duplicated tests, confusing journey. Integrated: tell story once, care coordinator, shared plan, single point of access.",
+  "description": [
+   "Fragmented.",
+   "Integrated."
+  ],
+  "course": "health",
+  "lesson": "Integrated care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Integrated care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-funding-models": {
+  "title": "Four funding models",
+  "caption": "Out-of-pocket payments cause financial hardship.",
+  "alt": "Rows: tax-funded Beveridge, UK and Nordic countries; social insurance Bismarck, Germany, France; private insurance, USA with Medicare and Medicaid; out-of-pocket, common in low-income countries.",
+  "description": [
+   "Beveridge.",
+   "Bismarck.",
+   "Private.",
+   "Out-of-pocket."
+  ],
+  "course": "health",
+  "lesson": "Funding health care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Funding health care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-gatekeeper": {
+  "title": "The GP as gatekeeper",
+  "caption": "Continuity of care is associated with better outcomes and fewer admissions.",
+  "alt": "Steps: patient sees GP; GP manages or refers; hospital specialist; back to GP for ongoing care.",
+  "description": [
+   "GP.",
+   "Refer.",
+   "Specialist.",
+   "Back to GP."
+  ],
+  "course": "health",
+  "lesson": "Primary care",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Primary care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-health-data-law": {
+  "title": "Health data and the law",
+  "caption": "The national data opt-out lets people in England choose.",
+  "alt": "Rows: UK GDPR and DPA 2018, health is special category data; security, keep data secure; rights, access to records; opt-out, research and planning.",
+  "description": [
+   "Special category.",
+   "Secure.",
+   "Access.",
+   "Opt-out."
+  ],
+  "course": "health",
+  "lesson": "Confidentiality and health data",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Confidentiality and health data"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-icb-icp": {
+  "title": "ICB and ICP",
+  "caption": "The Health and Care Act 2022 created 42 integrated care systems.",
+  "alt": "Rows: integrated care board, plans and pays for NHS services; integrated care partnership, NHS plus local authorities, sets strategy; aim, collaboration not competition.",
+  "description": [
+   "ICB.",
+   "ICP.",
+   "Aim."
+  ],
+  "course": "health",
+  "lesson": "How the NHS in England is organised",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: How the NHS in England is organised"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-icer-calc": {
+  "title": "Calculating an ICER",
+  "caption": "ICER = extra cost ÷ extra QALYs.",
+  "alt": "Steps: new treatment costs £30,000, old £10,000: extra £20,000; new gives 3 QALYs, old 2: extra 1 QALY; ICER £20,000 per QALY; within NICE range.",
+  "description": [
+   "Extra cost.",
+   "Extra QALYs.",
+   "ICER.",
+   "Decision."
+  ],
+  "course": "health",
+  "lesson": "NICE and priority setting",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: NICE and priority setting"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-icer-threshold": {
+  "title": "Is it cost-effective?",
+  "caption": "NICE generally accepts treatments below about £20,000 to £30,000 per QALY.",
+  "alt": "Bar chart of ICERs in thousands of pounds per QALY: drug A 12; drug B 26; drug C 48, against a threshold band of 20 to 30.",
+  "description": [
+   "A 12: below.",
+   "B 26: in band.",
+   "C 48: above."
+  ],
+  "course": "health",
+  "lesson": "NICE and priority setting",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: NICE and priority setting"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "drug C is above the threshold",
+    "ok": true,
+    "detail": "computed drug C"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "10 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "10 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-integration-types": {
+  "title": "Ways of integrating",
+  "caption": "So that people tell their story once.",
+  "alt": "Rows: structural, joint organisations such as ICSs; financial, pooled budgets such as the Better Care Fund; clinical, multidisciplinary teams; digital, shared care records.",
+  "description": [
+   "Structural.",
+   "Financial.",
+   "Clinical.",
+   "Digital."
+  ],
+  "course": "health",
+  "lesson": "Integrated care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Integrated care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-mca-principles": {
+  "title": "Five principles of the MCA 2005",
+  "caption": "Applies to people aged 16 and over in England and Wales.",
+  "alt": "Rows: assume capacity; give all practicable help; unwise is not incapable; best interests; least restrictive.",
+  "description": [
+   "Assume.",
+   "Help.",
+   "Unwise.",
+   "Best interests.",
+   "Least restrictive."
+  ],
+  "course": "health",
+  "lesson": "Consent and mental capacity",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Consent and mental capacity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-mh-stepped-care": {
+  "title": "Stepped care in mental health",
+  "caption": "Offer the least intensive effective treatment first.",
+  "alt": "Steps up: GP in primary care; NHS Talking Therapies; community mental health team; crisis resolution and home treatment; inpatient care.",
+  "description": [
+   "GP.",
+   "Talking Therapies.",
+   "CMHT.",
+   "Crisis.",
+   "Inpatient."
+  ],
+  "course": "health",
+  "lesson": "Mental health services",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Mental health services"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "GP > Talking Therapies > Community MH team > Crisis team > Inpatient"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "5 layers"
+   },
+   {
+    "name": "the lesson names 5 layers",
+    "ok": true,
+    "detail": "5 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-mha-1983": {
+  "title": "Mental Health Act 1983",
+  "caption": "The Act is being reformed; check the current law.",
+  "alt": "Rows: detention, for assessment or treatment when needed for safety; safeguards, right to appeal to a tribunal; advocate, independent mental health advocate; scope, England and Wales.",
+  "description": [
+   "Detain.",
+   "Appeal.",
+   "Advocate.",
+   "Scope."
+  ],
+  "course": "health",
+  "lesson": "Mental health services",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Mental health services"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-nation-policy-diffs": {
+  "title": "Policy differences",
+  "caption": "Minimum unit pricing for alcohol came in Scotland (2018) and Wales (2020).",
+  "alt": "Rows: prescriptions, free in Scotland, Wales, NI, charged in England; personal care, free in Scotland, means-tested in England; alcohol, minimum unit pricing in Scotland and Wales.",
+  "description": [
+   "Prescriptions.",
+   "Personal care.",
+   "Alcohol."
+  ],
+  "course": "health",
+  "lesson": "Health care across the four UK nations",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Health care across the four UK nations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-nhs-charges": {
+  "title": "Charges and the founding ideal",
+  "caption": "Prescription charges remain in England, with many exemptions.",
+  "alt": "Timeline: 1948 NHS founded; 1951 charges for dentures and glasses, Bevan resigns; 1952 prescription charges; 2007 to 2011 prescription charges abolished in Wales, Northern Ireland and Scotland.",
+  "description": [
+   "1948.",
+   "1951.",
+   "1952.",
+   "2007–2011."
+  ],
+  "course": "health",
+  "lesson": "The founding of the NHS",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: The founding of the NHS"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-nhs-england-structure": {
+  "title": "How the NHS in England is organised",
+  "caption": "National arrangements are changing as NHS England merges into DHSC.",
+  "alt": "Tiers from top: DHSC sets policy and funding; NHS England and national bodies; 42 integrated care systems with ICBs; providers such as trusts and GP practices.",
+  "description": [
+   "DHSC.",
+   "National bodies.",
+   "ICSs.",
+   "Providers."
+  ],
+  "course": "health",
+  "lesson": "How the NHS in England is organised",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: How the NHS in England is organised"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "DHSC > NHS England, CQC, NICE > 42 ICSs > Providers"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-nhs-principles": {
+  "title": "Founding principles of the NHS",
+  "caption": "The NHS Constitution for England (2009) sets out seven principles.",
+  "alt": "Three blocks: comprehensive, available to all; free at the point of use, funded by taxation; based on clinical need, not ability to pay.",
+  "description": [
+   "Comprehensive.",
+   "Free.",
+   "Need."
+  ],
+  "course": "health",
+  "lesson": "The founding of the NHS",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: The founding of the NHS"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-parity-esteem": {
+  "title": "Parity of esteem",
+  "caption": "A duty from the Health and Social Care Act 2012.",
+  "alt": "Three blocks: mental and physical health valued equally; mental health historically underfunded; people with severe mental illness die much earlier.",
+  "description": [
+   "Equal value.",
+   "Underfunded.",
+   "Early death."
+  ],
+  "course": "health",
+  "lesson": "Mental health services",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Mental health services"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-pcn-roles": {
+  "title": "Primary care networks",
+  "caption": "Pharmacy First (2024) lets pharmacists treat several common conditions.",
+  "alt": "Rows: size, 30,000 to 50,000 people; clinical pharmacists; physiotherapists; paramedics; social prescribing link workers.",
+  "description": [
+   "Size.",
+   "Pharmacists.",
+   "Physios.",
+   "Paramedics.",
+   "Link workers."
+  ],
+  "course": "health",
+  "lesson": "Primary care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Primary care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-performance-dimensions": {
+  "title": "Comparing performance",
+  "caption": "The Commonwealth Fund often ranks the USA last despite the highest spending.",
+  "alt": "Centre: system performance. Arms: health outcomes; access; equity; efficiency; patient experience.",
+  "description": [
+   "Outcomes.",
+   "Access.",
+   "Equity.",
+   "Efficiency.",
+   "Experience."
+  ],
+  "course": "health",
+  "lesson": "Comparing health systems",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Comparing health systems"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Outcomes, Access, Equity, Efficiency, Patient experience"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-pooling-risk": {
+  "title": "Pooling risk",
+  "caption": "Most NHS funding comes from general taxation; total UK health spending is about 11% of GDP.",
+  "alt": "Three blocks: everyone pays in through taxes; most people need little care in a year; the pool pays for the few with high costs.",
+  "description": [
+   "Everyone pays.",
+   "Most need little.",
+   "Pool covers the few."
+  ],
+  "course": "health",
+  "lesson": "Funding health care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Funding health care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-primary-care-parts": {
+  "title": "What primary care includes",
+  "caption": "Most NHS patient contacts happen in primary care.",
+  "alt": "Centre: primary care. Arms: general practice; community pharmacy; dentistry; optometry.",
+  "description": [
+   "GP.",
+   "Pharmacy.",
+   "Dentistry.",
+   "Optometry."
+  ],
+  "course": "health",
+  "lesson": "Primary care",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Primary care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "General practice, Community pharmacy, Dentistry, Optometry"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-prof-regulators": {
+  "title": "Professional regulators",
+  "caption": "The Professional Standards Authority oversees them.",
+  "alt": "Rows: doctors, GMC; nurses and midwives, NMC; allied health professions, HCPC; pharmacists, GPhC; dentists, GDC; social workers, Social Work England.",
+  "description": [
+   "GMC.",
+   "NMC.",
+   "HCPC.",
+   "GPhC.",
+   "GDC.",
+   "SWE."
+  ],
+  "course": "health",
+  "lesson": "Regulation of health and social care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Regulation of health and social care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-qaly-debate": {
+  "title": "The QALY debate",
+  "caption": "Before NICE, access varied by area: a postcode lottery.",
+  "alt": "Two columns. For: transparent, consistent, maximises health from a fixed budget. Against: may disadvantage older and disabled people, rare diseases, small benefits; numbers miss what people value.",
+  "description": [
+   "For.",
+   "Against."
+  ],
+  "course": "health",
+  "lesson": "NICE and priority setting",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: NICE and priority setting"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-quality-domains": {
+  "title": "Six domains of quality",
+  "caption": "Institute of Medicine (2001).",
+  "alt": "Centre: quality care. Arms: safe; effective; patient-centred; timely; efficient; equitable.",
+  "description": [
+   "Safe.",
+   "Effective.",
+   "Patient-centred.",
+   "Timely.",
+   "Efficient.",
+   "Equitable."
+  ],
+  "course": "health",
+  "lesson": "Quality and safety in health care",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Quality and safety in health care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Safe, Effective, Patient-centred, Timely, Efficient, Equitable"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-right-service": {
+  "title": "Matching problems to services",
+  "caption": "If unsure, use NHS 111.",
+  "alt": "Rows: cold, self-care; sinusitis, pharmacy; ongoing problem, GP; sprained ankle, urgent treatment centre; chest pain or stroke signs, 999.",
+  "description": [
+   "Self-care.",
+   "Pharmacy.",
+   "GP.",
+   "UTC.",
+   "999."
+  ],
+  "course": "health",
+  "lesson": "Choosing the right NHS service",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Choosing the right NHS service"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-safety-culture": {
+  "title": "Learning from harm",
+  "caption": "Francis (2013) made 290 recommendations.",
+  "alt": "Rows: just culture, report without fear of blame; never events, wholly preventable, such as wrong-site surgery; duty of candour, be open and apologise; PSIRF, learning not blame.",
+  "description": [
+   "Just culture.",
+   "Never events.",
+   "Candour.",
+   "PSIRF."
+  ],
+  "course": "health",
+  "lesson": "Quality and safety in health care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Quality and safety in health care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-service-ladder": {
+  "title": "From self-care to 999",
+  "caption": "Using services appropriately frees emergency services for those who need them most.",
+  "alt": "Rising seriousness: self-care; pharmacy; NHS 111; GP; urgent treatment centre; emergency department or 999.",
+  "description": [
+   "Self-care.",
+   "Pharmacy.",
+   "111.",
+   "GP.",
+   "UTC.",
+   "999."
+  ],
+  "course": "health",
+  "lesson": "Choosing the right NHS service",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Choosing the right NHS service"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Self-care > Pharmacy > NHS 111 > GP > UTC > A&E or 999"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "6 layers"
+   },
+   {
+    "name": "the lesson names 6 layers",
+    "ok": true,
+    "detail": "6 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-service-regulators-uk": {
+  "title": "Service regulators across the UK",
+  "caption": "Most professional regulators work UK-wide.",
+  "alt": "Rows: England, Care Quality Commission; Scotland, Healthcare Improvement Scotland and Care Inspectorate; Wales, Healthcare Inspectorate Wales and Care Inspectorate Wales; Northern Ireland, RQIA.",
+  "description": [
+   "England.",
+   "Scotland.",
+   "Wales.",
+   "NI."
+  ],
+  "course": "health",
+  "lesson": "Regulation of health and social care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Regulation of health and social care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-social-care-challenges": {
+  "title": "Social care under pressure",
+  "caption": "The lifetime care cost cap was cancelled in 2024.",
+  "alt": "Centre: social care. Arms: rising demand; council funding pressures; over 100,000 vacancies; low pay and high turnover; delayed hospital discharges.",
+  "description": [
+   "Demand.",
+   "Funding.",
+   "Vacancies.",
+   "Pay.",
+   "Discharges."
+  ],
+  "course": "health",
+  "lesson": "Social care",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Social care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Rising demand, Council funding, 100,000+ vacancies, Low pay, turnover, Delayed discharges"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-social-care-types": {
+  "title": "What adult social care includes",
+  "caption": "Much more care is provided unpaid by family carers.",
+  "alt": "Centre: adult social care. Arms: personal care; home care; day services; residential and nursing homes; equipment and adaptations; carer support.",
+  "description": [
+   "Personal care.",
+   "Home care.",
+   "Day services.",
+   "Homes.",
+   "Equipment.",
+   "Carers."
+  ],
+  "course": "health",
+  "lesson": "Social care",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Social care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Personal care, Home care, Day services, Care homes, Equipment, adaptations, Carer support"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-spending-pressures": {
+  "title": "Why health spending rises",
+  "caption": "Productivity gains are hard to achieve in labour-intensive care.",
+  "alt": "Centre: rising spending. Arms: ageing population; new technologies and medicines; rising expectations; labour-intensive care.",
+  "description": [
+   "Ageing.",
+   "Technology.",
+   "Expectations.",
+   "Labour."
+  ],
+  "course": "health",
+  "lesson": "Funding health care",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Funding health care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Ageing, New tech, medicines, Expectations, Labour-intensive"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-swiss-cheese": {
+  "title": "The Swiss cheese model",
+  "caption": "Most errors arise from system failures rather than individual carelessness.",
+  "alt": "Steps: hazard; hole in policy layer; hole in checking layer; hole in staffing layer; holes line up and harm reaches the patient.",
+  "description": [
+   "Hazard.",
+   "Policy hole.",
+   "Check hole.",
+   "Staffing hole.",
+   "Harm."
+  ],
+  "course": "health",
+  "lesson": "Quality and safety in health care",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Quality and safety in health care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-uec-services": {
+  "title": "Urgent and emergency services",
+  "caption": "Same day emergency care avoids overnight admission.",
+  "alt": "From least to most urgent: NHS 111; urgent treatment centre; same day emergency care; emergency department; 999 ambulance.",
+  "description": [
+   "111.",
+   "UTC.",
+   "SDEC.",
+   "ED.",
+   "999."
+  ],
+  "course": "health",
+  "lesson": "Urgent and emergency care",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Urgent and emergency care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "NHS 111 > Urgent treatment centre > SDEC > Emergency department > 999 ambulance"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "5 layers"
+   },
+   {
+    "name": "the lesson names 5 layers",
+    "ok": true,
+    "detail": "5 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-valid-consent": {
+  "title": "Valid consent",
+  "caption": "Montgomery (2015): discuss material risks that matter to the person.",
+  "alt": "Three blocks: voluntary, no pressure; informed, nature, purpose, risks and alternatives; capacity.",
+  "description": [
+   "Voluntary.",
+   "Informed.",
+   "Capacity."
+  ],
+  "course": "health",
+  "lesson": "Consent and mental capacity",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Consent and mental capacity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-waiting-standards": {
+  "title": "Waiting time standards",
+  "caption": "Performance has been below these standards in recent years.",
+  "alt": "Rows: planned care, start consultant-led treatment within 18 weeks of referral, target 92%; emergency department, admitted, transferred or discharged within four hours, original target 95%; cancer, diagnosis or ruled out within 28 days of urgent referral.",
+  "description": [
+   "18 weeks.",
+   "Four hours.",
+   "28 days."
+  ],
+  "course": "health",
+  "lesson": "Secondary and tertiary care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u10.js: Secondary and tertiary care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

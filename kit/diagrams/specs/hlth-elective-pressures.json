@@ -1,0 +1,50 @@
+{
+ "id": "hlth-elective-pressures",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Secondary and tertiary care",
+ "title": "Pressures on hospitals",
+ "caption": "The waiting list passed 7 million in 2023 and 2024.",
+ "alt": "Centre: elective waiting list. Arms: ageing population; workforce shortages; limited beds; delayed discharges; strikes.",
+ "description": [
+  "Ageing.",
+  "Workforce.",
+  "Beds.",
+  "Discharges.",
+  "Strikes."
+ ],
+ "terms": [
+  "ageing population",
+  "workforce shortages",
+  "delayed discharges",
+  "7 million"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Waiting list"
+ },
+ "arms": [
+  {
+   "label": "Ageing population",
+   "dir": 0
+  },
+  {
+   "label": "Workforce shortages",
+   "dir": 72
+  },
+  {
+   "label": "Limited beds",
+   "dir": 144
+  },
+  {
+   "label": "Delayed discharges",
+   "dir": 216
+  },
+  {
+   "label": "Strikes",
+   "dir": 288
+  }
+ ]
+}

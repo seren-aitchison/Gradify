@@ -1,0 +1,53 @@
+{
+ "id": "hlth-quality-domains",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "Quality and safety in health care",
+ "title": "Six domains of quality",
+ "caption": "Institute of Medicine (2001).",
+ "alt": "Centre: quality care. Arms: safe; effective; patient-centred; timely; efficient; equitable.",
+ "description": [
+  "Safe.",
+  "Effective.",
+  "Patient-centred.",
+  "Timely.",
+  "Efficient.",
+  "Equitable."
+ ],
+ "terms": [
+  "safe, effective, patient-centred, timely, efficient and equitable",
+  "Institute of Medicine"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Quality care"
+ },
+ "arms": [
+  {
+   "label": "Safe",
+   "dir": 0
+  },
+  {
+   "label": "Effective",
+   "dir": 60
+  },
+  {
+   "label": "Patient-centred",
+   "dir": 120
+  },
+  {
+   "label": "Timely",
+   "dir": 180
+  },
+  {
+   "label": "Efficient",
+   "dir": 240
+  },
+  {
+   "label": "Equitable",
+   "dir": 300
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "hlth-qaly-debate",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u10",
+ "lesson": "NICE and priority setting",
+ "title": "The QALY debate",
+ "caption": "Before NICE, access varied by area: a postcode lottery.",
+ "alt": "Two columns. For: transparent, consistent, maximises health from a fixed budget. Against: may disadvantage older and disabled people, rare diseases, small benefits; numbers miss what people value.",
+ "description": [
+  "For.",
+  "Against."
+ ],
+ "terms": [
+  "transparent and consistent",
+  "postcode lottery",
+  "citizens' council"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "For",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Against",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Transparent",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Older, disabled people",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Consistent",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Rare diseases",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Most health per £",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Misses some values",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}
