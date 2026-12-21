@@ -38,5 +38,13 @@
 	</array>
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<true/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Gradify uses the microphone when you record a lecture or lesson, or speak an answer. Recordings stay with your notes.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Gradify turns what you say into text for lecture notes, spoken answers and dictation.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Gradify uses the camera when you scan a page or photograph your notes.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Gradify reads a photo only when you choose one to add to your notes or profile.</string>
 </dict>
 </plist>

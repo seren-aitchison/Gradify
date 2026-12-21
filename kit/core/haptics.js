@@ -38,6 +38,36 @@ export function patternOf(kind, profile = "crisp") {
   return out.length === 1 ? out[0] : out;
 }
 
+// In the phone apps the real thing: iOS's Taptic Engine and Android's haptic motor through @capacitor/haptics, one native beat per
+// step of the moment's pattern (the web fallbacks above are for browsers). i = impact (a tap), n = notification (success/warning);
+// a number is the pause in ms before the next beat. Soft turns every beat into the lightest tap, Warm steps taps up one strength.
+export const NATIVE = {
+  swipe: [["i", "LIGHT"]], home: [["i", "LIGHT"], 90, ["i", "LIGHT"]], start: [["i", "MEDIUM"]], correct: [["n", "SUCCESS"]], incorrect: [["n", "WARNING"]],
+  complete: [["i", "LIGHT"], 110, ["i", "MEDIUM"], 110, ["n", "SUCCESS"]], saved: [["i", "MEDIUM"], 90, ["i", "MEDIUM"]], props: [["i", "LIGHT"], 120, ["i", "LIGHT"]],
+  milestone: [["i", "HEAVY"]], restart: [["i", "MEDIUM"]], winddown: [["i", "LIGHT"], 400, ["i", "LIGHT"], 400, ["i", "LIGHT"]], pop: [["i", "LIGHT"]],
+};
+const STEP = { LIGHT: "MEDIUM", MEDIUM: "HEAVY", HEAVY: "HEAVY" };
+const nativeHaptics = () => (globalThis.Capacitor?.isNativePlatform?.() ? globalThis.Capacitor?.Plugins?.Haptics ?? null : null);
+/** The beats for a moment at a profile, as [ms from the start, "impact"|"notification", style]. Pure. */
+export function beatsOf(kind, profile = "crisp") {
+  if (!(profile in PROFILES) || profile === "silent") return [];
+  const out = []; let wait = 0;
+  for (const b of NATIVE[ALIAS[kind] || kind] || NATIVE.swipe) {
+    if (typeof b === "number") { wait += b; continue; }
+    const [t, style] = b;
+    if (profile === "soft") out.push([wait, "impact", "LIGHT"]);
+    else if (t === "n") out.push([wait, "notification", style]);
+    else out.push([wait, "impact", profile === "warm" ? STEP[style] : style]);
+  }
+  return out;
+}
+function nativeBeats(H, kind, profile) {
+  for (const [t, type, style] of beatsOf(kind, profile)) {
+    const fire = () => (type === "notification" ? H.notification?.({ type: style }) : H.impact?.({ style }));
+    t ? setTimeout(fire, t) : fire();
+  }
+}
+
 export const hapticsOn = () => { try { return localStorage.getItem(OFF) !== "off"; } catch { return true; } };
 export const setHaptics = (on) => { try { if (on) localStorage.removeItem(OFF); else localStorage.setItem(OFF, "off"); } catch { /* storage blocked */ } };
 const canVibrate = () => typeof navigator !== "undefined" && typeof navigator.vibrate === "function";
@@ -64,6 +94,8 @@ export function haptic(kind = "tap") {
   try {
     const profile = hapticProfile();
     if (profile === "silent") return;
+    const H = nativeHaptics();
+    if (H) { nativeBeats(H, kind, profile); return; }
     if (canVibrate()) { navigator.vibrate(patternOf(kind, profile)); return; }
     if (isIOS()) { const n = IOS_TICKS[ALIAS[kind] || kind] ?? 1; iosTick(); for (let i = 1; i < n; i++) setTimeout(iosTick, i * 110); }
   } catch { /* not allowed here */ }

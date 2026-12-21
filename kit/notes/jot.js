@@ -3,6 +3,7 @@
 // write it, dictation where the browser has it, search, and a reading view with tickable to-dos in large type.
 // Notes live on this device (localStorage "gradify.jots"); any note can be turned into a study pack (#/new), which
 // is where Gradify's flashcards come from.
+import "../native/speech.js";   // the phone app's speech recogniser, in place before window.SpeechRecognition is read below
 import { esc } from "../core/text.js";
 
 const KEY = "gradify.jots", PACK_KEY = "gradify.jot.pack";

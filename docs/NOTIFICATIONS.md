@@ -153,3 +153,21 @@ It builds the summary with `summaryFromRows`, decides with `decideNudges` in the
 ## Privacy
 
 A subscription row holds the device's push endpoint and keys, time zone and preferences. Learners can see and delete their own rows. Turning notifications off in Settings deletes this device's row. Notification text names a topic or deadline title at most. Nothing else about the learner leaves Supabase.
+
+## Phone apps (iPhone and Android)
+
+In the apps the same nudges arrive through the phone's own push, not Web Push. Nothing about the rules changes (one a day, quiet hours, rest days):
+A phone is a `push_subscriptions` row like any other device (its endpoint names the phone's token), so the one-a-day count spans web and phone; `push-send` sends to it with `supabase/functions/_shared/native-push.js`.
+The app asks permission in Settings → Notifications (kit/native/push.js, through `@capacitor/push-notifications`); a tap on a notification opens its page inside the app.
+
+What only the owner can do:
+
+1. No migration is needed. Redeploy `push-send` (`supabase functions deploy push-send --no-verify-jwt`).
+2. **iPhone (APNs):** in the Apple Developer account, enable Push Notifications on the App ID and create an APNs Auth Key (.p8). Set these secrets on the function:
+   `APNS_KEY_P8` (the file's text), `APNS_KEY_ID`, `APNS_TEAM_ID`, and optionally `APNS_BUNDLE_ID` (default `com.getgradify.app`). `APNS_SANDBOX=1` only for Xcode debug builds;
+   TestFlight and the App Store use production. The `aps-environment` entitlement is already in `ios/App/App/App.entitlements`.
+3. **Android (Firebase):** create a Firebase project, add the Android app `com.getgradify.app`, put its `google-services.json` in `android/app/` (the folder is generated, so
+   add the file in the build step once you have it), and set the secret `FCM_SERVICE_ACCOUNT` to a service-account JSON key with the "Firebase Cloud Messaging API (V1)" role.
+4. `push-send` still needs the web `VAPID_*` secrets and `PUSH_CRON_SECRET` as before.
+
+Until step 2 or 3 is done for a platform, that platform's phones are simply skipped (no error), and reminders still work while Gradify is open.

@@ -1,4 +1,6 @@
 import { available as purchasesOn } from "./purchases.js";
+import { onOpen as onNotificationOpen } from "./push.js";
+import { install as installSpeech } from "./speech.js";
 // What the phone app can do that a web page can't, with a sensible fallback on the web, so every screen asks for the
 // same thing and the app and the website behave alike. Capacitor plugins are used when they're there (the wrapper adds
 // @capacitor/haptics, @capacitor/share, @capacitor/status-bar, @capacitor/keyboard); nothing here needs them.
@@ -70,7 +72,7 @@ export async function saveDownload(a) {
 let wired = false;
 /** the page behaves like an app: downloads, links to the website and links from outside all stay in the app */
 function wireNative() {
-  if (wired) return; wired = true; trackBlobs();
+  if (wired) return; wired = true; trackBlobs(); installSpeech();
   const click = HTMLAnchorElement.prototype.click;
   HTMLAnchorElement.prototype.click = function () {   // the site's ~20 export buttons make an <a download> and click it
     if (this.hasAttribute("download") && /^(blob|data):/.test(this.href)) { saveDownload(this).then((ok) => { if (!ok) click.call(this); }); return; }
@@ -86,6 +88,8 @@ function wireNative() {
   }, true);
   // a getgradify.com link opened from outside (a sign-in email, a class invite) arrives as a universal link: show it here
   plug("App")?.addListener?.("appUrlOpen", ({ url }) => { const l = localPath(url); if (l !== null) location.assign(l); });
+  // a tap on a notification (kit/native/push.js) goes to the page it names
+  onNotificationOpen((url) => { const l = localPath(url) ?? (/^\/[^/]/.test(url) ? appPath(url) : null); if (l !== null) location.assign(l); });
 }
 
 /** the "app" look: the page is told it's in the app (the CSS hides website-only chrome, adds safe-area padding) */

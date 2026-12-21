@@ -84,3 +84,13 @@ Built from a cloud session with no Swift compiler or Xcode, so **nothing native 
 | Not started | push (APNs), widgets, offline store, the `legacy-swiftui` branch in `gradify-apple`. |
 
 **Android (phone):** `native.yml` builds a debug APK with the same plugins (haptics, share, status bar, keyboard, app). `android/` is generated each run (`cap add android`), not committed. Sign-in there is email or password (Google refuses embedded web views; Apple is iPhone-only). **Needs you for the Play Store:** a Google Play developer account, an upload keystore (signing), and for App Links the signing certificate's SHA-256 for `/.well-known/assetlinks.json` plus an intent filter in the manifest.
+
+### Build status: push, haptics and permissions
+
+| Part | State |
+| --- | --- |
+| Push notifications | Built (`kit/native/push.js`, phones as `push_subscriptions` rows, APNs and FCM senders in `push-send`). Needs the owner's APNs key and Firebase project (docs/NOTIFICATIONS.md, "Phone apps"). |
+| Haptics | Every haptic on the site (`kit/core/haptics.js`, about 250 call sites) plays through the phone's own haptic engine in the app, with the same per-moment patterns and the Soft / Crisp / Warm profiles. |
+| Microphone, camera, photos | Declared on iPhone (`Info.plist`) and Android (workflow step), so recording, scanning and uploads ask the phone instead of failing. |
+| Speech to text (recording a lecture, spoken answers, dictation) | Built (`kit/native/speech.js`): the phone has no browser SpeechRecognition, so the app puts a stand-in with the same shape on `window`, backed by Apple's and Android's own recogniser through `@capacitor-community/speech-recognition`. The site's code is unchanged. Not yet tried on a real phone. |
+
