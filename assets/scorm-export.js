@@ -20,7 +20,7 @@ export const LIMITS = { cards: 300, field: 600, title: 80 };
 export const PASS_MARKS = [50, 60, 70, 80];
 
 const enc = new TextEncoder();
-const clean = (s, n) => String(s ?? "").replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, "").replace(/\s+/g, " ").trim().slice(0, n);
+export const clean = (s, n) => String(s ?? "").replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, "").replace(/\s+/g, " ").trim().slice(0, n);
 const unquote = (s) => { const t = s.trim(); return t.length > 1 && t[0] === '"' && t.at(-1) === '"' ? t.slice(1, -1).replace(/""/g, '"') : t; };
 
 /** the first comma that isn't inside double quotes, or -1 */
@@ -89,8 +89,8 @@ export function zipStore(files) {
 }
 
 const xml = esc;
-const slug = (s) => clean(s, 60).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") || "flashcards";
-const passOf = (n) => (PASS_MARKS.includes(Number(n)) ? Number(n) : 70);
+export const slug = (s) => clean(s, 60).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") || "flashcards";
+export const passOf = (n) => (PASS_MARKS.includes(Number(n)) ? Number(n) : 70);
 
 /** imsmanifest.xml for a one-SCO SCORM 1.2 package */
 export function manifestXml({ title = "Flashcards", pass = 70 } = {}) {
@@ -120,7 +120,7 @@ export function manifestXml({ title = "Flashcards", pass = 70 } = {}) {
 }
 
 // the script inside the SCO. Plain ES5 so any LMS player runs it. Card text is only ever set with textContent.
-const SCO_JS = `(function () {
+export const SCO_JS = `(function () {
   var deck = JSON.parse(document.getElementById("deck").textContent), PASS = ${"__PASS__"};
   var api = null, started = new Date().getTime(), done = false, order = [], pos = 0, first = null, knew = 0, firstTry = true, missed = [];
   function find(w) { var n = 0; while (w && !w.API && w.parent && w.parent !== w && n < 500) { n++; w = w.parent; } return (w && w.API) || null; }
@@ -174,7 +174,7 @@ const SCO_JS = `(function () {
   start(all);
 })();`;
 
-const SCO_CSS = `:root{color-scheme:light dark;--bg:#f7f7fb;--panel:#fff;--ink:#14142b;--mute:#5a5a78;--line:#dcdcec;--brand:#4a3dff;--brand-ink:#fff;--ok:#0f7a4f;--radius:16px}
+export const SCO_CSS = `:root{color-scheme:light dark;--bg:#f7f7fb;--panel:#fff;--ink:#14142b;--mute:#5a5a78;--line:#dcdcec;--brand:#4a3dff;--brand-ink:#fff;--ok:#0f7a4f;--radius:16px}
 @media (prefers-color-scheme:dark){:root{--bg:#0f0f1e;--panel:#191930;--ink:#f2f2ff;--mute:#a9a9c8;--line:#2e2e4c;--brand:#7d72ff;--brand-ink:#0f0f1e;--ok:#5fe3a1}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 main{max-width:640px;margin:0 auto;padding:24px 16px 56px}h1{font-size:15px;font-weight:600;color:var(--mute);margin:0 0 14px;letter-spacing:.02em}
@@ -189,7 +189,7 @@ button.primary{background:var(--brand);border-color:var(--brand);color:var(--bra
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}`;
 
 /** index.html: the SCO. The cards sit in a JSON block with "<" escaped, and are only ever shown with textContent. */
-export function scoHtml({ title = "Flashcards", cards = [], pass = 70 } = {}) {
+export function scoHtml({ title = "Flashcards", cards = [], pass = 70, script = SCO_JS } = {}) {
   const t = esc(clean(title, LIMITS.title) || "Flashcards");
   const json = JSON.stringify(cards.map(([f, b]) => [String(f), String(b)])).replace(/</g, "\\u003c").replace(/\u2028/g, "\\u2028").replace(/\u2029/g, "\\u2029");
   return `<!DOCTYPE html>
@@ -221,7 +221,7 @@ export function scoHtml({ title = "Flashcards", cards = [], pass = 70 } = {}) {
 </section>
 </main>
 <script type="application/json" id="deck">${json}</script>
-<script>${SCO_JS.replace("__PASS__", String(passOf(pass)))}</script>
+<script>${script.replace("__PASS__", String(passOf(pass)))}</script>
 </body>
 </html>
 `;

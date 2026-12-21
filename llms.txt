@@ -188,6 +188,8 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 - [Syllabus coverage checker](https://getgradify.com/tools/syllabus-checker/): Paste the spec and your notes: see what's missing.
 - [Audit a lesson](https://getgradify.com/tools/audit-a-lesson/): Paste a lesson plan: a score on nine dimensions, flags in plain words, fixes.
 - [Flashcards to SCORM](https://getgradify.com/tools/flashcards-to-scorm/): Paste a set of cards, download a SCORM 1.2 package for your school's LMS.
+- [Flashcards to cmi5](https://getgradify.com/tools/flashcards-to-cmi5/): Paste a set of cards, download a cmi5 package for an xAPI-ready LMS.
+- [Class list to nicknames](https://getgradify.com/tools/class-list-nicknames/): Turn a class list into nicknames, so no full names go into an app.
 - [Check a flashcard](https://getgradify.com/tools/check-a-flashcard/): Is the answer really in your notes? Paste the card and the notes.
 - [Mark scheme checker](https://getgradify.com/tools/mark-scheme-checker/): Which mark-scheme points your answer mentions.
 - [Citation and reference formatter](https://getgradify.com/tools/citation-helper/): Harvard, APA 7, MLA 9, Chicago, Vancouver and IEEE, with the in-text form.
