@@ -46,6 +46,8 @@ jobs:
           f=android/app/src/main/AndroidManifest.xml
           grep -q 'android:scheme="com.getgradify.app"' $f || sed -i 's|</activity>|        <intent-filter>\n            <action android:name="android.intent.action.VIEW" />\n            <category android:name="android.intent.category.DEFAULT" />\n            <category android:name="android.intent.category.BROWSABLE" />\n            <data android:scheme="com.getgradify.app" android:host="auth" />\n        </intent-filter>\n    </activity>|' $f
           grep -c 'com.getgradify.app' $f
+          # the Google sign-in plugin asks for androidx.browser 1.9.0, which needs compileSdk 36 and a newer Gradle plugin than Capacitor 7's project: use 1.8.0, which the plugin compiles against
+          grep -q "androidx.browser:browser:1.8.0" android/build.gradle || printf "\nallprojects { configurations.configureEach { resolutionStrategy.force 'androidx.browser:browser:1.8.0' } }\n" >> android/build.gradle
       - run: npx cap sync android
       - name: Build the debug APK
         working-directory: android
