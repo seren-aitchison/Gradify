@@ -1,0 +1,52 @@
+{
+ "id": "dent-sedation-vs-ga",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Conscious sedation",
+ "title": "Conscious sedation or GA",
+ "caption": "The margin of safety makes loss of consciousness unlikely.",
+ "alt": "Two rows: conscious sedation, CNS depression with verbal contact maintained; general anaesthesia, unconscious.",
+ "description": [
+  "Sedation: verbal contact.",
+  "GA: unconscious."
+ ],
+ "terms": [
+  "Conscious sedation",
+  "verbal contact",
+  "general anaesthesia",
+  "margin of safety"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Conscious sedation",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Verbal contact kept",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "General anaesthesia",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Unconscious",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

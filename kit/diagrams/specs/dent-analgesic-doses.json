@@ -1,0 +1,52 @@
+{
+ "id": "dent-analgesic-doses",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Analgesia for dental pain",
+ "title": "Adult analgesic doses",
+ "caption": "Combining paracetamol and ibuprofen beats either alone; opioids are not for routine dental pain.",
+ "alt": "Two rows: paracetamol 1 g up to four times a day, maximum 4 g in 24 hours; ibuprofen 400 mg up to three or four times a day with food.",
+ "description": [
+  "Paracetamol.",
+  "Ibuprofen."
+ ],
+ "terms": [
+  "Paracetamol",
+  "1 g up to four times a day",
+  "Ibuprofen",
+  "400 mg"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Paracetamol",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "1 g ×4/day; max 4 g",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ibuprofen",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "400 mg ×3–4/day, with food",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

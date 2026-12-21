@@ -1,0 +1,91 @@
+{
+ "id": "dent-extraction-indications",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Principles of exodontia",
+ "title": "Why teeth are extracted",
+ "caption": "Bleeding disorders, jaw radiotherapy and antiresorptives need special planning.",
+ "alt": "Five rows: unrestorable caries or fracture; advanced periodontal disease; orthodontic reasons; associated pathology such as cysts; symptomatic impaction.",
+ "description": [
+  "Unrestorable.",
+  "Periodontal.",
+  "Orthodontic.",
+  "Pathology.",
+  "Impaction."
+ ],
+ "terms": [
+  "Unrestorable caries",
+  "Advanced periodontal disease",
+  "Orthodontic reasons",
+  "Symptomatic impacted teeth"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Unrestorable",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Caries, fracture",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Periodontal",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Advanced",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Orthodontic",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Space",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Pathology",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Cysts",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Impacted",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Symptomatic",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

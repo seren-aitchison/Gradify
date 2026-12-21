@@ -1,0 +1,35 @@
+{
+ "id": "dent-avoidance-cycle",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Dental anxiety",
+ "title": "The cycle of avoidance",
+ "caption": "Around 12% of adults had extreme dental anxiety (ADHS 2009).",
+ "alt": "A cycle: anxiety; avoiding care; problems become severe; more invasive treatment; more anxiety.",
+ "description": [
+  "Anxiety.",
+  "Avoidance.",
+  "Severe problems.",
+  "Invasive care."
+ ],
+ "terms": [
+  "cycle of avoidance",
+  "12%",
+  "Adult Dental Health Survey"
+ ],
+ "kind": "chain",
+ "end": "Invasive treatment: more anxiety",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Anxiety"
+  },
+  {
+   "label": "Avoids care"
+  },
+  {
+   "label": "Problems worsen"
+  }
+ ]
+}

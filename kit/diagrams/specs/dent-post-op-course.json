@@ -1,0 +1,77 @@
+{
+ "id": "dent-post-op-course",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Surgical removal of teeth",
+ "title": "After surgery",
+ "caption": "Swelling, bruising and trismus peak around 48 to 72 hours.",
+ "alt": "Four rows: analgesia; ice packs; gentle saltwater rinses after 24 hours; avoid smoking.",
+ "description": [
+  "Analgesia.",
+  "Ice.",
+  "Rinses after 24 h.",
+  "No smoking."
+ ],
+ "terms": [
+  "48 to 72 hours",
+  "saltwater rinses",
+  "avoiding smoking"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Analgesia",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Regular",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ice packs",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Swelling",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Saltwater rinses",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "After 24 h",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Avoid smoking",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Healing",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": "dent-urgent-routes",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Referral pathways and urgent dental care",
+ "title": "Where to send urgent patients",
+ "caption": "Out of hours in England, NHS 111 directs to urgent dental care.",
+ "alt": "Two rows: severe pain, spreading infection, dental trauma, own practice or NHS 111; swelling affecting breathing, swallowing or vision, uncontrolled bleeding, major facial trauma, A&E or 999.",
+ "description": [
+  "NHS 111.",
+  "A&E, 999."
+ ],
+ "terms": [
+  "NHS 111",
+  "A&E",
+  "999",
+  "urgent dental care"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Pain, infection, dental trauma",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Practice or NHS 111",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Airway, vision, bleeding, major trauma",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "A&E or 999",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

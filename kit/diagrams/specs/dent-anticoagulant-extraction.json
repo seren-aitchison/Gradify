@@ -1,0 +1,52 @@
+{
+ "id": "dent-anticoagulant-extraction",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Complications of extractions",
+ "title": "Extractions on anticoagulants (SDCEP)",
+ "caption": "Always use local haemostatic measures.",
+ "alt": "Two rows: warfarin, continue if INR below 4, checked ideally within 24 hours; DOACs, depends on drug and procedure, some delay or miss a morning dose for higher-risk procedures.",
+ "description": [
+  "Warfarin: INR <4.",
+  "DOAC: drug-specific."
+ ],
+ "terms": [
+  "warfarin",
+  "INR",
+  "below 4",
+  "direct oral anticoagulants"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Warfarin",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Proceed if INR <4 (≤24 h)",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "DOAC",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Maybe delay/miss morning dose",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

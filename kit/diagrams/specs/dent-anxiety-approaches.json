@@ -1,0 +1,65 @@
+{
+ "id": "dent-anxiety-approaches",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Dental anxiety",
+ "title": "Managing dental anxiety",
+ "caption": "Sedation enables treatment; behavioural approaches reduce anxiety long term.",
+ "alt": "Three rows: behavioural, explanation, tell-show-do, stop signal, control, relaxation; CBT, specialist services; pharmacological, inhalation or IV sedation, rarely GA.",
+ "description": [
+  "Behavioural.",
+  "CBT.",
+  "Pharmacological."
+ ],
+ "terms": [
+  "Behavioural",
+  "stop signal",
+  "Cognitive behavioural therapy",
+  "Pharmacological"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Behavioural",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Stop signal, tell-show-do",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "CBT",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lasting reduction",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Pharmacological",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Sedation, rarely GA",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

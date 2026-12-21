@@ -1,0 +1,40 @@
+{
+ "id": "dent-ian-proximity",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Third molar surgery",
+ "title": "Radiographic signs of nerve proximity",
+ "caption": "When present, CBCT may help; coronectomy can reduce nerve injury risk.",
+ "alt": "Centre: close to the IAN. Arms: darkening of the root; interruption of the canal's white lines; diversion of the canal.",
+ "description": [
+  "Root darkening.",
+  "Interrupted lines.",
+  "Canal diversion."
+ ],
+ "terms": [
+  "darkening of the root",
+  "interruption of the white lines",
+  "diversion of the canal",
+  "coronectomy"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "Near the IAN"
+ },
+ "arms": [
+  {
+   "label": "Root darkening",
+   "dir": 90
+  },
+  {
+   "label": "White lines interrupted",
+   "dir": 210
+  },
+  {
+   "label": "Canal diverted",
+   "dir": 330
+  }
+ ]
+}

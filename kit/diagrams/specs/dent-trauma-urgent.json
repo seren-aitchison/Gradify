@@ -1,0 +1,59 @@
+{
+ "id": "dent-trauma-urgent",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Maxillofacial trauma: an introduction",
+ "title": "Urgent maxillofacial referral",
+ "caption": "Many injuries follow assaults, falls and road collisions.",
+ "alt": "Five boxes: airway compromise; uncontrolled bleeding; visual problems; open fractures; head injury.",
+ "description": [
+  "Airway.",
+  "Bleeding.",
+  "Vision.",
+  "Open fracture.",
+  "Head injury."
+ ],
+ "terms": [
+  "airway compromise",
+  "uncontrolled bleeding",
+  "visual problems",
+  "open fractures"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Airway",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Bleeding",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Vision",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Open fracture",
+   "col": 3,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Head injury",
+   "col": 4,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

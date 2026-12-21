@@ -1,0 +1,36 @@
+{
+ "id": "dent-la-mechanism",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Local anaesthetics: pharmacology",
+ "title": "How local anaesthetics work",
+ "caption": "Inflamed, acidic tissue leaves less uncharged drug, so anaesthesia is harder.",
+ "alt": "A chain: uncharged base crosses the nerve membrane; blocks voltage-gated sodium channels; no action potentials; small unmyelinated pain fibres blocked first, pressure may remain.",
+ "description": [
+  "Crosses membrane.",
+  "Blocks Na⁺ channels.",
+  "No action potential.",
+  "Pain fibres first."
+ ],
+ "terms": [
+  "voltage-gated sodium channels",
+  "action potentials",
+  "inflamed, acidic tissue",
+  "unmyelinated"
+ ],
+ "kind": "chain",
+ "end": "Pain blocked; pressure may remain",
+ "steps": [
+  {
+   "label": "Uncharged base crosses",
+   "note": "less in acidic tissue"
+  },
+  {
+   "label": "Blocks Na⁺ channels"
+  },
+  {
+   "label": "No action potentials"
+  }
+ ]
+}

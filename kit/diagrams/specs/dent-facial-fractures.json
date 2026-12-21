@@ -1,0 +1,78 @@
+{
+ "id": "dent-facial-fractures",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Maxillofacial trauma: an introduction",
+ "title": "Signs of facial fractures",
+ "caption": "Suspected fractures go to oral and maxillofacial surgery, with OPG and CT.",
+ "alt": "Four rows: mandible, altered occlusion, step, lip numbness; zygoma, flat cheek, cheek numbness, double vision; orbital floor, double vision looking up, enophthalmos; Le Fort, mobile upper jaw, facial elongation.",
+ "description": [
+  "Mandible.",
+  "Zygoma.",
+  "Orbital floor.",
+  "Le Fort."
+ ],
+ "terms": [
+  "Mandible",
+  "Zygoma",
+  "Orbital floor (blowout)",
+  "Le Fort"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Mandible",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Occlusion off, step, lip numb",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Zygoma",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Flat cheek, cheek numb",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Orbital floor",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Diplopia up, enophthalmos",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Le Fort I–III",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Mobile maxilla, long face",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

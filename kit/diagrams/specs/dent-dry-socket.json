@@ -1,0 +1,76 @@
+{
+ "id": "dent-dry-socket",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Complications of extractions",
+ "title": "Bleeding or dry socket?",
+ "caption": "Dry socket is more common after lower molars and in smokers; antibiotics are not usually needed.",
+ "alt": "Two columns. Bleeding: firm gauze pressure 15–20 minutes, then haemostatic agents and sutures. Dry socket: severe pain from day 2–4, empty socket, bad taste; irrigate, dressing, analgesia.",
+ "description": [
+  "Bleeding: pressure.",
+  "Dry socket: irrigate, dress."
+ ],
+ "terms": [
+  "Dry socket (alveolar osteitis)",
+  "2 to 4 days",
+  "15 to 20 minutes",
+  "haemostatic agents"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Bleeding",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Dry socket",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "At the time",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Day 2–4",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Pressure 15–20 min",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Empty socket, bad taste",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Haemostatics, sutures",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Irrigate, dressing",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

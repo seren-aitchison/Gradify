@@ -1,0 +1,42 @@
+{
+ "id": "dent-ianb-area",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Local anaesthetic techniques",
+ "title": "What an IANB (plus lingual) numbs",
+ "caption": "Add a long buccal block for buccal soft tissue of lower molars.",
+ "alt": "Centre: IANB with lingual nerve. Arms: mandibular teeth on that side; lower lip and chin via the mental nerve; anterior two-thirds of the tongue via the lingual nerve.",
+ "description": [
+  "Teeth.",
+  "Lip and chin.",
+  "Tongue."
+ ],
+ "terms": [
+  "mandibular teeth",
+  "mental nerve",
+  "lingual nerve",
+  "long buccal nerve"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "IANB + lingual"
+ },
+ "arms": [
+  {
+   "label": "Lower teeth (that side)",
+   "dir": 90
+  },
+  {
+   "label": "Lower lip, chin",
+   "note": "mental nerve",
+   "dir": 210
+  },
+  {
+   "label": "Anterior ⅔ tongue",
+   "note": "lingual nerve",
+   "dir": 330
+  }
+ ]
+}

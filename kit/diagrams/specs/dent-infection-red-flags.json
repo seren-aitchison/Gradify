@@ -1,0 +1,51 @@
+{
+ "id": "dent-infection-red-flags",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Odontogenic infections and their management",
+ "title": "Red flags: urgent hospital referral",
+ "caption": "Ludwig's angina: bilateral floor-of-mouth and submandibular cellulitis.",
+ "alt": "Centre: urgent. Arms: difficulty breathing or swallowing; trismus; swelling closing the eye or spreading to the neck; raised floor of mouth; sepsis (fever, tachycardia).",
+ "description": [
+  "Breathing, swallowing.",
+  "Trismus.",
+  "Eye, neck.",
+  "Floor of mouth.",
+  "Sepsis."
+ ],
+ "terms": [
+  "difficulty breathing or swallowing",
+  "trismus",
+  "Ludwig's angina",
+  "sepsis"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Urgent referral"
+ },
+ "arms": [
+  {
+   "label": "Breathing, swallowing",
+   "dir": 0
+  },
+  {
+   "label": "Trismus",
+   "dir": 72
+  },
+  {
+   "label": "Eye closing, neck",
+   "dir": 144
+  },
+  {
+   "label": "Raised floor of mouth",
+   "dir": 216
+  },
+  {
+   "label": "Sepsis",
+   "note": "fever, tachycardia",
+   "dir": 288
+  }
+ ]
+}

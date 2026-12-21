@@ -263599,5 +263599,2302 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "dent-analgesia-practice": {
+  "title": "Analgesia good practice",
+  "caption": "Analgesics treat symptoms, not the cause.",
+  "alt": "Three boxes: definitive treatment of the cause; clear written instructions; child doses by age and weight.",
+  "description": [
+   "Treat the cause.",
+   "Written instructions.",
+   "Child doses."
+  ],
+  "course": "dentistry",
+  "lesson": "Analgesia for dental pain",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Analgesia for dental pain"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-analgesic-doses": {
+  "title": "Adult analgesic doses",
+  "caption": "Combining paracetamol and ibuprofen beats either alone; opioids are not for routine dental pain.",
+  "alt": "Two rows: paracetamol 1 g up to four times a day, maximum 4 g in 24 hours; ibuprofen 400 mg up to three or four times a day with food.",
+  "description": [
+   "Paracetamol.",
+   "Ibuprofen."
+  ],
+  "course": "dentistry",
+  "lesson": "Analgesia for dental pain",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Analgesia for dental pain"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-antibiotic-choice": {
+  "title": "First-line antibiotic choices",
+  "caption": "Short courses, typically up to 5 days, reviewed.",
+  "alt": "Three rows: phenoxymethylpenicillin or amoxicillin, first line; metronidazole, alternative or addition; penicillin allergy, clarithromycin or metronidazole.",
+  "description": [
+   "Penicillins.",
+   "Metronidazole.",
+   "Allergy."
+  ],
+  "course": "dentistry",
+  "lesson": "Antibiotic prescribing in dentistry",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Antibiotic prescribing in dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-antibiotic-indications": {
+  "title": "Antibiotics: yes or no?",
+  "caption": "Infective endocarditis prophylaxis is not routinely recommended in the UK (NICE).",
+  "alt": "Two columns. Yes: spreading infection, systemic signs, immunocompromised, some necrotising or pericoronitis cases. No: pulpitis, drainable abscess, dry socket, routine extractions.",
+  "description": [
+   "Indicated.",
+   "Not indicated."
+  ],
+  "course": "dentistry",
+  "lesson": "Antibiotic prescribing in dentistry",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Antibiotic prescribing in dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-anticoagulant-extraction": {
+  "title": "Extractions on anticoagulants (SDCEP)",
+  "caption": "Always use local haemostatic measures.",
+  "alt": "Two rows: warfarin, continue if INR below 4, checked ideally within 24 hours; DOACs, depends on drug and procedure, some delay or miss a morning dose for higher-risk procedures.",
+  "description": [
+   "Warfarin: INR <4.",
+   "DOAC: drug-specific."
+  ],
+  "course": "dentistry",
+  "lesson": "Complications of extractions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Complications of extractions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-anxiety-approaches": {
+  "title": "Managing dental anxiety",
+  "caption": "Sedation enables treatment; behavioural approaches reduce anxiety long term.",
+  "alt": "Three rows: behavioural, explanation, tell-show-do, stop signal, control, relaxation; CBT, specialist services; pharmacological, inhalation or IV sedation, rarely GA.",
+  "description": [
+   "Behavioural.",
+   "CBT.",
+   "Pharmacological."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental anxiety",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Dental anxiety"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-avoidance-cycle": {
+  "title": "The cycle of avoidance",
+  "caption": "Around 12% of adults had extreme dental anxiety (ADHS 2009).",
+  "alt": "A cycle: anxiety; avoiding care; problems become severe; more invasive treatment; more anxiety.",
+  "description": [
+   "Anxiety.",
+   "Avoidance.",
+   "Severe problems.",
+   "Invasive care."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental anxiety",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Dental anxiety"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-dry-socket": {
+  "title": "Bleeding or dry socket?",
+  "caption": "Dry socket is more common after lower molars and in smokers; antibiotics are not usually needed.",
+  "alt": "Two columns. Bleeding: firm gauze pressure 15–20 minutes, then haemostatic agents and sutures. Dry socket: severe pain from day 2–4, empty socket, bad taste; irrigate, dressing, analgesia.",
+  "description": [
+   "Bleeding: pressure.",
+   "Dry socket: irrigate, dress."
+  ],
+  "course": "dentistry",
+  "lesson": "Complications of extractions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Complications of extractions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-elevator-principles": {
+  "title": "Forceps and elevator principles",
+  "caption": "The aim is to expand the socket and tear the PDL with controlled force.",
+  "alt": "Four rows: forceps luxation, buccal-lingual movement; forceps rotation, single conical roots; elevator lever; elevator wedge and wheel-and-axle.",
+  "description": [
+   "Luxation.",
+   "Rotation.",
+   "Lever.",
+   "Wedge, wheel."
+  ],
+  "course": "dentistry",
+  "lesson": "Principles of exodontia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Principles of exodontia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-extraction-consent": {
+  "title": "Extraction risks to explain",
+  "caption": "Check anticoagulants, antiplatelets and bisphosphonates in the history.",
+  "alt": "Centre: consent. Arms: pain; swelling; bleeding; infection; dry socket; nerve injury.",
+  "description": [
+   "Pain.",
+   "Swelling.",
+   "Bleeding.",
+   "Infection.",
+   "Dry socket.",
+   "Nerve injury."
+  ],
+  "course": "dentistry",
+  "lesson": "Principles of exodontia",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Principles of exodontia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Pain, Swelling, Bleeding, Infection, Dry socket, Nerve injury"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-extraction-indications": {
+  "title": "Why teeth are extracted",
+  "caption": "Bleeding disorders, jaw radiotherapy and antiresorptives need special planning.",
+  "alt": "Five rows: unrestorable caries or fracture; advanced periodontal disease; orthodontic reasons; associated pathology such as cysts; symptomatic impaction.",
+  "description": [
+   "Unrestorable.",
+   "Periodontal.",
+   "Orthodontic.",
+   "Pathology.",
+   "Impaction."
+  ],
+  "course": "dentistry",
+  "lesson": "Principles of exodontia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Principles of exodontia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-facial-fractures": {
+  "title": "Signs of facial fractures",
+  "caption": "Suspected fractures go to oral and maxillofacial surgery, with OPG and CT.",
+  "alt": "Four rows: mandible, altered occlusion, step, lip numbness; zygoma, flat cheek, cheek numbness, double vision; orbital floor, double vision looking up, enophthalmos; Le Fort, mobile upper jaw, facial elongation.",
+  "description": [
+   "Mandible.",
+   "Zygoma.",
+   "Orbital floor.",
+   "Le Fort."
+  ],
+  "course": "dentistry",
+  "lesson": "Maxillofacial trauma: an introduction",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Maxillofacial trauma: an introduction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-facial-trauma-abcde": {
+  "title": "First steps in facial trauma",
+  "caption": "Account for missing teeth: they may have been inhaled.",
+  "alt": "A sequence: ABCDE with cervical spine protection; airway threats from bleeding, fractures, swelling, loose teeth; consciousness and head injury; then facial and dental examination.",
+  "description": [
+   "ABCDE.",
+   "Airway.",
+   "Head injury.",
+   "Face and teeth."
+  ],
+  "course": "dentistry",
+  "lesson": "Maxillofacial trauma: an introduction",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Maxillofacial trauma: an introduction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-ga-indications": {
+  "title": "When dental GA is used",
+  "caption": "Since 2001 (after A Conscious Decision), only in hospitals with critical care.",
+  "alt": "Centre: GA. Arms: children with extensive caries unable to cooperate; learning disabilities or additional needs; complex oral surgery; severe anxiety where sedation fails.",
+  "description": [
+   "Children.",
+   "Additional needs.",
+   "Complex surgery.",
+   "Severe anxiety."
+  ],
+  "course": "dentistry",
+  "lesson": "General anaesthesia in dentistry",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: General anaesthesia in dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Children, extensive caries, Additional needs, Complex surgery, Severe anxiety"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-ga-prevention-loop": {
+  "title": "Breaking the GA cycle in children",
+  "caption": "Extraction for decay is the commonest reason for hospital admission at 6 to 10.",
+  "alt": "A chain: preventable decay; GA extraction in hospital; full preventive plan and follow-up; less sugar, fluoride toothpaste and varnish, regular visits; further GA avoided.",
+  "description": [
+   "Decay.",
+   "GA.",
+   "Prevention plan.",
+   "Habits.",
+   "No repeat."
+  ],
+  "course": "dentistry",
+  "lesson": "General anaesthesia in dentistry",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: General anaesthesia in dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-good-referral": {
+  "title": "What a good referral contains",
+  "caption": "Tell the patient why and what to expect; track urgent referrals.",
+  "alt": "Centre: referral. Arms: relevant history and medicines; findings; radiographs; the question asked; urgency.",
+  "description": [
+   "History.",
+   "Findings.",
+   "Radiographs.",
+   "Question.",
+   "Urgency."
+  ],
+  "course": "dentistry",
+  "lesson": "Referral pathways and urgent dental care",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Referral pathways and urgent dental care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "History, medicines, Findings, Radiographs, The question, Urgency"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-ian-proximity": {
+  "title": "Radiographic signs of nerve proximity",
+  "caption": "When present, CBCT may help; coronectomy can reduce nerve injury risk.",
+  "alt": "Centre: close to the IAN. Arms: darkening of the root; interruption of the canal's white lines; diversion of the canal.",
+  "description": [
+   "Root darkening.",
+   "Interrupted lines.",
+   "Canal diversion."
+  ],
+  "course": "dentistry",
+  "lesson": "Third molar surgery",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Third molar surgery"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Root darkening, White lines interrupted, Canal diverted"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-ianb-area": {
+  "title": "What an IANB (plus lingual) numbs",
+  "caption": "Add a long buccal block for buccal soft tissue of lower molars.",
+  "alt": "Centre: IANB with lingual nerve. Arms: mandibular teeth on that side; lower lip and chin via the mental nerve; anterior two-thirds of the tongue via the lingual nerve.",
+  "description": [
+   "Teeth.",
+   "Lip and chin.",
+   "Tongue."
+  ],
+  "course": "dentistry",
+  "lesson": "Local anaesthetic techniques",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Local anaesthetic techniques"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Lower teeth (that side), Lower lip, chin, Anterior ⅔ tongue"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-ianb-failure-options": {
+  "title": "If the IANB fails",
+  "caption": "Always aspirate before injecting a block.",
+  "alt": "Options: repeat the block; buccal infiltration with articaine; intraligamentary injection; intraosseous injection.",
+  "description": [
+   "Repeat.",
+   "Articaine infiltration.",
+   "Intraligamentary.",
+   "Intraosseous."
+  ],
+  "course": "dentistry",
+  "lesson": "Local anaesthetic techniques",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Local anaesthetic techniques"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Repeat the block > Buccal articaine infiltration > Intraligamentary > Intraosseous"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-infection-management": {
+  "title": "Managing a dental infection",
+  "caption": "Antibiotics are not a substitute for drainage.",
+  "alt": "A chain: remove the source and drain (extraction, extirpation, incision and drainage); antibiotics only if spreading, systemic or immunocompromised; analgesia; follow-up.",
+  "description": [
+   "Drain, remove source.",
+   "Antibiotics if needed.",
+   "Analgesia.",
+   "Follow-up."
+  ],
+  "course": "dentistry",
+  "lesson": "Odontogenic infections and their management",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Odontogenic infections and their management"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-infection-red-flags": {
+  "title": "Red flags: urgent hospital referral",
+  "caption": "Ludwig's angina: bilateral floor-of-mouth and submandibular cellulitis.",
+  "alt": "Centre: urgent. Arms: difficulty breathing or swallowing; trismus; swelling closing the eye or spreading to the neck; raised floor of mouth; sepsis (fever, tachycardia).",
+  "description": [
+   "Breathing, swallowing.",
+   "Trismus.",
+   "Eye, neck.",
+   "Floor of mouth.",
+   "Sepsis."
+  ],
+  "course": "dentistry",
+  "lesson": "Odontogenic infections and their management",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Odontogenic infections and their management"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Breathing, swallowing, Trismus, Eye closing, neck, Raised floor of mouth, Sepsis"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-infection-types": {
+  "title": "Odontogenic infections",
+  "caption": "Removing the source and drainage are the key treatment.",
+  "alt": "Four rows: periapical abscess, necrotic pulp; periodontal abscess, pocket; pericoronitis, partly erupted tooth; cellulitis, diffuse spreading swelling.",
+  "description": [
+   "Periapical.",
+   "Periodontal.",
+   "Pericoronitis.",
+   "Cellulitis."
+  ],
+  "course": "dentistry",
+  "lesson": "Odontogenic infections and their management",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Odontogenic infections and their management"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-infiltration-vs-block": {
+  "title": "Infiltration or block?",
+  "caption": "Palatal injections are needed for palatal soft tissue.",
+  "alt": "Two columns. Infiltration: deposit near apex, diffuses through thin porous bone, maxilla and lower anteriors. IANB: near the mandibular foramen, for posterior mandible with thick cortical bone.",
+  "description": [
+   "Infiltration: maxilla.",
+   "Block: posterior mandible."
+  ],
+  "course": "dentistry",
+  "lesson": "Local anaesthetic techniques",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Local anaesthetic techniques"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-iv-sedation-safety": {
+  "title": "Safe IV sedation",
+  "caption": "IACSD 2020 standards cover training, assessment, monitoring and environment.",
+  "alt": "A sequence: assess fitness, usually ASA I or II; titrate midazolam in small increments; monitor clinically and with pulse oximetry; discharge with an escort, no driving or important decisions that day.",
+  "description": [
+   "Assess.",
+   "Titrate.",
+   "Monitor.",
+   "Discharge."
+  ],
+  "course": "dentistry",
+  "lesson": "Conscious sedation",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Conscious sedation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-la-agents": {
+  "title": "Dental local anaesthetic cartridges",
+  "caption": "Amides are liver-metabolised; articaine largely in plasma. Esters such as benzocaine are mainly topical.",
+  "alt": "Three rows: lidocaine 2% with 1:80,000 adrenaline, most used; articaine 4% with 1:100,000 adrenaline, diffuses through bone; prilocaine 3% with felypressin, when adrenaline is avoided, methaemoglobinaemia at high dose.",
+  "description": [
+   "Lidocaine.",
+   "Articaine.",
+   "Prilocaine."
+  ],
+  "course": "dentistry",
+  "lesson": "Local anaesthetics: pharmacology",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Local anaesthetics: pharmacology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-la-local-complications": {
+  "title": "Local complications of LA",
+  "caption": "Most nerve injuries recover; follow them up.",
+  "alt": "Five rows: haematoma, after posterior superior alveolar blocks; trismus, muscle injury; facial palsy, solution in parotid, protect the eye; nerve injury, usually lingual; lip biting in children.",
+  "description": [
+   "Haematoma.",
+   "Trismus.",
+   "Facial palsy.",
+   "Nerve injury.",
+   "Lip biting."
+  ],
+  "course": "dentistry",
+  "lesson": "Complications of local anaesthesia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Complications of local anaesthesia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-la-mechanism": {
+  "title": "How local anaesthetics work",
+  "caption": "Inflamed, acidic tissue leaves less uncharged drug, so anaesthesia is harder.",
+  "alt": "A chain: uncharged base crosses the nerve membrane; blocks voltage-gated sodium channels; no action potentials; small unmyelinated pain fibres blocked first, pressure may remain.",
+  "description": [
+   "Crosses membrane.",
+   "Blocks Na⁺ channels.",
+   "No action potential.",
+   "Pain fibres first."
+  ],
+  "course": "dentistry",
+  "lesson": "Local anaesthetics: pharmacology",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Local anaesthetics: pharmacology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-la-prevention": {
+  "title": "Preventing LA complications",
+  "caption": "Staff are trained in emergencies with Resuscitation Council UK drugs and equipment.",
+  "alt": "Four boxes: medical history; calculate dose; aspirate; inject slowly with correct technique.",
+  "description": [
+   "History.",
+   "Dose.",
+   "Aspirate.",
+   "Slow."
+  ],
+  "course": "dentistry",
+  "lesson": "Complications of local anaesthesia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Complications of local anaesthesia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-la-systemic": {
+  "title": "Systemic reactions",
+  "caption": "Lay a fainting patient flat with legs raised.",
+  "alt": "Four rows: fainting, the most common emergency; toxicity from overdose or intravascular injection; true amide allergy, very rare; palpitations from adrenaline.",
+  "description": [
+   "Fainting.",
+   "Toxicity.",
+   "Allergy.",
+   "Palpitations."
+  ],
+  "course": "dentistry",
+  "lesson": "Complications of local anaesthesia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Complications of local anaesthesia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-lidocaine-max": {
+  "title": "Maximum lidocaine (with adrenaline) by weight",
+  "caption": "The commonly used maximum is 7 mg/kg up to 500 mg; a 2.2 mL cartridge of 2% lidocaine holds 44 mg. Reduce for children, frail patients and liver disease.",
+  "alt": "Graph of maximum dose in mg against body weight in kg: a straight line 7 mg per kg rising from 0, reaching the 500 mg ceiling at about 71 kg, then flat.",
+  "description": [
+   "Rises 7 mg for each kg.",
+   "At 20 kg: 140 mg.",
+   "Caps at 500 mg from about 71 kg."
+  ],
+  "course": "dentistry",
+  "lesson": "Local anaesthetics: pharmacology",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Local anaesthetics: pharmacology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "a 20 kg child may have at most 140 mg",
+    "ok": true,
+    "detail": "y(20) = 140"
+   },
+   {
+    "name": "the 500 mg ceiling is reached at about 71 kg",
+    "ok": true,
+    "detail": "y(71.43) = 500.01"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "dent-mdas": {
+  "title": "The Modified Dental Anxiety Scale",
+  "caption": "Five questions scored 1 to 5. A total of 19 or more suggests high anxiety (dental phobia).",
+  "alt": "Bar chart of MDAS totals: minimum 5, high-anxiety threshold 19, maximum 25.",
+  "description": [
+   "Lowest possible 5.",
+   "Threshold 19.",
+   "Highest 25."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental anxiety",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Dental anxiety"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the maximum total is 25",
+    "ok": true,
+    "detail": "computed maximum"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "10 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "10 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "dent-nsaid-cautions": {
+  "title": "When to avoid NSAIDs",
+  "caption": "Paracetamol overdose damages the liver: watch combination products.",
+  "alt": "Centre: NSAID caution. Arms: stomach ulcers; kidney disease; heart failure; NSAID-sensitive asthma; anticoagulants; older people; late pregnancy.",
+  "description": [
+   "Ulcers.",
+   "Kidney.",
+   "Heart failure.",
+   "Asthma.",
+   "Anticoagulants.",
+   "Elderly.",
+   "Pregnancy."
+  ],
+  "course": "dentistry",
+  "lesson": "Analgesia for dental pain",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Analgesia for dental pain"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "8 elements including the hub",
+    "ok": true,
+    "detail": "7 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Stomach ulcers, Kidney disease, Heart failure, NSAID-sensitive asthma, Anticoagulants, Older people, Late pregnancy"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-other-extraction-complications": {
+  "title": "Other complications",
+  "caption": "Advise against nose-blowing after an oroantral communication.",
+  "alt": "Three rows: oroantral communication, small may heal, large needs closure; fractured roots or tuberosity, adjacent tooth damage, nerve injury; MRONJ, non-healing exposed bone with antiresorptives.",
+  "description": [
+   "OAC.",
+   "Fractures.",
+   "MRONJ."
+  ],
+  "course": "dentistry",
+  "lesson": "Complications of extractions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Complications of extractions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-post-op-course": {
+  "title": "After surgery",
+  "caption": "Swelling, bruising and trismus peak around 48 to 72 hours.",
+  "alt": "Four rows: analgesia; ice packs; gentle saltwater rinses after 24 hours; avoid smoking.",
+  "description": [
+   "Analgesia.",
+   "Ice.",
+   "Rinses after 24 h.",
+   "No smoking."
+  ],
+  "course": "dentistry",
+  "lesson": "Surgical removal of teeth",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Surgical removal of teeth"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-sedation-techniques": {
+  "title": "Inhalation or IV sedation",
+  "caption": "Verbal contact is maintained throughout conscious sedation.",
+  "alt": "Two columns. Inhalation: nitrous oxide and oxygen via nasal hood, quick onset and recovery, widely used in children. IV: midazolam titrated, anxiolysis and amnesia, reversible with flumazenil, pulse oximetry, escort needed.",
+  "description": [
+   "Inhalation.",
+   "IV midazolam."
+  ],
+  "course": "dentistry",
+  "lesson": "Conscious sedation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Conscious sedation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-sedation-vs-ga": {
+  "title": "Conscious sedation or GA",
+  "caption": "The margin of safety makes loss of consciousness unlikely.",
+  "alt": "Two rows: conscious sedation, CNS depression with verbal contact maintained; general anaesthesia, unconscious.",
+  "description": [
+   "Sedation: verbal contact.",
+   "GA: unconscious."
+  ],
+  "course": "dentistry",
+  "lesson": "Conscious sedation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Conscious sedation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-stewardship": {
+  "title": "Antimicrobial stewardship",
+  "caption": "Antimicrobial resistance is a major global threat.",
+  "alt": "Centre: stewardship. Arms: prescribe only when needed; right drug; right dose and duration; always with drainage or source removal.",
+  "description": [
+   "Only when needed.",
+   "Right drug.",
+   "Right dose, duration.",
+   "With drainage."
+  ],
+  "course": "dentistry",
+  "lesson": "Antibiotic prescribing in dentistry",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Antibiotic prescribing in dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Only when needed, Right drug, Right dose, duration, With drainage"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-surgical-indications": {
+  "title": "When a surgical approach is needed",
+  "caption": "Antibiotics are not routinely needed for healthy patients.",
+  "alt": "Centre: surgical extraction. Arms: curved, divergent or fragile roots; retained roots; impacted teeth; hypercementosis or ankylosis.",
+  "description": [
+   "Difficult roots.",
+   "Retained roots.",
+   "Impacted.",
+   "Hypercementosis."
+  ],
+  "course": "dentistry",
+  "lesson": "Surgical removal of teeth",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Surgical removal of teeth"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Curved, fragile roots, Retained roots, Impacted teeth, Hypercementosis, ankylosis"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-surgical-steps": {
+  "title": "Surgical extraction step by step",
+  "caption": "Copious sterile saline irrigation avoids overheating bone.",
+  "alt": "A sequence: incision and mucoperiosteal flap; bone removal with irrigated bur; section the tooth; debride and smooth bone; close with sutures.",
+  "description": [
+   "Flap.",
+   "Bone removal.",
+   "Section.",
+   "Debride.",
+   "Close."
+  ],
+  "course": "dentistry",
+  "lesson": "Surgical removal of teeth",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Surgical removal of teeth"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-suspected-cancer": {
+  "title": "Suspected oral cancer: refer urgently",
+  "caption": "Dentists play an important part in early detection.",
+  "alt": "Centre: urgent suspected cancer pathway. Arms: unexplained ulcer over 3 weeks; persistent lump in mouth or lip; red or red and white patch.",
+  "description": [
+   "Ulcer >3 weeks.",
+   "Lump.",
+   "Red or red-white patch."
+  ],
+  "course": "dentistry",
+  "lesson": "Referral pathways and urgent dental care",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Referral pathways and urgent dental care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Ulcer > 3 weeks, Persistent lump, Red / red-white patch"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-third-molar-indications": {
+  "title": "Third molars: remove or leave?",
+  "caption": "NICE (2000): no prophylactic removal of pathology-free impacted third molars.",
+  "alt": "Two columns. Remove: recurrent pericoronitis, unrestorable caries, caries in the second molar, periodontal disease, cysts, tumours, resorption. Leave: pathology-free impacted teeth.",
+  "description": [
+   "Remove for disease.",
+   "Leave if healthy."
+  ],
+  "course": "dentistry",
+  "lesson": "Third molar surgery",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Third molar surgery"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-trauma-urgent": {
+  "title": "Urgent maxillofacial referral",
+  "caption": "Many injuries follow assaults, falls and road collisions.",
+  "alt": "Five boxes: airway compromise; uncontrolled bleeding; visual problems; open fractures; head injury.",
+  "description": [
+   "Airway.",
+   "Bleeding.",
+   "Vision.",
+   "Open fracture.",
+   "Head injury."
+  ],
+  "course": "dentistry",
+  "lesson": "Maxillofacial trauma: an introduction",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Maxillofacial trauma: an introduction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-urgent-routes": {
+  "title": "Where to send urgent patients",
+  "caption": "Out of hours in England, NHS 111 directs to urgent dental care.",
+  "alt": "Two rows: severe pain, spreading infection, dental trauma, own practice or NHS 111; swelling affecting breathing, swallowing or vision, uncontrolled bleeding, major facial trauma, A&E or 999.",
+  "description": [
+   "NHS 111.",
+   "A&E, 999."
+  ],
+  "course": "dentistry",
+  "lesson": "Referral pathways and urgent dental care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Referral pathways and urgent dental care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-winter": {
+  "title": "Winter's classification",
+  "caption": "Depth and relation to the ramus are assessed too.",
+  "alt": "Four rows: mesioangular, most common; horizontal; vertical; distoangular.",
+  "description": [
+   "Mesioangular.",
+   "Horizontal.",
+   "Vertical.",
+   "Distoangular."
+  ],
+  "course": "dentistry",
+  "lesson": "Third molar surgery",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u11.js: Third molar surgery"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

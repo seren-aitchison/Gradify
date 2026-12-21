@@ -1,0 +1,76 @@
+{
+ "id": "dent-antibiotic-indications",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Antibiotic prescribing in dentistry",
+ "title": "Antibiotics: yes or no?",
+ "caption": "Infective endocarditis prophylaxis is not routinely recommended in the UK (NICE).",
+ "alt": "Two columns. Yes: spreading infection, systemic signs, immunocompromised, some necrotising or pericoronitis cases. No: pulpitis, drainable abscess, dry socket, routine extractions.",
+ "description": [
+  "Indicated.",
+  "Not indicated."
+ ],
+ "terms": [
+  "Spreading infection",
+  "Irreversible pulpitis",
+  "Dry socket",
+  "infective endocarditis"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Indicated",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Not indicated",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Spreading, systemic",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Pulpitis, toothache",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Immunocompromised",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Drainable abscess",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Some necrotising cases",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Dry socket, routine",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

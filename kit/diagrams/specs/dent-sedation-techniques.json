@@ -1,0 +1,76 @@
+{
+ "id": "dent-sedation-techniques",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Conscious sedation",
+ "title": "Inhalation or IV sedation",
+ "caption": "Verbal contact is maintained throughout conscious sedation.",
+ "alt": "Two columns. Inhalation: nitrous oxide and oxygen via nasal hood, quick onset and recovery, widely used in children. IV: midazolam titrated, anxiolysis and amnesia, reversible with flumazenil, pulse oximetry, escort needed.",
+ "description": [
+  "Inhalation.",
+  "IV midazolam."
+ ],
+ "terms": [
+  "Inhalation sedation",
+  "nitrous oxide and oxygen",
+  "midazolam",
+  "flumazenil"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Inhalation",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Intravenous",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "N₂O + O₂, nasal hood",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Midazolam, titrated",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Quick recovery",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Amnesia; flumazenil reverses",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Children",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Escort; no driving",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

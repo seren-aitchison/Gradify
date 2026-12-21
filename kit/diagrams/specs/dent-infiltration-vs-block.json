@@ -1,0 +1,76 @@
+{
+ "id": "dent-infiltration-vs-block",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Local anaesthetic techniques",
+ "title": "Infiltration or block?",
+ "caption": "Palatal injections are needed for palatal soft tissue.",
+ "alt": "Two columns. Infiltration: deposit near apex, diffuses through thin porous bone, maxilla and lower anteriors. IANB: near the mandibular foramen, for posterior mandible with thick cortical bone.",
+ "description": [
+  "Infiltration: maxilla.",
+  "Block: posterior mandible."
+ ],
+ "terms": [
+  "infiltration",
+  "inferior alveolar nerve block (IANB)",
+  "mandibular foramen",
+  "thick cortical bone"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Infiltration",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "IANB",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Near apex",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Near mandibular foramen",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Thin, porous bone",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Thick cortical bone",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Maxilla, lower anteriors",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Posterior mandible",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

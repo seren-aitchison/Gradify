@@ -1,0 +1,78 @@
+{
+ "id": "dent-winter",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Third molar surgery",
+ "title": "Winter's classification",
+ "caption": "Depth and relation to the ramus are assessed too.",
+ "alt": "Four rows: mesioangular, most common; horizontal; vertical; distoangular.",
+ "description": [
+  "Mesioangular.",
+  "Horizontal.",
+  "Vertical.",
+  "Distoangular."
+ ],
+ "terms": [
+  "Winter's classification",
+  "mesioangular",
+  "horizontal",
+  "distoangular"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Mesioangular",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Most common",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Horizontal",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lying flat",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Vertical",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Upright",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Distoangular",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Tilted back",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

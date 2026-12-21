@@ -1,0 +1,61 @@
+{
+ "id": "dent-nsaid-cautions",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Analgesia for dental pain",
+ "title": "When to avoid NSAIDs",
+ "caption": "Paracetamol overdose damages the liver: watch combination products.",
+ "alt": "Centre: NSAID caution. Arms: stomach ulcers; kidney disease; heart failure; NSAID-sensitive asthma; anticoagulants; older people; late pregnancy.",
+ "description": [
+  "Ulcers.",
+  "Kidney.",
+  "Heart failure.",
+  "Asthma.",
+  "Anticoagulants.",
+  "Elderly.",
+  "Pregnancy."
+ ],
+ "terms": [
+  "stomach ulcers",
+  "kidney disease",
+  "heart failure",
+  "asthma",
+  "anticoagulants"
+ ],
+ "count": 8,
+ "inward": true,
+ "centre": {
+  "label": "NSAID caution"
+ },
+ "arms": [
+  {
+   "label": "Stomach ulcers",
+   "dir": 0
+  },
+  {
+   "label": "Kidney disease",
+   "dir": 51
+  },
+  {
+   "label": "Heart failure",
+   "dir": 103
+  },
+  {
+   "label": "NSAID-sensitive asthma",
+   "dir": 154
+  },
+  {
+   "label": "Anticoagulants",
+   "dir": 206
+  },
+  {
+   "label": "Older people",
+   "dir": 257
+  },
+  {
+   "label": "Late pregnancy",
+   "dir": 309
+  }
+ ]
+}

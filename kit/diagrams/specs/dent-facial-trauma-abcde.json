@@ -1,0 +1,36 @@
+{
+ "id": "dent-facial-trauma-abcde",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Maxillofacial trauma: an introduction",
+ "title": "First steps in facial trauma",
+ "caption": "Account for missing teeth: they may have been inhaled.",
+ "alt": "A sequence: ABCDE with cervical spine protection; airway threats from bleeding, fractures, swelling, loose teeth; consciousness and head injury; then facial and dental examination.",
+ "description": [
+  "ABCDE.",
+  "Airway.",
+  "Head injury.",
+  "Face and teeth."
+ ],
+ "terms": [
+  "ABCDE",
+  "cervical spine",
+  "Airway",
+  "head injury"
+ ],
+ "kind": "sequence",
+ "end": "Face and teeth examined",
+ "steps": [
+  {
+   "label": "ABCDE + C-spine"
+  },
+  {
+   "label": "Airway threats",
+   "note": "bleeding, swelling, teeth"
+  },
+  {
+   "label": "Consciousness, head injury"
+  }
+ ]
+}

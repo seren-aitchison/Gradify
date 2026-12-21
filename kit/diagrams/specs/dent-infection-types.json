@@ -1,0 +1,78 @@
+{
+ "id": "dent-infection-types",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Odontogenic infections and their management",
+ "title": "Odontogenic infections",
+ "caption": "Removing the source and drainage are the key treatment.",
+ "alt": "Four rows: periapical abscess, necrotic pulp; periodontal abscess, pocket; pericoronitis, partly erupted tooth; cellulitis, diffuse spreading swelling.",
+ "description": [
+  "Periapical.",
+  "Periodontal.",
+  "Pericoronitis.",
+  "Cellulitis."
+ ],
+ "terms": [
+  "Periapical abscess",
+  "Periodontal abscess",
+  "Pericoronitis",
+  "Cellulitis"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Periapical abscess",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Necrotic pulp",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Periodontal abscess",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Pocket",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Pericoronitis",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Partly erupted tooth",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cellulitis",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Diffuse, spreading",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

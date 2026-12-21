@@ -1,0 +1,50 @@
+{
+ "id": "dent-good-referral",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Referral pathways and urgent dental care",
+ "title": "What a good referral contains",
+ "caption": "Tell the patient why and what to expect; track urgent referrals.",
+ "alt": "Centre: referral. Arms: relevant history and medicines; findings; radiographs; the question asked; urgency.",
+ "description": [
+  "History.",
+  "Findings.",
+  "Radiographs.",
+  "Question.",
+  "Urgency."
+ ],
+ "terms": [
+  "relevant history",
+  "radiographs",
+  "the question being asked",
+  "urgency"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Referral"
+ },
+ "arms": [
+  {
+   "label": "History, medicines",
+   "dir": 0
+  },
+  {
+   "label": "Findings",
+   "dir": 72
+  },
+  {
+   "label": "Radiographs",
+   "dir": 144
+  },
+  {
+   "label": "The question",
+   "dir": 216
+  },
+  {
+   "label": "Urgency",
+   "dir": 288
+  }
+ ]
+}

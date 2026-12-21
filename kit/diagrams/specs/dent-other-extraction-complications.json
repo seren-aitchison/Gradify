@@ -1,0 +1,65 @@
+{
+ "id": "dent-other-extraction-complications",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Complications of extractions",
+ "title": "Other complications",
+ "caption": "Advise against nose-blowing after an oroantral communication.",
+ "alt": "Three rows: oroantral communication, small may heal, large needs closure; fractured roots or tuberosity, adjacent tooth damage, nerve injury; MRONJ, non-healing exposed bone with antiresorptives.",
+ "description": [
+  "OAC.",
+  "Fractures.",
+  "MRONJ."
+ ],
+ "terms": [
+  "Oroantral communication",
+  "tuberosity",
+  "Medication-related osteonecrosis of the jaw (MRONJ)",
+  "denosumab"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Oroantral communication",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Small heals; large closed",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Fractures",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Root, tuberosity",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "MRONJ",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Bisphosphonates, denosumab",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

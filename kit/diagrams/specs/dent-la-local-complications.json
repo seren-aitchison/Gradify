@@ -1,0 +1,92 @@
+{
+ "id": "dent-la-local-complications",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Complications of local anaesthesia",
+ "title": "Local complications of LA",
+ "caption": "Most nerve injuries recover; follow them up.",
+ "alt": "Five rows: haematoma, after posterior superior alveolar blocks; trismus, muscle injury; facial palsy, solution in parotid, protect the eye; nerve injury, usually lingual; lip biting in children.",
+ "description": [
+  "Haematoma.",
+  "Trismus.",
+  "Facial palsy.",
+  "Nerve injury.",
+  "Lip biting."
+ ],
+ "terms": [
+  "Haematoma",
+  "Trismus",
+  "Facial nerve palsy",
+  "Nerve injury",
+  "Self-inflicted soft tissue injury"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Haematoma",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "PSA block",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Trismus",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Muscle injury",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Facial palsy",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Parotid; protect eye",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Nerve injury",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Usually lingual",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Lip biting",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Warn parents",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

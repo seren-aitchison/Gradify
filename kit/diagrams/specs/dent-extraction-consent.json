@@ -1,0 +1,54 @@
+{
+ "id": "dent-extraction-consent",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Principles of exodontia",
+ "title": "Extraction risks to explain",
+ "caption": "Check anticoagulants, antiplatelets and bisphosphonates in the history.",
+ "alt": "Centre: consent. Arms: pain; swelling; bleeding; infection; dry socket; nerve injury.",
+ "description": [
+  "Pain.",
+  "Swelling.",
+  "Bleeding.",
+  "Infection.",
+  "Dry socket.",
+  "Nerve injury."
+ ],
+ "terms": [
+  "Consent",
+  "dry socket",
+  "nerve injury"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Risks"
+ },
+ "arms": [
+  {
+   "label": "Pain",
+   "dir": 0
+  },
+  {
+   "label": "Swelling",
+   "dir": 60
+  },
+  {
+   "label": "Bleeding",
+   "dir": 120
+  },
+  {
+   "label": "Infection",
+   "dir": 180
+  },
+  {
+   "label": "Dry socket",
+   "dir": 240
+  },
+  {
+   "label": "Nerve injury",
+   "dir": 300
+  }
+ ]
+}

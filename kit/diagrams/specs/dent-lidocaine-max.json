@@ -1,0 +1,101 @@
+{
+ "id": "dent-lidocaine-max",
+ "renderer": "graph",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Local anaesthetics: pharmacology",
+ "title": "Maximum lidocaine (with adrenaline) by weight",
+ "caption": "The commonly used maximum is 7 mg/kg up to 500 mg; a 2.2 mL cartridge of 2% lidocaine holds 44 mg. Reduce for children, frail patients and liver disease.",
+ "alt": "Graph of maximum dose in mg against body weight in kg: a straight line 7 mg per kg rising from 0, reaching the 500 mg ceiling at about 71 kg, then flat.",
+ "description": [
+  "Rises 7 mg for each kg.",
+  "At 20 kg: 140 mg.",
+  "Caps at 500 mg from about 71 kg."
+ ],
+ "terms": [
+  "7 mg/kg",
+  "500 mg",
+  "44 mg"
+ ],
+ "range": {
+  "x": [
+   0,
+   100
+  ],
+  "y": [
+   0,
+   600
+  ]
+ },
+ "ticks": [
+  [
+   20,
+   40,
+   60,
+   80,
+   100
+  ],
+  [
+   100,
+   200,
+   300,
+   400,
+   500
+  ]
+ ],
+ "height": [
+  340,
+  320
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "body weight / kg",
+  "maximum lidocaine / mg"
+ ],
+ "curves": [
+  {
+   "expr": "7*x",
+   "colour": "a1",
+   "domain": [
+    0,
+    71.43
+   ]
+  },
+  {
+   "expr": "500+0*x",
+   "colour": "a1",
+   "domain": [
+    71.43,
+    100
+   ],
+   "label": "ceiling 500 mg",
+   "labelAt": [
+    74,
+    540
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 20,
+   "y": 140,
+   "label": "20 kg: 140 mg"
+  }
+ ],
+ "checks": [
+  {
+   "type": "point",
+   "expr": "7*x",
+   "x": 20,
+   "y": 140,
+   "name": "a 20 kg child may have at most 140 mg"
+  },
+  {
+   "type": "point",
+   "expr": "7*x",
+   "x": 71.43,
+   "y": 500.01,
+   "name": "the 500 mg ceiling is reached at about 71 kg"
+  }
+ ]
+}

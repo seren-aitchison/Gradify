@@ -1,0 +1,42 @@
+{
+ "id": "dent-surgical-steps",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Surgical removal of teeth",
+ "title": "Surgical extraction step by step",
+ "caption": "Copious sterile saline irrigation avoids overheating bone.",
+ "alt": "A sequence: incision and mucoperiosteal flap; bone removal with irrigated bur; section the tooth; debride and smooth bone; close with sutures.",
+ "description": [
+  "Flap.",
+  "Bone removal.",
+  "Section.",
+  "Debride.",
+  "Close."
+ ],
+ "terms": [
+  "mucoperiosteal flap",
+  "Bone removal",
+  "Sectioning",
+  "Debridement",
+  "Closure"
+ ],
+ "kind": "sequence",
+ "end": "Close: sutures",
+ "steps": [
+  {
+   "label": "Incision, flap",
+   "note": "envelope or triangular"
+  },
+  {
+   "label": "Remove bone",
+   "note": "irrigated bur"
+  },
+  {
+   "label": "Section tooth"
+  },
+  {
+   "label": "Debride, smooth"
+  }
+ ]
+}

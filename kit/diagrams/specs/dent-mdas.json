@@ -1,0 +1,54 @@
+{
+ "id": "dent-mdas",
+ "renderer": "barchart",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Dental anxiety",
+ "title": "The Modified Dental Anxiety Scale",
+ "caption": "Five questions scored 1 to 5. A total of 19 or more suggests high anxiety (dental phobia).",
+ "alt": "Bar chart of MDAS totals: minimum 5, high-anxiety threshold 19, maximum 25.",
+ "description": [
+  "Lowest possible 5.",
+  "Threshold 19.",
+  "Highest 25."
+ ],
+ "terms": [
+  "Modified Dental Anxiety Scale",
+  "19 or more",
+  "5 to 25"
+ ],
+ "categories": [
+  "minimum",
+  "high-anxiety cut-off",
+  "maximum"
+ ],
+ "values": [
+  5,
+  19,
+  25
+ ],
+ "range": {
+  "y": [
+   0,
+   25
+  ]
+ },
+ "ticks": [
+  5,
+  10,
+  15,
+  20,
+  25
+ ],
+ "axisLabels": [
+  "MDAS total",
+  "score"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "maximum",
+   "name": "the maximum total is 25"
+  }
+ ]
+}

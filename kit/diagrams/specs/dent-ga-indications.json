@@ -1,0 +1,46 @@
+{
+ "id": "dent-ga-indications",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "General anaesthesia in dentistry",
+ "title": "When dental GA is used",
+ "caption": "Since 2001 (after A Conscious Decision), only in hospitals with critical care.",
+ "alt": "Centre: GA. Arms: children with extensive caries unable to cooperate; learning disabilities or additional needs; complex oral surgery; severe anxiety where sedation fails.",
+ "description": [
+  "Children.",
+  "Additional needs.",
+  "Complex surgery.",
+  "Severe anxiety."
+ ],
+ "terms": [
+  "extensive caries",
+  "learning disabilities",
+  "Complex oral surgery",
+  "A Conscious Decision"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Dental GA"
+ },
+ "arms": [
+  {
+   "label": "Children, extensive caries",
+   "dir": 45
+  },
+  {
+   "label": "Additional needs",
+   "dir": 135
+  },
+  {
+   "label": "Complex surgery",
+   "dir": 225
+  },
+  {
+   "label": "Severe anxiety",
+   "note": "sedation failed",
+   "dir": 315
+  }
+ ]
+}

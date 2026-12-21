@@ -1,0 +1,36 @@
+{
+ "id": "dent-ga-prevention-loop",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "General anaesthesia in dentistry",
+ "title": "Breaking the GA cycle in children",
+ "caption": "Extraction for decay is the commonest reason for hospital admission at 6 to 10.",
+ "alt": "A chain: preventable decay; GA extraction in hospital; full preventive plan and follow-up; less sugar, fluoride toothpaste and varnish, regular visits; further GA avoided.",
+ "description": [
+  "Decay.",
+  "GA.",
+  "Prevention plan.",
+  "Habits.",
+  "No repeat."
+ ],
+ "terms": [
+  "preventable",
+  "preventive plan",
+  "fluoride varnish"
+ ],
+ "kind": "chain",
+ "end": "Further GA avoided",
+ "steps": [
+  {
+   "label": "Preventable decay"
+  },
+  {
+   "label": "GA extraction",
+   "note": "hospital"
+  },
+  {
+   "label": "Preventive plan, follow-up"
+  }
+ ]
+}

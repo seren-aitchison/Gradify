@@ -1,0 +1,53 @@
+{
+ "id": "dent-ianb-failure-options",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Local anaesthetic techniques",
+ "title": "If the IANB fails",
+ "caption": "Always aspirate before injecting a block.",
+ "alt": "Options: repeat the block; buccal infiltration with articaine; intraligamentary injection; intraosseous injection.",
+ "description": [
+  "Repeat.",
+  "Articaine infiltration.",
+  "Intraligamentary.",
+  "Intraosseous."
+ ],
+ "terms": [
+  "buccal infiltration with articaine",
+  "intraligamentary",
+  "intraosseous",
+  "aspirate"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "",
+ "expect": [
+  "Repeat the block",
+  "Buccal articaine infiltration",
+  "Intraligamentary",
+  "Intraosseous"
+ ],
+ "items": [
+  {
+   "label": "Repeat the block",
+   "detail": null,
+   "colour": "a1"
+  },
+  {
+   "label": "Buccal articaine infiltration",
+   "detail": null,
+   "colour": "a3"
+  },
+  {
+   "label": "Intraligamentary",
+   "detail": "into PDL",
+   "colour": "a4"
+  },
+  {
+   "label": "Intraosseous",
+   "detail": null,
+   "colour": "a5"
+  }
+ ]
+}

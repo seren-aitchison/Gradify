@@ -1,0 +1,38 @@
+{
+ "id": "dent-iv-sedation-safety",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Conscious sedation",
+ "title": "Safe IV sedation",
+ "caption": "IACSD 2020 standards cover training, assessment, monitoring and environment.",
+ "alt": "A sequence: assess fitness, usually ASA I or II; titrate midazolam in small increments; monitor clinically and with pulse oximetry; discharge with an escort, no driving or important decisions that day.",
+ "description": [
+  "Assess.",
+  "Titrate.",
+  "Monitor.",
+  "Discharge."
+ ],
+ "terms": [
+  "ASA I or II",
+  "pulse oximetry",
+  "escort",
+  "Intercollegiate Advisory Committee for Sedation in Dentistry"
+ ],
+ "kind": "sequence",
+ "end": "Escort home; no driving",
+ "steps": [
+  {
+   "label": "Assess",
+   "note": "ASA I–II"
+  },
+  {
+   "label": "Titrate midazolam",
+   "note": "small increments"
+  },
+  {
+   "label": "Monitor",
+   "note": "pulse oximetry"
+  }
+ ]
+}

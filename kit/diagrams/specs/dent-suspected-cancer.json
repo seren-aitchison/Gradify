@@ -1,0 +1,43 @@
+{
+ "id": "dent-suspected-cancer",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Referral pathways and urgent dental care",
+ "title": "Suspected oral cancer: refer urgently",
+ "caption": "Dentists play an important part in early detection.",
+ "alt": "Centre: urgent suspected cancer pathway. Arms: unexplained ulcer over 3 weeks; persistent lump in mouth or lip; red or red and white patch.",
+ "description": [
+  "Ulcer >3 weeks.",
+  "Lump.",
+  "Red or red-white patch."
+ ],
+ "terms": [
+  "unexplained ulceration",
+  "3 weeks",
+  "persistent lump",
+  "red and white patch",
+  "urgent suspected cancer pathway"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "Urgent cancer referral"
+ },
+ "arms": [
+  {
+   "label": "Ulcer > 3 weeks",
+   "note": "unexplained",
+   "dir": 90
+  },
+  {
+   "label": "Persistent lump",
+   "note": "mouth or lip",
+   "dir": 210
+  },
+  {
+   "label": "Red / red-white patch",
+   "dir": 330
+  }
+ ]
+}

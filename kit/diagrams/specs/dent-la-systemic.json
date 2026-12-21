@@ -1,0 +1,78 @@
+{
+ "id": "dent-la-systemic",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Complications of local anaesthesia",
+ "title": "Systemic reactions",
+ "caption": "Lay a fainting patient flat with legs raised.",
+ "alt": "Four rows: fainting, the most common emergency; toxicity from overdose or intravascular injection; true amide allergy, very rare; palpitations from adrenaline.",
+ "description": [
+  "Fainting.",
+  "Toxicity.",
+  "Allergy.",
+  "Palpitations."
+ ],
+ "terms": [
+  "vasovagal syncope",
+  "Toxicity",
+  "Allergy",
+  "Palpitations"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Vasovagal syncope",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Most common emergency",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Toxicity",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Overdose, intravascular",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Amide allergy",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Very rare",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Adrenaline",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Palpitations, anxiety",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

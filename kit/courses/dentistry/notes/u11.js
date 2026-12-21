@@ -11,14 +11,17 @@ H: Mechanism
 - Local anaesthetics block **voltage-gated sodium channels** in nerve membranes, stopping action potentials and so pain signals.
 - Small, unmyelinated pain fibres are blocked first; sensation of pressure may remain.
 - They are weak bases; in **inflamed, acidic tissue** less of the drug is in the uncharged form that crosses membranes, so anaesthesia is harder to achieve.
+D: dent-la-mechanism
 H: Agents
 - **Amides**: lidocaine, articaine, mepivacaine and prilocaine; metabolised mainly in the liver (articaine largely in plasma, because it contains an ester group).
 - **Esters**: such as benzocaine, used mainly as **topical** anaesthetic.
 - **Lidocaine 2% with 1:80,000 adrenaline** is the most widely used UK dental cartridge.
 - **Articaine 4% with 1:100,000 adrenaline** diffuses well through bone.
 - **Prilocaine 3% with felypressin** is an alternative when adrenaline is to be avoided; high doses can cause methaemoglobinaemia.
+D: dent-la-agents
 H: Vasoconstrictors and doses
 P: **Vasoconstrictors** such as adrenaline reduce local blood flow, prolonging anaesthesia, reducing bleeding and lowering systemic toxicity. Maximum doses depend on body weight: for lidocaine with adrenaline, a commonly used maximum is **7 mg/kg**, up to 500 mg. A 2.2 mL cartridge of 2% lidocaine contains 44 mg. Doses must be reduced in children, frail patients and those with liver disease. Signs of toxicity include tingling around the mouth, light-headedness, confusion and, in severe cases, seizures and cardiac arrest.
+D: dent-lidocaine-max
 X: A dose check.
 > A 20 kg child needs local anaesthesia for an extraction.
 > Maximum lidocaine with adrenaline is 7 × 20 = 140 mg.
@@ -59,8 +62,11 @@ H: The inferior alveolar nerve block
 - The needle is inserted medial to the ramus, aiming to deposit solution near the **mandibular foramen** before the nerve enters it.
 - It anaesthetises the mandibular teeth on that side, the lower lip and chin (via the mental nerve) and, with the **lingual nerve**, the anterior two-thirds of the tongue.
 - The **long buccal nerve** block is added for buccal soft tissues of lower molars.
+D: dent-infiltration-vs-block
+D: dent-ianb-area
 H: Supplementary techniques
 P: The IANB fails in a significant minority of cases. Options include repeating the block, **buccal infiltration with articaine** (which can be effective in the mandible), **intraligamentary** injection into the periodontal ligament, and **intraosseous** injection. Computer-controlled delivery devices and slow injection reduce discomfort. Always **aspirate** before injecting in blocks to reduce the risk of intravascular injection.
+D: dent-ianb-failure-options
 X: A lower molar.
 > A patient needs a filling in a lower first molar.
 > The dentist gives an IANB and a long buccal injection.
@@ -100,13 +106,16 @@ H: Local complications
 - **Facial nerve palsy**: if solution is deposited in the parotid gland during an IANB, the face on that side becomes temporarily weak; protect the eye.
 - **Nerve injury**: prolonged numbness or altered sensation, usually of the lingual nerve; most recover.
 - **Self-inflicted soft tissue injury**, especially biting of the lip in children.
+D: dent-la-local-complications
 H: Systemic complications
 - **Toxicity** from overdose or intravascular injection.
 - **Fainting (vasovagal syncope)**, the most common emergency in dental practice.
 - **Allergy**: true allergy to amide anaesthetics is very rare; reactions may be to preservatives or latex.
 - Palpitations or anxiety from adrenaline.
+D: dent-la-systemic
 H: Prevention and management
 P: Prevent complications by taking a **medical history**, calculating doses, **aspirating** before injecting, injecting slowly and using correct technique. Warn parents to stop children biting numb lips. Manage fainting by laying the patient flat with legs raised. Practices must have staff trained in **medical emergencies** and the emergency drugs and equipment recommended by the Resuscitation Council UK. Record any complication and follow up nerve injuries.
+D: dent-la-prevention
 X: A droopy face.
 > After an IANB, a patient's eye on that side cannot close fully and their mouth droops.
 > The dentist recognises a temporary facial nerve palsy from anaesthetic reaching the parotid gland.
@@ -142,11 +151,14 @@ H: Prevalence and impact
 - The **Adult Dental Health Survey** (2009) found that around **12%** of adults in England, Wales and Northern Ireland had extreme dental anxiety.
 - Anxiety often begins after a painful or frightening experience, especially in childhood.
 - Anxious patients may avoid care until problems are severe, creating a **cycle of avoidance** and worse oral health.
+D: dent-avoidance-cycle
 H: Assessment
 - The **Modified Dental Anxiety Scale (MDAS)** asks five questions, each scored 1 to 5, giving a total from 5 to 25; a score of **19 or more** suggests high anxiety, sometimes called dental phobia.
 - Ask about specific triggers: needles, drilling sounds, gagging, loss of control.
+D: dent-mdas
 H: Management
 P: **Behavioural** approaches include clear explanation, **tell-show-do**, agreeing a **stop signal**, giving control, relaxation, distraction and short, positive appointments. **Cognitive behavioural therapy (CBT)**, offered by some specialist services, can greatly reduce anxiety in many patients. **Pharmacological** options include **inhalation sedation** with nitrous oxide and oxygen, **intravenous sedation** with midazolam and, rarely, general anaesthesia. Sedation helps patients receive treatment, but behavioural approaches aim to reduce anxiety for the long term.
+D: dent-anxiety-approaches
 X: A needle phobia.
 > A patient scores 22 on the MDAS and has avoided dentists for eight years.
 > At the first visit, the dentist only talks and examines, agreeing a raised-hand stop signal.
@@ -182,12 +194,15 @@ H: Definition
 - **Conscious sedation** is a technique in which drugs produce a depression of the central nervous system enabling treatment, during which **verbal contact** with the patient is maintained.
 - The drugs and techniques should carry a **margin of safety** wide enough to make loss of consciousness unlikely.
 - It is different from **general anaesthesia**, where the patient is unconscious.
+D: dent-sedation-vs-ga
 H: Techniques
 - **Inhalation sedation** with **nitrous oxide and oxygen**: titrated through a nasal hood, quick onset and recovery; widely used for children.
 - **Intravenous sedation** with **midazolam**: titrated in small increments; produces anxiolysis and amnesia; its effects can be reversed with **flumazenil**.
 - **Oral** and **intranasal** midazolam in specific circumstances.
+D: dent-sedation-techniques
 H: Safety
 P: UK standards from the **Intercollegiate Advisory Committee for Sedation in Dentistry** (IACSD, 2020) set requirements for training, patient assessment, monitoring and environment. Patients are assessed for medical fitness, usually **ASA I or II** in primary care. Monitoring includes clinical observation and **pulse oximetry** for IV sedation. Adults having IV sedation need an **escort** and must not drive, work machinery or make important decisions for the rest of the day. Teams must be trained to manage complications such as respiratory depression.
+D: dent-iv-sedation-safety
 X: IV sedation.
 > An anxious adult needs several extractions.
 > She is assessed as ASA I and arrives with an escort.
@@ -224,12 +239,14 @@ H: Indications
 - People with **learning disabilities** or other additional needs for whom other approaches are not possible.
 - Complex oral surgery, such as some third molar surgery or facial fractures.
 - Severe anxiety where sedation is unsuitable or has failed.
+D: dent-ga-indications
 H: Where GA is given
 - Since **2001**, following the report **A Conscious Decision** (2000), dental general anaesthesia in the UK has been provided only in **hospitals** with critical care facilities, after deaths associated with GA in dental surgeries.
 - Patients are assessed and consented, with the risks and benefits explained.
 - Dental GA should be part of a care plan including prevention.
 H: Children and GA
 P: In England, **tooth extraction due to decay** has been the most common reason for hospital admission for children aged **6 to 10**, according to public health data. Dental GA is distressing for children and families, costly and has small risks. Most decay leading to GA is **preventable** through reduced sugar intake, twice-daily brushing with fluoride toothpaste, fluoride varnish and regular dental visits. Children having GA should receive a full preventive plan and follow-up so that further GA is avoided.
+D: dent-ga-prevention-loop
 X: A child under GA.
 > A five-year-old has decay in eight teeth and cannot cooperate with treatment.
 > She is referred for dental GA in hospital, where several teeth are extracted.
@@ -268,12 +285,15 @@ H: Indications
 - Teeth associated with pathology, such as cysts.
 - Symptomatic impacted teeth.
 - Relative contraindications include certain medical conditions, such as bleeding disorders, recent radiotherapy to the jaws or use of antiresorptive drugs, which need special planning.
+D: dent-extraction-indications
 H: Assessment
 - A full **medical history**, including **anticoagulants**, **antiplatelets**, **bisphosphonates** and other drugs.
 - Clinical examination and **radiographs** to assess root shape, number and proximity to structures such as the maxillary sinus or inferior alveolar canal.
 - **Consent**, including risks such as pain, swelling, bleeding, infection, dry socket and nerve injury.
+D: dent-extraction-consent
 H: Technique
 P: **Forceps** grip the tooth root below the crown and use **luxation** (buccal and lingual movement) or **rotation** (for single conical roots such as upper central incisors) to expand the socket. **Elevators**, such as Coupland or Warwick James elevators, use **lever**, **wedge** and **wheel-and-axle** principles to loosen teeth and roots. The aim is to expand the socket and tear the periodontal ligament with controlled force, protecting adjacent teeth and tissues. Afterwards, the socket is checked, pressure is applied and post-operative instructions are given.
+D: dent-elevator-principles
 X: A simple extraction.
 > An unrestorable lower premolar needs removal.
 > The dentist checks the medical history and a periapical radiograph showing a single straight root.
@@ -310,14 +330,17 @@ H: When surgery is needed
 - **Retained roots** after a fractured crown or failed extraction.
 - **Impacted** teeth, such as third molars or canines.
 - Teeth with **hypercementosis** or ankylosis (fusion to bone).
+D: dent-surgical-indications
 H: Steps
 - **Incision** and **mucoperiosteal flap**: envelope or triangular (three-sided) designs give access while preserving blood supply.
 - **Bone removal** with an irrigated surgical handpiece and bur.
 - **Sectioning** the tooth into pieces to remove it in parts.
 - **Debridement** of the socket and smoothing of sharp bone.
 - **Closure** with sutures, often resorbable.
+D: dent-surgical-steps
 H: Reducing complications
 P: Good flap design, gentle tissue handling, copious **sterile saline irrigation** to avoid overheating bone, and protection of nearby structures such as the lingual nerve reduce complications. Patients are warned about swelling, bruising, pain and limited mouth opening, which usually peak around 48 to 72 hours. Analgesia, ice packs, gentle saltwater rinses after 24 hours and avoiding smoking help healing. Antibiotics are not routinely needed for healthy patients.
+D: dent-post-op-course
 X: A retained root.
 > A patient's lower molar crown fractures during extraction, leaving two roots.
 > The dentist raises a triangular flap and removes a little buccal bone with an irrigated bur.
@@ -352,10 +375,13 @@ PRE: Surgical removal of teeth
 H: When to remove
 - NICE guidance (2000) advises **against prophylactic removal** of pathology-free impacted third molars.
 - Removal is indicated for disease, such as **recurrent pericoronitis** (more than one episode, or one severe episode), unrestorable caries, caries in the adjacent second molar, periodontal disease, cysts, tumours or resorption of neighbouring teeth.
+D: dent-third-molar-indications
 H: Classification and assessment
 - **Winter's classification** describes the angle: mesioangular (the most common), horizontal, vertical or distoangular.
 - Depth and the relationship to the ramus are also assessed.
 - On radiographs, signs of close proximity to the **inferior alveolar nerve** include darkening of the root, interruption of the white lines of the canal and diversion of the canal; **cone beam CT** may help when these are present.
+D: dent-winter
+D: dent-ian-proximity
 H: Risks and options
 P: Risks include pain, swelling, trismus, infection, **dry socket** and injury to the **inferior alveolar nerve** (numb lower lip and chin) or **lingual nerve** (numb tongue and altered taste). Most nerve injuries are temporary, but a small proportion are permanent. Where the roots are very close to the nerve, **coronectomy**, removing the crown and leaving the roots, can reduce the risk of nerve injury. Patients must be told about these risks to give valid consent.
 X: Recurrent pericoronitis.
@@ -393,12 +419,15 @@ H: Bleeding and dry socket
 - **Bleeding**: manage with firm pressure on a gauze pack for 15 to 20 minutes, then local measures such as haemostatic agents and sutures.
 - **Dry socket (alveolar osteitis)**: severe pain starting 2 to 4 days after extraction, with an empty socket and bad taste; more common after lower molar extractions and in smokers.
 - Manage dry socket by irrigating the socket, placing a soothing dressing and giving analgesia; antibiotics are not usually needed.
+D: dent-dry-socket
 H: Other complications
 - **Oroantral communication**: an opening into the maxillary sinus after upper molar extraction; small ones may heal, larger ones need surgical closure; advise against nose-blowing.
 - Fractured roots or tuberosity, damage to adjacent teeth, and nerve injury.
 - **Medication-related osteonecrosis of the jaw (MRONJ)**: exposed bone that does not heal, linked to antiresorptive drugs such as bisphosphonates and denosumab, and some anti-angiogenic drugs.
+D: dent-other-extraction-complications
 H: Patients on anticoagulants
 P: The Scottish Dental Clinical Effectiveness Programme (SDCEP) guidance advises that most patients on **warfarin** can have extractions without stopping it if their **INR** is below 4, checked ideally within 24 hours. For **direct oral anticoagulants**, guidance depends on the drug and procedure risk; for higher-risk procedures, some patients may be advised to delay or miss a morning dose. Local haemostatic measures should be used. Patients on antiresorptive drugs need risk assessment, prevention and atraumatic extraction to reduce MRONJ risk.
+D: dent-anticoagulant-extraction
 X: Pain on day three.
 > Three days after a lower molar extraction, a smoker returns with throbbing pain radiating to the ear.
 > The socket is empty with exposed bone and a bad smell.
@@ -435,12 +464,15 @@ H: Types
 - **Periodontal abscess**: from a periodontal pocket.
 - **Pericoronitis**: around a partly erupted tooth.
 - **Cellulitis**: spreading infection through soft tissues, with diffuse swelling.
+D: dent-infection-types
 H: Management principles
 - The key treatment is **removing the source** and **drainage**: extraction, pulp extirpation or incision and drainage of a fluctuant swelling.
 - **Antibiotics** are needed only if there is spreading infection, systemic involvement or the patient is immunocompromised, and are not a substitute for drainage.
 - Analgesia and follow-up are needed.
+D: dent-infection-management
 H: Red flags
 P: Spreading infections can track into facial spaces and threaten the **airway**. **Ludwig's angina** is bilateral cellulitis of the floor of the mouth and submandibular spaces, often from lower molars, with a raised tongue, difficulty swallowing and breathing. Red flags needing urgent hospital referral include **difficulty breathing or swallowing**, **trismus**, swelling closing the eye or spreading to the neck, a raised floor of mouth, and signs of **sepsis** such as fever and tachycardia. These patients may need IV antibiotics, surgical drainage and airway management.
+D: dent-infection-red-flags
 X: A swollen neck.
 > A 35-year-old has a painful lower molar and increasing swelling under the jaw on both sides.
 > He has a temperature of 38.9 °C, cannot open his mouth fully and is drooling.
@@ -476,6 +508,7 @@ H: When antibiotics are indicated
 - Spreading infection, such as cellulitis or a swelling with systemic signs.
 - Infections in immunocompromised patients.
 - Some cases of necrotising periodontal disease or pericoronitis with systemic features.
+D: dent-antibiotic-indications
 H: When they are not indicated
 - **Irreversible pulpitis** or toothache without spreading infection.
 - Localised abscesses that can be drained.
@@ -484,6 +517,8 @@ H: When they are not indicated
 - Antibiotic prophylaxis against infective endocarditis is not routinely recommended in the UK, following NICE guidance.
 H: Choices and stewardship
 P: UK guidance from SDCEP and the Faculty of General Dental Practice recommends **phenoxymethylpenicillin** or **amoxicillin** as first-line choices for dental infections, with **metronidazole** as an alternative or addition, for short courses (typically up to 5 days, reviewed). For penicillin allergy, alternatives such as clarithromycin or metronidazole are used. **Antimicrobial stewardship** means prescribing only when needed, choosing the right drug, dose and duration, and always combining antibiotics with drainage or source removal. Antimicrobial resistance is a major global health threat.
+D: dent-antibiotic-choice
+D: dent-stewardship
 X: Toothache on a Friday.
 > A patient with severe toothache from irreversible pulpitis asks for antibiotics before the weekend.
 > There is no swelling or fever.
@@ -520,11 +555,14 @@ H: Analgesics
 - **Ibuprofen**, a **non-steroidal anti-inflammatory drug (NSAID)**: reduces inflammation as well as pain; adult dose **400 mg up to three or four times a day** with food.
 - **Combining** paracetamol and ibuprofen gives better relief for dental pain than either alone.
 - **Opioids** such as codeine are not recommended for routine dental pain.
+D: dent-analgesic-doses
 H: Cautions
 - NSAIDs should be avoided or used cautiously in people with **stomach ulcers**, **kidney disease**, **heart failure**, NSAID-sensitive **asthma**, those taking **anticoagulants**, older people and in late pregnancy.
 - Paracetamol overdose can cause serious **liver damage**; patients must not take extra paracetamol in combination products.
+D: dent-nsaid-cautions
 H: Good practice
 P: Analgesics treat symptoms but not the cause: patients with pain need definitive treatment such as pulp removal or extraction. Children's doses are based on age and weight. Clear written instructions reduce the risk of accidental overdose, especially when patients take several products. Long-acting local anaesthetics and pre-emptive analgesia can help after surgery.
+D: dent-analgesia-practice
 X: After wisdom tooth surgery.
 > A healthy 25-year-old has a lower wisdom tooth removed.
 > The dentist advises ibuprofen 400 mg three times a day with food plus paracetamol 1 g four times a day.
@@ -560,13 +598,16 @@ H: Initial assessment
 - Facial injuries often come with **head and neck injuries**; follow **ABCDE**, with cervical spine protection where indicated.
 - **Airway** can be threatened by bleeding, displaced fractures, swelling or loose teeth.
 - Assess consciousness and look for signs of head injury.
+D: dent-facial-trauma-abcde
 H: Fracture types
 - **Mandible**: common sites include the condylar neck, angle and parasymphysis; signs include pain, **altered occlusion**, a **step** in the teeth, bleeding in the mouth and **numbness of the lower lip** (inferior alveolar nerve).
 - **Zygoma**: flattening of the cheek, numbness of the cheek and upper lip (infraorbital nerve), and possibly double vision.
 - **Orbital floor (blowout)**: double vision on looking up, sunken eye (enophthalmos) and numb cheek.
 - **Midface (Le Fort) fractures**: classified as Le Fort I, II and III; mobility of the upper jaw and facial elongation.
+D: dent-facial-fractures
 H: Referral
 P: Suspected facial fractures need assessment by **oral and maxillofacial surgery**, usually with imaging such as orthopantomograms (OPG) and CT. Urgent referral is needed for airway compromise, uncontrolled bleeding, visual problems, open fractures and signs of head injury. Dental injuries are recorded and teeth accounted for, as missing teeth may have been inhaled. Many facial injuries result from assaults, falls and road traffic collisions.
+D: dent-trauma-urgent
 X: A punch to the jaw.
 > A 22-year-old was punched on the left side of the jaw.
 > His bite feels wrong, there is a step between his lower teeth and his lower lip is numb.
@@ -602,11 +643,14 @@ H: Urgent dental care
 - In England, patients needing urgent dental care can contact their own dental practice or, out of hours, **NHS 111**, which directs them to urgent dental care services.
 - Patients with facial swelling affecting breathing, swallowing or vision, severe uncontrolled bleeding or significant facial trauma should go to **A&E** or call **999**.
 - Urgent conditions include severe pain, spreading infection and dental trauma.
+D: dent-urgent-routes
 H: Suspected cancer
 - Under NICE guidance, people with **unexplained ulceration** of the oral cavity lasting more than **3 weeks**, a **persistent lump** in the mouth or on the lip, or a **red or red and white patch** suggestive of cancer should be referred on an **urgent suspected cancer pathway**.
 - Dentists play an important role in the early detection of oral cancer.
+D: dent-suspected-cancer
 H: Good referrals
 P: Referrals to specialists, such as **oral surgery**, **orthodontics**, **restorative dentistry** or **special care dentistry**, should be clear, include relevant history, medications, findings, radiographs and the question being asked, and indicate urgency. Many areas use electronic referral management systems with set criteria. Patients should be told why they are being referred and what to expect, and dentists should track urgent referrals.
+D: dent-good-referral
 X: A non-healing ulcer.
 > A 62-year-old smoker has an ulcer on the side of the tongue for five weeks.
 > It is painless and has firm, raised edges.

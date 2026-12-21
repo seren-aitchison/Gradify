@@ -1,0 +1,52 @@
+{
+ "id": "dent-la-prevention",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Complications of local anaesthesia",
+ "title": "Preventing LA complications",
+ "caption": "Staff are trained in emergencies with Resuscitation Council UK drugs and equipment.",
+ "alt": "Four boxes: medical history; calculate dose; aspirate; inject slowly with correct technique.",
+ "description": [
+  "History.",
+  "Dose.",
+  "Aspirate.",
+  "Slow."
+ ],
+ "terms": [
+  "medical history",
+  "calculating doses",
+  "aspirating",
+  "injecting slowly"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Medical history",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Calculate dose",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Aspirate",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Inject slowly",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "id": "dent-la-agents",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Local anaesthetics: pharmacology",
+ "title": "Dental local anaesthetic cartridges",
+ "caption": "Amides are liver-metabolised; articaine largely in plasma. Esters such as benzocaine are mainly topical.",
+ "alt": "Three rows: lidocaine 2% with 1:80,000 adrenaline, most used; articaine 4% with 1:100,000 adrenaline, diffuses through bone; prilocaine 3% with felypressin, when adrenaline is avoided, methaemoglobinaemia at high dose.",
+ "description": [
+  "Lidocaine.",
+  "Articaine.",
+  "Prilocaine."
+ ],
+ "terms": [
+  "Lidocaine 2% with 1:80,000 adrenaline",
+  "Articaine 4%",
+  "Prilocaine 3% with felypressin",
+  "methaemoglobinaemia"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Lidocaine 2% + adrenaline",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Most widely used",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Articaine 4% + adrenaline",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Diffuses through bone",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Prilocaine 3% + felypressin",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "No adrenaline",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

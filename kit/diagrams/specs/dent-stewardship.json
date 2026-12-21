@@ -1,0 +1,45 @@
+{
+ "id": "dent-stewardship",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Antibiotic prescribing in dentistry",
+ "title": "Antimicrobial stewardship",
+ "caption": "Antimicrobial resistance is a major global threat.",
+ "alt": "Centre: stewardship. Arms: prescribe only when needed; right drug; right dose and duration; always with drainage or source removal.",
+ "description": [
+  "Only when needed.",
+  "Right drug.",
+  "Right dose, duration.",
+  "With drainage."
+ ],
+ "terms": [
+  "Antimicrobial stewardship",
+  "right drug",
+  "drainage"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Stewardship"
+ },
+ "arms": [
+  {
+   "label": "Only when needed",
+   "dir": 45
+  },
+  {
+   "label": "Right drug",
+   "dir": 135
+  },
+  {
+   "label": "Right dose, duration",
+   "dir": 225
+  },
+  {
+   "label": "With drainage",
+   "note": "source removal",
+   "dir": 315
+  }
+ ]
+}

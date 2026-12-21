@@ -1,0 +1,45 @@
+{
+ "id": "dent-surgical-indications",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Surgical removal of teeth",
+ "title": "When a surgical approach is needed",
+ "caption": "Antibiotics are not routinely needed for healthy patients.",
+ "alt": "Centre: surgical extraction. Arms: curved, divergent or fragile roots; retained roots; impacted teeth; hypercementosis or ankylosis.",
+ "description": [
+  "Difficult roots.",
+  "Retained roots.",
+  "Impacted.",
+  "Hypercementosis."
+ ],
+ "terms": [
+  "Retained roots",
+  "Impacted",
+  "hypercementosis",
+  "ankylosis"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Surgical extraction"
+ },
+ "arms": [
+  {
+   "label": "Curved, fragile roots",
+   "dir": 45
+  },
+  {
+   "label": "Retained roots",
+   "dir": 135
+  },
+  {
+   "label": "Impacted teeth",
+   "dir": 225
+  },
+  {
+   "label": "Hypercementosis, ankylosis",
+   "dir": 315
+  }
+ ]
+}

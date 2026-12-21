@@ -1,0 +1,47 @@
+{
+ "id": "dent-analgesia-practice",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Analgesia for dental pain",
+ "title": "Analgesia good practice",
+ "caption": "Analgesics treat symptoms, not the cause.",
+ "alt": "Three boxes: definitive treatment of the cause; clear written instructions; child doses by age and weight.",
+ "description": [
+  "Treat the cause.",
+  "Written instructions.",
+  "Child doses."
+ ],
+ "terms": [
+  "definitive treatment",
+  "written instructions",
+  "age and weight"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Treat the cause",
+   "note": "pulp removal, extraction",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Written instructions",
+   "note": "avoid overdose",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Child doses",
+   "note": "age, weight",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

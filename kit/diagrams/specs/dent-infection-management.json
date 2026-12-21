@@ -1,0 +1,35 @@
+{
+ "id": "dent-infection-management",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Odontogenic infections and their management",
+ "title": "Managing a dental infection",
+ "caption": "Antibiotics are not a substitute for drainage.",
+ "alt": "A chain: remove the source and drain (extraction, extirpation, incision and drainage); antibiotics only if spreading, systemic or immunocompromised; analgesia; follow-up.",
+ "description": [
+  "Drain, remove source.",
+  "Antibiotics if needed.",
+  "Analgesia.",
+  "Follow-up."
+ ],
+ "terms": [
+  "removing the source",
+  "drainage",
+  "immunocompromised"
+ ],
+ "kind": "chain",
+ "end": "Follow-up",
+ "steps": [
+  {
+   "label": "Remove source, drain"
+  },
+  {
+   "label": "Antibiotics only if needed",
+   "note": "spreading, systemic"
+  },
+  {
+   "label": "Analgesia"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "dent-third-molar-indications",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u11",
+ "lesson": "Third molar surgery",
+ "title": "Third molars: remove or leave?",
+ "caption": "NICE (2000): no prophylactic removal of pathology-free impacted third molars.",
+ "alt": "Two columns. Remove: recurrent pericoronitis, unrestorable caries, caries in the second molar, periodontal disease, cysts, tumours, resorption. Leave: pathology-free impacted teeth.",
+ "description": [
+  "Remove for disease.",
+  "Leave if healthy."
+ ],
+ "terms": [
+  "against prophylactic removal",
+  "recurrent pericoronitis",
+  "adjacent second molar",
+  "cysts"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Remove",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Leave",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Recurrent pericoronitis",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Pathology-free",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Caries in 8 or 7",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "No symptoms",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cysts, resorption",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Prophylaxis not advised",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}
