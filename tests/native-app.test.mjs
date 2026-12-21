@@ -45,7 +45,7 @@ test("the iPhone project: Sign in with Apple is wired end to end, and Stripe nev
   assert.match(f(".github/workflows/native.yml"), /@capacitor-community\/apple-sign-in/);
   assert.match(f("ios/App/App/PrivacyInfo.xcprivacy"), /NSPrivacyTracking<\/key>\s*<false\/>/);
   assert.match(f("kit/native/bridge.js"), /plug\("SignInWithApple"\)/); assert.match(f("kit/data/store.js"), /signInWithIdToken\(\{ provider: "apple"/);
-  assert.match(f("kit/styles/components.css"), /html\[data-native\]:not\(\[data-iap\]\) \[data-buy\]/);
+  assert.match(f("kit/styles/base.css"), /html\[data-native\]:not\(\[data-iap\]\) \[data-buy\]/);
   // links back into the app, and the two things the web view can't do: Google sign-in and file downloads
   assert.match(f("ios/App/App/App.entitlements"), /applinks:getgradify\.com/); assert.match(f(".github/workflows/native.yml"), /@capacitor\/app@/);
   assert.match(f("kit/core/site.js"), /markNative\(\)/); assert.match(f("kit/data/store.js"), /authBack = \(\) => publicOrigin\(\)/); assert.ok(!/emailRedirectTo: location\.origin/.test(f("kit/data/store.js")));
@@ -73,7 +73,7 @@ test("both phone builds install the plugins the site uses, and Sign in with Appl
   assert.ok(!/apple-sign-in/.test(android) && /apple-sign-in/.test(ios));
   for (const job of [android, ios]) assert.match(job, /@revenuecat\/purchases-capacitor@11\.3\.3/, "in-app purchase (Capacitor 7 needs the 11.x plugin)");
   const m = readFileSync(new URL("../kit/app/main.js", import.meta.url), "utf8"); assert.equal((m.match(/id="(save-)?apple" data-ios-only/g) || []).length, 2);
-  assert.match(readFileSync(new URL("../kit/styles/components.css", import.meta.url), "utf8"), /html:not\(\[data-platform="ios"\]\) \[data-ios-only\]/);
+  assert.match(readFileSync(new URL("../kit/styles/base.css", import.meta.url), "utf8"), /html:not\(\[data-platform="ios"\]\) \[data-ios-only\]/);
 });
 
 test("the in-app pricing page tells the store's billing story, not Stripe's, and carries what the stores require", async () => {
@@ -86,6 +86,25 @@ test("the in-app pricing page tells the store's billing story, not Stripe's, and
   assert.doesNotMatch(store, /choose the other plan/, "the app has no in-page plan switch for a subscriber (ctaFor shows Manage billing)");
   assert.match(html, /<section class="more" data-web-only aria-labelledby="faq-h">/, "the Stripe billing FAQ is website-only");
   assert.match(html, /<p data-web-only><b>Cancel any time/, "so is the Stripe refund line");
-  const css = readFileSync("kit/styles/components.css", "utf8");
+  const css = readFileSync("kit/styles/base.css", "utf8");
   assert.match(css, /html:not\(\[data-iap\]\) \[data-iap-only\]/, "hidden unless purchases are on");
+});
+
+test("the sign-up step of the first-run setup follows the same in-app rules as Account: no Google, Apple where it's on", () => {
+  const v = readFileSync("kit/app/welcome-view.js", "utf8");
+  assert.match(v, /id="wel-google" data-web-only/, "Google blocks sign-in inside an app's web view");
+  assert.match(v, /id="wel-apple" data-ios-only hidden/, "Apple's button starts hidden");
+  assert.match(v, /authProviders\(\)\.then\(\(pr\) => \{ if \(pr\.apple\)/, "and shows only when Supabase's Apple provider is on");
+  assert.match(v, /store\.signInWithApple\(\)/);
+});
+
+test("every page that uses the in-app attributes loads the stylesheet that defines them (they once sat in components.css, which pricing.html never loads)", async () => {
+  const { readdirSync } = await import("node:fs");
+  const css = readFileSync("kit/styles/base.css", "utf8");
+  for (const a of ["data-web-only", "data-iap-only", "data-restore", "data-ios-only"]) assert.ok(css.includes(`[${a}]`), `${a} is styled in base.css`);
+  const pages = ["pricing.html", "app.html", "subjects/index.html"];
+  for (const p of readdirSync(".").filter((f) => f.endsWith(".html"))) if (/data-(web-only|iap-only|restore|ios-only)/.test(readFileSync(p, "utf8"))) pages.push(p);
+  for (const p of new Set(pages)) assert.match(readFileSync(p, "utf8"), /kit\/styles\/base\.css/, `${p} loads base.css`);
+  assert.match(css, /html\[data-native\] \.hub-open \{ display: none/, "no website 'Open Gradify' button inside the app");
+  assert.doesNotMatch(readFileSync("kit/styles/components.css", "utf8"), /\[data-iap-only\]/, "one copy only");
 });

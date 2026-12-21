@@ -3,6 +3,7 @@
 // the account screen says plainly that it creates a free account, and comes only after the first win. Pro isn't
 // offered here at all: it's offered after a first study pack, about that pack (kit/app/pro-preview.js).
 import { passwordFormHtml, wirePasswordForm } from "./password-form.js";
+import { authProviders } from "../data/store.js";
 import { GROUPS as SITES } from "../core/sites.js";
 import { EXPERIMENTS, assign } from "../core/experiments.js";
 import { STEPS, WHEN, ONE_PICKS, FOCUS_MAX, matchCourse, recallFor, cleanAnswers, studySetup, profilePatch, answerEvent } from "./welcome.js";
@@ -84,10 +85,11 @@ export async function renderWelcome(stepArg, d) {
     account: ["Keep your progress safe", "Create your free account so today's win, and everything after it, is kept.",
       `<div class="panel glass wel-account">
         <form id="wel-signin" class="signin"><label class="sr-only" for="wel-email">Email</label><input id="wel-email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn btn-primary lg" type="submit"><span>Create my free account</span></button></form>
-        <button type="button" class="btn btn-light lg" id="wel-google"><span>Continue with Google</span></button>
+        <button type="button" class="btn btn-light lg" id="wel-google" data-web-only><span>Continue with Google</span></button>
+        <button type="button" class="btn btn-light lg" id="wel-apple" data-ios-only hidden><span>Continue with Apple</span></button>
         ${passwordFormHtml("wel", { esc })}
         <ul class="wel-fine">
-          <li>${icon("check")}This creates a free Gradify account. Use the email link, Google, or an email and password: that's all we ask.</li>
+          <li>${icon("check")}This creates a free Gradify account. Use the email link or an email and password: that's all we ask.</li>
           <li>${icon("check")}No card, and it doesn't start a subscription.</li>
           <li>${icon("check")}What you've done here moves into your account. Delete it any time from Account.</li>
         </ul></div>`],
@@ -177,6 +179,9 @@ export async function renderWelcome(stepArg, d) {
   if (wp) wirePasswordForm(wp, { store, toast: d.toast,
     onStart: () => { try { localStorage.setItem(RESUME, String(at("first"))); } catch { /* storage blocked */ } ga("welcome_account", { method: "password" }); },
     onConfirm: (email) => { wp.innerHTML = `<h3>Check your email</h3><p class="sub">We've sent a message to ${esc(email)}. Open it on this device to confirm your account, then sign in. Your study space is saved here meanwhile.</p><a class="btn btn-light lg" href="#/welcome/${at("first")}"><span>Carry on while I wait</span></a>`; } });
+  // Sign in with Apple (the app, iPhone only) shows once Supabase's Apple provider is on, like Account's button
+  if (view.querySelector("#wel-apple")) authProviders().then((pr) => { if (pr.apple) view.querySelector("#wel-apple").hidden = false; }).catch(() => {});
+  view.querySelector("#wel-apple")?.addEventListener("click", () => { ga("welcome_account", { method: "apple" }); store.signInWithApple().catch((err) => d.toast(esc(err.message))); });
   view.querySelector("#wel-google")?.addEventListener("click", () => {
     ga("welcome_account", { method: "google" });
     store.signInWithGoogle().catch((err) => d.toast(esc(err.message)));

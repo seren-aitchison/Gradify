@@ -1716,13 +1716,6 @@ dialog.plus-prompt::backdrop { background: rgba(var(--sink-rgb), .6); -webkit-ba
 .yt-add { display: flex; gap: 8px; margin: 12px 0 0; }
 .yt-add input { flex: 1; min-width: 0; font: inherit; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); }
 
-/* ---------- Inside the phone app (kit/native/bridge.js sets data-native) ---------- */
-html[data-native] .install-sheet, html[data-native] [data-web-only], html[data-native]:not([data-iap]) [data-buy], html[data-native]:not([data-iap]) [data-manage] { display: none !important; }   /* Stripe is never used inside the app (App Store rule 3.1.1); the buttons come back, now buying in the store, once purchases are on (data-iap) */
-html:not([data-iap]) [data-restore], html:not([data-iap]) [data-iap-only] { display: none !important; }
-html:not([data-native]) [data-native-only], html:not([data-platform="ios"]) [data-ios-only] { display: none !important; }   /* Sign in with Apple exists on iPhone only */
-html[data-native] body { -webkit-touch-callout: none; overscroll-behavior-y: none; }
-html[data-native] { padding-top: env(safe-area-inset-top); }
-
 /* ---------- Classes ---------- */
 .cl-list { list-style: none; margin: 12px 0; padding: 0; display: grid; gap: 10px; } .cl-list a { text-decoration: none; color: inherit; display: grid; gap: 2px; }
 .cl-chip { display: inline-block; padding: 1px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; background: color-mix(in oklab, var(--mute) 15%, var(--panel)); }
