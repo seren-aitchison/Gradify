@@ -351,8 +351,7 @@
       const trial = plan === "plus" ? trialFor(sub) : 0;
       if (!signedIn) return `<a class="btn ${plan === "plus" ? "btn-primary" : "btn-ghost"} lg" data-signin-back href="/app.html#/account">${trial ? `Sign in to start your ${trial}-day free trial` : `Sign in to get ${name}`}</a><p>Sign in first so ${name} is added to your account.</p>`;
       if (iap) {   // the App Store or Google Play: their price, their billing, no Stripe, no yearly Stripe price
-        const price = storePrice[plan];
-        if (!price) return `<button class="btn ${plan === "plus" ? "btn-primary" : "btn-ghost"} lg" type="button" disabled>Loading the price…</button>`;
+        const price = storePrice[plan] || pounds(PLAN_PRICES[plan].month);   // the store's own price once it answers; until then the plan's listed price, so the button never reads "Loading"
         return `<button class="btn ${plan === "plus" ? "btn-primary" : "btn-ghost"} lg" data-buy="${plan}" type="button">Get ${name} · ${esc(price)} a month</button><p>Billed monthly to your Apple or Google account. Cancel any time in your device's subscription settings.</p>`;
       }
       const yearly = plan === "plus" && PLUS_YEAR_PENCE ? `<button class="btn btn-ghost lg" data-buy="plus" data-interval="year" type="button">Or ${pounds(PLUS_YEAR_PENCE)} a year${PLAN_PRICES.plus.month * 12 > PLUS_YEAR_PENCE ? ` (save ${pounds(PLAN_PRICES.plus.month * 12 - PLUS_YEAR_PENCE)})` : ""}</button>` : "";

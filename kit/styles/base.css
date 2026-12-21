@@ -1287,7 +1287,7 @@ html[data-native] body:has(#plus-cta) .plan.fold.open ul, html[data-native] body
 .plan-fold { display: none; }
 html[data-native] body:has(#plus-cta) .plan-fold { display: inline-flex; align-self: flex-start; min-height: 40px; align-items: center; padding: 0 14px; border-radius: 12px; border: 1px solid var(--line-strong); background: transparent; color: var(--fg); font: 600 14px var(--sans); cursor: pointer; }
 
-/* Gradify Ultra isn't sold yet: in the app it shows no price at all (a "coming soon" plan with a Stripe-era number would mislead) */
-html[data-native] body:has(#plus-cta) #pro-plan .price, html[data-native] body:has(#plus-cta) #pro-plan .price-note { display: none !important; }
 /* A website's breadcrumb and "last updated" line aren't part of an app screen: the top bar's back arrow does that job */
 html[data-native] nav.crumbs, html[data-native] .hub-main > .updated, html[data-native] main > .updated { display: none; }
+/* Subject picker on a phone: two columns that never run past the screen edge; long names wrap */
+@media (max-width: 560px) { .sp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } :root .sp-opt { min-width: 0; padding-right: 36px; } .sp-opt, .sp-opt * { overflow-wrap: anywhere; } :root .sp-lv { grid-template-columns: 28px minmax(0, 1fr); gap: 8px; } }

@@ -238,12 +238,12 @@ export class CloudStore {
     if (inApp()) {
       const { openAuth, AUTH_RETURN, available } = await import("../native/browser.js");
       if (!available()) throw new Error(`${name} sign-in needs the app's browser window, which isn't in this build yet. Use Apple or the email link.`);
-      const { data, error } = await this.db.auth.signInWithOAuth({ provider, options: { redirectTo: AUTH_RETURN, skipBrowserRedirect: true, scopes } });
+      const { data, error } = await this.db.auth.signInWithOAuth({ provider, options: { redirectTo: AUTH_RETURN, skipBrowserRedirect: true, scopes, queryParams: { prompt: "select_account" } } });
       if (error) throw error;
       if (!(await openAuth(data.url))) throw new Error(`Couldn't open the ${name} window.`);
       return "opened";
     }
-    const { error } = await this.db.auth.signInWithOAuth({ provider, options: { redirectTo: location.origin + location.pathname, scopes } });
+    const { error } = await this.db.auth.signInWithOAuth({ provider, options: { redirectTo: location.origin + location.pathname, scopes, queryParams: { prompt: "select_account" } } });
     if (error) throw error;
     return "redirected";
   }
