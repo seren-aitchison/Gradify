@@ -1,6 +1,6 @@
 // Gradify app: bring your notes, get a checked study pack, revise it, and watch your progress.
 // Every screen reads and writes the same store, so they always agree.
-import { GOOGLE_MARK, MICROSOFT_MARK, APPLE_MARK } from "../ui/provider-icons.js";
+import { GOOGLE_MARK, OUTLOOK_MARK, APPLE_MARK } from "../ui/provider-icons.js";
 import { examSeasonLine } from "../data/compare.js";
 import { passwordFormHtml, wirePasswordForm } from "./password-form.js";
 import { heroArt } from "../ui/art.js";
@@ -499,7 +499,7 @@ async function route() {
   if (view.querySelector("#google, #save-google, #microsoft, #save-microsoft, #apple, #save-apple")) authProviders().then((p) => {
     if (!p.google) view.querySelectorAll("#google, #save-google").forEach((b) => { b.hidden = true; });
     else import("../data/google-web.js").then((g) => view.querySelectorAll("#google, #save-google").forEach((b) => g.mount(b, (t, n) => store.signInWithGoogleToken(t, n).catch((err) => toast(esc(err.message)))))).catch(() => {});   // the website: Google's own button and account popup
-    if (!p.azure) view.querySelectorAll("#microsoft, #save-microsoft").forEach((b) => { b.hidden = true; });   // Microsoft (Outlook, Hotmail, work and school accounts)
+    if (!p.azure) view.querySelectorAll("#microsoft, #save-microsoft").forEach((b) => { b.hidden = true; });   // Outlook (Hotmail, Live, work and school accounts)
     if (!p.apple) view.querySelectorAll("#apple, #save-apple").forEach((b) => { b.hidden = true; });   // hidden until Supabase's Apple provider is on
   });
   view.focus({ preventScroll: true });
@@ -552,8 +552,8 @@ function savePanel(title, line) {
   return `<article class="panel glass save-panel" id="save-panel"><div><h3>${title}</h3><p class="sub">${line}</p></div>
     <form id="save-signin" class="signin"><label class="sr-only" for="save-email">Email</label><input id="save-email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn btn-primary lg btn-sm" type="submit"><span>Email me a link</span></button></form>
     <button type="button" class="btn btn-light lg btn-sm" id="save-google">${GOOGLE_MARK}<span>Continue with Google</span></button>
-    <button type="button" class="btn btn-light lg btn-sm" id="save-microsoft">${MICROSOFT_MARK}<span>Continue with Microsoft</span></button>
-    <button type="button" class="btn btn-light lg btn-sm" id="save-apple" data-ios-only>${APPLE_MARK}<span>Continue with Apple</span></button>
+    <button type="button" class="btn btn-light lg btn-sm" id="save-microsoft">${OUTLOOK_MARK}<span>Continue with Outlook</span></button>
+    <button type="button" class="btn btn-light lg btn-sm" id="save-apple">${APPLE_MARK}<span>Continue with Apple</span></button>
     ${passwordFormHtml("save", { esc })}
     <p class="sub save-fine">Free. No card. Everything on this device moves into your account.</p></article>`;
 }
@@ -2407,8 +2407,8 @@ async function renderAccount() {
           <ul class="acct-perks"><li>${icon("check")}<span>Notes on every device</span></li><li>${icon("check")}<span>Gradify AI</span></li><li>${icon("check")}<span>Your progress kept safe</span></li></ul>
           <div class="acct-signin"><form id="signin" class="signin"><label class="sr-only" for="email">Email</label><input id="email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn btn-primary lg btn-sm" type="submit"><span>Email me a sign-in link</span></button></form>
           <button type="button" class="btn btn-ghost lg btn-sm" id="google">${GOOGLE_MARK}<span>Continue with Google</span></button>
-          <button type="button" class="btn btn-ghost lg btn-sm" id="microsoft">${MICROSOFT_MARK}<span>Continue with Microsoft</span></button>
-          <button type="button" class="btn btn-ghost lg btn-sm" id="apple" data-ios-only>${APPLE_MARK}<span>Continue with Apple</span></button>
+          <button type="button" class="btn btn-ghost lg btn-sm" id="microsoft">${OUTLOOK_MARK}<span>Continue with Outlook</span></button>
+          <button type="button" class="btn btn-ghost lg btn-sm" id="apple">${APPLE_MARK}<span>Continue with Apple</span></button>
           ${passwordFormHtml("acct", { esc })}</div>`
         : `<h3>Saved on this device</h3><p class="sub">Gradify accounts aren't switched on yet, so your notes and progress are saved in this browser${store.persistent ? "" : " for this visit only (this browser is blocking storage)"}. Export a copy below to keep it safe.</p>`}
     </article>

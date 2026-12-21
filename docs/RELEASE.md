@@ -96,3 +96,9 @@ Apple, Google Play and Stripe all write the same `subscriptions` row for the acc
 
 The Google sign-in Android client is tied to the SHA-1 of the key an APK is signed with, and Gradle makes a new random debug key on every CI run. So the "Build the phone apps" workflow can use a fixed one: create the secret `ANDROID_DEBUG_KEYSTORE_B64` (the base64 of a debug keystore, alias `androiddebugkey`, passwords `android`) under Settings, Secrets and variables, Actions. It is only a test key and never goes in the code. Register its SHA-1 once in the Android OAuth client. Without the secret the build still works with a random key (Google sign-in on Android then fails). Release builds use the Play app-signing key instead, whose SHA-1 is added as a second Android client.
 
+
+## Outlook and Apple (iCloud) sign-in: website and both apps
+
+- **Outlook** is Supabase's `azure` provider (Outlook, Hotmail, Live, work and school accounts). The button says "Continue with Outlook".
+- **Apple** covers iCloud email (and any Apple ID). iPhone app: Apple's own sheet. Website and Android app: the same browser sign-in window Google and Outlook use (Supabase `signInWithOAuth`, provider `apple`). For that, in Supabase's Apple provider add the **Services ID** and the key, and list `https://ezlohntrnassgsbofcfc.supabase.co/auth/v1/callback` as the Services ID's return URL in Apple's developer site (needs the Apple Developer account).
+- Each button only shows once its provider is switched on in Supabase.

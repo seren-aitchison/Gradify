@@ -230,11 +230,12 @@ export class CloudStore {
   // provider's return address brings the app back (finishOAuth). Needs the provider switched on in Supabase, with its redirect URL list
   // holding com.getgradify.app://auth for the app.
   async signInWithProvider(provider) {
-    const name = provider === "azure" ? "Microsoft" : "Google";
+    const name = ({ azure: "Outlook", apple: "Apple", google: "Google" })[provider] || "Google";
     const p = await authProviders();
     if (!p[provider]) throw Object.assign(new Error(p.checked ? `${name} sign-in isn't switched on for Gradify yet. Use the email link: it takes a few seconds.` : `Couldn't check ${name} sign-in just now. Use the email link, or try again in a moment.`), { code: "provider_off" });
-    globalThis.gradifyConsent?.event("signup_started", { method: provider === "azure" ? "microsoft" : "google" });
-    const scopes = provider === "azure" ? "email profile openid" : undefined;
+    globalThis.gradifyConsent?.event("signup_started", { method: ({ azure: "microsoft", apple: "apple", google: "google" })[provider] });
+    const scopes = ({ azure: "email profile openid", apple: "name email" })[provider];
+    const queryParams = provider === "apple" ? undefined : { prompt: "select_account" };   // Apple has no account-picker switch
     if (inApp() && provider === "google") {   // Google's own account sheet over the app, when this build has it (kit/native/google.js)
       const g = await import("../native/google.js");
       if (g.available()) {
@@ -249,12 +250,12 @@ export class CloudStore {
     if (inApp()) {
       const { openAuth, AUTH_RETURN, available } = await import("../native/browser.js");
       if (!available()) throw new Error(`${name} sign-in needs the app's browser window, which isn't in this build yet. Use Apple or the email link.`);
-      const { data, error } = await this.db.auth.signInWithOAuth({ provider, options: { redirectTo: AUTH_RETURN, skipBrowserRedirect: true, scopes, queryParams: { prompt: "select_account" } } });
+      const { data, error } = await this.db.auth.signInWithOAuth({ provider, options: { redirectTo: AUTH_RETURN, skipBrowserRedirect: true, scopes, queryParams } });
       if (error) throw error;
       if (!(await openAuth(data.url))) throw new Error(`Couldn't open the ${name} window.`);
       return "opened";
     }
-    const { error } = await this.db.auth.signInWithOAuth({ provider, options: { redirectTo: location.origin + location.pathname, scopes, queryParams: { prompt: "select_account" } } });
+    const { error } = await this.db.auth.signInWithOAuth({ provider, options: { redirectTo: location.origin + location.pathname, scopes, queryParams } });
     if (error) throw error;
     return "redirected";
   }
@@ -278,10 +279,12 @@ export class CloudStore {
     else return false;
     return true;
   }
-  // Sign in with Apple (iPhone app only). The phone gives an identity token; Supabase checks it against the Apple provider
+  // Sign in with Apple (iPhone app: the native sheet). The phone gives an identity token; Supabase checks it against the Apple provider
   // (a Services ID in Supabase's Apple settings) and returns a normal session. Resolves false if the person cancelled.
+  // Elsewhere (the website, the Android app) Apple opens the same way Google and Outlook do (signInWithProvider), so iCloud mail works everywhere.
   async signInWithApple() {
-    const { signInWithApple } = await import("../native/bridge.js");
+    const { signInWithApple, appleNative } = await import("../native/bridge.js");
+    if (!appleNative()) return this.signInWithProvider("apple");
     const r = await signInWithApple();
     if (!r) return false;
     globalThis.gradifyConsent?.event("signup_started", { method: "apple" });

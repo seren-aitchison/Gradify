@@ -125,6 +125,8 @@ export function markNative() { if (native()) { document.documentElement.dataset.
  *  for supabase.auth.signInWithIdToken, or null if the person cancelled. The nonce Apple signs is the SHA-256 of a random one;
  *  Supabase is given the random one and checks the two match, so a stolen token can't be replayed. Needs the AppleSignIn plugin
  *  (@capacitor-community/apple-sign-in, the community plugin); on the web it throws, because the web button isn't offered. */
+/** true in the iPhone app when the Apple plugin is there (everywhere else Apple goes through the browser window or the website redirect) */
+export const appleNative = () => native() && String(cap()?.getPlatform?.()) === "ios" && Boolean(plug("SignInWithApple"));
 export async function signInWithApple() {
   const A = plug("SignInWithApple");
   if (!native() || !A) throw new Error("Sign in with Apple is only available in the iPhone app.");

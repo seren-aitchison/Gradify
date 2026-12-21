@@ -74,7 +74,7 @@ test("both phone builds install the plugins the site uses, and Sign in with Appl
   for (const p of ["haptics", "share", "status-bar", "keyboard", "app"]) { assert.match(android, new RegExp(`@capacitor/${p}@`), `android: ${p}`); assert.match(ios, new RegExp(`@capacitor/${p}@`), `ios: ${p}`); }
   assert.ok(!/apple-sign-in/.test(android) && /apple-sign-in/.test(ios));
   for (const job of [android, ios]) assert.match(job, /@revenuecat\/purchases-capacitor@11\.3\.3/, "in-app purchase (Capacitor 7 needs the 11.x plugin)");
-  const m = readFileSync(new URL("../kit/app/main.js", import.meta.url), "utf8"); assert.equal((m.match(/id="(save-)?apple" data-ios-only/g) || []).length, 2);
+  const m = readFileSync(new URL("../kit/app/main.js", import.meta.url), "utf8"); assert.equal((m.match(/id="(save-)?apple"/g) || []).length, 2); assert.ok(!/id="(save-)?apple" data-ios-only/.test(m), "Apple is offered on the website and Android too");
   assert.match(readFileSync(new URL("../kit/styles/base.css", import.meta.url), "utf8"), /html:not\(\[data-platform="ios"\]\) \[data-ios-only\]/);
 });
 
@@ -96,7 +96,7 @@ test("the sign-up step of the first-run setup follows the same in-app rules as A
   const v = readFileSync("kit/app/welcome-view.js", "utf8");
   assert.doesNotMatch(v, /id="wel-google" data-web-only/, "Google opens in the secure browser window, not the web view");
   assert.match(v, /id="wel-microsoft"/); assert.match(v, /store\.signInWithMicrosoft\(\)/);
-  assert.match(v, /id="wel-apple" data-ios-only hidden/, "Apple's button starts hidden");
+  assert.match(v, /id="wel-apple" hidden/, "Apple's button starts hidden");
   assert.match(v, /authProviders\(\)\.then\(\(pr\) => \{\s*if \(pr\.apple\)/, "and shows only when Supabase's Apple provider is on");
   assert.match(v, /store\.signInWithApple\(\)/);
 });

@@ -2,7 +2,7 @@
 // It reuses the set-up screen's look (.onb-* in kit/app/app.css). Every screen can be skipped; nothing is hidden:
 // the account screen says plainly that it creates a free account, and comes only after the first win. Pro isn't
 // offered here at all: it's offered after a first study pack, about that pack (kit/app/pro-preview.js).
-import { GOOGLE_MARK, MICROSOFT_MARK, APPLE_MARK } from "../ui/provider-icons.js";
+import { GOOGLE_MARK, OUTLOOK_MARK, APPLE_MARK } from "../ui/provider-icons.js";
 import { passwordFormHtml, wirePasswordForm } from "./password-form.js";
 import { authProviders } from "../data/store.js";
 import { GROUPS as SITES } from "../core/sites.js";
@@ -87,8 +87,8 @@ export async function renderWelcome(stepArg, d) {
       `<div class="panel glass wel-account">
         <form id="wel-signin" class="signin"><label class="sr-only" for="wel-email">Email</label><input id="wel-email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn btn-primary lg" type="submit"><span>Create my free account</span></button></form>
         <button type="button" class="btn btn-light lg" id="wel-google">${GOOGLE_MARK}<span>Continue with Google</span></button>
-        <button type="button" class="btn btn-light lg" id="wel-microsoft">${MICROSOFT_MARK}<span>Continue with Microsoft</span></button>
-        <button type="button" class="btn btn-light lg" id="wel-apple" data-ios-only hidden>${APPLE_MARK}<span>Continue with Apple</span></button>
+        <button type="button" class="btn btn-light lg" id="wel-microsoft">${OUTLOOK_MARK}<span>Continue with Outlook</span></button>
+        <button type="button" class="btn btn-light lg" id="wel-apple" hidden>${APPLE_MARK}<span>Continue with Apple</span></button>
         ${passwordFormHtml("wel", { esc })}
         <ul class="wel-fine">
           <li>${icon("check")}This creates a free Gradify account. Use the email link or an email and password: that's all we ask.</li>

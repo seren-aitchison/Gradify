@@ -93,3 +93,16 @@ test("the website's Google button is Google's own: it replaces ours, passes a ha
   const st = readFileSync(new URL("../kit/data/store.js", import.meta.url), "utf8");
   assert.match(st, /signInWithGoogleToken\(token, nonce\)/); assert.match(st, /signInWithIdToken\(\{ provider: "google", token, nonce \}\)/);
 });
+
+test("Outlook and Apple (iCloud mail) sign in on the website and in both apps", async () => {
+  const { readFileSync } = await import("node:fs");
+  const s = readFileSync(new URL("../kit/data/store.js", import.meta.url), "utf8");
+  assert.match(s, /signInWithProvider\("apple"\)/, "Apple falls back to the browser window / website redirect");
+  assert.match(s, /azure: "Outlook"/);
+  const b = readFileSync(new URL("../kit/native/bridge.js", import.meta.url), "utf8");
+  assert.match(b, /export const appleNative/);
+  for (const f of ["../kit/app/main.js", "../kit/app/welcome-view.js"]) {
+    const v = readFileSync(new URL(f, import.meta.url), "utf8");
+    assert.match(v, /Continue with Outlook/); assert.ok(!/Continue with Microsoft/.test(v)); assert.match(v, /Continue with Apple/);
+  }
+});
