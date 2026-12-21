@@ -235,6 +235,17 @@ export class CloudStore {
     if (!p[provider]) throw Object.assign(new Error(p.checked ? `${name} sign-in isn't switched on for Gradify yet. Use the email link: it takes a few seconds.` : `Couldn't check ${name} sign-in just now. Use the email link, or try again in a moment.`), { code: "provider_off" });
     globalThis.gradifyConsent?.event("signup_started", { method: provider === "azure" ? "microsoft" : "google" });
     const scopes = provider === "azure" ? "email profile openid" : undefined;
+    if (inApp() && provider === "google") {   // Google's own account sheet over the app, when this build has it (kit/native/google.js)
+      const g = await import("../native/google.js");
+      if (g.available()) {
+        const token = await g.signIn();
+        if (!token) return "cancelled";
+        const { error } = await this.db.auth.signInWithIdToken({ provider: "google", token });
+        if (error) throw error;
+        location.hash = "#/account"; location.reload();
+        return "signed-in";
+      }
+    }
     if (inApp()) {
       const { openAuth, AUTH_RETURN, available } = await import("../native/browser.js");
       if (!available()) throw new Error(`${name} sign-in needs the app's browser window, which isn't in this build yet. Use Apple or the email link.`);

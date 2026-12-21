@@ -2,6 +2,7 @@
 // and the return address brings the app back. With a fake plugin: opening, the return address's three shapes, and its refusal.
 import test from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { openAuth, closeAuth, readAuthReturn, isAuthReturn, available, AUTH_RETURN } from "../kit/native/browser.js";
 
 const app = (Browser) => { globalThis.Capacitor = { isNativePlatform: () => true, getPlatform: () => "ios", Plugins: { Browser } }; };
@@ -45,4 +46,24 @@ test("the pricing page's own store can name the learner, so a purchase in the ap
   const user = { id: "u1" };
   assert.deepEqual(await clientStore({ auth: { getSession: async () => ({ data: { session: { user } } }) } }).user(), user);
   assert.equal(await clientStore({ auth: { getSession: async () => ({ data: { session: null } }) } }).user(), null);
+});
+
+test("Google's own account sheet: used only when the build has the plugin and the client ids; closing it isn't an error", async () => {
+  const g = await import("../kit/native/google.js"); let calls;
+  const mk = (plat, login) => { globalThis.Capacitor = { isNativePlatform: () => true, getPlatform: () => plat, Plugins: { SocialLogin: { initialize: async (o) => { calls = o; }, login } } }; };
+  g._ids.web = ""; g._ids.ios = ""; mk("android", async () => ({}));
+  assert.equal(g.available(), false, "no client id, no sheet: the browser window is used instead");
+  g._ids.web = "w.apps.googleusercontent.com"; assert.equal(g.available(), true);
+  mk("ios", async () => ({})); assert.equal(g.available(), false, "an iPhone also needs its own client id");
+  g._ids.ios = "i.apps.googleusercontent.com"; assert.equal(g.available(), true);
+  mk("ios", async () => ({ result: { idToken: "tok" } })); g._reset();
+  assert.equal(await g.signIn(), "tok"); assert.equal(calls.google.iOSClientId, "i.apps.googleusercontent.com");
+  mk("ios", async () => { throw Object.assign(new Error("User cancelled"), { code: "cancelled" }); }); g._reset();
+  assert.equal(await g.signIn(), null);
+  mk("ios", async () => ({ result: {} })); g._reset(); await assert.rejects(() => g.signIn(), /didn't send/);
+  globalThis.Capacitor = undefined; assert.equal(g.available(), false);
+  const f = (p) => readFileSync(new URL("../" + p, import.meta.url), "utf8");
+  assert.match(f("kit/data/store.js"), /signInWithIdToken\(\{ provider: "google"/);
+  assert.match(f(".github/workflows/native.yml"), /capacitor-social-login@7/); assert.match(f("ios/App/Podfile"), /CapgoCapacitorSocialLogin/);
+  assert.equal(JSON.parse(f("capacitor.config.json")).plugins.SocialLogin.providers.facebook, false, "only Google's part of the plugin is built");
 });

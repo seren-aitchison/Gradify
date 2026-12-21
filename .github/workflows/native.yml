@@ -31,7 +31,7 @@ jobs:
       - run: npm ci --no-audit --no-fund
       - run: node scripts/build-app.mjs
       # a normal install, not --no-save: `cap sync` only links plugins listed in package.json (the runner's copy only; nothing is committed)
-      - run: npm i --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/android@$CAP @capacitor/haptics@$CAP @capacitor/share@$CAP @capacitor/status-bar@$CAP @capacitor/keyboard@$CAP @capacitor/app@$CAP @capacitor/browser@$CAP @capacitor/push-notifications@$CAP @capacitor-community/speech-recognition@7 @revenuecat/purchases-capacitor@11.3.3
+      - run: npm i --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/android@$CAP @capacitor/haptics@$CAP @capacitor/share@$CAP @capacitor/status-bar@$CAP @capacitor/keyboard@$CAP @capacitor/app@$CAP @capacitor/browser@$CAP @capgo/capacitor-social-login@7 @capacitor/push-notifications@$CAP @capacitor-community/speech-recognition@7 @revenuecat/purchases-capacitor@11.3.3
       - run: npx cap add android
       # the web features that ask the phone for the microphone (recording a lecture) and the camera (scanning notes): Android only
       # lets the web view ask if the app declares it
@@ -66,9 +66,20 @@ jobs:
       - run: npm ci --no-audit --no-fund
       - run: node scripts/build-app.mjs
       # a normal install (not --no-save): `cap sync` only links plugins listed in package.json. This changes the runner's copy only; nothing is committed.
-      - run: npm i --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/ios@$CAP @capacitor/haptics@$CAP @capacitor/share@$CAP @capacitor/status-bar@$CAP @capacitor/keyboard@$CAP @capacitor/app@$CAP @capacitor/browser@$CAP @capacitor/push-notifications@$CAP @capacitor-community/speech-recognition@7 @revenuecat/purchases-capacitor@11.3.3 @capacitor-community/apple-sign-in@7
+      - run: npm i --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/ios@$CAP @capacitor/haptics@$CAP @capacitor/share@$CAP @capacitor/status-bar@$CAP @capacitor/keyboard@$CAP @capacitor/app@$CAP @capacitor/browser@$CAP @capgo/capacitor-social-login@7 @capacitor/push-notifications@$CAP @capacitor-community/speech-recognition@7 @revenuecat/purchases-capacitor@11.3.3 @capacitor-community/apple-sign-in@7
       # the Xcode project is committed (ios/), with its entitlement and privacy manifest; only add it if it's missing
       - run: test -d ios || npx cap add ios
+      # Google's own account sheet needs the iPhone client id (public, from gradify.config.js) as GIDClientID, and its reversed form as a URL scheme
+      - name: Google sign-in client id (iPhone)
+        run: |
+          id=$(grep -o 'GOOGLE_IOS_CLIENT_ID *= *"[^"]*"' gradify.config.js | sed 's/.*"\(.*\)"/\1/')
+          if [ -n "$id" ]; then
+            rev=$(echo "$id" | awk -F. '{for(i=NF;i>0;i--) printf "%s%s",$i,(i>1?".":"")}')
+            plist=ios/App/App/Info.plist
+            /usr/libexec/PlistBuddy -c "Add :GIDClientID string $id" $plist
+            /usr/libexec/PlistBuddy -c "Add :CFBundleURLTypes:1 dict" -c "Add :CFBundleURLTypes:1:CFBundleURLSchemes array" -c "Add :CFBundleURLTypes:1:CFBundleURLSchemes:0 string $rev" $plist
+            echo "Google iPhone client id set"
+          else echo "No GOOGLE_IOS_CLIENT_ID: the app uses Google's page in the browser window"; fi
       - run: npx cap sync ios
       - name: Build for the iPhone simulator (unsigned)
         run: |

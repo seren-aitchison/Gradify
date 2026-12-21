@@ -75,3 +75,13 @@ Each on a real iPhone and a real Android phone, on mobile data as well as wifi.
 - **Privacy label:** matches privacy.html: account email, study activity and notes linked to the account, purchases, diagnostics; no tracking; microphone audio is turned into text on the phone and not kept unless the learner saves it.
 - **Review notes:** give Apple and Google a demo account; say the paywall is on the Pricing screen (Account, Plans); say Restore purchases is on the same screen; subscriptions are monthly auto-renewing; account deletion is under Account, Delete my account.
 - **Links needed:** support (hello@getgradify.com), privacy (https://getgradify.com/privacy.html), terms (https://getgradify.com/terms.html).
+
+## Google sign-in inside the app
+
+Google refuses to sign anyone in inside an app's embedded web view (error `403 disallowed_useragent`), so the app uses what other phone apps use: Google's own **account sheet** over the app (iPhone: Google Sign-In; Android: the system's Credential Manager), via `@capgo/capacitor-social-login`. The person taps an account on their phone; the app gets a Google ID token and signs in to Supabase with it. Set up once:
+
+1. Google Cloud, APIs and Services, Credentials: create an OAuth client of type **Web application** and one of type **iOS** (bundle id `com.getgradify.app`); for Android also create an **Android** client (package `com.getgradify.app` and the app's signing SHA-1).
+2. Put the Web client's id in `GOOGLE_WEB_CLIENT_ID` and the iOS client's id in `GOOGLE_IOS_CLIENT_ID` in `gradify.config.js` (public ids, not secrets). The iPhone build then adds `GIDClientID` and the reversed URL scheme itself.
+3. Supabase, Authentication, Providers, Google: enable it with the **Web** client id and secret, add the iOS and Android client ids to "Authorized Client IDs", and switch on **Skip nonce checks** (Google's native iOS sheet doesn't pass Supabase's nonce).
+
+Until the Web client id is set the app falls back to Google's page in the system browser window, which still shows Google's account chooser.
