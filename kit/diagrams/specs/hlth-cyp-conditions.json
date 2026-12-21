@@ -1,0 +1,91 @@
+{
+ "id": "hlth-cyp-conditions",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Mental health in children and young people",
+ "title": "Common conditions in young people",
+ "caption": "Anorexia has the highest mortality of any mental disorder.",
+ "alt": "Rows: anxiety and depression; behavioural, conduct disorder; neurodevelopmental, ADHD and autism; eating disorders; self-harm, especially adolescent girls.",
+ "description": [
+  "Anxiety, depression.",
+  "Behaviour.",
+  "Neurodevelopmental.",
+  "Eating.",
+  "Self-harm."
+ ],
+ "terms": [
+  "conduct disorder",
+  "Neurodevelopmental",
+  "Eating disorders",
+  "Self-harm"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Emotional",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Anxiety, depression",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Behavioural",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Conduct disorder",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Neurodevelopmental",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "ADHD, autism",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Eating disorders",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Highest mortality",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Self-harm",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Teen girls",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

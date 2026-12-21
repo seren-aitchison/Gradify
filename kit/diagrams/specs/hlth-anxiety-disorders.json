@@ -1,0 +1,91 @@
+{
+ "id": "hlth-anxiety-disorders",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Anxiety",
+ "title": "Anxiety disorders",
+ "caption": "Anxiety is a problem when excessive, persistent and interfering.",
+ "alt": "Rows: GAD, persistent worry about many things; panic disorder, unexpected attacks; social anxiety, fear of judgement; specific phobia, particular objects; related, OCD and PTSD.",
+ "description": [
+  "GAD.",
+  "Panic.",
+  "Social.",
+  "Phobia.",
+  "Related."
+ ],
+ "terms": [
+  "Generalised anxiety disorder",
+  "Panic disorder",
+  "Social anxiety disorder",
+  "Specific phobias"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "GAD",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Worry about many things",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Panic disorder",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Unexpected attacks",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Social anxiety",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Fear of judgement",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Specific phobia",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Particular things",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Related",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "OCD, PTSD",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

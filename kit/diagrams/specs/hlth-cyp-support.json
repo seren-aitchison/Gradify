@@ -1,0 +1,52 @@
+{
+ "id": "hlth-cyp-support",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Mental health in children and young people",
+ "title": "Layers of support",
+ "caption": "Childline: 0800 1111.",
+ "alt": "From universal to specialist: schools, whole-school approach and Mental Health Support Teams; primary care, GPs and school nurses; CYPMHS for complex needs; online and charity services alongside.",
+ "description": [
+  "Schools.",
+  "Primary care.",
+  "CYPMHS.",
+  "Charities."
+ ],
+ "terms": [
+  "Mental Health Support Teams",
+  "Children and Young People's Mental Health Services",
+  "Childline"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "more specialist",
+ "expect": [
+  "Schools",
+  "Primary care",
+  "CYPMHS",
+  "Charities, online"
+ ],
+ "items": [
+  {
+   "label": "Schools",
+   "detail": "whole-school, MHSTs",
+   "colour": "a1"
+  },
+  {
+   "label": "Primary care",
+   "detail": "GPs, school nurses",
+   "colour": "a3"
+  },
+  {
+   "label": "CYPMHS",
+   "detail": "complex needs",
+   "colour": "a4"
+  },
+  {
+   "label": "Charities, online",
+   "detail": "Childline, YoungMinds",
+   "colour": "a5"
+  }
+ ]
+}

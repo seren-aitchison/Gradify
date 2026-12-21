@@ -1,0 +1,49 @@
+{
+ "id": "hlth-holt-lunstad",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Loneliness and social connection",
+ "title": "Social relationships and survival",
+ "caption": "Holt-Lunstad et al. (2010), 148 studies.",
+ "alt": "Bar chart of relative likelihood of survival: weaker relationships 1.0; stronger relationships about 1.5.",
+ "description": [
+  "Weaker 1.0.",
+  "Stronger 1.5."
+ ],
+ "terms": [
+  "Holt-Lunstad",
+  "50% greater likelihood of survival"
+ ],
+ "categories": [
+  "weaker ties",
+  "stronger ties"
+ ],
+ "values": [
+  1.0,
+  1.5
+ ],
+ "range": {
+  "y": [
+   0,
+   2
+  ]
+ },
+ "ticks": [
+  0.5,
+  1,
+  1.5,
+  2
+ ],
+ "axisLabels": [
+  "relationships",
+  "relative odds of survival"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "stronger ties",
+   "name": "stronger ties go with better survival"
+  }
+ ]
+}

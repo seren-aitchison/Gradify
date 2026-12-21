@@ -9,14 +9,17 @@ O: Describe how mental health problems are classified
 PRE: What is health?
 H: Definitions
 P: The World Health Organization describes mental health as a state of mental wellbeing that enables people to cope with the stresses of life, realise their abilities, learn and work well, and contribute to their community. **Wellbeing** includes feeling good (hedonic wellbeing) and functioning well, with purpose and relationships (eudaimonic wellbeing).
+D: hlth-who-mental-health
 H: The dual continua model
 P: Corey Keyes (2002) proposed that mental health and mental illness are **related but separate** dimensions. Someone with a diagnosed condition can still experience good wellbeing, and someone with no diagnosis can be "languishing", with low wellbeing.
 - **Flourishing**: high wellbeing, no illness.
 - **Languishing**: low wellbeing, no illness.
 - **Struggling**: illness with low wellbeing.
 - **Coping**: illness with relatively good wellbeing.
+D: hlth-dual-continua
 H: Classification
 P: Clinicians diagnose mental disorders using the WHO's **ICD-11** or the American Psychiatric Association's **DSM-5-TR**. Diagnosis rests on patterns of symptoms, their duration and their impact on daily life. Many people experience mental health problems that are distressing without meeting diagnostic thresholds.
+D: hlth-icd-dsm
 X: Applying the dual continua model.
 > Amira has bipolar disorder, well managed with treatment and support; she enjoys work and friendships.
 > On the dual continua model, she is coping: illness present, wellbeing good.
@@ -53,10 +56,13 @@ H: Prevalence
 - The **Adult Psychiatric Morbidity Survey** (APMS) 2014 found that about **1 in 6 adults** in England had a common mental health problem, such as anxiety or depression, in the past week; the latest survey suggests this has risen.
 - NHS England's survey of children and young people found about **1 in 5 aged 8 to 16** had a probable mental disorder in 2023.
 - In 2023, **6,069 suicides** were registered in England and Wales, a rate of 11.4 per 100,000; about three-quarters were men.
+D: hlth-mh-prevalence
 H: Inequalities
 P: Rates are higher among people in **poverty**, **unemployed** people, people with **long-term physical conditions**, **LGBTQ+** people, some **ethnic minority** groups (who also face differences in access and in detention under the Mental Health Act), and young women, among whom common mental health problems have risen sharply.
+D: hlth-mh-inequalities
 H: Costs
 P: Poor mental health affects individuals, families, employers and the NHS. It is a leading cause of sickness absence and economic inactivity. Estimates by organisations such as the Centre for Mental Health put the total cost to England in the hundreds of billions of pounds a year, including lost output and reduced quality of life.
+D: hlth-mh-costs
 X: Reading a data table.
 > In a survey of 1,000 adults, 160 report a common mental health problem in the past week.
 > Prevalence = 160 ÷ 1,000 = 16%, about 1 in 6.
@@ -94,6 +100,8 @@ H: The biopsychosocial model
 - **Psychological**: thinking styles, coping skills, self-esteem, past trauma.
 - **Social**: relationships, poverty, discrimination, housing, work, community.
 P: George Engel (1977) proposed this model as an alternative to a purely biomedical view. Most mental health problems arise from interactions among these factors, often described as **stress–vulnerability**: a person's vulnerability meets life stressors.
+D: hlth-mh-bps
+D: hlth-stress-vulnerability
 H: Adverse childhood experiences
 P: The US ACE Study (Felitti et al., 1998) found that adverse childhood experiences, such as abuse, neglect, domestic violence, parental mental illness or substance misuse, were common and strongly associated with poorer adult physical and mental health, in a graded way: the more ACEs, the higher the risk.
 H: Protective factors
@@ -101,6 +109,7 @@ H: Protective factors
 - **Family**: secure, supportive relationships.
 - **Community**: social connection, safe neighbourhoods, good schools and access to services.
 - **Structural**: secure income and housing, decent work.
+D: hlth-protective-factors
 X: A stress–vulnerability example.
 > Two students face the same exam pressure and a family bereavement.
 > One has a family history of depression, poor sleep and few friends nearby.
@@ -138,12 +147,15 @@ P: Erving Goffman (1963) described **stigma** as an attribute that discredits a 
 - **Public stigma**: negative stereotypes and prejudice held by others, such as believing people with mental illness are dangerous or weak.
 - **Self-stigma**: when people internalise these views, lowering self-esteem and hope.
 - **Structural stigma**: policies and practices that disadvantage people.
+D: hlth-stigma-types
 H: Effects
 - People delay or avoid seeking help.
 - Discrimination in employment, housing and relationships.
 - Social isolation and worse outcomes.
+D: hlth-stigma-effects
 H: Legal protection
 P: Under the **Equality Act 2010**, a mental health condition can count as a disability if it has a substantial and long-term (12 months or more) adverse effect on normal daily activities. Employers must not discriminate and must make **reasonable adjustments**, such as flexible hours or adjusted duties.
+D: hlth-equality-mh
 X: The Time to Change campaign.
 > Time to Change ran in England from 2007 to 2021, using social contact and media campaigns.
 > Evaluations found improvements in public knowledge, attitudes and reported behaviour over the period.
@@ -186,12 +198,15 @@ H: Types of anxiety disorder
 - **Social anxiety disorder**: intense fear of social situations and judgement.
 - **Specific phobias**: intense fear of particular objects or situations.
 - Related conditions: **obsessive-compulsive disorder (OCD)** and **post-traumatic stress disorder (PTSD)**.
+D: hlth-anxiety-disorders
 H: Screening and treatment
 P: The **GAD-7** questionnaire scores seven items from 0 to 3, giving a total of 0 to 21; scores of 10 or more suggest moderate anxiety. NICE CG113 recommends a **stepped-care** approach:
 - Step 1: identification, information and monitoring.
 - Step 2: low-intensity psychological interventions, such as guided self-help.
 - Step 3: high-intensity therapy, such as cognitive behavioural therapy (CBT), or medication.
 - Step 4: specialist care for complex or severe cases.
+D: hlth-stepped-care
+D: hlth-gad7
 X: Scoring the GAD-7.
 > A student scores 2, 2, 1, 2, 1, 2 and 2 on the seven items.
 > Total = 2 + 2 + 1 + 2 + 1 + 2 + 2 = 12.
@@ -228,10 +243,13 @@ H: Symptoms
 - **Core symptoms**: persistent low mood and/or loss of interest or pleasure (**anhedonia**), most of the day, nearly every day, for at least two weeks.
 - **Other symptoms**: changes in sleep and appetite, fatigue, poor concentration, feelings of worthlessness or guilt, slowed or agitated movement, and thoughts of death or suicide.
 P: Ordinary sadness after a setback usually lifts and does not stop someone functioning. Depression persists and interferes with work, relationships and daily life.
+D: hlth-depression-symptoms
 H: Screening
 P: The **PHQ-9** asks about nine symptoms over the past two weeks, each scored 0 to 3, giving 0 to 27. Bands: 5–9 mild, 10–14 moderate, 15–19 moderately severe, 20–27 severe. It supports, but does not replace, clinical assessment. Item 9 asks about thoughts of self-harm, which always needs follow-up.
+D: hlth-phq9
 H: Treatment
 P: NICE NG222 (2022) recommends discussing options and preferences. For less severe depression, options include guided self-help, group CBT, behavioural activation, group exercise and mindfulness. For more severe depression, individual CBT or behavioural activation, antidepressant medication, or a combination. Physical activity, sleep and social connection support recovery.
+D: hlth-ng222
 X: Interpreting a PHQ-9 score.
 > A student's nine item scores are 2, 2, 1, 2, 2, 1, 2, 1, 0.
 > Total = 13, in the moderate band; item 9 (self-harm thoughts) is 0.
@@ -272,8 +290,10 @@ H: Warning signs
 - Hopelessness, or sudden calm after a period of distress.
 - Giving away possessions or saying goodbye.
 - Increased use of alcohol or drugs.
+D: hlth-suicide-warning
 H: Responding
 P: Research shows that **asking directly about suicide does not increase risk** and can bring relief. Listen without judgement, take it seriously, help the person stay safe and connect them with support. Do not promise to keep it secret if someone is at risk.
+D: hlth-suicide-response
 X: Where to get help in the UK.
 > Immediate danger to life: call **999** or go to A&E.
 > Urgent mental health help in England: call **NHS 111** and choose the mental health option, or contact a GP.
@@ -281,6 +301,7 @@ X: Where to get help in the UK.
 > **Shout** offers a free text service: text SHOUT to **85258**.
 H: Prevention
 P: The 2023 suicide prevention strategy for England focuses on high-risk groups, reducing access to means, better crisis support, safer online environments and supporting people bereaved by suicide. NICE NG225 on self-harm advises against using risk scales alone to predict suicide, focusing instead on compassionate assessment of needs.
+D: hlth-prevention-strategy
 K: Suicide claims thousands of lives each year in England and Wales, mostly men; self-harm is a major risk factor; asking directly is safe and helpful, and urgent help is available through 999, NHS 111, Samaritans and Shout.
 !: Avoiding the subject for fear of "putting the idea in someone's head". Evidence shows asking directly does not increase suicidal thoughts.
 EV: established | Asking about suicide does not increase suicidal ideation, according to systematic reviews.
@@ -310,10 +331,13 @@ O: Describe the physical health inequalities faced by people with severe mental 
 PRE: Mental health and mental illness
 H: Psychosis and schizophrenia
 P: **Psychosis** involves losing contact with reality. **Positive symptoms** include hallucinations (often hearing voices) and delusions (fixed false beliefs). **Negative symptoms** include reduced motivation, emotional flatness and social withdrawal. **Schizophrenia** is diagnosed when psychotic symptoms persist with significant effects on functioning.
+D: hlth-psychosis-symptoms
 H: Bipolar disorder
 P: **Bipolar disorder** involves episodes of **mania** or **hypomania** (elevated mood, increased energy, reduced need for sleep, risk-taking) and episodes of **depression**. Treatment usually combines mood-stabilising medication, psychological support and self-management.
+D: hlth-bipolar
 H: Early intervention
 P: NICE recommends that people with a first episode of psychosis are referred to an **Early Intervention in Psychosis** service, with the aim of starting treatment within two weeks. Early treatment with medication, family intervention and CBT for psychosis improves outcomes, including return to work or education.
+D: hlth-eip
 X: The physical health gap.
 > People with severe mental illness in England die on average 15 to 20 years earlier than the general population.
 > Most excess deaths are from preventable physical illnesses such as heart disease, diabetes and respiratory disease.
@@ -350,12 +374,14 @@ O: Explain how schools, families and services support young people's mental heal
 PRE: Mental health in the UK
 H: Onset and prevalence
 P: Research by Kessler and colleagues (2005) found that about **half** of lifetime mental disorders begin by age 14 and three-quarters by the mid-20s. In England, about **1 in 5** children and young people aged 8 to 16 had a probable mental disorder in 2023, a marked rise since the 2017 survey.
+D: hlth-onset-age
 H: Common conditions
 - **Anxiety** and **depression**.
 - **Behavioural** problems, such as conduct disorder.
 - **Neurodevelopmental** conditions, such as ADHD and autism, which often co-occur with mental health problems.
 - **Eating disorders**, such as anorexia nervosa, which has the highest mortality of any mental disorder.
 - **Self-harm**, especially in adolescent girls.
+D: hlth-cyp-conditions
 H: Warning signs
 P: Changes in sleep, eating, mood or behaviour; withdrawal from friends; falling school performance; persistent worries; or physical complaints without clear cause may signal a problem. Parents, carers and teachers who notice these should talk to the young person and seek advice.
 H: Support
@@ -363,6 +389,7 @@ H: Support
 - **Primary care**: GPs and school nurses.
 - **Children and Young People's Mental Health Services (CYPMHS)**, sometimes called CAMHS, for more complex needs.
 - Online and charity services, such as Childline (0800 1111) and YoungMinds.
+D: hlth-cyp-support
 X: A whole-school approach.
 > A secondary school trains staff to recognise signs of distress.
 > PSHE lessons teach pupils about emotions, coping and where to get help.
@@ -397,10 +424,13 @@ O: Describe perinatal mental health support in the UK
 PRE: Depression
 H: The baby blues
 P: Many new mothers experience the **baby blues**: tearfulness, irritability and mood swings a few days after birth. It is common and usually resolves within about two weeks without treatment.
+D: hlth-perinatal-spectrum
 H: Perinatal depression and anxiety
 P: **Perinatal depression and anxiety** affect a substantial minority of women during pregnancy or the first year after birth, often estimated at around 1 in 5 for perinatal mental health problems overall. Symptoms last longer than the blues and affect functioning and bonding. Partners can also be affected. NICE CG192 recommends that midwives and health visitors ask about mental health at every contact.
+D: hlth-blues-vs-depression
 H: Postpartum psychosis
 P: **Postpartum psychosis** affects about 1 to 2 in every 1,000 births. It usually begins suddenly in the first two weeks after birth, with confusion, mania, delusions or hallucinations. It is a **psychiatric emergency**: seek urgent help through 999, A&E or the crisis team the same day. With treatment, often in a mother and baby unit, most women recover fully.
+D: hlth-postpartum-psychosis
 X: Why perinatal mental health matters.
 > In UK maternal death reviews (MBRRACE-UK), suicide is a leading cause of direct maternal death in the year after pregnancy.
 > Untreated perinatal problems can affect bonding and a child's development.
@@ -440,10 +470,13 @@ P: The New Economics Foundation developed the Five Ways to Wellbeing in 2008 fro
 - **Take notice**: be aware of the world and your feelings.
 - **Keep learning**: try something new or rediscover an old interest.
 - **Give**: do something kind, volunteer, help others.
+D: hlth-five-ways-week
 H: The evidence
 P: Each action draws on research: social relationships protect wellbeing and health; physical activity reduces depressive symptoms; mindfulness practices can reduce stress; learning builds confidence and purpose; giving and volunteering are linked with higher life satisfaction. Effects are modest for any single action but add up.
+D: hlth-five-ways-evidence
 H: Measuring wellbeing
 P: The **Warwick-Edinburgh Mental Wellbeing Scale (WEMWBS)** has 14 positively worded items, such as "I've been feeling optimistic about the future", each scored 1 to 5, giving 14 to 70. A short 7-item version also exists. It is used in national surveys and to evaluate wellbeing programmes.
+D: hlth-wemwbs
 X: Planning a week with the Five Ways.
 > Connect: phone a grandparent and have lunch with a friend.
 > Be active: walk to college three days instead of taking the bus.
@@ -478,16 +511,19 @@ O: Evaluate resilience-building programmes
 PRE: Risk and protective factors for mental health
 H: What resilience is
 P: **Resilience** is adapting positively despite adversity, stress or trauma. Ann Masten (2001) described it as "ordinary magic": it arises from common human adaptive systems, such as supportive relationships, problem-solving and self-regulation, rather than rare qualities. Resilience is a **process** that can change over time and differ across situations.
+D: hlth-resilience-process
 H: Factors that build resilience
 - **Individual**: problem-solving, emotional regulation, realistic optimism, a sense of control.
 - **Relational**: at least one caring, stable relationship, often the most important factor.
 - **Community**: safe neighbourhoods, schools, faith or cultural groups, access to services.
 - **Structural**: income security, housing and fair treatment.
+D: hlth-resilience-factors
 H: Building resilience
 - Learning coping skills, such as reframing thoughts and breaking problems into steps.
 - Looking after sleep, activity and diet.
 - Building and using social support.
 - Making meaning from difficult experiences.
+D: hlth-building-resilience
 X: A resilience programme in schools.
 > A school runs a programme teaching pupils skills such as recognising thoughts and solving problems.
 > Pupils practise strategies in role-plays and real situations.
@@ -524,14 +560,17 @@ H: Definitions
 - **Loneliness**: a subjective, unwelcome feeling of lacking the social connection one wants.
 - **Social isolation**: an objective lack of social contacts.
 P: People can be isolated without feeling lonely, or lonely despite many contacts.
+D: hlth-lonely-isolated
 H: Health effects
 P: A meta-analysis by Julianne Holt-Lunstad and colleagues (2010), pooling 148 studies, found that people with stronger social relationships had about a **50% greater likelihood of survival** over the study periods. Loneliness is linked with depression, anxiety, poorer sleep, higher blood pressure and dementia risk.
+D: hlth-holt-lunstad
 H: Who is affected?
 P: In England, around 7% of adults report feeling lonely "often or always", according to the Community Life Survey. Rates are often highest among **young adults**, and among people who are disabled, unemployed, recently bereaved, carers or living alone, not only older people.
 H: Policy responses
 - The UK appointed a **Minister for Loneliness** in 2018 and published a strategy, A Connected Society.
 - **Social prescribing**: GPs and other staff refer people to **link workers**, who connect them with community activities such as walking groups, arts and volunteering.
 - Community design that supports meeting places.
+D: hlth-social-prescribing
 X: Social prescribing in practice.
 > A recently widowed man visits his GP often with aches and low mood.
 > The GP refers him to a social prescribing link worker.
@@ -567,8 +606,11 @@ PRE: Loneliness and social connection
 H: Benefits and risks
 - **Benefits**: social connection, peer support for minority groups, information, creativity, access to help.
 - **Risks**: cyberbullying, harmful content (including self-harm material), social comparison, sleep disruption, excessive use, and exploitation.
+D: hlth-digital-benefits-risks
 H: The evidence debate
 P: Studies disagree about how strongly social media affects young people's mental health. Amy Orben and Andrew Przybylski (2019), analysing large datasets, found that digital technology use explained at most about **0.4%** of the variation in adolescent wellbeing, a very small average association. Others, such as Jonathan Haidt, argue that the spread of smartphones and social media around 2012 contributed substantially to rising anxiety and depression among teenagers, especially girls. Effects probably depend on **what** people do online, **how much**, and **who** they are.
+D: hlth-orben
+D: hlth-social-media-debate
 H: Online safety
 P: The **Online Safety Act 2023** places duties on online platforms to protect users, particularly children, from illegal and harmful content, enforced by Ofcom.
 X: Building healthy digital habits.
@@ -611,11 +653,14 @@ H: Other routes
 - **Universities and workplaces**: counselling and wellbeing services.
 - **Charities**: Mind, Rethink Mental Illness and others offer information and support.
 - **Children and young people**: school staff, school nurses, GPs, CYPMHS, Childline (0800 1111).
+D: hlth-other-routes
 H: Urgent and crisis help
 - **Emergency or immediate risk to life**: call **999** or go to A&E.
 - **Urgent mental health help** in England: **NHS 111**, choosing the mental health option, or local crisis services.
 - **Samaritans**: **116 123**, free, 24 hours.
 - **Shout**: text SHOUT to **85258**.
+D: hlth-help-routes
+D: hlth-supporting-friend
 X: Supporting a friend to get help.
 > Notice changes and choose a quiet time to talk.
 > Listen without judgement and say you are concerned.

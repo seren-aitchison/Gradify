@@ -1,0 +1,52 @@
+{
+ "id": "hlth-building-resilience",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Resilience",
+ "title": "Building resilience",
+ "caption": "Social support is often the most important factor.",
+ "alt": "Actions: learn coping skills, reframing and breaking problems down; look after sleep, activity, diet; build and use support; make meaning from difficulty.",
+ "description": [
+  "Skills.",
+  "Basics.",
+  "Support.",
+  "Meaning."
+ ],
+ "terms": [
+  "coping skills",
+  "social support",
+  "Making meaning"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "together",
+ "expect": [
+  "Coping skills",
+  "Basics",
+  "Support",
+  "Meaning"
+ ],
+ "items": [
+  {
+   "label": "Coping skills",
+   "detail": "reframe, break down",
+   "colour": "a1"
+  },
+  {
+   "label": "Basics",
+   "detail": "sleep, activity, diet",
+   "colour": "a3"
+  },
+  {
+   "label": "Support",
+   "detail": "build and use it",
+   "colour": "a4"
+  },
+  {
+   "label": "Meaning",
+   "detail": "from difficulty",
+   "colour": "a5"
+  }
+ ]
+}

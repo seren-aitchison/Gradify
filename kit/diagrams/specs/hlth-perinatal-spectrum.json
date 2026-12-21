@@ -1,0 +1,45 @@
+{
+ "id": "hlth-perinatal-spectrum",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Perinatal mental health",
+ "title": "Perinatal mental health",
+ "caption": "Midwives and health visitors should ask at every contact (CG192).",
+ "alt": "From most common to rarest: baby blues, common, settles within two weeks; perinatal depression and anxiety, about 1 in 5 overall problems; postpartum psychosis, 1 to 2 per 1,000 births, an emergency.",
+ "description": [
+  "Blues.",
+  "Depression, anxiety.",
+  "Psychosis."
+ ],
+ "terms": [
+  "baby blues",
+  "Perinatal depression and anxiety",
+  "Postpartum psychosis"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "arrowLabel": "rarer, more severe",
+ "expect": [
+  "Baby blues",
+  "Depression, anxiety",
+  "Postpartum psychosis"
+ ],
+ "items": [
+  {
+   "label": "Baby blues",
+   "detail": "common; settles in 2 weeks",
+   "colour": "a1"
+  },
+  {
+   "label": "Depression, anxiety",
+   "detail": "~1 in 5 perinatal problems",
+   "colour": "a3"
+  },
+  {
+   "label": "Postpartum psychosis",
+   "detail": "1–2 per 1,000: emergency",
+   "colour": "a4"
+  }
+ ]
+}

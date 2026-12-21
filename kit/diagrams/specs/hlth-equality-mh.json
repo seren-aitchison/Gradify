@@ -1,0 +1,64 @@
+{
+ "id": "hlth-equality-mh",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Stigma and discrimination",
+ "title": "Mental health and the Equality Act",
+ "caption": "Person-first language helps reduce stigma.",
+ "alt": "Rows: disability if substantial and long-term, 12 months or more, adverse effect on daily activities; employers must not discriminate; reasonable adjustments, flexible hours, adjusted duties.",
+ "description": [
+  "Disability test.",
+  "No discrimination.",
+  "Adjustments."
+ ],
+ "terms": [
+  "Equality Act 2010",
+  "reasonable adjustments",
+  "12 months or more"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Counts as disability",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Substantial, ≥12 months",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Employers",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Must not discriminate",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Adjustments",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Flexible hours, duties",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

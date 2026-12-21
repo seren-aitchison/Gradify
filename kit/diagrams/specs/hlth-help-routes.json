@@ -1,0 +1,53 @@
+{
+ "id": "hlth-help-routes",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Getting help: NHS Talking Therapies and other support",
+ "title": "Where to get help",
+ "caption": "Waiting for a crisis is a mistake: early help prevents problems worsening.",
+ "alt": "By urgency: immediate risk, 999 or A&E; urgent, NHS 111 mental health option or crisis team; someone to talk to now, Samaritans 116 123 or text SHOUT to 85258; ongoing, GP or self-refer to NHS Talking Therapies.",
+ "description": [
+  "999.",
+  "111.",
+  "Samaritans, Shout.",
+  "GP, Talking Therapies."
+ ],
+ "terms": [
+  "NHS 111",
+  "Samaritans",
+  "85258",
+  "self-refer"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "less urgent",
+ "expect": [
+  "Immediate risk",
+  "Urgent",
+  "Talk now",
+  "Ongoing"
+ ],
+ "items": [
+  {
+   "label": "Immediate risk",
+   "detail": "999 or A&E",
+   "colour": "a1"
+  },
+  {
+   "label": "Urgent",
+   "detail": "NHS 111, mental health option",
+   "colour": "a3"
+  },
+  {
+   "label": "Talk now",
+   "detail": "Samaritans 116 123; text SHOUT 85258",
+   "colour": "a4"
+  },
+  {
+   "label": "Ongoing",
+   "detail": "GP; NHS Talking Therapies",
+   "colour": "a5"
+  }
+ ]
+}

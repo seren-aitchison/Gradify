@@ -1,0 +1,64 @@
+{
+ "id": "hlth-mh-prevalence",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Mental health in the UK",
+ "title": "Mental health in numbers",
+ "caption": "Common mental health problems have risen sharply among young women.",
+ "alt": "Rows: adults, about 1 in 6 with a common mental health problem (APMS 2014); ages 8 to 16, about 1 in 5 with a probable disorder (2023); suicides, 6,069 in 2023, 11.4 per 100,000, about three-quarters men.",
+ "description": [
+  "1 in 6.",
+  "1 in 5.",
+  "6,069."
+ ],
+ "terms": [
+  "1 in 6 adults",
+  "1 in 5 aged 8 to 16",
+  "6,069 suicides"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Adults (APMS 2014)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "~1 in 6: common problem",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ages 8–16 (2023)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "~1 in 5: probable disorder",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Suicides 2023",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "6,069; ¾ men",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

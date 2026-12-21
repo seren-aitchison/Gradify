@@ -1,0 +1,52 @@
+{
+ "id": "hlth-phq9",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Depression",
+ "title": "PHQ-9 bands",
+ "caption": "Item 9, on self-harm, always needs follow-up.",
+ "alt": "From highest: 20 to 27 severe; 15 to 19 moderately severe; 10 to 14 moderate; 5 to 9 mild.",
+ "description": [
+  "Severe.",
+  "Moderately severe.",
+  "Moderate.",
+  "Mild."
+ ],
+ "terms": [
+  "PHQ-9",
+  "10–14 moderate",
+  "20–27 severe"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "lower score",
+ "expect": [
+  "20–27",
+  "15–19",
+  "10–14",
+  "5–9"
+ ],
+ "items": [
+  {
+   "label": "20–27",
+   "detail": "severe",
+   "colour": "a1"
+  },
+  {
+   "label": "15–19",
+   "detail": "moderately severe",
+   "colour": "a3"
+  },
+  {
+   "label": "10–14",
+   "detail": "moderate",
+   "colour": "a4"
+  },
+  {
+   "label": "5–9",
+   "detail": "mild",
+   "colour": "a5"
+  }
+ ]
+}

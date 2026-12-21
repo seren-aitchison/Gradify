@@ -1,0 +1,76 @@
+{
+ "id": "hlth-wemwbs",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "The Five Ways to Wellbeing",
+ "title": "WEMWBS",
+ "caption": "Used in national surveys and to evaluate programmes.",
+ "alt": "Rows: 14 positively worded items; each scored 1 to 5; total 14 to 70; short 7-item version.",
+ "description": [
+  "14 items.",
+  "1–5.",
+  "14–70.",
+  "Short form."
+ ],
+ "terms": [
+  "Warwick-Edinburgh Mental Wellbeing Scale",
+  "14 to 70"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Items",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "14, positively worded",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Each",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Scored 1–5",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Total",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "14–70",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Short form",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "7 items",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

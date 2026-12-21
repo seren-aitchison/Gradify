@@ -1,0 +1,75 @@
+{
+ "id": "hlth-social-media-debate",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Digital life and wellbeing",
+ "title": "The social media debate",
+ "caption": "The Online Safety Act 2023 places duties on platforms, enforced by Ofcom.",
+ "alt": "Two columns. Small effect: Orben and Przybylski, at most 0.4% of variation. Large effect: Haidt, smartphones from about 2012 drove rising teen anxiety, especially girls.",
+ "description": [
+  "Small.",
+  "Large."
+ ],
+ "terms": [
+  "Jonathan Haidt",
+  "Online Safety Act 2023",
+  "Ofcom"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Small effect",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Large effect",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Orben, Przybylski",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Haidt",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "≤0.4% of variation",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Smartphones from ~2012",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Average is tiny",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Teen girls most hit",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

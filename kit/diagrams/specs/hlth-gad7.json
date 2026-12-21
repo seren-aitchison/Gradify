@@ -1,0 +1,77 @@
+{
+ "id": "hlth-gad7",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Anxiety",
+ "title": "Scoring the GAD-7",
+ "caption": "It supports, but does not replace, clinical assessment.",
+ "alt": "Rows: seven items; each scored 0 to 3; total 0 to 21; 10 or more suggests moderate anxiety.",
+ "description": [
+  "7 items.",
+  "0–3 each.",
+  "0–21.",
+  "10 or more."
+ ],
+ "terms": [
+  "GAD-7",
+  "10 or more",
+  "0 to 21"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Items",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "7",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Each item",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "0–3",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Total",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "0–21",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "≥ 10",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Moderate anxiety likely",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

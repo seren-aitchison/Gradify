@@ -123,7 +123,7 @@ export const SYLLABUS = `
 * Resilience
 * Loneliness and social connection
 * Digital life and wellbeing
-* Getting help: NHS talking therapies and other support
+* Getting help: NHS Talking Therapies and other support
 7. Health Behaviour and Behaviour Change
 > Explaining health behaviour
 * Why health behaviours matter

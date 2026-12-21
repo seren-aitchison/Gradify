@@ -1,0 +1,35 @@
+{
+ "id": "hlth-suicide-response",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Self-harm and suicide prevention",
+ "title": "Responding to someone at risk",
+ "caption": "Asking directly about suicide does not increase risk.",
+ "alt": "A sequence: ask directly; listen without judgement; help them stay safe, do not promise secrecy; connect with support, 999 if immediate risk.",
+ "description": [
+  "Ask.",
+  "Listen.",
+  "Safety.",
+  "Connect."
+ ],
+ "terms": [
+  "asking directly about suicide does not increase risk",
+  "without judgement"
+ ],
+ "kind": "chain",
+ "end": "Connect to support; 999 if immediate",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "Ask directly"
+  },
+  {
+   "label": "Listen, take seriously"
+  },
+  {
+   "label": "Help stay safe",
+   "note": "no secrecy promise"
+  }
+ ]
+}

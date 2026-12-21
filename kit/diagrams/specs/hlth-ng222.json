@@ -1,0 +1,75 @@
+{
+ "id": "hlth-ng222",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Depression",
+ "title": "Treatment options (NG222)",
+ "caption": "Discuss options and preferences.",
+ "alt": "Two columns. Less severe: guided self-help, group CBT, behavioural activation, group exercise, mindfulness. More severe: individual CBT or behavioural activation, antidepressants, or both.",
+ "description": [
+  "Less severe.",
+  "More severe."
+ ],
+ "terms": [
+  "NG222",
+  "behavioural activation",
+  "antidepressant medication"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Less severe",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "More severe",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Guided self-help",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Individual CBT",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Group CBT, exercise",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Antidepressants",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Mindfulness",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Combination",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -94,7 +94,7 @@ export const IDS = {
   "u06-12": "Resilience",
   "u06-13": "Loneliness and social connection",
   "u06-14": "Digital life and wellbeing",
-  "u06-15": "Getting help: NHS talking therapies and other support",
+  "u06-15": "Getting help: NHS Talking Therapies and other support",
   "u07-01": "Why health behaviours matter",
   "u07-02": "The health belief model",
   "u07-03": "The theory of planned behaviour",

@@ -1,0 +1,42 @@
+{
+ "id": "hlth-mh-bps",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Risk and protective factors for mental health",
+ "title": "Biopsychosocial factors",
+ "caption": "Engel (1977): factors interact.",
+ "alt": "Centre: mental health. Arms: biological, genes, brain chemistry, illness, substances; psychological, thinking styles, coping, trauma; social, relationships, poverty, discrimination.",
+ "description": [
+  "Biological.",
+  "Psychological.",
+  "Social."
+ ],
+ "terms": [
+  "Biological",
+  "Psychological",
+  "Social"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "Mental health"
+ },
+ "arms": [
+  {
+   "label": "Biological",
+   "note": "genes, substances",
+   "dir": 0
+  },
+  {
+   "label": "Psychological",
+   "note": "coping, trauma",
+   "dir": 120
+  },
+  {
+   "label": "Social",
+   "note": "poverty, relationships",
+   "dir": 240
+  }
+ ]
+}

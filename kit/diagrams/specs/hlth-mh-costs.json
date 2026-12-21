@@ -1,0 +1,52 @@
+{
+ "id": "hlth-mh-costs",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Mental health in the UK",
+ "title": "Who bears the cost",
+ "caption": "Estimates run to hundreds of billions of pounds a year in England.",
+ "alt": "Centre: poor mental health. Arms: individuals; families; employers, sickness absence; the NHS; the economy, inactivity.",
+ "description": [
+  "Individuals.",
+  "Families.",
+  "Employers.",
+  "NHS.",
+  "Economy."
+ ],
+ "terms": [
+  "sickness absence",
+  "economic inactivity",
+  "Centre for Mental Health"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Costs"
+ },
+ "arms": [
+  {
+   "label": "Individuals",
+   "note": "quality of life",
+   "dir": 45
+  },
+  {
+   "label": "Families",
+   "dir": 117
+  },
+  {
+   "label": "Employers",
+   "note": "sickness absence",
+   "dir": 189
+  },
+  {
+   "label": "NHS",
+   "dir": 261
+  },
+  {
+   "label": "Economy",
+   "note": "inactivity",
+   "dir": 333
+  }
+ ]
+}

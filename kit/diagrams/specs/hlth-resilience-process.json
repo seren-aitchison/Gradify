@@ -1,0 +1,74 @@
+{
+ "id": "hlth-resilience-process",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Resilience",
+ "title": "Resilience as a process",
+ "caption": "It can change over time and differ across situations.",
+ "alt": "Two columns. Myth: a rare fixed trait. Reality: common adaptive systems, a process that can be built and varies by situation.",
+ "description": [
+  "Myth.",
+  "Reality."
+ ],
+ "terms": [
+  "process",
+  "adaptive systems"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Myth",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Reality",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Rare quality",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Common adaptive systems",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Fixed trait",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "A changing process",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "You have it or not",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Can be built",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

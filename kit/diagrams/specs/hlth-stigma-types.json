@@ -1,0 +1,64 @@
+{
+ "id": "hlth-stigma-types",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Stigma and discrimination",
+ "title": "Three kinds of stigma",
+ "caption": "Goffman (1963); Corrigan's distinctions.",
+ "alt": "Rows: public stigma, stereotypes held by others; self-stigma, internalised, lowers self-esteem; structural stigma, policies and practices that disadvantage.",
+ "description": [
+  "Public.",
+  "Self.",
+  "Structural."
+ ],
+ "terms": [
+  "Public stigma",
+  "Self-stigma",
+  "Structural stigma"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Public",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Others' stereotypes",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Self",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Internalised; lowers hope",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Structural",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Policies that disadvantage",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

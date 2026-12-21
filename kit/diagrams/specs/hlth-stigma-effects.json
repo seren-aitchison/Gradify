@@ -1,0 +1,35 @@
+{
+ "id": "hlth-stigma-effects",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Stigma and discrimination",
+ "title": "How stigma harms",
+ "caption": "Time to Change worked to reduce stigma through contact and campaigns.",
+ "alt": "A sequence: stigma; people delay seeking help; discrimination in work, housing, relationships; isolation and worse outcomes.",
+ "description": [
+  "Stigma.",
+  "Delay.",
+  "Discrimination.",
+  "Worse outcomes."
+ ],
+ "terms": [
+  "delay or avoid seeking help",
+  "Discrimination"
+ ],
+ "kind": "chain",
+ "end": "Isolation, worse outcomes",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Stigma"
+  },
+  {
+   "label": "Delay seeking help"
+  },
+  {
+   "label": "Discrimination",
+   "note": "work, housing"
+  }
+ ]
+}

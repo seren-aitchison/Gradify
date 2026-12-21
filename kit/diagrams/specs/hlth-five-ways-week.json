@@ -1,0 +1,89 @@
+{
+ "id": "hlth-five-ways-week",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "The Five Ways to Wellbeing",
+ "title": "A week with the Five Ways",
+ "caption": "Small actions in each area add up.",
+ "alt": "Rows: connect, call a friend; be active, walk to work; take notice, phone-free walk; keep learning, a new recipe; give, help a neighbour.",
+ "description": [
+  "Connect.",
+  "Active.",
+  "Notice.",
+  "Learn.",
+  "Give."
+ ],
+ "terms": [
+  "Give",
+  "Keep learning"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Connect",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Call a friend",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Be active",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Walk to work",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Take notice",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Phone-free walk",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Keep learning",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "New recipe",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Give",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Help a neighbour",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

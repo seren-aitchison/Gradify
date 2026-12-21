@@ -1,0 +1,54 @@
+{
+ "id": "hlth-mh-inequalities",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Mental health in the UK",
+ "title": "Who is at higher risk",
+ "caption": "Some ethnic minority groups also face differences in access and detention.",
+ "alt": "Centre: higher rates. Arms: poverty; unemployment; long-term physical conditions; LGBTQ+ people; some ethnic minority groups; young women.",
+ "description": [
+  "Poverty.",
+  "Unemployed.",
+  "LTCs.",
+  "LGBTQ+.",
+  "Ethnicity.",
+  "Young women."
+ ],
+ "terms": [
+  "poverty",
+  "LGBTQ+",
+  "long-term physical conditions"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Higher rates"
+ },
+ "arms": [
+  {
+   "label": "Poverty",
+   "dir": 45
+  },
+  {
+   "label": "Unemployment",
+   "dir": 105
+  },
+  {
+   "label": "Long-term conditions",
+   "dir": 165
+  },
+  {
+   "label": "LGBTQ+",
+   "dir": 225
+  },
+  {
+   "label": "Some ethnic minorities",
+   "dir": 285
+  },
+  {
+   "label": "Young women",
+   "dir": 345
+  }
+ ]
+}

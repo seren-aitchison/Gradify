@@ -1,0 +1,50 @@
+{
+ "id": "hlth-suicide-warning",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Self-harm and suicide prevention",
+ "title": "Warning signs",
+ "caption": "Self-harm is a strong risk factor for later suicide.",
+ "alt": "Centre: warning signs. Arms: talking about wanting to die or being a burden; withdrawing; hopelessness or sudden calm; giving away possessions; more alcohol or drugs.",
+ "description": [
+  "Talk.",
+  "Withdraw.",
+  "Hopeless.",
+  "Goodbyes.",
+  "Substances."
+ ],
+ "terms": [
+  "Withdrawing",
+  "Hopelessness",
+  "Giving away possessions"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Warning signs"
+ },
+ "arms": [
+  {
+   "label": "Talks of dying",
+   "note": "or being a burden",
+   "dir": 45
+  },
+  {
+   "label": "Withdraws",
+   "dir": 117
+  },
+  {
+   "label": "Hopeless; sudden calm",
+   "dir": 189
+  },
+  {
+   "label": "Gives things away",
+   "dir": 261
+  },
+  {
+   "label": "More alcohol, drugs",
+   "dir": 333
+  }
+ ]
+}

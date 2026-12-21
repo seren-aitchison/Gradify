@@ -1,0 +1,91 @@
+{
+ "id": "hlth-five-ways-evidence",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "The Five Ways to Wellbeing",
+ "title": "Evidence behind the Five Ways",
+ "caption": "Effects are modest for any single action but add up.",
+ "alt": "Rows: connect, relationships protect health; be active, reduces depressive symptoms; take notice, mindfulness reduces stress; keep learning, confidence and purpose; give, higher life satisfaction.",
+ "description": [
+  "Connect.",
+  "Active.",
+  "Notice.",
+  "Learn.",
+  "Give."
+ ],
+ "terms": [
+  "Connect",
+  "Be active",
+  "Take notice",
+  "Keep learning"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Connect",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Relationships protect",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Be active",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Fewer depressive symptoms",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Take notice",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Mindfulness: less stress",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Keep learning",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Confidence, purpose",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Give",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Life satisfaction",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

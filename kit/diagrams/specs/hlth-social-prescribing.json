@@ -1,0 +1,35 @@
+{
+ "id": "hlth-social-prescribing",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Loneliness and social connection",
+ "title": "Social prescribing",
+ "caption": "UK Minister for Loneliness, 2018: A Connected Society.",
+ "alt": "A sequence: GP or staff notice loneliness; refer to a link worker; link worker finds what matters; connect to walking groups, arts, volunteering.",
+ "description": [
+  "Notice.",
+  "Refer.",
+  "Link worker.",
+  "Activities."
+ ],
+ "terms": [
+  "Social prescribing",
+  "link workers",
+  "Minister for Loneliness"
+ ],
+ "kind": "chain",
+ "end": "Walking group, arts, volunteering",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "GP notices loneliness"
+  },
+  {
+   "label": "Refer to link worker"
+  },
+  {
+   "label": "What matters to you?"
+  }
+ ]
+}

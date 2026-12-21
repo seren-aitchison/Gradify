@@ -1,0 +1,76 @@
+{
+ "id": "hlth-psychosis-symptoms",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Severe mental illness",
+ "title": "Symptoms of psychosis",
+ "caption": "Schizophrenia: persistent psychotic symptoms affecting functioning.",
+ "alt": "Two columns. Positive: hallucinations, often voices; delusions, fixed false beliefs. Negative: low motivation, emotional flatness, social withdrawal.",
+ "description": [
+  "Positive.",
+  "Negative."
+ ],
+ "terms": [
+  "Positive symptoms",
+  "Negative symptoms",
+  "hallucinations",
+  "delusions"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Positive",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Negative",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hallucinations",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Low motivation",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Delusions",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Emotional flatness",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Added experiences",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Social withdrawal",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

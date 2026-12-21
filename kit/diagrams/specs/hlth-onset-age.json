@@ -1,0 +1,50 @@
+{
+ "id": "hlth-onset-age",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Mental health in children and young people",
+ "title": "When mental disorders begin",
+ "caption": "Kessler et al. (2005).",
+ "alt": "Bar chart of the share of lifetime mental disorders that have begun: by age 14 about 50%; by the mid-20s about 75%.",
+ "description": [
+  "By 14: half.",
+  "By mid-20s: three-quarters."
+ ],
+ "terms": [
+  "Kessler",
+  "half",
+  "three-quarters by the mid-20s"
+ ],
+ "categories": [
+  "by age 14",
+  "by mid-20s"
+ ],
+ "values": [
+  50,
+  75
+ ],
+ "range": {
+  "y": [
+   0,
+   100
+  ]
+ },
+ "ticks": [
+  25,
+  50,
+  75,
+  100
+ ],
+ "axisLabels": [
+  "age",
+  "% of lifetime disorders begun"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "by mid-20s",
+   "name": "three-quarters have begun by the mid-20s"
+  }
+ ]
+}

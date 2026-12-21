@@ -1,0 +1,49 @@
+{
+ "id": "hlth-prevention-strategy",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Self-harm and suicide prevention",
+ "title": "Suicide prevention strategy (2023)",
+ "caption": "NICE NG225: don't rely on risk scales alone.",
+ "alt": "Centre: prevention. Arms: high-risk groups; less access to means; crisis support; safer online spaces; support after bereavement by suicide.",
+ "description": [
+  "Groups.",
+  "Means.",
+  "Crisis.",
+  "Online.",
+  "Bereaved."
+ ],
+ "terms": [
+  "access to means",
+  "crisis support",
+  "bereaved by suicide"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Prevention"
+ },
+ "arms": [
+  {
+   "label": "High-risk groups",
+   "dir": 45
+  },
+  {
+   "label": "Restrict means",
+   "dir": 117
+  },
+  {
+   "label": "Crisis support",
+   "dir": 189
+  },
+  {
+   "label": "Safer online",
+   "dir": 261
+  },
+  {
+   "label": "Bereaved support",
+   "dir": 333
+  }
+ ]
+}

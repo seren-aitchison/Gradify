@@ -1,0 +1,77 @@
+{
+ "id": "hlth-protective-factors",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Risk and protective factors for mental health",
+ "title": "Protective factors",
+ "caption": "ACEs: the more adverse childhood experiences, the higher the risk.",
+ "alt": "Rows: individual, problem-solving, activity, sleep; family, secure relationships; community, connection, safe neighbourhoods, schools; structural, income, housing, decent work.",
+ "description": [
+  "Individual.",
+  "Family.",
+  "Community.",
+  "Structural."
+ ],
+ "terms": [
+  "Protective factors",
+  "adverse childhood experiences",
+  "Structural"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Individual",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Problem-solving, sleep",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Family",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Secure relationships",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Community",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Connection, good schools",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Structural",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Income, housing, work",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

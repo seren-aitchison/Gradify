@@ -1,0 +1,48 @@
+{
+ "id": "hlth-resilience-factors",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Resilience",
+ "title": "What builds resilience",
+ "caption": "Masten (2001): 'ordinary magic'.",
+ "alt": "Centre: resilience. Arms: individual, problem-solving and regulation; relational, one caring stable relationship; community, schools and groups; structural, income and housing.",
+ "description": [
+  "Individual.",
+  "Relational.",
+  "Community.",
+  "Structural."
+ ],
+ "terms": [
+  "Resilience",
+  "ordinary magic",
+  "Relational"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Resilience"
+ },
+ "arms": [
+  {
+   "label": "Individual",
+   "note": "problem-solving",
+   "dir": 45
+  },
+  {
+   "label": "Relational",
+   "note": "one caring adult",
+   "dir": 135
+  },
+  {
+   "label": "Community",
+   "note": "schools, faith groups",
+   "dir": 225
+  },
+  {
+   "label": "Structural",
+   "note": "income, housing",
+   "dir": 315
+  }
+ ]
+}

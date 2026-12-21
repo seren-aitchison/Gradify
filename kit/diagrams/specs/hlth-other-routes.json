@@ -1,0 +1,77 @@
+{
+ "id": "hlth-other-routes",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Getting help: NHS Talking Therapies and other support",
+ "title": "Other routes to support",
+ "caption": "NHS Talking Therapies (formerly IAPT) uses stepped care.",
+ "alt": "Rows: GP, assessment, treatment, referral; universities and workplaces, counselling; charities, Mind, Rethink; children and young people, school staff, CYPMHS, Childline.",
+ "description": [
+  "GP.",
+  "Work, university.",
+  "Charities.",
+  "Young people."
+ ],
+ "terms": [
+  "formerly IAPT",
+  "Rethink Mental Illness",
+  "Childline"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "GP",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Assess, treat, refer",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "University, work",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Counselling",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Charities",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Mind, Rethink",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Young people",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "School, CYPMHS, Childline",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "hlth-icd-dsm",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Mental health and mental illness",
+ "title": "How disorders are diagnosed",
+ "caption": "Many distressing problems fall below diagnostic thresholds.",
+ "alt": "Rows: systems, ICD-11 from the WHO, DSM-5-TR from the APA; basis, patterns of symptoms, duration, impact on daily life.",
+ "description": [
+  "ICD-11.",
+  "DSM-5-TR.",
+  "Basis."
+ ],
+ "terms": [
+  "ICD-11",
+  "DSM-5-TR",
+  "diagnostic thresholds"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "ICD-11",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "WHO",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "DSM-5-TR",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "American Psychiatric Association",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Basis",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Symptoms, duration, impact",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

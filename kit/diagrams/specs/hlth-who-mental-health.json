@@ -1,0 +1,44 @@
+{
+ "id": "hlth-who-mental-health",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Mental health and mental illness",
+ "title": "Mental health enables people to",
+ "caption": "WHO definition: a state of mental wellbeing.",
+ "alt": "Centre: mental health. Arms: cope with the stresses of life; realise their abilities; learn and work well; contribute to their community.",
+ "description": [
+  "Cope.",
+  "Realise abilities.",
+  "Learn, work.",
+  "Contribute."
+ ],
+ "terms": [
+  "mental wellbeing",
+  "realise their abilities",
+  "contribute to their community"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Mental health"
+ },
+ "arms": [
+  {
+   "label": "Cope with stress",
+   "dir": 45
+  },
+  {
+   "label": "Realise abilities",
+   "dir": 135
+  },
+  {
+   "label": "Learn, work well",
+   "dir": 225
+  },
+  {
+   "label": "Contribute",
+   "dir": 315
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "hlth-supporting-friend",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Getting help: NHS Talking Therapies and other support",
+ "title": "Supporting a friend to get help",
+ "caption": "If they are at immediate risk, stay and contact emergency services.",
+ "alt": "A sequence: notice changes, choose a quiet time; listen, say you are concerned; help find options, self-referral or GP; immediate risk, stay and call 999.",
+ "description": [
+  "Notice.",
+  "Listen.",
+  "Options.",
+  "Emergency."
+ ],
+ "terms": [
+  "self-referring",
+  "Listen without judgement"
+ ],
+ "kind": "chain",
+ "end": "At risk now: stay, call 999",
+ "steps": [
+  {
+   "label": "Notice, quiet time"
+  },
+  {
+   "label": "Listen, show concern"
+  },
+  {
+   "label": "Find options",
+   "note": "self-referral, GP"
+  }
+ ]
+}

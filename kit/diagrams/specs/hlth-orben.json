@@ -1,0 +1,49 @@
+{
+ "id": "hlth-orben",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Digital life and wellbeing",
+ "title": "How much does technology use explain?",
+ "caption": "Orben and Przybylski (2019): at most about 0.4% of variation in adolescent wellbeing.",
+ "alt": "Bar chart of variation in adolescent wellbeing: explained by digital technology use at most 0.4%; everything else 99.6%.",
+ "description": [
+  "Technology 0.4%.",
+  "Everything else 99.6%."
+ ],
+ "terms": [
+  "0.4%",
+  "Orben"
+ ],
+ "categories": [
+  "technology use",
+  "everything else"
+ ],
+ "values": [
+  0.4,
+  99.6
+ ],
+ "range": {
+  "y": [
+   0,
+   100
+  ]
+ },
+ "ticks": [
+  25,
+  50,
+  75,
+  100
+ ],
+ "axisLabels": [
+  "source",
+  "% of variation"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "everything else",
+   "name": "other factors explain far more"
+  }
+ ]
+}

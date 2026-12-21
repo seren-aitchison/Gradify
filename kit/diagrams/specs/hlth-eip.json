@@ -1,0 +1,35 @@
+{
+ "id": "hlth-eip",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Severe mental illness",
+ "title": "Early intervention in psychosis",
+ "caption": "Early treatment improves return to work or education.",
+ "alt": "A sequence: first episode of psychosis; referral to Early Intervention in Psychosis; treatment within two weeks; medication, family intervention, CBT for psychosis.",
+ "description": [
+  "First episode.",
+  "Referral.",
+  "Two weeks.",
+  "Treatment."
+ ],
+ "terms": [
+  "Early Intervention in Psychosis",
+  "within two weeks",
+  "family intervention"
+ ],
+ "kind": "chain",
+ "end": "Medication, family work, CBTp",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "First episode"
+  },
+  {
+   "label": "Refer to EIP"
+  },
+  {
+   "label": "Start within 2 weeks"
+  }
+ ]
+}

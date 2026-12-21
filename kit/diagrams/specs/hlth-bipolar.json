@@ -1,0 +1,75 @@
+{
+ "id": "hlth-bipolar",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Severe mental illness",
+ "title": "Bipolar disorder",
+ "caption": "Treatment combines mood stabilisers, psychological support and self-management.",
+ "alt": "Two columns. Mania or hypomania: elevated mood, more energy, less need for sleep, risk-taking. Depression: low mood, loss of interest.",
+ "description": [
+  "Mania.",
+  "Depression."
+ ],
+ "terms": [
+  "Bipolar disorder",
+  "mania",
+  "hypomania"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Mania, hypomania",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Depression",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Elevated mood",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Low mood",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Less need for sleep",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Loss of interest",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Risk-taking",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Fatigue",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "hlth-depression-symptoms",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Depression",
+ "title": "Symptoms of depression",
+ "caption": "At least two weeks, most of the day, nearly every day.",
+ "alt": "Two columns. Core: persistent low mood; loss of interest or pleasure, anhedonia. Other: sleep and appetite change, fatigue, poor concentration, worthlessness, slowed or agitated, thoughts of death.",
+ "description": [
+  "Core.",
+  "Other."
+ ],
+ "terms": [
+  "Core symptoms",
+  "anhedonia",
+  "two weeks"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Core",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Other",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Low mood",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Sleep, appetite change",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Anhedonia",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Fatigue, poor focus",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "≥ 2 weeks",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Worthlessness, suicidal thoughts",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

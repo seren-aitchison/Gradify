@@ -1,0 +1,36 @@
+{
+ "id": "hlth-postpartum-psychosis",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Perinatal mental health",
+ "title": "Postpartum psychosis",
+ "caption": "With treatment, most women recover fully.",
+ "alt": "A sequence: sudden onset in the first two weeks; confusion, mania, delusions or hallucinations; same-day urgent help, 999, A&E or crisis team; mother and baby unit.",
+ "description": [
+  "Onset.",
+  "Symptoms.",
+  "Urgent help.",
+  "MBU."
+ ],
+ "terms": [
+  "Postpartum psychosis",
+  "psychiatric emergency",
+  "mother and baby unit"
+ ],
+ "kind": "chain",
+ "end": "Mother and baby unit",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Sudden, first 2 weeks"
+  },
+  {
+   "label": "Confusion, mania, delusions"
+  },
+  {
+   "label": "Same-day help",
+   "note": "999, A&E, crisis team"
+  }
+ ]
+}

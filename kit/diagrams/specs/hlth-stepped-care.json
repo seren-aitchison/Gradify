@@ -1,0 +1,52 @@
+{
+ "id": "hlth-stepped-care",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Anxiety",
+ "title": "Stepped care for anxiety (CG113)",
+ "caption": "People start at the least intensive step likely to help.",
+ "alt": "Steps: 1, identification, information, monitoring; 2, low-intensity, guided self-help; 3, high-intensity CBT or medication; 4, specialist care.",
+ "description": [
+  "1.",
+  "2.",
+  "3.",
+  "4."
+ ],
+ "terms": [
+  "stepped-care",
+  "guided self-help",
+  "cognitive behavioural therapy"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "more intensive",
+ "expect": [
+  "Step 1",
+  "Step 2",
+  "Step 3",
+  "Step 4"
+ ],
+ "items": [
+  {
+   "label": "Step 1",
+   "detail": "identify, inform, monitor",
+   "colour": "a1"
+  },
+  {
+   "label": "Step 2",
+   "detail": "guided self-help",
+   "colour": "a3"
+  },
+  {
+   "label": "Step 3",
+   "detail": "CBT or medication",
+   "colour": "a4"
+  },
+  {
+   "label": "Step 4",
+   "detail": "specialist care",
+   "colour": "a5"
+  }
+ ]
+}

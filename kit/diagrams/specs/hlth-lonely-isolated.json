@@ -1,0 +1,51 @@
+{
+ "id": "hlth-lonely-isolated",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Loneliness and social connection",
+ "title": "Loneliness or isolation",
+ "caption": "People can be isolated without feeling lonely, or lonely in a crowd.",
+ "alt": "Two rows: loneliness, subjective unwelcome lack of wanted connection; social isolation, objective lack of contacts.",
+ "description": [
+  "Loneliness.",
+  "Isolation."
+ ],
+ "terms": [
+  "Loneliness",
+  "Social isolation",
+  "subjective"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Loneliness",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Subjective feeling",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Social isolation",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Objective few contacts",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

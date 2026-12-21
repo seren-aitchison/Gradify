@@ -1,0 +1,74 @@
+{
+ "id": "hlth-blues-vs-depression",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u06",
+ "lesson": "Perinatal mental health",
+ "title": "Blues or depression?",
+ "caption": "Partners can also be affected.",
+ "alt": "Two columns. Baby blues: days after birth, tearful, mood swings, settles within about two weeks. Perinatal depression: lasts longer, affects functioning and bonding, needs support.",
+ "description": [
+  "Blues.",
+  "Depression."
+ ],
+ "terms": [
+  "baby blues",
+  "bonding"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Baby blues",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Perinatal depression",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Days after birth",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Pregnancy to 1 year",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Settles ~2 weeks",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Persists",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "No treatment needed",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Affects bonding",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}
