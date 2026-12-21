@@ -1,0 +1,53 @@
+{
+ "id": "hlth-daly-calc",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "The global burden of disease",
+ "title": "Calculating a DALY",
+ "caption": "DALY = YLL + YLD; one DALY is one lost year of healthy life.",
+ "alt": "Bar chart for one example: YLL 10 years; YLD 4 years; DALY 14.",
+ "description": [
+  "YLL 10.",
+  "YLD 4.",
+  "DALY 14."
+ ],
+ "terms": [
+  "disability-adjusted life year (DALY)",
+  "YLL",
+  "YLD"
+ ],
+ "categories": [
+  "YLL",
+  "YLD",
+  "DALY"
+ ],
+ "values": [
+  10,
+  4,
+  14
+ ],
+ "range": {
+  "y": [
+   0,
+   16
+  ]
+ },
+ "ticks": [
+  4,
+  8,
+  12,
+  16
+ ],
+ "axisLabels": [
+  "component",
+  "years (illustrative)"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "DALY",
+   "name": "DALY is the sum"
+  }
+ ]
+}

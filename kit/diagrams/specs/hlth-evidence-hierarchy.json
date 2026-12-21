@@ -1,0 +1,67 @@
+{
+ "id": "hlth-evidence-hierarchy",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Epidemiological study designs",
+ "title": "Hierarchy of evidence",
+ "caption": "Systematic reviews and meta-analyses sit at the top.",
+ "alt": "From top: systematic review and meta-analysis; RCT; cohort; case-control; cross-sectional and ecological; expert opinion.",
+ "description": [
+  "Reviews.",
+  "RCT.",
+  "Cohort.",
+  "Case-control.",
+  "Cross-sectional.",
+  "Opinion."
+ ],
+ "terms": [
+  "systematic review",
+  "meta-analysis",
+  "randomised controlled trial (RCT)",
+  "Cohort study"
+ ],
+ "shape": "stack",
+ "count": 6,
+ "arrowLabel": "weaker evidence",
+ "expect": [
+  "Systematic review",
+  "RCT",
+  "Cohort",
+  "Case-control",
+  "Cross-sectional, ecological",
+  "Expert opinion"
+ ],
+ "items": [
+  {
+   "label": "Systematic review",
+   "detail": "meta-analysis",
+   "colour": "a1"
+  },
+  {
+   "label": "RCT",
+   "detail": "randomised",
+   "colour": "a3"
+  },
+  {
+   "label": "Cohort",
+   "detail": "follows forward",
+   "colour": "a4"
+  },
+  {
+   "label": "Case-control",
+   "detail": "looks back",
+   "colour": "a5"
+  },
+  {
+   "label": "Cross-sectional, ecological",
+   "detail": null,
+   "colour": "a2"
+  },
+  {
+   "label": "Expert opinion",
+   "detail": null,
+   "colour": "muted"
+  }
+ ]
+}

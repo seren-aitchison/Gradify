@@ -1,0 +1,51 @@
+{
+ "id": "hlth-ottawa-areas",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Health promotion and the Ottawa Charter",
+ "title": "Ottawa Charter: five action areas",
+ "caption": "Three strategies: advocate, enable, mediate.",
+ "alt": "Centre: health promotion. Arms: healthy public policy; supportive environments; community action; personal skills; reorient health services.",
+ "description": [
+  "Policy.",
+  "Environments.",
+  "Community.",
+  "Skills.",
+  "Services."
+ ],
+ "terms": [
+  "healthy public policy",
+  "supportive environments",
+  "community action",
+  "personal skills",
+  "reorient health services"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Health promotion"
+ },
+ "arms": [
+  {
+   "label": "Healthy public policy",
+   "dir": 0
+  },
+  {
+   "label": "Supportive environments",
+   "dir": 72
+  },
+  {
+   "label": "Community action",
+   "dir": 144
+  },
+  {
+   "label": "Personal skills",
+   "dir": 216
+  },
+  {
+   "label": "Reorient services",
+   "dir": 288
+  }
+ ]
+}

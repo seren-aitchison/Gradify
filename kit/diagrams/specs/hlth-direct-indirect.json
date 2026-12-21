@@ -1,0 +1,75 @@
+{
+ "id": "hlth-direct-indirect",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Rates and standardisation",
+ "title": "Direct and indirect standardisation",
+ "caption": "The European Standard Population 2013 is a common standard.",
+ "alt": "Two columns. Direct: local age-specific rates applied to a standard population, gives age-standardised rate. Indirect: standard rates applied to local population, gives expected deaths, compared with observed as SMR.",
+ "description": [
+  "Direct.",
+  "Indirect."
+ ],
+ "terms": [
+  "Direct standardisation",
+  "Indirect standardisation",
+  "standard population"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Direct",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Indirect",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Local rates",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Standard rates",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "× standard population",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "× local population",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Age-standardised rate",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Expected → SMR",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

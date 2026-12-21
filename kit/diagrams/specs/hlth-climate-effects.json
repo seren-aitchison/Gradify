@@ -1,0 +1,60 @@
+{
+ "id": "hlth-climate-effects",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Climate change and health",
+ "title": "Climate change and health",
+ "caption": "Effects fall hardest on those who contributed least: climate justice.",
+ "alt": "Centre: climate change. Arms: heat; extreme weather; infectious diseases; food and water insecurity; air quality; mental health and displacement.",
+ "description": [
+  "Heat.",
+  "Weather.",
+  "Infection.",
+  "Food.",
+  "Air.",
+  "Mental health."
+ ],
+ "terms": [
+  "Heat",
+  "Extreme weather",
+  "Infectious diseases",
+  "Air quality",
+  "climate justice"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Climate change"
+ },
+ "arms": [
+  {
+   "label": "Heat",
+   "note": "heatwave deaths",
+   "dir": 0
+  },
+  {
+   "label": "Extreme weather",
+   "note": "floods, fires",
+   "dir": 60
+  },
+  {
+   "label": "Infections",
+   "note": "mosquitoes, ticks",
+   "dir": 120
+  },
+  {
+   "label": "Food, water",
+   "dir": 180
+  },
+  {
+   "label": "Air quality",
+   "note": "ozone, smoke",
+   "dir": 240
+  },
+  {
+   "label": "Mental health, displacement",
+   "dir": 300
+  }
+ ]
+}

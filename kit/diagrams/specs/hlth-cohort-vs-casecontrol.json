@@ -1,0 +1,75 @@
+{
+ "id": "hlth-cohort-vs-casecontrol",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Epidemiological study designs",
+ "title": "Cohort or case-control?",
+ "caption": "Case-control studies give odds ratios; cohort studies give relative risk.",
+ "alt": "Two columns. Cohort: starts with exposure, follows forward, relative risk, slow and costly, poor for rare disease. Case-control: starts with disease, looks back, odds ratio, quick, good for rare disease, recall bias.",
+ "description": [
+  "Cohort.",
+  "Case-control."
+ ],
+ "terms": [
+  "Cohort study",
+  "Case-control study",
+  "recall bias"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cohort",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Case-control",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Starts from exposure",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Starts from disease",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Relative risk",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Odds ratio",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Slow; poor for rare",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Quick; recall bias",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "hlth-domain-workforce",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "The three domains of public health",
+ "title": "Who works in each domain",
+ "caption": "Skills in surveillance, evidence, policy and leadership support all three.",
+ "alt": "Rows: protection, UKHSA teams, environmental health officers, infection control nurses; improvement, health trainers, community workers, councils; healthcare, consultants advising integrated care boards.",
+ "description": [
+  "Protection staff.",
+  "Improvement staff.",
+  "Healthcare staff."
+ ],
+ "terms": [
+  "environmental health officers",
+  "health trainers",
+  "integrated care boards"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Protection",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "EHOs, infection control",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Improvement",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Health trainers, councils",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Healthcare PH",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Advise ICBs",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

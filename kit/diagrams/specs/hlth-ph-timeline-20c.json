@@ -1,0 +1,48 @@
+{
+ "id": "hlth-ph-timeline-20c",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "A short history of public health",
+ "title": "The twentieth century and after",
+ "caption": "The Black Report and Marmot Review showed persistent inequalities.",
+ "alt": "Timeline: 1948 NHS; 1950 Doll and Hill link smoking to lung cancer; 1980 smallpox eradicated and Black Report; 2007 smoke-free law; 2010 Marmot Review; 2021 UKHSA and OHID replace Public Health England.",
+ "description": [
+  "1948.",
+  "1950.",
+  "1980.",
+  "2007.",
+  "2010.",
+  "2021."
+ ],
+ "terms": [
+  "Doll and Hill",
+  "smallpox",
+  "Black Report",
+  "Marmot Review"
+ ],
+ "kind": "sequence",
+ "end": "2021: UKHSA and OHID",
+ "steps": [
+  {
+   "label": "1948",
+   "note": "NHS"
+  },
+  {
+   "label": "1950",
+   "note": "Doll and Hill"
+  },
+  {
+   "label": "1980",
+   "note": "smallpox gone; Black Report"
+  },
+  {
+   "label": "2007",
+   "note": "smoke-free law"
+  },
+  {
+   "label": "2010",
+   "note": "Marmot Review"
+  }
+ ]
+}

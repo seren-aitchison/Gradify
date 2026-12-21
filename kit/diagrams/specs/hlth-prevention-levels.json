@@ -1,0 +1,53 @@
+{
+ "id": "hlth-prevention-levels",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Levels of prevention",
+ "title": "Levels of prevention",
+ "caption": "Quaternary prevention protects people from over-medicalisation.",
+ "alt": "In order: primary stops disease starting, such as vaccination; secondary detects early, such as screening; tertiary reduces impact, such as rehabilitation; quaternary avoids unnecessary treatment.",
+ "description": [
+  "Primary.",
+  "Secondary.",
+  "Tertiary.",
+  "Quaternary."
+ ],
+ "terms": [
+  "Primary prevention",
+  "Secondary prevention",
+  "Tertiary prevention",
+  "quaternary prevention"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "disease progresses",
+ "expect": [
+  "Primary",
+  "Secondary",
+  "Tertiary",
+  "Quaternary"
+ ],
+ "items": [
+  {
+   "label": "Primary",
+   "detail": "stop it starting: vaccination",
+   "colour": "a1"
+  },
+  {
+   "label": "Secondary",
+   "detail": "find it early: screening",
+   "colour": "a3"
+  },
+  {
+   "label": "Tertiary",
+   "detail": "limit impact: rehab",
+   "colour": "a4"
+  },
+  {
+   "label": "Quaternary",
+   "detail": "avoid overtreatment",
+   "colour": "a5"
+  }
+ ]
+}

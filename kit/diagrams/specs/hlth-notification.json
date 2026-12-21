@@ -1,0 +1,36 @@
+{
+ "id": "hlth-notification",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Health surveillance",
+ "title": "Notifying a disease",
+ "caption": "Health Protection (Notification) Regulations 2010.",
+ "alt": "Steps: doctor suspects a listed disease such as measles; notifies local health protection team without waiting for lab confirmation; team acts with contact tracing and vaccination.",
+ "description": [
+  "Suspect.",
+  "Notify.",
+  "Act."
+ ],
+ "terms": [
+  "Health Protection (Notification) Regulations 2010",
+  "without waiting for laboratory confirmation",
+  "contact tracing"
+ ],
+ "kind": "sequence",
+ "end": "Contact tracing, vaccination",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "Suspected measles",
+   "note": "doctor"
+  },
+  {
+   "label": "Notify HPT",
+   "note": "no need to wait for lab"
+  },
+  {
+   "label": "Team assesses"
+  }
+ ]
+}

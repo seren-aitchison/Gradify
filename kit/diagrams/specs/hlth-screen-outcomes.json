@@ -1,0 +1,78 @@
+{
+ "id": "hlth-screen-outcomes",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Levels of prevention",
+ "title": "Screening outcomes",
+ "caption": "Sensitivity: share of the diseased correctly found. Specificity: share of the healthy correctly cleared.",
+ "alt": "Two-by-two: diseased and test positive, true positive; diseased and test negative, false negative, false reassurance; healthy and test positive, false positive, anxiety; healthy and test negative, true negative.",
+ "description": [
+  "True positive.",
+  "False negative.",
+  "False positive.",
+  "True negative."
+ ],
+ "terms": [
+  "False positives",
+  "false negatives",
+  "sensitivity",
+  "specificity"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Has disease",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "No disease",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Test +: true positive",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Test +: false positive",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Test −: false negative",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Test −: true negative",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "→ sensitivity",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "→ specificity",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

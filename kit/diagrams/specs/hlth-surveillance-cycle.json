@@ -1,0 +1,40 @@
+{
+ "id": "hlth-surveillance-cycle",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Health surveillance",
+ "title": "The surveillance loop",
+ "caption": "Ongoing, systematic, and acted on.",
+ "alt": "Steps: collect data; analyse; interpret; disseminate in time; action, which generates new data.",
+ "description": [
+  "Collect.",
+  "Analyse.",
+  "Interpret.",
+  "Disseminate.",
+  "Act."
+ ],
+ "terms": [
+  "ongoing, systematic",
+  "timely dissemination",
+  "Surveillance"
+ ],
+ "kind": "sequence",
+ "end": "Action",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "Collect"
+  },
+  {
+   "label": "Analyse"
+  },
+  {
+   "label": "Interpret"
+  },
+  {
+   "label": "Disseminate",
+   "note": "timely"
+  }
+ ]
+}

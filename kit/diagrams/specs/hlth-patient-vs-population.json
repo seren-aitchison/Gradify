@@ -1,0 +1,75 @@
+{
+ "id": "hlth-patient-vs-population",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "What public health is",
+ "title": "Two questions",
+ "caption": "The patient of public health is the community.",
+ "alt": "Two columns. Clinician: why did this person become ill; treats one patient; drugs and surgery. Public health: why does this population have so much disease; the community; epidemiology, policy, law, screening.",
+ "description": [
+  "Clinician.",
+  "Public health."
+ ],
+ "terms": [
+  "why did this person become ill",
+  "epidemiology",
+  "community"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Clinician",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Public health",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Why this person?",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Why this population?",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "One patient",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "The community",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Treatment",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Epidemiology, policy, law",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

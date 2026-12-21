@@ -1,0 +1,74 @@
+{
+ "id": "hlth-epi-curve-point",
+ "renderer": "graph",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Outbreak investigation",
+ "title": "Point-source epidemic curve",
+ "caption": "A sharp rise and fall within one incubation period.",
+ "alt": "Graph of cases by hours after a wedding meal: a single sharp peak around 30 hours, falling to near zero by 60 hours.",
+ "description": [
+  "Single sharp peak.",
+  "Over within one incubation period."
+ ],
+ "terms": [
+  "point source",
+  "epidemic curve",
+  "incubation period"
+ ],
+ "range": {
+  "x": [
+   0,
+   72
+  ],
+  "y": [
+   0,
+   25
+  ]
+ },
+ "ticks": [
+  [
+   12,
+   24,
+   36,
+   48,
+   60,
+   72
+  ],
+  [
+   5,
+   10,
+   15,
+   20,
+   25
+  ]
+ ],
+ "height": [
+  340,
+  320
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "hours after the meal",
+  "new cases"
+ ],
+ "curves": [
+  {
+   "expr": "20*exp(-((x-30)^2)/120)",
+   "colour": "a2"
+  }
+ ],
+ "checks": [
+  {
+   "type": "max",
+   "expr": "20*exp(-((x-30)^2)/120)",
+   "domain": [
+    0,
+    72
+   ],
+   "x": 30,
+   "y": 20,
+   "name": "one peak at about 30 hours"
+  }
+ ]
+}

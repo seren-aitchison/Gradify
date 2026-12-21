@@ -1,0 +1,78 @@
+{
+ "id": "hlth-surveillance-types",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Health surveillance",
+ "title": "Types of surveillance",
+ "caption": "Information without action is not surveillance.",
+ "alt": "Rows: passive, routine reports, cheap but under-reports; active, team seeks cases, complete but costly; sentinel, selected sites report in detail; syndromic, symptoms such as NHS 111 calls, early warning.",
+ "description": [
+  "Passive.",
+  "Active.",
+  "Sentinel.",
+  "Syndromic."
+ ],
+ "terms": [
+  "Passive",
+  "Active",
+  "Sentinel",
+  "Syndromic"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Passive",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cheap; under-reports",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Active",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Complete; costly",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Sentinel",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Chosen sites, detail",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Syndromic",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "NHS 111: early warning",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

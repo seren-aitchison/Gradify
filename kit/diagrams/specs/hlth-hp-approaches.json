@@ -1,0 +1,61 @@
+{
+ "id": "hlth-hp-approaches",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Health promotion and the Ottawa Charter",
+ "title": "Five approaches to health promotion",
+ "caption": "From changing individuals to changing society.",
+ "alt": "From individual to structural: medical; behaviour change; educational; empowerment; social change.",
+ "description": [
+  "Medical.",
+  "Behaviour.",
+  "Educational.",
+  "Empowerment.",
+  "Social change."
+ ],
+ "terms": [
+  "Medical",
+  "Behaviour change",
+  "Educational",
+  "Empowerment",
+  "Social change"
+ ],
+ "shape": "stack",
+ "count": 5,
+ "arrowLabel": "more structural",
+ "expect": [
+  "Medical",
+  "Behaviour change",
+  "Educational",
+  "Empowerment",
+  "Social change"
+ ],
+ "items": [
+  {
+   "label": "Medical",
+   "detail": "screening, vaccination",
+   "colour": "a1"
+  },
+  {
+   "label": "Behaviour change",
+   "detail": "individuals",
+   "colour": "a3"
+  },
+  {
+   "label": "Educational",
+   "detail": "knowledge, skills",
+   "colour": "a4"
+  },
+  {
+   "label": "Empowerment",
+   "detail": "communities act",
+   "colour": "a5"
+  },
+  {
+   "label": "Social change",
+   "detail": "taxes, laws",
+   "colour": "a2"
+  }
+ ]
+}

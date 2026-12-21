@@ -1,0 +1,47 @@
+{
+ "id": "hlth-ottawa-strategies",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Health promotion and the Ottawa Charter",
+ "title": "Three strategies",
+ "caption": "Prerequisites for health include peace, shelter, education, food and income.",
+ "alt": "Three blocks: advocate for health; enable people to reach full potential; mediate between interests.",
+ "description": [
+  "Advocate.",
+  "Enable.",
+  "Mediate."
+ ],
+ "terms": [
+  "advocate",
+  "enable",
+  "mediate"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Advocate",
+   "note": "speak for health",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Enable",
+   "note": "full health potential",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Mediate",
+   "note": "between interests",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

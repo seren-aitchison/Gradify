@@ -1,0 +1,57 @@
+{
+ "id": "hlth-dose-response",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Causation and the Bradford Hill viewpoints",
+ "title": "Biological gradient: dose-response",
+ "caption": "More exposure brings more risk (illustrative, based on smoking and lung cancer).",
+ "alt": "Bar chart of relative risk of lung cancer by cigarettes a day: none 1; 1 to 14 about 8; 15 to 24 about 13; 25 or more about 25.",
+ "description": [
+  "None 1.",
+  "Light 8.",
+  "Moderate 13.",
+  "Heavy 25."
+ ],
+ "terms": [
+  "Biological gradient",
+  "dose-response"
+ ],
+ "categories": [
+  "0",
+  "1–14",
+  "15–24",
+  "25+"
+ ],
+ "values": [
+  1,
+  8,
+  13,
+  25
+ ],
+ "range": {
+  "y": [
+   0,
+   30
+  ]
+ },
+ "ticks": [
+  5,
+  10,
+  15,
+  20,
+  25,
+  30
+ ],
+ "axisLabels": [
+  "cigarettes a day",
+  "relative risk (illustrative)"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "25+",
+   "name": "heaviest smokers have highest risk"
+  }
+ ]
+}

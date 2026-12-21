@@ -1,0 +1,90 @@
+{
+ "id": "hlth-ph-bodies-uk",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "What public health is",
+ "title": "Who does public health in the UK",
+ "caption": "Local authorities have led most public health work in England since 2013.",
+ "alt": "Rows: England local, local authorities with directors of public health; England national, UKHSA for threats and OHID for improvement; Scotland, Public Health Scotland; Wales, Public Health Wales; Northern Ireland, Public Health Agency.",
+ "description": [
+  "Local authorities.",
+  "UKHSA and OHID.",
+  "Scotland.",
+  "Wales.",
+  "NI."
+ ],
+ "terms": [
+  "UK Health Security Agency (UKHSA)",
+  "Office for Health Improvement and Disparities (OHID)",
+  "Public Health Scotland"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "England, local",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Local authorities",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "England, threats",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "UKHSA",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "England, improvement",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "OHID",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Scotland, Wales",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "PHS, Public Health Wales",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Northern Ireland",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Public Health Agency",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "hlth-crude-vs-standardised",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Rates and standardisation",
+ "title": "Crude versus age-standardised",
+ "caption": "Seaside towns with many retired residents have high crude death rates.",
+ "alt": "Bar chart of deaths per 1,000: seaside town crude 15, standardised 9; young city crude 7, standardised 10.",
+ "description": [
+  "Seaside crude high.",
+  "Standardised lower.",
+  "City reverses."
+ ],
+ "terms": [
+  "crude rate",
+  "age-standardised rate",
+  "Seaside towns"
+ ],
+ "categories": [
+  "seaside crude",
+  "seaside std",
+  "city crude",
+  "city std"
+ ],
+ "values": [
+  15,
+  9,
+  7,
+  10
+ ],
+ "range": {
+  "y": [
+   0,
+   16
+  ]
+ },
+ "ticks": [
+  4,
+  8,
+  12,
+  16
+ ],
+ "axisLabels": [
+  "rate",
+  "deaths per 1,000 (illustrative)"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "seaside crude",
+   "name": "seaside crude rate is highest"
+  }
+ ]
+}

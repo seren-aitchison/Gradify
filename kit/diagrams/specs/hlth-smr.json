@@ -1,0 +1,61 @@
+{
+ "id": "hlth-smr",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Rates and standardisation",
+ "title": "Reading an SMR",
+ "caption": "SMR = observed ÷ expected × 100.",
+ "alt": "Bar chart of SMRs: town A 80, fewer deaths than expected; England 100; town B 125, more deaths than expected.",
+ "description": [
+  "A 80.",
+  "Standard 100.",
+  "B 125."
+ ],
+ "terms": [
+  "Standardised mortality ratio (SMR)",
+  "observed",
+  "expected"
+ ],
+ "categories": [
+  "town A",
+  "standard",
+  "town B"
+ ],
+ "values": [
+  80,
+  100,
+  125
+ ],
+ "range": {
+  "y": [
+   0,
+   140
+  ]
+ },
+ "ticks": [
+  20,
+  40,
+  60,
+  80,
+  100,
+  120,
+  140
+ ],
+ "axisLabels": [
+  "area",
+  "SMR"
+ ],
+ "marks": [
+  {
+   "y": 100
+  }
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "town B",
+   "name": "town B has excess deaths"
+  }
+ ]
+}

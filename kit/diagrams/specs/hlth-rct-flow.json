@@ -1,0 +1,36 @@
+{
+ "id": "hlth-rct-flow",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Epidemiological study designs",
+ "title": "A randomised controlled trial",
+ "caption": "Randomisation balances known and unknown factors.",
+ "alt": "Steps: recruit participants; randomly allocate; intervention or control, blinded where possible; compare outcomes.",
+ "description": [
+  "Recruit.",
+  "Randomise.",
+  "Blind.",
+  "Compare."
+ ],
+ "terms": [
+  "Randomisation",
+  "Blinding",
+  "control group"
+ ],
+ "kind": "sequence",
+ "end": "Compare outcomes",
+ "steps": [
+  {
+   "label": "Recruit"
+  },
+  {
+   "label": "Randomise",
+   "note": "balances factors"
+  },
+  {
+   "label": "Intervention vs control",
+   "note": "blinded"
+  }
+ ]
+}

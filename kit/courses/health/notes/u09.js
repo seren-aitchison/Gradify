@@ -9,15 +9,18 @@ O: Identify the main organisations responsible for public health in the UK
 PRE: The determinants of health
 H: A definition
 P: The most widely used definition comes from the Acheson Report (1988): public health is "the science and art of preventing disease, prolonging life and promoting health through the organised efforts of society". Three ideas stand out: it focuses on **prevention**, it works at the level of **populations**, and it depends on **collective action**, by governments, communities and organisations, not just individual choices.
+D: hlth-ph-three-ideas
 H: Populations, not just patients
 - A doctor treating a patient asks: *why did this person become ill?* Public health asks: *why does this population have so much of this disease?*
 - The patient is the **community**: a town, a country or a group such as older people or people in prison.
 - Tools include **epidemiology** (measuring disease in populations), health policy, law, screening, vaccination, health education and changes to the environment.
 - Many of the biggest gains in health came from public health measures such as clean water, sanitation, vaccination and smoke-free laws, not from treatment.
+D: hlth-patient-vs-population
 H: Who does public health in the UK?
 - In England, **local authorities** have led most public health work since 2013, with directors of public health; the **UK Health Security Agency (UKHSA)** leads on infectious disease and other threats; the **Office for Health Improvement and Disparities (OHID)** leads on health improvement.
 - Scotland has **Public Health Scotland**, Wales has **Public Health Wales**, and Northern Ireland has the **Public Health Agency**.
 - The NHS, schools, employers, charities and the **World Health Organization** also play important roles.
+D: hlth-ph-bodies-uk
 X: Two views of heart disease.
 > A cardiologist treats a man with a heart attack: medicines, a stent and cardiac rehabilitation.
 > A public health team notices that heart disease is twice as common in the most deprived areas of the city.
@@ -54,14 +57,17 @@ H: The sanitary era
 - **Edwin Chadwick's** *Report on the Sanitary Condition of the Labouring Population* (1842) linked disease with filth and poverty.
 - The **Public Health Act 1848** set up a General Board of Health; the **Public Health Act 1875** required local authorities to provide sewers, clean water and street cleaning.
 - After the "Great Stink" of 1858, Joseph Bazalgette built London's sewer system.
+D: hlth-ph-timeline-19c
 H: John Snow and cholera
 P: In 1854 **John Snow** mapped cholera deaths in Soho, London, and showed they clustered around a water pump in Broad Street. He persuaded the authorities to remove the pump handle. Snow's work is seen as a founding moment of **epidemiology**, because he used data to identify the source of disease before the germ that causes cholera was known.
+D: hlth-snow-method
 H: The twentieth century and after
 - Vaccination expanded, and **smallpox** was declared eradicated by the WHO in 1980.
 - The **NHS** was created in 1948.
 - **Doll and Hill** (1950) showed the link between smoking and lung cancer, leading eventually to advertising bans and the smoke-free law in 2007 in England.
 - The **Black Report** (1980) and the **Marmot Review** (2010) showed persistent health inequalities between social classes.
 - Public health returned to local government in England in 2013; in 2021 **Public Health England** was replaced by UKHSA and OHID after the COVID-19 pandemic.
+D: hlth-ph-timeline-20c
 X: How the cholera map worked.
 > Snow marked each cholera death on a street map of Soho.
 > The deaths clustered around the Broad Street pump.
@@ -98,12 +104,15 @@ H: The three domains
 - **Health protection**: protecting the population from infectious diseases and environmental hazards, such as outbreaks, vaccination programmes, food safety, chemical and radiation incidents and emergency planning.
 - **Health improvement**: helping people to live healthier lives and reducing inequalities, through action on smoking, diet, physical activity, alcohol, housing, education and employment.
 - **Healthcare public health** (improving services): making sure health services are effective, fair and good value, including planning services, deciding which treatments to fund and running screening programmes.
+D: hlth-three-domains
 H: Working together
 P: The Faculty of Public Health uses these three domains, supported by skills in surveillance, assessing evidence, policy and leadership. Most public health problems need all three. For example, tackling tuberculosis needs health protection (tracing contacts), health improvement (better housing and reducing poverty) and healthcare public health (accessible, well-planned TB services).
+D: hlth-tb-three-domains
 H: Who works in each domain?
 - Health protection teams in UKHSA and local authorities, environmental health officers and infection control nurses.
 - Health improvement specialists, health trainers, community workers and local councils.
 - Public health consultants advising NHS commissioners and integrated care boards.
+D: hlth-domain-workforce
 X: Tackling measles.
 > Measles cases rise in a city where MMR vaccine uptake has fallen.
 > Health protection: identify cases, trace contacts and offer vaccination or other protection to those exposed.
@@ -140,12 +149,15 @@ H: Three levels
 - **Secondary prevention** detects disease early, before symptoms, when treatment works better: **screening** for breast, bowel and cervical cancer, and blood pressure checks.
 - **Tertiary prevention** reduces the impact of established disease: rehabilitation after a stroke, cardiac rehabilitation, diabetic foot care.
 - Some writers add **quaternary prevention**: protecting people from over-medicalisation and unnecessary treatment.
+D: hlth-prevention-levels
 H: Screening
 - Screening tests apparently healthy people to identify those at higher risk of a condition, who are then offered diagnostic tests.
 - In 1968, **Wilson and Jungner** set out principles for the WHO, including: the condition should be an important health problem; there should be a recognisable early stage; an accepted treatment; a suitable, acceptable test; and the cost should be balanced against benefit.
 - In the UK, the **UK National Screening Committee** advises which programmes should run.
+D: hlth-wilson-jungner
 H: Benefits and harms
 P: Screening can save lives, as with bowel cancer screening, but it has harms. **False positives** cause anxiety and unnecessary tests; **false negatives** give false reassurance; and **overdiagnosis** finds disease that would never have caused harm, leading to overtreatment. The **sensitivity** of a test is the proportion of people with the disease that it correctly identifies; its **specificity** is the proportion without the disease that it correctly identifies as negative.
+D: hlth-screen-outcomes
 X: Prevention and stroke.
 > Primary: a 50-year-old stops smoking and reduces salt to lower her risk of stroke.
 > Secondary: a pharmacy blood pressure check finds untreated high blood pressure, which is treated before a stroke happens.
@@ -178,17 +190,20 @@ O: Compare different approaches to health promotion
 PRE: Levels of prevention
 H: What health promotion is
 P: The WHO defines health promotion as "the process of enabling people to increase control over, and to improve, their health". It goes beyond giving information: it changes the conditions in which people live so that healthy choices become easier, and it involves communities in decisions.
+D: hlth-ottawa-areas
 H: The Ottawa Charter (1986)
 - Agreed at the first International Conference on Health Promotion in Ottawa, Canada, in 1986.
 - Five **action areas**: build **healthy public policy**; create **supportive environments**; strengthen **community action**; develop **personal skills**; and **reorient health services** towards prevention.
 - Three strategies: **advocate** for health, **enable** people to achieve their full health potential, and **mediate** between different interests in society.
 - Prerequisites for health include peace, shelter, education, food, income, a stable ecosystem, sustainable resources, social justice and equity.
+D: hlth-ottawa-strategies
 H: Approaches to health promotion
 - **Medical**: preventing disease through medical interventions, such as screening and vaccination.
 - **Behaviour change**: encouraging individuals to adopt healthier behaviours.
 - **Educational**: giving knowledge and skills so people can make informed choices.
 - **Empowerment**: helping people and communities identify their own concerns and gain the skills and confidence to act.
 - **Social change**: changing policies and environments, such as taxes, laws and planning.
+D: hlth-hp-approaches
 X: Reducing teenage smoking with the Ottawa Charter.
 > Healthy public policy: a ban on sales of cigarettes and vapes to under-18s, enforced by trading standards.
 > Supportive environments: smoke-free school grounds and youth clubs.
@@ -227,8 +242,11 @@ H: Two approaches
 - **High-risk approach**: identify and treat people at high risk, such as those with very high blood pressure. It is easy to justify to individuals and fits medical care, but it misses most cases and does not change the causes.
 - **Population approach**: shift the whole distribution of a risk factor downwards, for example by reducing salt in processed food. A small change for everyone prevents many cases, but each person gains little and may see no reason to change.
 - Rose argued that the population approach is usually more powerful, though the two can be combined.
+D: hlth-rose-shift
+D: hlth-two-approaches
 H: Proportionate universalism
 P: The Marmot Review (2010) proposed **proportionate universalism**: actions should be universal, but with a scale and intensity proportionate to the level of disadvantage. This tries to combine the reach of the population approach with extra help for those in greatest need, to reduce inequalities rather than widen them.
+D: hlth-proportionate-universalism
 X: Salt and blood pressure.
 > Only a small minority of adults have very high blood pressure, but many more have blood pressure a little above ideal.
 > Treating only the high-risk minority prevents some strokes.
@@ -266,10 +284,13 @@ H: Two measures
 - The **population at risk** excludes people who already have the disease or cannot get it (for example, men for cervical cancer).
 - **Prevalence** counts **all existing** cases at a point in time (point prevalence) or over a period (period prevalence). Prevalence = existing cases ÷ total population, often as a percentage.
 - Incidence measures the **risk** of getting a disease; prevalence measures the **burden** of disease, which matters for planning services.
+D: hlth-incidence-prevalence
 H: How they are linked
 P: For a stable situation, prevalence is roughly incidence × average duration of the disease. A disease that is long-lasting but rarely fatal, such as type 2 diabetes, builds up a high prevalence even with moderate incidence. A short illness, such as a cold, can have high incidence but low prevalence at any moment. Better treatment that keeps people alive longer, without curing them, **raises** prevalence.
+D: hlth-prev-duration
 H: Using the bath analogy
 P: Picture a bath: water flowing in from the tap is **incidence**, the water in the bath is **prevalence**, and water leaving through the plughole is people who recover or die. Prevalence rises if more flows in or less flows out.
+D: hlth-bath-analogy
 X: Diabetes in a town.
 > A town has 20,000 adults. At the start of the year, 2,000 have diabetes and 18,000 do not.
 > During the year, 90 new cases are diagnosed.
@@ -309,8 +330,11 @@ H: Standardisation
 - **Direct standardisation** applies each area's age-specific rates to a **standard population** (such as the European Standard Population 2013), giving an **age-standardised rate**: what the rate would be if each area had the same age structure.
 - **Indirect standardisation** applies standard (often national) age-specific rates to the local population to find the **expected** number of deaths, then compares it with the **observed** number.
 - **Standardised mortality ratio (SMR)** = observed deaths ÷ expected deaths × 100. An SMR of 100 means the same as expected; above 100 means more deaths than expected; below 100 means fewer.
+D: hlth-direct-indirect
+D: hlth-smr
 H: Why it matters
 P: Seaside towns with many retired residents have high crude death rates, even if their residents are healthy for their age. Standardisation removes the effect of age, so that differences reflect other factors such as deprivation, behaviour or health services. Confidence intervals show whether a difference could be due to chance.
+D: hlth-crude-vs-standardised
 X: Comparing two towns.
 > Town A, a retirement area, has a crude death rate of 15 per 1,000; Town B, a university town, has 7 per 1,000.
 > Using national age-specific death rates, Town A would expect 1,500 deaths a year and has 1,350; Town B would expect 600 and has 720.
@@ -347,12 +371,15 @@ H: Relative and attributable risk
 - **Relative risk (RR)** = risk in the exposed ÷ risk in the unexposed. RR = 1 means no association; RR above 1 means higher risk in the exposed; RR below 1 means the exposure is protective.
 - **Attributable risk** (risk difference) = risk in the exposed − risk in the unexposed: the extra risk due to the exposure, if it is causal.
 - Relative risk is calculated in **cohort studies** and trials, which follow people forward from exposure.
+D: hlth-rr-example
 H: Odds ratios
 - In a **case-control study**, the researcher chooses the number of cases and controls, so risk cannot be calculated. Instead, the **odds ratio (OR)** compares the odds of exposure in cases with the odds in controls.
 - From a two-by-two table with exposed cases a, unexposed cases b, exposed controls c and unexposed controls d: OR = (a × d) ÷ (b × c).
 - When the disease is rare, the odds ratio is a good estimate of the relative risk.
+D: hlth-two-by-two
 H: Interpreting results
 P: Results are reported with a **95% confidence interval**, the range within which the true value probably lies. If the interval for an RR or OR includes 1, the result is not statistically significant. A large relative risk with a small attributable risk may matter less to public health than a modest relative risk for a very common exposure.
+D: hlth-ci-reading
 X: Smoking and a disease.
 > In a cohort, 30 of 1,000 smokers and 10 of 1,000 non-smokers develop the disease over 10 years.
 > Risk in smokers = 0.03; risk in non-smokers = 0.01.
@@ -389,10 +416,13 @@ H: Observational designs
 - **Cross-sectional study** (survey): measures exposure and outcome at one point in time, giving prevalence. Cannot show which came first.
 - **Case-control study**: starts with people who have the disease (cases) and compares their past exposures with people who do not (controls). Good for rare diseases and quick, but prone to **recall bias**; gives odds ratios.
 - **Cohort study**: follows people with and without an exposure over time to see who develops disease. Shows the order of events and gives relative risk, but is slow, costly and loses participants; poor for rare diseases. Examples include the British Doctors Study and the Framingham Heart Study.
+D: hlth-cohort-vs-casecontrol
 H: Experimental design
 P: In a **randomised controlled trial (RCT)**, participants are randomly allocated to an intervention or a control group. **Randomisation** balances known and unknown factors between groups, so differences in outcome can be attributed to the intervention. **Blinding** reduces bias. RCTs are the best test of treatments, but can be expensive and are unethical for harmful exposures such as smoking.
+D: hlth-rct-flow
 H: Combining evidence
 P: A **systematic review** finds and appraises all studies on a question; a **meta-analysis** combines their results statistically. These sit at the top of most hierarchies of evidence, above RCTs, then cohort and case-control studies, then cross-sectional and ecological studies and expert opinion.
+D: hlth-evidence-hierarchy
 X: Choosing a design.
 > Question 1: is a rare childhood cancer linked to living near power lines? A case-control study suits a rare disease.
 > Question 2: does a new vaccine prevent flu? An RCT is best.
@@ -429,12 +459,15 @@ H: Bias
 - **Selection bias**: the people studied are not representative or the groups differ in how they were chosen, as in the **healthy worker effect** (workers are healthier than the general population).
 - **Information (measurement) bias**: exposure or outcome is measured inaccurately or differently between groups, such as **recall bias** or **observer bias**.
 - Bias cannot be fixed by a bigger sample; it must be prevented by good design.
+D: hlth-bias-types
 H: Confounding
 - A **confounder** is a factor linked to both the exposure and the outcome, but not on the causal pathway between them, which distorts the apparent association.
 - Example: coffee drinking seems linked to lung cancer, but coffee drinkers are more likely to smoke. Smoking is a confounder.
 - Control confounding by **randomisation**, **restriction** (studying only non-smokers), **matching**, **stratification** (analysing smokers and non-smokers separately) or **multivariable** statistical analysis.
+D: hlth-coffee-confounder
 H: Chance
 P: Even with no bias or confounding, a result may occur by **chance**, especially in small studies. A **p-value** is the probability of a result at least as extreme as the one observed if there were really no association; p below 0.05 is conventionally called statistically significant. A **95% confidence interval** shows the range of plausible values; wider intervals mean less precision. Larger samples reduce the role of chance, but statistical significance does not prove causation or importance.
+D: hlth-bias-confounding-chance
 X: Spotting a confounder.
 > A study finds that people who carry lighters have three times the rate of lung cancer.
 > Lighters do not cause cancer; people who carry lighters are much more likely to smoke.
@@ -468,6 +501,7 @@ O: Apply the viewpoints to evaluate evidence for a causal link
 PRE: Bias, confounding and chance
 H: From association to causation
 P: Once bias, confounding and chance have been considered, the question remains whether an association is **causal**. In 1965 Sir Austin **Bradford Hill** set out nine "viewpoints" to help judge this. He stressed that they are not a checklist and that none, except the right order in time, is essential.
+D: hlth-association-to-cause
 H: The nine viewpoints
 - **Strength**: a strong association (a large relative risk) is less likely to be explained by confounding.
 - **Consistency**: the association is found repeatedly in different studies, places and populations.
@@ -478,6 +512,8 @@ H: The nine viewpoints
 - **Coherence**: the link fits with what is known about the disease.
 - **Experiment**: removing or reducing the exposure reduces the disease.
 - **Analogy**: similar exposures are known to cause similar effects.
+D: hlth-bradford-hill
+D: hlth-dose-response
 H: Using the viewpoints
 P: The viewpoints are used together, weighing the whole body of evidence. Modern approaches add evidence from genetics, such as **Mendelian randomisation**, and from natural experiments. Judgements about causation guide public health action, which often has to be taken before certainty is reached.
 X: Smoking and lung cancer.
@@ -523,10 +559,13 @@ H: The steps
 - **Test the hypothesis** with an analytical study, often a cohort study (such as everyone at a wedding) or a case-control study, plus environmental and laboratory testing.
 - **Control** the outbreak: remove the source, isolate cases, trace contacts, vaccinate or give prophylaxis. Control measures often start early, before the investigation ends.
 - **Communicate** findings to the public and professionals, and write a report with lessons learned.
+D: hlth-outbreak-steps
 H: Epidemic curves
 - A **point source** outbreak (everyone exposed at one time, such as a contaminated meal) gives a sharp rise and fall within one incubation period.
 - A **continuous common source** (such as a contaminated water supply) gives a plateau while exposure continues.
 - **Propagated** (person-to-person) spread gives successive waves, each an incubation period apart.
+D: hlth-epi-curve-point
+D: hlth-epi-curve-shapes
 X: Food poisoning at a wedding.
 > Two days after a wedding, 30 of 120 guests have diarrhoea and vomiting.
 > The team defines a case and interviews all guests about what they ate.
@@ -560,14 +599,17 @@ O: Describe UK surveillance systems, including notifiable diseases
 PRE: Outbreak investigation
 H: What surveillance is
 P: Surveillance is the **ongoing, systematic** collection, analysis and interpretation of health data, and its **timely dissemination** to those who need to act. It detects outbreaks and new threats, tracks trends, sets priorities, evaluates programmes such as vaccination and informs planning. Information without action is not surveillance.
+D: hlth-surveillance-cycle
 H: Types of surveillance
 - **Passive**: health professionals and laboratories report cases routinely. Cheap, but often under-reports.
 - **Active**: the public health team seeks out cases, for example by contacting hospitals during an outbreak. More complete, but more costly.
 - **Sentinel**: a selected network of sites (such as some GP practices) reports in detail, giving trends for conditions like flu.
 - **Syndromic**: monitors symptoms or activity, such as calls to NHS 111 or emergency department attendances, to give early warning before diagnoses are confirmed.
 - Other sources include death registrations, cancer registries, hospital data, wastewater testing and population surveys.
+D: hlth-surveillance-types
 H: Notifiable diseases
 P: Under the **Health Protection (Notification) Regulations 2010** in England, doctors must notify the local health protection team of suspected cases of listed diseases, such as measles, meningococcal disease, tuberculosis and food poisoning, without waiting for laboratory confirmation. Laboratories must notify specified organisms. Scotland, Wales and Northern Ireland have similar laws. Notification allows quick action such as contact tracing and vaccination.
+D: hlth-notification
 X: Spotting flu early.
 > Each winter, syndromic surveillance tracks NHS 111 calls about cold and flu symptoms and GP consultations for influenza-like illness.
 > Sentinel GP practices send swabs to identify which flu strains are circulating.
@@ -603,12 +645,15 @@ H: Measuring burden
 - Counting deaths alone misses conditions that cause long illness but few deaths, such as depression or back pain.
 - The **disability-adjusted life year (DALY)** combines years of life lost through early death (**YLL**) and years lived with disability (**YLD**). One DALY is one lost year of healthy life.
 - The **Global Burden of Disease (GBD) study**, led by the Institute for Health Metrics and Evaluation, estimates DALYs for hundreds of causes in every country.
+D: hlth-daly-calc
 H: The epidemiological transition
 - As countries develop, the main causes of death shift from **infectious diseases** and maternal and child conditions to **non-communicable diseases (NCDs)** such as heart disease, stroke, cancer, diabetes and chronic lung disease.
 - Life expectancy rises and populations age.
 - Many low- and middle-income countries now face a **double burden**: infectious diseases remain common while NCDs rise rapidly.
+D: hlth-epi-transition
 H: Leading causes
 P: Globally, the leading causes of death include ischaemic heart disease, stroke, chronic obstructive pulmonary disease, lower respiratory infections and neonatal conditions. Leading risk factors include high blood pressure, tobacco, air pollution, poor diet, high blood sugar and high body mass index. In low-income countries, diarrhoeal disease, malaria, tuberculosis, HIV and neonatal conditions still cause a large share of DALYs; in high-income countries, heart disease, cancers, mental disorders and musculoskeletal conditions dominate.
+D: hlth-burden-by-income
 X: Calculating a DALY.
 > A disease causes a death at 60 in a population where life expectancy at that age would allow 20 more years: 20 years of life lost (YLL).
 > Another person lives for 10 years with a condition given a disability weight of 0.3: 10 × 0.3 = 3 years lived with disability (YLD).
@@ -643,13 +688,16 @@ H: Global goals
 - The **Millennium Development Goals** (2000 to 2015) included goals on child mortality, maternal health and HIV, malaria and other diseases.
 - They were replaced by the **Sustainable Development Goals (SDGs)**, adopted by the United Nations in 2015 for 2030. **SDG 3** is to "ensure healthy lives and promote well-being for all at all ages", with targets on maternal and child deaths, infectious diseases, non-communicable diseases, mental health, road injuries and universal health coverage.
 - Other goals, such as clean water, gender equality, ending poverty and climate action, also shape health.
+D: hlth-mdg-sdg
 H: Universal health coverage
 P: **Universal health coverage (UHC)** means that all people can use the health services they need, of good quality, without suffering financial hardship. Out-of-pocket payments push many millions of people into poverty each year. Countries reach UHC in different ways, such as tax-funded systems like the NHS or social health insurance.
+D: hlth-uhc
 H: Organisations
 - **World Health Organization (WHO)**: the UN agency for health, founded in 1948. It sets norms and guidelines, coordinates responses to emergencies and supports countries. The **International Health Regulations (2005)** require countries to report certain public health events.
 - **UNICEF**: child health, nutrition and vaccination.
 - **Gavi, the Vaccine Alliance** and **the Global Fund** (to fight AIDS, tuberculosis and malaria): finance programmes in low-income countries.
 - The **World Bank**, foundations such as the Bill and Melinda Gates Foundation, and non-governmental organisations such as Médecins Sans Frontières also play major roles.
+D: hlth-global-orgs
 X: Global action on measles.
 > SDG 3 includes ending preventable deaths of children under 5.
 > WHO and UNICEF set vaccination guidance and buy vaccines; Gavi helps fund measles vaccination in eligible countries.
@@ -690,8 +738,11 @@ H: Indirect effects
 - **Air quality**: heat worsens ground-level ozone, and wildfires produce smoke.
 - **Mental health**: anxiety, distress after disasters and loss of livelihoods.
 - **Displacement and conflict**: people forced to migrate face health risks.
+D: hlth-climate-effects
 H: Vulnerability and co-benefits
 P: Effects fall hardest on **older people**, young children, people with long-term conditions, outdoor workers, people on low incomes and those in low-income countries who have contributed least to emissions, raising questions of **climate justice**. Many actions to cut emissions also improve health directly: active travel (walking and cycling) increases physical activity, cleaner energy reduces air pollution, and diets with more plants and less red meat lower heart disease risk. These are called **health co-benefits**. The NHS in England has set a target to reach net zero emissions.
+D: hlth-co-benefits
+D: hlth-climate-vulnerable
 X: A heatwave plan.
 > A heat-health alert is issued for a region.
 > Care homes check residents' fluid intake and keep rooms cool; GPs contact vulnerable patients.
@@ -728,13 +779,16 @@ H: How pandemics arise
 - A new pathogen to which few people are immune can spread rapidly through travel and dense cities.
 - The **basic reproduction number (R0)** is the average number of people one case infects in a fully susceptible population; if the effective number (R) stays above 1, the epidemic grows.
 - Influenza pandemics occurred in 1918, 1957, 1968 and 2009; COVID-19, caused by SARS-CoV-2, was declared a pandemic by the WHO in March 2020.
+D: hlth-r-growth
 H: Preparing and responding
 - **Preparedness**: surveillance, laboratory capacity, stockpiles of protective equipment, plans and exercises, surge capacity in health services and international reporting under the International Health Regulations.
 - **Non-pharmaceutical interventions**: testing, contact tracing and isolation, hand hygiene, masks, ventilation, social distancing and, in extreme cases, lockdowns.
 - **Medical countermeasures**: vaccines, antivirals and treatments, developed and distributed quickly and fairly.
 - **Communication**: clear, consistent and trusted public information.
+D: hlth-pandemic-response
 H: Lessons from COVID-19
 P: COVID-19 showed the value of fast vaccine development and genomic surveillance, but also exposed weaknesses: gaps in testing capacity early on, shortages of protective equipment, high deaths in care homes, and unequal impacts on older people, ethnic minority groups, people in deprived areas and key workers. Lockdowns reduced transmission but had large economic, educational and mental health costs. The **UK COVID-19 Inquiry** is examining preparedness and the response, and in 2025 WHO member states adopted a **Pandemic Agreement** to strengthen global cooperation.
+D: hlth-covid-lessons
 X: Why R matters.
 > A new virus has an R of 3: each case infects three others.
 > After five generations of spread, one case could lead to about 3 + 9 + 27 + 81 + 243 = 363 further cases.

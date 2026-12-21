@@ -1,0 +1,48 @@
+{
+ "id": "hlth-ph-three-ideas",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "What public health is",
+ "title": "Public health in three ideas",
+ "caption": "Acheson (1988): the science and art of preventing disease, prolonging life and promoting health through the organised efforts of society.",
+ "alt": "Three blocks: prevention; populations; collective action.",
+ "description": [
+  "Prevention.",
+  "Populations.",
+  "Collective action."
+ ],
+ "terms": [
+  "prevention",
+  "populations",
+  "collective action",
+  "Acheson Report"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Prevention",
+   "note": "before illness",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Populations",
+   "note": "not just patients",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Collective action",
+   "note": "society, not only individuals",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "hlth-mdg-sdg",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Global health goals and organisations",
+ "title": "From MDGs to SDGs",
+ "caption": "SDG 3: ensure healthy lives and promote well-being for all at all ages.",
+ "alt": "Timeline: 2000 Millennium Development Goals; 2015 replaced by Sustainable Development Goals; 2030 SDG target date.",
+ "description": [
+  "2000.",
+  "2015.",
+  "2030."
+ ],
+ "terms": [
+  "Millennium Development Goals",
+  "Sustainable Development Goals (SDGs)",
+  "SDG 3"
+ ],
+ "kind": "sequence",
+ "end": "2030 target",
+ "steps": [
+  {
+   "label": "2000",
+   "note": "MDGs"
+  },
+  {
+   "label": "2015",
+   "note": "SDGs adopted"
+  },
+  {
+   "label": "SDG 3",
+   "note": "health for all"
+  }
+ ]
+}

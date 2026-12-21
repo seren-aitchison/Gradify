@@ -1,0 +1,36 @@
+{
+ "id": "hlth-snow-method",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "A short history of public health",
+ "title": "How John Snow found the source",
+ "caption": "He used data to identify the source before the germ was known.",
+ "alt": "Steps: map each cholera death; see deaths cluster around the Broad Street pump; persuade authorities to remove the handle; cases fall.",
+ "description": [
+  "Map.",
+  "Cluster.",
+  "Remove handle.",
+  "Cases fall."
+ ],
+ "terms": [
+  "John Snow",
+  "Broad Street",
+  "pump handle"
+ ],
+ "kind": "sequence",
+ "end": "Founding of epidemiology",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "Map deaths",
+   "note": "Soho, 1854"
+  },
+  {
+   "label": "Cluster at Broad Street pump"
+  },
+  {
+   "label": "Remove pump handle"
+  }
+ ]
+}

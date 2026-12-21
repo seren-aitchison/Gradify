@@ -1,0 +1,37 @@
+{
+ "id": "hlth-bath-analogy",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Incidence and prevalence",
+ "title": "The bath analogy",
+ "caption": "Prevalence rises if more flows in or less flows out.",
+ "alt": "Steps: tap, incidence, new cases flow in; bath, prevalence, people with disease now; plughole, recovery or death flows out.",
+ "description": [
+  "Tap.",
+  "Bath.",
+  "Plughole."
+ ],
+ "terms": [
+  "bath",
+  "incidence",
+  "prevalence",
+  "plughole"
+ ],
+ "kind": "sequence",
+ "end": "Level = in minus out",
+ "steps": [
+  {
+   "label": "Tap: incidence",
+   "note": "new cases in"
+  },
+  {
+   "label": "Bath: prevalence",
+   "note": "cases now"
+  },
+  {
+   "label": "Plughole",
+   "note": "recover or die"
+  }
+ ]
+}

@@ -288534,5 +288534,2793 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "hlth-association-to-cause": {
+  "title": "From association to cause",
+  "caption": "Action often has to be taken before certainty is reached.",
+  "alt": "Steps: association found; rule out bias; rule out confounding; rule out chance; weigh Bradford Hill viewpoints; judge causation.",
+  "description": [
+   "Association.",
+   "Bias.",
+   "Confounding.",
+   "Chance.",
+   "Viewpoints."
+  ],
+  "course": "health",
+  "lesson": "Causation and the Bradford Hill viewpoints",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Causation and the Bradford Hill viewpoints"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-bath-analogy": {
+  "title": "The bath analogy",
+  "caption": "Prevalence rises if more flows in or less flows out.",
+  "alt": "Steps: tap, incidence, new cases flow in; bath, prevalence, people with disease now; plughole, recovery or death flows out.",
+  "description": [
+   "Tap.",
+   "Bath.",
+   "Plughole."
+  ],
+  "course": "health",
+  "lesson": "Incidence and prevalence",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Incidence and prevalence"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-bias-confounding-chance": {
+  "title": "Three explanations to rule out",
+  "caption": "Bias cannot be fixed by a bigger sample.",
+  "alt": "Rows: bias, systematic error, prevent by design; confounding, third factor, randomise, restrict, match, stratify; chance, random error, larger samples and confidence intervals.",
+  "description": [
+   "Bias.",
+   "Confounding.",
+   "Chance."
+  ],
+  "course": "health",
+  "lesson": "Bias, confounding and chance",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Bias, confounding and chance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-bias-types": {
+  "title": "Types of bias",
+  "caption": "Workers are healthier than the general population.",
+  "alt": "Rows: selection bias, healthy worker effect; information bias, recall bias; information bias, observer bias.",
+  "description": [
+   "Selection.",
+   "Recall.",
+   "Observer."
+  ],
+  "course": "health",
+  "lesson": "Bias, confounding and chance",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Bias, confounding and chance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-bradford-hill": {
+  "title": "Bradford Hill's nine viewpoints",
+  "caption": "Not a checklist; only temporality is essential.",
+  "alt": "Rows: strength; consistency; specificity; temporality, essential; biological gradient; plausibility; coherence; experiment; analogy.",
+  "description": [
+   "Strength.",
+   "Consistency.",
+   "Specificity.",
+   "Temporality.",
+   "Gradient.",
+   "Plausibility.",
+   "Coherence.",
+   "Experiment.",
+   "Analogy."
+  ],
+  "course": "health",
+  "lesson": "Causation and the Bradford Hill viewpoints",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Causation and the Bradford Hill viewpoints"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "18 of 18 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-burden-by-income": {
+  "title": "Burden by income level",
+  "caption": "Leading global risk factors include high blood pressure and tobacco.",
+  "alt": "Two columns. Low-income: diarrhoeal disease, malaria, TB, HIV, neonatal conditions. High-income: heart disease, cancers, mental disorders, musculoskeletal conditions.",
+  "description": [
+   "Low-income.",
+   "High-income."
+  ],
+  "course": "health",
+  "lesson": "The global burden of disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: The global burden of disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-ci-reading": {
+  "title": "Reading a confidence interval",
+  "caption": "If the interval includes 1, the result is not statistically significant.",
+  "alt": "Rows: RR 2.0, CI 1.5 to 2.7, significant higher risk; RR 1.3, CI 0.9 to 1.8, includes 1, not significant; RR 0.6, CI 0.4 to 0.9, protective.",
+  "description": [
+   "Harmful.",
+   "Not significant.",
+   "Protective."
+  ],
+  "course": "health",
+  "lesson": "Relative risk and odds ratios",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Relative risk and odds ratios"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-climate-effects": {
+  "title": "Climate change and health",
+  "caption": "Effects fall hardest on those who contributed least: climate justice.",
+  "alt": "Centre: climate change. Arms: heat; extreme weather; infectious diseases; food and water insecurity; air quality; mental health and displacement.",
+  "description": [
+   "Heat.",
+   "Weather.",
+   "Infection.",
+   "Food.",
+   "Air.",
+   "Mental health."
+  ],
+  "course": "health",
+  "lesson": "Climate change and health",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Climate change and health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Heat, Extreme weather, Infections, Food, water, Air quality, Mental health, displacement"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-climate-vulnerable": {
+  "title": "Who is most vulnerable?",
+  "caption": "Heat-associated deaths in recent hot English summers have numbered in the thousands.",
+  "alt": "Rows: older people; young children; long-term conditions; outdoor workers; low incomes and low-income countries.",
+  "description": [
+   "Older.",
+   "Children.",
+   "LTCs.",
+   "Outdoor.",
+   "Low income."
+  ],
+  "course": "health",
+  "lesson": "Climate change and health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Climate change and health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-co-benefits": {
+  "title": "Health co-benefits",
+  "caption": "The NHS in England has a net zero target.",
+  "alt": "Rows: active travel, cuts emissions and increases activity; cleaner energy, cuts emissions and air pollution; plant-rich diets, cuts emissions and heart disease risk.",
+  "description": [
+   "Travel.",
+   "Energy.",
+   "Diet."
+  ],
+  "course": "health",
+  "lesson": "Climate change and health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Climate change and health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-coffee-confounder": {
+  "title": "A confounder",
+  "caption": "Smoking is linked to both coffee drinking and lung cancer.",
+  "alt": "Centre: smoking, the confounder. Arms: linked to coffee drinking; causes lung cancer; produces an apparent coffee–cancer link.",
+  "description": [
+   "Smoking.",
+   "Coffee.",
+   "Lung cancer."
+  ],
+  "course": "health",
+  "lesson": "Bias, confounding and chance",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Bias, confounding and chance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Coffee drinking, Lung cancer, False link"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-cohort-vs-casecontrol": {
+  "title": "Cohort or case-control?",
+  "caption": "Case-control studies give odds ratios; cohort studies give relative risk.",
+  "alt": "Two columns. Cohort: starts with exposure, follows forward, relative risk, slow and costly, poor for rare disease. Case-control: starts with disease, looks back, odds ratio, quick, good for rare disease, recall bias.",
+  "description": [
+   "Cohort.",
+   "Case-control."
+  ],
+  "course": "health",
+  "lesson": "Epidemiological study designs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Epidemiological study designs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-covid-lessons": {
+  "title": "Lessons from COVID-19",
+  "caption": "In 2025 WHO member states adopted a Pandemic Agreement.",
+  "alt": "Two columns. Strengths: fast vaccine development, genomic surveillance. Weaknesses: early testing gaps, PPE shortages, care home deaths, unequal impacts.",
+  "description": [
+   "Strengths.",
+   "Weaknesses."
+  ],
+  "course": "health",
+  "lesson": "Pandemic preparedness",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Pandemic preparedness"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-crude-vs-standardised": {
+  "title": "Crude versus age-standardised",
+  "caption": "Seaside towns with many retired residents have high crude death rates.",
+  "alt": "Bar chart of deaths per 1,000: seaside town crude 15, standardised 9; young city crude 7, standardised 10.",
+  "description": [
+   "Seaside crude high.",
+   "Standardised lower.",
+   "City reverses."
+  ],
+  "course": "health",
+  "lesson": "Rates and standardisation",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Rates and standardisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "seaside crude rate is highest",
+    "ok": true,
+    "detail": "computed seaside crude"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "10 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "10 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-daly-calc": {
+  "title": "Calculating a DALY",
+  "caption": "DALY = YLL + YLD; one DALY is one lost year of healthy life.",
+  "alt": "Bar chart for one example: YLL 10 years; YLD 4 years; DALY 14.",
+  "description": [
+   "YLL 10.",
+   "YLD 4.",
+   "DALY 14."
+  ],
+  "course": "health",
+  "lesson": "The global burden of disease",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: The global burden of disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "DALY is the sum",
+    "ok": true,
+    "detail": "computed DALY"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "9 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "9 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-direct-indirect": {
+  "title": "Direct and indirect standardisation",
+  "caption": "The European Standard Population 2013 is a common standard.",
+  "alt": "Two columns. Direct: local age-specific rates applied to a standard population, gives age-standardised rate. Indirect: standard rates applied to local population, gives expected deaths, compared with observed as SMR.",
+  "description": [
+   "Direct.",
+   "Indirect."
+  ],
+  "course": "health",
+  "lesson": "Rates and standardisation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Rates and standardisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-domain-workforce": {
+  "title": "Who works in each domain",
+  "caption": "Skills in surveillance, evidence, policy and leadership support all three.",
+  "alt": "Rows: protection, UKHSA teams, environmental health officers, infection control nurses; improvement, health trainers, community workers, councils; healthcare, consultants advising integrated care boards.",
+  "description": [
+   "Protection staff.",
+   "Improvement staff.",
+   "Healthcare staff."
+  ],
+  "course": "health",
+  "lesson": "The three domains of public health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: The three domains of public health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-dose-response": {
+  "title": "Biological gradient: dose-response",
+  "caption": "More exposure brings more risk (illustrative, based on smoking and lung cancer).",
+  "alt": "Bar chart of relative risk of lung cancer by cigarettes a day: none 1; 1 to 14 about 8; 15 to 24 about 13; 25 or more about 25.",
+  "description": [
+   "None 1.",
+   "Light 8.",
+   "Moderate 13.",
+   "Heavy 25."
+  ],
+  "course": "health",
+  "lesson": "Causation and the Bradford Hill viewpoints",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Causation and the Bradford Hill viewpoints"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "heaviest smokers have highest risk",
+    "ok": true,
+    "detail": "computed 25+"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "12 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "12 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-epi-curve-point": {
+  "title": "Point-source epidemic curve",
+  "caption": "A sharp rise and fall within one incubation period.",
+  "alt": "Graph of cases by hours after a wedding meal: a single sharp peak around 30 hours, falling to near zero by 60 hours.",
+  "description": [
+   "Single sharp peak.",
+   "Over within one incubation period."
+  ],
+  "course": "health",
+  "lesson": "Outbreak investigation",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Outbreak investigation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "one peak at about 30 hours",
+    "ok": true,
+    "detail": "found (29.999, 20)"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "hlth-epi-curve-shapes": {
+  "title": "Three epidemic curve shapes",
+  "caption": "The shape hints at the source.",
+  "alt": "Rows: point source, sharp rise and fall, a contaminated meal; continuous common source, plateau, contaminated water; propagated, successive waves one incubation period apart, person to person.",
+  "description": [
+   "Point.",
+   "Continuous.",
+   "Propagated."
+  ],
+  "course": "health",
+  "lesson": "Outbreak investigation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Outbreak investigation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-epi-transition": {
+  "title": "The epidemiological transition",
+  "caption": "Many countries now face a double burden.",
+  "alt": "Graph over development: share of burden from infectious disease falls while non-communicable disease rises; the curves cross midway.",
+  "description": [
+   "Infectious falls.",
+   "NCDs rise.",
+   "They cross."
+  ],
+  "course": "health",
+  "lesson": "The global burden of disease",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: The global burden of disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "NCDs reach half midway",
+    "ok": true,
+    "detail": "y(5) = 50"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "hlth-evidence-hierarchy": {
+  "title": "Hierarchy of evidence",
+  "caption": "Systematic reviews and meta-analyses sit at the top.",
+  "alt": "From top: systematic review and meta-analysis; RCT; cohort; case-control; cross-sectional and ecological; expert opinion.",
+  "description": [
+   "Reviews.",
+   "RCT.",
+   "Cohort.",
+   "Case-control.",
+   "Cross-sectional.",
+   "Opinion."
+  ],
+  "course": "health",
+  "lesson": "Epidemiological study designs",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Epidemiological study designs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Systematic review > RCT > Cohort > Case-control > Cross-sectional, ecological > Expert opinion"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "6 layers"
+   },
+   {
+    "name": "the lesson names 6 layers",
+    "ok": true,
+    "detail": "6 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-global-orgs": {
+  "title": "Global health organisations",
+  "caption": "The International Health Regulations (2005) require countries to report certain events.",
+  "alt": "Centre: global health. Arms: WHO; UNICEF; Gavi; the Global Fund; World Bank and foundations; NGOs such as MSF.",
+  "description": [
+   "WHO.",
+   "UNICEF.",
+   "Gavi.",
+   "Global Fund.",
+   "World Bank.",
+   "NGOs."
+  ],
+  "course": "health",
+  "lesson": "Global health goals and organisations",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Global health goals and organisations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "WHO, UNICEF, Gavi, Global Fund, World Bank, Gates, NGOs, e.g. MSF"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-hp-approaches": {
+  "title": "Five approaches to health promotion",
+  "caption": "From changing individuals to changing society.",
+  "alt": "From individual to structural: medical; behaviour change; educational; empowerment; social change.",
+  "description": [
+   "Medical.",
+   "Behaviour.",
+   "Educational.",
+   "Empowerment.",
+   "Social change."
+  ],
+  "course": "health",
+  "lesson": "Health promotion and the Ottawa Charter",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Health promotion and the Ottawa Charter"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Medical > Behaviour change > Educational > Empowerment > Social change"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "5 layers"
+   },
+   {
+    "name": "the lesson names 5 layers",
+    "ok": true,
+    "detail": "5 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-incidence-prevalence": {
+  "title": "Incidence versus prevalence",
+  "caption": "Incidence measures risk; prevalence measures burden.",
+  "alt": "Two columns. Incidence: new cases over a period divided by population at risk, measures risk. Prevalence: all existing cases at a point divided by total population, measures burden for planning.",
+  "description": [
+   "Incidence.",
+   "Prevalence."
+  ],
+  "course": "health",
+  "lesson": "Incidence and prevalence",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Incidence and prevalence"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-mdg-sdg": {
+  "title": "From MDGs to SDGs",
+  "caption": "SDG 3: ensure healthy lives and promote well-being for all at all ages.",
+  "alt": "Timeline: 2000 Millennium Development Goals; 2015 replaced by Sustainable Development Goals; 2030 SDG target date.",
+  "description": [
+   "2000.",
+   "2015.",
+   "2030."
+  ],
+  "course": "health",
+  "lesson": "Global health goals and organisations",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Global health goals and organisations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-notification": {
+  "title": "Notifying a disease",
+  "caption": "Health Protection (Notification) Regulations 2010.",
+  "alt": "Steps: doctor suspects a listed disease such as measles; notifies local health protection team without waiting for lab confirmation; team acts with contact tracing and vaccination.",
+  "description": [
+   "Suspect.",
+   "Notify.",
+   "Act."
+  ],
+  "course": "health",
+  "lesson": "Health surveillance",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Health surveillance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-ottawa-areas": {
+  "title": "Ottawa Charter: five action areas",
+  "caption": "Three strategies: advocate, enable, mediate.",
+  "alt": "Centre: health promotion. Arms: healthy public policy; supportive environments; community action; personal skills; reorient health services.",
+  "description": [
+   "Policy.",
+   "Environments.",
+   "Community.",
+   "Skills.",
+   "Services."
+  ],
+  "course": "health",
+  "lesson": "Health promotion and the Ottawa Charter",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Health promotion and the Ottawa Charter"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Healthy public policy, Supportive environments, Community action, Personal skills, Reorient services"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-ottawa-strategies": {
+  "title": "Three strategies",
+  "caption": "Prerequisites for health include peace, shelter, education, food and income.",
+  "alt": "Three blocks: advocate for health; enable people to reach full potential; mediate between interests.",
+  "description": [
+   "Advocate.",
+   "Enable.",
+   "Mediate."
+  ],
+  "course": "health",
+  "lesson": "Health promotion and the Ottawa Charter",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Health promotion and the Ottawa Charter"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-outbreak-steps": {
+  "title": "Investigating an outbreak",
+  "caption": "Control measures often start early, before the investigation ends.",
+  "alt": "Steps: confirm; define a case; find cases and draw an epidemic curve; form a hypothesis; test it; control; communicate.",
+  "description": [
+   "Confirm.",
+   "Define.",
+   "Find.",
+   "Hypothesis.",
+   "Test.",
+   "Control.",
+   "Communicate."
+  ],
+  "course": "health",
+  "lesson": "Outbreak investigation",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Outbreak investigation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-pandemic-response": {
+  "title": "Preparing and responding",
+  "caption": "Most new human infections are zoonoses.",
+  "alt": "Rows: preparedness, surveillance, labs, stockpiles, exercises; non-pharmaceutical interventions, testing, tracing, masks, ventilation; medical countermeasures, vaccines and antivirals; communication, clear and trusted.",
+  "description": [
+   "Prepare.",
+   "NPIs.",
+   "Vaccines.",
+   "Communicate."
+  ],
+  "course": "health",
+  "lesson": "Pandemic preparedness",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Pandemic preparedness"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-patient-vs-population": {
+  "title": "Two questions",
+  "caption": "The patient of public health is the community.",
+  "alt": "Two columns. Clinician: why did this person become ill; treats one patient; drugs and surgery. Public health: why does this population have so much disease; the community; epidemiology, policy, law, screening.",
+  "description": [
+   "Clinician.",
+   "Public health."
+  ],
+  "course": "health",
+  "lesson": "What public health is",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: What public health is"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-ph-bodies-uk": {
+  "title": "Who does public health in the UK",
+  "caption": "Local authorities have led most public health work in England since 2013.",
+  "alt": "Rows: England local, local authorities with directors of public health; England national, UKHSA for threats and OHID for improvement; Scotland, Public Health Scotland; Wales, Public Health Wales; Northern Ireland, Public Health Agency.",
+  "description": [
+   "Local authorities.",
+   "UKHSA and OHID.",
+   "Scotland.",
+   "Wales.",
+   "NI."
+  ],
+  "course": "health",
+  "lesson": "What public health is",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: What public health is"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-ph-three-ideas": {
+  "title": "Public health in three ideas",
+  "caption": "Acheson (1988): the science and art of preventing disease, prolonging life and promoting health through the organised efforts of society.",
+  "alt": "Three blocks: prevention; populations; collective action.",
+  "description": [
+   "Prevention.",
+   "Populations.",
+   "Collective action."
+  ],
+  "course": "health",
+  "lesson": "What public health is",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: What public health is"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-ph-timeline-19c": {
+  "title": "The sanitary era",
+  "caption": "Many of the biggest gains came from clean water and sewers.",
+  "alt": "Timeline: 1842 Chadwick's report; 1848 Public Health Act; 1854 John Snow and the Broad Street pump; 1858 Great Stink and Bazalgette's sewers; 1875 Public Health Act requires sewers and clean water.",
+  "description": [
+   "1842.",
+   "1848.",
+   "1854.",
+   "1858.",
+   "1875."
+  ],
+  "course": "health",
+  "lesson": "A short history of public health",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: A short history of public health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-ph-timeline-20c": {
+  "title": "The twentieth century and after",
+  "caption": "The Black Report and Marmot Review showed persistent inequalities.",
+  "alt": "Timeline: 1948 NHS; 1950 Doll and Hill link smoking to lung cancer; 1980 smallpox eradicated and Black Report; 2007 smoke-free law; 2010 Marmot Review; 2021 UKHSA and OHID replace Public Health England.",
+  "description": [
+   "1948.",
+   "1950.",
+   "1980.",
+   "2007.",
+   "2010.",
+   "2021."
+  ],
+  "course": "health",
+  "lesson": "A short history of public health",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: A short history of public health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-prev-duration": {
+  "title": "Prevalence ≈ incidence × duration",
+  "caption": "Better treatment that keeps people alive longer raises prevalence.",
+  "alt": "Graph of prevalence against average duration for an incidence of 5 per 1,000 a year: a straight line; 10 years gives 50 per 1,000.",
+  "description": [
+   "Straight line.",
+   "10 years gives 50 per 1,000."
+  ],
+  "course": "health",
+  "lesson": "Incidence and prevalence",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Incidence and prevalence"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 a year for 10 years gives 50 per 1,000",
+    "ok": true,
+    "detail": "y(10) = 50"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "hlth-prevention-levels": {
+  "title": "Levels of prevention",
+  "caption": "Quaternary prevention protects people from over-medicalisation.",
+  "alt": "In order: primary stops disease starting, such as vaccination; secondary detects early, such as screening; tertiary reduces impact, such as rehabilitation; quaternary avoids unnecessary treatment.",
+  "description": [
+   "Primary.",
+   "Secondary.",
+   "Tertiary.",
+   "Quaternary."
+  ],
+  "course": "health",
+  "lesson": "Levels of prevention",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Levels of prevention"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Primary > Secondary > Tertiary > Quaternary"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-proportionate-universalism": {
+  "title": "Proportionate universalism",
+  "caption": "Marmot Review (2010): universal action, scaled to disadvantage.",
+  "alt": "Three blocks of increasing support: least deprived, universal offer; middle, more support; most deprived, most intensive support.",
+  "description": [
+   "Universal.",
+   "More.",
+   "Most."
+  ],
+  "course": "health",
+  "lesson": "The prevention paradox",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: The prevention paradox"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-r-growth": {
+  "title": "Why R matters",
+  "caption": "If R stays above 1, the epidemic grows; below 1 it shrinks.",
+  "alt": "Graph of new cases over generations starting at 100: R 1.5 grows to about 760 by generation 5; R 0.8 falls to about 33.",
+  "description": [
+   "R 1.5 grows.",
+   "R 0.8 shrinks."
+  ],
+  "course": "health",
+  "lesson": "Pandemic preparedness",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Pandemic preparedness"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "R 1.5 gives about 760 by generation 5",
+    "ok": true,
+    "detail": "y(5) = 759.375"
+   },
+   {
+    "name": "R 0.8 gives about 33",
+    "ok": true,
+    "detail": "y(5) = 32.768"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "hlth-rct-flow": {
+  "title": "A randomised controlled trial",
+  "caption": "Randomisation balances known and unknown factors.",
+  "alt": "Steps: recruit participants; randomly allocate; intervention or control, blinded where possible; compare outcomes.",
+  "description": [
+   "Recruit.",
+   "Randomise.",
+   "Blind.",
+   "Compare."
+  ],
+  "course": "health",
+  "lesson": "Epidemiological study designs",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Epidemiological study designs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-rose-shift": {
+  "title": "Shifting the whole distribution",
+  "caption": "A small fall in everyone's blood pressure prevents more cases than treating only the high-risk tail.",
+  "alt": "Graph of the population distribution of systolic blood pressure: a bell curve centred on 130 and a second curve shifted down to 125; the high-risk tail above 160 shrinks.",
+  "description": [
+   "Two bell curves.",
+   "Shifted curve has a smaller tail.",
+   "Small change for everyone."
+  ],
+  "course": "health",
+  "lesson": "The prevention paradox",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: The prevention paradox"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "current curve peaks at 130",
+    "ok": true,
+    "detail": "found (130, 2.66)"
+   },
+   {
+    "name": "shifted curve peaks at 125",
+    "ok": true,
+    "detail": "found (125.001, 2.66)"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "hlth-rr-example": {
+  "title": "Relative and attributable risk",
+  "caption": "RR = 30 ÷ 10 = 3; attributable risk = 30 − 10 = 20 per 1,000.",
+  "alt": "Bar chart of risk per 1,000: exposed 30; unexposed 10.",
+  "description": [
+   "Exposed 30.",
+   "Unexposed 10."
+  ],
+  "course": "health",
+  "lesson": "Relative risk and odds ratios",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Relative risk and odds ratios"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "risk triples in the exposed",
+    "ok": true,
+    "detail": "computed exposed"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "8 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "8 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-screen-outcomes": {
+  "title": "Screening outcomes",
+  "caption": "Sensitivity: share of the diseased correctly found. Specificity: share of the healthy correctly cleared.",
+  "alt": "Two-by-two: diseased and test positive, true positive; diseased and test negative, false negative, false reassurance; healthy and test positive, false positive, anxiety; healthy and test negative, true negative.",
+  "description": [
+   "True positive.",
+   "False negative.",
+   "False positive.",
+   "True negative."
+  ],
+  "course": "health",
+  "lesson": "Levels of prevention",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Levels of prevention"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-smr": {
+  "title": "Reading an SMR",
+  "caption": "SMR = observed ÷ expected × 100.",
+  "alt": "Bar chart of SMRs: town A 80, fewer deaths than expected; England 100; town B 125, more deaths than expected.",
+  "description": [
+   "A 80.",
+   "Standard 100.",
+   "B 125."
+  ],
+  "course": "health",
+  "lesson": "Rates and standardisation",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Rates and standardisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "town B has excess deaths",
+    "ok": true,
+    "detail": "computed town B"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "12 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "12 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-snow-method": {
+  "title": "How John Snow found the source",
+  "caption": "He used data to identify the source before the germ was known.",
+  "alt": "Steps: map each cholera death; see deaths cluster around the Broad Street pump; persuade authorities to remove the handle; cases fall.",
+  "description": [
+   "Map.",
+   "Cluster.",
+   "Remove handle.",
+   "Cases fall."
+  ],
+  "course": "health",
+  "lesson": "A short history of public health",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: A short history of public health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-surveillance-cycle": {
+  "title": "The surveillance loop",
+  "caption": "Ongoing, systematic, and acted on.",
+  "alt": "Steps: collect data; analyse; interpret; disseminate in time; action, which generates new data.",
+  "description": [
+   "Collect.",
+   "Analyse.",
+   "Interpret.",
+   "Disseminate.",
+   "Act."
+  ],
+  "course": "health",
+  "lesson": "Health surveillance",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Health surveillance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-surveillance-types": {
+  "title": "Types of surveillance",
+  "caption": "Information without action is not surveillance.",
+  "alt": "Rows: passive, routine reports, cheap but under-reports; active, team seeks cases, complete but costly; sentinel, selected sites report in detail; syndromic, symptoms such as NHS 111 calls, early warning.",
+  "description": [
+   "Passive.",
+   "Active.",
+   "Sentinel.",
+   "Syndromic."
+  ],
+  "course": "health",
+  "lesson": "Health surveillance",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Health surveillance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-tb-three-domains": {
+  "title": "Tuberculosis needs all three",
+  "caption": "Most public health problems need all three domains.",
+  "alt": "Rows: health protection, tracing contacts; health improvement, better housing and reducing poverty; healthcare public health, accessible well-planned TB services.",
+  "description": [
+   "Contacts.",
+   "Housing.",
+   "Services."
+  ],
+  "course": "health",
+  "lesson": "The three domains of public health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: The three domains of public health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-three-domains": {
+  "title": "Three domains of public health",
+  "caption": "Used by the Faculty of Public Health.",
+  "alt": "Centre: public health. Arms: health protection; health improvement; healthcare public health.",
+  "description": [
+   "Protection.",
+   "Improvement.",
+   "Healthcare."
+  ],
+  "course": "health",
+  "lesson": "The three domains of public health",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: The three domains of public health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Health protection, Health improvement, Healthcare public health"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-two-approaches": {
+  "title": "High-risk or population approach?",
+  "caption": "Rose: the population approach is usually more powerful.",
+  "alt": "Two columns. High-risk: treat people with very high blood pressure, easy to justify, misses most cases. Population: cut salt in processed food, prevents many cases, little gain to each person.",
+  "description": [
+   "High-risk.",
+   "Population."
+  ],
+  "course": "health",
+  "lesson": "The prevention paradox",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: The prevention paradox"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-two-by-two": {
+  "title": "The two-by-two table",
+  "caption": "OR = (a × d) ÷ (b × c).",
+  "alt": "Rows: exposed, a cases, c controls; unexposed, b cases, d controls; odds ratio a times d over b times c.",
+  "description": [
+   "Exposed.",
+   "Unexposed.",
+   "OR."
+  ],
+  "course": "health",
+  "lesson": "Relative risk and odds ratios",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Relative risk and odds ratios"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-uhc": {
+  "title": "Universal health coverage",
+  "caption": "Out-of-pocket payments push millions into poverty each year.",
+  "alt": "Three blocks: all people; services they need of good quality; without financial hardship.",
+  "description": [
+   "Everyone.",
+   "Quality services.",
+   "No hardship."
+  ],
+  "course": "health",
+  "lesson": "Global health goals and organisations",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Global health goals and organisations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-wilson-jungner": {
+  "title": "Wilson and Jungner (1968)",
+  "caption": "The UK National Screening Committee advises which programmes run.",
+  "alt": "Rows: important health problem; recognisable early stage; accepted treatment; suitable acceptable test; cost balanced against benefit.",
+  "description": [
+   "Important.",
+   "Early stage.",
+   "Treatment.",
+   "Test.",
+   "Cost."
+  ],
+  "course": "health",
+  "lesson": "Levels of prevention",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u09.js: Levels of prevention"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

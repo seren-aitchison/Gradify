@@ -1,0 +1,88 @@
+{
+ "id": "hlth-r-growth",
+ "renderer": "graph",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Pandemic preparedness",
+ "title": "Why R matters",
+ "caption": "If R stays above 1, the epidemic grows; below 1 it shrinks.",
+ "alt": "Graph of new cases over generations starting at 100: R 1.5 grows to about 760 by generation 5; R 0.8 falls to about 33.",
+ "description": [
+  "R 1.5 grows.",
+  "R 0.8 shrinks."
+ ],
+ "terms": [
+  "basic reproduction number (R0)",
+  "above 1"
+ ],
+ "range": {
+  "x": [
+   0,
+   5
+  ],
+  "y": [
+   0,
+   800
+  ]
+ },
+ "ticks": [
+  [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  [
+   200,
+   400,
+   600,
+   800
+  ]
+ ],
+ "height": [
+  340,
+  320
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "generation",
+  "new cases"
+ ],
+ "curves": [
+  {
+   "expr": "100*1.5^x",
+   "colour": "a2",
+   "label": "R = 1.5",
+   "labelAt": [
+    3.2,
+    600
+   ]
+  },
+  {
+   "expr": "100*0.8^x",
+   "colour": "a1",
+   "label": "R = 0.8",
+   "labelAt": [
+    3.5,
+    120
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "point",
+   "expr": "100*1.5^x",
+   "x": 5,
+   "y": 759.375,
+   "name": "R 1.5 gives about 760 by generation 5"
+  },
+  {
+   "type": "point",
+   "expr": "100*0.8^x",
+   "x": 5,
+   "y": 32.768,
+   "name": "R 0.8 gives about 33"
+  }
+ ]
+}

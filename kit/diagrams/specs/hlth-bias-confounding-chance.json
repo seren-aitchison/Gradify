@@ -1,0 +1,65 @@
+{
+ "id": "hlth-bias-confounding-chance",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Bias, confounding and chance",
+ "title": "Three explanations to rule out",
+ "caption": "Bias cannot be fixed by a bigger sample.",
+ "alt": "Rows: bias, systematic error, prevent by design; confounding, third factor, randomise, restrict, match, stratify; chance, random error, larger samples and confidence intervals.",
+ "description": [
+  "Bias.",
+  "Confounding.",
+  "Chance."
+ ],
+ "terms": [
+  "Bias",
+  "Confounding",
+  "Chance",
+  "stratification"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Bias",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Prevent by design",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Confounding",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Randomise, match, stratify",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Chance",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Larger samples, CIs",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

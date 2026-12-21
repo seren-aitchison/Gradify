@@ -1,0 +1,44 @@
+{
+ "id": "hlth-ph-timeline-19c",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "A short history of public health",
+ "title": "The sanitary era",
+ "caption": "Many of the biggest gains came from clean water and sewers.",
+ "alt": "Timeline: 1842 Chadwick's report; 1848 Public Health Act; 1854 John Snow and the Broad Street pump; 1858 Great Stink and Bazalgette's sewers; 1875 Public Health Act requires sewers and clean water.",
+ "description": [
+  "1842.",
+  "1848.",
+  "1854.",
+  "1858.",
+  "1875."
+ ],
+ "terms": [
+  "Edwin Chadwick's",
+  "Public Health Act 1848",
+  "Public Health Act 1875",
+  "Bazalgette"
+ ],
+ "kind": "sequence",
+ "end": "1875 Act: sewers, water",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "1842",
+   "note": "Chadwick's report"
+  },
+  {
+   "label": "1848",
+   "note": "Public Health Act"
+  },
+  {
+   "label": "1854",
+   "note": "Snow, Broad Street"
+  },
+  {
+   "label": "1858",
+   "note": "Great Stink, sewers"
+  }
+ ]
+}

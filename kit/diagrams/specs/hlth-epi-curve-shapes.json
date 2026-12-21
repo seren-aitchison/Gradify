@@ -1,0 +1,64 @@
+{
+ "id": "hlth-epi-curve-shapes",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Outbreak investigation",
+ "title": "Three epidemic curve shapes",
+ "caption": "The shape hints at the source.",
+ "alt": "Rows: point source, sharp rise and fall, a contaminated meal; continuous common source, plateau, contaminated water; propagated, successive waves one incubation period apart, person to person.",
+ "description": [
+  "Point.",
+  "Continuous.",
+  "Propagated."
+ ],
+ "terms": [
+  "point source",
+  "continuous common source",
+  "Propagated"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Point source",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "One sharp peak",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Continuous source",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Plateau",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Propagated",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Successive waves",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

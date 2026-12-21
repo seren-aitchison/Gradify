@@ -1,0 +1,78 @@
+{
+ "id": "hlth-pandemic-response",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Pandemic preparedness",
+ "title": "Preparing and responding",
+ "caption": "Most new human infections are zoonoses.",
+ "alt": "Rows: preparedness, surveillance, labs, stockpiles, exercises; non-pharmaceutical interventions, testing, tracing, masks, ventilation; medical countermeasures, vaccines and antivirals; communication, clear and trusted.",
+ "description": [
+  "Prepare.",
+  "NPIs.",
+  "Vaccines.",
+  "Communicate."
+ ],
+ "terms": [
+  "Preparedness",
+  "Non-pharmaceutical interventions",
+  "Medical countermeasures",
+  "zoonoses"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Preparedness",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Surveillance, stockpiles",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "NPIs",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Test, trace, ventilate",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Countermeasures",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Vaccines, antivirals",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Communication",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Clear, trusted",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

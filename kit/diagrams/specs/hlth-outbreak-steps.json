@@ -1,0 +1,50 @@
+{
+ "id": "hlth-outbreak-steps",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Outbreak investigation",
+ "title": "Investigating an outbreak",
+ "caption": "Control measures often start early, before the investigation ends.",
+ "alt": "Steps: confirm; define a case; find cases and draw an epidemic curve; form a hypothesis; test it; control; communicate.",
+ "description": [
+  "Confirm.",
+  "Define.",
+  "Find.",
+  "Hypothesis.",
+  "Test.",
+  "Control.",
+  "Communicate."
+ ],
+ "terms": [
+  "Confirm",
+  "Define a case",
+  "epidemic curve",
+  "Form a hypothesis",
+  "Communicate"
+ ],
+ "kind": "sequence",
+ "end": "Communicate",
+ "steps": [
+  {
+   "label": "Confirm"
+  },
+  {
+   "label": "Define a case"
+  },
+  {
+   "label": "Find cases",
+   "note": "epi curve"
+  },
+  {
+   "label": "Hypothesis"
+  },
+  {
+   "label": "Test it",
+   "note": "cohort, case-control"
+  },
+  {
+   "label": "Control"
+  }
+ ]
+}

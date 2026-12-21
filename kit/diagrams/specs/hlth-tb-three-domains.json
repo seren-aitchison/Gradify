@@ -1,0 +1,64 @@
+{
+ "id": "hlth-tb-three-domains",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "The three domains of public health",
+ "title": "Tuberculosis needs all three",
+ "caption": "Most public health problems need all three domains.",
+ "alt": "Rows: health protection, tracing contacts; health improvement, better housing and reducing poverty; healthcare public health, accessible well-planned TB services.",
+ "description": [
+  "Contacts.",
+  "Housing.",
+  "Services."
+ ],
+ "terms": [
+  "tuberculosis",
+  "tracing contacts",
+  "better housing"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Protection",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Trace contacts",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Improvement",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Housing, poverty",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Healthcare PH",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Well-planned TB services",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

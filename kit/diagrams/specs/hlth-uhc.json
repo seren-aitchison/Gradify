@@ -1,0 +1,45 @@
+{
+ "id": "hlth-uhc",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Global health goals and organisations",
+ "title": "Universal health coverage",
+ "caption": "Out-of-pocket payments push millions into poverty each year.",
+ "alt": "Three blocks: all people; services they need of good quality; without financial hardship.",
+ "description": [
+  "Everyone.",
+  "Quality services.",
+  "No hardship."
+ ],
+ "terms": [
+  "Universal health coverage (UHC)",
+  "financial hardship",
+  "Out-of-pocket payments"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "All people",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Quality services",
+   "note": "they need",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "No financial hardship",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

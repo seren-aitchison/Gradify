@@ -1,0 +1,42 @@
+{
+ "id": "hlth-coffee-confounder",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Bias, confounding and chance",
+ "title": "A confounder",
+ "caption": "Smoking is linked to both coffee drinking and lung cancer.",
+ "alt": "Centre: smoking, the confounder. Arms: linked to coffee drinking; causes lung cancer; produces an apparent coffee–cancer link.",
+ "description": [
+  "Smoking.",
+  "Coffee.",
+  "Lung cancer."
+ ],
+ "terms": [
+  "confounder",
+  "coffee",
+  "Smoking is a confounder"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "Smoking (confounder)"
+ },
+ "arms": [
+  {
+   "label": "Coffee drinking",
+   "note": "more likely to smoke",
+   "dir": 0
+  },
+  {
+   "label": "Lung cancer",
+   "note": "caused by smoking",
+   "dir": 120
+  },
+  {
+   "label": "False link",
+   "note": "coffee → cancer?",
+   "dir": 240
+  }
+ ]
+}

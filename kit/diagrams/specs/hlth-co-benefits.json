@@ -1,0 +1,64 @@
+{
+ "id": "hlth-co-benefits",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Climate change and health",
+ "title": "Health co-benefits",
+ "caption": "The NHS in England has a net zero target.",
+ "alt": "Rows: active travel, cuts emissions and increases activity; cleaner energy, cuts emissions and air pollution; plant-rich diets, cuts emissions and heart disease risk.",
+ "description": [
+  "Travel.",
+  "Energy.",
+  "Diet."
+ ],
+ "terms": [
+  "health co-benefits",
+  "active travel",
+  "net zero"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Active travel",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "More activity",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cleaner energy",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Less air pollution",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "More plants, less red meat",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Less heart disease",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

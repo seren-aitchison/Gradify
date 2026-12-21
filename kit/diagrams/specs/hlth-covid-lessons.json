@@ -1,0 +1,75 @@
+{
+ "id": "hlth-covid-lessons",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Pandemic preparedness",
+ "title": "Lessons from COVID-19",
+ "caption": "In 2025 WHO member states adopted a Pandemic Agreement.",
+ "alt": "Two columns. Strengths: fast vaccine development, genomic surveillance. Weaknesses: early testing gaps, PPE shortages, care home deaths, unequal impacts.",
+ "description": [
+  "Strengths.",
+  "Weaknesses."
+ ],
+ "terms": [
+  "genomic surveillance",
+  "care homes",
+  "Pandemic Agreement"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Strengths",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Weaknesses",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Fast vaccines",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Testing gaps, PPE",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Genomic surveillance",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Care home deaths",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Inquiry under way",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Unequal impacts",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

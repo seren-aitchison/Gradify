@@ -1,0 +1,75 @@
+{
+ "id": "hlth-incidence-prevalence",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Incidence and prevalence",
+ "title": "Incidence versus prevalence",
+ "caption": "Incidence measures risk; prevalence measures burden.",
+ "alt": "Two columns. Incidence: new cases over a period divided by population at risk, measures risk. Prevalence: all existing cases at a point divided by total population, measures burden for planning.",
+ "description": [
+  "Incidence.",
+  "Prevalence."
+ ],
+ "terms": [
+  "Incidence",
+  "Prevalence",
+  "population at risk"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Incidence",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Prevalence",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "New cases",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "All existing cases",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "÷ population at risk",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "÷ total population",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Risk",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Burden",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

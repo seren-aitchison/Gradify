@@ -1,0 +1,65 @@
+{
+ "id": "hlth-bias-types",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Bias, confounding and chance",
+ "title": "Types of bias",
+ "caption": "Workers are healthier than the general population.",
+ "alt": "Rows: selection bias, healthy worker effect; information bias, recall bias; information bias, observer bias.",
+ "description": [
+  "Selection.",
+  "Recall.",
+  "Observer."
+ ],
+ "terms": [
+  "Selection bias",
+  "healthy worker effect",
+  "recall bias",
+  "observer bias"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Selection bias",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Healthy worker effect",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Recall bias",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Cases remember more",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Observer bias",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Measured differently",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

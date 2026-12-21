@@ -1,0 +1,90 @@
+{
+ "id": "hlth-wilson-jungner",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Levels of prevention",
+ "title": "Wilson and Jungner (1968)",
+ "caption": "The UK National Screening Committee advises which programmes run.",
+ "alt": "Rows: important health problem; recognisable early stage; accepted treatment; suitable acceptable test; cost balanced against benefit.",
+ "description": [
+  "Important.",
+  "Early stage.",
+  "Treatment.",
+  "Test.",
+  "Cost."
+ ],
+ "terms": [
+  "Wilson and Jungner",
+  "recognisable early stage",
+  "accepted treatment"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Condition",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Important problem",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Natural history",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Recognisable early stage",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Treatment",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Accepted",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Test",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Suitable, acceptable",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Cost",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Balanced against benefit",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

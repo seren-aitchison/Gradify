@@ -1,0 +1,103 @@
+{
+ "id": "hlth-rose-shift",
+ "renderer": "graph",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "The prevention paradox",
+ "title": "Shifting the whole distribution",
+ "caption": "A small fall in everyone's blood pressure prevents more cases than treating only the high-risk tail.",
+ "alt": "Graph of the population distribution of systolic blood pressure: a bell curve centred on 130 and a second curve shifted down to 125; the high-risk tail above 160 shrinks.",
+ "description": [
+  "Two bell curves.",
+  "Shifted curve has a smaller tail.",
+  "Small change for everyone."
+ ],
+ "terms": [
+  "Population approach",
+  "shift the whole distribution",
+  "High-risk approach"
+ ],
+ "range": {
+  "x": [
+   80,
+   190
+  ],
+  "y": [
+   0,
+   3
+  ]
+ },
+ "ticks": [
+  [
+   100,
+   120,
+   140,
+   160,
+   180
+  ],
+  [
+   1,
+   2,
+   3
+  ]
+ ],
+ "height": [
+  340,
+  320
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "systolic BP (mmHg)",
+  "% of people"
+ ],
+ "curves": [
+  {
+   "expr": "2.66*exp(-((x-130)^2)/450)",
+   "colour": "a2",
+   "label": "now",
+   "labelAt": [
+    150,
+    2.4
+   ]
+  },
+  {
+   "expr": "2.66*exp(-((x-125)^2)/450)",
+   "colour": "a1",
+   "label": "after",
+   "labelAt": [
+    100,
+    2.4
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "x": 160,
+   "label": "high risk"
+  }
+ ],
+ "checks": [
+  {
+   "type": "max",
+   "expr": "2.66*exp(-((x-130)^2)/450)",
+   "domain": [
+    80,
+    190
+   ],
+   "x": 130,
+   "y": 2.66,
+   "name": "current curve peaks at 130"
+  },
+  {
+   "type": "max",
+   "expr": "2.66*exp(-((x-125)^2)/450)",
+   "domain": [
+    80,
+    190
+   ],
+   "x": 125,
+   "y": 2.66,
+   "name": "shifted curve peaks at 125"
+  }
+ ]
+}

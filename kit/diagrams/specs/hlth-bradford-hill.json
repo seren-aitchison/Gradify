@@ -1,0 +1,144 @@
+{
+ "id": "hlth-bradford-hill",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Causation and the Bradford Hill viewpoints",
+ "title": "Bradford Hill's nine viewpoints",
+ "caption": "Not a checklist; only temporality is essential.",
+ "alt": "Rows: strength; consistency; specificity; temporality, essential; biological gradient; plausibility; coherence; experiment; analogy.",
+ "description": [
+  "Strength.",
+  "Consistency.",
+  "Specificity.",
+  "Temporality.",
+  "Gradient.",
+  "Plausibility.",
+  "Coherence.",
+  "Experiment.",
+  "Analogy."
+ ],
+ "terms": [
+  "Strength",
+  "Consistency",
+  "Temporality",
+  "Biological gradient",
+  "Plausibility"
+ ],
+ "cols": 2,
+ "rows": 9,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Strength",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Large RR",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Consistency",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Repeated",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Specificity",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Weak test",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Temporality",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Essential",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Gradient",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Dose-response",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Plausibility",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Mechanism",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Coherence",
+   "col": 0,
+   "row": 6,
+   "colour": "a1"
+  },
+  {
+   "label": "Fits knowledge",
+   "col": 1,
+   "row": 6,
+   "colour": "a1"
+  },
+  {
+   "label": "Experiment",
+   "col": 0,
+   "row": 7,
+   "colour": "a3"
+  },
+  {
+   "label": "Removing it helps",
+   "col": 1,
+   "row": 7,
+   "colour": "a3"
+  },
+  {
+   "label": "Analogy",
+   "col": 0,
+   "row": 8,
+   "colour": "a4"
+  },
+  {
+   "label": "Similar effects",
+   "col": 1,
+   "row": 8,
+   "colour": "a4"
+  }
+ ]
+}

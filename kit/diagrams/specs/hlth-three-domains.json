@@ -1,0 +1,42 @@
+{
+ "id": "hlth-three-domains",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "The three domains of public health",
+ "title": "Three domains of public health",
+ "caption": "Used by the Faculty of Public Health.",
+ "alt": "Centre: public health. Arms: health protection; health improvement; healthcare public health.",
+ "description": [
+  "Protection.",
+  "Improvement.",
+  "Healthcare."
+ ],
+ "terms": [
+  "Health protection",
+  "Health improvement",
+  "Healthcare public health"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "Public health"
+ },
+ "arms": [
+  {
+   "label": "Health protection",
+   "note": "outbreaks, hazards",
+   "dir": 0
+  },
+  {
+   "label": "Health improvement",
+   "note": "lifestyles, inequalities",
+   "dir": 120
+  },
+  {
+   "label": "Healthcare public health",
+   "note": "effective, fair services",
+   "dir": 240
+  }
+ ]
+}

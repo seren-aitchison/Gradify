@@ -1,0 +1,50 @@
+{
+ "id": "hlth-rr-example",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Relative risk and odds ratios",
+ "title": "Relative and attributable risk",
+ "caption": "RR = 30 ÷ 10 = 3; attributable risk = 30 − 10 = 20 per 1,000.",
+ "alt": "Bar chart of risk per 1,000: exposed 30; unexposed 10.",
+ "description": [
+  "Exposed 30.",
+  "Unexposed 10."
+ ],
+ "terms": [
+  "Relative risk (RR)",
+  "Attributable risk",
+  "risk in the exposed"
+ ],
+ "categories": [
+  "exposed",
+  "unexposed"
+ ],
+ "values": [
+  30,
+  10
+ ],
+ "range": {
+  "y": [
+   0,
+   40
+  ]
+ },
+ "ticks": [
+  10,
+  20,
+  30,
+  40
+ ],
+ "axisLabels": [
+  "group",
+  "risk per 1,000"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "exposed",
+   "name": "risk triples in the exposed"
+  }
+ ]
+}

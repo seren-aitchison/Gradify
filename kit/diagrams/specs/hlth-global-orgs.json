@@ -1,0 +1,59 @@
+{
+ "id": "hlth-global-orgs",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Global health goals and organisations",
+ "title": "Global health organisations",
+ "caption": "The International Health Regulations (2005) require countries to report certain events.",
+ "alt": "Centre: global health. Arms: WHO; UNICEF; Gavi; the Global Fund; World Bank and foundations; NGOs such as MSF.",
+ "description": [
+  "WHO.",
+  "UNICEF.",
+  "Gavi.",
+  "Global Fund.",
+  "World Bank.",
+  "NGOs."
+ ],
+ "terms": [
+  "World Health Organization (WHO)",
+  "UNICEF",
+  "Gavi",
+  "Global Fund"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Global health"
+ },
+ "arms": [
+  {
+   "label": "WHO",
+   "note": "norms, emergencies",
+   "dir": 0
+  },
+  {
+   "label": "UNICEF",
+   "note": "child health",
+   "dir": 60
+  },
+  {
+   "label": "Gavi",
+   "note": "vaccines",
+   "dir": 120
+  },
+  {
+   "label": "Global Fund",
+   "note": "AIDS, TB, malaria",
+   "dir": 180
+  },
+  {
+   "label": "World Bank, Gates",
+   "dir": 240
+  },
+  {
+   "label": "NGOs, e.g. MSF",
+   "dir": 300
+  }
+ ]
+}

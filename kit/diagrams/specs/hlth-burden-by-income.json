@@ -1,0 +1,75 @@
+{
+ "id": "hlth-burden-by-income",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "The global burden of disease",
+ "title": "Burden by income level",
+ "caption": "Leading global risk factors include high blood pressure and tobacco.",
+ "alt": "Two columns. Low-income: diarrhoeal disease, malaria, TB, HIV, neonatal conditions. High-income: heart disease, cancers, mental disorders, musculoskeletal conditions.",
+ "description": [
+  "Low-income.",
+  "High-income."
+ ],
+ "terms": [
+  "low-income countries",
+  "high-income countries",
+  "neonatal conditions"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Low-income",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "High-income",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Diarrhoea, malaria",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Heart disease",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "TB, HIV",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cancers",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Neonatal conditions",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Mental, musculoskeletal",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

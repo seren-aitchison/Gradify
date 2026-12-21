@@ -1,0 +1,73 @@
+{
+ "id": "hlth-prev-duration",
+ "renderer": "graph",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Incidence and prevalence",
+ "title": "Prevalence ≈ incidence × duration",
+ "caption": "Better treatment that keeps people alive longer raises prevalence.",
+ "alt": "Graph of prevalence against average duration for an incidence of 5 per 1,000 a year: a straight line; 10 years gives 50 per 1,000.",
+ "description": [
+  "Straight line.",
+  "10 years gives 50 per 1,000."
+ ],
+ "terms": [
+  "incidence × average duration",
+  "raises"
+ ],
+ "range": {
+  "x": [
+   0,
+   20
+  ],
+  "y": [
+   0,
+   100
+  ]
+ },
+ "ticks": [
+  [
+   5,
+   10,
+   15,
+   20
+  ],
+  [
+   25,
+   50,
+   75,
+   100
+  ]
+ ],
+ "height": [
+  340,
+  320
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "average duration (years)",
+  "prevalence per 1,000"
+ ],
+ "curves": [
+  {
+   "expr": "5*x",
+   "colour": "a1"
+  }
+ ],
+ "points": [
+  {
+   "x": 10,
+   "y": 50,
+   "label": "10 years"
+  }
+ ],
+ "checks": [
+  {
+   "type": "point",
+   "expr": "5*x",
+   "x": 10,
+   "y": 50,
+   "name": "5 a year for 10 years gives 50 per 1,000"
+  }
+ ]
+}

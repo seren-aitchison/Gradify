@@ -1,0 +1,64 @@
+{
+ "id": "hlth-ci-reading",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Relative risk and odds ratios",
+ "title": "Reading a confidence interval",
+ "caption": "If the interval includes 1, the result is not statistically significant.",
+ "alt": "Rows: RR 2.0, CI 1.5 to 2.7, significant higher risk; RR 1.3, CI 0.9 to 1.8, includes 1, not significant; RR 0.6, CI 0.4 to 0.9, protective.",
+ "description": [
+  "Harmful.",
+  "Not significant.",
+  "Protective."
+ ],
+ "terms": [
+  "95% confidence interval",
+  "statistically significant",
+  "protective"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "RR 2.0 (1.5–2.7)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Higher risk",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "RR 1.3 (0.9–1.8)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Includes 1: not significant",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "RR 0.6 (0.4–0.9)",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Protective",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

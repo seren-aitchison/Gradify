@@ -1,0 +1,83 @@
+{
+ "id": "hlth-epi-transition",
+ "renderer": "graph",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "The global burden of disease",
+ "title": "The epidemiological transition",
+ "caption": "Many countries now face a double burden.",
+ "alt": "Graph over development: share of burden from infectious disease falls while non-communicable disease rises; the curves cross midway.",
+ "description": [
+  "Infectious falls.",
+  "NCDs rise.",
+  "They cross."
+ ],
+ "terms": [
+  "epidemiological transition",
+  "non-communicable diseases (NCDs)",
+  "double burden"
+ ],
+ "range": {
+  "x": [
+   0,
+   10
+  ],
+  "y": [
+   0,
+   100
+  ]
+ },
+ "ticks": [
+  [
+   2,
+   4,
+   6,
+   8,
+   10
+  ],
+  [
+   25,
+   50,
+   75,
+   100
+  ]
+ ],
+ "height": [
+  340,
+  320
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "development →",
+  "% of burden (illustrative)"
+ ],
+ "curves": [
+  {
+   "expr": "100-90/(1+exp(-(x-5)))",
+   "colour": "a2",
+   "label": "infectious",
+   "labelAt": [
+    8.2,
+    28
+   ]
+  },
+  {
+   "expr": "10+80/(1+exp(-(x-5)))",
+   "colour": "a1",
+   "label": "NCDs",
+   "labelAt": [
+    8.5,
+    80
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "point",
+   "expr": "10+80/(1+exp(-(x-5)))",
+   "x": 5,
+   "y": 50,
+   "name": "NCDs reach half midway"
+  }
+ ]
+}

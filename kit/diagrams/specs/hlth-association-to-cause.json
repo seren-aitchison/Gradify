@@ -1,0 +1,42 @@
+{
+ "id": "hlth-association-to-cause",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u09",
+ "lesson": "Causation and the Bradford Hill viewpoints",
+ "title": "From association to cause",
+ "caption": "Action often has to be taken before certainty is reached.",
+ "alt": "Steps: association found; rule out bias; rule out confounding; rule out chance; weigh Bradford Hill viewpoints; judge causation.",
+ "description": [
+  "Association.",
+  "Bias.",
+  "Confounding.",
+  "Chance.",
+  "Viewpoints."
+ ],
+ "terms": [
+  "causal",
+  "Mendelian randomisation",
+  "viewpoints"
+ ],
+ "kind": "sequence",
+ "end": "Judge causation",
+ "steps": [
+  {
+   "label": "Association"
+  },
+  {
+   "label": "Bias?"
+  },
+  {
+   "label": "Confounding?"
+  },
+  {
+   "label": "Chance?"
+  },
+  {
+   "label": "Weigh viewpoints",
+   "note": "and genetics"
+  }
+ ]
+}
