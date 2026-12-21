@@ -1,0 +1,66 @@
+{
+ "id": "dent-primary-pulp-decision",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Pulp therapy in primary teeth",
+ "title": "Choosing primary pulp treatment",
+ "caption": "A preformed metal crown gives the best seal afterwards.",
+ "alt": "Three rows: vital, no exposure, indirect pulp treatment; vital with exposure and bleeding controlled, pulpotomy with MTA; bleeding uncontrolled or non-vital, pulpectomy with resorbable paste or extraction.",
+ "description": [
+  "Indirect.",
+  "Pulpotomy.",
+  "Pulpectomy."
+ ],
+ "terms": [
+  "Indirect pulp treatment",
+  "Pulpotomy",
+  "Pulpectomy",
+  "resorbable paste",
+  "MTA"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Vital, no exposure",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Indirect pulp treatment",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Exposed, bleeding stops",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Pulpotomy (MTA) + PMC",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Bleeding won't stop, non-vital",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Pulpectomy or extract",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

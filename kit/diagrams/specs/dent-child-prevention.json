@@ -1,0 +1,61 @@
+{
+ "id": "dent-child-prevention",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Caries in children",
+ "title": "Preventing caries in children",
+ "caption": "Supervise brushing until at least 7.",
+ "alt": "Centre: prevention. Arms: fluoride toothpaste twice daily, spit not rinse; supervised brushing; less sugar, only milk or water between meals; fluoride varnish twice a year from 3; fissure sealants; first visit by age one.",
+ "description": [
+  "Toothpaste.",
+  "Supervision.",
+  "Diet.",
+  "Varnish.",
+  "Sealants.",
+  "Early visit."
+ ],
+ "terms": [
+  "fluoride toothpaste",
+  "Supervised brushing",
+  "Fluoride varnish",
+  "Fissure sealants"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Prevention"
+ },
+ "arms": [
+  {
+   "label": "Fluoride paste",
+   "note": "spit, don't rinse",
+   "dir": 0
+  },
+  {
+   "label": "Supervised brushing",
+   "note": "to age 7+",
+   "dir": 60
+  },
+  {
+   "label": "Diet",
+   "note": "milk, water between meals",
+   "dir": 120
+  },
+  {
+   "label": "Varnish",
+   "note": "2×/year from 3",
+   "dir": 180
+  },
+  {
+   "label": "Sealants",
+   "note": "at-risk molars",
+   "dir": 240
+  },
+  {
+   "label": "First visit",
+   "note": "by age 1",
+   "dir": 300
+  }
+ ]
+}

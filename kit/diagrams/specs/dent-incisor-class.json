@@ -1,0 +1,78 @@
+{
+ "id": "dent-incisor-class",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Classification of malocclusion",
+ "title": "British Standards incisor classification",
+ "caption": "Division 2 often has a deep overbite.",
+ "alt": "Four rows: Class I, lower edges at or below the upper cingulum plateau; Class II division 1, behind it, overjet increased; Class II division 2, behind it, upper centrals retroclined; Class III, in front of it, overjet reduced or reversed.",
+ "description": [
+  "I.",
+  "II/1.",
+  "II/2.",
+  "III."
+ ],
+ "terms": [
+  "cingulum plateau",
+  "Class II division 1",
+  "Class II division 2",
+  "reversed overjet"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Class I",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "At cingulum plateau",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Class II div 1",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Behind; overjet ↑",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Class II div 2",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Behind; centrals retroclined",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Class III",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "In front; overjet ↓ or reversed",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

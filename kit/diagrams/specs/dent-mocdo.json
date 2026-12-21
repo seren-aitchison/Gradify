@@ -1,0 +1,52 @@
+{
+ "id": "dent-mocdo",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "The Index of Orthodontic Treatment Need",
+ "title": "MOCDO: the order to check",
+ "caption": "Brook and Shaw, 1989.",
+ "alt": "Centre: worst feature. Arms: missing teeth; overjet; crossbite; displacement of contact points; overbite.",
+ "description": [
+  "Missing.",
+  "Overjet.",
+  "Crossbite.",
+  "Displacement.",
+  "Overbite."
+ ],
+ "terms": [
+  "MOCDO",
+  "Overjet",
+  "Crossbite",
+  "contact points",
+  "Overbite"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Worst feature"
+ },
+ "arms": [
+  {
+   "label": "M: missing",
+   "dir": 0
+  },
+  {
+   "label": "O: overjet",
+   "dir": 72
+  },
+  {
+   "label": "C: crossbite",
+   "dir": 144
+  },
+  {
+   "label": "D: displacement",
+   "note": "contact points",
+   "dir": 216
+  },
+  {
+   "label": "O: overbite",
+   "dir": 288
+  }
+ ]
+}

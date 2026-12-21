@@ -1,0 +1,65 @@
+{
+ "id": "dent-tooth-movement",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Fixed appliances and tooth movement",
+ "title": "Pressure and tension sides",
+ "caption": "Light continuous forces move teeth about 1 mm a month; heavy forces cause hyalinisation.",
+ "alt": "Two columns. Pressure side: PDL compressed, osteoclasts resorb bone. Tension side: PDL stretched, osteoblasts lay down bone.",
+ "description": [
+  "Pressure: resorb.",
+  "Tension: deposit."
+ ],
+ "terms": [
+  "pressure side",
+  "tension side",
+  "osteoclasts",
+  "osteoblasts",
+  "hyalinisation"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Pressure side",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Tension side",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "PDL compressed",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "PDL stretched",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Osteoclasts resorb",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Osteoblasts deposit",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

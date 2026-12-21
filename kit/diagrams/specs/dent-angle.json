@@ -1,0 +1,65 @@
+{
+ "id": "dent-angle",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Classification of malocclusion",
+ "title": "Angle's molar classification",
+ "caption": "Simple, but ignores crowding, vertical and transverse planes and skeletal pattern.",
+ "alt": "Three rows: Class I, upper mesiobuccal cusp in the lower buccal groove; Class II, lower molar distal; Class III, lower molar mesial.",
+ "description": [
+  "I.",
+  "II.",
+  "III."
+ ],
+ "terms": [
+  "Edward Angle",
+  "buccal groove",
+  "distal",
+  "mesial"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Class I",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "MB cusp in buccal groove",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Class II",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lower molar distal",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Class III",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Lower molar mesial",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

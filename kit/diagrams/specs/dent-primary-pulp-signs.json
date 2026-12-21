@@ -1,0 +1,76 @@
+{
+ "id": "dent-primary-pulp-signs",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Pulp therapy in primary teeth",
+ "title": "Reading primary pulp status",
+ "caption": "Sensibility tests are unreliable in primary teeth; check the successor.",
+ "alt": "Two columns. Reversible: pain on eating that settles quickly. Irreversible or necrotic: spontaneous night pain, swelling, sinus, mobility, tenderness, furcation radiolucency, root resorption.",
+ "description": [
+  "Reversible.",
+  "Irreversible or necrotic."
+ ],
+ "terms": [
+  "reversible",
+  "spontaneous",
+  "furcation radiolucency",
+  "root resorption"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Reversible",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Irreversible / necrotic",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Pain on eating",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Spontaneous, night pain",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Settles quickly",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Swelling, sinus",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Normal radiograph",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Furcation radiolucency",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

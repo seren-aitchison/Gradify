@@ -1,0 +1,65 @@
+{
+ "id": "dent-twin-block-effects",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Removable and functional appliances",
+ "title": "What a Twin Block does",
+ "caption": "Best during the pubertal growth spurt; often followed by fixed appliances.",
+ "alt": "Three rows: upper incisors retroclined; lower incisors proclined; some restraint of maxillary growth. Effects are mainly dentoalveolar.",
+ "description": [
+  "Upper retroclined.",
+  "Lower proclined.",
+  "Maxillary restraint."
+ ],
+ "terms": [
+  "Twin Block",
+  "dentoalveolar",
+  "retroclining",
+  "proclining"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Upper incisors",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Retroclined",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Lower incisors",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Proclined",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Maxilla",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Some growth restraint",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

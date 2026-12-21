@@ -1,0 +1,34 @@
+{
+ "id": "dent-retention-plan",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Retention and stability",
+ "title": "Planning retention",
+ "caption": "Patients take responsibility for their retainers; dentists check bonded ones.",
+ "alt": "A sequence: plan retention from the start and in consent; full-time wear at first; then nights; long-term, often lifelong, part-time wear.",
+ "description": [
+  "Plan.",
+  "Full time.",
+  "Nights.",
+  "Lifelong."
+ ],
+ "terms": [
+  "long-term",
+  "full time",
+  "at night"
+ ],
+ "kind": "sequence",
+ "end": "Long-term, often lifelong",
+ "steps": [
+  {
+   "label": "Plan at consent"
+  },
+  {
+   "label": "Full time at first"
+  },
+  {
+   "label": "Then nights"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "dent-ecc-risk",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Caries in children",
+ "title": "Risk factors for early childhood caries",
+ "caption": "Caries is the most common reason for children's GA admissions.",
+ "alt": "Centre: early childhood caries. Arms: frequent sugar, especially bottles or at night; poor plaque control; lack of fluoride; social deprivation; medical conditions.",
+ "description": [
+  "Sugar.",
+  "Plaque.",
+  "Fluoride.",
+  "Deprivation.",
+  "Medical."
+ ],
+ "terms": [
+  "Early childhood caries",
+  "frequent sugar intake",
+  "social deprivation",
+  "inequalities"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Early childhood caries"
+ },
+ "arms": [
+  {
+   "label": "Frequent sugar",
+   "note": "bottles, night",
+   "dir": 0
+  },
+  {
+   "label": "Poor plaque control",
+   "dir": 72
+  },
+  {
+   "label": "Lack of fluoride",
+   "dir": 144
+  },
+  {
+   "label": "Deprivation",
+   "dir": 216
+  },
+  {
+   "label": "Medical conditions",
+   "dir": 288
+  }
+ ]
+}

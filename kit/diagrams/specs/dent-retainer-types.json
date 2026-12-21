@@ -1,0 +1,64 @@
+{
+ "id": "dent-retainer-types",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Retention and stability",
+ "title": "Types of retainer",
+ "caption": "Cochrane: insufficient evidence to favour one type.",
+ "alt": "Three rows: vacuum-formed, cheap and aesthetic; Hawley, acrylic and labial bow, allows settling; bonded wire, for poor stability, can break unnoticed.",
+ "description": [
+  "Vacuum-formed.",
+  "Hawley.",
+  "Bonded."
+ ],
+ "terms": [
+  "Vacuum-formed retainers",
+  "Hawley retainers",
+  "Bonded (fixed) retainers"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Vacuum-formed",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cheap, clear",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hawley",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Allows settling",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Bonded wire",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Poor stability; may break",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

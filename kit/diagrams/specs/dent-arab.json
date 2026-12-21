@@ -1,0 +1,49 @@
+{
+ "id": "dent-arab",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Removable and functional appliances",
+ "title": "ARAB: parts of a removable appliance",
+ "caption": "Removable appliances can only tip teeth.",
+ "alt": "Centre: removable appliance. Arms: active components; retention (Adams clasps); anchorage; baseplate.",
+ "description": [
+  "Active.",
+  "Retention.",
+  "Anchorage.",
+  "Baseplate."
+ ],
+ "terms": [
+  "ARAB",
+  "Adams clasps",
+  "Anchorage",
+  "Baseplate"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Removable appliance"
+ },
+ "arms": [
+  {
+   "label": "Active",
+   "note": "springs, screws",
+   "dir": 45
+  },
+  {
+   "label": "Retention",
+   "note": "Adams clasps",
+   "dir": 135
+  },
+  {
+   "label": "Anchorage",
+   "note": "resists unwanted movement",
+   "dir": 225
+  },
+  {
+   "label": "Baseplate",
+   "note": "acrylic",
+   "dir": 315
+  }
+ ]
+}

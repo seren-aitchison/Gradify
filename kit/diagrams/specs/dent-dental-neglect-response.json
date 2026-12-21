@@ -1,0 +1,34 @@
+{
+ "id": "dent-dental-neglect-response",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Safeguarding children in dentistry",
+ "title": "Staged response to dental neglect (BSPD)",
+ "caption": "Information sharing to protect a child is allowed and expected.",
+ "alt": "A sequence: prevention and support; liaise with other professionals; refer to children's social care if no improvement.",
+ "description": [
+  "Support.",
+  "Liaise.",
+  "Refer."
+ ],
+ "terms": [
+  "staged response",
+  "prevention and support",
+  "children's social care"
+ ],
+ "kind": "sequence",
+ "end": "Refer to children's social care",
+ "steps": [
+  {
+   "label": "Prevention, support"
+  },
+  {
+   "label": "Liaise",
+   "note": "health visitor, GP, school"
+  },
+  {
+   "label": "Still no improvement"
+  }
+ ]
+}

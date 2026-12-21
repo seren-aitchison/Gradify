@@ -1,0 +1,65 @@
+{
+ "id": "dent-interceptive-crossbites",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Interceptive orthodontics",
+ "title": "Crossbites and habits",
+ "caption": "Early correction can prevent wear and asymmetric growth.",
+ "alt": "Three rows: anterior crossbite of one incisor, removable appliance if overbite will hold; posterior crossbite with displacement, early expansion; digit sucking, stop before permanent incisors erupt.",
+ "description": [
+  "Anterior crossbite.",
+  "Posterior crossbite.",
+  "Digit sucking."
+ ],
+ "terms": [
+  "anterior crossbite",
+  "posterior crossbite",
+  "mandibular displacement",
+  "Digit sucking"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Anterior crossbite (1 tooth)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Removable, if overbite",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Posterior + displacement",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Early expansion",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Digit sucking",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Stop early",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

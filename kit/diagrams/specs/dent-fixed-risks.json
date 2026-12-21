@@ -1,0 +1,50 @@
+{
+ "id": "dent-fixed-risks",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Fixed appliances and tooth movement",
+ "title": "Risks of fixed appliances",
+ "caption": "Explain as part of consent; fluoride mouthwash and excellent brushing.",
+ "alt": "Centre: fixed appliance risks. Arms: white spot lesions; root resorption; gingivitis and recession; relapse; ulceration and allergy.",
+ "description": [
+  "Demineralisation.",
+  "Root resorption.",
+  "Gingivitis.",
+  "Relapse.",
+  "Ulcers, allergy."
+ ],
+ "terms": [
+  "Enamel demineralisation",
+  "Root resorption",
+  "Gingivitis",
+  "Relapse"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Fixed appliance risks"
+ },
+ "arms": [
+  {
+   "label": "White spot lesions",
+   "dir": 0
+  },
+  {
+   "label": "Root resorption",
+   "dir": 72
+  },
+  {
+   "label": "Gingivitis, recession",
+   "dir": 144
+  },
+  {
+   "label": "Relapse",
+   "dir": 216
+  },
+  {
+   "label": "Ulcers, allergy",
+   "dir": 288
+  }
+ ]
+}

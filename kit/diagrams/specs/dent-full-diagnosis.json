@@ -1,0 +1,54 @@
+{
+ "id": "dent-full-diagnosis",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Classification of malocclusion",
+ "title": "A full orthodontic diagnosis",
+ "caption": "Combine incisor, molar and skeletal relationships with these features.",
+ "alt": "Centre: diagnosis. Arms: anteroposterior skeletal pattern (ANB); vertical (lower face height, FMPA); transverse (asymmetry, crossbites); crowding and spacing; overbite, open bite, centrelines.",
+ "description": [
+  "AP.",
+  "Vertical.",
+  "Transverse.",
+  "Crowding.",
+  "Overbite."
+ ],
+ "terms": [
+  "Anteroposterior",
+  "Vertical",
+  "Transverse",
+  "ANB angle",
+  "centrelines"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Diagnosis"
+ },
+ "arms": [
+  {
+   "label": "AP skeletal",
+   "note": "ANB",
+   "dir": 0
+  },
+  {
+   "label": "Vertical",
+   "note": "face height, FMPA",
+   "dir": 72
+  },
+  {
+   "label": "Transverse",
+   "note": "asymmetry, crossbite",
+   "dir": 144
+  },
+  {
+   "label": "Crowding, spacing",
+   "dir": 216
+  },
+  {
+   "label": "Overbite, centrelines",
+   "dir": 288
+  }
+ ]
+}

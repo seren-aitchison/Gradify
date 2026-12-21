@@ -1,0 +1,38 @@
+{
+ "id": "dent-cleft-timeline",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Cleft lip and palate",
+ "title": "Cleft care timeline",
+ "caption": "Regional cleft centres; the GDP provides prevention and routine care.",
+ "alt": "A sequence: lip repair in the first months; palate repair around one year; orthodontics then alveolar bone graft in the mixed dentition before the canine erupts; orthognathic surgery after growth if needed.",
+ "description": [
+  "Lip.",
+  "Palate.",
+  "Bone graft.",
+  "Orthognathic."
+ ],
+ "terms": [
+  "Lip repair",
+  "palate repair",
+  "Alveolar bone grafting",
+  "orthognathic surgery"
+ ],
+ "kind": "sequence",
+ "end": "Orthognathic surgery after growth",
+ "steps": [
+  {
+   "label": "Lip repair",
+   "note": "first months"
+  },
+  {
+   "label": "Palate repair",
+   "note": "~1 year"
+  },
+  {
+   "label": "Alveolar bone graft",
+   "note": "before canine erupts"
+  }
+ ]
+}

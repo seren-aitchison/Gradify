@@ -1,0 +1,40 @@
+{
+ "id": "dent-ortho-records",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Orthodontic assessment",
+ "title": "From records to plan",
+ "caption": "Discuss options including no treatment, risks and retention.",
+ "alt": "A sequence: models or scans and photographs; justified radiographs (panoramic, lateral ceph); IOTN; problem list; treatment aims and options.",
+ "description": [
+  "Records.",
+  "Radiographs.",
+  "IOTN.",
+  "Problem list.",
+  "Aims."
+ ],
+ "terms": [
+  "Study models",
+  "lateral cephalogram",
+  "problem list",
+  "aims"
+ ],
+ "kind": "sequence",
+ "end": "Aims and options",
+ "steps": [
+  {
+   "label": "Models, photos"
+  },
+  {
+   "label": "Radiographs",
+   "note": "panoramic, ceph"
+  },
+  {
+   "label": "IOTN"
+  },
+  {
+   "label": "Problem list"
+  }
+ ]
+}

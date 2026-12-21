@@ -1,0 +1,48 @@
+{
+ "id": "dent-abuse-categories",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Safeguarding children in dentistry",
+ "title": "Categories of child abuse",
+ "caption": "Face, head and neck injuries feature in around half of physical abuse cases.",
+ "alt": "Centre: child abuse. Arms: physical; emotional; sexual; neglect, including dental neglect.",
+ "description": [
+  "Physical.",
+  "Emotional.",
+  "Sexual.",
+  "Neglect."
+ ],
+ "terms": [
+  "physical",
+  "emotional",
+  "sexual",
+  "neglect",
+  "Dental neglect"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Child abuse"
+ },
+ "arms": [
+  {
+   "label": "Physical",
+   "note": "face, head, neck",
+   "dir": 45
+  },
+  {
+   "label": "Emotional",
+   "dir": 135
+  },
+  {
+   "label": "Sexual",
+   "dir": 225
+  },
+  {
+   "label": "Neglect",
+   "note": "incl. dental neglect",
+   "dir": 315
+  }
+ ]
+}

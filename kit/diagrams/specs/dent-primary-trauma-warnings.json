@@ -1,0 +1,44 @@
+{
+ "id": "dent-primary-trauma-warnings",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Dental trauma in children",
+ "title": "Warn parents after primary trauma",
+ "caption": "Advise soft diet and careful cleaning.",
+ "alt": "Three boxes: discolouration; infection; enamel defects in the permanent successor.",
+ "description": [
+  "Discolouration.",
+  "Infection.",
+  "Successor defects."
+ ],
+ "terms": [
+  "discolouration",
+  "infection",
+  "enamel defects"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Discolouration",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Infection",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Successor enamel defects",
+   "col": 2,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

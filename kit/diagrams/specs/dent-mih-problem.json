@@ -1,0 +1,41 @@
+{
+ "id": "dent-mih-problem",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Molar–incisor hypomineralisation",
+ "title": "Why MIH molars are troublesome",
+ "caption": "Defined by Weerheijm in 2001; cause unclear.",
+ "alt": "A chain: normal-thickness but hypomineralised enamel; soft and porous; post-eruptive breakdown; sensitivity hampers brushing and anaesthesia; rapid caries.",
+ "description": [
+  "Hypomineralised.",
+  "Porous.",
+  "Breakdown.",
+  "Sensitivity.",
+  "Caries."
+ ],
+ "terms": [
+  "hypomineralised",
+  "post-eruptive breakdown",
+  "sensitive"
+ ],
+ "kind": "chain",
+ "end": "Rapid caries",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Hypomineralised enamel",
+   "note": "normal thickness"
+  },
+  {
+   "label": "Soft, porous"
+  },
+  {
+   "label": "Post-eruptive breakdown"
+  },
+  {
+   "label": "Sensitive",
+   "note": "brushing, LA hard"
+  }
+ ]
+}

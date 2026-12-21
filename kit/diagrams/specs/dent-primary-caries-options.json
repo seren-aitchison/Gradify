@@ -1,0 +1,91 @@
+{
+ "id": "dent-primary-caries-options",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Caries in children",
+ "title": "Managing carious primary teeth",
+ "caption": "Choose by cooperation, caries risk and time until exfoliation.",
+ "alt": "Five rows: non-restorative cavity control; Hall technique; selective removal and restoration; complete removal where appropriate; pulp therapy or extraction.",
+ "description": [
+  "Non-restorative.",
+  "Hall.",
+  "Selective.",
+  "Complete.",
+  "Pulp therapy, extraction."
+ ],
+ "terms": [
+  "Non-restorative cavity control",
+  "Hall technique",
+  "Selective caries removal",
+  "Pulp therapy"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Non-restorative control",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cleansable + fluoride",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hall technique",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Seal under PMC, no LA",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Selective removal",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "+ restoration",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Complete removal",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Where appropriate",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Pulp therapy / extraction",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Pulp involved",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

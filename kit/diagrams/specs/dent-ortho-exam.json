@@ -1,0 +1,65 @@
+{
+ "id": "dent-ortho-exam",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Orthodontic assessment",
+ "title": "Orthodontic examination",
+ "caption": "Assess the TMJ: pain, clicking and opening.",
+ "alt": "Three rows: extraoral, skeletal pattern in three planes, symmetry, lip competence, nasolabial angle, smile; each arch, crowding, inclinations, canines; teeth together, overjet, overbite, centrelines, molars, crossbites, displacement.",
+ "description": [
+  "Extraoral.",
+  "Each arch.",
+  "Teeth together."
+ ],
+ "terms": [
+  "Extraoral",
+  "lip competence",
+  "nasolabial angle",
+  "displacement on closure"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Extraoral",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Skeletal, lips, smile",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Each arch",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Crowding, inclinations",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Teeth together",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "OJ, OB, crossbites",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": "dent-dhc-grades",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "The Index of Orthodontic Treatment Need",
+ "title": "IOTN Dental Health Component",
+ "caption": "Grade the single worst feature, checked in MOCDO order.",
+ "alt": "From 5 down to 1: 5, very great need, e.g. overjet over 9 mm, impeded eruption, cleft; 4, great need, e.g. overjet 6.1–9 mm, crossbite with over 2 mm displacement; 3, borderline; 2, little need; 1, no need.",
+ "description": [
+  "5.",
+  "4.",
+  "3.",
+  "2.",
+  "1."
+ ],
+ "terms": [
+  "Dental Health Component",
+  "MOCDO",
+  "very great need",
+  "grade 5"
+ ],
+ "shape": "stack",
+ "count": 5,
+ "arrowLabel": "",
+ "expect": [
+  "Grade 5",
+  "Grade 4",
+  "Grade 3",
+  "Grade 2",
+  "Grade 1"
+ ],
+ "items": [
+  {
+   "label": "Grade 5",
+   "detail": "overjet >9 mm, impeded eruption, cleft",
+   "colour": "a1"
+  },
+  {
+   "label": "Grade 4",
+   "detail": "overjet 6.1–9 mm; crossbite >2 mm shift",
+   "colour": "a3"
+  },
+  {
+   "label": "Grade 3",
+   "detail": "borderline",
+   "colour": "a4"
+  },
+  {
+   "label": "Grade 2",
+   "detail": "little need",
+   "colour": "a5"
+  },
+  {
+   "label": "Grade 1",
+   "detail": "no need",
+   "colour": "a2"
+  }
+ ]
+}

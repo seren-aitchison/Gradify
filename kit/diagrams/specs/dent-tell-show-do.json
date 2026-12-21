@@ -1,0 +1,37 @@
+{
+ "id": "dent-tell-show-do",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Child development and behaviour management",
+ "title": "Tell-show-do",
+ "caption": "Use child-friendly words such as 'sleepy juice', and praise specifically.",
+ "alt": "A chain: tell, explain in simple words; show, demonstrate; do, carry out the step; then specific praise.",
+ "description": [
+  "Tell.",
+  "Show.",
+  "Do.",
+  "Praise."
+ ],
+ "terms": [
+  "Tell-show-do",
+  "Positive reinforcement",
+  "child-friendly language"
+ ],
+ "kind": "chain",
+ "end": "Specific praise",
+ "steps": [
+  {
+   "label": "Tell",
+   "note": "simple words"
+  },
+  {
+   "label": "Show",
+   "note": "demonstrate"
+  },
+  {
+   "label": "Do",
+   "note": "carry out the step"
+  }
+ ]
+}

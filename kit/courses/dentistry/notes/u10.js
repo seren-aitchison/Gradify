@@ -8,6 +8,7 @@ O: Describe non-pharmacological behaviour management techniques
 O: Identify when sedation or general anaesthesia is appropriate
 H: Development and anxiety
 P: Children's understanding and coping change with age. Toddlers have limited language and may be wary of strangers; pre-school children think concretely and respond to simple explanations and praise; school-age children can follow instructions and reason; adolescents value **autonomy** and privacy. **Dental anxiety** is common and may arise from previous painful experiences, parental anxiety or general fearfulness. Cooperation can be recorded with the **Frankl scale**, from definitely negative to definitely positive. The aim of behaviour management is to give good-quality care while building a **positive attitude** to dentistry that lasts into adulthood. Parents' presence and their own attitudes strongly influence the child.
+D: dent-child-stages
 H: Non-pharmacological techniques
 - **Tell-show-do**: explain in simple words, demonstrate, then carry out the step.
 - **Positive reinforcement**: specific praise for good behaviour.
@@ -15,12 +16,14 @@ H: Non-pharmacological techniques
 - **Modelling**: watching a sibling or peer have treatment.
 - **Systematic desensitisation**: gradual exposure to feared steps.
 - Use child-friendly language ("sleepy juice", "tooth counting") and avoid frightening words.
+D: dent-tell-show-do
 H: When more is needed
 - **Inhalation sedation** with nitrous oxide and oxygen is the main sedation technique for anxious children in UK general practice.
 - Other sedation techniques for children should be provided only by appropriately trained teams, as set out in SDCEP and IACSD guidance.
 - **General anaesthesia** is reserved for children who cannot cope otherwise and need extensive treatment, and must be provided in a hospital setting with critical care facilities.
 - Every GA should be planned so that all needed treatment is done in one episode, with prevention afterwards.
 - Physical restraint should not be used except as a last resort in an emergency, following local safeguarding and consent policies.
+D: dent-behaviour-ladder
 X: A nervous six-year-old.
 > A six-year-old cries at the sight of the dental chair and clings to her mother.
 > The dentist sits at her level, counts her teeth with a mirror, and lets her feel the air syringe on her finger.
@@ -54,6 +57,7 @@ O: Describe prevention for children according to risk
 O: Compare options for managing caries in primary teeth
 H: Risk and early childhood caries
 P: **Early childhood caries** affects children under six and often starts on the upper incisors and first primary molars. Major risk factors are **frequent sugar intake**, especially sugary drinks in bottles or at night, poor plaque control, lack of fluoride, social deprivation and medical conditions. National surveys show striking **inequalities**, with much higher caries levels in children from deprived areas. Caries in primary teeth causes pain, infection, missed school and sleep, and is the most common reason for children's general anaesthesia admissions. A **caries risk assessment** at each visit guides prevention and recall intervals, in line with SDCEP's guidance on caries in children.
+D: dent-ecc-risk
 H: Prevention
 - Brushing twice daily with a fluoride toothpaste of the right strength for age, spit not rinse, as set out in Delivering Better Oral Health.
 - Supervised brushing by an adult until at least 7 years old.
@@ -61,12 +65,14 @@ H: Prevention
 - **Fluoride varnish** applications at least twice a year for all children aged 3 and over, more often for high-risk children.
 - **Fissure sealants** on permanent molars of children at risk.
 - Early first visits, ideally by age one.
+D: dent-child-prevention
 H: Managing carious primary teeth
 - **Non-restorative cavity control**: making a cavity cleansable and applying fluoride.
 - **Sealing in caries** with the **Hall technique**, a preformed metal crown cemented over a carious primary molar without caries removal or LA.
 - **Selective caries removal** and a restoration, or **complete caries removal** where appropriate.
 - **Pulp therapy** or **extraction** for teeth with pulp involvement.
 - Choice depends on the child's cooperation, caries risk and how long the tooth must last before exfoliation.
+D: dent-primary-caries-options
 X: A four-year-old with caries.
 > A four-year-old has a cavitated lesion on a lower first primary molar with no symptoms.
 > She is anxious and has a high sugar intake.
@@ -100,18 +106,21 @@ O: Describe pulpotomy and pulpectomy for primary molars
 O: Decide between pulp therapy and extraction
 H: Diagnosis in primary teeth
 P: Pulpal diagnosis in children relies mainly on the **history** and **clinical signs**, because sensibility tests are unreliable in primary teeth. Pain on eating that settles quickly suggests **reversible** pulpitis, while **spontaneous**, night-time pain, swelling, a **sinus**, mobility or tenderness suggest irreversible pulpitis or necrosis. Radiographs may show **furcation radiolucency**, which appears early because accessory canals in primary molars lie in the furcation, or **internal** or external **root resorption**. The **developing successor** must be checked radiographically. Treatment aims to keep the tooth symptom-free and functional until it **exfoliates** and to protect the permanent tooth beneath.
+D: dent-primary-pulp-signs
 H: Pulp treatments
 - **Indirect pulp treatment**: selective caries removal and sealing for vital teeth without exposure.
 - **Pulpotomy**: removal of the coronal pulp in a vital tooth with an exposure, haemostasis and a medicament such as **MTA** or another calcium silicate, then a preformed metal crown.
 - If bleeding cannot be controlled, the pulp is more inflamed and a pulpectomy or extraction is needed.
 - **Pulpectomy**: removal of all pulp tissue in non-vital teeth, filling with a **resorbable paste** that exfoliates with the root.
 - A **preformed metal crown** gives the best seal after pulp therapy.
+D: dent-primary-pulp-decision
 H: Choosing extraction
 - Extraction is preferred when the tooth is unrestorable, has extensive root resorption or is near exfoliation.
 - Extraction is also preferred when there is spreading infection or the child cannot cope with pulp therapy.
 - Consider **space maintenance** if a primary molar is lost early, especially second primary molars.
 - Medical conditions that make infection dangerous, such as some cardiac conditions or immunosuppression, may favour extraction; seek specialist advice.
 - Swelling with systemic signs needs urgent care and possible hospital referral.
+D: dent-primary-extract-when
 X: A pulpotomy.
 > A seven-year-old has a carious exposure in a lower second primary molar with only brief pain on eating.
 > The radiograph shows no furcation radiolucency and a healthy successor.
@@ -146,18 +155,21 @@ O: Manage common injuries in immature permanent teeth
 O: Recognise signs that an injury may be non-accidental
 H: Primary teeth
 P: Trauma to primary teeth often happens in toddlers learning to walk. The main concern is the **developing permanent successor**, whose crown lies close to the primary root apex. **IADT** guidance for the primary dentition emphasises that treatment should be simple and avoid harming the successor. **Avulsed primary teeth are not replanted**, as replantation risks damaging the permanent tooth germ. **Intruded** primary incisors are usually left to re-erupt spontaneously, and **displaced** teeth that interfere with the bite may be repositioned or extracted. Parents should be warned about possible **discolouration**, infection and **enamel defects** in the permanent successor, and advised on soft diet and cleaning.
+D: dent-primary-trauma-warnings
 H: Immature permanent teeth
 - Young permanent incisors have **open apices** and wide pulps with good healing potential.
 - **Complicated crown fractures**: partial pulpotomy (Cvek) keeps the pulp vital so the root can continue to develop.
 - Avulsed immature teeth should be replanted, as for adults, with revascularisation possible.
 - If the pulp dies, **apexification** or **regenerative endodontics** may be used.
 - Follow-up is needed for years to check root development, necrosis and resorption.
+D: dent-primary-vs-immature
 H: Safeguarding
 - Consider **non-accidental injury** if the history does not match the injury, there is delay in seeking care, or injuries are repeated.
 - Look for bruises in unusual places, such as the ears, neck or a torn upper labial frenum in a non-mobile infant.
 - Record injuries accurately, with photographs where possible.
 - Follow local safeguarding procedures and discuss concerns with the safeguarding lead.
 - If a child is in immediate danger, call 999.
+D: dent-nai-signs
 X: A toddler's fall.
 > A two-year-old falls and pushes an upper primary incisor into the gum, with no other injuries.
 > The history fits a toddler fall, and the parent attended promptly.
@@ -191,18 +203,21 @@ O: Distinguish MIH from other enamel defects
 O: Plan management of MIH-affected teeth, including extraction of first permanent molars
 H: Features
 P: **Molar–incisor hypomineralisation (MIH)** is hypomineralisation of systemic origin affecting one to four **first permanent molars**, often with the **incisors**. It was defined by Weerheijm in 2001. Enamel is of normal thickness at eruption but **hypomineralised**, appearing as demarcated **white, cream, yellow or brown opacities**. Affected enamel is soft and porous and may break down after eruption (**post-eruptive breakdown**). Teeth can be very **sensitive**, making brushing and anaesthesia difficult, and caries develops quickly. The cause is unclear, with childhood illness around birth and early infancy suspected. MIH affects a significant minority of children worldwide.
+D: dent-mih-problem
 H: Diagnosis
 - Demarcated opacities with clear borders distinguish MIH from diffuse **fluorosis**.
 - **Amelogenesis imperfecta** affects all teeth in both dentitions and often has a family history.
 - **Hypoplasia** shows reduced enamel thickness, such as pits or grooves.
 - The **EAPD** judgement criteria are used for diagnosis.
 - Second primary molars may show similar defects (hypomineralised second primary molars), predicting MIH.
+D: dent-mih-differential
 H: Management
 - **Prevention**: fluoride varnish, desensitising toothpaste, diet advice and early sealing of molars.
 - **Restoration** of breakdown with glass ionomer as an interim, then composite or preformed metal crowns for molars.
 - Achieving anaesthesia can be hard; behaviour management and sometimes sedation help.
 - Incisor opacities may be treated with microabrasion, resin infiltration or composite.
 - **Planned extraction** of badly affected first permanent molars, ideally around ages 8 to 10, can allow second molars to drift forward; seek orthodontic advice, following the RCS guideline on extraction of first permanent molars.
+D: dent-mih-management
 X: A child with MIH.
 > An 8-year-old has brown opacities and enamel breakdown on all four first permanent molars and white opacities on the upper incisors.
 > The molars are very sensitive to cold and brushing.
@@ -237,6 +252,7 @@ O: Recognise dental neglect and signs of abuse in the dental setting
 O: Take appropriate action when a concern is raised
 H: Categories of abuse
 P: **Safeguarding** means protecting children from maltreatment and promoting their welfare. **Child abuse** is grouped into **physical**, **emotional**, **sexual** abuse and **neglect**. Signs relevant to dentistry include injuries to the face, head and neck, which are involved in around half of physical abuse cases. **Dental neglect** is the persistent failure to meet a child's basic oral health needs, likely to result in serious impairment of oral or general health. It may sit alongside other forms of neglect. The **GDC** requires every registrant to raise concerns about a child at risk, and practices must have a **safeguarding policy**, a named **safeguarding lead** and training.
+D: dent-abuse-categories
 H: Recognising concerns
 - An injury that does not fit the explanation, or a changing story.
 - Delay in seeking treatment for an obvious injury or pain.
@@ -250,6 +266,8 @@ H: Taking action
 - For dental neglect, the BSPD approach is a staged response: prevention and support first, then liaison with other professionals, then referral if things do not improve.
 - If a child is in immediate danger, call 999.
 - Information sharing to protect a child is allowed and expected.
+D: dent-dental-neglect-response
+D: dent-disclosure
 X: Persistent dental neglect.
 > A 6-year-old has repeated episodes of toothache and several abscessed teeth.
 > Appointments are missed despite reminders and offered support.
@@ -283,6 +301,7 @@ O: Adapt communication and treatment for children with additional needs
 O: Apply equality and consent principles to their care
 H: Conditions that matter
 P: Children with **additional needs** include those with **autism**, **learning disabilities**, **cerebral palsy**, **Down syndrome**, **sensory impairments** and medical conditions such as **congenital heart disease**, **bleeding disorders**, **diabetes**, **epilepsy** and childhood **cancer**. Oral disease can have serious consequences: dental infection is especially dangerous in children with some heart conditions or immunosuppression, and extractions are complex in bleeding disorders. Many children have higher caries risk from sugary medicines, difficulty brushing or a soft diet, and gingival problems from medicines such as some anticonvulsants. **Prevention** is therefore the most important part of care. Liaison with the child's medical team is essential before invasive treatment.
+D: dent-additional-needs-risks
 H: Adapting care
 - Plan **familiarisation visits** and keep the same team and room.
 - Use clear, simple language, visual schedules, social stories or Makaton where helpful.
@@ -290,12 +309,14 @@ H: Adapting care
 - Allow wheelchair transfers or treat in the wheelchair.
 - Consider sedation or general anaesthesia when needed, provided by trained teams.
 - Refer to **paediatric** or **special care dentistry** services for complex needs.
+D: dent-adapting-care
 H: Law and consent
 - The **Equality Act 2010** requires **reasonable adjustments** so disabled children are not disadvantaged.
 - Parents or those with parental responsibility usually consent for younger children.
 - Involve the child in decisions as much as possible, whatever their ability.
 - From age 16, the Mental Capacity Act applies in England and Wales.
 - Record medical history in detail and update it at every visit.
+D: dent-needs-law
 X: An autistic child's first visit.
 > A seven-year-old autistic boy is distressed by noise and unfamiliar places.
 > The practice sends photographs of the surgery and team before the visit.
@@ -328,6 +349,7 @@ O: Explain how the maxilla and mandible grow
 O: Relate growth timing to orthodontic treatment
 H: Growth mechanisms
 P: Bones grow by **intramembranous** ossification (in fibrous tissue, as in the vault of the skull, maxilla and most of the mandible) or **endochondral** ossification (replacing cartilage, as at the cranial base). Growth sites include **sutures**, **synchondroses** of the cranial base, the **condylar cartilage** and **periosteal remodelling**, where bone is added on one surface and removed on another. Bones can also be **displaced** as surrounding structures grow. According to **Scammon's curves**, neural tissue and the cranial vault grow early, reaching most of their adult size in early childhood, while the face and jaws follow the general body pattern with a **pubertal growth spurt**. Girls' spurt comes about two years earlier than boys'.
+D: dent-ossification
 H: Maxilla and mandible
 - The maxilla grows **downwards and forwards** by growth at sutures and surface remodelling, displaced by the growing cranial base.
 - The **maxillary sinus** enlarges and alveolar bone grows with tooth eruption.
@@ -335,12 +357,14 @@ H: Maxilla and mandible
 - The ramus is resorbed at the front and added at the back, making room for molars.
 - The mandible grows for longer than the maxilla, especially in boys.
 - Growth rotations of the jaws affect face height and overbite.
+D: dent-jaw-growth
 H: Clinical relevance
 - **Functional appliances** for Class II problems work best during the pubertal growth spurt.
 - Late mandibular growth can worsen a Class III malocclusion after treatment.
 - Growth can be assessed using height charts, sex, stage of dental development and sometimes hand–wrist or cervical vertebrae radiographs.
 - Orthognathic surgery is usually delayed until growth has finished.
 - Growth is variable, so predictions are uncertain.
+D: dent-growth-timing
 X: Timing a functional appliance.
 > A 12-year-old boy has a Class II division 1 malocclusion with a large overjet.
 > He has not yet reached his pubertal growth spurt.
@@ -375,18 +399,21 @@ O: Explain the changes in the transition to the permanent dentition
 O: Distinguish normal developmental features from problems needing referral
 H: Primary dentition
 P: The primary dentition is usually complete by about **2.5 to 3 years**. Typical features include **spacing** between the incisors, which is favourable for the larger permanent incisors, and **primate spaces** mesial to the upper canines and distal to the lower canines. The second primary molars usually meet in a **flush terminal plane** or a **mesial step**, which guides the first permanent molars into position. Incisors are often upright with a deep bite that reduces with wear. A lack of spacing in the primary dentition suggests the permanent teeth will be **crowded**.
+D: dent-primary-occlusion
 H: Mixed dentition
 - First permanent molars and lower central incisors erupt at about **6 years**.
 - Permanent incisors are often crowded at first, with lower incisors erupting lingually and drifting forward.
 - The **ugly duckling stage**: upper central incisors fan out with a midline space until the canines erupt.
 - **Leeway space**: the primary canine and molars are wider than their successors, giving extra space, more in the lower arch.
 - The first molars shift mesially into a Class I relationship as the leeway space is used.
+D: dent-mixed-dentition
 H: When to be concerned
 - Upper permanent canines should be **palpable** buccally by about **10 to 11 years**; if not, investigate.
 - Asymmetry in eruption of more than about six months between sides may indicate a problem.
 - A midline diastema larger than about 3 mm, or one that persists after the canines erupt, may need assessment.
 - Retained primary teeth, infraoccluded primary molars and missing successors should be investigated.
 - Early loss of primary molars can cause space loss.
+D: dent-development-concerns
 X: A worried parent.
 > A parent is concerned about a gap between her 8-year-old's upper central incisors, which are tilted outwards.
 > The lateral incisors have erupted, and the canines are not yet through.
@@ -419,18 +446,21 @@ O: Apply the British Standards incisor classification
 O: Describe skeletal patterns in three planes
 H: Angle's classification
 P: In 1899 **Edward Angle** classified malocclusion by the relationship of the first permanent molars. In **Class I**, the mesiobuccal cusp of the upper first molar occludes with the **buccal groove** of the lower first molar. In **Class II**, the lower molar is **distal** to this position. In **Class III**, the lower molar is **mesial**. Angle's system is simple and widely used, but it ignores crowding, the vertical and transverse planes and skeletal pattern, and molars may drift after early tooth loss. **Andrews' six keys** later described features of an ideal occlusion.
+D: dent-angle
 H: British Standards incisor classification
 - **Class I**: lower incisor edges occlude with, or lie directly below, the **cingulum plateau** of the upper incisors.
 - **Class II**: lower incisor edges lie **behind** the cingulum plateau.
 - **Class II division 1**: upper incisors proclined or average, with an **increased overjet**.
 - **Class II division 2**: upper central incisors **retroclined**, overjet usually minimal, often with a deep overbite.
 - **Class III**: lower incisor edges lie **in front of** the cingulum plateau, with a reduced or reversed overjet.
+D: dent-incisor-class
 H: Skeletal and other features
 - **Anteroposterior** skeletal pattern: Class I, II or III, judged clinically or by cephalometry (ANB angle).
 - **Vertical**: increased or reduced lower face height and Frankfort–mandibular plane angle.
 - **Transverse**: asymmetry and crossbites.
 - **Crowding**, **spacing**, **overbite**, **open bite** and **centrelines** are also recorded.
 - A full diagnosis combines incisor, molar and skeletal relationships with these features.
+D: dent-full-diagnosis
 X: Classifying a malocclusion.
 > A 13-year-old has a 9 mm overjet with proclined upper incisors.
 > The lower incisor edges lie behind the cingulum plateau of the upper incisors.
@@ -464,6 +494,8 @@ O: Describe the Aesthetic Component of IOTN
 O: Apply IOTN thresholds for NHS orthodontic treatment
 H: The Dental Health Component
 P: The **Index of Orthodontic Treatment Need (IOTN)** was developed by **Brook and Shaw** in 1989. The **Dental Health Component (DHC)** grades the single **worst feature** of a malocclusion from **grade 1** (no need) to **grade 5** (very great need). Features are remembered with the **MOCDO** order: **M**issing teeth, **O**verjet, **C**rossbite, **D**isplacement of contact points, **O**verbite. For example, an overjet over 9 mm is grade 5, as is impeded eruption of teeth or a cleft lip and palate; an overjet of 6.1 to 9 mm is grade 4; a crossbite with more than 2 mm discrepancy between retruded contact position and intercuspal position is grade 4. A special ruler helps measure features.
+D: dent-dhc-grades
+D: dent-mocdo
 H: The Aesthetic Component
 - The **Aesthetic Component (AC)** uses a scale of **10 photographs** of anterior teeth, from 1 (most attractive) to 10 (least attractive).
 - The patient's teeth are matched to the closest photograph.
@@ -475,6 +507,7 @@ H: NHS eligibility
 - Grades 1 and 2 are not normally treated on the NHS.
 - Patients must also have good oral hygiene and be motivated.
 - IOTN measures need, not the complexity or outcome of treatment, which use other indices such as PAR.
+D: dent-nhs-ortho-eligibility
 X: Scoring a patient.
 > A 12-year-old has a 7 mm overjet with competent lips, mild crowding and a centreline shift.
 > The worst feature, the 7 mm overjet, gives DHC grade 4.
@@ -507,18 +540,21 @@ O: Carry out an extraoral and intraoral orthodontic examination
 O: Identify the records needed and produce a problem list
 H: History
 P: Start with the **patient's concerns** and motivation: who wants the treatment, the child or the parent? Ask about **medical history**, as some conditions affect treatment, such as bleeding disorders or bisphosphonate use, and about allergies including **nickel** and latex. The **dental history** includes attendance, caries, trauma and previous orthodontics. Note **habits** such as digit sucking, which can cause an anterior open bite and posterior crossbite. Ask about the **growth stage**, such as recent height increase and, in girls, onset of periods. Assess **oral hygiene** and caries risk, as fixed appliances need excellent care.
+D: dent-ortho-history
 H: Examination
 - **Extraoral**: skeletal pattern in three planes, facial symmetry, lip competence, nasolabial angle and smile.
 - **TMJ** assessment for pain, clicking and mandibular opening.
 - **Intraoral**: oral hygiene, caries, periodontal health and teeth present.
 - Each arch: crowding or spacing, incisor inclinations, canine positions.
 - Teeth together: incisor relationship, overjet, overbite, centrelines, molar and canine relationships, crossbites and any displacement on closure.
+D: dent-ortho-exam
 H: Records and problem list
 - **Study models** or intraoral scans and **photographs**.
 - **Radiographs** as justified: often a panoramic, and a lateral cephalogram for skeletal assessment.
 - Calculate IOTN.
 - Write a **problem list** covering patient concerns, skeletal, dental and soft tissue features.
 - Set **aims** of treatment and discuss options, including no treatment, risks and retention.
+D: dent-ortho-records
 X: A first orthodontic visit.
 > A 12-year-old is worried about her "sticking out" upper teeth.
 > She has competent lips, a mild Class II skeletal pattern, a 7 mm overjet, mild crowding and good oral hygiene.
@@ -551,18 +587,21 @@ O: Explain how functional appliances correct Class II malocclusions
 O: Evaluate the limitations and evidence for these appliances
 H: Removable appliances
 P: A **removable appliance** has four parts, remembered as **ARAB**: **A**ctive components (springs, screws or elastics) that move teeth; **R**etentive components, usually **Adams clasps** on molars and premolars; **A**nchorage, which resists unwanted movement; and the **B**aseplate of acrylic. Removable appliances can only **tip** teeth, not move them bodily or rotate them well. They are used for simple movements such as correcting an **anterior crossbite** of one tooth, expanding the upper arch, as **space maintainers** and as **retainers**. They rely on the patient wearing them full time, so compliance is critical, and they should be worn at all times except for cleaning and contact sports.
+D: dent-arab
 H: Functional appliances
 - **Functional appliances** posture the mandible forwards, using muscle and soft tissue forces to change the occlusion.
 - The **Twin Block**, described by Clark, is the most common in the UK, with upper and lower blocks that guide the mandible forward.
 - Effects are mainly **dentoalveolar**: retroclining upper incisors, proclining lower incisors, and some restraint of maxillary growth.
 - They work best during the **pubertal growth spurt**.
 - They are often followed by fixed appliances to detail the occlusion.
+D: dent-twin-block-effects
 H: Limitations and evidence
 - Removable appliances cannot achieve bodily movement, rotations or precise finishing.
 - Poor wear is the commonest reason for failure.
 - Randomised trials show early (pre-adolescent) functional treatment followed by later treatment has little advantage over a single course in adolescence.
 - Early overjet reduction may reduce incisor trauma in children with large overjets.
 - Speech and comfort issues settle with time.
+D: dent-appliance-evidence
 X: A Twin Block for a large overjet.
 > A 12-year-old girl has a 10 mm overjet and Class II skeletal pattern, near her growth spurt.
 > A Twin Block is fitted and worn full time, including when eating.
@@ -597,6 +636,8 @@ O: Describe the components and stages of fixed appliance treatment
 O: Identify the risks of fixed appliance treatment
 H: Biology of tooth movement
 P: Orthodontic tooth movement depends on remodelling of the **periodontal ligament (PDL)** and alveolar bone. When a force is applied, the PDL is compressed on the **pressure side** and stretched on the **tension side**. On the pressure side, **osteoclasts** resorb bone, while on the tension side **osteoblasts** lay down new bone, so the tooth moves through the bone. Signalling molecules such as **RANKL** and prostaglandins control this. **Light, continuous forces** give efficient movement; heavy forces can crush the PDL, causing **hyalinisation**, delaying movement and increasing **root resorption**. Tooth movement is about 1 mm per month in favourable conditions.
+D: dent-tooth-movement
+D: dent-heavy-force
 H: Fixed appliance components
 - **Brackets** bonded to teeth, metal or ceramic, with a **slot** that receives the archwire.
 - **Archwires**: flexible **nickel–titanium** for alignment, then stiffer **stainless steel** for space closure and finishing.
@@ -611,6 +652,7 @@ H: Risks
 - **Relapse** if retention is inadequate.
 - Soft tissue ulceration and rare allergy to nickel or latex.
 - Patients should be told these risks as part of consent, and use fluoride mouthwash and excellent brushing.
+D: dent-fixed-risks
 X: White spot lesions.
 > At debond, a 15-year-old has chalky white areas around the bracket sites on several upper teeth.
 > His oral hygiene was poor during treatment and he drank fizzy drinks often.
@@ -643,6 +685,7 @@ O: Compare removable and bonded retainers
 O: Plan and explain retention to patients
 H: Why teeth relapse
 P: **Relapse** is the tendency of teeth to return towards their original positions after treatment. Causes include recoil of the **periodontal fibres**, especially the **supracrestal fibres** around rotated teeth, which take many months to reorganise; **soft tissue pressures** from lips, cheeks and tongue; continued **facial growth**; and normal **age changes**, such as increasing lower incisor crowding throughout life. Long-term studies by **Little** showed that lower incisor alignment deteriorated in most patients after retention ended. For this reason, retention is planned from the start and discussed as part of consent.
+D: dent-relapse-causes
 H: Types of retainer
 - **Vacuum-formed retainers** (clear plastic) are cheap, aesthetic and commonly used.
 - **Hawley retainers** have an acrylic baseplate and labial bow, allowing settling of the occlusion.
@@ -650,12 +693,14 @@ H: Types of retainer
 - Bonded retainers are useful when stability is poor, such as after closing spaces or correcting rotations.
 - They need good hygiene and can break or debond without the patient noticing.
 - **Pericision** (circumferential supracrestal fibrotomy) may reduce rotational relapse.
+D: dent-retainer-types
 H: Planning retention
 - Most orthodontists now recommend **long-term**, often lifelong, part-time retainer wear.
 - Removable retainers are worn full time at first, then at night.
 - Patients take responsibility for their retainers and their replacement.
 - Bonded retainers need regular checks by the dentist.
 - The Cochrane review found insufficient high-quality evidence to favour one retainer type.
+D: dent-retention-plan
 X: Relapse after treatment.
 > A 25-year-old had braces at 14 and stopped wearing her retainers after a year.
 > Her lower incisors have become crowded again.
@@ -689,17 +734,20 @@ O: Explain the management of crossbites and early tooth loss
 O: Apply guidance on extraction of first permanent molars and space maintenance
 H: Palatally displaced canines
 P: **Interceptive orthodontics** aims to reduce or eliminate a developing malocclusion by early, simple treatment. Upper permanent canines are often **palatally displaced**. If the canine is not palpable by about 10 to 11 years, it should be **localised radiographically** using parallax. The Royal College of Surgeons guideline recommends **extraction of the primary canine** in children aged about **10 to 13** with a palatally displaced canine, when there is no crowding, as this can encourage the permanent canine to improve its position. The child should be reviewed with radiographs after about 12 months; if there is no improvement, referral for exposure and orthodontics or other options is needed.
+D: dent-pdc-pathway
 H: Crossbites and habits
 - An **anterior crossbite** of one incisor can be corrected with a removable appliance if there is overbite to hold the correction.
 - A **posterior crossbite** with a **mandibular displacement** should be corrected early, often with upper arch expansion.
 - **Digit sucking** causes open bites and crossbites; encourage stopping, ideally before the permanent incisors erupt.
 - Early correction can prevent tooth wear and asymmetric growth.
+D: dent-interceptive-crossbites
 H: Space and first permanent molars
 - Early loss of primary molars can cause **space loss**, especially second primary molars; a **space maintainer** may be needed.
 - **Balancing extraction** removes the same tooth on the opposite side; **compensating extraction** removes the same tooth in the opposing arch.
 - Balancing extraction of primary canines may prevent centreline shift.
 - First permanent molars with poor prognosis may be extracted, ideally when the lower second molar's **bifurcation is forming** (often around 8 to 10 years), allowing second molars to drift forward.
 - The RCS guideline on first permanent molar extraction advises an orthodontic assessment before extraction.
+D: dent-balancing-compensating
 X: A palatal canine.
 > An 11-year-old has a retained upper right primary canine and no buccal canine bulge.
 > Parallax radiographs show the permanent canine is palatal, and there is no crowding.
@@ -734,18 +782,21 @@ O: Explain the dental and occlusal problems associated with clefts
 O: Describe the multidisciplinary care pathway and the dentist's role
 H: Causes and types
 P: **Cleft lip and palate** affects about **1 in 700** births in the UK. Clefts can involve the **lip** alone, the lip and **alveolus**, the **palate** alone, or both lip and palate, on one side (**unilateral**) or both (**bilateral**). Cleft lip with or without cleft palate arises from failure of fusion of the facial processes around the sixth week of development, while isolated cleft palate arises later from failure of the palatal shelves to fuse. Causes are **multifactorial**, with genetic and environmental factors such as maternal **smoking** and some medicines; some clefts occur as part of syndromes. Clefts affect **feeding**, **speech**, **hearing**, appearance and the dentition.
+D: dent-cleft-origins
 H: Dental and occlusal problems
 - **Missing**, **extra** or malformed teeth near the cleft, especially the upper lateral incisor.
 - **Enamel defects** and higher caries risk.
 - **Maxillary growth restriction** from scarring after surgery, causing **Class III** malocclusion and crossbites.
 - Alveolar bone deficiency at the cleft site.
 - Some patients need orthognathic surgery when growth is complete.
+D: dent-cleft-dental
 H: Multidisciplinary care
 - In the UK, care is centralised in regional **cleft centres** with surgeons, orthodontists, speech therapists, specialist nurses, psychologists, audiologists and restorative and paediatric dentists.
 - Lip repair is usually in the first months of life, palate repair around the end of the first year.
 - **Alveolar bone grafting** is usually done in the mixed dentition, before the permanent canine erupts.
 - Orthodontics prepares for bone grafting and later aligns the teeth.
 - The **general dental practitioner** provides prevention, routine care and regular examinations, liaising with the cleft team.
+D: dent-cleft-timeline
 X: A child with a repaired cleft.
 > A 9-year-old with a repaired left unilateral cleft lip and palate attends her GDP.
 > She has a missing upper left lateral incisor, a crossbite and high caries risk.

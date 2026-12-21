@@ -1,0 +1,53 @@
+{
+ "id": "dent-behaviour-ladder",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Child development and behaviour management",
+ "title": "Escalating support for an anxious child",
+ "caption": "GA must be in a hospital with critical care; plan all treatment in one episode.",
+ "alt": "From least to most: non-pharmacological techniques (tell-show-do, distraction, modelling, desensitisation); inhalation sedation with nitrous oxide; other sedation by trained teams; general anaesthesia in hospital.",
+ "description": [
+  "Behavioural.",
+  "Inhalation sedation.",
+  "Other sedation.",
+  "GA."
+ ],
+ "terms": [
+  "Inhalation sedation",
+  "nitrous oxide",
+  "General anaesthesia",
+  "Systematic desensitisation"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "",
+ "expect": [
+  "Behavioural techniques",
+  "Inhalation sedation",
+  "Other sedation",
+  "General anaesthesia"
+ ],
+ "items": [
+  {
+   "label": "Behavioural techniques",
+   "detail": "tell-show-do, distraction",
+   "colour": "a1"
+  },
+  {
+   "label": "Inhalation sedation",
+   "detail": "nitrous oxide, oxygen",
+   "colour": "a3"
+  },
+  {
+   "label": "Other sedation",
+   "detail": "trained teams only",
+   "colour": "a4"
+  },
+  {
+   "label": "General anaesthesia",
+   "detail": "hospital, last resort",
+   "colour": "a5"
+  }
+ ]
+}

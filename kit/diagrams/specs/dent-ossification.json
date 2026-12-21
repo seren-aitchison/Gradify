@@ -1,0 +1,51 @@
+{
+ "id": "dent-ossification",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Growth of the face and jaws",
+ "title": "How facial bones grow",
+ "caption": "Bones are also displaced as surrounding structures grow.",
+ "alt": "Two rows: intramembranous, in fibrous tissue, skull vault, maxilla, most of the mandible; endochondral, replacing cartilage, cranial base.",
+ "description": [
+  "Intramembranous.",
+  "Endochondral."
+ ],
+ "terms": [
+  "intramembranous",
+  "endochondral",
+  "cranial base"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Intramembranous",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Vault, maxilla, mandible",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Endochondral",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Cranial base",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

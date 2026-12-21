@@ -1,0 +1,49 @@
+{
+ "id": "dent-nai-signs",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Dental trauma in children",
+ "title": "When to consider non-accidental injury",
+ "caption": "Record accurately with photographs; follow local procedures; 999 if in immediate danger.",
+ "alt": "Centre: concern. Arms: history does not match injury; delay in seeking care; repeated injuries; bruises at the ears or neck; torn labial frenum in a non-mobile infant.",
+ "description": [
+  "Mismatch.",
+  "Delay.",
+  "Repeated.",
+  "Unusual bruises.",
+  "Torn frenum."
+ ],
+ "terms": [
+  "non-accidental injury",
+  "delay in seeking care",
+  "torn upper labial frenum"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Safeguarding concern"
+ },
+ "arms": [
+  {
+   "label": "History doesn't fit",
+   "dir": 0
+  },
+  {
+   "label": "Delay in care",
+   "dir": 72
+  },
+  {
+   "label": "Repeated injuries",
+   "dir": 144
+  },
+  {
+   "label": "Bruises: ears, neck",
+   "dir": 216
+  },
+  {
+   "label": "Torn frenum, non-mobile",
+   "dir": 288
+  }
+ ]
+}

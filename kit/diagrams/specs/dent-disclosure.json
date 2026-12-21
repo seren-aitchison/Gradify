@@ -1,0 +1,46 @@
+{
+ "id": "dent-disclosure",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Safeguarding children in dentistry",
+ "title": "If a child discloses",
+ "caption": "If a child is in immediate danger, call 999.",
+ "alt": "Three boxes: listen and record in the child's words without leading questions; never promise secrecy; discuss with the safeguarding lead and follow local procedures.",
+ "description": [
+  "Listen, record.",
+  "No secrets.",
+  "Safeguarding lead."
+ ],
+ "terms": [
+  "child's words",
+  "Do not promise to keep secrets",
+  "safeguarding lead"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Listen, record",
+   "note": "child's own words",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "No promise of secrecy",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Safeguarding lead",
+   "note": "local procedures",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

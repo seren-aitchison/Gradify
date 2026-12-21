@@ -1,0 +1,41 @@
+{
+ "id": "dent-pdc-pathway",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Interceptive orthodontics",
+ "title": "A palatally displaced canine",
+ "caption": "RCS guideline: extract the primary canine at about 10–13 if uncrowded.",
+ "alt": "A chain: canine not palpable by 10–11; localise by parallax; extract the primary canine if uncrowded; review with radiographs at about 12 months; if no improvement, refer for exposure and orthodontics.",
+ "description": [
+  "Not palpable.",
+  "Localise.",
+  "Extract primary canine.",
+  "Review.",
+  "Refer."
+ ],
+ "terms": [
+  "palatally displaced",
+  "parallax",
+  "extraction of the primary canine",
+  "12 months"
+ ],
+ "kind": "chain",
+ "end": "No better: exposure + orthodontics",
+ "steps": [
+  {
+   "label": "Not palpable at 10–11"
+  },
+  {
+   "label": "Localise by parallax"
+  },
+  {
+   "label": "Extract primary canine",
+   "note": "no crowding"
+  },
+  {
+   "label": "Review at ~12 months",
+   "note": "radiographs"
+  }
+ ]
+}

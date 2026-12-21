@@ -1,0 +1,42 @@
+{
+ "id": "dent-mixed-dentition",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Development of occlusion",
+ "title": "Through the mixed dentition",
+ "caption": "The ugly duckling midline space closes as canines erupt.",
+ "alt": "A sequence: first molars and lower incisors at about 6; incisors crowded at first; ugly duckling stage; canines and premolars use the leeway space; first molars settle into Class I.",
+ "description": [
+  "6 years.",
+  "Crowded incisors.",
+  "Ugly duckling.",
+  "Leeway space.",
+  "Class I molars."
+ ],
+ "terms": [
+  "ugly duckling stage",
+  "Leeway space",
+  "Class I"
+ ],
+ "kind": "sequence",
+ "end": "Molars shift to Class I",
+ "steps": [
+  {
+   "label": "~6 years",
+   "note": "6s, lower incisors"
+  },
+  {
+   "label": "Incisors crowded",
+   "note": "lower erupt lingually"
+  },
+  {
+   "label": "Ugly duckling",
+   "note": "fanned, midline gap"
+  },
+  {
+   "label": "Leeway space used",
+   "note": "more in lower arch"
+  }
+ ]
+}

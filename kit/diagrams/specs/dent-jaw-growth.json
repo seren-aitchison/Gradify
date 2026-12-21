@@ -1,0 +1,76 @@
+{
+ "id": "dent-jaw-growth",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Growth of the face and jaws",
+ "title": "Maxilla and mandible growth",
+ "caption": "The mandible grows for longer, especially in boys.",
+ "alt": "Two columns. Maxilla: down and forwards, sutures and remodelling, displaced by cranial base, sinus enlarges. Mandible: down and forwards, condyle, ramus resorbed in front and added behind.",
+ "description": [
+  "Maxilla.",
+  "Mandible."
+ ],
+ "terms": [
+  "downwards and forwards",
+  "condyle",
+  "ramus",
+  "maxillary sinus"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Maxilla",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Mandible",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Down and forwards",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Down and forwards",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Sutures, remodelling",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Condyle, ramus",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Stops earlier",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Grows longer",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

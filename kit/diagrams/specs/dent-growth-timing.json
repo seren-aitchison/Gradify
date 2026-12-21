@@ -1,0 +1,65 @@
+{
+ "id": "dent-growth-timing",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Growth of the face and jaws",
+ "title": "Why growth timing matters",
+ "caption": "Girls' pubertal spurt comes about two years before boys'.",
+ "alt": "Three rows: functional appliances, best in the pubertal spurt; Class III, late mandibular growth may worsen it; orthognathic surgery, after growth ends.",
+ "description": [
+  "Functional appliances.",
+  "Class III.",
+  "Surgery."
+ ],
+ "terms": [
+  "pubertal growth spurt",
+  "Functional appliances",
+  "Class III",
+  "Orthognathic surgery"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Functional appliance",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "During pubertal spurt",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Class III",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Late growth may worsen",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Orthognathic surgery",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "After growth ends",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

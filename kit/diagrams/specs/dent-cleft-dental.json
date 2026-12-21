@@ -1,0 +1,47 @@
+{
+ "id": "dent-cleft-dental",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Cleft lip and palate",
+ "title": "Dental problems with clefts",
+ "caption": "Scarring after surgery restricts maxillary growth.",
+ "alt": "Centre: cleft. Arms: missing, extra or malformed teeth near the cleft; enamel defects and caries; maxillary growth restriction, Class III and crossbites; alveolar bone deficiency.",
+ "description": [
+  "Teeth.",
+  "Enamel.",
+  "Growth.",
+  "Bone."
+ ],
+ "terms": [
+  "upper lateral incisor",
+  "Enamel defects",
+  "Maxillary growth restriction",
+  "Alveolar bone deficiency"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Cleft"
+ },
+ "arms": [
+  {
+   "label": "Missing/extra teeth",
+   "note": "upper lateral",
+   "dir": 45
+  },
+  {
+   "label": "Enamel defects, caries",
+   "dir": 135
+  },
+  {
+   "label": "Maxilla restricted",
+   "note": "Class III, crossbites",
+   "dir": 225
+  },
+  {
+   "label": "Alveolar bone deficient",
+   "dir": 315
+  }
+ ]
+}

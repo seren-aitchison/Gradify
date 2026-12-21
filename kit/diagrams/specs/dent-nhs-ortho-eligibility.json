@@ -1,0 +1,64 @@
+{
+ "id": "dent-nhs-ortho-eligibility",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "The Index of Orthodontic Treatment Need",
+ "title": "NHS orthodontic eligibility (under 18)",
+ "caption": "Patients also need good oral hygiene and motivation. IOTN measures need, not complexity (PAR does that).",
+ "alt": "Three rows: DHC 4 or 5, eligible; DHC 3, eligible only with Aesthetic Component 6 or more; DHC 1 or 2, not normally.",
+ "description": [
+  "4–5: yes.",
+  "3: if AC 6+.",
+  "1–2: no."
+ ],
+ "terms": [
+  "DHC grades 4 and 5",
+  "AC is 6 or more",
+  "good oral hygiene"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "DHC 4–5",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Eligible",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "DHC 3",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Only if AC ≥ 6",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "DHC 1–2",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Not normally",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

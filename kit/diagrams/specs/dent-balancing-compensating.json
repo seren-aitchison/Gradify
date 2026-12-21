@@ -1,0 +1,52 @@
+{
+ "id": "dent-balancing-compensating",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Interceptive orthodontics",
+ "title": "Balancing and compensating extractions",
+ "caption": "First permanent molars are best extracted as the lower 7 bifurcation forms (8–10 years).",
+ "alt": "Two rows: balancing, the same tooth on the opposite side, e.g. primary canines to protect the centreline; compensating, the same tooth in the opposing arch.",
+ "description": [
+  "Balancing.",
+  "Compensating."
+ ],
+ "terms": [
+  "Balancing extraction",
+  "compensating extraction",
+  "centreline shift",
+  "bifurcation is forming"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Balancing",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Same tooth, other side",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Compensating",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Same tooth, opposing arch",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

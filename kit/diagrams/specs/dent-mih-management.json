@@ -1,0 +1,53 @@
+{
+ "id": "dent-mih-management",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Molar–incisor hypomineralisation",
+ "title": "Managing MIH molars",
+ "caption": "Planned extraction ideally around 8 to 10, after orthodontic advice (RCS guideline).",
+ "alt": "From least to most: prevention, varnish, desensitising paste, early sealing; interim glass ionomer; composite or preformed metal crown; planned extraction.",
+ "description": [
+  "Prevention.",
+  "Interim GI.",
+  "Definitive restoration.",
+  "Planned extraction."
+ ],
+ "terms": [
+  "Prevention",
+  "glass ionomer",
+  "preformed metal crowns",
+  "Planned extraction"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "",
+ "expect": [
+  "Prevention",
+  "Interim glass ionomer",
+  "Composite or PMC",
+  "Planned extraction"
+ ],
+ "items": [
+  {
+   "label": "Prevention",
+   "detail": "varnish, sealants",
+   "colour": "a1"
+  },
+  {
+   "label": "Interim glass ionomer",
+   "detail": null,
+   "colour": "a3"
+  },
+  {
+   "label": "Composite or PMC",
+   "detail": null,
+   "colour": "a4"
+  },
+  {
+   "label": "Planned extraction",
+   "detail": "~8–10 years",
+   "colour": "a5"
+  }
+ ]
+}

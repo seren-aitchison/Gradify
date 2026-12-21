@@ -1,0 +1,56 @@
+{
+ "id": "dent-primary-extract-when",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Pulp therapy in primary teeth",
+ "title": "When to extract a primary tooth instead",
+ "caption": "Consider space maintenance after early loss, especially of second primary molars.",
+ "alt": "Centre: extraction. Arms: unrestorable; extensive root resorption; near exfoliation; spreading infection; child cannot cope; high-risk medical condition.",
+ "description": [
+  "Unrestorable.",
+  "Resorption.",
+  "Near exfoliation.",
+  "Infection.",
+  "Cooperation.",
+  "Medical."
+ ],
+ "terms": [
+  "unrestorable",
+  "root resorption",
+  "near exfoliation",
+  "space maintenance"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Extract"
+ },
+ "arms": [
+  {
+   "label": "Unrestorable",
+   "dir": 0
+  },
+  {
+   "label": "Root resorbed",
+   "dir": 60
+  },
+  {
+   "label": "Near exfoliation",
+   "dir": 120
+  },
+  {
+   "label": "Spreading infection",
+   "dir": 180
+  },
+  {
+   "label": "Can't cope",
+   "dir": 240
+  },
+  {
+   "label": "Medical risk",
+   "note": "cardiac, immunosuppressed",
+   "dir": 300
+  }
+ ]
+}

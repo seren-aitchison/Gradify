@@ -1,0 +1,54 @@
+{
+ "id": "dent-ortho-history",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Orthodontic assessment",
+ "title": "The orthodontic history",
+ "caption": "Fixed appliances need excellent oral hygiene.",
+ "alt": "Centre: history. Arms: concerns and motivation (child or parent?); medical, bleeding disorders, bisphosphonates, nickel and latex allergy; dental history; habits such as digit sucking; growth stage.",
+ "description": [
+  "Concerns.",
+  "Medical.",
+  "Dental.",
+  "Habits.",
+  "Growth."
+ ],
+ "terms": [
+  "patient's concerns",
+  "nickel",
+  "digit sucking",
+  "growth stage"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Orthodontic history"
+ },
+ "arms": [
+  {
+   "label": "Concerns",
+   "note": "child or parent?",
+   "dir": 0
+  },
+  {
+   "label": "Medical",
+   "note": "nickel, latex",
+   "dir": 72
+  },
+  {
+   "label": "Dental",
+   "note": "caries, trauma",
+   "dir": 144
+  },
+  {
+   "label": "Habits",
+   "note": "digit sucking",
+   "dir": 216
+  },
+  {
+   "label": "Growth stage",
+   "dir": 288
+  }
+ ]
+}

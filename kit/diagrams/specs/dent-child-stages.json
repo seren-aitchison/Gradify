@@ -1,0 +1,78 @@
+{
+ "id": "dent-child-stages",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Child development and behaviour management",
+ "title": "Communicating at each age",
+ "caption": "Parents' presence and attitudes strongly influence the child.",
+ "alt": "Four rows: toddlers, limited language, wary of strangers; pre-school, concrete thinking, simple explanation and praise; school age, follow instructions and reason; adolescents, autonomy and privacy.",
+ "description": [
+  "Toddler.",
+  "Pre-school.",
+  "School age.",
+  "Adolescent."
+ ],
+ "terms": [
+  "Toddlers",
+  "pre-school children",
+  "school-age children",
+  "autonomy"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Toddler",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Wary; little language",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Pre-school",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Concrete; praise works",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "School age",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Can follow and reason",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Adolescent",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Autonomy, privacy",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

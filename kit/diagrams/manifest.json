@@ -260918,5 +260918,2686 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "dent-abuse-categories": {
+  "title": "Categories of child abuse",
+  "caption": "Face, head and neck injuries feature in around half of physical abuse cases.",
+  "alt": "Centre: child abuse. Arms: physical; emotional; sexual; neglect, including dental neglect.",
+  "description": [
+   "Physical.",
+   "Emotional.",
+   "Sexual.",
+   "Neglect."
+  ],
+  "course": "dentistry",
+  "lesson": "Safeguarding children in dentistry",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Safeguarding children in dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Physical, Emotional, Sexual, Neglect"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-adapting-care": {
+  "title": "Adapting care",
+  "caption": "Refer to paediatric or special care dentistry for complex needs.",
+  "alt": "Centre: reasonable adjustments. Arms: familiarisation visits, same team and room; visual schedules, social stories, Makaton; reduce sensory triggers; wheelchair access; sedation or GA by trained teams.",
+  "description": [
+   "Familiarisation.",
+   "Communication aids.",
+   "Sensory.",
+   "Wheelchair.",
+   "Sedation, GA."
+  ],
+  "course": "dentistry",
+  "lesson": "Children with additional needs",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Children with additional needs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Familiarisation visits, Visual aids, Fewer sensory triggers, Wheelchair, Sedation, GA"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-additional-needs-risks": {
+  "title": "Why oral disease matters more",
+  "caption": "Prevention is the most important part of care; liaise with the medical team.",
+  "alt": "Four rows: heart conditions or immunosuppression, infection dangerous; bleeding disorders, complex extractions; sugary medicines and soft diet, caries; anticonvulsants, gingival problems.",
+  "description": [
+   "Heart, immunity.",
+   "Bleeding.",
+   "Caries.",
+   "Gingiva."
+  ],
+  "course": "dentistry",
+  "lesson": "Children with additional needs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Children with additional needs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-angle": {
+  "title": "Angle's molar classification",
+  "caption": "Simple, but ignores crowding, vertical and transverse planes and skeletal pattern.",
+  "alt": "Three rows: Class I, upper mesiobuccal cusp in the lower buccal groove; Class II, lower molar distal; Class III, lower molar mesial.",
+  "description": [
+   "I.",
+   "II.",
+   "III."
+  ],
+  "course": "dentistry",
+  "lesson": "Classification of malocclusion",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Classification of malocclusion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-appliance-evidence": {
+  "title": "What the evidence says",
+  "caption": "Poor wear is the commonest reason for failure.",
+  "alt": "Two rows: early functional treatment then later treatment offers little advantage over one adolescent course; early overjet reduction may reduce incisor trauma.",
+  "description": [
+   "Two-phase: little gain.",
+   "Early: less trauma."
+  ],
+  "course": "dentistry",
+  "lesson": "Removable and functional appliances",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Removable and functional appliances"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-arab": {
+  "title": "ARAB: parts of a removable appliance",
+  "caption": "Removable appliances can only tip teeth.",
+  "alt": "Centre: removable appliance. Arms: active components; retention (Adams clasps); anchorage; baseplate.",
+  "description": [
+   "Active.",
+   "Retention.",
+   "Anchorage.",
+   "Baseplate."
+  ],
+  "course": "dentistry",
+  "lesson": "Removable and functional appliances",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Removable and functional appliances"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Active, Retention, Anchorage, Baseplate"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-balancing-compensating": {
+  "title": "Balancing and compensating extractions",
+  "caption": "First permanent molars are best extracted as the lower 7 bifurcation forms (8–10 years).",
+  "alt": "Two rows: balancing, the same tooth on the opposite side, e.g. primary canines to protect the centreline; compensating, the same tooth in the opposing arch.",
+  "description": [
+   "Balancing.",
+   "Compensating."
+  ],
+  "course": "dentistry",
+  "lesson": "Interceptive orthodontics",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Interceptive orthodontics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-behaviour-ladder": {
+  "title": "Escalating support for an anxious child",
+  "caption": "GA must be in a hospital with critical care; plan all treatment in one episode.",
+  "alt": "From least to most: non-pharmacological techniques (tell-show-do, distraction, modelling, desensitisation); inhalation sedation with nitrous oxide; other sedation by trained teams; general anaesthesia in hospital.",
+  "description": [
+   "Behavioural.",
+   "Inhalation sedation.",
+   "Other sedation.",
+   "GA."
+  ],
+  "course": "dentistry",
+  "lesson": "Child development and behaviour management",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Child development and behaviour management"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Behavioural techniques > Inhalation sedation > Other sedation > General anaesthesia"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-child-prevention": {
+  "title": "Preventing caries in children",
+  "caption": "Supervise brushing until at least 7.",
+  "alt": "Centre: prevention. Arms: fluoride toothpaste twice daily, spit not rinse; supervised brushing; less sugar, only milk or water between meals; fluoride varnish twice a year from 3; fissure sealants; first visit by age one.",
+  "description": [
+   "Toothpaste.",
+   "Supervision.",
+   "Diet.",
+   "Varnish.",
+   "Sealants.",
+   "Early visit."
+  ],
+  "course": "dentistry",
+  "lesson": "Caries in children",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Caries in children"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Fluoride paste, Supervised brushing, Diet, Varnish, Sealants, First visit"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-child-stages": {
+  "title": "Communicating at each age",
+  "caption": "Parents' presence and attitudes strongly influence the child.",
+  "alt": "Four rows: toddlers, limited language, wary of strangers; pre-school, concrete thinking, simple explanation and praise; school age, follow instructions and reason; adolescents, autonomy and privacy.",
+  "description": [
+   "Toddler.",
+   "Pre-school.",
+   "School age.",
+   "Adolescent."
+  ],
+  "course": "dentistry",
+  "lesson": "Child development and behaviour management",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Child development and behaviour management"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-cleft-dental": {
+  "title": "Dental problems with clefts",
+  "caption": "Scarring after surgery restricts maxillary growth.",
+  "alt": "Centre: cleft. Arms: missing, extra or malformed teeth near the cleft; enamel defects and caries; maxillary growth restriction, Class III and crossbites; alveolar bone deficiency.",
+  "description": [
+   "Teeth.",
+   "Enamel.",
+   "Growth.",
+   "Bone."
+  ],
+  "course": "dentistry",
+  "lesson": "Cleft lip and palate",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Cleft lip and palate"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Missing/extra teeth, Enamel defects, caries, Maxilla restricted, Alveolar bone deficient"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-cleft-origins": {
+  "title": "Two origins of clefts",
+  "caption": "About 1 in 700 UK births; multifactorial, with smoking and some medicines.",
+  "alt": "Two rows: cleft lip with or without palate, failure of facial process fusion around week 6; isolated cleft palate, later failure of palatal shelf fusion.",
+  "description": [
+   "Lip ± palate.",
+   "Palate alone."
+  ],
+  "course": "dentistry",
+  "lesson": "Cleft lip and palate",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Cleft lip and palate"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-cleft-timeline": {
+  "title": "Cleft care timeline",
+  "caption": "Regional cleft centres; the GDP provides prevention and routine care.",
+  "alt": "A sequence: lip repair in the first months; palate repair around one year; orthodontics then alveolar bone graft in the mixed dentition before the canine erupts; orthognathic surgery after growth if needed.",
+  "description": [
+   "Lip.",
+   "Palate.",
+   "Bone graft.",
+   "Orthognathic."
+  ],
+  "course": "dentistry",
+  "lesson": "Cleft lip and palate",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Cleft lip and palate"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-dental-neglect-response": {
+  "title": "Staged response to dental neglect (BSPD)",
+  "caption": "Information sharing to protect a child is allowed and expected.",
+  "alt": "A sequence: prevention and support; liaise with other professionals; refer to children's social care if no improvement.",
+  "description": [
+   "Support.",
+   "Liaise.",
+   "Refer."
+  ],
+  "course": "dentistry",
+  "lesson": "Safeguarding children in dentistry",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Safeguarding children in dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-development-concerns": {
+  "title": "When to investigate development",
+  "caption": "Early primary molar loss can cause space loss.",
+  "alt": "Centre: investigate. Arms: canine not palpable by 10–11; side-to-side asymmetry over 6 months; diastema over 3 mm or persisting after canines; retained or infraoccluded primary teeth, missing successors.",
+  "description": [
+   "Canine.",
+   "Asymmetry.",
+   "Diastema.",
+   "Retained teeth."
+  ],
+  "course": "dentistry",
+  "lesson": "Development of occlusion",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Development of occlusion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Canine not palpable, Asymmetry >6 months, Diastema >3 mm, Retained/infraoccluded"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-dhc-grades": {
+  "title": "IOTN Dental Health Component",
+  "caption": "Grade the single worst feature, checked in MOCDO order.",
+  "alt": "From 5 down to 1: 5, very great need, e.g. overjet over 9 mm, impeded eruption, cleft; 4, great need, e.g. overjet 6.1–9 mm, crossbite with over 2 mm displacement; 3, borderline; 2, little need; 1, no need.",
+  "description": [
+   "5.",
+   "4.",
+   "3.",
+   "2.",
+   "1."
+  ],
+  "course": "dentistry",
+  "lesson": "The Index of Orthodontic Treatment Need",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: The Index of Orthodontic Treatment Need"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Grade 5 > Grade 4 > Grade 3 > Grade 2 > Grade 1"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "5 layers"
+   },
+   {
+    "name": "the lesson names 5 layers",
+    "ok": true,
+    "detail": "5 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-disclosure": {
+  "title": "If a child discloses",
+  "caption": "If a child is in immediate danger, call 999.",
+  "alt": "Three boxes: listen and record in the child's words without leading questions; never promise secrecy; discuss with the safeguarding lead and follow local procedures.",
+  "description": [
+   "Listen, record.",
+   "No secrets.",
+   "Safeguarding lead."
+  ],
+  "course": "dentistry",
+  "lesson": "Safeguarding children in dentistry",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Safeguarding children in dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-ecc-risk": {
+  "title": "Risk factors for early childhood caries",
+  "caption": "Caries is the most common reason for children's GA admissions.",
+  "alt": "Centre: early childhood caries. Arms: frequent sugar, especially bottles or at night; poor plaque control; lack of fluoride; social deprivation; medical conditions.",
+  "description": [
+   "Sugar.",
+   "Plaque.",
+   "Fluoride.",
+   "Deprivation.",
+   "Medical."
+  ],
+  "course": "dentistry",
+  "lesson": "Caries in children",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Caries in children"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Frequent sugar, Poor plaque control, Lack of fluoride, Deprivation, Medical conditions"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-fixed-risks": {
+  "title": "Risks of fixed appliances",
+  "caption": "Explain as part of consent; fluoride mouthwash and excellent brushing.",
+  "alt": "Centre: fixed appliance risks. Arms: white spot lesions; root resorption; gingivitis and recession; relapse; ulceration and allergy.",
+  "description": [
+   "Demineralisation.",
+   "Root resorption.",
+   "Gingivitis.",
+   "Relapse.",
+   "Ulcers, allergy."
+  ],
+  "course": "dentistry",
+  "lesson": "Fixed appliances and tooth movement",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Fixed appliances and tooth movement"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "White spot lesions, Root resorption, Gingivitis, recession, Relapse, Ulcers, allergy"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-full-diagnosis": {
+  "title": "A full orthodontic diagnosis",
+  "caption": "Combine incisor, molar and skeletal relationships with these features.",
+  "alt": "Centre: diagnosis. Arms: anteroposterior skeletal pattern (ANB); vertical (lower face height, FMPA); transverse (asymmetry, crossbites); crowding and spacing; overbite, open bite, centrelines.",
+  "description": [
+   "AP.",
+   "Vertical.",
+   "Transverse.",
+   "Crowding.",
+   "Overbite."
+  ],
+  "course": "dentistry",
+  "lesson": "Classification of malocclusion",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Classification of malocclusion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "AP skeletal, Vertical, Transverse, Crowding, spacing, Overbite, centrelines"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-growth-timing": {
+  "title": "Why growth timing matters",
+  "caption": "Girls' pubertal spurt comes about two years before boys'.",
+  "alt": "Three rows: functional appliances, best in the pubertal spurt; Class III, late mandibular growth may worsen it; orthognathic surgery, after growth ends.",
+  "description": [
+   "Functional appliances.",
+   "Class III.",
+   "Surgery."
+  ],
+  "course": "dentistry",
+  "lesson": "Growth of the face and jaws",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Growth of the face and jaws"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-heavy-force": {
+  "title": "Why heavy forces backfire",
+  "caption": "RANKL and prostaglandins control remodelling.",
+  "alt": "A chain: heavy force; PDL crushed; hyalinisation; movement delayed and root resorption increased.",
+  "description": [
+   "Heavy force.",
+   "PDL crushed.",
+   "Hyalinisation.",
+   "Delay, resorption."
+  ],
+  "course": "dentistry",
+  "lesson": "Fixed appliances and tooth movement",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Fixed appliances and tooth movement"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-incisor-class": {
+  "title": "British Standards incisor classification",
+  "caption": "Division 2 often has a deep overbite.",
+  "alt": "Four rows: Class I, lower edges at or below the upper cingulum plateau; Class II division 1, behind it, overjet increased; Class II division 2, behind it, upper centrals retroclined; Class III, in front of it, overjet reduced or reversed.",
+  "description": [
+   "I.",
+   "II/1.",
+   "II/2.",
+   "III."
+  ],
+  "course": "dentistry",
+  "lesson": "Classification of malocclusion",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Classification of malocclusion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-interceptive-crossbites": {
+  "title": "Crossbites and habits",
+  "caption": "Early correction can prevent wear and asymmetric growth.",
+  "alt": "Three rows: anterior crossbite of one incisor, removable appliance if overbite will hold; posterior crossbite with displacement, early expansion; digit sucking, stop before permanent incisors erupt.",
+  "description": [
+   "Anterior crossbite.",
+   "Posterior crossbite.",
+   "Digit sucking."
+  ],
+  "course": "dentistry",
+  "lesson": "Interceptive orthodontics",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Interceptive orthodontics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-jaw-growth": {
+  "title": "Maxilla and mandible growth",
+  "caption": "The mandible grows for longer, especially in boys.",
+  "alt": "Two columns. Maxilla: down and forwards, sutures and remodelling, displaced by cranial base, sinus enlarges. Mandible: down and forwards, condyle, ramus resorbed in front and added behind.",
+  "description": [
+   "Maxilla.",
+   "Mandible."
+  ],
+  "course": "dentistry",
+  "lesson": "Growth of the face and jaws",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Growth of the face and jaws"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-mih-differential": {
+  "title": "MIH and its look-alikes",
+  "caption": "Hypomineralised second primary molars predict MIH.",
+  "alt": "Four rows: MIH, demarcated opacities on first molars and incisors; fluorosis, diffuse; amelogenesis imperfecta, all teeth in both dentitions, family history; hypoplasia, reduced thickness, pits or grooves.",
+  "description": [
+   "MIH.",
+   "Fluorosis.",
+   "AI.",
+   "Hypoplasia."
+  ],
+  "course": "dentistry",
+  "lesson": "Molar–incisor hypomineralisation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Molar–incisor hypomineralisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-mih-management": {
+  "title": "Managing MIH molars",
+  "caption": "Planned extraction ideally around 8 to 10, after orthodontic advice (RCS guideline).",
+  "alt": "From least to most: prevention, varnish, desensitising paste, early sealing; interim glass ionomer; composite or preformed metal crown; planned extraction.",
+  "description": [
+   "Prevention.",
+   "Interim GI.",
+   "Definitive restoration.",
+   "Planned extraction."
+  ],
+  "course": "dentistry",
+  "lesson": "Molar–incisor hypomineralisation",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Molar–incisor hypomineralisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Prevention > Interim glass ionomer > Composite or PMC > Planned extraction"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-mih-problem": {
+  "title": "Why MIH molars are troublesome",
+  "caption": "Defined by Weerheijm in 2001; cause unclear.",
+  "alt": "A chain: normal-thickness but hypomineralised enamel; soft and porous; post-eruptive breakdown; sensitivity hampers brushing and anaesthesia; rapid caries.",
+  "description": [
+   "Hypomineralised.",
+   "Porous.",
+   "Breakdown.",
+   "Sensitivity.",
+   "Caries."
+  ],
+  "course": "dentistry",
+  "lesson": "Molar–incisor hypomineralisation",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Molar–incisor hypomineralisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-mixed-dentition": {
+  "title": "Through the mixed dentition",
+  "caption": "The ugly duckling midline space closes as canines erupt.",
+  "alt": "A sequence: first molars and lower incisors at about 6; incisors crowded at first; ugly duckling stage; canines and premolars use the leeway space; first molars settle into Class I.",
+  "description": [
+   "6 years.",
+   "Crowded incisors.",
+   "Ugly duckling.",
+   "Leeway space.",
+   "Class I molars."
+  ],
+  "course": "dentistry",
+  "lesson": "Development of occlusion",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Development of occlusion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-mocdo": {
+  "title": "MOCDO: the order to check",
+  "caption": "Brook and Shaw, 1989.",
+  "alt": "Centre: worst feature. Arms: missing teeth; overjet; crossbite; displacement of contact points; overbite.",
+  "description": [
+   "Missing.",
+   "Overjet.",
+   "Crossbite.",
+   "Displacement.",
+   "Overbite."
+  ],
+  "course": "dentistry",
+  "lesson": "The Index of Orthodontic Treatment Need",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: The Index of Orthodontic Treatment Need"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "M: missing, O: overjet, C: crossbite, D: displacement, O: overbite"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-nai-signs": {
+  "title": "When to consider non-accidental injury",
+  "caption": "Record accurately with photographs; follow local procedures; 999 if in immediate danger.",
+  "alt": "Centre: concern. Arms: history does not match injury; delay in seeking care; repeated injuries; bruises at the ears or neck; torn labial frenum in a non-mobile infant.",
+  "description": [
+   "Mismatch.",
+   "Delay.",
+   "Repeated.",
+   "Unusual bruises.",
+   "Torn frenum."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental trauma in children",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Dental trauma in children"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "History doesn't fit, Delay in care, Repeated injuries, Bruises: ears, neck, Torn frenum, non-mobile"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-needs-law": {
+  "title": "Law and consent",
+  "caption": "Involve the child in decisions as much as possible.",
+  "alt": "Three rows: Equality Act 2010, reasonable adjustments; younger children, parental responsibility; age 16 and over, Mental Capacity Act.",
+  "description": [
+   "Equality Act.",
+   "Parental responsibility.",
+   "MCA from 16."
+  ],
+  "course": "dentistry",
+  "lesson": "Children with additional needs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Children with additional needs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-nhs-ortho-eligibility": {
+  "title": "NHS orthodontic eligibility (under 18)",
+  "caption": "Patients also need good oral hygiene and motivation. IOTN measures need, not complexity (PAR does that).",
+  "alt": "Three rows: DHC 4 or 5, eligible; DHC 3, eligible only with Aesthetic Component 6 or more; DHC 1 or 2, not normally.",
+  "description": [
+   "4–5: yes.",
+   "3: if AC 6+.",
+   "1–2: no."
+  ],
+  "course": "dentistry",
+  "lesson": "The Index of Orthodontic Treatment Need",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: The Index of Orthodontic Treatment Need"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-ortho-exam": {
+  "title": "Orthodontic examination",
+  "caption": "Assess the TMJ: pain, clicking and opening.",
+  "alt": "Three rows: extraoral, skeletal pattern in three planes, symmetry, lip competence, nasolabial angle, smile; each arch, crowding, inclinations, canines; teeth together, overjet, overbite, centrelines, molars, crossbites, displacement.",
+  "description": [
+   "Extraoral.",
+   "Each arch.",
+   "Teeth together."
+  ],
+  "course": "dentistry",
+  "lesson": "Orthodontic assessment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Orthodontic assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-ortho-history": {
+  "title": "The orthodontic history",
+  "caption": "Fixed appliances need excellent oral hygiene.",
+  "alt": "Centre: history. Arms: concerns and motivation (child or parent?); medical, bleeding disorders, bisphosphonates, nickel and latex allergy; dental history; habits such as digit sucking; growth stage.",
+  "description": [
+   "Concerns.",
+   "Medical.",
+   "Dental.",
+   "Habits.",
+   "Growth."
+  ],
+  "course": "dentistry",
+  "lesson": "Orthodontic assessment",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Orthodontic assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Concerns, Medical, Dental, Habits, Growth stage"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-ortho-records": {
+  "title": "From records to plan",
+  "caption": "Discuss options including no treatment, risks and retention.",
+  "alt": "A sequence: models or scans and photographs; justified radiographs (panoramic, lateral ceph); IOTN; problem list; treatment aims and options.",
+  "description": [
+   "Records.",
+   "Radiographs.",
+   "IOTN.",
+   "Problem list.",
+   "Aims."
+  ],
+  "course": "dentistry",
+  "lesson": "Orthodontic assessment",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Orthodontic assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-ossification": {
+  "title": "How facial bones grow",
+  "caption": "Bones are also displaced as surrounding structures grow.",
+  "alt": "Two rows: intramembranous, in fibrous tissue, skull vault, maxilla, most of the mandible; endochondral, replacing cartilage, cranial base.",
+  "description": [
+   "Intramembranous.",
+   "Endochondral."
+  ],
+  "course": "dentistry",
+  "lesson": "Growth of the face and jaws",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Growth of the face and jaws"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-pdc-pathway": {
+  "title": "A palatally displaced canine",
+  "caption": "RCS guideline: extract the primary canine at about 10–13 if uncrowded.",
+  "alt": "A chain: canine not palpable by 10–11; localise by parallax; extract the primary canine if uncrowded; review with radiographs at about 12 months; if no improvement, refer for exposure and orthodontics.",
+  "description": [
+   "Not palpable.",
+   "Localise.",
+   "Extract primary canine.",
+   "Review.",
+   "Refer."
+  ],
+  "course": "dentistry",
+  "lesson": "Interceptive orthodontics",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Interceptive orthodontics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-primary-caries-options": {
+  "title": "Managing carious primary teeth",
+  "caption": "Choose by cooperation, caries risk and time until exfoliation.",
+  "alt": "Five rows: non-restorative cavity control; Hall technique; selective removal and restoration; complete removal where appropriate; pulp therapy or extraction.",
+  "description": [
+   "Non-restorative.",
+   "Hall.",
+   "Selective.",
+   "Complete.",
+   "Pulp therapy, extraction."
+  ],
+  "course": "dentistry",
+  "lesson": "Caries in children",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Caries in children"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-primary-extract-when": {
+  "title": "When to extract a primary tooth instead",
+  "caption": "Consider space maintenance after early loss, especially of second primary molars.",
+  "alt": "Centre: extraction. Arms: unrestorable; extensive root resorption; near exfoliation; spreading infection; child cannot cope; high-risk medical condition.",
+  "description": [
+   "Unrestorable.",
+   "Resorption.",
+   "Near exfoliation.",
+   "Infection.",
+   "Cooperation.",
+   "Medical."
+  ],
+  "course": "dentistry",
+  "lesson": "Pulp therapy in primary teeth",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Pulp therapy in primary teeth"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Unrestorable, Root resorbed, Near exfoliation, Spreading infection, Can't cope, Medical risk"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-primary-occlusion": {
+  "title": "Features of the primary dentition",
+  "caption": "No spacing in the primary dentition predicts crowding later.",
+  "alt": "Four rows: incisor spacing; primate spaces, mesial to upper canines and distal to lower; flush terminal plane or mesial step; upright incisors with deep bite that reduces.",
+  "description": [
+   "Spacing.",
+   "Primate spaces.",
+   "Terminal plane.",
+   "Deep bite."
+  ],
+  "course": "dentistry",
+  "lesson": "Development of occlusion",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Development of occlusion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-primary-pulp-decision": {
+  "title": "Choosing primary pulp treatment",
+  "caption": "A preformed metal crown gives the best seal afterwards.",
+  "alt": "Three rows: vital, no exposure, indirect pulp treatment; vital with exposure and bleeding controlled, pulpotomy with MTA; bleeding uncontrolled or non-vital, pulpectomy with resorbable paste or extraction.",
+  "description": [
+   "Indirect.",
+   "Pulpotomy.",
+   "Pulpectomy."
+  ],
+  "course": "dentistry",
+  "lesson": "Pulp therapy in primary teeth",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Pulp therapy in primary teeth"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-primary-pulp-signs": {
+  "title": "Reading primary pulp status",
+  "caption": "Sensibility tests are unreliable in primary teeth; check the successor.",
+  "alt": "Two columns. Reversible: pain on eating that settles quickly. Irreversible or necrotic: spontaneous night pain, swelling, sinus, mobility, tenderness, furcation radiolucency, root resorption.",
+  "description": [
+   "Reversible.",
+   "Irreversible or necrotic."
+  ],
+  "course": "dentistry",
+  "lesson": "Pulp therapy in primary teeth",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Pulp therapy in primary teeth"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-primary-trauma-warnings": {
+  "title": "Warn parents after primary trauma",
+  "caption": "Advise soft diet and careful cleaning.",
+  "alt": "Three boxes: discolouration; infection; enamel defects in the permanent successor.",
+  "description": [
+   "Discolouration.",
+   "Infection.",
+   "Successor defects."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental trauma in children",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Dental trauma in children"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-primary-vs-immature": {
+  "title": "Primary or immature permanent incisor?",
+  "caption": "Follow IADT guidance for each dentition.",
+  "alt": "Two columns. Primary: protect the successor; avulsed not replanted; intruded left to re-erupt. Immature permanent: preserve vitality, Cvek pulpotomy; replant avulsed; apexification or regenerative endodontics if the pulp dies.",
+  "description": [
+   "Primary: protect successor.",
+   "Immature: keep vitality."
+  ],
+  "course": "dentistry",
+  "lesson": "Dental trauma in children",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Dental trauma in children"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-relapse-causes": {
+  "title": "Why teeth relapse",
+  "caption": "Little's studies: lower incisor alignment worsened in most after retention ended.",
+  "alt": "Centre: relapse. Arms: periodontal and supracrestal fibre recoil; soft tissue pressures; continued growth; age changes.",
+  "description": [
+   "Fibres.",
+   "Soft tissues.",
+   "Growth.",
+   "Age."
+  ],
+  "course": "dentistry",
+  "lesson": "Retention and stability",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Retention and stability"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Fibre recoil, Soft tissue pressure, Continued growth, Age changes"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-retainer-types": {
+  "title": "Types of retainer",
+  "caption": "Cochrane: insufficient evidence to favour one type.",
+  "alt": "Three rows: vacuum-formed, cheap and aesthetic; Hawley, acrylic and labial bow, allows settling; bonded wire, for poor stability, can break unnoticed.",
+  "description": [
+   "Vacuum-formed.",
+   "Hawley.",
+   "Bonded."
+  ],
+  "course": "dentistry",
+  "lesson": "Retention and stability",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Retention and stability"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-retention-plan": {
+  "title": "Planning retention",
+  "caption": "Patients take responsibility for their retainers; dentists check bonded ones.",
+  "alt": "A sequence: plan retention from the start and in consent; full-time wear at first; then nights; long-term, often lifelong, part-time wear.",
+  "description": [
+   "Plan.",
+   "Full time.",
+   "Nights.",
+   "Lifelong."
+  ],
+  "course": "dentistry",
+  "lesson": "Retention and stability",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Retention and stability"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-tell-show-do": {
+  "title": "Tell-show-do",
+  "caption": "Use child-friendly words such as 'sleepy juice', and praise specifically.",
+  "alt": "A chain: tell, explain in simple words; show, demonstrate; do, carry out the step; then specific praise.",
+  "description": [
+   "Tell.",
+   "Show.",
+   "Do.",
+   "Praise."
+  ],
+  "course": "dentistry",
+  "lesson": "Child development and behaviour management",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Child development and behaviour management"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-tooth-movement": {
+  "title": "Pressure and tension sides",
+  "caption": "Light continuous forces move teeth about 1 mm a month; heavy forces cause hyalinisation.",
+  "alt": "Two columns. Pressure side: PDL compressed, osteoclasts resorb bone. Tension side: PDL stretched, osteoblasts lay down bone.",
+  "description": [
+   "Pressure: resorb.",
+   "Tension: deposit."
+  ],
+  "course": "dentistry",
+  "lesson": "Fixed appliances and tooth movement",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Fixed appliances and tooth movement"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-twin-block-effects": {
+  "title": "What a Twin Block does",
+  "caption": "Best during the pubertal growth spurt; often followed by fixed appliances.",
+  "alt": "Three rows: upper incisors retroclined; lower incisors proclined; some restraint of maxillary growth. Effects are mainly dentoalveolar.",
+  "description": [
+   "Upper retroclined.",
+   "Lower proclined.",
+   "Maxillary restraint."
+  ],
+  "course": "dentistry",
+  "lesson": "Removable and functional appliances",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u10.js: Removable and functional appliances"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

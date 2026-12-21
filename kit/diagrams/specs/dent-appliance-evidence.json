@@ -1,0 +1,51 @@
+{
+ "id": "dent-appliance-evidence",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Removable and functional appliances",
+ "title": "What the evidence says",
+ "caption": "Poor wear is the commonest reason for failure.",
+ "alt": "Two rows: early functional treatment then later treatment offers little advantage over one adolescent course; early overjet reduction may reduce incisor trauma.",
+ "description": [
+  "Two-phase: little gain.",
+  "Early: less trauma."
+ ],
+ "terms": [
+  "Randomised trials",
+  "incisor trauma",
+  "single course"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Early + later treatment",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Little advantage",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Early overjet reduction",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "May reduce trauma",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

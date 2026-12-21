@@ -1,0 +1,78 @@
+{
+ "id": "dent-additional-needs-risks",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Children with additional needs",
+ "title": "Why oral disease matters more",
+ "caption": "Prevention is the most important part of care; liaise with the medical team.",
+ "alt": "Four rows: heart conditions or immunosuppression, infection dangerous; bleeding disorders, complex extractions; sugary medicines and soft diet, caries; anticonvulsants, gingival problems.",
+ "description": [
+  "Heart, immunity.",
+  "Bleeding.",
+  "Caries.",
+  "Gingiva."
+ ],
+ "terms": [
+  "congenital heart disease",
+  "bleeding disorders",
+  "sugary medicines",
+  "anticonvulsants"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Heart disease, immunosuppression",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Infection dangerous",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Bleeding disorders",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Complex extractions",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Sugary medicines, soft diet",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Higher caries",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Some anticonvulsants",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Gingival problems",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

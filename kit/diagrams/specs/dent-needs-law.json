@@ -1,0 +1,64 @@
+{
+ "id": "dent-needs-law",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Children with additional needs",
+ "title": "Law and consent",
+ "caption": "Involve the child in decisions as much as possible.",
+ "alt": "Three rows: Equality Act 2010, reasonable adjustments; younger children, parental responsibility; age 16 and over, Mental Capacity Act.",
+ "description": [
+  "Equality Act.",
+  "Parental responsibility.",
+  "MCA from 16."
+ ],
+ "terms": [
+  "Equality Act 2010",
+  "parental responsibility",
+  "Mental Capacity Act"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Equality Act 2010",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Reasonable adjustments",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Younger children",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Parental responsibility",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Age 16+",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Mental Capacity Act",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

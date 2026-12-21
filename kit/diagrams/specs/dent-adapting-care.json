@@ -1,0 +1,53 @@
+{
+ "id": "dent-adapting-care",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Children with additional needs",
+ "title": "Adapting care",
+ "caption": "Refer to paediatric or special care dentistry for complex needs.",
+ "alt": "Centre: reasonable adjustments. Arms: familiarisation visits, same team and room; visual schedules, social stories, Makaton; reduce sensory triggers; wheelchair access; sedation or GA by trained teams.",
+ "description": [
+  "Familiarisation.",
+  "Communication aids.",
+  "Sensory.",
+  "Wheelchair.",
+  "Sedation, GA."
+ ],
+ "terms": [
+  "familiarisation visits",
+  "social stories",
+  "sensory triggers",
+  "reasonable adjustments"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Adapting care"
+ },
+ "arms": [
+  {
+   "label": "Familiarisation visits",
+   "note": "same team, room",
+   "dir": 0
+  },
+  {
+   "label": "Visual aids",
+   "note": "schedules, Makaton",
+   "dir": 72
+  },
+  {
+   "label": "Fewer sensory triggers",
+   "dir": 144
+  },
+  {
+   "label": "Wheelchair",
+   "dir": 216
+  },
+  {
+   "label": "Sedation, GA",
+   "note": "trained teams",
+   "dir": 288
+  }
+ ]
+}

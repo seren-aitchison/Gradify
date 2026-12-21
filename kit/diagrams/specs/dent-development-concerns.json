@@ -1,0 +1,48 @@
+{
+ "id": "dent-development-concerns",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Development of occlusion",
+ "title": "When to investigate development",
+ "caption": "Early primary molar loss can cause space loss.",
+ "alt": "Centre: investigate. Arms: canine not palpable by 10–11; side-to-side asymmetry over 6 months; diastema over 3 mm or persisting after canines; retained or infraoccluded primary teeth, missing successors.",
+ "description": [
+  "Canine.",
+  "Asymmetry.",
+  "Diastema.",
+  "Retained teeth."
+ ],
+ "terms": [
+  "palpable",
+  "Asymmetry",
+  "midline diastema",
+  "infraoccluded"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Investigate"
+ },
+ "arms": [
+  {
+   "label": "Canine not palpable",
+   "note": "by 10–11",
+   "dir": 45
+  },
+  {
+   "label": "Asymmetry >6 months",
+   "dir": 135
+  },
+  {
+   "label": "Diastema >3 mm",
+   "note": "or persists",
+   "dir": 225
+  },
+  {
+   "label": "Retained/infraoccluded",
+   "note": "missing successor",
+   "dir": 315
+  }
+ ]
+}

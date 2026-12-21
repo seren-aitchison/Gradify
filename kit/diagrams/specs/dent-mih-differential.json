@@ -1,0 +1,78 @@
+{
+ "id": "dent-mih-differential",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Molar–incisor hypomineralisation",
+ "title": "MIH and its look-alikes",
+ "caption": "Hypomineralised second primary molars predict MIH.",
+ "alt": "Four rows: MIH, demarcated opacities on first molars and incisors; fluorosis, diffuse; amelogenesis imperfecta, all teeth in both dentitions, family history; hypoplasia, reduced thickness, pits or grooves.",
+ "description": [
+  "MIH.",
+  "Fluorosis.",
+  "AI.",
+  "Hypoplasia."
+ ],
+ "terms": [
+  "Molar–incisor hypomineralisation (MIH)",
+  "fluorosis",
+  "Amelogenesis imperfecta",
+  "Hypoplasia"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "MIH",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Demarcated; 6s ± incisors",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Fluorosis",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Diffuse",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Amelogenesis imperfecta",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "All teeth; family history",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Hypoplasia",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Thin: pits, grooves",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

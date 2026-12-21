@@ -1,0 +1,35 @@
+{
+ "id": "dent-heavy-force",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Fixed appliances and tooth movement",
+ "title": "Why heavy forces backfire",
+ "caption": "RANKL and prostaglandins control remodelling.",
+ "alt": "A chain: heavy force; PDL crushed; hyalinisation; movement delayed and root resorption increased.",
+ "description": [
+  "Heavy force.",
+  "PDL crushed.",
+  "Hyalinisation.",
+  "Delay, resorption."
+ ],
+ "terms": [
+  "Light, continuous forces",
+  "hyalinisation",
+  "root resorption"
+ ],
+ "kind": "chain",
+ "end": "Slower movement, root resorption",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Heavy force"
+  },
+  {
+   "label": "PDL crushed"
+  },
+  {
+   "label": "Hyalinisation"
+  }
+ ]
+}

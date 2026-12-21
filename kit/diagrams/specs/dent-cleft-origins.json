@@ -1,0 +1,52 @@
+{
+ "id": "dent-cleft-origins",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Cleft lip and palate",
+ "title": "Two origins of clefts",
+ "caption": "About 1 in 700 UK births; multifactorial, with smoking and some medicines.",
+ "alt": "Two rows: cleft lip with or without palate, failure of facial process fusion around week 6; isolated cleft palate, later failure of palatal shelf fusion.",
+ "description": [
+  "Lip ± palate.",
+  "Palate alone."
+ ],
+ "terms": [
+  "1 in 700",
+  "facial processes",
+  "palatal shelves",
+  "multifactorial"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cleft lip ± palate",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Facial processes, ~week 6",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Isolated cleft palate",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Palatal shelves, later",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

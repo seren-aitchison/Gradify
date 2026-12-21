@@ -1,0 +1,48 @@
+{
+ "id": "dent-relapse-causes",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Retention and stability",
+ "title": "Why teeth relapse",
+ "caption": "Little's studies: lower incisor alignment worsened in most after retention ended.",
+ "alt": "Centre: relapse. Arms: periodontal and supracrestal fibre recoil; soft tissue pressures; continued growth; age changes.",
+ "description": [
+  "Fibres.",
+  "Soft tissues.",
+  "Growth.",
+  "Age."
+ ],
+ "terms": [
+  "supracrestal fibres",
+  "soft tissue pressures",
+  "facial growth",
+  "age changes"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Relapse"
+ },
+ "arms": [
+  {
+   "label": "Fibre recoil",
+   "note": "supracrestal, rotations",
+   "dir": 45
+  },
+  {
+   "label": "Soft tissue pressure",
+   "note": "lips, tongue",
+   "dir": 135
+  },
+  {
+   "label": "Continued growth",
+   "dir": 225
+  },
+  {
+   "label": "Age changes",
+   "note": "lower crowding",
+   "dir": 315
+  }
+ ]
+}

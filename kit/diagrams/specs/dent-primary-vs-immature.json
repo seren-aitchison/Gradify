@@ -1,0 +1,89 @@
+{
+ "id": "dent-primary-vs-immature",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u10",
+ "lesson": "Dental trauma in children",
+ "title": "Primary or immature permanent incisor?",
+ "caption": "Follow IADT guidance for each dentition.",
+ "alt": "Two columns. Primary: protect the successor; avulsed not replanted; intruded left to re-erupt. Immature permanent: preserve vitality, Cvek pulpotomy; replant avulsed; apexification or regenerative endodontics if the pulp dies.",
+ "description": [
+  "Primary: protect successor.",
+  "Immature: keep vitality."
+ ],
+ "terms": [
+  "Avulsed primary teeth are not replanted",
+  "Intruded",
+  "open apices",
+  "Cvek",
+  "apexification"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Primary tooth",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Immature permanent",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Protect successor",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Keep pulp vital",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Avulsed: don't replant",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Avulsed: replant",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Intruded: let re-erupt",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Cvek pulpotomy",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Simple treatment",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Apexification if necrotic",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}
