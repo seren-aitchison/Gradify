@@ -1,0 +1,55 @@
+{
+ "id": "hlth-liver-functions",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The liver",
+ "title": "What the liver does",
+ "caption": "Everything absorbed passes through the liver first via the hepatic portal vein.",
+ "alt": "Centre: liver. Arms: carbohydrate, glycogen; fat, cholesterol; protein, plasma proteins, deamination to urea; detoxification; bile; storage of iron and vitamins.",
+ "description": [
+  "Carbohydrate.",
+  "Fat.",
+  "Protein.",
+  "Detox.",
+  "Bile.",
+  "Storage."
+ ],
+ "terms": [
+  "hepatic portal vein",
+  "deamination",
+  "Detoxification",
+  "bilirubin"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Liver"
+ },
+ "arms": [
+  {
+   "label": "Glycogen store",
+   "dir": 45
+  },
+  {
+   "label": "Cholesterol",
+   "dir": 105
+  },
+  {
+   "label": "Plasma proteins, urea",
+   "dir": 165
+  },
+  {
+   "label": "Detoxification",
+   "dir": 225
+  },
+  {
+   "label": "Bile",
+   "dir": 285
+  },
+  {
+   "label": "Iron, vitamins",
+   "dir": 345
+  }
+ ]
+}

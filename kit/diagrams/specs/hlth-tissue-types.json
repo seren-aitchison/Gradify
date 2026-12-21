@@ -1,0 +1,78 @@
+{
+ "id": "hlth-tissue-types",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "Cells, tissues and organs",
+ "title": "Four tissue types",
+ "caption": "The stomach contains all four.",
+ "alt": "Rows: epithelial, covers and lines; connective, supports and binds, bone, blood, fat; muscle, contracts; nervous, carries signals.",
+ "description": [
+  "Epithelial.",
+  "Connective.",
+  "Muscle.",
+  "Nervous."
+ ],
+ "terms": [
+  "Epithelial",
+  "Connective",
+  "Muscle",
+  "Nervous"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Epithelial",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Covers, lines",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Connective",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Supports: bone, blood, fat",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Muscle",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Contracts",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Nervous",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Carries signals",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

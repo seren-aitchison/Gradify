@@ -1,0 +1,39 @@
+{
+ "id": "hlth-adh",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The kidneys and fluid balance",
+ "title": "Water balance and ADH",
+ "caption": "ADH from the posterior pituitary controls water reabsorption.",
+ "alt": "A sequence: sweating loses water; blood becomes concentrated; pituitary releases more ADH; collecting duct reabsorbs more water; small volume of concentrated urine.",
+ "description": [
+  "Water lost.",
+  "Concentrated blood.",
+  "More ADH.",
+  "More reabsorbed.",
+  "Less urine."
+ ],
+ "terms": [
+  "ADH",
+  "sweating"
+ ],
+ "kind": "chain",
+ "end": "Less, concentrated urine",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "Water lost: sweat"
+  },
+  {
+   "label": "Blood more concentrated"
+  },
+  {
+   "label": "More ADH",
+   "note": "pituitary"
+  },
+  {
+   "label": "Collecting duct reabsorbs"
+  }
+ ]
+}

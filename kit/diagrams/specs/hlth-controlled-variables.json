@@ -1,0 +1,103 @@
+{
+ "id": "hlth-controlled-variables",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "Homeostasis",
+ "title": "Variables kept stable",
+ "caption": "Enzymes work best within narrow ranges of temperature and pH.",
+ "alt": "Rows: core temperature about 37 °C; blood pH 7.35 to 7.45; blood glucose; water and salt; blood pressure; oxygen and carbon dioxide.",
+ "description": [
+  "Temperature.",
+  "pH.",
+  "Glucose.",
+  "Water.",
+  "BP.",
+  "Gases."
+ ],
+ "terms": [
+  "Homeostasis",
+  "7.35 to 7.45",
+  "37 °C"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Core temperature",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "About 37 °C",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Blood pH",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "7.35–7.45",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Blood glucose",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Insulin, glucagon",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Water, salt",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Kidneys",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Blood pressure",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Nerves, hormones",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "O₂, CO₂",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Breathing",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

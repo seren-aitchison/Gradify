@@ -1,0 +1,41 @@
+{
+ "id": "hlth-conduction",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The heart",
+ "title": "The heart's electrical pathway",
+ "caption": "The AVN delay lets the ventricles fill.",
+ "alt": "A sequence: sinoatrial node; across the atria; atrioventricular node delay; bundle of His; Purkinje fibres, ventricles contract from the bottom up.",
+ "description": [
+  "SAN.",
+  "Atria.",
+  "AVN.",
+  "His.",
+  "Purkinje."
+ ],
+ "terms": [
+  "sinoatrial node",
+  "atrioventricular node",
+  "bundle of His",
+  "Purkinje fibres"
+ ],
+ "kind": "sequence",
+ "end": "Purkinje: ventricles contract",
+ "steps": [
+  {
+   "label": "SAN",
+   "note": "pacemaker"
+  },
+  {
+   "label": "Across atria"
+  },
+  {
+   "label": "AVN",
+   "note": "delay"
+  },
+  {
+   "label": "Bundle of His"
+  }
+ ]
+}

@@ -13,6 +13,7 @@ O: Describe the four tissue types and give examples of organs and organ systems
 O: Explain how damage at the level of cells affects tissues, organs and the whole body
 H: Levels of organisation
 P: The body is organised from the smallest level to the largest: **chemicals** (water, proteins, lipids, DNA) form **cells**; similar cells form **tissues**; two or more tissues form an **organ** with a particular job; organs that work together form an **organ system**; and the systems together make up the **organism**. Each level has properties the level below lacks: a single heart muscle cell contracts, but only the whole heart pumps blood.
+D: hlth-levels-organisation
 H: The human cell
 - **Cell (plasma) membrane**: a phospholipid bilayer that controls what enters and leaves.
 - **Nucleus**: contains DNA in chromosomes and controls the cell's activities.
@@ -21,9 +22,11 @@ H: The human cell
 - **Ribosomes**: make proteins; many sit on the **rough endoplasmic reticulum**.
 - **Golgi apparatus**: modifies and packages proteins for secretion.
 P: Cells **specialise** for their functions: red blood cells lack a nucleus and are packed with haemoglobin; neurones have long axons to carry impulses; sperm cells have a tail and many mitochondria. **Stem cells** are unspecialised cells that can divide and become specialised; in adults they replace cells in the blood, skin and gut lining.
+D: hlth-organelles
 H: Tissues, organs and systems
 P: There are four basic tissue types. **Epithelial** tissue covers surfaces and lines tubes (skin, gut lining). **Connective** tissue supports and binds (bone, cartilage, blood, fat). **Muscle** tissue contracts (skeletal, cardiac, smooth). **Nervous** tissue carries electrical signals. The stomach, for example, contains all four: an epithelial lining, connective tissue, smooth muscle that churns food, and nerves that control it.
 P: The main organ systems are the cardiovascular, respiratory, digestive, renal (urinary), nervous, endocrine, immune and lymphatic, musculoskeletal, integumentary (skin) and reproductive systems.
+D: hlth-tissue-types
 IX: organ-systems
 X: How does type 2 diabetes affect each level of organisation?
 > Cells: muscle and fat cells respond less to insulin (insulin resistance), so take up less glucose.
@@ -68,11 +71,13 @@ O: Evaluate the link between failure of homeostasis and disease
 PRE: Cells, tissues and organs
 H: A stable internal environment
 P: **Homeostasis** is the process of keeping the internal environment within narrow limits. The term was coined by Walter Cannon in 1926, building on Claude Bernard's idea of the *milieu intérieur*. Variables kept stable include core body temperature (around 37 °C), blood glucose, blood pH (about 7.35 to 7.45), water and salt balance, blood pressure, and oxygen and carbon dioxide levels in the blood. Cells need these conditions because enzymes work best within narrow ranges of temperature and pH.
+D: hlth-controlled-variables
 H: Negative feedback
 P: Most homeostasis uses **negative feedback**: a change from the set point triggers responses that reverse the change. Each control system has three parts:
 - **Receptors** (sensors) detect the change, such as thermoreceptors in the skin.
 - A **control centre** compares it with the set point, often the hypothalamus in the brain.
 - **Effectors** (muscles or glands) produce the response, such as sweat glands.
+D: hlth-negative-feedback
 X: Blood glucose rises after a meal.
 > Receptor and control centre: beta cells in the pancreas detect the rise.
 > Response: they release insulin.
@@ -82,6 +87,7 @@ K: Negative feedback reverses a change and keeps a variable close to its set poi
 H: Positive feedback and failure
 P: In **positive feedback** the response increases the original change. Examples are contractions during labour (stretching of the cervix triggers oxytocin release, which strengthens contractions until the baby is born) and blood clotting (activated platelets attract more platelets). Positive feedback is useful when it has a clear end point; when it runs out of control, it can be dangerous, as in severe heatstroke, where a rising temperature damages the mechanisms that would lower it.
 P: Many diseases are failures of homeostasis: diabetes (glucose), hypertension (blood pressure), chronic kidney disease (water, salt and waste) and hypothyroidism (metabolic rate). Ageing reduces homeostatic reserve, so older people are more vulnerable to heat, cold and dehydration.
+D: hlth-positive-feedback
 !: Thinking that homeostasis keeps variables at one exact value. Variables fluctuate within a normal range around a set point, and some set points change, for example temperature during a fever.
 EV: established | Most physiological variables are regulated by negative feedback involving receptors, a control centre and effectors.
 EV: established | The capacity to maintain homeostasis under stress declines with age, increasing older people's vulnerability to extreme heat and cold.
@@ -120,10 +126,12 @@ PRE: Homeostasis
 H: Producing and losing heat
 P: Heat is produced by metabolism, especially in the liver, heart, brain and active muscles. It is lost from the skin by **radiation**, **conduction**, **convection** and **evaporation** of sweat. When the air is hotter than the skin, evaporation is the only way to lose heat, which is why humid heat, which slows evaporation, is so dangerous.
 P: Normal core temperature is about 37 °C, with a typical range of about 36.5 to 37.5 °C; it is lowest in the early morning and highest in the late afternoon.
+D: hlth-heat-loss-routes
 H: Control by the hypothalamus
 P: Thermoreceptors in the skin and in the hypothalamus itself detect temperature. The hypothalamus compares this with its set point and triggers responses.
 - **Too hot**: sweating (heat lost by evaporation), **vasodilation** of skin arterioles so more blood flows near the surface and loses heat, reduced metabolism, and behaviour such as removing clothing.
 - **Too cold**: shivering (rapid muscle contractions that generate heat), **vasoconstriction** of skin arterioles to keep warm blood in the core, hairs raised (of little use in humans), increased metabolism, and behaviour such as adding layers.
+D: hlth-hot-cold-responses
 X: A runner finishes a race on a hot, humid day.
 > Muscles have produced large amounts of heat.
 > The hypothalamus triggers sweating and vasodilation: the skin looks flushed.
@@ -132,6 +140,7 @@ X: A runner finishes a race on a hot, humid day.
 K: The hypothalamus balances heat production and loss through sweating, shivering, and dilation or constriction of skin blood vessels, plus behaviour.
 H: Fever, hypothermia and heat illness
 P: In a **fever**, chemicals released during infection (pyrogens) raise the hypothalamic set point, so the person feels cold and shivers until the new temperature is reached. **Hypothermia** is a core temperature below 35 °C: shivering, confusion and slowed breathing, progressing to unconsciousness. **Heat exhaustion** (heavy sweating, dizziness, nausea) can progress to **heatstroke**, a medical emergency in which the core temperature rises above about 40 °C and the person may become confused or lose consciousness. Babies, older people, people with long-term conditions and people who are homeless or socially isolated are most at risk; UKHSA's Adverse Weather and Health Plan (2023) sets out heat and cold alerts for England.
+D: hlth-temperature-bands
 !: Thinking that a fever is a failure of temperature control. In fever the hypothalamus deliberately raises its set point; the temperature is still regulated, just around a higher value.
 EV: established | Heatwaves cause measurable increases in deaths in England, mostly among older people.
 EV: contested | Whether fever is beneficial in fighting infection in humans, and therefore whether mild fever should be treated, is debated; evidence of benefit from animal studies is stronger than from human studies.
@@ -171,6 +180,7 @@ O: Explain how type 1 and type 2 diabetes disrupt glucose homeostasis
 PRE: Homeostasis
 H: Insulin and glucagon
 P: The **islets of Langerhans** in the pancreas contain **beta cells**, which release **insulin**, and **alpha cells**, which release **glucagon**. Insulin lowers blood glucose by helping cells, especially muscle and fat, take up glucose and by stimulating the liver and muscles to store it as **glycogen**. Glucagon raises blood glucose by stimulating the liver to break glycogen down (glycogenolysis) and to make new glucose (gluconeogenesis). Adrenaline and cortisol also raise glucose during stress.
+D: hlth-insulin-glucagon
 X: Glucose control between meals and after a meal.
 > After a meal, glucose rises; beta cells release insulin; cells take up glucose and the liver stores glycogen; glucose falls.
 > Several hours later, glucose falls; alpha cells release glucagon; the liver releases glucose; glucose rises.
@@ -178,10 +188,12 @@ X: Glucose control between meals and after a meal.
 K: Insulin lowers blood glucose and glucagon raises it; they work in opposition through negative feedback, with the liver as the main store.
 H: Measuring glucose
 P: Blood glucose is measured in millimoles per litre (mmol/L). **HbA1c** (glycated haemoglobin) reflects average glucose over the previous two to three months, because glucose binds to haemoglobin over a red cell's roughly 120-day life. In the UK, type 2 diabetes is diagnosed (in people without symptoms, with a confirming test) by an HbA1c of 48 mmol/mol (6.5%) or more, or a fasting plasma glucose of 7.0 mmol/L or more. An HbA1c of 42 to 47 mmol/mol indicates a high risk of developing diabetes ("prediabetes"), for which the NHS Diabetes Prevention Programme offers support.
+D: hlth-hba1c-bands
 IX: kidney
 P: Very high blood glucose exceeds the kidneys' ability to reabsorb glucose, so it appears in the urine, pulling water with it: this explains the classic symptoms of thirst and passing a lot of urine.
 H: When regulation fails
 P: In **type 1 diabetes** the immune system destroys the beta cells, so little or no insulin is made; people need insulin for life, and without it they can develop diabetic ketoacidosis. In **type 2 diabetes**, cells become resistant to insulin and the beta cells gradually cannot make enough to compensate; it is strongly linked to excess weight, inactivity, age, family history and South Asian, Black African or Black Caribbean ethnicity. **Hypoglycaemia** (glucose below 4 mmol/L, "4 is the floor") is a risk for people taking insulin or some tablets and needs treating promptly with fast-acting sugar. Both conditions are covered in School 8.
+D: hlth-type1-type2
 !: Thinking that insulin breaks glucose down. Insulin is a signal: it causes cells to take up and store glucose; it is not an enzyme.
 EV: established | An HbA1c of 48 mmol/mol (6.5%) or above is a diagnostic threshold for diabetes recommended by the WHO (2011) and used in the UK.
 EV: established | Type 2 diabetes risk can be reduced in people at high risk through weight loss and increased physical activity, as shown in randomised trials of lifestyle intervention.
@@ -219,8 +231,10 @@ O: Explain how a nerve impulse travels along a neurone and across a synapse, and
 O: Apply knowledge of the nervous system to recognise the signs of stroke
 H: Organisation
 P: The **central nervous system (CNS)** is the brain and spinal cord. The **peripheral nervous system (PNS)** is the nerves that connect the CNS to the rest of the body. The PNS has a **somatic** division, which controls voluntary movement of skeletal muscle and carries sensation, and an **autonomic** division, which controls involuntary functions such as heart rate, digestion and sweating. The autonomic system has two branches: the **sympathetic** ("fight or flight": raises heart rate, dilates pupils, diverts blood to muscles) and the **parasympathetic** ("rest and digest": slows the heart, stimulates digestion).
+D: hlth-nervous-divisions
 H: Neurones and synapses
 P: **Neurones** carry electrical impulses. Sensory neurones carry impulses from receptors to the CNS; relay neurones connect neurones within the CNS; motor neurones carry impulses to effectors. Many axons are wrapped in a **myelin sheath**, which speeds conduction. At a **synapse**, the impulse causes the release of a chemical **neurotransmitter** (such as acetylcholine), which diffuses across the gap and binds to receptors on the next cell, starting a new impulse. Many medicines and drugs act at synapses.
+D: hlth-reflex-arc
 X: You touch a hot pan and pull your hand away before feeling pain.
 > Receptor: heat and pain receptors in the skin are stimulated.
 > Sensory neurone carries the impulse to the spinal cord.
@@ -230,6 +244,7 @@ X: You touch a hot pan and pull your hand away before feeling pain.
 K: The nervous system uses electrical impulses along neurones and chemical signals across synapses; reflexes are fast because they bypass conscious processing in the brain.
 H: When the nervous system is damaged
 P: A **stroke** happens when the blood supply to part of the brain is cut off, by a clot (ischaemic stroke, about 85% of strokes) or a bleed (haemorrhagic). Brain cells die within minutes, so speed matters. The NHS FAST test: **F**ace (has it dropped on one side?), **A**rms (can they raise both and keep them there?), **S**peech (is it slurred?), **T**ime to call 999. Other conditions of the nervous system include multiple sclerosis (damage to myelin), Parkinson's disease (loss of dopamine-producing neurones), epilepsy and dementia. Spinal cord injury cuts communication below the level of damage.
+D: hlth-fast
 !: Thinking the brain sends every response. In a spinal reflex, the spinal cord produces the response; the brain is informed afterwards.
 EV: established | Rapid treatment of ischaemic stroke (clot-busting thrombolysis or mechanical thrombectomy, within hours of onset) improves outcomes, which is why recognising the signs quickly matters.
 EV: established | Myelinated axons conduct impulses faster than unmyelinated axons of the same diameter.
@@ -274,8 +289,11 @@ P: **Hormones** are chemical messengers made by endocrine glands and carried in 
 - **Adrenal glands**: adrenaline (medulla) and cortisol and aldosterone (cortex).
 - **Pancreas**: insulin and glucagon.
 - **Ovaries and testes**: oestrogen, progesterone and testosterone.
+D: hlth-glands-hormones
 H: Nervous and hormonal control
 P: Nervous signals are fast, short-lived and precisely targeted; hormonal signals are slower, last longer and can affect many tissues at once. The systems work together: in the stress response, the sympathetic nervous system triggers the adrenal medulla to release adrenaline within seconds, while the **hypothalamic–pituitary–adrenal (HPA) axis** produces cortisol over minutes to hours.
+D: hlth-nerve-vs-hormone
+D: hlth-thyroid-feedback
 IX: stress
 X: How is thyroid hormone kept stable?
 > The hypothalamus releases TRH, which stimulates the pituitary to release TSH.
@@ -322,8 +340,11 @@ O: Calculate cardiac output and explain how it changes in exercise and disease
 H: Structure and double circulation
 P: The heart has four chambers: two **atria** above and two **ventricles** below, separated into right and left sides by the septum. The right side receives deoxygenated blood from the body through the **vena cava** and pumps it to the lungs through the **pulmonary artery** (the **pulmonary circulation**). The left side receives oxygenated blood from the lungs through the **pulmonary vein** and pumps it to the body through the **aorta** (the **systemic circulation**). The left ventricle wall is thicker because it must pump blood around the whole body at higher pressure.
 P: **Valves** keep blood flowing one way: the tricuspid and mitral (bicuspid) valves between atria and ventricles, and the pulmonary and aortic valves at the exits. The heart muscle itself is supplied by the **coronary arteries**.
+D: hlth-blood-flow-heart
 H: The cardiac cycle and its control
 P: Each heartbeat is a **cardiac cycle**: atrial systole (atria contract), ventricular systole (ventricles contract, closing the atrioventricular valves, the "lub" sound, and opening the exit valves), and diastole (the heart relaxes and fills; exit valves close, the "dub"). The beat starts in the **sinoatrial node (SAN)**, the heart's natural pacemaker in the right atrium. The impulse spreads across the atria, is delayed at the **atrioventricular node (AVN)** so the ventricles fill, then travels down the **bundle of His** and **Purkinje fibres**, so the ventricles contract from the bottom up. An electrocardiogram (ECG) records this electrical activity.
+D: hlth-conduction
+D: hlth-cardiac-output
 IX: heart
 E: Cardiac output = heart rate × stroke volume :: litres of blood pumped per minute
 X: At rest, an adult has a heart rate of 70 beats per minute and a stroke volume of 70 mL. During exercise these rise to 150 beats per minute and 110 mL.
@@ -373,8 +394,10 @@ H: Three kinds of vessel
 - **Arteries** carry blood away from the heart at high pressure. They have thick walls of muscle and elastic tissue, which stretch and recoil with each beat (the pulse).
 - **Capillaries** are tiny vessels with walls one cell thick, where substances are exchanged between blood and tissues. They form dense networks close to every cell.
 - **Veins** carry blood back to the heart at low pressure. They have thinner walls, a wider lumen and **valves** that stop backflow; contraction of surrounding skeletal muscles helps push blood back, especially from the legs.
+D: hlth-vessel-types
 H: Blood pressure
 P: **Blood pressure** is the force of blood against the artery walls, measured in millimetres of mercury (mmHg) as two numbers: **systolic** (the peak pressure as the ventricles contract) over **diastolic** (the lowest pressure as the heart relaxes). The NHS describes an ideal reading as between 90/60 and 120/80 mmHg. Blood pressure depends on cardiac output and on the resistance of the arterioles; it is controlled by the autonomic nervous system, hormones (including the renin–angiotensin–aldosterone system) and the kidneys' control of blood volume.
+D: hlth-hypertension-ng136
 E: Blood pressure = cardiac output × peripheral resistance
 IX: heart
 P: Under NICE guideline NG136 (2019), **hypertension** is diagnosed when clinic blood pressure is 140/90 mmHg or higher and the result is confirmed by ambulatory or home monitoring averaging 135/85 or higher. Stage 2 is a clinic reading of 160/100 or more (home or ambulatory average 150/95 or more); a clinic reading of 180/120 or more with certain symptoms or signs needs same-day assessment.
@@ -384,6 +407,7 @@ X: A 52-year-old has a clinic reading of 148/92 mmHg. What happens next?
 > If the average is 135/85 or more, hypertension is diagnosed; lifestyle advice is offered and, depending on risk, medicine.
 H: Why it matters
 P: High blood pressure usually causes no symptoms, so many people don't know they have it; it is often called a "silent killer". Over years it damages artery walls, speeding atherosclerosis and making the heart work harder. It is a major risk factor for stroke, heart attack, heart failure, chronic kidney disease and vascular dementia. Lowering blood pressure reduces these risks. Lifestyle measures include reducing salt, keeping to a healthy weight, being physically active, drinking less alcohol and not smoking; medicines include ACE inhibitors, calcium channel blockers and diuretics.
+D: hlth-hypertension-harms
 K: High blood pressure is common, usually silent and a leading modifiable cause of stroke and heart disease, which is why adults are offered regular checks.
 !: Diagnosing hypertension from a single clinic reading. Blood pressure varies, so NICE requires confirmation with ambulatory or home monitoring.
 EV: established | Lowering raised blood pressure reduces the risk of stroke and coronary heart disease, as shown in large meta-analyses of trials.
@@ -425,11 +449,14 @@ P: An adult has about 5 litres of blood. About 55% is **plasma**, a yellowish fl
 - **Red blood cells (erythrocytes)** carry oxygen bound to **haemoglobin**, which contains iron. They have no nucleus, live about 120 days and are made in the red bone marrow, stimulated by the hormone erythropoietin from the kidneys.
 - **White blood cells (leucocytes)** defend against infection: phagocytes engulf pathogens; lymphocytes make antibodies or kill infected cells.
 - **Platelets** are cell fragments that help blood clot.
+D: hlth-blood-composition
 H: Clotting and anaemia
 P: When a vessel is damaged, platelets stick to the exposed wall and to each other to form a plug, and a cascade of clotting factors converts soluble **fibrinogen** into insoluble **fibrin** threads, which trap cells to form a clot. Vitamin K is needed to make several clotting factors. Unwanted clots in veins (deep vein thrombosis) can travel to the lungs (pulmonary embolism).
 P: **Anaemia** is a lower than normal level of haemoglobin, so less oxygen reaches tissues, causing tiredness, breathlessness, pale skin and palpitations. The commonest cause worldwide and in the UK is **iron deficiency**, from blood loss (such as heavy periods or bleeding in the gut) or low intake. Others include vitamin B12 or folate deficiency and inherited conditions such as sickle cell disease and thalassaemia.
+D: hlth-clotting
 H: Blood groups
 P: Red cells carry antigens. In the **ABO system**, group A has A antigens and anti-B antibodies in the plasma; group B has B antigens and anti-A; group AB has both antigens and neither antibody; group O has neither antigen and both antibodies. The **Rhesus (Rh) D** antigen is present (positive) or absent (negative). Giving incompatible red cells causes a dangerous transfusion reaction.
+D: hlth-abo-groups
 X: Which red cells can safely be given to a patient who is group A positive?
 > They have anti-B antibodies, so can't receive B or AB cells.
 > They can receive A or O cells.
@@ -472,11 +499,14 @@ O: Explain how the airways are protected and how lung function is measured
 O: Relate common respiratory conditions to the structures they affect
 H: The airways and lungs
 P: Air enters through the **nose** (where it is warmed, moistened and filtered) or mouth, passes the **pharynx** and **larynx** (voice box) and enters the **trachea** (windpipe), held open by C-shaped rings of cartilage. The trachea divides into two **bronchi**, which branch repeatedly into smaller **bronchioles** and end in clusters of tiny air sacs, the **alveoli**, where gas exchange takes place. The lungs sit in the chest, protected by the ribs, and are surrounded by the **pleural membranes**. The **diaphragm**, a dome-shaped muscle, separates the chest from the abdomen.
+D: hlth-airways
 H: Protecting the airways
 P: The airways are lined with **ciliated epithelium** and **goblet cells**. Goblet cells make mucus that traps dust and microbes; the beating cilia sweep it up towards the throat, where it is swallowed: the **mucociliary escalator**. Coughing and sneezing are protective reflexes, and macrophages in the alveoli engulf particles. Cigarette smoke paralyses and destroys cilia and increases mucus, which is why smokers cough to clear their airways.
+D: hlth-mucociliary
 IX: gas-exchange
 H: Measuring lung function
 P: **Spirometry** measures how much air a person can breathe out and how fast. The **forced vital capacity (FVC)** is the total volume breathed out forcefully after a full breath in; the **FEV₁** is the volume breathed out in the first second. In obstructive conditions such as COPD and asthma, the airways are narrowed, so FEV₁ falls more than FVC and the ratio FEV₁/FVC falls below 0.7. **Peak flow** meters measure the fastest rate of breathing out and are used to monitor asthma at home. A normal adult resting breathing rate is about 12 to 20 breaths a minute.
+D: hlth-spirometry
 X: A 60-year-old smoker has an FEV₁ of 1.5 L and an FVC of 3.0 L.
 > FEV₁/FVC = 1.5 ÷ 3.0 = 0.5.
 > A ratio below 0.7 shows airflow obstruction.
@@ -522,12 +552,14 @@ O: Apply knowledge of the control of breathing and oxygen saturation to health s
 PRE: The respiratory system
 H: Ventilation
 P: Air moves from high to low pressure. During **inspiration**, the diaphragm contracts and flattens and the external intercostal muscles pull the ribs up and out; the volume of the chest increases, the pressure inside the lungs falls below atmospheric pressure, and air flows in. During quiet **expiration**, the muscles relax, elastic recoil returns the lungs and chest to their resting size, the volume falls, pressure rises and air flows out. Forced expiration, as in coughing or exercise, uses the internal intercostal and abdominal muscles. A resting breath (the **tidal volume**) is about 500 mL.
+D: hlth-breathing-in-out
 H: Gas exchange in the alveoli
 P: Oxygen diffuses from the alveolar air into the blood, and carbon dioxide diffuses from the blood into the alveoli, each moving down its concentration gradient. The alveoli are adapted for fast diffusion:
 - A very large surface area: hundreds of millions of alveoli, roughly 70 square metres in total.
 - A very short diffusion distance: alveolar and capillary walls are each one cell thick.
 - A steep concentration gradient, kept up by ventilation and by blood flow through a dense capillary network.
 - A moist lining in which gases dissolve, and surfactant that stops the alveoli collapsing.
+D: hlth-alveoli-adaptations
 IX: gas-exchange
 X: Why does emphysema cause breathlessness?
 > Emphysema destroys the walls between alveoli, merging them into larger spaces.
@@ -535,6 +567,7 @@ X: Why does emphysema cause breathlessness?
 > Less oxygen enters the blood per breath, so the person breathes faster and feels breathless, especially on exertion.
 H: Control of breathing and oxygen saturation
 P: Breathing is controlled by the **respiratory centre** in the medulla oblongata of the brain. The main stimulus is a rise in carbon dioxide in the blood, which makes the blood more acidic; chemoreceptors in the medulla and in the carotid and aortic bodies detect it and the respiratory centre increases the rate and depth of breathing. **Oxygen saturation (SpO₂)**, measured with a pulse oximeter clipped to a finger, is the percentage of haemoglobin carrying oxygen. The British Thoracic Society's guideline (2017) sets a target range of 94 to 98% for most acutely ill adults, and 88 to 92% for people at risk of carbon dioxide retention, such as some people with severe COPD.
+D: hlth-spo2-targets
 K: Air moves in and out because muscles change the chest's volume and therefore its pressure; gases cross the alveoli by diffusion across a huge, thin, moist, well-ventilated surface.
 !: Thinking that low oxygen is the main trigger for breathing in healthy people. Rising carbon dioxide (and acidity) is the main stimulus; low oxygen becomes important only when it is quite low.
 EV: established | The main chemical drive to breathe in healthy people is the level of carbon dioxide in arterial blood.
@@ -577,9 +610,12 @@ H: The journey through the gut
 - **Stomach**: churns food; **hydrochloric acid** kills microbes and provides the acidic conditions for **pepsin**, which begins digesting protein.
 - **Small intestine** (duodenum, jejunum, ileum): enzymes from the **pancreas** and intestinal lining complete digestion; **bile** from the liver, stored in the gallbladder, emulsifies fats. Most absorption happens here.
 - **Large intestine** (colon and rectum): absorbs water and salts; bacteria ferment fibre; faeces are stored and egested.
+D: hlth-gut-journey
 H: Enzymes and absorption
 P: Digestive enzymes break large molecules into small ones: **carbohydrases** such as amylase turn starch into sugars; **proteases** turn proteins into amino acids; **lipases** turn fats into fatty acids and glycerol. Bile isn't an enzyme: it breaks fat into small droplets, giving lipase a larger surface area, and neutralises stomach acid.
 P: The lining of the small intestine is folded into millions of **villi**, each covered in **microvilli**, giving an enormous surface area. Each villus has a thin epithelium, a rich capillary network (for sugars and amino acids) and a lacteal (a lymph vessel, for fats).
+D: hlth-digestive-enzymes
+D: hlth-villus
 IX: organ-systems
 X: How does coeliac disease cause weight loss and anaemia?
 > In coeliac disease, an autoimmune reaction to gluten (in wheat, barley and rye) damages the lining of the small intestine.
@@ -633,8 +669,10 @@ P: The liver lies in the upper right of the abdomen and receives blood from two 
 - **Detoxification**: breaking down alcohol, many medicines and hormones.
 - **Bile production**: bile emulsifies fats and carries waste such as **bilirubin** (from old red cells).
 - **Storage**: glycogen, iron and vitamins A, D and B12.
+D: hlth-liver-functions
 H: Alcohol and medicines
 P: The liver breaks down most alcohol, first to **acetaldehyde** (a toxic chemical) and then to acetate. It can process roughly one unit an hour, though this varies. Heavy drinking causes a **fatty liver**, then inflammation (alcoholic hepatitis) and finally **cirrhosis**, permanent scarring that stops the liver working. Many medicines are broken down by liver enzymes, which is why liver disease changes how drugs act and why some drugs interact.
+D: hlth-alcohol-liver
 X: Why is a paracetamol overdose dangerous to the liver?
 > At normal doses the liver converts paracetamol into harmless products, with a small amount becoming a toxic product that is neutralised by glutathione.
 > In overdose, glutathione is used up, so the toxic product builds up and kills liver cells.
@@ -642,6 +680,7 @@ X: Why is a paracetamol overdose dangerous to the liver?
 K: The liver processes everything absorbed from the gut: it stores and releases fuel, makes proteins and urea, detoxifies alcohol and drugs, and makes bile.
 H: Liver disease in the UK
 P: Liver disease is one of the leading causes of death among working-age adults in the UK, and deaths have risen considerably over recent decades. The three main causes are **alcohol**, **metabolic dysfunction-associated steatotic liver disease (MASLD)**, formerly called non-alcoholic fatty liver disease and linked to obesity and type 2 diabetes, and **viral hepatitis** (B and C). Liver disease often causes no symptoms until late, when jaundice, swelling of the abdomen or bleeding appear. Much of it is preventable: drinking within the low-risk guidelines, keeping to a healthy weight, hepatitis B vaccination and testing and treatment for hepatitis C, which can now be cured with antiviral tablets.
+D: hlth-liver-disease-causes
 !: Thinking liver damage always causes early warning symptoms. The liver has great reserve and can regenerate, so serious damage is often silent until advanced.
 EV: established | Alcohol, obesity-related fatty liver disease and viral hepatitis are the main causes of liver disease in the UK.
 EV: established | Direct-acting antiviral treatment cures hepatitis C infection in the large majority of people treated.
@@ -684,8 +723,10 @@ P: Urine forms in three stages:
 - **Ultrafiltration**: in the glomerulus (a knot of capillaries in Bowman's capsule), high pressure forces water, glucose, salts and urea out of the blood. Cells and large proteins stay in the blood. Together the kidneys filter about 180 litres a day (a **glomerular filtration rate** of about 125 mL a minute).
 - **Selective reabsorption**: in the tubule, all glucose, most water and needed salts are reabsorbed into the blood.
 - **Secretion and concentration**: some substances are secreted into the tubule; water is reabsorbed in the collecting duct under hormonal control. About 1.5 litres of urine are produced a day.
+D: hlth-urine-formation
 IX: kidney
 H: Water balance and ADH
+D: hlth-adh
 X: You lose water by sweating on a hot day.
 > Receptors (osmoreceptors) in the hypothalamus detect that the blood has become more concentrated.
 > The pituitary gland releases more **antidiuretic hormone (ADH)**.
@@ -694,6 +735,7 @@ X: You lose water by sweating on a hot day.
 K: The nephron filters blood, reabsorbs what the body needs and excretes the rest; ADH adjusts how much water is reabsorbed, keeping blood concentration stable.
 H: Other roles and kidney disease
 P: The kidneys also help control blood pressure (through renin and blood volume), make **erythropoietin** (which stimulates red cell production), activate vitamin D and keep the blood's pH and potassium within limits. **Chronic kidney disease (CKD)** is a long-term reduction in kidney function, classified by NICE (NG203, 2021) using the **estimated GFR (eGFR)**, calculated from blood creatinine, and the amount of albumin in the urine. An eGFR below 60 mL/min/1.73 m² for more than three months indicates CKD (stages G3a to G5), as do markers of damage such as albumin in the urine. The commonest causes are **diabetes** and **high blood pressure**, so controlling these is the main prevention. CKD usually has no symptoms until advanced; at stage G5 (kidney failure) dialysis or a transplant may be needed.
+D: hlth-ckd
 !: Thinking dark urine always means kidney disease. It usually means the kidneys are working well, conserving water because you are dehydrated.
 EV: established | Diabetes and hypertension are the leading causes of chronic kidney disease in the UK.
 EV: established | Good control of blood pressure and blood glucose slows the progression of chronic kidney disease.
@@ -731,8 +773,10 @@ O: Distinguish active from passive and natural from artificial immunity, using e
 PRE: Blood
 H: First lines of defence
 P: **Non-specific barriers** stop pathogens entering: intact skin, mucus and cilia in the airways, stomach acid, tears and saliva containing the enzyme lysozyme, and the harmless bacteria that occupy surfaces. If pathogens get in, the **innate immune response** acts within minutes to hours: **inflammation** (redness, heat, swelling and pain as blood flow and vessel leakiness increase), **phagocytes** (neutrophils and macrophages) that engulf and digest pathogens, and fever. The innate response is fast but the same every time.
+D: hlth-defence-lines
 H: The specific (adaptive) response
 P: **Lymphocytes** recognise specific **antigens**, molecules on the surface of pathogens. **B cells** produce **antibodies**, proteins that bind to a specific antigen, clumping pathogens together, neutralising toxins and marking pathogens for phagocytes. **Helper T cells** coordinate the response, and **cytotoxic T cells** kill infected body cells. After an infection, long-lived **memory cells** remain.
+D: hlth-immune-response
 IX: immune-response
 P: At the first exposure (**primary response**), it takes days to make enough antibodies, so the person may become ill. At a later exposure (**secondary response**), memory cells respond within a day or two, producing far more antibody, so the pathogen is usually destroyed before symptoms develop. This is immunity, and it is the principle behind vaccination.
 X: Why do most people get chickenpox only once?
@@ -747,6 +791,7 @@ H: Types of immunity and immune problems
 - **Natural passive**: receiving antibodies from the mother across the placenta or in breast milk; short-lived.
 - **Artificial passive**: being given antibodies, for example immunoglobulin after exposure to rabies or for some newborns at risk of RSV; immediate but short-lived.
 P: Problems arise when the immune system is too weak, as in **immunodeficiency** (such as untreated HIV or chemotherapy), or misdirected: **allergy** is an excessive response to harmless antigens such as pollen or peanuts, which in **anaphylaxis** can be life-threatening and is treated with adrenaline; **autoimmune** disease is an attack on the body's own tissues, as in type 1 diabetes and rheumatoid arthritis.
+D: hlth-immunity-types
 !: Thinking antibodies kill pathogens directly by themselves. Antibodies mainly bind, neutralise and label pathogens so that phagocytes and other parts of the immune system destroy them.
 EV: established | Secondary immune responses are faster and larger than primary responses because of immunological memory.
 EV: contested | The "hygiene hypothesis", that reduced early-life exposure to microbes explains rising allergy rates, is debated; current versions emphasise contact with diverse beneficial microbes rather than infections.
@@ -784,9 +829,11 @@ O: Explain how skeletal muscles work in antagonistic pairs to move joints
 O: Evaluate the causes and prevention of osteoporosis and osteoarthritis
 H: Bones and the skeleton
 P: The adult skeleton has 206 bones. It has five functions: **support**, **protection** (the skull protects the brain, the ribs the heart and lungs), **movement** (with muscles), **making blood cells** (in red bone marrow) and **storing minerals** (calcium and phosphate). Bone is a living tissue, constantly broken down by osteoclasts and rebuilt by osteoblasts. Peak bone mass is reached in early adulthood; after that, bone slowly thins, faster in women after the menopause because oestrogen falls.
+D: hlth-skeleton-functions
 H: Joints and muscles
 P: A **joint** is where bones meet. **Synovial joints** move freely: the ends of the bones are covered with smooth **cartilage**, and the joint is enclosed in a capsule containing lubricating **synovial fluid**. Examples are **hinge** joints (the knee and elbow, moving in one plane) and **ball-and-socket** joints (the hip and shoulder, moving in many directions). **Ligaments** join bone to bone; **tendons** join muscle to bone.
 P: There are three types of muscle: **skeletal** (voluntary, attached to bones), **cardiac** (in the heart) and **smooth** (in the walls of the gut, blood vessels and airways). Muscles can only pull, so skeletal muscles work in **antagonistic pairs**: when one contracts, the other relaxes.
+D: hlth-elbow-antagonists
 IX: organ-systems
 X: How is the arm bent and straightened at the elbow?
 > To bend (flex) the arm, the biceps contracts and the triceps relaxes; the biceps pulls the forearm up through its tendon.
@@ -796,6 +843,7 @@ K: Bones support, protect, store minerals and make blood cells; muscles move the
 H: Common musculoskeletal conditions
 P: **Osteoporosis** is loss of bone density and strength, making bones fragile, so they break after minor falls ("fragility fractures"), most often in the wrist, hip and spine. It has no symptoms until a bone breaks. Risk factors include age, being female and post-menopausal, low body weight, smoking, heavy drinking, long-term steroid use and family history. Bone density is measured with a DXA scan. Prevention includes **weight-bearing and muscle-strengthening exercise**, adequate calcium and **vitamin D** (the UK advises everyone to consider a 10 microgram daily supplement in autumn and winter), not smoking and moderating alcohol.
 P: **Osteoarthritis** is the commonest form of arthritis: the cartilage in a joint wears and the joint changes, causing pain and stiffness, most often in the knees, hips and hands. Risks include age, joint injury and excess weight. NICE (NG226, 2022) recommends exercise and, if needed, weight loss as core treatments. **Rheumatoid arthritis** is different: an autoimmune inflammation of the joints.
+D: hlth-oa-osteoporosis
 !: Confusing ligaments and tendons. Ligaments join bone to bone (stabilising joints); tendons join muscle to bone (transmitting the pull).
 EV: established | Exercise reduces pain and improves function in osteoarthritis of the knee and hip.
 EV: established | The Scientific Advisory Committee on Nutrition (2016) recommended a reference nutrient intake of 10 micrograms of vitamin D a day for everyone in the UK aged 4 and over.
@@ -834,14 +882,17 @@ O: Apply knowledge of the skin to preventing skin cancer and pressure ulcers
 PRE: Body temperature regulation
 H: Structure
 P: The skin has three layers. The **epidermis** is the outer layer of constantly renewed cells; its outermost cells are dead, flattened and filled with the tough protein keratin, forming a waterproof barrier. **Melanocytes** in the epidermis make the pigment **melanin**, which absorbs ultraviolet (UV) light. The **dermis** below contains blood vessels, nerve endings, sweat glands, hair follicles, sebaceous (oil) glands and collagen and elastic fibres. The **hypodermis** (subcutaneous layer) is mainly fat, which insulates and stores energy.
+D: hlth-skin-layers
 H: Functions
 - **Protection**: a physical, chemical (acidic surface, oil) and microbial barrier against pathogens, UV light and water loss.
 - **Temperature control**: sweating and changes in skin blood flow (see Body temperature regulation).
 - **Sensation**: receptors for touch, pressure, pain and temperature.
 - **Vitamin D synthesis**: UVB light converts a cholesterol derivative in the skin into vitamin D, which is needed to absorb calcium. In the UK, sunlight from October to March is too weak for this, which is why supplements are advised in those months.
 - **Communication and identity**: the skin's appearance affects self-image, and skin conditions such as eczema and psoriasis can affect mental health.
+D: hlth-skin-functions
 H: Skin health
 P: **Skin cancer** is the most common cancer in the UK. Non-melanoma skin cancers are very common and rarely fatal; **melanoma** is less common but more dangerous. Most skin cancers are caused by UV exposure from the sun and sunbeds; sunburn, especially in childhood, increases the risk. The NHS advises using sunscreen of at least SPF 30 with at least 4-star UVA protection, spending time in the shade between 11am and 3pm in the UK summer, covering up and never using sunbeds. A new mole, or a mole that changes in size, shape or colour, should be checked by a GP.
+D: hlth-wound-healing
 X: Why are people who can't move themselves at risk of pressure ulcers?
 > Pressure over a bony point, such as the sacrum or heels, squeezes the blood vessels in the skin.
 > Without blood flow, cells lack oxygen and begin to die within hours.

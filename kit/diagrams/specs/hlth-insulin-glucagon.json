@@ -1,0 +1,88 @@
+{
+ "id": "hlth-insulin-glucagon",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "Blood glucose regulation",
+ "title": "Insulin and glucagon",
+ "caption": "Adrenaline and cortisol also raise glucose during stress.",
+ "alt": "Two columns. Insulin: beta cells, after a meal, cells take up glucose, liver stores glycogen, lowers glucose. Glucagon: alpha cells, between meals, glycogenolysis and gluconeogenesis, raises glucose.",
+ "description": [
+  "Insulin.",
+  "Glucagon."
+ ],
+ "terms": [
+  "insulin",
+  "glucagon",
+  "beta cells",
+  "glycogen"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Insulin",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Glucagon",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Beta cells",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Alpha cells",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "After a meal",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Between meals",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cells take up glucose",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Glycogen broken down",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Lowers glucose",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Raises glucose",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

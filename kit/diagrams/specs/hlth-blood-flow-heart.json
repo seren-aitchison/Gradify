@@ -1,0 +1,45 @@
+{
+ "id": "hlth-blood-flow-heart",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The heart",
+ "title": "Blood through the heart",
+ "caption": "The left ventricle wall is thicker: it pumps to the whole body.",
+ "alt": "A sequence: vena cava; right atrium; right ventricle; pulmonary artery to lungs; pulmonary vein; left atrium; left ventricle; aorta to body.",
+ "description": [
+  "Vena cava.",
+  "Right side.",
+  "Lungs.",
+  "Left side.",
+  "Aorta."
+ ],
+ "terms": [
+  "vena cava",
+  "pulmonary artery",
+  "pulmonary vein",
+  "aorta"
+ ],
+ "kind": "sequence",
+ "end": "Aorta to body",
+ "steps": [
+  {
+   "label": "Vena cava",
+   "note": "deoxygenated"
+  },
+  {
+   "label": "Right atrium, ventricle"
+  },
+  {
+   "label": "Pulmonary artery",
+   "note": "to lungs"
+  },
+  {
+   "label": "Pulmonary vein",
+   "note": "oxygenated"
+  },
+  {
+   "label": "Left atrium, ventricle"
+  }
+ ]
+}

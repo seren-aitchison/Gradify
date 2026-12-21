@@ -1,0 +1,77 @@
+{
+ "id": "hlth-abo-groups",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "Blood",
+ "title": "ABO blood groups",
+ "caption": "A group A positive patient can receive A or O red cells, Rh positive or negative.",
+ "alt": "Rows: A, A antigen, anti-B; B, B antigen, anti-A; AB, both antigens, no antibodies; O, no antigens, both antibodies.",
+ "description": [
+  "A.",
+  "B.",
+  "AB.",
+  "O."
+ ],
+ "terms": [
+  "ABO system",
+  "anti-B",
+  "Rhesus"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Group A",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "A antigen, anti-B",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Group B",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "B antigen, anti-A",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Group AB",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Both antigens, no antibody",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Group O",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "No antigen, both antibodies",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

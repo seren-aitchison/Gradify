@@ -270620,5 +270620,2688 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "hlth-abo-groups": {
+  "title": "ABO blood groups",
+  "caption": "A group A positive patient can receive A or O red cells, Rh positive or negative.",
+  "alt": "Rows: A, A antigen, anti-B; B, B antigen, anti-A; AB, both antigens, no antibodies; O, no antigens, both antibodies.",
+  "description": [
+   "A.",
+   "B.",
+   "AB.",
+   "O."
+  ],
+  "course": "health",
+  "lesson": "Blood",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: Blood"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-adh": {
+  "title": "Water balance and ADH",
+  "caption": "ADH from the posterior pituitary controls water reabsorption.",
+  "alt": "A sequence: sweating loses water; blood becomes concentrated; pituitary releases more ADH; collecting duct reabsorbs more water; small volume of concentrated urine.",
+  "description": [
+   "Water lost.",
+   "Concentrated blood.",
+   "More ADH.",
+   "More reabsorbed.",
+   "Less urine."
+  ],
+  "course": "health",
+  "lesson": "The kidneys and fluid balance",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The kidneys and fluid balance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-airways": {
+  "title": "The route of air",
+  "caption": "Gas exchange takes place in the alveoli.",
+  "alt": "In order: nose; pharynx and larynx; trachea with cartilage rings; bronchi; bronchioles; alveoli.",
+  "description": [
+   "Nose.",
+   "Larynx.",
+   "Trachea.",
+   "Bronchi.",
+   "Bronchioles.",
+   "Alveoli."
+  ],
+  "course": "health",
+  "lesson": "The respiratory system",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The respiratory system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Nose > Pharynx, larynx > Trachea > Bronchi > Bronchioles > Alveoli"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "6 layers"
+   },
+   {
+    "name": "the lesson names 6 layers",
+    "ok": true,
+    "detail": "6 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-alcohol-liver": {
+  "title": "Alcohol and the liver",
+  "caption": "The liver processes roughly one unit an hour.",
+  "alt": "A sequence: heavy drinking; fatty liver; alcoholic hepatitis, inflammation; cirrhosis, permanent scarring.",
+  "description": [
+   "Drinking.",
+   "Fatty liver.",
+   "Hepatitis.",
+   "Cirrhosis."
+  ],
+  "course": "health",
+  "lesson": "The liver",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The liver"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-alveoli-adaptations": {
+  "title": "Alveoli built for diffusion",
+  "caption": "Emphysema destroys alveolar walls, cutting surface area.",
+  "alt": "Centre: fast diffusion. Arms: large surface area, about 70 square metres; short distance, one cell thick; steep gradient from ventilation and blood flow; moist lining and surfactant.",
+  "description": [
+   "Area.",
+   "Distance.",
+   "Gradient.",
+   "Moist."
+  ],
+  "course": "health",
+  "lesson": "Gas exchange and breathing",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: Gas exchange and breathing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Large area, Short distance, Steep gradient, Moist lining"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-blood-composition": {
+  "title": "What blood is made of",
+  "caption": "An adult has about 5 litres of blood.",
+  "alt": "Bar chart of share of blood volume: plasma 55%; red cells 45%; white cells and platelets under 1%.",
+  "description": [
+   "Plasma 55.",
+   "Red cells 45.",
+   "Others under 1."
+  ],
+  "course": "health",
+  "lesson": "Blood",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: Blood"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "plasma is the largest part",
+    "ok": true,
+    "detail": "computed plasma"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "11 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "11 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-blood-flow-heart": {
+  "title": "Blood through the heart",
+  "caption": "The left ventricle wall is thicker: it pumps to the whole body.",
+  "alt": "A sequence: vena cava; right atrium; right ventricle; pulmonary artery to lungs; pulmonary vein; left atrium; left ventricle; aorta to body.",
+  "description": [
+   "Vena cava.",
+   "Right side.",
+   "Lungs.",
+   "Left side.",
+   "Aorta."
+  ],
+  "course": "health",
+  "lesson": "The heart",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The heart"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-breathing-in-out": {
+  "title": "Breathing in and out",
+  "caption": "A resting breath, the tidal volume, is about 500 mL.",
+  "alt": "Two columns. Inspiration: diaphragm contracts and flattens, ribs up and out, volume up, pressure down, air in. Quiet expiration: muscles relax, elastic recoil, volume down, pressure up, air out.",
+  "description": [
+   "In.",
+   "Out."
+  ],
+  "course": "health",
+  "lesson": "Gas exchange and breathing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: Gas exchange and breathing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-cardiac-output": {
+  "title": "Cardiac output at rest and in exercise",
+  "caption": "Cardiac output = heart rate × stroke volume.",
+  "alt": "Bar chart of cardiac output: rest 70 × 70 mL = 4.9 L/min; exercise 150 × 110 mL = 16.5 L/min.",
+  "description": [
+   "Rest 4.9.",
+   "Exercise 16.5."
+  ],
+  "course": "health",
+  "lesson": "The heart",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The heart"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "output is far higher in exercise",
+    "ok": true,
+    "detail": "computed exercise"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "10 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "10 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-ckd": {
+  "title": "Chronic kidney disease",
+  "caption": "The commonest causes are diabetes and high blood pressure.",
+  "alt": "Rows: measured by eGFR from creatinine and urine albumin; CKD if eGFR below 60 for over three months, stages G3a to G5; G5, kidney failure, dialysis or transplant.",
+  "description": [
+   "eGFR.",
+   "Below 60.",
+   "G5."
+  ],
+  "course": "health",
+  "lesson": "The kidneys and fluid balance",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The kidneys and fluid balance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-clotting": {
+  "title": "How blood clots",
+  "caption": "Vitamin K is needed to make several clotting factors.",
+  "alt": "A sequence: vessel damaged; platelets form a plug; clotting cascade; fibrinogen becomes fibrin; fibrin traps cells, clot.",
+  "description": [
+   "Damage.",
+   "Plug.",
+   "Cascade.",
+   "Fibrin.",
+   "Clot."
+  ],
+  "course": "health",
+  "lesson": "Blood",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: Blood"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-conduction": {
+  "title": "The heart's electrical pathway",
+  "caption": "The AVN delay lets the ventricles fill.",
+  "alt": "A sequence: sinoatrial node; across the atria; atrioventricular node delay; bundle of His; Purkinje fibres, ventricles contract from the bottom up.",
+  "description": [
+   "SAN.",
+   "Atria.",
+   "AVN.",
+   "His.",
+   "Purkinje."
+  ],
+  "course": "health",
+  "lesson": "The heart",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The heart"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-controlled-variables": {
+  "title": "Variables kept stable",
+  "caption": "Enzymes work best within narrow ranges of temperature and pH.",
+  "alt": "Rows: core temperature about 37 °C; blood pH 7.35 to 7.45; blood glucose; water and salt; blood pressure; oxygen and carbon dioxide.",
+  "description": [
+   "Temperature.",
+   "pH.",
+   "Glucose.",
+   "Water.",
+   "BP.",
+   "Gases."
+  ],
+  "course": "health",
+  "lesson": "Homeostasis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: Homeostasis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-defence-lines": {
+  "title": "Layers of defence",
+  "caption": "The innate response is fast but the same every time.",
+  "alt": "In order: barriers, skin, mucus, acid, lysozyme; innate, inflammation, phagocytes, fever; adaptive, B cells, T cells, memory.",
+  "description": [
+   "Barriers.",
+   "Innate.",
+   "Adaptive."
+  ],
+  "course": "health",
+  "lesson": "The immune system",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The immune system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Barriers > Innate > Adaptive"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-digestive-enzymes": {
+  "title": "Digestive enzymes",
+  "caption": "Bile is not an enzyme: it emulsifies fat and neutralises acid.",
+  "alt": "Rows: carbohydrases such as amylase, starch to sugars; proteases, proteins to amino acids; lipases, fats to fatty acids and glycerol; bile, emulsifies fat.",
+  "description": [
+   "Carbohydrases.",
+   "Proteases.",
+   "Lipases.",
+   "Bile."
+  ],
+  "course": "health",
+  "lesson": "The digestive system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The digestive system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-elbow-antagonists": {
+  "title": "Bending and straightening the elbow",
+  "caption": "Muscles can only pull, so they work in antagonistic pairs.",
+  "alt": "Two columns. Bend: biceps contracts, triceps relaxes. Straighten: triceps contracts, biceps relaxes. Tendons join muscle to bone.",
+  "description": [
+   "Bend.",
+   "Straighten."
+  ],
+  "course": "health",
+  "lesson": "The musculoskeletal system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The musculoskeletal system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-fast": {
+  "title": "Spot a stroke: FAST",
+  "caption": "Brain cells die within minutes, so speed matters.",
+  "alt": "A checklist: face dropped on one side; arms, can they raise both; speech slurred; time to call 999.",
+  "description": [
+   "Face.",
+   "Arms.",
+   "Speech.",
+   "Time."
+  ],
+  "course": "health",
+  "lesson": "The nervous system",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The nervous system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Face > Arms > Speech > Time"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-glands-hormones": {
+  "title": "Glands and their hormones",
+  "caption": "Hormones travel in blood to target cells with matching receptors.",
+  "alt": "Rows: pituitary, GH, TSH, ACTH, FSH, LH, ADH; thyroid, thyroxine, metabolic rate; adrenal, adrenaline, cortisol, aldosterone; pancreas, insulin, glucagon; gonads, oestrogen, progesterone, testosterone.",
+  "description": [
+   "Pituitary.",
+   "Thyroid.",
+   "Adrenal.",
+   "Pancreas.",
+   "Gonads."
+  ],
+  "course": "health",
+  "lesson": "The endocrine system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The endocrine system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-gut-journey": {
+  "title": "The journey through the gut",
+  "caption": "Most absorption happens in the small intestine.",
+  "alt": "A sequence: mouth, chewing and amylase; oesophagus, peristalsis; stomach, acid and pepsin; small intestine, enzymes, bile, absorption; large intestine, water and fibre fermentation.",
+  "description": [
+   "Mouth.",
+   "Oesophagus.",
+   "Stomach.",
+   "Small intestine.",
+   "Large intestine."
+  ],
+  "course": "health",
+  "lesson": "The digestive system",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The digestive system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-hba1c-bands": {
+  "title": "HbA1c thresholds",
+  "caption": "HbA1c reflects average glucose over two to three months.",
+  "alt": "Bar chart of HbA1c lower limits in mmol/mol: high risk (prediabetes) from 42; type 2 diabetes from 48.",
+  "description": [
+   "Prediabetes 42.",
+   "Diabetes 48."
+  ],
+  "course": "health",
+  "lesson": "Blood glucose regulation",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: Blood glucose regulation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "diabetes starts at the higher value",
+    "ok": true,
+    "detail": "computed diabetes from"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "9 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "9 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-heat-loss-routes": {
+  "title": "How the body loses heat",
+  "caption": "When air is hotter than skin, only evaporation works.",
+  "alt": "Rows: radiation; conduction; convection; evaporation of sweat, the only route when air is hotter than skin, slowed by humidity.",
+  "description": [
+   "Radiation.",
+   "Conduction.",
+   "Convection.",
+   "Evaporation."
+  ],
+  "course": "health",
+  "lesson": "Body temperature regulation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: Body temperature regulation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-hot-cold-responses": {
+  "title": "Too hot or too cold",
+  "caption": "The hypothalamus compares temperature with its set point.",
+  "alt": "Two columns. Too hot: sweating, vasodilation, less metabolism, remove clothing. Too cold: shivering, vasoconstriction, more metabolism, add layers.",
+  "description": [
+   "Too hot.",
+   "Too cold."
+  ],
+  "course": "health",
+  "lesson": "Body temperature regulation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: Body temperature regulation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-hypertension-harms": {
+  "title": "Why the silent killer matters",
+  "caption": "Lowering blood pressure reduces these risks.",
+  "alt": "Centre: high blood pressure. Arms: stroke; heart attack; heart failure; chronic kidney disease; vascular dementia.",
+  "description": [
+   "Stroke.",
+   "Heart attack.",
+   "Heart failure.",
+   "CKD.",
+   "Dementia."
+  ],
+  "course": "health",
+  "lesson": "Blood vessels and blood pressure",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: Blood vessels and blood pressure"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Stroke, Heart attack, Heart failure, Kidney disease, Vascular dementia"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-hypertension-ng136": {
+  "title": "Blood pressure thresholds (NG136)",
+  "caption": "Clinic 148/92 with home average ≥135/85 confirms hypertension.",
+  "alt": "Rows: ideal 90/60 to 120/80; stage 1 clinic 140/90, home 135/85; stage 2 clinic 160/100, home 150/95; 180/120 with symptoms, same-day assessment.",
+  "description": [
+   "Ideal.",
+   "Stage 1.",
+   "Stage 2.",
+   "Severe."
+  ],
+  "course": "health",
+  "lesson": "Blood vessels and blood pressure",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: Blood vessels and blood pressure"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-immune-response": {
+  "title": "Primary and secondary response (illustrative)",
+  "caption": "Memory cells give a faster, far bigger second response: the basis of vaccination.",
+  "alt": "Graph of antibody level against days: a small slow peak about 10 days after first exposure; a second exposure at day 28 gives a peak about ten times higher within five days.",
+  "description": [
+   "Primary: small peak about day 10.",
+   "Secondary: second exposure day 28.",
+   "Peak about ten times higher by day 33."
+  ],
+  "course": "health",
+  "lesson": "The immune system",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The immune system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the primary response peaks about day 10",
+    "ok": true,
+    "detail": "found (10, 10)"
+   },
+   {
+    "name": "the secondary response peaks within five days, ten times higher",
+    "ok": true,
+    "detail": "found (32.999, 100)"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "hlth-immunity-types": {
+  "title": "Four types of immunity",
+  "caption": "Active immunity lasts because memory cells form.",
+  "alt": "Rows: natural active, after infection; artificial active, after a vaccine; natural passive, maternal antibodies; artificial passive, given antibodies, immediate but short-lived.",
+  "description": [
+   "Natural active.",
+   "Artificial active.",
+   "Natural passive.",
+   "Artificial passive."
+  ],
+  "course": "health",
+  "lesson": "The immune system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The immune system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-insulin-glucagon": {
+  "title": "Insulin and glucagon",
+  "caption": "Adrenaline and cortisol also raise glucose during stress.",
+  "alt": "Two columns. Insulin: beta cells, after a meal, cells take up glucose, liver stores glycogen, lowers glucose. Glucagon: alpha cells, between meals, glycogenolysis and gluconeogenesis, raises glucose.",
+  "description": [
+   "Insulin.",
+   "Glucagon."
+  ],
+  "course": "health",
+  "lesson": "Blood glucose regulation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: Blood glucose regulation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-levels-organisation": {
+  "title": "Levels of organisation",
+  "caption": "Each level has properties the level below lacks.",
+  "alt": "From smallest: chemicals; cells; tissues; organs; organ systems; organism.",
+  "description": [
+   "Chemicals.",
+   "Cells.",
+   "Tissues.",
+   "Organs.",
+   "Systems.",
+   "Organism."
+  ],
+  "course": "health",
+  "lesson": "Cells, tissues and organs",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: Cells, tissues and organs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Chemicals > Cells > Tissues > Organs > Organ systems > Organism"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "6 layers"
+   },
+   {
+    "name": "the lesson names 6 layers",
+    "ok": true,
+    "detail": "6 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-liver-disease-causes": {
+  "title": "Main causes of liver disease",
+  "caption": "Liver disease often causes no symptoms until late.",
+  "alt": "Rows: alcohol, drink within low-risk guidelines; MASLD, obesity and type 2 diabetes, healthy weight; viral hepatitis B and C, vaccination, testing, curative antivirals for C.",
+  "description": [
+   "Alcohol.",
+   "MASLD.",
+   "Viral."
+  ],
+  "course": "health",
+  "lesson": "The liver",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The liver"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-liver-functions": {
+  "title": "What the liver does",
+  "caption": "Everything absorbed passes through the liver first via the hepatic portal vein.",
+  "alt": "Centre: liver. Arms: carbohydrate, glycogen; fat, cholesterol; protein, plasma proteins, deamination to urea; detoxification; bile; storage of iron and vitamins.",
+  "description": [
+   "Carbohydrate.",
+   "Fat.",
+   "Protein.",
+   "Detox.",
+   "Bile.",
+   "Storage."
+  ],
+  "course": "health",
+  "lesson": "The liver",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The liver"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Glycogen store, Cholesterol, Plasma proteins, urea, Detoxification, Bile, Iron, vitamins"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-mucociliary": {
+  "title": "The mucociliary escalator",
+  "caption": "Smoke paralyses and destroys cilia.",
+  "alt": "A sequence: goblet cells make mucus; mucus traps dust and microbes; cilia sweep it up; swallowed at the throat.",
+  "description": [
+   "Mucus.",
+   "Trap.",
+   "Sweep.",
+   "Swallow."
+  ],
+  "course": "health",
+  "lesson": "The respiratory system",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The respiratory system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-negative-feedback": {
+  "title": "Negative feedback",
+  "caption": "A change from the set point triggers responses that reverse it.",
+  "alt": "A loop: change from set point; receptors detect it; control centre compares with set point; effectors respond; variable returns to set point.",
+  "description": [
+   "Change.",
+   "Receptors.",
+   "Control centre.",
+   "Effectors.",
+   "Back to normal."
+  ],
+  "course": "health",
+  "lesson": "Homeostasis",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: Homeostasis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-nerve-vs-hormone": {
+  "title": "Nervous or hormonal",
+  "caption": "In stress, adrenaline acts in seconds; the HPA axis makes cortisol over hours.",
+  "alt": "Two columns. Nervous: fast, short-lived, precise. Hormonal: slower, long-lasting, many tissues.",
+  "description": [
+   "Nervous.",
+   "Hormonal."
+  ],
+  "course": "health",
+  "lesson": "The endocrine system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The endocrine system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-nervous-divisions": {
+  "title": "Divisions of the nervous system",
+  "caption": "Sympathetic: fight or flight. Parasympathetic: rest and digest.",
+  "alt": "Hierarchy: CNS, brain and spinal cord; PNS; somatic, voluntary; autonomic, involuntary; sympathetic and parasympathetic.",
+  "description": [
+   "CNS.",
+   "PNS.",
+   "Somatic.",
+   "Autonomic.",
+   "Branches."
+  ],
+  "course": "health",
+  "lesson": "The nervous system",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The nervous system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "CNS > PNS > Somatic > Autonomic > Sympathetic / parasympathetic"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "5 layers"
+   },
+   {
+    "name": "the lesson names 5 layers",
+    "ok": true,
+    "detail": "5 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-oa-osteoporosis": {
+  "title": "Osteoporosis or osteoarthritis",
+  "caption": "Rheumatoid arthritis is different: autoimmune inflammation.",
+  "alt": "Two columns. Osteoporosis: fragile bones, silent until fracture, DXA scan, weight-bearing exercise, calcium and vitamin D. Osteoarthritis: cartilage wear, pain and stiffness, knees hips hands, exercise and weight loss.",
+  "description": [
+   "Osteoporosis.",
+   "Osteoarthritis."
+  ],
+  "course": "health",
+  "lesson": "The musculoskeletal system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The musculoskeletal system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-organelles": {
+  "title": "Parts of a human cell",
+  "caption": "Cells specialise: red cells lack a nucleus, neurones have long axons.",
+  "alt": "Rows: membrane, controls entry and exit; nucleus, DNA, controls the cell; cytoplasm, reactions; mitochondria, aerobic respiration, ATP; ribosomes, make proteins; Golgi, packages proteins.",
+  "description": [
+   "Membrane.",
+   "Nucleus.",
+   "Cytoplasm.",
+   "Mitochondria.",
+   "Ribosomes.",
+   "Golgi."
+  ],
+  "course": "health",
+  "lesson": "Cells, tissues and organs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: Cells, tissues and organs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-positive-feedback": {
+  "title": "Negative or positive feedback",
+  "caption": "Positive feedback is useful only with a clear end point.",
+  "alt": "Two columns. Negative: reverses change, stable, temperature and glucose. Positive: amplifies change, labour contractions with oxytocin, blood clotting; dangerous in heatstroke.",
+  "description": [
+   "Negative.",
+   "Positive."
+  ],
+  "course": "health",
+  "lesson": "Homeostasis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: Homeostasis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-reflex-arc": {
+  "title": "The reflex arc",
+  "caption": "You pull away before feeling pain because the reflex bypasses the brain.",
+  "alt": "A sequence: receptor in skin; sensory neurone; relay neurone in spinal cord; motor neurone; muscle contracts.",
+  "description": [
+   "Receptor.",
+   "Sensory.",
+   "Relay.",
+   "Motor.",
+   "Muscle."
+  ],
+  "course": "health",
+  "lesson": "The nervous system",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The nervous system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-skeleton-functions": {
+  "title": "Five jobs of the skeleton",
+  "caption": "The adult skeleton has 206 bones.",
+  "alt": "Centre: skeleton. Arms: support; protection; movement; making blood cells; storing minerals.",
+  "description": [
+   "Support.",
+   "Protection.",
+   "Movement.",
+   "Blood cells.",
+   "Minerals."
+  ],
+  "course": "health",
+  "lesson": "The musculoskeletal system",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The musculoskeletal system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Support, Protection, Movement, Blood cells, Minerals"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-skin-functions": {
+  "title": "Functions of the skin",
+  "caption": "UK sunlight from October to March is too weak for vitamin D.",
+  "alt": "Centre: skin. Arms: protection; temperature control; sensation; vitamin D synthesis; communication and identity.",
+  "description": [
+   "Protection.",
+   "Temperature.",
+   "Sensation.",
+   "Vitamin D.",
+   "Identity."
+  ],
+  "course": "health",
+  "lesson": "The skin",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The skin"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Protection, Temperature, Sensation, Vitamin D, Identity"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-skin-layers": {
+  "title": "Layers of the skin",
+  "caption": "Melanin in the epidermis absorbs UV light.",
+  "alt": "From outside: epidermis, keratin barrier and melanocytes; dermis, vessels, nerves, glands, follicles; hypodermis, fat.",
+  "description": [
+   "Epidermis.",
+   "Dermis.",
+   "Hypodermis."
+  ],
+  "course": "health",
+  "lesson": "The skin",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The skin"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Epidermis > Dermis > Hypodermis"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-spirometry": {
+  "title": "Spirometry in a smoker",
+  "caption": "FEV₁/FVC = 1.5 ÷ 3.0 = 0.5, below 0.7: obstruction, as in COPD.",
+  "alt": "Bar chart: FEV1 1.5 litres; FVC 3.0 litres. The ratio is 0.5, below 0.7.",
+  "description": [
+   "FEV1 1.5.",
+   "FVC 3.0."
+  ],
+  "course": "health",
+  "lesson": "The respiratory system",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The respiratory system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "FVC is larger than FEV1",
+    "ok": true,
+    "detail": "computed FVC"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "11 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "11 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-spo2-targets": {
+  "title": "Oxygen saturation targets",
+  "caption": "British Thoracic Society, 2017.",
+  "alt": "Two rows: most acutely ill adults, 94 to 98%; at risk of carbon dioxide retention, such as severe COPD, 88 to 92%.",
+  "description": [
+   "94–98.",
+   "88–92."
+  ],
+  "course": "health",
+  "lesson": "Gas exchange and breathing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: Gas exchange and breathing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-temperature-bands": {
+  "title": "Temperature bands",
+  "caption": "Babies, older and isolated people are most at risk.",
+  "alt": "From highest: above about 40 °C, heatstroke emergency; fever, raised set point; 36.5 to 37.5, normal; below 35 °C, hypothermia.",
+  "description": [
+   "Heatstroke.",
+   "Fever.",
+   "Normal.",
+   "Hypothermia."
+  ],
+  "course": "health",
+  "lesson": "Body temperature regulation",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: Body temperature regulation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "> 40 °C > Fever > 36.5–37.5 °C > < 35 °C"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-thyroid-feedback": {
+  "title": "Keeping thyroid hormone stable",
+  "caption": "Raised thyroxine switches off TSH: negative feedback.",
+  "alt": "A sequence: hypothalamus; pituitary releases TSH; thyroid releases thyroxine; high thyroxine inhibits hypothalamus and pituitary.",
+  "description": [
+   "Hypothalamus.",
+   "TSH.",
+   "Thyroxine.",
+   "Inhibits."
+  ],
+  "course": "health",
+  "lesson": "The endocrine system",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The endocrine system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-tissue-types": {
+  "title": "Four tissue types",
+  "caption": "The stomach contains all four.",
+  "alt": "Rows: epithelial, covers and lines; connective, supports and binds, bone, blood, fat; muscle, contracts; nervous, carries signals.",
+  "description": [
+   "Epithelial.",
+   "Connective.",
+   "Muscle.",
+   "Nervous."
+  ],
+  "course": "health",
+  "lesson": "Cells, tissues and organs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: Cells, tissues and organs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-type1-type2": {
+  "title": "Type 1 and type 2 diabetes",
+  "caption": "Hypoglycaemia: below 4 mmol/L, '4 is the floor'.",
+  "alt": "Two columns. Type 1: immune destruction of beta cells, little insulin, insulin for life, risk of ketoacidosis. Type 2: insulin resistance, beta cells cannot keep up, linked to weight, inactivity, age, ethnicity.",
+  "description": [
+   "Type 1.",
+   "Type 2."
+  ],
+  "course": "health",
+  "lesson": "Blood glucose regulation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: Blood glucose regulation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-urine-formation": {
+  "title": "How urine forms",
+  "caption": "The kidneys filter about 180 litres a day; about 1.5 litres become urine.",
+  "alt": "A sequence: ultrafiltration in the glomerulus; selective reabsorption of glucose, most water and salts; secretion; water reabsorbed in the collecting duct.",
+  "description": [
+   "Ultrafiltration.",
+   "Reabsorption.",
+   "Secretion.",
+   "Concentration."
+  ],
+  "course": "health",
+  "lesson": "The kidneys and fluid balance",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The kidneys and fluid balance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-vessel-types": {
+  "title": "Three kinds of vessel",
+  "caption": "Skeletal muscle contraction helps push blood back up the legs.",
+  "alt": "Rows: arteries, away from the heart, high pressure, thick elastic walls; capillaries, one cell thick, exchange; veins, back to heart, low pressure, thin walls, valves.",
+  "description": [
+   "Arteries.",
+   "Capillaries.",
+   "Veins."
+  ],
+  "course": "health",
+  "lesson": "Blood vessels and blood pressure",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: Blood vessels and blood pressure"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-villus": {
+  "title": "A villus",
+  "caption": "Coeliac disease flattens villi, so less is absorbed.",
+  "alt": "Centre: villus. Arms: microvilli, huge surface; thin epithelium; capillaries for sugars and amino acids; lacteal for fats.",
+  "description": [
+   "Microvilli.",
+   "Thin.",
+   "Capillaries.",
+   "Lacteal."
+  ],
+  "course": "health",
+  "lesson": "The digestive system",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The digestive system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Microvilli, Thin epithelium, Capillaries, Lacteal"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-wound-healing": {
+  "title": "Stages of wound healing",
+  "caption": "Healing is slower with poor circulation, diabetes, infection, smoking and malnutrition.",
+  "alt": "A sequence: haemostasis, clotting; inflammation; proliferation, new tissue and vessels; remodelling, scar matures.",
+  "description": [
+   "Haemostasis.",
+   "Inflammation.",
+   "Proliferation.",
+   "Remodelling."
+  ],
+  "course": "health",
+  "lesson": "The skin",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u02.js: The skin"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

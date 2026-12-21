@@ -1,0 +1,60 @@
+{
+ "id": "hlth-nervous-divisions",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The nervous system",
+ "title": "Divisions of the nervous system",
+ "caption": "Sympathetic: fight or flight. Parasympathetic: rest and digest.",
+ "alt": "Hierarchy: CNS, brain and spinal cord; PNS; somatic, voluntary; autonomic, involuntary; sympathetic and parasympathetic.",
+ "description": [
+  "CNS.",
+  "PNS.",
+  "Somatic.",
+  "Autonomic.",
+  "Branches."
+ ],
+ "terms": [
+  "central nervous system",
+  "peripheral nervous system",
+  "somatic",
+  "autonomic"
+ ],
+ "shape": "stack",
+ "count": 5,
+ "arrowLabel": "branches",
+ "expect": [
+  "CNS",
+  "PNS",
+  "Somatic",
+  "Autonomic",
+  "Sympathetic / parasympathetic"
+ ],
+ "items": [
+  {
+   "label": "CNS",
+   "detail": "brain, spinal cord",
+   "colour": "a1"
+  },
+  {
+   "label": "PNS",
+   "detail": "nerves to body",
+   "colour": "a3"
+  },
+  {
+   "label": "Somatic",
+   "detail": "voluntary movement",
+   "colour": "a4"
+  },
+  {
+   "label": "Autonomic",
+   "detail": "involuntary",
+   "colour": "a5"
+  },
+  {
+   "label": "Sympathetic / parasympathetic",
+   "detail": "fight or flight / rest",
+   "colour": "a2"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": "hlth-temperature-bands",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "Body temperature regulation",
+ "title": "Temperature bands",
+ "caption": "Babies, older and isolated people are most at risk.",
+ "alt": "From highest: above about 40 °C, heatstroke emergency; fever, raised set point; 36.5 to 37.5, normal; below 35 °C, hypothermia.",
+ "description": [
+  "Heatstroke.",
+  "Fever.",
+  "Normal.",
+  "Hypothermia."
+ ],
+ "terms": [
+  "heatstroke",
+  "fever",
+  "Hypothermia",
+  "below 35 °C"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "colder",
+ "expect": [
+  "> 40 °C",
+  "Fever",
+  "36.5–37.5 °C",
+  "< 35 °C"
+ ],
+ "items": [
+  {
+   "label": "> 40 °C",
+   "detail": "heatstroke: emergency",
+   "colour": "a1"
+  },
+  {
+   "label": "Fever",
+   "detail": "set point raised",
+   "colour": "a3"
+  },
+  {
+   "label": "36.5–37.5 °C",
+   "detail": "normal",
+   "colour": "a4"
+  },
+  {
+   "label": "< 35 °C",
+   "detail": "hypothermia",
+   "colour": "a5"
+  }
+ ]
+}

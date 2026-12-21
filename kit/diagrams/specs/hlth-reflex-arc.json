@@ -1,0 +1,41 @@
+{
+ "id": "hlth-reflex-arc",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The nervous system",
+ "title": "The reflex arc",
+ "caption": "You pull away before feeling pain because the reflex bypasses the brain.",
+ "alt": "A sequence: receptor in skin; sensory neurone; relay neurone in spinal cord; motor neurone; muscle contracts.",
+ "description": [
+  "Receptor.",
+  "Sensory.",
+  "Relay.",
+  "Motor.",
+  "Muscle."
+ ],
+ "terms": [
+  "Sensory neurones",
+  "relay neurones",
+  "motor neurones"
+ ],
+ "kind": "chain",
+ "end": "Muscle pulls hand away",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "Receptor",
+   "note": "heat in skin"
+  },
+  {
+   "label": "Sensory neurone"
+  },
+  {
+   "label": "Relay neurone",
+   "note": "spinal cord"
+  },
+  {
+   "label": "Motor neurone"
+  }
+ ]
+}

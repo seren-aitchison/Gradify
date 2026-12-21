@@ -1,0 +1,53 @@
+{
+ "id": "hlth-skeleton-functions",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The musculoskeletal system",
+ "title": "Five jobs of the skeleton",
+ "caption": "The adult skeleton has 206 bones.",
+ "alt": "Centre: skeleton. Arms: support; protection; movement; making blood cells; storing minerals.",
+ "description": [
+  "Support.",
+  "Protection.",
+  "Movement.",
+  "Blood cells.",
+  "Minerals."
+ ],
+ "terms": [
+  "support",
+  "protection",
+  "storing minerals",
+  "206 bones"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Skeleton"
+ },
+ "arms": [
+  {
+   "label": "Support",
+   "dir": 45
+  },
+  {
+   "label": "Protection",
+   "note": "skull, ribs",
+   "dir": 117
+  },
+  {
+   "label": "Movement",
+   "dir": 189
+  },
+  {
+   "label": "Blood cells",
+   "note": "red marrow",
+   "dir": 261
+  },
+  {
+   "label": "Minerals",
+   "note": "calcium, phosphate",
+   "dir": 333
+  }
+ ]
+}

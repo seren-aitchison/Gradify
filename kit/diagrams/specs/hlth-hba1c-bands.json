@@ -1,0 +1,51 @@
+{
+ "id": "hlth-hba1c-bands",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "Blood glucose regulation",
+ "title": "HbA1c thresholds",
+ "caption": "HbA1c reflects average glucose over two to three months.",
+ "alt": "Bar chart of HbA1c lower limits in mmol/mol: high risk (prediabetes) from 42; type 2 diabetes from 48.",
+ "description": [
+  "Prediabetes 42.",
+  "Diabetes 48."
+ ],
+ "terms": [
+  "HbA1c",
+  "48 mmol/mol",
+  "42 to 47 mmol/mol"
+ ],
+ "categories": [
+  "high risk from",
+  "diabetes from"
+ ],
+ "values": [
+  42,
+  48
+ ],
+ "range": {
+  "y": [
+   0,
+   50
+  ]
+ },
+ "ticks": [
+  10,
+  20,
+  30,
+  40,
+  50
+ ],
+ "axisLabels": [
+  "band",
+  "HbA1c / mmol/mol"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "diabetes from",
+   "name": "diabetes starts at the higher value"
+  }
+ ]
+}

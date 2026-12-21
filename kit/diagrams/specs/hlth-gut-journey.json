@@ -1,0 +1,43 @@
+{
+ "id": "hlth-gut-journey",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The digestive system",
+ "title": "The journey through the gut",
+ "caption": "Most absorption happens in the small intestine.",
+ "alt": "A sequence: mouth, chewing and amylase; oesophagus, peristalsis; stomach, acid and pepsin; small intestine, enzymes, bile, absorption; large intestine, water and fibre fermentation.",
+ "description": [
+  "Mouth.",
+  "Oesophagus.",
+  "Stomach.",
+  "Small intestine.",
+  "Large intestine."
+ ],
+ "terms": [
+  "peristalsis",
+  "pepsin",
+  "Small intestine",
+  "Large intestine"
+ ],
+ "kind": "sequence",
+ "end": "Large intestine: water",
+ "steps": [
+  {
+   "label": "Mouth",
+   "note": "chew; amylase"
+  },
+  {
+   "label": "Oesophagus",
+   "note": "peristalsis"
+  },
+  {
+   "label": "Stomach",
+   "note": "acid, pepsin"
+  },
+  {
+   "label": "Small intestine",
+   "note": "enzymes, bile, absorb"
+  }
+ ]
+}

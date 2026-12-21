@@ -1,0 +1,67 @@
+{
+ "id": "hlth-airways",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The respiratory system",
+ "title": "The route of air",
+ "caption": "Gas exchange takes place in the alveoli.",
+ "alt": "In order: nose; pharynx and larynx; trachea with cartilage rings; bronchi; bronchioles; alveoli.",
+ "description": [
+  "Nose.",
+  "Larynx.",
+  "Trachea.",
+  "Bronchi.",
+  "Bronchioles.",
+  "Alveoli."
+ ],
+ "terms": [
+  "trachea",
+  "bronchi",
+  "bronchioles",
+  "alveoli"
+ ],
+ "shape": "stack",
+ "count": 6,
+ "arrowLabel": "deeper",
+ "expect": [
+  "Nose",
+  "Pharynx, larynx",
+  "Trachea",
+  "Bronchi",
+  "Bronchioles",
+  "Alveoli"
+ ],
+ "items": [
+  {
+   "label": "Nose",
+   "detail": "warms, filters",
+   "colour": "a1"
+  },
+  {
+   "label": "Pharynx, larynx",
+   "detail": null,
+   "colour": "a3"
+  },
+  {
+   "label": "Trachea",
+   "detail": "C-shaped cartilage",
+   "colour": "a4"
+  },
+  {
+   "label": "Bronchi",
+   "detail": null,
+   "colour": "a5"
+  },
+  {
+   "label": "Bronchioles",
+   "detail": null,
+   "colour": "a2"
+  },
+  {
+   "label": "Alveoli",
+   "detail": "gas exchange",
+   "colour": "muted"
+  }
+ ]
+}

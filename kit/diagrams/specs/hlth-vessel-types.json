@@ -1,0 +1,65 @@
+{
+ "id": "hlth-vessel-types",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "Blood vessels and blood pressure",
+ "title": "Three kinds of vessel",
+ "caption": "Skeletal muscle contraction helps push blood back up the legs.",
+ "alt": "Rows: arteries, away from the heart, high pressure, thick elastic walls; capillaries, one cell thick, exchange; veins, back to heart, low pressure, thin walls, valves.",
+ "description": [
+  "Arteries.",
+  "Capillaries.",
+  "Veins."
+ ],
+ "terms": [
+  "Arteries",
+  "Capillaries",
+  "Veins",
+  "valves"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Arteries",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "High pressure, thick walls",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Capillaries",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "One cell thick: exchange",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Veins",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Low pressure, valves",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

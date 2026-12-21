@@ -1,0 +1,63 @@
+{
+ "id": "hlth-elbow-antagonists",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The musculoskeletal system",
+ "title": "Bending and straightening the elbow",
+ "caption": "Muscles can only pull, so they work in antagonistic pairs.",
+ "alt": "Two columns. Bend: biceps contracts, triceps relaxes. Straighten: triceps contracts, biceps relaxes. Tendons join muscle to bone.",
+ "description": [
+  "Bend.",
+  "Straighten."
+ ],
+ "terms": [
+  "antagonistic pairs",
+  "tendons",
+  "hinge"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Bend (flex)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Straighten (extend)",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Biceps contracts",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Triceps contracts",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Triceps relaxes",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Biceps relaxes",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

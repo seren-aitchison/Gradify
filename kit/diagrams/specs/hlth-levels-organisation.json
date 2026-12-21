@@ -1,0 +1,67 @@
+{
+ "id": "hlth-levels-organisation",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "Cells, tissues and organs",
+ "title": "Levels of organisation",
+ "caption": "Each level has properties the level below lacks.",
+ "alt": "From smallest: chemicals; cells; tissues; organs; organ systems; organism.",
+ "description": [
+  "Chemicals.",
+  "Cells.",
+  "Tissues.",
+  "Organs.",
+  "Systems.",
+  "Organism."
+ ],
+ "terms": [
+  "chemicals",
+  "tissues",
+  "organ system",
+  "organism"
+ ],
+ "shape": "stack",
+ "count": 6,
+ "arrowLabel": "larger",
+ "expect": [
+  "Chemicals",
+  "Cells",
+  "Tissues",
+  "Organs",
+  "Organ systems",
+  "Organism"
+ ],
+ "items": [
+  {
+   "label": "Chemicals",
+   "detail": "water, proteins, DNA",
+   "colour": "a1"
+  },
+  {
+   "label": "Cells",
+   "detail": null,
+   "colour": "a3"
+  },
+  {
+   "label": "Tissues",
+   "detail": "similar cells",
+   "colour": "a4"
+  },
+  {
+   "label": "Organs",
+   "detail": "two or more tissues",
+   "colour": "a5"
+  },
+  {
+   "label": "Organ systems",
+   "detail": null,
+   "colour": "a2"
+  },
+  {
+   "label": "Organism",
+   "detail": null,
+   "colour": "muted"
+  }
+ ]
+}

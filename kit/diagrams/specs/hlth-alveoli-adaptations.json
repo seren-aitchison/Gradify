@@ -1,0 +1,49 @@
+{
+ "id": "hlth-alveoli-adaptations",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "Gas exchange and breathing",
+ "title": "Alveoli built for diffusion",
+ "caption": "Emphysema destroys alveolar walls, cutting surface area.",
+ "alt": "Centre: fast diffusion. Arms: large surface area, about 70 square metres; short distance, one cell thick; steep gradient from ventilation and blood flow; moist lining and surfactant.",
+ "description": [
+  "Area.",
+  "Distance.",
+  "Gradient.",
+  "Moist."
+ ],
+ "terms": [
+  "surface area",
+  "diffusion distance",
+  "concentration gradient",
+  "surfactant"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Fast diffusion"
+ },
+ "arms": [
+  {
+   "label": "Large area",
+   "note": "about 70 m²",
+   "dir": 45
+  },
+  {
+   "label": "Short distance",
+   "note": "one cell thick",
+   "dir": 135
+  },
+  {
+   "label": "Steep gradient",
+   "note": "ventilation, blood flow",
+   "dir": 225
+  },
+  {
+   "label": "Moist lining",
+   "note": "surfactant",
+   "dir": 315
+  }
+ ]
+}

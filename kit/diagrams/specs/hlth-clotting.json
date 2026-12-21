@@ -1,0 +1,40 @@
+{
+ "id": "hlth-clotting",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "Blood",
+ "title": "How blood clots",
+ "caption": "Vitamin K is needed to make several clotting factors.",
+ "alt": "A sequence: vessel damaged; platelets form a plug; clotting cascade; fibrinogen becomes fibrin; fibrin traps cells, clot.",
+ "description": [
+  "Damage.",
+  "Plug.",
+  "Cascade.",
+  "Fibrin.",
+  "Clot."
+ ],
+ "terms": [
+  "fibrinogen",
+  "fibrin",
+  "Platelets",
+  "Vitamin K"
+ ],
+ "kind": "chain",
+ "end": "Fibrin traps cells: clot",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "Vessel damaged"
+  },
+  {
+   "label": "Platelet plug"
+  },
+  {
+   "label": "Clotting cascade"
+  },
+  {
+   "label": "Fibrinogen → fibrin"
+  }
+ ]
+}

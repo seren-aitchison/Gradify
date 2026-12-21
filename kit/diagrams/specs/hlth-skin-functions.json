@@ -1,0 +1,51 @@
+{
+ "id": "hlth-skin-functions",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The skin",
+ "title": "Functions of the skin",
+ "caption": "UK sunlight from October to March is too weak for vitamin D.",
+ "alt": "Centre: skin. Arms: protection; temperature control; sensation; vitamin D synthesis; communication and identity.",
+ "description": [
+  "Protection.",
+  "Temperature.",
+  "Sensation.",
+  "Vitamin D.",
+  "Identity."
+ ],
+ "terms": [
+  "Protection",
+  "Temperature control",
+  "Vitamin D synthesis",
+  "Sensation"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Skin"
+ },
+ "arms": [
+  {
+   "label": "Protection",
+   "dir": 45
+  },
+  {
+   "label": "Temperature",
+   "dir": 117
+  },
+  {
+   "label": "Sensation",
+   "dir": 189
+  },
+  {
+   "label": "Vitamin D",
+   "note": "UVB",
+   "dir": 261
+  },
+  {
+   "label": "Identity",
+   "dir": 333
+  }
+ ]
+}

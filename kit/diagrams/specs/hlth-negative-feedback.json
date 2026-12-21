@@ -1,0 +1,43 @@
+{
+ "id": "hlth-negative-feedback",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "Homeostasis",
+ "title": "Negative feedback",
+ "caption": "A change from the set point triggers responses that reverse it.",
+ "alt": "A loop: change from set point; receptors detect it; control centre compares with set point; effectors respond; variable returns to set point.",
+ "description": [
+  "Change.",
+  "Receptors.",
+  "Control centre.",
+  "Effectors.",
+  "Back to normal."
+ ],
+ "terms": [
+  "negative feedback",
+  "Receptors",
+  "control centre",
+  "Effectors"
+ ],
+ "kind": "chain",
+ "end": "Change reversed",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "Change from set point"
+  },
+  {
+   "label": "Receptors detect",
+   "note": "e.g. thermoreceptors"
+  },
+  {
+   "label": "Control centre compares",
+   "note": "often hypothalamus"
+  },
+  {
+   "label": "Effectors respond",
+   "note": "muscles, glands"
+  }
+ ]
+}

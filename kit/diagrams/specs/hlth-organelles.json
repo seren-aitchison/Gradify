@@ -1,0 +1,104 @@
+{
+ "id": "hlth-organelles",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "Cells, tissues and organs",
+ "title": "Parts of a human cell",
+ "caption": "Cells specialise: red cells lack a nucleus, neurones have long axons.",
+ "alt": "Rows: membrane, controls entry and exit; nucleus, DNA, controls the cell; cytoplasm, reactions; mitochondria, aerobic respiration, ATP; ribosomes, make proteins; Golgi, packages proteins.",
+ "description": [
+  "Membrane.",
+  "Nucleus.",
+  "Cytoplasm.",
+  "Mitochondria.",
+  "Ribosomes.",
+  "Golgi."
+ ],
+ "terms": [
+  "Nucleus",
+  "Mitochondria",
+  "Ribosomes",
+  "Golgi apparatus"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Membrane",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Controls entry, exit",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Nucleus",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "DNA; controls cell",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Cytoplasm",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Reactions happen",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Mitochondria",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Aerobic respiration, ATP",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Ribosomes",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Make proteins",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Golgi",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Packages proteins",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

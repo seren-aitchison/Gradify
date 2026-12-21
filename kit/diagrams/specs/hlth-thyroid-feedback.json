@@ -1,0 +1,34 @@
+{
+ "id": "hlth-thyroid-feedback",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The endocrine system",
+ "title": "Keeping thyroid hormone stable",
+ "caption": "Raised thyroxine switches off TSH: negative feedback.",
+ "alt": "A sequence: hypothalamus; pituitary releases TSH; thyroid releases thyroxine; high thyroxine inhibits hypothalamus and pituitary.",
+ "description": [
+  "Hypothalamus.",
+  "TSH.",
+  "Thyroxine.",
+  "Inhibits."
+ ],
+ "terms": [
+  "TSH",
+  "thyroxine",
+  "Hypothalamus"
+ ],
+ "kind": "chain",
+ "end": "High thyroxine switches TSH off",
+ "steps": [
+  {
+   "label": "Hypothalamus"
+  },
+  {
+   "label": "Pituitary: TSH"
+  },
+  {
+   "label": "Thyroid: thyroxine"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "hlth-hot-cold-responses",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "Body temperature regulation",
+ "title": "Too hot or too cold",
+ "caption": "The hypothalamus compares temperature with its set point.",
+ "alt": "Two columns. Too hot: sweating, vasodilation, less metabolism, remove clothing. Too cold: shivering, vasoconstriction, more metabolism, add layers.",
+ "description": [
+  "Too hot.",
+  "Too cold."
+ ],
+ "terms": [
+  "vasodilation",
+  "vasoconstriction",
+  "shivering",
+  "hypothalamus"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Too hot",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Too cold",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sweating",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Shivering",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Vasodilation",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Vasoconstriction",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Remove clothing",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Add layers",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

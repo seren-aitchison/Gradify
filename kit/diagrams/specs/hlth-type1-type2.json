@@ -1,0 +1,75 @@
+{
+ "id": "hlth-type1-type2",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "Blood glucose regulation",
+ "title": "Type 1 and type 2 diabetes",
+ "caption": "Hypoglycaemia: below 4 mmol/L, '4 is the floor'.",
+ "alt": "Two columns. Type 1: immune destruction of beta cells, little insulin, insulin for life, risk of ketoacidosis. Type 2: insulin resistance, beta cells cannot keep up, linked to weight, inactivity, age, ethnicity.",
+ "description": [
+  "Type 1.",
+  "Type 2."
+ ],
+ "terms": [
+  "type 1 diabetes",
+  "type 2 diabetes",
+  "diabetic ketoacidosis"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Type 1",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Type 2",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Beta cells destroyed",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Insulin resistance",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Insulin for life",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Weight, inactivity, age",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Ketoacidosis risk",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Beta cells fall behind",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

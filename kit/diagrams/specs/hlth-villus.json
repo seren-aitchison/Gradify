@@ -1,0 +1,47 @@
+{
+ "id": "hlth-villus",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The digestive system",
+ "title": "A villus",
+ "caption": "Coeliac disease flattens villi, so less is absorbed.",
+ "alt": "Centre: villus. Arms: microvilli, huge surface; thin epithelium; capillaries for sugars and amino acids; lacteal for fats.",
+ "description": [
+  "Microvilli.",
+  "Thin.",
+  "Capillaries.",
+  "Lacteal."
+ ],
+ "terms": [
+  "villi",
+  "microvilli",
+  "lacteal"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Villus"
+ },
+ "arms": [
+  {
+   "label": "Microvilli",
+   "note": "huge area",
+   "dir": 45
+  },
+  {
+   "label": "Thin epithelium",
+   "dir": 135
+  },
+  {
+   "label": "Capillaries",
+   "note": "sugars, amino acids",
+   "dir": 225
+  },
+  {
+   "label": "Lacteal",
+   "note": "fats",
+   "dir": 315
+  }
+ ]
+}

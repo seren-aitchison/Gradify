@@ -1,0 +1,78 @@
+{
+ "id": "hlth-digestive-enzymes",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The digestive system",
+ "title": "Digestive enzymes",
+ "caption": "Bile is not an enzyme: it emulsifies fat and neutralises acid.",
+ "alt": "Rows: carbohydrases such as amylase, starch to sugars; proteases, proteins to amino acids; lipases, fats to fatty acids and glycerol; bile, emulsifies fat.",
+ "description": [
+  "Carbohydrases.",
+  "Proteases.",
+  "Lipases.",
+  "Bile."
+ ],
+ "terms": [
+  "carbohydrases",
+  "proteases",
+  "lipases",
+  "emulsifies"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Carbohydrases",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Starch → sugars",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Proteases",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Proteins → amino acids",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lipases",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Fats → fatty acids",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Bile (not enzyme)",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Emulsifies fat",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

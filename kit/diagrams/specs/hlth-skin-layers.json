@@ -1,0 +1,46 @@
+{
+ "id": "hlth-skin-layers",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The skin",
+ "title": "Layers of the skin",
+ "caption": "Melanin in the epidermis absorbs UV light.",
+ "alt": "From outside: epidermis, keratin barrier and melanocytes; dermis, vessels, nerves, glands, follicles; hypodermis, fat.",
+ "description": [
+  "Epidermis.",
+  "Dermis.",
+  "Hypodermis."
+ ],
+ "terms": [
+  "epidermis",
+  "dermis",
+  "hypodermis",
+  "keratin"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "arrowLabel": "deeper",
+ "expect": [
+  "Epidermis",
+  "Dermis",
+  "Hypodermis"
+ ],
+ "items": [
+  {
+   "label": "Epidermis",
+   "detail": "keratin, melanin",
+   "colour": "a1"
+  },
+  {
+   "label": "Dermis",
+   "detail": "vessels, nerves, glands",
+   "colour": "a3"
+  },
+  {
+   "label": "Hypodermis",
+   "detail": "fat: insulation",
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "hlth-liver-disease-causes",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The liver",
+ "title": "Main causes of liver disease",
+ "caption": "Liver disease often causes no symptoms until late.",
+ "alt": "Rows: alcohol, drink within low-risk guidelines; MASLD, obesity and type 2 diabetes, healthy weight; viral hepatitis B and C, vaccination, testing, curative antivirals for C.",
+ "description": [
+  "Alcohol.",
+  "MASLD.",
+  "Viral."
+ ],
+ "terms": [
+  "metabolic dysfunction-associated steatotic liver disease",
+  "viral hepatitis",
+  "alcohol"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Alcohol",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Low-risk guidelines",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "MASLD",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Healthy weight",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Hepatitis B, C",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Vaccinate; cure C",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

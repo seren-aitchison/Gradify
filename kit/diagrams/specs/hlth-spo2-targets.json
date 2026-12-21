@@ -1,0 +1,51 @@
+{
+ "id": "hlth-spo2-targets",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "Gas exchange and breathing",
+ "title": "Oxygen saturation targets",
+ "caption": "British Thoracic Society, 2017.",
+ "alt": "Two rows: most acutely ill adults, 94 to 98%; at risk of carbon dioxide retention, such as severe COPD, 88 to 92%.",
+ "description": [
+  "94–98.",
+  "88–92."
+ ],
+ "terms": [
+  "Oxygen saturation",
+  "94 to 98%",
+  "88 to 92%"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Most acutely ill adults",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "94–98%",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Risk of CO₂ retention",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "88–92%",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

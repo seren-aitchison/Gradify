@@ -1,0 +1,74 @@
+{
+ "id": "hlth-nerve-vs-hormone",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The endocrine system",
+ "title": "Nervous or hormonal",
+ "caption": "In stress, adrenaline acts in seconds; the HPA axis makes cortisol over hours.",
+ "alt": "Two columns. Nervous: fast, short-lived, precise. Hormonal: slower, long-lasting, many tissues.",
+ "description": [
+  "Nervous.",
+  "Hormonal."
+ ],
+ "terms": [
+  "hypothalamic–pituitary–adrenal",
+  "Nervous signals"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Nervous",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hormonal",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Fast",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Slower",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Short-lived",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Long-lasting",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Precise target",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Many tissues",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "hlth-ckd",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The kidneys and fluid balance",
+ "title": "Chronic kidney disease",
+ "caption": "The commonest causes are diabetes and high blood pressure.",
+ "alt": "Rows: measured by eGFR from creatinine and urine albumin; CKD if eGFR below 60 for over three months, stages G3a to G5; G5, kidney failure, dialysis or transplant.",
+ "description": [
+  "eGFR.",
+  "Below 60.",
+  "G5."
+ ],
+ "terms": [
+  "eGFR",
+  "Chronic kidney disease",
+  "below 60"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Measure",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "eGFR + urine albumin",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "CKD",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "eGFR < 60 for 3 months",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "G5",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Failure: dialysis, transplant",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Main causes",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Diabetes, high BP",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "hlth-hypertension-ng136",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "Blood vessels and blood pressure",
+ "title": "Blood pressure thresholds (NG136)",
+ "caption": "Clinic 148/92 with home average ≥135/85 confirms hypertension.",
+ "alt": "Rows: ideal 90/60 to 120/80; stage 1 clinic 140/90, home 135/85; stage 2 clinic 160/100, home 150/95; 180/120 with symptoms, same-day assessment.",
+ "description": [
+  "Ideal.",
+  "Stage 1.",
+  "Stage 2.",
+  "Severe."
+ ],
+ "terms": [
+  "hypertension",
+  "140/90",
+  "135/85",
+  "160/100"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Ideal",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "90/60 – 120/80",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Stage 1",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Clinic ≥140/90, home ≥135/85",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Stage 2",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Clinic ≥160/100",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "≥180/120 + signs",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Same-day assessment",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

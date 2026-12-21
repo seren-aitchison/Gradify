@@ -1,0 +1,45 @@
+{
+ "id": "hlth-defence-lines",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The immune system",
+ "title": "Layers of defence",
+ "caption": "The innate response is fast but the same every time.",
+ "alt": "In order: barriers, skin, mucus, acid, lysozyme; innate, inflammation, phagocytes, fever; adaptive, B cells, T cells, memory.",
+ "description": [
+  "Barriers.",
+  "Innate.",
+  "Adaptive."
+ ],
+ "terms": [
+  "Non-specific barriers",
+  "innate immune response",
+  "Lymphocytes"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "arrowLabel": "more specific",
+ "expect": [
+  "Barriers",
+  "Innate",
+  "Adaptive"
+ ],
+ "items": [
+  {
+   "label": "Barriers",
+   "detail": "skin, mucus, acid",
+   "colour": "a1"
+  },
+  {
+   "label": "Innate",
+   "detail": "inflammation, phagocytes",
+   "colour": "a3"
+  },
+  {
+   "label": "Adaptive",
+   "detail": "B and T cells, memory",
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "hlth-immunity-types",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The immune system",
+ "title": "Four types of immunity",
+ "caption": "Active immunity lasts because memory cells form.",
+ "alt": "Rows: natural active, after infection; artificial active, after a vaccine; natural passive, maternal antibodies; artificial passive, given antibodies, immediate but short-lived.",
+ "description": [
+  "Natural active.",
+  "Artificial active.",
+  "Natural passive.",
+  "Artificial passive."
+ ],
+ "terms": [
+  "Natural active",
+  "Artificial active",
+  "Natural passive",
+  "Artificial passive"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Natural active",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "After infection",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Artificial active",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "After vaccine",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Natural passive",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "From mother: short",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Artificial passive",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Given antibodies: short",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

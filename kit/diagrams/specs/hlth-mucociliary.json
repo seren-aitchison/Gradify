@@ -1,0 +1,34 @@
+{
+ "id": "hlth-mucociliary",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The respiratory system",
+ "title": "The mucociliary escalator",
+ "caption": "Smoke paralyses and destroys cilia.",
+ "alt": "A sequence: goblet cells make mucus; mucus traps dust and microbes; cilia sweep it up; swallowed at the throat.",
+ "description": [
+  "Mucus.",
+  "Trap.",
+  "Sweep.",
+  "Swallow."
+ ],
+ "terms": [
+  "mucociliary escalator",
+  "Goblet cells",
+  "cilia"
+ ],
+ "kind": "chain",
+ "end": "Swallowed at throat",
+ "steps": [
+  {
+   "label": "Goblet cells: mucus"
+  },
+  {
+   "label": "Traps dust, microbes"
+  },
+  {
+   "label": "Cilia sweep up"
+  }
+ ]
+}

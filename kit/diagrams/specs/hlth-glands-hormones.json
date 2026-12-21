@@ -1,0 +1,91 @@
+{
+ "id": "hlth-glands-hormones",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The endocrine system",
+ "title": "Glands and their hormones",
+ "caption": "Hormones travel in blood to target cells with matching receptors.",
+ "alt": "Rows: pituitary, GH, TSH, ACTH, FSH, LH, ADH; thyroid, thyroxine, metabolic rate; adrenal, adrenaline, cortisol, aldosterone; pancreas, insulin, glucagon; gonads, oestrogen, progesterone, testosterone.",
+ "description": [
+  "Pituitary.",
+  "Thyroid.",
+  "Adrenal.",
+  "Pancreas.",
+  "Gonads."
+ ],
+ "terms": [
+  "Pituitary gland",
+  "Thyroid",
+  "Adrenal glands",
+  "Pancreas"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Pituitary",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "GH, TSH, ACTH, ADH",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Thyroid",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "T4, T3: metabolic rate",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Adrenal",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Adrenaline, cortisol",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Pancreas",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Insulin, glucagon",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Ovaries, testes",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Sex hormones",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

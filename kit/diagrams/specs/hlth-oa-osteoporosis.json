@@ -1,0 +1,76 @@
+{
+ "id": "hlth-oa-osteoporosis",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The musculoskeletal system",
+ "title": "Osteoporosis or osteoarthritis",
+ "caption": "Rheumatoid arthritis is different: autoimmune inflammation.",
+ "alt": "Two columns. Osteoporosis: fragile bones, silent until fracture, DXA scan, weight-bearing exercise, calcium and vitamin D. Osteoarthritis: cartilage wear, pain and stiffness, knees hips hands, exercise and weight loss.",
+ "description": [
+  "Osteoporosis.",
+  "Osteoarthritis."
+ ],
+ "terms": [
+  "Osteoporosis",
+  "Osteoarthritis",
+  "DXA scan",
+  "fragility fractures"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Osteoporosis",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Osteoarthritis",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Fragile bone",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Cartilage wears",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Silent till fracture",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Pain, stiffness",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Weight-bearing, vitamin D",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Exercise, weight loss",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "hlth-alcohol-liver",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The liver",
+ "title": "Alcohol and the liver",
+ "caption": "The liver processes roughly one unit an hour.",
+ "alt": "A sequence: heavy drinking; fatty liver; alcoholic hepatitis, inflammation; cirrhosis, permanent scarring.",
+ "description": [
+  "Drinking.",
+  "Fatty liver.",
+  "Hepatitis.",
+  "Cirrhosis."
+ ],
+ "terms": [
+  "acetaldehyde",
+  "fatty liver",
+  "cirrhosis"
+ ],
+ "kind": "chain",
+ "end": "Cirrhosis: permanent",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Heavy drinking"
+  },
+  {
+   "label": "Fatty liver"
+  },
+  {
+   "label": "Alcoholic hepatitis",
+   "note": "inflammation"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "hlth-wound-healing",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The skin",
+ "title": "Stages of wound healing",
+ "caption": "Healing is slower with poor circulation, diabetes, infection, smoking and malnutrition.",
+ "alt": "A sequence: haemostasis, clotting; inflammation; proliferation, new tissue and vessels; remodelling, scar matures.",
+ "description": [
+  "Haemostasis.",
+  "Inflammation.",
+  "Proliferation.",
+  "Remodelling."
+ ],
+ "terms": [
+  "haemostasis",
+  "proliferation",
+  "remodelling"
+ ],
+ "kind": "sequence",
+ "end": "Remodelling: scar",
+ "steps": [
+  {
+   "label": "Haemostasis",
+   "note": "clotting"
+  },
+  {
+   "label": "Inflammation"
+  },
+  {
+   "label": "Proliferation",
+   "note": "new tissue, vessels"
+  }
+ ]
+}

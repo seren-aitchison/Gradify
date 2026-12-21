@@ -1,0 +1,56 @@
+{
+ "id": "hlth-blood-composition",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "Blood",
+ "title": "What blood is made of",
+ "caption": "An adult has about 5 litres of blood.",
+ "alt": "Bar chart of share of blood volume: plasma 55%; red cells 45%; white cells and platelets under 1%.",
+ "description": [
+  "Plasma 55.",
+  "Red cells 45.",
+  "Others under 1."
+ ],
+ "terms": [
+  "plasma",
+  "red blood cells",
+  "haematocrit",
+  "less than 1%"
+ ],
+ "categories": [
+  "plasma",
+  "red cells",
+  "white cells, platelets"
+ ],
+ "values": [
+  55,
+  45,
+  0.8
+ ],
+ "range": {
+  "y": [
+   0,
+   60
+  ]
+ },
+ "ticks": [
+  10,
+  20,
+  30,
+  40,
+  50,
+  60
+ ],
+ "axisLabels": [
+  "component",
+  "% of volume"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "plasma",
+   "name": "plasma is the largest part"
+  }
+ ]
+}

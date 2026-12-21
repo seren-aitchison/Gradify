@@ -1,0 +1,53 @@
+{
+ "id": "hlth-spirometry",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The respiratory system",
+ "title": "Spirometry in a smoker",
+ "caption": "FEV₁/FVC = 1.5 ÷ 3.0 = 0.5, below 0.7: obstruction, as in COPD.",
+ "alt": "Bar chart: FEV1 1.5 litres; FVC 3.0 litres. The ratio is 0.5, below 0.7.",
+ "description": [
+  "FEV1 1.5.",
+  "FVC 3.0."
+ ],
+ "terms": [
+  "Spirometry",
+  "forced vital capacity",
+  "below 0.7"
+ ],
+ "categories": [
+  "FEV₁",
+  "FVC"
+ ],
+ "values": [
+  1.5,
+  3.0
+ ],
+ "range": {
+  "y": [
+   0,
+   3.5
+  ]
+ },
+ "ticks": [
+  0.5,
+  1,
+  1.5,
+  2,
+  2.5,
+  3,
+  3.5
+ ],
+ "axisLabels": [
+  "measure",
+  "litres"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "FVC",
+   "name": "FVC is larger than FEV1"
+  }
+ ]
+}

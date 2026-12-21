@@ -1,0 +1,49 @@
+{
+ "id": "hlth-hypertension-harms",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "Blood vessels and blood pressure",
+ "title": "Why the silent killer matters",
+ "caption": "Lowering blood pressure reduces these risks.",
+ "alt": "Centre: high blood pressure. Arms: stroke; heart attack; heart failure; chronic kidney disease; vascular dementia.",
+ "description": [
+  "Stroke.",
+  "Heart attack.",
+  "Heart failure.",
+  "CKD.",
+  "Dementia."
+ ],
+ "terms": [
+  "silent killer",
+  "chronic kidney disease",
+  "vascular dementia"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "High BP"
+ },
+ "arms": [
+  {
+   "label": "Stroke",
+   "dir": 45
+  },
+  {
+   "label": "Heart attack",
+   "dir": 117
+  },
+  {
+   "label": "Heart failure",
+   "dir": 189
+  },
+  {
+   "label": "Kidney disease",
+   "dir": 261
+  },
+  {
+   "label": "Vascular dementia",
+   "dir": 333
+  }
+ ]
+}

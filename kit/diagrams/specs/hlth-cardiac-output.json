@@ -1,0 +1,52 @@
+{
+ "id": "hlth-cardiac-output",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The heart",
+ "title": "Cardiac output at rest and in exercise",
+ "caption": "Cardiac output = heart rate × stroke volume.",
+ "alt": "Bar chart of cardiac output: rest 70 × 70 mL = 4.9 L/min; exercise 150 × 110 mL = 16.5 L/min.",
+ "description": [
+  "Rest 4.9.",
+  "Exercise 16.5."
+ ],
+ "terms": [
+  "Cardiac output",
+  "stroke volume",
+  "70 mL"
+ ],
+ "categories": [
+  "rest",
+  "exercise"
+ ],
+ "values": [
+  4.9,
+  16.5
+ ],
+ "range": {
+  "y": [
+   0,
+   18
+  ]
+ },
+ "ticks": [
+  3,
+  6,
+  9,
+  12,
+  15,
+  18
+ ],
+ "axisLabels": [
+  "state",
+  "L per minute"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "exercise",
+   "name": "output is far higher in exercise"
+  }
+ ]
+}

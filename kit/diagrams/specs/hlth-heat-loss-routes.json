@@ -1,0 +1,78 @@
+{
+ "id": "hlth-heat-loss-routes",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "Body temperature regulation",
+ "title": "How the body loses heat",
+ "caption": "When air is hotter than skin, only evaporation works.",
+ "alt": "Rows: radiation; conduction; convection; evaporation of sweat, the only route when air is hotter than skin, slowed by humidity.",
+ "description": [
+  "Radiation.",
+  "Conduction.",
+  "Convection.",
+  "Evaporation."
+ ],
+ "terms": [
+  "radiation",
+  "conduction",
+  "convection",
+  "evaporation"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Radiation",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Infrared from skin",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Conduction",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Touching cooler things",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Convection",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Moving air",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Evaporation",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Sweat; fails in humidity",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

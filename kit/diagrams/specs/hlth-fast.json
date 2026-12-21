@@ -1,0 +1,52 @@
+{
+ "id": "hlth-fast",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u02",
+ "lesson": "The nervous system",
+ "title": "Spot a stroke: FAST",
+ "caption": "Brain cells die within minutes, so speed matters.",
+ "alt": "A checklist: face dropped on one side; arms, can they raise both; speech slurred; time to call 999.",
+ "description": [
+  "Face.",
+  "Arms.",
+  "Speech.",
+  "Time."
+ ],
+ "terms": [
+  "FAST",
+  "stroke",
+  "Time to call 999"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "act fast",
+ "expect": [
+  "Face",
+  "Arms",
+  "Speech",
+  "Time"
+ ],
+ "items": [
+  {
+   "label": "Face",
+   "detail": "dropped on one side?",
+   "colour": "a1"
+  },
+  {
+   "label": "Arms",
+   "detail": "can they raise both?",
+   "colour": "a3"
+  },
+  {
+   "label": "Speech",
+   "detail": "slurred?",
+   "colour": "a4"
+  },
+  {
+   "label": "Time",
+   "detail": "call 999",
+   "colour": "a5"
+  }
+ ]
+}
