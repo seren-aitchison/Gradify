@@ -1,0 +1,105 @@
+{
+ "id": "dent-panoramic-errors",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Panoramic radiography",
+ "title": "Panoramic positioning errors",
+ "caption": "Remove earrings, glasses and dentures to avoid ghost images.",
+ "alt": "Six rows: chin low, smiling occlusal plane; chin high, frowning plane, palate over upper apices; too far forward, narrow blurred incisors; too far back, wide blurred incisors; rotated, one side wider; tongue down, dark band over upper apices.",
+ "description": [
+  "Chin low.",
+  "Chin high.",
+  "Forward.",
+  "Back.",
+  "Rotated.",
+  "Tongue."
+ ],
+ "terms": [
+  "Head tipped down",
+  "Head tipped up",
+  "too far forward",
+  "Head rotated",
+  "Tongue not against the palate"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Chin low",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "'Smiling' occlusal plane",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Chin high",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "'Frowning'; palate over apices",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Too far forward",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Narrow, blurred incisors",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Too far back",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Wide, blurred incisors",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Head rotated",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "One side wider",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Tongue down",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Dark band over apices",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

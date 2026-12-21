@@ -1,0 +1,52 @@
+{
+ "id": "dent-kv-tradeoff",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Interaction of X-rays with matter",
+ "title": "Choosing kilovoltage",
+ "caption": "Collimation reduces the irradiated volume and so scatter.",
+ "alt": "Two rows: lower kV, more photoelectric absorption, higher contrast, higher patient dose; higher kV, lower dose and contrast, more scatter.",
+ "description": [
+  "Lower kV.",
+  "Higher kV."
+ ],
+ "terms": [
+  "Lower kV",
+  "Higher kV",
+  "contrast",
+  "scatter"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Lower kV",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "More contrast, more dose",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Higher kV",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Less dose, more scatter",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

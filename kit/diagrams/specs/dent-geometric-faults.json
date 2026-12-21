@@ -1,0 +1,105 @@
+{
+ "id": "dent-geometric-faults",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Radiographic faults and artefacts",
+ "title": "Positioning faults and causes",
+ "caption": "Holders and beam-aiming devices prevent most of these.",
+ "alt": "Six rows: elongation, angle too shallow; foreshortening, too steep; overlapping contacts, wrong horizontal angle; cone cutting, collimator misaligned; apices cut off, receptor not deep enough; motion blur.",
+ "description": [
+  "Elongation.",
+  "Foreshortening.",
+  "Overlap.",
+  "Cone cut.",
+  "Apices cut.",
+  "Blur."
+ ],
+ "terms": [
+  "Elongation",
+  "foreshortening",
+  "Overlapping contacts",
+  "Cone cutting",
+  "Motion blur"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Elongation",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Vertical angle too shallow",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Foreshortening",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Too steep",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Overlapping contacts",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Horizontal angle wrong",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cone cutting",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Collimator not aligned",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Apices cut off",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Receptor not deep",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Motion blur",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Movement",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

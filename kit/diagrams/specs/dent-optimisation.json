@@ -1,0 +1,52 @@
+{
+ "id": "dent-optimisation",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Justification and optimisation",
+ "title": "Optimising the exposure",
+ "caption": "Thyroid collars only when the thyroid is in or near the primary beam.",
+ "alt": "Centre: lowest dose for a diagnostic image. Arms: rectangular collimation; fast receptors (F-speed, digital); film holders with beam aiming; 60–70 kV; diagnostic reference levels.",
+ "description": [
+  "Rectangular collimation.",
+  "Fast receptors.",
+  "Holders.",
+  "60–70 kV.",
+  "DRLs."
+ ],
+ "terms": [
+  "Rectangular collimation",
+  "fast receptors",
+  "film holders",
+  "diagnostic reference levels"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Optimisation"
+ },
+ "arms": [
+  {
+   "label": "Rectangular collimation",
+   "dir": 0
+  },
+  {
+   "label": "Fast receptors",
+   "note": "F-speed, digital",
+   "dir": 72
+  },
+  {
+   "label": "Holders, beam aiming",
+   "note": "avoid retakes",
+   "dir": 144
+  },
+  {
+   "label": "60–70 kV",
+   "dir": 216
+  },
+  {
+   "label": "Reference levels",
+   "dir": 288
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "dent-ghost-image",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Panoramic radiography",
+ "title": "Why ghost images appear",
+ "caption": "Only structures in the focal trough are sharp.",
+ "alt": "A chain: the narrow beam passes slightly upwards; objects on the far side, such as the opposite ramus or earrings, are projected; they appear higher, larger and blurred on the other side.",
+ "description": [
+  "Beam upwards.",
+  "Far-side objects.",
+  "Ghost."
+ ],
+ "terms": [
+  "ghost images",
+  "focal trough",
+  "earrings"
+ ],
+ "kind": "chain",
+ "end": "Ghost image, higher and blurred",
+ "steps": [
+  {
+   "label": "Beam angled slightly up"
+  },
+  {
+   "label": "Far-side object in beam",
+   "note": "opposite ramus, earring"
+  },
+  {
+   "label": "Projected across"
+  }
+ ]
+}

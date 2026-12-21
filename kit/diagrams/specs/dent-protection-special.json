@@ -1,0 +1,78 @@
+{
+ "id": "dent-protection-special",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Radiation protection in the dental surgery",
+ "title": "Special cases",
+ "caption": "Lead aprons are not needed for routine dental radiography.",
+ "alt": "Four rows: pregnant patient, fetal dose negligible, same justification; pregnant staff, tell employer, specific risk assessment; children, more radiosensitive; holding a patient, a carer, never staff.",
+ "description": [
+  "Pregnant patient.",
+  "Pregnant staff.",
+  "Children.",
+  "Holding."
+ ],
+ "terms": [
+  "pregnant patients",
+  "Pregnant staff",
+  "Children",
+  "Lead aprons"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Pregnant patient",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Fetal dose negligible",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Pregnant staff",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Tell employer; assess",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Children",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "More radiosensitive",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Holding a patient",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Carer, never staff",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

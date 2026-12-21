@@ -1,0 +1,51 @@
+{
+ "id": "dent-slob",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Occlusal radiographs",
+ "title": "Parallax: the SLOB rule",
+ "caption": "Two images with the tube moved between them, horizontally or vertically.",
+ "alt": "Two rows: the object moves the same way as the tube, it is lingual or palatal; opposite way, buccal.",
+ "description": [
+  "Same: lingual.",
+  "Opposite: buccal."
+ ],
+ "terms": [
+  "Parallax",
+  "SLOB rule",
+  "Same Lingual, Opposite Buccal"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Moves same way as tube",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Lingual / palatal",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Moves opposite way",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Buccal",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

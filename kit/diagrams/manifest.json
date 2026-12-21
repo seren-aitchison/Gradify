@@ -254934,5 +254934,2689 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "dent-apical-progression": {
+  "title": "Apical periodontitis on radiographs",
+  "caption": "Granuloma and radicular cyst cannot be reliably told apart radiographically.",
+  "alt": "A sequence: pulp necrosis; widened PDL space and loss of lamina dura at the apex; well-defined periapical radiolucency (granuloma or cyst).",
+  "description": [
+   "Necrosis.",
+   "Widened PDL.",
+   "Radiolucency."
+  ],
+  "course": "dentistry",
+  "lesson": "Radiographic interpretation: periapical and jaw lesions",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Radiographic interpretation: periapical and jaw lesions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-attenuation": {
+  "title": "What increases attenuation",
+  "caption": "Few photons through: radiopaque (white). Many through: radiolucent (dark).",
+  "alt": "Four boxes: greater thickness; greater density; higher atomic number; lower photon energy.",
+  "description": [
+   "Thickness.",
+   "Density.",
+   "Atomic number.",
+   "Lower energy."
+  ],
+  "course": "dentistry",
+  "lesson": "Interaction of X-rays with matter",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Interaction of X-rays with matter"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-audit-cycle-xray": {
+  "title": "Auditing image quality",
+  "caption": "Common N causes: positioning errors, cone cutting, wrong exposure.",
+  "alt": "A cycle: compare practice with the standard; identify causes of failure; plan changes; re-audit to confirm improvement.",
+  "description": [
+   "Compare.",
+   "Causes.",
+   "Change.",
+   "Re-audit."
+  ],
+  "course": "dentistry",
+  "lesson": "Quality assurance in dental radiography",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Quality assurance in dental radiography"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-bitewing-intervals": {
+  "title": "Bitewing interval by caries risk (adults)",
+  "caption": "Reassess caries risk at every recall. High-risk intervals apply until no new or active lesions are seen.",
+  "alt": "Bar chart of months between bitewings: high risk 6; moderate risk 12; low risk adults 24.",
+  "description": [
+   "High: 6 months.",
+   "Moderate: 12 months.",
+   "Low (adult): 24 months."
+  ],
+  "course": "dentistry",
+  "lesson": "Selection criteria for dental radiographs",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Selection criteria for dental radiographs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "low-risk adults have the longest interval",
+    "ok": true,
+    "detail": "computed low (adult)"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "9 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "9 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "dent-bitewing-periapical": {
+  "title": "Bitewing or periapical",
+  "caption": "Vertical bitewings show more bone where loss is advanced.",
+  "alt": "Two columns. Bitewing: crowns of both arches and alveolar crest, approximal caries, beam horizontal through contacts. Periapical: whole tooth with apex and 2–3 mm of bone, apical pathology, endodontics.",
+  "description": [
+   "Bitewing: crowns, contacts.",
+   "Periapical: apex."
+  ],
+  "course": "dentistry",
+  "lesson": "Intraoral techniques: bitewing and periapical",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Intraoral techniques: bitewing and periapical"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-bone-patterns": {
+  "title": "Reading periodontal bone",
+  "caption": "Bone loss as a percentage of root length feeds periodontitis staging.",
+  "alt": "Four rows: health, crest 1–2 mm below CEJ; horizontal loss, several teeth evenly; vertical defect, one surface; furcation, radiolucency between roots.",
+  "description": [
+   "Health.",
+   "Horizontal.",
+   "Vertical.",
+   "Furcation."
+  ],
+  "course": "dentistry",
+  "lesson": "Radiographic interpretation: caries and periodontal bone",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Radiographic interpretation: caries and periodontal bone"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-canine-report": {
+  "title": "Reporting a localised canine",
+  "caption": "CBCT may be justified if resorption of adjacent roots is suspected.",
+  "alt": "Three boxes: position; state of adjacent roots; any pathology.",
+  "description": [
+   "Position.",
+   "Adjacent roots.",
+   "Pathology."
+  ],
+  "course": "dentistry",
+  "lesson": "Occlusal radiographs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Occlusal radiographs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-caries-depth": {
+  "title": "Describing approximal caries depth",
+  "caption": "Radiographs underestimate the true depth.",
+  "alt": "From the surface inwards: outer half of enamel; inner half of enamel; outer third of dentine; middle third of dentine; inner third of dentine.",
+  "description": [
+   "Outer enamel.",
+   "Inner enamel.",
+   "Outer dentine.",
+   "Middle dentine.",
+   "Inner dentine."
+  ],
+  "course": "dentistry",
+  "lesson": "Radiographic interpretation: caries and periodontal bone",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Radiographic interpretation: caries and periodontal bone"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Outer half enamel > Inner half enamel > Outer third dentine > Middle third dentine > Inner third dentine"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "5 layers"
+   },
+   {
+    "name": "the lesson names 5 layers",
+    "ok": true,
+    "detail": "5 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-cbct-principles": {
+  "title": "CBCT dose and reporting",
+  "caption": "SEDENTEXCT and Radiation Protection 172 set basic principles.",
+  "alt": "Three boxes: smallest field of view that answers the question; report the whole volume; specialist reporting for large fields including skull base and airway.",
+  "description": [
+   "Smallest FOV.",
+   "Whole volume.",
+   "Specialist."
+  ],
+  "course": "dentistry",
+  "lesson": "Cone beam CT",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Cone beam CT"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-cbct-uses": {
+  "title": "Justified uses of CBCT",
+  "caption": "Not routine, and not first-line when intraoral or panoramic views would answer the question.",
+  "alt": "Centre: CBCT. Arms: implant planning; lower third molar near the inferior alveolar canal; impacted teeth and resorption; complex endodontics; some jaw lesions and trauma.",
+  "description": [
+   "Implants.",
+   "Third molar.",
+   "Impacted teeth.",
+   "Endodontics.",
+   "Lesions."
+  ],
+  "course": "dentistry",
+  "lesson": "Cone beam CT",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Cone beam CT"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Implant planning, 3rd molar near canal, Impacted teeth, Complex endodontics, Lesions, trauma"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-cbct-vs-ct": {
+  "title": "CBCT compared with medical CT",
+  "caption": "Metal artefacts can mimic or hide disease.",
+  "alt": "Two columns. CBCT: cone beam, one rotation, lower dose, good bone and tooth detail, poor soft tissue contrast. Medical CT: far higher dose, better soft tissue.",
+  "description": [
+   "CBCT: lower dose, poor soft tissue.",
+   "CT: higher dose."
+  ],
+  "course": "dentistry",
+  "lesson": "Cone beam CT",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Cone beam CT"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-controlled-area": {
+  "title": "The controlled area (intraoral sets)",
+  "caption": "A warning light or sign shows when the set is ready to expose.",
+  "alt": "Two rows: within 1.5 metres of the tube and patient; anywhere in the primary beam until attenuated.",
+  "description": [
+   "1.5 m.",
+   "Primary beam."
+  ],
+  "course": "dentistry",
+  "lesson": "Radiation protection in the dental surgery",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Radiation protection in the dental surgery"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-deterministic-stochastic": {
+  "title": "Deterministic or stochastic?",
+  "caption": "Dental doses are far below deterministic thresholds; stochastic risk is the concern.",
+  "alt": "Two columns. Deterministic: threshold, severity rises with dose, e.g. mucositis, xerostomia after radiotherapy. Stochastic: no threshold, probability rises with dose, e.g. cancer.",
+  "description": [
+   "Deterministic: threshold.",
+   "Stochastic: no threshold."
+  ],
+  "course": "dentistry",
+  "lesson": "Biological effects of ionising radiation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Biological effects of ionising radiation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-digital-artefacts": {
+  "title": "Digital artefacts",
+  "caption": "A retake must be justified again, not automatic.",
+  "alt": "Three boxes: PSP scratches and bends, white lines; delayed scanning, fading; sensor saturation from overexposure.",
+  "description": [
+   "Scratches.",
+   "Fading.",
+   "Saturation."
+  ],
+  "course": "dentistry",
+  "lesson": "Radiographic faults and artefacts",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Radiographic faults and artefacts"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-digital-pros-cons": {
+  "title": "Digital: gains and pitfalls",
+  "caption": "F-speed film needs a similar exposure to PSP.",
+  "alt": "Two columns. Gains: no chemicals, quick, easy storage, enhancement. Pitfalls: over-processing misleads, dose creep from wide latitude, data protection.",
+  "description": [
+   "Gains.",
+   "Pitfalls."
+  ],
+  "course": "dentistry",
+  "lesson": "Image receptors: film and digital",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Image receptors: film and digital"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-digital-receptors": {
+  "title": "Solid-state sensor or PSP plate",
+  "caption": "Both go in single-use barrier envelopes (HTM 01-05).",
+  "alt": "Two columns. Solid-state (CCD, CMOS): instant image, thick and rigid, smaller area. PSP plate: thin and flexible, laser-scanned, can scratch, fades if delayed.",
+  "description": [
+   "Sensor: instant, rigid.",
+   "PSP: thin, scanned."
+  ],
+  "course": "dentistry",
+  "lesson": "Image receptors: film and digital",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Image receptors: film and digital"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-dose-limits": {
+  "title": "Annual effective dose limits (IRR17)",
+  "caption": "Staff doses in a well-run dental practice are tiny. Patients have no dose limit: justification and optimisation protect them.",
+  "alt": "Bar chart: employees 20 mSv a year; members of the public 1 mSv a year.",
+  "description": [
+   "Employees 20 mSv.",
+   "Public 1 mSv."
+  ],
+  "course": "dentistry",
+  "lesson": "IRR17 and IR(ME)R in dentistry",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: IRR17 and IR(ME)R in dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the employee limit is twenty times the public limit",
+    "ok": true,
+    "detail": "computed employee"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "9 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "9 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "dent-dose-quantities": {
+  "title": "From absorbed to effective dose",
+  "caption": "Effective dose estimates stochastic risk for a reference person, not an individual.",
+  "alt": "From top: absorbed dose, energy per kilogram, grays; equivalent dose, × radiation weighting factor (1 for X-rays), sieverts; effective dose, sum over organs × tissue weighting factors, sieverts.",
+  "description": [
+   "Absorbed.",
+   "Equivalent.",
+   "Effective."
+  ],
+  "course": "dentistry",
+  "lesson": "Radiation doses in dentistry",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Radiation doses in dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Absorbed dose (Gy) > Equivalent dose (Sv) > Effective dose (Sv)"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-dose-talk": {
+  "title": "Talking about dose",
+  "caption": "Record the justification and exposure in the notes.",
+  "alt": "Three boxes: compare with days of natural background; explain it is taken only if it will change care; say the risk is very small, never none.",
+  "description": [
+   "Background days.",
+   "Changes care.",
+   "Very small."
+  ],
+  "course": "dentistry",
+  "lesson": "Radiation doses in dentistry",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Radiation doses in dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-exposure-factors": {
+  "title": "Exposure factors",
+  "caption": "Dental intraoral sets usually run at 60 to 70 kV.",
+  "alt": "Four rows: kilovoltage, photon energy (quality); mA and time, number of photons (quantity); aluminium filtration, removes low-energy photons (1.5 mm up to 70 kV); collimator, limits beam size.",
+  "description": [
+   "kV: quality.",
+   "mA, time: quantity.",
+   "Filtration.",
+   "Collimation."
+  ],
+  "course": "dentistry",
+  "lesson": "Production of X-rays",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Production of X-rays"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-exposure-faults": {
+  "title": "Exposure and processing faults",
+  "caption": "A milky film from poor fixing darkens with time.",
+  "alt": "Four rows: underexposure, pale and grainy; overexposure, dark and burnt out; back-to-front packet, pale with foil pattern; processing, fog from light leaks or old chemicals, stains.",
+  "description": [
+   "Under.",
+   "Over.",
+   "Back to front.",
+   "Processing."
+  ],
+  "course": "dentistry",
+  "lesson": "Radiographic faults and artefacts",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Radiographic faults and artefacts"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-film-processing": {
+  "title": "From exposure to film image",
+  "caption": "A packet placed back to front gives a pale image with the lead foil pattern.",
+  "alt": "A chain: X-rays form a latent image in silver halide; developer reduces exposed crystals to black silver; fixer removes unexposed crystals; wash and dry.",
+  "description": [
+   "Latent image.",
+   "Developer.",
+   "Fixer.",
+   "Wash."
+  ],
+  "course": "dentistry",
+  "lesson": "Image receptors: film and digital",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Image receptors: film and digital"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-geometric-faults": {
+  "title": "Positioning faults and causes",
+  "caption": "Holders and beam-aiming devices prevent most of these.",
+  "alt": "Six rows: elongation, angle too shallow; foreshortening, too steep; overlapping contacts, wrong horizontal angle; cone cutting, collimator misaligned; apices cut off, receptor not deep enough; motion blur.",
+  "description": [
+   "Elongation.",
+   "Foreshortening.",
+   "Overlap.",
+   "Cone cut.",
+   "Apices cut.",
+   "Blur."
+  ],
+  "course": "dentistry",
+  "lesson": "Radiographic faults and artefacts",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Radiographic faults and artefacts"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-ghost-image": {
+  "title": "Why ghost images appear",
+  "caption": "Only structures in the focal trough are sharp.",
+  "alt": "A chain: the narrow beam passes slightly upwards; objects on the far side, such as the opposite ramus or earrings, are projected; they appear higher, larger and blurred on the other side.",
+  "description": [
+   "Beam upwards.",
+   "Far-side objects.",
+   "Ghost."
+  ],
+  "course": "dentistry",
+  "lesson": "Panoramic radiography",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Panoramic radiography"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-image-grading": {
+  "title": "Image quality standard",
+  "caption": "Two-point scale: A, diagnostically acceptable; N, not acceptable. Older audits used excellent, acceptable, unacceptable.",
+  "alt": "Bar chart of the targets: at least 95% graded A; no more than 5% graded N.",
+  "description": [
+   "A: at least 95%.",
+   "N: at most 5%."
+  ],
+  "course": "dentistry",
+  "lesson": "Quality assurance in dental radiography",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Quality assurance in dental radiography"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "at least 95% should be grade A",
+    "ok": true,
+    "detail": "computed A (minimum)"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "8 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "8 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "dent-indirect-damage": {
+  "title": "How X-rays damage DNA",
+  "caption": "Cells are mostly water, so indirect damage predominates.",
+  "alt": "A chain: X-ray ionises water; free radicals such as hydroxyl form; radicals attack DNA; repair fails; cell death, mutation or cancer.",
+  "description": [
+   "Ionises water.",
+   "Free radicals.",
+   "DNA attacked.",
+   "Faulty repair."
+  ],
+  "course": "dentistry",
+  "lesson": "Biological effects of ionising radiation",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Biological effects of ionising radiation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-intraoral-steps": {
+  "title": "Taking an intraoral view",
+  "caption": "Correct horizontal angulation avoids overlapping contacts.",
+  "alt": "A sequence: explain, remove spectacles and appliances; assemble holder before placing; place receptor far enough to be parallel; align rectangular collimator with aiming ring; check and report the image.",
+  "description": [
+   "Prepare.",
+   "Assemble.",
+   "Place.",
+   "Align.",
+   "Check."
+  ],
+  "course": "dentistry",
+  "lesson": "Intraoral techniques: bitewing and periapical",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Intraoral techniques: bitewing and periapical"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-inverse-square": {
+  "title": "The inverse square law",
+  "caption": "Relative to the intensity at 1 m: double the distance and intensity falls to a quarter; treble it and it falls to a ninth.",
+  "alt": "Graph of relative intensity against distance from the focal spot in metres: 1 at 1 m, 0.25 at 2 m, about 0.11 at 3 m, a steeply falling curve.",
+  "description": [
+   "At 1 m: 1.",
+   "At 2 m: 0.25.",
+   "At 3 m: about 0.11."
+  ],
+  "course": "dentistry",
+  "lesson": "Production of X-rays",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Production of X-rays"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "at twice the distance, a quarter of the intensity",
+    "ok": true,
+    "detail": "y(2) = 0.25"
+   },
+   {
+    "name": "at three times the distance, a ninth",
+    "ok": true,
+    "detail": "y(3) = 0.1111"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "dent-irmer-roles": {
+  "title": "IR(ME)R duty holders",
+  "caption": "The employer provides procedures, training records and quality assurance.",
+  "alt": "A chain: referrer supplies clinical information; practitioner justifies the exposure; operator carries out practical aspects such as positioning; clinical evaluation recorded.",
+  "description": [
+   "Referrer.",
+   "Practitioner.",
+   "Operator.",
+   "Evaluation."
+  ],
+  "course": "dentistry",
+  "lesson": "IRR17 and IR(ME)R in dentistry",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: IRR17 and IR(ME)R in dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-irr-irmer": {
+  "title": "Two sets of regulations",
+  "caption": "One dentist may act in several IR(ME)R roles if trained for each.",
+  "alt": "Two columns. IRR17: staff and public, HSE, registration, risk assessment, RPA, RPS, local rules. IR(ME)R 2017: patients, CQC in England, employer, referrer, practitioner, operator, MPE.",
+  "description": [
+   "IRR17: staff.",
+   "IR(ME)R: patients."
+  ],
+  "course": "dentistry",
+  "lesson": "IRR17 and IR(ME)R in dentistry",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: IRR17 and IR(ME)R in dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-justification": {
+  "title": "Justifying a radiograph",
+  "caption": "Routine screening at fixed intervals for every patient is not justified.",
+  "alt": "A chain: history and clinical examination; obtain previous images; would the result change management? weigh benefit against risk, guided by FGDP selection criteria; justified exposure.",
+  "description": [
+   "History, exam.",
+   "Previous images.",
+   "Change management?",
+   "Net benefit."
+  ],
+  "course": "dentistry",
+  "lesson": "Justification and optimisation",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Justification and optimisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-kv-tradeoff": {
+  "title": "Choosing kilovoltage",
+  "caption": "Collimation reduces the irradiated volume and so scatter.",
+  "alt": "Two rows: lower kV, more photoelectric absorption, higher contrast, higher patient dose; higher kV, lower dose and contrast, more scatter.",
+  "description": [
+   "Lower kV.",
+   "Higher kV."
+  ],
+  "course": "dentistry",
+  "lesson": "Interaction of X-rays with matter",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Interaction of X-rays with matter"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-lesion-description": {
+  "title": "Describing a jaw lesion",
+  "caption": "The description narrows the differential and helps communication.",
+  "alt": "Centre: jaw lesion. Arms: site; size and shape; margins; internal structure; effect on surrounding structures.",
+  "description": [
+   "Site.",
+   "Size, shape.",
+   "Margins.",
+   "Internal.",
+   "Effects."
+  ],
+  "course": "dentistry",
+  "lesson": "Radiographic interpretation: periapical and jaw lesions",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Radiographic interpretation: periapical and jaw lesions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Site, Size, shape, Margins, Internal, Effects"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-lesion-red-flags": {
+  "title": "Benign-looking or worrying?",
+  "caption": "Suspected malignancy: suspected cancer pathway, NICE NG12.",
+  "alt": "Two columns. Usually benign: well-defined, corticated margins. Worrying: ill-defined ragged moth-eaten bone, floating teeth, irregular PDL widening, lip numbness, rapid swelling, non-healing socket.",
+  "description": [
+   "Corticated: usually benign.",
+   "Ill-defined: worry."
+  ],
+  "course": "dentistry",
+  "lesson": "Radiographic interpretation: periapical and jaw lesions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Radiographic interpretation: periapical and jaw lesions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-lnt": {
+  "title": "The linear no-threshold model",
+  "caption": "LNT assumes risk is proportional to dose with no safe lower limit, so doses are kept as low as reasonably practicable. Deterministic effects, by contrast, appear only above a threshold.",
+  "alt": "Graph of risk against dose in arbitrary units: a straight line from the origin (stochastic, LNT), and a dashed line flat at zero until a threshold of 6, then rising (deterministic).",
+  "description": [
+   "Stochastic (LNT): straight line from zero.",
+   "Deterministic: zero until the threshold, then rising."
+  ],
+  "course": "dentistry",
+  "lesson": "Biological effects of ionising radiation",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Biological effects of ionising radiation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "LNT risk starts at zero dose: no threshold",
+    "ok": true,
+    "detail": "y(0) = 0"
+   },
+   {
+    "name": "deterministic effects begin only at the threshold",
+    "ok": true,
+    "detail": "y(6) = 0"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "dent-occlusal-views": {
+  "title": "Occlusal projections",
+  "caption": "Useful for children and patients who cannot tolerate other receptors.",
+  "alt": "Three rows: upper standard occlusal, 65–70 degrees down through the nose bridge, unerupted canines, supernumeraries; lower true occlusal, vertical through the floor of mouth, submandibular duct stones; lower oblique occlusal, submandibular gland region.",
+  "description": [
+   "Upper standard.",
+   "Lower true.",
+   "Lower oblique."
+  ],
+  "course": "dentistry",
+  "lesson": "Occlusal radiographs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Occlusal radiographs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-optimisation": {
+  "title": "Optimising the exposure",
+  "caption": "Thyroid collars only when the thyroid is in or near the primary beam.",
+  "alt": "Centre: lowest dose for a diagnostic image. Arms: rectangular collimation; fast receptors (F-speed, digital); film holders with beam aiming; 60–70 kV; diagnostic reference levels.",
+  "description": [
+   "Rectangular collimation.",
+   "Fast receptors.",
+   "Holders.",
+   "60–70 kV.",
+   "DRLs."
+  ],
+  "course": "dentistry",
+  "lesson": "Justification and optimisation",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Justification and optimisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Rectangular collimation, Fast receptors, Holders, beam aiming, 60–70 kV, Reference levels"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-panoramic-errors": {
+  "title": "Panoramic positioning errors",
+  "caption": "Remove earrings, glasses and dentures to avoid ghost images.",
+  "alt": "Six rows: chin low, smiling occlusal plane; chin high, frowning plane, palate over upper apices; too far forward, narrow blurred incisors; too far back, wide blurred incisors; rotated, one side wider; tongue down, dark band over upper apices.",
+  "description": [
+   "Chin low.",
+   "Chin high.",
+   "Forward.",
+   "Back.",
+   "Rotated.",
+   "Tongue."
+  ],
+  "course": "dentistry",
+  "lesson": "Panoramic radiography",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Panoramic radiography"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-panoramic-uses": {
+  "title": "What a panoramic is (and is not) for",
+  "caption": "Not justified as routine screening of all new patients.",
+  "alt": "Centre: panoramic. Arms: third molars; developing dentitions; large lesions; jaw fractures; orthodontic assessment. Poor for early caries and fine periapical detail.",
+  "description": [
+   "Third molars.",
+   "Developing dentition.",
+   "Large lesions.",
+   "Fractures.",
+   "Orthodontics."
+  ],
+  "course": "dentistry",
+  "lesson": "Panoramic radiography",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Panoramic radiography"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Third molars, Developing dentition, Large lesions, Jaw fractures, Orthodontics"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-paralleling-bisecting": {
+  "title": "Paralleling or bisecting angle",
+  "caption": "Paralleling is preferred; bisecting is used when paralleling is impossible.",
+  "alt": "Two columns. Paralleling: receptor parallel to the tooth in a holder, beam at right angles, accurate and reproducible. Bisecting: beam at right angles to the bisector, elongation, foreshortening, zygomatic superimposition.",
+  "description": [
+   "Paralleling: accurate.",
+   "Bisecting: distortion."
+  ],
+  "course": "dentistry",
+  "lesson": "Intraoral techniques: bitewing and periapical",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Intraoral techniques: bitewing and periapical"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-photoelectric-compton": {
+  "title": "Photoelectric effect or Compton scatter",
+  "caption": "Lead protects because its high atomic number gives strong photoelectric absorption.",
+  "alt": "Two columns. Photoelectric: photon absorbed, depends on Z cubed, creates contrast, much of patient dose. Compton: photon scattered with less energy, depends on density, fogs the image, main dose to staff.",
+  "description": [
+   "Photoelectric: contrast.",
+   "Compton: fog, staff dose."
+  ],
+  "course": "dentistry",
+  "lesson": "Interaction of X-rays with matter",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Interaction of X-rays with matter"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-protection-special": {
+  "title": "Special cases",
+  "caption": "Lead aprons are not needed for routine dental radiography.",
+  "alt": "Four rows: pregnant patient, fetal dose negligible, same justification; pregnant staff, tell employer, specific risk assessment; children, more radiosensitive; holding a patient, a carer, never staff.",
+  "description": [
+   "Pregnant patient.",
+   "Pregnant staff.",
+   "Children.",
+   "Holding."
+  ],
+  "course": "dentistry",
+  "lesson": "Radiation protection in the dental surgery",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Radiation protection in the dental surgery"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-protection-tools": {
+  "title": "Time, distance, shielding",
+  "caption": "Staff never hold a sensor or the tube head.",
+  "alt": "Centre: staff protection. Arms: time; distance, outside the 1.5 m controlled area; shielding, walls or screens set by the risk assessment.",
+  "description": [
+   "Time.",
+   "Distance.",
+   "Shielding."
+  ],
+  "course": "dentistry",
+  "lesson": "Radiation protection in the dental surgery",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Radiation protection in the dental surgery"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Time, Distance, Shielding"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-qa-programme": {
+  "title": "What the QA programme covers",
+  "caption": "A physicist tests equipment at least every three years; staff check daily or weekly.",
+  "alt": "Centre: QA programme. Arms: image quality; patient dose and DRLs; equipment; receptors and processing, including monitors; staff training; audit.",
+  "description": [
+   "Image quality.",
+   "Dose.",
+   "Equipment.",
+   "Receptors.",
+   "Training.",
+   "Audit."
+  ],
+  "course": "dentistry",
+  "lesson": "Quality assurance in dental radiography",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Quality assurance in dental radiography"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Image quality, Dose, DRLs, Equipment, Receptors, monitors, Staff training, Audit"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-radiograph-record": {
+  "title": "What to record for every radiograph",
+  "caption": "An unreported radiograph has given dose without benefit.",
+  "alt": "Three boxes: the reason (justification); the views taken; a clinical evaluation of the findings.",
+  "description": [
+   "Reason.",
+   "Views.",
+   "Evaluation."
+  ],
+  "course": "dentistry",
+  "lesson": "Justification and optimisation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Justification and optimisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-reporting-system": {
+  "title": "A systematic report",
+  "caption": "Compare with previous images; radiographs show only a 2D shadow.",
+  "alt": "A sequence: patient details, date, view and image quality; teeth; periodontal tissues; periapical tissues; rest of the image.",
+  "description": [
+   "Details, quality.",
+   "Teeth.",
+   "Periodontal.",
+   "Periapical.",
+   "Rest."
+  ],
+  "course": "dentistry",
+  "lesson": "Radiographic interpretation: caries and periodontal bone",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Radiographic interpretation: caries and periodontal bone"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-selection-principles": {
+  "title": "Selection criteria principles",
+  "caption": "Record reasons for departing from the criteria.",
+  "alt": "Three boxes: after history and examination; caries risk sets the bitewing interval; no routine panoramic screening.",
+  "description": [
+   "After examination.",
+   "Risk sets interval.",
+   "No screening."
+  ],
+  "course": "dentistry",
+  "lesson": "Selection criteria for dental radiographs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Selection criteria for dental radiographs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-selection-situations": {
+  "title": "Which radiograph for which situation",
+  "caption": "Radiographs follow a history and clinical examination.",
+  "alt": "Five rows: new patient with likely caries or periodontal disease, bitewings; symptomatic tooth, periapical; pockets 6 mm or more, periapicals or vertical bitewings; third molar removal, panoramic; orthodontics, panoramic after examination.",
+  "description": [
+   "New patient.",
+   "Symptomatic tooth.",
+   "Deep pockets.",
+   "Third molar.",
+   "Orthodontics."
+  ],
+  "course": "dentistry",
+  "lesson": "Selection criteria for dental radiographs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Selection criteria for dental radiographs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-slob": {
+  "title": "Parallax: the SLOB rule",
+  "caption": "Two images with the tube moved between them, horizontally or vertically.",
+  "alt": "Two rows: the object moves the same way as the tube, it is lingual or palatal; opposite way, buccal.",
+  "description": [
+   "Same: lingual.",
+   "Opposite: buccal."
+  ],
+  "course": "dentistry",
+  "lesson": "Occlusal radiographs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Occlusal radiographs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-typical-doses": {
+  "title": "Typical effective doses",
+  "caption": "UK natural background is about 2.7 mSv (2,700 μSv) a year, much of it radon.",
+  "alt": "Four rows: intraoral, a few μSv; panoramic, a few to about 20 μSv; CBCT, tens to several hundred μSv; medical CT head, far higher.",
+  "description": [
+   "Intraoral.",
+   "Panoramic.",
+   "CBCT.",
+   "Medical CT."
+  ],
+  "course": "dentistry",
+  "lesson": "Radiation doses in dentistry",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Radiation doses in dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-xray-photons": {
+  "title": "Two ways X-ray photons arise",
+  "caption": "Most of the useful dental beam is bremsstrahlung.",
+  "alt": "Two rows: bremsstrahlung, electrons braked by nuclei, continuous spectrum up to the peak kilovoltage; characteristic, inner-shell electron ejected and replaced, fixed energy.",
+  "description": [
+   "Bremsstrahlung.",
+   "Characteristic."
+  ],
+  "course": "dentistry",
+  "lesson": "Production of X-rays",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Production of X-rays"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-xray-tube": {
+  "title": "Inside the X-ray tube",
+  "caption": "The copper anode conducts heat away; a small focal spot gives sharp images.",
+  "alt": "A chain: heated tungsten filament (cathode) releases electrons by thermionic emission; kilovoltage accelerates them across a vacuum; they strike the tungsten target in the copper anode; energy becomes about 99% heat and 1% X-rays; aluminium filter and collimator shape the beam.",
+  "description": [
+   "Filament.",
+   "Acceleration.",
+   "Target.",
+   "Heat and X-rays.",
+   "Filter, collimator."
+  ],
+  "course": "dentistry",
+  "lesson": "Production of X-rays",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u08.js: Production of X-rays"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

@@ -1,0 +1,39 @@
+{
+ "id": "dent-film-processing",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Image receptors: film and digital",
+ "title": "From exposure to film image",
+ "caption": "A packet placed back to front gives a pale image with the lead foil pattern.",
+ "alt": "A chain: X-rays form a latent image in silver halide; developer reduces exposed crystals to black silver; fixer removes unexposed crystals; wash and dry.",
+ "description": [
+  "Latent image.",
+  "Developer.",
+  "Fixer.",
+  "Wash."
+ ],
+ "terms": [
+  "silver halide",
+  "latent image",
+  "developer",
+  "fixer",
+  "lead foil"
+ ],
+ "kind": "chain",
+ "end": "Wash and dry",
+ "steps": [
+  {
+   "label": "Latent image",
+   "note": "silver halide"
+  },
+  {
+   "label": "Developer",
+   "note": "exposed → black silver"
+  },
+  {
+   "label": "Fixer",
+   "note": "removes unexposed"
+  }
+ ]
+}

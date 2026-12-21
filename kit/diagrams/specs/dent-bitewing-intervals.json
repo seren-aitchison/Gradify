@@ -1,0 +1,54 @@
+{
+ "id": "dent-bitewing-intervals",
+ "renderer": "barchart",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Selection criteria for dental radiographs",
+ "title": "Bitewing interval by caries risk (adults)",
+ "caption": "Reassess caries risk at every recall. High-risk intervals apply until no new or active lesions are seen.",
+ "alt": "Bar chart of months between bitewings: high risk 6; moderate risk 12; low risk adults 24.",
+ "description": [
+  "High: 6 months.",
+  "Moderate: 12 months.",
+  "Low (adult): 24 months."
+ ],
+ "terms": [
+  "High caries risk",
+  "Moderate risk",
+  "Low risk",
+  "24 months"
+ ],
+ "categories": [
+  "high",
+  "moderate",
+  "low (adult)"
+ ],
+ "values": [
+  6,
+  12,
+  24
+ ],
+ "range": {
+  "y": [
+   0,
+   28
+  ]
+ },
+ "ticks": [
+  6,
+  12,
+  18,
+  24
+ ],
+ "axisLabels": [
+  "caries risk",
+  "months between bitewings"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "low (adult)",
+   "name": "low-risk adults have the longest interval"
+  }
+ ]
+}

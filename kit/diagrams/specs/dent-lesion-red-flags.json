@@ -1,0 +1,76 @@
+{
+ "id": "dent-lesion-red-flags",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Radiographic interpretation: periapical and jaw lesions",
+ "title": "Benign-looking or worrying?",
+ "caption": "Suspected malignancy: suspected cancer pathway, NICE NG12.",
+ "alt": "Two columns. Usually benign: well-defined, corticated margins. Worrying: ill-defined ragged moth-eaten bone, floating teeth, irregular PDL widening, lip numbness, rapid swelling, non-healing socket.",
+ "description": [
+  "Corticated: usually benign.",
+  "Ill-defined: worry."
+ ],
+ "terms": [
+  "Ill-defined, ragged margins",
+  "Floating teeth",
+  "numbness of the lip",
+  "suspected cancer pathway"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Usually benign",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Worrying",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Well-defined",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Ill-defined, moth-eaten",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Corticated margin",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Floating teeth",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Slow, symptom-free",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Lip numbness, rapid swelling",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

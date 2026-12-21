@@ -1,0 +1,98 @@
+{
+ "id": "dent-lnt",
+ "renderer": "graph",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Biological effects of ionising radiation",
+ "title": "The linear no-threshold model",
+ "caption": "LNT assumes risk is proportional to dose with no safe lower limit, so doses are kept as low as reasonably practicable. Deterministic effects, by contrast, appear only above a threshold.",
+ "alt": "Graph of risk against dose in arbitrary units: a straight line from the origin (stochastic, LNT), and a dashed line flat at zero until a threshold of 6, then rising (deterministic).",
+ "description": [
+  "Stochastic (LNT): straight line from zero.",
+  "Deterministic: zero until the threshold, then rising."
+ ],
+ "terms": [
+  "linear no-threshold (LNT)",
+  "as low as reasonably practicable (ALARP)",
+  "threshold dose"
+ ],
+ "range": {
+  "x": [
+   0,
+   10
+  ],
+  "y": [
+   0,
+   10
+  ]
+ },
+ "ticks": [
+  [
+   2,
+   4,
+   6,
+   8,
+   10
+  ],
+  []
+ ],
+ "height": [
+  340,
+  320
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "dose",
+  "risk or severity"
+ ],
+ "curves": [
+  {
+   "expr": "0.8*x",
+   "colour": "a1",
+   "label": "stochastic (LNT)",
+   "labelAt": [
+    1.2,
+    6.4
+   ]
+  },
+  {
+   "expr": "2.2*(x-6)",
+   "colour": "bad",
+   "dash": "6 4",
+   "domain": [
+    6,
+    10
+   ],
+   "label": "deterministic",
+   "labelAt": [
+    7.4,
+    2.2
+   ]
+  },
+  {
+   "expr": "0*x",
+   "colour": "bad",
+   "dash": "6 4",
+   "domain": [
+    0,
+    6
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "point",
+   "expr": "0.8*x",
+   "x": 0,
+   "y": 0,
+   "name": "LNT risk starts at zero dose: no threshold"
+  },
+  {
+   "type": "point",
+   "expr": "2.2*(x-6)",
+   "x": 6,
+   "y": 0,
+   "name": "deterministic effects begin only at the threshold"
+  }
+ ]
+}

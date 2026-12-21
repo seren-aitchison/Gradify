@@ -1,0 +1,39 @@
+{
+ "id": "dent-indirect-damage",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Biological effects of ionising radiation",
+ "title": "How X-rays damage DNA",
+ "caption": "Cells are mostly water, so indirect damage predominates.",
+ "alt": "A chain: X-ray ionises water; free radicals such as hydroxyl form; radicals attack DNA; repair fails; cell death, mutation or cancer.",
+ "description": [
+  "Ionises water.",
+  "Free radicals.",
+  "DNA attacked.",
+  "Faulty repair."
+ ],
+ "terms": [
+  "ionising",
+  "free radicals",
+  "hydroxyl radical",
+  "indirect",
+  "carcinogenesis"
+ ],
+ "kind": "chain",
+ "end": "Cell death, mutation, cancer",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Ionises water"
+  },
+  {
+   "label": "Free radicals",
+   "note": "hydroxyl"
+  },
+  {
+   "label": "Attack DNA",
+   "note": "indirect damage"
+  }
+ ]
+}

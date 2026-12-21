@@ -1,0 +1,40 @@
+{
+ "id": "dent-justification",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Justification and optimisation",
+ "title": "Justifying a radiograph",
+ "caption": "Routine screening at fixed intervals for every patient is not justified.",
+ "alt": "A chain: history and clinical examination; obtain previous images; would the result change management? weigh benefit against risk, guided by FGDP selection criteria; justified exposure.",
+ "description": [
+  "History, exam.",
+  "Previous images.",
+  "Change management?",
+  "Net benefit."
+ ],
+ "terms": [
+  "Justification",
+  "net benefit",
+  "change management",
+  "FGDP selection criteria"
+ ],
+ "kind": "chain",
+ "end": "Justified exposure",
+ "steps": [
+  {
+   "label": "History and examination"
+  },
+  {
+   "label": "Get previous images",
+   "note": "avoid repeats"
+  },
+  {
+   "label": "Will it change management?"
+  },
+  {
+   "label": "Net benefit?",
+   "note": "selection criteria"
+  }
+ ]
+}

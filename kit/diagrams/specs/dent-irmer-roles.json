@@ -1,0 +1,38 @@
+{
+ "id": "dent-irmer-roles",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "IRR17 and IR(ME)R in dentistry",
+ "title": "IR(ME)R duty holders",
+ "caption": "The employer provides procedures, training records and quality assurance.",
+ "alt": "A chain: referrer supplies clinical information; practitioner justifies the exposure; operator carries out practical aspects such as positioning; clinical evaluation recorded.",
+ "description": [
+  "Referrer.",
+  "Practitioner.",
+  "Operator.",
+  "Evaluation."
+ ],
+ "terms": [
+  "referrer",
+  "practitioner",
+  "operator",
+  "clinical evaluation"
+ ],
+ "kind": "chain",
+ "end": "Clinical evaluation recorded",
+ "steps": [
+  {
+   "label": "Referrer",
+   "note": "clinical information"
+  },
+  {
+   "label": "Practitioner",
+   "note": "justifies"
+  },
+  {
+   "label": "Operator",
+   "note": "positions, processes"
+  }
+ ]
+}

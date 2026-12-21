@@ -1,0 +1,59 @@
+{
+ "id": "dent-caries-depth",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Radiographic interpretation: caries and periodontal bone",
+ "title": "Describing approximal caries depth",
+ "caption": "Radiographs underestimate the true depth.",
+ "alt": "From the surface inwards: outer half of enamel; inner half of enamel; outer third of dentine; middle third of dentine; inner third of dentine.",
+ "description": [
+  "Outer enamel.",
+  "Inner enamel.",
+  "Outer dentine.",
+  "Middle dentine.",
+  "Inner dentine."
+ ],
+ "terms": [
+  "Approximal caries",
+  "outer or inner half of enamel",
+  "underestimate"
+ ],
+ "shape": "stack",
+ "count": 5,
+ "arrowLabel": "",
+ "expect": [
+  "Outer half enamel",
+  "Inner half enamel",
+  "Outer third dentine",
+  "Middle third dentine",
+  "Inner third dentine"
+ ],
+ "items": [
+  {
+   "label": "Outer half enamel",
+   "detail": null,
+   "colour": "a1"
+  },
+  {
+   "label": "Inner half enamel",
+   "detail": null,
+   "colour": "a3"
+  },
+  {
+   "label": "Outer third dentine",
+   "detail": null,
+   "colour": "a4"
+  },
+  {
+   "label": "Middle third dentine",
+   "detail": null,
+   "colour": "a5"
+  },
+  {
+   "label": "Inner third dentine",
+   "detail": "near pulp",
+   "colour": "a2"
+  }
+ ]
+}

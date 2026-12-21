@@ -1,0 +1,46 @@
+{
+ "id": "dent-radiograph-record",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Justification and optimisation",
+ "title": "What to record for every radiograph",
+ "caption": "An unreported radiograph has given dose without benefit.",
+ "alt": "Three boxes: the reason (justification); the views taken; a clinical evaluation of the findings.",
+ "description": [
+  "Reason.",
+  "Views.",
+  "Evaluation."
+ ],
+ "terms": [
+  "reason for every radiograph",
+  "views taken",
+  "clinical evaluation"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Reason",
+   "note": "justification",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Views taken",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Clinical evaluation",
+   "note": "findings",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "dent-irr-irmer",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "IRR17 and IR(ME)R in dentistry",
+ "title": "Two sets of regulations",
+ "caption": "One dentist may act in several IR(ME)R roles if trained for each.",
+ "alt": "Two columns. IRR17: staff and public, HSE, registration, risk assessment, RPA, RPS, local rules. IR(ME)R 2017: patients, CQC in England, employer, referrer, practitioner, operator, MPE.",
+ "description": [
+  "IRR17: staff.",
+  "IR(ME)R: patients."
+ ],
+ "terms": [
+  "Ionising Radiations Regulations 2017",
+  "Health and Safety Executive",
+  "Ionising Radiation (Medical Exposure) Regulations 2017",
+  "Care Quality Commission"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "IRR17",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "IR(ME)R 2017",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Staff and public",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Patients",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "HSE enforces",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "CQC enforces (England)",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "RPA, RPS, local rules",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Duty holders, MPE",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

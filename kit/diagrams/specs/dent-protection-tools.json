@@ -1,0 +1,42 @@
+{
+ "id": "dent-protection-tools",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Radiation protection in the dental surgery",
+ "title": "Time, distance, shielding",
+ "caption": "Staff never hold a sensor or the tube head.",
+ "alt": "Centre: staff protection. Arms: time; distance, outside the 1.5 m controlled area; shielding, walls or screens set by the risk assessment.",
+ "description": [
+  "Time.",
+  "Distance.",
+  "Shielding."
+ ],
+ "terms": [
+  "time",
+  "distance",
+  "shielding",
+  "controlled area"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "Staff and public"
+ },
+ "arms": [
+  {
+   "label": "Time",
+   "dir": 90
+  },
+  {
+   "label": "Distance",
+   "note": "outside 1.5 m",
+   "dir": 210
+  },
+  {
+   "label": "Shielding",
+   "note": "screens, walls",
+   "dir": 330
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "dent-reporting-system",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Radiographic interpretation: caries and periodontal bone",
+ "title": "A systematic report",
+ "caption": "Compare with previous images; radiographs show only a 2D shadow.",
+ "alt": "A sequence: patient details, date, view and image quality; teeth; periodontal tissues; periapical tissues; rest of the image.",
+ "description": [
+  "Details, quality.",
+  "Teeth.",
+  "Periodontal.",
+  "Periapical.",
+  "Rest."
+ ],
+ "terms": [
+  "image quality",
+  "periodontal tissues",
+  "periapical tissues",
+  "radiolucency"
+ ],
+ "kind": "sequence",
+ "end": "Rest of the image",
+ "steps": [
+  {
+   "label": "Details, view, quality"
+  },
+  {
+   "label": "Teeth",
+   "note": "crowns, caries, roots"
+  },
+  {
+   "label": "Periodontal",
+   "note": "crest, lamina dura"
+  },
+  {
+   "label": "Periapical"
+  }
+ ]
+}

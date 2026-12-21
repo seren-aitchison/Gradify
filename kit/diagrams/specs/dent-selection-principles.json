@@ -1,0 +1,44 @@
+{
+ "id": "dent-selection-principles",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Selection criteria for dental radiographs",
+ "title": "Selection criteria principles",
+ "caption": "Record reasons for departing from the criteria.",
+ "alt": "Three boxes: after history and examination; caries risk sets the bitewing interval; no routine panoramic screening.",
+ "description": [
+  "After examination.",
+  "Risk sets interval.",
+  "No screening."
+ ],
+ "terms": [
+  "history and clinical examination",
+  "caries risk",
+  "routine panoramic screening"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "After history, exam",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Caries risk sets interval",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "No routine panoramic",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

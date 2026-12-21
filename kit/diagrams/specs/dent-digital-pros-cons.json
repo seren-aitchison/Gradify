@@ -1,0 +1,75 @@
+{
+ "id": "dent-digital-pros-cons",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Image receptors: film and digital",
+ "title": "Digital: gains and pitfalls",
+ "caption": "F-speed film needs a similar exposure to PSP.",
+ "alt": "Two columns. Gains: no chemicals, quick, easy storage, enhancement. Pitfalls: over-processing misleads, dose creep from wide latitude, data protection.",
+ "description": [
+  "Gains.",
+  "Pitfalls."
+ ],
+ "terms": [
+  "dose creep",
+  "over-processing",
+  "data protection"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Gains",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Pitfalls",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "No chemicals",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Over-processing misleads",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Quick, easy to store",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Dose creep",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Adjustable display",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Secure storage needed",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

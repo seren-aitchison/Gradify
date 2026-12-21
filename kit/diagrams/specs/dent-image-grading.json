@@ -1,0 +1,50 @@
+{
+ "id": "dent-image-grading",
+ "renderer": "barchart",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Quality assurance in dental radiography",
+ "title": "Image quality standard",
+ "caption": "Two-point scale: A, diagnostically acceptable; N, not acceptable. Older audits used excellent, acceptable, unacceptable.",
+ "alt": "Bar chart of the targets: at least 95% graded A; no more than 5% graded N.",
+ "description": [
+  "A: at least 95%.",
+  "N: at most 5%."
+ ],
+ "terms": [
+  "diagnostically acceptable",
+  "diagnostically not acceptable",
+  "95%"
+ ],
+ "categories": [
+  "A (minimum)",
+  "N (maximum)"
+ ],
+ "values": [
+  95,
+  5
+ ],
+ "range": {
+  "y": [
+   0,
+   100
+  ]
+ },
+ "ticks": [
+  25,
+  50,
+  75,
+  100
+ ],
+ "axisLabels": [
+  "grade",
+  "% of radiographs"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "A (minimum)",
+   "name": "at least 95% should be grade A"
+  }
+ ]
+}

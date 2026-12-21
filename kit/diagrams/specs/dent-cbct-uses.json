@@ -1,0 +1,51 @@
+{
+ "id": "dent-cbct-uses",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Cone beam CT",
+ "title": "Justified uses of CBCT",
+ "caption": "Not routine, and not first-line when intraoral or panoramic views would answer the question.",
+ "alt": "Centre: CBCT. Arms: implant planning; lower third molar near the inferior alveolar canal; impacted teeth and resorption; complex endodontics; some jaw lesions and trauma.",
+ "description": [
+  "Implants.",
+  "Third molar.",
+  "Impacted teeth.",
+  "Endodontics.",
+  "Lesions."
+ ],
+ "terms": [
+  "Implant planning",
+  "inferior alveolar canal",
+  "impacted teeth",
+  "endodontics"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "CBCT"
+ },
+ "arms": [
+  {
+   "label": "Implant planning",
+   "dir": 0
+  },
+  {
+   "label": "3rd molar near canal",
+   "dir": 72
+  },
+  {
+   "label": "Impacted teeth",
+   "note": "resorption",
+   "dir": 144
+  },
+  {
+   "label": "Complex endodontics",
+   "dir": 216
+  },
+  {
+   "label": "Lesions, trauma",
+   "dir": 288
+  }
+ ]
+}

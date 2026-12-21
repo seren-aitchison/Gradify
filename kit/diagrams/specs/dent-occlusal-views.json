@@ -1,0 +1,65 @@
+{
+ "id": "dent-occlusal-views",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Occlusal radiographs",
+ "title": "Occlusal projections",
+ "caption": "Useful for children and patients who cannot tolerate other receptors.",
+ "alt": "Three rows: upper standard occlusal, 65–70 degrees down through the nose bridge, unerupted canines, supernumeraries; lower true occlusal, vertical through the floor of mouth, submandibular duct stones; lower oblique occlusal, submandibular gland region.",
+ "description": [
+  "Upper standard.",
+  "Lower true.",
+  "Lower oblique."
+ ],
+ "terms": [
+  "upper standard occlusal",
+  "lower true occlusal",
+  "submandibular duct stones",
+  "Lower oblique occlusals"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Upper standard (65–70°)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Canines, supernumeraries",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Lower true (90°)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Duct stones, expansion",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lower oblique",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Submandibular region",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

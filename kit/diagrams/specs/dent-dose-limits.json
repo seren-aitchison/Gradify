@@ -1,0 +1,51 @@
+{
+ "id": "dent-dose-limits",
+ "renderer": "barchart",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "IRR17 and IR(ME)R in dentistry",
+ "title": "Annual effective dose limits (IRR17)",
+ "caption": "Staff doses in a well-run dental practice are tiny. Patients have no dose limit: justification and optimisation protect them.",
+ "alt": "Bar chart: employees 20 mSv a year; members of the public 1 mSv a year.",
+ "description": [
+  "Employees 20 mSv.",
+  "Public 1 mSv."
+ ],
+ "terms": [
+  "dose limits",
+  "20 mSv",
+  "1 mSv"
+ ],
+ "categories": [
+  "employee",
+  "public"
+ ],
+ "values": [
+  20,
+  1
+ ],
+ "range": {
+  "y": [
+   0,
+   25
+  ]
+ },
+ "ticks": [
+  5,
+  10,
+  15,
+  20,
+  25
+ ],
+ "axisLabels": [
+  "group",
+  "mSv per year"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "employee",
+   "name": "the employee limit is twenty times the public limit"
+  }
+ ]
+}

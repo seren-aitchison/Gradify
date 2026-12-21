@@ -1,0 +1,76 @@
+{
+ "id": "dent-paralleling-bisecting",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Intraoral techniques: bitewing and periapical",
+ "title": "Paralleling or bisecting angle",
+ "caption": "Paralleling is preferred; bisecting is used when paralleling is impossible.",
+ "alt": "Two columns. Paralleling: receptor parallel to the tooth in a holder, beam at right angles, accurate and reproducible. Bisecting: beam at right angles to the bisector, elongation, foreshortening, zygomatic superimposition.",
+ "description": [
+  "Paralleling: accurate.",
+  "Bisecting: distortion."
+ ],
+ "terms": [
+  "paralleling technique",
+  "bisecting angle technique",
+  "elongation",
+  "foreshortening"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Paralleling",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Bisecting angle",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Receptor ∥ tooth",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Beam ⟂ bisector",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Little distortion",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Elongation, foreshortening",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Reproducible",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Zygoma superimposed",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

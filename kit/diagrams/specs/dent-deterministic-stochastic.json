@@ -1,0 +1,76 @@
+{
+ "id": "dent-deterministic-stochastic",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Biological effects of ionising radiation",
+ "title": "Deterministic or stochastic?",
+ "caption": "Dental doses are far below deterministic thresholds; stochastic risk is the concern.",
+ "alt": "Two columns. Deterministic: threshold, severity rises with dose, e.g. mucositis, xerostomia after radiotherapy. Stochastic: no threshold, probability rises with dose, e.g. cancer.",
+ "description": [
+  "Deterministic: threshold.",
+  "Stochastic: no threshold."
+ ],
+ "terms": [
+  "Deterministic effects",
+  "Stochastic effects",
+  "threshold dose",
+  "no safe threshold"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Deterministic",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Stochastic",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Threshold dose",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "No safe threshold",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Severity rises",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Probability rises",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Mucositis, cataract",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Cancer",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

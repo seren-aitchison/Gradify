@@ -1,0 +1,56 @@
+{
+ "id": "dent-qa-programme",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Quality assurance in dental radiography",
+ "title": "What the QA programme covers",
+ "caption": "A physicist tests equipment at least every three years; staff check daily or weekly.",
+ "alt": "Centre: QA programme. Arms: image quality; patient dose and DRLs; equipment; receptors and processing, including monitors; staff training; audit.",
+ "description": [
+  "Image quality.",
+  "Dose.",
+  "Equipment.",
+  "Receptors.",
+  "Training.",
+  "Audit."
+ ],
+ "terms": [
+  "quality assurance (QA) programme",
+  "image quality",
+  "critical examination",
+  "monitors"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "QA programme"
+ },
+ "arms": [
+  {
+   "label": "Image quality",
+   "dir": 0
+  },
+  {
+   "label": "Dose, DRLs",
+   "dir": 60
+  },
+  {
+   "label": "Equipment",
+   "note": "critical examination",
+   "dir": 120
+  },
+  {
+   "label": "Receptors, monitors",
+   "dir": 180
+  },
+  {
+   "label": "Staff training",
+   "dir": 240
+  },
+  {
+   "label": "Audit",
+   "dir": 300
+  }
+ ]
+}

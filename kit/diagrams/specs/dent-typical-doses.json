@@ -1,0 +1,78 @@
+{
+ "id": "dent-typical-doses",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Radiation doses in dentistry",
+ "title": "Typical effective doses",
+ "caption": "UK natural background is about 2.7 mSv (2,700 μSv) a year, much of it radon.",
+ "alt": "Four rows: intraoral, a few μSv; panoramic, a few to about 20 μSv; CBCT, tens to several hundred μSv; medical CT head, far higher.",
+ "description": [
+  "Intraoral.",
+  "Panoramic.",
+  "CBCT.",
+  "Medical CT."
+ ],
+ "terms": [
+  "Intraoral",
+  "panoramic",
+  "Cone beam CT",
+  "background radiation"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Intraoral",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "A few μSv",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Panoramic",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "A few to ~20 μSv",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "CBCT",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Tens to hundreds of μSv",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Medical CT head",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Far higher",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

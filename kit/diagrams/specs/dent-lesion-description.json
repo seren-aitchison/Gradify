@@ -1,0 +1,56 @@
+{
+ "id": "dent-lesion-description",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Radiographic interpretation: periapical and jaw lesions",
+ "title": "Describing a jaw lesion",
+ "caption": "The description narrows the differential and helps communication.",
+ "alt": "Centre: jaw lesion. Arms: site; size and shape; margins; internal structure; effect on surrounding structures.",
+ "description": [
+  "Site.",
+  "Size, shape.",
+  "Margins.",
+  "Internal.",
+  "Effects."
+ ],
+ "terms": [
+  "Site",
+  "Margins",
+  "Internal structure",
+  "Effect on surrounding structures",
+  "multilocular"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Jaw lesion"
+ },
+ "arms": [
+  {
+   "label": "Site",
+   "note": "bone, teeth",
+   "dir": 0
+  },
+  {
+   "label": "Size, shape",
+   "note": "uni/multilocular",
+   "dir": 72
+  },
+  {
+   "label": "Margins",
+   "note": "corticated? ill-defined?",
+   "dir": 144
+  },
+  {
+   "label": "Internal",
+   "note": "lucent, opaque, mixed",
+   "dir": 216
+  },
+  {
+   "label": "Effects",
+   "note": "displace, resorb, expand",
+   "dir": 288
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "dent-audit-cycle-xray",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Quality assurance in dental radiography",
+ "title": "Auditing image quality",
+ "caption": "Common N causes: positioning errors, cone cutting, wrong exposure.",
+ "alt": "A cycle: compare practice with the standard; identify causes of failure; plan changes; re-audit to confirm improvement.",
+ "description": [
+  "Compare.",
+  "Causes.",
+  "Change.",
+  "Re-audit."
+ ],
+ "terms": [
+  "audit",
+  "standards",
+  "Re-audit"
+ ],
+ "kind": "chain",
+ "end": "Re-audit: loop closed",
+ "steps": [
+  {
+   "label": "Compare with standard",
+   "note": "≥95% A"
+  },
+  {
+   "label": "Find causes",
+   "note": "positioning, cone cut"
+  },
+  {
+   "label": "Plan changes"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "dent-digital-artefacts",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Radiographic faults and artefacts",
+ "title": "Digital artefacts",
+ "caption": "A retake must be justified again, not automatic.",
+ "alt": "Three boxes: PSP scratches and bends, white lines; delayed scanning, fading; sensor saturation from overexposure.",
+ "description": [
+  "Scratches.",
+  "Fading.",
+  "Saturation."
+ ],
+ "terms": [
+  "PSP plate scratches",
+  "fade",
+  "Saturation"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Scratches, bends",
+   "note": "white lines",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Delayed scan",
+   "note": "image fades",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Saturation",
+   "note": "overexposure",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

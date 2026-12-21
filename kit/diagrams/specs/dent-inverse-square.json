@@ -1,0 +1,96 @@
+{
+ "id": "dent-inverse-square",
+ "renderer": "graph",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Production of X-rays",
+ "title": "The inverse square law",
+ "caption": "Relative to the intensity at 1 m: double the distance and intensity falls to a quarter; treble it and it falls to a ninth.",
+ "alt": "Graph of relative intensity against distance from the focal spot in metres: 1 at 1 m, 0.25 at 2 m, about 0.11 at 3 m, a steeply falling curve.",
+ "description": [
+  "At 1 m: 1.",
+  "At 2 m: 0.25.",
+  "At 3 m: about 0.11."
+ ],
+ "terms": [
+  "inverse square law",
+  "square of distance"
+ ],
+ "range": {
+  "x": [
+   0.8,
+   3.2
+  ],
+  "y": [
+   0,
+   1.6
+  ]
+ },
+ "ticks": [
+  [
+   1,
+   1.5,
+   2,
+   2.5,
+   3
+  ],
+  [
+   0.25,
+   0.5,
+   1,
+   1.5
+  ]
+ ],
+ "height": [
+  340,
+  320
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "distance from focal spot / m",
+  "intensity (1 = at 1 m)"
+ ],
+ "curves": [
+  {
+   "expr": "1/x^2",
+   "colour": "a1",
+   "domain": [
+    0.8,
+    3.2
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 1,
+   "y": 1,
+   "label": "1"
+  },
+  {
+   "x": 2,
+   "y": 0.25,
+   "label": "¼"
+  },
+  {
+   "x": 3,
+   "y": 0.1111,
+   "label": "⅑"
+  }
+ ],
+ "checks": [
+  {
+   "type": "point",
+   "expr": "1/x^2",
+   "x": 2,
+   "y": 0.25,
+   "name": "at twice the distance, a quarter of the intensity"
+  },
+  {
+   "type": "point",
+   "expr": "1/x^2",
+   "x": 3,
+   "y": 0.1111,
+   "name": "at three times the distance, a ninth"
+  }
+ ]
+}

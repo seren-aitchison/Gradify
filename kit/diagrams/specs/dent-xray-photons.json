@@ -1,0 +1,51 @@
+{
+ "id": "dent-xray-photons",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Production of X-rays",
+ "title": "Two ways X-ray photons arise",
+ "caption": "Most of the useful dental beam is bremsstrahlung.",
+ "alt": "Two rows: bremsstrahlung, electrons braked by nuclei, continuous spectrum up to the peak kilovoltage; characteristic, inner-shell electron ejected and replaced, fixed energy.",
+ "description": [
+  "Bremsstrahlung.",
+  "Characteristic."
+ ],
+ "terms": [
+  "Bremsstrahlung",
+  "continuous spectrum",
+  "Characteristic radiation"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Bremsstrahlung",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Braking: continuous spectrum",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Characteristic",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Shell refill: fixed energy",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

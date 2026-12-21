@@ -1,0 +1,79 @@
+{
+ "id": "dent-exposure-factors",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Production of X-rays",
+ "title": "Exposure factors",
+ "caption": "Dental intraoral sets usually run at 60 to 70 kV.",
+ "alt": "Four rows: kilovoltage, photon energy (quality); mA and time, number of photons (quantity); aluminium filtration, removes low-energy photons (1.5 mm up to 70 kV); collimator, limits beam size.",
+ "description": [
+  "kV: quality.",
+  "mA, time: quantity.",
+  "Filtration.",
+  "Collimation."
+ ],
+ "terms": [
+  "Kilovoltage (kV)",
+  "quality",
+  "quantity",
+  "Aluminium filtration",
+  "collimator"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "kV",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Energy (quality)",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "mA × time",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Number (quantity)",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Aluminium filter",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Removes soft photons",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Collimator",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Limits beam size",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

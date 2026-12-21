@@ -1,0 +1,43 @@
+{
+ "id": "dent-xray-tube",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Production of X-rays",
+ "title": "Inside the X-ray tube",
+ "caption": "The copper anode conducts heat away; a small focal spot gives sharp images.",
+ "alt": "A chain: heated tungsten filament (cathode) releases electrons by thermionic emission; kilovoltage accelerates them across a vacuum; they strike the tungsten target in the copper anode; energy becomes about 99% heat and 1% X-rays; aluminium filter and collimator shape the beam.",
+ "description": [
+  "Filament.",
+  "Acceleration.",
+  "Target.",
+  "Heat and X-rays.",
+  "Filter, collimator."
+ ],
+ "terms": [
+  "tungsten filament",
+  "thermionic emission",
+  "tungsten target",
+  "copper anode",
+  "focal spot"
+ ],
+ "kind": "chain",
+ "end": "Filtered, collimated beam",
+ "steps": [
+  {
+   "label": "Heated tungsten filament",
+   "note": "thermionic emission"
+  },
+  {
+   "label": "kV accelerates electrons",
+   "note": "across a vacuum"
+  },
+  {
+   "label": "Strike tungsten target",
+   "note": "copper anode"
+  },
+  {
+   "label": "~99% heat, ~1% X-rays"
+  }
+ ]
+}

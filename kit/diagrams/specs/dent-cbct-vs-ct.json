@@ -1,0 +1,64 @@
+{
+ "id": "dent-cbct-vs-ct",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Cone beam CT",
+ "title": "CBCT compared with medical CT",
+ "caption": "Metal artefacts can mimic or hide disease.",
+ "alt": "Two columns. CBCT: cone beam, one rotation, lower dose, good bone and tooth detail, poor soft tissue contrast. Medical CT: far higher dose, better soft tissue.",
+ "description": [
+  "CBCT: lower dose, poor soft tissue.",
+  "CT: higher dose."
+ ],
+ "terms": [
+  "Cone beam CT (CBCT)",
+  "voxels",
+  "poor soft tissue contrast",
+  "metal artefacts"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "CBCT",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Medical CT",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Lower dose",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Far higher dose",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Good bone, teeth",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Better soft tissue",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

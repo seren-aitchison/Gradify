@@ -1,0 +1,75 @@
+{
+ "id": "dent-digital-receptors",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Image receptors: film and digital",
+ "title": "Solid-state sensor or PSP plate",
+ "caption": "Both go in single-use barrier envelopes (HTM 01-05).",
+ "alt": "Two columns. Solid-state (CCD, CMOS): instant image, thick and rigid, smaller area. PSP plate: thin and flexible, laser-scanned, can scratch, fades if delayed.",
+ "description": [
+  "Sensor: instant, rigid.",
+  "PSP: thin, scanned."
+ ],
+ "terms": [
+  "Solid-state sensors",
+  "Photostimulable phosphor (PSP) plates",
+  "laser scanner"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Solid-state sensor",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "PSP plate",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Instant image",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Laser-scanned",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Thick, rigid",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Thin, flexible",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Smaller area",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Scratches; fades",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

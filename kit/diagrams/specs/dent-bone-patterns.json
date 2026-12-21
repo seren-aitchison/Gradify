@@ -1,0 +1,78 @@
+{
+ "id": "dent-bone-patterns",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Radiographic interpretation: caries and periodontal bone",
+ "title": "Reading periodontal bone",
+ "caption": "Bone loss as a percentage of root length feeds periodontitis staging.",
+ "alt": "Four rows: health, crest 1–2 mm below CEJ; horizontal loss, several teeth evenly; vertical defect, one surface; furcation, radiolucency between roots.",
+ "description": [
+  "Health.",
+  "Horizontal.",
+  "Vertical.",
+  "Furcation."
+ ],
+ "terms": [
+  "alveolar crest",
+  "Horizontal bone loss",
+  "vertical (angular) defects",
+  "Furcation involvement"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Health",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Crest 1–2 mm below CEJ",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Horizontal loss",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Several teeth, even",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Vertical defect",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "One surface",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Furcation",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Between molar roots",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

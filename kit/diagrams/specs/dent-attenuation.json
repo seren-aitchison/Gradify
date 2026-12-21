@@ -1,0 +1,53 @@
+{
+ "id": "dent-attenuation",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Interaction of X-rays with matter",
+ "title": "What increases attenuation",
+ "caption": "Few photons through: radiopaque (white). Many through: radiolucent (dark).",
+ "alt": "Four boxes: greater thickness; greater density; higher atomic number; lower photon energy.",
+ "description": [
+  "Thickness.",
+  "Density.",
+  "Atomic number.",
+  "Lower energy."
+ ],
+ "terms": [
+  "attenuation",
+  "radiopaque",
+  "radiolucent",
+  "atomic number"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Thicker",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Denser",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Higher Z",
+   "note": "metal brightest",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Lower energy",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

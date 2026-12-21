@@ -1,0 +1,78 @@
+{
+ "id": "dent-exposure-faults",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Radiographic faults and artefacts",
+ "title": "Exposure and processing faults",
+ "caption": "A milky film from poor fixing darkens with time.",
+ "alt": "Four rows: underexposure, pale and grainy; overexposure, dark and burnt out; back-to-front packet, pale with foil pattern; processing, fog from light leaks or old chemicals, stains.",
+ "description": [
+  "Under.",
+  "Over.",
+  "Back to front.",
+  "Processing."
+ ],
+ "terms": [
+  "Underexposure",
+  "overexposure",
+  "back-to-front",
+  "fogging"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Underexposure",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Pale, grainy",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Overexposure",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Dark, burnt out",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Back-to-front packet",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Pale, foil pattern",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Processing",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Fog, stains, milky",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

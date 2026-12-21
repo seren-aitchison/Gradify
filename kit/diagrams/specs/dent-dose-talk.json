@@ -1,0 +1,44 @@
+{
+ "id": "dent-dose-talk",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Radiation doses in dentistry",
+ "title": "Talking about dose",
+ "caption": "Record the justification and exposure in the notes.",
+ "alt": "Three boxes: compare with days of natural background; explain it is taken only if it will change care; say the risk is very small, never none.",
+ "description": [
+  "Background days.",
+  "Changes care.",
+  "Very small."
+ ],
+ "terms": [
+  "days of natural background",
+  "change care",
+  "very small"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Days of background",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Only if it changes care",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "'Very small', not 'none'",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

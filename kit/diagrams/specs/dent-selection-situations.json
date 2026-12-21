@@ -1,0 +1,92 @@
+{
+ "id": "dent-selection-situations",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Selection criteria for dental radiographs",
+ "title": "Which radiograph for which situation",
+ "caption": "Radiographs follow a history and clinical examination.",
+ "alt": "Five rows: new patient with likely caries or periodontal disease, bitewings; symptomatic tooth, periapical; pockets 6 mm or more, periapicals or vertical bitewings; third molar removal, panoramic; orthodontics, panoramic after examination.",
+ "description": [
+  "New patient.",
+  "Symptomatic tooth.",
+  "Deep pockets.",
+  "Third molar.",
+  "Orthodontics."
+ ],
+ "terms": [
+  "New patients",
+  "Symptomatic teeth",
+  "Periodontal disease",
+  "Third molars",
+  "Orthodontic assessment"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "New patient",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Bitewings",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Symptomatic tooth",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Periapical",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Pockets ≥6 mm",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Periapicals, vertical BWs",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Third molar removal",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Panoramic",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Orthodontics",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Panoramic after exam",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

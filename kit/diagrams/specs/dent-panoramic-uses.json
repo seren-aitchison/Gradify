@@ -1,0 +1,51 @@
+{
+ "id": "dent-panoramic-uses",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Panoramic radiography",
+ "title": "What a panoramic is (and is not) for",
+ "caption": "Not justified as routine screening of all new patients.",
+ "alt": "Centre: panoramic. Arms: third molars; developing dentitions; large lesions; jaw fractures; orthodontic assessment. Poor for early caries and fine periapical detail.",
+ "description": [
+  "Third molars.",
+  "Developing dentition.",
+  "Large lesions.",
+  "Fractures.",
+  "Orthodontics."
+ ],
+ "terms": [
+  "third molars",
+  "developing dentitions",
+  "jaw fractures",
+  "focal trough"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Panoramic (DPT)"
+ },
+ "arms": [
+  {
+   "label": "Third molars",
+   "dir": 0
+  },
+  {
+   "label": "Developing dentition",
+   "dir": 72
+  },
+  {
+   "label": "Large lesions",
+   "dir": 144
+  },
+  {
+   "label": "Jaw fractures",
+   "dir": 216
+  },
+  {
+   "label": "Orthodontics",
+   "note": "with examination",
+   "dir": 288
+  }
+ ]
+}

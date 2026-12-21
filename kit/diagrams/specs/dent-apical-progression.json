@@ -1,0 +1,37 @@
+{
+ "id": "dent-apical-progression",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Radiographic interpretation: periapical and jaw lesions",
+ "title": "Apical periodontitis on radiographs",
+ "caption": "Granuloma and radicular cyst cannot be reliably told apart radiographically.",
+ "alt": "A sequence: pulp necrosis; widened PDL space and loss of lamina dura at the apex; well-defined periapical radiolucency (granuloma or cyst).",
+ "description": [
+  "Necrosis.",
+  "Widened PDL.",
+  "Radiolucency."
+ ],
+ "terms": [
+  "apical periodontitis",
+  "widening of the periodontal ligament space",
+  "loss of the lamina dura",
+  "radicular cyst"
+ ],
+ "kind": "sequence",
+ "end": "Periapical radiolucency",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Pulp necrosis",
+   "note": "radiographs lag"
+  },
+  {
+   "label": "Widened PDL space"
+  },
+  {
+   "label": "Lamina dura lost",
+   "note": "at apex"
+  }
+ ]
+}

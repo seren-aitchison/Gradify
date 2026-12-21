@@ -1,0 +1,88 @@
+{
+ "id": "dent-photoelectric-compton",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Interaction of X-rays with matter",
+ "title": "Photoelectric effect or Compton scatter",
+ "caption": "Lead protects because its high atomic number gives strong photoelectric absorption.",
+ "alt": "Two columns. Photoelectric: photon absorbed, depends on Z cubed, creates contrast, much of patient dose. Compton: photon scattered with less energy, depends on density, fogs the image, main dose to staff.",
+ "description": [
+  "Photoelectric: contrast.",
+  "Compton: fog, staff dose."
+ ],
+ "terms": [
+  "photoelectric effect",
+  "Compton scatter",
+  "Z cubed",
+  "dose to staff"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Photoelectric",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Compton",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Photon absorbed",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Photon scattered",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Depends on Z³",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Depends on density",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Makes contrast",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Fogs the image",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Patient dose",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Staff dose",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

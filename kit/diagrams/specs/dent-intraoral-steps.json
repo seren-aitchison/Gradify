@@ -1,0 +1,41 @@
+{
+ "id": "dent-intraoral-steps",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Intraoral techniques: bitewing and periapical",
+ "title": "Taking an intraoral view",
+ "caption": "Correct horizontal angulation avoids overlapping contacts.",
+ "alt": "A sequence: explain, remove spectacles and appliances; assemble holder before placing; place receptor far enough to be parallel; align rectangular collimator with aiming ring; check and report the image.",
+ "description": [
+  "Prepare.",
+  "Assemble.",
+  "Place.",
+  "Align.",
+  "Check."
+ ],
+ "terms": [
+  "Assemble holders",
+  "aiming ring",
+  "cone cutting",
+  "report"
+ ],
+ "kind": "sequence",
+ "end": "Check and report",
+ "steps": [
+  {
+   "label": "Explain, remove appliances"
+  },
+  {
+   "label": "Assemble holder",
+   "note": "outside the mouth"
+  },
+  {
+   "label": "Place receptor parallel"
+  },
+  {
+   "label": "Align collimator to ring",
+   "note": "no cone cut"
+  }
+ ]
+}

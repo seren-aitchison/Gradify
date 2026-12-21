@@ -1,0 +1,47 @@
+{
+ "id": "dent-dose-quantities",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u08",
+ "lesson": "Radiation doses in dentistry",
+ "title": "From absorbed to effective dose",
+ "caption": "Effective dose estimates stochastic risk for a reference person, not an individual.",
+ "alt": "From top: absorbed dose, energy per kilogram, grays; equivalent dose, × radiation weighting factor (1 for X-rays), sieverts; effective dose, sum over organs × tissue weighting factors, sieverts.",
+ "description": [
+  "Absorbed.",
+  "Equivalent.",
+  "Effective."
+ ],
+ "terms": [
+  "Absorbed dose",
+  "Equivalent dose",
+  "Effective dose",
+  "tissue weighting factor",
+  "grays"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "arrowLabel": "",
+ "expect": [
+  "Absorbed dose (Gy)",
+  "Equivalent dose (Sv)",
+  "Effective dose (Sv)"
+ ],
+ "items": [
+  {
+   "label": "Absorbed dose (Gy)",
+   "detail": "energy per kg",
+   "colour": "a1"
+  },
+  {
+   "label": "Equivalent dose (Sv)",
+   "detail": "× radiation weighting (1 for X-rays)",
+   "colour": "a3"
+  },
+  {
+   "label": "Effective dose (Sv)",
+   "detail": "Σ organs × tissue weighting",
+   "colour": "a4"
+  }
+ ]
+}

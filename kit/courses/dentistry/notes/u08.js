@@ -8,18 +8,22 @@ O: Explain how bremsstrahlung and characteristic radiation are produced
 O: Relate kilovoltage, tube current, time and filtration to the X-ray beam
 H: The X-ray tube
 P: X-rays are high-energy **electromagnetic radiation** produced when fast electrons hit a metal target. In the dental tube head, a heated **tungsten filament** in the **cathode** releases electrons by **thermionic emission**. A high voltage, measured in **kilovolts (kV)**, accelerates them across a vacuum to a **tungsten target** set in a **copper anode**. The electrons stop suddenly in the target, and their energy is converted to **heat (about 99%)** and **X-rays (about 1%)**. The copper conducts heat away, and the small area where electrons strike, the **focal spot**, is kept small to give sharp images. The tube is surrounded by oil and a lead-lined casing, with an aluminium filter and a collimator at the exit.
+D: dent-xray-tube
 H: How X-ray photons arise
 - **Bremsstrahlung** ("braking radiation") is produced when electrons are slowed and deflected by the nuclei of target atoms.
 - It gives a **continuous spectrum** of photon energies up to a maximum set by the peak kilovoltage.
 - **Characteristic radiation** arises when an incoming electron ejects an inner-shell electron and an outer electron drops in, releasing a photon of fixed energy.
 - In dental sets most of the useful beam is bremsstrahlung.
 - Low-energy photons are absorbed in the skin and add dose without contributing to the image.
+D: dent-xray-photons
 H: Exposure factors
 - **Kilovoltage (kV)** controls photon energy, or beam **quality**; dental intraoral sets usually run at 60 to 70 kV.
 - **Tube current (mA)** and **exposure time** together control the **quantity** of photons.
 - **Aluminium filtration** removes low-energy photons; 1.5 mm aluminium equivalent is needed up to 70 kV.
 - The **inverse square law** means intensity falls with the square of distance from the focal spot.
 - The **collimator** limits the beam size, reducing dose and scatter.
+D: dent-exposure-factors
+D: dent-inverse-square
 X: Using the inverse square law.
 > A beam has an intensity of 40 units at 20 cm from the focal spot.
 > At 40 cm, twice the distance, intensity falls to a quarter.
@@ -52,6 +56,7 @@ O: Compare the photoelectric effect and Compton scatter
 O: Explain how these interactions create radiographic contrast and scatter dose
 H: Attenuation
 P: As an X-ray beam passes through tissue, some photons pass straight through, some are **absorbed** and some are **scattered**. The reduction in beam intensity is **attenuation**. It increases with the **thickness** and **density** of the tissue and with its **atomic number (Z)**, and decreases as **photon energy** rises. Enamel, dentine and bone, which contain calcium and phosphorus, attenuate more than soft tissue, so fewer photons reach the receptor behind them. Areas that let few photons through appear white (**radiopaque**), and areas that let many through appear dark (**radiolucent**). Metal restorations, with very high atomic number, appear brightest of all.
+D: dent-attenuation
 H: The two main interactions
 - In the **photoelectric effect**, a photon is completely absorbed by ejecting an inner-shell electron.
 - Photoelectric absorption depends strongly on atomic number, roughly as Z cubed, so it creates **contrast** between tissues.
@@ -59,12 +64,14 @@ H: The two main interactions
 - In **Compton scatter**, a photon ejects an outer-shell electron and continues with less energy in a new direction.
 - Compton scatter depends mainly on tissue density, not atomic number, and **reduces image contrast** by fogging.
 - Scattered photons are the main source of **dose to staff** in the surgery.
+D: dent-photoelectric-compton
 H: Consequences for practice
 - Lower kV increases photoelectric absorption and contrast but raises patient dose.
 - Higher kV reduces dose and contrast and increases scatter.
 - **Collimation** reduces the volume irradiated and so reduces scatter.
 - Staff are protected from scatter mainly by **distance** and by standing outside the primary beam.
 - Lead protection works because lead's high atomic number gives strong photoelectric absorption.
+D: dent-kv-tradeoff
 X: Why an amalgam looks white.
 > A bitewing shows a bright white shape in a lower molar and grey enamel and dentine around it.
 > The amalgam contains silver, tin and mercury, with high atomic numbers.
@@ -97,18 +104,21 @@ O: Distinguish deterministic effects from stochastic effects
 O: Explain the linear no-threshold model and its implications for dentistry
 H: How radiation damages cells
 P: X-rays are **ionising**: they remove electrons from atoms, creating charged particles and **free radicals**. Damage to **DNA** can be **direct**, when the radiation breaks DNA strands itself, or **indirect**, when radiation splits water molecules into reactive free radicals, such as the hydroxyl radical, that then attack DNA. Since cells are mostly water, **indirect damage** predominates for X-rays. Cells can repair many breaks, but faulty repair can cause **cell death**, **mutation** or **carcinogenesis**. Rapidly dividing, poorly differentiated cells are the most **radiosensitive**, so children are more sensitive than adults and have longer to express late effects.
+D: dent-indirect-damage
 H: Deterministic and stochastic effects
 - **Deterministic effects** (tissue reactions) have a **threshold dose**, and severity increases with dose.
 - Examples include skin erythema, cataract, hair loss and the oral mucositis and **xerostomia** seen after radiotherapy for head and neck cancer.
 - Dental diagnostic doses are far below deterministic thresholds.
 - **Stochastic effects**, mainly **cancer** and heritable effects, have **no safe threshold**; the probability rises with dose, but severity does not.
 - Stochastic risk is the main concern in diagnostic dental radiography.
+D: dent-deterministic-stochastic
 H: The linear no-threshold model
 - The **linear no-threshold (LNT)** model assumes risk is proportional to dose with no safe lower limit.
 - The International Commission on Radiological Protection uses LNT to set protection standards.
 - It underpins the principle that doses should be **as low as reasonably practicable (ALARP)**.
 - Risk per unit dose is higher in **children and young adults** and falls with age.
 - Whether LNT accurately predicts risk at very low doses is debated, but it remains the basis of UK regulation.
+D: dent-lnt
 X: Explaining risk to a parent.
 > A parent asks whether bitewings will harm her 9-year-old.
 > The dentist explains that each radiograph gives a very small dose with a very small added cancer risk.
@@ -142,18 +152,21 @@ O: Compare typical effective doses from dental examinations
 O: Explain dental doses to patients in context
 H: Dose quantities
 P: **Absorbed dose** is the energy deposited per kilogram of tissue, measured in **grays (Gy)**. **Equivalent dose** adjusts absorbed dose for the type of radiation using a **radiation weighting factor**; for X-rays this is 1, so equivalent dose in **sieverts (Sv)** equals absorbed dose in grays. **Effective dose** adds up the equivalent doses to each organ multiplied by a **tissue weighting factor** that reflects its sensitivity to cancer induction. It allows different examinations to be compared on a single scale of stochastic risk, but it is an estimate for a reference person, not an exact dose for an individual patient. In dentistry, doses are usually given in **microsieverts (μSv)**.
+D: dent-dose-quantities
 H: Typical doses
 - **Intraoral** radiographs (bitewing or periapical) give effective doses of only a few microsieverts each, lowest with rectangular collimation and fast receptors.
 - A **panoramic** radiograph gives roughly a few to around 20 μSv, depending on the machine.
 - **Cone beam CT** doses vary widely, from tens to several hundred μSv, depending on field of view and settings.
 - Medical **CT** of the head gives far higher doses than dental imaging.
 - The UK average dose from natural **background radiation** is about 2.7 mSv per year, much of it from radon.
+D: dent-typical-doses
 H: Talking about dose
 - Compare doses with days of natural background, a figure patients can understand.
 - Explain that radiographs are taken only when they are likely to change care.
 - Avoid saying "no risk"; say the risk is very small.
 - Rectangular collimation, digital receptors and correct technique to avoid retakes all reduce dose.
 - Record the justification and the exposure in the clinical notes.
+D: dent-dose-talk
 X: Putting a panoramic dose in context.
 > A panoramic radiograph gives an effective dose of about 13.5 μSv on a particular unit.
 > UK background radiation is about 2.7 mSv, or 2,700 μSv, per year, roughly 7.4 μSv per day.
@@ -187,6 +200,9 @@ O: Describe the duty holders and requirements of IR(ME)R 2017
 O: Apply the regulations to everyday dental practice
 H: IRR17: protecting staff and public
 P: The **Ionising Radiations Regulations 2017 (IRR17)** are enforced by the **Health and Safety Executive (HSE)** and protect employees and members of the public. A dental practice must **register** its use of X-rays with the HSE, carry out a **radiation risk assessment**, appoint a **Radiation Protection Adviser (RPA)** and a **Radiation Protection Supervisor (RPS)**, and write **local rules**. New equipment needs a **critical examination** after installation. Annual **dose limits** include 20 mSv effective dose for employees and 1 mSv for members of the public, though staff doses in a well-run dental practice are tiny. A **controlled area** is defined around the equipment where special procedures apply.
+D: dent-irr-irmer
+D: dent-irmer-roles
+D: dent-dose-limits
 H: IR(ME)R: protecting patients
 - The **Ionising Radiation (Medical Exposure) Regulations 2017** protect patients and are enforced in England by the **Care Quality Commission**.
 - The **employer** must provide written procedures, training records and quality assurance.
@@ -233,6 +249,7 @@ O: Describe the main methods of dose optimisation in dental radiography
 O: Apply justification and optimisation to clinical decisions
 H: Justification
 P: **Justification** means deciding that an exposure will give a **net benefit** to the patient, weighing the expected diagnostic information against the risk. It is a legal requirement under IR(ME)R and is the practitioner's responsibility. A radiograph should be taken only after a **history and clinical examination**, and only if the result is likely to **change management**. Previous images should be obtained where possible to avoid repeats. **Routine** or "screening" radiographs at fixed intervals for every patient, without considering individual risk, are not justified. The **FGDP selection criteria** give evidence-based guidance on when each type of radiograph is appropriate.
+D: dent-justification
 H: Optimisation
 - **Rectangular collimation** reduces the irradiated area and dose compared with a round beam.
 - Use **fast receptors**: F-speed film or digital sensors.
@@ -240,11 +257,13 @@ H: Optimisation
 - Run intraoral sets at 60 to 70 kV with a suitable focus-to-skin distance.
 - Use the lowest exposure that gives a diagnostic image, guided by diagnostic reference levels.
 - Thyroid collars are used only when the thyroid is in or near the primary beam, for example some occlusal views.
+D: dent-optimisation
 H: Limitation and records
 - Patients are not subject to dose limits, because justification and optimisation protect them instead.
 - Record the reason for every radiograph, the views taken and a **clinical evaluation** of the findings.
 - An unreported radiograph has given dose without benefit.
 - Audit retake rates and image quality to drive improvement.
+D: dent-radiograph-record
 X: Avoiding an unjustified radiograph.
 > A new adult patient with no symptoms says a previous dentist took bitewings three months ago.
 > The dentist requests the images from the previous practice rather than repeating them.
@@ -277,6 +296,8 @@ O: Identify equipment features that reduce patient dose
 O: Apply protection principles to pregnant patients, pregnant staff and children
 H: Protecting staff and the public
 P: The three basic tools of protection are **time**, **distance** and **shielding**. For intraoral sets, the UK guidance notes define a **controlled area** extending **1.5 metres** from the X-ray tube and the patient, and anywhere in the **primary beam** until it has been sufficiently attenuated by distance or shielding. During exposure, staff should be **outside the controlled area**, ideally out of the room or behind a protective screen, and never hold a sensor or the tube head. A warning light or sign shows when the equipment is ready to expose. Walls and doors may need extra shielding where the primary beam points at an occupied area, as decided in the **risk assessment** with the Radiation Protection Adviser.
+D: dent-protection-tools
+D: dent-controlled-area
 H: Equipment and patient protection
 - Intraoral sets should operate at **60 to 70 kV**, with appropriate aluminium filtration.
 - **Rectangular collimation** should be fitted to intraoral sets, as recommended in the guidance notes.
@@ -289,6 +310,7 @@ H: Special cases
 - **Pregnant staff** should tell their employer; a specific risk assessment is done, but normal working practices give doses well below the fetal limit.
 - **Children** are more radiosensitive, so justification and optimisation are especially important.
 - Never ask a member of staff to hold a patient during exposure; a carer may hold, with information and protection, as set out in written procedures.
+D: dent-protection-special
 X: Setting up a new surgery.
 > A practice installs a new intraoral X-ray set.
 > The RPA reviews the room plan and confirms the controlled area is 1.5 m from the tube and patient.
@@ -321,18 +343,21 @@ O: Apply the current image quality rating system
 O: Use audit to improve radiographic practice
 H: The quality assurance programme
 P: Under IR(ME)R the employer must have a **quality assurance (QA) programme**. It covers **image quality**, **patient dose** and **diagnostic reference levels**, **equipment** performance, **receptor and processing** checks, **staff training** and **audit**. Equipment must have a **critical examination** on installation and routine testing, typically by a qualified physicist at least every three years, with daily or weekly checks by staff. Digital systems need checks of sensors, plates and **monitors**, as poor display can hide disease. Each check, fault and action should be recorded, and a named person should be responsible.
+D: dent-qa-programme
 H: Image quality rating
 - The current UK guidance uses a two-point scale: **A (diagnostically acceptable)** and **N (diagnostically not acceptable)**.
 - The target is that at least **95%** of radiographs are rated A.
 - Not more than 5% should be rated N, with the reasons recorded.
 - Previously a three-point scale (excellent, acceptable, unacceptable) was used, which students may meet in older audits.
 - Every radiograph should be graded and reported in the clinical notes.
+D: dent-image-grading
 H: Audit
 - Regular **audit** of image quality, retakes and justification is a requirement of the QA programme.
 - Audit compares practice with standards, identifies causes of failure and plans changes.
 - Common causes of N grades are positioning errors, cone cutting and wrong exposure.
 - Re-audit closes the loop and confirms improvement.
 - Results support CPD and the practice's clinical governance.
+D: dent-audit-cycle-xray
 X: An image quality audit.
 > A practice reviews 200 recent intraoral radiographs.
 > 184 are rated A and 16 are rated N, mostly for cone cutting.
@@ -365,18 +390,21 @@ O: Compare solid-state sensors and photostimulable phosphor plates
 O: Evaluate the advantages and limitations of digital radiography
 H: Film
 P: Dental **film** has a plastic base coated with an **emulsion** of **silver halide** crystals. X-ray photons convert some crystals into a **latent image**. In **processing**, a **developer** reduces exposed crystals to black metallic silver, and a **fixer** removes unexposed crystals, leaving clear areas. The film is then washed and dried. Film speed is graded by letter; **F-speed** film needs less exposure than D- or E-speed and is recommended. Intraoral film packets contain a **lead foil** behind the film to absorb back-scatter, and placing a packet the wrong way round gives a light, patterned image. Processing chemicals must be maintained and disposed of as hazardous waste.
+D: dent-film-processing
 H: Digital receptors
 - **Solid-state sensors** (CCD or CMOS) are connected by a cable or wirelessly and give an image almost instantly.
 - They are thick and rigid, which some patients find uncomfortable, and have a smaller active area than film.
 - **Photostimulable phosphor (PSP) plates** are thin and flexible like film and are read in a laser scanner after exposure.
 - PSP plates can be scratched or bent, producing artefacts, and must be kept from light before scanning.
 - Both are protected by single-use barrier envelopes, cleaned between patients as set out in HTM 01-05.
+D: dent-digital-receptors
 H: Pros and cons of digital
 - Digital receptors need less exposure than D-speed film, though F-speed film is similar to PSP.
 - No chemical processing, quicker images and easy storage and sharing.
 - Images can be enhanced in brightness and contrast, but over-processing can mislead.
 - Wide exposure latitude can hide overexposure (**dose creep**), so settings must be audited.
 - Images must be stored securely in line with data protection law.
+D: dent-digital-pros-cons
 X: A patterned, pale film.
 > A bitewing on film comes out pale with a herringbone pattern over it.
 > The film packet was placed back to front, so the beam passed through the lead foil first.
@@ -409,6 +437,7 @@ O: Explain the paralleling and bisecting angle techniques
 O: Apply correct positioning to obtain diagnostic intraoral images
 H: Bitewing radiographs
 P: **Bitewings** show the **crowns** of upper and lower posterior teeth and the **alveolar crest** on one image. They are the main radiograph for detecting **approximal caries** and assessing **restoration margins** and crestal bone. The receptor is placed lingually, parallel to the crowns, and held with a **bitewing holder** and beam-aiming device. The beam is aimed **horizontally** through the contact points, at right angles to the receptor, with slight downward angulation of about 5 to 10 degrees. Correct horizontal angulation is critical to avoid **overlapping contacts**, which hide caries. **Vertical bitewings** are used where bone loss is more advanced, to show more of the bone.
+D: dent-bitewing-periapical
 H: Periapical radiographs
 - **Periapicals** show the whole tooth, including the **root apex** and at least 2 to 3 mm of surrounding bone.
 - Uses include apical pathology, root morphology, trauma, before extraction and during root canal treatment.
@@ -416,12 +445,14 @@ H: Periapical radiographs
 - Paralleling gives accurate, reproducible images with little distortion and is preferred.
 - The **bisecting angle technique** aims the beam at right angles to the line bisecting the angle between tooth and receptor; it is used when paralleling is impossible.
 - Bisecting angle images are prone to elongation, foreshortening and superimposition of the zygomatic buttress.
+D: dent-paralleling-bisecting
 H: Positioning tips
 - Explain the procedure and remove spectacles, dentures and removable appliances from the area.
 - Assemble holders correctly before placing them in the mouth.
 - Place the receptor far enough from the tooth to be parallel, especially in the upper arch.
 - Align the rectangular collimator with the aiming ring to avoid cone cutting.
 - Check the image immediately and report it.
+D: dent-intraoral-steps
 X: Overlapping contacts.
 > Bitewings of a 15-year-old show the premolar contacts overlapping on the left side.
 > The beam was not aimed through the contacts at the correct horizontal angle.
@@ -454,17 +485,20 @@ O: Explain localisation of objects using parallax
 O: Apply occlusal views and parallax in clinical scenarios
 H: Occlusal projections
 P: In **occlusal radiography** a large receptor is placed between the teeth in the occlusal plane. The **upper standard occlusal** is taken with the beam angled down through the bridge of the nose at about 65 to 70 degrees; it shows the anterior maxilla and is used for **unerupted canines**, **supernumeraries**, cysts and trauma. The **lower true occlusal** aims the beam vertically up through the floor of the mouth at 90 degrees to the receptor, giving a cross-section of the mandible; it is used for **submandibular duct stones** and expansion of the jaw. **Lower oblique occlusals** show the submandibular gland region and lower teeth. Occlusal views are also helpful for children and patients who cannot tolerate other receptors.
+D: dent-occlusal-views
 H: Parallax
 - **Parallax** is the apparent movement of an object when viewed from two positions.
 - Two radiographs are taken with the tube moved between them, either horizontally or vertically.
 - The **SLOB rule**: Same Lingual, Opposite Buccal.
 - If the object moves in the **same** direction as the tube, it is **palatal or lingual**; if it moves in the **opposite** direction, it is **buccal**.
 - Vertical parallax often uses a panoramic and an upper standard occlusal together.
+D: dent-slob
 H: Clinical use
 - Localising an **impacted upper canine** guides orthodontic and surgical planning.
 - A thyroid collar may be appropriate for the upper standard occlusal if the thyroid is in line with the beam.
 - CBCT may be justified where root resorption of adjacent teeth is suspected.
 - Report on the position, the state of adjacent roots and any pathology.
+D: dent-canine-report
 X: Localising an impacted canine.
 > A 12-year-old has a retained upper primary canine and no palpable permanent canine.
 > A panoramic and an upper standard occlusal are taken.
@@ -497,12 +531,14 @@ O: Identify indications and limitations of panoramic radiographs
 O: Recognise and correct common positioning errors
 H: How it works
 P: **Panoramic radiography** (dental panoramic tomography, DPT) uses a narrow vertical beam from a tube that rotates behind the patient's head while the receptor rotates in front. Only structures within a curved, horseshoe-shaped zone called the **focal trough** are shown sharply; structures outside it are blurred. The patient must be positioned so the dental arches lie within the trough. Because the beam passes upwards slightly and objects on the far side can project onto the image, **ghost images** appear, for example of the opposite ramus or earrings. Panoramics show the teeth, both jaws, the temporomandibular joints and the maxillary sinuses, but with less detail than intraoral views.
+D: dent-ghost-image
 H: Indications and limitations
 - Useful for assessing **third molars**, developing dentitions, large lesions and jaw fractures.
 - Helpful in orthodontic assessment alongside clinical examination.
 - Less sharp than intraoral views, so poor for detecting early caries or fine periapical detail.
 - Anterior regions are often blurred by the cervical spine shadow.
 - Not justified as a routine screening tool for all new patients, as the FGDP selection criteria stress.
+D: dent-panoramic-uses
 H: Positioning errors
 - **Head tipped down** (chin low): "smiling" occlusal plane, with lower incisors blurred and narrowed.
 - **Head tipped up** (chin high): flattened or "frowning" occlusal plane and the hard palate overlying the upper apices.
@@ -510,6 +546,7 @@ H: Positioning errors
 - **Head rotated**: teeth on one side wider than the other.
 - **Tongue not against the palate**: a dark band over the upper tooth apices.
 - Remove earrings, glasses and dentures to avoid ghost images.
+D: dent-panoramic-errors
 X: A smiling panoramic.
 > A panoramic shows the occlusal plane curving up sharply at both ends and blurred lower incisors.
 > The chin was tipped too far down.
@@ -542,6 +579,7 @@ O: Identify justified indications for CBCT in dentistry
 O: Evaluate the dose, limitations and reporting duties of CBCT
 H: How CBCT works
 P: **Cone beam CT (CBCT)** uses a cone- or pyramid-shaped X-ray beam and a flat-panel detector that rotate once around the patient's head, capturing hundreds of projections. A computer reconstructs these into a **volume** made of cubic **voxels**, which can be viewed in any plane: axial, coronal, sagittal and curved panoramic reconstructions. The **field of view (FOV)** can be small, covering a few teeth, or large, covering the whole face. Smaller FOVs and voxel sizes give higher resolution and lower dose. Compared with medical CT, CBCT gives lower doses and good bone and tooth detail but **poor soft tissue contrast**, and **metal artefacts** such as streaking from crowns and root fillings can mimic or hide disease.
+D: dent-cbct-vs-ct
 H: Justified uses
 - **Implant planning** where bone dimensions or vital structures need assessing.
 - Relationship of a **lower third molar** to the inferior alveolar canal when plain imaging suggests a close relationship.
@@ -549,12 +587,14 @@ H: Justified uses
 - Complex **endodontics**, such as suspected root fracture or resorption, where conventional imaging is inconclusive.
 - Assessment of some jaw lesions and trauma.
 - CBCT should not be used routinely or as a first-line image when intraoral or panoramic views would answer the question.
+D: dent-cbct-uses
 H: Dose and reporting
 - Doses vary widely, from tens to hundreds of microsieverts, depending on FOV and settings.
 - The **smallest FOV** and lowest settings that answer the clinical question should be used.
 - The **SEDENTEXCT** guidelines and the European Commission's Radiation Protection 172 set evidence-based basic principles.
 - The **whole volume** must be evaluated and reported, not just the area of interest, by someone with suitable training.
 - Large FOVs including the skull base and airway may need reporting by a specialist dental and maxillofacial radiologist.
+D: dent-cbct-principles
 X: A third molar near the canal.
 > A panoramic shows darkening of the root of a lower third molar and interruption of the canal's white lines.
 > These signs suggest a close relationship to the inferior alveolar nerve.
@@ -589,18 +629,21 @@ O: Apply bitewing intervals according to caries risk
 O: Select appropriate radiographs for common clinical problems
 H: Purpose of selection criteria
 P: **Selection criteria** are evidence-based recommendations describing the clinical situations in which a radiograph is likely to provide information that changes management. In the UK, the main source is the **FGDP Selection Criteria for Dental Radiography**, now published by the **College of General Dentistry**. They support **justification** under IR(ME)R and reduce unnecessary exposure. The criteria emphasise that radiographs follow a **history and clinical examination**, that **caries risk** determines the interval for bitewings, and that **routine panoramic screening** is not justified. Clinical judgement remains essential, and reasons for departing from the criteria should be recorded.
+D: dent-selection-principles
 H: Bitewing intervals by caries risk
 - **High caries risk**: bitewings every **6 months** until no new or active lesions are seen and the patient moves to a lower risk.
 - **Moderate risk**: every **12 months**.
 - **Low risk** in adults: every **24 months**.
 - **Low risk** in children: every 12 to 18 months in the primary dentition and about 2 years in the permanent dentition.
 - Caries risk should be reassessed at every recall, as it can change.
+D: dent-bitewing-intervals
 H: Other common situations
 - **New patients** with likely caries or periodontal disease usually need bitewings after examination.
 - **Symptomatic teeth** with suspected apical pathology need a periapical.
 - **Periodontal disease** with probing depths of 6 mm or more may need periapicals or vertical bitewings to assess bone.
 - **Third molars** being considered for removal usually need a panoramic.
 - **Orthodontic assessment** may need a panoramic after clinical examination, with other views only if they change treatment.
+D: dent-selection-situations
 X: Setting a bitewing interval.
 > A 35-year-old has had no new caries for four years, brushes twice daily with fluoride toothpaste and has a low sugar diet.
 > The dentist assesses her caries risk as low.
@@ -633,6 +676,7 @@ O: Describe the radiographic appearance and depth of carious lesions
 O: Assess periodontal bone levels and patterns of bone loss
 H: A systematic approach
 P: Every radiograph should be **reported** and the findings recorded. Start by checking the patient details, date, view and **image quality**. Then look systematically: **teeth** (crowns, restorations, caries, roots), **periodontal tissues** (crestal bone, lamina dura, periodontal ligament space), **periapical tissues** and the rest of the image, including the surrounding bone. Compare with previous images where available. A **radiolucency** is darker and a **radiopacity** is lighter. Viewing should be in dim light on a suitable monitor. Radiographs supplement clinical examination, which remains essential, as radiographs show only a two-dimensional shadow.
+D: dent-reporting-system
 H: Caries
 - **Approximal caries** appears as a radiolucent triangle or notch just below the contact point.
 - Lesions are described by depth: outer or inner half of enamel, outer, middle or inner third of dentine.
@@ -640,6 +684,7 @@ H: Caries
 - **Occlusal caries** is often seen only once it is well into dentine, appearing as a radiolucency under intact-looking enamel.
 - **Cervical burnout**, a dark band at the neck of the tooth between enamel and bone, can mimic root caries.
 - Secondary caries appears as radiolucency at a restoration margin and must be distinguished from radiolucent liners.
+D: dent-caries-depth
 H: Periodontal bone
 - In health the **alveolar crest** lies about 1 to 2 mm apical to the cementoenamel junction.
 - **Horizontal bone loss** affects several teeth evenly; **vertical (angular) defects** affect one tooth surface.
@@ -647,6 +692,7 @@ H: Periodontal bone
 - Bone loss is expressed as a percentage of root length, used for staging periodontitis.
 - **Calculus** may appear as radiopaque spurs on root surfaces.
 - Radiographs do not show early bone loss or the buccal and lingual plates well.
+D: dent-bone-patterns
 X: Reporting a bitewing.
 > A right bitewing of a 22-year-old is of acceptable quality.
 > There is a radiolucency in the outer third of dentine on the distal of the upper first premolar.
@@ -679,6 +725,7 @@ O: Use a structured method to describe a jaw lesion
 O: Recognise features suggesting malignancy and act on them
 H: Periapical changes
 P: Pulp necrosis leads to **apical periodontitis**, which on a radiograph first shows as **widening of the periodontal ligament space** and **loss of the lamina dura** at the apex. Later a well-defined **periapical radiolucency** develops, which may be a **granuloma** or a **radicular cyst**; these cannot be reliably told apart radiographically. **Condensing osteitis** is a localised radiopacity around the apex of a tooth with chronic low-grade inflammation. Radiographs lag behind disease, so an acute abscess may show little change. Diagnosis combines the image with history, pulp testing and examination. Normal structures such as the **mental foramen** and **incisive canal** can mimic periapical lesions; a second view or pulp tests help.
+D: dent-apical-progression
 H: Describing a jaw lesion
 - **Site**: which bone, and its relation to teeth.
 - **Size** and **shape**: unilocular or multilocular.
@@ -686,12 +733,14 @@ H: Describing a jaw lesion
 - **Internal structure**: radiolucent, radiopaque or mixed.
 - **Effect on surrounding structures**: displacement or resorption of teeth, expansion or perforation of cortices.
 - This structure narrows the differential diagnosis and helps communication with specialists.
+D: dent-lesion-description
 H: Red flags and referral
 - **Ill-defined, ragged margins** and "moth-eaten" bone suggest an aggressive or malignant lesion.
 - **Floating teeth**, with bone destroyed around them, and irregular widening of the periodontal ligament space are warning signs.
 - Unexplained **numbness of the lip**, rapidly growing swelling or non-healing extraction sockets need urgent attention.
 - Suspected malignancy should be referred via a **suspected cancer pathway** (two-week wait) in line with NICE NG12.
 - Most well-defined, corticated lesions are benign, but large or unusual lesions still need specialist assessment.
+D: dent-lesion-red-flags
 X: A worrying radiolucency.
 > A 60-year-old has a loose lower molar and lip numbness for four weeks.
 > A periapical shows an ill-defined, ragged radiolucency with teeth appearing to float.
@@ -725,12 +774,14 @@ O: Recognise exposure, processing and digital artefacts
 O: Plan corrective actions to prevent repeated faults
 H: Positioning and geometric faults
 P: Most faulty images come from **positioning errors**. **Elongation** (teeth look too long) occurs when the vertical angle of the beam is too shallow in the bisecting angle technique; **foreshortening** (teeth too short) when it is too steep. **Overlapping contacts** result from wrong horizontal angulation. **Cone cutting** is a clear, unexposed area where the beam missed part of the receptor, usually because the collimator was not aligned with the aiming ring. **Apices cut off** occur when the receptor is not placed deep enough. **Motion blur** happens if the patient, tube or receptor moves. Using holders and beam-aiming devices prevents most of these errors.
+D: dent-geometric-faults
 H: Exposure and processing faults
 - **Underexposure** gives a pale, grainy image; **overexposure** gives a dark image with burnt-out detail.
 - With film, a **back-to-front** packet gives a pale image with the foil pattern.
 - **Processing faults** include fogging from light leaks or old chemicals, and stains from poor fixing or washing.
 - A **fixer** fault leaves a milky film that darkens with time.
 - Contaminated or exhausted chemicals cause poor contrast.
+D: dent-exposure-faults
 H: Digital artefacts and prevention
 - **PSP plate scratches** and bends appear as white lines or marks.
 - Delays before scanning PSP plates allow the image to fade.
@@ -738,6 +789,7 @@ H: Digital artefacts and prevention
 - Saturation of sensors occurs with overexposure, losing detail.
 - Prevention relies on training, regular image quality audit, QA checks and care of receptors.
 - A retake must be **justified** again; it should not be taken automatically.
+D: dent-digital-artefacts
 X: Cone cutting.
 > A periapical of an upper canine shows a sharp, clear curved area covering half the image.
 > The rectangular collimator was not aligned with the aiming ring.
