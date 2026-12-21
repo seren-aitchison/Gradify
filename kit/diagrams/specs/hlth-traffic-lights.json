@@ -1,0 +1,77 @@
+{
+ "id": "hlth-traffic-lights",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Reading food labels",
+ "title": "Traffic-light thresholds per 100 g",
+ "caption": "Red is high, green is low.",
+ "alt": "Rows: fat, high over 17.5 g, low 3 g or less; saturates, over 5 g, 1.5 g; sugars, over 22.5 g, 5 g; salt, over 1.5 g, 0.3 g.",
+ "description": [
+  "Fat.",
+  "Saturates.",
+  "Sugars.",
+  "Salt."
+ ],
+ "terms": [
+  "traffic-light labels",
+  "17.5 g",
+  "22.5 g"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Fat",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "High >17.5 g; low ≤3 g",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Saturates",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "High >5 g; low ≤1.5 g",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Sugars",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "High >22.5 g; low ≤5 g",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Salt",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "High >1.5 g; low ≤0.3 g",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

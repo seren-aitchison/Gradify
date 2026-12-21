@@ -1,0 +1,64 @@
+{
+ "id": "hlth-fat-limits",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Fats",
+ "title": "Fat recommendations",
+ "caption": "SACN, 2019.",
+ "alt": "Rows: saturated fat, no more than 10% of energy, about 30 g men, 20 g women; trans fat, no more than 2%; fish, two portions a week, one oily.",
+ "description": [
+  "Saturated.",
+  "Trans.",
+  "Fish."
+ ],
+ "terms": [
+  "10% of food energy",
+  "two portions a week",
+  "Trans fats"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Saturated fat",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "≤10% energy: 30 g men, 20 g women",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Trans fat",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "≤2% energy",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Fish",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "2 a week, 1 oily",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

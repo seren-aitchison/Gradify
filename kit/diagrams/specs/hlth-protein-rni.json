@@ -1,0 +1,62 @@
+{
+ "id": "hlth-protein-rni",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Protein",
+ "title": "Protein for a 70 kg adult",
+ "caption": "Needs rise in growth, pregnancy, breastfeeding and recovery.",
+ "alt": "Rows: RNI 0.75 g per kg per day; weight 70 kg; 0.75 times 70 is 52.5 g a day.",
+ "description": [
+  "0.75 g/kg.",
+  "70 kg.",
+  "52.5 g."
+ ],
+ "terms": [
+  "0.75 g protein per kg"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "RNI",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "0.75 g per kg per day",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Body weight",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "70 kg",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Need",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "0.75 × 70 = 52.5 g/day",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

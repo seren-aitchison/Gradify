@@ -1,0 +1,77 @@
+{
+ "id": "hlth-diet-disease",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Diet and chronic disease",
+ "title": "Diet and chronic disease",
+ "caption": "Dietary patterns often show clearer links than single nutrients.",
+ "alt": "Rows: cardiovascular, salt and saturated fat raise risk, fibre and oily fish protect; type 2 diabetes, body fat, sugary drinks, DiRECT remission; cancer, processed meat Group 1, fibre protects; caries, sugar frequency.",
+ "description": [
+  "CVD.",
+  "Diabetes.",
+  "Cancer.",
+  "Caries."
+ ],
+ "terms": [
+  "Cardiovascular disease",
+  "DiRECT trial",
+  "Dental caries"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cardiovascular",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Salt, sat fat; fibre protects",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Type 2 diabetes",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Body fat; DiRECT remission",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Bowel cancer",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Processed meat; fibre protects",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Caries",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Sugar frequency",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

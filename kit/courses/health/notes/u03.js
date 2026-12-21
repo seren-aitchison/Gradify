@@ -12,14 +12,17 @@ H: Types of carbohydrate
 - **Starches**: long chains of glucose in bread, rice, pasta, potatoes and cereals.
 - **Dietary fibre**: plant carbohydrates that resist digestion in the small intestine, such as cellulose, pectins and resistant starch.
 P: Carbohydrates provide about 4 kcal per gram (fibre provides less, about 2 kcal/g, through fermentation by gut bacteria). The **glycaemic index** (GI) ranks foods by how quickly they raise blood glucose; wholegrain and high-fibre foods generally have a lower GI.
+D: hlth-carb-types
 H: Free sugars
 P: **Free sugars** are sugars added to food and drink by manufacturers, cooks or consumers, plus sugars naturally present in honey, syrups and unsweetened fruit juices. Sugars inside intact fruit and vegetables, and in milk, aren't free sugars.
 - SACN (2015): free sugars should make up **no more than 5% of daily energy**: about 30 g a day for adults (around seven sugar cubes).
 - Most UK children and adults exceed this; sugary drinks, biscuits, cakes and breakfast cereals are major sources.
+D: hlth-free-sugars
 H: Fibre
 - SACN (2015): adults should aim for **30 g of fibre a day**; less for children (15 g at 2–5 years, 20 g at 5–11, 25 g at 11–16).
 - The average UK adult eats about 20 g a day.
 - Fibre supports bowel function and is linked with lower risk of heart disease, stroke, type 2 diabetes and bowel cancer.
+D: hlth-fibre-age
 X: A day's fibre.
 > A bowl of wholegrain breakfast cereal: about 5 g.
 > Two slices of wholemeal bread: about 6 g.
@@ -65,11 +68,14 @@ PRE: Carbohydrates and dietary fibre
 H: Structure and function
 P: Proteins are chains of **amino acids**. Of the 20 amino acids in human proteins, **9 are essential**: the body can't make them, so they must come from food. Protein provides about 4 kcal per gram.
 - **Functions**: building and repairing tissues (muscle, skin, bone matrix), enzymes, hormones such as insulin, antibodies, transport proteins such as haemoglobin, and energy if intake is short.
+D: hlth-protein-functions
 H: Protein quality and sources
 - **Animal proteins** (meat, fish, eggs, dairy) contain all essential amino acids in good proportions.
 - Most **plant proteins** are low in one or more essential amino acids: cereals are low in lysine; pulses are low in methionine. Soya and quinoa are exceptions with good profiles.
 - **Protein complementation**: eating different plant proteins together or across the day, such as beans on toast, supplies all essential amino acids.
+D: hlth-protein-complementation
 H: How much
+D: hlth-protein-rni
 E: RNI for adults = 0.75 g protein per kg body weight per day :: Department of Health, 1991
 X: Protein needs for a 70 kg adult.
 > 0.75 × 70 = 52.5 g a day.
@@ -120,11 +126,14 @@ H: Types of fat
 - **Polyunsaturated fats**: two or more double bonds, including **omega-6** (sunflower oil) and **omega-3** (oily fish, walnuts, flaxseed).
 - **Trans fats**: produced by partial hydrogenation or found naturally in small amounts in dairy and meat; raise LDL and lower HDL cholesterol.
 P: Fat provides about **9 kcal per gram**, more than twice carbohydrate or protein. It carries fat-soluble vitamins A, D, E and K and supplies essential fatty acids the body can't make.
+D: hlth-fat-types
+D: hlth-energy-per-gram
 H: Recommendations
 - **Saturated fat**: no more than **10% of food energy** (SACN, 2019): about 30 g a day for men and 20 g for women.
 - **Trans fats**: no more than 2% of energy; UK intakes are now well below this.
 - **Fish**: at least two portions a week, one of them oily, such as salmon, mackerel or sardines.
 - Replace saturated fats with unsaturated fats, rather than with refined carbohydrates.
+D: hlth-fat-limits
 X: Swapping fats in a day.
 > Butter on toast (about 5 g saturated fat) → a spread based on vegetable oil (about 1.5 g).
 > A meat pie (about 12 g) → grilled chicken with vegetables (about 2 g).
@@ -173,13 +182,16 @@ H: Fat-soluble vitamins
 - **Vitamin E**: an antioxidant. Sources: vegetable oils, nuts, seeds.
 - **Vitamin K**: blood clotting. Sources: green leafy vegetables. Newborns are given vitamin K to prevent bleeding.
 P: Fat-soluble vitamins are stored in the body, so excess can build up: too much vitamin A in pregnancy can harm the baby.
+D: hlth-fat-soluble-vitamins
 H: Water-soluble vitamins
 - **B vitamins**: thiamin (B1; deficiency beriberi), riboflavin (B2), niacin (B3; pellagra), B6, **folate** (cell division; deficiency causes megaloblastic anaemia and neural tube defects), **B12** (nerves and red blood cells; found almost only in animal foods; deficiency causes anaemia and nerve damage).
 - **Vitamin C**: collagen formation, wound healing, iron absorption. Sources: citrus fruit, peppers, berries. Deficiency: scurvy.
 P: Water-soluble vitamins are generally not stored, so a regular intake is needed, and they are easily lost in cooking water.
+D: hlth-water-soluble-vitamins
 H: UK advice
 - **Vitamin D** (SACN, 2016): everyone over 1 year needs **10 micrograms a day**. In autumn and winter, everyone should consider a daily supplement; people with little sun exposure or darker skin should consider one all year.
 - **Folic acid**: women who could become pregnant should take **400 micrograms a day** before conception and until 12 weeks of pregnancy to reduce neural tube defects; some women are advised a higher dose by their doctor. The UK has legislated to add folic acid to non-wholemeal wheat flour from late 2026.
+D: hlth-vitamin-d-advice
 X: Who needs a vitamin D supplement?
 > A care home resident who rarely goes outside: all year.
 > A woman of South Asian heritage who covers her skin: all year.
@@ -227,11 +239,14 @@ H: Major minerals
 - **Calcium**: bones and teeth, muscle contraction, nerve signals, blood clotting. Sources: dairy, fortified plant drinks, tofu set with calcium, bread made with fortified flour. Adult RNI 700 mg a day.
 - **Sodium**: fluid balance and nerve function; most people eat too much, mainly from salt in processed foods.
 - **Potassium**: fluid balance, nerve and muscle function, helps lower blood pressure. Sources: fruit, vegetables, pulses.
+D: hlth-minerals
 H: Trace minerals
 - **Iron**: haemoglobin and oxygen transport. **Haem iron** (meat, fish) is well absorbed; **non-haem iron** (pulses, fortified cereals, green vegetables) is less well absorbed, helped by vitamin C and hindered by tea, coffee and phytates. RNI: 8.7 mg a day for men and 14.8 mg for women aged 19–50.
 - **Iodine**: thyroid hormones; important in pregnancy for the baby's brain development. Sources: milk, fish, eggs. The UK doesn't routinely iodise salt.
 - **Zinc**: immunity, wound healing, growth. Sources: meat, shellfish, dairy, seeds.
 P: More is not always better. High-dose mineral supplements can cause harm: too much iron causes stomach upset and is dangerous to young children, and excess sodium raises blood pressure. A varied diet meets most people's needs; supplements are for specific deficiencies or advice.
+D: hlth-iron-rni
+D: hlth-iron-absorption
 X: Improving iron absorption from a vegetarian meal.
 > Lentil curry with spinach provides non-haem iron.
 > Adding peppers or a glass of orange juice adds vitamin C, increasing absorption.
@@ -279,10 +294,12 @@ H: Functions and balance
 - **Inputs**: drinks, water in food (about 20% of intake) and metabolic water.
 - **Outputs**: urine, sweat, breathing and faeces.
 P: Thirst and **antidiuretic hormone (ADH)** keep water balanced: when the blood becomes too concentrated, ADH increases water reabsorption in the kidneys, making urine darker and smaller in volume.
+D: hlth-water-balance
 H: How much
 - The **Eatwell Guide** advises 6–8 glasses of fluid a day. Water, lower-fat milk and sugar-free drinks, including tea and coffee, all count.
 - The European Food Safety Authority (2010) suggests total water intakes of about **2.0 litres a day for women** and **2.5 litres for men** from food and drink.
 - Needs increase in hot weather, during exercise, with fever, vomiting or diarrhoea, and when breastfeeding.
+D: hlth-water-efsa
 X: Spotting dehydration in an older relative.
 > She drinks little because she doesn't feel thirsty and wants to avoid getting up at night.
 > Her urine is dark and she feels dizzy on standing.
@@ -292,6 +309,7 @@ H: Groups at risk
 - **Older adults**: reduced thirst and kidney concentrating ability; dehydration raises the risk of falls, urinary infections and confusion.
 - **Babies and young children**: higher water turnover; diarrhoea and vomiting can dehydrate them quickly.
 - **People exercising** in heat. Excess water intake in endurance events can cause dangerously low blood sodium (hyponatraemia).
+D: hlth-dehydration-risk
 K: Most adults need around 6–8 glasses of fluid a day plus water from food; urine colour, thirst and dizziness help judge hydration, and older people and young children are most at risk.
 !: Believing tea and coffee dehydrate you. In usual amounts, caffeinated drinks contribute to fluid intake; their mild diuretic effect doesn't outweigh the water they provide.
 EV: established | Water requirements vary with body size, activity and climate; reference values are guides rather than precise needs (EFSA, 2010).
@@ -337,6 +355,8 @@ P: The **Eatwell Guide** (Public Health England, 2016) shows the proportions of 
 - **Dairy and alternatives**: lower-fat, lower-sugar options.
 - **Oils and spreads**: unsaturated, in small amounts.
 P: Foods high in fat, salt and sugar sit outside the main guide: eat them less often and in small amounts. The guide also shows 6–8 glasses of fluid a day.
+D: hlth-eatwell
+D: hlth-portion-rules
 X: Checking a teenager's school day against Eatwell.
 > Breakfast: sugary cereal. Lunch: crisps, a chocolate bar and a fizzy drink. Dinner: chicken nuggets and chips.
 > Fruit and vegetables: none. Wholegrains: none. Many foods from outside the guide.
@@ -345,6 +365,7 @@ X: Checking a teenager's school day against Eatwell.
 H: Strengths and limitations
 - **Strengths**: based on evidence and UK dietary recommendations; simple and visual; flexible for different cuisines and vegetarian diets.
 - **Limitations**: doesn't apply to children under 2; doesn't show portion sizes or meal patterns; some people find it hard to relate to mixed dishes; affordability is a barrier for low-income households.
+D: hlth-eatwell-limits
 K: The Eatwell Guide shows a balanced diet as just over a third fruit and vegetables, just over a third starchy foods, with proteins, dairy and small amounts of unsaturated oils.
 !: Applying the Eatwell Guide to young children. It is for people aged 2 and over; under-2s have different needs, including full-fat milk and more energy-dense foods.
 EV: established | The Eatwell Guide's proportions are modelled to meet UK dietary recommendations (PHE, 2016).
@@ -387,6 +408,8 @@ P: Food energy is measured in **kilocalories (kcal)** or **kilojoules (kJ)**: 1 
 - **Basal metabolic rate (BMR)**: energy for basic functions at rest, usually 60–70% of daily expenditure.
 - **Physical activity**: the most variable part.
 - **Thermic effect of food**: energy used to digest and process food, about 10%.
+D: hlth-energy-expenditure
+D: hlth-tee-pal
 E: Total energy expenditure = BMR × PAL :: PAL is the physical activity level, about 1.4 for very inactive and around 1.6–1.7 for moderately active adults
 X: Estimating needs for a moderately active adult.
 > BMR is estimated at 1,500 kcal a day.
@@ -397,6 +420,7 @@ H: Measuring body weight status
 - **BMI** = weight (kg) ÷ height (m)^{2}. Adults: under 18.5 underweight; 18.5–24.9 healthy; 25–29.9 overweight; 30 or more obesity.
 - NICE recommends **lower thresholds** for people of South Asian, Chinese, other Asian, Middle Eastern, Black African or African-Caribbean family background (overweight from 23, obesity from 27.5).
 - **Waist-to-height ratio** under 0.5 indicates lower risk of central (abdominal) fat.
+D: hlth-bmi-bands
 H: Why weight change isn't simple
 P: The old rule that 3,500 kcal equals one pound of fat overestimates long-term weight loss, because energy expenditure falls as weight falls (Hall et al., 2011). Appetite, sleep, stress, medicines, genetics and the food environment all influence energy balance.
 K: Weight changes when intake and expenditure differ; daily needs are about BMR × PAL; BMI and waist-to-height ratio are screening tools with known limits.
@@ -442,6 +466,7 @@ P: Under the **Food Information Regulations 2014** (based on retained EU Regulat
 - A **nutrition declaration** per 100 g or 100 ml: energy (kJ and kcal), fat, saturates, carbohydrate, sugars, protein and salt.
 - An **ingredients list** in descending order of weight, with the 14 major **allergens** emphasised (for example in bold).
 - A **date mark**, the name of the food, net quantity, and storage and use instructions where needed.
+D: hlth-label-musts
 H: Front-of-pack labels
 P: Many UK products use voluntary **traffic-light labels** (Department of Health and FSA guidance, 2016). Colours show whether a food is high (red), medium (amber) or low (green) per 100 g:
 - **Fat**: high over 17.5 g; low 3 g or less.
@@ -449,6 +474,7 @@ P: Many UK products use voluntary **traffic-light labels** (Department of Health
 - **Sugars**: high over 22.5 g; low 5 g or less.
 - **Salt**: high over 1.5 g; low 0.3 g or less.
 P: Labels also show the percentage of the adult **reference intake** (RI): energy 2,000 kcal, fat 70 g, saturates 20 g, sugars 90 g, salt 6 g.
+D: hlth-traffic-lights
 X: Comparing two breakfast cereals per 100 g.
 > Cereal A: sugars 24 g (red), salt 0.8 g (amber), fibre 9 g.
 > Cereal B: sugars 4 g (green), salt 0.2 g (green), fibre 11 g.
@@ -457,6 +483,7 @@ X: Comparing two breakfast cereals per 100 g.
 H: Date marks
 - **Use by**: about safety. Don't eat after this date, even if it looks and smells fine.
 - **Best before**: about quality. Food may be safe after this date but may not be at its best (except eggs, which shouldn't be eaten after it).
+D: hlth-use-by-best-before
 K: Compare products per 100 g using the nutrition declaration and traffic lights; ingredient order shows what the product is mainly made of; use-by is about safety, best-before about quality.
 !: Comparing products "per portion" when portion sizes differ. Manufacturers choose portion sizes; per 100 g figures allow a fair comparison.
 EV: established | Traffic-light labels help consumers identify healthier products more accurately than other formats (Hawley et al., 2013).
@@ -499,15 +526,18 @@ H: Recommendations and intakes
 - **Salt**: no more than **6 g a day** for adults (less for children). UK adults average about 8 g. About three-quarters comes from processed foods: bread, processed meat, ready meals, sauces and snacks.
 - **Free sugars**: no more than **5% of energy** (about 30 g a day for adults). Intakes are about twice this, highest in teenagers.
 - **Saturated fat**: no more than **10% of energy**. Average intakes are around 12–13%.
+D: hlth-salt-intake
 E: Salt = sodium × 2.5 :: converts sodium content to salt
 H: Health effects
 - **Salt**: raises blood pressure, increasing stroke and heart disease risk.
 - **Free sugars**: tooth decay and excess energy intake, contributing to obesity and type 2 diabetes; sugary drinks are a major source.
 - **Saturated fat**: raises LDL cholesterol and cardiovascular risk.
+D: hlth-ssf-effects
 H: Policies
 - **Salt reduction programme** (from 2003): voluntary targets for manufacturers. UK salt intake fell by about 15% between 2003 and 2011, associated with falls in blood pressure and cardiovascular deaths (He et al., 2014).
 - **Soft Drinks Industry Levy** (April 2018): a charge on drinks with 5 g or more of sugar per 100 ml, higher for 8 g or more. Many manufacturers reformulated before it started.
 - **Restrictions** on promotions and advertising of foods high in fat, salt or sugar, some delayed and phased in; check the current position.
+D: hlth-sugar-levy
 X: Salt in a day.
 > Two slices of bread: about 1 g. A ham sandwich filling: about 1.5 g.
 > A tin of soup: about 2.5 g. A ready-made pasta sauce: about 2 g.
@@ -556,12 +586,15 @@ P: NOVA, developed by Carlos Monteiro and colleagues in Brazil, groups foods by 
 - **Group 2**: processed culinary ingredients, such as oils, butter, sugar and salt.
 - **Group 3**: processed foods made from groups 1 and 2, such as cheese, tinned vegetables and fresh bread.
 - **Group 4**: **ultra-processed foods**: industrial formulations with ingredients rarely used in home cooking, such as emulsifiers, flavourings, colours and modified starches. Examples: fizzy drinks, packaged snacks, many breakfast cereals and ready meals, mass-produced bread.
+D: hlth-nova
 H: The evidence
 - **Observational studies** link higher UPF intake with obesity, type 2 diabetes, cardiovascular disease, depression and early death (Lane et al., 2024 umbrella review).
 - **One controlled trial** (Hall et al., 2019): 20 adults ate ultra-processed or unprocessed diets for two weeks each, matched for presented nutrients. On the UPF diet they ate about 500 kcal a day more and gained weight.
 - UPFs are often energy-dense, high in salt, sugar and fat, low in fibre, and eaten quickly.
+D: hlth-hall-2019
 H: Why there is debate
 P: **SACN** (2023) said the associations are concerning but the evidence has limitations: NOVA groups are broad and can be applied inconsistently; studies can't fully separate processing from nutrient content; and some UPFs, such as wholemeal sliced bread or fortified cereals, fit healthy eating advice. Others argue the evidence is strong enough to act on now.
+D: hlth-upf-debate
 X: Two supermarket loaves.
 > A bakery sourdough: flour, water, salt and starter: NOVA group 3.
 > A sliced wholemeal loaf with emulsifiers and preservatives: NOVA group 4.
@@ -610,12 +643,15 @@ H: Pregnancy
 - **Energy**: no extra energy is needed in the first two trimesters; about an extra 200 kcal a day in the last three months.
 - **Avoid**: alcohol (the UK Chief Medical Officers advise no alcohol as the safest approach); liver and vitamin A supplements; unpasteurised milk and soft mould-ripened cheeses (listeria); raw or undercooked meat and eggs not produced under the British Lion scheme; shark, swordfish and marlin (mercury). Limit tuna and caffeine (no more than 200 mg a day).
 P: Pregnant women on a low income can get help from the Healthy Start scheme for fruit, vegetables, milk and free vitamins. Women with conditions such as diabetes, epilepsy or a high BMI may need individual advice from their midwife or doctor.
+D: hlth-pregnancy-nutrition
 H: Infancy
 - **Breastfeeding**: the WHO and NHS recommend **exclusive breastfeeding for around the first 6 months**, then continued breastfeeding alongside solid foods. Benefits include fewer infections for the baby and lower breast cancer risk for the mother.
 - **Formula** is the only safe alternative to breast milk in the first year.
 - **Vitamin D**: breastfed babies should have a daily vitamin D supplement from birth; formula-fed babies having more than 500 ml a day don't need one.
 - **Solids**: start **around 6 months**, when the baby can sit up, hold their head steady and swallow food. Offer a range of foods, including allergenic foods such as egg and peanut, one at a time.
 - **Avoid**: salt and sugar added to food; **honey under 12 months** (risk of infant botulism); whole nuts under 5 (choking); cow's milk as a main drink before 12 months.
+D: hlth-infant-feeding
+D: hlth-solids-readiness
 X: A mother asks whether to start her 4-month-old on baby rice to help him sleep.
 > NHS advice is to wait until around 6 months.
 > Earlier solids aren't shown to improve sleep.
@@ -663,13 +699,16 @@ H: Needs at different ages
 - **1–5 years**: small stomachs, so regular meals and snacks; whole cows' milk until 2; vitamin supplements (A, C and D) are recommended for children aged 6 months to 5 years.
 - **5–11 years**: the Eatwell Guide applies; reduce sugary drinks and snacks.
 - **Adolescents**: rapid growth increases needs for energy, protein, calcium (peak bone mass is built in the teens and early twenties) and iron (especially after periods start).
+D: hlth-child-ages
 H: Childhood obesity
 P: The **National Child Measurement Programme** (NCMP) measures children in England in Reception (age 4–5) and Year 6 (age 10–11). Around 1 in 10 children in Reception and over 1 in 5 in Year 6 are living with obesity, with rates about twice as high in the most deprived areas as in the least deprived.
+D: hlth-ncmp
 H: Interventions
 - **School food standards** (England) set rules for school meals; universal free school meals for infants (Reception to Year 2).
 - **Healthy Start** vouchers (now a card) for low-income families with young children, for fruit, vegetables, milk and vitamins.
 - Restrictions on advertising and promotions of less healthy foods; the Soft Drinks Industry Levy.
 - **Energy drinks**: many UK retailers restrict sales to under-16s; check current law, as government policy has been changing.
+D: hlth-child-interventions
 X: A teenager's typical day.
 > Breakfast skipped; an energy drink and crisps at break.
 > Lunch: a meal deal with a sugary drink.
@@ -719,13 +758,16 @@ H: Changing needs
 - **Vitamin D**: skin makes less; older people indoors or in care homes should take 10 micrograms a day all year.
 - **Vitamin B12**: absorption falls in some older people because of reduced stomach acid (atrophic gastritis) or medicines such as metformin and proton pump inhibitors.
 - **Calcium** for bone health; **fibre** and fluid to prevent constipation.
+D: hlth-older-needs
 H: Sarcopenia
 P: **Sarcopenia** is the age-related loss of muscle mass and strength. It increases falls, frailty and loss of independence. **Resistance exercise** is the most effective intervention; adequate protein spread across meals supports it.
+D: hlth-sarcopenia
 H: Barriers
 - **Physical**: poor teeth or dentures, swallowing problems, reduced taste and smell, arthritis making cooking hard.
 - **Psychological and social**: loneliness, bereavement, depression and dementia.
 - **Economic**: low income, difficulty getting to shops.
 - **Medical**: illness, medicines that reduce appetite, hospital admissions.
+D: hlth-older-barriers
 X: An 84-year-old man living alone has lost weight since his wife died.
 > He eats toast and tea and rarely cooks.
 > Screening with a tool such as MUST shows he is at risk of malnutrition.
@@ -771,6 +813,7 @@ H: Types
 - **Lacto-ovo vegetarian**: no meat or fish; eats dairy and eggs.
 - **Lacto-vegetarian**: dairy but no eggs. **Pescatarian**: fish but no other meat (not strictly vegetarian).
 - **Vegan**: no animal products at all.
+D: hlth-veggie-types
 H: Nutrients of concern
 - **Vitamin B12**: found almost only in animal foods; vegans **must** use fortified foods or supplements.
 - **Iodine**: low in plant foods; plant drinks may not be fortified.
@@ -779,6 +822,7 @@ H: Nutrients of concern
 - **Omega-3 fats** (EPA and DHA): mainly in oily fish; algal oil supplements are a vegan source.
 - **Vitamin D**: important for everyone; some supplements are made from lanolin, so vegans need a suitable form.
 - **Protein**: adequate if a variety of pulses, soya, nuts, seeds and grains is eaten.
+D: hlth-vegan-nutrients
 X: Planning a vegan day.
 > Breakfast: fortified cereal with fortified soya drink (B12, calcium, iodine if fortified).
 > Lunch: lentil soup with wholemeal bread and a satsuma (iron with vitamin C).
@@ -786,6 +830,7 @@ X: Planning a vegan day.
 > Supplements: vitamin B12 and vitamin D, and consider iodine and algal omega-3.
 H: Health effects
 P: Large cohort studies such as EPIC-Oxford found vegetarians had a lower risk of ischaemic heart disease but a higher risk of haemorrhagic stroke than meat-eaters (Tong et al., 2019), and vegans had a higher risk of fractures (Tong et al., 2020). The British Dietetic Association states that well-planned vegan diets can support healthy living at every age.
+D: hlth-epic-oxford
 K: Well-planned vegetarian and vegan diets can be healthy, but vegans must get B12 from fortified foods or supplements and need to plan for iodine, calcium, iron, zinc, omega-3 and vitamin D.
 !: Assuming any vegan food is healthy. Many vegan processed foods are high in salt, sugar or saturated fat; balance still matters.
 EV: established | Vegans who don't use B12-fortified foods or supplements are at risk of deficiency.
@@ -829,12 +874,14 @@ P: **Malnutrition** is a state where a deficiency, excess or imbalance of energy
 - **Undernutrition**: too little energy or nutrients, causing weight loss, wasting and micronutrient deficiencies.
 - **Overnutrition**: too much energy, causing overweight and obesity.
 P: In the UK, undernutrition is common in older people, people with long-term conditions, and hospital and care home patients. BAPEN estimates around 3 million people in the UK are malnourished or at risk at any time.
+D: hlth-malnutrition-forms
 H: Screening with MUST
 - **Step 1**: BMI score (0, 1 or 2).
 - **Step 2**: unplanned weight loss in the past 3–6 months (0, 1 or 2).
 - **Step 3**: acute illness with no nutritional intake likely for more than 5 days (score 2).
 - **Step 4**: add scores: 0 low risk, 1 medium risk, 2 or more high risk.
 - **Step 5**: follow local management guidelines.
+D: hlth-must
 X: A hospital patient's MUST score.
 > BMI 19: score 1 (BMI 18.5–20).
 > Unplanned weight loss of 7% in 3 months: score 1 (5–10%).
@@ -843,6 +890,7 @@ X: A hospital patient's MUST score.
 H: Effects and refeeding syndrome
 - **Effects**: weakened immunity, poor wound healing, muscle loss and falls, fatigue, depression, longer hospital stays.
 - **Refeeding syndrome**: when severely malnourished people start eating again, rapid shifts in electrolytes (especially low phosphate) can cause heart failure and death. NICE CG32 sets out how to identify those at risk and feed them cautiously under clinical supervision.
+D: hlth-refeeding
 H: Worldwide
 P: The WHO describes a **double burden**: undernutrition (stunting, wasting, micronutrient deficiencies) alongside rising obesity, often in the same countries and households.
 K: Malnutrition includes undernutrition and overnutrition; MUST screens adults for undernutrition risk; refeeding severely malnourished people needs careful supervision.
@@ -890,11 +938,14 @@ H: Major links
 - **Osteoporosis**: calcium, vitamin D and physical activity build and protect bone.
 - **Dental caries**: frequency of free sugar intake is the main dietary cause.
 P: Diet works alongside other risks: smoking, alcohol, inactivity and genetics. Dietary patterns, such as a Mediterranean-style diet, often show clearer links with health than single nutrients, because foods are eaten in combination.
+D: hlth-diet-disease
+D: hlth-iarc-meat
 H: Judging the evidence
 - **Observational cohort studies** follow large groups and can show associations over decades, but are open to confounding and errors in reported diet.
 - **Randomised controlled trials** test causation but are hard to run for long-term diets.
 - **Mendelian randomisation** and other methods help strengthen causal inference.
 - Strong conclusions need consistent evidence from different methods.
+D: hlth-nutrition-evidence
 X: Processed meat and bowel cancer.
 > IARC reviewed over 800 studies.
 > Eating 50 g of processed meat a day increases bowel cancer risk by about 18%.
@@ -941,6 +992,7 @@ PRE: The Eatwell Guide
 H: Definition and measurement
 P: The FAO defines **food security** as existing "when all people, at all times, have physical and economic access to sufficient, safe and nutritious food" to meet their needs for an active and healthy life. **Food insecurity** ranges from worrying about running out of food, to cutting meal size or skipping meals, to going without food for a day.
 - Measured with survey questions such as the FAO's **Food Insecurity Experience Scale** and the US Department of Agriculture's module, used in the UK in the DWP **Family Resources Survey** since 2019/20.
+D: hlth-food-insecurity-scale
 H: Extent in the UK
 - The Family Resources Survey found around 1 in 10 UK households were food insecure in 2022/23, with higher rates among households with children, single parents, disabled people and those on Universal Credit.
 - The **Trussell Trust** network distributed about 3.1 million emergency food parcels in 2023/24.
@@ -949,6 +1001,7 @@ H: Health effects
 - Higher rates of anxiety and depression, poorer management of diabetes and other conditions.
 - In children, effects on growth, concentration and school performance.
 - Paradoxically, food insecurity is associated with higher obesity in some groups, because cheaper foods are often energy-dense.
+D: hlth-food-insecurity-effects
 X: Weighing the cost of a healthy diet.
 > The Food Foundation estimates healthier foods cost more than twice as much per calorie as less healthy foods.
 > The poorest fifth of households would need to spend a large share of their disposable income to follow the Eatwell Guide.
@@ -958,6 +1011,7 @@ H: Responses
 - **Emergency food aid**: food banks, pantries and community fridges.
 - **Policy**: benefit levels, free school meals, Healthy Start, the Holiday Activities and Food programme, minimum wage.
 - Critics argue food banks treat symptoms, not causes, and that income-based solutions are needed.
+D: hlth-food-responses
 K: Food insecurity is a lack of reliable access to enough nutritious food; around 1 in 10 UK households are affected, with consequences for physical and mental health; lasting solutions address income and cost.
 !: Assuming food insecurity is caused mainly by poor budgeting or cooking skills. Most evidence points to low and insecure income, high costs and benefit problems as the main drivers.
 EV: established | Food insecurity is associated with poorer diet quality and mental health (Pourmotabbed et al., 2020).
@@ -1002,11 +1056,14 @@ H: The main types
 - **ARFID** (avoidant/restrictive food intake disorder): limited eating not driven by body image, for example due to sensory sensitivity or fear of choking.
 - **OSFED**: other specified feeding or eating disorders that don't meet full criteria but are just as serious.
 P: Eating disorders can affect anyone, of any gender, age, ethnicity or body size.
+D: hlth-eating-disorders
 H: Risk and warning signs
 - **Risk factors**: genetics, perfectionism, anxiety, low self-esteem, dieting, weight-related bullying, trauma, and occupations or sports emphasising weight.
 - **Warning signs**: preoccupation with food, weight or shape; avoiding eating with others; rapid weight change; disappearing to the toilet after meals; excessive exercise; secrecy; mood changes.
+D: hlth-ed-warning-signs
 H: Treatment and support
 P: NICE NG69 (2017) recommends psychological therapies as the main treatment: **family therapy** for children and young people with anorexia; **eating-disorder-focused CBT** and other specified therapies for adults; **guided self-help** as a first step for bulimia and binge eating disorder. Medical monitoring is essential because of physical risks.
+D: hlth-ed-treatment
 X: Supporting a friend.
 > A friend has been skipping lunch and exercising for hours each day.
 > Choose a private, calm moment; express concern about specific behaviours, not weight or appearance.

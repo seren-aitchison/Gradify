@@ -1,0 +1,50 @@
+{
+ "id": "hlth-food-insecurity-effects",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Food insecurity",
+ "title": "Health effects of food insecurity",
+ "caption": "Cheaper foods are often energy-dense, so obesity can rise.",
+ "alt": "Centre: food insecurity. Arms: poorer diet quality; anxiety and depression; poorer diabetes control; children's growth and learning; obesity in some groups.",
+ "description": [
+  "Diet.",
+  "Mental health.",
+  "Conditions.",
+  "Children.",
+  "Obesity."
+ ],
+ "terms": [
+  "anxiety and depression",
+  "energy-dense",
+  "concentration"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Food insecurity"
+ },
+ "arms": [
+  {
+   "label": "Poorer diet",
+   "dir": 45
+  },
+  {
+   "label": "Anxiety, depression",
+   "dir": 117
+  },
+  {
+   "label": "Worse diabetes control",
+   "dir": 189
+  },
+  {
+   "label": "Children's learning",
+   "dir": 261
+  },
+  {
+   "label": "Obesity",
+   "note": "paradox",
+   "dir": 333
+  }
+ ]
+}

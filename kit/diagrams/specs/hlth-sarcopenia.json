@@ -1,0 +1,35 @@
+{
+ "id": "hlth-sarcopenia",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Nutrition in older age",
+ "title": "Sarcopenia",
+ "caption": "Resistance exercise is the most effective intervention.",
+ "alt": "A sequence: loss of muscle mass and strength; falls; frailty; loss of independence.",
+ "description": [
+  "Muscle loss.",
+  "Falls.",
+  "Frailty.",
+  "Dependence."
+ ],
+ "terms": [
+  "Sarcopenia",
+  "Resistance exercise",
+  "frailty"
+ ],
+ "kind": "chain",
+ "end": "Loss of independence",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Muscle mass, strength lost"
+  },
+  {
+   "label": "Falls"
+  },
+  {
+   "label": "Frailty"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "hlth-fat-types",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Fats",
+ "title": "Types of fat",
+ "caption": "Replace saturated fat with unsaturated, not refined carbohydrate.",
+ "alt": "Rows: saturated, no double bonds, butter, lard, palm oil; monounsaturated, one double bond, olive and rapeseed oil; polyunsaturated, omega-6 and omega-3, oily fish; trans, raise LDL and lower HDL.",
+ "description": [
+  "Saturated.",
+  "Mono.",
+  "Poly.",
+  "Trans."
+ ],
+ "terms": [
+  "Saturated fats",
+  "Monounsaturated fats",
+  "Polyunsaturated fats",
+  "Trans fats"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Saturated",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Butter, lard, palm oil",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Monounsaturated",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Olive, rapeseed oil",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Polyunsaturated",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Omega-3: oily fish",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Trans",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Raise LDL, lower HDL",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "id": "hlth-protein-complementation",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Protein",
+ "title": "Complementing plant proteins",
+ "caption": "Soya and quinoa have good amino acid profiles on their own.",
+ "alt": "Rows: cereals, low in lysine; pulses, low in methionine; together, such as beans on toast, all essential amino acids.",
+ "description": [
+  "Cereals.",
+  "Pulses.",
+  "Together."
+ ],
+ "terms": [
+  "Protein complementation",
+  "lysine",
+  "methionine",
+  "beans on toast"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cereals",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Low in lysine",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Pulses",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Low in methionine",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Beans on toast",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Complete together",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

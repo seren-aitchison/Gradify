@@ -3,5 +3,6 @@
 // Run: node scripts/diagrams/coverage.mjs health
 import { PLAN as U01 } from "./health/u01.mjs";
 import { PLAN as U02 } from "./health/u02.mjs";
+import { PLAN as U03 } from "./health/u03.mjs";
 export const NAME = "Health and Wellbeing";
-export const PLAN = [...U01, ...U02];
+export const PLAN = [...U01, ...U02, ...U03];

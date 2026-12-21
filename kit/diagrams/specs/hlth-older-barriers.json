@@ -1,0 +1,49 @@
+{
+ "id": "hlth-older-barriers",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Nutrition in older age",
+ "title": "Why an older man loses weight",
+ "caption": "Bereavement, loneliness and cooking skills can all play a part.",
+ "alt": "Centre: poor intake. Arms: physical, teeth, swallowing, taste; psychological and social, bereavement, loneliness, depression; economic, income, shops; medical, illness, medicines.",
+ "description": [
+  "Physical.",
+  "Social.",
+  "Economic.",
+  "Medical."
+ ],
+ "terms": [
+  "Physical",
+  "bereavement",
+  "Economic",
+  "Medical"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Poor intake"
+ },
+ "arms": [
+  {
+   "label": "Physical",
+   "note": "teeth, taste",
+   "dir": 45
+  },
+  {
+   "label": "Social",
+   "note": "bereavement, loneliness",
+   "dir": 135
+  },
+  {
+   "label": "Economic",
+   "note": "income, shops",
+   "dir": 225
+  },
+  {
+   "label": "Medical",
+   "note": "illness, medicines",
+   "dir": 315
+  }
+ ]
+}

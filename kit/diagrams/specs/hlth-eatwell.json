@@ -1,0 +1,91 @@
+{
+ "id": "hlth-eatwell",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "The Eatwell Guide",
+ "title": "The Eatwell Guide",
+ "caption": "Foods high in fat, salt and sugar sit outside the guide.",
+ "alt": "Rows: fruit and vegetables, just over a third, five a day; starchy carbohydrates, just over a third, wholegrain; proteins, more beans, two fish a week; dairy, lower fat and sugar; oils, unsaturated, small amounts.",
+ "description": [
+  "Fruit, veg.",
+  "Starch.",
+  "Protein.",
+  "Dairy.",
+  "Oils."
+ ],
+ "terms": [
+  "Eatwell Guide",
+  "5 portions a day",
+  "Dairy and alternatives",
+  "Oils and spreads"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Fruit, vegetables",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Just over a third",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Starchy carbs",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Just over a third",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Proteins",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "More pulses, 2 fish",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Dairy",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Lower fat, sugar",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Oils, spreads",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Small, unsaturated",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

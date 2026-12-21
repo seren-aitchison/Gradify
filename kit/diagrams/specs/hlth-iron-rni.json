@@ -1,0 +1,50 @@
+{
+ "id": "hlth-iron-rni",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Minerals",
+ "title": "Iron needs, ages 19–50",
+ "caption": "Women need more iron because of blood lost in periods.",
+ "alt": "Bar chart of iron RNI: men 8.7 mg a day; women 14.8 mg a day.",
+ "description": [
+  "Men 8.7.",
+  "Women 14.8."
+ ],
+ "terms": [
+  "8.7 mg",
+  "14.8 mg",
+  "Iron"
+ ],
+ "categories": [
+  "men",
+  "women"
+ ],
+ "values": [
+  8.7,
+  14.8
+ ],
+ "range": {
+  "y": [
+   0,
+   16
+  ]
+ },
+ "ticks": [
+  4,
+  8,
+  12,
+  16
+ ],
+ "axisLabels": [
+  "group",
+  "mg per day"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "women",
+   "name": "women need more iron"
+  }
+ ]
+}

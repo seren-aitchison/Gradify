@@ -1,0 +1,51 @@
+{
+ "id": "hlth-ncmp",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Nutrition in childhood and adolescence",
+ "title": "National Child Measurement Programme",
+ "caption": "Rates are about twice as high in the most deprived areas.",
+ "alt": "Two rows: Reception, age 4 to 5, around 1 in 10 with obesity; Year 6, age 10 to 11, over 1 in 5.",
+ "description": [
+  "Reception.",
+  "Year 6."
+ ],
+ "terms": [
+  "National Child Measurement Programme",
+  "Reception",
+  "Year 6"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Reception (4–5)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "~1 in 10 obese",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Year 6 (10–11)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Over 1 in 5 obese",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

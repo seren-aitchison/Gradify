@@ -1,0 +1,52 @@
+{
+ "id": "hlth-food-insecurity-scale",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Food insecurity",
+ "title": "From worry to hunger",
+ "caption": "About 1 in 10 UK households were food insecure in 2022/23.",
+ "alt": "Increasing severity: worrying about running out; cutting meal size; skipping meals; going without food for a day.",
+ "description": [
+  "Worry.",
+  "Smaller meals.",
+  "Skipped meals.",
+  "A day without."
+ ],
+ "terms": [
+  "Food insecurity",
+  "skipping meals",
+  "going without food for a day"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "more severe",
+ "expect": [
+  "Worry",
+  "Smaller meals",
+  "Skipped meals",
+  "A day without food"
+ ],
+ "items": [
+  {
+   "label": "Worry",
+   "detail": "running out",
+   "colour": "a1"
+  },
+  {
+   "label": "Smaller meals",
+   "detail": null,
+   "colour": "a3"
+  },
+  {
+   "label": "Skipped meals",
+   "detail": null,
+   "colour": "a4"
+  },
+  {
+   "label": "A day without food",
+   "detail": null,
+   "colour": "a5"
+  }
+ ]
+}

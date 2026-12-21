@@ -1,0 +1,74 @@
+{
+ "id": "hlth-eatwell-limits",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "The Eatwell Guide",
+ "title": "Eatwell: strengths and limits",
+ "caption": "Affordability is a barrier for low-income households.",
+ "alt": "Two columns. Strengths: evidence-based, simple and visual, flexible for cuisines. Limits: not under 2s, no portions or meal patterns, hard for mixed dishes.",
+ "description": [
+  "Strengths.",
+  "Limits."
+ ],
+ "terms": [
+  "Strengths",
+  "Limitations"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Strengths",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Limitations",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Evidence-based",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Not for under 2s",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Simple, visual",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "No portion sizes",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Flexible cuisines",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Mixed dishes, cost",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

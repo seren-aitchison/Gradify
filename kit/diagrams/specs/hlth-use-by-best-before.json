@@ -1,0 +1,50 @@
+{
+ "id": "hlth-use-by-best-before",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Reading food labels",
+ "title": "Use by or best before",
+ "caption": "Eggs shouldn't be eaten after their best before date.",
+ "alt": "Two rows: use by, safety, don't eat after; best before, quality, may be safe after.",
+ "description": [
+  "Use by.",
+  "Best before."
+ ],
+ "terms": [
+  "Use by",
+  "Best before"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Use by",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Safety: never after",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Best before",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Quality: may be safe",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

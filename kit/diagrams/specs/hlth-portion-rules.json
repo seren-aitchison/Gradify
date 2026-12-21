@@ -1,0 +1,64 @@
+{
+ "id": "hlth-portion-rules",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "The Eatwell Guide",
+ "title": "What counts as a portion",
+ "caption": "At least 5 portions of fruit and vegetables a day.",
+ "alt": "Rows: fresh fruit or vegetables, 80 g; dried fruit, 30 g; juice or smoothie, 150 ml, counts once a day at most.",
+ "description": [
+  "80 g.",
+  "30 g.",
+  "150 ml once."
+ ],
+ "terms": [
+  "80 g",
+  "30 g for dried fruit",
+  "150 ml"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Fruit or veg",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "80 g",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Dried fruit",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "30 g",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Juice, smoothie",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "150 ml, once a day max",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "id": "hlth-child-ages",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Nutrition in childhood and adolescence",
+ "title": "Needs at different ages",
+ "caption": "Vitamins A, C and D are advised from 6 months to 5 years.",
+ "alt": "Rows: 1 to 5, small stomachs, regular snacks, whole milk until 2; 5 to 11, Eatwell applies; adolescents, growth spurt, more calcium and iron.",
+ "description": [
+  "1–5.",
+  "5–11.",
+  "Teens."
+ ],
+ "terms": [
+  "1–5 years",
+  "5–11 years",
+  "Adolescents",
+  "peak bone mass"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "1–5 years",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Snacks; whole milk to 2",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "5–11 years",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Eatwell; fewer sugary drinks",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Adolescents",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Calcium, iron, energy",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "hlth-water-efsa",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Water and hydration",
+ "title": "Total water a day (EFSA)",
+ "caption": "From food and drink; more in heat, exercise, fever and breastfeeding.",
+ "alt": "Bar chart of total daily water: women 2.0 litres; men 2.5 litres.",
+ "description": [
+  "Women 2.0.",
+  "Men 2.5."
+ ],
+ "terms": [
+  "2.0 litres a day for women",
+  "2.5 litres for men"
+ ],
+ "categories": [
+  "women",
+  "men"
+ ],
+ "values": [
+  2.0,
+  2.5
+ ],
+ "range": {
+  "y": [
+   0,
+   3
+  ]
+ },
+ "ticks": [
+  0.5,
+  1,
+  1.5,
+  2,
+  2.5,
+  3
+ ],
+ "axisLabels": [
+  "group",
+  "litres per day"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "men",
+   "name": "men need more"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "hlth-water-soluble-vitamins",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Vitamins",
+ "title": "Water-soluble vitamins",
+ "caption": "Not stored, and easily lost in cooking water.",
+ "alt": "Rows: thiamin, beriberi; niacin, pellagra; folate, megaloblastic anaemia and neural tube defects; B12, animal foods, anaemia and nerve damage; C, collagen, scurvy.",
+ "description": [
+  "Thiamin.",
+  "Niacin.",
+  "Folate.",
+  "B12.",
+  "C."
+ ],
+ "terms": [
+  "folate",
+  "B12",
+  "Vitamin C",
+  "scurvy"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Thiamin (B1)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Lack: beriberi",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Niacin (B3)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lack: pellagra",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Folate",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Lack: neural tube defects",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "B12",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Lack: anaemia, nerves",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Vitamin C",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Lack: scurvy",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

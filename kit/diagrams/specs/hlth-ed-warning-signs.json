@@ -1,0 +1,55 @@
+{
+ "id": "hlth-ed-warning-signs",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Eating disorders",
+ "title": "Warning signs",
+ "caption": "Risk factors include perfectionism, dieting, bullying and trauma.",
+ "alt": "Centre: warning signs. Arms: preoccupation with food or shape; avoiding eating with others; rapid weight change; toilet after meals; excessive exercise; secrecy and mood change.",
+ "description": [
+  "Preoccupation.",
+  "Avoiding meals.",
+  "Weight change.",
+  "Toilet.",
+  "Exercise.",
+  "Secrecy."
+ ],
+ "terms": [
+  "Warning signs",
+  "excessive exercise",
+  "secrecy"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Warning signs"
+ },
+ "arms": [
+  {
+   "label": "Preoccupation",
+   "note": "food, shape",
+   "dir": 45
+  },
+  {
+   "label": "Avoids eating with others",
+   "dir": 105
+  },
+  {
+   "label": "Rapid weight change",
+   "dir": 165
+  },
+  {
+   "label": "Toilet after meals",
+   "dir": 225
+  },
+  {
+   "label": "Excess exercise",
+   "dir": 285
+  },
+  {
+   "label": "Secrecy, mood",
+   "dir": 345
+  }
+ ]
+}

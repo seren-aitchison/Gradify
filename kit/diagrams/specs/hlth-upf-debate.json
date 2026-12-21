@@ -1,0 +1,75 @@
+{
+ "id": "hlth-upf-debate",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Ultra-processed food",
+ "title": "Why UPF is debated",
+ "caption": "SACN (2023): associations concerning, evidence limited.",
+ "alt": "Two columns. Concern: observational links with obesity, diabetes, CVD, death; energy-dense, eaten quickly. Caution: NOVA broad, hard to separate processing from nutrients, some UPFs healthy such as wholemeal bread.",
+ "description": [
+  "Concern.",
+  "Caution."
+ ],
+ "terms": [
+  "SACN",
+  "Observational studies",
+  "wholemeal sliced bread"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Concern",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Caution",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Links to obesity, CVD",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "NOVA is broad",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Energy-dense",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Nutrients confound",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Eaten quickly",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Some UPF fit advice",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

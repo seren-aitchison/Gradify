@@ -1,0 +1,64 @@
+{
+ "id": "hlth-solids-readiness",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Nutrition in pregnancy and infancy",
+ "title": "Signs a baby is ready for solids",
+ "caption": "At 4 months these signs are usually absent; baby rice won't help sleep.",
+ "alt": "Rows: sits up; holds head steady; swallows food rather than pushing it out.",
+ "description": [
+  "Sits.",
+  "Head.",
+  "Swallows."
+ ],
+ "terms": [
+  "sit up",
+  "hold their head steady",
+  "swallow food"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Can sit up",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "With support",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Head steady",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Holds it",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Swallows food",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Not pushing out",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

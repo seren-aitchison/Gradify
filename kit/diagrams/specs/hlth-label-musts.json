@@ -1,0 +1,78 @@
+{
+ "id": "hlth-label-musts",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Reading food labels",
+ "title": "What a label must show",
+ "caption": "Food Information Regulations 2014.",
+ "alt": "Rows: nutrition declaration per 100 g; ingredients in descending weight; 14 allergens emphasised; date mark, name, quantity.",
+ "description": [
+  "Nutrition.",
+  "Ingredients.",
+  "Allergens.",
+  "Date."
+ ],
+ "terms": [
+  "nutrition declaration",
+  "ingredients list",
+  "allergens",
+  "date mark"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Nutrition declaration",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Per 100 g",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ingredients",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Descending weight",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "14 allergens",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Emphasised",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Date mark",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Name, quantity",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

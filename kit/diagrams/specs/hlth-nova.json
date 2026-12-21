@@ -1,0 +1,52 @@
+{
+ "id": "hlth-nova",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Ultra-processed food",
+ "title": "The NOVA classification",
+ "caption": "Groups foods by the extent and purpose of processing.",
+ "alt": "Groups: 1 unprocessed or minimal, fruit, milk, eggs; 2 culinary ingredients, oils, sugar, salt; 3 processed, cheese, tinned veg; 4 ultra-processed, industrial formulations.",
+ "description": [
+  "1.",
+  "2.",
+  "3.",
+  "4."
+ ],
+ "terms": [
+  "NOVA",
+  "ultra-processed foods",
+  "Group 4"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "more processed",
+ "expect": [
+  "1 Unprocessed",
+  "2 Culinary ingredients",
+  "3 Processed",
+  "4 Ultra-processed"
+ ],
+ "items": [
+  {
+   "label": "1 Unprocessed",
+   "detail": "fruit, milk, eggs",
+   "colour": "a1"
+  },
+  {
+   "label": "2 Culinary ingredients",
+   "detail": "oils, sugar, salt",
+   "colour": "a3"
+  },
+  {
+   "label": "3 Processed",
+   "detail": "cheese, tinned veg",
+   "colour": "a4"
+  },
+  {
+   "label": "4 Ultra-processed",
+   "detail": "emulsifiers, flavourings",
+   "colour": "a5"
+  }
+ ]
+}

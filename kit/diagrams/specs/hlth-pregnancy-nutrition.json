@@ -1,0 +1,91 @@
+{
+ "id": "hlth-pregnancy-nutrition",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Nutrition in pregnancy and infancy",
+ "title": "Nutrition in pregnancy",
+ "caption": "Healthy Start helps pregnant women on a low income.",
+ "alt": "Rows: folic acid 400 micrograms to 12 weeks; vitamin D 10 micrograms; energy, extra 200 kcal only in the last trimester; avoid alcohol, liver, unpasteurised cheese, high-mercury fish; caffeine up to 200 mg.",
+ "description": [
+  "Folic.",
+  "D.",
+  "Energy.",
+  "Avoid.",
+  "Caffeine."
+ ],
+ "terms": [
+  "Folic acid",
+  "200 kcal",
+  "200 mg",
+  "listeria"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Folic acid",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "400 µg to 12 weeks",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Vitamin D",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "10 µg daily",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Energy",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "+200 kcal last 3 months",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Avoid",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Alcohol, liver, listeria",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Caffeine",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "≤200 mg a day",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

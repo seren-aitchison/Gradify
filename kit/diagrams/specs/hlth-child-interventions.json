@@ -1,0 +1,49 @@
+{
+ "id": "hlth-child-interventions",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Nutrition in childhood and adolescence",
+ "title": "Policies for children's diets",
+ "caption": "Check current law: policy on energy drinks has been changing.",
+ "alt": "Centre: children's diets. Arms: school food standards; universal infant free school meals; Healthy Start; advertising restrictions; Soft Drinks Industry Levy.",
+ "description": [
+  "Standards.",
+  "Free meals.",
+  "Healthy Start.",
+  "Adverts.",
+  "Levy."
+ ],
+ "terms": [
+  "School food standards",
+  "Healthy Start",
+  "free school meals"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Children"
+ },
+ "arms": [
+  {
+   "label": "School food standards",
+   "dir": 45
+  },
+  {
+   "label": "Infant free meals",
+   "dir": 117
+  },
+  {
+   "label": "Healthy Start",
+   "dir": 189
+  },
+  {
+   "label": "Advert limits",
+   "dir": 261
+  },
+  {
+   "label": "Sugar levy",
+   "dir": 333
+  }
+ ]
+}

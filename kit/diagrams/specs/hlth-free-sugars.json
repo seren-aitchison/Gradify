@@ -1,0 +1,75 @@
+{
+ "id": "hlth-free-sugars",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Carbohydrates and dietary fibre",
+ "title": "Free sugar or not?",
+ "caption": "SACN: free sugars no more than 5% of energy, about 30 g a day.",
+ "alt": "Two columns. Free sugars: added sugar, honey, syrups, fruit juice. Not free: sugars in intact fruit and vegetables, and in milk.",
+ "description": [
+  "Free.",
+  "Not free."
+ ],
+ "terms": [
+  "Free sugars",
+  "30 g a day",
+  "no more than 5% of daily energy"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Free sugars",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Not free sugars",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Added sugar",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Whole fruit",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Honey, syrups",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Vegetables",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Fruit juice",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Milk",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

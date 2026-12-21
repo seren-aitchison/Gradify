@@ -1,0 +1,51 @@
+{
+ "id": "hlth-iarc-meat",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Diet and chronic disease",
+ "title": "IARC on meat (2015)",
+ "caption": "Group 1 means strong evidence it causes cancer, not that the risk is as large as smoking.",
+ "alt": "Two rows: processed meat, Group 1, carcinogenic; red meat, Group 2A, probably carcinogenic, for bowel cancer.",
+ "description": [
+  "Processed.",
+  "Red."
+ ],
+ "terms": [
+  "processed meat",
+  "Group 1",
+  "Group 2A"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Processed meat",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Group 1: carcinogenic",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Red meat",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Group 2A: probably",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

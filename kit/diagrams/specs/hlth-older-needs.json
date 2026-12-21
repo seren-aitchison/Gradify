@@ -1,0 +1,90 @@
+{
+ "id": "hlth-older-needs",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Nutrition in older age",
+ "title": "Changing needs in older age",
+ "caption": "Older people indoors should take vitamin D all year.",
+ "alt": "Rows: energy, falls; protein, same or higher; vitamin D, skin makes less; B12, absorption falls with low acid, metformin, PPIs; fibre and fluid, constipation.",
+ "description": [
+  "Energy.",
+  "Protein.",
+  "D.",
+  "B12.",
+  "Fibre."
+ ],
+ "terms": [
+  "Vitamin B12",
+  "atrophic gastritis",
+  "metformin"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Energy",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Falls",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Protein",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Same or more",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Vitamin D",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "10 µg all year if indoors",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Vitamin B12",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Absorption falls",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Fibre, fluid",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Prevent constipation",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "hlth-energy-per-gram",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Fats",
+ "title": "Energy per gram",
+ "caption": "Fat gives more than twice the energy of carbohydrate or protein.",
+ "alt": "Bar chart of kcal per gram: carbohydrate 4; protein 4; alcohol 7; fat 9.",
+ "description": [
+  "Carbohydrate 4.",
+  "Protein 4.",
+  "Alcohol 7.",
+  "Fat 9."
+ ],
+ "terms": [
+  "9 kcal per gram",
+  "fat-soluble vitamins"
+ ],
+ "categories": [
+  "carbohydrate",
+  "protein",
+  "alcohol",
+  "fat"
+ ],
+ "values": [
+  4,
+  4,
+  7,
+  9
+ ],
+ "range": {
+  "y": [
+   0,
+   10
+  ]
+ },
+ "ticks": [
+  2,
+  4,
+  6,
+  8,
+  10
+ ],
+ "axisLabels": [
+  "nutrient",
+  "kcal per g"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "fat",
+   "name": "fat gives the most energy per gram"
+  }
+ ]
+}

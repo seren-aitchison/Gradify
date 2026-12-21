@@ -1,0 +1,76 @@
+{
+ "id": "hlth-hall-2019",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Ultra-processed food",
+ "title": "Hall 2019: the UPF trial",
+ "caption": "20 adults, two weeks on each diet, matched for presented nutrients.",
+ "alt": "Rows: design, randomised crossover in 20 adults; result, about 500 kcal a day more on the ultra-processed diet; outcome, weight gain; limit, small and short.",
+ "description": [
+  "Design.",
+  "Result.",
+  "Outcome.",
+  "Limit."
+ ],
+ "terms": [
+  "Hall et al., 2019",
+  "500 kcal"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Design",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "20 adults, 2 weeks each",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Result",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "~500 kcal/day more",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Outcome",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Weight gain on UPF",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Limit",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Small, short",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "id": "hlth-carb-types",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Carbohydrates and dietary fibre",
+ "title": "Types of carbohydrate",
+ "caption": "Carbohydrates give about 4 kcal per gram; fibre about 2.",
+ "alt": "Rows: sugars, monosaccharides and disaccharides; starches, chains of glucose in bread, rice, potatoes; dietary fibre, resists digestion, cellulose, pectins, resistant starch.",
+ "description": [
+  "Sugars.",
+  "Starches.",
+  "Fibre."
+ ],
+ "terms": [
+  "Sugars",
+  "Starches",
+  "Dietary fibre",
+  "glycaemic index"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Sugars",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Glucose, sucrose, lactose",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Starches",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Bread, rice, potatoes",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Dietary fibre",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cellulose, pectins",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

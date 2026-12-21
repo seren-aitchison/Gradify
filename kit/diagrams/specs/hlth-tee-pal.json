@@ -1,0 +1,88 @@
+{
+ "id": "hlth-tee-pal",
+ "renderer": "graph",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Energy balance",
+ "title": "Energy need = BMR × PAL",
+ "caption": "For a BMR of 1,500 kcal, PAL 1.6 gives 2,400 kcal a day.",
+ "alt": "Graph of total energy expenditure against physical activity level for a BMR of 1,500 kcal: a straight line through 2,100 at PAL 1.4 and 2,400 at 1.6.",
+ "description": [
+  "Straight line: 1,500 kcal per unit of PAL.",
+  "PAL 1.4: 2,100 kcal.",
+  "PAL 1.6: 2,400 kcal."
+ ],
+ "terms": [
+  "BMR × PAL",
+  "physical activity level"
+ ],
+ "range": {
+  "x": [
+   1.2,
+   2.0
+  ],
+  "y": [
+   1600,
+   3000
+  ]
+ },
+ "ticks": [
+  [
+   1.2,
+   1.4,
+   1.6,
+   1.8,
+   2.0
+  ],
+  [
+   1800,
+   2100,
+   2400,
+   2700,
+   3000
+  ]
+ ],
+ "height": [
+  340,
+  320
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "PAL",
+  "kcal per day"
+ ],
+ "curves": [
+  {
+   "expr": "1500*x",
+   "colour": "a1"
+  }
+ ],
+ "points": [
+  {
+   "x": 1.4,
+   "y": 2100,
+   "label": "inactive 2,100"
+  },
+  {
+   "x": 1.6,
+   "y": 2400,
+   "label": "moderate 2,400"
+  }
+ ],
+ "checks": [
+  {
+   "type": "point",
+   "expr": "1500*x",
+   "x": 1.6,
+   "y": 2400,
+   "name": "PAL 1.6 gives 2,400 kcal"
+  },
+  {
+   "type": "point",
+   "expr": "1500*x",
+   "x": 1.4,
+   "y": 2100,
+   "name": "PAL 1.4 gives 2,100 kcal"
+  }
+ ]
+}

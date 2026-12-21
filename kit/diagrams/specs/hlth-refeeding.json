@@ -1,0 +1,36 @@
+{
+ "id": "hlth-refeeding",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Malnutrition",
+ "title": "Refeeding syndrome",
+ "caption": "NICE CG32: identify those at risk and feed cautiously.",
+ "alt": "A sequence: severe malnutrition; eating restarts; rapid electrolyte shifts, low phosphate; heart failure and death.",
+ "description": [
+  "Malnourished.",
+  "Feeding.",
+  "Low phosphate.",
+  "Heart failure."
+ ],
+ "terms": [
+  "Refeeding syndrome",
+  "low phosphate",
+  "NICE CG32"
+ ],
+ "kind": "chain",
+ "end": "Heart failure, death",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Severely malnourished"
+  },
+  {
+   "label": "Feeding restarts"
+  },
+  {
+   "label": "Electrolyte shift",
+   "note": "low phosphate"
+  }
+ ]
+}

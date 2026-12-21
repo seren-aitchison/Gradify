@@ -1,0 +1,78 @@
+{
+ "id": "hlth-fat-soluble-vitamins",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Vitamins",
+ "title": "Fat-soluble vitamins",
+ "caption": "They are stored, so excess can build up: too much vitamin A harms a fetus.",
+ "alt": "Rows: A, vision, liver and orange vegetables, night blindness; D, calcium absorption, sunlight and oily fish, rickets and osteomalacia; E, antioxidant, oils and nuts; K, clotting, leafy greens.",
+ "description": [
+  "A.",
+  "D.",
+  "E.",
+  "K."
+ ],
+ "terms": [
+  "Vitamin A",
+  "Vitamin D",
+  "Vitamin E",
+  "Vitamin K"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "A: vision",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Lack: night blindness",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "D: calcium uptake",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lack: rickets",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "E: antioxidant",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Oils, nuts",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "K: clotting",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Given to newborns",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

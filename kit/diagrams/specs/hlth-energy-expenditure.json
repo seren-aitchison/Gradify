@@ -1,0 +1,56 @@
+{
+ "id": "hlth-energy-expenditure",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Energy balance",
+ "title": "Where daily energy goes",
+ "caption": "Physical activity is the most variable part.",
+ "alt": "Bar chart of share of daily energy expenditure: basal metabolic rate about 65%; physical activity about 25%; thermic effect of food about 10%.",
+ "description": [
+  "BMR about 65.",
+  "Activity about 25.",
+  "Food about 10."
+ ],
+ "terms": [
+  "Basal metabolic rate",
+  "Thermic effect of food",
+  "60–70%"
+ ],
+ "categories": [
+  "BMR",
+  "activity",
+  "digesting food"
+ ],
+ "values": [
+  65,
+  25,
+  10
+ ],
+ "range": {
+  "y": [
+   0,
+   70
+  ]
+ },
+ "ticks": [
+  10,
+  20,
+  30,
+  40,
+  50,
+  60,
+  70
+ ],
+ "axisLabels": [
+  "component",
+  "% of daily energy"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "BMR",
+   "name": "BMR is the largest part"
+  }
+ ]
+}

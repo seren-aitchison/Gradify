@@ -1,0 +1,77 @@
+{
+ "id": "hlth-veggie-types",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Vegetarian and vegan diets",
+ "title": "Types of vegetarian diet",
+ "caption": "Pescatarian is not strictly vegetarian.",
+ "alt": "Rows: lacto-ovo, dairy and eggs; lacto, dairy no eggs; pescatarian, fish; vegan, no animal products.",
+ "description": [
+  "Lacto-ovo.",
+  "Lacto.",
+  "Pescatarian.",
+  "Vegan."
+ ],
+ "terms": [
+  "Lacto-ovo vegetarian",
+  "Pescatarian",
+  "Vegan"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Lacto-ovo",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Dairy, eggs",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Lacto",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Dairy, no eggs",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Pescatarian",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Fish, no meat",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Vegan",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "No animal products",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

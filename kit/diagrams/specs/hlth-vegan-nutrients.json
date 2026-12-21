@@ -1,0 +1,59 @@
+{
+ "id": "hlth-vegan-nutrients",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Vegetarian and vegan diets",
+ "title": "Nutrients to plan in a vegan diet",
+ "caption": "B12 must come from fortified foods or supplements.",
+ "alt": "Centre: vegan diet. Arms: B12; iodine; iron and zinc; calcium; omega-3 from algal oil; vitamin D in a vegan form.",
+ "description": [
+  "B12.",
+  "Iodine.",
+  "Iron, zinc.",
+  "Calcium.",
+  "Omega-3.",
+  "D."
+ ],
+ "terms": [
+  "Vitamin B12",
+  "Iodine",
+  "algal oil",
+  "lanolin"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Vegan"
+ },
+ "arms": [
+  {
+   "label": "B12",
+   "note": "must supplement",
+   "dir": 45
+  },
+  {
+   "label": "Iodine",
+   "dir": 105
+  },
+  {
+   "label": "Iron, zinc",
+   "dir": 165
+  },
+  {
+   "label": "Calcium",
+   "note": "fortified drinks",
+   "dir": 225
+  },
+  {
+   "label": "Omega-3",
+   "note": "algal oil",
+   "dir": 285
+  },
+  {
+   "label": "Vitamin D",
+   "note": "vegan form",
+   "dir": 345
+  }
+ ]
+}

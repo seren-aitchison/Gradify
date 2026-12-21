@@ -1,0 +1,52 @@
+{
+ "id": "hlth-bmi-bands",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Energy balance",
+ "title": "Adult BMI bands",
+ "caption": "Lower thresholds apply for some ethnic groups: overweight from 23, obesity from 27.5.",
+ "alt": "From highest: 30 or more, obesity; 25 to 29.9, overweight; 18.5 to 24.9, healthy; under 18.5, underweight.",
+ "description": [
+  "Obesity.",
+  "Overweight.",
+  "Healthy.",
+  "Underweight."
+ ],
+ "terms": [
+  "BMI",
+  "18.5–24.9",
+  "Waist-to-height ratio"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "lower BMI",
+ "expect": [
+  "≥ 30",
+  "25–29.9",
+  "18.5–24.9",
+  "< 18.5"
+ ],
+ "items": [
+  {
+   "label": "≥ 30",
+   "detail": "obesity",
+   "colour": "a1"
+  },
+  {
+   "label": "25–29.9",
+   "detail": "overweight",
+   "colour": "a3"
+  },
+  {
+   "label": "18.5–24.9",
+   "detail": "healthy",
+   "colour": "a4"
+  },
+  {
+   "label": "< 18.5",
+   "detail": "underweight",
+   "colour": "a5"
+  }
+ ]
+}

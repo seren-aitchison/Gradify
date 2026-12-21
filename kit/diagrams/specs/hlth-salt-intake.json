@@ -1,0 +1,50 @@
+{
+ "id": "hlth-salt-intake",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Salt, sugar and saturated fat",
+ "title": "Salt: target and reality",
+ "caption": "About three-quarters of salt comes from processed foods.",
+ "alt": "Bar chart of daily salt: adult maximum 6 g; average UK adult intake about 8 g.",
+ "description": [
+  "Target 6.",
+  "Actual 8."
+ ],
+ "terms": [
+  "6 g a day",
+  "about 8 g"
+ ],
+ "categories": [
+  "maximum advised",
+  "average intake"
+ ],
+ "values": [
+  6,
+  8
+ ],
+ "range": {
+  "y": [
+   0,
+   10
+  ]
+ },
+ "ticks": [
+  2,
+  4,
+  6,
+  8,
+  10
+ ],
+ "axisLabels": [
+  "measure",
+  "salt g/day"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "average intake",
+   "name": "intake exceeds the maximum"
+  }
+ ]
+}

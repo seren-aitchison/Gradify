@@ -1,0 +1,64 @@
+{
+ "id": "hlth-dehydration-risk",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Water and hydration",
+ "title": "Who is at risk of dehydration",
+ "caption": "Too much water in endurance events can cause hyponatraemia.",
+ "alt": "Rows: older adults, less thirst, falls, infections, confusion; babies, high turnover, diarrhoea and vomiting; exercisers in heat.",
+ "description": [
+  "Older.",
+  "Babies.",
+  "Exercise."
+ ],
+ "terms": [
+  "Older adults",
+  "Babies and young children",
+  "hyponatraemia"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Older adults",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Less thirst: falls, confusion",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Babies, children",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Fast loss in D&V",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Exercising in heat",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Risk both ways",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "hlth-must",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Malnutrition",
+ "title": "Screening with MUST",
+ "caption": "Score 0 low risk, 1 medium, 2 or more high.",
+ "alt": "A sequence: BMI score; unplanned weight loss score; acute illness with no intake over 5 days; add up; follow local guidelines.",
+ "description": [
+  "BMI.",
+  "Weight loss.",
+  "Acute illness.",
+  "Total.",
+  "Act."
+ ],
+ "terms": [
+  "MUST",
+  "unplanned weight loss",
+  "2 or more high risk"
+ ],
+ "kind": "sequence",
+ "end": "Follow local plan",
+ "steps": [
+  {
+   "label": "BMI score",
+   "note": "0–2"
+  },
+  {
+   "label": "Weight loss score",
+   "note": "0–2"
+  },
+  {
+   "label": "Acute illness",
+   "note": "2 if no intake >5 days"
+  },
+  {
+   "label": "Add up",
+   "note": "0 low, 1 medium, 2+ high"
+  }
+ ]
+}

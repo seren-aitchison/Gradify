@@ -273303,5 +273303,3032 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "hlth-bmi-bands": {
+  "title": "Adult BMI bands",
+  "caption": "Lower thresholds apply for some ethnic groups: overweight from 23, obesity from 27.5.",
+  "alt": "From highest: 30 or more, obesity; 25 to 29.9, overweight; 18.5 to 24.9, healthy; under 18.5, underweight.",
+  "description": [
+   "Obesity.",
+   "Overweight.",
+   "Healthy.",
+   "Underweight."
+  ],
+  "course": "health",
+  "lesson": "Energy balance",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Energy balance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "≥ 30 > 25–29.9 > 18.5–24.9 > < 18.5"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-carb-types": {
+  "title": "Types of carbohydrate",
+  "caption": "Carbohydrates give about 4 kcal per gram; fibre about 2.",
+  "alt": "Rows: sugars, monosaccharides and disaccharides; starches, chains of glucose in bread, rice, potatoes; dietary fibre, resists digestion, cellulose, pectins, resistant starch.",
+  "description": [
+   "Sugars.",
+   "Starches.",
+   "Fibre."
+  ],
+  "course": "health",
+  "lesson": "Carbohydrates and dietary fibre",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Carbohydrates and dietary fibre"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-child-ages": {
+  "title": "Needs at different ages",
+  "caption": "Vitamins A, C and D are advised from 6 months to 5 years.",
+  "alt": "Rows: 1 to 5, small stomachs, regular snacks, whole milk until 2; 5 to 11, Eatwell applies; adolescents, growth spurt, more calcium and iron.",
+  "description": [
+   "1–5.",
+   "5–11.",
+   "Teens."
+  ],
+  "course": "health",
+  "lesson": "Nutrition in childhood and adolescence",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Nutrition in childhood and adolescence"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-child-interventions": {
+  "title": "Policies for children's diets",
+  "caption": "Check current law: policy on energy drinks has been changing.",
+  "alt": "Centre: children's diets. Arms: school food standards; universal infant free school meals; Healthy Start; advertising restrictions; Soft Drinks Industry Levy.",
+  "description": [
+   "Standards.",
+   "Free meals.",
+   "Healthy Start.",
+   "Adverts.",
+   "Levy."
+  ],
+  "course": "health",
+  "lesson": "Nutrition in childhood and adolescence",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Nutrition in childhood and adolescence"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "School food standards, Infant free meals, Healthy Start, Advert limits, Sugar levy"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-dehydration-risk": {
+  "title": "Who is at risk of dehydration",
+  "caption": "Too much water in endurance events can cause hyponatraemia.",
+  "alt": "Rows: older adults, less thirst, falls, infections, confusion; babies, high turnover, diarrhoea and vomiting; exercisers in heat.",
+  "description": [
+   "Older.",
+   "Babies.",
+   "Exercise."
+  ],
+  "course": "health",
+  "lesson": "Water and hydration",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Water and hydration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-diet-disease": {
+  "title": "Diet and chronic disease",
+  "caption": "Dietary patterns often show clearer links than single nutrients.",
+  "alt": "Rows: cardiovascular, salt and saturated fat raise risk, fibre and oily fish protect; type 2 diabetes, body fat, sugary drinks, DiRECT remission; cancer, processed meat Group 1, fibre protects; caries, sugar frequency.",
+  "description": [
+   "CVD.",
+   "Diabetes.",
+   "Cancer.",
+   "Caries."
+  ],
+  "course": "health",
+  "lesson": "Diet and chronic disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Diet and chronic disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-eating-disorders": {
+  "title": "Eating disorders",
+  "caption": "Eating disorders can affect anyone of any body size.",
+  "alt": "Rows: anorexia, restriction, low weight, fear of gain; bulimia, binge then compensate, often normal weight; binge eating disorder, most common; ARFID, not about body image; OSFED, just as serious.",
+  "description": [
+   "Anorexia.",
+   "Bulimia.",
+   "BED.",
+   "ARFID.",
+   "OSFED."
+  ],
+  "course": "health",
+  "lesson": "Eating disorders",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Eating disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-eatwell-limits": {
+  "title": "Eatwell: strengths and limits",
+  "caption": "Affordability is a barrier for low-income households.",
+  "alt": "Two columns. Strengths: evidence-based, simple and visual, flexible for cuisines. Limits: not under 2s, no portions or meal patterns, hard for mixed dishes.",
+  "description": [
+   "Strengths.",
+   "Limits."
+  ],
+  "course": "health",
+  "lesson": "The Eatwell Guide",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: The Eatwell Guide"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-eatwell": {
+  "title": "The Eatwell Guide",
+  "caption": "Foods high in fat, salt and sugar sit outside the guide.",
+  "alt": "Rows: fruit and vegetables, just over a third, five a day; starchy carbohydrates, just over a third, wholegrain; proteins, more beans, two fish a week; dairy, lower fat and sugar; oils, unsaturated, small amounts.",
+  "description": [
+   "Fruit, veg.",
+   "Starch.",
+   "Protein.",
+   "Dairy.",
+   "Oils."
+  ],
+  "course": "health",
+  "lesson": "The Eatwell Guide",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: The Eatwell Guide"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-ed-treatment": {
+  "title": "NICE NG69 treatments",
+  "caption": "Medical monitoring is essential because of physical risks.",
+  "alt": "Rows: children and young people with anorexia, family therapy; adults, eating-disorder-focused CBT; bulimia and binge eating, guided self-help first.",
+  "description": [
+   "Family therapy.",
+   "CBT.",
+   "Self-help."
+  ],
+  "course": "health",
+  "lesson": "Eating disorders",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Eating disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-ed-warning-signs": {
+  "title": "Warning signs",
+  "caption": "Risk factors include perfectionism, dieting, bullying and trauma.",
+  "alt": "Centre: warning signs. Arms: preoccupation with food or shape; avoiding eating with others; rapid weight change; toilet after meals; excessive exercise; secrecy and mood change.",
+  "description": [
+   "Preoccupation.",
+   "Avoiding meals.",
+   "Weight change.",
+   "Toilet.",
+   "Exercise.",
+   "Secrecy."
+  ],
+  "course": "health",
+  "lesson": "Eating disorders",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Eating disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Preoccupation, Avoids eating with others, Rapid weight change, Toilet after meals, Excess exercise, Secrecy, mood"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-energy-expenditure": {
+  "title": "Where daily energy goes",
+  "caption": "Physical activity is the most variable part.",
+  "alt": "Bar chart of share of daily energy expenditure: basal metabolic rate about 65%; physical activity about 25%; thermic effect of food about 10%.",
+  "description": [
+   "BMR about 65.",
+   "Activity about 25.",
+   "Food about 10."
+  ],
+  "course": "health",
+  "lesson": "Energy balance",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Energy balance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "BMR is the largest part",
+    "ok": true,
+    "detail": "computed BMR"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "12 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "12 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-energy-per-gram": {
+  "title": "Energy per gram",
+  "caption": "Fat gives more than twice the energy of carbohydrate or protein.",
+  "alt": "Bar chart of kcal per gram: carbohydrate 4; protein 4; alcohol 7; fat 9.",
+  "description": [
+   "Carbohydrate 4.",
+   "Protein 4.",
+   "Alcohol 7.",
+   "Fat 9."
+  ],
+  "course": "health",
+  "lesson": "Fats",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Fats"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "fat gives the most energy per gram",
+    "ok": true,
+    "detail": "computed fat"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "11 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "11 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-epic-oxford": {
+  "title": "EPIC-Oxford findings",
+  "caption": "Well-planned vegan diets can support health at every age (BDA).",
+  "alt": "Rows: vegetarians, lower ischaemic heart disease, higher haemorrhagic stroke; vegans, higher fracture risk.",
+  "description": [
+   "IHD lower.",
+   "Stroke higher.",
+   "Fractures."
+  ],
+  "course": "health",
+  "lesson": "Vegetarian and vegan diets",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Vegetarian and vegan diets"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-fat-limits": {
+  "title": "Fat recommendations",
+  "caption": "SACN, 2019.",
+  "alt": "Rows: saturated fat, no more than 10% of energy, about 30 g men, 20 g women; trans fat, no more than 2%; fish, two portions a week, one oily.",
+  "description": [
+   "Saturated.",
+   "Trans.",
+   "Fish."
+  ],
+  "course": "health",
+  "lesson": "Fats",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Fats"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-fat-soluble-vitamins": {
+  "title": "Fat-soluble vitamins",
+  "caption": "They are stored, so excess can build up: too much vitamin A harms a fetus.",
+  "alt": "Rows: A, vision, liver and orange vegetables, night blindness; D, calcium absorption, sunlight and oily fish, rickets and osteomalacia; E, antioxidant, oils and nuts; K, clotting, leafy greens.",
+  "description": [
+   "A.",
+   "D.",
+   "E.",
+   "K."
+  ],
+  "course": "health",
+  "lesson": "Vitamins",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Vitamins"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-fat-types": {
+  "title": "Types of fat",
+  "caption": "Replace saturated fat with unsaturated, not refined carbohydrate.",
+  "alt": "Rows: saturated, no double bonds, butter, lard, palm oil; monounsaturated, one double bond, olive and rapeseed oil; polyunsaturated, omega-6 and omega-3, oily fish; trans, raise LDL and lower HDL.",
+  "description": [
+   "Saturated.",
+   "Mono.",
+   "Poly.",
+   "Trans."
+  ],
+  "course": "health",
+  "lesson": "Fats",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Fats"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-fibre-age": {
+  "title": "Fibre targets by age",
+  "caption": "The average UK adult eats about 20 g, two-thirds of the 30 g target.",
+  "alt": "Bar chart of daily fibre targets: 2 to 5 years 15 g; 5 to 11 years 20 g; 11 to 16 years 25 g; adults 30 g.",
+  "description": [
+   "15.",
+   "20.",
+   "25.",
+   "30."
+  ],
+  "course": "health",
+  "lesson": "Carbohydrates and dietary fibre",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Carbohydrates and dietary fibre"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "adults need the most fibre",
+    "ok": true,
+    "detail": "computed adult"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "12 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "12 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-food-insecurity-effects": {
+  "title": "Health effects of food insecurity",
+  "caption": "Cheaper foods are often energy-dense, so obesity can rise.",
+  "alt": "Centre: food insecurity. Arms: poorer diet quality; anxiety and depression; poorer diabetes control; children's growth and learning; obesity in some groups.",
+  "description": [
+   "Diet.",
+   "Mental health.",
+   "Conditions.",
+   "Children.",
+   "Obesity."
+  ],
+  "course": "health",
+  "lesson": "Food insecurity",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Food insecurity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Poorer diet, Anxiety, depression, Worse diabetes control, Children's learning, Obesity"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-food-insecurity-scale": {
+  "title": "From worry to hunger",
+  "caption": "About 1 in 10 UK households were food insecure in 2022/23.",
+  "alt": "Increasing severity: worrying about running out; cutting meal size; skipping meals; going without food for a day.",
+  "description": [
+   "Worry.",
+   "Smaller meals.",
+   "Skipped meals.",
+   "A day without."
+  ],
+  "course": "health",
+  "lesson": "Food insecurity",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Food insecurity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Worry > Smaller meals > Skipped meals > A day without food"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-food-responses": {
+  "title": "Responding to food insecurity",
+  "caption": "Critics argue food banks treat symptoms, not causes.",
+  "alt": "Two columns. Emergency aid: food banks, pantries, community fridges. Policy: benefit levels, free school meals, Healthy Start, holiday food programme, minimum wage.",
+  "description": [
+   "Emergency.",
+   "Policy."
+  ],
+  "course": "health",
+  "lesson": "Food insecurity",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Food insecurity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-free-sugars": {
+  "title": "Free sugar or not?",
+  "caption": "SACN: free sugars no more than 5% of energy, about 30 g a day.",
+  "alt": "Two columns. Free sugars: added sugar, honey, syrups, fruit juice. Not free: sugars in intact fruit and vegetables, and in milk.",
+  "description": [
+   "Free.",
+   "Not free."
+  ],
+  "course": "health",
+  "lesson": "Carbohydrates and dietary fibre",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Carbohydrates and dietary fibre"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-hall-2019": {
+  "title": "Hall 2019: the UPF trial",
+  "caption": "20 adults, two weeks on each diet, matched for presented nutrients.",
+  "alt": "Rows: design, randomised crossover in 20 adults; result, about 500 kcal a day more on the ultra-processed diet; outcome, weight gain; limit, small and short.",
+  "description": [
+   "Design.",
+   "Result.",
+   "Outcome.",
+   "Limit."
+  ],
+  "course": "health",
+  "lesson": "Ultra-processed food",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Ultra-processed food"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-iarc-meat": {
+  "title": "IARC on meat (2015)",
+  "caption": "Group 1 means strong evidence it causes cancer, not that the risk is as large as smoking.",
+  "alt": "Two rows: processed meat, Group 1, carcinogenic; red meat, Group 2A, probably carcinogenic, for bowel cancer.",
+  "description": [
+   "Processed.",
+   "Red."
+  ],
+  "course": "health",
+  "lesson": "Diet and chronic disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Diet and chronic disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-infant-feeding": {
+  "title": "Infant feeding timeline",
+  "caption": "Start solids around 6 months, not earlier to help sleep.",
+  "alt": "In order: birth, breast milk or formula, vitamin D for breastfed babies; around 6 months, solids, allergens one at a time; under 12 months, no honey or cow's milk as main drink; under 5, no whole nuts.",
+  "description": [
+   "Birth.",
+   "6 months.",
+   "12 months.",
+   "5 years."
+  ],
+  "course": "health",
+  "lesson": "Nutrition in pregnancy and infancy",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Nutrition in pregnancy and infancy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Birth > Around 6 months > Before 12 months > Before 5 years"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-iron-absorption": {
+  "title": "Helping non-haem iron absorption",
+  "caption": "Haem iron from meat and fish is absorbed well.",
+  "alt": "Two columns. Helps: vitamin C, such as peppers or orange juice with the meal. Hinders: tea and coffee with meals, phytates.",
+  "description": [
+   "Helps.",
+   "Hinders."
+  ],
+  "course": "health",
+  "lesson": "Minerals",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Minerals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-iron-rni": {
+  "title": "Iron needs, ages 19–50",
+  "caption": "Women need more iron because of blood lost in periods.",
+  "alt": "Bar chart of iron RNI: men 8.7 mg a day; women 14.8 mg a day.",
+  "description": [
+   "Men 8.7.",
+   "Women 14.8."
+  ],
+  "course": "health",
+  "lesson": "Minerals",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Minerals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "women need more iron",
+    "ok": true,
+    "detail": "computed women"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "8 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "8 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-label-musts": {
+  "title": "What a label must show",
+  "caption": "Food Information Regulations 2014.",
+  "alt": "Rows: nutrition declaration per 100 g; ingredients in descending weight; 14 allergens emphasised; date mark, name, quantity.",
+  "description": [
+   "Nutrition.",
+   "Ingredients.",
+   "Allergens.",
+   "Date."
+  ],
+  "course": "health",
+  "lesson": "Reading food labels",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Reading food labels"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-malnutrition-forms": {
+  "title": "Forms of malnutrition",
+  "caption": "BAPEN: about 3 million people in the UK malnourished or at risk.",
+  "alt": "Two rows: undernutrition, too little energy or nutrients, weight loss and deficiencies; overnutrition, too much energy, overweight and obesity. The WHO calls both together a double burden.",
+  "description": [
+   "Under.",
+   "Over."
+  ],
+  "course": "health",
+  "lesson": "Malnutrition",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Malnutrition"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-minerals": {
+  "title": "Key minerals",
+  "caption": "More is not always better: high-dose iron is dangerous to children.",
+  "alt": "Rows: calcium, bones and clotting, RNI 700 mg; sodium, fluid balance, too much from processed food; potassium, lowers blood pressure; iodine, thyroid hormones, pregnancy; zinc, immunity, healing.",
+  "description": [
+   "Calcium.",
+   "Sodium.",
+   "Potassium.",
+   "Iodine.",
+   "Zinc."
+  ],
+  "course": "health",
+  "lesson": "Minerals",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Minerals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-must": {
+  "title": "Screening with MUST",
+  "caption": "Score 0 low risk, 1 medium, 2 or more high.",
+  "alt": "A sequence: BMI score; unplanned weight loss score; acute illness with no intake over 5 days; add up; follow local guidelines.",
+  "description": [
+   "BMI.",
+   "Weight loss.",
+   "Acute illness.",
+   "Total.",
+   "Act."
+  ],
+  "course": "health",
+  "lesson": "Malnutrition",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Malnutrition"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-ncmp": {
+  "title": "National Child Measurement Programme",
+  "caption": "Rates are about twice as high in the most deprived areas.",
+  "alt": "Two rows: Reception, age 4 to 5, around 1 in 10 with obesity; Year 6, age 10 to 11, over 1 in 5.",
+  "description": [
+   "Reception.",
+   "Year 6."
+  ],
+  "course": "health",
+  "lesson": "Nutrition in childhood and adolescence",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Nutrition in childhood and adolescence"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-nova": {
+  "title": "The NOVA classification",
+  "caption": "Groups foods by the extent and purpose of processing.",
+  "alt": "Groups: 1 unprocessed or minimal, fruit, milk, eggs; 2 culinary ingredients, oils, sugar, salt; 3 processed, cheese, tinned veg; 4 ultra-processed, industrial formulations.",
+  "description": [
+   "1.",
+   "2.",
+   "3.",
+   "4."
+  ],
+  "course": "health",
+  "lesson": "Ultra-processed food",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Ultra-processed food"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "1 Unprocessed > 2 Culinary ingredients > 3 Processed > 4 Ultra-processed"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-nutrition-evidence": {
+  "title": "Judging nutrition evidence",
+  "caption": "Strong conclusions need consistent evidence from different methods.",
+  "alt": "Rows: cohort studies, long-term associations, confounding and reporting errors; RCTs, causation, hard to run long term; Mendelian randomisation, strengthens causal inference.",
+  "description": [
+   "Cohort.",
+   "RCT.",
+   "MR."
+  ],
+  "course": "health",
+  "lesson": "Diet and chronic disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Diet and chronic disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-older-barriers": {
+  "title": "Why an older man loses weight",
+  "caption": "Bereavement, loneliness and cooking skills can all play a part.",
+  "alt": "Centre: poor intake. Arms: physical, teeth, swallowing, taste; psychological and social, bereavement, loneliness, depression; economic, income, shops; medical, illness, medicines.",
+  "description": [
+   "Physical.",
+   "Social.",
+   "Economic.",
+   "Medical."
+  ],
+  "course": "health",
+  "lesson": "Nutrition in older age",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Nutrition in older age"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Physical, Social, Economic, Medical"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-older-needs": {
+  "title": "Changing needs in older age",
+  "caption": "Older people indoors should take vitamin D all year.",
+  "alt": "Rows: energy, falls; protein, same or higher; vitamin D, skin makes less; B12, absorption falls with low acid, metformin, PPIs; fibre and fluid, constipation.",
+  "description": [
+   "Energy.",
+   "Protein.",
+   "D.",
+   "B12.",
+   "Fibre."
+  ],
+  "course": "health",
+  "lesson": "Nutrition in older age",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Nutrition in older age"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-portion-rules": {
+  "title": "What counts as a portion",
+  "caption": "At least 5 portions of fruit and vegetables a day.",
+  "alt": "Rows: fresh fruit or vegetables, 80 g; dried fruit, 30 g; juice or smoothie, 150 ml, counts once a day at most.",
+  "description": [
+   "80 g.",
+   "30 g.",
+   "150 ml once."
+  ],
+  "course": "health",
+  "lesson": "The Eatwell Guide",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: The Eatwell Guide"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-pregnancy-nutrition": {
+  "title": "Nutrition in pregnancy",
+  "caption": "Healthy Start helps pregnant women on a low income.",
+  "alt": "Rows: folic acid 400 micrograms to 12 weeks; vitamin D 10 micrograms; energy, extra 200 kcal only in the last trimester; avoid alcohol, liver, unpasteurised cheese, high-mercury fish; caffeine up to 200 mg.",
+  "description": [
+   "Folic.",
+   "D.",
+   "Energy.",
+   "Avoid.",
+   "Caffeine."
+  ],
+  "course": "health",
+  "lesson": "Nutrition in pregnancy and infancy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Nutrition in pregnancy and infancy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-protein-complementation": {
+  "title": "Complementing plant proteins",
+  "caption": "Soya and quinoa have good amino acid profiles on their own.",
+  "alt": "Rows: cereals, low in lysine; pulses, low in methionine; together, such as beans on toast, all essential amino acids.",
+  "description": [
+   "Cereals.",
+   "Pulses.",
+   "Together."
+  ],
+  "course": "health",
+  "lesson": "Protein",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Protein"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-protein-functions": {
+  "title": "What protein does",
+  "caption": "9 of the 20 amino acids are essential: they must come from food.",
+  "alt": "Centre: protein. Arms: growth and repair; enzymes; hormones such as insulin; antibodies; transport such as haemoglobin; energy if short.",
+  "description": [
+   "Repair.",
+   "Enzymes.",
+   "Hormones.",
+   "Antibodies.",
+   "Transport.",
+   "Energy."
+  ],
+  "course": "health",
+  "lesson": "Protein",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Protein"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Growth, repair, Enzymes, Hormones, Antibodies, Transport, Energy"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-protein-rni": {
+  "title": "Protein for a 70 kg adult",
+  "caption": "Needs rise in growth, pregnancy, breastfeeding and recovery.",
+  "alt": "Rows: RNI 0.75 g per kg per day; weight 70 kg; 0.75 times 70 is 52.5 g a day.",
+  "description": [
+   "0.75 g/kg.",
+   "70 kg.",
+   "52.5 g."
+  ],
+  "course": "health",
+  "lesson": "Protein",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Protein"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "1 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-refeeding": {
+  "title": "Refeeding syndrome",
+  "caption": "NICE CG32: identify those at risk and feed cautiously.",
+  "alt": "A sequence: severe malnutrition; eating restarts; rapid electrolyte shifts, low phosphate; heart failure and death.",
+  "description": [
+   "Malnourished.",
+   "Feeding.",
+   "Low phosphate.",
+   "Heart failure."
+  ],
+  "course": "health",
+  "lesson": "Malnutrition",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Malnutrition"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-salt-intake": {
+  "title": "Salt: target and reality",
+  "caption": "About three-quarters of salt comes from processed foods.",
+  "alt": "Bar chart of daily salt: adult maximum 6 g; average UK adult intake about 8 g.",
+  "description": [
+   "Target 6.",
+   "Actual 8."
+  ],
+  "course": "health",
+  "lesson": "Salt, sugar and saturated fat",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Salt, sugar and saturated fat"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "intake exceeds the maximum",
+    "ok": true,
+    "detail": "computed average intake"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "9 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "9 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-sarcopenia": {
+  "title": "Sarcopenia",
+  "caption": "Resistance exercise is the most effective intervention.",
+  "alt": "A sequence: loss of muscle mass and strength; falls; frailty; loss of independence.",
+  "description": [
+   "Muscle loss.",
+   "Falls.",
+   "Frailty.",
+   "Dependence."
+  ],
+  "course": "health",
+  "lesson": "Nutrition in older age",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Nutrition in older age"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-solids-readiness": {
+  "title": "Signs a baby is ready for solids",
+  "caption": "At 4 months these signs are usually absent; baby rice won't help sleep.",
+  "alt": "Rows: sits up; holds head steady; swallows food rather than pushing it out.",
+  "description": [
+   "Sits.",
+   "Head.",
+   "Swallows."
+  ],
+  "course": "health",
+  "lesson": "Nutrition in pregnancy and infancy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Nutrition in pregnancy and infancy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-ssf-effects": {
+  "title": "Salt, sugar, saturated fat",
+  "caption": "Salt = sodium × 2.5.",
+  "alt": "Rows: salt, max 6 g, raises blood pressure; free sugars, max 5% energy, decay and obesity; saturated fat, max 10% energy, raises LDL.",
+  "description": [
+   "Salt.",
+   "Sugar.",
+   "Sat fat."
+  ],
+  "course": "health",
+  "lesson": "Salt, sugar and saturated fat",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Salt, sugar and saturated fat"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-sugar-levy": {
+  "title": "The Soft Drinks Industry Levy",
+  "caption": "Many manufacturers reformulated before it started in April 2018.",
+  "alt": "Rows: under 5 g sugar per 100 ml, no levy; 5 g or more, lower charge; 8 g or more, higher charge.",
+  "description": [
+   "Under 5.",
+   "5 or more.",
+   "8 or more."
+  ],
+  "course": "health",
+  "lesson": "Salt, sugar and saturated fat",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Salt, sugar and saturated fat"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-tee-pal": {
+  "title": "Energy need = BMR × PAL",
+  "caption": "For a BMR of 1,500 kcal, PAL 1.6 gives 2,400 kcal a day.",
+  "alt": "Graph of total energy expenditure against physical activity level for a BMR of 1,500 kcal: a straight line through 2,100 at PAL 1.4 and 2,400 at 1.6.",
+  "description": [
+   "Straight line: 1,500 kcal per unit of PAL.",
+   "PAL 1.4: 2,100 kcal.",
+   "PAL 1.6: 2,400 kcal."
+  ],
+  "course": "health",
+  "lesson": "Energy balance",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Energy balance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "PAL 1.6 gives 2,400 kcal",
+    "ok": true,
+    "detail": "y(1.6) = 2400"
+   },
+   {
+    "name": "PAL 1.4 gives 2,100 kcal",
+    "ok": true,
+    "detail": "y(1.4) = 2100"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "hlth-traffic-lights": {
+  "title": "Traffic-light thresholds per 100 g",
+  "caption": "Red is high, green is low.",
+  "alt": "Rows: fat, high over 17.5 g, low 3 g or less; saturates, over 5 g, 1.5 g; sugars, over 22.5 g, 5 g; salt, over 1.5 g, 0.3 g.",
+  "description": [
+   "Fat.",
+   "Saturates.",
+   "Sugars.",
+   "Salt."
+  ],
+  "course": "health",
+  "lesson": "Reading food labels",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Reading food labels"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-upf-debate": {
+  "title": "Why UPF is debated",
+  "caption": "SACN (2023): associations concerning, evidence limited.",
+  "alt": "Two columns. Concern: observational links with obesity, diabetes, CVD, death; energy-dense, eaten quickly. Caution: NOVA broad, hard to separate processing from nutrients, some UPFs healthy such as wholemeal bread.",
+  "description": [
+   "Concern.",
+   "Caution."
+  ],
+  "course": "health",
+  "lesson": "Ultra-processed food",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Ultra-processed food"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-use-by-best-before": {
+  "title": "Use by or best before",
+  "caption": "Eggs shouldn't be eaten after their best before date.",
+  "alt": "Two rows: use by, safety, don't eat after; best before, quality, may be safe after.",
+  "description": [
+   "Use by.",
+   "Best before."
+  ],
+  "course": "health",
+  "lesson": "Reading food labels",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Reading food labels"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-vegan-nutrients": {
+  "title": "Nutrients to plan in a vegan diet",
+  "caption": "B12 must come from fortified foods or supplements.",
+  "alt": "Centre: vegan diet. Arms: B12; iodine; iron and zinc; calcium; omega-3 from algal oil; vitamin D in a vegan form.",
+  "description": [
+   "B12.",
+   "Iodine.",
+   "Iron, zinc.",
+   "Calcium.",
+   "Omega-3.",
+   "D."
+  ],
+  "course": "health",
+  "lesson": "Vegetarian and vegan diets",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Vegetarian and vegan diets"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "B12, Iodine, Iron, zinc, Calcium, Omega-3, Vitamin D"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-veggie-types": {
+  "title": "Types of vegetarian diet",
+  "caption": "Pescatarian is not strictly vegetarian.",
+  "alt": "Rows: lacto-ovo, dairy and eggs; lacto, dairy no eggs; pescatarian, fish; vegan, no animal products.",
+  "description": [
+   "Lacto-ovo.",
+   "Lacto.",
+   "Pescatarian.",
+   "Vegan."
+  ],
+  "course": "health",
+  "lesson": "Vegetarian and vegan diets",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Vegetarian and vegan diets"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-vitamin-d-advice": {
+  "title": "Who needs vitamin D?",
+  "caption": "SACN (2016): 10 micrograms a day for everyone over 1.",
+  "alt": "Rows: everyone, consider a supplement in autumn and winter; little sun or darker skin, all year; women planning pregnancy, folic acid 400 micrograms until 12 weeks.",
+  "description": [
+   "Everyone winter.",
+   "All year groups.",
+   "Folic acid."
+  ],
+  "course": "health",
+  "lesson": "Vitamins",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Vitamins"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-water-balance": {
+  "title": "Water in and out",
+  "caption": "ADH concentrates urine when the blood is too concentrated.",
+  "alt": "Two columns. Inputs: drinks, water in food about 20%, metabolic water. Outputs: urine, sweat, breathing, faeces.",
+  "description": [
+   "In.",
+   "Out."
+  ],
+  "course": "health",
+  "lesson": "Water and hydration",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Water and hydration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-water-efsa": {
+  "title": "Total water a day (EFSA)",
+  "caption": "From food and drink; more in heat, exercise, fever and breastfeeding.",
+  "alt": "Bar chart of total daily water: women 2.0 litres; men 2.5 litres.",
+  "description": [
+   "Women 2.0.",
+   "Men 2.5."
+  ],
+  "course": "health",
+  "lesson": "Water and hydration",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Water and hydration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "men need more",
+    "ok": true,
+    "detail": "computed men"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "10 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "10 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-water-soluble-vitamins": {
+  "title": "Water-soluble vitamins",
+  "caption": "Not stored, and easily lost in cooking water.",
+  "alt": "Rows: thiamin, beriberi; niacin, pellagra; folate, megaloblastic anaemia and neural tube defects; B12, animal foods, anaemia and nerve damage; C, collagen, scurvy.",
+  "description": [
+   "Thiamin.",
+   "Niacin.",
+   "Folate.",
+   "B12.",
+   "C."
+  ],
+  "course": "health",
+  "lesson": "Vitamins",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u03.js: Vitamins"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

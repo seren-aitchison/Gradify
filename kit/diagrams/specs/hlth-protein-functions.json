@@ -1,0 +1,57 @@
+{
+ "id": "hlth-protein-functions",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Protein",
+ "title": "What protein does",
+ "caption": "9 of the 20 amino acids are essential: they must come from food.",
+ "alt": "Centre: protein. Arms: growth and repair; enzymes; hormones such as insulin; antibodies; transport such as haemoglobin; energy if short.",
+ "description": [
+  "Repair.",
+  "Enzymes.",
+  "Hormones.",
+  "Antibodies.",
+  "Transport.",
+  "Energy."
+ ],
+ "terms": [
+  "amino acids",
+  "9 are essential",
+  "antibodies"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Protein"
+ },
+ "arms": [
+  {
+   "label": "Growth, repair",
+   "dir": 45
+  },
+  {
+   "label": "Enzymes",
+   "dir": 105
+  },
+  {
+   "label": "Hormones",
+   "note": "insulin",
+   "dir": 165
+  },
+  {
+   "label": "Antibodies",
+   "dir": 225
+  },
+  {
+   "label": "Transport",
+   "note": "haemoglobin",
+   "dir": 285
+  },
+  {
+   "label": "Energy",
+   "note": "if short",
+   "dir": 345
+  }
+ ]
+}

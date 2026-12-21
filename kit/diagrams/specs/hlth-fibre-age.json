@@ -1,0 +1,58 @@
+{
+ "id": "hlth-fibre-age",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Carbohydrates and dietary fibre",
+ "title": "Fibre targets by age",
+ "caption": "The average UK adult eats about 20 g, two-thirds of the 30 g target.",
+ "alt": "Bar chart of daily fibre targets: 2 to 5 years 15 g; 5 to 11 years 20 g; 11 to 16 years 25 g; adults 30 g.",
+ "description": [
+  "15.",
+  "20.",
+  "25.",
+  "30."
+ ],
+ "terms": [
+  "30 g of fibre a day",
+  "15 g at 2–5 years",
+  "about 20 g a day"
+ ],
+ "categories": [
+  "2–5 y",
+  "5–11 y",
+  "11–16 y",
+  "adult"
+ ],
+ "values": [
+  15,
+  20,
+  25,
+  30
+ ],
+ "range": {
+  "y": [
+   0,
+   30
+  ]
+ },
+ "ticks": [
+  5,
+  10,
+  15,
+  20,
+  25,
+  30
+ ],
+ "axisLabels": [
+  "age",
+  "fibre g/day"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "adult",
+   "name": "adults need the most fibre"
+  }
+ ]
+}

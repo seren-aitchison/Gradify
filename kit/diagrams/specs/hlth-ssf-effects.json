@@ -1,0 +1,64 @@
+{
+ "id": "hlth-ssf-effects",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Salt, sugar and saturated fat",
+ "title": "Salt, sugar, saturated fat",
+ "caption": "Salt = sodium × 2.5.",
+ "alt": "Rows: salt, max 6 g, raises blood pressure; free sugars, max 5% energy, decay and obesity; saturated fat, max 10% energy, raises LDL.",
+ "description": [
+  "Salt.",
+  "Sugar.",
+  "Sat fat."
+ ],
+ "terms": [
+  "raises blood pressure",
+  "LDL cholesterol",
+  "sodium × 2.5"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Salt ≤6 g",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Raises blood pressure",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Free sugars ≤5%",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Decay, obesity",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Saturated fat ≤10%",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Raises LDL",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

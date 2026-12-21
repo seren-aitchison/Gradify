@@ -1,0 +1,53 @@
+{
+ "id": "hlth-infant-feeding",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Nutrition in pregnancy and infancy",
+ "title": "Infant feeding timeline",
+ "caption": "Start solids around 6 months, not earlier to help sleep.",
+ "alt": "In order: birth, breast milk or formula, vitamin D for breastfed babies; around 6 months, solids, allergens one at a time; under 12 months, no honey or cow's milk as main drink; under 5, no whole nuts.",
+ "description": [
+  "Birth.",
+  "6 months.",
+  "12 months.",
+  "5 years."
+ ],
+ "terms": [
+  "exclusive breastfeeding",
+  "around 6 months",
+  "honey under 12 months",
+  "whole nuts under 5"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "older",
+ "expect": [
+  "Birth",
+  "Around 6 months",
+  "Before 12 months",
+  "Before 5 years"
+ ],
+ "items": [
+  {
+   "label": "Birth",
+   "detail": "breast milk; vitamin D",
+   "colour": "a1"
+  },
+  {
+   "label": "Around 6 months",
+   "detail": "start solids",
+   "colour": "a3"
+  },
+  {
+   "label": "Before 12 months",
+   "detail": "no honey, no cow's milk drink",
+   "colour": "a4"
+  },
+  {
+   "label": "Before 5 years",
+   "detail": "no whole nuts",
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "hlth-vitamin-d-advice",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Vitamins",
+ "title": "Who needs vitamin D?",
+ "caption": "SACN (2016): 10 micrograms a day for everyone over 1.",
+ "alt": "Rows: everyone, consider a supplement in autumn and winter; little sun or darker skin, all year; women planning pregnancy, folic acid 400 micrograms until 12 weeks.",
+ "description": [
+  "Everyone winter.",
+  "All year groups.",
+  "Folic acid."
+ ],
+ "terms": [
+  "10 micrograms a day",
+  "400 micrograms a day",
+  "darker skin"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Everyone",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Vitamin D in autumn, winter",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Little sun, darker skin",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Vitamin D all year",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Planning pregnancy",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Folic acid 400 µg",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

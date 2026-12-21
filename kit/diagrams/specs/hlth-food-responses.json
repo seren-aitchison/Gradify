@@ -1,0 +1,75 @@
+{
+ "id": "hlth-food-responses",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Food insecurity",
+ "title": "Responding to food insecurity",
+ "caption": "Critics argue food banks treat symptoms, not causes.",
+ "alt": "Two columns. Emergency aid: food banks, pantries, community fridges. Policy: benefit levels, free school meals, Healthy Start, holiday food programme, minimum wage.",
+ "description": [
+  "Emergency.",
+  "Policy."
+ ],
+ "terms": [
+  "Emergency food aid",
+  "Trussell Trust",
+  "Holiday Activities and Food"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Emergency",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Policy",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Food banks",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Benefit levels",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Pantries",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Free school meals",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Community fridges",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Minimum wage",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

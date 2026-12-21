@@ -1,0 +1,91 @@
+{
+ "id": "hlth-eating-disorders",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Eating disorders",
+ "title": "Eating disorders",
+ "caption": "Eating disorders can affect anyone of any body size.",
+ "alt": "Rows: anorexia, restriction, low weight, fear of gain; bulimia, binge then compensate, often normal weight; binge eating disorder, most common; ARFID, not about body image; OSFED, just as serious.",
+ "description": [
+  "Anorexia.",
+  "Bulimia.",
+  "BED.",
+  "ARFID.",
+  "OSFED."
+ ],
+ "terms": [
+  "Anorexia nervosa",
+  "Bulimia nervosa",
+  "Binge eating disorder",
+  "ARFID"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Anorexia",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Restriction, low weight",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Bulimia",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Binge then compensate",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Binge eating disorder",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Most common",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "ARFID",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Not body image",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "OSFED",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Just as serious",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

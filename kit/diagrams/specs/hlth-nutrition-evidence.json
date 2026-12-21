@@ -1,0 +1,64 @@
+{
+ "id": "hlth-nutrition-evidence",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Diet and chronic disease",
+ "title": "Judging nutrition evidence",
+ "caption": "Strong conclusions need consistent evidence from different methods.",
+ "alt": "Rows: cohort studies, long-term associations, confounding and reporting errors; RCTs, causation, hard to run long term; Mendelian randomisation, strengthens causal inference.",
+ "description": [
+  "Cohort.",
+  "RCT.",
+  "MR."
+ ],
+ "terms": [
+  "Observational cohort studies",
+  "Randomised controlled trials",
+  "Mendelian randomisation"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cohort",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Decades; confounding",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "RCT",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Causal; hard long-term",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Mendelian randomisation",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Stronger causal clues",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

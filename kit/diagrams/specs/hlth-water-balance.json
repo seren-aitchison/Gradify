@@ -1,0 +1,75 @@
+{
+ "id": "hlth-water-balance",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Water and hydration",
+ "title": "Water in and out",
+ "caption": "ADH concentrates urine when the blood is too concentrated.",
+ "alt": "Two columns. Inputs: drinks, water in food about 20%, metabolic water. Outputs: urine, sweat, breathing, faeces.",
+ "description": [
+  "In.",
+  "Out."
+ ],
+ "terms": [
+  "Inputs",
+  "Outputs",
+  "metabolic water"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "In",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Out",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Drinks",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Urine",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Food (~20%)",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Sweat",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Metabolic water",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Breath, faeces",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

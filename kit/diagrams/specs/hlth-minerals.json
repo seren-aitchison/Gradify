@@ -1,0 +1,91 @@
+{
+ "id": "hlth-minerals",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u03",
+ "lesson": "Minerals",
+ "title": "Key minerals",
+ "caption": "More is not always better: high-dose iron is dangerous to children.",
+ "alt": "Rows: calcium, bones and clotting, RNI 700 mg; sodium, fluid balance, too much from processed food; potassium, lowers blood pressure; iodine, thyroid hormones, pregnancy; zinc, immunity, healing.",
+ "description": [
+  "Calcium.",
+  "Sodium.",
+  "Potassium.",
+  "Iodine.",
+  "Zinc."
+ ],
+ "terms": [
+  "Calcium",
+  "Sodium",
+  "Potassium",
+  "Iodine"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Calcium",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Bones; RNI 700 mg",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sodium",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Too much: processed",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Potassium",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Lowers BP",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Iodine",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Thyroid; pregnancy",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Zinc",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Immunity, healing",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}
