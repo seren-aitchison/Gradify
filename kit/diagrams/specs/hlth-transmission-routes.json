@@ -1,0 +1,60 @@
+{
+ "id": "hlth-transmission-routes",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Pathogens and how infections spread",
+ "title": "Six routes of transmission",
+ "caption": "Knowing the route tells you which precaution breaks it.",
+ "alt": "Centre: pathogen. Arms: direct contact; indirect contact via fomites; respiratory droplets and aerosols; faecal–oral; blood-borne; vectors such as mosquitoes and ticks.",
+ "description": [
+  "Direct.",
+  "Fomites.",
+  "Droplets.",
+  "Faecal–oral.",
+  "Blood-borne.",
+  "Vectors."
+ ],
+ "terms": [
+  "Direct contact",
+  "fomites",
+  "Faecal–oral",
+  "Blood-borne",
+  "Vectors"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Pathogen"
+ },
+ "arms": [
+  {
+   "label": "Direct contact",
+   "dir": 0
+  },
+  {
+   "label": "Fomites",
+   "note": "door handles",
+   "dir": 60
+  },
+  {
+   "label": "Droplets, aerosols",
+   "dir": 120
+  },
+  {
+   "label": "Faecal–oral",
+   "note": "norovirus",
+   "dir": 180
+  },
+  {
+   "label": "Blood-borne",
+   "note": "hep B, HIV",
+   "dir": 240
+  },
+  {
+   "label": "Vectors",
+   "note": "mosquitoes, ticks",
+   "dir": 300
+  }
+ ]
+}

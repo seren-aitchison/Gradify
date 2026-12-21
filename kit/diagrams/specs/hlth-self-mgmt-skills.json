@@ -1,0 +1,51 @@
+{
+ "id": "hlth-self-mgmt-skills",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Self-management and supported self-care",
+ "title": "Core self-management skills",
+ "caption": "Greater patient activation tends to mean better outcomes.",
+ "alt": "Centre: self-management. Arms: problem-solving; decision-making; using resources; partnership; action planning.",
+ "description": [
+  "Problems.",
+  "Decisions.",
+  "Resources.",
+  "Partnership.",
+  "Action plans."
+ ],
+ "terms": [
+  "Problem-solving",
+  "decision-making",
+  "partnership",
+  "Action planning"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Self-management"
+ },
+ "arms": [
+  {
+   "label": "Problem-solving",
+   "dir": 0
+  },
+  {
+   "label": "Decision-making",
+   "dir": 72
+  },
+  {
+   "label": "Resources",
+   "dir": 144
+  },
+  {
+   "label": "Partnership",
+   "dir": 216
+  },
+  {
+   "label": "Action planning",
+   "note": "small goals",
+   "dir": 288
+  }
+ ]
+}

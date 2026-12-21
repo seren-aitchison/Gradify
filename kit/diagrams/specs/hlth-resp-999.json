@@ -1,0 +1,77 @@
+{
+ "id": "hlth-resp-999",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Chronic respiratory disease: asthma and COPD",
+ "title": "When to get urgent help",
+ "caption": "Annual reviews check inhaler technique and update action plans.",
+ "alt": "Rows: asthma, reliever not helping; asthma, too breathless to speak, eat or sleep; asthma, blue lips, call 999; COPD exacerbation, much worse breathlessness, confusion or chest pain.",
+ "description": [
+  "Reliever.",
+  "Breathless.",
+  "Blue lips.",
+  "COPD."
+ ],
+ "terms": [
+  "reliever inhaler",
+  "exacerbation",
+  "call 999"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Reliever not helping",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Urgent help",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Can't speak, eat, sleep",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Urgent help",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Blue lips",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Call 999",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "COPD exacerbation",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Urgent medical help",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

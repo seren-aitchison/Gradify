@@ -1,0 +1,36 @@
+{
+ "id": "hlth-vaccine-memory",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Vaccination and herd immunity",
+ "title": "How a vaccine works",
+ "caption": "Later exposure triggers a faster, stronger response.",
+ "alt": "Steps: harmless antigen given, such as inactivated virus, protein or mRNA; immune system makes antibodies; memory cells are kept; on real exposure, fast strong response.",
+ "description": [
+  "Antigen.",
+  "Antibodies.",
+  "Memory cells.",
+  "Fast response."
+ ],
+ "terms": [
+  "memory cells",
+  "mRNA",
+  "antibodies"
+ ],
+ "kind": "chain",
+ "end": "Fast response on exposure",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "Harmless antigen",
+   "note": "inactivated, protein, mRNA"
+  },
+  {
+   "label": "Antibodies made"
+  },
+  {
+   "label": "Memory cells kept"
+  }
+ ]
+}

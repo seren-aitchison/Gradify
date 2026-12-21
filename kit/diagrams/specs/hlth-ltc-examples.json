@@ -1,0 +1,54 @@
+{
+ "id": "hlth-ltc-examples",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "What a long-term condition is",
+ "title": "Long-term conditions",
+ "caption": "Cannot currently be cured but can be controlled.",
+ "alt": "Centre: long-term condition. Arms: diabetes; asthma and COPD; heart disease; arthritis; epilepsy; dementia and mental health.",
+ "description": [
+  "Diabetes.",
+  "Asthma.",
+  "Heart.",
+  "Arthritis.",
+  "Epilepsy.",
+  "Dementia."
+ ],
+ "terms": [
+  "long-term condition",
+  "arthritis",
+  "epilepsy"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Long-term condition"
+ },
+ "arms": [
+  {
+   "label": "Diabetes",
+   "dir": 0
+  },
+  {
+   "label": "Asthma, COPD",
+   "dir": 60
+  },
+  {
+   "label": "Heart disease",
+   "dir": 120
+  },
+  {
+   "label": "Arthritis",
+   "dir": 180
+  },
+  {
+   "label": "Epilepsy",
+   "dir": 240
+  },
+  {
+   "label": "Dementia, mental health",
+   "dir": 300
+  }
+ ]
+}

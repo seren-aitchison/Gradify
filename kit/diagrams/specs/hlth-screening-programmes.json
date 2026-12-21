@@ -1,0 +1,64 @@
+{
+ "id": "hlth-screening-programmes",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Cancer: causes and prevention",
+ "title": "Three cancer screening programmes",
+ "caption": "Report new lumps, bleeding, persistent cough or changing moles to a GP.",
+ "alt": "Rows: bowel, home test kit; breast, mammograms for women aged 50 to 71; cervical, HPV testing aged 25 to 64.",
+ "description": [
+  "Bowel.",
+  "Breast.",
+  "Cervical."
+ ],
+ "terms": [
+  "Bowel screening",
+  "Breast screening",
+  "Cervical screening"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Bowel",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Home test kit",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Breast",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Mammogram, 50 to 71",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Cervical",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "HPV test, 25 to 64",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "id": "hlth-herd-threshold",
+ "renderer": "graph",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Vaccination and herd immunity",
+ "title": "Herd immunity threshold",
+ "caption": "The threshold is about 1 − 1 ÷ R0: the more infectious the disease, the higher the coverage needed.",
+ "alt": "Graph of herd immunity threshold against R0 from 1 to 20: rises steeply then levels towards 1; R0 of 15 gives about 0.93, measles range needs about 95% coverage.",
+ "description": [
+  "Threshold rises with R0.",
+  "Levels off towards 100%.",
+  "Measles R0 12–18 needs about 95%."
+ ],
+ "terms": [
+  "herd immunity threshold",
+  "1 − 1 ÷ R_{0}",
+  "95%"
+ ],
+ "range": {
+  "x": [
+   0,
+   20
+  ],
+  "y": [
+   0,
+   1
+  ]
+ },
+ "ticks": [
+  [
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   20
+  ],
+  [
+   0.25,
+   0.5,
+   0.75,
+   1
+  ]
+ ],
+ "height": [
+  340,
+  320
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "R0",
+  "share immune needed"
+ ],
+ "curves": [
+  {
+   "expr": "1-1/x",
+   "colour": "a1",
+   "domain": [
+    1,
+    20
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 2,
+   "y": 0.5,
+   "label": "R0 2: 50%"
+  },
+  {
+   "x": 15,
+   "y": 0.9333,
+   "label": "measles"
+  }
+ ],
+ "checks": [
+  {
+   "type": "point",
+   "expr": "1-1/x",
+   "x": 15,
+   "y": 0.9333,
+   "name": "R0 15 needs about 93%"
+  },
+  {
+   "type": "point",
+   "expr": "1-1/x",
+   "x": 2,
+   "y": 0.5,
+   "name": "R0 2 needs 50%"
+  }
+ ]
+}

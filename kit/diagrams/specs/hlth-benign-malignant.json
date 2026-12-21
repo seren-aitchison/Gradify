@@ -1,0 +1,63 @@
+{
+ "id": "hlth-benign-malignant",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Cancer: causes and prevention",
+ "title": "Benign or malignant?",
+ "caption": "Malignant tumours can metastasise through blood or lymph.",
+ "alt": "Two columns. Benign: does not spread, does not invade. Malignant: invades nearby tissue, metastasises.",
+ "description": [
+  "Benign.",
+  "Malignant."
+ ],
+ "terms": [
+  "Malignant",
+  "benign",
+  "metastasise"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Benign",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Malignant",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Stays put",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Invades nearby tissue",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Does not spread",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Spreads via blood, lymph",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

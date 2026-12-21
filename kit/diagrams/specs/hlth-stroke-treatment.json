@@ -1,0 +1,77 @@
+{
+ "id": "hlth-stroke-treatment",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Stroke",
+ "title": "Why speed matters",
+ "caption": "Both treatments work best the sooner they are started.",
+ "alt": "Rows: thrombolysis, clot-busting drug within hours; thrombectomy, clot removal for large blockages; stroke unit, specialist team; rehabilitation, physio, OT, speech therapy.",
+ "description": [
+  "Thrombolysis.",
+  "Thrombectomy.",
+  "Stroke unit.",
+  "Rehab."
+ ],
+ "terms": [
+  "thrombolysis",
+  "thrombectomy",
+  "Stroke units"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Thrombolysis",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Clot-busting, within hours",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Thrombectomy",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Clot removal",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Stroke unit",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Specialist team",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Rehabilitation",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Physio, OT, speech",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

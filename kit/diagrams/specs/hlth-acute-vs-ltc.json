@@ -1,0 +1,75 @@
+{
+ "id": "hlth-acute-vs-ltc",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "What a long-term condition is",
+ "title": "Acute care versus long-term condition care",
+ "caption": "Personalised care plans set goals agreed between the person and professionals.",
+ "alt": "Two columns. Acute: treats quickly, aims for cure, e.g. setting a broken bone. Long-term: ongoing, maintains health and quality of life, relies on daily self-management, in primary care and community.",
+ "description": [
+  "Acute.",
+  "Long-term."
+ ],
+ "terms": [
+  "Acute care",
+  "Long-term condition care",
+  "Personalised care plans"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Acute",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Long-term",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Quick treatment",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Ongoing",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Aims to cure",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Quality of life",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Professional-led",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Self-managed daily",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

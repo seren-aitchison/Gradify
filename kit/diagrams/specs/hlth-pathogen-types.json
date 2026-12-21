@@ -1,0 +1,78 @@
+{
+ "id": "hlth-pathogen-types",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Pathogens and how infections spread",
+ "title": "Four types of pathogen",
+ "caption": "Antibiotics treat many bacterial infections but do not work against viruses.",
+ "alt": "Rows: bacteria, single-celled, for example tuberculosis and Salmonella, antibiotics; viruses, reproduce only inside host cells, for example flu and measles; fungi, for example athlete's foot and thrush; parasites, for example malaria and worms.",
+ "description": [
+  "Bacteria.",
+  "Viruses.",
+  "Fungi.",
+  "Parasites."
+ ],
+ "terms": [
+  "Bacteria",
+  "Viruses",
+  "Fungi",
+  "Parasites"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Bacteria",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "TB, Salmonella: antibiotics",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Viruses",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Flu, measles: no antibiotics",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Fungi",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Athlete's foot, thrush",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Parasites",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Malaria, worms",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

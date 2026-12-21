@@ -1,0 +1,75 @@
+{
+ "id": "hlth-obesity-levels",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Obesity",
+ "title": "Population or individual action",
+ "caption": "Foresight (2007) mapped over 100 interacting causes of an obesogenic environment.",
+ "alt": "Two columns. Population: Soft Drinks Industry Levy, promotion restrictions, active travel. Individual: weight management services, behavioural programmes, medicines and surgery.",
+ "description": [
+  "Population.",
+  "Individual."
+ ],
+ "terms": [
+  "obesogenic",
+  "Soft Drinks Industry Levy",
+  "Foresight report"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Population",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Individual",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sugar levy (2018)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Weight management",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Promotion limits",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Behavioural programmes",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Active travel",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Medicines, surgery",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

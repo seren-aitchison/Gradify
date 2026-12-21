@@ -1,0 +1,55 @@
+{
+ "id": "hlth-asthma-triggers",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Chronic respiratory disease: asthma and COPD",
+ "title": "Common asthma triggers",
+ "caption": "A written asthma action plan helps people control symptoms.",
+ "alt": "Centre: airways narrow. Arms: colds; pollen; house dust mites; animal fur; smoke; cold air and exercise.",
+ "description": [
+  "Colds.",
+  "Pollen.",
+  "Dust mites.",
+  "Fur.",
+  "Smoke.",
+  "Cold air."
+ ],
+ "terms": [
+  "triggers",
+  "pollen",
+  "house dust mites",
+  "asthma action plan"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Airways narrow"
+ },
+ "arms": [
+  {
+   "label": "Colds",
+   "dir": 0
+  },
+  {
+   "label": "Pollen",
+   "dir": 60
+  },
+  {
+   "label": "Dust mites",
+   "dir": 120
+  },
+  {
+   "label": "Animal fur",
+   "dir": 180
+  },
+  {
+   "label": "Smoke",
+   "dir": 240
+  },
+  {
+   "label": "Cold air, exercise",
+   "dir": 300
+  }
+ ]
+}

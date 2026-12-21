@@ -1,0 +1,48 @@
+{
+ "id": "hlth-lancet-dementia",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Dementia",
+ "title": "Potentially preventable dementia",
+ "caption": "Lancet Commission 2024: 14 modifiable risk factors.",
+ "alt": "Bar chart of share of dementia cases: about 45% could in theory be prevented or delayed; about 55% not attributable to these factors.",
+ "description": [
+  "Modifiable 45.",
+  "Other 55."
+ ],
+ "terms": [
+  "45%",
+  "14 modifiable risk factors"
+ ],
+ "categories": [
+  "14 modifiable factors",
+  "other causes"
+ ],
+ "values": [
+  45,
+  55
+ ],
+ "range": {
+  "y": [
+   0,
+   60
+  ]
+ },
+ "ticks": [
+  20,
+  40,
+  60
+ ],
+ "axisLabels": [
+  "share",
+  "% of cases"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "other causes",
+   "name": "slightly over half are not from modifiable factors"
+  }
+ ]
+}

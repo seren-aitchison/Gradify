@@ -1,0 +1,51 @@
+{
+ "id": "hlth-diabetes-checks",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Type 2 diabetes",
+ "title": "Annual diabetes checks",
+ "caption": "DiRECT: almost half were in remission after a year on a low-calorie programme.",
+ "alt": "Centre: annual review. Arms: eyes; feet; kidneys; blood pressure; cholesterol.",
+ "description": [
+  "Eyes.",
+  "Feet.",
+  "Kidneys.",
+  "BP.",
+  "Cholesterol."
+ ],
+ "terms": [
+  "annual checks",
+  "DiRECT",
+  "remission"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Annual review"
+ },
+ "arms": [
+  {
+   "label": "Eyes",
+   "note": "sight loss",
+   "dir": 0
+  },
+  {
+   "label": "Feet",
+   "note": "ulcers",
+   "dir": 72
+  },
+  {
+   "label": "Kidneys",
+   "dir": 144
+  },
+  {
+   "label": "Blood pressure",
+   "dir": 216
+  },
+  {
+   "label": "Cholesterol",
+   "dir": 288
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "hlth-heart-attack-999",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Cardiovascular disease",
+ "title": "When to call 999",
+ "caption": "These may be signs of a heart attack.",
+ "alt": "Rows: chest pain that is crushing; spreads to arm, jaw or back; with breathlessness; with sweating or nausea.",
+ "description": [
+  "Crushing.",
+  "Spreading.",
+  "Breathless.",
+  "Sweating."
+ ],
+ "terms": [
+  "Call 999",
+  "crushing",
+  "breathlessness"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Chest pain",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Crushing",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Spreads",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Arm, jaw or back",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "With",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Breathlessness",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Also",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Sweating, nausea",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

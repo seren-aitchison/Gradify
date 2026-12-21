@@ -1,0 +1,90 @@
+{
+ "id": "hlth-break-links",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Breaking the chain of infection",
+ "title": "Breaking each link",
+ "caption": "Hand hygiene is the single most important measure.",
+ "alt": "Rows: reservoir, cleaning and disinfection; portal of exit, cover coughs and sneezes; transmission, hand hygiene; portal of entry, dressings and aseptic technique; host, vaccination and nutrition.",
+ "description": [
+  "Clean.",
+  "Cover.",
+  "Hands.",
+  "Dressings.",
+  "Vaccinate."
+ ],
+ "terms": [
+  "hand hygiene",
+  "aseptic technique",
+  "Cleaning and disinfection"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Reservoir",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Clean and disinfect",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Portal of exit",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Cover coughs",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Transmission",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Hand hygiene",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Portal of entry",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Dressings, aseptic technique",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Host",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Vaccination, nutrition",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

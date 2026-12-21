@@ -1,0 +1,55 @@
+{
+ "id": "hlth-four-ts",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Type 1 diabetes",
+ "title": "The 4 Ts",
+ "caption": "A child with these signs should see a GP the same day.",
+ "alt": "Four blocks: Toilet, passing urine often or bedwetting; Thirsty; Tired; Thinner, weight loss.",
+ "description": [
+  "Toilet.",
+  "Thirsty.",
+  "Tired.",
+  "Thinner."
+ ],
+ "terms": [
+  "4 Ts",
+  "Toilet",
+  "Thirsty",
+  "Tired",
+  "Thinner"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Toilet",
+   "note": "often, bedwetting",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Thirsty",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Tired",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Thinner",
+   "note": "weight loss",
+   "col": 3,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

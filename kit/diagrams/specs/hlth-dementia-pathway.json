@@ -1,0 +1,36 @@
+{
+ "id": "hlth-dementia-pathway",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Dementia",
+ "title": "From worry to support",
+ "caption": "Early diagnosis gives time to plan.",
+ "alt": "Steps: memory or thinking worries; see GP for tests; referral to memory assessment service; diagnosis, support and lasting power of attorney while capacity remains.",
+ "description": [
+  "Worry.",
+  "GP.",
+  "Memory service.",
+  "Plan."
+ ],
+ "terms": [
+  "memory assessment service",
+  "lasting power of attorney",
+  "carer's assessment"
+ ],
+ "kind": "sequence",
+ "end": "Support, plan, power of attorney",
+ "endColour": "good",
+ "steps": [
+  {
+   "label": "Memory worries"
+  },
+  {
+   "label": "See GP",
+   "note": "tests"
+  },
+  {
+   "label": "Memory assessment service"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "id": "hlth-bmi-vs-waist",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Obesity",
+ "title": "BMI and waist-to-height ratio",
+ "caption": "Lower BMI thresholds are used for some ethnic groups at higher risk.",
+ "alt": "Rows: BMI 18.5–24.9 healthy; 25–29.9 overweight; 30 or over obese; BMI cannot tell fat from muscle; waist under half of height is a healthy target.",
+ "description": [
+  "Healthy.",
+  "Overweight.",
+  "Obese.",
+  "Limit.",
+  "Waist."
+ ],
+ "terms": [
+  "waist-to-height ratio",
+  "18.5–24.9",
+  "25–29.9"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "18.5–24.9",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Healthy",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "25–29.9",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Overweight",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "30 or over",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Obese",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "BMI's limit",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Fat or muscle?",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Waist ÷ height",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Under 0.5",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

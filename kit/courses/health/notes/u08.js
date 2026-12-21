@@ -12,6 +12,7 @@ H: Types of pathogen
 - **Viruses**: tiny particles that reproduce only inside host cells, causing colds, flu, measles and COVID-19. Antibiotics do not work against them.
 - **Fungi**: causing athlete's foot, thrush and, in very vulnerable people, serious invasive infections.
 - **Parasites**: protozoa such as the malaria parasite, and worms.
+D: hlth-pathogen-types
 H: Routes of transmission
 - **Direct contact**: touching an infected person, or sexual contact.
 - **Indirect contact**: via contaminated surfaces and objects (fomites), such as door handles.
@@ -19,8 +20,10 @@ H: Routes of transmission
 - **Faecal–oral**: contaminated food, water or hands, as in norovirus.
 - **Blood-borne**: shared needles or transfusions, as with hepatitis B and HIV.
 - **Vectors**: insects such as mosquitoes and ticks carrying pathogens.
+D: hlth-transmission-routes
 H: Susceptibility
 P: Whether infection leads to illness depends on the pathogen, the dose and the host. People at higher risk include the very young and the very old, pregnant women, people with long-term conditions such as diabetes, and those whose immune systems are weakened by illness or treatment, such as chemotherapy. Crowded housing, poor sanitation and lack of access to healthcare increase exposure, which is one reason infectious disease is more common in deprived communities.
+D: hlth-infection-triangle
 X: How norovirus spreads in a care home.
 > One resident develops vomiting and diarrhoea.
 > Virus particles contaminate surfaces, and small numbers are enough to infect others.
@@ -59,14 +62,17 @@ H: The chain of infection
 - **Mode of transmission**: how it travels, such as hands or droplets.
 - **Portal of entry**: how it gets in, such as the mouth, broken skin or a urinary catheter.
 - **Susceptible host**: a person who can be infected.
+D: hlth-chain-infection
 H: Breaking the links
 P: Removing any one link stops the infection spreading. Cleaning and disinfection target the reservoir; covering coughs and sneezes targets the portal of exit; **hand hygiene**, the single most important measure, targets transmission; dressings and aseptic technique protect portals of entry; and vaccination and good nutrition make hosts less susceptible. Isolating infected people separates them from others.
+D: hlth-break-links
 H: Standard precautions
 - Hand hygiene before and after contact, including the WHO "five moments" in healthcare.
 - Personal protective equipment (gloves, aprons, masks) when there is a risk of exposure.
 - Safe handling of sharps, linen and waste.
 - Respiratory hygiene: "catch it, bin it, kill it".
 - Staying away from work or school for 48 hours after vomiting or diarrhoea has stopped.
+D: hlth-standard-precautions
 X: Stopping a norovirus outbreak.
 > Ill residents are cared for in their rooms: separating the reservoir.
 > Staff wash hands with soap and water, because alcohol gel is less effective against norovirus.
@@ -100,16 +106,19 @@ O: Discuss influences on vaccine uptake
 PRE: Breaking the chain of infection
 H: How vaccines work
 P: A vaccine exposes the immune system to a harmless form of a pathogen or part of it, such as an inactivated virus, a protein or genetic instructions (mRNA) to make a protein. The body produces antibodies and **memory cells**, so that later exposure triggers a faster, stronger response. The UK routine immunisation schedule, set out in the Green Book, protects children against diseases such as measles, whooping cough and meningitis, with further vaccines in adolescence, pregnancy and older age.
+D: hlth-vaccine-memory
 H: Herd immunity
 - If enough people are immune, a pathogen cannot spread easily, protecting those who cannot be vaccinated, such as young babies and people with weakened immunity.
 - The **basic reproduction number R_{0}** is the average number of people one case infects in a fully susceptible population.
 - The **herd immunity threshold** is about 1 − 1 ÷ R_{0}.
 - Measles is very infectious, with an R_{0} of around 12–18, so about 95% coverage with two doses of MMR is needed.
+D: hlth-herd-threshold
 H: Uptake and hesitancy
 - The WHO lists vaccine hesitancy as a major threat to global health.
 - Influences include confidence in safety, complacency when diseases are rare, convenience of access, and misinformation.
 - Measures include reminders, flexible clinics, trusted health professionals and clear information.
 - Concerns should be discussed respectfully; in the UK, the practice nurse, GP or health visitor can advise.
+D: hlth-hesitancy-drivers
 X: Calculating a herd immunity threshold.
 > A disease has an R_{0} of 4.
 > The threshold is 1 − 1 ÷ 4 = 0.75.
@@ -144,16 +153,19 @@ O: Evaluate strategies for tackling resistance
 PRE: Vaccination and herd immunity
 H: How resistance develops
 P: Bacteria reproduce rapidly, and random mutations or genes passed between bacteria can make some survive an antibiotic. When an antibiotic is used, susceptible bacteria die but resistant ones survive and multiply: this is **natural selection**. Unnecessary or incomplete use of antibiotics, use in farming and poor infection control all speed up the spread of resistant strains such as MRSA and some resistant forms of E. coli.
+D: hlth-amr-selection
 H: Scale of the problem
 - A global study estimated that, in 2019, bacterial resistance directly caused about 1.27 million deaths.
 - A 2016 UK government-commissioned review warned that, without action, resistance could cause 10 million deaths a year worldwide by 2050.
 - Common procedures such as caesarean sections, joint replacements and chemotherapy rely on effective antibiotics.
+D: hlth-amr-deaths
 H: Tackling resistance
 - **Antimicrobial stewardship**: prescribing antibiotics only when needed, choosing the right one and duration, as set out in NICE guidance.
 - **Infection prevention**: hand hygiene, vaccination and clean water reduce infections and so antibiotic use.
 - **Surveillance** of resistant infections and of antibiotic use.
 - **Reduced use in farming** and investment in new antibiotics and diagnostics.
 - **Public role**: not asking for antibiotics for colds and flu, taking antibiotics as prescribed, never sharing them, and returning unused medicines to a pharmacy.
+D: hlth-amr-actions
 X: A cough that is probably viral.
 > A patient with a cough for five days asks for antibiotics.
 > The clinician explains that most coughs are viral and get better without antibiotics in about three weeks.
@@ -189,16 +201,19 @@ O: Describe approaches to prevention and when to seek urgent help
 PRE: Antimicrobial resistance
 H: Atherosclerosis
 P: Most cardiovascular disease is caused by **atherosclerosis**: fatty plaques build up in the walls of arteries, narrowing them. A plaque can rupture, triggering a blood clot that suddenly blocks the artery. In the heart, narrowing causes **angina** (chest pain on exertion), and a blockage causes a **heart attack** (myocardial infarction). In the brain, a blockage causes a stroke; in the legs, peripheral arterial disease.
+D: hlth-atherosclerosis
 H: Risk factors
 - **Non-modifiable**: increasing age, male sex, family history and some ethnic backgrounds, such as South Asian.
 - **Modifiable**: smoking, high blood pressure, raised cholesterol, diabetes, obesity, physical inactivity, unhealthy diet and heavy drinking.
 - The INTERHEART study found that nine modifiable factors accounted for about 90% of the risk of a first heart attack.
 - **Deprivation** is linked to higher rates and earlier deaths from heart disease.
+D: hlth-cvd-risk-factors
 H: Prevention and urgent help
 - The **NHS Health Check** for adults aged 40–74 estimates cardiovascular risk and offers advice and treatment.
 - Stopping smoking, being active, eating well, keeping a healthy weight and limiting alcohol all reduce risk.
 - Medicines such as statins may be offered to people at higher risk, after discussion with a GP.
 - **Call 999** for chest pain that is crushing, spreads to the arm, jaw or back, or comes with breathlessness, sweating or nausea: these may be signs of a heart attack.
+D: hlth-heart-attack-999
 X: Two people's risk profiles.
 > Person A, aged 55, smokes, has high blood pressure and is inactive.
 > Person B, also 55, has a family history of heart disease but no other risk factors.
@@ -232,15 +247,18 @@ O: Explain lifestyle and medical management
 PRE: Cardiovascular disease
 H: Understanding blood pressure
 P: Blood pressure is recorded as two numbers in millimetres of mercury (mmHg). The **systolic** pressure is the peak as the heart contracts; the **diastolic** pressure is the lowest, as the heart relaxes. An ideal reading is generally between 90/60 and 120/80 mmHg. Hypertension is often called a "silent killer" because most people have no symptoms, yet it damages arteries, the heart, brain, kidneys and eyes over time.
+D: hlth-bp-thresholds
 H: Diagnosis
 - NICE guidance (NG136) uses a clinic reading of 140/90 mmHg or higher as a trigger for further assessment.
 - Diagnosis is confirmed with **ambulatory** (24-hour) or **home** blood pressure monitoring, averaging 135/85 mmHg or higher.
 - This avoids "white coat hypertension", where readings are high only in the clinic.
 - A clinic reading of 180/120 mmHg or higher needs same-day assessment, especially with symptoms such as headache, visual problems or chest pain.
+D: hlth-bp-diagnosis-path
 H: Management
 - **Lifestyle**: cutting salt, being active, losing weight if overweight, limiting alcohol and caffeine, and stopping smoking.
 - **Medicines**: prescribed by a clinician according to age, ethnicity and other conditions, with regular review.
 - **Monitoring**: home blood pressure monitors help people track their readings.
+D: hlth-bp-lifestyle
 X: Interpreting readings.
 > A woman's clinic reading is 152/94 mmHg.
 > She wears an ambulatory monitor, which averages 142/89 mmHg.
@@ -276,12 +294,15 @@ H: Types of stroke
 - **Ischaemic stroke** (about 85% of strokes): a clot blocks an artery to the brain.
 - **Haemorrhagic stroke**: a blood vessel bursts, bleeding into or around the brain.
 - **Transient ischaemic attack (TIA)**, or "mini-stroke": symptoms resolve, usually within minutes, but it is a warning sign of a possible full stroke and needs urgent assessment.
+D: hlth-stroke-types
 H: Recognising a stroke
 P: The **FAST** test helps the public recognise a stroke. **Face**: has the face fallen on one side; can they smile? **Arms**: can they raise both arms and keep them there? **Speech**: is their speech slurred or confused? **Time**: call 999 immediately. Other signs include sudden loss of vision, sudden severe headache, confusion or loss of balance. Even if symptoms pass, emergency assessment is needed.
+D: hlth-fast-test
 H: Why speed matters
 - In an ischaemic stroke, millions of brain cells die each minute without blood.
 - Clot-busting treatment (thrombolysis) is given within hours of onset, and clot removal (thrombectomy) can be used for some large blockages; both work best the sooner they are started.
 - Stroke units with specialist teams improve survival and recovery.
+D: hlth-stroke-treatment
 H: Prevention and recovery
 - Controlling blood pressure is the single most important prevention measure.
 - Treating atrial fibrillation, stopping smoking, managing diabetes and cholesterol, and staying active reduce risk.
@@ -320,16 +341,19 @@ O: Explain prevention, management and possible remission
 PRE: Stroke
 H: What happens in type 2 diabetes
 P: Insulin, made by the pancreas, lets cells take up glucose from the blood. In **type 2 diabetes**, the body's cells become resistant to insulin and the pancreas cannot make enough to compensate, so blood glucose rises. Risk factors include **excess body fat**, especially around the waist, physical inactivity, family history, older age, and South Asian, Black African or African Caribbean ethnicity. It often develops slowly, with no symptoms for years.
+D: hlth-t2d-mechanism
 H: Diagnosis
 - Diagnosis usually uses **HbA1c**, a blood test reflecting average glucose over about two to three months.
 - An HbA1c of **48 mmol/mol or above** indicates diabetes.
 - **42–47 mmol/mol** indicates a high risk ("prediabetes"), and people may be referred to the NHS Diabetes Prevention Programme.
 - Symptoms, when present, include thirst, passing urine often, tiredness, blurred vision and slow-healing wounds.
+D: hlth-hba1c-diagnosis
 H: Complications and management
 - High glucose over time damages blood vessels and nerves, increasing the risk of heart attack, stroke, kidney disease, sight loss and foot ulcers that can lead to amputation.
 - Management includes healthy eating, weight loss, activity, medicines where needed, and annual checks, including eyes, feet, kidneys, blood pressure and cholesterol.
 - The DiRECT trial found almost half of participants on a low-calorie diet programme were in remission after a year, showing that weight loss can reverse type 2 diabetes in some people.
 - Any foot wound that is not healing, or new problems with vision, should be checked promptly by a GP or diabetes team.
+D: hlth-diabetes-checks
 X: Reading an HbA1c result.
 > A man aged 52 with a family history of diabetes has an NHS Health Check.
 > His HbA1c is 44 mmol/mol.
@@ -364,13 +388,16 @@ O: Describe daily management and emergencies
 PRE: Type 2 diabetes
 H: What happens in type 1 diabetes
 P: In **type 1 diabetes**, the immune system destroys the insulin-producing beta cells of the pancreas. Without insulin, glucose cannot enter cells and builds up in the blood. It is not caused by lifestyle and cannot be prevented with current knowledge. It often begins in childhood or young adulthood but can start at any age, and it accounts for about 8% of diabetes in the UK.
+D: hlth-t1-vs-t2
 H: Warning signs
 - Diabetes UK's **4 Ts**: **Toilet** (passing urine often, bedwetting), **Thirsty**, **Tired** and **Thinner** (weight loss).
 - Symptoms can develop over days or weeks.
 - Anyone, especially a child, with these signs should see a GP the same day for a simple finger-prick test.
+D: hlth-four-ts
 H: Emergencies
 - **Diabetic ketoacidosis (DKA)**: without insulin, the body breaks down fat, producing acids called ketones. Signs include vomiting, abdominal pain, fast breathing, fruity-smelling breath and drowsiness. It is life-threatening and needs **emergency care**.
 - **Hypoglycaemia**: low blood glucose from too much insulin or too little food, causing shakiness, sweating and confusion. It is treated with fast-acting sugar; if the person is unconscious, call 999.
+D: hlth-dka-vs-hypo
 H: Daily management
 - Lifelong insulin, by injection or pump, matched to food and activity under the guidance of the diabetes team.
 - Regular glucose monitoring, increasingly with continuous glucose monitors.
@@ -408,16 +435,19 @@ O: Describe UK screening programmes and signs to report
 PRE: Type 1 diabetes
 H: What is cancer?
 P: Cancer occurs when cells acquire genetic changes that make them divide uncontrollably, forming a tumour. **Malignant** tumours can invade nearby tissue and spread (**metastasise**) through the blood or lymph to other parts of the body; **benign** tumours do not spread. The most common cancers in the UK are breast, prostate, lung and bowel cancer.
+D: hlth-benign-malignant
 H: Preventable risk factors
 - Research estimates that nearly four in ten UK cancer cases are linked to preventable risk factors.
 - **Smoking** is the largest, causing most lung cancers and many others.
 - **Excess weight**, alcohol, UV radiation from the sun and sunbeds, some infections (such as HPV), poor diet and inactivity also contribute.
 - The **HPV vaccine**, offered to young people at around age 12–13, prevents most cervical cancers and several others.
+D: hlth-cancer-risks
 H: Screening and early diagnosis
 - **Bowel screening**: a home test kit sent to people in the eligible age range.
 - **Breast screening**: mammograms for women aged 50 to 71.
 - **Cervical screening**: testing for HPV in women and people with a cervix aged 25 to 64.
 - Report changes promptly to a GP: a new lump, unexplained bleeding, a persistent cough, changes in bowel habits, unexplained weight loss, or a mole that changes.
+D: hlth-screening-programmes
 X: The benefit of early diagnosis.
 > Bowel cancer found at an early stage is much more treatable than when it has spread.
 > A man returns his bowel screening kit, which detects blood in his stool.
@@ -452,15 +482,18 @@ O: Recognise when breathing problems need urgent help
 PRE: Cancer: causes and prevention
 H: Asthma
 P: **Asthma** is a long-term inflammation of the airways, which narrow in response to triggers, causing wheeze, breathlessness, chest tightness and cough. Symptoms often vary and may be worse at night. Common triggers include colds, pollen, house dust mites, animal fur, smoke, cold air and exercise. It often starts in childhood. With good management, using inhalers as prescribed and a written **asthma action plan**, most people control their symptoms.
+D: hlth-asthma-triggers
 H: COPD
 - **Chronic obstructive pulmonary disease (COPD)** includes emphysema and chronic bronchitis, with long-term airflow obstruction that does not fully reverse.
 - **Smoking** is the main cause; occupational dusts, fumes and air pollution also contribute.
 - It usually affects people over 35, with a persistent cough, phlegm and breathlessness that worsens over years.
 - Diagnosis uses **spirometry**; stopping smoking is the most effective way to slow progression, and pulmonary rehabilitation improves breathlessness and quality of life.
+D: hlth-asthma-copd
 H: When to get urgent help
 - Asthma: if a reliever inhaler is not helping, the person is too breathless to speak, eat or sleep, or lips turn blue: **call 999**.
 - COPD: a sudden worsening (exacerbation) with much worse breathlessness, confusion or chest pain needs urgent medical help.
 - Routine annual reviews check inhaler technique and update action plans.
+D: hlth-resp-999
 X: Comparing two patients.
 > A 14-year-old has wheeze triggered by pollen and exercise, which improves with her reliever inhaler: typical asthma.
 > A 64-year-old former smoker has had a morning cough and worsening breathlessness for years.
@@ -495,6 +528,8 @@ O: Evaluate individual and environmental approaches to obesity
 PRE: Chronic respiratory disease: asthma and COPD
 H: Measuring obesity
 P: **Body mass index (BMI)** is weight in kilograms divided by height in metres squared. For most adults, 18.5–24.9 is a healthy weight, 25–29.9 overweight and 30 or over obese; lower thresholds are used for people of South Asian, Chinese, Black African and African Caribbean backgrounds, who face higher risk at lower BMIs. BMI does not distinguish fat from muscle, so **waist-to-height ratio** is also used: keeping the waist under half of height is a healthy target.
+D: hlth-bmi-calc
+D: hlth-bmi-vs-waist
 E: BMI = weight (kg) ÷ height (m)^{2} :: adult body mass index
 H: Health effects
 - Increased risk of type 2 diabetes, heart disease, stroke, several cancers, joint problems and sleep apnoea.
@@ -505,6 +540,7 @@ H: Causes and approaches
 - The environment is described as **obesogenic**: cheap, energy-dense food is heavily marketed, and daily life involves little activity.
 - **Population measures**: the Soft Drinks Industry Levy (2018), restrictions on promotions of less healthy foods, and active travel.
 - **Individual support**: weight management services, behavioural programmes, medicines and surgery for some people, offered through the GP.
+D: hlth-obesity-levels
 X: Calculating BMI.
 > An adult weighs 95 kg and is 1.75 m tall.
 > Height squared is 1.75 × 1.75 = 3.0625.
@@ -539,15 +575,18 @@ O: Explain diagnosis, support and legal planning
 PRE: Obesity
 H: What is dementia?
 P: **Dementia** is a group of symptoms caused by progressive damage to the brain, affecting memory, thinking, language, orientation, mood and the ability to carry out everyday tasks. It is not a normal part of ageing, although risk rises sharply with age. The most common type is **Alzheimer's disease**; others include **vascular dementia**, caused by reduced blood flow to the brain, **dementia with Lewy bodies**, and **frontotemporal dementia**, which often begins at a younger age with changes in personality or language.
+D: hlth-dementia-types
 H: Risk and prevention
 - The 2024 Lancet Commission estimated that about 45% of dementia cases could, in theory, be prevented or delayed by addressing 14 modifiable risk factors.
 - These include low education, hearing loss, high LDL cholesterol, depression, head injury, physical inactivity, diabetes, smoking, hypertension, obesity, excess alcohol, social isolation, air pollution and untreated vision loss.
 - What is good for the heart is good for the brain.
+D: hlth-lancet-dementia
 H: Diagnosis and support
 - Anyone with worrying memory or thinking changes should see a GP, who can arrange tests and referral to a **memory assessment service**.
 - Early diagnosis gives access to treatment, information, support groups and time to plan.
 - People can make a **lasting power of attorney** under the Mental Capacity Act 2005 while they still have capacity, naming someone to make decisions for them later.
 - Carers need support too, including a carer's assessment from the local authority.
+D: hlth-dementia-pathway
 X: Recognising early signs.
 > A woman notices her father repeating questions, missing appointments and getting lost on a familiar route.
 > She encourages him to see his GP, who rules out other causes, such as thyroid problems or vitamin deficiency.
@@ -582,16 +621,19 @@ O: Explain how care differs from acute care
 PRE: Dementia
 H: Definition and examples
 P: A **long-term condition** (or chronic condition) is a health problem that cannot currently be cured but can be controlled by medication, treatment and lifestyle. Examples include diabetes, asthma, COPD, heart disease, arthritis, epilepsy, dementia and many mental health conditions. Some, such as type 1 diabetes, begin in childhood; most become more common with age.
+D: hlth-ltc-examples
 H: Scale and impact
 - The Department of Health estimated that about 15 million people in England had at least one long-term condition.
 - People with long-term conditions accounted for about half of all GP appointments and about 70% of hospital bed days.
 - Long-term conditions are more common, and start earlier, in more deprived areas.
 - They affect work, income, relationships and mental health, not just physical health.
+D: hlth-ltc-share
 H: From acute to long-term care
 - **Acute care** treats a problem quickly, aiming for cure, such as setting a broken bone.
 - **Long-term condition care** is ongoing, aims to maintain health and quality of life, and relies heavily on the person's own daily management.
 - Care is often delivered in primary care and the community, with regular reviews.
 - Personalised care plans set goals agreed between the person and professionals.
+D: hlth-acute-vs-ltc
 X: Living with arthritis.
 > A 60-year-old with osteoarthritis has knee pain that limits walking.
 > There is no cure, but exercise, weight management and pain relief help.
@@ -625,16 +667,19 @@ O: Explain the principles of care for people with multimorbidity
 PRE: What a long-term condition is
 H: What is multimorbidity?
 P: **Multimorbidity** means living with two or more long-term conditions. A landmark Scottish study of 1.75 million people found that nearly a quarter had multimorbidity; most people over 65 did, but in absolute terms more people with multimorbidity were under 65. In the most deprived areas, multimorbidity began 10–15 years earlier than in the most affluent, and physical and mental health conditions were more often combined.
+D: hlth-multimorbidity-onset
 H: Challenges
 - **Treatment burden**: many appointments, tests and medicines can be overwhelming.
 - **Polypharmacy**: taking many medicines increases the risk of side effects and interactions.
 - **Fragmented care**: guidelines and services are often designed for single diseases.
 - **Mental health**: depression and anxiety are more common and can make other conditions harder to manage.
+D: hlth-multimorbidity-challenges
 H: Approaches to care
 - NICE guidance (NG56) recommends an approach that considers the person's goals, priorities and treatment burden.
 - **Medication reviews** check which medicines are still needed and whether any can be stopped safely, with a GP or pharmacist; people should not stop medicines without advice.
 - **Care coordination**: one named professional, combined appointments and shared records.
 - Generalist skills in primary care are especially important.
+D: hlth-ng56
 X: Reducing treatment burden.
 > A 78-year-old has diabetes, heart failure, arthritis and depression, and takes 12 medicines.
 > She attends separate clinics for each condition and feels exhausted.
@@ -668,18 +713,21 @@ O: Evaluate the benefits and limits of self-management programmes
 PRE: Multimorbidity
 H: Why self-management matters
 P: A person with diabetes may spend a few hours a year with health professionals and thousands of hours managing their condition alone. **Self-management** is what people do to manage the medical, emotional and practical effects of their condition: taking medicines, monitoring symptoms, adjusting activity and diet, coping with emotions and knowing when to seek help. People with more knowledge, skills and confidence, described as greater **patient activation**, tend to have better outcomes.
+D: hlth-self-mgmt-hours
 H: Core skills
 - **Problem-solving** and **decision-making**.
 - Finding and using **resources** and information.
 - Working in **partnership** with health professionals.
 - **Action planning**: setting small, achievable goals.
 - Recognising warning signs and following a plan for when to seek help.
+D: hlth-self-mgmt-skills
 H: Supporting self-care
 - **Structured education**, such as programmes for diabetes and arthritis.
 - **Personalised care and support planning**, agreeing goals with the person.
 - **Health coaching** using motivational approaches.
 - **Social prescribing**: link workers connect people to community activities, such as walking groups, which can help with loneliness and wellbeing.
 - **Digital tools**: apps, remote monitoring and online records.
+D: hlth-supported-self-care
 X: An action plan.
 > A man with COPD wants to walk to his local shop again.
 > With his nurse, he sets a goal: walk for 10 minutes, three days a week, building up gradually.
@@ -715,16 +763,19 @@ O: Describe health inequalities and reasonable adjustments
 PRE: Self-management and supported self-care
 H: Models of disability
 P: The **medical model** sees disability as a problem within the person, caused by impairment, to be treated or cured. The **social model**, developed by disabled activists in the 1970s and later by Mike Oliver, separates **impairment** (a physical, sensory or mental difference) from **disability**, which is caused by barriers in society, such as inaccessible buildings, attitudes and information. The **WHO International Classification of Functioning, Disability and Health** (ICF) combines both, describing disability as an interaction between health conditions and environmental and personal factors.
+D: hlth-disability-models
 H: The legal definition
 - Under the **Equality Act 2010**, a person is disabled if they have a physical or mental impairment with a substantial and long-term adverse effect on their ability to carry out normal day-to-day activities.
 - "Long-term" means lasting, or likely to last, at least 12 months.
 - Some conditions, such as cancer, HIV and multiple sclerosis, count from diagnosis.
 - Employers and service providers must make **reasonable adjustments** to remove disadvantages.
+D: hlth-equality-act-test
 H: Health inequalities
 - Disabled people are more likely to experience poor health, poverty and barriers to accessing care.
 - Reviews of deaths of people with a learning disability in England found many died much younger than the general population, sometimes from avoidable causes.
 - Reasonable adjustments in healthcare include longer appointments, easy-read information, quiet waiting areas and accessible equipment.
 - Annual health checks are offered to adults with a learning disability through their GP.
+D: hlth-reasonable-adjustments
 X: Applying the social model.
 > A wheelchair user cannot attend a GP surgery because there are steps at the entrance.
 > Under the medical model, the problem is her impairment.

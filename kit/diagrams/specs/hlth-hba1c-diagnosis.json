@@ -1,0 +1,52 @@
+{
+ "id": "hlth-hba1c-diagnosis",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Type 2 diabetes",
+ "title": "Reading HbA1c",
+ "caption": "42–47 is high risk; 48 or above indicates diabetes.",
+ "alt": "Bar chart of HbA1c thresholds in mmol/mol: high risk starts at 42; diabetes at 48.",
+ "description": [
+  "High risk from 42.",
+  "Diabetes from 48."
+ ],
+ "terms": [
+  "HbA1c",
+  "48 mmol/mol",
+  "42–47 mmol/mol"
+ ],
+ "categories": [
+  "high risk from",
+  "diabetes from"
+ ],
+ "values": [
+  42,
+  48
+ ],
+ "range": {
+  "y": [
+   0,
+   60
+  ]
+ },
+ "ticks": [
+  10,
+  20,
+  30,
+  40,
+  50,
+  60
+ ],
+ "axisLabels": [
+  "band",
+  "mmol/mol"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "diabetes from",
+   "name": "48 is the diabetes threshold"
+  }
+ ]
+}

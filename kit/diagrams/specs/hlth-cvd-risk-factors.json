@@ -1,0 +1,75 @@
+{
+ "id": "hlth-cvd-risk-factors",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Cardiovascular disease",
+ "title": "CVD risk factors",
+ "caption": "INTERHEART: nine modifiable factors account for about 90% of first heart attack risk.",
+ "alt": "Two columns. Non-modifiable: age, male sex, family history, ethnicity. Modifiable: smoking, blood pressure, cholesterol, diabetes, obesity, inactivity.",
+ "description": [
+  "Fixed.",
+  "Changeable."
+ ],
+ "terms": [
+  "Non-modifiable",
+  "Modifiable",
+  "INTERHEART"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Non-modifiable",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Modifiable",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Age, male sex",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Smoking, blood pressure",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Family history",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cholesterol, diabetes",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Ethnicity, e.g. South Asian",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Obesity, inactivity, diet",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "hlth-chain-infection",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Breaking the chain of infection",
+ "title": "The chain of infection",
+ "caption": "Removing any one link stops the infection spreading.",
+ "alt": "Six links in a cycle-like sequence: infectious agent, reservoir, portal of exit, mode of transmission, portal of entry, susceptible host.",
+ "description": [
+  "Agent.",
+  "Reservoir.",
+  "Exit.",
+  "Transmission.",
+  "Entry.",
+  "Host."
+ ],
+ "terms": [
+  "Infectious agent",
+  "Reservoir",
+  "Portal of exit",
+  "Mode of transmission",
+  "Portal of entry",
+  "Susceptible host"
+ ],
+ "kind": "sequence",
+ "end": "Susceptible host",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Infectious agent",
+   "note": "the pathogen"
+  },
+  {
+   "label": "Reservoir",
+   "note": "where it lives"
+  },
+  {
+   "label": "Portal of exit",
+   "note": "cough, faeces"
+  },
+  {
+   "label": "Mode of transmission",
+   "note": "hands, droplets"
+  },
+  {
+   "label": "Portal of entry",
+   "note": "mouth, skin, catheter"
+  }
+ ]
+}

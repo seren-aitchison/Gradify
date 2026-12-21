@@ -1,0 +1,35 @@
+{
+ "id": "hlth-bp-diagnosis-path",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Hypertension",
+ "title": "Diagnosing hypertension (NICE NG136)",
+ "caption": "Out-of-clinic readings avoid white coat hypertension.",
+ "alt": "Steps: clinic reading 140/90 or higher; offer ambulatory or home monitoring; average 135/85 or higher; hypertension confirmed.",
+ "description": [
+  "Clinic.",
+  "ABPM or home.",
+  "Average.",
+  "Confirmed."
+ ],
+ "terms": [
+  "NG136",
+  "ambulatory",
+  "white coat hypertension"
+ ],
+ "kind": "sequence",
+ "end": "Hypertension confirmed",
+ "steps": [
+  {
+   "label": "Clinic ≥ 140/90"
+  },
+  {
+   "label": "Ambulatory or home",
+   "note": "24-hour"
+  },
+  {
+   "label": "Average ≥ 135/85"
+  }
+ ]
+}

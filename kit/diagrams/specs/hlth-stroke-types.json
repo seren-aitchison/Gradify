@@ -1,0 +1,50 @@
+{
+ "id": "hlth-stroke-types",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Stroke",
+ "title": "Types of stroke",
+ "caption": "About 85% of strokes are ischaemic.",
+ "alt": "Bar chart of share of strokes: ischaemic about 85%; haemorrhagic about 15%.",
+ "description": [
+  "Ischaemic 85.",
+  "Haemorrhagic 15."
+ ],
+ "terms": [
+  "Ischaemic stroke",
+  "Haemorrhagic stroke",
+  "85%"
+ ],
+ "categories": [
+  "ischaemic (clot)",
+  "haemorrhagic (bleed)"
+ ],
+ "values": [
+  85,
+  15
+ ],
+ "range": {
+  "y": [
+   0,
+   100
+  ]
+ },
+ "ticks": [
+  25,
+  50,
+  75,
+  100
+ ],
+ "axisLabels": [
+  "type",
+  "% of strokes"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "ischaemic (clot)",
+   "name": "most strokes are ischaemic"
+  }
+ ]
+}

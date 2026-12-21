@@ -1,0 +1,57 @@
+{
+ "id": "hlth-fast-test",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Stroke",
+ "title": "FAST",
+ "caption": "Even if symptoms pass, emergency assessment is needed.",
+ "alt": "Four blocks: Face, has it fallen on one side; Arms, can they raise both; Speech, slurred or confused; Time, call 999.",
+ "description": [
+  "Face.",
+  "Arms.",
+  "Speech.",
+  "Time."
+ ],
+ "terms": [
+  "FAST",
+  "Face",
+  "Arms",
+  "Speech",
+  "Time"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Face",
+   "note": "fallen on one side?",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Arms",
+   "note": "raise both?",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Speech",
+   "note": "slurred?",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Time",
+   "note": "call 999",
+   "col": 3,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "hlth-equality-act-test",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Disability and health",
+ "title": "Equality Act 2010 definition",
+ "caption": "Some conditions, such as cancer, HIV and MS, count from diagnosis.",
+ "alt": "Steps: physical or mental impairment; substantial adverse effect; long-term, at least 12 months; on normal day-to-day activities, so disabled.",
+ "description": [
+  "Impairment.",
+  "Substantial.",
+  "12 months.",
+  "Day-to-day."
+ ],
+ "terms": [
+  "Equality Act 2010",
+  "12 months",
+  "substantial"
+ ],
+ "kind": "sequence",
+ "end": "On day-to-day activities",
+ "steps": [
+  {
+   "label": "Impairment",
+   "note": "physical or mental"
+  },
+  {
+   "label": "Substantial effect"
+  },
+  {
+   "label": "Long-term",
+   "note": "≥ 12 months"
+  }
+ ]
+}

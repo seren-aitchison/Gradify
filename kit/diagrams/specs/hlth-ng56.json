@@ -1,0 +1,77 @@
+{
+ "id": "hlth-ng56",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Multimorbidity",
+ "title": "NICE NG56 approach",
+ "caption": "People should not stop medicines without advice.",
+ "alt": "Rows: goals and priorities, what matters to the person; treatment burden, assess it; medication review, stop what is no longer needed safely; coordination, one named professional, combined appointments, shared records.",
+ "description": [
+  "Goals.",
+  "Burden.",
+  "Review.",
+  "Coordinate."
+ ],
+ "terms": [
+  "NG56",
+  "Medication reviews",
+  "Care coordination"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Goals",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "What matters to the person",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Burden",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Assess it",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Medication review",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "GP or pharmacist",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Coordination",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "One named professional",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

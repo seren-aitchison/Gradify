@@ -1,0 +1,49 @@
+{
+ "id": "hlth-bp-lifestyle",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Hypertension",
+ "title": "Lowering blood pressure",
+ "caption": "Medicines are chosen by age, ethnicity and other conditions.",
+ "alt": "Centre: blood pressure. Arms: cut salt; be active; lose weight; limit alcohol and caffeine; stop smoking.",
+ "description": [
+  "Salt.",
+  "Activity.",
+  "Weight.",
+  "Alcohol.",
+  "Smoking."
+ ],
+ "terms": [
+  "cutting salt",
+  "stopping smoking",
+  "caffeine"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Blood pressure"
+ },
+ "arms": [
+  {
+   "label": "Less salt",
+   "dir": 0
+  },
+  {
+   "label": "Be active",
+   "dir": 72
+  },
+  {
+   "label": "Lose weight",
+   "dir": 144
+  },
+  {
+   "label": "Less alcohol, caffeine",
+   "dir": 216
+  },
+  {
+   "label": "Stop smoking",
+   "dir": 288
+  }
+ ]
+}

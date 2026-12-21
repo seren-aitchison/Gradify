@@ -1,0 +1,90 @@
+{
+ "id": "hlth-standard-precautions",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Breaking the chain of infection",
+ "title": "Standard precautions",
+ "caption": "Used for everyone, every time, whether or not infection is known.",
+ "alt": "Rows: hand hygiene, WHO five moments; PPE, gloves aprons masks when exposure risk; sharps linen and waste, safe handling; respiratory hygiene, catch it bin it kill it; illness, stay away 48 hours after vomiting or diarrhoea stops.",
+ "description": [
+  "Hands.",
+  "PPE.",
+  "Sharps.",
+  "Catch it.",
+  "48 hours."
+ ],
+ "terms": [
+  "five moments",
+  "catch it, bin it, kill it",
+  "48 hours"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Hand hygiene",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "WHO five moments",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "PPE",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Gloves, aprons, masks",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Sharps, linen, waste",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Safe handling",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Respiratory hygiene",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Catch it, bin it, kill it",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Vomiting, diarrhoea",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Off for 48 hours after",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

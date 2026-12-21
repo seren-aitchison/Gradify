@@ -1,0 +1,76 @@
+{
+ "id": "hlth-dka-vs-hypo",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Type 1 diabetes",
+ "title": "DKA versus hypo",
+ "caption": "DKA needs emergency care; an unconscious person with a hypo needs 999.",
+ "alt": "Two columns. DKA: too little insulin, ketones, vomiting, fast breathing, fruity breath, emergency care. Hypo: too much insulin or too little food, shaky, sweaty, confused, fast-acting sugar.",
+ "description": [
+  "DKA.",
+  "Hypo."
+ ],
+ "terms": [
+  "Diabetic ketoacidosis",
+  "Hypoglycaemia",
+  "ketones",
+  "fast-acting sugar"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "DKA",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hypo",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "No insulin: ketones",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Too much insulin",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Vomiting, fruity breath",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Shaky, sweaty, confused",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Emergency care",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Fast-acting sugar",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "hlth-bmi-calc",
+ "renderer": "graph",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Obesity",
+ "title": "BMI = weight ÷ height²",
+ "caption": "A 1.75 m adult weighing 92 kg has a BMI of about 30.",
+ "alt": "Graph of BMI against weight for a height of 1.75 m: a straight line; 92 kg gives a BMI of about 30, the obesity threshold.",
+ "description": [
+  "Straight line.",
+  "92 kg gives about 30."
+ ],
+ "terms": [
+  "Body mass index",
+  "30 or over obese"
+ ],
+ "range": {
+  "x": [
+   40,
+   120
+  ],
+  "y": [
+   10,
+   40
+  ]
+ },
+ "ticks": [
+  [
+   40,
+   60,
+   80,
+   100,
+   120
+  ],
+  [
+   10,
+   20,
+   30,
+   40
+  ]
+ ],
+ "height": [
+  340,
+  320
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "weight (kg)",
+  "BMI"
+ ],
+ "curves": [
+  {
+   "expr": "x/3.0625",
+   "colour": "a1"
+  }
+ ],
+ "points": [
+  {
+   "x": 92,
+   "y": 30.04,
+   "label": "92 kg"
+  }
+ ],
+ "marks": [
+  {
+   "y": 25,
+   "label": "25"
+  },
+  {
+   "y": 30,
+   "label": "30"
+  }
+ ],
+ "checks": [
+  {
+   "type": "point",
+   "expr": "x/3.0625",
+   "x": 92,
+   "y": 30.04,
+   "name": "92 kg at 1.75 m is BMI 30"
+  }
+ ]
+}

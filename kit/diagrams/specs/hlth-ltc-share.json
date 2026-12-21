@@ -1,0 +1,50 @@
+{
+ "id": "hlth-ltc-share",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "What a long-term condition is",
+ "title": "The weight of long-term conditions",
+ "caption": "About 15 million people in England have at least one long-term condition.",
+ "alt": "Bar chart of share used by people with long-term conditions: about 50% of GP appointments; about 70% of hospital bed days.",
+ "description": [
+  "GP appointments 50.",
+  "Bed days 70."
+ ],
+ "terms": [
+  "15 million",
+  "half of all GP appointments",
+  "70% of hospital bed days"
+ ],
+ "categories": [
+  "GP appointments",
+  "hospital bed days"
+ ],
+ "values": [
+  50,
+  70
+ ],
+ "range": {
+  "y": [
+   0,
+   100
+  ]
+ },
+ "ticks": [
+  25,
+  50,
+  75,
+  100
+ ],
+ "axisLabels": [
+  "service",
+  "% used by people with LTCs"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "hospital bed days",
+   "name": "bed days share is higher"
+  }
+ ]
+}

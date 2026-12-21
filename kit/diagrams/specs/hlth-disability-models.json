@@ -1,0 +1,64 @@
+{
+ "id": "hlth-disability-models",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Disability and health",
+ "title": "Three models of disability",
+ "caption": "The ICF combines medical and social views.",
+ "alt": "Rows: medical model, problem within the person, treat or cure; social model, barriers in society disable; ICF, interaction of health condition, environment and personal factors.",
+ "description": [
+  "Medical.",
+  "Social.",
+  "ICF."
+ ],
+ "terms": [
+  "medical model",
+  "social model",
+  "ICF"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Medical model",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Problem in the person",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Social model",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Barriers in society",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "ICF (WHO)",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Interaction of both",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

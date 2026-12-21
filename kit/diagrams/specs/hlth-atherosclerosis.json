@@ -1,0 +1,39 @@
+{
+ "id": "hlth-atherosclerosis",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Cardiovascular disease",
+ "title": "From plaque to heart attack",
+ "caption": "Narrowing causes angina; a sudden blockage causes a heart attack.",
+ "alt": "Steps: fatty plaque builds in artery wall; artery narrows causing angina on exertion; plaque ruptures and a clot forms; artery blocked, heart attack or stroke.",
+ "description": [
+  "Plaque.",
+  "Narrowing.",
+  "Rupture.",
+  "Blockage."
+ ],
+ "terms": [
+  "atherosclerosis",
+  "angina",
+  "heart attack",
+  "myocardial infarction"
+ ],
+ "kind": "chain",
+ "end": "Heart attack or stroke",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Plaque builds",
+   "note": "fatty"
+  },
+  {
+   "label": "Artery narrows",
+   "note": "angina"
+  },
+  {
+   "label": "Plaque ruptures",
+   "note": "clot forms"
+  }
+ ]
+}

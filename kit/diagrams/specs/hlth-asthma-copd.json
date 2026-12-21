@@ -1,0 +1,76 @@
+{
+ "id": "hlth-asthma-copd",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Chronic respiratory disease: asthma and COPD",
+ "title": "Asthma versus COPD",
+ "caption": "Diagnosis of COPD uses spirometry.",
+ "alt": "Two columns. Asthma: variable airway inflammation, often starts in childhood, triggers, reversible with inhalers. COPD: obstruction does not fully reverse, smoking main cause, over 35, worsens over years.",
+ "description": [
+  "Asthma.",
+  "COPD."
+ ],
+ "terms": [
+  "Asthma",
+  "COPD",
+  "spirometry",
+  "does not fully reverse"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Asthma",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "COPD",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Often childhood",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Usually over 35",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Triggers",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Smoking main cause",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Symptoms vary",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Does not fully reverse",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

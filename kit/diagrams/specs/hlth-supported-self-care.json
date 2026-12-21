@@ -1,0 +1,91 @@
+{
+ "id": "hlth-supported-self-care",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Self-management and supported self-care",
+ "title": "Supporting self-care",
+ "caption": "Social prescribing link workers connect people to community activities.",
+ "alt": "Rows: structured education; personalised care and support planning; health coaching; social prescribing; digital tools.",
+ "description": [
+  "Education.",
+  "Planning.",
+  "Coaching.",
+  "Social prescribing.",
+  "Digital."
+ ],
+ "terms": [
+  "Structured education",
+  "Health coaching",
+  "Social prescribing",
+  "Digital tools"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Structured education",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Diabetes, arthritis",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Care planning",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Agreed goals",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Health coaching",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Motivational",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Social prescribing",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Walking groups",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Digital tools",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Apps, monitoring",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

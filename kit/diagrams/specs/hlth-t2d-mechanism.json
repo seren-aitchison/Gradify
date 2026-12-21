@@ -1,0 +1,35 @@
+{
+ "id": "hlth-t2d-mechanism",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Type 2 diabetes",
+ "title": "What goes wrong in type 2 diabetes",
+ "caption": "It often develops slowly, with no symptoms for years.",
+ "alt": "Steps: cells become resistant to insulin; pancreas cannot make enough to compensate; glucose stays in the blood; blood glucose rises.",
+ "description": [
+  "Resistance.",
+  "Not enough insulin.",
+  "Glucose stays.",
+  "High glucose."
+ ],
+ "terms": [
+  "resistant to insulin",
+  "pancreas",
+  "blood glucose"
+ ],
+ "kind": "chain",
+ "end": "Blood glucose rises",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Cells resist insulin"
+  },
+  {
+   "label": "Pancreas can't keep up"
+  },
+  {
+   "label": "Glucose stays in blood"
+  }
+ ]
+}

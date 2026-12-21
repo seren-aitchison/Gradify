@@ -1,0 +1,75 @@
+{
+ "id": "hlth-t1-vs-t2",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Type 1 diabetes",
+ "title": "Type 1 compared with type 2",
+ "caption": "Type 1 is about 8% of diabetes in the UK and is not caused by lifestyle.",
+ "alt": "Two columns. Type 1: immune destruction of beta cells, often childhood, lifelong insulin. Type 2: insulin resistance, linked to body fat, may go into remission.",
+ "description": [
+  "Type 1.",
+  "Type 2."
+ ],
+ "terms": [
+  "beta cells",
+  "8%",
+  "insulin"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Type 1",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Type 2",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Immune destroys beta cells",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Insulin resistance",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Often young, ~8%",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Linked to body fat",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Lifelong insulin",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Remission possible",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "hlth-infection-triangle",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Pathogens and how infections spread",
+ "title": "Infection depends on three things",
+ "caption": "Whether infection leads to illness depends on the pathogen, the dose and the host.",
+ "alt": "Three blocks: pathogen, how harmful it is; dose, how much is received; host, age, pregnancy, long-term conditions, weakened immunity.",
+ "description": [
+  "Pathogen.",
+  "Dose.",
+  "Host."
+ ],
+ "terms": [
+  "pathogen",
+  "dose",
+  "host"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Pathogen",
+   "note": "how harmful",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Dose",
+   "note": "how much",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Host",
+   "note": "age, immunity, conditions",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

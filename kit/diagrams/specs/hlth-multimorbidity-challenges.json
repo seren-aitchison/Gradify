@@ -1,0 +1,45 @@
+{
+ "id": "hlth-multimorbidity-challenges",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Multimorbidity",
+ "title": "Challenges of multimorbidity",
+ "caption": "Guidelines and services are often designed for single diseases.",
+ "alt": "Centre: person with several conditions. Arms: treatment burden; polypharmacy; fragmented care; mental health.",
+ "description": [
+  "Burden.",
+  "Polypharmacy.",
+  "Fragmented.",
+  "Mental health."
+ ],
+ "terms": [
+  "Treatment burden",
+  "Polypharmacy",
+  "Fragmented care"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Two or more conditions"
+ },
+ "arms": [
+  {
+   "label": "Treatment burden",
+   "dir": 45
+  },
+  {
+   "label": "Polypharmacy",
+   "note": "interactions",
+   "dir": 135
+  },
+  {
+   "label": "Fragmented care",
+   "dir": 225
+  },
+  {
+   "label": "Depression, anxiety",
+   "dir": 315
+  }
+ ]
+}

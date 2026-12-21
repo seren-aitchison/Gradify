@@ -1,0 +1,75 @@
+{
+ "id": "hlth-self-mgmt-hours",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Self-management and supported self-care",
+ "title": "Who manages a long-term condition?",
+ "caption": "A few hours a year with professionals; thousands alone.",
+ "alt": "Two columns. With professionals: a few hours a year, checks and advice. Self-managing: thousands of hours, medicines, monitoring, diet and activity, emotions, knowing when to seek help.",
+ "description": [
+  "Professionals: a few hours.",
+  "Self: thousands."
+ ],
+ "terms": [
+  "a few hours a year",
+  "thousands of hours",
+  "Self-management"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "With professionals",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Self-managing",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "A few hours a year",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Thousands of hours",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Checks, advice",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Medicines, monitoring",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Plan reviewed",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Knowing when to seek help",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

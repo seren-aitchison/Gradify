@@ -285852,5 +285852,2687 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "hlth-acute-vs-ltc": {
+  "title": "Acute care versus long-term condition care",
+  "caption": "Personalised care plans set goals agreed between the person and professionals.",
+  "alt": "Two columns. Acute: treats quickly, aims for cure, e.g. setting a broken bone. Long-term: ongoing, maintains health and quality of life, relies on daily self-management, in primary care and community.",
+  "description": [
+   "Acute.",
+   "Long-term."
+  ],
+  "course": "health",
+  "lesson": "What a long-term condition is",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: What a long-term condition is"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-amr-actions": {
+  "title": "Tackling resistance",
+  "caption": "Common procedures such as caesareans and chemotherapy rely on effective antibiotics.",
+  "alt": "Centre: antimicrobial resistance. Arms: stewardship; infection prevention; surveillance; less farm use and new antibiotics; public role.",
+  "description": [
+   "Stewardship.",
+   "Prevention.",
+   "Surveillance.",
+   "Farming.",
+   "Public."
+  ],
+  "course": "health",
+  "lesson": "Antimicrobial resistance",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Antimicrobial resistance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Stewardship, Infection prevention, Surveillance, Farming, new drugs, Public role"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-amr-deaths": {
+  "title": "Deaths from resistance",
+  "caption": "Without action, resistance could cause 10 million deaths a year by 2050.",
+  "alt": "Bar chart of deaths per year in millions: 2019 directly caused about 1.27; 2050 projection without action 10.",
+  "description": [
+   "2019: 1.27 million.",
+   "2050 projection: 10 million."
+  ],
+  "course": "health",
+  "lesson": "Antimicrobial resistance",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Antimicrobial resistance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "projection far exceeds 2019",
+    "ok": true,
+    "detail": "computed 2050 (if no action)"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "10 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "10 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-amr-selection": {
+  "title": "How resistance spreads",
+  "caption": "This is natural selection.",
+  "alt": "Steps: mixed population with a few resistant bacteria; antibiotic kills susceptible bacteria; resistant ones survive; they multiply and become dominant.",
+  "description": [
+   "Mixed population.",
+   "Susceptible die.",
+   "Resistant survive.",
+   "Resistant dominate."
+  ],
+  "course": "health",
+  "lesson": "Antimicrobial resistance",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Antimicrobial resistance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-asthma-copd": {
+  "title": "Asthma versus COPD",
+  "caption": "Diagnosis of COPD uses spirometry.",
+  "alt": "Two columns. Asthma: variable airway inflammation, often starts in childhood, triggers, reversible with inhalers. COPD: obstruction does not fully reverse, smoking main cause, over 35, worsens over years.",
+  "description": [
+   "Asthma.",
+   "COPD."
+  ],
+  "course": "health",
+  "lesson": "Chronic respiratory disease: asthma and COPD",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Chronic respiratory disease: asthma and COPD"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-asthma-triggers": {
+  "title": "Common asthma triggers",
+  "caption": "A written asthma action plan helps people control symptoms.",
+  "alt": "Centre: airways narrow. Arms: colds; pollen; house dust mites; animal fur; smoke; cold air and exercise.",
+  "description": [
+   "Colds.",
+   "Pollen.",
+   "Dust mites.",
+   "Fur.",
+   "Smoke.",
+   "Cold air."
+  ],
+  "course": "health",
+  "lesson": "Chronic respiratory disease: asthma and COPD",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Chronic respiratory disease: asthma and COPD"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Colds, Pollen, Dust mites, Animal fur, Smoke, Cold air, exercise"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-atherosclerosis": {
+  "title": "From plaque to heart attack",
+  "caption": "Narrowing causes angina; a sudden blockage causes a heart attack.",
+  "alt": "Steps: fatty plaque builds in artery wall; artery narrows causing angina on exertion; plaque ruptures and a clot forms; artery blocked, heart attack or stroke.",
+  "description": [
+   "Plaque.",
+   "Narrowing.",
+   "Rupture.",
+   "Blockage."
+  ],
+  "course": "health",
+  "lesson": "Cardiovascular disease",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Cardiovascular disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-benign-malignant": {
+  "title": "Benign or malignant?",
+  "caption": "Malignant tumours can metastasise through blood or lymph.",
+  "alt": "Two columns. Benign: does not spread, does not invade. Malignant: invades nearby tissue, metastasises.",
+  "description": [
+   "Benign.",
+   "Malignant."
+  ],
+  "course": "health",
+  "lesson": "Cancer: causes and prevention",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Cancer: causes and prevention"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-bmi-calc": {
+  "title": "BMI = weight ÷ height²",
+  "caption": "A 1.75 m adult weighing 92 kg has a BMI of about 30.",
+  "alt": "Graph of BMI against weight for a height of 1.75 m: a straight line; 92 kg gives a BMI of about 30, the obesity threshold.",
+  "description": [
+   "Straight line.",
+   "92 kg gives about 30."
+  ],
+  "course": "health",
+  "lesson": "Obesity",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Obesity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "92 kg at 1.75 m is BMI 30",
+    "ok": true,
+    "detail": "y(92) = 30.0408"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "hlth-bmi-vs-waist": {
+  "title": "BMI and waist-to-height ratio",
+  "caption": "Lower BMI thresholds are used for some ethnic groups at higher risk.",
+  "alt": "Rows: BMI 18.5–24.9 healthy; 25–29.9 overweight; 30 or over obese; BMI cannot tell fat from muscle; waist under half of height is a healthy target.",
+  "description": [
+   "Healthy.",
+   "Overweight.",
+   "Obese.",
+   "Limit.",
+   "Waist."
+  ],
+  "course": "health",
+  "lesson": "Obesity",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Obesity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-bp-diagnosis-path": {
+  "title": "Diagnosing hypertension (NICE NG136)",
+  "caption": "Out-of-clinic readings avoid white coat hypertension.",
+  "alt": "Steps: clinic reading 140/90 or higher; offer ambulatory or home monitoring; average 135/85 or higher; hypertension confirmed.",
+  "description": [
+   "Clinic.",
+   "ABPM or home.",
+   "Average.",
+   "Confirmed."
+  ],
+  "course": "health",
+  "lesson": "Hypertension",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Hypertension"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-bp-lifestyle": {
+  "title": "Lowering blood pressure",
+  "caption": "Medicines are chosen by age, ethnicity and other conditions.",
+  "alt": "Centre: blood pressure. Arms: cut salt; be active; lose weight; limit alcohol and caffeine; stop smoking.",
+  "description": [
+   "Salt.",
+   "Activity.",
+   "Weight.",
+   "Alcohol.",
+   "Smoking."
+  ],
+  "course": "health",
+  "lesson": "Hypertension",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Hypertension"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Less salt, Be active, Lose weight, Less alcohol, caffeine, Stop smoking"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-bp-thresholds": {
+  "title": "Blood pressure thresholds (systolic)",
+  "caption": "Diagnosis is confirmed out of the clinic, at 135/85 or above.",
+  "alt": "Bar chart of systolic pressure in mmHg: ideal upper limit 120; home or ambulatory diagnosis 135; clinic trigger 140; same-day assessment 180.",
+  "description": [
+   "Ideal up to 120.",
+   "Home 135.",
+   "Clinic 140.",
+   "Same day 180."
+  ],
+  "course": "health",
+  "lesson": "Hypertension",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Hypertension"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "180 needs same-day assessment",
+    "ok": true,
+    "detail": "computed same day"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "10 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "10 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-break-links": {
+  "title": "Breaking each link",
+  "caption": "Hand hygiene is the single most important measure.",
+  "alt": "Rows: reservoir, cleaning and disinfection; portal of exit, cover coughs and sneezes; transmission, hand hygiene; portal of entry, dressings and aseptic technique; host, vaccination and nutrition.",
+  "description": [
+   "Clean.",
+   "Cover.",
+   "Hands.",
+   "Dressings.",
+   "Vaccinate."
+  ],
+  "course": "health",
+  "lesson": "Breaking the chain of infection",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Breaking the chain of infection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-cancer-risks": {
+  "title": "Preventable cancer risks",
+  "caption": "Nearly four in ten UK cancer cases are linked to preventable risk factors.",
+  "alt": "Centre: preventable cancer. Arms: smoking, the largest; excess weight; alcohol; UV radiation; infections such as HPV; diet and inactivity.",
+  "description": [
+   "Smoking.",
+   "Weight.",
+   "Alcohol.",
+   "UV.",
+   "HPV.",
+   "Diet."
+  ],
+  "course": "health",
+  "lesson": "Cancer: causes and prevention",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Cancer: causes and prevention"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Smoking, Excess weight, Alcohol, UV radiation, HPV, Diet, inactivity"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-chain-infection": {
+  "title": "The chain of infection",
+  "caption": "Removing any one link stops the infection spreading.",
+  "alt": "Six links in a cycle-like sequence: infectious agent, reservoir, portal of exit, mode of transmission, portal of entry, susceptible host.",
+  "description": [
+   "Agent.",
+   "Reservoir.",
+   "Exit.",
+   "Transmission.",
+   "Entry.",
+   "Host."
+  ],
+  "course": "health",
+  "lesson": "Breaking the chain of infection",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Breaking the chain of infection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-cvd-risk-factors": {
+  "title": "CVD risk factors",
+  "caption": "INTERHEART: nine modifiable factors account for about 90% of first heart attack risk.",
+  "alt": "Two columns. Non-modifiable: age, male sex, family history, ethnicity. Modifiable: smoking, blood pressure, cholesterol, diabetes, obesity, inactivity.",
+  "description": [
+   "Fixed.",
+   "Changeable."
+  ],
+  "course": "health",
+  "lesson": "Cardiovascular disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Cardiovascular disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-dementia-pathway": {
+  "title": "From worry to support",
+  "caption": "Early diagnosis gives time to plan.",
+  "alt": "Steps: memory or thinking worries; see GP for tests; referral to memory assessment service; diagnosis, support and lasting power of attorney while capacity remains.",
+  "description": [
+   "Worry.",
+   "GP.",
+   "Memory service.",
+   "Plan."
+  ],
+  "course": "health",
+  "lesson": "Dementia",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Dementia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-dementia-types": {
+  "title": "Types of dementia",
+  "caption": "Dementia is not a normal part of ageing.",
+  "alt": "Rows: Alzheimer's disease, most common; vascular dementia, reduced blood flow; dementia with Lewy bodies; frontotemporal, younger onset, personality or language changes.",
+  "description": [
+   "Alzheimer's.",
+   "Vascular.",
+   "Lewy bodies.",
+   "Frontotemporal."
+  ],
+  "course": "health",
+  "lesson": "Dementia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Dementia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-diabetes-checks": {
+  "title": "Annual diabetes checks",
+  "caption": "DiRECT: almost half were in remission after a year on a low-calorie programme.",
+  "alt": "Centre: annual review. Arms: eyes; feet; kidneys; blood pressure; cholesterol.",
+  "description": [
+   "Eyes.",
+   "Feet.",
+   "Kidneys.",
+   "BP.",
+   "Cholesterol."
+  ],
+  "course": "health",
+  "lesson": "Type 2 diabetes",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Type 2 diabetes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Eyes, Feet, Kidneys, Blood pressure, Cholesterol"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-disability-models": {
+  "title": "Three models of disability",
+  "caption": "The ICF combines medical and social views.",
+  "alt": "Rows: medical model, problem within the person, treat or cure; social model, barriers in society disable; ICF, interaction of health condition, environment and personal factors.",
+  "description": [
+   "Medical.",
+   "Social.",
+   "ICF."
+  ],
+  "course": "health",
+  "lesson": "Disability and health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Disability and health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-dka-vs-hypo": {
+  "title": "DKA versus hypo",
+  "caption": "DKA needs emergency care; an unconscious person with a hypo needs 999.",
+  "alt": "Two columns. DKA: too little insulin, ketones, vomiting, fast breathing, fruity breath, emergency care. Hypo: too much insulin or too little food, shaky, sweaty, confused, fast-acting sugar.",
+  "description": [
+   "DKA.",
+   "Hypo."
+  ],
+  "course": "health",
+  "lesson": "Type 1 diabetes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Type 1 diabetes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-equality-act-test": {
+  "title": "Equality Act 2010 definition",
+  "caption": "Some conditions, such as cancer, HIV and MS, count from diagnosis.",
+  "alt": "Steps: physical or mental impairment; substantial adverse effect; long-term, at least 12 months; on normal day-to-day activities, so disabled.",
+  "description": [
+   "Impairment.",
+   "Substantial.",
+   "12 months.",
+   "Day-to-day."
+  ],
+  "course": "health",
+  "lesson": "Disability and health",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Disability and health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-fast-test": {
+  "title": "FAST",
+  "caption": "Even if symptoms pass, emergency assessment is needed.",
+  "alt": "Four blocks: Face, has it fallen on one side; Arms, can they raise both; Speech, slurred or confused; Time, call 999.",
+  "description": [
+   "Face.",
+   "Arms.",
+   "Speech.",
+   "Time."
+  ],
+  "course": "health",
+  "lesson": "Stroke",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Stroke"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-four-ts": {
+  "title": "The 4 Ts",
+  "caption": "A child with these signs should see a GP the same day.",
+  "alt": "Four blocks: Toilet, passing urine often or bedwetting; Thirsty; Tired; Thinner, weight loss.",
+  "description": [
+   "Toilet.",
+   "Thirsty.",
+   "Tired.",
+   "Thinner."
+  ],
+  "course": "health",
+  "lesson": "Type 1 diabetes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Type 1 diabetes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-hba1c-diagnosis": {
+  "title": "Reading HbA1c",
+  "caption": "42–47 is high risk; 48 or above indicates diabetes.",
+  "alt": "Bar chart of HbA1c thresholds in mmol/mol: high risk starts at 42; diabetes at 48.",
+  "description": [
+   "High risk from 42.",
+   "Diabetes from 48."
+  ],
+  "course": "health",
+  "lesson": "Type 2 diabetes",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Type 2 diabetes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "48 is the diabetes threshold",
+    "ok": true,
+    "detail": "computed diabetes from"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "10 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "10 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-heart-attack-999": {
+  "title": "When to call 999",
+  "caption": "These may be signs of a heart attack.",
+  "alt": "Rows: chest pain that is crushing; spreads to arm, jaw or back; with breathlessness; with sweating or nausea.",
+  "description": [
+   "Crushing.",
+   "Spreading.",
+   "Breathless.",
+   "Sweating."
+  ],
+  "course": "health",
+  "lesson": "Cardiovascular disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Cardiovascular disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-herd-threshold": {
+  "title": "Herd immunity threshold",
+  "caption": "The threshold is about 1 − 1 ÷ R0: the more infectious the disease, the higher the coverage needed.",
+  "alt": "Graph of herd immunity threshold against R0 from 1 to 20: rises steeply then levels towards 1; R0 of 15 gives about 0.93, measles range needs about 95% coverage.",
+  "description": [
+   "Threshold rises with R0.",
+   "Levels off towards 100%.",
+   "Measles R0 12–18 needs about 95%."
+  ],
+  "course": "health",
+  "lesson": "Vaccination and herd immunity",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Vaccination and herd immunity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "R0 15 needs about 93%",
+    "ok": true,
+    "detail": "y(15) = 0.9333"
+   },
+   {
+    "name": "R0 2 needs 50%",
+    "ok": true,
+    "detail": "y(2) = 0.5"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "hlth-hesitancy-drivers": {
+  "title": "Vaccine hesitancy: causes and responses",
+  "caption": "The WHO lists vaccine hesitancy as a major threat to global health.",
+  "alt": "Rows: confidence in safety, trusted health professionals; complacency when diseases are rare, clear information; convenience, flexible clinics and reminders; misinformation, respectful discussion.",
+  "description": [
+   "Confidence.",
+   "Complacency.",
+   "Convenience.",
+   "Misinformation."
+  ],
+  "course": "health",
+  "lesson": "Vaccination and herd immunity",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Vaccination and herd immunity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-infection-triangle": {
+  "title": "Infection depends on three things",
+  "caption": "Whether infection leads to illness depends on the pathogen, the dose and the host.",
+  "alt": "Three blocks: pathogen, how harmful it is; dose, how much is received; host, age, pregnancy, long-term conditions, weakened immunity.",
+  "description": [
+   "Pathogen.",
+   "Dose.",
+   "Host."
+  ],
+  "course": "health",
+  "lesson": "Pathogens and how infections spread",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Pathogens and how infections spread"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-lancet-dementia": {
+  "title": "Potentially preventable dementia",
+  "caption": "Lancet Commission 2024: 14 modifiable risk factors.",
+  "alt": "Bar chart of share of dementia cases: about 45% could in theory be prevented or delayed; about 55% not attributable to these factors.",
+  "description": [
+   "Modifiable 45.",
+   "Other 55."
+  ],
+  "course": "health",
+  "lesson": "Dementia",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Dementia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "slightly over half are not from modifiable factors",
+    "ok": true,
+    "detail": "computed other causes"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "7 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "7 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-ltc-examples": {
+  "title": "Long-term conditions",
+  "caption": "Cannot currently be cured but can be controlled.",
+  "alt": "Centre: long-term condition. Arms: diabetes; asthma and COPD; heart disease; arthritis; epilepsy; dementia and mental health.",
+  "description": [
+   "Diabetes.",
+   "Asthma.",
+   "Heart.",
+   "Arthritis.",
+   "Epilepsy.",
+   "Dementia."
+  ],
+  "course": "health",
+  "lesson": "What a long-term condition is",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: What a long-term condition is"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Diabetes, Asthma, COPD, Heart disease, Arthritis, Epilepsy, Dementia, mental health"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-ltc-share": {
+  "title": "The weight of long-term conditions",
+  "caption": "About 15 million people in England have at least one long-term condition.",
+  "alt": "Bar chart of share used by people with long-term conditions: about 50% of GP appointments; about 70% of hospital bed days.",
+  "description": [
+   "GP appointments 50.",
+   "Bed days 70."
+  ],
+  "course": "health",
+  "lesson": "What a long-term condition is",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: What a long-term condition is"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "bed days share is higher",
+    "ok": true,
+    "detail": "computed hospital bed days"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "8 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "8 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-multimorbidity-challenges": {
+  "title": "Challenges of multimorbidity",
+  "caption": "Guidelines and services are often designed for single diseases.",
+  "alt": "Centre: person with several conditions. Arms: treatment burden; polypharmacy; fragmented care; mental health.",
+  "description": [
+   "Burden.",
+   "Polypharmacy.",
+   "Fragmented.",
+   "Mental health."
+  ],
+  "course": "health",
+  "lesson": "Multimorbidity",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Multimorbidity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Treatment burden, Polypharmacy, Fragmented care, Depression, anxiety"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-multimorbidity-onset": {
+  "title": "Earlier onset with deprivation",
+  "caption": "Scottish study of 1.75 million people: multimorbidity began 10–15 years earlier in the most deprived areas.",
+  "alt": "Graph comparing the share with multimorbidity rising with age for most deprived and most affluent areas: the deprived curve reaches the same level 10–15 years earlier.",
+  "description": [
+   "Both rise with age.",
+   "Deprived curve shifted 10–15 years earlier."
+  ],
+  "course": "health",
+  "lesson": "Multimorbidity",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Multimorbidity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "deprived reach 50% at 55",
+    "ok": true,
+    "detail": "y(55) = 50"
+   },
+   {
+    "name": "affluent reach 50% at 67",
+    "ok": true,
+    "detail": "y(67) = 50"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "hlth-ng56": {
+  "title": "NICE NG56 approach",
+  "caption": "People should not stop medicines without advice.",
+  "alt": "Rows: goals and priorities, what matters to the person; treatment burden, assess it; medication review, stop what is no longer needed safely; coordination, one named professional, combined appointments, shared records.",
+  "description": [
+   "Goals.",
+   "Burden.",
+   "Review.",
+   "Coordinate."
+  ],
+  "course": "health",
+  "lesson": "Multimorbidity",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Multimorbidity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-obesity-levels": {
+  "title": "Population or individual action",
+  "caption": "Foresight (2007) mapped over 100 interacting causes of an obesogenic environment.",
+  "alt": "Two columns. Population: Soft Drinks Industry Levy, promotion restrictions, active travel. Individual: weight management services, behavioural programmes, medicines and surgery.",
+  "description": [
+   "Population.",
+   "Individual."
+  ],
+  "course": "health",
+  "lesson": "Obesity",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Obesity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-pathogen-types": {
+  "title": "Four types of pathogen",
+  "caption": "Antibiotics treat many bacterial infections but do not work against viruses.",
+  "alt": "Rows: bacteria, single-celled, for example tuberculosis and Salmonella, antibiotics; viruses, reproduce only inside host cells, for example flu and measles; fungi, for example athlete's foot and thrush; parasites, for example malaria and worms.",
+  "description": [
+   "Bacteria.",
+   "Viruses.",
+   "Fungi.",
+   "Parasites."
+  ],
+  "course": "health",
+  "lesson": "Pathogens and how infections spread",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Pathogens and how infections spread"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-reasonable-adjustments": {
+  "title": "Reasonable adjustments in healthcare",
+  "caption": "Adults with a learning disability are offered annual health checks.",
+  "alt": "Rows: longer appointments; easy-read information; quiet waiting areas; accessible equipment; annual health checks.",
+  "description": [
+   "Longer.",
+   "Easy-read.",
+   "Quiet.",
+   "Accessible.",
+   "Checks."
+  ],
+  "course": "health",
+  "lesson": "Disability and health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Disability and health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-resp-999": {
+  "title": "When to get urgent help",
+  "caption": "Annual reviews check inhaler technique and update action plans.",
+  "alt": "Rows: asthma, reliever not helping; asthma, too breathless to speak, eat or sleep; asthma, blue lips, call 999; COPD exacerbation, much worse breathlessness, confusion or chest pain.",
+  "description": [
+   "Reliever.",
+   "Breathless.",
+   "Blue lips.",
+   "COPD."
+  ],
+  "course": "health",
+  "lesson": "Chronic respiratory disease: asthma and COPD",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Chronic respiratory disease: asthma and COPD"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-screening-programmes": {
+  "title": "Three cancer screening programmes",
+  "caption": "Report new lumps, bleeding, persistent cough or changing moles to a GP.",
+  "alt": "Rows: bowel, home test kit; breast, mammograms for women aged 50 to 71; cervical, HPV testing aged 25 to 64.",
+  "description": [
+   "Bowel.",
+   "Breast.",
+   "Cervical."
+  ],
+  "course": "health",
+  "lesson": "Cancer: causes and prevention",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Cancer: causes and prevention"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-self-mgmt-hours": {
+  "title": "Who manages a long-term condition?",
+  "caption": "A few hours a year with professionals; thousands alone.",
+  "alt": "Two columns. With professionals: a few hours a year, checks and advice. Self-managing: thousands of hours, medicines, monitoring, diet and activity, emotions, knowing when to seek help.",
+  "description": [
+   "Professionals: a few hours.",
+   "Self: thousands."
+  ],
+  "course": "health",
+  "lesson": "Self-management and supported self-care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Self-management and supported self-care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-self-mgmt-skills": {
+  "title": "Core self-management skills",
+  "caption": "Greater patient activation tends to mean better outcomes.",
+  "alt": "Centre: self-management. Arms: problem-solving; decision-making; using resources; partnership; action planning.",
+  "description": [
+   "Problems.",
+   "Decisions.",
+   "Resources.",
+   "Partnership.",
+   "Action plans."
+  ],
+  "course": "health",
+  "lesson": "Self-management and supported self-care",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Self-management and supported self-care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Problem-solving, Decision-making, Resources, Partnership, Action planning"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-standard-precautions": {
+  "title": "Standard precautions",
+  "caption": "Used for everyone, every time, whether or not infection is known.",
+  "alt": "Rows: hand hygiene, WHO five moments; PPE, gloves aprons masks when exposure risk; sharps linen and waste, safe handling; respiratory hygiene, catch it bin it kill it; illness, stay away 48 hours after vomiting or diarrhoea stops.",
+  "description": [
+   "Hands.",
+   "PPE.",
+   "Sharps.",
+   "Catch it.",
+   "48 hours."
+  ],
+  "course": "health",
+  "lesson": "Breaking the chain of infection",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Breaking the chain of infection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-stroke-treatment": {
+  "title": "Why speed matters",
+  "caption": "Both treatments work best the sooner they are started.",
+  "alt": "Rows: thrombolysis, clot-busting drug within hours; thrombectomy, clot removal for large blockages; stroke unit, specialist team; rehabilitation, physio, OT, speech therapy.",
+  "description": [
+   "Thrombolysis.",
+   "Thrombectomy.",
+   "Stroke unit.",
+   "Rehab."
+  ],
+  "course": "health",
+  "lesson": "Stroke",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Stroke"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-stroke-types": {
+  "title": "Types of stroke",
+  "caption": "About 85% of strokes are ischaemic.",
+  "alt": "Bar chart of share of strokes: ischaemic about 85%; haemorrhagic about 15%.",
+  "description": [
+   "Ischaemic 85.",
+   "Haemorrhagic 15."
+  ],
+  "course": "health",
+  "lesson": "Stroke",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Stroke"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "most strokes are ischaemic",
+    "ok": true,
+    "detail": "computed ischaemic (clot)"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "8 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "8 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "hlth-supported-self-care": {
+  "title": "Supporting self-care",
+  "caption": "Social prescribing link workers connect people to community activities.",
+  "alt": "Rows: structured education; personalised care and support planning; health coaching; social prescribing; digital tools.",
+  "description": [
+   "Education.",
+   "Planning.",
+   "Coaching.",
+   "Social prescribing.",
+   "Digital."
+  ],
+  "course": "health",
+  "lesson": "Self-management and supported self-care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Self-management and supported self-care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-t1-vs-t2": {
+  "title": "Type 1 compared with type 2",
+  "caption": "Type 1 is about 8% of diabetes in the UK and is not caused by lifestyle.",
+  "alt": "Two columns. Type 1: immune destruction of beta cells, often childhood, lifelong insulin. Type 2: insulin resistance, linked to body fat, may go into remission.",
+  "description": [
+   "Type 1.",
+   "Type 2."
+  ],
+  "course": "health",
+  "lesson": "Type 1 diabetes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Type 1 diabetes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-t2d-mechanism": {
+  "title": "What goes wrong in type 2 diabetes",
+  "caption": "It often develops slowly, with no symptoms for years.",
+  "alt": "Steps: cells become resistant to insulin; pancreas cannot make enough to compensate; glucose stays in the blood; blood glucose rises.",
+  "description": [
+   "Resistance.",
+   "Not enough insulin.",
+   "Glucose stays.",
+   "High glucose."
+  ],
+  "course": "health",
+  "lesson": "Type 2 diabetes",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Type 2 diabetes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-transmission-routes": {
+  "title": "Six routes of transmission",
+  "caption": "Knowing the route tells you which precaution breaks it.",
+  "alt": "Centre: pathogen. Arms: direct contact; indirect contact via fomites; respiratory droplets and aerosols; faecal–oral; blood-borne; vectors such as mosquitoes and ticks.",
+  "description": [
+   "Direct.",
+   "Fomites.",
+   "Droplets.",
+   "Faecal–oral.",
+   "Blood-borne.",
+   "Vectors."
+  ],
+  "course": "health",
+  "lesson": "Pathogens and how infections spread",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Pathogens and how infections spread"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Direct contact, Fomites, Droplets, aerosols, Faecal–oral, Blood-borne, Vectors"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "hlth-vaccine-memory": {
+  "title": "How a vaccine works",
+  "caption": "Later exposure triggers a faster, stronger response.",
+  "alt": "Steps: harmless antigen given, such as inactivated virus, protein or mRNA; immune system makes antibodies; memory cells are kept; on real exposure, fast strong response.",
+  "description": [
+   "Antigen.",
+   "Antibodies.",
+   "Memory cells.",
+   "Fast response."
+  ],
+  "course": "health",
+  "lesson": "Vaccination and herd immunity",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/health/notes/u08.js: Vaccination and herd immunity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

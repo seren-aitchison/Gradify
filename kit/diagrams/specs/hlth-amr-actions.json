@@ -1,0 +1,51 @@
+{
+ "id": "hlth-amr-actions",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Antimicrobial resistance",
+ "title": "Tackling resistance",
+ "caption": "Common procedures such as caesareans and chemotherapy rely on effective antibiotics.",
+ "alt": "Centre: antimicrobial resistance. Arms: stewardship; infection prevention; surveillance; less farm use and new antibiotics; public role.",
+ "description": [
+  "Stewardship.",
+  "Prevention.",
+  "Surveillance.",
+  "Farming.",
+  "Public."
+ ],
+ "terms": [
+  "Antimicrobial stewardship",
+  "Surveillance",
+  "Infection prevention"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Resistance"
+ },
+ "arms": [
+  {
+   "label": "Stewardship",
+   "note": "right drug, right time",
+   "dir": 0
+  },
+  {
+   "label": "Infection prevention",
+   "dir": 72
+  },
+  {
+   "label": "Surveillance",
+   "dir": 144
+  },
+  {
+   "label": "Farming, new drugs",
+   "dir": 216
+  },
+  {
+   "label": "Public role",
+   "note": "no antibiotics for colds",
+   "dir": 288
+  }
+ ]
+}

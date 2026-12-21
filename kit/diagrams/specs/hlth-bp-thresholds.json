@@ -1,0 +1,57 @@
+{
+ "id": "hlth-bp-thresholds",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Hypertension",
+ "title": "Blood pressure thresholds (systolic)",
+ "caption": "Diagnosis is confirmed out of the clinic, at 135/85 or above.",
+ "alt": "Bar chart of systolic pressure in mmHg: ideal upper limit 120; home or ambulatory diagnosis 135; clinic trigger 140; same-day assessment 180.",
+ "description": [
+  "Ideal up to 120.",
+  "Home 135.",
+  "Clinic 140.",
+  "Same day 180."
+ ],
+ "terms": [
+  "120/80",
+  "135/85",
+  "140/90",
+  "180/120"
+ ],
+ "categories": [
+  "ideal max",
+  "home/ABPM",
+  "clinic",
+  "same day"
+ ],
+ "values": [
+  120,
+  135,
+  140,
+  180
+ ],
+ "range": {
+  "y": [
+   0,
+   200
+  ]
+ },
+ "ticks": [
+  50,
+  100,
+  150,
+  200
+ ],
+ "axisLabels": [
+  "threshold",
+  "systolic mmHg"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "same day",
+   "name": "180 needs same-day assessment"
+  }
+ ]
+}

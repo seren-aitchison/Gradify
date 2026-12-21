@@ -1,0 +1,91 @@
+{
+ "id": "hlth-multimorbidity-onset",
+ "renderer": "graph",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Multimorbidity",
+ "title": "Earlier onset with deprivation",
+ "caption": "Scottish study of 1.75 million people: multimorbidity began 10–15 years earlier in the most deprived areas.",
+ "alt": "Graph comparing the share with multimorbidity rising with age for most deprived and most affluent areas: the deprived curve reaches the same level 10–15 years earlier.",
+ "description": [
+  "Both rise with age.",
+  "Deprived curve shifted 10–15 years earlier."
+ ],
+ "terms": [
+  "10–15 years earlier",
+  "1.75 million",
+  "Multimorbidity"
+ ],
+ "range": {
+  "x": [
+   20,
+   90
+  ],
+  "y": [
+   0,
+   100
+  ]
+ },
+ "ticks": [
+  [
+   30,
+   40,
+   50,
+   60,
+   70,
+   80,
+   90
+  ],
+  [
+   25,
+   50,
+   75,
+   100
+  ]
+ ],
+ "height": [
+  340,
+  320
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "age",
+  "% with 2+ conditions (illustrative)"
+ ],
+ "curves": [
+  {
+   "expr": "100/(1+exp(-(x-55)/8))",
+   "colour": "a2",
+   "label": "most deprived",
+   "labelAt": [
+    44,
+    85
+   ]
+  },
+  {
+   "expr": "100/(1+exp(-(x-67)/8))",
+   "colour": "a1",
+   "label": "most affluent",
+   "labelAt": [
+    74,
+    22
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "point",
+   "expr": "100/(1+exp(-(x-55)/8))",
+   "x": 55,
+   "y": 50,
+   "name": "deprived reach 50% at 55"
+  },
+  {
+   "type": "point",
+   "expr": "100/(1+exp(-(x-67)/8))",
+   "x": 67,
+   "y": 50,
+   "name": "affluent reach 50% at 67"
+  }
+ ]
+}

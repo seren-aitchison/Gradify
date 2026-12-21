@@ -1,0 +1,90 @@
+{
+ "id": "hlth-reasonable-adjustments",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Disability and health",
+ "title": "Reasonable adjustments in healthcare",
+ "caption": "Adults with a learning disability are offered annual health checks.",
+ "alt": "Rows: longer appointments; easy-read information; quiet waiting areas; accessible equipment; annual health checks.",
+ "description": [
+  "Longer.",
+  "Easy-read.",
+  "Quiet.",
+  "Accessible.",
+  "Checks."
+ ],
+ "terms": [
+  "reasonable adjustments",
+  "easy-read",
+  "Annual health checks"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Time",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Longer appointments",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Information",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Easy-read",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Environment",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Quiet waiting areas",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Equipment",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Accessible",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Prevention",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Annual health checks",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

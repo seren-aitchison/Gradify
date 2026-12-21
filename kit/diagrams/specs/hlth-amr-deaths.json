@@ -1,0 +1,52 @@
+{
+ "id": "hlth-amr-deaths",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Antimicrobial resistance",
+ "title": "Deaths from resistance",
+ "caption": "Without action, resistance could cause 10 million deaths a year by 2050.",
+ "alt": "Bar chart of deaths per year in millions: 2019 directly caused about 1.27; 2050 projection without action 10.",
+ "description": [
+  "2019: 1.27 million.",
+  "2050 projection: 10 million."
+ ],
+ "terms": [
+  "1.27 million",
+  "10 million",
+  "2050"
+ ],
+ "categories": [
+  "2019 (estimated)",
+  "2050 (if no action)"
+ ],
+ "values": [
+  1.27,
+  10
+ ],
+ "range": {
+  "y": [
+   0,
+   12
+  ]
+ },
+ "ticks": [
+  2,
+  4,
+  6,
+  8,
+  10,
+  12
+ ],
+ "axisLabels": [
+  "year",
+  "deaths a year (millions)"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "2050 (if no action)",
+   "name": "projection far exceeds 2019"
+  }
+ ]
+}

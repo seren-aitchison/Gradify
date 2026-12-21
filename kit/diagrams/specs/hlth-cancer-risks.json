@@ -1,0 +1,57 @@
+{
+ "id": "hlth-cancer-risks",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u08",
+ "lesson": "Cancer: causes and prevention",
+ "title": "Preventable cancer risks",
+ "caption": "Nearly four in ten UK cancer cases are linked to preventable risk factors.",
+ "alt": "Centre: preventable cancer. Arms: smoking, the largest; excess weight; alcohol; UV radiation; infections such as HPV; diet and inactivity.",
+ "description": [
+  "Smoking.",
+  "Weight.",
+  "Alcohol.",
+  "UV.",
+  "HPV.",
+  "Diet."
+ ],
+ "terms": [
+  "Smoking",
+  "Excess weight",
+  "UV radiation",
+  "HPV"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Preventable cancer"
+ },
+ "arms": [
+  {
+   "label": "Smoking",
+   "note": "largest",
+   "dir": 0
+  },
+  {
+   "label": "Excess weight",
+   "dir": 60
+  },
+  {
+   "label": "Alcohol",
+   "dir": 120
+  },
+  {
+   "label": "UV radiation",
+   "dir": 180
+  },
+  {
+   "label": "HPV",
+   "note": "vaccine at 12–13",
+   "dir": 240
+  },
+  {
+   "label": "Diet, inactivity",
+   "dir": 300
+  }
+ ]
+}
