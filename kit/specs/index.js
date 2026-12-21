@@ -25,8 +25,9 @@ import aqaGcsePhysics from "./aqa-gcse-physics-8463.js";
 import aqaALevelBiology from "./aqa-a-level-biology-7402.js";
 import aqaALevelChemistry from "./aqa-a-level-chemistry-7405.js";
 import aqaALevelPhysics from "./aqa-a-level-physics-7408.js";
+import aqaALevelMaths from "./aqa-a-level-maths-7357.js";
 
-export const SPECS = [aqaGcseBiology, aqaGcseChemistry, aqaGcsePhysics, aqaALevelBiology, aqaALevelChemistry, aqaALevelPhysics];
+export const SPECS = [aqaGcseBiology, aqaGcseChemistry, aqaGcsePhysics, aqaALevelBiology, aqaALevelChemistry, aqaALevelPhysics, aqaALevelMaths];
 
 export const specsFor = (slug) => SPECS.filter((s) => s.course === slug);
 export const specById = (id) => SPECS.find((s) => s.id === id) || null;
