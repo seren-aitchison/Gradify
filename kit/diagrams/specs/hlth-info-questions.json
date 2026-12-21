@@ -1,0 +1,59 @@
+{
+ "id": "hlth-info-questions",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Judging health information",
+ "title": "Questions to ask of health claims",
+ "caption": "The PIF TICK marks reliable health information producers.",
+ "alt": "A checklist: who is saying it; what is the evidence; how big is the effect, absolute or relative; is it up to date and balanced; who funded it.",
+ "description": [
+  "Who.",
+  "Evidence.",
+  "Effect size.",
+  "Balance.",
+  "Funding."
+ ],
+ "terms": [
+  "Who is saying it?",
+  "What is the evidence?",
+  "Who funded it?"
+ ],
+ "shape": "stack",
+ "count": 5,
+ "arrowLabel": "check each",
+ "expect": [
+  "Who says it?",
+  "What evidence?",
+  "How big?",
+  "Balanced?",
+  "Who funded it?"
+ ],
+ "items": [
+  {
+   "label": "Who says it?",
+   "detail": null,
+   "colour": "a1"
+  },
+  {
+   "label": "What evidence?",
+   "detail": "trial, cohort, animal, story",
+   "colour": "a3"
+  },
+  {
+   "label": "How big?",
+   "detail": "absolute or relative",
+   "colour": "a4"
+  },
+  {
+   "label": "Balanced?",
+   "detail": "harms, uncertainty",
+   "colour": "a5"
+  },
+  {
+   "label": "Who funded it?",
+   "detail": null,
+   "colour": "a2"
+  }
+ ]
+}

@@ -13,11 +13,14 @@ O: Evaluate the strengths and weaknesses of the WHO definition and its proposed 
 H: Negative and positive definitions
 P: A **negative definition** treats health as the absence of disease, illness or injury: you are healthy if a doctor can find nothing wrong. It is simple and measurable, and it underpins much of medicine, but it ignores how people feel and function. Someone with no diagnosis may be exhausted, lonely and unable to work; someone with well-controlled diabetes may feel and function well.
 P: A **positive definition** describes health as something present, not just something missing. The best known is in the Constitution of the World Health Organization (signed 1946, in force 1948): health is "a state of complete physical, mental and social well-being and not merely the absence of disease or infirmity." It was radical for its time because it made mental and social wellbeing part of health.
+D: hlth-negative-positive
 H: Criticisms and alternatives
 P: The word "complete" is the main target of criticism. By that standard almost nobody is healthy for long, which risks turning ordinary life into a medical problem, and it fits poorly with a population in which most older adults live with at least one long-term condition. Huber and colleagues (2011) proposed instead that health is "the ability to adapt and to self manage" in the face of physical, emotional and social challenges, a definition that lets a person with a chronic condition be healthy.
 P: Other writers define health as a foundation for achieving personal potential (Seedhouse, 1986) or as the capacity to function in one's normal roles. Each definition leads to different priorities: a negative definition points to treatment, a positive one to prevention and wellbeing, a functional one to rehabilitation and support.
+D: hlth-definitions-timeline
 H: Lay definitions
 P: "Lay" means non-professional. Studies of how ordinary people talk about health, notably Mildred Blaxter's analysis of the national Health and Lifestyle Survey (1990), found several overlapping ideas: health as not being ill, as a reserve of strength, as physical fitness and energy, as being able to function and do your job, and as psychosocial wellbeing. Younger people tended to stress fitness; older people stressed function and coping. Lay ideas matter because they shape whether people seek help and follow advice.
+D: hlth-lay-definitions
 X: Is Amira healthy? She is 68, has osteoarthritis in one knee and type 2 diabetes controlled with diet and tablets, walks daily with friends and volunteers at a library.
 > Negative definition: no. She has two diagnosed conditions.
 > WHO definition: probably not, because her wellbeing is not "complete" (she has pain and needs treatment).
@@ -63,14 +66,18 @@ PRE: What is health?
 H: The biomedical model
 P: The **biomedical model** explains illness as a malfunction of the body caused by biological factors: pathogens, genetic faults, injury or chemical imbalance. The doctor's task is to diagnose the fault and correct it with drugs, surgery or other treatment. Its assumptions include mind–body dualism (the body can be treated separately from the mind) and reductionism (illness is explained at the level of cells and molecules).
 P: The model has huge achievements: antibiotics, vaccines, insulin, safe surgery and transplants all came from it. Its limits show with conditions where biology is only part of the story, such as chronic pain, depression and the effects of poverty, and with the observation that people with the same disease can have very different experiences and outcomes.
+D: hlth-three-models
 H: The biopsychosocial model
 P: George Engel (1977) argued that medicine needed a model that included the patient as a person. The **biopsychosocial model** says that health and illness result from the interaction of biological factors (genes, physiology, infection), psychological factors (beliefs, mood, coping, behaviour) and social factors (relationships, income, work, culture). These factors influence each other: stress (psychological) raises blood pressure (biological); unemployment (social) increases the risk of depression (psychological).
+D: hlth-biopsychosocial
+D: hlth-stress-bp
 X: Applying the models to chronic low back pain.
 > Biomedical: look for a structural cause on a scan (a disc or joint problem) and treat it with painkillers or surgery. Yet many people with scan abnormalities have no pain, and many with pain have normal scans.
 > Biopsychosocial: also consider fear of movement, low mood, beliefs about damage, job demands and support. NICE guideline NG59 (2016) recommends exercise and, for some people, combined physical and psychological programmes, and advises against routine imaging in non-specialist settings.
 > Conclusion: the broader model fits the evidence better and leads to different care.
 H: The social model
 P: The **social model of health** focuses on the conditions in which people live: income, housing, education, work and discrimination. It explains why health follows a social gradient and directs action at policy and communities rather than individuals. The closely related **social model of disability**, developed by disabled activists and Mike Oliver in the 1980s, distinguishes impairment (a difference in body or mind) from disability (the barriers society creates, such as inaccessible buildings).
+D: hlth-impairment-disability
 K: The biomedical model asks "what is wrong with this body?"; the biopsychosocial model asks "what is happening to this person?"; the social model asks "what is happening to this population, and why?"
 !: Thinking the biopsychosocial model rejects biology or medicine. It adds psychological and social factors to biological ones; it doesn't replace them.
 EV: established | Biological, psychological and social factors each influence the onset and course of many conditions, including chronic pain, heart disease and depression.
@@ -111,12 +118,15 @@ PRE: What is health?
 H: What wellbeing is
 P: **Wellbeing** has two broad traditions. **Hedonic** wellbeing is about feeling good: positive emotions, few negative ones and satisfaction with life. **Eudaimonic** wellbeing is about functioning well: purpose, autonomy, personal growth and good relationships. Both are usually measured by asking people, so they are **subjective** measures; objective indicators such as income, housing and employment are measured alongside them.
 P: **Health-related quality of life** is narrower: how a person's health affects their physical, mental and social functioning. It is used to judge the effect of illness and treatment.
+D: hlth-hedonic-eudaimonic
 H: Measuring wellbeing in the UK
 - **ONS4**: since 2011 the Office for National Statistics has asked four questions in its large household surveys, each scored 0 to 10: life satisfaction, how worthwhile the things you do are, happiness yesterday and anxiety yesterday. The results are part of the UK's Measuring National Well-being programme.
 - **WEMWBS**: the Warwick-Edinburgh Mental Wellbeing Scale (Tennant et al., 2007) has 14 positively worded statements about the last two weeks, each scored 1 to 5, giving a total from 14 to 70. A 7-item short form (SWEMWBS) is widely used in surveys and service evaluations.
 - **EQ-5D**: a health-related quality-of-life questionnaire with five dimensions (mobility, self-care, usual activities, pain or discomfort, anxiety or depression), converted to a single index where 1 is full health and 0 is a state as bad as being dead.
+D: hlth-wellbeing-measures
 H: From quality of life to the QALY
 P: A **quality-adjusted life year (QALY)** combines length and quality of life: one year in full health is one QALY; a year at a quality score of 0.5 is half a QALY. NICE uses QALYs, usually from EQ-5D, to compare the value of treatments.
+D: hlth-qaly-compare
 E: QALYs = years of life × quality-of-life score :: e.g. 4 years at 0.75 = 3 QALYs
 X: A treatment gives a patient 6 extra years at an EQ-5D score of 0.6; the alternative gives 5 years at 0.8. Which gives more QALYs?
 > Treatment A: 6 × 0.6 = 3.6 QALYs.
@@ -165,7 +175,9 @@ H: The PIES framework
 - **Emotional**: feelings, self-esteem, self-image, mood and the ability to cope with stress.
 - **Social**: relationships, belonging, communication and participation in the community.
 P: Some frameworks add a **spiritual** aspect (meaning, faith or values) and a **cultural** aspect. The framework is widely used in BTEC and T Level Health and Social Care to analyse how life events and conditions affect people.
+D: hlth-pies
 H: How the aspects interact
+D: hlth-stroke-pies
 X: Kofi, 54, has a stroke that weakens his right arm and affects his speech.
 > Physical: reduced mobility and fatigue; he can no longer drive.
 > Intellectual: difficulty finding words; he must relearn some skills.
@@ -176,6 +188,7 @@ P: Because the aspects interact, treating only one can fail. A physically "succe
 K: Physical, intellectual, emotional and social health are linked: a problem in one usually spreads to the others, so care that addresses only one aspect is often incomplete.
 H: Holistic and person-centred care
 P: **Holistic care** considers all aspects of a person's life. **Person-centred care**, as described by the Health Foundation (2014), treats people with dignity, compassion and respect, offers coordinated and personalised care, and supports people to recognise and develop their own strengths so they can live independent, fulfilling lives. In England, NHS England's Comprehensive Model of Personalised Care (2019) includes shared decision-making, personalised care and support planning, and social prescribing.
+D: hlth-personalised-care
 !: Confusing "holistic" with "alternative" medicine. In health and social care, holistic means attending to the whole person; it is part of mainstream evidence-based care.
 EV: established | Physical illness and mental health interact: for example, depression is more common in people with long-term physical conditions and worsens their outcomes.
 EV: contested | How much social prescribing improves health outcomes, as opposed to wellbeing and satisfaction, is still uncertain because many evaluations are small and uncontrolled.
@@ -218,8 +231,10 @@ P: Göran Dahlgren and Margaret Whitehead (1991) drew the determinants of health
 - **Living and working conditions**: education, work environment, unemployment, water and sanitation, health care services, housing, and agriculture and food production.
 - **General socioeconomic, cultural and environmental conditions**: the economy, laws, cultural norms and the physical environment.
 P: The model shows that individual behaviour sits inside wider conditions that shape it. Whether someone eats well depends partly on income, local shops, food prices, time and knowledge, not only on choice.
+D: hlth-rainbow
 H: Fixed and modifiable determinants
 P: **Fixed** (non-modifiable) determinants include age, sex and genetic inheritance. **Modifiable** determinants include behaviour, income, housing and air quality. Fixed determinants still matter for planning: an ageing population needs more care for long-term conditions. Many modifiable determinants are **structural**: they can be changed only by policy, not by individuals alone.
+D: hlth-lee-determinants
 X: Classify the determinants in this case: Lee, 45, has a family history of heart disease, smokes, works night shifts and lives in a flat near a main road.
 > Family history: constitutional, fixed.
 > Smoking: individual lifestyle, modifiable by Lee (with support).
@@ -228,6 +243,7 @@ X: Classify the determinants in this case: Lee, 45, has a family history of hear
 K: Health is shaped by layers of determinants, from fixed biology through individual behaviour to living conditions and national policy; behaviour is itself shaped by the outer layers.
 H: How much does each matter?
 P: Several attempts have been made to apportion premature death between causes. McGinnis and colleagues (2002), for the United States, estimated roughly 40% for behavioural patterns, 30% for genetic predisposition, 15% for social circumstances, 10% for shortfalls in medical care and 5% for environmental exposure. Such figures are rough, and the categories overlap: behaviour is socially patterned and genes act through environments. Their main message is robust: health care alone determines a minority of a population's health.
+D: hlth-mcginnis
 !: Adding up percentages as if determinants act separately. Determinants interact: poverty increases smoking, and smoking deepens poverty.
 EV: established | Social and economic conditions, behaviour and the environment together influence population health more than access to medical care does.
 EV: contested | Precise percentages for each determinant (such as McGinnis et al., 2002) are approximate and depend on the country, the outcome and how overlapping causes are divided.
@@ -266,6 +282,7 @@ PRE: The determinants of health
 H: What health inequalities are
 P: **Health inequalities** are differences in health between groups of people that are systematic (they follow a pattern), avoidable and therefore unfair. In the UK they are found by deprivation, income, occupation, ethnicity, sex, disability and region. Margaret Whitehead (1990) distinguished inequalities from simple differences: the higher fracture rate of older people is a difference; the higher death rate of manual workers is an inequity.
 P: Health follows a **social gradient**: it is not only the poorest who have worse health; each step down the social ladder brings worse health on average. In England, the Office for National Statistics reports that people in the most deprived tenth of areas live roughly a decade less (men) and eight years less (women) than those in the least deprived, and spend close to two decades fewer years in good health.
+D: hlth-deprivation-gap
 H: Explaining inequalities
 P: The **Black Report** (1980) offered four explanations:
 - **Artefact**: the inequalities are a product of how class and health are measured. Later evidence rejected this.
@@ -273,8 +290,10 @@ P: The **Black Report** (1980) offered four explanations:
 - **Cultural/behavioural**: groups differ in smoking, diet and activity. This explains some of the gap, but behaviours are shaped by circumstances.
 - **Materialist/structural**: income, housing, work and environment directly damage health and constrain choices. The report saw this as the most important.
 P: The Acheson Inquiry (1998) and the Marmot Review, *Fair Society, Healthy Lives* (2010), confirmed the gradient. Marmot's follow-up, *Health Equity in England: The Marmot Review 10 Years On* (2020), found that improvement in life expectancy had stalled since 2010 and that, for women in the most deprived areas, it had fallen.
+D: hlth-black-report
 H: Access to care and policy responses
 P: Julian Tudor Hart's **inverse care law** (1971) states that the availability of good medical care tends to vary inversely with the need for it in the population served. **Proportionate universalism**, from the Marmot Review, means providing universal services but with a scale and intensity proportionate to the level of disadvantage. NHS England's **Core20PLUS5** (2021) targets the most deprived 20% of the population plus locally chosen groups, with five clinical focus areas.
+D: hlth-inverse-care
 X: Two GP practices serve 10,000 patients each. Practice A is in an affluent suburb; Practice B in a deprived inner-city area where long-term conditions are far more common. Each has five GPs.
 > Equal provision: both have the same number of GPs per patient.
 > But need is higher in B, so each GP in B must care for more illness: this is the inverse care law in action.
@@ -324,8 +343,10 @@ H: The main lifestyle factors
 - **Physical activity**: the UK Chief Medical Officers' guidelines (2019) recommend that adults do at least 150 minutes of moderate or 75 minutes of vigorous activity a week, strength activities on at least two days, and break up long periods of sitting.
 - **Alcohol**: the UK Chief Medical Officers' low-risk drinking guidelines (2016) advise not regularly drinking more than 14 units a week, spread over three or more days.
 P: Other lifestyle factors include sleep, sexual behaviour, drug use and gambling. Each is covered later in the course.
+D: hlth-lifestyle-guidelines
 H: Combined effects
 P: Lifestyle factors cluster: people who smoke are more likely also to drink heavily and be inactive, and clustering is most common in more deprived groups (The King's Fund, 2012). Their effects also combine. In the EPIC-Norfolk study, Khaw and colleagues (2008) followed about 20,000 adults aged 45 to 79 for around 11 years. Those with none of four healthy behaviours (not smoking, not being physically inactive, moderate alcohol intake and blood vitamin C levels indicating at least five servings of fruit and vegetables a day) had about four times the death rate of those with all four, equivalent to being around 14 years older.
+D: hlth-epic-norfolk
 X: Reading the EPIC-Norfolk result.
 > Design: a prospective cohort, so behaviours were measured before deaths occurred, which strengthens causal inference.
 > Limitation: it is observational, so other differences between groups (income, education) could explain part of the result, although the authors adjusted for social class and other factors.
@@ -333,6 +354,7 @@ X: Reading the EPIC-Norfolk result.
 K: The four main lifestyle factors cluster in the same people and combine, so several healthy behaviours together are associated with large differences in risk.
 H: Lifestyle as choice?
 P: Calling behaviours "lifestyle choices" implies that people freely choose them. In practice, behaviours are shaped by income, stress, education, the local environment, commercial marketing and addiction. Popay, Whitehead and Hunter (2010) described **lifestyle drift**: policy that starts by recognising the social determinants of health but drifts towards campaigns aimed at individual behaviour. Population measures, such as smoke-free laws and the soft drinks industry levy, often change behaviour more than advice does.
+D: hlth-lifestyle-drift
 !: Treating lifestyle factors as purely personal choices. Choices are made within circumstances; blaming individuals can widen inequalities and discourage help-seeking.
 EV: established | Smoking, unhealthy diet, physical inactivity and harmful alcohol use are major causes of death and disability in the UK.
 EV: contested | How far campaigns aimed at individual behaviour reduce inequalities is debated; they often benefit more advantaged groups most.
@@ -373,10 +395,13 @@ PRE: The determinants of health
 H: Housing
 P: Cold homes increase the risk of respiratory and cardiovascular illness, especially in older people; England has more deaths in winter than in summer, and cold housing contributes. **Damp and mould** cause and worsen respiratory problems, particularly asthma in children. Overcrowding spreads infection and harms children's sleep and education, and homelessness is associated with very high rates of physical illness, mental illness and early death.
 P: In 2020 two-year-old Awaab Ishak died from a respiratory condition caused by prolonged exposure to mould in his family's social housing flat in Rochdale. After the coroner's inquest (2022), the Social Housing (Regulation) Act 2023 introduced "Awaab's Law", requiring social landlords to investigate and fix hazards such as damp and mould within set time limits.
+D: hlth-housing-harms
 H: Work and employment
 P: Good work generally benefits health: it provides income, structure, social contact and purpose. Waddell and Burton's review for the UK government (2006) concluded that work is generally good for physical and mental health and wellbeing, and that unemployment is associated with poorer health and higher mortality. But the quality of work matters: insecure, low-paid work, low control over tasks and high demands are linked with stress, musculoskeletal disorders and heart disease.
+D: hlth-work-quality
 H: The environment
 P: **Air pollution** is the largest environmental risk to public health in the UK. Fine particulate matter (PM₂.₅) and nitrogen dioxide (NO₂) contribute to heart disease, stroke, lung cancer and asthma. The Committee on the Medical Effects of Air Pollutants (COMEAP, 2018) estimated that long-term exposure in the UK has an annual mortality burden equivalent to 28,000 to 36,000 deaths. In 2020 a coroner recorded air pollution as contributing to the death of nine-year-old Ella Adoo-Kissi-Debrah in London, the first such finding in the UK. Access to green space, noise, flooding and heat are other environmental determinants.
+D: hlth-asthma-estate
 X: A public health officer is asked why children in one estate have more asthma admissions than the town average.
 > Housing: check for damp, mould and overcrowding in the estate's homes.
 > Environment: check proximity to busy roads and local NO₂ and PM₂.₅ levels.
@@ -426,8 +451,10 @@ H: Questions to ask
 - **Is it up to date and balanced?** Does it mention harms, uncertainty and other studies?
 - **Who funded it?** Are there conflicts of interest?
 P: In the UK, the PIF TICK, run by the Patient Information Forum, is a quality mark for organisations that produce reliable health information.
+D: hlth-info-questions
 H: How exaggeration happens
 P: Sumner and colleagues (2014) compared university press releases about health research with the original studies and the resulting news. Exaggeration was common in press releases: advice to readers, causal claims from correlational studies, and conclusions about humans from animal research. When press releases exaggerated, news stories were much more likely to exaggerate too. Most exaggeration began before journalists were involved.
+D: hlth-exaggeration-chain
 X: Headline: "Chocolate cuts heart attack risk by a third."
 > Check the study type: a large observational study found that people who ate more chocolate had fewer heart attacks. It doesn't show that chocolate caused this.
 > Look for confounding: chocolate eaters in the study might differ in age, weight or health; people already ill may eat less.
@@ -436,6 +463,7 @@ X: Headline: "Chocolate cuts heart attack risk by a third."
 K: Trust a health claim more when it comes from an accountable source, rests on good human evidence, reports absolute effects and harms, and agrees with other studies.
 H: Misinformation
 P: **Misinformation** is false or misleading information shared without intent to deceive; **disinformation** is deliberately false. Health misinformation spread widely during the COVID-19 pandemic, and false claims about the MMR vaccine following Andrew Wakefield's retracted 1998 paper contributed to falls in vaccine uptake in the UK. Corrections work best when they explain why the false claim is wrong and give a clear alternative explanation.
+D: hlth-mis-dis
 !: Assuming that a claim is reliable because it is backed by a single study or a scientist. One study, especially a small or observational one, rarely settles a question.
 EV: established | Exaggeration in health news is strongly associated with exaggeration in the original academic press releases (Sumner et al., 2014).
 EV: established | Wakefield's 1998 paper linking MMR to autism was retracted, and large studies have found no link between MMR and autism.
@@ -480,8 +508,10 @@ P: For questions about whether a treatment works, study designs are often ranked
 - **Case series and case reports**: descriptions of individual patients.
 - **Expert opinion**: views not based on systematic research.
 P: Cochrane, founded in 1993, produces systematic reviews of health care interventions. NICE bases its guidelines on systematic reviews of the best available evidence.
+D: hlth-evidence-pyramid
 H: GRADE: rating certainty
 P: The **GRADE** approach (Guyatt et al., 2008) rates the certainty of a body of evidence as high, moderate, low or very low. Evidence from RCTs starts high and observational evidence starts low; certainty is rated down for risk of bias, inconsistency, indirectness, imprecision and publication bias, and observational evidence can be rated up for a very large effect or a dose–response gradient.
+D: hlth-grade
 X: Why do we know smoking causes lung cancer without a randomised trial?
 > An RCT would be unethical: you can't randomly assign people to smoke.
 > Cohort studies, such as Doll and Hill's study of British doctors from 1951, showed a very strong association and a dose–response relationship.
@@ -490,6 +520,7 @@ X: Why do we know smoking causes lung cancer without a randomised trial?
 K: The design of a study determines how well it guards against bias; systematic reviews of good RCTs are the strongest evidence about treatments, but the best design depends on the question.
 H: Beyond the pyramid
 P: The hierarchy fits questions about the effects of treatments. Questions about rare or long-term harms, prognosis and causes of disease are often best answered by observational studies; questions about experience and acceptability need qualitative research. A large, well-conducted cohort study can be more trustworthy than a small, poorly conducted RCT.
+D: hlth-question-design
 !: Treating any RCT as automatically better than any observational study. Quality, size and relevance matter as well as design.
 EV: established | Randomisation balances known and unknown confounding factors between groups on average, which is why RCTs are preferred for testing treatments.
 EV: contested | How rigidly hierarchies of evidence should be applied is debated; critics argue they undervalue mechanistic, observational and qualitative evidence.
@@ -530,6 +561,7 @@ PRE: Judging health information
 H: Absolute and relative risk
 P: **Absolute risk** is the chance of an event in a group over a stated time, such as 6 in 100 people developing bowel cancer in their lifetime. **Relative risk** compares the risk in one group with the risk in another: a relative risk of 1.18 means the risk is 18% higher.
 P: Relative changes sound dramatic but say nothing about how common the event is. A 50% increase in a 1 in 10,000 risk takes it to 1.5 in 10,000; a 50% increase in a 1 in 10 risk takes it to 1.5 in 10.
+D: hlth-processed-meat
 E: Relative risk = risk in exposed ÷ risk in unexposed
 E: Absolute risk reduction (ARR) = risk in control − risk in treated
 E: Relative risk reduction (RRR) = ARR ÷ risk in control
@@ -539,6 +571,7 @@ X: In 2015 the International Agency for Research on Cancer reported that each 50
 > The absolute increase is about 1 in 100 people over a lifetime.
 > Both statements are true; "18% higher" and "about one extra case per 100 people" describe the same evidence.
 H: Treatment benefits and NNT
+D: hlth-nnt-worked
 X: In a trial, 10% of people on placebo and 6% of people on a drug have a heart attack over five years.
 > ARR = 10% − 6% = 4% = 0.04.
 > RRR = 0.04 ÷ 0.10 = 40%.
@@ -546,6 +579,7 @@ X: In a trial, 10% of people on placebo and 6% of people on a drug have a heart 
 K: Always ask for the absolute risk: relative risks describe the size of a change, but only absolute risks show how many people are affected.
 H: Communicating risk
 P: People understand risk better when it is given as **natural frequencies** ("7 in 100 people") rather than percentages or probabilities, with the same denominator throughout, over a stated time, and with both benefits and harms. Icon arrays (100 small figures, some shaded) help further. NICE's guideline on shared decision-making (NG197, 2021) recommends presenting risks in these ways.
+D: hlth-risk-communication
 !: Confusing a relative risk reduction with an absolute one. "Cuts risk by 40%" here means 4 fewer heart attacks per 100 people, not 40.
 EV: established | Presenting only relative risks leads patients and professionals to overestimate the benefits of treatments.
 EV: established | IARC classified processed meat as carcinogenic to humans (Group 1) on the basis of evidence for colorectal cancer (Bouvard et al., 2015).
@@ -592,8 +626,10 @@ H: UK screening programmes
 - **Cervical screening**: testing for high-risk human papillomavirus (HPV) for people with a cervix aged 25 to 64.
 - **Abdominal aortic aneurysm**: a single ultrasound scan for men in the year they turn 65.
 - **Antenatal and newborn**: including infectious diseases in pregnancy, the newborn blood spot ("heel prick") test, hearing and physical examination.
+D: hlth-uk-screening
 H: How accurate is a test?
 P: **Sensitivity** is the proportion of people with the condition who test positive. **Specificity** is the proportion of people without the condition who test negative. The **positive predictive value (PPV)** is the proportion of positive tests that are true positives; it depends on how common the condition is in the screened group.
+D: hlth-screen-2x2
 X: A test with 90% sensitivity and 95% specificity screens 10,000 people, of whom 1% (100) have the condition.
 > True positives: 90% of 100 = 90; false negatives: 10.
 > Of the 9,900 without the condition, 95% test negative (9,405), so 495 are false positives.
@@ -605,6 +641,7 @@ E: PPV = true positives ÷ (true positives + false positives)
 K: Even an accurate test produces many false positives when a condition is rare, which is why screening is followed by diagnostic tests and why its harms must be weighed against its benefits.
 H: Harms of screening
 P: Harms include false reassurance (false negatives), anxiety and further tests after false positives, and **overdiagnosis**: finding disease that would never have caused symptoms or death in the person's lifetime, leading to unnecessary treatment. The Independent UK Panel on Breast Cancer Screening (2012) estimated that, for every 10,000 women invited from age 50 for 20 years, about 43 deaths from breast cancer are prevented and about 129 women are overdiagnosed. Informed choice means presenting both.
+D: hlth-breast-overdiagnosis
 !: Assuming that early detection is always better. Screening helps only if early treatment improves outcomes and the benefits outweigh harms such as overdiagnosis.
 EV: established | Bowel cancer screening reduces deaths from bowel cancer.
 EV: contested | The balance of benefit and harm in breast screening, especially the size of overdiagnosis, remains debated.
@@ -644,6 +681,8 @@ O: Evaluate the strengths and limits of the main UK health data sources
 H: Measures of death and life
 P: **Mortality** means death. A **crude mortality rate** is deaths in a period divided by the population, usually per 1,000 or 100,000 people. Because older populations have more deaths, rates are **age-standardised** to compare places fairly (see Rates and standardisation in School 9). The **infant mortality rate** is deaths under one year of age per 1,000 live births, a sensitive indicator of a society's overall health.
 P: **Life expectancy at birth** is the average number of years a newborn would live if current death rates at each age continued. For the UK in 2020 to 2022 the ONS gave about 78.6 years for males and 82.6 for females. **Healthy life expectancy** is the average number of years lived in self-reported good health: in England it is in the early 60s, so people typically spend the last 15 to 20 years of life in less than good health.
+D: hlth-crude-rate
+D: hlth-life-expectancy
 E: Crude rate per 100,000 = (number of events ÷ population) × 100,000
 X: A town of 80,000 people records 640 deaths in a year. What is the crude mortality rate?
 > 640 ÷ 80,000 = 0.008.
@@ -651,6 +690,7 @@ X: A town of 80,000 people records 640 deaths in a year. What is the crude morta
 > Comparing it with another town needs age-standardisation if their age structures differ.
 H: Measures of illness
 P: **Morbidity** means illness. Its frequency is measured as **incidence** (new cases in a period) and **prevalence** (all existing cases at a time). The **disability-adjusted life year (DALY)**, used by the Global Burden of Disease study, adds years of life lost to early death (YLL) and years lived with disability (YLD): one DALY is one lost year of healthy life. DALYs let deaths and non-fatal conditions, such as back pain and depression, be compared.
+D: hlth-morbidity-measures
 E: DALY = YLL + YLD
 K: Life expectancy shows how long people live; healthy life expectancy and DALYs show how much of life is lived in good health, which is where many of the UK's biggest problems lie.
 H: Where the data come from
@@ -699,8 +739,10 @@ PRE: Measuring the nation's health
 H: Causes of death
 P: In England and Wales, the Office for National Statistics reports that **dementia and Alzheimer's disease** has been the leading single cause of death since 2015 (except in 2020 and 2021, when COVID-19 was), and it is the leading cause for women. **Ischaemic heart disease** is the leading single cause for men. Grouped by type, **cancers** and **circulatory diseases** (heart disease and stroke) are each responsible for about a quarter of deaths, followed by respiratory diseases.
 P: The pattern has changed a great deal. Deaths from heart disease and stroke have fallen by more than half since the 1970s, thanks to less smoking, better treatment of blood pressure and cholesterol, and better acute care. As people live longer, dementia has become more prominent.
+D: hlth-causes-death
 H: Causes of ill health and disability
 P: Many conditions that cause the most disability rarely kill. In the Global Burden of Disease estimates for the UK, the leading causes of **years lived with disability** include low back pain, depressive and anxiety disorders, headache disorders, other musculoskeletal conditions, falls, hearing loss and diabetes. Mental health and musculoskeletal conditions are also among the leading causes of sickness absence from work.
+D: hlth-yld-causes
 X: Why do priorities based only on deaths miss important problems?
 > Low back pain causes very few deaths but is one of the largest causes of years lived with disability.
 > Depression causes years of reduced functioning and contributes to suicide, but appears rarely as a cause of death.
@@ -708,6 +750,7 @@ X: Why do priorities based only on deaths miss important problems?
 K: Cancers, heart disease, stroke, dementia and respiratory disease cause most UK deaths, while musculoskeletal and mental health conditions cause much of the disability.
 H: How much is preventable?
 P: Behind the causes lie **risk factors**. In GBD analyses for England, the leading risk factors for lost healthy life include tobacco, high body mass index, high blood pressure, dietary risks, high blood sugar, alcohol and air pollution. The ONS classifies a death as **avoidable** if it could mainly have been prevented by public health measures or treated by timely health care; around a fifth of deaths in the UK are classed as avoidable.
+D: hlth-risk-factors
 !: Equating the leading cause of death with the biggest health problem. Conditions such as depression and back pain cause far more disability than their death rates suggest.
 EV: established | Mortality rates from cardiovascular disease in the UK have fallen substantially since the 1970s.
 EV: established | Tobacco, high body mass index, high blood pressure and dietary risks are among the leading risk factors for disease burden in England.

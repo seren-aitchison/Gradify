@@ -1,0 +1,43 @@
+{
+ "id": "hlth-biopsychosocial",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Models of health: biomedical and biopsychosocial",
+ "title": "The biopsychosocial model",
+ "caption": "Engel (1977): the factors influence each other.",
+ "alt": "Centre: health and illness. Arms: biological, genes, physiology, infection; psychological, beliefs, mood, coping; social, relationships, income, work, culture.",
+ "description": [
+  "Biological.",
+  "Psychological.",
+  "Social."
+ ],
+ "terms": [
+  "biopsychosocial model",
+  "biological factors",
+  "psychological factors",
+  "social factors"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "Health, illness"
+ },
+ "arms": [
+  {
+   "label": "Biological",
+   "note": "genes, infection",
+   "dir": 0
+  },
+  {
+   "label": "Psychological",
+   "note": "beliefs, mood, coping",
+   "dir": 120
+  },
+  {
+   "label": "Social",
+   "note": "income, work, culture",
+   "dir": 240
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": "hlth-rainbow",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "The determinants of health",
+ "title": "The Dahlgren–Whitehead rainbow",
+ "caption": "Individual behaviour sits inside wider conditions that shape it.",
+ "alt": "Layers from outside in: general socioeconomic, cultural and environmental conditions; living and working conditions; social and community networks; individual lifestyle factors; age, sex and constitutional factors at the centre.",
+ "description": [
+  "Socioeconomic.",
+  "Living, working.",
+  "Networks.",
+  "Lifestyle.",
+  "Age, sex, heredity."
+ ],
+ "terms": [
+  "Dahlgren",
+  "Individual lifestyle factors",
+  "Social and community networks",
+  "Living and working conditions"
+ ],
+ "shape": "stack",
+ "count": 5,
+ "arrowLabel": "towards the person",
+ "expect": [
+  "Socioeconomic, cultural, environmental",
+  "Living, working conditions",
+  "Social, community networks",
+  "Individual lifestyle",
+  "Age, sex, heredity"
+ ],
+ "items": [
+  {
+   "label": "Socioeconomic, cultural, environmental",
+   "detail": "economy, laws, norms",
+   "colour": "a1"
+  },
+  {
+   "label": "Living, working conditions",
+   "detail": "housing, work, education",
+   "colour": "a3"
+  },
+  {
+   "label": "Social, community networks",
+   "detail": "family, friends",
+   "colour": "a4"
+  },
+  {
+   "label": "Individual lifestyle",
+   "detail": "smoking, diet, activity",
+   "colour": "a5"
+  },
+  {
+   "label": "Age, sex, heredity",
+   "detail": "cannot change",
+   "colour": "a2"
+  }
+ ]
+}

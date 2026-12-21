@@ -1,0 +1,51 @@
+{
+ "id": "hlth-qaly-compare",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Wellbeing and how it is measured",
+ "title": "Which treatment gives more QALYs?",
+ "caption": "6 years × 0.6 = 3.6 QALYs; 5 years × 0.8 = 4.0 QALYs.",
+ "alt": "Bar chart: treatment A, 6 years at 0.6, 3.6 QALYs; treatment B, 5 years at 0.8, 4.0 QALYs. B gives more despite fewer years.",
+ "description": [
+  "A: 3.6.",
+  "B: 4.0."
+ ],
+ "terms": [
+  "quality-adjusted life year",
+  "QALY",
+  "0.6"
+ ],
+ "categories": [
+  "A: 6 y × 0.6",
+  "B: 5 y × 0.8"
+ ],
+ "values": [
+  3.6,
+  4.0
+ ],
+ "range": {
+  "y": [
+   0,
+   5
+  ]
+ },
+ "ticks": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "axisLabels": [
+  "treatment",
+  "QALYs"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "B: 5 y × 0.8",
+   "name": "treatment B gives more QALYs"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": "hlth-breast-overdiagnosis",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Screening: benefits and harms",
+ "title": "Breast screening: benefit and harm",
+ "caption": "Per 10,000 women invited from 50 for 20 years (Independent UK Panel, 2012).",
+ "alt": "Bar chart: breast cancer deaths prevented about 43; women overdiagnosed about 129.",
+ "description": [
+  "Prevented 43.",
+  "Overdiagnosed 129."
+ ],
+ "terms": [
+  "overdiagnosis",
+  "43 deaths",
+  "129 women"
+ ],
+ "categories": [
+  "deaths prevented",
+  "overdiagnosed"
+ ],
+ "values": [
+  43,
+  129
+ ],
+ "range": {
+  "y": [
+   0,
+   140
+  ]
+ },
+ "ticks": [
+  20,
+  40,
+  60,
+  80,
+  100,
+  120,
+  140
+ ],
+ "axisLabels": [
+  "outcome",
+  "per 10,000 invited"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "overdiagnosed",
+   "name": "overdiagnoses outnumber deaths prevented"
+  }
+ ]
+}

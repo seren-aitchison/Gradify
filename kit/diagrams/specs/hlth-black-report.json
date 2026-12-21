@@ -1,0 +1,78 @@
+{
+ "id": "hlth-black-report",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Health inequalities",
+ "title": "The Black Report's four explanations",
+ "caption": "The report saw materialist explanations as the most important.",
+ "alt": "Rows: artefact, a product of measurement, rejected; selection, illness causes downward drift, small part; cultural or behavioural, some of the gap but shaped by circumstance; materialist or structural, income, housing, work, most important.",
+ "description": [
+  "Artefact.",
+  "Selection.",
+  "Behavioural.",
+  "Materialist."
+ ],
+ "terms": [
+  "Black Report",
+  "Artefact",
+  "Materialist/structural",
+  "Cultural/behavioural"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Artefact",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Measurement; rejected",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Selection",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Ill health drifts down; small",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Cultural, behavioural",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Some; shaped by circumstance",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Materialist",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Most important",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

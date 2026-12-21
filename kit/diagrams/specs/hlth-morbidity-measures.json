@@ -1,0 +1,64 @@
+{
+ "id": "hlth-morbidity-measures",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Measuring the nation's health",
+ "title": "Measures of illness",
+ "caption": "One DALY is one lost year of healthy life.",
+ "alt": "Rows: incidence, new cases in a period; prevalence, all existing cases at a time; DALY, years of life lost plus years lived with disability.",
+ "description": [
+  "Incidence.",
+  "Prevalence.",
+  "DALY."
+ ],
+ "terms": [
+  "incidence",
+  "prevalence",
+  "disability-adjusted life year"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Incidence",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "New cases in a period",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Prevalence",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "All cases at a time",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "DALY",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "YLL + YLD",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

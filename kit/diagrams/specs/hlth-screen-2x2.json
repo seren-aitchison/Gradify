@@ -1,0 +1,90 @@
+{
+ "id": "hlth-screen-2x2",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Screening: benefits and harms",
+ "title": "Screening 10,000 people",
+ "caption": "Sensitivity 90%, specificity 95%, prevalence 1%: PPV is only about 15%.",
+ "alt": "Rows: true positives 90; false negatives 10; false positives 495; true negatives 9,405; PPV 90 divided by 585, about 15%.",
+ "description": [
+  "TP 90.",
+  "FN 10.",
+  "FP 495.",
+  "TN 9405.",
+  "PPV 15%."
+ ],
+ "terms": [
+  "Sensitivity",
+  "Specificity",
+  "positive predictive value"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "True positives",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "90",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "False negatives",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "10",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "False positives",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "495",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "True negatives",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "9,405",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "PPV",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "90 ÷ 585 ≈ 15%",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

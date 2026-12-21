@@ -1,0 +1,75 @@
+{
+ "id": "hlth-inverse-care",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Health inequalities",
+ "title": "The inverse care law in two practices",
+ "caption": "Tudor Hart (1971): good care varies inversely with need.",
+ "alt": "Two columns: practice A, affluent, lower need, five GPs; practice B, deprived, far more long-term conditions, five GPs. Equal staffing means less care per unit of need in B. Proportionate universalism scales services to disadvantage.",
+ "description": [
+  "Practice A.",
+  "Practice B."
+ ],
+ "terms": [
+  "inverse care law",
+  "Proportionate universalism",
+  "Core20PLUS5"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Practice A",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Practice B",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Affluent",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Deprived",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lower need",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Much higher need",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "5 GPs",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "5 GPs: less per need",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

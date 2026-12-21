@@ -1,0 +1,64 @@
+{
+ "id": "hlth-nnt-worked",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Understanding risk: absolute and relative",
+ "title": "From a trial to NNT",
+ "caption": "10% on placebo vs 6% on drug over five years.",
+ "alt": "Rows: absolute risk reduction 10% minus 6% is 4%; relative risk reduction 4 divided by 10 is 40%; number needed to treat 1 divided by 0.04 is 25.",
+ "description": [
+  "ARR 4%.",
+  "RRR 40%.",
+  "NNT 25."
+ ],
+ "terms": [
+  "Absolute risk reduction",
+  "Relative risk reduction",
+  "Number needed to treat"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "ARR",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "10% − 6% = 4%",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "RRR",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "4 ÷ 10 = 40%",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "NNT",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "1 ÷ 0.04 = 25",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

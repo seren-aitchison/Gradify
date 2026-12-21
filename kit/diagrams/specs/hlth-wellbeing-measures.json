@@ -1,0 +1,65 @@
+{
+ "id": "hlth-wellbeing-measures",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Wellbeing and how it is measured",
+ "title": "UK wellbeing measures",
+ "caption": "Health-related quality of life is narrower than wellbeing.",
+ "alt": "Rows: ONS4, four questions scored 0 to 10; WEMWBS, 14 statements scored 1 to 5, total 14 to 70; EQ-5D, five dimensions, index where 1 is full health and 0 as bad as dead.",
+ "description": [
+  "ONS4.",
+  "WEMWBS.",
+  "EQ-5D."
+ ],
+ "terms": [
+  "ONS4",
+  "WEMWBS",
+  "EQ-5D",
+  "14 to 70"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "ONS4",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "4 questions, 0–10",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "WEMWBS",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "14 items, total 14–70",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "EQ-5D",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "5 dimensions, 0 to 1 index",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

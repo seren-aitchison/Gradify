@@ -1,0 +1,75 @@
+{
+ "id": "hlth-grade",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Levels of evidence",
+ "title": "GRADE: rating certainty",
+ "caption": "Certainty is rated high, moderate, low or very low.",
+ "alt": "Two columns: rate down for risk of bias, inconsistency, indirectness, imprecision, publication bias; rate up (observational) for very large effect or dose–response. RCTs start high, observational starts low.",
+ "description": [
+  "Down.",
+  "Up."
+ ],
+ "terms": [
+  "GRADE",
+  "publication bias",
+  "dose–response"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Start: RCTs high",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Start: observational low",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Down: bias, inconsistency",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Up: very large effect",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Down: indirect, imprecise",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Up: dose–response",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Down: publication bias",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Certainty rises",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "hlth-processed-meat",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Understanding risk: absolute and relative",
+ "title": "18% higher, but of what?",
+ "caption": "An 18% relative increase on 6 in 100 is about 1 extra case per 100.",
+ "alt": "Bar chart of lifetime colorectal cancer risk per 100 people: without processed meat 6; with 50 g a day about 7.1.",
+ "description": [
+  "6 per 100.",
+  "About 7 per 100."
+ ],
+ "terms": [
+  "processed meat",
+  "18%",
+  "6 in 100"
+ ],
+ "categories": [
+  "no daily processed meat",
+  "50 g a day"
+ ],
+ "values": [
+  6,
+  7.1
+ ],
+ "range": {
+  "y": [
+   0,
+   10
+  ]
+ },
+ "ticks": [
+  2,
+  4,
+  6,
+  8,
+  10
+ ],
+ "axisLabels": [
+  "intake",
+  "cases per 100"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "50 g a day",
+   "name": "risk is higher with 50 g a day"
+  }
+ ]
+}

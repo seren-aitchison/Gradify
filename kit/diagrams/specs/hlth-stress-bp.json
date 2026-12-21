@@ -1,0 +1,38 @@
+{
+ "id": "hlth-stress-bp",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Models of health: biomedical and biopsychosocial",
+ "title": "Factors acting on each other",
+ "caption": "Stress (psychological) raises blood pressure (biological).",
+ "alt": "A chain: unemployment, social; depression and stress, psychological; raised blood pressure, biological; worse health.",
+ "description": [
+  "Unemployment.",
+  "Stress.",
+  "Blood pressure.",
+  "Worse health."
+ ],
+ "terms": [
+  "unemployment",
+  "stress",
+  "blood pressure"
+ ],
+ "kind": "chain",
+ "end": "Worse health",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Unemployment",
+   "note": "social"
+  },
+  {
+   "label": "Stress, depression",
+   "note": "psychological"
+  },
+  {
+   "label": "Raised blood pressure",
+   "note": "biological"
+  }
+ ]
+}

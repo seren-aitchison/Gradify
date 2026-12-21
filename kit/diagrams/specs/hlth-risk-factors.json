@@ -1,0 +1,59 @@
+{
+ "id": "hlth-risk-factors",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Leading causes of death and ill health in the UK",
+ "title": "Leading risk factors",
+ "caption": "Around a fifth of UK deaths are classed as avoidable.",
+ "alt": "Centre: lost healthy life. Arms: tobacco; high BMI; high blood pressure; diet; high blood sugar; alcohol; air pollution.",
+ "description": [
+  "Tobacco.",
+  "BMI.",
+  "BP.",
+  "Diet.",
+  "Sugar.",
+  "Alcohol.",
+  "Air."
+ ],
+ "terms": [
+  "risk factors",
+  "tobacco",
+  "avoidable"
+ ],
+ "count": 8,
+ "inward": true,
+ "centre": {
+  "label": "Risk factors"
+ },
+ "arms": [
+  {
+   "label": "Tobacco",
+   "dir": 45
+  },
+  {
+   "label": "High BMI",
+   "dir": 96
+  },
+  {
+   "label": "Blood pressure",
+   "dir": 148
+  },
+  {
+   "label": "Diet",
+   "dir": 199
+  },
+  {
+   "label": "Blood sugar",
+   "dir": 251
+  },
+  {
+   "label": "Alcohol",
+   "dir": 302
+  },
+  {
+   "label": "Air pollution",
+   "dir": 354
+  }
+ ]
+}

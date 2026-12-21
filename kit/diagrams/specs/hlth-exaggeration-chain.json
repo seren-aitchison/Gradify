@@ -1,0 +1,38 @@
+{
+ "id": "hlth-exaggeration-chain",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Judging health information",
+ "title": "Where exaggeration starts",
+ "caption": "Sumner (2014): most exaggeration began before journalists were involved.",
+ "alt": "A sequence: study, often correlational or in animals; press release adds causal claims or advice; news story repeats and amplifies; headline.",
+ "description": [
+  "Study.",
+  "Press release.",
+  "News.",
+  "Headline."
+ ],
+ "terms": [
+  "press releases",
+  "causal claims",
+  "animal research"
+ ],
+ "kind": "chain",
+ "end": "Misleading headline",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Study",
+   "note": "correlational or animal"
+  },
+  {
+   "label": "Press release",
+   "note": "causal claim, advice"
+  },
+  {
+   "label": "News story",
+   "note": "more likely exaggerated"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "hlth-uk-screening",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Screening: benefits and harms",
+ "title": "UK screening programmes",
+ "caption": "The UK National Screening Committee advises which to offer.",
+ "alt": "Rows: bowel, FIT every two years, 50 to 74; breast, mammography every three years, 50 to 71; cervical, HPV test, 25 to 64; AAA, one scan for men at 65.",
+ "description": [
+  "Bowel.",
+  "Breast.",
+  "Cervical.",
+  "AAA."
+ ],
+ "terms": [
+  "Bowel cancer",
+  "Breast cancer",
+  "Cervical screening",
+  "Abdominal aortic aneurysm"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Bowel",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "FIT, 2-yearly, 50–74",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Breast",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Mammogram, 3-yearly, 50–71",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Cervical",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "HPV test, 25–64",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "AAA",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "One scan, men at 65",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

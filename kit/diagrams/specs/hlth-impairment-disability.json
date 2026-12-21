@@ -1,0 +1,51 @@
+{
+ "id": "hlth-impairment-disability",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Models of health: biomedical and biopsychosocial",
+ "title": "Social model of disability",
+ "caption": "Developed by disabled activists and Mike Oliver in the 1980s.",
+ "alt": "Two rows: impairment, a difference in body or mind; disability, the barriers society creates, such as inaccessible buildings.",
+ "description": [
+  "Impairment.",
+  "Disability."
+ ],
+ "terms": [
+  "social model of disability",
+  "impairment",
+  "inaccessible buildings"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Impairment",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Difference in body or mind",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Disability",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Barriers society creates",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

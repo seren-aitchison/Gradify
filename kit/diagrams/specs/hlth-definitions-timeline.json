@@ -1,0 +1,53 @@
+{
+ "id": "hlth-definitions-timeline",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "What is health?",
+ "title": "Definitions of health over time",
+ "caption": "Huber's definition lets a person with a chronic condition be healthy.",
+ "alt": "In order: WHO 1946, complete well-being; Seedhouse 1986, foundation for achieving potential; Blaxter 1990, lay definitions; Huber 2011, ability to adapt and self manage.",
+ "description": [
+  "WHO 1946.",
+  "Seedhouse 1986.",
+  "Blaxter 1990.",
+  "Huber 2011."
+ ],
+ "terms": [
+  "Huber",
+  "Seedhouse",
+  "Blaxter",
+  "ability to adapt and to self manage"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "later",
+ "expect": [
+  "WHO, 1946",
+  "Seedhouse, 1986",
+  "Blaxter, 1990",
+  "Huber, 2011"
+ ],
+ "items": [
+  {
+   "label": "WHO, 1946",
+   "detail": "complete well-being",
+   "colour": "a1"
+  },
+  {
+   "label": "Seedhouse, 1986",
+   "detail": "foundation for potential",
+   "colour": "a3"
+  },
+  {
+   "label": "Blaxter, 1990",
+   "detail": "lay definitions",
+   "colour": "a4"
+  },
+  {
+   "label": "Huber, 2011",
+   "detail": "ability to adapt, self manage",
+   "colour": "a5"
+  }
+ ]
+}

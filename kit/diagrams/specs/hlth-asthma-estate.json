@@ -1,0 +1,51 @@
+{
+ "id": "hlth-asthma-estate",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "The wider determinants: housing, work and environment",
+ "title": "Why more asthma on one estate?",
+ "caption": "Air pollution is the largest environmental risk to public health in the UK.",
+ "alt": "Centre: asthma admissions. Arms: damp and mould; traffic pollution, PM2.5 and NO2; cold homes; overcrowding; deprivation and access to care.",
+ "description": [
+  "Damp.",
+  "Pollution.",
+  "Cold.",
+  "Overcrowding.",
+  "Deprivation."
+ ],
+ "terms": [
+  "Air pollution",
+  "nitrogen dioxide",
+  "Damp and mould"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Asthma"
+ },
+ "arms": [
+  {
+   "label": "Damp, mould",
+   "dir": 45
+  },
+  {
+   "label": "Traffic pollution",
+   "note": "PM₂.₅, NO₂",
+   "dir": 117
+  },
+  {
+   "label": "Cold homes",
+   "dir": 189
+  },
+  {
+   "label": "Overcrowding",
+   "dir": 261
+  },
+  {
+   "label": "Deprivation",
+   "note": "access to care",
+   "dir": 333
+  }
+ ]
+}

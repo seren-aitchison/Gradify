@@ -1,0 +1,77 @@
+{
+ "id": "hlth-question-design",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Levels of evidence",
+ "title": "Matching design to question",
+ "caption": "A large good cohort can beat a small poor RCT.",
+ "alt": "Rows: does a treatment work, RCT or systematic review; rare or long-term harms, observational cohort; causes of disease, cohort or case–control; experience and acceptability, qualitative research.",
+ "description": [
+  "Treatment.",
+  "Harms.",
+  "Causes.",
+  "Experience."
+ ],
+ "terms": [
+  "observational studies",
+  "qualitative research",
+  "prognosis"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Does it work?",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "RCT, systematic review",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Rare harms?",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Observational",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Causes?",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cohort, case–control",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Experience?",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Qualitative",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

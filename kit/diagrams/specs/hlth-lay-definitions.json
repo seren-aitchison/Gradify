@@ -1,0 +1,52 @@
+{
+ "id": "hlth-lay-definitions",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "What is health?",
+ "title": "Blaxter's lay definitions",
+ "caption": "Younger people stressed fitness; older people stressed function and coping.",
+ "alt": "Centre: health is. Arms: not being ill; a reserve of strength; physical fitness and energy; being able to function; psychosocial wellbeing.",
+ "description": [
+  "Not ill.",
+  "Reserve.",
+  "Fitness.",
+  "Function.",
+  "Wellbeing."
+ ],
+ "terms": [
+  "Lay",
+  "reserve of strength",
+  "psychosocial wellbeing",
+  "Health and Lifestyle Survey"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Health is…"
+ },
+ "arms": [
+  {
+   "label": "Not being ill",
+   "dir": 45
+  },
+  {
+   "label": "A reserve",
+   "note": "of strength",
+   "dir": 117
+  },
+  {
+   "label": "Fitness, energy",
+   "dir": 189
+  },
+  {
+   "label": "Function",
+   "note": "do your job",
+   "dir": 261
+  },
+  {
+   "label": "Psychosocial wellbeing",
+   "dir": 333
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "hlth-lee-determinants",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "The determinants of health",
+ "title": "Classifying Lee's determinants",
+ "caption": "Many modifiable determinants are structural: changed only by policy.",
+ "alt": "Rows: family history, fixed; smoking, modifiable lifestyle; night shifts, working conditions; flat near a main road, environment, air quality.",
+ "description": [
+  "Fixed.",
+  "Lifestyle.",
+  "Work.",
+  "Environment."
+ ],
+ "terms": [
+  "Fixed",
+  "Modifiable",
+  "structural"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Family history",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Fixed",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Smoking",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Modifiable: lifestyle",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Night shifts",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Working conditions",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Main road flat",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Environment: air",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

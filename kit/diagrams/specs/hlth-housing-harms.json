@@ -1,0 +1,78 @@
+{
+ "id": "hlth-housing-harms",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "The wider determinants: housing, work and environment",
+ "title": "How housing harms health",
+ "caption": "Awaab's Law requires social landlords to fix damp and mould within set limits.",
+ "alt": "Rows: cold homes, respiratory and cardiovascular illness; damp and mould, asthma in children; overcrowding, infection, poor sleep; homelessness, very high illness and early death.",
+ "description": [
+  "Cold.",
+  "Damp.",
+  "Overcrowding.",
+  "Homelessness."
+ ],
+ "terms": [
+  "Cold homes",
+  "Damp and mould",
+  "Overcrowding",
+  "Awaab's Law"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cold homes",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Heart, lung illness",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Damp, mould",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Childhood asthma",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Overcrowding",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Infection, poor sleep",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Homelessness",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Early death",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

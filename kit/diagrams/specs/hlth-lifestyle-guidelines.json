@@ -1,0 +1,77 @@
+{
+ "id": "hlth-lifestyle-guidelines",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Lifestyle factors and health",
+ "title": "UK lifestyle guidance",
+ "caption": "Smoking is the largest single preventable cause of death.",
+ "alt": "Rows: smoking, stop at any age; diet, Eatwell, at least five fruit and vegetables a day; activity, 150 minutes moderate or 75 vigorous, strength on two days; alcohol, no more than 14 units a week over three or more days.",
+ "description": [
+  "Smoking.",
+  "Diet.",
+  "Activity.",
+  "Alcohol."
+ ],
+ "terms": [
+  "Eatwell Guide",
+  "150 minutes",
+  "14 units"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Smoking",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Stop at any age",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Diet",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "5 a day, more fibre",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Activity",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "150 min moderate a week",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Alcohol",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "≤14 units a week",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

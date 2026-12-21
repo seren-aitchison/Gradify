@@ -1,0 +1,51 @@
+{
+ "id": "hlth-deprivation-gap",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Health inequalities",
+ "title": "Life expectancy gap: least vs most deprived tenth",
+ "caption": "People in the most deprived tenth also spend close to two decades fewer years in good health.",
+ "alt": "Bar chart of the gap in life expectancy between the least and most deprived tenths in England: men about 10 years; women about 8 years.",
+ "description": [
+  "Men about 10.",
+  "Women about 8."
+ ],
+ "terms": [
+  "social gradient",
+  "most deprived tenth"
+ ],
+ "categories": [
+  "men",
+  "women"
+ ],
+ "values": [
+  10,
+  8
+ ],
+ "range": {
+  "y": [
+   0,
+   12
+  ]
+ },
+ "ticks": [
+  2,
+  4,
+  6,
+  8,
+  10,
+  12
+ ],
+ "axisLabels": [
+  "sex",
+  "years shorter"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "men",
+   "name": "the gap is larger for men"
+  }
+ ]
+}

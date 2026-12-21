@@ -1,0 +1,59 @@
+{
+ "id": "hlth-yld-causes",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Leading causes of death and ill health in the UK",
+ "title": "Leading causes of disability",
+ "caption": "Many conditions that cause the most disability rarely kill.",
+ "alt": "Centre: years lived with disability. Arms: low back pain; depression and anxiety; headache; musculoskeletal; falls; hearing loss; diabetes.",
+ "description": [
+  "Back pain.",
+  "Depression.",
+  "Headache.",
+  "MSK.",
+  "Falls.",
+  "Hearing.",
+  "Diabetes."
+ ],
+ "terms": [
+  "years lived with disability",
+  "low back pain",
+  "depressive and anxiety disorders"
+ ],
+ "count": 8,
+ "inward": true,
+ "centre": {
+  "label": "Disability"
+ },
+ "arms": [
+  {
+   "label": "Low back pain",
+   "dir": 45
+  },
+  {
+   "label": "Depression, anxiety",
+   "dir": 96
+  },
+  {
+   "label": "Headache",
+   "dir": 148
+  },
+  {
+   "label": "Musculoskeletal",
+   "dir": 199
+  },
+  {
+   "label": "Falls",
+   "dir": 251
+  },
+  {
+   "label": "Hearing loss",
+   "dir": 302
+  },
+  {
+   "label": "Diabetes",
+   "dir": 354
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "hlth-personalised-care",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Holistic health: physical, mental and social",
+ "title": "Personalised care",
+ "caption": "NHS England's Comprehensive Model of Personalised Care (2019).",
+ "alt": "Centre: personalised care. Arms: shared decision-making; personalised care and support planning; social prescribing.",
+ "description": [
+  "Shared decisions.",
+  "Care planning.",
+  "Social prescribing."
+ ],
+ "terms": [
+  "Person-centred care",
+  "shared decision-making",
+  "social prescribing"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "Personalised care"
+ },
+ "arms": [
+  {
+   "label": "Shared decisions",
+   "dir": 0
+  },
+  {
+   "label": "Care, support planning",
+   "dir": 120
+  },
+  {
+   "label": "Social prescribing",
+   "dir": 240
+  }
+ ]
+}

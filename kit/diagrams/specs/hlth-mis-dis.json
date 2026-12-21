@@ -1,0 +1,51 @@
+{
+ "id": "hlth-mis-dis",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Judging health information",
+ "title": "Misinformation or disinformation",
+ "caption": "Corrections work best when they explain why the claim is wrong and give an alternative.",
+ "alt": "Two rows: misinformation, false or misleading, shared without intent to deceive; disinformation, deliberately false.",
+ "description": [
+  "Misinformation.",
+  "Disinformation."
+ ],
+ "terms": [
+  "Misinformation",
+  "disinformation",
+  "MMR"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Misinformation",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "False, no intent",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Disinformation",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Deliberately false",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

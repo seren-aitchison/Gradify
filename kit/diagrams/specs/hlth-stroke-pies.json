@@ -1,0 +1,76 @@
+{
+ "id": "hlth-stroke-pies",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Holistic health: physical, mental and social",
+ "title": "Kofi's stroke across PIES",
+ "caption": "Because the aspects interact, treating only one can fail.",
+ "alt": "Rows: physical, weak right arm; intellectual, speech and communication affected; emotional, frustration, low mood; social, isolation, loss of work or roles.",
+ "description": [
+  "Physical.",
+  "Intellectual.",
+  "Emotional.",
+  "Social."
+ ],
+ "terms": [
+  "stroke",
+  "speech"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Physical",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Weak right arm",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Intellectual",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Speech affected",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Emotional",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Frustration, low mood",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Social",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Isolation, lost roles",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

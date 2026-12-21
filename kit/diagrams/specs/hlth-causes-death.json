@@ -1,0 +1,91 @@
+{
+ "id": "hlth-causes-death",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Leading causes of death and ill health in the UK",
+ "title": "Leading causes of death",
+ "caption": "Heart disease and stroke deaths have fallen by more than half since the 1970s.",
+ "alt": "Rows: dementia and Alzheimer's, leading single cause, especially women; ischaemic heart disease, leading for men; cancers, about a quarter; circulatory, about a quarter; respiratory, next.",
+ "description": [
+  "Dementia.",
+  "IHD.",
+  "Cancers.",
+  "Circulatory.",
+  "Respiratory."
+ ],
+ "terms": [
+  "dementia and Alzheimer's disease",
+  "Ischaemic heart disease",
+  "cancers",
+  "circulatory diseases"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Dementia",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Top single cause; women",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ischaemic heart disease",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Top for men",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Cancers",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "About a quarter",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Circulatory",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "About a quarter",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Respiratory",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Next",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

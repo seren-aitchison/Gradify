@@ -1,0 +1,59 @@
+{
+ "id": "hlth-mcginnis",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "The determinants of health",
+ "title": "What drives premature death? (McGinnis, 2002)",
+ "caption": "Rough US estimates; categories overlap, but health care alone is a minority.",
+ "alt": "Bar chart of share of premature death: behaviour 40%; genetics 30%; social circumstances 15%; medical care 10%; environment 5%.",
+ "description": [
+  "Behaviour 40.",
+  "Genetics 30.",
+  "Social 15.",
+  "Care 10.",
+  "Environment 5."
+ ],
+ "terms": [
+  "McGinnis",
+  "40%",
+  "medical care"
+ ],
+ "categories": [
+  "behaviour",
+  "genetics",
+  "social",
+  "care",
+  "environment"
+ ],
+ "values": [
+  40,
+  30,
+  15,
+  10,
+  5
+ ],
+ "range": {
+  "y": [
+   0,
+   40
+  ]
+ },
+ "ticks": [
+  10,
+  20,
+  30,
+  40
+ ],
+ "axisLabels": [
+  "factor",
+  "% of premature death"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "behaviour",
+   "name": "behaviour is the largest share"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "hlth-epic-norfolk",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Lifestyle factors and health",
+ "title": "EPIC-Norfolk: four healthy behaviours",
+ "caption": "None of the four: about four times the death rate, like being 14 years older.",
+ "alt": "Bar chart of relative death rate: all four healthy behaviours 1; none of the four about 4.",
+ "description": [
+  "All four: 1.",
+  "None: about 4."
+ ],
+ "terms": [
+  "EPIC-Norfolk",
+  "four times the death rate",
+  "14 years older"
+ ],
+ "categories": [
+  "all four",
+  "none"
+ ],
+ "values": [
+  1,
+  4
+ ],
+ "range": {
+  "y": [
+   0,
+   4
+  ]
+ },
+ "ticks": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "axisLabels": [
+  "healthy behaviours",
+  "relative death rate"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "none",
+   "name": "none of the four has the highest death rate"
+  }
+ ]
+}

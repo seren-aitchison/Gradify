@@ -1,0 +1,75 @@
+{
+ "id": "hlth-negative-positive",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "What is health?",
+ "title": "Negative or positive definitions",
+ "caption": "Each definition leads to different priorities.",
+ "alt": "Two columns. Negative: absence of disease, simple and measurable, points to treatment, ignores how people feel. Positive: WHO 1946, complete physical, mental and social well-being, points to prevention and wellbeing, 'complete' is criticised.",
+ "description": [
+  "Negative.",
+  "Positive."
+ ],
+ "terms": [
+  "negative definition",
+  "positive definition",
+  "World Health Organization"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Negative",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Positive",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Absence of disease",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Complete well-being (WHO)",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Simple, measurable",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Includes mental, social",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Points to treatment",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Points to prevention",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

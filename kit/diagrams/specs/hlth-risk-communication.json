@@ -1,0 +1,50 @@
+{
+ "id": "hlth-risk-communication",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Understanding risk: absolute and relative",
+ "title": "Communicating risk well",
+ "caption": "NICE NG197 (2021) recommends these methods.",
+ "alt": "Centre: clear risk. Arms: natural frequencies; same denominator; stated time; benefits and harms; icon arrays.",
+ "description": [
+  "Frequencies.",
+  "Denominator.",
+  "Time.",
+  "Both sides.",
+  "Icons."
+ ],
+ "terms": [
+  "natural frequencies",
+  "Icon arrays",
+  "same denominator"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Clear risk"
+ },
+ "arms": [
+  {
+   "label": "Natural frequencies",
+   "note": "7 in 100",
+   "dir": 45
+  },
+  {
+   "label": "Same denominator",
+   "dir": 117
+  },
+  {
+   "label": "Stated time",
+   "dir": 189
+  },
+  {
+   "label": "Benefits and harms",
+   "dir": 261
+  },
+  {
+   "label": "Icon arrays",
+   "dir": 333
+  }
+ ]
+}

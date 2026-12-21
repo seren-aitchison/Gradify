@@ -1,0 +1,49 @@
+{
+ "id": "hlth-pies",
+ "renderer": "radial",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Holistic health: physical, mental and social",
+ "title": "The PIES framework",
+ "caption": "Some frameworks add spiritual and cultural aspects.",
+ "alt": "Centre: the person. Arms: physical; intellectual; emotional; social.",
+ "description": [
+  "Physical.",
+  "Intellectual.",
+  "Emotional.",
+  "Social."
+ ],
+ "terms": [
+  "PIES",
+  "Physical",
+  "Intellectual",
+  "Emotional"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Person"
+ },
+ "arms": [
+  {
+   "label": "Physical",
+   "note": "fitness, sleep, pain",
+   "dir": 45
+  },
+  {
+   "label": "Intellectual",
+   "note": "learning, memory",
+   "dir": 135
+  },
+  {
+   "label": "Emotional",
+   "note": "self-esteem, mood",
+   "dir": 225
+  },
+  {
+   "label": "Social",
+   "note": "relationships, belonging",
+   "dir": 315
+  }
+ ]
+}

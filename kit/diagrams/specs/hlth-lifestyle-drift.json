@@ -1,0 +1,35 @@
+{
+ "id": "hlth-lifestyle-drift",
+ "renderer": "process",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Lifestyle factors and health",
+ "title": "Lifestyle drift",
+ "caption": "Population measures often change behaviour more than advice does.",
+ "alt": "A sequence: policy recognises social determinants; drifts toward individual behaviour; campaigns aimed at individuals; structural causes left untouched.",
+ "description": [
+  "Recognise determinants.",
+  "Drift.",
+  "Campaigns.",
+  "Causes untouched."
+ ],
+ "terms": [
+  "lifestyle drift",
+  "smoke-free laws",
+  "soft drinks industry levy"
+ ],
+ "kind": "chain",
+ "end": "Structural causes untouched",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Recognise social determinants"
+  },
+  {
+   "label": "Drift to individuals"
+  },
+  {
+   "label": "Advice campaigns"
+  }
+ ]
+}

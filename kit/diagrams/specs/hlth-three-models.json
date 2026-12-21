@@ -1,0 +1,64 @@
+{
+ "id": "hlth-three-models",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Models of health: biomedical and biopsychosocial",
+ "title": "Three models compared",
+ "caption": "Each model directs action at a different level.",
+ "alt": "Rows: biomedical, a bodily fault, diagnose and correct, weak for chronic pain and poverty; biopsychosocial, interacting factors, treat the whole person; social, living conditions, act on policy and communities.",
+ "description": [
+  "Biomedical.",
+  "Biopsychosocial.",
+  "Social."
+ ],
+ "terms": [
+  "biomedical model",
+  "biopsychosocial model",
+  "social model of health"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Biomedical",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Fix the bodily fault",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Biopsychosocial",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Treat the whole person",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Social",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Change living conditions",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

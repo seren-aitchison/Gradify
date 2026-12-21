@@ -1,0 +1,75 @@
+{
+ "id": "hlth-hedonic-eudaimonic",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Wellbeing and how it is measured",
+ "title": "Two traditions of wellbeing",
+ "caption": "Both are usually measured by asking people: subjective measures.",
+ "alt": "Two columns. Hedonic: feeling good, positive emotions, life satisfaction. Eudaimonic: functioning well, purpose, autonomy, growth, relationships.",
+ "description": [
+  "Hedonic.",
+  "Eudaimonic."
+ ],
+ "terms": [
+  "Hedonic",
+  "Eudaimonic",
+  "subjective"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Hedonic",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Eudaimonic",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Feeling good",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Functioning well",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Positive emotions",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Purpose, autonomy",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Life satisfaction",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Growth, relationships",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

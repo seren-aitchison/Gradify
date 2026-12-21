@@ -1,0 +1,53 @@
+{
+ "id": "hlth-life-expectancy",
+ "renderer": "barchart",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Measuring the nation's health",
+ "title": "UK life expectancy at birth, 2020–22",
+ "caption": "Healthy life expectancy is much lower, in the early 60s in England.",
+ "alt": "Bar chart: males 78.6 years; females 82.6 years.",
+ "description": [
+  "Males 78.6.",
+  "Females 82.6."
+ ],
+ "terms": [
+  "Life expectancy at birth",
+  "78.6",
+  "82.6",
+  "Healthy life expectancy"
+ ],
+ "categories": [
+  "males",
+  "females"
+ ],
+ "values": [
+  78.6,
+  82.6
+ ],
+ "range": {
+  "y": [
+   0,
+   90
+  ]
+ },
+ "ticks": [
+  15,
+  30,
+  45,
+  60,
+  75,
+  90
+ ],
+ "axisLabels": [
+  "sex",
+  "years"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "females",
+   "name": "females live longer"
+  }
+ ]
+}

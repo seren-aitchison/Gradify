@@ -1,0 +1,76 @@
+{
+ "id": "hlth-crude-rate",
+ "renderer": "blocks",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Measuring the nation's health",
+ "title": "Crude mortality rate",
+ "caption": "Rates are age-standardised to compare places fairly.",
+ "alt": "Rows: deaths 640; population 80,000; 640 divided by 80,000 is 0.008; times 100,000 gives 800 per 100,000.",
+ "description": [
+  "640.",
+  "80,000.",
+  "0.008.",
+  "800."
+ ],
+ "terms": [
+  "crude mortality rate",
+  "age-standardised"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Deaths",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "640",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Population",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "80,000",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Divide",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "0.008",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "× 100,000",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "800 per 100,000",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

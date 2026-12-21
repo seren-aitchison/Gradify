@@ -1,0 +1,67 @@
+{
+ "id": "hlth-evidence-pyramid",
+ "renderer": "layers",
+ "course": "health",
+ "unit": "u01",
+ "lesson": "Levels of evidence",
+ "title": "The hierarchy of evidence",
+ "caption": "Ranked by how well each design protects against bias, for treatment questions.",
+ "alt": "From strongest: systematic reviews and meta-analyses; randomised controlled trials; cohort studies; case–control studies; case series and reports; expert opinion.",
+ "description": [
+  "Reviews.",
+  "RCTs.",
+  "Cohort.",
+  "Case–control.",
+  "Case series.",
+  "Opinion."
+ ],
+ "terms": [
+  "Systematic reviews and meta-analyses",
+  "Randomised controlled trials",
+  "Cohort studies",
+  "Expert opinion"
+ ],
+ "shape": "stack",
+ "count": 6,
+ "arrowLabel": "more bias",
+ "expect": [
+  "Systematic reviews",
+  "RCTs",
+  "Cohort",
+  "Case–control",
+  "Case series",
+  "Expert opinion"
+ ],
+ "items": [
+  {
+   "label": "Systematic reviews",
+   "detail": "meta-analyses",
+   "colour": "a1"
+  },
+  {
+   "label": "RCTs",
+   "detail": "randomised",
+   "colour": "a3"
+  },
+  {
+   "label": "Cohort",
+   "detail": "followed forward",
+   "colour": "a4"
+  },
+  {
+   "label": "Case–control",
+   "detail": "looks back",
+   "colour": "a5"
+  },
+  {
+   "label": "Case series",
+   "detail": null,
+   "colour": "a2"
+  },
+  {
+   "label": "Expert opinion",
+   "detail": null,
+   "colour": "muted"
+  }
+ ]
+}
