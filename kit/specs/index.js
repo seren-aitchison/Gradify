@@ -26,10 +26,11 @@ import aqaALevelBiology from "./aqa-a-level-biology-7402.js";
 import aqaALevelChemistry from "./aqa-a-level-chemistry-7405.js";
 import aqaALevelPhysics from "./aqa-a-level-physics-7408.js";
 import aqaGcseMaths from "./aqa-gcse-maths-8300.js";
+import aqaGcsePsychology from "./aqa-gcse-psychology-8182.js";
 import aqaALevelMaths from "./aqa-a-level-maths-7357.js";
 import aqaALevelEconomics from "./aqa-a-level-economics-7136.js";
 
-export const SPECS = [aqaGcseBiology, aqaGcseChemistry, aqaGcsePhysics, aqaGcseMaths, aqaALevelBiology, aqaALevelChemistry, aqaALevelPhysics, aqaALevelMaths, aqaALevelEconomics];
+export const SPECS = [aqaGcseBiology, aqaGcseChemistry, aqaGcsePhysics, aqaGcseMaths, aqaALevelBiology, aqaALevelChemistry, aqaALevelPhysics, aqaALevelMaths, aqaALevelEconomics, aqaGcsePsychology];
 
 export const specsFor = (slug) => SPECS.filter((s) => s.course === slug);
 export const specById = (id) => SPECS.find((s) => s.id === id) || null;
