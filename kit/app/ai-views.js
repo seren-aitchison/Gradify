@@ -1,3 +1,4 @@
+import { printHtml } from "../native/bridge.js";
 // Gradify AI study tools in the app (kit/ai/tools.js, kit/ai/voice.js):
 //   #/ai                the tools: summariser, exam predictor and plan, practice exam, revision podcast, notes assistant,
 //                       "what's missing from my notes", and the free voice quiz
@@ -54,7 +55,7 @@ export async function renderAiTools(view, c, arg) {
     if (act === "keep-cards" || act === "keep-notes") return keep(act, tool, result, c, $("#keep-msg"));
     if (act === "x-md") download(`${slug(result?.title || tool.name)}.md`, resultMarkdown(tool.mode, result), "text/markdown");
     if (act === "x-anki") download(`${slug(result?.title || tool.name)}-flashcards.tsv`, cardsTsv(cardsFrom(tool.mode, result)), "text/tab-separated-values");
-    if (act === "x-print") { const w = window.open("", "_blank"); if (w) { w.document.write(`<!doctype html><title>${esc(result?.title || tool.name)}</title><body style="font:16px/1.5 system-ui;max-width:720px;margin:24px auto"><pre style="white-space:pre-wrap;font:inherit">${esc(resultMarkdown(tool.mode, result))}</pre>`); w.document.close(); w.print(); } }
+    if (act === "x-print") { printHtml(`<!doctype html><title>${esc(result?.title || tool.name)}</title><body style="font:16px/1.5 system-ui;max-width:720px;margin:24px auto"><pre style="white-space:pre-wrap;font:inherit">${esc(resultMarkdown(tool.mode, result))}</pre>`, { title: result?.title || tool.name }); }
     if (act === "md") download("notes.md", notesMarkdown(result), "text/markdown");
     if (act === "ics") download("study-plan.ics", planIcs(result), "text/calendar");
     if (act === "copy") navigator.clipboard?.writeText(result.text);
@@ -101,7 +102,7 @@ function renderHub(view) {
 function drawExam(out, exam) {
   const answers = {}; let lastGot = null, timer = null;
   out.innerHTML = `<h3>${esc(exam.title)}</h3><p class="sub">${exam.questions.length} questions · ${exam.totalMarks} marks</p><p class="ex-time"><label><input type="checkbox" id="ex-timed"> Time it: ${minutesFor(exam.totalMarks)} minutes (about a mark a minute)</label> <b id="ex-clock" aria-live="off"></b></p><ol>${exam.questions.map((q, i) => `<li><p><b>${esc(q.question)}</b> <small>[${q.marks}]</small></p>${q.options?.length ? q.options.map((o) => `<label style="display:block"><input type="radio" name="q${i}" value="${esc(o)}"> ${esc(o)}</label>`).join("") : `<textarea rows="${q.kind === "extended" ? 6 : 3}" style="width:100%" data-w="${i}" placeholder="Write your answer"></textarea>`}<div class="mark" data-m="${i}" hidden></div></li>`).join("")}</ol><p>${btn("Check my answers", 'data-act="check"', true)} ${btn("Print the test", 'data-act="print"')} ${btn("Print with mark scheme", 'data-act="printms"')}</p><div id="score" aria-live="polite"></div><details class="ex-grade"><summary>Turn my marks into a grade</summary><p class="sub">Paste your exam board's grade boundaries for the paper you're practising, e.g. <code>9: 168, 8: 150, 7: 132</code>, and what the real paper is out of. Gradify doesn't guess boundaries: they change every year.</p><label>Boundaries <input id="ex-bounds" placeholder="9: 168, 8: 150, 7: 132, 6: 114, 5: 96, 4: 78"></label> <label>Real paper marks <input id="ex-total" type="number" min="1" value="" style="width:5em"></label><div id="ex-grade" aria-live="polite"></div></details>`;
-  const pr = (ms) => { const w = window.open("", "_blank"); if (w) { w.document.write(`<!doctype html><title>${esc(exam.title)}</title><body style="font:15px system-ui;max-width:720px;margin:24px auto">${examHtml(exam, { markScheme: ms })}`); w.document.close(); w.print(); } };
+  const pr = (ms) => { printHtml(`<!doctype html><title>${esc(exam.title)}</title><body style="font:15px system-ui;max-width:720px;margin:24px auto">${examHtml(exam, { markScheme: ms })}`, { title: exam.title }); };
   const showGrade = () => {
     const box = out.querySelector("#ex-grade"); if (!box || lastGot == null) return;
     const b = parseBoundaries(out.querySelector("#ex-bounds").value), g = gradeFor(b, lastGot, { total: Number(out.querySelector("#ex-total").value) || 0, of: exam.totalMarks });

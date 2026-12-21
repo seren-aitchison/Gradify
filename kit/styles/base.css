@@ -1294,3 +1294,11 @@ html[data-native] nav.crumbs, html[data-native] .hub-main > .updated, html[data-
 /* An icon with no size of its own from its surroundings is text-sized, never the full width of its card (a few cards, such as the exam line in
    Your plan and the swipe entry on Today, left theirs unsized and drew it huge). :where keeps it weaker than every rule that does size one. */
 :where(svg.ico) { width: 1.15em; height: 1.15em; flex: none; vertical-align: -.2em; }
+
+/* "Print" in the phone apps: the page opens full screen with Share or save (printHtml in kit/native/bridge.js) */
+.pv-sheet { position: fixed; inset: 0; z-index: 2147483000; display: flex; flex-direction: column; background: var(--bg); color: var(--fg); padding-top: env(safe-area-inset-top); }
+.pv-bar { display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-bottom: 1px solid var(--line-strong); }
+.pv-bar b { flex: 1; text-align: center; font: 700 16px var(--sans); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pv-bar button { min-height: 44px; padding: 0 14px; border-radius: 12px; border: 1px solid var(--line-strong); background: transparent; color: var(--fg); font: 600 15px var(--sans); }
+.pv-bar .pv-share { background: var(--g-accent, #4641ff); border-color: transparent; color: var(--on-accent, var(--bg)); }
+.pv-frame { flex: 1; border: 0; width: 100%; background: var(--panel-strong); padding-bottom: env(safe-area-inset-bottom); }

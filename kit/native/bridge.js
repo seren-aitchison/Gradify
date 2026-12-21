@@ -37,6 +37,29 @@ export async function share({ title = "", text = "", url = "", file = null } = {
   return "unsupported";
 }
 
+/** "Print": a page of the site's own making (an exam paper, a class poster, a planner insert) shown for printing or saving.
+ *  On the website it opens in a new window and the print dialog. A phone web view has neither (no second window, no print dialog),
+ *  so in the app the page opens full screen with a "Share or save" button: the phone's share sheet then offers Save to Files,
+ *  AirDrop, Mail and, on iPhone, Print. `html` is a whole document or just a body. */
+export function printHtml(html, { title = "Gradify", doc = globalThis.document } = {}) {
+  const page = /<html[\s>]/i.test(html) ? html : `<!doctype html><meta charset="utf-8"><title>${String(title).replace(/[<&]/g, " ")}</title><body style="font:16px/1.5 system-ui;max-width:720px;margin:24px auto;padding:0 16px">${html}`;
+  if (!native()) { const w = globalThis.open?.("", "_blank"); if (!w) return false; w.document.write(page); w.document.close(); w.print(); return true; }
+  doc.querySelector(".pv-sheet")?.remove();
+  const sheet = doc.createElement("div"); sheet.className = "pv-sheet"; sheet.setAttribute("role", "dialog"); sheet.setAttribute("aria-label", title);
+  const bar = doc.createElement("div"); bar.className = "pv-bar";
+  const close = doc.createElement("button"); close.type = "button"; close.className = "pv-close"; close.textContent = "Close";
+  const name = doc.createElement("b"); name.textContent = title;
+  const send = doc.createElement("button"); send.type = "button"; send.className = "pv-share"; send.textContent = "Share or save";
+  const frame = doc.createElement("iframe"); frame.className = "pv-frame"; frame.setAttribute("title", title); frame.srcdoc = page;
+  close.addEventListener("click", () => sheet.remove());
+  send.addEventListener("click", async () => {
+    const file = new File([page], `${String(title).replace(/[^\w -]+/g, "").trim().replace(/\s+/g, "-").toLowerCase() || "gradify"}.html`, { type: "text/html" });
+    await share({ title, file });
+  });
+  bar.append(close, name, send); sheet.append(bar, frame); doc.body.append(sheet);
+  return true;
+}
+
 /** keep the screen on while something is running (a live quiz on the board, a timed mock); returns a release function */
 export async function keepAwake() {
   try { const l = await globalThis.navigator?.wakeLock?.request("screen"); return () => l?.release().catch(() => {}); } catch { return () => {}; }
