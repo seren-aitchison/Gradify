@@ -92,3 +92,7 @@ Until the Web client id is set the app falls back to Google's page in the system
 
 Apple, Google Play and Stripe all write the same `subscriptions` row for the account (the store ones through RevenueCat's webhook, Stripe through its own), so the plan follows the person to every device and to the website. The website's checkout refuses to start a second subscription for someone already billed by the App Store or Google Play (`billing-checkout` answers 409 and says where to manage it), and sends a Stripe subscriber to Stripe's billing portal instead of a new checkout. Pro and Ultra are not offered for purchase in the apps until the RevenueCat keys are set and the store products exist.
 
+## Android test builds: one fixed debug key
+
+The Google sign-in Android client is tied to the SHA-1 of the key an APK is signed with, and Gradle makes a new random debug key on every CI run. So the "Build the phone apps" workflow can use a fixed one: create the secret `ANDROID_DEBUG_KEYSTORE_B64` (the base64 of a debug keystore, alias `androiddebugkey`, passwords `android`) under Settings, Secrets and variables, Actions. It is only a test key and never goes in the code. Register its SHA-1 once in the Android OAuth client. Without the secret the build still works with a random key (Google sign-in on Android then fails). Release builds use the Play app-signing key instead, whose SHA-1 is added as a second Android client.
+

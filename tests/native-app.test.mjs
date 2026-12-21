@@ -25,9 +25,9 @@ test("the built folder: the app first, the website's own home page kept as site.
     for (const f of ["supabase", "tests", "docs", "capacitor.config.json"]) assert.ok(!existsSync(join(out, "www", f)), `${f} isn't in the app`);
   } finally { await rm(out, { recursive: true, force: true }); }
 });
-test("the build workflow is manual, uses no secrets, and never commits anything back (the iOS job installs plugins in the runner only)", () => {
+test("the build workflow is manual, uses no secrets beyond the optional debug test key, and never commits anything back (the iOS job installs plugins in the runner only)", () => {
   const y = readFileSync(new URL("../.github/workflows/native.yml", import.meta.url), "utf8");
-  assert.match(y, /workflow_dispatch:/); assert.ok(!/secrets\./.test(y)); assert.ok(!/git (commit|push)/.test(y) && /contents: read/.test(y), "read-only: nothing is committed back"); assert.ok(!/^\s+(push|pull_request):/m.test(y));
+  assert.match(y, /workflow_dispatch:/); assert.deepEqual([...new Set([...y.matchAll(/secrets\.(\w+)/g)].map((m) => m[1]))].filter((n) => n !== "ANDROID_DEBUG_KEYSTORE_B64"), [], "the only secret is the optional fixed debug key (a test key, not a signing key for release)"); assert.ok(!/git (commit|push)/.test(y) && /contents: read/.test(y), "read-only: nothing is committed back"); assert.ok(!/^\s+(push|pull_request):/m.test(y));
 });
 
 test("links to share use the public site inside the phone apps, and the page's own address on the website", async () => {

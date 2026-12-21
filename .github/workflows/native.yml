@@ -48,6 +48,17 @@ jobs:
           grep -c 'com.getgradify.app' $f
           # the Google sign-in plugin asks for androidx.browser 1.9.0, which needs compileSdk 36 and a newer Gradle plugin than Capacitor 7's project: use 1.8.0, which the plugin compiles against
           grep -q "androidx.browser:browser:1.8.0" android/build.gradle || printf "\nallprojects { configurations.configureEach { resolutionStrategy.force 'androidx.browser:browser:1.8.0' } }\n" >> android/build.gradle
+      # one fixed debug key, so Google sign-in's Android client (which is registered against the key's SHA-1) works in every test build.
+      # Gradle signs debug builds with ~/.android/debug.keystore (alias androiddebugkey, password android): put the saved key there.
+      # Without the ANDROID_DEBUG_KEYSTORE_B64 secret, Gradle makes a fresh random key each run (everything else still works).
+      - name: Use the fixed debug signing key
+        env:
+          KS: ${{ secrets.ANDROID_DEBUG_KEYSTORE_B64 }}
+        run: |
+          if [ -n "$KS" ]; then
+            mkdir -p ~/.android && echo "$KS" | base64 -d > ~/.android/debug.keystore
+            keytool -list -keystore ~/.android/debug.keystore -storepass android -alias androiddebugkey | grep -i "fingerprint\|androiddebugkey"
+          else echo "No ANDROID_DEBUG_KEYSTORE_B64 secret: a new debug key is made for this build."; fi
       - run: npx cap sync android
       - name: Build the debug APK
         working-directory: android
