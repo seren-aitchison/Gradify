@@ -3161,3 +3161,4 @@ html.onb input, html.onb textarea { scroll-margin-bottom: 200px; }
 }
 
 .fc-why{display:grid;gap:8px;justify-items:center;margin:10px 0}.fc-why-t{margin:0;padding:12px 14px;border-radius:14px;background:rgba(var(--ink-rgb),.07);font-size:15px;line-height:1.5;text-align:left}
+.lo-ring{position:relative;width:72px;height:72px;float:right;margin:-4px 0 6px 10px}.lo-ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:15px}
