@@ -37,10 +37,11 @@ import aqaGcseLiterature from "./aqa-gcse-english-literature-8702.js";
 import aqaALevelLaw from "./aqa-a-level-law-7162.js";
 import aqaALevelAccounting from "./aqa-a-level-accounting-7127.js";
 import aqaALevelArt from "./aqa-a-level-art-and-design-7201.js";
+import aqaGcseDT from "./aqa-gcse-design-and-technology-8552.js";
 import aqaALevelMaths from "./aqa-a-level-maths-7357.js";
 import aqaALevelEconomics from "./aqa-a-level-economics-7136.js";
 
-export const SPECS = [aqaGcseBiology, aqaGcseChemistry, aqaGcsePhysics, aqaGcseMaths, aqaALevelBiology, aqaALevelChemistry, aqaALevelPhysics, aqaALevelMaths, aqaALevelEconomics, aqaGcsePsychology, aqaGcseSociology, aqaGcseBusiness, aqaGcseComputerScience, aqaGcseMusic, aqaGcseEngineering, aqaGcseArt, aqaGcseLiterature, aqaALevelLaw, aqaALevelAccounting, aqaALevelArt];
+export const SPECS = [aqaGcseBiology, aqaGcseChemistry, aqaGcsePhysics, aqaGcseMaths, aqaALevelBiology, aqaALevelChemistry, aqaALevelPhysics, aqaALevelMaths, aqaALevelEconomics, aqaGcsePsychology, aqaGcseSociology, aqaGcseBusiness, aqaGcseComputerScience, aqaGcseMusic, aqaGcseEngineering, aqaGcseArt, aqaGcseLiterature, aqaALevelLaw, aqaALevelAccounting, aqaALevelArt, aqaGcseDT];
 
 export const specsFor = (slug) => SPECS.filter((s) => s.course === slug);
 export const specById = (id) => SPECS.find((s) => s.id === id) || null;
