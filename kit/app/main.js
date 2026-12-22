@@ -2,6 +2,7 @@
 // Every screen reads and writes the same store, so they always agree.
 import { pushDue } from "../native/widget.js";
 import { explainWhy } from "../ai/tools.js";
+import { canSpeak, speak, stopSpeaking } from "../ai/voice.js";
 import { GOOGLE_MARK, OUTLOOK_MARK, APPLE_MARK } from "../ui/provider-icons.js";
 import { examSeasonLine } from "../data/compare.js";
 import { passwordFormHtml, wirePasswordForm } from "./password-form.js";
@@ -89,6 +90,7 @@ const { renderExplainBack } = lazyModule(() => import("./explain-back-views.js")
 const { renderTempo } = lazyModule(() => import("./tempo-views.js"), ["renderTempo"]);
 const { renderGrades } = lazyModule(() => import("./grades-views.js"), ["renderGrades"]);
 const { renderSheet } = lazyModule(() => import("./sheet-views.js"), ["renderSheet"]);
+const { renderDay } = lazyModule(() => import("./day-views.js"), ["renderDay"]);
 const { renderPapers } = lazyModule(() => import("./papers-views.js"), ["renderPapers"]);
 const { renderPass } = lazyModule(() => import("./pass-views.js"), ["renderPass"]);
 const { renderFood } = lazyModule(() => import("./food-views.js"), ["renderFood"]);
@@ -224,7 +226,7 @@ async function stats() {
 // Settings sits on its own at the end (and behind the account button in the top bar). Every screen keeps its own URL.
 // [section id, label, icon, [[route, label, icon], …]]; a section opens its first screen
 const SECTIONS = [
-  ["today", "Today", "home", [["today", "Today", "home"], ["search", "Search", "search"], ...(MY_CHILD.test(SITE || "") ? [] : [["my", "MyGradify", "cap"]]), ["plan", "Smart Plan", "calendar"], ["goals", "Path", "route"]]],
+  ["today", "Today", "home", [["today", "Today", "home"], ["search", "Search", "search"], ...(MY_CHILD.test(SITE || "") ? [] : [["my", "MyGradify", "cap"]]), ["plan", "Smart Plan", "calendar"], ["day", "Day", "clock"], ["goals", "Path", "route"]]],
   ["learn", "Learn", "cap", [["learning", "Courses", "cap"], ["curriculum", "My curriculum", "book"], ["knowledge", "My Knowledge", "brain"], ["earth", "Earth", "globe"]]],
   ["study", "Study", "layers", [["study", "Flashcards", "layers"], ["sheet", "Study sheet", "book"], ["papers", "Past papers", "checklist"], ["revise", "Revision Centre", "checklist"], ["tools", "Tools", "forge"], ["ai", "Gradify AI", "bulb"]]],
   ["library", "Library", "book", [["notes", "Notes", "feather"], ["library", "Your library", "book"], ["collections", "Collections", "board"], ["new", "Add notes", "upload"], ["community", "Community", "people"]]],
@@ -320,6 +322,7 @@ const routes = { invite: renderInvite, library: renderLibraryRoute, review: rend
   grades: () => renderSupport(renderGrades),
   // past papers: the boards' own pages, a timed sitting and your marks (kit/app/papers-views.js)
   papers: () => renderSupport(renderPapers),
+  day: () => renderSupport(renderDay),
   // study sheet: a deck as one short numbered sheet, with study mode and Listen (kit/app/sheet-views.js)
   sheet: (a) => renderSupport((v, c) => renderSheet(v, c, a)),
   // the offline pass: show or check a signed QR credential with no internet (kit/app/pass-views.js, kit/wallet/pass.js)
@@ -1458,7 +1461,7 @@ async function renderStudy(arg) {
         ${shown && grade ? `<div class="fc-typed v-${grade.verdict}" role="status"><b>${VERDICT_TEXT[grade.verdict]}</b><span>You typed “${esc(attempt)}”</span></div>` : ""}
         ${shown ? `${deep && attempt.trim() ? `<div class="fc-compare"><span>Your answer</span><p>${esc(attempt)}</p></div><span class="fc-model">Model answer</span>` : ""}<p class="fc-back">${esc(c.back)}</p>${c.source_quote ? `<p class="c-src">From your notes: “${esc(c.source_quote)}”</p>` : ""}${deep ? `<p class="c-src">Rate how close your ${c.kind === "why" ? "explanation" : "reasoning"} was, not just the result.</p>` : ""}` : ""}
       </article>
-      ${shown && !deep ? `<div class="fc-why"><button type="button" class="btn btn-ghost pp-btn" data-why>${whys.has(queue[i].id) ? "Hide the reason" : "Explain why"}</button>${whys.get(queue[i].id) ? `<p class="fc-why-t" role="status">${esc(whys.get(queue[i].id))}</p>` : ""}</div>` : ""}
+      ${shown && !deep ? `<div class="fc-why">${canSpeak() ? `<button type="button" class="btn btn-ghost pp-btn" data-say aria-label="Read the card aloud">${icon("sparkles")} Listen</button>` : ""}<button type="button" class="btn btn-ghost pp-btn" data-why>${whys.has(queue[i].id) ? "Hide the reason" : "Explain why"}</button>${whys.get(queue[i].id) ? `<p class="fc-why-t" role="status">${esc(whys.get(queue[i].id))}</p>` : ""}</div>` : ""}
       ${shown ? `<div class="rate4" role="group" aria-label="How well did you know it?">${RATINGS.map((r, k) => `<button type="button" class="r-${r}${grade?.suggest === r ? " suggested" : ""}" data-r="${r}"${grade?.suggest === r ? ' aria-describedby="suggest-note"' : ""}><b>${r[0].toUpperCase() + r.slice(1)}</b><span>${fmtInterval(p[r])}</span><kbd>${k + 1}</kbd></button>`).join("")}${grade ? `<p class="suggest-note" id="suggest-note">Suggested from what you typed</p>` : ""}</div>`
         : `<div class="sure" role="group" aria-label="How sure are you? Choosing one shows the answer.">
             <span class="sure-q">How sure are you?</span>
@@ -1545,6 +1548,7 @@ async function renderStudy(arg) {
     if (e.target.closest("#reveal")) { reveal(); return; }
     const sb = e.target.closest("[data-sure]");
     if (sb) { haptic("tap"); sure = sb.dataset.sure; reveal(); return; }
+    if (e.target.closest("[data-say]")) { stopSpeaking(); speak(`${queue[i].front}. ${queue[i].back}`).catch(() => {}); return; }
     const why = e.target.closest("[data-why]");
     if (why) {
       const c = queue[i];
