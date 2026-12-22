@@ -33,10 +33,11 @@ import aqaGcseComputerScience from "./aqa-gcse-computer-science-8525.js";
 import aqaGcseMusic from "./aqa-gcse-music-8271.js";
 import aqaGcseEngineering from "./aqa-gcse-engineering-8852.js";
 import aqaGcseArt from "./aqa-gcse-art-and-design-8201.js";
+import aqaGcseLiterature from "./aqa-gcse-english-literature-8702.js";
 import aqaALevelMaths from "./aqa-a-level-maths-7357.js";
 import aqaALevelEconomics from "./aqa-a-level-economics-7136.js";
 
-export const SPECS = [aqaGcseBiology, aqaGcseChemistry, aqaGcsePhysics, aqaGcseMaths, aqaALevelBiology, aqaALevelChemistry, aqaALevelPhysics, aqaALevelMaths, aqaALevelEconomics, aqaGcsePsychology, aqaGcseSociology, aqaGcseBusiness, aqaGcseComputerScience, aqaGcseMusic, aqaGcseEngineering, aqaGcseArt];
+export const SPECS = [aqaGcseBiology, aqaGcseChemistry, aqaGcsePhysics, aqaGcseMaths, aqaALevelBiology, aqaALevelChemistry, aqaALevelPhysics, aqaALevelMaths, aqaALevelEconomics, aqaGcsePsychology, aqaGcseSociology, aqaGcseBusiness, aqaGcseComputerScience, aqaGcseMusic, aqaGcseEngineering, aqaGcseArt, aqaGcseLiterature];
 
 export const specsFor = (slug) => SPECS.filter((s) => s.course === slug);
 export const specById = (id) => SPECS.find((s) => s.id === id) || null;
