@@ -43,10 +43,11 @@ import aqaGcsePE from "./aqa-gcse-physical-education-8582.js";
 import aqaALevelPE from "./aqa-a-level-physical-education-7582.js";
 import aqaGcseSpanish from "./aqa-gcse-spanish-8692.js";
 import aqaALevelSpanish from "./aqa-a-level-spanish-7692.js";
+import aqaGcseHistory from "./aqa-gcse-history-8145.js";
 import aqaALevelMaths from "./aqa-a-level-maths-7357.js";
 import aqaALevelEconomics from "./aqa-a-level-economics-7136.js";
 
-export const SPECS = [aqaGcseBiology, aqaGcseChemistry, aqaGcsePhysics, aqaGcseMaths, aqaALevelBiology, aqaALevelChemistry, aqaALevelPhysics, aqaALevelMaths, aqaALevelEconomics, aqaGcsePsychology, aqaGcseSociology, aqaGcseBusiness, aqaGcseComputerScience, aqaGcseMusic, aqaGcseEngineering, aqaGcseArt, aqaGcseLiterature, aqaALevelLaw, aqaALevelAccounting, aqaALevelArt, aqaGcseDT, aqaGcseFood, aqaGcsePE, aqaALevelPE, aqaGcseSpanish, aqaALevelSpanish];
+export const SPECS = [aqaGcseBiology, aqaGcseChemistry, aqaGcsePhysics, aqaGcseMaths, aqaALevelBiology, aqaALevelChemistry, aqaALevelPhysics, aqaALevelMaths, aqaALevelEconomics, aqaGcsePsychology, aqaGcseSociology, aqaGcseBusiness, aqaGcseComputerScience, aqaGcseMusic, aqaGcseEngineering, aqaGcseArt, aqaGcseLiterature, aqaALevelLaw, aqaALevelAccounting, aqaALevelArt, aqaGcseDT, aqaGcseFood, aqaGcsePE, aqaALevelPE, aqaGcseSpanish, aqaALevelSpanish, aqaGcseHistory];
 
 export const specsFor = (slug) => SPECS.filter((s) => s.course === slug);
 export const specById = (id) => SPECS.find((s) => s.id === id) || null;
