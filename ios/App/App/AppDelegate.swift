@@ -1,6 +1,22 @@
 import UIKit
 import Capacitor
 
+/// The one place native code touches the page: it keeps the page from bouncing past its ends or sliding sideways, so the app
+/// scrolls like an app and not like a web page. The safe areas are handled by the page's own CSS (contentInset is "never").
+@objc(GradifyViewController)
+class GradifyViewController: CAPBridgeViewController {
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        guard let scroll = webView?.scrollView else { return }
+        scroll.bounces = false
+        scroll.alwaysBounceVertical = false
+        scroll.alwaysBounceHorizontal = false
+        scroll.showsHorizontalScrollIndicator = false
+        scroll.isDirectionalLockEnabled = true
+        scroll.contentInsetAdjustmentBehavior = .never
+    }
+}
+
 @UIApplicationMain
 class AppDelegate: UIResponder, UIApplicationDelegate {
 

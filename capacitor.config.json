@@ -4,7 +4,7 @@
   "webDir": "app-www",
   "backgroundColor": "#000000",
   "ios": {
-    "contentInset": "always",
+    "contentInset": "never",
     "scrollEnabled": true,
     "limitsNavigationsToAppBoundDomains": false
   },
