@@ -197,3 +197,11 @@ The activity log records task, student, feedback, setting and assistant changes 
 - **Specification view** `kit/specs/aqa-a-level-economics-7136.js`: 2 topics, 14 groups, 79 points. Each point's one-line description is Gradify's own paraphrase of AQA's heading, not checked against AQA's document (`verified: null`).
 - The Economics subject now points at the Economics course (the Business placeholder is gone). A tutor boundary line (education, not investment advice) is in `kit/assess/tutor.js`, so the course-tutor function needs a redeploy.
 - Next step: get the lessons written through the content engine (`gradify template` / `ingest`), then map them to the 79 points.
+
+## Learning tracks for four more specifications
+
+- Added the qualification track ("the route a student enrols in") for AQA GCSE Chemistry 8462, AQA A level Chemistry 7405, AQA A level Biology 7402 and AQA A level Economics 7136, so every specification with a point list now has one (`kit/tracks/`, registered in `kit/tracks/index.js`, offered by each course through `qualifications`). Topics are the specification's own headings; each topic's one-line description is Gradify's own.
+- The Chemistry and Biology tracks group the lessons already published for those courses by their requirement links, so they show lessons straight away. The Economics track shows its topics with no lessons, because none is written (`kit/courses/economics/reqs.js` is empty).
+- Only AQA is listed under Chemistry and Economics. The other boards' catalogue entries are not added, so a learner on another board doesn't see a dead route.
+- Two small changes to the track check (`checkTrack`): it ignores the duplicate "(page N)" topics some imported indexes carry, and it accepts a lesson naming a numbered part of a lettered statement (3.3.2.a.1 for 3.3.2.a). The published A level Biology lessons already use that numbering.
+- The reverse gap remains: A level Design and Technology and A level Environmental Science have tracks but no point list.

@@ -6,12 +6,15 @@ import { QA } from "./qa.js";
 import { INTERACTIVES } from "./interactives.js";
 import { EVIDENCE, EXPLORATION } from "./evidence.js";
 import { CONCEPTS } from "./concepts.js";
+import { tracksFor, QUALIFICATIONS } from "../../tracks/index.js";   // qualification tracks (docs/architecture/QUALIFICATION-TRACKS.md)
 import { defineCourse } from "../../subjects/define.js";
 import science, { scienceExams } from "../../subjects/science.js";
 // the science adapter (kit/subjects/science.js) gives the site, unit and stage words, the Lab label and note, and
 // the mock exam structure shared with the other sciences
 export default defineCourse(science, {
   slug: "chemistry", name: "Chemistry",
+  // qualification tracks (kit/tracks/): the published lessons regrouped under AQA's topics by their requirement links
+  qualifications: { tracks: tracksFor("chemistry"), groups: QUALIFICATIONS.chemistry, meta: PUBLISHED.lessons || {} },
   units: UNITS, tracks: TRACKS, paths: PATHS, blurbs: BLURBS,
   // quality record per school (docs/CURRICULUM_QA.md); unready schools are labelled as drafts
   qa: QA,

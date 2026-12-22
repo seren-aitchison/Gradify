@@ -5,6 +5,8 @@ import { UNITS, TRACKS, PATHS, BLURBS } from "./syllabus.js";
 import { QA, WRITTEN_ON } from "./qa.js";
 import { INTERACTIVES } from "./interactives.js";
 import { EVIDENCE } from "./evidence.js";
+import { REQS } from "./reqs.js";
+import { tracksFor, QUALIFICATIONS } from "../../tracks/index.js";   // qualification tracks (docs/architecture/QUALIFICATION-TRACKS.md)
 import { defineCourse } from "../../subjects/define.js";
 import { economics } from "../../subjects/social.js";
 // the economics adapter (kit/subjects/social.js) holds this subject's QA rules and reviewer flags
@@ -13,6 +15,8 @@ export default defineCourse(economics, {
   // who must sign a school off before it counts as published (docs/CURRICULUM_QA.md)
   expert: "a university economics lecturer",
   units: UNITS, tracks: TRACKS, paths: PATHS, blurbs: BLURBS,
+  // qualification tracks (kit/tracks/): lessons regrouped under AQA's topics by their requirement links (none written yet)
+  qualifications: { tracks: tracksFor("economics"), groups: QUALIFICATIONS.economics, meta: REQS },
   qa: QA, reviewLine: true, writtenOn: WRITTEN_ON,
   // loaded when a lesson's questions are, not with the course page
   questionVersions: () => import("./registry.js").then((m) => m.QUESTIONS), lessonVersions: () => import("./registry.js").then((m) => m.LESSONS),

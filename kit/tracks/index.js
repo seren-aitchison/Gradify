@@ -35,14 +35,31 @@ import aqaALevelPhysicalEducation7582 from "./aqa-a-level-physical-education-758
 import aqaGcseSpanish8692 from "./aqa-gcse-spanish-8692.js";
 import aqaALevelSpanish7692 from "./aqa-a-level-spanish-7692.js";
 import aqaGcseFoodPreparationAndNutrition8585 from "./aqa-gcse-food-preparation-and-nutrition-8585.js";
+import aqaGcseChemistry8462 from "./aqa-gcse-chemistry-8462.js";
+import aqaALevelChemistry7405 from "./aqa-a-level-chemistry-7405.js";
+import aqaALevelBiology7402 from "./aqa-a-level-biology-7402.js";
+import aqaALevelEconomics7136 from "./aqa-a-level-economics-7136.js";
 
-export const TRACKS = [aqaGcseBiology, aqaGcsePhysics, aqaALevelPhysics, aqaGcseMaths, aqaALevelMaths, aqaALevelAccounting7127, aqaGcseArtAndDesign8201, aqaALevelArtAndDesign7201, aqaGcseBusiness8132, aqaGcseComputerScience8525, aqaGcseDesignAndTechnology8552, aqaALevelDesignAndTechnology7552, aqaALevelEnvironmentalScience7447, aqaGcseEngineering8852, aqaGcseEnglishLiterature8702, aqaGcseHistory8145, aqaALevelLaw7162, aqaGcseMusic8271, aqaGcsePsychology8182, aqaGcseSociology8192, aqaGcsePhysicalEducation8582, aqaALevelPhysicalEducation7582, aqaGcseSpanish8692, aqaALevelSpanish7692, aqaGcseFoodPreparationAndNutrition8585];
+export const TRACKS = [aqaGcseBiology, aqaGcsePhysics, aqaALevelPhysics, aqaGcseMaths, aqaALevelMaths, aqaALevelAccounting7127, aqaGcseArtAndDesign8201, aqaALevelArtAndDesign7201, aqaGcseBusiness8132, aqaGcseComputerScience8525, aqaGcseDesignAndTechnology8552, aqaALevelDesignAndTechnology7552, aqaALevelEnvironmentalScience7447, aqaGcseEngineering8852, aqaGcseEnglishLiterature8702, aqaGcseHistory8145, aqaALevelLaw7162, aqaGcseMusic8271, aqaGcsePsychology8182, aqaGcseSociology8192, aqaGcsePhysicalEducation8582, aqaALevelPhysicalEducation7582, aqaGcseSpanish8692, aqaALevelSpanish7692, aqaGcseFoodPreparationAndNutrition8585, aqaGcseChemistry8462, aqaALevelChemistry7405, aqaALevelBiology7402, aqaALevelEconomics7136];
 export const tracksFor = (course) => TRACKS.filter((t) => t.course === course);
 export const trackById = (id) => TRACKS.find((t) => t.id === id) || null;
 
 // A board without a track yet links to its specification in the catalogue (explore.html#/spec/<key>), never to a course
 // that doesn't exist. Keys are the catalogue's (kit/curriculum/catalogue.js SPEC_ROWS).
 export const QUALIFICATIONS = {
+  chemistry: [
+    { id: "gcse", name: "GCSE Chemistry", boards: [
+      { name: "AQA", code: "8462", track: "aqa-gcse-chemistry-8462" },
+    ] },
+    { id: "a-level", name: "A level Chemistry", boards: [
+      { name: "AQA", code: "7405", track: "aqa-a-level-chemistry-7405" },
+    ] },
+  ],
+  economics: [
+    { id: "a-level", name: "A level Economics", boards: [
+      { name: "AQA", code: "7136", track: "aqa-a-level-economics-7136" },
+    ] },
+  ],
   health: [
     { id: "gcse", name: "GCSE Food Preparation and Nutrition", boards: [
       { name: "AQA", code: "8585", track: "aqa-gcse-food-preparation-and-nutrition-8585" },
@@ -150,7 +167,7 @@ export const QUALIFICATIONS = {
       { name: "OCR Gateway", code: "J250", spec: "ocr-gcse-combined-science-a-gateway-science-j250" },
     ] },
     { id: "a-level", name: "A level Biology", boards: [
-      { name: "AQA", code: "7402", spec: "aqa-a-level-biology-7402" },
+      { name: "AQA", code: "7402", track: "aqa-a-level-biology-7402" },
       { name: "OCR A", code: "H420", spec: "ocr-a-level-biology-a-h020-h420-2" },
       { name: "Pearson Edexcel A", code: "9BN0", spec: "pearson-a-level-biology-a-9bn0" },
       { name: "WJEC", spec: "wjec-a-level-biology" },
@@ -264,11 +281,13 @@ export function checkTrack(track, { index = null, lessonIds = null, meta = {} } 
   need(track.id && track.course && track.framework && track.title && track.topics?.length, "id, course, framework, title and topics");
   need(new Set(track.topics.map((t) => t.ref)).size === track.topics.length, "topic refs are unique");
   if (index) {
-    const tops = index.sections.filter((s) => /^\d+\.\d+$/.test(s.ref));
+    // some imported indexes also list a topic from the contents page ("Physical chemistry (page 13)"): the same topic, not another one
+    const tops = index.sections.filter((s) => /^\d+\.\d+$/.test(s.ref) && !/\(page \d+\)/.test(s.title));
     need(tops.length === track.topics.length, `${track.topics.length} topics, but the specification has ${tops.length}`);
     for (const t of track.topics) need(tops.some((s) => s.ref === t.ref && s.title === t.title), `topic ${t.ref} "${t.title}" isn't the specification's`);
     const refs = new Set(index.statements.map((s) => s.ref));
-    for (const [id, m] of Object.entries(meta)) for (const r of refsOf(track, m)) need(refs.has(r) || refs.has(r.replace(/\.[a-z]$/, "")), `${id} names ${r}, which isn't in the specification`);
+    for (const [id, m] of Object.entries(meta)) for (const r of refsOf(track, m)) // a lesson may name a numbered part of a lettered statement ("3.3.2.a.1" for statement 3.3.2.a): that is still the specification's
+    need(refs.has(r) || refs.has(r.replace(/\.[a-z]$/, "")) || refs.has(r.replace(/\.\d+$/, "")), `${id} names ${r}, which isn't in the specification`);
   }
   if (lessonIds) for (const id of allTrackLessons(track, meta)) need(lessonIds.has(id), `lesson ${id} isn't in the course`);
   return p;
