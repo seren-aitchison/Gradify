@@ -1,6 +1,7 @@
 // Gradify app: bring your notes, get a checked study pack, revise it, and watch your progress.
 // Every screen reads and writes the same store, so they always agree.
 import { pushDue } from "../native/widget.js";
+import { explainWhy } from "../ai/tools.js";
 import { GOOGLE_MARK, OUTLOOK_MARK, APPLE_MARK } from "../ui/provider-icons.js";
 import { examSeasonLine } from "../data/compare.js";
 import { passwordFormHtml, wirePasswordForm } from "./password-form.js";
@@ -1427,6 +1428,7 @@ async function renderStudy(arg) {
   let i = 0, shown = false, sure = null, t0 = Date.now(), xp = 0;
   const again = [];
   let attempt = "";
+  const whys = new Map();   // "Explain why" text per card, so a card is asked once
   let grade = null;   // how close a typed answer was (kit/learning/typed.js), once the card is turned over
   const reveal = () => {
     const c = queue[i];
@@ -1449,6 +1451,7 @@ async function renderStudy(arg) {
         ${shown && grade ? `<div class="fc-typed v-${grade.verdict}" role="status"><b>${VERDICT_TEXT[grade.verdict]}</b><span>You typed “${esc(attempt)}”</span></div>` : ""}
         ${shown ? `${deep && attempt.trim() ? `<div class="fc-compare"><span>Your answer</span><p>${esc(attempt)}</p></div><span class="fc-model">Model answer</span>` : ""}<p class="fc-back">${esc(c.back)}</p>${c.source_quote ? `<p class="c-src">From your notes: “${esc(c.source_quote)}”</p>` : ""}${deep ? `<p class="c-src">Rate how close your ${c.kind === "why" ? "explanation" : "reasoning"} was, not just the result.</p>` : ""}` : ""}
       </article>
+      ${shown && !deep ? `<div class="fc-why"><button type="button" class="btn btn-ghost pp-btn" data-why>${whys.has(queue[i].id) ? "Hide the reason" : "Explain why"}</button>${whys.get(queue[i].id) ? `<p class="fc-why-t" role="status">${esc(whys.get(queue[i].id))}</p>` : ""}</div>` : ""}
       ${shown ? `<div class="rate4" role="group" aria-label="How well did you know it?">${RATINGS.map((r, k) => `<button type="button" class="r-${r}${grade?.suggest === r ? " suggested" : ""}" data-r="${r}"${grade?.suggest === r ? ' aria-describedby="suggest-note"' : ""}><b>${r[0].toUpperCase() + r.slice(1)}</b><span>${fmtInterval(p[r])}</span><kbd>${k + 1}</kbd></button>`).join("")}${grade ? `<p class="suggest-note" id="suggest-note">Suggested from what you typed</p>` : ""}</div>`
         : `<div class="sure" role="group" aria-label="How sure are you? Choosing one shows the answer.">
             <span class="sure-q">How sure are you?</span>
@@ -1535,6 +1538,14 @@ async function renderStudy(arg) {
     if (e.target.closest("#reveal")) { reveal(); return; }
     const sb = e.target.closest("[data-sure]");
     if (sb) { haptic("tap"); sure = sb.dataset.sure; reveal(); return; }
+    const why = e.target.closest("[data-why]");
+    if (why) {
+      const c = queue[i];
+      if (whys.has(c.id)) { whys.delete(c.id); draw(); return; }
+      why.disabled = true; why.textContent = "Thinking…";
+      explainWhy(store, c.front, c.back).then((t) => { whys.set(c.id, t || "No reason came back. Try once more."); }).catch((err) => { whys.set(c.id, err?.message || "Gradify AI isn't available right now."); }).finally(() => { if (queue[i] === c) draw(); });
+      return;
+    }
     const r = e.target.closest("[data-r]");
     if (r) rate(r.dataset.r);
   }, { signal: session.signal });

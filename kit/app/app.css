@@ -3159,3 +3159,5 @@ html.onb input, html.onb textarea { scroll-margin-bottom: 200px; }
   .acct-wide .row-actions { width: 100%; } .acct-wide .row-actions .btn { flex: 1 1 140px; justify-content: center; white-space: nowrap; }
   .acct-perks { gap: 6px; margin-bottom: 18px; } .acct-perks li { padding: 5px 10px; font-size: 13px; }
 }
+
+.fc-why{display:grid;gap:8px;justify-items:center;margin:10px 0}.fc-why-t{margin:0;padding:12px 14px;border-radius:14px;background:rgba(var(--ink-rgb),.07);font-size:15px;line-height:1.5;text-align:left}
