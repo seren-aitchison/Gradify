@@ -44,3 +44,8 @@ list's full wording. "Not found" means no module or word for it anywhere in `kit
 
 ## Judgement calls from the list
 Smart Plan, readiness forecast and timed exams are already gated in the app and previewed on the website. Offline: the whole site is bundled in the app.
+
+
+## Home Screen widget
+
+Built, not yet run on a device: `ios/Widget/GradifyWidget.swift` (small and medium, cards due today, tap opens Study), `GradifyWidgetPlugin` bridge, `kit/native/widget.js`, CI step `Add the Home Screen widget` in `release-native.yml`. Needs the App Group and a second profile (docs/RELEASE.md). Live Activities, Siri, Spotlight and Focus filters are still not built.

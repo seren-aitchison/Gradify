@@ -1,10 +1,15 @@
 import UIKit
 import Capacitor
+import WidgetKit
 
 /// The one place native code touches the page: it keeps the page from bouncing past its ends or sliding sideways, so the app
 /// scrolls like an app and not like a web page. The safe areas are handled by the page's own CSS (contentInset is "never").
 @objc(GradifyViewController)
 class GradifyViewController: CAPBridgeViewController {
+    override func capacitorDidLoad() {
+        bridge?.registerPluginInstance(GradifyWidgetPlugin())
+    }
+
     override func viewDidLoad() {
         super.viewDidLoad()
         guard let scroll = webView?.scrollView else { return }
@@ -14,6 +19,23 @@ class GradifyViewController: CAPBridgeViewController {
         scroll.showsHorizontalScrollIndicator = false
         scroll.isDirectionalLockEnabled = true
         scroll.contentInsetAdjustmentBehavior = .never
+    }
+}
+
+/// Tells the Home Screen widget how many cards are due: the page calls GradifyWidget.setDue({ count }), this writes it into the
+/// shared App Group and asks WidgetKit to redraw. Nothing else is shared with the widget.
+@objc(GradifyWidgetPlugin)
+public class GradifyWidgetPlugin: CAPPlugin, CAPBridgedPlugin {
+    public let identifier = "GradifyWidgetPlugin"
+    public let jsName = "GradifyWidget"
+    public let pluginMethods: [CAPPluginMethod] = [CAPPluginMethod(name: "setDue", returnType: CAPPluginReturnPromise)]
+
+    @objc func setDue(_ call: CAPPluginCall) {
+        let defaults = UserDefaults(suiteName: "group.com.getgradify.app")
+        defaults?.set(max(0, call.getInt("count") ?? 0), forKey: "due")
+        defaults?.set(Date().timeIntervalSince1970, forKey: "updated")
+        WidgetCenter.shared.reloadAllTimelines()
+        call.resolve()
     }
 }
 

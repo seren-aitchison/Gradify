@@ -33,6 +33,22 @@ Nothing needs Apple to be ready except the iPhone signing, TestFlight and Sign i
 4. RevenueCat: both stores connected, entitlements for Pro and Ultra, the webhook (docs/BILLING.md), the public SDK keys into `gradify.config.js`.
 5. Supabase and push credentials: docs/MOBILE-COMPLETION.md items 1, 2 and 6.
 
+## The Home Screen widget (cards due today)
+
+The widget is built only when its two profile secrets exist, so the release workflow keeps working without it. It shows how many flashcards are due today; the app writes that number into a shared App Group and the widget reads it. Native code: `ios/Widget/` (the extension), `GradifyWidgetPlugin` in `ios/App/App/AppDelegate.swift` (the bridge), `scripts/add-widget-target.rb` (adds the target on the build machine; the committed project is unchanged).
+
+Apple Developer portal, in order (Certificates, Identifiers & Profiles):
+
+1. **Register the widget's App ID.** Identifiers, +, App IDs, App. Explicit bundle ID `com.getgradify.app.widgets`, description `Gradify Widget`. Capabilities: tick **App Groups**. Continue, Register.
+2. **Create the App Group.** Identifiers, filter to **App Groups** (top right), +. Description `Gradify`, identifier `group.com.getgradify.app`. Register. Then open **both** App IDs (`com.getgradify.app` and `com.getgradify.app.widgets`), tick **App Groups**, press **Configure**, tick `group.com.getgradify.app`, Continue, Save. (Saving the main App ID tells you its profiles are now invalid: that is expected.)
+3. **Regenerate the app's profile and make the widget's.** Profiles: open `Gradify App Store Profile`, Edit, Save (or delete it and make it again: App Store Connect, the `com.getgradify.app` App ID, your Apple Distribution certificate, the same name), download. Then +, **App Store Connect** distribution, App ID `com.getgradify.app.widgets`, the same certificate, name it `Gradify Widget App Store Profile`, download.
+4. **GitHub secrets** (Settings, Secrets and variables, Actions). Update the app's two and add the widget's two:
+   - `IOS_PROVISIONING_PROFILE_B64` and `IOS_PROVISIONING_PROFILE_NAME`: replace with the regenerated app profile (`base64 -i file.mobileprovision | pbcopy`, and its exact name).
+   - `IOS_WIDGET_PROVISIONING_PROFILE_B64`: new, the widget profile encoded the same way.
+   - `IOS_WIDGET_PROVISIONING_PROFILE_NAME`: new, `Gradify Widget App Store Profile`.
+
+The workflow checks both profiles contain `group.com.getgradify.app` and says so if one doesn't. On the phone: press and hold the Home Screen, +, Gradify, Cards due. Open the app once first so it can send the number. Not yet verified on a device.
+
 ## Supabase, in order (owner; nothing here was or will be done without approval)
 
 I can't see or change production from a cloud session, so none of this has been applied. It follows docs/BACKEND-STATUS.md: a verified backup and a rehearsal first.
