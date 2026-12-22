@@ -79,7 +79,7 @@ export function mount(root) {
       <table><thead><tr><th scope="col">Name</th><th scope="col">Nickname to join with</th></tr></thead><tbody>${rows.slice(0, 60).map((r) => `<tr><td>${esc(`${r.first} ${r.last}`.trim())}</td><td><b>${esc(r.nick)}</b></td></tr>`).join("")}</tbody></table>
       ${rows.length > 60 ? `<p class="small">Showing the first 60. The download has all ${rows.length}.</p>` : ""}${skipped ? `<p class="small">${skipped} line${skipped === 1 ? "" : "s"} skipped: empty, or past the ${LIMITS.names}-name limit.</p>` : ""}`;
   };
-  ta.addEventListener("input", run); mode.addEventListener("change", run); run();
+  root.addEventListener("input", run); root.addEventListener("change", run); run();
   btn?.addEventListener("click", () => {
     if (!rows.length) return;
     const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([toCsv(rows)], { type: "text/csv" })); a.download = "class-nicknames.csv"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
