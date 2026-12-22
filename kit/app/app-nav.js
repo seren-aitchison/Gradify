@@ -218,6 +218,7 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
     side.querySelectorAll("a[data-place]").forEach((a) => a.classList.toggle("on", a.dataset.place === at));
     document.querySelectorAll(".sec-screens a").forEach((a) => a.setAttribute("aria-current", a.dataset.route === screen ? "page" : "false"));
     document.querySelectorAll(".tabbar a").forEach((a) => a.setAttribute("aria-current", String(a.dataset.section === section)));
+    document.querySelectorAll(".tabbar .tab-more-btn").forEach((b) => b.setAttribute("aria-current", String(![...document.querySelectorAll(".tabbar a[data-section]")].some((t) => t.dataset.section === section))));   // More is lit when the screen belongs to a section behind it
     side.querySelectorAll(".lo-sec[data-section]").forEach((g) => {
       const mine = g.dataset.section === section;
       g.classList.toggle("open", mine);
@@ -425,9 +426,22 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
   ]);
 
   // ----- phones and tablets: the five sections in the tab bar, each opening its first screen -----
+  // A tab bar holds five at most (Apple's guidance): the first four sections, then More for the rest and Settings.
   for (const nav of document.querySelectorAll(".tabbar")) {
-    nav.innerHTML = sections.map(([id, label, ic, list]) => `<a href="#/${list[0][0]}" data-section="${id}">${icon(ic)}<span>${esc(label)}</span></a>`).join("");
-    nav.addEventListener("click", (e) => { if (e.target.closest("a, button")) haptic("tap"); });
+    const tab = ([id, label, ic, list]) => `<a href="#/${list[0][0]}" data-section="${id}">${icon(ic)}<span>${esc(label)}</span></a>`;
+    const head = sections.slice(0, 4), rest = sections.slice(4);
+    nav.innerHTML = head.map(tab).join("") + (rest.length || settings
+      ? `<button type="button" class="tab-more-btn" data-section="more" aria-haspopup="true" aria-expanded="false">${icon("grid")}<span>More</span></button>
+         <div class="tab-more" hidden>${[...rest.map(([id, label, ic, list]) => [`#/${list[0][0]}`, label, ic]), ...(settings ? [[`#/${settings[0]}`, settings[1], settings[2]]] : [])].map(([h, l, ic]) => `<a href="${h}">${icon(ic)}<span>${esc(l)}</span></a>`).join("")}</div>` : "");
+    const more = nav.querySelector(".tab-more"), moreBtn = nav.querySelector(".tab-more-btn");
+    const setMore = (open) => { if (!more) return; more.hidden = !open; moreBtn.setAttribute("aria-expanded", String(open)); };
+    nav.addEventListener("click", (e) => {
+      if (e.target.closest("a, button")) haptic("tap");
+      if (e.target.closest(".tab-more-btn")) { setMore(more.hidden); return; }
+      if (e.target.closest(".tab-more a")) setMore(false);
+    });
+    document.addEventListener("click", (e) => { if (more && !more.hidden && !e.target.closest(".tabbar")) setMore(false); });
+    addEventListener("hashchange", () => setMore(false));
   }
 
   onPlacesChange(() => { paint(); paintCrumbs(lastTitle); });

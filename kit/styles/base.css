@@ -1278,7 +1278,14 @@ html[data-native] dialog[open] { animation: gx-sheet-up .28s cubic-bezier(.2, .8
 html[data-native] dialog[open]::before { content: ""; position: absolute; top: 9px; left: 50%; width: 38px; height: 5px; margin-left: -19px; border-radius: 9px; background: var(--line-strong); }
 html[data-native] dialog::backdrop { -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
 html[data-native] #view.route-in { animation: gx-route-in .22s ease-out; }
-html[data-native] :is(kbd, .kb-help-link) { display: none; }   /* keyboard shortcuts mean nothing on a phone */
+html[data-native]:not(#a):not(#b) :is(kbd, .kb-help-link) { display: none !important; }   /* keyboard shortcuts mean nothing on a phone */
+@media (max-width: 700px) {   /* the notes and flashcard screens, trimmed to what a phone needs: no browser-style tabs or breadcrumb row, sideways rows say they scroll */
+  html[data-native] :is(.gx-ws, nav.lo-crumbs) { display: none !important; }
+  html[data-native] :is(.sec-screens, .kb-navs) { -webkit-mask: linear-gradient(90deg, #000 calc(100% - 28px), transparent); mask: linear-gradient(90deg, #000 calc(100% - 28px), transparent); }
+  html[data-native] .kb-side { padding: 10px 12px; gap: 8px; }
+  html[data-native] .kb-side-foot { display: flex; flex-wrap: nowrap; gap: 14px; align-items: center; }
+  html[data-native] .kb-sync { display: none; }
+}
 @keyframes gx-sheet-up { from { transform: translateY(40px); opacity: 0; } to { transform: none; opacity: 1; } }
 @keyframes gx-route-in { from { opacity: .0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { html[data-native] *, html[data-native] #view.route-in, html[data-native] dialog[open] { animation: none !important; transition: none !important; } html[data-native] :is(.btn, button, .tabbar a):active { transform: none; } }
