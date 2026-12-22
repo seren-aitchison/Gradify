@@ -86,6 +86,7 @@ const { renderRoom } = lazyModule(() => import("./room-views.js"), ["renderRoom"
 const { renderExplainBack } = lazyModule(() => import("./explain-back-views.js"), ["renderExplainBack"]);
 const { renderTempo } = lazyModule(() => import("./tempo-views.js"), ["renderTempo"]);
 const { renderPass } = lazyModule(() => import("./pass-views.js"), ["renderPass"]);
+const { renderFood } = lazyModule(() => import("./food-views.js"), ["renderFood"]);
 const { renderClasses, renderClassStudent } = lazyModule(() => import("./class-views.js"), ["renderClasses", "renderClassStudent"]);
 const { renderAiTools } = lazyModule(() => import("./ai-views.js"), ["renderAiTools"]);
 const { renderStudio, renderVision, firstMinute } = lazyModule(() => import("./studio-views.js"), ["renderStudio", "renderVision", "firstMinute"]);
@@ -311,6 +312,8 @@ const routes = { invite: renderInvite, library: renderLibraryRoute, review: rend
   tempo: () => renderSupport(renderTempo),
   // the offline pass: show or check a signed QR credential with no internet (kit/app/pass-views.js, kit/wallet/pass.js)
   pass: () => renderSupport(renderPass),
+  // food log: photo on the device, optional numbers, no targets (kit/app/food-views.js, kit/sport/food.js)
+  food: () => renderSupport(renderFood),
   // teacher classes (kit/app/class-views.js): a teacher sets flashcard sets as tasks; students join with a code and a nickname
   classes: (a) => renderSupport((v, c) => renderClasses(v, c, a)),
   class: (a, more) => renderSupport((v) => renderClassStudent(v, a, more)),
