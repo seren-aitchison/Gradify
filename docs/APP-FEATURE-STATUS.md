@@ -49,3 +49,7 @@ Smart Plan, readiness forecast and timed exams are already gated in the app and 
 ## Home Screen widget
 
 Built, not yet run on a device: `ios/Widget/GradifyWidget.swift` (small and medium, cards due today, tap opens Study), `GradifyWidgetPlugin` bridge, `kit/native/widget.js`, CI step `Add the Home Screen widget` in `release-native.yml`. Needs the App Group and a second profile (docs/RELEASE.md). Live Activities, Siri, Spotlight and Focus filters are still not built.
+
+## Grade tracker
+
+Built (`#/grades`, Progress section): per subject, current against goal, history, and one calm next step from plain arithmetic (kit/learning/grades.js). Kept on this device. Already in Gradify before this round, so not rebuilt: four-button card grading with the next review time, add-anything import, the focus timer, heatmaps.

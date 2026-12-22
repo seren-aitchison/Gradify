@@ -86,6 +86,7 @@ const { renderLive } = lazyModule(() => import("./live-views.js"), ["renderLive"
 const { renderRoom } = lazyModule(() => import("./room-views.js"), ["renderRoom"]);
 const { renderExplainBack } = lazyModule(() => import("./explain-back-views.js"), ["renderExplainBack"]);
 const { renderTempo } = lazyModule(() => import("./tempo-views.js"), ["renderTempo"]);
+const { renderGrades } = lazyModule(() => import("./grades-views.js"), ["renderGrades"]);
 const { renderPass } = lazyModule(() => import("./pass-views.js"), ["renderPass"]);
 const { renderFood } = lazyModule(() => import("./food-views.js"), ["renderFood"]);
 const { renderClasses, renderClassStudent } = lazyModule(() => import("./class-views.js"), ["renderClasses", "renderClassStudent"]);
@@ -223,7 +224,7 @@ const SECTIONS = [
   ["learn", "Learn", "cap", [["learning", "Courses", "cap"], ["curriculum", "My curriculum", "book"], ["knowledge", "My Knowledge", "brain"], ["earth", "Earth", "globe"]]],
   ["study", "Study", "layers", [["study", "Flashcards", "layers"], ["revise", "Revision Centre", "checklist"], ["tools", "Tools", "forge"], ["ai", "Gradify AI", "bulb"]]],
   ["library", "Library", "book", [["notes", "Notes", "feather"], ["library", "Your library", "book"], ["collections", "Collections", "board"], ["new", "Add notes", "upload"], ["community", "Community", "people"]]],
-  ["progress", "Progress", "trend", [["progress", "Progress", "trend"], ["intel", "Intelligence", "sparkles"], ["history", "History", "clock"]]],
+  ["progress", "Progress", "trend", [["progress", "Progress", "trend"], ["grades", "Grade tracker", "star"], ["intel", "Intelligence", "sparkles"], ["history", "History", "clock"]]],
   // Gradify Life: the rest of a life in the same plan (kit/app/life-views.js, docs/product/LIFEOS.md)
   ["life", "Life", "sparkles", [["life", "Life", "home"], ["lifeinbox", "Life inbox", "upload"], ["lifetasks", "Tasks", "checklist"], ["lifesearch", "Search", "search"], ["lifereview", "Weekly review", "checklist"], ["focus", "Focus", "clock"], ["lifeanalytics", "Analytics", "trend"],
     ["balance", "Reality check", "scales"], ["timeline", "Timeline", "route"], ["graph", "Connections", "share"], ["journal", "Journal", "feather"], ["decisions", "Decisions", "scales"],
@@ -311,6 +312,8 @@ const routes = { invite: renderInvite, library: renderLibraryRoute, review: rend
   explainback: () => renderSupport(renderExplainBack),
   // tempo timer, time under tension and range of motion (kit/app/tempo-views.js, kit/sport/tempo.js)
   tempo: () => renderSupport(renderTempo),
+  // grade tracker: current against goal, history and one next step (kit/app/grades-views.js, kit/learning/grades.js)
+  grades: () => renderSupport(renderGrades),
   // the offline pass: show or check a signed QR credential with no internet (kit/app/pass-views.js, kit/wallet/pass.js)
   pass: () => renderSupport(renderPass),
   // food log: photo on the device, optional numbers, no targets (kit/app/food-views.js, kit/sport/food.js)
