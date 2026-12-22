@@ -1,16 +1,24 @@
-// Food log (#/food): a photo (optional), a name, numbers only if you want them (kit/sport/food.js). The photo is shrunk on this
-// device and kept here; nothing is uploaded, and no calories are read from it. No targets, no "over" or "under", no streaks.
+// Food log (#/food): a calorie ring, macros and meal cards in the style of a photo-first food tracker, kept kind (kit/sport/food.js).
+// A photo is shrunk on this device and kept here; nothing is uploaded, and no calories are read from it. A daily goal is
+// optional and yours: the ring fills towards it and stops, with no "over", no red and no streaks. Numbers are what you type.
 import { esc } from "../core/text.js";
 import { icon } from "../core/icons.js";
 import { readJson, writeJson } from "../ui/store.js";
 import { haptic } from "../native/bridge.js";
-import { MEALS, mealAt, entryFrom, addEntry, removeEntry, entriesOn, dayTotals, daysLogged } from "../sport/food.js";
+import { MEALS, mealAt, entryFrom, addEntry, removeEntry, entriesOn, dayTotals, daysLogged, cleanGoal, ringShare } from "../sport/food.js";
 
-const KEY = "gradify.food";
+const KEY = "gradify.food", GOAL = "gradify.food.goal", DAY = 864e5;
 const btn = (label, attrs = "", primary = false) => `<button ${/\btype=/.test(attrs) ? "" : 'type="button" '}class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
-const STYLE = `<style>.fd .field{display:grid;gap:6px;margin:10px 0}.fd input,.fd select{min-height:48px;padding:0 14px;border-radius:12px;border:1px solid var(--line-strong);background:var(--inset,transparent);color:var(--fg);font:16px var(--sans);width:100%;box-sizing:border-box}.fd .fd-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}.fd .fd-item{display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}.fd .fd-item img{width:64px;height:64px;object-fit:cover;border-radius:12px}.fd .fd-item div{flex:1;min-width:0}.fd #fd-prev{max-width:160px;border-radius:12px;display:block;margin:8px 0}</style>`;
+const STYLE = `<style>
+.fd .fd-days{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px}.fd .fd-day{flex:0 0 auto;min-width:48px;padding:8px 6px;border-radius:14px;border:1px solid var(--line-strong);background:transparent;color:var(--fg);font:600 12px var(--sans);text-align:center;cursor:pointer}.fd .fd-day b{display:block;font-size:17px}.fd .fd-day[aria-pressed=true]{background:var(--fg);color:var(--bg)}.fd .fd-day i{display:block;height:5px;width:5px;border-radius:9px;margin:4px auto 0;background:currentColor;opacity:0}.fd .fd-day i.on{opacity:.6}
+.fd .fd-hero{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center}.fd .fd-ring{position:relative;width:140px;height:140px}.fd .fd-ring svg{transform:rotate(-90deg)}.fd .fd-ring .bg{stroke:var(--line-strong)}.fd .fd-ring .fg{stroke:var(--fg);transition:stroke-dashoffset .5s}.fd .fd-ring div{position:absolute;inset:0;display:grid;place-content:center;text-align:center}.fd .fd-ring b{font:800 30px var(--sans);letter-spacing:-.02em}.fd .fd-ring small{color:var(--mute)}
+.fd .fd-macros{display:grid;gap:8px}.fd .fd-mac{display:grid;grid-template-columns:62px 1fr auto;gap:8px;align-items:center;font-size:13px}.fd .fd-mac span.t{height:6px;border-radius:9px;background:var(--line-strong);overflow:hidden}.fd .fd-mac span.t i{display:block;height:100%;border-radius:9px}
+.fd .fd-meal{display:flex;gap:12px;align-items:center;padding:12px;margin-top:10px;border:1px solid var(--line);border-radius:18px}.fd .fd-meal img,.fd .fd-meal .ph{width:68px;height:68px;border-radius:14px;object-fit:cover;flex:0 0 auto;background:var(--inset,rgba(127,127,127,.12));display:grid;place-content:center;color:var(--mute)}.fd .fd-meal div.m{flex:1;min-width:0}.fd .fd-meal small{color:var(--mute)}
+.fd .fd-add{position:sticky;bottom:92px;display:flex;justify-content:center;margin:14px 0;z-index:2}.fd .fd-add .btn{min-height:54px;padding:0 26px;border-radius:30px;box-shadow:0 8px 24px rgba(0,0,0,.22);font-size:16px}
+.fd dialog{border:0;border-radius:24px 24px 0 0;padding:20px;width:min(520px,100%);max-width:100%;margin:auto auto 0;background:var(--bg);color:var(--fg)}.fd dialog::backdrop{background:rgba(0,0,0,.45)}
+.fd .field{display:grid;gap:6px;margin:10px 0}.fd input,.fd select{min-height:48px;padding:0 14px;border-radius:12px;border:1px solid var(--line-strong);background:var(--inset,transparent);color:var(--fg);font:16px var(--sans);width:100%;box-sizing:border-box}.fd .fd-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.fd #fd-prev{width:100%;max-height:200px;object-fit:cover;border-radius:16px;margin:6px 0}.fd .fd-cam{display:flex;gap:8px}.fd .fd-cam label{flex:1}
+</style>`;
 
-// shrink a photo to a small JPEG on this device (never sent anywhere)
 function shrink(file, max = 360) {
   return new Promise((resolve) => {
     const url = URL.createObjectURL(file), img = new Image();
@@ -18,25 +26,43 @@ function shrink(file, max = 360) {
     img.onerror = () => { URL.revokeObjectURL(url); resolve(null); }; img.src = url;
   });
 }
+const ring = (share) => { const r = 60, c = 2 * Math.PI * r; return `<svg width="140" height="140" viewBox="0 0 140 140" aria-hidden="true"><circle class="bg" cx="70" cy="70" r="${r}" fill="none" stroke-width="12"/><circle class="fg" cx="70" cy="70" r="${r}" fill="none" stroke-width="12" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${c * (1 - share)}"/></svg>`; };
+const mac = (name, v, color) => `<div class="fd-mac"><span>${name}</span><span class="t"><i style="width:${v == null ? 0 : Math.min(100, v / 2)}%;background:${color}"></i></span><b>${v == null ? "–" : `${v} g`}</b></div>`;
 
-export async function renderFood(view) {
-  const log = readJson(KEY, []) || [], today = entriesOn(log), t = dayTotals(log), week = daysLogged(log);
-  view.innerHTML = `${STYLE}<section class="sup fd" aria-labelledby="fd-h"><header class="sup-head"><a class="sup-back" href="#/fitness" aria-label="Back">${icon("x")}</a><span class="kicker">${icon("heart")}Food log</span><h1 id="fd-h">What you ate</h1><p class="sub">A photo, a name, and numbers only if you want them. The photo stays on this phone and is never uploaded. Gradify doesn't read calories from it and sets no targets: this is a record for you, not a score.</p></header>
-    <form class="panel glass" id="fd-form"><label class="field"><span>Meal</span><select id="fd-meal">${MEALS.map(([k, l]) => `<option value="${k}"${k === mealAt(new Date().getHours()) ? " selected" : ""}>${l}</option>`).join("")}</select></label>
+export async function renderFood(view, _c, day = Date.now()) {
+  const log = readJson(KEY, []) || [], goal = cleanGoal(readJson(GOAL, 0)), today = entriesOn(log, day), t = dayTotals(log, day), week = daysLogged(log);
+  const strip = Array.from({ length: 7 }, (_, i) => { const d = Date.now() - (6 - i) * DAY; return d; });
+  const same = (a, b) => new Date(a).toDateString() === new Date(b).toDateString();
+  view.innerHTML = `${STYLE}<section class="sup fd" aria-labelledby="fd-h"><header class="sup-head"><a class="sup-back" href="#/fitness" aria-label="Back">${icon("x")}</a><span class="kicker">${icon("heart")}Food log</span><h1 id="fd-h">What you ate</h1></header>
+    <div class="fd-days" role="group" aria-label="Day">${strip.map((d) => `<button type="button" class="fd-day" data-day="${d}" aria-pressed="${same(d, day)}"><small>${new Date(d).toLocaleDateString("en-GB", { weekday: "short" })}</small><b>${new Date(d).getDate()}</b><i class="${entriesOn(log, d).length ? "on" : ""}"></i></button>`).join("")}</div>
+    <div class="panel glass fd-hero"><div class="fd-ring">${ring(ringShare(t.kcal, goal))}<div><b>${t.kcal ?? 0}</b><small>${goal ? `of ${goal} kcal` : "kcal"}</small></div></div>
+      <div class="fd-macros">${mac("Protein", t.protein, "#e5484d")}${mac("Carbs", t.carbs, "#e8a317")}${mac("Fat", t.fat, "#3b82f6")}</div></div>
+    <p class="sub" style="margin:8px 4px">Counts only the numbers you typed. ${goal ? `Your goal is ${goal} kcal. ${btn("Change", 'id="fd-goal"')}` : `${btn("Set a daily goal (optional)", 'id="fd-goal"')}`} No targets are set for you, and nothing turns red.</p>
+    <h3 style="margin:16px 4px 0">${same(day, Date.now()) ? "Today" : new Date(day).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "short" })}</h3>
+    ${today.length ? today.map((e) => `<div class="fd-meal">${e.photo ? `<img src="${e.photo}" alt="">` : `<span class="ph">${icon("heart")}</span>`}<div class="m"><b>${esc(e.name)}</b><br><small>${esc(MEALS.find(([k]) => k === e.meal)?.[1] || "")}${e.kcal != null ? ` · ${e.kcal} kcal` : ""}</small>${e.protein != null || e.carbs != null || e.fat != null ? `<br><small>P ${e.protein ?? "–"} · C ${e.carbs ?? "–"} · F ${e.fat ?? "–"} g</small>` : ""}</div>${btn("Remove", `data-del="${esc(e.id)}" aria-label="Remove ${esc(e.name)}"`)}</div>`).join("") : `<p class="sub" style="margin:10px 4px">Nothing logged. That's fine: rest and skipped days are part of it.</p>`}
+    <p class="sub" style="margin:14px 4px">${week} of the last 7 days have something logged. The photo stays on this phone and is never uploaded. Kept on this device only.</p>
+    <div class="fd-add">${btn(`+ Log a meal`, 'id="fd-open"', true)}</div>
+    <dialog id="fd-dlg" aria-labelledby="fd-dh"><form id="fd-form"><h2 id="fd-dh" style="margin:0 0 6px">Log a meal</h2>
+      <div class="fd-cam"><label class="btn btn-ghost pp-btn" style="text-align:center">Take a photo<input id="fd-shot" type="file" accept="image/*" capture="environment" hidden></label><label class="btn btn-ghost pp-btn" style="text-align:center">Choose one<input id="fd-pick" type="file" accept="image/*" hidden></label></div><img id="fd-prev" alt="" hidden>
       <label class="field"><span>What was it?</span><input id="fd-name" maxlength="80" autocomplete="off" placeholder="e.g. chicken wrap"></label>
-      <div class="fd-row"><label class="field"><span>Calories (optional)</span><input id="fd-kcal" type="number" min="0" max="5000" inputmode="numeric"></label><label class="field"><span>Protein g (optional)</span><input id="fd-pro" type="number" min="0" max="300" inputmode="numeric"></label></div>
-      <label class="field"><span>Photo (optional)</span><input id="fd-photo" type="file" accept="image/*" capture="environment"></label><img id="fd-prev" alt="" hidden>
-      <p>${btn("Add to today", 'type="submit"', true)}</p></form>
-    <div class="panel glass"><h3>Today</h3>${today.length ? today.map((e) => `<div class="fd-item">${e.photo ? `<img src="${e.photo}" alt="">` : ""}<div><b>${esc(e.name)}</b><br><small>${esc(MEALS.find(([k]) => k === e.meal)?.[1] || "")}${e.kcal != null ? ` · ${e.kcal} kcal` : ""}${e.protein != null ? ` · ${e.protein} g protein` : ""}</small></div>${btn("Remove", `data-del="${esc(e.id)}"`)}</div>`).join("") : `<p class="sub">Nothing logged today. That's fine: rest and skipped days are part of it.</p>`}
-      ${t.kcal != null ? `<p class="sub">From the numbers you entered: ${t.kcal} kcal${t.protein != null ? `, ${t.protein} g protein` : ""}. This only counts what you typed.</p>` : ""}
-      <p class="sub">${week} of the last 7 days have something logged. Kept on this device only.</p></div></section>`;
-  const $ = (q) => view.querySelector(q); let photo = null;
-  $("#fd-photo").addEventListener("change", async (e) => { const f = e.target.files?.[0]; photo = f ? await shrink(f) : null; const p = $("#fd-prev"); p.hidden = !photo; if (photo) p.src = photo; });
+      <label class="field"><span>Meal</span><select id="fd-meal">${MEALS.map(([k, l]) => `<option value="${k}"${k === mealAt(new Date().getHours()) ? " selected" : ""}>${l}</option>`).join("")}</select></label>
+      <label class="field"><span>Calories (optional)</span><input id="fd-kcal" type="number" min="0" max="5000" inputmode="numeric"></label>
+      <div class="fd-row"><label class="field"><span>Protein g</span><input id="fd-pro" type="number" min="0" max="300" inputmode="numeric"></label><label class="field"><span>Carbs g</span><input id="fd-carb" type="number" min="0" max="800" inputmode="numeric"></label><label class="field"><span>Fat g</span><input id="fd-fat" type="number" min="0" max="400" inputmode="numeric"></label></div>
+      <p style="display:flex;gap:10px">${btn("Cancel", 'id="fd-cancel"')}${btn("Add meal", 'type="submit"', true)}</p></form></dialog>
+    <dialog id="fd-gdlg" aria-labelledby="fd-gh"><form id="fd-gform"><h2 id="fd-gh" style="margin:0 0 6px">Your daily goal</h2><p class="sub">Optional, and only yours. The ring fills towards it and stops. Nothing is flagged if you go past it or fall short.</p><label class="field"><span>Calories a day</span><input id="fd-gin" type="number" min="800" max="6000" inputmode="numeric"></label><p style="display:flex;gap:10px">${btn("No goal", 'id="fd-gclear"')}${btn("Save", 'type="submit"', true)}</p></form></dialog></section>`;
+  const $ = (q) => view.querySelector(q), dlg = $("#fd-dlg"); let photo = null;
+  $("#fd-open").addEventListener("click", () => { photo = null; $("#fd-prev").hidden = true; $("#fd-form").reset(); dlg.showModal?.(); });
+  $("#fd-cancel").addEventListener("click", () => dlg.close());
+  for (const id of ["#fd-shot", "#fd-pick"]) $(id).addEventListener("change", async (e) => { const f = e.target.files?.[0]; photo = f ? await shrink(f) : null; const p = $("#fd-prev"); p.hidden = !photo; if (photo) p.src = photo; });
+  $("#fd-goal").addEventListener("click", () => { $("#fd-gin").value = goal || ""; $("#fd-gdlg").showModal?.(); });
+  $("#fd-gform").addEventListener("submit", (e) => { e.preventDefault(); writeJson(GOAL, cleanGoal($("#fd-gin").value)); renderFood(view, _c, day); });
+  $("#fd-gclear").addEventListener("click", () => { writeJson(GOAL, 0); renderFood(view, _c, day); });
+  view.querySelectorAll("[data-day]").forEach((b) => b.addEventListener("click", () => renderFood(view, _c, Number(b.dataset.day))));
   $("#fd-form").addEventListener("submit", (e) => {
     e.preventDefault();
-    const en = entryFrom({ meal: $("#fd-meal").value, name: $("#fd-name").value, kcal: $("#fd-kcal").value, protein: $("#fd-pro").value, photo });
+    const en = entryFrom({ meal: $("#fd-meal").value, name: $("#fd-name").value, kcal: $("#fd-kcal").value, protein: $("#fd-pro").value, carbs: $("#fd-carb").value, fat: $("#fd-fat").value, photo, at: same(day, Date.now()) ? Date.now() : day + 12 * 36e5 });
     if (!en) { $("#fd-name").setCustomValidity("Add a name or a photo."); $("#fd-name").reportValidity(); $("#fd-name").addEventListener("input", () => $("#fd-name").setCustomValidity(""), { once: true }); return; }
-    writeJson(KEY, addEntry(readJson(KEY, []) || [], en)); haptic("success"); renderFood(view);
+    writeJson(KEY, addEntry(readJson(KEY, []) || [], en)); haptic("success"); renderFood(view, _c, day);
   });
-  view.querySelectorAll("[data-del]").forEach((b) => b.addEventListener("click", () => { writeJson(KEY, removeEntry(readJson(KEY, []) || [], b.dataset.del)); renderFood(view); }));
+  view.querySelectorAll("[data-del]").forEach((b) => b.addEventListener("click", () => { writeJson(KEY, removeEntry(readJson(KEY, []) || [], b.dataset.del)); renderFood(view, _c, day); }));
 }

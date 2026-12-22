@@ -9,7 +9,7 @@ import { verifyPass, fitsQr, REASONS, PASS_KEYS } from "../wallet/pass.js";
 
 const KEY = "gradify.pass";
 const btn = (label, attrs = "", primary = false) => `<button ${/\btype=/.test(attrs) ? "" : 'type="button" '}class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
-const STYLE = `<style>.ps .field{display:grid;gap:6px;margin:10px 0}.ps textarea{min-height:90px;padding:12px 14px;border-radius:12px;border:1px solid var(--line-strong);background:var(--inset,transparent);color:var(--fg);font:14px/1.4 ui-monospace,monospace;width:100%;box-sizing:border-box}.ps .ps-qr{width:min(280px,100%);margin:10px auto}.ps .ps-ok{color:#138a55;font-weight:800}.ps .ps-no{color:#c0392b;font-weight:800}</style>`;
+const STYLE = `<style>.ps .field{display:grid;gap:6px;margin:10px 0}.ps textarea{min-height:90px;padding:12px 14px;border-radius:12px;border:1px solid var(--line-strong);background:var(--inset,transparent);color:var(--fg);font:14px/1.4 ui-monospace,monospace;width:100%;box-sizing:border-box}.ps .ps-qr{width:min(280px,100%);margin:10px auto}.ps .ps-ok{color:#138a55;font-weight:800}.ps .ps-no{color:#c0392b;font-weight:800}.ps .ps-ticket{margin-top:14px;padding:20px;border-radius:22px;border:2px solid #19a35f;background:linear-gradient(160deg,rgba(25,163,95,.14),transparent)}.ps .ps-ticket.bad{border-color:#c0392b;background:linear-gradient(160deg,rgba(192,57,43,.12),transparent)}.ps .ps-ticket h4{margin:6px 0;font:800 22px var(--sans)}.ps .ps-score{font:800 44px var(--sans);letter-spacing:-.03em;margin:4px 0}.ps .ps-meta{display:grid;gap:4px;color:var(--mute);font-size:14px}.ps .ps-badge{width:46px;height:46px;border-radius:50%;display:grid;place-content:center;font-size:24px;color:#fff;background:#19a35f}.ps .bad .ps-badge{background:#c0392b}</style>`;
 
 export async function renderPass(view) {
   const mine = readJson(KEY, "") || "";
@@ -24,7 +24,7 @@ export async function renderPass(view) {
   $("#ps-check").addEventListener("click", async () => {
     const r = await verifyPass($("#ps-in").value), out = $("#ps-out");
     out.innerHTML = r.ok
-      ? `<p class="ps-ok">✓ Genuine Gradify pass</p><p><b>${esc(r.fields.claim)}</b><br>${r.fields.score}% across ${r.fields.answers} answers${r.fields.holder ? `<br>Holder: ${esc(r.fields.holder)} (ask: is that you?)` : ""}<br>Valid until ${new Date(r.fields.expires).toLocaleDateString("en-GB")}</p>`
-      : `<p class="ps-no">✗ Not verified</p><p>${esc(REASONS[r.reason] || REASONS.format)}</p>${r.fields ? `<p class="sub">It claims: ${esc(r.fields.claim)}. That claim is not checked.</p>` : ""}`;
+      ? `<div class="ps-ticket"><div class="ps-badge" aria-hidden="true">✓</div><p class="ps-ok" style="margin:8px 0 0">Genuine Gradify pass</p><h4>${esc(r.fields.claim)}</h4><p class="ps-score">${r.fields.score}%</p><div class="ps-meta"><span>Across ${r.fields.answers} answers</span>${r.fields.holder ? `<span>Holder: ${esc(r.fields.holder)} (ask: is that you?)</span>` : ""}<span>Valid until ${new Date(r.fields.expires).toLocaleDateString("en-GB")}</span></div></div>`
+      : `<div class="ps-ticket bad"><div class="ps-badge" aria-hidden="true">✕</div><p class="ps-no" style="margin:8px 0 0">Not verified</p><p>${esc(REASONS[r.reason] || REASONS.format)}</p>${r.fields ? `<p class="sub">It claims: ${esc(r.fields.claim)}. That claim is not checked.</p>` : ""}</div>`;
   });
 }
