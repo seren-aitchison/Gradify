@@ -31,10 +31,11 @@ import aqaGcseSociology from "./aqa-gcse-sociology-8192.js";
 import aqaGcseBusiness from "./aqa-gcse-business-8132.js";
 import aqaGcseComputerScience from "./aqa-gcse-computer-science-8525.js";
 import aqaGcseMusic from "./aqa-gcse-music-8271.js";
+import aqaGcseEngineering from "./aqa-gcse-engineering-8852.js";
 import aqaALevelMaths from "./aqa-a-level-maths-7357.js";
 import aqaALevelEconomics from "./aqa-a-level-economics-7136.js";
 
-export const SPECS = [aqaGcseBiology, aqaGcseChemistry, aqaGcsePhysics, aqaGcseMaths, aqaALevelBiology, aqaALevelChemistry, aqaALevelPhysics, aqaALevelMaths, aqaALevelEconomics, aqaGcsePsychology, aqaGcseSociology, aqaGcseBusiness, aqaGcseComputerScience, aqaGcseMusic];
+export const SPECS = [aqaGcseBiology, aqaGcseChemistry, aqaGcsePhysics, aqaGcseMaths, aqaALevelBiology, aqaALevelChemistry, aqaALevelPhysics, aqaALevelMaths, aqaALevelEconomics, aqaGcsePsychology, aqaGcseSociology, aqaGcseBusiness, aqaGcseComputerScience, aqaGcseMusic, aqaGcseEngineering];
 
 export const specsFor = (slug) => SPECS.filter((s) => s.course === slug);
 export const specById = (id) => SPECS.find((s) => s.id === id) || null;
