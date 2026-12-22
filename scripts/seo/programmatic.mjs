@@ -623,6 +623,8 @@ function trapsPage(c) {
     path: `exam-traps/${c.slug}/index.html`, title: firstFit([`Common ${c.name} Exam Mistakes and How to Avoid Them`, `Common ${c.name} Exam Mistakes and Traps · Gradify`, `Common ${c.name} Exam Mistakes`]), ogType: "website",
     description: [`The ${items.length} most common ${c.name} mistakes, topic by topic, from Gradify's course notes: what students get wrong and the right idea instead.`, `The ${items.length} most common ${c.name} mistakes, topic by topic: what students get wrong and the right idea instead.`, `The ${items.length} most common ${c.name} mistakes, topic by topic, and the right idea instead.`].find((d) => d.length <= 155) || `The ${items.length} most common ${c.name} mistakes, topic by topic.`,
     crumbs: [["Subjects", "subjects/"], [c.name, `topics/${c.slug}/`], ["Exam traps", `exam-traps/${c.slug}/`]],
+    // Education Q&A markup: a trap written as "the wrong idea" then "the right one" is a flashcard (docs/SEO.md); one that isn't is left out
+    schema: (() => { const q = flashcardQuiz(`${c.name} exam traps`, c.name, items.map((t) => { const s = splitPit(t.x); return s ? [`What's wrong with this: "${s.wrong}"`, s.right] : null; }).filter(Boolean)); return q ? [q] : []; })(),
     body: `<h1>${esc(c.name)}: common exam mistakes</h1><p class="answer">These are the mistakes our ${esc(c.name)} lessons warn about most, grouped by topic. Read each trap, then cover it and explain the right idea from memory.</p>
     ${c.paperTraps?.length ? `<p class="lead">By exam paper: ${c.paperTraps.map(([h, t]) => `<a href="/${h}">${esc(t)}</a>`).join(" · ")}</p>` : ""}
     ${courseCta(c, "traps")}
