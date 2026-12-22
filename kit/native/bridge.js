@@ -1,3 +1,4 @@
+import { wireFeel, shortcutHash } from "./feel.js";
 import { available as purchasesOn } from "./purchases.js";
 import { onOpen as onNotificationOpen } from "./push.js";
 import { install as installSpeech } from "./speech.js";
@@ -96,7 +97,7 @@ export async function saveDownload(a) {
 let wired = false;
 /** the page behaves like an app: downloads, links to the website and links from outside all stay in the app */
 function wireNative() {
-  if (wired) return; wired = true; trackBlobs(); installSpeech();
+  if (wired) return; wired = true; trackBlobs(); installSpeech(); wireFeel();
   const click = HTMLAnchorElement.prototype.click;
   HTMLAnchorElement.prototype.click = function () {   // the site's ~20 export buttons make an <a download> and click it
     if (this.hasAttribute("download") && /^(blob|data):/.test(this.href)) { saveDownload(this).then((ok) => { if (!ok) click.call(this); }); return; }
@@ -113,6 +114,7 @@ function wireNative() {
   // a getgradify.com link opened from outside (a sign-in email, a class invite) arrives as a universal link: show it here
   plug("App")?.addListener?.("appUrlOpen", ({ url }) => {
     if (isAuthReturn(url)) { globalThis.__gradifyOauthUrl = url; document.dispatchEvent(new CustomEvent("gradify:oauth", { detail: { url } })); return; }   // back from Google or Microsoft: the store finishes the sign-in
+    const quick = shortcutHash(url); if (quick) { location.hash = quick; return; }   // a Home Screen quick action
     const l = localPath(url); if (l !== null) location.assign(l);
   });
   // a tap on a notification (kit/native/push.js) goes to the page it names

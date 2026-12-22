@@ -1265,6 +1265,23 @@ html[data-native] { padding-top: env(safe-area-inset-top); overflow-x: hidden; m
 html[data-native]::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: env(safe-area-inset-top); background: var(--bg); z-index: 2147483000; pointer-events: none; }
 html[data-native] body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
 html[data-native] .tabbar { left: 0; right: 0; bottom: 0; border-radius: 0; border-width: 1px 0 0; padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); background: var(--panel-strong, var(--bg)); -webkit-backdrop-filter: none; backdrop-filter: none; }
+/* How it feels in the phone app: the system font, no grey tap flash, a small press-in on anything you tap, a frosted tab bar,
+   sheets that rise from the bottom, and a soft fade between screens. Everything stays still for people who ask for less motion. */
+html[data-native] { -webkit-tap-highlight-color: transparent; --sans: -apple-system, "SF Pro Text", system-ui, "Inter", sans-serif; }
+html[data-native] body { font-family: var(--sans); -webkit-user-select: none; user-select: none; }
+html[data-native] :is(input, textarea, [contenteditable], .selectable, pre, code, .sup p, article p) { -webkit-user-select: text; user-select: text; }
+html[data-native] :is(.btn, button, .tabbar a, .app-nav a, [role=tab], summary, .panel a) { transition: transform .12s ease, opacity .12s ease; touch-action: manipulation; }
+html[data-native] :is(.btn, button, .tabbar a, [role=tab]):active { transform: scale(.96); opacity: .88; }
+html[data-native] .tabbar { background: color-mix(in srgb, var(--bg) 72%, transparent); -webkit-backdrop-filter: saturate(1.8) blur(22px); backdrop-filter: saturate(1.8) blur(22px); }
+html[data-native] .tabbar a[aria-current="true"] { font-weight: 700; }
+html[data-native] dialog[open] { animation: gx-sheet-up .28s cubic-bezier(.2, .8, .2, 1); border-radius: 22px 22px 0 0; margin: auto auto 0; padding-top: 26px; position: fixed; }
+html[data-native] dialog[open]::before { content: ""; position: absolute; top: 9px; left: 50%; width: 38px; height: 5px; margin-left: -19px; border-radius: 9px; background: var(--line-strong); }
+html[data-native] dialog::backdrop { -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+html[data-native] #view.route-in { animation: gx-route-in .22s ease-out; }
+html[data-native] :is(kbd, .kb-help-link) { display: none; }   /* keyboard shortcuts mean nothing on a phone */
+@keyframes gx-sheet-up { from { transform: translateY(40px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes gx-route-in { from { opacity: .0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { html[data-native] *, html[data-native] #view.route-in, html[data-native] dialog[open] { animation: none !important; transition: none !important; } html[data-native] :is(.btn, button, .tabbar a):active { transform: none; } }
 @media (max-width: 700px) {
   html[data-native] body.app-body .wrap.lo-shell { margin-inline: 0; width: 100%; max-width: none; }
   html[data-native] body.app-body main#view { margin: 8px 0 0; padding: 10px 8px 24px; border-radius: 0; border-inline: 0; }
