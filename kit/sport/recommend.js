@@ -8,6 +8,7 @@
 // a balance of pushing and pulling, and small left/right differences.
 import { MUSCLES, EXERCISES, TESTS, exercisesFor } from "./exercises.js";
 import { stimulus, recovery, development, meshKeys, dayTime } from "./body-intel.js";
+import { nextTargets, deloadCheck } from "./progression.js";
 
 const DAY = 864e5;
 const r1 = (x) => Math.round(x * 10) / 10;
@@ -99,6 +100,10 @@ export function recommendations({ workouts = [], checkins = [], tests = [] }, at
   for (const t of tests) if (dayTime(t.date) <= at) lastTest[t.test] = Math.max(lastTest[t.test] || 0, dayTime(t.date));
   for (const [id, t] of Object.entries(lastTest)) if (at - t > 56 * DAY && TESTS[id]) out.push({ id: `retest-${id}`, kind: "fitness", priority: 4, basis: "measured", muscles: TESTS[id].muscles,
     title: `Retest: ${TESTS[id].name}`, detail: `Last measured ${new Date(t).toISOString().slice(0, 10)}. Retesting every 4–8 weeks shows real change.` });
+
+  // what to try next time, and whether an easier week is due (kit/sport/progression.js)
+  out.push(...nextTargets(workouts, at));
+  const dl = deloadCheck(workouts, at); if (dl) out.push(dl);
 
   return out.sort((a, b) => a.priority - b.priority);
 }
