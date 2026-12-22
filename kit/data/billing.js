@@ -51,6 +51,7 @@ export const AI_ALLOWANCES = [
   { feature: "pack", label: "Study packs from your notes", one: "study pack from your notes", many: "study packs from your notes", free: 1, pro: 5 },
   { feature: "quiz", label: "AI-written quizzes", one: "AI-written quiz", many: "AI-written quizzes", free: 2, pro: 8 },
   { feature: "tools", label: "AI study tools: summaries, practice exams, exam prediction, podcasts", one: "AI study tool use", many: "AI study tool uses", free: 2, pro: 20 },
+  { feature: "food", label: "AI meal photo estimates", one: "AI meal photo estimate", many: "AI meal photo estimates", free: 3, pro: 60 },
 ];
 /** "1 study pack from your notes", "20 study packs from your notes" */
 export const uses = (a, n) => `${n} ${n === 1 ? a.one : a.many}`;

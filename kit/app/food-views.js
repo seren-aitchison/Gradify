@@ -5,6 +5,7 @@ import { esc } from "../core/text.js";
 import { icon } from "../core/icons.js";
 import { readJson, writeJson } from "../ui/store.js";
 import { haptic } from "../native/bridge.js";
+import { estimateMeal } from "../ai/meal.js";
 import { MEALS, mealAt, entryFrom, addEntry, removeEntry, entriesOn, dayTotals, daysLogged, cleanGoal, ringShare } from "../sport/food.js";
 
 const KEY = "gradify.food", GOAL = "gradify.food.goal", DAY = 864e5;
@@ -44,16 +45,26 @@ export async function renderFood(view, _c, day = Date.now()) {
     <div class="fd-add">${btn(`+ Log a meal`, 'id="fd-open"', true)}</div>
     <dialog id="fd-dlg" aria-labelledby="fd-dh"><form id="fd-form"><h2 id="fd-dh" style="margin:0 0 6px">Log a meal</h2>
       <div class="fd-cam"><label class="btn btn-ghost pp-btn" style="text-align:center">Take a photo<input id="fd-shot" type="file" accept="image/*" capture="environment" hidden></label><label class="btn btn-ghost pp-btn" style="text-align:center">Choose one<input id="fd-pick" type="file" accept="image/*" hidden></label></div><img id="fd-prev" alt="" hidden>
+      <div id="fd-ai" hidden><p>${btn("Estimate with AI", 'id="fd-est"')}</p><p class="sub" style="margin:0">Sends this photo to Gradify AI for this one estimate. It isn't stored, and it's only sent when you tap. It's a rough guess: check and change the numbers.</p></div><p id="fd-estmsg" class="sub" aria-live="polite"></p>
       <label class="field"><span>What was it?</span><input id="fd-name" maxlength="80" autocomplete="off" placeholder="e.g. chicken wrap"></label>
       <label class="field"><span>Meal</span><select id="fd-meal">${MEALS.map(([k, l]) => `<option value="${k}"${k === mealAt(new Date().getHours()) ? " selected" : ""}>${l}</option>`).join("")}</select></label>
       <label class="field"><span>Calories (optional)</span><input id="fd-kcal" type="number" min="0" max="5000" inputmode="numeric"></label>
       <div class="fd-row"><label class="field"><span>Protein g</span><input id="fd-pro" type="number" min="0" max="300" inputmode="numeric"></label><label class="field"><span>Carbs g</span><input id="fd-carb" type="number" min="0" max="800" inputmode="numeric"></label><label class="field"><span>Fat g</span><input id="fd-fat" type="number" min="0" max="400" inputmode="numeric"></label></div>
       <p style="display:flex;gap:10px">${btn("Cancel", 'id="fd-cancel"')}${btn("Add meal", 'type="submit"', true)}</p></form></dialog>
     <dialog id="fd-gdlg" aria-labelledby="fd-gh"><form id="fd-gform"><h2 id="fd-gh" style="margin:0 0 6px">Your daily goal</h2><p class="sub">Optional, and only yours. The ring fills towards it and stops. Nothing is flagged if you go past it or fall short.</p><label class="field"><span>Calories a day</span><input id="fd-gin" type="number" min="800" max="6000" inputmode="numeric"></label><p style="display:flex;gap:10px">${btn("No goal", 'id="fd-gclear"')}${btn("Save", 'type="submit"', true)}</p></form></dialog></section>`;
-  const $ = (q) => view.querySelector(q), dlg = $("#fd-dlg"); let photo = null;
-  $("#fd-open").addEventListener("click", () => { photo = null; $("#fd-prev").hidden = true; $("#fd-form").reset(); dlg.showModal?.(); });
+  const $ = (q) => view.querySelector(q), dlg = $("#fd-dlg"); let photo = null, photoBig = null;
+  $("#fd-open").addEventListener("click", () => { photo = photoBig = null; $("#fd-ai").hidden = true; $("#fd-estmsg").textContent = ""; $("#fd-prev").hidden = true; $("#fd-form").reset(); dlg.showModal?.(); });
   $("#fd-cancel").addEventListener("click", () => dlg.close());
-  for (const id of ["#fd-shot", "#fd-pick"]) $(id).addEventListener("change", async (e) => { const f = e.target.files?.[0]; photo = f ? await shrink(f) : null; const p = $("#fd-prev"); p.hidden = !photo; if (photo) p.src = photo; });
+  for (const id of ["#fd-shot", "#fd-pick"]) $(id).addEventListener("change", async (e) => { const f = e.target.files?.[0]; photo = f ? await shrink(f) : null; photoBig = f ? await shrink(f, 720) : null; const p = $("#fd-prev"); p.hidden = !photo; if (photo) p.src = photo; $("#fd-ai").hidden = !photo; $("#fd-estmsg").textContent = ""; });
+  $("#fd-est").addEventListener("click", async () => {
+    const b = $("#fd-est"), msg = $("#fd-estmsg"); b.disabled = true; msg.textContent = "Estimating…";
+    try {
+      const { result: r } = await estimateMeal(_c?.store, photoBig);
+      if (!r.is_food) { msg.textContent = "That doesn't look like food. Try another photo, or type the numbers."; return; }
+      $("#fd-name").value ||= r.name; $("#fd-kcal").value = r.kcal; $("#fd-pro").value = r.protein; $("#fd-carb").value = r.carbs; $("#fd-fat").value = r.fat;
+      msg.textContent = `AI estimate (${r.confidence} confidence): a rough guess, so check and change the numbers.${r.note ? ` ${r.note}` : ""}`;
+    } catch (e) { msg.textContent = e?.signin ? "Sign in to a Gradify account to use AI estimates. You can still type the numbers." : (e?.message || "Couldn't estimate that. You can type the numbers instead."); } finally { b.disabled = false; }
+  });
   $("#fd-goal").addEventListener("click", () => { $("#fd-gin").value = goal || ""; $("#fd-gdlg").showModal?.(); });
   $("#fd-gform").addEventListener("submit", (e) => { e.preventDefault(); writeJson(GOAL, cleanGoal($("#fd-gin").value)); renderFood(view, _c, day); });
   $("#fd-gclear").addEventListener("click", () => { writeJson(GOAL, 0); renderFood(view, _c, day); });
