@@ -20,3 +20,9 @@ test("a view with no lessons mapped reports every point unmapped", async () => {
   const r = await reportFor("aqa-a-level-economics-7136");
   assert.equal(r.sum.unmapped, r.sum.points);
 });
+
+test("a matcher proposal is never counted as a mapped lesson", async () => {
+  const r = await reportFor("aqa-gcse-physics-8463");   // proposals only: no statement has an AI or person's decision
+  assert.equal(r.sum.unmapped, r.sum.points);
+  assert.ok(r.sum.proposed > 0);
+});

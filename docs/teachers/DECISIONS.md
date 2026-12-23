@@ -217,3 +217,10 @@ The History point list is coarse on purpose for now: six points, each standing f
 - GCSE Biology is already fully mapped: 97 of 97 points, 475 statements, 111 published lessons, all AI-confirmed and none verified by a person. 211 statements are high confidence (the lesson declares the requirement itself, or the matcher's candidate was strong) and 264 are medium (moderate candidates an AI reviewer confirmed). Only 6 points are wholly high, because a point is as confident as its weakest statement.
 - Every published lesson with a GCSE Biology requirement is linked, so there are none orphaned. 391 of the 957 course lessons are the older library lessons with no requirement link to any specification, and the matcher proposed 171 of them for GCSE Biology without a reviewer confirming one.
 - For the other specifications the same pipeline applies: the matcher proposes, an AI reviewer decides, and only a named person's verification is coverage. Decision for the sweep: apply only high-confidence links, and leave medium ones as proposals for review.
+
+## Lesson mapping: sweep of all 29 views
+
+- `docs/spec-mapping-report.md` now covers all 29 views. Biology's existing medium-confidence links are left as they are (provisional, reported as needing review). Nothing was stripped and nothing new was wired into the generated `LINKS`.
+- Only four specifications have any decided link: GCSE Biology, GCSE Chemistry, A level Biology and A level Chemistry (all AI-confirmed; none verified by a person). The other 24 hold only the matcher's proposals, which are never links. So the high-confidence rule applied no new links: promoting a strong proposal to a link needs an AI reviewer's decision on that statement (`scripts/content/mapstore.mjs` `decide`), and this pass didn't make those decisions.
+- The matcher's strong proposals are the review queue to start from; the report lists them per spec. The orphan counts (older library lessons with no requirement link) are a separate triage queue and are not wired in.
+- GCSE History stays COARSE_SKIP.
