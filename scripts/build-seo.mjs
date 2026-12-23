@@ -10,8 +10,10 @@
 //   topics/                    every unit of every live course, from its notes: lessons, key terms, sample flashcards
 //   study-plan/                a week-by-week plan for every learning path
 //   about.html, ambassadors.html, site-map.html, llms.txt
-//   node scripts/build-seo.mjs           rewrite them all
+//   node scripts/build-seo.mjs           rewrite them all (stops instead of deleting a page; --prune allows it)
 //   node scripts/build-seo.mjs --check   exit 1 if any is out of date (CI and tests/seo.test.mjs)
+//   node scripts/build-seo.mjs --dry-run [--only lessons/biology/]   list the pages, titles and deletions that would change
+//   node scripts/build-seo.mjs --only lessons/biology/,topics/biology/   rebuild one batch, deleting nothing
 import { readFile, writeFile, mkdir, rm, readdir } from "node:fs/promises";
 import { existsSync, readFileSync } from "node:fs";
 import { dirname } from "node:path";
@@ -354,8 +356,34 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     if (stale.length) { console.error(`${stale.length} search page(s) out of date, e.g. ${stale.slice(0, 5).join(", ")}. Run node scripts/build-seo.mjs`); process.exit(1); }
     console.log(`Search pages up to date: ${files.size} files.`);
   } else {
-    for (const f of SEO_FOLDERS) await rm(new URL(`${f}/`, root), { recursive: true, force: true });
-    for (const [p, text] of files) { await mkdir(dirname(new URL(p, root).pathname), { recursive: true }); await writeFile(new URL(p, root), text); }
-    console.log(`Wrote ${files.size} search pages and files.`);
+    // --only <prefix>[,<prefix>…]  write just the pages under those paths (a batch), never deleting anything
+    // --dry-run                     say what would change, title changes included, and write nothing
+    // --prune                       allow a full write to delete pages the generator no longer makes
+    const oi = process.argv.indexOf("--only"), only = oi > 0 ? process.argv[oi + 1].split(",").filter(Boolean) : null;
+    const dry = process.argv.includes("--dry-run"), prune = process.argv.includes("--prune");
+    const inScope = (p) => !only || only.some((x) => p.startsWith(x));
+    const changed = [], retitled = [];
+    for (const [p, text] of files) {
+      if (!inScope(p)) continue;
+      const cur = await readFile(new URL(p, root), "utf8").catch(() => null);
+      if (cur === text) continue;
+      changed.push(p);
+      const t0 = cur?.match(/<title>([^<]*)/)?.[1], t1 = text.match(/<title>([^<]*)/)?.[1];
+      if (cur !== null && t0 !== t1) retitled.push(`${p}: "${t0}" → "${t1}"`);
+    }
+    // a page on disk that the generator doesn't make is usually source lost in a merge, not a page to remove:
+    // a full write stops and lists them unless --prune says the deletions are intended
+    const gone = only ? [] : (await existing()).filter((p) => !files.has(p));
+    if (gone.length && !prune && !dry) {
+      console.error(`Refusing to delete ${gone.length} page(s) the generator no longer makes:\n  ${gone.join("\n  ")}\nRestore their source in scripts/seo/, or run again with --prune if removing them is intended.`);
+      process.exit(1);
+    }
+    console.log(`${changed.length} page(s) ${dry ? "would change" : "changed"}${only ? ` under ${only.join(", ")}` : ""}; ${retitled.length} title change(s); ${gone.length} deletion(s).`);
+    for (const r of retitled) console.log(`  title  ${r}`);
+    for (const g of gone) console.log(`  delete ${g}`);
+    if (dry) process.exit(0);
+    if (!only) for (const f of SEO_FOLDERS) await rm(new URL(`${f}/`, root), { recursive: true, force: true });
+    for (const [p, text] of files) { if (!inScope(p)) continue; await mkdir(dirname(new URL(p, root).pathname), { recursive: true }); await writeFile(new URL(p, root), text); }
+    console.log(`Wrote ${only ? changed.length : files.size} search pages and files.`);
   }
 }
