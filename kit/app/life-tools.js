@@ -23,7 +23,8 @@ import { notices, toIcs, notifyPrefs } from "../life/notices.js";
 import { collisions, returnOpen } from "../life/intel.js";
 import { budgets, emergencyFund, netWorth, debtPayoff, payoffPlan, splitBalances, meterUsage, rooms, intake, TEMPLATES, fromTemplate, toTemplate, connectorHealth, leaveBy } from "../life/depth.js";
 import { passphraseProblem } from "../life/vault.js";
-import { widget, listHtml, rowHtml, wireLife, when, gbp, statusHtml, pageHead, bio, complete, settleLife } from "./life-ui.js";
+import { dayStats, finished, minsText, timeLeft } from "../life/taskhome.js";
+import { hueOf, widget, listHtml, rowHtml, wireLife, when, gbp, statusHtml, pageHead, bio, complete, settleLife } from "./life-ui.js";
 
 const DAY = 864e5;
 
@@ -108,6 +109,8 @@ export function downloadIcs(ctx) {
 // ---------- tasks ----------
 const hashQuery = () => new URLSearchParams(location.hash.split("?")[1] || "");
 let selected = new Set();
+let seg = "todo";   // the phone task list: To do or Done
+const cardHtml = (r, sel) => { const d = domainOf(r.domain), done = r.status === "done", tl = done ? "" : timeLeft(r); return `<li class="l-swipe l-card" data-id="${esc(r.id)}" style="--h:${hueOf(r.domain)}"><input type="checkbox" class="l-sel" aria-label="Select ${esc(r.title)}" ${sel.has(r.id) ? "checked" : ""}><button type="button" class="l-done" data-life="done" aria-pressed="${done}" aria-label="${done ? "Mark not done" : "Mark done"}: ${esc(r.title)}">${done ? icon("check") : ""}</button><a class="l-main l-card-main" href="#/life/r/${esc(r.id)}"><span class="l-tag">${esc(d?.label || "Task")}</span><b>${esc(r.title)}</b>${r.notes ? `<small>${esc(String(r.notes).slice(0, 90))}</small>` : ""}${tl ? `<span class="l-tl">${icon("clock")} ${esc(tl)}</span>` : ""}</a><span class="l-chev" aria-hidden="true">›</span></li>`; };
 async function renderTasks({ view, ctx }, which) {
   const s = ctx.settings(), saved = s.views || [];
   const sv = saved.find((v) => v.id === which), viewName = sv?.view || (TASK_VIEWS.some(([k]) => k === which) ? which : "today");
@@ -119,7 +122,12 @@ async function renderTasks({ view, ctx }, which) {
   const ids = new Set(groups.flatMap((g) => g.items.map((r) => r.id))); selected = new Set([...selected].filter((id) => ids.has(id)));
   const kanban = viewName === "kanban" && !sv?.q;
   const row = (r) => `<li class="l-swipe" data-id="${esc(r.id)}"><input type="checkbox" class="l-sel" aria-label="Select ${esc(r.title)}" ${selected.has(r.id) ? "checked" : ""}>${rowHtml(r, { showDomain: true }).replace(/^<li[^>]*>|<\/li>$/g, "")}</li>`;
-  view.innerHTML = `<section class="lifeos-page life-page">${pageHead({ kicker: "Gradify Life", kickerIcon: "checklist", title: sv?.name || TASK_VIEWS.find(([k]) => k === viewName)?.[1] || "Tasks", sub: "Every task from every area. On a phone, swipe right to finish and left to snooze a day; press and hold to edit.",
+  const phone = !kanban && !sv?.q, st = dayStats(ctx.records(), groups.flatMap((g) => g.items), new Date());
+  const today = new Date().toLocaleDateString(undefined, { weekday: "long", month: "short", day: "numeric" });
+  view.innerHTML = `<section class="lifeos-page life-page">${phone ? `<div class="lt-head"><div><h1>Your tasks</h1><p class="sub">${esc(today)}</p></div><button class="btn btn-ghost lg btn-sm" type="button" data-life="add" data-domain="time"><span>+ Task</span></button></div>
+      <div class="lt-seg" role="group" aria-label="Show">${[["todo", "To do"], ["done", "Done"]].map(([k, l]) => `<button type="button" data-seg="${k}" aria-pressed="${seg === k}">${l}</button>`).join("")}</div>
+      <div class="lt-stats" role="group" aria-label="Today"><div><b>${st.done}/${st.total}</b><span>Done today</span></div><div><b>${st.left}</b><span>Left</span></div><div><b>${minsText(st.mins)}</b><span>Planned</span></div></div>
+      <p class="lt-tools"><button class="l-mini" type="button" id="lt-tpl">From a template</button><button class="l-mini" type="button" id="lt-save">Save this view</button></p>` : pageHead({ kicker: "Gradify Life", kickerIcon: "checklist", title: sv?.name || TASK_VIEWS.find(([k]) => k === viewName)?.[1] || "Tasks", sub: "Every task from every area. On a phone, swipe right to finish and left to snooze a day; press and hold to edit.",
       actions: `<button class="btn btn-ghost lg btn-sm" type="button" data-life="add" data-domain="time"><span>+ Task</span></button><button class="btn btn-ghost lg btn-sm" type="button" id="lt-tpl"><span>From a template</span></button><button class="btn btn-ghost lg btn-sm" type="button" id="lt-save"><span>Save this view</span></button>` })}
     <nav class="l-tabs" aria-label="Task views">${TASK_VIEWS.map(([k, l]) => `<a href="#/lifetasks/${k}" ${k === viewName && !sv ? 'aria-current="page"' : ""}>${esc(l)}</a>`).join("")}${saved.map((v) => `<a href="#/lifetasks/${esc(v.id)}" ${sv?.id === v.id ? 'aria-current="page"' : ""}>${icon("star")} ${esc(v.name)}</a>`).join("")}</nav>
     <div class="l-bulk" ${selected.size ? "" : "hidden"} role="toolbar" aria-label="Change selected"><b>${selected.size} selected</b>
@@ -128,11 +136,14 @@ async function renderTasks({ view, ctx }, which) {
       <select data-bulk="priority" aria-label="Priority"><option value="">Priority…</option>${[1, 2, 3, 4].map((p) => `<option value="${p}">${["", "Most important", "High", "Normal", "Low"][p]}</option>`).join("")}</select>
       <button class="l-mini" data-bulk="schedule">Schedule</button><button class="l-mini" data-bulk="archive">Archive</button><button class="l-mini" data-bulk="clear">Clear</button></div>
     ${kanban ? `<div class="l-kanban">${groups.map((g) => `<section class="panel glass lw" data-col="${g.key}"><div class="lw-head"><h3>${esc(g.label)}</h3><span class="sub">${g.items.length}</span></div><ul class="l-list">${g.items.map(row).join("")}</ul></section>`).join("")}</div>`
+      : phone && seg === "done" ? (() => { const f = finished(ctx.records()); return f.length ? `<ul class="l-list lt-cards">${f.map((r) => cardHtml(r, selected)).join("")}</ul>` : widget({ title: "Nothing finished yet", state: "empty", empty: "Tasks you finish show up here." }); })()
+      : phone && groups.length ? `<div class="lt-groups">${groups.map((g) => { const left = g.items.filter((r) => r.status !== "done").length; return `<section class="lt-group"><div class="lt-gh"><h3>${esc(g.label)}</h3><span>${left} left</span></div><ul class="l-list lt-cards">${g.items.map((r) => cardHtml(r, selected)).join("")}</ul></section>`; }).join("")}</div>`
       : groups.length ? `<div class="life-col">${groups.map((g) => widget({ title: g.label, metric: null, body: `<ul class="l-list">${g.items.map(row).join("")}</ul>` })).join("")}</div>` : widget({ title: "Nothing here", state: "empty", empty: "Nothing in this view. Capture something on the Life dashboard." })}
     ${sv ? `<p><button class="l-mini danger" id="lt-del">Delete this saved view</button></p>` : ""}
   </section>`;
   wireLife(view, ctx);
   view.querySelector("#lt-tpl").addEventListener("click", () => templatePicker(ctx));
+  view.querySelectorAll("[data-seg]").forEach((b) => b.addEventListener("click", () => { seg = b.dataset.seg; haptic("select"); renderTasks({ view, ctx }, which); }));
   const sel = () => [...selected];
   view.querySelectorAll(".l-sel").forEach((c) => c.addEventListener("change", async () => {
     const id = c.closest("[data-id]").dataset.id; c.checked ? selected.add(id) : selected.delete(id); haptic("select");
