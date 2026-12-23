@@ -138,7 +138,7 @@ import { esc } from "../core/text.js";
 import { mountAppNav, allScreens, appActions } from "./app-nav.js";
 import { mountQuickDock, startTimer } from "../ui/quick-dock.js";
 import { openModal } from "../ui/overlay.js";
-import { mountQuickKeys, setPageOps, deferredDelete, undoable, download, cardsCsv, fileName, mountMultiSelect, stopMultiSelect, saveMany, sendOrKeep, renameInPlace } from "../ui/quick-actions.js";
+import { mountQuickKeys, setPageOps, deferredDelete, undoable, download, cardsCsv, fileName, mountMultiSelect, stopMultiSelect, saveMany, sendOrKeep, renameInPlace, feedbackDialog } from "../ui/quick-actions.js";
 import { LIFE_SCREENS } from "./life-routes.js";
 import { attachAccount, exportState, list as stateList, batch as stateBatch, SYNCED, subscribe as subscribeState } from "../data/learner-state.js";
 import { segmentedHtml, wireSegmented } from "../ui/disclosure.js";
@@ -1463,7 +1463,7 @@ async function renderStudy(arg) {
         ${shown && grade ? `<div class="fc-typed v-${grade.verdict}" role="status"><b>${VERDICT_TEXT[grade.verdict]}</b><span>You typed “${esc(attempt)}”</span></div>` : ""}
         ${shown ? `${deep && attempt.trim() ? `<div class="fc-compare"><span>Your answer</span><p>${esc(attempt)}</p></div><span class="fc-model">Model answer</span>` : ""}<p class="fc-back">${esc(c.back)}</p>${c.source_quote ? `<p class="c-src">From your notes: “${esc(c.source_quote)}”</p>` : ""}${deep ? `<p class="c-src">Rate how close your ${c.kind === "why" ? "explanation" : "reasoning"} was, not just the result.</p>` : ""}` : ""}
       </article>
-      ${shown && !deep ? `<div class="fc-why">${canSpeak() ? `<button type="button" class="btn btn-ghost pp-btn" data-say aria-label="Read the card aloud">${icon("sparkles")} Listen</button>` : ""}<button type="button" class="btn btn-ghost pp-btn" data-why>${whys.has(queue[i].id) ? "Hide the reason" : "Explain why"}</button>${whys.get(queue[i].id) ? `<p class="fc-why-t" role="status">${esc(whys.get(queue[i].id))}</p>` : ""}</div>` : ""}
+      ${shown && !deep ? `<div class="fc-why">${canSpeak() ? `<button type="button" class="btn btn-ghost pp-btn" data-say aria-label="Read the card aloud">${icon("sparkles")} Listen</button>` : ""}<button type="button" class="btn btn-ghost pp-btn" data-report aria-label="Report a problem with this card">Report</button><button type="button" class="btn btn-ghost pp-btn" data-why>${whys.has(queue[i].id) ? "Hide the reason" : "Explain why"}</button>${whys.get(queue[i].id) ? `<p class="fc-why-t" role="status">${esc(whys.get(queue[i].id))}</p>` : ""}</div>` : ""}
       ${shown ? `<div class="rate4" role="group" aria-label="How well did you know it?">${RATINGS.map((r, k) => `<button type="button" class="r-${r}${grade?.suggest === r ? " suggested" : ""}" data-r="${r}"${grade?.suggest === r ? ' aria-describedby="suggest-note"' : ""}><b>${r[0].toUpperCase() + r.slice(1)}</b><span>${fmtInterval(p[r])}</span><kbd>${k + 1}</kbd></button>`).join("")}${grade ? `<p class="suggest-note" id="suggest-note">Suggested from what you typed</p>` : ""}</div>`
         : `<div class="sure" role="group" aria-label="How sure are you? Choosing one shows the answer.">
             <span class="sure-q">How sure are you?</span>
@@ -1551,6 +1551,7 @@ async function renderStudy(arg) {
     const sb = e.target.closest("[data-sure]");
     if (sb) { haptic("tap"); sure = sb.dataset.sure; reveal(); return; }
     if (e.target.closest("[data-say]")) { stopSpeaking(); speak(`${queue[i].front}. ${queue[i].back}`).catch(() => {}); return; }
+    if (e.target.closest("[data-report]")) { feedbackDialog({ about: `Flashcard: ${String(queue[i].front).slice(0, 50)}`, site: profile.site, store }); return; }
     const why = e.target.closest("[data-why]");
     if (why) {
       const c = queue[i];
