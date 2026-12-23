@@ -11,7 +11,7 @@ const STYLE = `<style>.ak .ak-chips{display:flex;gap:8px;flex-wrap:wrap;margin:1
 
 export function renderAsk(view, ctx) {
   let chip = "", rec = null;
-  view.innerHTML = `${STYLE}<section class="sup ak" aria-labelledby="ak-h"><header class="sup-head"><a class="sup-back" href="#/study" aria-label="Back">${icon("x")}</a><span class="kicker">${icon("sparkles")}Ask</span><h2 id="ak-h">What do you need?</h2><p class="sub">Type or speak. Nothing is sent until you tap Ask.</p></header>
+  view.innerHTML = `${STYLE}<section class="sup ak lg-page" aria-labelledby="ak-h"><header class="sup-head"><a class="sup-back" href="#/study" aria-label="Back">${icon("x")}</a><span class="kicker">${icon("sparkles")}Ask</span><h2 id="ak-h">What do you need?</h2><p class="sub">Type or speak. Nothing is sent until you tap Ask.</p></header>
     <div class="ak-chips" role="group" aria-label="Starting points">${CHIPS.map((c) => `<button type="button" class="ak-chip" data-chip="${c.id}" aria-pressed="false">${esc(c.label)}</button>`).join("")}</div>
     <textarea id="ak-t" aria-label="Your question" placeholder="Paste a question, a topic, or how you feel about it"></textarea>
     <p style="display:flex;gap:10px;flex-wrap:wrap">${canListen() ? `<button type="button" class="btn btn-ghost pp-btn ak-mic" id="ak-mic" aria-pressed="false">${icon("mic")} Speak</button>` : ""}<button type="button" class="btn btn-primary pp-btn" id="ak-go">Ask</button></p>

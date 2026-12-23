@@ -413,3 +413,7 @@ progress the web syncs. That last one is what makes "start on a laptop, finish o
 - Drag-and-drop and bulk actions exist for pins only, not for flashcards or notes in the study app.
 - The study app (`kit/app/`) uses the shared toast; its other screens don't use the shared modals, tabs and empty
   states yet.
+
+## Liquid Glass utilities (kit/app/app.css)
+
+One shared pass for the flashcard review, Life, tasks and the study screens: `.lg-page` (any `.life-page` too) sets the tokens and a soft spectrum wash, top-level `.panel` cards and `.lg-glass` become frosted glass with a fine **static** rainbow rim. `.lg-dense` (day timeline, study sheet) drops the blur and fades the wash. Only top-level cards are glass: never glass inside glass. `tests/glass.test.mjs` guards both.

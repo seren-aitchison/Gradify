@@ -24,7 +24,7 @@ export function renderGrades(view) {
   const save = () => writeJson(KEY, list);
   const chips = (s, attr) => SCALES[s.scale].grades.map((g) => `<button type="button" class="gt-chip" ${attr}="${esc(g)}">${esc(g)}</button>`).join("");
   const draw = () => {
-    view.innerHTML = `${STYLE}<section class="sup gt" aria-labelledby="gt-h"><header class="sup-head"><a class="sup-back" href="#/progress" aria-label="Back">${icon("x")}</a><span class="kicker">${icon("trend")}Grade tracker</span><h2 id="gt-h">Where you are, where you're aiming</h2><p class="sub">Log a mock, a past paper or teacher feedback. Kept on this device.</p></header>
+    view.innerHTML = `${STYLE}<section class="sup lg-page gt" aria-labelledby="gt-h"><header class="sup-head"><a class="sup-back" href="#/progress" aria-label="Back">${icon("x")}</a><span class="kicker">${icon("trend")}Grade tracker</span><h2 id="gt-h">Where you are, where you're aiming</h2><p class="sub">Log a mock, a past paper or teacher feedback. Kept on this device.</p></header>
       ${list.length ? list.map((s) => { const c = current(s), sh = share(s), tr = trend(s); return `<article class="panel glass gt-card" data-id="${esc(s.id)}">
         <div class="gt-top"><h3>${esc(s.name)}</h3><button type="button" class="icon-btn" data-del aria-label="Remove ${esc(s.name)}">${icon("x")}</button></div>
         <div class="gt-bar" role="img" aria-label="${sh == null ? "No grade logged yet" : `${Math.round(sh * 100)} percent of the way to your goal`}"><i style="width:${Math.round((sh ?? 0) * 100)}%"></i></div>

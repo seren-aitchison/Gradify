@@ -20,7 +20,7 @@ export function renderPapers(view) {
   const save = () => writeJson(KEY, results);
   const home = () => {
     const sum = summary(results), b = BOARDS.find((x) => x.id === board) || BOARDS[0];
-    view.innerHTML = `${STYLE}<section class="sup pp2" aria-labelledby="pp-h"><header class="sup-head"><a class="sup-back" href="#/study" aria-label="Back">${icon("x")}</a><span class="kicker">${icon("checklist")}Past papers</span><h2 id="pp-h">Sit one, see it move</h2><p class="sub">Download from your exam board, sit it here against the clock, then log your marks. Kept on this device.</p></header>
+    view.innerHTML = `${STYLE}<section class="sup pp2 lg-page" aria-labelledby="pp-h"><header class="sup-head"><a class="sup-back" href="#/study" aria-label="Back">${icon("x")}</a><span class="kicker">${icon("checklist")}Past papers</span><h2 id="pp-h">Sit one, see it move</h2><p class="sub">Download from your exam board, sit it here against the clock, then log your marks. Kept on this device.</p></header>
       <div class="panel glass"><h3>1. Get a paper</h3><div class="pp-chips" role="group" aria-label="Exam board">${BOARDS.map((x) => `<button type="button" class="pp-chip" data-board="${x.id}" aria-pressed="${x.id === b.id}">${esc(x.name)}</button>`).join("")}</div>
         <p><a class="btn btn-ghost pp-btn" href="${esc(b.url)}" target="_blank" rel="noopener">Open ${esc(b.name)} past papers</a></p></div>
       <form class="panel glass" id="pp-start"><h3>2. Sit it against the clock</h3>
@@ -35,7 +35,7 @@ export function renderPapers(view) {
   };
   const sit = (subject, name, mins) => {
     let end = Date.now() + mins * 60000, left = mins * 60, paused = false;
-    view.innerHTML = `${STYLE}<section class="sup pp2"><header class="sup-head"><span class="kicker">${icon("clock")}${esc(subject)}</span><h2>${esc(name || "Past paper")}</h2></header>
+    view.innerHTML = `${STYLE}<section class="sup pp2 lg-page"><header class="sup-head"><span class="kicker">${icon("clock")}${esc(subject)}</span><h2>${esc(name || "Past paper")}</h2></header>
       <div class="panel glass"><div class="pp-clock" id="pp-c" role="timer">${clock(left)}</div><p style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap"><button type="button" class="btn btn-ghost pp-btn" id="pp-pause">Pause</button><button type="button" class="btn btn-primary pp-btn" id="pp-done">I'm done</button></p><p class="sub" style="text-align:center">The clock never stops you. Finish when you're ready.</p></div></section>`;
     keepAwake?.(true);
     const c = view.querySelector("#pp-c");
@@ -46,7 +46,7 @@ export function renderPapers(view) {
     addEventListener("hashchange", stop, { once: true });
   };
   const marks = (subject, name, minutes) => {
-    view.innerHTML = `${STYLE}<section class="sup pp2"><header class="sup-head"><span class="kicker">${icon("checklist")}${esc(subject)}</span><h2>How many marks?</h2><p class="sub">Mark it with the board's mark scheme, then enter your total.</p></header>
+    view.innerHTML = `${STYLE}<section class="sup pp2 lg-page"><header class="sup-head"><span class="kicker">${icon("checklist")}${esc(subject)}</span><h2>How many marks?</h2><p class="sub">Mark it with the board's mark scheme, then enter your total.</p></header>
       <form class="panel glass" id="pp-m"><label class="field"><span>Marks you got</span><input name="got" type="number" inputmode="numeric" min="0" step="1" required></label><label class="field"><span>Marks available</span><input name="total" type="number" inputmode="numeric" min="1" step="1" required></label>
       <p class="sub" id="pp-err" role="alert" hidden>Your marks can't be more than the marks available.</p><p style="display:flex;gap:10px;justify-content:flex-end"><button type="button" class="btn btn-ghost pp-btn" id="pp-skip">Skip</button><button class="btn btn-primary pp-btn">Save</button></p></form></section>`;
     view.querySelector("#pp-skip").onclick = home;

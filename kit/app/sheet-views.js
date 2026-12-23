@@ -20,7 +20,7 @@ export async function renderSheet(view, ctx, id) {
   const docs = await store.listDocuments();
   const doc = id && docs.find((d) => d.id === id);
   if (!doc) {
-    view.innerHTML = `${STYLE}<section class="sup ss"><header class="sup-head"><a class="sup-back" href="#/study" aria-label="Back">${icon("x")}</a><span class="kicker">${icon("book")}Study sheet</span><h2>Pick a deck to read</h2><p class="sub">Your cards, as one short sheet you can read, listen to, or test yourself on.</p></header>
+    view.innerHTML = `${STYLE}<section class="sup ss lg-page lg-dense"><header class="sup-head"><a class="sup-back" href="#/study" aria-label="Back">${icon("x")}</a><span class="kicker">${icon("book")}Study sheet</span><h2>Pick a deck to read</h2><p class="sub">Your cards, as one short sheet you can read, listen to, or test yourself on.</p></header>
       ${docs.length ? docs.map((d) => `<a class="panel glass" style="display:block;margin-top:10px;padding:16px;border-radius:18px" href="#/sheet/${esc(d.id)}"><b>${esc(d.title)}</b></a>`).join("") : `<article class="panel glass"><p>No decks yet. Add notes first and they appear here.</p><p><a class="btn btn-primary pp-btn" href="#/new">Add notes</a></p></article>`}</section>`;
     return;
   }
@@ -32,7 +32,7 @@ export async function renderSheet(view, ctx, id) {
     return `<div class="ss-pt"><span>${p.n}</span><div><h4>${esc(p.front)}</h4>${back}</div></div>`;
   }).join("");
   const draw = () => {
-    view.innerHTML = `${STYLE}<section class="sup ss" aria-labelledby="ss-h"><header class="sup-head"><a class="sup-back" href="#/sheet" aria-label="Back">${icon("x")}</a><span class="kicker">${icon("book")}Study sheet</span><h2 id="ss-h">${esc(doc.title)}</h2></header>
+    view.innerHTML = `${STYLE}<section class="sup ss lg-page lg-dense" aria-labelledby="ss-h"><header class="sup-head"><a class="sup-back" href="#/sheet" aria-label="Back">${icon("x")}</a><span class="kicker">${icon("book")}Study sheet</span><h2 id="ss-h">${esc(doc.title)}</h2></header>
       <div class="ss-sum"><div><b>${sheet.points.length}</b><small>points</small></div><div><b>${sheet.figures}</b><small>figures</small></div><div><b>~${sheet.minutes} min</b><small>to read</small></div></div>
       <div class="ss-modes" role="group" aria-label="Study mode">${[["off", "Read"], ["numbers", "Hide numbers"], ["answers", "Hide answers"]].map(([k, l]) => `<button type="button" data-mode="${k}" aria-pressed="${mode === k}">${l}</button>`).join("")}</div>
       ${canSpeak() && sheet.points.length ? `<p><button type="button" class="btn btn-ghost pp-btn" id="ss-listen">${icon("sparkles")} Listen</button> <a class="btn btn-primary pp-btn" href="#/deck/${esc(doc.id)}">Edit cards</a></p>` : ""}
