@@ -209,3 +209,11 @@ The activity log records task, student, feedback, setting and assistant changes 
 ## GCSE History needs a finer import
 
 The History point list is coarse on purpose for now: six points, each standing for 59 to 125 statements, so a mastery heatmap over it says little. It needs a finer-grained index import (period and depth studies) before anyone maps lessons to it. Until then, any lesson mapping skips it.
+
+## Lesson mapping: dry run on GCSE Biology
+
+- Mapping stays in the repo: the store `kit/curriculum/maps/<framework>.json` feeds the generated `LINKS` files. No database change is needed, so it doesn't wait on the Supabase queue.
+- `node scripts/curriculum/spec-mapping-report.mjs <view id…>` is a read-only gap report (`docs/spec-mapping-report.md`). It changes no mapping.
+- GCSE Biology is already fully mapped: 97 of 97 points, 475 statements, 111 published lessons, all AI-confirmed and none verified by a person. 211 statements are high confidence (the lesson declares the requirement itself, or the matcher's candidate was strong) and 264 are medium (moderate candidates an AI reviewer confirmed). Only 6 points are wholly high, because a point is as confident as its weakest statement.
+- Every published lesson with a GCSE Biology requirement is linked, so there are none orphaned. 391 of the 957 course lessons are the older library lessons with no requirement link to any specification, and the matcher proposed 171 of them for GCSE Biology without a reviewer confirming one.
+- For the other specifications the same pipeline applies: the matcher proposes, an AI reviewer decides, and only a named person's verification is coverage. Decision for the sweep: apply only high-confidence links, and leave medium ones as proposals for review.
