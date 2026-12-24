@@ -217,7 +217,7 @@ SRC: Folland GB, Real Analysis: Modern Techniques and Their Applications (2nd ed
 SRC: Rudin W, Real and Complex Analysis (3rd edn, McGraw-Hill 1987) | textbook | 1987 | https://www.mheducation.com/
 NUM1#maths-u09-05-q1@1: Find ∫₀¹ x^{9} dx. | 0.1 | 0.0001 |  | 1/(9 + 1) = 0.1.
 M1#maths-u09-05-q2@1: Which function is Lebesgue but not Riemann integrable on [0, 1]? | The indicator of the rationals | The function x^{2} on [0, 1] | The function sin x on [0, 1] | A step function with two steps | The constant function 1 | It's discontinuous everywhere, defeating Riemann sums, but its Lebesgue integral is 0.
-M3#maths-u09-05-q3@2: Why doesn't ∫ f_{n} → ∫ f for f_{n} = n on (0, 1/n) and 0 elsewhere? | No integrable function dominates all the f_{n} | The f_{n} don't converge | The limit isn't measurable | Lebesgue integrals can't be computed | It does converge | f_{n} → 0 pointwise but each has integral 1; the bound sup f_{n} isn't integrable.
+M3#maths-u09-05-q3@2: Why doesn't ∫ f_{n} → ∫ f for f_{n} = n on (0, 1/n) and 0 elsewhere? | No integrable function dominates all the f_{n} | The f_{n} don't converge pointwise on (0, 1) | The pointwise limit f isn't measurable | Each f_{n} has an infinite integral | The integrals ∫ f_{n} do converge to 0 | f_{n} → 0 pointwise but each has integral 1; the bound sup f_{n} isn't integrable.
 Q: How does Lebesgue integration differ from Riemann integration? | It slices the range of the function rather than its domain.
 Q: What is a simple function? | A finite combination Σ c_{i} 1_{A_{i}} of indicator functions of measurable sets.
 Q: What is the integral of a simple function? | Σ c_{i} μ(A_{i}).

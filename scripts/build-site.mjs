@@ -80,14 +80,14 @@ export const SECRET_PATTERNS = [
 const BINARY = /\.(png|jpe?g|gif|webp|glb|gltf|bin|ico|woff2?|ttf|pdf|mp4|wasm)$/i;
 
 export function tracked(root = REPO) {
-  return execFileSync("git", ["ls-files", "-z"], { cwd: root, encoding: "utf8" }).split("\0").filter(Boolean);
+  return execFileSync("git", ["ls-files", "-z"], { cwd: root, encoding: "utf8", maxBuffer: 256 * 1024 * 1024 }).split("\0").filter(Boolean);
 }
 
 // The files the site would be built from once the current work is committed: tracked files that still exist, plus new
 // files git isn't told to ignore. The tests check this, so local changes are validated before anything is committed;
 // publishing itself (the build above, run on a clean checkout) still takes committed files only.
 export function workingTree(root = REPO) {
-  const git = (...args) => execFileSync("git", ["ls-files", "-z", ...args], { cwd: root, encoding: "utf8" }).split("\0").filter(Boolean);
+  const git = (...args) => execFileSync("git", ["ls-files", "-z", ...args], { cwd: root, encoding: "utf8", maxBuffer: 256 * 1024 * 1024 }).split("\0").filter(Boolean);
   const deleted = new Set(git("--deleted"));
   return [...new Set(git("--cached", "--others", "--exclude-standard"))].filter((f) => !deleted.has(f)).sort();
 }

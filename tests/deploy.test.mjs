@@ -112,7 +112,7 @@ test("the service worker precaches each file once and every file exists (a dupli
 
 test("local validation sees new files before they're committed, and not deleted or ignored ones", async () => {
   const dir = await mkdtemp(join(tmpdir(), "gradify-wt-"));
-  const git = (...a) => execFileSync("git", a, { cwd: dir, encoding: "utf8" });
+  const git = (...a) => execFileSync("git", a, { cwd: dir, encoding: "utf8", maxBuffer: 256 * 1024 * 1024 });
   git("init", "-q"); git("config", "user.email", "t@example.com"); git("config", "user.name", "t");
   await writeFile(join(dir, ".gitignore"), "secret.txt\n");
   await writeFile(join(dir, "old.html"), "x"); await writeFile(join(dir, "gone.html"), "x");

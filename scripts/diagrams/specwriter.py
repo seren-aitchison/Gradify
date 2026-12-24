@@ -11,10 +11,32 @@ Each mk() rewrites kit/diagrams/specs/<id>.json. The lesson is named by its perm
 kit/courses/<course>/ids.js, so a renamed lesson cannot leave a diagram pointing nowhere. `terms` are words the
 diagram uses that the lesson text must contain (the build checks them). save() writes kit/diagrams/plans/<course>/<unit>.mjs
 with one row per lesson assessed, which kit/diagrams/plans/<course>.mjs collects."""
-import json, os, re
+import json, os, re, subprocess
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "../.."))
 SPECS = os.path.join(ROOT, "kit/diagrams/specs")
+_RENDERERS = None
+
+
+def renderer_names():
+    """Every renderer the build knows (scripts/diagrams/renderer-names.mjs), loaded once per run."""
+    global _RENDERERS
+    if _RENDERERS is None:
+        out = subprocess.run(["node", os.path.join(ROOT, "scripts/diagrams/renderer-names.mjs")], capture_output=True, text=True, check=True)
+        _RENDERERS = frozenset(json.loads(out.stdout))
+    return _RENDERERS
+
+
+def check_renderer(id, renderer, title):
+    """Refuse a spec whose renderer isn't a real one. The usual cause is a chart call with its renderer left out
+    (B.mk(lesson, id, "Some title", ...)), which shifts every argument along one: the title lands in the renderer slot."""
+    if renderer in renderer_names():
+        return
+    hint = ""
+    if not re.fullmatch(r"[a-z0-9-]+", str(renderer)):
+        hint = (f' "{renderer}" looks like a title, so the renderer argument is probably missing:'
+                f' B.mk(lesson, "{id}", "barchart" or "graph" or …, "{renderer}", caption, …)')
+    raise AssertionError(f"{id}: no renderer called {renderer!r}.{hint}")
 
 
 def lesson_ids(course):
@@ -26,8 +48,10 @@ class Batch:
     def __init__(self, course, unit):
         self.course, self.unit, self.ids, self.rows = course, unit, lesson_ids(course), []
 
-    def mk(self, lesson, id, renderer, title, caption, alt, description, terms=(), shows=None, **body):
+    def mk(self, lesson, id, renderer, title, caption, alt, description=None, terms=(), shows=None, **body):
         assert lesson.startswith(self.unit), f"{lesson} is not in {self.unit}"
+        check_renderer(id, renderer, title)
+        assert description is not None, f"{id}: mk() needs lesson, id, renderer, title, caption, alt and description"
         spec = {"id": id, "renderer": renderer, "course": self.course, "unit": lesson[:3], "lesson": self.ids[lesson],
                 "title": title, "caption": caption, "alt": alt, "description": list(description), "terms": list(terms)}
         clash = set(body) & set(spec)

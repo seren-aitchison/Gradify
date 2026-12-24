@@ -9,7 +9,7 @@ import { keyKind } from "../kit/data/backend-check.js";
 import { SECRET_PATTERNS } from "../scripts/build-site.mjs";
 
 const root = new URL("../", import.meta.url);
-const files = execFileSync("git", ["ls-files", "-z"], { cwd: root, encoding: "utf8" }).split("\0").filter(Boolean)
+const files = execFileSync("git", ["ls-files", "-z"], { cwd: root, encoding: "utf8", maxBuffer: 256 * 1024 * 1024 }).split("\0").filter(Boolean)
   .filter((f) => !/\.(png|jpe?g|gif|webp|glb|gltf|bin|ico|woff2?|ttf|pdf|mp4|wasm)$/i.test(f));
 
 // the same patterns the site build refuses to publish (scripts/build-site.mjs)

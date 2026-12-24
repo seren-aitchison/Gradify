@@ -68,7 +68,7 @@ export function withPreloads(pagePath, html) {
 }
 
 export function pages() {
-  return execSync("git ls-files '*.html'", { cwd: ROOT, encoding: "utf8" }).trim().split("\n").filter((p) => p && !SKIP.test(p));
+  return execSync("git ls-files '*.html'", { cwd: ROOT, encoding: "utf8", maxBuffer: 256 * 1024 * 1024 }).trim().split("\n").filter((p) => p && !SKIP.test(p));
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1])) {

@@ -6,8 +6,6 @@
 // Rules (tests/page-serp.test.mjs): the page is built, title ≤ 60 if given, description 70–155, no < > &, and the
 // description says only what the page already has.
 export const PAGE_SERP = {
-  "compare/quizlet-alternatives/index.html": { desc: "Free alternatives to Quizlet for 2026: Anki, Gradify, RemNote, Knowt and Brainscape, compared on making cards from notes and spaced repetition." },
-  "compare/gradify-vs-quizlet/index.html": { desc: "An honest Gradify vs Quizlet comparison: making flashcards from your notes, checking them, spaced repetition, shared sets, price, and who each suits." },
   "vs/mitosis-vs-meiosis/index.html": { desc: "Mitosis makes two identical diploid cells for growth and repair; meiosis makes four genetically different haploid gametes. The differences side by side." },
   "vs/aerobic-vs-anaerobic-respiration/index.html": { desc: "Aerobic respiration uses oxygen and releases much more energy per glucose; anaerobic respiration doesn't use oxygen and releases far less. Compared." },
   "glossary/interleaving/index.html": { desc: "Interleaving is mixing different topics or problem types in one study session (A, B, C, A, C, B) instead of practising one type at a time." },
@@ -17,7 +15,6 @@ export const PAGE_SERP = {
   "tools/essay-outline-helper/index.html": { desc: "Enter your essay question, word count and argument. Get a paragraph-by-paragraph plan, from introduction to conclusion, with word counts." },
   "glossary/spacing-effect/index.html": { desc: "The spacing effect: we remember more when study is spread over several sessions than when the same time is spent in one block. How to use it." },
   "glossary/fsrs/index.html": { desc: "FSRS is an open-source spaced repetition algorithm that predicts how likely you are to remember each card and schedules reviews to match. How to use it." },
-  "compare/turbolearn-studyfetch-alternatives/index.html": { desc: "StudyFetch and TurboLearn turn lectures and PDFs into notes, flashcards and quizzes, with free plans that limit uploads or AI use. The alternatives." },
   "guides/index.html": { desc: "Free, research-backed study guides: active recall, spaced repetition, making flashcards, revision schedules before finals and the best study tools." },
   "guides/variables-and-controls/index.html": { desc: "Independent vs dependent vs control variables, with naming vs controlling examples: the difference between losing and getting the mark in practicals." },
   "tools/final-grade-calculator/index.html": { desc: "What do you need on your final to keep an A, get a B or pass? Enter your current grade and the final's weight to see the score you need for each grade." },

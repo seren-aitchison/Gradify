@@ -349,7 +349,7 @@ SRC: Hardy GH, Wright EM, An Introduction to the Theory of Numbers (6th edn, Oxf
 SRC: Great Internet Mersenne Prime Search (GIMPS), List of known Mersenne prime numbers | data | 2024 | https://www.mersenne.org/primes/
 NUM1#maths-u02-08-q1@1: Using p = 7 (2^{7} − 1 = 127 is prime), find the corresponding perfect number. | 8128 | 0 |  | 2^{6} × 127 = 64 × 127 = 8,128.
 M1#maths-u02-08-q2@1: What do all known perfect numbers have in common? | They're even | They're odd | They're prime | They're squares | They end in 7 | Every known perfect number has Euclid–Euler form; no odd one has been found.
-M3#maths-u02-08-q3@2: Why can't 2^{p} − 1 be prime when p is composite? | If p = ab, then 2^{a} − 1 divides 2^{p} − 1 | Composite exponents give even numbers | It can be prime | Because 2 is prime | Only if p is odd | x^{b} − 1 is divisible by x − 1; put x = 2^{a}.
+M3#maths-u02-08-q3@2: Why can't 2^{p} − 1 be prime when p is composite? | If p = ab, then 2^{a} − 1 divides 2^{p} − 1 | If p = ab, then 2^{p} − 1 is always even | If p = ab, then 2^{a} + 1 divides 2^{p} − 1 | If p = ab, then p divides 2^{p} − 1 | It can still be prime, as 2^{4} − 1 is | x^{b} − 1 is divisible by x − 1; put x = 2^{a}.
 Q: Define a perfect number using σ. | n with σ(n) = 2n, so the sum of proper divisors equals n.
 Q: Define a Mersenne prime. | A prime of the form 2^{p} − 1, where p must itself be prime.
 Q: Name the four perfect numbers known to the ancient Greeks. | 6, 28, 496 and 8128.
