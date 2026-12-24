@@ -8,3 +8,11 @@ test("blocks are laid out by time, untimed ones go to any time, the range grows 
   assert.equal(nowShare(L, new Date(2026, 0, 1, 3, 0)), null); assert.ok(nowShare(L, new Date(2026, 0, 1, 12, 0)) > 0);
   assert.equal(hhmm(545), "09:05");
 });
+
+import { weekOf, activeBlock } from "../kit/learning/timeline.js";
+test("the week strip runs Monday to Sunday around any day, and the active block is now or next", () => {
+  const w = weekOf("2026-12-23", new Date(2026, 11, 23));
+  assert.deepEqual(w.map((x) => x.letter).join(""), "MTWTFSS"); assert.equal(w[0].key, "2026-12-21"); assert.equal(w[6].key, "2027-01-03".slice(0, 0) + "2026-12-27"); assert.equal(w.filter((x) => x.today).length, 1);
+  const L = layout([{ id: 1, title: "a", start_min: 540, end_min: 600 }, { id: 2, title: "b", start_min: 660, end_min: 720 }, { id: 3, title: "c", start_min: 480, end_min: 500, done: true }]);
+  assert.equal(activeBlock(L, new Date(2026, 0, 1, 9, 30)).id, 1); assert.equal(activeBlock(L, new Date(2026, 0, 1, 10, 30)).id, 2); assert.equal(activeBlock(L, new Date(2026, 0, 1, 13, 0)), null);
+});

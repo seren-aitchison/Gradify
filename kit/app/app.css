@@ -3160,7 +3160,9 @@ html.onb input, html.onb textarea { scroll-margin-bottom: 200px; }
   .acct-perks { gap: 6px; margin-bottom: 18px; } .acct-perks li { padding: 5px 10px; font-size: 13px; }
 }
 
-.fc-why{display:grid;gap:8px;justify-items:center;margin:10px 0}.fc-why-t{margin:0;padding:12px 14px;border-radius:14px;background:rgba(var(--ink-rgb),.07);font-size:15px;line-height:1.5;text-align:left}
+.fc-why{display:grid;gap:10px;margin:12px 0}.fc-why-t{margin:0;padding:14px 16px;border-radius:16px;background:rgba(var(--ink-rgb),.07);font-size:16px;line-height:1.5;text-align:left}.fc-pill{display:inline-block;margin-right:8px;padding:2px 10px;border-radius:999px;font:700 11px/1.6 var(--mono,ui-monospace,monospace);letter-spacing:.12em;text-transform:uppercase;color:#0a7a4a;background:rgba(31,174,140,.18)}
+.fc-explain{min-height:52px;border:0;border-radius:18px;font:700 16px/1 var(--sans);color:var(--invert-fg);background:var(--invert-bg);box-shadow:0 0 0 1px rgba(255,255,255,.7),0 10px 28px -10px rgba(139,61,255,.7)}:root[data-theme=dark] .fc-explain{box-shadow:0 0 22px -2px rgba(240,85,221,.55)}
+.fc-mini{display:flex;justify-content:center;gap:18px}.fc-mini button{min-height:36px;border:0;background:transparent;color:var(--mute);font:600 13px/1 var(--sans);text-decoration:underline;text-underline-offset:3px}
 .lo-ring{position:relative;width:72px;height:72px;float:right;margin:-4px 0 6px 10px}.lo-ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:15px}
 
 /* ---------- Liquid Glass utilities: one shared pass (the flashcard review, Life, tasks and the study screens use these) ----------

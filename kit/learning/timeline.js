@@ -9,3 +9,15 @@ export function layout(blocks = [], { from = 7 * 60, to = 22 * 60 } = {}) {
 }
 export const nowShare = (L, d = new Date()) => { const m = d.getHours() * 60 + d.getMinutes(); return m < L.lo || m > L.hi ? null : (m - L.lo) / (L.hi - L.lo); };
 export const hhmm = (m) => `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
+
+/** the week a day sits in, Monday first: [{ key: "YYYY-MM-DD", letter, n, today }] */
+export function weekOf(dayKey, now = new Date()) {
+  const [y, m, d] = String(dayKey).split("-").map(Number), at = new Date(y, m - 1, d), dow = (at.getDay() + 6) % 7, q = (n) => String(n).padStart(2, "0");
+  const key = (x) => `${x.getFullYear()}-${q(x.getMonth() + 1)}-${q(x.getDate())}`, today = key(now);
+  return Array.from({ length: 7 }, (_, i) => { const x = new Date(y, m - 1, d - dow + i); return { key: key(x), letter: "MTWTFSS"[i], n: x.getDate(), today: key(x) === today }; });
+}
+/** the block to put forward: the one running now, else the next one today, else null */
+export function activeBlock(L, d = new Date()) {
+  const m = d.getHours() * 60 + d.getMinutes(), open = L.timed.filter((b) => !b.done);
+  return open.find((b) => b.s <= m && m < b.e) || open.find((b) => b.s > m) || null;
+}

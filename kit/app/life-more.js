@@ -48,13 +48,14 @@ function renderReview({ view, ctx }) {
 
 // ---------- focus mode ----------
 let focusTimer = null;
+const ROUNDS = 2, dots = (n) => `${Array.from({ length: ROUNDS }, (_, i) => `<span class="${i < n ? "on" : ""}"></span>`).join("")}<em>${n}/${ROUNDS}</em>`;
 function renderFocus({ view, ctx }, id) {
   // through the same visibility as every Life screen (areas that are off, the device lock)
   const rec = (id && ctx.records().find((r) => r.id === id)) || rank(ctx.records(), { now: new Date() })[0]?.rec;
   clearInterval(focusTimer);
   if (!rec) { view.innerHTML = `<section class="lifeos-page life-page">${widget({ title: "Focus", state: "empty", empty: "Nothing open to focus on. Capture something on the Life dashboard.", actions: `<a class="btn btn-light lg btn-sm" href="#/life"><span>Life</span></a>` })}</section>`; return; }
   const steps = rec.extra?.checklist || [], nextStep = steps.find((x) => !x.done)?.text || "";
-  let left = (rec.mins || 25) * 60, running = false, worked = 0, since = 0; // seconds actually spent, for planned vs actual
+  let left = (rec.mins || 25) * 60, total = left, rounds = 0, running = false, worked = 0, since = 0; // seconds actually spent, for planned vs actual
   const tally = () => { if (since) { worked += (Date.now() - since) / 1000; since = 0; } };
   const fmt = (s) => `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
   document.documentElement.classList.add("life-focus");
@@ -63,20 +64,24 @@ function renderFocus({ view, ctx }, id) {
     <h1>${esc(rec.title)}</h1>
     ${rec.notes ? `<p class="sub">${esc(rec.notes.slice(0, 280))}</p>` : ""}
     <div class="l-clock" aria-live="off" id="fc-clock">${fmt(left)}</div>
+    <div class="l-ticks" id="fc-ticks" style="--p:0" aria-hidden="true"><i></i></div><p class="l-dots" id="fc-dots" aria-label="Rounds finished">${dots(0)}</p>
     <div class="l-chips" style="justify-content:center">${[15, 25, 50, 90].map((m) => `<button class="l-mini${(rec.mins || 25) === m ? " on" : ""}" data-m="${m}">${m} min</button>`).join("")}</div>
+    <p style="text-align:center"><button type="button" class="l-note-pill" id="fc-notebtn">+ Add a note</button></p><textarea id="fc-note" class="l-note" rows="3" maxlength="500" placeholder="A thought to keep with this task" aria-label="Note" hidden></textarea>
     ${nextStep ? `<p><b>Next step:</b> ${esc(nextStep)}</p>` : ""}
     <div class="row-actions"><button class="btn btn-light lg" id="fc-go"><span>Start</span></button><button class="btn btn-ghost lg" id="fc-done" data-id="${esc(rec.id)}"><span>Done</span></button><a class="btn btn-ghost lg" href="#/life" id="fc-exit"><span>Leave Focus</span></a></div>
     <p class="sub">Notifications that can wait are held until you leave.</p></div></div>`;
-  const clock = view.querySelector("#fc-clock"), go = view.querySelector("#fc-go");
+  const clock = view.querySelector("#fc-clock"), go = view.querySelector("#fc-go"), ticks = view.querySelector("#fc-ticks"), dotsEl = view.querySelector("#fc-dots"), noteEl = view.querySelector("#fc-note");
+  view.querySelector("#fc-notebtn").addEventListener("click", (e) => { noteEl.hidden = !noteEl.hidden; e.currentTarget.textContent = noteEl.hidden ? "+ Add a note" : "Hide the note"; if (!noteEl.hidden) noteEl.focus(); });
   const stop = () => { clearInterval(focusTimer); tally(); running = false; go.querySelector("span").textContent = "Resume"; };
   go.addEventListener("click", () => {
     if (running) { stop(); return; }
     running = true; since = Date.now(); go.querySelector("span").textContent = "Pause"; haptic("tap");
     const end = Date.now() + left * 1000;
-    focusTimer = setInterval(() => { left = Math.max(0, Math.round((end - Date.now()) / 1000)); clock.textContent = fmt(left); if (!left) { stop(); haptic("complete"); clock.textContent = "Time"; go.querySelector("span").textContent = "Start another"; go.disabled = true; ctx.say(`Focus block finished: ${rec.title}. Pick a length to start another.`); } }, 500);
+    focusTimer = setInterval(() => { left = Math.max(0, Math.round((end - Date.now()) / 1000)); clock.textContent = fmt(left); ticks.style.setProperty("--p", String(1 - left / total)); if (!left) { rounds++; dotsEl.innerHTML = dots(rounds); stop(); haptic("complete"); clock.textContent = "Time"; go.querySelector("span").textContent = "Start another"; go.disabled = true; ctx.say(`Focus block finished: ${rec.title}. Pick a length to start another.`); } }, 500);
   });
-  view.querySelectorAll("[data-m]").forEach((b) => b.addEventListener("click", () => { if (running) return; left = Number(b.dataset.m) * 60; go.disabled = false; go.querySelector("span").textContent = "Start"; clock.textContent = fmt(left); view.querySelectorAll("[data-m]").forEach((x) => x.classList.toggle("on", x === b)); haptic("select"); }));
-  view.querySelector("#fc-done").addEventListener("click", () => { clearInterval(focusTimer); tally(); const cur = ctx.repo.get(rec.id), actual = Math.round(worked / 60); if (cur && cur.status !== "done") complete(ctx, cur, { extra: actual ? { actualMins: (cur.extra?.actualMins || 0) + actual } : {}, what: actual ? `done in Focus (${actual} min)` : "done in Focus" }); haptic("complete"); ctx.say(`Done: ${rec.title}`, { undo: () => { ctx.repo.undo(); } }); location.hash = "#/life"; });
+  view.querySelectorAll("[data-m]").forEach((b) => b.addEventListener("click", () => { if (running) return; left = total = Number(b.dataset.m) * 60; ticks.style.setProperty("--p", "0"); go.disabled = false; go.querySelector("span").textContent = "Start"; clock.textContent = fmt(left); view.querySelectorAll("[data-m]").forEach((x) => x.classList.toggle("on", x === b)); haptic("select"); }));
+  view.querySelector("#fc-done").addEventListener("click", () => { clearInterval(focusTimer); tally(); const note = noteEl.value.trim(); if (note) { const c0 = ctx.repo.get(rec.id); if (c0) ctx.repo.save({ ...c0, notes: `${c0.notes ? `${c0.notes}\n` : ""}${note}`.slice(0, 4000) }, { what: "note from Focus" }); }
+    const cur = ctx.repo.get(rec.id), actual = Math.round(worked / 60); if (cur && cur.status !== "done") complete(ctx, cur, { extra: actual ? { actualMins: (cur.extra?.actualMins || 0) + actual } : {}, what: actual ? `done in Focus (${actual} min)` : "done in Focus" }); haptic("complete"); ctx.say(`Done: ${rec.title}`, { undo: () => { ctx.repo.undo(); } }); location.hash = "#/life"; });
   addEventListener("hashchange", () => { clearInterval(focusTimer); document.documentElement.classList.remove("life-focus"); }, { once: true });
 }
 

@@ -9,7 +9,8 @@ const tasks = (recs) => recs.filter((r) => !r.archived && r.kind === "actionable
 export function dayStats(recs = [], shown = [], now = new Date()) {
   const finished = tasks(recs).filter((r) => r.status === "done" && r.extra?.doneAt && sameDay(r.extra.doneAt, now));
   const left = shown.filter(open);
-  return { done: finished.length, total: finished.length + left.length, left: left.length, mins: left.reduce((a, r) => a + (Number(r.mins) > 0 ? Number(r.mins) : 0), 0) };
+  const focused = finished.reduce((a, r) => a + (Number(r.extra?.actualMins) > 0 ? Number(r.extra.actualMins) : 0), 0);
+  return { done: finished.length, total: finished.length + left.length, left: left.length, focused, mins: left.reduce((a, r) => a + (Number(r.mins) > 0 ? Number(r.mins) : 0), 0) };
 }
 /** what you have finished lately, newest first */
 export const finished = (recs = [], limit = 60) => tasks(recs).filter((r) => r.status === "done").sort((a, b) => String(b.extra?.doneAt || "").localeCompare(String(a.extra?.doneAt || ""))).slice(0, limit);

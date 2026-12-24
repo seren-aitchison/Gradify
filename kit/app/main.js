@@ -323,7 +323,7 @@ const routes = { invite: renderInvite, library: renderLibraryRoute, review: rend
   grades: () => renderSupport(renderGrades),
   // past papers: the boards' own pages, a timed sitting and your marks (kit/app/papers-views.js)
   papers: () => renderSupport(renderPapers),
-  day: () => renderSupport(renderDay),
+  day: (a) => renderSupport((v, c) => renderDay(v, c, a)),
   ask: () => renderSupport(renderAsk),
   // study sheet: a deck as one short numbered sheet, with study mode and Listen (kit/app/sheet-views.js)
   sheet: (a) => renderSupport((v, c) => renderSheet(v, c, a)),
@@ -1463,7 +1463,7 @@ async function renderStudy(arg) {
         ${shown && grade ? `<div class="fc-typed v-${grade.verdict}" role="status"><b>${VERDICT_TEXT[grade.verdict]}</b><span>You typed “${esc(attempt)}”</span></div>` : ""}
         ${shown ? `${deep && attempt.trim() ? `<div class="fc-compare"><span>Your answer</span><p>${esc(attempt)}</p></div><span class="fc-model">Model answer</span>` : ""}<p class="fc-back">${esc(c.back)}</p>${c.source_quote ? `<p class="c-src">From your notes: “${esc(c.source_quote)}”</p>` : ""}${deep ? `<p class="c-src">Rate how close your ${c.kind === "why" ? "explanation" : "reasoning"} was, not just the result.</p>` : ""}` : ""}
       </article>
-      ${shown && !deep ? `<div class="fc-why">${canSpeak() ? `<button type="button" class="btn btn-ghost pp-btn" data-say aria-label="Read the card aloud">${icon("sparkles")} Listen</button>` : ""}<button type="button" class="btn btn-ghost pp-btn" data-report aria-label="Report a problem with this card">Report</button><button type="button" class="btn btn-ghost pp-btn" data-why>${whys.has(queue[i].id) ? "Hide the reason" : "Explain why"}</button>${whys.get(queue[i].id) ? `<p class="fc-why-t" role="status">${esc(whys.get(queue[i].id))}</p>` : ""}</div>` : ""}
+      ${shown && !deep ? `<div class="fc-why">${whys.has(queue[i].id) ? `<p class="fc-why-t" role="status"><span class="fc-pill">Why</span>${esc(whys.get(queue[i].id))}</p>` : ""}<button type="button" class="fc-explain" data-why>${whys.has(queue[i].id) ? "Hide the reason" : "Explain why"}</button><span class="fc-mini">${canSpeak() ? `<button type="button" data-say aria-label="Read the card aloud">Listen</button>` : ""}<button type="button" data-report aria-label="Report a problem with this card">Report</button></span></div>` : ""}
       ${shown ? `<div class="rate4" role="group" aria-label="How well did you know it?">${RATINGS.map((r, k) => `<button type="button" class="r-${r}${grade?.suggest === r ? " suggested" : ""}" data-r="${r}"${grade?.suggest === r ? ' aria-describedby="suggest-note"' : ""}><b>${r[0].toUpperCase() + r.slice(1)}</b><span>${fmtInterval(p[r])}</span><kbd>${k + 1}</kbd></button>`).join("")}${grade ? `<p class="suggest-note" id="suggest-note">Suggested from what you typed</p>` : ""}</div>`
         : `<div class="sure" role="group" aria-label="How sure are you? Choosing one shows the answer.">
             <span class="sure-q">How sure are you?</span>
