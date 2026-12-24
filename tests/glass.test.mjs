@@ -16,3 +16,8 @@ test("the screens use the shared classes instead of their own glass styles", asy
   const life = await readFile(new URL("../kit/app/life.css", import.meta.url), "utf8");
   assert.doesNotMatch(life, /backdrop-filter:\s*blur/, "life.css uses the shared utility");
 });
+
+test("calm mode and reduced transparency switch the blur off on the shared glass", () => {
+  assert.match(css, /html\[data-life-calm="1"\] :is\(\.lg-glass[^{]*\{[^}]*backdrop-filter:none/);
+  assert.match(css, /prefers-reduced-transparency: reduce\)\{[^}]*backdrop-filter:none/);
+});

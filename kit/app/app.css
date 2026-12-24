@@ -3181,3 +3181,6 @@ html.onb input, html.onb textarea { scroll-margin-bottom: 200px; }
 .lg-page :is(.sup-head h2, h1.lg-title), .life-page :is(.lo-head h1, .deck-head h1){font-weight:800;letter-spacing:-.035em;background:linear-gradient(100deg,var(--fg) 40%,#4641ff 70%,#f055dd);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 :is(.lg-page, .life-page) :is(.kicker, .lg-mono){font-family:var(--mono,ui-monospace,monospace);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
 .lg-page .lg-stat b, .lg-stat b{font:700 26px/1.1 var(--mono,ui-monospace,monospace);letter-spacing:-.04em}
+/* calm mode (Life's setting) and the system's "reduce transparency" switch off the blur on every glass card, Life or study */
+html[data-life-calm="1"] :is(.lg-glass, .lg-page .panel, .life-page .panel){-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--lg-fill-strong)}
+@media (prefers-reduced-transparency: reduce){:is(.lg-glass, .lg-page .panel, .life-page .panel){-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--lg-fill-strong)}}
