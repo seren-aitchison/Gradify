@@ -1,7 +1,7 @@
 // A review packet for one framework's strong matcher proposals: one row per statement with the section it sits in, the
 // proposed lesson, the matcher's evidence, and automatic flags. Read-only: it promotes nothing. An optional verdicts file
 // (docs/spec-review/<framework>-verdicts.json) adds a reviewer's hand-checked sample and measures the flags against it.
-//   node scripts/curriculum/review-packet.mjs <framework> [--verdicts file.json] [--out file.md]
+//   node scripts/curriculum/review-packet.mjs <framework> [--verdicts file.json] [--queue file.json] [--out file.md]
 // The statement text is the awarding body's and is local only, so the packet shows the section titles, never the text.
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { loadIndex } from "./engine.mjs";
@@ -25,6 +25,15 @@ export function flagsOf(c, nMatched = c.matched.length, lessonUses = 1) {
   return f;
 }
 
+/** a lesson's level from its notes ("LV: Year 1 · Foundation"), or null. Year 1 to 3 is university study, not GCSE. */
+const notes = {};
+export function levelOf(slug, lessonId, lessonTitle) {
+  const unit = lessonId.split("-")[0], f = new URL(`kit/courses/${slug}/notes/${unit}.js`, root);
+  try { notes[f] ||= readFileSync(f, "utf8").split(/\n## /).slice(1); } catch { return null; }
+  const b = notes[f].find((x) => x.split("\n")[0].trim() === lessonTitle);
+  return b?.match(/^LV: (.*)$/m)?.[1] || null;
+}
+
 export async function packetFor(fw, { verdicts = null, courseSlug = null } = {}) {
   const index = loadIndex(fw), store = loadStore(fw), sec = Object.fromEntries(index.sections.map((s) => [s.ref, s.title]));
   const st = Object.fromEntries(index.statements.map((s) => [s.ref, s]));
@@ -39,11 +48,11 @@ export async function packetFor(fw, { verdicts = null, courseSlug = null } = {})
     rows.push({ ref, strong, section: (st[ref]?.topic || []).slice(-2).map((r) => (sec[r] || r).replace(/\s+/g, " ").trim()) });
     for (const c of strong) uses[c.id] = (uses[c.id] || 0) + 1;
   }
-  for (const r of rows) { const c = r.strong[0]; r.lesson = c.id; r.lessonTitle = title[c.id] || "?"; r.flags = flagsOf(c, c.matched.length, uses[c.id]); r.overlap = titleOverlap(r.lessonTitle, r.section); if (r.overlap === 0) r.flags.push("no-title-overlap"); else if (r.overlap >= 2) r.flags.push("title-overlap"); r.c = c; r.verdict = verdicts?.verdicts?.[r.ref] || null; }
-  return { fw, rows, uses, title };
+  for (const r of rows) { const c = r.strong[0]; r.lesson = c.id; r.lessonTitle = title[c.id] || "?"; r.level = levelOf(slug, c.id, r.lessonTitle); r.flags = flagsOf(c, c.matched.length, uses[c.id]); r.overlap = titleOverlap(r.lessonTitle, r.section); if (r.overlap === 0) r.flags.push("no-title-overlap"); else if (r.overlap >= 2) r.flags.push("title-overlap"); r.c = c; r.verdict = verdicts?.verdicts?.[r.ref] || null; }
+  return { fw, rows, uses, title, slug };
 }
 
-export function markdown({ fw, rows, uses }, verdicts) {
+export function markdown({ fw, rows, uses }, verdicts, queue = null) {
   const o = [`# Review packet: ${fw}`, "", `${rows.length} statements have a strong matcher proposal (${rows.reduce((a, r) => a + r.strong.length, 0)} strong candidates). Nothing here is a link, and nothing was promoted. The statement text is not in this checkout, so the packet shows each statement's reference and section titles.`, ""];
   const judged = rows.filter((r) => r.verdict), n = (v) => judged.filter((r) => r.verdict[0] === v).length;
   if (judged.length) {
@@ -53,16 +62,21 @@ export function markdown({ fw, rows, uses }, verdicts) {
     o.push(`- No warning flag (only partial-only or title-overlap): ${clean.length} of the sample, ${clean.filter((r) => r.verdict[0] === "RIGHT").length} right.`, "");
     o.push("| Statement | Section | Proposed lesson | Verdict | Why |", "|---|---|---|---|---|", ...judged.map((r) => `| ${r.ref} | ${r.section.join(" > ")} | ${r.lesson} ${r.lessonTitle} | ${r.verdict[0]} | ${r.verdict[1]} |`), "");
   }
-  o.push("## All proposals", "", "| Statement | Section | Proposed lesson | Matched on | Share | Flags |", "|---|---|---|---|---|---|", ...rows.map((r) => `| ${r.ref} | ${r.section.join(" > ")} | ${r.lesson} ${r.lessonTitle} | ${r.c.matched.join(", ")} | ${r.c.share} | ${r.flags.join(", ")} |`));
+  if (queue) {
+    const q = Object.entries(queue.queue), tc = (t) => q.filter(([, v]) => v.tag === t).length;
+    o.push("## Review queue: the proposals that meet the triage filter", "", queue.note, "", `${queue.reviewedBy}, ${queue.reviewedOn}.`, "", `KEEP_PROPOSAL_UG_ONLY ${tc("KEEP_PROPOSAL_UG_ONLY")}, REJECT ${tc("REJECT")}, NEEDS_GCSE_LESSON ${tc("NEEDS_GCSE_LESSON")}.`, "", ...Object.entries(queue.tags).map(([k, v]) => `- \`${k}\`: ${v}`), "", "| Statement | Proposed lesson | Level | Tag | Why | Better lesson | Hub |", "|---|---|---|---|---|---|---|", ...q.map(([ref, v]) => { const r = rows.find((x) => x.ref === ref); return `| ${ref} | ${v.lesson} ${r?.lessonTitle || ""} | ${r?.level || "?"} | ${v.tag} | ${v.why} | ${v.alternative || ""} | ${v.hub || ""} |`; }), "");
+  }
+  o.push("## All proposals", "", "| Statement | Section | Proposed lesson | Level | Matched on | Share | Flags |", "|---|---|---|---|---|---|---|", ...rows.map((r) => `| ${r.ref} | ${r.section.join(" > ")} | ${r.lesson} ${r.lessonTitle} | ${r.level || "?"} | ${r.c.matched.join(", ")} | ${r.c.share} | ${r.flags.join(", ")} |`));
   return o.join("\n") + "\n";
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   const a = process.argv.slice(2), arg = (k) => { const i = a.indexOf(k); return i >= 0 ? a.splice(i, 2)[1] : null; };
-  const vf = arg("--verdicts"), out = arg("--out") || `docs/spec-review/${a[0]}-packet.md`;
+  const vf = arg("--verdicts"), qf = arg("--queue"), out = arg("--out") || `docs/spec-review/${a[0]}-packet.md`;
   if (!a[0]) { console.log("usage: node scripts/curriculum/review-packet.mjs <framework> [--verdicts file.json] [--out file.md]"); process.exit(1); }
   const verdicts = vf && existsSync(new URL(vf, root)) ? JSON.parse(readFileSync(new URL(vf, root), "utf8")) : null;
+  const queue = qf && existsSync(new URL(qf, root)) ? JSON.parse(readFileSync(new URL(qf, root), "utf8")) : null;
   const p = await packetFor(a[0], { verdicts });
-  writeFileSync(new URL(out, root), markdown(p, verdicts));
+  writeFileSync(new URL(out, root), markdown(p, verdicts, queue));
   console.log(`${p.rows.length} statements → ${out}`);
 }

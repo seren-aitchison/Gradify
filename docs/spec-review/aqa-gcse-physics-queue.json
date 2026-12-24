@@ -1,0 +1,28 @@
+{
+  "framework": "aqa-gcse-physics",
+  "note": "Calibration pass on the 15 proposals that meet the triage filter (title shares 2+ word stems with the section, no generic-term, low-share or reused-lesson flag). Tags are review-queue tags only: nothing here is a link, and none is written into the mapping store or LINKS. Every proposed lesson is a university-level lesson (its notes say Year 1, 2 or 3), so none can count as GCSE coverage.",
+  "reviewedBy": "Claude (AI), on the lesson's level tag, objectives and title, and the statement's section titles; the statement text is not in this checkout",
+  "reviewedOn": "2026-12-24",
+  "tags": {
+    "KEEP_PROPOSAL_UG_ONLY": "right topic, but the only lesson is university-level: keep as a proposal, never as GCSE coverage",
+    "REJECT": "the proposed lesson does not teach the statement",
+    "NEEDS_GCSE_LESSON": "no lesson fits at the right level or scope: a GCSE-level lesson has to be written"
+  },
+  "queue": {
+    "4.1.1.1.b": { "tag": "REJECT", "lesson": "u17-15", "why": "Energy stored in magnetic fields is inductor energy; the statement is about energy stores in general" },
+    "4.3.2.2.c": { "tag": "KEEP_PROPOSAL_UG_ONLY", "lesson": "u12-04", "why": "Specific heat capacity and Q = mcΔT fit; Year 1 lesson that also covers cp against cV", "hub": "also proposed for 4.3.2.3.c" },
+    "4.3.2.3.c": { "tag": "REJECT", "lesson": "u12-04", "why": "Matched on the section's words 'specific' and 'heat'; the statement is latent heat", "alternative": "u12-05 Latent heat (Year 1), which would be UG_ONLY" },
+    "4.4.2.3.d": { "tag": "NEEDS_GCSE_LESSON", "lesson": "u23-10", "why": "Decay chains and radiometric dating (Year 2) go far past using half-life", "alternative": "u23-08 Radioactive decay (Year 2) is closer and still university-level" },
+    "4.4.4.1.d": { "tag": "NEEDS_GCSE_LESSON", "lesson": "u46-08", "why": "Reactor engineering at Year 3 for a statement about what fission is", "alternative": "u23-14 Nuclear fission (Year 2)", "hub": "u46-08 is proposed for all four of 4.4.4.1.d to g" },
+    "4.4.4.1.e": { "tag": "KEEP_PROPOSAL_UG_ONLY", "lesson": "u23-16", "why": "Chain reactions fit; u46-08 does not", "hub": "u46-08 is proposed for all four of 4.4.4.1.d to g" },
+    "4.4.4.1.f": { "tag": "KEEP_PROPOSAL_UG_ONLY", "lesson": "u23-17", "why": "Reactor components and control fit; u46-08 is Year 3 and over-detailed", "hub": "u46-08 is proposed for all four of 4.4.4.1.d to g" },
+    "4.4.4.1.g": { "tag": "NEEDS_GCSE_LESSON", "lesson": "u46-08", "why": "A generic fission statement matched to a Year 3 lesson; the better Year 2 lessons are still university-level", "hub": "u46-08 is proposed for all four of 4.4.4.1.d to g" },
+    "4.5.2.a": { "tag": "KEEP_PROPOSAL_UG_ONLY", "lesson": "u04-18", "why": "Work and energy (Year 1 Foundation) covers work done by a force" },
+    "4.6.1.1.a": { "tag": "KEEP_PROPOSAL_UG_ONLY", "lesson": "u10-02", "why": "Transverse and longitudinal waves with examples", "hub": "proposed for four statements overall" },
+    "4.6.1.1.d": { "tag": "KEEP_PROPOSAL_UG_ONLY", "lesson": "u10-02", "why": "Same lesson as 4.6.1.1.a; audit that one lesson isn't standing for the whole section", "hub": "proposed for four statements overall" },
+    "4.6.2.6.a": { "tag": "KEEP_PROPOSAL_UG_ONLY", "lesson": "u18-09", "why": "Visible light: wavelength range and colours" },
+    "4.6.3.1.b": { "tag": "KEEP_PROPOSAL_UG_ONLY", "lesson": "u14-11", "why": "Blackbody and selective surfaces fit emission and absorption; the lesson goes further than GCSE needs" },
+    "4.7.1.2.b": { "tag": "KEEP_PROPOSAL_UG_ONLY", "lesson": "u17-01", "why": "Magnetic fields and field lines", "hub": "also proposed for 4.7.1.2.d" },
+    "4.7.1.2.d": { "tag": "KEEP_PROPOSAL_UG_ONLY", "lesson": "u17-01", "why": "Same lesson as 4.7.1.2.b", "hub": "also proposed for 4.7.1.2.b" }
+  }
+}
