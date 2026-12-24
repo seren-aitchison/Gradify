@@ -90,6 +90,7 @@ const { renderExplainBack } = lazyModule(() => import("./explain-back-views.js")
 const { renderTempo } = lazyModule(() => import("./tempo-views.js"), ["renderTempo"]);
 const { renderGrades } = lazyModule(() => import("./grades-views.js"), ["renderGrades"]);
 const { renderSheet } = lazyModule(() => import("./sheet-views.js"), ["renderSheet"]);
+const { renderInsights, renderRank, renderPrefs } = lazyModule(() => import("./growth-views.js"), ["renderInsights", "renderRank", "renderPrefs"]);
 const { renderAsk } = lazyModule(() => import("./ask-views.js"), ["renderAsk"]);
 const { renderDay } = lazyModule(() => import("./day-views.js"), ["renderDay"]);
 const { renderPapers } = lazyModule(() => import("./papers-views.js"), ["renderPapers"]);
@@ -229,9 +230,9 @@ async function stats() {
 const SECTIONS = [
   ["today", "Today", "home", [["today", "Today", "home"], ["search", "Search", "search"], ...(MY_CHILD.test(SITE || "") ? [] : [["my", "MyGradify", "cap"]]), ["plan", "Smart Plan", "calendar"], ["day", "Day", "clock"], ["goals", "Path", "route"]]],
   ["learn", "Learn", "cap", [["learning", "Courses", "cap"], ["curriculum", "My curriculum", "book"], ["knowledge", "My Knowledge", "brain"], ["earth", "Earth", "globe"]]],
-  ["study", "Study", "layers", [["study", "Flashcards", "layers"], ["sheet", "Study sheet", "book"], ["ask", "Ask", "sparkles"], ["papers", "Past papers", "checklist"], ["revise", "Revision Centre", "checklist"], ["tools", "Tools", "forge"], ["ai", "Gradify AI", "bulb"]]],
+  ["study", "Study", "layers", [["study", "Flashcards", "layers"], ["sheet", "Study sheet", "book"], ["ask", "Ask", "sparkles"], ["prefs", "Study preferences", "clock"], ["papers", "Past papers", "checklist"], ["revise", "Revision Centre", "checklist"], ["tools", "Tools", "forge"], ["ai", "Gradify AI", "bulb"]]],
   ["library", "Library", "book", [["notes", "Notes", "feather"], ["library", "Your library", "book"], ["collections", "Collections", "board"], ["new", "Add notes", "upload"], ["community", "Community", "people"]]],
-  ["progress", "Progress", "trend", [["progress", "Progress", "trend"], ["grades", "Grade tracker", "star"], ["intel", "Intelligence", "sparkles"], ["history", "History", "clock"]]],
+  ["progress", "Progress", "trend", [["progress", "Progress", "trend"], ["grades", "Grade tracker", "star"], ["insights", "Insights", "trend"], ["rank", "Rank and skills", "trophy"], ["intel", "Intelligence", "sparkles"], ["history", "History", "clock"]]],
   // Gradify Life: the rest of a life in the same plan (kit/app/life-views.js, docs/product/LIFEOS.md)
   ["life", "Life", "sparkles", [["life", "Life", "home"], ["lifeinbox", "Life inbox", "upload"], ["lifetasks", "Tasks", "checklist"], ["lifesearch", "Search", "search"], ["lifereview", "Weekly review", "checklist"], ["focus", "Focus", "clock"], ["lifeanalytics", "Analytics", "trend"],
     ["balance", "Reality check", "scales"], ["timeline", "Timeline", "route"], ["graph", "Connections", "share"], ["journal", "Journal", "feather"], ["decisions", "Decisions", "scales"],
@@ -325,6 +326,8 @@ const routes = { invite: renderInvite, library: renderLibraryRoute, review: rend
   papers: () => renderSupport(renderPapers),
   day: (a) => renderSupport((v, c) => renderDay(v, c, a)),
   ask: () => renderSupport(renderAsk),
+  // insights, rank and skills, study preferences (kit/app/growth-views.js)
+  insights: () => renderSupport(renderInsights), rank: (a) => renderSupport((v, c) => renderRank(v, c, a)), prefs: () => renderSupport(renderPrefs),
   // study sheet: a deck as one short numbered sheet, with study mode and Listen (kit/app/sheet-views.js)
   sheet: (a) => renderSupport((v, c) => renderSheet(v, c, a)),
   // the offline pass: show or check a signed QR credential with no internet (kit/app/pass-views.js, kit/wallet/pass.js)
