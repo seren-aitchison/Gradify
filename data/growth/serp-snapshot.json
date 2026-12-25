@@ -3,8 +3,12 @@
   "About Gradify: Who Builds It and How Lessons Are Checked",
   "About Gradify: who builds it, why, and how every lesson and flashcard is checked. Turn your notes into flashcards checked against what you wrote."
  ],
+ "accessibility.html": [
+  "Gradify Accessibility Statement",
+  "How Gradify aims to meet WCAG 2.2 AA: the reading and focus settings, what we test, what we haven't checked yet, and how to report a problem."
+ ],
  "ambassadors.html": [
-  "Gradify Campus Ambassadors",
+  "Gradify Campus Ambassadors: Free Pro and Startup Experience",
   "Become a Gradify Campus Ambassador: share a free study tool with your course and societies, and get free Gradify Pro, a title for your CV and a reference."
  ],
  "app.html": [
@@ -75,6 +79,10 @@
   "Gradify vs Anki (2026): Which Flashcard App Is Better?",
   "Gradify vs Anki, honestly compared: making cards, scheduling (both use FSRS), shared decks, add-ons, ease of use and price."
  ],
+ "compare/gradify-vs-knowt/index.html": [
+  "Gradify vs Knowt (2026): Which Is Better for UK Exams?",
+  "Gradify vs Knowt, honestly compared: UK exam boards (GCSE, A level), cards checked against your notes, AI tools, AP and SAT prep, and price."
+ ],
  "compare/gradify-vs-quizlet/index.html": [
   "Gradify vs Quizlet (2026): Which Is Better for Your Notes?",
   "Gradify vs Quizlet, honestly compared: flashcards from your own notes, checking them, spaced repetition, shared sets, price and who each one suits."
@@ -130,6 +138,10 @@
  "edugradify/index.html": [
   "Teacher CPD & Retrieval Practice Resources | EduGradify",
   "Free teacher CPD on how pupils learn, classroom practice, assessment and adaptive teaching, plus tools that turn your materials into retrieval quizzes."
+ ],
+ "employers.html": [
+  "Gradify for Employers: Check a Learner's Proof",
+  "Check a Gradify credential in seconds, ask a learner for proof, and see what the Evidence Grades do and don't tell you."
  ],
  "engineergradify/course/index.html": [
   "Free Engineering Course Online: Notes and Flashcards",
@@ -464,7 +476,7 @@
   "Open-book exams still need revision. Build a one-page index of formulas, definitions and where to find worked examples, and practise under time."
  ],
  "guides/organic-mechanisms-revision/index.html": [
-  "How to Revise Organic Chemistry Mechanisms Without Rote",
+  "Revise Organic Chemistry Mechanisms Without Rote Learning",
   "Revise organic mechanisms through electron flow: nucleophiles, electrophiles, curly arrows and a few patterns, then draw them from memory."
  ],
  "guides/question-stems/index.html": [
@@ -512,8 +524,8 @@
   "Revise British, European and world history from medieval Britain to the modern world, with sources, interpretations, flashcards and essay practice."
  ],
  "index.html": [
-  "Gradify: Free GCSE and A-level Courses for Your Exam Board",
-  "Your exact GCSE or A-level course for your exam board, checked against the official specification and taught step by step, with exam-style questions. Free."
+  "Gradify: One Free App for Everything You’re Learning",
+  "One app for everything you’re learning: courses from GCSE to university and work, your notes turned into practice, and a plan for your week. Free."
  ],
  "internshipgradify/course/index.html": [
   "Free Careers and Employability Course · InternshipGradify",
@@ -677,7 +689,7 @@
  ],
  "scigradify/chemistry/index.html": [
   "Free Chemistry Course Online: Notes and Flashcards",
-  "Free online Chemistry course for science students: 600 lessons with revision notes, flashcards, practice questions and practice exams."
+  "Free online Chemistry course for science students: 680 lessons with revision notes, flashcards, practice questions and practice exams."
  ],
  "scigradify/index.html": [
   "Biology, Chemistry & Physics Revision Online | SciGradify",
@@ -710,6 +722,10 @@
  "study-guide-maker/index.html": [
   "Study Guide Maker: Free Study Guide From Your Notes",
   "Paste notes or upload a PDF or PowerPoint for a study guide: key terms by topic, a memory hook, a mind map and flashcards. Free plan: 5 uses."
+ ],
+ "teachers.html": [
+  "Gradify for Teachers: Free GCSE and A Level Resources",
+  "Free GCSE and A level resources for teachers: board specification codes, past papers, 2027 exam dates, lessons and printable checklists."
  ],
  "templates/7-day-exam-plan/index.html": [
   "7-Day Active Recall Exam Plan: Free Printable PDF Template",
@@ -771,6 +787,10 @@
   "Free Citation Generator: APA, MLA, Chicago and Harvard",
   "Format a journal article, book or web page reference in APA 7, MLA 9, Chicago, Harvard, Vancouver or IEEE, with the in-text citation or footnote."
  ],
+ "tools/class-list-nicknames/index.html": [
+  "Class List to Nicknames: Free Pupil Nickname Maker · Gradify",
+  "Paste a class list from your MIS or a CSV and get first-name-plus-initial nicknames, made unique, to download. Runs in your browser. Free, no sign-up."
+ ],
  "tools/cram-planner/index.html": [
   "Cram Planner: How to Revise for an Exam in 48 Hours",
   "Exam in 2 days? Enter the hours left and your topics and get a ruthless triage plan: high-yield concepts, past-paper gaps, rapid recall, then sleep."
@@ -792,7 +812,7 @@
   "Split a 10,000-word dissertation into chapter word counts (abstract, introduction, literature review, methods, results, discussion) and a daily target."
  ],
  "tools/drug-calculation-practice/index.html": [
-  "Drug Calculations for Nurses",
+  "Nursing Drug Calculations: Calculator and Practice Questions",
   "Practise nursing drug calculations: tablets, oral liquids, IV pump and drip rates, weight-based doses and unit conversions, with worked steps."
  ],
  "tools/empirical-formula-calculator/index.html": [
@@ -814,6 +834,14 @@
  "tools/final-grade-calculator/index.html": [
   "What Do I Need on My Final? Final Grade Calculator · Gradify",
   "What do you need on your final to keep an A, get a B or pass? Enter your current grade and the final's weight to see the score for each letter grade."
+ ],
+ "tools/flashcards-to-cmi5/index.html": [
+  "Flashcards to cmi5: Free cmi5 / xAPI Package Maker · Gradify",
+  "Paste your flashcards and download a cmi5 package that reports first-try scores to your LMS with xAPI statements. Free, no sign-up."
+ ],
+ "tools/flashcards-to-scorm/index.html": [
+  "Flashcards to SCORM: Free SCORM 1.2 Package Maker · Gradify",
+  "Paste your flashcards and download a SCORM 1.2 package for Moodle, Canvas or Blackboard. First-try scores go to your LMS. Free, no sign-up."
  ],
  "tools/focus-room/index.html": [
   "Shared Study Timer: Focus Room for Study Groups · Gradify",
@@ -841,7 +869,7 @@
  ],
  "tools/index.html": [
   "Free Study Tools, Planners and Grade Calculators · Gradify",
-  "64 free tools for students: grade and degree calculators, cram and deadline planners, a study timer, citation helper and more. No account."
+  "67 free tools for students: grade and degree calculators, cram and deadline planners, a study timer, citation helper and more. No account."
  ],
  "tools/lincoln-index-calculator/index.html": [
   "Lincoln Index Calculator: Mark-Release-Recapture",

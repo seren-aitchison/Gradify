@@ -550,5 +550,15 @@
   "reason": "a defect: the written titles were over 60 characters, so fitTitle cut them at the colon or mid-phrase: search showed \"Drug Calculations for Nurses\", \"Gradify for Teachers\", \"Gradify Campus Ambassadors\" and \"How to Revise Organic Chemistry Mechanisms Without Rote\". Rewritten to fit; the drug calculation title now also matches the tracked search \"nursing drug calculations\". tests/title-fit.test.mjs now fails on any hand-written title that would be cut",
   "evidence": "published <title> before the change, as above (written titles 61 to 64 characters, before the · Gradify suffix); data/growth/tracking/queries.csv targets the drug tool with \"nursing drug calculations\" (mid)",
   "override": "a defect, not a wording test: the 2026-12-14 changes to the drug tool, the organic mechanisms guide and the ambassadors page were to their descriptions; these written titles were never shown whole to measure"
+ },
+ {
+  "date": "2026-12-25",
+  "pages": [
+   "index.html"
+  ],
+  "field": "title and description",
+  "reason": "Logged late. The homepage title and description were changed on 2026-12-17 (commit 9e9d08af99, the one-app taglines) to say Gradify is one free app for everything you're learning, because the product now covers study, life organisation, fitness and food, not only courses. It is a positioning change, not a search-snippet test.",
+  "evidence": "No search data behind it: this was a product-positioning decision, not a CTR experiment, so there is nothing to measure it against. The previous entry for this page was 2026-12-13, so the 28-day cooldown was also not observed; see override. Before: \"Gradify: Free GCSE and A-level Courses for Your Exam Board\". After: \"Gradify: One Free App for Everything You’re Learning\".",
+  "override": "a product change (the app is no longer courses only), made 2026-12-17, 4 days after the 2026-12-13 change; logged on 2026-12-25 so the record is complete"
  }
 ]
