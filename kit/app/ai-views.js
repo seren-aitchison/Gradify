@@ -10,6 +10,7 @@ import { icon } from "../core/icons.js";
 import { upgradeLink } from "../data/functions.js";
 import { parseBoundaries, gradeFor, minutesFor, clock } from "../ai/grades.js";
 import { cardsFrom, resultMarkdown, cardsTsv, actionsFor, TOOLS, summarise, predict, makeExam, podcast, rewrite, gaps, markExam, examHtml, notesMarkdown, planIcs, speechTurns } from "../ai/tools.js";
+import { PHOTO_MARK_LIVE } from "../ai/flags.js";
 import { canListen, canSpeak, Podcast, LectureRecorder, VoiceQuiz, stopSpeaking } from "../ai/voice.js";
 
 const btn = (label, attrs = "", primary = false) => `<button ${/\btype=/.test(attrs ?? "") ? "" : 'type="button" '}class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
@@ -95,7 +96,7 @@ async function keep(act, tool, result, c, msg) {
 }
 
 function renderHub(view) {
-  view.innerHTML = `<section class="sup ai-hub" aria-labelledby="ai-h">${head("Gradify AI study tools", "Turn what you have (lectures, slides, notes, past papers) into things you can revise from. Everything answers from your material, not from memory.", "#/cards")}<div class="grid">${TOOLS.map((t) => `<a class="panel glass" href="#/ai/${t.mode}"><h3>${esc(t.name)}</h3><p class="sub">${esc(t.blurb)}</p></a>`).join("")}<a class="panel glass" href="#/ai/voice"><h3>Voice quiz</h3><p class="sub">Have your flashcards read to you, answer out loud and hear the right answer. Free, and runs in your browser.</p></a></div></section>`;
+  view.innerHTML = `<section class="sup ai-hub" aria-labelledby="ai-h">${head("Gradify AI study tools", "Turn what you have (lectures, slides, notes, past papers) into things you can revise from. Everything answers from your material, not from memory.", "#/cards")}<div class="grid">${TOOLS.map((t) => `<a class="panel glass" href="#/ai/${t.mode}"><h3>${esc(t.name)}</h3><p class="sub">${esc(t.blurb)}</p></a>`).join("")}${PHOTO_MARK_LIVE ? `<a class="panel glass" href="#/mark"><h3>Mark my answer</h3><p class="sub">Photograph a handwritten answer and see which mark-scheme points you hit.</p></a>` : ""}<a class="panel glass" href="#/ai/voice"><h3>Voice quiz</h3><p class="sub">Have your flashcards read to you, answer out loud and hear the right answer. Free, and runs in your browser.</p></a></div></section>`;
 }
 
 function drawExam(out, exam) {
