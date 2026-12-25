@@ -52,3 +52,10 @@ test("the generated preview images are current (run node scripts/og/build-og.mjs
     assert.ok(c.alt && c.alt.length > 10, `${c.file}: alt text`);
   }
 });
+
+// the site's stylesheet paints a light page unless told otherwise, which once left white headlines on white cards
+test("link-preview cards are drawn in the dark theme, so their white text can be read", async () => {
+  const { cardHtml } = await import("../scripts/og/build-og.mjs");
+  const html = cardHtml({ kicker: "K", title: "T", line: "L", url: "u", visual: { icon: "sparkles", seed: "x" }, colours: ["#4641ff", "#f055dd"] });
+  assert.match(html, /<html data-theme="dark">/);
+});

@@ -30,6 +30,14 @@
   /* a spectrum made from the Gradify brand colours, used sparingly */
   --spectrum: linear-gradient(90deg, #4641ff, #8c27ca 20%, #f055dd 38%, #e52153 54%, #ff5600 70%, #ffc002 84%, #40d4b1);
   --radius: 12px;
+  /* the scale every new component uses: spacing, corners, hairlines, lift and motion. One source: the app, the link-preview
+     cards and the phone apps all load this file */
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px; --sp-6: 32px; --sp-7: 64px;
+  --r-s: 8px; --r-m: 14px; --r-l: 22px; --r-pill: 999px;
+  --hairline: 1px solid var(--line);
+  --lift: 0 8px 24px -16px rgba(0, 0, 0, .45);
+  --dur-fast: 160ms; --dur: 220ms; --ease: cubic-bezier(.2, 0, 0, 1);
+  --tap: 44px;          /* the smallest thing a thumb is asked to hit */
   --page: 1680px;      /* page width: wide, close to the edges, like TechGradify */
   --gutter: 32px;      /* space between the content and the window edge */
   --bar-bleed: 20px;   /* the top bar reaches this much further than the content */
