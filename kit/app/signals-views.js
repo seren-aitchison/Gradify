@@ -11,7 +11,7 @@ import { microProgress } from "../intel/pace.js";
 import { prefsOf } from "../intel/nudges.js";
 import { savePrefs } from "../core/push.js";
 
-const btn = (label, attrs, primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${esc(label)}</button>`;
+const btn = (label, attrs, primary = false) => `<button ${/\btype=/.test(attrs ?? "") ? "" : 'type="button" '}class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${esc(label)}</button>`;
 
 // Kinds kit/intel/state.js already asks about on Today (Load Balance, Time Debt, Friction, Unblock, Recovery, drill
 // length): those come from there, so the same question is never asked twice in two wordings.

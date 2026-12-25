@@ -272,7 +272,7 @@ test("the owner-only overview can't be called by learners or the service role", 
 test("each feature names its model: Opus for tutoring and explanations, Sonnet for packs and quizzes; the owner can switch", async () => {
   const x = await db();
   await x.owner(OPEN);
-  const want = { socratic: "claude-opus-5-5", mark: "claude-opus-5-5", explain: "claude-opus-5-5", card: "claude-opus-5-5", pack: "claude-sonnet-5-5", questions: "claude-sonnet-5-5" };
+  const want = { socratic: "claude-opus-5-5", mark: "claude-opus-5-5", explain: "claude-opus-5-5", card: "claude-opus-5-5", pack: "claude-sonnet-5-5", questions: "claude-sonnet-5-5", summarise: "claude-sonnet-5-5", exam: "claude-sonnet-5-5" };
   for (const [mode, model] of Object.entries(want)) assert.equal((await x.claim(A, mode)).model, model, mode);
   // the reservation is priced at the feature's model
   const est = async (uid, mode) => Number((await x.owner(`select est_pence from public.tutor_usage where user_id = '${uid}' and mode = '${mode}' order by id desc limit 1`))[0].est_pence);
@@ -284,7 +284,7 @@ test("each feature names its model: Opus for tutoring and explanations, Sonnet f
   assert.equal((await x.as(A, "select * from public.ai_feature_models")).length, 0);
   // the starting allowances
   const lim = await x.owner("select feature, plan, per_period from public.ai_limits order by plan, feature");
-  assert.deepEqual(lim.map((r) => `${r.plan} ${r.feature} ${r.per_period}`), ["free explain 5", "free pack 1", "free quiz 2", "free tutor 5", "pro explain 25", "pro pack 5", "pro quiz 8", "pro tutor 40"]);
+  assert.deepEqual(lim.map((r) => `${r.plan} ${r.feature} ${r.per_period}`), ["free explain 5", "free pack 1", "free quiz 2", "free tools 2", "free tutor 5", "pro explain 25", "pro pack 5", "pro quiz 8", "pro tools 20", "pro tutor 40"]);
   const caps = await x.owner("select plan, monthly_pence from public.ai_plan_caps order by plan");
   assert.deepEqual(caps.map((r) => [r.plan, Number(r.monthly_pence)]), [["free", 100], ["pro", 500]]);
   await x.close();
