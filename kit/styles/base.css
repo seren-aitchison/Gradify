@@ -2,8 +2,6 @@
    assets/fonts/OFL-Inter.txt, OFL-Geist.txt), subset to Latin, Greek, punctuation, arrows and maths symbols. One variable
    file per family covers every weight; Inter's optical-size axis gives headlines its tighter Display cut automatically. */
 @font-face { font-family: "Inter"; src: url("/assets/fonts/Inter-Variable.woff2") format("woff2"); font-weight: 400 800; font-style: normal; font-display: swap; }
-/* Newsreader (SIL OFL, assets/fonts/OFL-Newsreader.txt): page titles and headline figures only */
-@font-face { font-family: "Newsreader"; src: url("/assets/fonts/Newsreader-Variable.woff2") format("woff2"); font-weight: 200 800; font-style: normal; font-display: swap; }
 @font-face { font-family: "Geist Mono"; src: url("/assets/fonts/GeistMono-Variable.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
 /* Gradify Kit: base styles. Tokens, background, glass, liquid glass, buttons, pills and the top bar.
    Every Gradify site loads this first. Dark only. */
@@ -1353,30 +1351,29 @@ html[data-native] nav.crumbs, html[data-native] .hub-main > .updated, html[data-
    The quiet layer: one material, one accent, on every page. It comes last so it settles what the layers above set.
    Surfaces are stone, paper and a recessed well with hairline edges; no washes, rainbow rims or floating shadows.
    The only colour is the site's own accent (--g-accent; a sub-site's --accent), for what's active or done.
-   Page titles and headline figures are set in a serif; everything else stays in Inter.
+   One type family (Inter); Geist Mono only for figures: counts, times, ratios, prices and codes.
    ===================================================================================================================== */
 :root {
-  --bg-canvas: #0c0c0e; --bg-surface: #151518; --bg-well: #1d1d21;
-  --border-hairline: rgba(255, 255, 255, .09); --border-subtle: rgba(255, 255, 255, .16);
-  --ink-primary: #f4f4f2; --ink-muted: #a5a4ab;
+  --bg-canvas: #09090b; --bg-surface: #121215; --bg-well: #1a1a1f; --bg-elevated: #1a1a1f;
+  --border-hairline: rgba(255, 255, 255, .08); --border-subtle: rgba(255, 255, 255, .16);
+  --ink-primary: #f5f5f7; --ink-secondary: #a1a1aa; --ink-muted: #8b8b94;
+  --fg: #f5f5f7; --mute: #a1a1aa; --faint: #8b8b94;
   --lift: 0 1px 2px rgba(0, 0, 0, .4);
-  --display: "Newsreader", "New York", ui-serif, Georgia, serif;
 }
 :root:not([data-theme="dark"]) {
-  --bg-canvas: #f5f4f1; --bg-surface: #ffffff; --bg-well: #efece6;
+  --bg-canvas: #f5f4f1; --bg-surface: #ffffff; --bg-well: #efece6; --bg-elevated: #efece6;
   --border-hairline: rgba(17, 17, 20, .08); --border-subtle: rgba(17, 17, 20, .14);
-  --ink-primary: #141417; --ink-muted: #68676e;
+  --ink-primary: #141417; --ink-secondary: #525158; --ink-muted: #68676e;
+  --fg: #141417; --mute: #525158; --faint: #68676e;
   --lift: 0 1px 2px rgba(17, 17, 20, .06);
 }
-:root[data-a-font] { --display: var(--sans); }
 :root { --page-bg: var(--bg-canvas); --bg: var(--bg-canvas); --gl-canvas: var(--bg-canvas); --gl-sheet: var(--bg-surface); --gl-sheet-edge: var(--border-hairline); }
 :root:not([data-theme="dark"]) { --page-bg: var(--bg-canvas); --bg: var(--bg-canvas); --gl-canvas: var(--bg-canvas); --gl-sheet: var(--bg-surface); --gl-sheet-edge: var(--border-hairline);
   --g-edge: var(--border-hairline); --g-shadow: none; }
 
-/* headings: the serif for the one title, tighter sans below it */
-:root:not(#gl) h1, :root:not(#gl) h1 * { font-family: var(--display); }
-:root:not(#gl) h1 { font-weight: 500; letter-spacing: -.022em; line-height: 1.08; font-optical-sizing: auto; }
-:root:not(#gl) :is(h2, h3) { letter-spacing: -.02em; }
+/* headings: one grotesque, tracked tight */
+:root:not(#gl) h1 { font-weight: 600; letter-spacing: -.03em; line-height: 1.1; }
+:root:not(#gl) :is(h2, h3) { letter-spacing: -.025em; line-height: 1.15; }
 :root:not(#gl) :is(.kicker, .lo-kicker, .g-kicker, .eyebrow) { font: 600 11px/1.4 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-muted); }
 :root:not(#gl) :is(.kicker, .lo-kicker) > svg { display: none; }
 
@@ -1440,3 +1437,19 @@ html[data-native] nav.crumbs, html[data-native] .hub-main > .updated, html[data-
 :root[data-theme="dark"]:not(#gl):not(#q) .cx-dock > [aria-current] { color: var(--accent, var(--g-accent)) !important; }
 :root:not(#gl):not(#q) .cx-dock [data-ai-open] :is(svg, .co-ic) { background: none; box-shadow: none; color: inherit; filter: none; padding: 0; width: 21px; height: 21px; }
 :root:not(#gl):not(#q) .cx-dock [data-ai-open]::before, :root:not(#gl):not(#q) .cx-dock [data-ai-open]::after { content: none; }
+
+/* figures: mono and tabular, so they line up and don't jitter */
+:root:not(#gl):not(#q) :is(.hub-stats dd, .price .amt, .pm-pct, .pm-ring, .td-num, .td-time time, .td-week b, .td-dots small) { font-family: var(--mono); font-variant-numeric: tabular-nums lining-nums; letter-spacing: -.02em; }
+/* the course on a phone: the end of the page clears the dock, the tabs scroll without cutting words, and every
+   dock button is labelled */
+@media (max-width: 960px) { :root:not(#gl) body:has(.cx-dock) { padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px)); } }
+:root:not(#gl) .co-tabs { scroll-snap-type: x proximity; }
+:root:not(#gl) .co-tabs > * { scroll-snap-align: start; white-space: nowrap; }
+:root:not(#gl):not(#q) .cx-dock [data-ai-open] span { position: static; width: auto; height: auto; margin: 0; clip: auto; clip-path: none; overflow: visible; }
+/* last gradients on course and pricing: flat, one accent */
+:root:not(#gl):not(#q) .co .qx-prompt > .co-ic:first-child { background: var(--bg-well); color: var(--ink-primary); box-shadow: none; }
+:root:not(#gl):not(#q) .co .qx-prompt > .co-ic:last-child { background: none; color: var(--ink-muted); box-shadow: none; }
+:root:not(#gl):not(#q) .plan .ribbon { background: var(--fg); color: var(--bg-canvas); box-shadow: none; }
+:root:not(#gl):not(#q) body .co .cx-dock [data-ai-open] { width: auto; height: auto; margin: 0; padding: 6px 2px; justify-self: stretch; place-content: normal center; align-content: center; border-radius: 12px; }
+:root:not(#gl):not(#q) .cx-dock [data-ai-open] :is(svg, .co-ic) { width: 21px; height: 21px; }
+:root:not(#gl):not(#q) .cx-dock [data-ai-open] :is(svg, .co-ic) { margin: 0; transform: none; position: static; }

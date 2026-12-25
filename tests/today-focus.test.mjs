@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { recentDays, dotStripHtml, pickAlert } from "../kit/app/today-focus.js";
+import { recentDays, dotStripHtml, pickAlert, weekDays, pill } from "../kit/app/today-focus.js";
 
 const now = new Date(2026, 2, 30, 12).getTime();   // across a clock change in Europe: every day still appears once
 test("the last fourteen days count both activity and answers", () => {
@@ -13,4 +13,17 @@ test("the last fourteen days count both activity and answers", () => {
 test("one alert at most: the first that has something to say, with the others kept for the drawer", () => {
   assert.deepEqual(pickAlert(["", "<a>one</a>", "  ", "<b>two</b>"]), { alert: "<a>one</a>", rest: "<b>two</b>" });
   assert.deepEqual(pickAlert(["", ""]), { alert: "", rest: "" });
+});
+
+test("this week runs Monday to Sunday, marks today and the days with study", () => {
+  const now = new Date(2026, 11, 25, 12).getTime(); // a Friday
+  const days = weekDays({ "2026-12-22": 2 }, [], { now });
+  assert.equal(days.length, 7);
+  assert.deepEqual([days[0].date, days[6].date], [21, 27]);
+  assert.equal(days.filter((d) => d.today)[0].date, 25);
+  assert.deepEqual(days.filter((d) => d.active).map((d) => d.date), [22]);
+});
+test("a status pill always says its state in words", () => {
+  for (const [state, word] of [["done", "Done"], ["progress", "In progress"], ["due", "Due"], ["locked", "Locked"], ["review", "Review"]]) assert.match(pill(state), new RegExp(`st-${state}.*${word}`));
+  assert.equal(pill(""), "");
 });

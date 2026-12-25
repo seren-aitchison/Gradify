@@ -2,7 +2,7 @@
 // kit/styles/base.css in each page's <head>, so the theme is set before the first paint and a page never flashes the
 // wrong colours.
 //
-//   localStorage "gradify.theme" = "light" (the default) | "dark" | "system" (follow the device)
+//   localStorage "gradify.theme" = "dark" (the default) | "light" | "system" (follow the device)
 //   <html data-theme="dark|light">  the resolved theme; the colours are tokens in kit/styles/base.css
 //
 // It's a choice for this device, like the device's own appearance setting, so it isn't synced to the account.
@@ -11,13 +11,13 @@
   var KEY = "gradify.theme", root = document.documentElement;
   var media = window.matchMedia ? window.matchMedia("(prefers-color-scheme: light)") : null;
   // light until someone chooses otherwise: dark, or "Match my device" in Settings
-  function choice() { try { var v = localStorage.getItem(KEY); return v === "dark" || v === "system" ? v : "light"; } catch (e) { return "light"; } }
+  function choice() { try { var v = localStorage.getItem(KEY); return v === "light" || v === "system" ? v : "dark"; } catch (e) { return "dark"; } }
   function resolved(c) { return c === "system" ? (media && media.matches ? "light" : "dark") : c; }
   function apply() {
     var t = resolved(choice());
     root.dataset.theme = t;
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", t === "light" ? "#ffffff" : "#000000");
+    if (meta) meta.setAttribute("content", t === "light" ? "#f5f4f1" : "#09090b");
     var btns = document.querySelectorAll(".theme-btn");
     for (var i = 0; i < btns.length; i++) { btns[i].setAttribute("aria-pressed", String(t === "light")); btns[i].setAttribute("aria-label", t === "light" ? "Switch to dark mode" : "Switch to light mode"); btns[i].title = btns[i].getAttribute("aria-label"); }
     try { document.dispatchEvent(new CustomEvent("gradify:theme", { detail: { theme: t, choice: choice() } })); } catch (e) { /* old browser */ }

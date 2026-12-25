@@ -48,7 +48,8 @@ function seed() {
         const bar = document.querySelector(".tabbar"), tabs = [...bar.querySelectorAll("a")], dock = document.querySelector(".qd-b");
         const small = [...document.querySelectorAll(".tabbar a, .hub-folder > summary, .hub-row, .pm-head, .td-dots")].filter((e) => shown(e) && box(e).height < 44).map((e) => e.className || e.tagName);
         return { tabs: tabs.length, lit: tabs.filter((a) => a.getAttribute("aria-current") === "true").map((a) => a.textContent.trim()), wide: document.documentElement.scrollWidth - innerWidth, small,
-          underTabs: Math.round(innerHeight - Math.max(...tabs.map((a) => box(a).bottom))), dockOver: shown(dock) ? Math.round(box(dock).bottom - box(bar).top) : 0,
+          underTabs: Math.round(innerHeight - Math.max(...tabs.map((a) => box(a).bottom))), dockOver: shown(dock) ? Math.round(Math.max(0, Math.min(Math.min(box(dock).right, box(bar).right) - Math.max(box(dock).left, box(bar).left), Math.min(box(dock).bottom, box(bar).bottom) - Math.max(box(dock).top, box(bar).top)))) : 0,
+          underDock: shown(dock) ? Math.round(innerHeight - box(dock).bottom) : null,
           native: document.documentElement.dataset.native === "1", footer: [...document.querySelectorAll("footer.hub-foot")].some(shown) };
       });
       const check = (ok, what) => { if (!ok) bad.push(`${at}: ${what}`); };
@@ -57,6 +58,7 @@ function seed() {
       check(m.wide <= 0, `scrolls sideways by ${m.wide}px`);
       check(!m.small.length, `too small to tap: ${m.small.join(", ")}`);
       check(m.dockOver <= 0, `quick-tools button overlaps the tab bar by ${m.dockOver}px`);
+      if (app && m.underDock != null) check(m.underDock >= SAFE.bottom, `quick-tools button ${m.underDock}px from the bottom, inside the home indicator`);
       check(m.native === app, `app mode is ${m.native}`);
       if (app) { check(m.underTabs >= SAFE.bottom, `tabs ${m.underTabs}px from the bottom, inside the home indicator`); check(!m.footer, "web footer shows in the app"); }
       await page.screenshot({ path: path.join(ROOT, "tests/reports/product", `parity-${app ? "app" : "web"}-${theme}-${hash.replace(/\W+/g, "-")}.png`) });

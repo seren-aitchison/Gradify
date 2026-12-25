@@ -1,6 +1,7 @@
 // Study path (#/path, #/path/<deck id>): the decks as tracks, and a deck's topics as a winding trail with a Continue callout.
 // One vertical rail; a node opens in place (one at a time) with what to do there. Built from the learner's own cards
 // (kit/learning/pathmap.js).
+import { pill } from "./today-focus.js";
 import { esc } from "../core/text.js";
 import { icon } from "../core/icons.js";
 import { topicProfiles } from "../learning/mastery.js";
@@ -35,7 +36,7 @@ export function nodeHtml(nd, i, p, docId) {
   const open = nd.state === "current", key = encodeURIComponent(nd.key), pid = `pm-n${i}`;
   const seen = p?.lastSeen ? new Date(p.lastSeen).toLocaleDateString("en-GB", { day: "numeric", month: "short" }) : "Not yet";
   return `<li class="pm-node pm-is-${nd.state}">
-    <button type="button" class="pm-head" aria-expanded="${open}" aria-controls="${pid}"><span class="pm-dot" style="--p:${nd.pct}" aria-hidden="true">${nd.state === "done" ? icon("check") : nd.state === "current" ? icon("play") : i + 1}</span><span class="pm-t">${esc(nd.topic)}<span class="sr-only">, ${STATE_WORDS[nd.state]}</span></span></button>
+    <button type="button" class="pm-head" aria-expanded="${open}" aria-controls="${pid}"><span class="pm-dot" style="--p:${nd.pct}" aria-hidden="true">${nd.state === "done" ? icon("check") : nd.state === "current" ? icon("play") : i + 1}</span><span class="pm-t">${esc(nd.topic)}<span class="sr-only">, ${STATE_WORDS[nd.state]}</span></span>${pill(nd.state === "done" ? (p?.due > 0 ? "review" : "done") : nd.state === "current" ? "progress" : p?.due > 0 ? "due" : "")}</button>
     <div class="pm-body" id="${pid}"><div class="pm-inner">
       <div class="pm-acts"><a class="btn btn-primary pp-btn" href="#/study/t:${key}">Drill</a><a class="btn btn-ghost pp-btn" href="#/topic/${key}">Open topic</a><a class="btn btn-ghost pp-btn" href="#/sheet/${encodeURIComponent(docId)}">Study sheet</a></div>
       <details class="pm-more"><summary>Details</summary><dl><div><dt>Mastery</dt><dd>${nd.pct}%</dd></div><div><dt>Cards</dt><dd>${nd.cards}</dd></div><div><dt>Level</dt><dd>${esc(LEVELS[p?.level]?.label || "Not started")}</dd></div><div><dt>Last practised</dt><dd>${seen}</dd></div></dl></details>

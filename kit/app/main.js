@@ -160,7 +160,7 @@ import { mountResourceActions } from "../ui/resource-actions.js";
 import { mistakes, mistakesByLesson, forget, retitle } from "../data/links.js";
 import { wireAccordion } from "../ui/disclosure.js";
 import { quickContext, QUICK_ALWAYS } from "./quick-context.js";
-import { recentDays, dotStripHtml, pickAlert } from "./today-focus.js";
+import { recentDays, weekDays, weekHtml, ringHtml, pill, pickAlert } from "./today-focus.js";
 import { resource, rid as makeRid } from "../core/resource.js";
 import { logEvent, history as activity } from "../ui/history.js";
 import { pickUp, switchTo, workspace } from "../ui/workspace.js";
@@ -284,7 +284,7 @@ subscribeState((kinds) => {
   if (!slot || !todayBlocks) return;   // Today isn't drawn (yet): its next drawing picks the tab up
   // the whole list again, from the same inputs as Today's own drawing, so one place is never offered twice and a
   // tile the other device's had stood in for comes back when it goes
-  slot.innerHTML = continueHtml(continueItems(contInputs(todayBlocks)), { appPath: location.pathname });
+  slot.innerHTML = continueHtml(continueItems(contInputs(todayBlocks)).filter((x) => x.kind !== "plan"), { appPath: location.pathname });
 });
 document.addEventListener("click", (e) => {
   const a = e.target.closest?.("a.ct-tile[data-ws]"); if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
@@ -1799,13 +1799,11 @@ async function renderToday() {
   // one alert above the fold, in order of what can't wait; the others are a tap away in the drawer
   const first = pickAlert(firstRun ? [] : [recoveryCardHtml(recoveryNow(X, reviews)), offerHtml(offerNow) || signalsHtml(sgNow), compassTime() ? compassCardHtml(X, reviews, insightNow) : "", sgNow?.oneThing ? oneThingHtml(M.prio?.items?.[0]) : ""]);
   view.innerHTML = `<section class="today">
-    <div class="today-head"><div><span class="kicker lo-kicker">${fmtDate(Date.now(), { weekday: "long", day: "numeric", month: "long" })}</span>
-      <h1>Today</h1>
-      <p class="sub lo-hello">${s.cards.length ? `${s.due.length ? `${n0(s.due.length)} ${s.due.length === 1 ? "card" : "cards"} due` : "Nothing due"} · ${store.mode === "cloud" ? "Synced to your account" : "Saved on this device"}` : "Add your first notes to begin."}</p></div></div>
+    ${todayHeadHtml(s, reviews)}
     ${resumeHtml(s)}
-    <div class="ct-slot" data-pane="overview">${continueHtml(continueItems(contInputs(todayBlocks = ahead.filter((b) => b.day === today()))), { appPath: location.pathname })}</div>
-    ${dotStripHtml(recentDays(s.byDay, reviews))}
     ${first.alert}
+    ${scheduleHtml(s, todayBlocks = ahead.filter((b) => b.day === today()))}
+    <div class="ct-slot" data-pane="overview">${continueHtml(continueItems(contInputs(todayBlocks)).filter((x) => x.kind !== "plan"), { appPath: location.pathname })}</div>
     ${firstRun ? welcomeHtml(profile.display_name) : ""}
     <div class="td-drawer">
       ${drawerFolder("loop", "Today's check-in", `${firstRun ? "" : dailyLoopHtml({ s, m: M, ahead, missedCards: missedLately(s.cards, reviews), accuracy: accuracyOf(reviews) })}${first.rest}
@@ -1842,13 +1840,36 @@ async function renderToday() {
   wireBoard(view, { ...apctx(), complete, chosen: boardIds, reviewOne, startTimer, reload: boardData }, boardD);
 }
 
-// Today's one action: the topic with the most cards due, by name
-function resumeHtml(s) {
-  if (!s.due.length) return "";
+// Today's head: the mastery ring and the date, this week, and three figures
+const shareMastered = (topics) => { const n = topics.reduce((a, t) => a + t.cards, 0); return n ? topics.reduce((a, t) => a + t.mastery * t.cards, 0) / n : 0; };
+function todayHeadHtml(s, reviews) {
+  const share = shareMastered(s.topics), now = Date.now(), recent = recentDays(s.byDay, reviews), active = recent.filter((d) => d.count).length;
+  const mastered = s.topics.filter((t) => t.level === "mastered").length, total = s.cards.length;
+  const metric = (href, label, num, fill) => `<a href="${href}">${ringHtml(fill)}<span class="td-num">${num}</span><small>${label}</small></a>`;
+  return `<header class="td-head"><a class="td-score" href="#/progress" aria-label="Mastery ${Math.round(share * 100)}%. Open progress">${ringHtml(share)}<span class="td-num" aria-hidden="true">${Math.round(share * 100)}</span></a>
+      <h1>${fmtDate(now, { day: "numeric", month: "short" })} <span>${fmtDate(now, { weekday: "long" })}</span></h1></header>
+    ${weekHtml(weekDays(s.byDay, reviews))}
+    ${total ? `<div class="td-trio">${metric("#/study", "Cards due", s.due.length, 1 - s.due.length / total)}${metric("#/path", "Mastered", `${mastered} / ${s.topics.length}`, s.topics.length ? mastered / s.topics.length : 0)}${metric("#/progress", "Days of 14", active, active / 14)}</div>` : `<p class="sub lo-hello">Add your first notes to begin.</p>`}`;
+}
+// the topics with cards due, most first
+function dueByTopic(s) {
   const due = new Map();
   for (const c of s.due) { const k = `${c.document_id}|${c.topic || "Cards"}`; due.set(k, (due.get(k) || 0) + 1); }
-  const top = [...due].sort((a, b) => b[1] - a[1])[0][0], t = s.topics.find((x) => x.key === top);
-  return `<a class="td-go" href="${t ? studyHref(t.key) : "#/study"}"><span>${t ? `Resume · ${esc(t.topic)}` : "Review what's due"}</span><span aria-hidden="true">→</span></a>`;
+  return [...due].sort((a, b) => b[1] - a[1]).map(([k, n]) => ({ n, t: s.topics.find((x) => x.key === k) }));
+}
+// Today's one action: the topic with the most cards due, by name
+function resumeHtml(s) {
+  const top = dueByTopic(s)[0];
+  if (!top) return "";
+  const { t, n } = top;
+  return `<a class="td-hero" href="${t ? studyHref(t.key) : "#/study"}">${pill("due")}<b>${t ? esc(t.topic) : "Your due cards"}</b><span class="td-num">${n} ${n === 1 ? "card" : "cards"}${t ? ` · ${Math.round(t.mastery * 100)}%` : ""}</span><span class="td-go">${t ? `Resume · ${esc(t.topic)}` : "Review what's due"}</span></a>`;
+}
+// the day in order: today's plan blocks by time, then the other topics with cards due
+function scheduleHtml(s, blocks) {
+  const at = (m) => `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
+  const rows = [...blocks].sort((a, b) => a.start_min - b.start_min).map((b) => `<li><a href="#/plan"><span>${esc(b.title)}</span>${b.done ? pill("done") : ""}<time>${at(b.start_min)}</time></a></li>`)
+    .concat(dueByTopic(s).slice(1, 4).filter((x) => x.t).map(({ t, n }) => `<li><a href="${studyHref(t.key)}"><span>${esc(t.topic)}</span>${pill("due")}<time>${n}</time></a></li>`));
+  return rows.length ? `<section class="td-time" aria-label="Today's schedule"><h2 class="lo-h">Schedule</h2><ol>${rows.join("")}</ol></section>` : "";
 }
 
 // ---------- LifeOS: across every Gradify site ----------
