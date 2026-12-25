@@ -45,6 +45,11 @@ Deno.serve(async (req) => {
       const portal = await stripe(secret, "POST", "/billing_portal/sessions", { customer: sub.stripe_customer_id, return_url: returnUrl(SITE, back) });
       return json(req, { url: portal.url, alreadySubscribed: current });
     }
+    // already paying through the App Store or Google Play (no Stripe customer): one subscription per account, so never start a second one here
+    if (current && current !== "free" && !sub?.stripe_customer_id) {
+      const via = sub?.store === "google" ? "Google Play" : "the App Store";
+      return json(req, { error: `Your plan is already active through ${via}. Manage or change it there; it works on the website too, so there's nothing to buy twice.`, alreadySubscribed: current, viaStore: true }, 409);
+    }
     if (!mayBuy(user.email, env, plan)) return json(req, { error: plan === "pro" ? "Gradify Ultra opens when Gradify AI launches. Gradify Pro has everything else." : "Gradify Pro isn't on sale yet.", notOnSale: true }, 403);
     // monthly, or yearly when a yearly price is set (priceFor refuses an interval without its price)
     const interval = body.interval === "year" ? "year" : "month";

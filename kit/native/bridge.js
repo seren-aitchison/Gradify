@@ -1,6 +1,8 @@
+import { wireFeel, shortcutHash } from "./feel.js";
 import { available as purchasesOn } from "./purchases.js";
 import { onOpen as onNotificationOpen } from "./push.js";
 import { install as installSpeech } from "./speech.js";
+import { isAuthReturn } from "./browser.js";
 // What the phone app can do that a web page can't, with a sensible fallback on the web, so every screen asks for the
 // same thing and the app and the website behave alike. Capacitor plugins are used when they're there (the wrapper adds
 // @capacitor/haptics, @capacitor/share, @capacitor/status-bar, @capacitor/keyboard); nothing here needs them.
@@ -34,6 +36,29 @@ export async function share({ title = "", text = "", url = "", file = null } = {
     if (nav?.share) { await nav.share({ title, text, url }); return "shared"; }
   } catch (e) { if (e?.name === "AbortError" || /cancel/i.test(e?.message || "")) return "cancelled"; }
   return "unsupported";
+}
+
+/** "Print": a page of the site's own making (an exam paper, a class poster, a planner insert) shown for printing or saving.
+ *  On the website it opens in a new window and the print dialog. A phone web view has neither (no second window, no print dialog),
+ *  so in the app the page opens full screen with a "Share or save" button: the phone's share sheet then offers Save to Files,
+ *  AirDrop, Mail and, on iPhone, Print. `html` is a whole document or just a body. */
+export function printHtml(html, { title = "Gradify", doc = globalThis.document } = {}) {
+  const page = /<html[\s>]/i.test(html) ? html : `<!doctype html><meta charset="utf-8"><title>${String(title).replace(/[<&]/g, " ")}</title><body style="font:16px/1.5 system-ui;max-width:720px;margin:24px auto;padding:0 16px">${html}`;
+  if (!native()) { const w = globalThis.open?.("", "_blank"); if (!w) return false; w.document.write(page); w.document.close(); w.print(); return true; }
+  doc.querySelector(".pv-sheet")?.remove();
+  const sheet = doc.createElement("div"); sheet.className = "pv-sheet"; sheet.setAttribute("role", "dialog"); sheet.setAttribute("aria-label", title);
+  const bar = doc.createElement("div"); bar.className = "pv-bar";
+  const close = doc.createElement("button"); close.type = "button"; close.className = "pv-close"; close.textContent = "Close";
+  const name = doc.createElement("b"); name.textContent = title;
+  const send = doc.createElement("button"); send.type = "button"; send.className = "pv-share"; send.textContent = "Share or save";
+  const frame = doc.createElement("iframe"); frame.className = "pv-frame"; frame.setAttribute("title", title); frame.srcdoc = page;
+  close.addEventListener("click", () => sheet.remove());
+  send.addEventListener("click", async () => {
+    const file = new File([page], `${String(title).replace(/[^\w -]+/g, "").trim().replace(/\s+/g, "-").toLowerCase() || "gradify"}.html`, { type: "text/html" });
+    await share({ title, file });
+  });
+  bar.append(close, name, send); sheet.append(bar, frame); doc.body.append(sheet);
+  return true;
 }
 
 /** keep the screen on while something is running (a live quiz on the board, a timed mock); returns a release function */
@@ -72,7 +97,7 @@ export async function saveDownload(a) {
 let wired = false;
 /** the page behaves like an app: downloads, links to the website and links from outside all stay in the app */
 function wireNative() {
-  if (wired) return; wired = true; trackBlobs(); installSpeech();
+  if (wired) return; wired = true; trackBlobs(); installSpeech(); wireFeel();
   const click = HTMLAnchorElement.prototype.click;
   HTMLAnchorElement.prototype.click = function () {   // the site's ~20 export buttons make an <a download> and click it
     if (this.hasAttribute("download") && /^(blob|data):/.test(this.href)) { saveDownload(this).then((ok) => { if (!ok) click.call(this); }); return; }
@@ -87,18 +112,46 @@ function wireNative() {
     if (local !== null && !a.target) { e.preventDefault(); location.assign(local); }
   }, true);
   // a getgradify.com link opened from outside (a sign-in email, a class invite) arrives as a universal link: show it here
-  plug("App")?.addListener?.("appUrlOpen", ({ url }) => { const l = localPath(url); if (l !== null) location.assign(l); });
+  plug("App")?.addListener?.("appUrlOpen", ({ url }) => {
+    if (isAuthReturn(url)) { globalThis.__gradifyOauthUrl = url; document.dispatchEvent(new CustomEvent("gradify:oauth", { detail: { url } })); return; }   // back from Google or Microsoft: the store finishes the sign-in
+    const quick = shortcutHash(url); if (quick) { location.hash = quick; return; }   // a Home Screen quick action
+    const l = localPath(url); if (l !== null) location.assign(l);
+  });
   // a tap on a notification (kit/native/push.js) goes to the page it names
   onNotificationOpen((url) => { const l = localPath(url) ?? (/^\/[^/]/.test(url) ? appPath(url) : null); if (l !== null) location.assign(l); });
 }
 
+/** A website page inside the app (pricing, subjects, a course) is shown with an app's top bar: back, and the page's title. The website's own header and footer are hidden by CSS (kit/styles/base.css). */
+export function nativeBar(doc = document) {
+  if (doc.querySelector(".native-bar") || !doc.querySelector(".hub-bar")) return false;
+  const bar = doc.createElement("div"); bar.className = "native-bar";
+  const back = doc.createElement("button"); back.type = "button"; back.className = "nb-back"; back.setAttribute("aria-label", "Back");
+  back.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>';
+  back.addEventListener("click", () => { if (globalThis.history?.length > 1) globalThis.history.back(); else globalThis.location.assign("/app.html#/today"); });
+  const title = doc.createElement("div"); title.className = "nb-title";
+  title.textContent = (doc.querySelector("main h1")?.textContent || doc.title || "Gradify").replace(/\s+/g, " ").trim().split(/[.:|]/)[0].slice(0, 40);
+  if (doc.querySelector("main #plus-cta")) title.textContent = "Plans";
+  bar.append(back, title); doc.body.prepend(bar);
+  // each plan folds its long list behind a button, so the plans fit a phone
+  doc.querySelectorAll("main .plan").forEach((plan) => {
+    if (plan.querySelector(".plan-fold") || !plan.querySelector("ul")) return;
+    plan.classList.add("fold");
+    const b = doc.createElement("button"); b.type = "button"; b.className = "plan-fold"; b.textContent = "See everything included"; b.setAttribute("aria-expanded", "false");
+    b.addEventListener("click", () => { const open = plan.classList.toggle("open"); b.textContent = open ? "Show less" : "See everything included"; b.setAttribute("aria-expanded", String(open)); });
+    (plan.querySelector(".cta") ?? plan.lastElementChild).before(b);
+  });
+  return true;
+}
+
 /** the "app" look: the page is told it's in the app (the CSS hides website-only chrome, adds safe-area padding) */
-export function markNative() { if (native()) { document.documentElement.dataset.native = "1"; document.documentElement.dataset.platform = String(cap()?.getPlatform?.() || ""); if (purchasesOn()) document.documentElement.dataset.iap = "1"; wireNative(); const S = plug("StatusBar"); try { S?.setStyle?.({ style: "DARK" }); } catch { /* optional */ } } }
+export function markNative() { if (native()) { document.documentElement.dataset.native = "1"; document.documentElement.dataset.platform = String(cap()?.getPlatform?.() || ""); if (purchasesOn()) document.documentElement.dataset.iap = "1"; wireNative(); try { nativeBar(); } catch { /* optional */ } const S = plug("StatusBar"); try { S?.setStyle?.({ style: "DARK" }); } catch { /* optional */ } } }
 
 /** Sign in with Apple, the phone's own sheet (App Store rule 4.8: offered wherever Google sign-in is). Resolves { idToken, nonce }
  *  for supabase.auth.signInWithIdToken, or null if the person cancelled. The nonce Apple signs is the SHA-256 of a random one;
  *  Supabase is given the random one and checks the two match, so a stolen token can't be replayed. Needs the AppleSignIn plugin
  *  (@capacitor-community/apple-sign-in, the community plugin); on the web it throws, because the web button isn't offered. */
+/** true in the iPhone app when the Apple plugin is there (everywhere else Apple goes through the browser window or the website redirect) */
+export const appleNative = () => native() && String(cap()?.getPlatform?.()) === "ios" && Boolean(plug("SignInWithApple"));
 export async function signInWithApple() {
   const A = plug("SignInWithApple");
   if (!native() || !A) throw new Error("Sign in with Apple is only available in the iPhone app.");

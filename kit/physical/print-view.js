@@ -1,3 +1,4 @@
+import { native, printHtml } from "../native/bridge.js";
 // "Print my planner pages": a small panel on the Plan screen. Reads the learner's own plan, builds the pages
 // (kit/physical/inserts.js) and prints them from a hidden frame, so nothing leaves the browser. Beside it, only while
 // PHYSICAL_INTEREST_ON is true, the "tell me if a planner or binder is made" form (no price, no pre-order, no date).
@@ -40,6 +41,7 @@ export function openPrintPanel(ctx) {
       blocks, today: ctx.today, pages, size: q("size").value, weeks: Number(q("weeks").value), includeCalendar: q("cal").checked,
       setup: setupOf({ site: ctx.profile?.site, subjects: ctx.subjects }, ctx.sites), dates: ctx.extraDates || [],
     });
+    if (native()) { printHtml(html, { title: "Planner pages" }); say("Your pages are ready: use Share or save to print or keep them as a file."); return; }
     const frame = document.createElement("iframe");
     frame.setAttribute("aria-hidden", "true"); frame.style.cssText = "position:fixed;width:0;height:0;border:0";
     frame.srcdoc = html;

@@ -27,6 +27,10 @@ export const podcast = (store, p) => call(store, "podcast", p);
 export const rewrite = (store, p) => call(store, "rewrite", p);
 export const gaps = (store, p) => call(store, "gaps", p);
 
+/** "Explain why": a short plain-language reason a flashcard's answer is right, from the card's own words (uses the notes assistant). */
+export const whyPrompt = (front, back) => ({ action: "custom", instruction: "In one plain sentence, say why this is the answer. Do not add facts that are not needed.", text: `Question: ${String(front).slice(0, 600)}\nAnswer: ${String(back).slice(0, 600)}` });
+export async function explainWhy(store, front, back) { const r = await rewrite(store, whyPrompt(front, back)); return String(r?.text ?? "").trim(); }
+
 // ---------- no AI needed from here ----------
 /** Podcast turns for the browser's voices: A and B alternate, runs of short lines are merged so speech sounds natural. */
 export function speechTurns(turns, maxLen = 600) {
