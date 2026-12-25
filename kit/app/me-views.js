@@ -20,10 +20,10 @@ export async function renderMe(view, ctx) {
   view.innerHTML = `<section class="sup hub lg-page" aria-labelledby="me-h">
     <header class="hub-head"><span class="kicker">${icon("cap")}Me</span><h1 id="me-h">Progress and proof</h1></header>
     <dl class="hub-stats"><div><dt>Mastery</dt><dd>${n ? `${share}%` : "–"}</dd></div><div><dt>Topics mastered</dt><dd>${mastered}<small>/${topics.length}</small></dd></div><div><dt>Answers</dt><dd>${reviews.length}</dd></div></dl>
-    <div class="hub-rows">${row("#/progress", "Progress", "Your year and every topic", "trend")}${row("#/wallet", "Evidence wallet", "What you've earned, to check or share", "lock")}${row("#/id", "Gradify ID", "Connect with people you choose", "people")}</div>
+    <div class="hub-rows">${row("#/progress", "Progress", "Your year and every topic", "trend")}${row("#/wallet", "Evidence wallet", "What you've earned, to check or share", "lock")}${row("#/id", "Gradify ID", "Connect with people you choose", "people")}${row("#/account", "Settings", "Sign in, sync, plan and data", "cog")}</div>
     ${folder("proof", "Evidence and exports", row("#/qualifications", "Qualifications", "Your record, in one place", "cap") + row("#/bring", "Bring a credential", "Add one you already hold", "upload") + row("#/pass", "Offline pass", "Show a signed credential with no internet", "shield") + row("#/grades", "Grade tracker", "Current against goal", "star"))}
     ${folder("more", "Insights and history", row("#/insights", "Insights", "XP and plan blocks over time", "trend") + row("#/rank", "Rank and skills", "With the breakdown", "trophy") + row("#/history", "History", "Where you've been", "clock") + row("#/life", "Gradify Life", "Tasks, focus and the rest of your week", "sparkles"))}
-    ${folder("account", "Account and sync", row("#/account", "Settings", "Sign in, sync, plan and data", "cog") + row("#/prefs", "Study preferences", "How much, and which days", "clock"))}
+    ${folder("account", "Account and sync", row("#/prefs", "Study preferences", "How much, and which days", "clock") + row("/privacy.html", "Privacy", "What Gradify keeps, and your choices", "shield") + row("/terms.html", "Terms", "The terms of use", "checklist"))}
     ${off.length ? folder("soon", "Not switched on yet", off.map((x) => `<p class="hub-off"><b>${esc(x)}</b><small>Built, but not available. There's nothing to open yet.</small></p>`).join("")) : ""}
   </section>`;
   wireAccordion(view.querySelector(".hub"), { key: "meFolders" });

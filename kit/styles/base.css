@@ -1263,7 +1263,7 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 :root[data-theme="dark"]:not(#gl) .cx-chips button[aria-pressed="true"] { color: color-mix(in srgb, var(--g-accent) 55%, #fff); }
 
 /* ---------- Inside the phone app (kit/native/bridge.js sets data-native). Here, not in components.css: pricing.html and other site pages load only this file. ---------- */
-html[data-native] .install-sheet, html[data-native] [data-web-only], html[data-native]:not([data-iap]) [data-buy], html[data-native]:not([data-iap]) [data-manage] { display: none !important; }   /* Stripe is never used inside the app (App Store rule 3.1.1); the buttons come back, now buying in the store, once purchases are on (data-iap) */
+html[data-native] footer.hub-foot, html[data-native] .install-sheet, html[data-native] [data-web-only], html[data-native]:not([data-iap]) [data-buy], html[data-native]:not([data-iap]) [data-manage] { display: none !important; }   /* Stripe is never used inside the app (App Store rule 3.1.1); the buttons come back, now buying in the store, once purchases are on (data-iap) */
 html:not([data-iap]) [data-restore], html:not([data-iap]) [data-iap-only] { display: none !important; }
 html:not([data-native]) [data-native-only], html:not([data-platform="ios"]) [data-ios-only] { display: none !important; }   /* Sign in with Apple exists on iPhone only */
 html[data-native] body { -webkit-touch-callout: none; overscroll-behavior: none; max-width: 100%; }

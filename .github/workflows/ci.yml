@@ -171,6 +171,9 @@ jobs:
       - name: Lesson and onboarding accessibility (axe, keyboard)
         run: node scripts/a11y/learn.cjs --out lesson-a11y.json
 
+      - name: The website and the phone app match on the four destinations (tabs, safe areas, tap sizes)
+        run: node scripts/product/parity.cjs
+
       - name: Keep the results
         if: always()
         uses: actions/upload-artifact@v4

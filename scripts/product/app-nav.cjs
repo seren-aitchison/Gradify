@@ -10,9 +10,9 @@ const file = (p) => fs.statSync(p, { throwIfNoEntry: false })?.isFile() && p;
 const server = http.createServer((q, r) => { const p = path.join(ROOT, decodeURIComponent(new URL(q.url, "http://x").pathname)); const f = file(p) || file(path.join(p, "index.html")); if (!f) { r.writeHead(404); return r.end(); } r.writeHead(200, { "content-type": T[path.extname(f)] || "application/octet-stream" }); fs.createReadStream(f).pipe(r); });
 
 // what the app should offer: section → its screens (kept here independently of the code, so a lost screen fails)
-const EXPECT = { today: ["today", "plan", "goals"], learn: ["learning", "knowledge", "earth"], study: ["study", "revise", "tools", "ai"], library: ["notes", "library", "new", "community"], progress: ["progress", "intel"] };
+const EXPECT = { today: ["today", "plan"], path: ["path", "learning"], studio: ["tools", "study", "notes", "library", "new"], me: ["@me", "progress"] };
 // deep links that live inside a section: [hash, section, screen it belongs to]
-const DEEP = [["#/tools/audio", "study", "tools"], ["#/tools/convert", "study", "tools"], ["#/community/groups", "library", "community"], ["#/topic/x", "progress", "progress"], ["#/plan", "today", "plan"], ["#/account", null, "account"]];
+const DEEP = [["#/tools/audio", "studio", "tools"], ["#/tools/convert", "studio", "tools"], ["#/community/groups", "me", "community"], ["#/topic/x", "path", "path"], ["#/plan", "today", "plan"], ["#/account", null, "account"]];
 const SIZES = [["desktop", { viewport: { width: 1280, height: 860 } }], ["tablet", { viewport: { width: 1000, height: 800 } }], ["phone", { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true }]];
 
 (async () => {
@@ -44,17 +44,20 @@ const SIZES = [["desktop", { viewport: { width: 1280, height: 860 } }], ["tablet
       const marked = await p.evaluate(([scr, sec, mode]) => {
         const link = document.querySelector(`${mode === "desktop" ? ".lo-side" : ".sec-screens"} a[data-route="${scr}"]`);
         const tab = document.querySelector(`.tabbar a[data-section="${sec}"]`);
-        return { link: link?.getAttribute("aria-current"), tab: tab?.getAttribute("aria-current"), text: (document.querySelector("#view")?.innerText || "").trim().length };
+        return { link: link?.getAttribute("aria-current") , tab: tab?.getAttribute("aria-current"), text: (document.querySelector("#view")?.innerText || "").trim().length };
       }, [screen, section, mode]);
       const ok = (at === `#/${screen}` || at.startsWith(`#/${screen}/`)) && marked.text > 40 && marked.link === "page" && (mode === "desktop" || marked.tab === "true");
       check(`${mode}: ${section} → ${screen} in ${n} click${n > 1 ? "s" : ""}`, ok, `${at} · marked ${JSON.stringify(marked)}`);
       clicks[`${mode} ${screen}`] = n;
     }
-    // Settings: the account button in the top bar, everywhere (and the sidebar's last link on desktop)
+    // Settings: the account button in the top bar; on a phone, where that's hidden, a row on the Me tab
     await p.goto(`${B}/app.html#/today`); await p.waitForTimeout(900);
     const acct = p.locator('header a[href="#/account"]').filter({ visible: true }).first();
-    if (await acct.count()) { await acct.click(); await p.waitForTimeout(1200); }
-    check(`${mode}: Settings in 1 click (top-bar account button)`, new URL(p.url()).hash.startsWith("#/account"), new URL(p.url()).hash);
+    let taps = 1;
+    if (await acct.count()) await acct.click();
+    else { await p.locator('.tabbar a[data-section="me"]').click(); await p.waitForTimeout(1200); await p.locator('#view a.hub-row[href="#/account"]').click(); taps = 2; }
+    await p.waitForTimeout(1200);
+    check(`${mode}: Settings in ${taps} click${taps > 1 ? "s" : ""}`, new URL(p.url()).hash.startsWith("#/account"), new URL(p.url()).hash);
     for (const [hash, section, screen] of DEEP) {
       await p.goto(`${B}/app.html${hash}`); await p.waitForTimeout(1400);
       const m = await p.evaluate(([sec, scr, mode]) => ({

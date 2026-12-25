@@ -75,8 +75,8 @@ test("four tabs, one lit: a sidebar-only group sits under the first tab", async 
   assert.equal(tabOf("library", all), "library");
   assert.equal(tabOf("life", all), "today");
   assert.equal(tabOf(null, all), "today");
-  // no chips on a destination's own screen; elsewhere the everyday screens and the current one
-  assert.deepEqual(chipsFor(SECTIONS[1], "study"), []);
+  // the everyday screens and the current one, on every screen of the section
+  assert.deepEqual(chipsFor(SECTIONS[1], "study").map((x) => x[0]), ["study", "tools"]);
   assert.deepEqual(chipsFor(SECTIONS[1], "tools", new Set(["tools"])).map((x) => x[0]), ["study", "tools"]);
   assert.deepEqual(chipsFor(null, "account"), []);
 });

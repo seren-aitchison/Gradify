@@ -144,9 +144,9 @@ const P = "app";   // prefs scope
 export const tabSections = (sections) => sections.filter((s) => s[4]?.tab !== false).slice(0, 4);
 /** the one tab that is lit: the screen's section, or the first tab for a section kept to the sidebar (or for no section) */
 export const tabOf = (section, sections) => { const tabs = tabSections(sections); return (tabs.find(([id]) => id === section) || tabs[0])?.[0] ?? null; };
-/** the sibling screens shown as chips: none on a section's own first screen; elsewhere its everyday screens and this one */
+/** the sibling screens shown as chips: a section's everyday screens and this one, so each stays two taps away on a phone */
 export function chipsFor(section, screen, advanced = new Set()) {
-  if (!section || section[3][0][0] === screen) return [];
+  if (!section) return [];
   return section[3].filter(([r]) => r === screen || !advanced.has(r));
 }
 
