@@ -31,6 +31,16 @@ export const TRIAL_DAYS = 0;
 /** Gradify Pro's yearly price in pence, or null while there's no yearly price. Must match the Stripe price in the
  *  STRIPE_PRICE_PLUS_YEAR secret (docs/BILLING.md, "Yearly price"). */
 export const PLUS_YEAR_PENCE = null;
+/** Yearly billing, shown as a Monthly / Yearly switch on the pricing page: the yearly price in pence for each plan
+ *  (two months free). The Stripe prices STRIPE_PRICE_PLUS_YEAR and STRIPE_PRICE_PRO_YEAR must match these
+ *  (docs/BILLING.md, "Yearly prices"), and the stores need a yearly product each (docs/RELEASE.md). */
+export const YEAR_PRICES = { plus: 10000, pro: 15000 };
+export const YEARLY_ON = true;
+/** what paying yearly saves against twelve months, for a plan: { twelve, saved, percent, monthsFree } (pence) */
+export function yearlySaving(plan) {
+  const twelve = PLAN_PRICES[plan].month * 12, saved = twelve - YEAR_PRICES[plan];
+  return { twelve, saved, percent: Math.round((saved / twelve) * 100), monthsFree: Math.round(saved / PLAN_PRICES[plan].month) };
+}
 /** The trial this learner would get: none once they've subscribed before (the server checks the same). */
 export const trialFor = (row) => (TRIAL_DAYS > 0 && !row?.stripe_subscription_id ? TRIAL_DAYS : 0);
 
@@ -41,6 +51,7 @@ export const AI_ALLOWANCES = [
   { feature: "pack", label: "Study packs from your notes", one: "study pack from your notes", many: "study packs from your notes", free: 1, pro: 5 },
   { feature: "quiz", label: "AI-written quizzes", one: "AI-written quiz", many: "AI-written quizzes", free: 2, pro: 8 },
   { feature: "tools", label: "AI study tools: summaries, practice exams, exam prediction, podcasts", one: "AI study tool use", many: "AI study tool uses", free: 2, pro: 20 },
+  { feature: "food", label: "AI meal photo estimates", one: "AI meal photo estimate", many: "AI meal photo estimates", free: 3, pro: 60 },
 ];
 /** "1 study pack from your notes", "20 study packs from your notes" */
 export const uses = (a, n) => `${n} ${n === 1 ? a.one : a.many}`;
@@ -99,6 +110,7 @@ export function describePlan(row, now = Date.now()) {
 export const clientStore = (client) => ({
   mode: "cloud", db: client,
   async session() { return (await client.auth.getSession()).data.session; },
+  async user() { return (await client.auth.getSession()).data.session?.user ?? null; },   // buyInApp names the store account after this learner
   async refreshSession() { const { data, error } = await client.auth.refreshSession(); return error ? null : data.session; },
 });
 
@@ -125,7 +137,7 @@ const here = () => `${location.pathname}${location.hash || ""}`.replace(/^\/\//,
  *  opens with it applied when Stripe accepts it for this learner, and with "Add promotion code" otherwise.
  *  Resolves only on an error. */
 export async function startCheckout(store, plan = "plus", interval = "month", from = here(), promo = undefined) {
-  if (inApp()) return buyInApp(store, plan);   // in the phone app, subscriptions go through the App Store or Google Play, never Stripe
+  if (inApp()) return buyInApp(store, plan, interval);   // in the phone app, subscriptions go through the App Store or Google Play, never Stripe
   const { url } = await callFunction(store, "billing-checkout", { plan, interval, from, ...(promo ? { promo } : {}) }, { fallback: "Checkout couldn't be started. Please try again in a minute." });
   globalThis.gradifyConsent?.event("begin_checkout", { plan, billing_interval: interval, currency: "GBP" });   // Google Analytics, with consent (kit/core/consent.js)
   location.assign(url);
@@ -141,7 +153,7 @@ export async function openPortal(store, from = here()) {
 /** whether subscriptions can be bought in this app (the store keys are set and the plugin is there) */
 export const inAppPurchases = () => inApp() && iap.available();
 /** the store's own prices for the plans, { plus: "£9.99", pro: "£14.99" }, or {} on the website or when purchases are off */
-export const storePrices = () => (inAppPurchases() ? iap.prices().catch(() => ({})) : Promise.resolve({}));
+export const storePrices = (interval = "month") => (inAppPurchases() ? iap.prices(interval).catch(() => ({})) : Promise.resolve({}));
 
 async function identified(store) {
   const user = await store?.user?.().catch(() => null);
@@ -153,12 +165,12 @@ async function waitForPlan(store, plan, { tries = 15, every = 2000, sleep = (ms)
   for (let i = 0; i < tries; i++) { if (includes(planOf(await mySubscription(store).catch(() => null)), plan)) return true; await sleep(every); }
   return false;
 }
-async function buyInApp(store, plan) {
+async function buyInApp(store, plan, interval = "month") {
   if (!iap.available()) throw new Error(IN_APP_BILLING);
   await identified(store);
-  const r = await iap.purchase(plan);
+  const r = await iap.purchase(plan, interval);
   if (r.cancelled) throw Object.assign(new Error("No problem. You haven't been charged."), { cancelled: true });
-  globalThis.gradifyConsent?.event("begin_checkout", { plan, billing_interval: "month", currency: "store" });
+  globalThis.gradifyConsent?.event("begin_checkout", { plan, billing_interval: interval, currency: "store" });
   await waitForPlan(store, plan);
   location.reload();   // the page shows the plan the server now has (if the webhook is slow, it appears within a minute)
 }

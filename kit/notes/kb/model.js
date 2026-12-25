@@ -560,7 +560,7 @@ export function merge(a, b) {
 export function welcome(kb) {
   const d = create(kb, { text: "Welcome to Gradify Notes", doc: true });
   applyTemplate(kb, d.id, [
-    ["Every line is a bullet. Press Tab to indent, Shift+Tab to outdent, and / for everything else."],
+    [globalThis.matchMedia?.("(pointer: coarse)")?.matches ? "Every line is a bullet. Type / for everything else." : "Every line is a bullet. Press Tab to indent, Shift+Tab to outdent, and / for everything else."],
     ["Write a flashcard in the line itself", [
       ["Mitochondria >> the part of the cell where aerobic respiration releases energy as ATP"],
       ["Photosynthesis :: the process plants use to make glucose from carbon dioxide and water, using light"],

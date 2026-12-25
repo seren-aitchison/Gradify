@@ -1253,3 +1253,88 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 /* Active filter chip: the site colour as text, deepened (light) or lifted (dark) to clear 4.5:1 on its tint */
 :root:not([data-theme="dark"]):not(#gl) .cx-chips button[aria-pressed="true"] { color: color-mix(in srgb, var(--g-accent) 68%, #0d0d18); }
 :root[data-theme="dark"]:not(#gl) .cx-chips button[aria-pressed="true"] { color: color-mix(in srgb, var(--g-accent) 55%, #fff); }
+
+/* ---------- Inside the phone app (kit/native/bridge.js sets data-native). Here, not in components.css: pricing.html and other site pages load only this file. ---------- */
+html[data-native] .install-sheet, html[data-native] [data-web-only], html[data-native]:not([data-iap]) [data-buy], html[data-native]:not([data-iap]) [data-manage] { display: none !important; }   /* Stripe is never used inside the app (App Store rule 3.1.1); the buttons come back, now buying in the store, once purchases are on (data-iap) */
+html:not([data-iap]) [data-restore], html:not([data-iap]) [data-iap-only] { display: none !important; }
+html:not([data-native]) [data-native-only], html:not([data-platform="ios"]) [data-ios-only] { display: none !important; }   /* Sign in with Apple exists on iPhone only */
+html[data-native] body { -webkit-touch-callout: none; overscroll-behavior: none; max-width: 100%; }
+html[data-native] { padding-top: env(safe-area-inset-top); overflow-x: hidden; max-width: 100%; touch-action: pan-y; }   /* the page only moves up and down; a strip that scrolls sideways sets its own touch-action */
+/* The page fills the phone's width and the tab bar sits on the bottom edge (docs/APP-FEATURE-STATUS.md; checked on a real iPhone).
+   The strip over the notch hides whatever scrolls beneath it. */
+html[data-native]::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: env(safe-area-inset-top); background: var(--bg); z-index: 2147483000; pointer-events: none; }
+html[data-native] body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
+html[data-native] .tabbar { left: 0; right: 0; bottom: 0; border-radius: 0; border-width: 1px 0 0; padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); background: var(--panel-strong, var(--bg)); -webkit-backdrop-filter: none; backdrop-filter: none; }
+/* How it feels in the phone app: the system font, no grey tap flash, a small press-in on anything you tap, a frosted tab bar,
+   sheets that rise from the bottom, and a soft fade between screens. Everything stays still for people who ask for less motion. */
+html[data-native] { -webkit-tap-highlight-color: transparent; --sans: -apple-system, "SF Pro Text", system-ui, "Inter", sans-serif; }
+html[data-native] body { font-family: var(--sans); -webkit-user-select: none; user-select: none; }
+html[data-native] :is(input, textarea, [contenteditable], .selectable, pre, code, .sup p, article p) { -webkit-user-select: text; user-select: text; }
+html[data-native] :is(.btn, button, .tabbar a, .app-nav a, [role=tab], summary, .panel a) { transition: transform .12s ease, opacity .12s ease; touch-action: manipulation; }
+html[data-native] :is(.btn, button, .tabbar a, [role=tab]):active { transform: scale(.96); opacity: .88; }
+html[data-native] .tabbar { background: color-mix(in srgb, var(--bg) 72%, transparent); -webkit-backdrop-filter: saturate(1.8) blur(22px); backdrop-filter: saturate(1.8) blur(22px); }
+html[data-native] .tabbar a[aria-current="true"] { font-weight: 700; }
+html[data-native] dialog[open] { animation: gx-sheet-up .28s cubic-bezier(.2, .8, .2, 1); border-radius: 22px 22px 0 0; margin: auto auto 0; padding-top: 26px; position: fixed; }
+html[data-native] dialog[open]::before { content: ""; position: absolute; top: 9px; left: 50%; width: 38px; height: 5px; margin-left: -19px; border-radius: 9px; background: var(--line-strong); }
+html[data-native] dialog::backdrop { -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+html[data-native] #view.route-in { animation: gx-route-in .22s ease-out; }
+html[data-native]:not(#a):not(#b) :is(kbd, .kb-help-link) { display: none !important; }   /* keyboard shortcuts mean nothing on a phone */
+@media (max-width: 700px) {   /* the notes and flashcard screens, trimmed to what a phone needs: no browser-style tabs or breadcrumb row, sideways rows say they scroll */
+  html[data-native] :is(.gx-ws, nav.lo-crumbs) { display: none !important; }
+  html[data-native] :is(.sec-screens, .kb-navs) { -webkit-mask: linear-gradient(90deg, #000 calc(100% - 28px), transparent); mask: linear-gradient(90deg, #000 calc(100% - 28px), transparent); }
+  html[data-native] .kb-side { padding: 10px 12px; gap: 8px; }
+  html[data-native] .kb-side-foot { display: flex; flex-wrap: nowrap; gap: 14px; align-items: center; }
+  html[data-native] .kb-sync { display: none; }
+}
+@keyframes gx-sheet-up { from { transform: translateY(40px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes gx-route-in { from { opacity: .0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { html[data-native] *, html[data-native] #view.route-in, html[data-native] dialog[open] { animation: none !important; transition: none !important; } html[data-native] :is(.btn, button, .tabbar a):active { transform: none; } }
+@media (max-width: 700px) {
+  html[data-native] body.app-body .wrap.lo-shell { margin-inline: 0; width: 100%; max-width: none; }
+  html[data-native] body.app-body main#view { margin: 8px 0 0; padding: 10px 8px 24px; border-radius: 0; border-inline: 0; }
+  html[data-native] body.app-body #view .panel, html[data-native] body.app-body #view .glass.panel { padding-inline: 14px; }
+  html[data-native] body.app-body .app-bar { margin-inline: 8px; }
+}
+html[data-native] :is(.app-nav, .bi-tabs, .area-filter, .heat-scroll, .plan-goals, .studio-tabs, .os-rail, .path-tabs, .seg, .mine-heat, .co-heat, .cs-tablewrap, .cx-week, .cx-flow, .cx-heatwrap, .cx-books, nav.crumbs ol, #bubble-filter) { touch-action: pan-x pan-y; }
+/* the website's "Open Gradify" button is for people who are not in the app yet */
+html[data-native] .hub-open { display: none !important; }
+
+/* A website page opened inside the app gets an app's top bar (title and back) in place of the website's header and footer (kit/native/bridge.js adds .native-bar). */
+.native-bar, [data-noiap-only] { display: none; }
+html[data-native] .hub-bar, html[data-native] .hub-foot { display: none !important; }
+html[data-native] .native-bar { display: flex; align-items: center; gap: 4px; position: sticky; top: 0; z-index: 60; padding: 6px 8px; margin: 0 -2px 6px; background: var(--bar-bg, var(--bg)); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); border-bottom: 1px solid var(--line); }
+html[data-native] .native-bar .nb-back { flex: none; width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 12px; background: transparent; color: var(--fg); cursor: pointer; }
+html[data-native] .native-bar .nb-back svg { width: 22px; height: 22px; }
+html[data-native] .native-bar .nb-title { flex: 1; min-width: 0; margin-right: 44px; text-align: center; font: 700 17px/1.2 var(--sans); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* Subscriptions in the app: a compact list of plans, with no prices while the store's are not on (they replace the website's once purchases are on) */
+html[data-native]:not([data-iap]) [data-noiap-only] { display: block; }
+.app-soon { margin: 4px 0 14px; padding: 14px 16px; border-radius: 14px; border: 1px solid var(--line-strong); background: var(--panel); font: 500 14px/1.5 var(--sans); color: var(--mute); }
+.app-soon b { display: block; margin-bottom: 2px; color: var(--fg); font-size: 15px; }
+html[data-native] body:has(#plus-cta) .hero { padding: 10px 0 6px; text-align: left; }
+html[data-native] body:has(#plus-cta) .hero .badge, html[data-native] body:has(#plus-cta) .hero p { display: none; }
+html[data-native] body:has(#plus-cta) .hero h1 { font-size: 28px; line-height: 1.12; margin: 0; }
+html[data-native] body:has(#plus-cta) .plans { grid-template-columns: 1fr; gap: 14px; }
+html[data-native] body:has(#plus-cta) .plan { padding: 18px; gap: 12px; }
+html[data-native] body:has(#plus-cta) .plan-after .share-parent, html[data-native] body:has(#plus-cta) .plan-after .share-msg { display: none; }
+html[data-native] body:has(#plus-cta) section.more:not([data-iap-only]), html[data-native] body:has(#plus-cta) #season { display: none; }
+html[data-native]:not([data-iap]) .plan.plus .price, html[data-native]:not([data-iap]) #pro-plan .price, html[data-native]:not([data-iap]) .plan.plus .price-note, html[data-native]:not([data-iap]) #pro-plan .price-note { display: none; }
+html[data-native] body:has(#plus-cta) .plan.fold ul:not(.trust), html[data-native] body:has(#plus-cta) .plan.fold #plus-list { max-height: 9.5em; overflow: hidden; -webkit-mask-image: linear-gradient(#000 60%, transparent); mask-image: linear-gradient(#000 60%, transparent); }
+html[data-native] body:has(#plus-cta) .plan.fold.open ul:not(.trust), html[data-native] body:has(#plus-cta) .plan.fold.open #plus-list { max-height: none; -webkit-mask-image: none; mask-image: none; }
+.plan-fold { display: none; }
+html[data-native] body:has(#plus-cta) .plan-fold { display: inline-flex; align-self: flex-start; min-height: 40px; align-items: center; padding: 0 14px; border-radius: 12px; border: 1px solid var(--line-strong); background: transparent; color: var(--fg); font: 600 14px var(--sans); cursor: pointer; }
+
+/* A website's breadcrumb and "last updated" line aren't part of an app screen: the top bar's back arrow does that job */
+html[data-native] nav.crumbs, html[data-native] .hub-main > .updated, html[data-native] main > .updated { display: none; }
+/* Subject picker on a phone: two columns that never run past the screen edge; long names wrap */
+@media (max-width: 560px) { .sp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } :root .sp-opt { min-width: 0; padding-right: 36px; } .sp-opt, .sp-opt * { overflow-wrap: anywhere; } :root .sp-lv { grid-template-columns: 28px minmax(0, 1fr); gap: 8px; } }
+/* An icon with no size of its own from its surroundings is text-sized, never the full width of its card (a few cards, such as the exam line in
+   Your plan and the swipe entry on Today, left theirs unsized and drew it huge). :where keeps it weaker than every rule that does size one. */
+:where(svg.ico) { width: 1.15em; height: 1.15em; flex: none; vertical-align: -.2em; }
+
+/* "Print" in the phone apps: the page opens full screen with Share or save (printHtml in kit/native/bridge.js) */
+.pv-sheet { position: fixed; inset: 0; z-index: 2147483000; display: flex; flex-direction: column; background: var(--bg); color: var(--fg); padding-top: env(safe-area-inset-top); }
+.pv-bar { display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-bottom: 1px solid var(--line-strong); }
+.pv-bar b { flex: 1; text-align: center; font: 700 16px var(--sans); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pv-bar button { min-height: 44px; padding: 0 14px; border-radius: 12px; border: 1px solid var(--line-strong); background: transparent; color: var(--fg); font: 600 15px var(--sans); }
+.pv-bar .pv-share { background: var(--g-accent, #4641ff); border-color: transparent; color: var(--on-accent, var(--bg)); }
+.pv-frame { flex: 1; border: 0; width: 100%; background: var(--panel-strong); padding-bottom: env(safe-area-inset-bottom); }

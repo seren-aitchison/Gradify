@@ -1,3 +1,4 @@
+import { printHtml } from "../native/bridge.js";
 // Classes: #/classes (a teacher's classes: make one, share its code and link, set a flashcard set as a task, see who has
 // done it), #/class (a student's tasks) and #/class/join/<code>. Students need no account, only a nickname.
 // Teachers see nicknames and scores and nothing else; a student's token never leaves their device (kit/data/classes.js).
@@ -121,7 +122,7 @@ async function renderClass(view, c, api, id) {
     else if (rs && await ok("Remove this student?", "Their results go too.", "Remove")) { await api.removeStudent(rs.dataset.rmstu); renderClass(view, c, api, id); }
     else if (act === "newcode" && await ok("Get a new join code?", "The old code stops working. Students already in the class stay in it.", "New code")) { const r = await api.newCode(id); if (r?.ok) renderClass(view, c, api, id); }
     else if (act === "copy") navigator.clipboard?.writeText(joinLink(d.code));
-    else if (act === "poster") { const w = window.open("", "_blank"); if (w) { w.document.write(`<!doctype html><title>Join ${esc(d.name)}</title><body style="font:24px system-ui;text-align:center;padding:48px"><h1 style="font-size:54px;margin:0">${esc(d.name)}</h1><p>Scan the code, or go to<br><b>${esc(joinLink(d.code).replace(/^https?:\/\//, ""))}</b></p><div style="width:360px;margin:24px auto">${qrSvg(joinLink(d.code), { label: "QR code to join", size: 360 })}</div><p style="font:800 64px ui-monospace,monospace;letter-spacing:.12em">${esc(d.code)}</p><p style="color:#666">Pick a nickname. No account needed.</p>`); w.document.close(); w.print(); } }
+    else if (act === "poster") { printHtml(`<!doctype html><title>Join ${esc(d.name)}</title><body style="font:24px system-ui;text-align:center;padding:48px"><h1 style="font-size:54px;margin:0">${esc(d.name)}</h1><p>Scan the code, or go to<br><b>${esc(joinLink(d.code).replace(/^https?:\/\//, ""))}</b></p><div style="width:360px;margin:24px auto">${qrSvg(joinLink(d.code), { label: "QR code to join", size: 360 })}</div><p style="font:800 64px ui-monospace,monospace;letter-spacing:.12em">${esc(d.code)}</p><p style="color:#666">Pick a nickname. No account needed.</p>`, { title: `Join ${d.name}` }); }
     else if (act === "csv") import("../ui/quick-actions.js").then(({ download }) => download(`gradify-class-${d.code}.csv`, `\ufeff${dashboardCsv(d)}`, "text/csv"));
     else if (act === "archive" && await ok("Finish this class?", "Students will no longer be able to open it.", "Finish the class")) { await api.archive(id); location.hash = "#/classes"; }
   };

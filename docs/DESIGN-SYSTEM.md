@@ -32,6 +32,7 @@ used on one phrase per page at most.
 `.ds-eyebrow`, `.ds-hero`, `.ds-title`, `.ds-heading`, `.ds-lead`, `.ds-spectrum`, `.ds-actions`, `.ds-btn`
 (`.secondary`), `.ds-more` ("Learn more ›"), `.ds-tiles` / `.ds-tile`, `.ds-shot` (`.ds-zoom` opens up as it
 scrolls), `.ds-stats`, and `.ds-reveal` (a calm fade-up, `kit/ui/reveal.js`). Everything still for reduced motion.
+The "Continue with Google / Microsoft / Apple" buttons carry each provider's own mark from `kit/ui/provider-icons.js`, in one column of equal-width buttons.
 
 **Interface components** (same file, plain class names that work on any page, with or without `body.ds`):
 `.ds-header` (translucent sticky bar; on phones the links get their own scrolling row), `.ds-footer`, `.ds-card` /
@@ -412,3 +413,7 @@ progress the web syncs. That last one is what makes "start on a laptop, finish o
 - Drag-and-drop and bulk actions exist for pins only, not for flashcards or notes in the study app.
 - The study app (`kit/app/`) uses the shared toast; its other screens don't use the shared modals, tabs and empty
   states yet.
+
+## Liquid Glass utilities (kit/app/app.css)
+
+One shared pass for the flashcard review, Life, tasks and the study screens: `.lg-page` (any `.life-page` too) sets the tokens and a soft spectrum wash, top-level `.panel` cards and `.lg-glass` become frosted glass with a fine **static** rainbow rim. `.lg-dense` (day timeline, study sheet) drops the blur and fades the wash. Only top-level cards are glass: never glass inside glass. `tests/glass.test.mjs` guards both.

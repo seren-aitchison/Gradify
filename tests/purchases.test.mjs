@@ -63,9 +63,19 @@ test("a subscription bought in a store reads as one: the plan shows, and billing
 });
 test("the pages are wired: gated buttons, a Restore button, store prices on the pricing page, and a warning before deleting with a store subscription", () => {
   const f = (p) => readFileSync(new URL(`../${p}`, import.meta.url), "utf8");
-  assert.match(f("kit/styles/components.css"), /html\[data-native\]:not\(\[data-iap\]\) \[data-buy\]/); assert.match(f("kit/styles/components.css"), /html:not\(\[data-iap\]\) \[data-restore\]/);
+  assert.match(f("kit/styles/base.css"), /html\[data-native\]:not\(\[data-iap\]\) \[data-buy\]/); assert.match(f("kit/styles/base.css"), /html:not\(\[data-iap\]\) \[data-restore\]/);
   assert.match(f("kit/native/bridge.js"), /dataset\.iap = "1"/);
-  const pr = f("pricing.html"); assert.match(pr, /storePrices\(\)\.then/); assert.match(pr, /id="restore-purchases"/); assert.match(pr, /if \(iap\) \{/); assert.match(pr, /esc\(price\)/);
+  const pr = f("pricing.html"); assert.match(pr, /storePrices\("month"\)/); assert.match(pr, /id="restore-purchases"/); assert.match(pr, /if \(iap\) \{/); assert.match(pr, /esc\(price\)/);
   const m = f("kit/app/main.js"); assert.match(m, /id="restore-purchases" data-restore/); assert.match(m, /does not cancel your/);
   assert.match(f("supabase/functions/billing-portal/index.ts"), /billed through/);
+});
+
+test("yearly packages: told apart from monthly, priced and bought by interval", () => {
+  assert.equal(iap.intervalOfPackage({ identifier: "$rc_annual", product: { identifier: "gradify_plus_yearly" } }), "year");
+  assert.equal(iap.intervalOfPackage({ identifier: "$rc_monthly", product: { identifier: "gradify_plus_monthly" } }), "month");
+  assert.equal(iap.planOfPackage({ identifier: "$rc_annual", product: { identifier: "gradify_pro_yearly" } }), "pro");
+});
+test("the pricing page has a Monthly / Yearly switch that changes the number and what the button buys", () => {
+  const h = readFileSync(new URL("../pricing.html", import.meta.url), "utf8");
+  assert.match(h, /id="bill-toggle"/); assert.match(h, /data-interval="\$\{billing\}"/); assert.match(h, /YEAR_PRICES\[plan\]/);
 });

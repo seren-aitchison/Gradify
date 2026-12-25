@@ -157,3 +157,7 @@ supabase functions deploy transcribe
 ```
 
 `TRANSCRIBE_MODEL` (default `whisper-1`) and `TRANSCRIBE_URL` (default OpenAI's transcription endpoint; any compatible one works) are optional. Run migration `20261231140000_transcribe.sql`: it counts seconds, and limits each learner to 30 minutes a day and everyone together to 100 hours a day. Worst case cost is therefore bounded by those two numbers times your provider's per-minute price. Only the sound is sent, for that request; Gradify stores neither the audio nor the text. Until it is switched on, learners are told to paste a transcript instead. Needs a Gradify sign-in.
+
+## Meal photo estimates ("food" allowance)
+
+The food log (`#/food`) has an **Estimate with AI** button. It sends one photo (720 px, JPEG) to the `meal` mode of the `study-tools` function, which returns a rough calorie and macro estimate for the learner to check and edit. Only when the learner taps it; the photo is used for that one request and is not stored or logged. It counts against its own allowance, `food` (Free 3, Pro 60 a month; `public.ai_limits`), on the model in `public.ai_feature_models` (Sonnet 5.5). Like every AI mode it is off until Gradify AI is switched on. Needs migration `20261231240000_meal_photo.sql` and a redeploy of `study-tools`. The prompt forbids any comment on bodies, weight or diet (`supabase/functions/_shared/meal.js`). Tests: `node --test tests/meal.test.mjs`.
