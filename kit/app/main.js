@@ -91,7 +91,8 @@ const { renderTempo } = lazyModule(() => import("./tempo-views.js"), ["renderTem
 const { renderGrades } = lazyModule(() => import("./grades-views.js"), ["renderGrades"]);
 const { renderSheet } = lazyModule(() => import("./sheet-views.js"), ["renderSheet"]);
 const { renderInsights, renderRank, renderPrefs } = lazyModule(() => import("./growth-views.js"), ["renderInsights", "renderRank", "renderPrefs"]);
-const { renderPath, renderTools } = lazyModule(() => import("./path-views.js"), ["renderPath", "renderTools"]);
+const { renderPath } = lazyModule(() => import("./path-views.js"), ["renderPath"]);
+const { renderMe } = lazyModule(() => import("./me-views.js"), ["renderMe"]);
 const { renderAsk } = lazyModule(() => import("./ask-views.js"), ["renderAsk"]);
 const { renderDay } = lazyModule(() => import("./day-views.js"), ["renderDay"]);
 const { renderPapers } = lazyModule(() => import("./papers-views.js"), ["renderPapers"]);
@@ -138,7 +139,7 @@ import { renderMy, MY_CHILD } from "./my-views.js";
 const $ = (s, el = document) => el.querySelector(s);
 import { esc } from "../core/text.js";
 import { mountAppNav, allScreens, appActions } from "./app-nav.js";
-import { mountQuickDock, startTimer } from "../ui/quick-dock.js";
+import { mountQuickDock, openQuick, startTimer } from "../ui/quick-dock.js";
 import { openModal } from "../ui/overlay.js";
 import { mountQuickKeys, setPageOps, deferredDelete, undoable, download, cardsCsv, fileName, mountMultiSelect, stopMultiSelect, saveMany, sendOrKeep, renameInPlace, feedbackDialog } from "../ui/quick-actions.js";
 import { LIFE_SCREENS } from "./life-routes.js";
@@ -158,6 +159,9 @@ import { toTrash } from "../data/organise.js";
 import { mountConnections } from "../ui/connections.js";
 import { mountResourceActions } from "../ui/resource-actions.js";
 import { mistakes, mistakesByLesson, forget, retitle } from "../data/links.js";
+import { wireAccordion } from "../ui/disclosure.js";
+import { quickContext, QUICK_ALWAYS } from "./quick-context.js";
+import { recentDays, dotStripHtml, pickAlert } from "./today-focus.js";
 import { resource, rid as makeRid } from "../core/resource.js";
 import { logEvent, history as activity } from "../ui/history.js";
 import { pickUp, switchTo, workspace } from "../ui/workspace.js";
@@ -222,29 +226,29 @@ async function stats() {
 }
 
 // ---------- LifeOS sections ----------
-// One navigation for every Gradify site's app, drawn here so the 33 app pages share it. Five sections, each a plain
-// group of the screens it holds, so every screen is one click from anywhere and nothing waits behind a "More":
-//   Today     what to do now and when        Learn     what you study from
-//   Study     what you practise with         Library   what you keep        Progress  how it's going
+// One navigation for every Gradify site's app, drawn here so the 33 app pages share it. Four destinations, the same
+// on the website and in the phone apps; every screen belongs to exactly one of them, so its tab is lit:
+//   Today     what to do now              Path      the mastery spine and what you learn from
+//   Studio    everything you make with    Me        progress, proof and your account
+// Gradify Life is a fifth group in the sidebar and drawer only (tab: false): on a phone's tab bar it sits under Today.
 // Settings sits on its own at the end (and behind the account button in the top bar). Every screen keeps its own URL.
 // [section id, label, icon, [[route, label, icon], …]]; a section opens its first screen
 const SECTIONS = [
-  ["today", "Today", "home", [["today", "Today", "home"], ["search", "Search", "search"], ...(MY_CHILD.test(SITE || "") ? [] : [["my", "MyGradify", "cap"]]), ["plan", "Smart Plan", "calendar"], ["day", "Day", "clock"], ["goals", "Path", "route"]]],
-  ["learn", "Learn", "cap", [["learning", "Courses", "cap"], ["curriculum", "My curriculum", "book"], ["knowledge", "My Knowledge", "brain"], ["earth", "Earth", "globe"]]],
-  ["study", "Study", "layers", [["study", "Flashcards", "layers"], ["quick", "Quick tools", "grid"], ["path", "Study path", "book"], ["sheet", "Study sheet", "book"], ["ask", "Ask", "sparkles"], ["prefs", "Study preferences", "clock"], ["papers", "Past papers", "checklist"], ["revise", "Revision Centre", "checklist"], ["tools", "Tools", "forge"], ["ai", "Gradify AI", "bulb"]]],
-  ["library", "Library", "book", [["notes", "Notes", "feather"], ["library", "Your library", "book"], ["collections", "Collections", "board"], ["new", "Add notes", "upload"], ["community", "Community", "people"]]],
-  ["progress", "Progress", "trend", [["progress", "Progress", "trend"], ["grades", "Grade tracker", "star"], ["insights", "Insights", "trend"], ["rank", "Rank and skills", "trophy"], ["intel", "Intelligence", "sparkles"], ["history", "History", "clock"]]],
+  ["today", "Today", "home", [["today", "Today", "home"], ["plan", "Smart Plan", "calendar"], ["day", "Day", "clock"], ["search", "Search", "search"]]],
+  ["path", "Path", "route", [["path", "Path", "route"], ["learning", "Courses", "cap"], ["curriculum", "My curriculum", "book"], ["goals", "Goals", "star"], ["knowledge", "My Knowledge", "brain"], ["earth", "Earth", "globe"]]],
+  ["studio", "Studio", "forge", [["tools", "Studio", "forge"], ["study", "Flashcards", "layers"], ["notes", "Notes", "feather"], ["library", "Your library", "book"], ["new", "Add notes", "upload"], ["sheet", "Study sheet", "book"], ["papers", "Past papers", "checklist"], ["revise", "Revision Centre", "checklist"], ["ask", "Ask", "sparkles"], ["ai", "Gradify AI", "bulb"], ["collections", "Collections", "board"]]],
+  ["me", "Me", "cap", [["@me", "Me", "cap"], ["progress", "Progress", "trend"], ...(MY_CHILD.test(SITE || "") ? [] : [["my", "MyGradify", "cap"]]), ["wallet", "Evidence wallet", "lock"], ["grades", "Grade tracker", "star"], ["insights", "Insights", "trend"], ["rank", "Rank and skills", "trophy"], ["intel", "Intelligence", "sparkles"], ["history", "History", "clock"], ["community", "Community", "people"], ["prefs", "Study preferences", "clock"]]],
   // Gradify Life: the rest of a life in the same plan (kit/app/life-views.js, docs/product/LIFEOS.md)
   ["life", "Life", "sparkles", [["life", "Life", "home"], ["lifeinbox", "Life inbox", "upload"], ["lifetasks", "Tasks", "checklist"], ["lifesearch", "Search", "search"], ["lifereview", "Weekly review", "checklist"], ["focus", "Focus", "clock"], ["lifeanalytics", "Analytics", "trend"],
     ["balance", "Reality check", "scales"], ["timeline", "Timeline", "route"], ["graph", "Connections", "share"], ["journal", "Journal", "feather"], ["decisions", "Decisions", "scales"],
-    ["future", "Future self", "star"], ["seasons", "Seasons", "leaf"], ["automations", "Automations", "forge"], ["vault", "Emergency vault", "lock"], ["lifeprivacy", "Life privacy", "shield"], ["lifeshared", "Shared spaces", "people"], ["lifesecurity", "Life security", "lock"], ["lifesettings", "Life settings", "cog"]]],
+    ["future", "Future self", "star"], ["seasons", "Seasons", "leaf"], ["automations", "Automations", "forge"], ["vault", "Emergency vault", "lock"], ["lifeprivacy", "Life privacy", "shield"], ["lifeshared", "Shared spaces", "people"], ["lifesecurity", "Life security", "lock"], ["lifesettings", "Life settings", "cog"]], { tab: false }],
 ];
 const SETTINGS = ["account", "Settings", "cog"];
 // progressive disclosure: these wait behind each section's "N more" in the sidebar until the learner opens the extras
 // or uses one, then stay (kit/app/app-nav.js). The rest are what most learners need most days.
-const ADVANCED = new Set(["my", "goals", "curriculum", "knowledge", "earth", "community", "intel", "history", "balance", "timeline", "graph", "journal", "decisions", "future", "seasons", "automations", "vault", "lifeprivacy", "lifeanalytics", "lifesecurity", "lifesettings", "lifeshared"]);
+const ADVANCED = new Set(["day", "search", "curriculum", "goals", "knowledge", "earth", "sheet", "papers", "revise", "ask", "ai", "collections", "my", "wallet", "grades", "insights", "rank", "intel", "history", "community", "prefs", "balance", "timeline", "graph", "journal", "decisions", "future", "seasons", "automations", "vault", "lifeprivacy", "lifeanalytics", "lifesecurity", "lifesettings", "lifeshared"]);
 // screens that belong to another screen's place in the navigation (a pack lives in your library, a topic in Progress)
-const SCREEN_OF = { academic: "my", deck: "library", import: "library", jot: "notes", topic: "progress", goal: "goals", session: "study", lifesetup: "life" };
+const SCREEN_OF = { me: "@me", academic: "my", deck: "library", import: "library", jot: "notes", topic: "path", goal: "goals", session: "study", lifesetup: "life", explainback: "tools", id: "@me", qualifications: "@me", bring: "@me", request: "@me", chapter: "@me", pass: "@me", cards: "@me" };
 const screenOf = (route) => SCREEN_OF[route] || route;
 const sectionOf = (route) => SECTIONS.find(([, , , screens]) => screens.some(([r]) => r === screenOf(route)))?.[0] || null;
 const screenLabel = (route) => (route === "account" ? SETTINGS[1] : SECTIONS.flatMap(([, , , x]) => x).find(([r]) => r === screenOf(route))?.[1]) || "";
@@ -262,7 +266,7 @@ function markLocks() {
 // ⌘K search: kit/app/app-nav.js
 const appNav = mountAppNav({ sections: SECTIONS, settings: SETTINGS, screenOf, sectionOf, icon, haptic, appName: SITE || "Gradify", afterPaint: () => markLocks(), advanced: ADVANCED, store: async () => store });
 // the floating quick tools: a timer that keeps running between screens, a quick note, capture and search
-mountQuickDock({ app: location.pathname, store: async () => store });
+mountQuickDock({ app: location.pathname, store: async () => store, context: () => ({ ...quickContext(location.hash), always: QUICK_ALWAYS }) });
 // "From your phone" on Today: the workspace tab opens at the same point on the page it was at on the other device
 // and when the other device's tabs arrive after Today has drawn (the first sync after opening), Today shows them. Only
 // that tile changes, in place and at once: nothing waits on data, so it can't land on a screen opened meanwhile
@@ -328,7 +332,7 @@ const routes = { invite: renderInvite, library: renderLibraryRoute, review: rend
   day: (a) => renderSupport((v, c) => renderDay(v, c, a)),
   ask: () => renderSupport(renderAsk),
   // study path (a deck as a winding trail) and the quick tools launcher (kit/app/path-views.js)
-  path: (a) => renderSupport((v, c) => renderPath(v, c, a)), quick: () => renderSupport(renderTools),
+  path: (a) => renderSupport((v, c) => renderPath(v, c, a)), "@me": () => renderSupport(renderMe), me: () => renderSupport(renderMe),
   // insights, rank and skills, study preferences (kit/app/growth-views.js)
   insights: () => renderSupport(renderInsights), rank: (a) => renderSupport((v, c) => renderRank(v, c, a)), prefs: () => renderSupport(renderPrefs),
   // study sheet: a deck as one short numbered sheet, with study mode and Listen (kit/app/sheet-views.js)
@@ -349,7 +353,6 @@ const routes = { invite: renderInvite, library: renderLibraryRoute, review: rend
 // one matching the tab's selectors; anything else (the page's heading) shows on every tab. The tab a learner was on
 // is remembered for each section during the visit.
 const SECTION_TABS = {
-  today: [["overview", "Overview", ".cp-welcome, .notify-ask, .ap-brief, .ap-catch, .i-resched, .i-next"], ["widgets", "Widgets", ".board"]],
   intel: [["overview", "Overview", ".intel-strip"], ["readiness", "Readiness", ""], ["free", "Free time", ""], ["evidence", "Concepts", ""], ["cards", "Card coach", ""], ["learning", "How you study", ""], ["control", "Controls", ""], ["log", "Activity", ""]],
   plan: [["day", "Day", ".ap-catch, .i-resched, .i-dayplan"], ["tell", "Tell Gradify", ".ap-tell"], ["week", "Calendar", "h2.lo-h, .add-block, .pc"], ["month", "Coming up", ".cal-top"], ["calendars", "Calendars", ".cal-sync"]],
   revise: [["queue", "Queue", ".seg-chips, .r-list, .revise-page > article.panel:not([data-pane])"], ["breakdown", "Break it down", ""], ["ease", "Ease off", ""]],
@@ -475,6 +478,7 @@ function stageFor(seq) {
     has(_, k) { return k in at(); },
   });
 }
+let lastScreen = "";   // the screen under the quick-tools sheet
 async function route() {
   // every navigation gets a number: work started for an earlier screen (a slow Life render) checks it before writing
   globalThis.__gradifyRoute = (globalThis.__gradifyRoute || 0) + 1;
@@ -496,6 +500,14 @@ async function route() {
   // app.html guessed before the first paint whether set-up or the welcome opens (html.onb hides the bars): any other
   // screen shows them
   if (name !== "welcome" && name !== "start") document.documentElement.classList.remove("onb");
+  // #/quick is a sheet, not a screen: it opens over wherever the learner was (which keeps its tab), and the address goes back
+  if (name === "quick") {
+    history.replaceState(null, "", lastScreen || "#/today");
+    if (!lastScreen) await route();
+    openQuick();
+    return;
+  }
+  lastScreen = location.hash || "#/today";
   appNav.markCurrent();
   // a Pro prompt belongs to the screen that opened it: leaving the screen closes it
   document.querySelector("dialog.plus-prompt")?.close();
@@ -1715,6 +1727,8 @@ function missedLately(cards, reviews, now = Date.now()) {
   return [...last].filter(([, v]) => v.again).sort((a, b) => b[1].t - a[1].t).map(([id]) => byId.get(id)).filter((c) => c && !c.suspended);
 }
 const accuracyOf = (reviews) => (reviews.length >= 10 ? reviews.filter((r) => r.rating !== "again").length / reviews.length : null);
+// a folder in Today's drawer, or nothing when there's nothing to put in it
+const drawerFolder = (id, title, html) => (html.trim() ? `<details class="hub-folder" data-acc="${id}"><summary>${title}</summary><div class="td-body">${html}</div></details>` : "");
 async function renderToday() {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
   const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
@@ -1784,34 +1798,36 @@ async function renderToday() {
   const offerNow = firstRun ? null : todayOffer(X, M), sgNow = firstRun ? null : (() => { try { return todaySignals(X, M, { taken: Boolean(offerNow) }); } catch (e) { console.warn("Signals", e); return null; } })();
   const frame = firstRun ? null : framing(Date.now(), { examIn });
   const insightNow = !firstRun && compassTime() ? insightFor(X, reviews) : null;
+  // one alert above the fold, in order of what can't wait; the others are a tap away in the drawer
+  const first = pickAlert(firstRun ? [] : [recoveryCardHtml(recoveryNow(X, reviews)), offerHtml(offerNow) || signalsHtml(sgNow), compassTime() ? compassCardHtml(X, reviews, insightNow) : "", sgNow?.oneThing ? oneThingHtml(M.prio?.items?.[0]) : ""]);
   view.innerHTML = `<section class="today">
     <div class="today-head"><div><span class="kicker lo-kicker">${icon("home")}Command Centre · ${fmtDate(Date.now(), { weekday: "long", day: "numeric", month: "long" })}</span>
       <h1>${hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"}${profile.display_name ? `, ${esc(profile.display_name)}` : ""} <span class="wave" aria-hidden="true">👋</span></h1>
       <p class="sub lo-hello">${s.cards.length ? `${n0(s.cards.length)} flashcards across ${n0(s.docs.length)} study ${s.docs.length === 1 ? "pack" : "packs"}${mo.n ? `<span class="g-pts"> · ${mo.n} of the last ${mo.of} days</span>` : ""}.` : "Nice to have you here."}</p>${frame ? `<p class="small muted lo-frame">${esc(frame)}</p>` : ""}</div>
       ${heroArt(firstRun ? "path" : mo.n ? "streak" : "cards", { cls: "today-art" })}</div>
     <div class="ct-slot" data-pane="overview">${continueHtml(continueItems(contInputs(todayBlocks = ahead.filter((b) => b.day === today()))), { appPath: location.pathname })}</div>
-    ${firstRun ? "" : dailyLoopHtml({ s, m: M, ahead, missedCards: missedLately(s.cards, reviews), accuracy: accuracyOf(reviews) })}
-    ${!firstRun && compassTime() ? compassCardHtml(X, reviews, insightNow) : ""}
-    ${firstRun ? "" : recoveryCardHtml(recoveryNow(X, reviews))}
-    ${sgNow?.oneThing ? oneThingHtml(M.prio?.items?.[0]) : ""}
-    ${offerHtml(offerNow) || signalsHtml(sgNow)}
-    ${sgNow?.microGoal ? microGoalHtml(sgNow.microGoal, sgNow.progress) : ""}
-    ${firstRun ? "" : `<a class="panel glass sw-entry" href="#/swipe">${icon("layers")}<span><b>Learn swipe</b><span class="small muted">10 quick items, then it stops. Every answer counts.</span></span></a>`}
-    ${microHtml(s)}
-    ${setupCardHtml(learnerOf(profile).welcome, welcomeCourse, { icon, esc })}
-    ${trialBannerHtml()}
-    ${examSeasonCardHtml()}
-    ${needsSetup(profile) ? setupNudgeHtml("Your goal and exam date in. A study plan out.") : ""}
-    <div id="ctx-ask"></div><div id="drafts-slot"></div><div id="paths-slot"></div>
+    ${dotStripHtml(recentDays(s.byDay, reviews))}
+    ${first.alert}
     ${firstRun ? welcomeHtml(profile.display_name) : ""}
-    ${ACCESS.has("calendar") ? notifyAskHtml(M) : ""}
-    ${ACCESS.has("intelligence") ? `${briefingHtml(M, { made: M.made || [] })}
-    ${catchUpHtml(M) || rescheduleHtml(M)}` : ""}
-    ${firstRun ? "" : nextHtml(M)}
-    ${firstRun ? "" : plannerHtml(M)}
-    ${boardHtml(boardD, boardIds)}
-    ${ACCESS.has("intelligence") ? "" : plusPanelHtml("intelligence", { pricing: PRICING, compact: true })}
+    <div class="td-drawer">
+      ${drawerFolder("loop", "Today's check-in", `${firstRun ? "" : dailyLoopHtml({ s, m: M, ahead, missedCards: missedLately(s.cards, reviews), accuracy: accuracyOf(reviews) })}${first.rest}
+        ${sgNow?.microGoal ? microGoalHtml(sgNow.microGoal, sgNow.progress) : ""}
+        ${firstRun ? "" : `<a class="panel glass sw-entry" href="#/swipe">${icon("layers")}<span><b>Learn swipe</b><span class="small muted">10 quick items, then it stops. Every answer counts.</span></span></a>`}
+        ${microHtml(s)}`)}
+      ${drawerFolder("plan", "Plan and next steps", `<div id="ctx-ask"></div><div id="drafts-slot"></div><div id="paths-slot"></div>
+        ${ACCESS.has("intelligence") ? `${briefingHtml(M, { made: M.made || [] })}${catchUpHtml(M) || rescheduleHtml(M)}` : ""}
+        ${firstRun ? "" : nextHtml(M)}
+        ${firstRun ? "" : plannerHtml(M)}`)}
+      ${drawerFolder("widgets", "Widgets", boardHtml(boardD, boardIds))}
+      ${drawerFolder("setup", "Set-up and offers", `${setupCardHtml(learnerOf(profile).welcome, welcomeCourse, { icon, esc })}
+        ${trialBannerHtml()}
+        ${examSeasonCardHtml()}
+        ${needsSetup(profile) ? setupNudgeHtml("Your goal and exam date in. A study plan out.") : ""}
+        ${ACCESS.has("calendar") ? notifyAskHtml(M) : ""}
+        ${ACCESS.has("intelligence") ? "" : plusPanelHtml("intelligence", { pricing: PRICING, compact: true })}`)}
+    </div>
   </section>`;
+  wireAccordion(view.querySelector(".td-drawer"), { scope: "today", key: "drawer" });
   contextAskInto(view.querySelector("#ctx-ask"), asked).catch(() => {}); draftsInto(view.querySelector("#drafts-slot")).catch(() => {});
   pathsPanel?.stop(); pathsPanel = pathwaysPanel(view.querySelector("#paths-slot"), { here: lastLessonCtx(), store: async () => store });
   wireDailyLoop(view, apctx()); haptic("home");

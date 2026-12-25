@@ -140,6 +140,16 @@ export function matchActions(list, raw) {
 // ---------- the page ----------
 const P = "app";   // prefs scope
 
+/** the sections that have a place in the phone's tab bar (at most four) */
+export const tabSections = (sections) => sections.filter((s) => s[4]?.tab !== false).slice(0, 4);
+/** the one tab that is lit: the screen's section, or the first tab for a section kept to the sidebar (or for no section) */
+export const tabOf = (section, sections) => { const tabs = tabSections(sections); return (tabs.find(([id]) => id === section) || tabs[0])?.[0] ?? null; };
+/** the sibling screens shown as chips: none on a section's own first screen; elsewhere its everyday screens and this one */
+export function chipsFor(section, screen, advanced = new Set()) {
+  if (!section || section[3][0][0] === screen) return [];
+  return section[3].filter(([r]) => r === screen || !advanced.has(r));
+}
+
 /** A row of chips that scrolls sideways: bring the current chip into view, and fade the edge(s) that have more, so a cut-off label reads as "scroll" */
 export function fadeRow(row) {
   const edge = () => { row.classList.toggle("more-left", row.scrollLeft > 4); row.classList.toggle("more-right", row.scrollLeft + row.clientWidth < row.scrollWidth - 4); };
@@ -217,8 +227,8 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
     side.querySelectorAll("a[data-route]").forEach((a) => a.setAttribute("aria-current", a.dataset.route === screen ? "page" : "false"));
     side.querySelectorAll("a[data-place]").forEach((a) => a.classList.toggle("on", a.dataset.place === at));
     document.querySelectorAll(".sec-screens a").forEach((a) => a.setAttribute("aria-current", a.dataset.route === screen ? "page" : "false"));
-    document.querySelectorAll(".tabbar a").forEach((a) => a.setAttribute("aria-current", String(a.dataset.section === section)));
-    document.querySelectorAll(".tabbar .tab-more-btn").forEach((b) => b.setAttribute("aria-current", String(![...document.querySelectorAll(".tabbar a[data-section]")].some((t) => t.dataset.section === section))));   // More is lit when the screen belongs to a section behind it
+    const tab = tabOf(section, sections);
+    document.querySelectorAll(".tabbar a").forEach((a) => a.setAttribute("aria-current", String(a.dataset.section === tab)));
     side.querySelectorAll(".lo-sec[data-section]").forEach((g) => {
       const mine = g.dataset.section === section;
       g.classList.toggle("open", mine);
@@ -235,8 +245,9 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
       row.addEventListener("click", (e) => { if (e.target.closest("a")) haptic("tap"); });
     }
     const sec = sections.find(([id]) => id === section), screen = screenOf(currentRoute());
-    row.hidden = !sec || sec[3].length < 2;
-    row.innerHTML = sec ? sec[3].map(([r, label]) => `<a class="chip" href="#/${r}" data-route="${r}" aria-current="${r === screen ? "page" : "false"}">${esc(label)}</a>`).join("") : "";
+    const list = chipsFor(sec, screen, advanced);
+    row.hidden = list.length < 2;
+    row.innerHTML = list.map(([r, label]) => `<a class="chip" href="#/${r}" data-route="${r}" aria-current="${r === screen ? "page" : "false"}">${esc(label)}</a>`).join("");
     fadeRow(row);
   }
 
@@ -425,23 +436,10 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
     { keys: "q", label: "Capture anything into Life", group: "Life", run: () => { const f = () => document.querySelector(".l-cap input")?.focus(); if (document.querySelector(".l-cap input")) { f(); return; } globalThis.__lifeFocusCapture = "#/lifeinbox"; location.hash = "#/lifeinbox"; } }, // the route focuses it when it's done
   ]);
 
-  // ----- phones and tablets: the five sections in the tab bar, each opening its first screen -----
-  // A tab bar holds five at most (Apple's guidance): the first four sections, then More for the rest and Settings.
+  // ----- phones and tablets: the four destinations in the tab bar, each opening its first screen -----
   for (const nav of document.querySelectorAll(".tabbar")) {
-    const tab = ([id, label, ic, list]) => `<a href="#/${list[0][0]}" data-section="${id}">${icon(ic)}<span>${esc(label)}</span></a>`;
-    const head = sections.slice(0, 4), rest = sections.slice(4);
-    nav.innerHTML = head.map(tab).join("") + (rest.length || settings
-      ? `<button type="button" class="tab-more-btn" data-section="more" aria-haspopup="true" aria-expanded="false">${icon("grid")}<span>More</span></button>
-         <div class="tab-more" hidden>${[...rest.map(([id, label, ic, list]) => [`#/${list[0][0]}`, label, ic]), ...(settings ? [[`#/${settings[0]}`, settings[1], settings[2]]] : [])].map(([h, l, ic]) => `<a href="${h}">${icon(ic)}<span>${esc(l)}</span></a>`).join("")}</div>` : "");
-    const more = nav.querySelector(".tab-more"), moreBtn = nav.querySelector(".tab-more-btn");
-    const setMore = (open) => { if (!more) return; more.hidden = !open; moreBtn.setAttribute("aria-expanded", String(open)); };
-    nav.addEventListener("click", (e) => {
-      if (e.target.closest("a, button")) haptic("tap");
-      if (e.target.closest(".tab-more-btn")) { setMore(more.hidden); return; }
-      if (e.target.closest(".tab-more a")) setMore(false);
-    });
-    document.addEventListener("click", (e) => { if (more && !more.hidden && !e.target.closest(".tabbar")) setMore(false); });
-    addEventListener("hashchange", () => setMore(false));
+    nav.innerHTML = tabSections(sections).map(([id, label, ic, list]) => `<a href="#/${list[0][0]}" data-section="${id}">${icon(ic)}<span>${esc(label)}</span></a>`).join("");
+    nav.addEventListener("click", (e) => { if (e.target.closest("a")) haptic("tap"); });
   }
 
   onPlacesChange(() => { paint(); paintCrumbs(lastTitle); });

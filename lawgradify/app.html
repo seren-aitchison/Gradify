@@ -107,6 +107,8 @@
   <link rel="modulepreload" href="../kit/ui/connections.js">
   <link rel="modulepreload" href="../kit/ui/resource-actions.js">
   <link rel="modulepreload" href="../kit/data/links.js">
+  <link rel="modulepreload" href="../kit/app/quick-context.js">
+  <link rel="modulepreload" href="../kit/app/today-focus.js">
   <link rel="modulepreload" href="../kit/core/resource.js">
   <link rel="modulepreload" href="../kit/ui/history.js">
   <link rel="modulepreload" href="../kit/ui/workspace.js">
@@ -170,6 +172,7 @@
   <link rel="modulepreload" href="../kit/intel/inbox.js">
   <link rel="modulepreload" href="../kit/intel/planner.js">
   <link rel="modulepreload" href="../kit/tools/search.js">
+  <link rel="modulepreload" href="../kit/learning/insights.js">
   <link rel="modulepreload" href="../kit/ui/resources.js">
   <link rel="modulepreload" href="../kit/ui/shelf.js">
   <link rel="modulepreload" href="../kit/intel/reflect.js">
@@ -214,12 +217,10 @@
     <main id="view" tabindex="-1"></main>
   </div>
   <nav class="tabbar" aria-label="App">
-    <a href="course/">Course</a>
-        <a href="#/today" data-route="today">Today</a>
-    <a href="#/study" data-route="study">Study</a>
-    <a href="#/notes" data-route="notes">Notes</a>
-    <a href="#/progress" data-route="progress">Progress</a>
-    <a href="#/plan" data-route="plan">Plan</a>
+    <a href="#/today" data-route="today">Today</a>
+    <a href="#/path" data-route="path">Path</a>
+    <a href="#/tools" data-route="tools">Studio</a>
+    <a href="#/@me" data-route="@me">Me</a>
   </nav>
   <div class="toast lg" id="toast" role="status" aria-live="polite" hidden></div>
 </body>

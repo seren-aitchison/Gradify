@@ -1,4 +1,4 @@
-// Study path: a deck's topics as a winding trail of nodes (done, current, next), and the decks as tracks with a stage count.
+// Study path: a deck's topics as a rail of nodes (done, current, next), and the decks as tracks with a stage count.
 // Built only from the learner's own cards and the mastery profiles already computed; nothing is locked, every node opens.
 // Tested in Node (tests/pathmap.test.mjs).
 export const DONE_AT = 0.8;
@@ -16,5 +16,3 @@ export function nodesOf(profiles = [], cards = [], docId) {
 export function tracksOf(profiles = [], cards = [], docs = []) {
   return docs.map((d) => { const n = nodesOf(profiles, cards, d.id); return { id: d.id, title: d.title, done: n.done, total: n.total, pct: n.total ? Math.round(n.nodes.reduce((a, x) => a + x.pct, 0) / n.total) : 0 }; }).filter((t) => t.total).sort((a, b) => (b.done < b.total) - (a.done < a.total) || b.pct - a.pct);
 }
-/** x position (0..1) of node i on a winding trail */
-export const swing = (i) => [0.5, 0.78, 0.5, 0.22][i % 4];

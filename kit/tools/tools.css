@@ -420,3 +420,9 @@
 .qz-opt.wrong b { color: #fff; border-color: transparent; background: linear-gradient(150deg, #ff7a8a, #e5484d); }
 :root[data-theme="dark"] .qz-opt b { color: color-mix(in srgb, var(--g-accent, #8b87ff) 40%, #fff); }
 :root[data-theme="dark"] .qz-opt:is(.right, .wrong) b { color: #fff; }
+
+/* the Studio's folders (styled in app.css with every hub) and its filter */
+.tl .hub-folder > .tl-grid { padding: var(--sp-1) 0 var(--sp-4); }
+.tl .tl-tile { min-height: 168px; }
+.tl-filter input { width: 100%; min-height: var(--tap); padding: 0 var(--sp-4); margin-bottom: var(--sp-3); border: var(--hairline); border-radius: var(--r-m); background: transparent; color: var(--fg); font: inherit; }
+.tl .tl-tile[hidden] { display: none; }

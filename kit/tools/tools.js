@@ -9,6 +9,7 @@
 //   #/tools/feed, quiz[/practice|timed|adaptive|bank], games                   practise (practise.js)
 // On Free each tool can be used 5 times (kit/data/limits.js), once Pro is on sale.
 import { esc } from "../core/text.js";
+import { wireAccordion } from "../ui/disclosure.js";
 import { searchLessons, loadLesson, factsOf, loadIndex } from "./search.js";
 import { decks, maps, connect, status } from "./store.js";
 import { gate, lockedHtml, toolUsage, limited, TOOLS } from "../data/limits.js";
@@ -27,14 +28,18 @@ export const factKey = (hit, f) => `${hit.c.slug}/${hit.lesson}/${f.id}`;
 const fmt = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 
 const TOOL_LIST = [
-  { id: "search", href: "#/tools/search", name: "Lesson search", g3d: "search find library explore", line: "Find any lesson on Gradify, in every subject, by its title, key terms or headings. Pick the facts you want." },
-  { id: "map", href: "#/tools/map/new", name: "Mind map creator", g3d: "map network branch idea", line: "Build your own mind map: toggle facts on from any lesson, then move, rename and add ideas of your own." },
-  { id: "cards", href: "#/tools/cards/new", name: "Flashcard creator", g3d: "cards layers notebook memory", line: "Type cards with >>, :: and {{cloze}}, add images, and review them with spaced repetition, as cards or inline." },
-  { id: "convert", href: "#/tools/convert", name: "Notes converter", g3d: "sparkles magic transform music", line: "Paste notes in any format and get a mind map, flashcards, a chant to say along to, or a cheatsheet." },
+  { id: "search", group: "learn", href: "#/tools/search", name: "Lesson search", g3d: "search find library explore", line: "Find any lesson on Gradify, in every subject, by its title, key terms or headings. Pick the facts you want." },
+  { id: "map", group: "make", href: "#/tools/map/new", name: "Mind map creator", g3d: "map network branch idea", line: "Build your own mind map: toggle facts on from any lesson, then move, rename and add ideas of your own." },
+  { id: "cards", group: "make", href: "#/tools/cards/new", name: "Flashcard creator", g3d: "cards layers notebook memory", line: "Type cards with >>, :: and {{cloze}}, add images, and review them with spaced repetition, as cards or inline." },
+  { id: "convert", group: "capture", href: "#/tools/convert", name: "Notes converter", g3d: "sparkles magic transform music", line: "Paste notes in any format and get a mind map, flashcards, a chant to say along to, or a cheatsheet." },
+  // ways in that are screens of their own, not limited tools
+  { id: "new", group: "capture", href: "#/new", name: "Add notes", g3d: "notebook feather pages", line: "A photo, PDF, text or an Anki deck: flashcards checked against what you wrote." },
+  { id: "explainback", group: "practise", href: "#/explainback", name: "Explain it back", g3d: "bell sound voice", line: "Explain a topic, teach a classmate or write a question, checked against your own notes." },
+  { id: "examtraps", group: "practise", href: "/exam-traps/", name: "Exam traps", g3d: "flame clock quiz", line: "The mistakes examiners see again and again, subject by subject." },
   // notes and creation
-  { id: "notebook", group: "create", href: "#/tools/notebook", name: "Notebook", g3d: "notebook feather pages", line: "Linked pages of your own notes, with templates. Any line can become a flashcard." },
-  { id: "handwriting", group: "create", href: "#/tools/handwriting", name: "Handwriting to text", g3d: "pencil write hand", line: "Write by hand on a phone or tablet, or upload a photo, and get searchable text." },
-  { id: "youtube", group: "create", href: "#/tools/youtube", name: "YouTube to notes", g3d: "video play share", line: "Paste a YouTube link: notes in chapters, flashcards, a mind map and a chat about the video." },
+  { id: "notebook", group: "make", href: "#/tools/notebook", name: "Notebook", g3d: "notebook feather pages", line: "Linked pages of your own notes, with templates. Any line can become a flashcard." },
+  { id: "handwriting", group: "capture", href: "#/tools/handwriting", name: "Handwriting to text", g3d: "pencil write hand", line: "Write by hand on a phone or tablet, or upload a photo, and get searchable text." },
+  { id: "youtube", group: "capture", href: "#/tools/youtube", name: "YouTube to notes", g3d: "video play share", line: "Paste a YouTube link: notes in chapters, flashcards, a mind map and a chat about the video." },
   // learn
   { id: "visualise", group: "learn", href: "#/tools/visualise", name: "Visualise", g3d: "atom molecule 3d", line: "Ask to see any concept: 3D molecules rendered in Blender, 3D models, simulations and computed diagrams." },
   { id: "explain", group: "learn", href: "#/tools/explain", name: "Explainer videos", g3d: "video film sparkles", line: "Any lesson, unit or your notes as a short narrated explainer video you can download." },
@@ -51,7 +56,8 @@ const TOOL_LIST = [
   // progress
   { id: "projects", group: "progress", href: "#/tools/projects", name: "Projects for XP", g3d: "briefcase project portfolio", line: "Real projects, step by step, for XP and a portfolio to show." },
 ];
-const GROUPS = [[undefined, "Make your own"], ["create", "Notes and creation"], ["learn", "Learn"], ["practise", "Practise"], ["progress", "Projects"]];
+// the folders, in the order a piece of work goes: get it in, make something of it, understand it, test yourself
+const GROUPS = [["capture", "Capture and convert"], ["make", "Make your own"], ["learn", "Understand"], ["practise", "Practise the exam"], ["progress", "Projects"]];
 
 /**
  * Draw the Tools screen for the current hash.
@@ -91,16 +97,37 @@ async function hub(view, ctx) {
   const lim = await limited(ctx.store);
   const ds = decks(), ms = maps();
   view.innerHTML = `<div class="tl">
-    <div class="deck-head"><div><span class="kicker lo-kicker">Tools</span><h1>Tools</h1><p class="sub">Make, learn, practise and build: every tool works with Gradify's lessons, your own flashcards or your own notes.</p><p class="tl-where">${whereHtml()}</p></div></div>
-    ${GROUPS.map(([g, label]) => `<h2 class="lo-h">${label}</h2><div class="tl-grid">${TOOL_LIST.filter((t) => t.group === g).map((t) => {
+    <div class="deck-head"><div><span class="kicker lo-kicker">Studio</span><h1>Studio</h1><p class="sub">Make, learn, practise and build: every tool works with Gradify's lessons, your own flashcards or your own notes.</p><p class="tl-where">${whereHtml()}</p></div></div>
+    <label class="tl-filter"><span class="sr-only">Find a tool</span><input type="search" placeholder="Find a tool" autocomplete="off"></label>
+    ${GROUPS.map(([g, label]) => `<details class="hub-folder" data-acc="${g}"><summary>${label}</summary><div class="tl-grid">${TOOL_LIST.filter((t) => t.group === g).map((t) => {
       const u = lim && TOOLS[t.id] ? toolUsage(t.id) : null;
       return `<a class="tl-tile panel glass" href="${t.href}"><span class="tl-ico" data-g3d="${esc(t.g3d)}" data-g3d-size="64" data-g3d-unique></span><b>${esc(t.name)}</b><span class="sub">${esc(t.line)}</span>${u ? `<span class="tl-left">${u.left ? `${fmt(u.left, "use", "uses")} left on Free` : "Free uses used: Pro for more"}</span>` : ""}<span class="go" aria-hidden="true">→</span></a>`;
-    }).join("")}</div>`).join("")}
+    }).join("")}</div></details>`).join("")}
+    <p class="sub tl-nomatch" hidden>No tool matches that.</p>
     ${ms.length || ds.length ? `<h2 class="lo-h">What you've made</h2><div class="tl-made">
       ${ms.map((m) => `<a class="tl-item panel glass" href="#/tools/map/${esc(m.id)}"><span class="tl-k">Mind map</span><b>${esc(m.title || "Untitled map")}</b><span class="sub">${fmt(countNodes(m.data?.nodeData) - 1, "idea", "ideas")}</span></a>`).join("")}
       ${ds.map((d) => `<a class="tl-item panel glass" href="#/tools/cards/${esc(d.id)}"><span class="tl-k">Flashcards</span><b>${esc(d.title || "Untitled deck")}</b><span class="sub">${esc(d.summary || "")}</span></a>`).join("")}
     </div>` : ""}
   </div>`;
+  wireAccordion(view.querySelector(".tl"), { scope: "studio", key: "folders", openFirst: true });
+  wireFilter(view.querySelector(".tl"));
+}
+// typing shows only the folders with a match, opened; clearing puts the folders back as they were
+function wireFilter(root) {
+  const input = root.querySelector(".tl-filter input"); if (!input) return;
+  const folders = [...root.querySelectorAll(".hub-folder")];
+  let before = null;
+  input.addEventListener("input", () => {
+    const q = input.value.trim().toLowerCase();
+    if (q) before ||= folders.map((f) => f.open);
+    folders.forEach((f, i) => {
+      let any = false;
+      f.querySelectorAll(".tl-tile").forEach((t) => { const hit = !q || t.textContent.toLowerCase().includes(q); t.hidden = !hit; any ||= hit; });
+      f.hidden = !any; f.open = q ? any : before?.[i] ?? f.open;
+    });
+    root.querySelector(".tl-nomatch").hidden = folders.some((f) => !f.hidden);
+    if (!q) before = null;
+  });
 }
 // where what you make is kept
 function whereHtml() {

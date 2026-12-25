@@ -10,6 +10,7 @@
 //   mountQuickDock({ app: "/app.html" })      startTimer(25, "Focus")      timerState()
 import { esc, ensureStyles, isMac } from "./store.js";
 import { uiIcon } from "./icons.js";
+import { icon } from "../core/icons.js";
 import { toast } from "./feedback.js";
 import { collections, createCollection, addToCollection } from "../data/links.js";
 import { resource } from "../core/resource.js";
@@ -58,13 +59,23 @@ export async function capture(text) {
 }
 
 // ---------- the dock ----------
-let dock = null, panel = null, tick = 0, app = "/app.html", store = null;
+let dock = null, panel = null, tick = 0, app = "/app.html", store = null, context = null;
 function openPanel(tab) {
   if (!dock) return;
   panel.hidden = false; dock.querySelector(".qd-b").setAttribute("aria-expanded", "true");
   show(tab);
 }
+/** open the sheet on what suits this screen (the #/quick address) */
+export function openQuick() { if (context) openPanel("go"); }
+// the screen's own actions first, then the ones that are the same everywhere (kit/app/quick-context.js)
+function paintGo() {
+  const el = panel?.querySelector('[data-qpane="go"]'); if (!el || !context) return;
+  const { title, actions, always = [] } = context();
+  const row = (x) => `<a class="qd-go" href="${esc(x.href)}">${icon(x.icon)}<span><b>${esc(x.label)}</b><small>${esc(x.sub)}</small></span></a>`;
+  el.innerHTML = `<p class="qd-sub">${esc(title)}</p>${actions.map(row).join("")}<div class="qd-always">${always.map(row).join("")}</div>`;
+}
 function show(tab) {
+  if (tab === "go") paintGo();
   panel.querySelectorAll("[data-qtab]").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.qtab === tab)));
   panel.querySelectorAll("[data-qpane]").forEach((p) => { p.hidden = p.dataset.qpane !== tab; });
   panel.dataset.tab = tab;
@@ -105,14 +116,15 @@ function watchScroll() {
     const y = scrollY, d = y - last; if (Math.abs(d) < 8) return;
     document.documentElement.classList.toggle("gx-scrolldown", d > 0 && y > 120); last = y; }); }, { passive: true });
 }
-export function mountQuickDock({ app: appPath = "/app.html", where = document.body, store: st = null } = {}) {
+export function mountQuickDock({ app: appPath = "/app.html", where = document.body, store: st = null, context: ctx = null } = {}) {
   if (dock) return dock;
   ensureStyles(); watchScroll();
-  app = appPath; store = st;
+  app = appPath; store = st; context = ctx;
   dock = document.createElement("div"); dock.className = "qd";
   dock.innerHTML = `<button type="button" class="qd-b" aria-haspopup="dialog" aria-expanded="false" aria-controls="qd-panel" title="Quick tools: create, timer, note, capture, search">${uiIcon("bolt")}<span class="sr-only">Quick tools</span><span class="qd-t" hidden></span></button>
     <div class="qd-p" id="qd-panel" role="dialog" aria-label="Quick tools" hidden>
-      <div class="qd-tabs" role="tablist">${[["new", "New"], ["timer", "Timer"], ["note", "Note"], ["capture", "Capture"], ["search", "More"]].map(([k, l]) => `<button type="button" role="tab" data-qtab="${k}" aria-selected="false">${l}</button>`).join("")}<button type="button" class="qd-x" data-qclose aria-label="Close">${uiIcon("close")}</button></div>
+      <div class="qd-tabs" role="tablist">${[...(context ? [["go", "Go"]] : []), ["new", "New"], ["timer", "Timer"], ["note", "Note"], ["capture", "Capture"], ["search", "More"]].map(([k, l]) => `<button type="button" role="tab" data-qtab="${k}" aria-selected="false">${l}</button>`).join("")}<button type="button" class="qd-x" data-qclose aria-label="Close">${uiIcon("close")}</button></div>
+      ${context ? `<div data-qpane="go" hidden></div>` : ""}
       <div data-qpane="new" hidden><div class="qd-new">${CREATE.filter(([id]) => id !== "task" || st).map(([id, label, ic]) => `<button type="button" data-qnew="${id}">${uiIcon(ic)}${esc(label)}</button>`).join("")}</div><p class="qd-sub">Or press <kbd>C</kbd> on any page.</p></div>
       <div data-qpane="timer" hidden></div>
       <form data-qpane="note" hidden><label class="sr-only" for="qd-note">A quick note</label><textarea id="qd-note" rows="3" placeholder="A thought, a question for later…" maxlength="2000"></textarea><div class="qd-row"><button class="cp-pill dark" type="submit">Add to today's notes</button><a class="qd-link" href="${esc(app)}#/notes/daily">Open today's notes</a></div></form>
@@ -122,8 +134,9 @@ export function mountQuickDock({ app: appPath = "/app.html", where = document.bo
   where.append(dock);
   panel = dock.querySelector(".qd-p");
   const close = (refocus) => { panel.hidden = true; dock.querySelector(".qd-b").setAttribute("aria-expanded", "false"); if (refocus) dock.querySelector(".qd-b").focus(); };
-  dock.querySelector(".qd-b").addEventListener("click", () => (panel.hidden ? openPanel(timerState() ? "timer" : panel.dataset.tab || "new") : close()));
+  dock.querySelector(".qd-b").addEventListener("click", () => (panel.hidden ? openPanel(timerState() ? "timer" : context ? "go" : panel.dataset.tab || "new") : close()));
   dock.addEventListener("click", (e) => {
+    if (e.target.closest(".qd-go")) { close(); return; }
     const tab = e.target.closest("[data-qtab]"); if (tab) { show(tab.dataset.qtab); return; }
     if (e.target.closest("[data-qclose]")) { close(true); return; }
     const st = e.target.closest("[data-qstart]"); if (st) { startTimer(Number(st.dataset.qstart), st.dataset.label); return; }

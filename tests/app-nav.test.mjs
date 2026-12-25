@@ -67,3 +67,16 @@ test("set-up screens are never a place in Recent", async () => {
   for (const h of ["#/welcome", "#/welcome/one", "#/start", "#/offer"]) assert.ok(SETUP.test(h), h);
   for (const h of ["#/today", "#/library", "#/new", "#/startup-ideas"]) assert.ok(!SETUP.test(h), h);
 });
+
+test("four tabs, one lit: a sidebar-only group sits under the first tab", async () => {
+  const { tabSections, tabOf, chipsFor } = await import("../kit/app/app-nav.js");
+  const all = [...SECTIONS, ["life", "Life", "sparkles", [["life", "Life", "home"]], { tab: false }]];
+  assert.deepEqual(tabSections(all).map((s) => s[0]), ["today", "study", "library", "progress"]);
+  assert.equal(tabOf("library", all), "library");
+  assert.equal(tabOf("life", all), "today");
+  assert.equal(tabOf(null, all), "today");
+  // no chips on a destination's own screen; elsewhere the everyday screens and the current one
+  assert.deepEqual(chipsFor(SECTIONS[1], "study"), []);
+  assert.deepEqual(chipsFor(SECTIONS[1], "tools", new Set(["tools"])).map((x) => x[0]), ["study", "tools"]);
+  assert.deepEqual(chipsFor(null, "account"), []);
+});
