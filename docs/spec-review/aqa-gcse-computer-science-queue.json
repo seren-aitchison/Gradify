@@ -1,0 +1,396 @@
+{
+  "framework": "aqa-gcse-computer-science",
+  "note": "Review of the 62 level-matched strong proposals for GCSE Computer Science (every proposed lesson is tagged GCSE in its notes). Two more proposals point at A level lessons (3.3.8.e, 3.7.1.g) and are not in the queue. Tags are review-queue tags only: nothing here is a link, and nothing is written into the mapping store or LINKS. The 3-statement cap is applied: at most three statements per lesson are READY_PARTIAL, picked as the best fit; the rest are CAPPED_NEEDS_AUDIT. The statement text is not in this checkout, so fit is judged on the section titles and the words the matcher matched in each statement. READY_PARTIAL means a person with the statement text can confirm and, if it holds, record a partial link: it is not a link yet.",
+  "reviewedBy": "Claude (AI), on the lesson's level tag and title, the statement's section titles and the words the matcher matched in the statement; the statement text is not in this checkout and no lesson body was opened",
+  "reviewedOn": "2026-12-25",
+  "tags": {
+    "READY_PARTIAL": "GCSE-tagged lesson on the section's topic and within the 3-statement cap: ready for a person with the statement text to confirm as a partial link",
+    "CAPPED_NEEDS_AUDIT": "right lesson, but it already stands for three better-fitting statements: audit what it teaches, or write another lesson",
+    "BETTER_LESSON_EXISTS": "the proposed lesson fits poorly and the course has a better GCSE lesson (named)",
+    "REJECT": "the proposed lesson does not teach the statement"
+  },
+  "queue": {
+    "3.1.1.b": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u01-03",
+      "why": "Decomposition: the statement's words are breaking a problem down"
+    },
+    "3.1.1.d": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u01-02",
+      "why": "Abstraction: removing unnecessary detail from a problem"
+    },
+    "3.2.2.m": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u02-02",
+      "why": "Variables and constants; 3.2.2.t and u match only on 'name', so confirm they are about naming",
+      "hub": "3 statements: at the cap"
+    },
+    "3.2.2.t": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u02-02",
+      "why": "Variables and constants; 3.2.2.t and u match only on 'name', so confirm they are about naming",
+      "hub": "3 statements: at the cap"
+    },
+    "3.2.2.u": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u02-02",
+      "why": "Variables and constants; 3.2.2.t and u match only on 'name', so confirm they are about naming",
+      "hub": "3 statements: at the cap"
+    },
+    "3.2.3.g": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u02-05",
+      "why": "Division and integer division in the arithmetic operators lesson"
+    },
+    "3.2.3.i": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u02-05",
+      "why": "Division and integer division in the arithmetic operators lesson"
+    },
+    "3.2.8.c": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u02-03",
+      "why": "Matched on integer and string: confirm they are about converting between them, else Strings: indexing, slicing and methods (u02-11) fits better",
+      "alternative": "u02-11 Strings: indexing, slicing and methods"
+    },
+    "3.2.8.g": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u02-03",
+      "why": "Matched on integer and string: confirm they are about converting between them, else Strings: indexing, slicing and methods (u02-11) fits better",
+      "alternative": "u02-11 Strings: indexing, slicing and methods"
+    },
+    "3.2.10.d": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u02-13",
+      "why": "Data passed in through parameters, and returned values"
+    },
+    "3.2.10.f": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u02-13",
+      "why": "Data passed in through parameters, and returned values"
+    },
+    "3.2.11.b": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u03-11",
+      "why": "Validation of an entered value's length; low share (0.42), so confirm against the statement"
+    },
+    "3.3.1.c": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u06-02",
+      "why": "Hexadecimal as a base and converting to and from binary; the three best of five",
+      "hub": "capped at 3 of 5"
+    },
+    "3.3.2.d": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u06-02",
+      "why": "Hexadecimal as a base and converting to and from binary; the three best of five",
+      "hub": "capped at 3 of 5"
+    },
+    "3.3.2.g": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u06-02",
+      "why": "Hexadecimal as a base and converting to and from binary; the three best of five",
+      "hub": "capped at 3 of 5"
+    },
+    "3.3.2.i": {
+      "tag": "CAPPED_NEEDS_AUDIT",
+      "lesson": "u06-02",
+      "why": "Right lesson, but Hexadecimal already stands for three statements: a person audits that it teaches these too, or another lesson is written",
+      "hub": "over the 3-statement cap"
+    },
+    "3.3.2.k": {
+      "tag": "CAPPED_NEEDS_AUDIT",
+      "lesson": "u06-02",
+      "why": "Right lesson, but Hexadecimal already stands for three statements: a person audits that it teaches these too, or another lesson is written",
+      "hub": "over the 3-statement cap"
+    },
+    "3.3.3.b": {
+      "tag": "CAPPED_NEEDS_AUDIT",
+      "lesson": "u06-07",
+      "why": "Right lesson, over the cap; 3.3.3.l (kibi and mebi) is low-share and may go past the lesson",
+      "hub": "over the 3-statement cap"
+    },
+    "3.3.3.d": {
+      "tag": "CAPPED_NEEDS_AUDIT",
+      "lesson": "u06-07",
+      "why": "Right lesson, over the cap; 3.3.3.l (kibi and mebi) is low-share and may go past the lesson",
+      "hub": "over the 3-statement cap"
+    },
+    "3.3.3.e": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u06-07",
+      "why": "Bytes, kilobytes and megabytes; the three best of six",
+      "hub": "capped at 3 of 6"
+    },
+    "3.3.3.i": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u06-07",
+      "why": "Bytes, kilobytes and megabytes; the three best of six",
+      "hub": "capped at 3 of 6"
+    },
+    "3.3.3.k": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u06-07",
+      "why": "Bytes, kilobytes and megabytes; the three best of six",
+      "hub": "capped at 3 of 6"
+    },
+    "3.3.3.l": {
+      "tag": "CAPPED_NEEDS_AUDIT",
+      "lesson": "u06-07",
+      "why": "Right lesson, over the cap; 3.3.3.l (kibi and mebi) is low-share and may go past the lesson",
+      "hub": "over the 3-statement cap"
+    },
+    "3.3.4.d": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u06-04",
+      "why": "Logical and arithmetic shifts, and multiplying or dividing by powers of two",
+      "hub": "3 statements: at the cap"
+    },
+    "3.3.4.e": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u06-04",
+      "why": "Logical and arithmetic shifts, and multiplying or dividing by powers of two",
+      "hub": "3 statements: at the cap"
+    },
+    "3.3.4.f": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u06-04",
+      "why": "Logical and arithmetic shifts, and multiplying or dividing by powers of two",
+      "hub": "3 statements: at the cap"
+    },
+    "3.3.5.b": {
+      "tag": "CAPPED_NEEDS_AUDIT",
+      "lesson": "u06-08",
+      "why": "Right lesson, over the cap",
+      "hub": "over the 3-statement cap"
+    },
+    "3.3.5.c": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u06-08",
+      "why": "ASCII and Unicode; the three best of four",
+      "hub": "capped at 3 of 4"
+    },
+    "3.3.5.d": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u06-08",
+      "why": "ASCII and Unicode; the three best of four",
+      "hub": "capped at 3 of 4"
+    },
+    "3.3.5.g": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u06-08",
+      "why": "ASCII and Unicode; the three best of four",
+      "hub": "capped at 3 of 4"
+    },
+    "3.3.6.a": {
+      "tag": "CAPPED_NEEDS_AUDIT",
+      "lesson": "u06-09",
+      "why": "Right topic, but Bitmap images can't stand for fifteen statements; a person audits which it teaches, or the section needs more lessons (for example compression)",
+      "hub": "over the 3-statement cap: 12 of 15",
+      "alternative": "u06-12 Lossy and lossless compression for any statement on file size or compression"
+    },
+    "3.3.6.c": {
+      "tag": "CAPPED_NEEDS_AUDIT",
+      "lesson": "u06-09",
+      "why": "Right topic, but Bitmap images can't stand for fifteen statements; a person audits which it teaches, or the section needs more lessons (for example compression)",
+      "hub": "over the 3-statement cap: 12 of 15",
+      "alternative": "u06-12 Lossy and lossless compression for any statement on file size or compression"
+    },
+    "3.3.6.d": {
+      "tag": "CAPPED_NEEDS_AUDIT",
+      "lesson": "u06-09",
+      "why": "Right topic, but Bitmap images can't stand for fifteen statements; a person audits which it teaches, or the section needs more lessons (for example compression)",
+      "hub": "over the 3-statement cap: 12 of 15",
+      "alternative": "u06-12 Lossy and lossless compression for any statement on file size or compression"
+    },
+    "3.3.6.e": {
+      "tag": "CAPPED_NEEDS_AUDIT",
+      "lesson": "u06-09",
+      "why": "Right topic, but Bitmap images can't stand for fifteen statements; a person audits which it teaches, or the section needs more lessons (for example compression)",
+      "hub": "over the 3-statement cap: 12 of 15",
+      "alternative": "u06-12 Lossy and lossless compression for any statement on file size or compression"
+    },
+    "3.3.6.f": {
+      "tag": "CAPPED_NEEDS_AUDIT",
+      "lesson": "u06-09",
+      "why": "Right topic, but Bitmap images can't stand for fifteen statements; a person audits which it teaches, or the section needs more lessons (for example compression)",
+      "hub": "over the 3-statement cap: 12 of 15",
+      "alternative": "u06-12 Lossy and lossless compression for any statement on file size or compression"
+    },
+    "3.3.6.g": {
+      "tag": "CAPPED_NEEDS_AUDIT",
+      "lesson": "u06-09",
+      "why": "Right topic, but Bitmap images can't stand for fifteen statements; a person audits which it teaches, or the section needs more lessons (for example compression)",
+      "hub": "over the 3-statement cap: 12 of 15",
+      "alternative": "u06-12 Lossy and lossless compression for any statement on file size or compression"
+    },
+    "3.3.6.h": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u06-09",
+      "why": "Bitmap definition, colour depth in bits, and the image-size calculation: one statement per theme, the best three of fifteen",
+      "hub": "capped at 3 of 15"
+    },
+    "3.3.6.i": {
+      "tag": "CAPPED_NEEDS_AUDIT",
+      "lesson": "u06-09",
+      "why": "Right topic, but Bitmap images can't stand for fifteen statements; a person audits which it teaches, or the section needs more lessons (for example compression)",
+      "hub": "over the 3-statement cap: 12 of 15",
+      "alternative": "u06-12 Lossy and lossless compression for any statement on file size or compression"
+    },
+    "3.3.6.j": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u06-09",
+      "why": "Bitmap definition, colour depth in bits, and the image-size calculation: one statement per theme, the best three of fifteen",
+      "hub": "capped at 3 of 15"
+    },
+    "3.3.6.k": {
+      "tag": "CAPPED_NEEDS_AUDIT",
+      "lesson": "u06-09",
+      "why": "Right topic, but Bitmap images can't stand for fifteen statements; a person audits which it teaches, or the section needs more lessons (for example compression)",
+      "hub": "over the 3-statement cap: 12 of 15",
+      "alternative": "u06-12 Lossy and lossless compression for any statement on file size or compression"
+    },
+    "3.3.6.m": {
+      "tag": "CAPPED_NEEDS_AUDIT",
+      "lesson": "u06-09",
+      "why": "Right topic, but Bitmap images can't stand for fifteen statements; a person audits which it teaches, or the section needs more lessons (for example compression)",
+      "hub": "over the 3-statement cap: 12 of 15",
+      "alternative": "u06-12 Lossy and lossless compression for any statement on file size or compression"
+    },
+    "3.3.6.n": {
+      "tag": "CAPPED_NEEDS_AUDIT",
+      "lesson": "u06-09",
+      "why": "Right topic, but Bitmap images can't stand for fifteen statements; a person audits which it teaches, or the section needs more lessons (for example compression)",
+      "hub": "over the 3-statement cap: 12 of 15",
+      "alternative": "u06-12 Lossy and lossless compression for any statement on file size or compression"
+    },
+    "3.3.6.o": {
+      "tag": "CAPPED_NEEDS_AUDIT",
+      "lesson": "u06-09",
+      "why": "Right topic, but Bitmap images can't stand for fifteen statements; a person audits which it teaches, or the section needs more lessons (for example compression)",
+      "hub": "over the 3-statement cap: 12 of 15",
+      "alternative": "u06-12 Lossy and lossless compression for any statement on file size or compression"
+    },
+    "3.3.6.p": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u06-09",
+      "why": "Bitmap definition, colour depth in bits, and the image-size calculation: one statement per theme, the best three of fifteen",
+      "hub": "capped at 3 of 15"
+    },
+    "3.3.6.r": {
+      "tag": "CAPPED_NEEDS_AUDIT",
+      "lesson": "u06-09",
+      "why": "Right topic, but Bitmap images can't stand for fifteen statements; a person audits which it teaches, or the section needs more lessons (for example compression)",
+      "hub": "over the 3-statement cap: 12 of 15",
+      "alternative": "u06-12 Lossy and lossless compression for any statement on file size or compression"
+    },
+    "3.3.7.a": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u06-11",
+      "why": "Sampling sound and sample resolution; the three best of five",
+      "hub": "capped at 3 of 5"
+    },
+    "3.3.7.e": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u06-11",
+      "why": "Sampling sound and sample resolution; the three best of five",
+      "hub": "capped at 3 of 5"
+    },
+    "3.3.7.f": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u06-11",
+      "why": "Sampling sound and sample resolution; the three best of five",
+      "hub": "capped at 3 of 5"
+    },
+    "3.3.7.g": {
+      "tag": "CAPPED_NEEDS_AUDIT",
+      "lesson": "u06-11",
+      "why": "Right lesson, over the cap",
+      "hub": "over the 3-statement cap"
+    },
+    "3.3.7.i": {
+      "tag": "CAPPED_NEEDS_AUDIT",
+      "lesson": "u06-11",
+      "why": "Right lesson, over the cap",
+      "hub": "over the 3-statement cap"
+    },
+    "3.4.2.b": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u01-11",
+      "why": "NAND and XOR gates, and truth tables; the three best of five Boolean logic statements",
+      "hub": "capped at 3 of 5 (the sixth, 3.4.5.w, is a misfit)"
+    },
+    "3.4.2.c": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u01-11",
+      "why": "NAND and XOR gates, and truth tables; the three best of five Boolean logic statements",
+      "hub": "capped at 3 of 5 (the sixth, 3.4.5.w, is a misfit)"
+    },
+    "3.4.2.d": {
+      "tag": "CAPPED_NEEDS_AUDIT",
+      "lesson": "u01-11",
+      "why": "Right lesson, over the cap",
+      "hub": "over the 3-statement cap"
+    },
+    "3.4.2.e": {
+      "tag": "READY_PARTIAL",
+      "lesson": "u01-11",
+      "why": "NAND and XOR gates, and truth tables; the three best of five Boolean logic statements",
+      "hub": "capped at 3 of 5 (the sixth, 3.4.5.w, is a misfit)"
+    },
+    "3.4.2.g": {
+      "tag": "CAPPED_NEEDS_AUDIT",
+      "lesson": "u01-11",
+      "why": "Right lesson, over the cap",
+      "hub": "over the 3-statement cap"
+    },
+    "3.4.4.b": {
+      "tag": "BETTER_LESSON_EXISTS",
+      "lesson": "u02-01",
+      "why": "Section is classifying languages and translators; the Python interpreter lesson is about running Python",
+      "alternative": "u08-07 High-level and low-level languages; u08-08 Compilers, interpreters and assemblers",
+      "hub": "5 statements proposed"
+    },
+    "3.4.4.e": {
+      "tag": "BETTER_LESSON_EXISTS",
+      "lesson": "u02-01",
+      "why": "High-level languages: the dedicated lesson fits better",
+      "alternative": "u08-07 High-level and low-level languages",
+      "hub": "5 statements proposed"
+    },
+    "3.4.4.n": {
+      "tag": "BETTER_LESSON_EXISTS",
+      "lesson": "u02-01",
+      "why": "Interpreters: the dedicated lesson fits better",
+      "alternative": "u08-08 Compilers, interpreters and assemblers",
+      "hub": "5 statements proposed"
+    },
+    "3.4.4.q": {
+      "tag": "BETTER_LESSON_EXISTS",
+      "lesson": "u02-01",
+      "why": "Section is classifying languages and translators; the Python interpreter lesson is about running Python",
+      "alternative": "u08-07 High-level and low-level languages; u08-08 Compilers, interpreters and assemblers",
+      "hub": "5 statements proposed"
+    },
+    "3.4.4.s": {
+      "tag": "BETTER_LESSON_EXISTS",
+      "lesson": "u02-01",
+      "why": "Section is classifying languages and translators; the Python interpreter lesson is about running Python",
+      "alternative": "u08-07 High-level and low-level languages; u08-08 Compilers, interpreters and assemblers",
+      "hub": "5 statements proposed"
+    },
+    "3.4.5.w": {
+      "tag": "REJECT",
+      "lesson": "u01-11",
+      "why": "Logic gates for a systems-architecture statement; matched only on 'NAND' and 'gate'",
+      "hub": "6th statement proposed for this lesson"
+    },
+    "3.6.2.1.g": {
+      "tag": "REJECT",
+      "lesson": "u02-12",
+      "why": "Defining and calling functions for social engineering; matched on 'action' and 'perform'",
+      "alternative": "u12-02 Social engineering and phishing"
+    }
+  }
+}
