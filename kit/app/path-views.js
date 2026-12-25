@@ -3,6 +3,7 @@
 // still opens. Built from the learner's own cards (kit/learning/pathmap.js).
 import { pill, ringHtml } from "./today-focus.js";
 import { esc } from "../core/text.js";
+import { wireChipbar } from "../ui/disclosure.js";
 import { icon } from "../core/icons.js";
 import { topicProfiles } from "../learning/mastery.js";
 import { nodesOf, tracksOf } from "../learning/pathmap.js";
@@ -26,7 +27,7 @@ export async function renderPath(view, ctx, arg) {
   view.innerHTML = `<section class="sup pm pm-deck" aria-labelledby="pm-h">
     <header class="pm-top"><a class="pm-back" href="#/path" aria-label="Back to all paths">${icon("left")}</a><h1 id="pm-h">${esc(doc.title)}</h1>
       <span class="pm-score" aria-label="${n.done} of ${n.total} topics done" role="img"><span class="pm-ring">${ringHtml(n.total ? n.done / n.total : 0)}</span><span class="pm-ratio" aria-hidden="true">${n.done} / ${n.total}</span></span></header>
-    ${n.total ? `<div class="pm-filter" role="group" aria-label="Show topics">${FILTERS.map(([k, label], i) => `<button type="button" data-show="${k}" aria-pressed="${!i}">${label}</button>`).join("")}</div>
+    ${n.total ? `<div class="chipbar" role="group" aria-label="Show topics">${FILTERS.map(([k, label], i) => `<button type="button" data-show="${k}" aria-pressed="${!i}">${label}</button>`).join("")}</div>
     <ol class="pm-rail">${n.nodes.map((nd, i) => nodeHtml(nd, i, byKey.get(nd.key), id)).join("")}</ol>
     <p class="pm-none sub" role="status" hidden></p>` : `<article class="panel glass"><p>This deck has no cards yet.</p></article>`}</section>`;
   wireRail(view.querySelector(".pm-rail"));
@@ -50,16 +51,10 @@ export function nodeHtml(nd, i, p, docId) {
     </div></div></li>`;
 }
 function wireFilter(root) {
-  const bar = root?.querySelector(".pm-filter"); if (!bar) return;
-  // the fade says there's more to scroll to, so it's only there when there is
-  const fade = () => bar.classList.toggle("more", bar.scrollWidth - bar.clientWidth - bar.scrollLeft > 4);
-  bar.addEventListener("scroll", fade, { passive: true }); fade();
-  bar.addEventListener("click", (e) => {
-    const b = e.target.closest("[data-show]"); if (!b) return;
-    bar.querySelectorAll("[data-show]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+  wireChipbar(root?.querySelector(".chipbar"), (show, label) => {
     let shown = 0;
-    root.querySelectorAll(".pm-node").forEach((li) => { li.hidden = b.dataset.show !== "all" && li.dataset.group !== b.dataset.show; shown += !li.hidden; });
-    const none = root.querySelector(".pm-none"); none.hidden = shown > 0; none.textContent = shown ? "" : `No ${b.textContent.toLowerCase()} topics here.`;
+    root.querySelectorAll(".pm-node").forEach((li) => { li.hidden = show !== "all" && li.dataset.group !== show; shown += !li.hidden; });
+    const none = root.querySelector(".pm-none"); none.hidden = shown > 0; none.textContent = shown ? "" : `No ${label.toLowerCase()} topics here.`;
   });
 }
 // opening a stage shuts the one that was open, so the thumb never has to hunt for where it was

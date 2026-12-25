@@ -53,6 +53,18 @@ export function wireAccordion(root, { scope = "gradify", key = "acc", openFirst 
   return { openAll: () => items().forEach((d) => (d.open = true)), closeAll: () => items().forEach((d) => (d.open = false)) };
 }
 
+/** a row of filter buttons ([data-show]) that scrolls sideways; it fades at the right only while there's more that way */
+export function wireChipbar(bar, onPick) {
+  if (!bar) return;
+  const fade = () => bar.classList.toggle("more", bar.scrollWidth - bar.clientWidth - bar.scrollLeft > 4);
+  bar.addEventListener("scroll", fade, { passive: true }); fade();
+  bar.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-show]"); if (!b) return;
+    bar.querySelectorAll("[data-show]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    onPick(b.dataset.show, b.textContent);
+  });
+}
+
 export function segmentedHtml(name, options, value, label = name) {
   ensureStyles();
   return `<div class="gx-seg" role="group" aria-label="${esc(label)}" data-seg="${esc(name)}">${options.map(([v, t, icon = ""]) => `<button type="button" data-v="${esc(v)}" aria-pressed="${v === value}">${icon}${esc(t)}</button>`).join("")}</div>`;

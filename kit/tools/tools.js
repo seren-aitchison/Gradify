@@ -1,5 +1,5 @@
 // Tools: apps inside Gradify's app (app.html, #/tools), for making study material of your own.
-//   #/tools                 the four tools, and what you've made
+//   #/tools                 the Studio: search, quick tools, the tools in three folders, and what you've made
 //   #/tools/search          the lesson search engine: find any lesson on Gradify, pick facts from it
 //   #/tools/map/<id|new>    the mind map creator: build a map from facts you toggle on, then edit it freely
 //   #/tools/cards/<id|new>  the flashcard creator (RemNote-style syntax, cloze, images, spaced repetition)
@@ -9,7 +9,10 @@
 //   #/tools/feed, quiz[/practice|timed|adaptive|bank], games                   practise (practise.js)
 // On Free each tool can be used 5 times (kit/data/limits.js), once Pro is on sale.
 import { esc } from "../core/text.js";
-import { wireAccordion } from "../ui/disclosure.js";
+import { wireChipbar } from "../ui/disclosure.js";
+import { pref, setPref } from "../ui/prefs.js";
+import { icon } from "../core/icons.js";
+import { isMac } from "../ui/store.js";
 import { searchLessons, loadLesson, factsOf, loadIndex } from "./search.js";
 import { decks, maps, connect, status } from "./store.js";
 import { gate, lockedHtml, toolUsage, limited, TOOLS } from "../data/limits.js";
@@ -28,37 +31,39 @@ export const factKey = (hit, f) => `${hit.c.slug}/${hit.lesson}/${f.id}`;
 const fmt = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 
 const TOOL_LIST = [
-  { id: "search", group: "learn", href: "#/tools/search", name: "Lesson search", g3d: "search find library explore", line: "Find any lesson on Gradify, in every subject, by its title, key terms or headings. Pick the facts you want." },
-  { id: "map", group: "make", href: "#/tools/map/new", name: "Mind map creator", g3d: "map network branch idea", line: "Build your own mind map: toggle facts on from any lesson, then move, rename and add ideas of your own." },
-  { id: "cards", group: "make", href: "#/tools/cards/new", name: "Flashcard creator", g3d: "cards layers notebook memory", line: "Type cards with >>, :: and {{cloze}}, add images, and review them with spaced repetition, as cards or inline." },
-  { id: "convert", group: "capture", href: "#/tools/convert", name: "Notes converter", g3d: "sparkles magic transform music", line: "Paste notes in any format and get a mind map, flashcards, a chant to say along to, or a cheatsheet." },
+  { id: "search", group: "synthesize", icon: "search", href: "#/tools/search", name: "Lesson search", g3d: "search find library explore", line: "Find any lesson on Gradify, in every subject, by its title, key terms or headings. Pick the facts you want." },
+  { id: "map", group: "synthesize", icon: "share", href: "#/tools/map/new", name: "Mind map creator", g3d: "map network branch idea", line: "Build your own mind map: toggle facts on from any lesson, then move, rename and add ideas of your own." },
+  { id: "cards", group: "synthesize", icon: "layers", href: "#/tools/cards/new", name: "Flashcard creator", g3d: "cards layers notebook memory", line: "Type cards with >>, :: and {{cloze}}, add images, and review them with spaced repetition, as cards or inline." },
+  { id: "convert", group: "capture", icon: "sparkles", href: "#/tools/convert", name: "Notes converter", g3d: "sparkles magic transform music", line: "Paste notes in any format and get a mind map, flashcards, a chant to say along to, or a cheatsheet." },
   // ways in that are screens of their own, not limited tools
-  { id: "new", group: "capture", href: "#/new", name: "Add notes", g3d: "notebook feather pages", line: "A photo, PDF, text or an Anki deck: flashcards checked against what you wrote." },
-  { id: "explainback", group: "practise", href: "#/explainback", name: "Explain it back", g3d: "bell sound voice", line: "Explain a topic, teach a classmate or write a question, checked against your own notes." },
-  { id: "examtraps", group: "practise", href: "/exam-traps/", name: "Exam traps", g3d: "flame clock quiz", line: "The mistakes examiners see again and again, subject by subject." },
+  { id: "new", group: "capture", icon: "upload", href: "#/new", name: "Add notes", g3d: "notebook feather pages", line: "A photo, PDF, text or an Anki deck: flashcards checked against what you wrote." },
+  { id: "explainback", group: "simulate", icon: "people", href: "#/explainback", name: "Explain it back", g3d: "bell sound voice", line: "Explain a topic, teach a classmate or write a question, checked against your own notes." },
+  { id: "examtraps", group: "simulate", icon: "alert", href: "/exam-traps/", name: "Exam traps", g3d: "flame clock quiz", line: "The mistakes examiners see again and again, subject by subject." },
   // notes and creation
-  { id: "notebook", group: "make", href: "#/tools/notebook", name: "Notebook", g3d: "notebook feather pages", line: "Linked pages of your own notes, with templates. Any line can become a flashcard." },
-  { id: "handwriting", group: "capture", href: "#/tools/handwriting", name: "Handwriting to text", g3d: "pencil write hand", line: "Write by hand on a phone or tablet, or upload a photo, and get searchable text." },
-  { id: "youtube", group: "capture", href: "#/tools/youtube", name: "YouTube to notes", g3d: "video play share", line: "Paste a YouTube link: notes in chapters, flashcards, a mind map and a chat about the video." },
+  { id: "notebook", group: "synthesize", icon: "feather", href: "#/tools/notebook", name: "Notebook", g3d: "notebook feather pages", line: "Linked pages of your own notes, with templates. Any line can become a flashcard." },
+  { id: "handwriting", group: "capture", icon: "pencil", href: "#/tools/handwriting", name: "Handwriting to text", g3d: "pencil write hand", line: "Write by hand on a phone or tablet, or upload a photo, and get searchable text." },
+  { id: "youtube", group: "capture", icon: "play", href: "#/tools/youtube", name: "YouTube to notes", g3d: "video play share", line: "Paste a YouTube link: notes in chapters, flashcards, a mind map and a chat about the video." },
   // learn
-  { id: "visualise", group: "learn", href: "#/tools/visualise", name: "Visualise", g3d: "atom molecule 3d", line: "Ask to see any concept: 3D molecules rendered in Blender, 3D models, simulations and computed diagrams." },
-  { id: "explain", group: "learn", href: "#/tools/explain", name: "Explainer videos", g3d: "video film sparkles", line: "Any lesson, unit or your notes as a short narrated explainer video you can download." },
-  { id: "podcast", group: "learn", href: "#/tools/podcast", name: "Chant podcasts", g3d: "music headphones podcast", line: "Every unit of a course as a chant episode, back to back, for a walk or a commute." },
-  { id: "audio", group: "learn", href: "#/tools/audio", name: "Audio questions", g3d: "bell sound voice", line: "Questions read aloud, a pause to answer out loud, then the answer. Hands-free." },
-  { id: "poster", group: "learn", href: "#/tools/poster", name: "Story posters", g3d: "palette poster art", line: "A topic told as a picture story, with a mode that hides the key words to test you." },
-  { id: "dictionary", group: "learn", href: "#/tools/dictionary", name: "Dictionaries and thesaurus", g3d: "book dictionary words", line: "Every key term on Gradify, defined, by subject. And a thesaurus for writing." },
-  { id: "sheets", group: "learn", href: "#/tools/sheets", name: "Key-terms sheets", g3d: "checklist sheet print", line: "A printable key-terms sheet for any lesson, with or without the definitions." },
-  { id: "downloads", group: "learn", href: "#/tools/downloads", name: "Downloadable resources", g3d: "download print files", line: "Notes, sheets, questions, posters and flashcards for Anki, to download and print." },
+  { id: "visualise", group: "synthesize", icon: "atom", href: "#/tools/visualise", name: "Visualise", g3d: "atom molecule 3d", line: "Ask to see any concept: 3D molecules rendered in Blender, 3D models, simulations and computed diagrams." },
+  { id: "explain", group: "synthesize", icon: "board", href: "#/tools/explain", name: "Explainer videos", g3d: "video film sparkles", line: "Any lesson, unit or your notes as a short narrated explainer video you can download." },
+  { id: "podcast", group: "synthesize", icon: "mic", href: "#/tools/podcast", name: "Chant podcasts", g3d: "music headphones podcast", line: "Every unit of a course as a chant episode, back to back, for a walk or a commute." },
+  { id: "audio", group: "simulate", icon: "sound", href: "#/tools/audio", name: "Audio questions", g3d: "bell sound voice", line: "Questions read aloud, a pause to answer out loud, then the answer. Hands-free." },
+  { id: "poster", group: "synthesize", icon: "palette", href: "#/tools/poster", name: "Story posters", g3d: "palette poster art", line: "A topic told as a picture story, with a mode that hides the key words to test you." },
+  { id: "dictionary", group: "synthesize", icon: "languages", href: "#/tools/dictionary", name: "Dictionaries and thesaurus", g3d: "book dictionary words", line: "Every key term on Gradify, defined, by subject. And a thesaurus for writing." },
+  { id: "sheets", group: "synthesize", icon: "checklist", href: "#/tools/sheets", name: "Key-terms sheets", g3d: "checklist sheet print", line: "A printable key-terms sheet for any lesson, with or without the definitions." },
+  { id: "downloads", group: "synthesize", icon: "book", href: "#/tools/downloads", name: "Downloadable resources", g3d: "download print files", line: "Notes, sheets, questions, posters and flashcards for Anki, to download and print." },
   // practise
-  { id: "feed", group: "practise", href: "#/tools/feed", name: "Flashcard feed", g3d: "layers feed scroll", line: "An endless scroll of flashcards with bonus facts and study hacks. Boost the ones you miss." },
-  { id: "quiz", group: "practise", href: "#/tools/quiz", name: "Quizzes and question bank", g3d: "flame clock quiz", line: "Practice, timed and adaptive quizzes, and every practice question on Gradify in one bank." },
-  { id: "games", group: "practise", href: "#/tools/games", name: "Key-term games", g3d: "trophy game play", line: "Match, Speed round and Missing letters, for the key terms of any topic." },
+  { id: "feed", group: "simulate", icon: "refresh", href: "#/tools/feed", name: "Flashcard feed", g3d: "layers feed scroll", line: "An endless scroll of flashcards with bonus facts and study hacks. Boost the ones you miss." },
+  { id: "quiz", group: "simulate", icon: "clock", href: "#/tools/quiz", name: "Quizzes and question bank", g3d: "flame clock quiz", line: "Practice, timed and adaptive quizzes, and every practice question on Gradify in one bank." },
+  { id: "games", group: "simulate", icon: "trophy", href: "#/tools/games", name: "Key-term games", g3d: "trophy game play", line: "Match, Speed round and Missing letters, for the key terms of any topic." },
   // progress
-  { id: "projects", group: "progress", href: "#/tools/projects", name: "Projects for XP", g3d: "briefcase project portfolio", line: "Real projects, step by step, for XP and a portfolio to show." },
+  { id: "projects", group: "simulate", icon: "briefcase", href: "#/tools/projects", name: "Projects for XP", g3d: "briefcase project portfolio", line: "Real projects, step by step, for XP and a portfolio to show." },
 ];
-// the folders, in the order a piece of work goes: get it in, make something of it, understand it, test yourself
-const GROUPS = [["capture", "Capture and convert"], ["make", "Make your own"], ["learn", "Understand"], ["practise", "Practise the exam"], ["progress", "Projects"]];
-
+// the folders, in the order a piece of work goes: get it in, make something of it, test yourself on it
+const GROUPS = [["capture", "Capture"], ["synthesize", "Synthesize"], ["simulate", "Simulate"]];
+// one tap to the four things done most
+const QUICK = [["upload", "Photo notes", "#/new"], ["checklist", "Paste notes", "#/tools/convert"], ["layers", "Flashcards", "#/tools/cards/new"], ["mic", "Voice quiz", "#/ai/voice"]];
+let shownGroup = "all", typed = "";   // the hub as it was left, for coming back to it
 /**
  * Draw the Tools screen for the current hash.
  * @param {HTMLElement} view @param {{ store, toast, site, pricing }} ctx
@@ -94,40 +99,61 @@ export async function useTool(tool, key, ctx, view) {
 export const backLink = (to = "#/tools", label = "Tools") => `<a class="back tl-back" href="${to}">← ${label}</a>`;
 
 async function hub(view, ctx) {
-  const lim = await limited(ctx.store);
+  const [lim, docs, cards] = await Promise.all([limited(ctx.store), ctx.store.listDocuments().catch(() => []), ctx.store.listCards().catch(() => [])]);
   const ds = decks(), ms = maps();
-  view.innerHTML = `<div class="tl">
-    <div class="deck-head"><div><span class="kicker lo-kicker">Studio</span><h1>Studio</h1><p class="sub">Make, learn, practise and build: every tool works with Gradify's lessons, your own flashcards or your own notes.</p><p class="tl-where">${whereHtml()}</p></div></div>
-    <label class="tl-filter"><span class="sr-only">Find a tool</span><input type="search" placeholder="Find a tool" autocomplete="off"></label>
-    ${GROUPS.map(([g, label]) => `<details class="hub-folder" data-acc="${g}"><summary>${label}</summary><div class="tl-grid">${TOOL_LIST.filter((t) => t.group === g).map((t) => {
-      const u = lim && TOOLS[t.id] ? toolUsage(t.id) : null;
-      return `<a class="tl-tile panel glass" href="${t.href}"><span class="tl-ico" data-g3d="${esc(t.g3d)}" data-g3d-size="64" data-g3d-unique></span><b>${esc(t.name)}</b><span class="sub">${esc(t.line)}</span>${u ? `<span class="tl-left">${u.left ? `${fmt(u.left, "use", "uses")} left on Free` : "Free uses used: Pro for more"}</span>` : ""}<span class="go" aria-hidden="true">→</span></a>`;
-    }).join("")}</div></details>`).join("")}
-    <p class="sub tl-nomatch" hidden>No tool matches that.</p>
-    ${ms.length || ds.length ? `<h2 class="lo-h">What you've made</h2><div class="tl-made">
-      ${ms.map((m) => `<a class="tl-item panel glass" href="#/tools/map/${esc(m.id)}"><span class="tl-k">Mind map</span><b>${esc(m.title || "Untitled map")}</b><span class="sub">${fmt(countNodes(m.data?.nodeData) - 1, "idea", "ideas")}</span></a>`).join("")}
-      ${ds.map((d) => `<a class="tl-item panel glass" href="#/tools/cards/${esc(d.id)}"><span class="tl-k">Flashcards</span><b>${esc(d.title || "Untitled deck")}</b><span class="sub">${esc(d.summary || "")}</span></a>`).join("")}
-    </div>` : ""}
+  const counts = { cards: ds.length && fmt(ds.length, "deck", "decks"), map: ms.length && fmt(ms.length, "map", "maps") };
+  const inDoc = new Map(); for (const c of cards) inDoc.set(c.document_id, (inDoc.get(c.document_id) || 0) + 1);
+  const made = [
+    ...docs.map((d) => ({ href: `#/deck/${d.id}`, ic: "layers", title: d.title || "Untitled deck", kind: "Deck", count: fmt(inDoc.get(d.id) || 0, "card", "cards") })),
+    ...ds.map((d) => ({ href: `#/tools/cards/${d.id}`, ic: "layers", title: d.title || "Untitled deck", kind: "Flashcards", count: d.summary || "" })),
+    ...ms.map((m) => ({ href: `#/tools/map/${m.id}`, ic: "share", title: m.title || "Untitled map", kind: "Mind map", count: fmt(countNodes(m.data?.nodeData) - 1, "idea", "ideas") })),
+  ];
+  const tile = (t) => {
+    const u = lim && TOOLS[t.id] ? toolUsage(t.id) : null;
+    const left = u ? (u.left > 0 ? `${u.left} of ${u.limit} free` : "Free uses done") : "";
+    return `<a class="st-tile" href="${t.href}" data-find><span class="st-art" aria-hidden="true">${icon(t.icon)}</span><span class="st-front"><b>${esc(t.name)}</b><span class="st-line">${esc(t.line)}</span>${counts[t.id] || left ? `<span class="st-count">${esc(counts[t.id] || left)}</span>` : ""}</span></a>`;
+  };
+  view.innerHTML = `<div class="tl tl-hub">
+    <header class="st-head"><h1>Studio</h1></header>
+    <div class="st-search"><span aria-hidden="true">${icon("search")}</span><input type="search" aria-label="Find a tool or deck" placeholder="Find a tool or deck" autocomplete="off" value="${esc(typed)}"><kbd aria-hidden="true">${isMac() ? "⌘K" : "Ctrl K"}</kbd></div>
+    <nav class="st-quick" aria-label="Quick tools">${QUICK.map(([ic, label, href]) => `<a href="${href}"><span aria-hidden="true">${icon(ic)}</span>${label}</a>`).join("")}</nav>
+    <div class="chipbar" role="group" aria-label="Show">${[["all", "All"], ...GROUPS, ["mine", "My work"]].map(([k, label]) => `<button type="button" data-show="${k}" aria-pressed="${k === shownGroup}">${label}</button>`).join("")}</div>
+    ${GROUPS.map(([g, label]) => { const tools = TOOL_LIST.filter((t) => t.group === g); return `<details class="hub-folder st-folder" data-acc="${g}"><summary><h2>${label}</h2><span class="st-peek" aria-hidden="true">${tools.slice(0, 5).map((t) => `<i>${icon(t.icon)}</i>`).join("")}</span><span class="st-n">${fmt(tools.length, "tool", "tools")}</span></summary><div class="st-grid">${tools.map(tile).join("")}</div></details>`; }).join("")}
+    <section class="st-mine" aria-labelledby="st-mine-h"><h2 id="st-mine-h">My work</h2>${made.length ? `<div class="st-list">${made.map((m) => `<a class="st-row" href="${esc(m.href)}" data-find><span class="st-art" aria-hidden="true">${icon(m.ic)}</span><span class="st-txt"><b>${esc(m.title)}</b><span class="sub">${m.kind}</span></span><span class="st-count">${esc(m.count)}</span></a>`).join("")}</div>` : `<p class="sub">Nothing yet. Decks and mind maps you make appear here.</p>`}</section>
+    <p class="sub st-nomatch" role="status" hidden>Nothing matches that.</p>
+    <p class="sub tl-where">${whereHtml()}</p>
   </div>`;
-  wireAccordion(view.querySelector(".tl"), { scope: "studio", key: "folders", openFirst: true });
-  wireFilter(view.querySelector(".tl"));
+  wireHub(view.querySelector(".tl-hub"));
 }
-// typing shows only the folders with a match, opened; clearing puts the folders back as they were
-function wireFilter(root) {
-  const input = root.querySelector(".tl-filter input"); if (!input) return;
-  const folders = [...root.querySelectorAll(".hub-folder")];
-  let before = null;
-  input.addEventListener("input", () => {
-    const q = input.value.trim().toLowerCase();
-    if (q) before ||= folders.map((f) => f.open);
-    folders.forEach((f, i) => {
-      let any = false;
-      f.querySelectorAll(".tl-tile").forEach((t) => { const hit = !q || t.textContent.toLowerCase().includes(q); t.hidden = !hit; any ||= hit; });
-      f.hidden = !any; f.open = q ? any : before?.[i] ?? f.open;
-    });
-    root.querySelector(".tl-nomatch").hidden = folders.some((f) => !f.hidden);
-    if (!q) before = null;
-  });
+// the filter strip and the search box narrow what's shown; which folders are open is remembered between visits
+function wireHub(root) {
+  const input = root.querySelector(".st-search input"), folders = [...root.querySelectorAll(".st-folder")];
+  const open = new Set(pref("studio", "open", ["capture"]));
+  const paint = () => {
+    const q = typed.trim().toLowerCase();
+    let any = false;
+    for (const part of [...folders, root.querySelector(".st-mine")]) {
+      const mine = !part.dataset.acc, wanted = q || shownGroup === "all" || shownGroup === (mine ? "mine" : part.dataset.acc);
+      let hits = 0;
+      part.querySelectorAll("[data-find]").forEach((a) => { a.hidden = Boolean(q) && !a.textContent.toLowerCase().includes(q); hits += !a.hidden; });
+      part.hidden = !wanted || Boolean(q && !hits);
+      // searching, or asking for one folder, opens it; otherwise it's as the learner left it
+      if (!mine) part.open = q || shownGroup === part.dataset.acc ? true : open.has(part.dataset.acc);
+      any ||= !part.hidden;
+    }
+    root.querySelector(".st-nomatch").hidden = any;
+  };
+  // only the learner's own taps are remembered, not what the search or a filter opened
+  folders.forEach((f) => f.querySelector("summary").addEventListener("click", () => setTimeout(() => { if (typed.trim()) return; if (f.open) open.add(f.dataset.acc); else open.delete(f.dataset.acc); setPref("studio", "open", [...open]); })));
+  input.addEventListener("input", () => { typed = input.value; paint(); });
+  wireChipbar(root.querySelector(".chipbar"), (show) => { shownGroup = show; paint(); });
+  // ⌘K / Ctrl K goes to this box; pressed again (or from the Search buttons) it opens search across Gradify
+  const onKey = (e) => {
+    if (!input.isConnected) return removeEventListener("keydown", onKey, true);
+    if (e.isTrusted && (e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k" && document.activeElement !== input && input.offsetParent) { e.preventDefault(); e.stopImmediatePropagation(); input.focus(); }
+  };
+  addEventListener("keydown", onKey, true);
+  paint();
 }
 // where what you make is kept
 function whereHtml() {

@@ -478,6 +478,9 @@ function stageFor(seq) {
   });
 }
 let lastScreen = "";   // the screen under the quick-tools sheet
+// each tab keeps its place: coming back to Today, Path, Studio or Me shows it where it was left
+const TAB_ROOT = /^#\/(today|path|tools|@me)$/, places = new Map();
+let drawn = "";   // the screen that has finished drawing, so its scroll position means something
 async function route() {
   // every navigation gets a number: work started for an earlier screen (a slow Life render) checks it before writing
   globalThis.__gradifyRoute = (globalThis.__gradifyRoute || 0) + 1;
@@ -507,6 +510,8 @@ async function route() {
     return;
   }
   lastScreen = location.hash || "#/today";
+  if (TAB_ROOT.test(drawn)) places.set(drawn, scrollY);
+  drawn = "";
   appNav.markCurrent();
   // a Pro prompt belongs to the screen that opened it: leaving the screen closes it
   document.querySelector("dialog.plus-prompt")?.close();
@@ -554,7 +559,8 @@ async function route() {
   view.focus({ preventScroll: true });
   // "q" (capture into Life) from another screen: focus the capture box once this route has finished, if it's still the one asked for
   if (nav === globalThis.__gradifyRoute && globalThis.__lifeFocusCapture && globalThis.__lifeFocusCapture === location.hash.split("?")[0]) { globalThis.__lifeFocusCapture = null; view.querySelector(".l-cap input")?.focus(); }
-  scrollTo(0, 0);
+  drawn = location.hash || "#/today";
+  scrollTo(0, (TAB_ROOT.test(drawn) && places.get(drawn)) || 0);
 }
 
 // ---------- First-time setup ----------
