@@ -1453,3 +1453,5 @@ html[data-native] nav.crumbs, html[data-native] .hub-main > .updated, html[data-
 :root:not(#gl):not(#q) body .co .cx-dock [data-ai-open] { width: auto; height: auto; margin: 0; padding: 6px 2px; justify-self: stretch; place-content: normal center; align-content: center; border-radius: 12px; }
 :root:not(#gl):not(#q) .cx-dock [data-ai-open] :is(svg, .co-ic) { width: 21px; height: 21px; }
 :root:not(#gl):not(#q) .cx-dock [data-ai-open] :is(svg, .co-ic) { margin: 0; transform: none; position: static; }
+/* diagrams sit on white in both themes, so a caption's bold lead takes the caption's ink, not the page's */
+:root:not(#gl):not(#q) figure.vx figcaption b { color: inherit; }
