@@ -15,7 +15,7 @@ Three headers, each the same wherever it appears. Edit them in `scripts/sync-hea
 | --- | --- | --- | --- |
 | Hub: home, Explore, Journey, Pricing, Privacy, Terms, Status, Quality, AI usage, 404 | Explore · Sites · Journey · Pricing, current page marked; search, Sign in, Open Gradify | links, legal pages, contact | `kit/core/hubnav.js` |
 | Every page of a subject site (home, map, LifeOS, 3D, each course) | the site's courses · Study · Map · LifeOS · any 3D page, and More (Notes, Progress, Plan, All Gradify sites); Sign in, Start free | the family, All Gradify sites, Pricing, Privacy, Terms, Contact | `kit/core/subheader.js`, `kit/core/subnav.js` |
-| The app (`app.html`, each site's `app.html`) | its own app bar (Today, Study, Notes, Progress, Plan) | — | `kit/app/main.js` |
+| The app (`app.html`, each site's `app.html`) | its own app bar (Today, Path, Studio, Me) | — | `kit/app/main.js` |
 
 - A site's courses and 3D pages are read from its homepage's header, so a new course appears in every header of the
   site once it's on the homepage.

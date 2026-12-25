@@ -7,7 +7,7 @@ import { topicProfiles } from "../learning/mastery.js";
 import { nodesOf, tracksOf } from "../learning/pathmap.js";
 import { LEVELS } from "../learning/mastery.js";
 
-const head = (kicker, title, back, ic) => `<header class="sup-head">${back ? `<a class="sup-back" href="${back}" aria-label="Back">${icon("x")}</a>` : ""}<span class="kicker">${icon(ic)}${esc(kicker)}</span><h2>${esc(title)}</h2></header>`;
+const head = (kicker, title, back, ic) => `<header class="sup-head">${back ? `<a class="sup-back" href="${back}" aria-label="Back">${icon("x")}</a>` : ""}<span class="kicker">${icon(ic)}${esc(kicker)}</span><h1 id="pm-h">${esc(title)}</h1></header>`;
 
 export async function renderPath(view, ctx, arg) {
   const { store } = ctx;
@@ -23,7 +23,7 @@ export async function renderPath(view, ctx, arg) {
   const doc = docs.find((d) => d.id === id), n = nodesOf(profiles, cards, id), share = n.total ? Math.round((n.done / n.total) * 100) : 0;
   const byKey = new Map(profiles.map((p) => [p.key, p]));
   view.innerHTML = `<section class="sup pm lg-page" aria-labelledby="pm-h">${head("Study path", doc.title, "#/path", "book")}
-    <div class="pm-banner"><div><span class="pm-mono">${n.current >= 0 ? `Stage ${n.current + 1} of ${n.total}` : "All stages done"}</span><h3>${esc(n.current >= 0 ? n.nodes[n.current].topic : doc.title)}</h3></div><div class="pm-ring" style="--p:${share}"><span>${share}%</span></div></div>
+    <div class="pm-banner"><div><span class="pm-mono">${n.current >= 0 ? `Stage ${n.current + 1} of ${n.total}` : "All stages done"}</span><h2>${esc(n.current >= 0 ? n.nodes[n.current].topic : doc.title)}</h2></div><div class="pm-ring" style="--p:${share}"><span>${share}%</span></div></div>
     ${n.total ? `<ol class="pm-rail">${n.nodes.map((nd, i) => nodeHtml(nd, i, byKey.get(nd.key), id)).join("")}</ol>` : `<article class="panel glass"><p>This deck has no cards yet.</p></article>`}
     <p class="sub">Every stage opens whenever you like. Nothing is locked.</p></section>`;
   wireRail(view.querySelector(".pm-rail"));

@@ -3203,7 +3203,7 @@ html[data-life-calm="1"] :is(.lg-glass, .lg-page .panel, .life-page .panel){-web
 .pm .pm-bar { height: 8px; border-radius: var(--r-pill); background: rgba(var(--ink-rgb), .12); overflow: hidden; }
 .pm .pm-bar i { display: block; height: 100%; border-radius: inherit; background: #8b3dff; }
 .pm .pm-banner { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-3); padding: var(--sp-3) 0 var(--sp-4); border-bottom: var(--hairline); }
-.pm .pm-banner h3 { margin: var(--sp-1) 0 0; font-size: 20px; letter-spacing: -.02em; }
+.pm .pm-banner h2 { margin: var(--sp-1) 0 0; font-size: 20px; letter-spacing: -.02em; }
 .pm .pm-ring, .pm .pm-dot { flex: none; border-radius: 50%; display: grid; place-items: center; font: 700 13px/1 var(--mono); font-variant-numeric: tabular-nums; }
 .pm .pm-ring { width: 54px; height: 54px; background: conic-gradient(#8b3dff calc(var(--p) * 1%), rgba(var(--ink-rgb), .12) 0); }
 .pm .pm-ring span { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; background: var(--bg); }
@@ -3261,3 +3261,4 @@ html[data-life-calm="1"] :is(.lg-glass, .lg-page .panel, .life-page .panel){-web
 .td-dots i.today { outline: 2px solid var(--line-strong); outline-offset: 2px; }
 .td-dots small { flex: none; color: var(--mute); font: 600 12px/1 var(--mono); font-variant-numeric: tabular-nums; }
 .td-body { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--sp-4); padding-bottom: var(--sp-4); }
+.pm .sup-head h1 { font-size: 26px; letter-spacing: -.02em; margin: var(--sp-2) 0 var(--sp-3); }
