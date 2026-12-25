@@ -436,9 +436,15 @@ export function termIndex(all) {
     const slug = termSlug(e.key); if (slug.length < 3 || taken.has(slug)) continue; taken.add(slug);
     const courses = [...new Set(e.uses.map((x) => x.c.slug))], defs = [...new Set(e.uses.map((x) => x.d))];
     const words = defs.join(" ").split(/\s+/).length;
-    out.set(e.key, { ...e, slug, courses, defs, // a term with hand-written depth (example, common mistake, exam use, FAQs: scripts/seo/term-extras.mjs) has
-    // plenty of its own content, so it clears the quality floor however few lessons use it
-    indexed: (Boolean(TERM_EXTRAS[slug] || TERM_DEPTH[slug]) && !GLOSSARY_TWIN.has(slug)) || (words >= 40 && (courses.length >= 2 || e.uses.length >= 4)) });
+    out.set(e.key, { ...e, slug, courses, defs,
+    // Indexed only with written depth (example, common mistake, exam use, FAQs): term-extras.mjs for the most-searched
+    // terms, term-depth.mjs for the rest. Until December 2026 a term was also indexed if its lesson definitions came to
+    // 40+ words across 2+ subjects or 4+ lessons: pages that were only those definitions stitched together (median 200
+    // words, nothing written for the page), the near-template pattern Google's helpful-content and scaled-content
+    // systems demote site-wide. They stay live as noindex, follow; writing a term's depth puts it back in the index
+    // and the sitemap. `substantial` keeps the old rule, so scripts can list the terms most worth writing up next.
+    substantial: words >= 40 && (courses.length >= 2 || e.uses.length >= 4),
+    indexed: Boolean(TERM_EXTRAS[slug] || TERM_DEPTH[slug]) && !GLOSSARY_TWIN.has(slug) });
   }
   return out;
 }
@@ -507,10 +513,18 @@ function termCta(lower, x) {
 // together). Ties go to terms fewer pages would list. Then any term still linked from fewer than NEAR_MIN term pages is
 // added to the lists of the terms it shares most lessons with, so no key term is left with only the A to Z linking in.
 const NEAR = 12, NEAR_MIN = 6, NEAR_MAX = 18;
-const lessonKeys = (e) => e.uses.flatMap((x) => x.u.lessons.map((l) => [`${x.c.slug}/${l.id}`, l.terms.map(([t]) => termKey(t))]));
+// A term shared with a lesson that uses this one counts three times a term elsewhere in the same unit. In a catch-all
+// unit (biology's 566 "Biology lessons" from the other boards, chemistry's 220) only the two lessons either side count:
+// across the whole unit every term looked related to every other, and saltatory conduction listed plasmid and anaemia.
+const BIG_UNIT = 40, SAME_LESSON = 3;
+const lessonKeys = (e) => e.uses.flatMap((x) => {
+  const ls = x.u.lessons, i = ls.indexOf(x.l), near = ls.length > BIG_UNIT ? ls.slice(Math.max(0, i - 2), i + 3) : ls;
+  return near.map((l) => [`${x.c.slug}/${l.id}`, { ks: l.terms.map(([t]) => termKey(t)), w: l === x.l ? SAME_LESSON : 1 }]);
+});
 function nearCandidates(e, terms) {
+  const byLesson = new Map(); for (const [id, v] of lessonKeys(e)) if (!byLesson.has(id) || v.w > byLesson.get(id).w) byLesson.set(id, v);
   const shared = new Map();
-  for (const [, ks] of new Map(lessonKeys(e))) for (const k of new Set(ks)) if (k !== e.key && terms.get(k)?.indexed) shared.set(k, (shared.get(k) || 0) + 1);
+  for (const { ks, w } of byLesson.values()) for (const k of new Set(ks)) if (k !== e.key && terms.get(k)?.indexed) shared.set(k, (shared.get(k) || 0) + w);
   return shared;
 }
 let NEAR_LISTS = null;
@@ -536,7 +550,19 @@ function termPage(e, terms) {
   const byCourse = new Map(); for (const x of e.uses) { if (!byCourse.has(x.c)) byCourse.set(x.c, []); byCourse.get(x.c).push(x); }
   // the definition that leads the page (and the snippet): the subject scripts/seo/term-serp.mjs names, else the first
   const S = TERM_SERP[e.slug] || {}, first = (S.first && e.uses.find((x) => x.c.name === S.first)) || e.uses[0], name = e.name, lower = inSentence(name);
-  const card = (x) => x.l.cards.find(([q]) => new RegExp(`\\b${name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i").test(plain(q)));
+  const named = new RegExp(`\\b${name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i");
+  const card = (x) => x.l.cards.find(([q]) => named.test(plain(q)));
+  // the lesson "Revise it now" opens: one named after the term (in the leading subject first), else the one whose
+  // cards ask about it, else the first use. The first use alone sent "neutrophil" to a lesson on stem cells
+  const lessonFor = [(x) => x.c === first.c && named.test(x.l.title), (x) => named.test(x.l.title), (x) => x.c === first.c && card(x), (x) => card(x)]
+    .reduce((hit, test) => hit || e.uses.find(test), null) || first;
+  // the lessons a term is used in, each once (a unit can hold several), so "comes up in 4 lessons" lists them
+  const lessonsOf = (xs) => [...new Map(xs.map((x) => [`${x.u.id}/${x.l.id}`, x])).values()];
+  // Test yourself: the lessons' own flashcards on this term, beyond the one each subject section shows
+  const shownCards = new Set(), pool = [];
+  for (const xs of [...new Map(e.uses.map((x) => [x.c, null])).keys()].slice(0, 6).map((c) => e.uses.filter((x) => x.c === c))) { const cd = xs.map(card).find(Boolean); if (cd) shownCards.add(plain(cd[0])); }
+  for (const x of e.uses) for (const cd of x.l.cards) if (named.test(plain(cd[0]) + " " + plain(cd[1])) && !shownCards.has(plain(cd[0])) && !pool.some((p) => plain(p[0]) === plain(cd[0]))) pool.push(cd);
+  const testCards = pool.slice(0, 4);
   const near = nearTerms(e, terms);
   const courseNames = [...byCourse.keys()].map((c) => c.name);
   // hand-written depth for the most-searched terms (scripts/seo/term-extras.mjs), then for the rest (term-depth.mjs)
@@ -551,13 +577,16 @@ function termPage(e, terms) {
     crumbs: first.u && unitIndexed(first.u) ? [["Subjects", "subjects/"], [first.c.name, `topics/${first.c.slug}/`], [first.u.title, `topics/${first.c.slug}/${first.u.id}/`], [name, `terms/${e.slug}/`]] : [["Key terms", "terms/"], [name, `terms/${e.slug}/`]],
     schema: [{ "@type": "DefinedTerm", name, description: first.d, url: `https://getgradify.com/terms/${e.slug}/`, inDefinedTermSet: { "@type": "DefinedTermSet", name: "Gradify key terms", url: "https://getgradify.com/terms/" } }, ...(F ? [F.schema] : [])],
     body: `<h1>${esc(termHeading(name))}</h1><p class="answer"><b>${esc(name)}</b>: ${esc(first.d)}</p>
-    ${termCta(lower, first)}${termTool(e.slug)}${termGuide(e.slug)}${termHubs(e.slug)}${X.lead ? `<p>${esc(X.lead)}</p>` : ""}
+    ${termCta(lower, lessonFor)}${termTool(e.slug)}${termGuide(e.slug)}${termHubs(e.slug)}${X.lead ? `<p>${esc(X.lead)}</p>` : ""}
     ${X.example ? `<h2>Example</h2><p>${esc(X.example)}</p>` : ""}${X.mistake ? `<h2>The common mistake</h2><p>${esc(X.mistake)}</p>` : ""}${X.exam ? `<h2>How to use it in an exam</h2><p>${esc(X.exam)}</p>` : ""}
     <p>It comes up in ${e.uses.length} Gradify lessons${courseNames.length > 1 ? ` across ${courseNames.length} subjects (${esc(courseNames.join(", "))}), and the meaning shifts a little with the subject` : ""}.</p>
-    ${[...byCourse.entries()].slice(0, 6).map(([c, xs]) => { const cd = xs.map(card).find(Boolean); return `<h2>${esc(name)} in ${esc(c.name)}</h2><p>${esc(xs[0].d)}</p><ul>${[...new Map(xs.map((x) => [x.u.id, x])).values()].slice(0, 4).map((x) => `<li><a href="/topics/${c.slug}/${x.u.id}/">${esc(x.u.title)}</a>: ${esc(x.l.title)}</li>`).join("")}</ul>${cd ? `<details class="flash"><summary>${inline(cd[0])}</summary><p>${inline(cd[1])}</p></details>` : ""}`; }).join("")}
-    ${F ? F.html : ""}${termNext(first)}
+    ${[...byCourse.entries()].slice(0, 6).map(([c, xs]) => { const cd = xs.map(card).find(Boolean), d = xs.find((x) => x.d !== first.d)?.d; // the subject's own wording, not the definition above again
+      return `<h2>${esc(name)} in ${esc(c.name)}</h2>${c === first.c && !d ? "" : `<p>${esc(c === first.c ? d : xs[0].d)}</p>`}<ul>${lessonsOf(xs).slice(0, 4).map((x) => `<li><a href="/topics/${c.slug}/${x.u.id}/">${esc(x.u.title)}</a>: ${esc(x.l.title)}</li>`).join("")}</ul>${cd ? `<details class="flash"><summary>${inline(cd[0])}</summary><p>${inline(cd[1])}</p></details>` : ""}`; }).join("")}
+    ${F ? F.html : ""}
+    ${testCards.length ? `<h2>Test yourself</h2><p>Answer each from memory before you open it: mark schemes reward the exact key terms.</p>${testCards.map((cd) => `<details class="flash"><summary>${inline(cd[0])}</summary><p>${inline(cd[1])}</p></details>`).join("")}` : ""}
+    ${termNext(first)}
     ${near.length ? `<h2>Related terms</h2><ul class="cards">${near.map((k) => `<li><a href="/terms/${terms.get(k).slug}/">${esc(terms.get(k).name)}</a></li>`).join("")}</ul>` : ""}
-    <h2>How to remember it</h2><p>Write the definition from memory, then check it word for word: mark schemes reward the exact key terms. Turn it into a flashcard and review it after 1, 3 and 7 days (<a href="/glossary/spaced-repetition/">spaced repetition</a>), or <a href="/pdf-to-flashcards/">make cards from your own notes</a>.</p>`,
+    <p class="term-remember">To keep it, review it again after 1, 3 and 7 days (<a href="/glossary/spaced-repetition/">spaced repetition</a>), or <a href="/pdf-to-flashcards/">make cards from your own notes</a>.</p>`,
   };
 }
 function termsHub(terms) {
