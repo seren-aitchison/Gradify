@@ -296207,5 +296207,4096 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "law-adr-forms": {
+  "title": "Forms of ADR, from party-led to binding",
+  "caption": "Arbitration is enforceable like a judgment, with very limited appeal.",
+  "alt": "Forms of ADR, from party-led to binding, from the top: Negotiation, the parties settle directly; Mediation, a neutral helps; non-binding unless they sign; Conciliation, the conciliator may suggest terms (ACAS); Early neutral evaluation, a non-binding view of the merits; Adjudication, fast, interim-binding: construction; Arbitration, binding private decision (Arbitration Act 1996). Arrow: more binding.",
+  "description": [
+   "1. Negotiation: the parties settle directly.",
+   "2. Mediation: a neutral helps; non-binding unless they sign.",
+   "3. Conciliation: the conciliator may suggest terms (ACAS)",
+   "4. Early neutral evaluation: a non-binding view of the merits.",
+   "5. Adjudication: fast, interim-binding: construction.",
+   "6. Arbitration: binding private decision (Arbitration Act 1996)"
+  ],
+  "course": "law",
+  "lesson": "Alternative dispute resolution",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Alternative dispute resolution"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Negotiation > Mediation > Conciliation > Early neutral evaluation > Adjudication > Arbitration"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "6 layers"
+   },
+   {
+    "name": "the lesson names 6 layers",
+    "ok": true,
+    "detail": "6 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-argument-building-blocks": {
+  "title": "Building blocks of legal argument",
+  "caption": "Policy is most persuasive when courts have used it before.",
+  "alt": "Building blocks of legal argument. Around A legal argument: Rules (statute and binding ratio); Analogy (like cases alike); Interpretation (words, context, purpose); Policy (floodgates, certainty, fairness); Principle (rule of law, autonomy).",
+  "description": [
+   "Rules: statute and binding ratio.",
+   "Analogy: like cases alike.",
+   "Interpretation: words, context, purpose.",
+   "Policy: floodgates, certainty, fairness.",
+   "Principle: rule of law, autonomy."
+  ],
+  "course": "law",
+  "lesson": "Introduction to legal argument",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Introduction to legal argument"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Rules, Analogy, Interpretation, Policy, Principle"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-argument-structure": {
+  "title": "The structure of a legal argument",
+  "caption": "Address your weakest point before your opponent does.",
+  "alt": "The structure of a legal argument. Proposition (what the court should decide) Then Authority (why the law supports it) Then Application (why these facts fit) Then Counter-argument (the strongest opposing point) Then Rebuttal (why it doesn't defeat yours). Result: Conclusion: the order you seek.",
+  "description": [
+   "Step 1, Proposition: what the court should decide.",
+   "Step 2, Authority: why the law supports it.",
+   "Step 3, Application: why these facts fit.",
+   "Step 4, Counter-argument: the strongest opposing point.",
+   "Step 5, Rebuttal: why it doesn't defeat yours.",
+   "Result: Conclusion: the order you seek."
+  ],
+  "course": "law",
+  "lesson": "Introduction to legal argument",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Introduction to legal argument"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-assimilated-law": {
+  "title": "From EU law to assimilated law",
+  "caption": "EU-derived law stayed on the statute book after Brexit, under a new name from 2024.",
+  "alt": "From EU law to assimilated law. EU-derived law (in force before Brexit) Then European Union (Withdrawal) Act 2018 (keeps it after Brexit) Then Retained EU Law (Revocation and Reform) Act 2023 (renames it). Result: Assimilated law, from 1 January 2024.",
+  "description": [
+   "Step 1, EU-derived law: in force before Brexit.",
+   "Step 2, European Union (Withdrawal) Act 2018: keeps it after Brexit.",
+   "Step 3, Retained EU Law (Revocation and Reform) Act 2023: renames it.",
+   "Result: Assimilated law, from 1 January 2024."
+  ],
+  "course": "law",
+  "lesson": "Sources of law",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Sources of law"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-avoiding-precedent": {
+  "title": "Four ways a precedent is not followed",
+  "caption": "Distinguishing keeps the earlier law; overruling declares it wrong.",
+  "alt": "Four ways a precedent is not followed. Distinguishing: material facts differ, so the ratio doesn't apply (Balfour v Balfour; Merritt v Merritt); Overruling: a later case holds the earlier law wrong (R v Shivpuri overruling Anderton v Ryan); Reversing: a higher court overturns the decision in the same case on appeal; Departing: a court declines to follow its own earlier decision, where allowed.",
+  "description": [
+   "Distinguishing: material facts differ, so the ratio doesn't apply (Balfour v Balfour; Merritt v Merritt)",
+   "Overruling: a later case holds the earlier law wrong (R v Shivpuri overruling Anderton v Ryan)",
+   "Reversing: a higher court overturns the decision in the same case on appeal.",
+   "Departing: a court declines to follow its own earlier decision, where allowed."
+  ],
+  "course": "law",
+  "lesson": "The doctrine of precedent",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: The doctrine of precedent"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-bill-stages": {
+  "title": "How a bill becomes an Act",
+  "caption": "An Act isn't necessarily in force on Royal Assent: always check commencement.",
+  "alt": "How a bill becomes an Act. First reading (formal, no debate) Then Second reading (debate on the principle) Then Committee stage (line-by-line scrutiny) Then Report stage (the whole House on amendments) Then Third reading (final debate) Then The other House, then ping-pong (same stages; amendments to and fro). Result: Royal Assent: the bill becomes an Act.",
+  "description": [
+   "Step 1, First reading: formal, no debate.",
+   "Step 2, Second reading: debate on the principle.",
+   "Step 3, Committee stage: line-by-line scrutiny.",
+   "Step 4, Report stage: the whole House on amendments.",
+   "Step 5, Third reading: final debate.",
+   "Step 6, The other House, then ping-pong: same stages; amendments to and fro.",
+   "Result: Royal Assent: the bill becomes an Act."
+  ],
+  "course": "law",
+  "lesson": "Parliament and the legislative process",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Parliament and the legislative process"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-can-judge-sit": {
+  "title": "Can this judge sit?",
+  "caption": "Impartiality is individual: it protects the parties in a particular case.",
+  "alt": "Can this judge sit?: a decision tree. Is the judge free of any interest in the outcome? Yes; Is the judge free of actual bias? Yes; Would a fair-minded and informed observer see no real possibility of bias? Yes: The judge may sit. Is the judge free of any interest in the outcome? Yes; Is the judge free of actual bias? Yes; Would a fair-minded and informed observer see no real possibility of bias? No: Must not sit: apparent bias. Is the judge free of any interest in the outcome? Yes; Is the judge free of actual bias? No: Must not sit: actual bias. Is the judge free of any interest in the outcome? No: Automatic disqualification (R v Bow Street Magistrate, ex p Pinochet (No 2) [2000])",
+  "description": [
+   "Is the judge free of any interest in the outcome? Yes; Is the judge free of actual bias? Yes; Would a fair-minded and informed observer see no real possibility of bias? Yes: The judge may sit.",
+   "Is the judge free of any interest in the outcome? Yes; Is the judge free of actual bias? Yes; Would a fair-minded and informed observer see no real possibility of bias? No: Must not sit: apparent bias.",
+   "Is the judge free of any interest in the outcome? Yes; Is the judge free of actual bias? No: Must not sit: actual bias.",
+   "Is the judge free of any interest in the outcome? No: Automatic disqualification (R v Bow Street Magistrate, ex p Pinochet (No 2) [2000])"
+  ],
+  "course": "law",
+  "lesson": "Judicial independence",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Judicial independence"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "law-carlill-brief": {
+  "title": "Briefing Carlill v Carbolic Smoke Ball Co",
+  "caption": "Carlill v Carbolic Smoke Ball Co [1893] 1 QB 256 (CA), briefed with the method.",
+  "alt": "Briefing Carlill v Carbolic Smoke Ball Co. Facts: £100 promised to anyone catching flu after using the ball; £1,000 deposited; Issue: was there a binding contract with Mrs Carlill?; Decision: yes: the company was liable; Reasoning: a unilateral offer to the world, accepted by performance; using the ball was consideration; Significance: offers can be made to the world; unilateral contracts are accepted by performance.",
+  "description": [
+   "Facts: £100 promised to anyone catching flu after using the ball; £1,000 deposited.",
+   "Issue: was there a binding contract with Mrs Carlill?",
+   "Decision: yes: the company was liable.",
+   "Reasoning: a unilateral offer to the world, accepted by performance; using the ball was consideration.",
+   "Significance: offers can be made to the world; unilateral contracts are accepted by performance."
+  ],
+  "course": "law",
+  "lesson": "Case law analysis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Case law analysis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-case-method": {
+  "title": "A method for analysing a case",
+  "caption": "A good case note is short: the facts that matter, the principle, and one line on significance.",
+  "alt": "A method for analysing a case. Facts (which mattered?) Then Issue (the legal question) Then Decision (the answer and the order) Then Reasoning (authorities followed or distinguished) Then Ratio and obiter. Result: Significance: how it changes or confirms the law.",
+  "description": [
+   "Step 1, Facts: which mattered?",
+   "Step 2, Issue: the legal question.",
+   "Step 3, Decision: the answer and the order.",
+   "Step 4, Reasoning: authorities followed or distinguished.",
+   "Step 5: Ratio and obiter.",
+   "Result: Significance: how it changes or confirms the law."
+  ],
+  "course": "law",
+  "lesson": "Case law analysis",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Case law analysis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-civil-criminal": {
+  "title": "Criminal and civil cases compared",
+  "caption": "The civil standard is lower, so an acquittal does not stop a civil claim.",
+  "alt": "Criminal and civil cases compared. Columns: Criminal, Civil. Purpose: Criminal, punish and protect the public; Civil, compensate and put matters right. Parties: Criminal, R (the Crown) v Defendant; Civil, Claimant v Defendant. Who starts it: Criminal, usually the Crown Prosecution Service; Civil, the person wronged. Standard of proof: Criminal, beyond reasonable doubt; Civil, balance of probabilities. Outcome: Criminal, guilty or not guilty, then sentence; Civil, liable or not liable, then remedy. Courts: Criminal, magistrates' courts, Crown Court; Civil, county court, High Court.",
+  "description": [
+   "Purpose: Criminal: punish and protect the public; Civil: compensate and put matters right.",
+   "Parties: Criminal: R (the Crown) v Defendant; Civil: Claimant v Defendant.",
+   "Who starts it: Criminal: usually the Crown Prosecution Service; Civil: the person wronged.",
+   "Standard of proof: Criminal: beyond reasonable doubt; Civil: balance of probabilities.",
+   "Outcome: Criminal: guilty or not guilty, then sentence; Civil: liable or not liable, then remedy.",
+   "Courts: Criminal: magistrates' courts, Crown Court; Civil: county court, High Court."
+  ],
+  "course": "law",
+  "lesson": "Civil and criminal law",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Civil and criminal law"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-civil-legal-aid": {
+  "title": "Is civil legal aid available?",
+  "caption": "LASPO cut civil legal aid sharply: most personal injury, contract and employment cases are out of scope.",
+  "alt": "Is civil legal aid available?: a decision tree. Is the matter in Schedule 1 to LASPO? Yes; Does the client pass the means test? Yes; Does the case pass the merits test? Yes: Civil legal aid. Is the matter in Schedule 1 to LASPO? Yes; Does the client pass the means test? Yes; Does the case pass the merits test? No: No civil legal aid. Is the matter in Schedule 1 to LASPO? Yes; Does the client pass the means test? No: No civil legal aid. Is the matter in Schedule 1 to LASPO? No: Out of scope, unless exceptional case funding (s 10) because refusal would breach Convention rights.",
+  "description": [
+   "Is the matter in Schedule 1 to LASPO? Yes; Does the client pass the means test? Yes; Does the case pass the merits test? Yes: Civil legal aid.",
+   "Is the matter in Schedule 1 to LASPO? Yes; Does the client pass the means test? Yes; Does the case pass the merits test? No: No civil legal aid.",
+   "Is the matter in Schedule 1 to LASPO? Yes; Does the client pass the means test? No: No civil legal aid.",
+   "Is the matter in Schedule 1 to LASPO? No: Out of scope, unless exceptional case funding (s 10) because refusal would breach Convention rights."
+  ],
+  "course": "law",
+  "lesson": "Legal aid",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Legal aid"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "law-common-law-equity": {
+  "title": "Common law and equity",
+  "caption": "Equitable remedies are discretionary, guided by the maxims; damages follow as of right once liability is proved.",
+  "alt": "Common law and equity. Columns: Common law, Equity. Origin: Common law, local customs made common by itinerant royal judges; Equity, the Lord Chancellor and the Court of Chancery, based on conscience. Main remedies: Common law, damages; Equity, specific performance, injunctions, rescission, rectification; the trust. Available: Common law, as of right once liability is proved; Equity, discretionary: a court may refuse.",
+  "description": [
+   "Origin: Common law: local customs made common by itinerant royal judges; Equity: the Lord Chancellor and the Court of Chancery, based on conscience.",
+   "Main remedies: Common law: damages; Equity: specific performance, injunctions, rescission, rectification; the trust.",
+   "Available: Common law: as of right once liability is proved; Equity: discretionary: a court may refuse."
+  ],
+  "course": "law",
+  "lesson": "Common law and equity",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Common law and equity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-court-hierarchy": {
+  "title": "Who binds whom",
+  "caption": "Crown Court, County Court and magistrates' decisions bind no one and are rarely reported.",
+  "alt": "Who binds whom, from the top: UK Supreme Court, binds all lower courts; may depart from its own (1966 Practice Statement); Court of Appeal, binds courts below and, generally, itself; High Court, binds lower courts; a single judge only persuades other High Court judges; Crown Court, County Court, magistrates' courts, bind no one. Arrow: binds the courts below.",
+  "description": [
+   "1. UK Supreme Court: binds all lower courts; may depart from its own (1966 Practice Statement)",
+   "2. Court of Appeal: binds courts below and, generally, itself.",
+   "3. High Court: binds lower courts; a single judge only persuades other High Court judges.",
+   "4. Crown Court, County Court, magistrates' courts: bind no one."
+  ],
+  "course": "law",
+  "lesson": "The hierarchy of courts",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: The hierarchy of courts"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "UK Supreme Court > Court of Appeal > High Court > Crown Court, County Court, magistrates' courts"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-court-structure": {
+  "title": "The courts of England and Wales",
+  "caption": "Trial courts decide facts and law; appeal courts mainly review law and procedure.",
+  "alt": "The courts of England and Wales. At the top, the UK Supreme Court. Criminal side, from the top: Court of Appeal (Criminal Division), Crown Court, magistrates' courts. Civil side, from the top: Court of Appeal (Civil Division), High Court with King's Bench, Chancery and Family divisions, County Court and Family Court.",
+  "description": [
+   "UK Supreme Court: final appeal court; hears points of law of general public importance.",
+   "Criminal: magistrates' courts try summary and most either-way offences; the Crown Court tries cases on indictment with a jury; the Court of Appeal (Criminal Division) hears appeals from the Crown Court.",
+   "Civil: the County Court hears most civil claims and the Family Court most family proceedings; the High Court has three divisions; the Court of Appeal (Civil Division) hears appeals from the High Court and many County Court decisions."
+  ],
+  "course": "law",
+  "lesson": "Court structures and jurisdiction",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Court structures and jurisdiction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-courts-and-adr": {
+  "title": "How the courts push ADR",
+  "caption": "ADR is part of the justice system, not an alternative to it.",
+  "alt": "How the courts push ADR. Pre-action protocols: parties must consider ADR; unreasonable refusal costs (Halsey [2004]); Churchill [2023]: courts can order non-court dispute resolution, if proportionate; Civil Procedure Rules, October 2024: amended to reflect Churchill; Small claims: routinely referred to the free mediation service.",
+  "description": [
+   "Pre-action protocols: parties must consider ADR; unreasonable refusal costs (Halsey [2004])",
+   "Churchill [2023]: courts can order non-court dispute resolution, if proportionate.",
+   "Civil Procedure Rules, October 2024: amended to reflect Churchill.",
+   "Small claims: routinely referred to the free mediation service."
+  ],
+  "course": "law",
+  "lesson": "Alternative dispute resolution",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Alternative dispute resolution"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-criminal-legal-aid": {
+  "title": "Criminal legal aid",
+  "caption": "Police station advice is free and not means-tested: make sure detained clients know.",
+  "alt": "Criminal legal aid. Advice at the police station: free to anyone detained, whatever their means; Representation: the interests of justice test and, in most cases, a means test; Crown Court: defendants may pay contributions.",
+  "description": [
+   "Advice at the police station: free to anyone detained, whatever their means.",
+   "Representation: the interests of justice test and, in most cases, a means test.",
+   "Crown Court: defendants may pay contributions."
+  ],
+  "course": "law",
+  "lesson": "Legal aid",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Legal aid"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-delegated-controls": {
+  "title": "Controls on delegated legislation",
+  "caption": "Henry VIII powers and skeleton bills weaken these controls.",
+  "alt": "Controls on delegated legislation. Negative procedure: law unless annulled within 40 days; Affirmative procedure: needs approval by Parliament; Scrutiny committees: Joint Committee on Statutory Instruments; Secondary Legislation Scrutiny Committee; Judicial review: for being ultra vires, substantive or procedural.",
+  "description": [
+   "Negative procedure: law unless annulled within 40 days.",
+   "Affirmative procedure: needs approval by Parliament.",
+   "Scrutiny committees: Joint Committee on Statutory Instruments; Secondary Legislation Scrutiny Committee.",
+   "Judicial review: for being ultra vires, substantive or procedural."
+  ],
+  "course": "law",
+  "lesson": "Delegated legislation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Delegated legislation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-delegated-forms": {
+  "title": "Forms of delegated legislation",
+  "caption": "Parliament delegates to save time, handle technical detail, change law quickly and use expertise.",
+  "alt": "Forms of delegated legislation. Statutory instruments: made by ministers: the commonest form; Orders in Council: the King on Privy Council advice; Byelaws: local authorities and public bodies; Procedure rules: such as the Civil Procedure Rules.",
+  "description": [
+   "Statutory instruments: made by ministers: the commonest form.",
+   "Orders in Council: the King on Privy Council advice.",
+   "Byelaws: local authorities and public bodies.",
+   "Procedure rules: such as the Civil Procedure Rules."
+  ],
+  "course": "law",
+  "lesson": "Delegated legislation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Delegated legislation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-dicey-limbs": {
+  "title": "Dicey's three limbs of sovereignty",
+  "caption": "Sovereignty is a legal principle: political and practical limits exist, but no court will hold an Act invalid.",
+  "alt": "Dicey's three limbs of sovereignty. Parliament can make or unmake any law whatever; No Parliament can bind its successors; No court or person can override or set aside an Act.",
+  "description": [
+   "Parliament can make or unmake any law whatever.",
+   "No Parliament can bind its successors.",
+   "No court or person can override or set aside an Act."
+  ],
+  "course": "law",
+  "lesson": "Parliamentary sovereignty",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Parliamentary sovereignty"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-does-it-bind": {
+  "title": "Does the earlier decision bind?",
+  "caption": "Ask which court made the earlier decision, and which court is deciding now.",
+  "alt": "Does the earlier decision bind?: a decision tree. Was the earlier decision made by a court in the English hierarchy? Yes; Is the earlier court higher than, or the same as, the court deciding now? Yes; Is the earlier court higher? Yes: Binding: follow its ratio. Was the earlier decision made by a court in the English hierarchy? Yes; Is the earlier court higher than, or the same as, the court deciding now? Yes; Is the earlier court higher? No: Same court: the Supreme Court may depart (1966 Practice Statement); the Court of Appeal is bound subject to the Young v Bristol Aeroplane Co [1944] exceptions. Was the earlier decision made by a court in the English hierarchy? Yes; Is the earlier court higher than, or the same as, the court deciding now? No: Doesn't bind: a lower court's decision persuades at most. Was the earlier decision made by a court in the English hierarchy? No: Doesn't bind: the Privy Council persuades; European Court of Human Rights judgments must be taken into account (Human Rights Act 1998, s 2)",
+  "description": [
+   "Was the earlier decision made by a court in the English hierarchy? Yes; Is the earlier court higher than, or the same as, the court deciding now? Yes; Is the earlier court higher? Yes: Binding: follow its ratio.",
+   "Was the earlier decision made by a court in the English hierarchy? Yes; Is the earlier court higher than, or the same as, the court deciding now? Yes; Is the earlier court higher? No: Same court: the Supreme Court may depart (1966 Practice Statement); the Court of Appeal is bound subject to the Young v Bristol Aeroplane Co [1944] exceptions.",
+   "Was the earlier decision made by a court in the English hierarchy? Yes; Is the earlier court higher than, or the same as, the court deciding now? No: Doesn't bind: a lower court's decision persuades at most.",
+   "Was the earlier decision made by a court in the English hierarchy? No: Doesn't bind: the Privy Council persuades; European Court of Human Rights judgments must be taken into account (Human Rights Act 1998, s 2)"
+  ],
+  "course": "law",
+  "lesson": "The hierarchy of courts",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: The hierarchy of courts"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "law-donoghue-ratio": {
+  "title": "Donoghue v Stevenson: ratio and obiter",
+  "caption": "The ratio is never just “the claimant won”: it is the principle the outcome depended on.",
+  "alt": "Donoghue v Stevenson: ratio and obiter. Material facts: a product reached a consumer with no chance of intermediate examination, causing injury; Ratio (narrow): a manufacturer owes the ultimate consumer a duty of reasonable care; Obiter: Lord Atkin's wider neighbour principle, later adopted as a general approach.",
+  "description": [
+   "Material facts: a product reached a consumer with no chance of intermediate examination, causing injury.",
+   "Ratio (narrow): a manufacturer owes the ultimate consumer a duty of reasonable care.",
+   "Obiter: Lord Atkin's wider neighbour principle, later adopted as a general approach."
+  ],
+  "course": "law",
+  "lesson": "Ratio decidendi and obiter dicta",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Ratio decidendi and obiter dicta"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-els-features": {
+  "title": "Four features of the English legal system",
+  "caption": "A common law system, unlike civil law systems built on comprehensive codes.",
+  "alt": "Four features of the English legal system. Common law system: judges' decisions are a major source of law; Adversarial procedure: the judge is a neutral umpire; Parliamentary sovereignty: courts cannot strike down Acts; Jury trial: for serious criminal cases in the Crown Court.",
+  "description": [
+   "Common law system: judges' decisions are a major source of law.",
+   "Adversarial procedure: the judge is a neutral umpire.",
+   "Parliamentary sovereignty: courts cannot strike down Acts.",
+   "Jury trial: for serious criminal cases in the Crown Court."
+  ],
+  "course": "law",
+  "lesson": "The English legal system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: The English legal system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-els-institutions": {
+  "title": "Who makes and runs the law",
+  "caption": "Parliament legislates, the government runs the system, and the courts apply and develop the law.",
+  "alt": "Who makes and runs the law. Around The English legal system: Parliament (makes primary legislation); Government (delegated legislation; runs the justice system); Courts and tribunals (apply and develop the law); The legal professions (solicitors, barristers, legal executives).",
+  "description": [
+   "Parliament: makes primary legislation.",
+   "Government: delegated legislation; runs the justice system.",
+   "Courts and tribunals: apply and develop the law.",
+   "The legal professions: solicitors, barristers, legal executives."
+  ],
+  "course": "law",
+  "lesson": "The English legal system",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: The English legal system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Parliament, Government, Courts and tribunals, The legal professions"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-equity-history": {
+  "title": "How equity came to prevail",
+  "caption": "The Judicature Acts fused the administration of law and equity, not their rules.",
+  "alt": "How equity came to prevail. No writ, no remedy (the common law's gaps) Then Petitions to the Lord Chancellor Then Court of Chancery (rules based on conscience) Then Earl of Oxford's Case (1615) (equity has priority) Then Judicature Acts (one court system). Result: Where the rules conflict, equity prevails (Senior Courts Act 1981, s 49).",
+  "description": [
+   "Step 1, No writ, no remedy: the common law's gaps.",
+   "Step 2: Petitions to the Lord Chancellor.",
+   "Step 3, Court of Chancery: rules based on conscience.",
+   "Step 4, Earl of Oxford's Case (1615): equity has priority.",
+   "Step 5, Judicature Acts: one court system.",
+   "Result: Where the rules conflict, equity prevails (Senior Courts Act 1981, s 49)"
+  ],
+  "course": "law",
+  "lesson": "Common law and equity",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Common law and equity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-equity-maxims": {
+  "title": "Five maxims of equity",
+  "caption": "The maxims guide when a court will refuse an equitable remedy.",
+  "alt": "Five maxims of equity. Clean hands: who comes to equity must come with clean hands; Delay defeats equity: laches; No help for a volunteer: equity will not assist a volunteer; Substance, not form: equity looks to the substance; Equity follows the law.",
+  "description": [
+   "Clean hands: who comes to equity must come with clean hands.",
+   "Delay defeats equity: laches.",
+   "No help for a volunteer: equity will not assist a volunteer.",
+   "Substance, not form: equity looks to the substance.",
+   "Equity follows the law."
+  ],
+  "course": "law",
+  "lesson": "Common law and equity",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Common law and equity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-finding-ratio": {
+  "title": "Finding the ratio",
+  "caption": "With several judgments, look for the principle a majority agreed on; there may be no single ratio.",
+  "alt": "Finding the ratio. Material facts (which facts did the court rely on?) Then Legal question (and the answer given) Then Necessary reasoning (Wambaugh test: invert it; would the decision change?). Result: The ratio: the legal proposition the outcome depended on.",
+  "description": [
+   "Step 1, Material facts: which facts did the court rely on?",
+   "Step 2, Legal question: and the answer given.",
+   "Step 3, Necessary reasoning: Wambaugh test: invert it; would the decision change?",
+   "Result: The ratio: the legal proposition the outcome depended on."
+  ],
+  "course": "law",
+  "lesson": "Ratio decidendi and obiter dicta",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Ratio decidendi and obiter dicta"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-good-law-checks": {
+  "title": "Is it still good law?",
+  "caption": "Anderton v Ryan [1985] was overruled within a year by R v Shivpuri [1987]: citing it alone would mislead.",
+  "alt": "Is it still good law?. In force and as amended?: legislation.gov.uk, revised version; Overruled, doubted or distinguished?: check a citator; Right jurisdiction?: a Scottish case only persuades; Reported, and where?: prefer the official Law Reports.",
+  "description": [
+   "In force and as amended?: legislation.gov.uk, revised version.",
+   "Overruled, doubted or distinguished?: check a citator.",
+   "Right jurisdiction?: a Scottish case only persuades.",
+   "Reported, and where?: prefer the official Law Reports."
+  ],
+  "course": "law",
+  "lesson": "Legal research and authority",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Legal research and authority"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-high-court-divisions": {
+  "title": "The three divisions of the High Court",
+  "caption": "The Business and Property Courts sit within the High Court.",
+  "alt": "The three divisions of the High Court. King's Bench: contract and tort, and judicial review in the Administrative Court. Chancery: trusts, land, companies, insolvency and intellectual property. Family.",
+  "description": [
+   "King's Bench Division: contract, tort, and judicial review in the Administrative Court.",
+   "Chancery Division: trusts, land, companies, insolvency and intellectual property.",
+   "Family Division."
+  ],
+  "course": "law",
+  "lesson": "Court structures and jurisdiction",
+  "also": [],
+  "renderer": "orgchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Court structures and jurisdiction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "one top node and every other node has a parent that exists",
+    "ok": true,
+    "detail": "1 top node(s)"
+   },
+   {
+    "name": "every node is reachable from the top",
+    "ok": true,
+    "detail": "8 of 8 reached"
+   },
+   {
+    "name": "the chart has 3 levels",
+    "ok": true,
+    "detail": "3 levels"
+   },
+   {
+    "name": "span of control of hc is 3",
+    "ok": true,
+    "detail": "3 direct reports"
+   },
+   {
+    "name": "span of control of kb is 2",
+    "ok": true,
+    "detail": "2 direct reports"
+   },
+   {
+    "name": "span of control of ch is 2",
+    "ok": true,
+    "detail": "2 direct reports"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-hra-s3-s4": {
+  "title": "Reading an Act with Convention rights",
+  "caption": "A declaration of incompatibility doesn't strike the Act down; the choice stays with Parliament.",
+  "alt": "Reading an Act with Convention rights: a decision tree. Can the Act be read compatibly with Convention rights “so far as it is possible to do so”? Yes: Read and give effect to it compatibly (s 3; Ghaidan v Godin-Mendoza [2004]) Can the Act be read compatibly with Convention rights “so far as it is possible to do so”? No: A higher court may make a declaration of incompatibility (s 4)",
+  "description": [
+   "Can the Act be read compatibly with Convention rights “so far as it is possible to do so”? Yes: Read and give effect to it compatibly (s 3; Ghaidan v Godin-Mendoza [2004])",
+   "Can the Act be read compatibly with Convention rights “so far as it is possible to do so”? No: A higher court may make a declaration of incompatibility (s 4)"
+  ],
+  "course": "law",
+  "lesson": "Statutory interpretation",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Statutory interpretation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "law-implied-repeal": {
+  "title": "When does a later Act repeal an earlier one?",
+  "caption": "Implied repeal works only to the extent of the inconsistency.",
+  "alt": "When does a later Act repeal an earlier one?: a decision tree. Is the later Act inconsistent with the earlier one? Yes; Is the earlier Act an ordinary statute (not a constitutional statute)? Yes: Impliedly repealed to the extent of the inconsistency (Ellen Street Estates v Minister of Health [1934]) Is the later Act inconsistent with the earlier one? Yes; Is the earlier Act an ordinary statute (not a constitutional statute)? No: Not impliedly repealed: only express words or necessary implication will do (Thoburn v Sunderland City Council [2002]) Is the later Act inconsistent with the earlier one? No: No repeal: both Acts stand.",
+  "description": [
+   "Is the later Act inconsistent with the earlier one? Yes; Is the earlier Act an ordinary statute (not a constitutional statute)? Yes: Impliedly repealed to the extent of the inconsistency (Ellen Street Estates v Minister of Health [1934])",
+   "Is the later Act inconsistent with the earlier one? Yes; Is the earlier Act an ordinary statute (not a constitutional statute)? No: Not impliedly repealed: only express words or necessary implication will do (Thoburn v Sunderland City Council [2002])",
+   "Is the later Act inconsistent with the earlier one? No: No repeal: both Acts stand."
+  ],
+  "course": "law",
+  "lesson": "Parliamentary sovereignty",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Parliamentary sovereignty"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "law-interpretation-aids": {
+  "title": "Aids to interpretation",
+  "caption": "Hansard is an external aid, usable only in limited circumstances.",
+  "alt": "Aids to interpretation. Internal aids: long title, headings, the rest of the Act, explanatory notes; External aids: dictionaries, earlier Acts, Law Commission reports, Hansard; Language rules: ejusdem generis; noscitur a sociis; expressio unius est exclusio alterius.",
+  "description": [
+   "Internal aids: long title, headings, the rest of the Act, explanatory notes.",
+   "External aids: dictionaries, earlier Acts, Law Commission reports, Hansard.",
+   "Language rules: ejusdem generis; noscitur a sociis; expressio unius est exclusio alterius."
+  ],
+  "course": "law",
+  "lesson": "Statutory interpretation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Statutory interpretation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-interpretation-rules": {
+  "title": "The approaches to statutory interpretation",
+  "caption": "Use the older rules as labels for reasoning, not a menu: the purposive approach now dominates.",
+  "alt": "The approaches to statutory interpretation. Columns: What the court does, Example. Literal rule: What the court does, ordinary meaning, even if harsh; Example, Whiteley v Chappell (1868). Golden rule: What the court does, departs from the literal meaning to avoid absurdity; Example, Adler v George [1964]. Mischief rule: What the court does, finds the defect the Act remedied, and suppresses it; Example, Heydon's Case (1584); Smith v Hughes [1960]. Purposive approach: What the court does, reads words in context to give effect to Parliament's purpose; Example, R (Quintavalle) [2003].",
+  "description": [
+   "Literal rule: What the court does: ordinary meaning, even if harsh; Example: Whiteley v Chappell (1868)",
+   "Golden rule: What the court does: departs from the literal meaning to avoid absurdity; Example: Adler v George [1964].",
+   "Mischief rule: What the court does: finds the defect the Act remedied, and suppresses it; Example: Heydon's Case (1584); Smith v Hughes [1960].",
+   "Purposive approach: What the court does: reads words in context to give effect to Parliament's purpose; Example: R (Quintavalle) [2003]."
+  ],
+  "course": "law",
+  "lesson": "Statutory interpretation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Statutory interpretation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-irac": {
+  "title": "IRAC: structuring a problem answer",
+  "caption": "Every paragraph does one job: state a rule, apply it, or conclude.",
+  "alt": "IRAC: structuring a problem answer. Issue (the legal question raised by the facts) Then Rule (the statute or case, with authority) Then Application (the rule applied to these facts). Result: Conclusion: the answer, stated plainly.",
+  "description": [
+   "Step 1, Issue: the legal question raised by the facts.",
+   "Step 2, Rule: the statute or case, with authority.",
+   "Step 3, Application: the rule applied to these facts.",
+   "Result: Conclusion: the answer, stated plainly."
+  ],
+  "course": "law",
+  "lesson": "Legal writing",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Legal writing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-is-it-a-legal-duty": {
+  "title": "Is it a legal duty?",
+  "caption": "The red light at 3 a.m.: stopping may achieve nothing, but the duty is legal because of where it comes from and how it is enforced.",
+  "alt": "Is it a legal duty?: a decision tree. Was the rule made or recognised by a legitimate authority, such as Parliament or the courts? Yes; Is it backed by state enforcement: prosecution, damages, injunctions or invalidity? Yes: A legal duty, whatever you think of its merits. Was the rule made or recognised by a legitimate authority, such as Parliament or the courts? Yes; Is it backed by state enforcement: prosecution, damages, injunctions or invalidity? No: Not a legal rule: nothing the state will enforce. Was the rule made or recognised by a legitimate authority, such as Parliament or the courts? No: Not law: at most a moral rule or a social custom.",
+  "description": [
+   "Was the rule made or recognised by a legitimate authority, such as Parliament or the courts? Yes; Is it backed by state enforcement: prosecution, damages, injunctions or invalidity? Yes: A legal duty, whatever you think of its merits.",
+   "Was the rule made or recognised by a legitimate authority, such as Parliament or the courts? Yes; Is it backed by state enforcement: prosecution, damages, injunctions or invalidity? No: Not a legal rule: nothing the state will enforce.",
+   "Was the rule made or recognised by a legitimate authority, such as Parliament or the courts? No: Not law: at most a moral rule or a social custom."
+  ],
+  "course": "law",
+  "lesson": "What is law?",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: What is law?"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "law-judges": {
+  "title": "Who the judges are",
+  "caption": "Magistrates sit in benches of two or three with a legally qualified legal adviser.",
+  "alt": "Who the judges are, from the top: Superior judges, Supreme Court Justices, Lords and Lady Justices of Appeal, High Court judges; Inferior judges, circuit judges, recorders, district judges, tribunal judges; Magistrates (justices of the peace), unpaid lay volunteers. Arrow: more senior.",
+  "description": [
+   "1. Superior judges: Supreme Court Justices, Lords and Lady Justices of Appeal, High Court judges.",
+   "2. Inferior judges: circuit judges, recorders, district judges, tribunal judges.",
+   "3. Magistrates (justices of the peace): unpaid lay volunteers."
+  ],
+  "course": "law",
+  "lesson": "The judiciary",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: The judiciary"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Superior judges > Inferior judges > Magistrates (justices of the peace)"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-judicial-appointment": {
+  "title": "Becoming and leaving the bench",
+  "caption": "The Judicial Appointments Commission may use the equal merit provision.",
+  "alt": "Becoming and leaving the bench. Selection: Judicial Appointments Commission, on merit, after fair and open competition; Eligibility: years of post-qualification experience: seven for the High Court; Retirement: mandatory at 75 since 2022.",
+  "description": [
+   "Selection: Judicial Appointments Commission, on merit, after fair and open competition.",
+   "Eligibility: years of post-qualification experience: seven for the High Court.",
+   "Retirement: mandatory at 75 since 2022."
+  ],
+  "course": "law",
+  "lesson": "The judiciary",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: The judiciary"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-judicial-heads": {
+  "title": "Heads of the judiciary",
+  "caption": "The Lord Chief Justice is head of the judiciary of England and Wales.",
+  "alt": "Heads of the judiciary. Lord Chief Justice: head of the judiciary of England and Wales; Master of the Rolls: heads civil justice; President of the Supreme Court: leads that court.",
+  "description": [
+   "Lord Chief Justice: head of the judiciary of England and Wales.",
+   "Master of the Rolls: heads civil justice.",
+   "President of the Supreme Court: leads that court."
+  ],
+  "course": "law",
+  "lesson": "The judiciary",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: The judiciary"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-judicial-independence": {
+  "title": "How judicial independence is protected",
+  "caption": "Independence is institutional: it protects the judiciary as a whole.",
+  "alt": "How judicial independence is protected. Around Judicial independence: Security of tenure (removal only on an address of both Houses); Salaries (Consolidated Fund; can't be cut); Statutory duty (Constitutional Reform Act 2005, s 3); Independent appointments (Judicial Appointments Commission); Immunity (for judicial acts in good faith); Conventions (ministers don't criticise judges).",
+  "description": [
+   "Security of tenure: removal only on an address of both Houses.",
+   "Salaries: Consolidated Fund; can't be cut.",
+   "Statutory duty: Constitutional Reform Act 2005, s 3.",
+   "Independent appointments: Judicial Appointments Commission.",
+   "Immunity: for judicial acts in good faith.",
+   "Conventions: ministers don't criticise judges."
+  ],
+  "course": "law",
+  "lesson": "Judicial independence",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Judicial independence"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Security of tenure, Salaries, Statutory duty, Independent appointments, Immunity, Conventions"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-judicial-review-route": {
+  "title": "Judicial review or an ordinary claim?",
+  "caption": "Public law challenges normally go by judicial review, with its short time limit and permission stage.",
+  "alt": "Judicial review or an ordinary claim?: a decision tree. Is the claim a challenge to a public body's decision on a public law right? Yes; Is it brought promptly and in any event within three months? Yes: Judicial review under CPR Part 54, with a permission stage. Is the claim a challenge to a public body's decision on a public law right? Yes; Is it brought promptly and in any event within three months? No: Out of time; using an ordinary claim to dodge the limit can be an abuse of process (O'Reilly v Mackman [1983]) Is the claim a challenge to a public body's decision on a public law right? No: An ordinary private law claim: a council can be sued in contract like anyone else.",
+  "description": [
+   "Is the claim a challenge to a public body's decision on a public law right? Yes; Is it brought promptly and in any event within three months? Yes: Judicial review under CPR Part 54, with a permission stage.",
+   "Is the claim a challenge to a public body's decision on a public law right? Yes; Is it brought promptly and in any event within three months? No: Out of time; using an ordinary claim to dodge the limit can be an abuse of process (O'Reilly v Mackman [1983])",
+   "Is the claim a challenge to a public body's decision on a public law right? No: An ordinary private law claim: a council can be sued in contract like anyone else."
+  ],
+  "course": "law",
+  "lesson": "Public and private law",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Public and private law"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "law-justice-barriers": {
+  "title": "Barriers to justice",
+  "caption": "Early advice stops problems escalating, which is why advice deserts matter.",
+  "alt": "Barriers to justice. Cost: fees and the other side's costs; Complexity: procedure and language; Delay: court backlogs; Advice deserts: no local housing or immigration advice; Digital exclusion: services moving online.",
+  "description": [
+   "Cost: fees and the other side's costs.",
+   "Complexity: procedure and language.",
+   "Delay: court backlogs.",
+   "Advice deserts: no local housing or immigration advice.",
+   "Digital exclusion: services moving online."
+  ],
+  "course": "law",
+  "lesson": "Access to justice",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Access to justice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-kinds-of-bill": {
+  "title": "Four kinds of bill",
+  "caption": "Most public bills are government bills; few Private Members' bills pass without government support.",
+  "alt": "Four kinds of bill. Public bills: change the general law; Private Members' bills: introduced by backbenchers; Private bills: affect particular people or places; Hybrid bills: public bills affecting private interests (HS2).",
+  "description": [
+   "Public bills: change the general law.",
+   "Private Members' bills: introduced by backbenchers.",
+   "Private bills: affect particular people or places.",
+   "Hybrid bills: public bills affecting private interests (HS2)"
+  ],
+  "course": "law",
+  "lesson": "Parliament and the legislative process",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Parliament and the legislative process"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-land-in-writing": {
+  "title": "Why land contracts must be in writing",
+  "caption": "Law of Property (Miscellaneous Provisions) Act 1989, s 2: one rule serving three purposes at once.",
+  "alt": "Why land contracts must be in writing. Facilitation: a clear, provable bargain for a high-value transaction; Certainty: fewer disputes about oral terms; Protection: nobody is bound by a casual conversation.",
+  "description": [
+   "Facilitation: a clear, provable bargain for a high-value transaction.",
+   "Certainty: fewer disputes about oral terms.",
+   "Protection: nobody is bound by a casual conversation."
+  ],
+  "course": "law",
+  "lesson": "The nature and purposes of law",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: The nature and purposes of law"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-law-report-parts": {
+  "title": "Reading a law report",
+  "caption": "The headnote is the reporter's summary: useful, never authoritative.",
+  "alt": "Reading a law report. Citation and court: year, report, level of authority; Headnote: useful, never authoritative; Facts and history: how the case got here; Judgments: leading, concurring, dissenting; Order: appeal allowed or dismissed.",
+  "description": [
+   "Citation and court: year, report, level of authority.",
+   "Headnote: useful, never authoritative.",
+   "Facts and history: how the case got here.",
+   "Judgments: leading, concurring, dissenting.",
+   "Order: appeal allowed or dismissed."
+  ],
+  "course": "law",
+  "lesson": "Case law analysis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Case law analysis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-legal-aid-scope": {
+  "title": "Civil legal aid: in and out of scope",
+  "caption": "Scope is fixed by Schedule 1 to LASPO.",
+  "alt": "Civil legal aid: in and out of scope. Columns: In scope (examples), Out of scope (examples). Family: In scope (examples), cases involving domestic abuse or child protection; Out of scope (examples), private disputes without evidence of abuse. Home and money: In scope (examples), housing or debt where a home is at risk; Out of scope (examples), contract. Other: In scope (examples), some immigration and asylum; mental health; judicial review; Out of scope (examples), most personal injury; clinical negligence; employment.",
+  "description": [
+   "Family: In scope (examples): cases involving domestic abuse or child protection; Out of scope (examples): private disputes without evidence of abuse.",
+   "Home and money: In scope (examples): housing or debt where a home is at risk; Out of scope (examples): contract.",
+   "Other: In scope (examples): some immigration and asylum; mental health; judicial review; Out of scope (examples): most personal injury; clinical negligence; employment."
+  ],
+  "course": "law",
+  "lesson": "Legal aid",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Legal aid"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-legal-regulators": {
+  "title": "Who regulates legal services",
+  "caption": "The Legal Services Board oversees the approved regulators (Legal Services Act 2007).",
+  "alt": "Who regulates legal services. The Legal Services Board oversees the approved regulators: the Solicitors Regulation Authority for solicitors and firms, the Bar Standards Board for barristers, and other approved regulators for chartered legal executives, licensed conveyancers, costs lawyers and notaries.",
+  "description": [
+   "Legal Services Board: oversees the approved regulators and sets regulatory objectives.",
+   "Solicitors Regulation Authority: regulates solicitors and firms.",
+   "Bar Standards Board: regulates barristers.",
+   "Other approved regulators cover chartered legal executives, licensed conveyancers, costs lawyers, notaries, and patent and trade mark attorneys."
+  ],
+  "course": "law",
+  "lesson": "Legal institutions and regulators",
+  "also": [],
+  "renderer": "orgchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Legal institutions and regulators"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "one top node and every other node has a parent that exists",
+    "ok": true,
+    "detail": "1 top node(s)"
+   },
+   {
+    "name": "every node is reachable from the top",
+    "ok": true,
+    "detail": "7 of 7 reached"
+   },
+   {
+    "name": "the chart has 3 levels",
+    "ok": true,
+    "detail": "3 levels"
+   },
+   {
+    "name": "span of control of lsb is 3",
+    "ok": true,
+    "detail": "3 direct reports"
+   },
+   {
+    "name": "span of control of sra is 1",
+    "ok": true,
+    "detail": "1 direct reports"
+   },
+   {
+    "name": "span of control of bsb is 1",
+    "ok": true,
+    "detail": "1 direct reports"
+   },
+   {
+    "name": "span of control of oth is 1",
+    "ok": true,
+    "detail": "1 direct reports"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-neutral-citation": {
+  "title": "Reading a neutral citation: [2019] UKSC 41",
+  "caption": "Neutral citations, used since 2001, are issued by the court and independent of any law report.",
+  "alt": "Reading a neutral citation: [2019] UKSC 41. [2019]: the year; UKSC: the court: the UK Supreme Court; 41: the judgment's number that year.",
+  "description": [
+   "[2019]: the year.",
+   "UKSC: the court: the UK Supreme Court.",
+   "41: the judgment's number that year."
+  ],
+  "course": "law",
+  "lesson": "Legal citation and referencing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Legal citation and referencing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-one-facts-two-cases": {
+  "title": "One set of facts, two cases",
+  "caption": "A driver runs a red light and injures a cyclist. A conviction can be used as evidence in the civil claim (Civil Evidence Act 1968, s 11).",
+  "alt": "One set of facts, two cases. A driver runs a red light and injures a cyclist. Criminal: the CPS may prosecute, leading to a fine, disqualification or prison. Civil: the cyclist sues in negligence for damages. A conviction can be used as evidence in the civil claim; an acquittal does not bar it, because the civil standard is lower.",
+  "description": [
+   "Criminal: the CPS may prosecute a driving offence; the result is a fine, disqualification or prison.",
+   "Civil: the cyclist can sue in negligence for damages for injury and losses.",
+   "A conviction can be used as evidence in the civil claim (Civil Evidence Act 1968, s 11).",
+   "An acquittal does not prevent a civil claim, because the civil standard of proof is lower."
+  ],
+  "course": "law",
+  "lesson": "Civil and criminal law",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Civil and criminal law"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-order-of-authority": {
+  "title": "The order of authority",
+  "caption": "Good research ends with an answer and its authority, checked as current law.",
+  "alt": "The order of authority, from the top: Statute, as amended and in force, and delegated legislation; Binding case law, from the highest relevant court; Persuasive case law, obiter, lower courts, Privy Council, other jurisdictions; Secondary sources, practitioner texts, textbooks, journals, Law Commission reports. Arrow: more authoritative.",
+  "description": [
+   "1. Statute: as amended and in force, and delegated legislation.",
+   "2. Binding case law: from the highest relevant court.",
+   "3. Persuasive case law: obiter, lower courts, Privy Council, other jurisdictions.",
+   "4. Secondary sources: practitioner texts, textbooks, journals, Law Commission reports."
+  ],
+  "course": "law",
+  "lesson": "Legal research and authority",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Legal research and authority"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Statute > Binding case law > Persuasive case law > Secondary sources"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-oscola-forms": {
+  "title": "OSCOLA forms at a glance",
+  "caption": "Always cite what you have actually read.",
+  "alt": "OSCOLA forms at a glance. Case, neutral and report: R (Miller) v The Prime Minister [2019] UKSC 41, [2020] AC 373; Law report: [1932] AC 562: year, report, first page; Act: Human Rights Act 1998, s 3: no comma before the year; Statutory instrument: Civil Procedure Rules 1998, SI 1998/3132, r 3.4; Book: Author, Title (edition, Publisher year) page.",
+  "description": [
+   "Case, neutral and report: R (Miller) v The Prime Minister [2019] UKSC 41, [2020] AC 373.",
+   "Law report: [1932] AC 562: year, report, first page.",
+   "Act: Human Rights Act 1998, s 3: no comma before the year.",
+   "Statutory instrument: Civil Procedure Rules 1998, SI 1998/3132, r 3.4.",
+   "Book: Author, Title (edition, Publisher year) page."
+  ],
+  "course": "law",
+  "lesson": "Legal citation and referencing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Legal citation and referencing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-other-lawyers": {
+  "title": "Other legal professionals",
+  "caption": "Alternative business structures allow non-lawyer ownership of legal businesses.",
+  "alt": "Other legal professionals. Chartered legal executives: can run practices and become judges; Licensed conveyancers; Costs lawyers and notaries; Alternative business structures: non-lawyer ownership.",
+  "description": [
+   "Chartered legal executives: can run practices and become judges.",
+   "Licensed conveyancers.",
+   "Costs lawyers and notaries.",
+   "Alternative business structures: non-lawyer ownership."
+  ],
+  "course": "law",
+  "lesson": "The legal profession",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: The legal profession"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-other-sources": {
+  "title": "Other sources and how much they count",
+  "caption": "Only incorporated treaties are part of domestic law; secondary sources never bind.",
+  "alt": "Other sources and how much they count. Custom: rarely a source: immemorial (since 1189), reasonable, certain, continuously observed; Constitutional conventions: binding in politics, not enforced by courts; International law: binds the UK internationally; domestic law only once Parliament incorporates it (dualist); Secondary sources: textbooks, articles, Law Commission reports: persuasive only.",
+  "description": [
+   "Custom: rarely a source: immemorial (since 1189), reasonable, certain, continuously observed.",
+   "Constitutional conventions: binding in politics, not enforced by courts.",
+   "International law: binds the UK internationally; domestic law only once Parliament incorporates it (dualist)",
+   "Secondary sources: textbooks, articles, Law Commission reports: persuasive only."
+  ],
+  "course": "law",
+  "lesson": "Sources of law",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Sources of law"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-parliament-acts": {
+  "title": "Can a bill pass without the Lords?",
+  "caption": "The Hunting Act 2004 passed this way, and was upheld in R (Jackson) v Attorney General [2005].",
+  "alt": "Can a bill pass without the Lords?: a decision tree. Have the Lords rejected the bill? Yes; Is it a public Bill that doesn't extend Parliament's life? Yes; Has the Commons passed it in two successive sessions, a year after its first second reading? Yes: Royal Assent without Lords consent (Parliament Act 1911, s 2, as amended by the Parliament Act 1949) Have the Lords rejected the bill? Yes; Is it a public Bill that doesn't extend Parliament's life? Yes; Has the Commons passed it in two successive sessions, a year after its first second reading? No: Not yet: the Lords can still delay it. Have the Lords rejected the bill? Yes; Is it a public Bill that doesn't extend Parliament's life? No: The Parliament Acts can't be used. Have the Lords rejected the bill? No: Normal passage to Royal Assent.",
+  "description": [
+   "Have the Lords rejected the bill? Yes; Is it a public Bill that doesn't extend Parliament's life? Yes; Has the Commons passed it in two successive sessions, a year after its first second reading? Yes: Royal Assent without Lords consent (Parliament Act 1911, s 2, as amended by the Parliament Act 1949)",
+   "Have the Lords rejected the bill? Yes; Is it a public Bill that doesn't extend Parliament's life? Yes; Has the Commons passed it in two successive sessions, a year after its first second reading? No: Not yet: the Lords can still delay it.",
+   "Have the Lords rejected the bill? Yes; Is it a public Bill that doesn't extend Parliament's life? No: The Parliament Acts can't be used.",
+   "Have the Lords rejected the bill? No: Normal passage to Royal Assent."
+  ],
+  "course": "law",
+  "lesson": "Parliament and the legislative process",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Parliament and the legislative process"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "law-pepper-v-hart": {
+  "title": "Can the court look at Hansard?",
+  "caption": "Pepper v Hart [1993]: three conditions, all needed.",
+  "alt": "Can the court look at Hansard?: a decision tree. Is the Act ambiguous? Yes; Is the statement by the minister or promoter of the bill? Yes; Is the statement clear? Yes: Yes: the court may refer to Hansard (Pepper v Hart [1993]) Is the Act ambiguous? Yes; Is the statement by the minister or promoter of the bill? Yes; Is the statement clear? No: No: an unclear statement doesn't help. Is the Act ambiguous? Yes; Is the statement by the minister or promoter of the bill? No: No: other speeches in Parliament can't be used. Is the Act ambiguous? No: No: read the words in their context.",
+  "description": [
+   "Is the Act ambiguous? Yes; Is the statement by the minister or promoter of the bill? Yes; Is the statement clear? Yes: Yes: the court may refer to Hansard (Pepper v Hart [1993])",
+   "Is the Act ambiguous? Yes; Is the statement by the minister or promoter of the bill? Yes; Is the statement clear? No: No: an unclear statement doesn't help.",
+   "Is the Act ambiguous? Yes; Is the statement by the minister or promoter of the bill? No: No: other speeches in Parliament can't be used.",
+   "Is the Act ambiguous? No: No: read the words in their context."
+  ],
+  "course": "law",
+  "lesson": "Statutory interpretation",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Statutory interpretation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "law-powers-overlap": {
+  "title": "Where the branches overlap, and the 2005 reforms",
+  "caption": "The Constitutional Reform Act 2005 strengthened the separation without making it strict.",
+  "alt": "Where the branches overlap, and the 2005 reforms. Ministers sit in Parliament: and the government usually controls the Commons; Ministers make delegated legislation: an executive branch making law; Before 2009, the Lord Chancellor: was judge, minister and Speaker of the Lords; Constitutional Reform Act 2005: Lord Chief Justice heads the judiciary; Judicial Appointments Commission; UK Supreme Court.",
+  "description": [
+   "Ministers sit in Parliament: and the government usually controls the Commons.",
+   "Ministers make delegated legislation: an executive branch making law.",
+   "Before 2009, the Lord Chancellor: was judge, minister and Speaker of the Lords.",
+   "Constitutional Reform Act 2005: Lord Chief Justice heads the judiciary; Judicial Appointments Commission; UK Supreme Court."
+  ],
+  "course": "law",
+  "lesson": "Separation of powers",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Separation of powers"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-precedent-kinds": {
+  "title": "Three kinds of precedent",
+  "caption": "Precedent binds the ratio, not the result.",
+  "alt": "Three kinds of precedent. Binding: the ratio of a higher court must be followed; Persuasive: obiter, dissents, lower courts, Privy Council, other common law jurisdictions; Original: the first decision on a point (Donoghue v Stevenson [1932]).",
+  "description": [
+   "Binding: the ratio of a higher court must be followed.",
+   "Persuasive: obiter, dissents, lower courts, Privy Council, other common law jurisdictions.",
+   "Original: the first decision on a point (Donoghue v Stevenson [1932])"
+  ],
+  "course": "law",
+  "lesson": "The doctrine of precedent",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: The doctrine of precedent"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-precedent-pros-cons": {
+  "title": "Precedent: strengths and weaknesses",
+  "caption": "Distinguishing gives flexibility, but fine distinctions can look arbitrary.",
+  "alt": "Precedent: strengths and weaknesses. Strengths: certainty; consistency and fairness; efficiency; flexibility through distinguishing. Weaknesses: rigidity; complexity and volume of case law; slow development; fine distinctions that look arbitrary.",
+  "description": [
+   "Strengths: certainty, consistency and fairness, efficiency, flexibility through distinguishing.",
+   "Weaknesses: rigidity, complexity and volume of case law, slow development, fine distinctions that look arbitrary."
+  ],
+  "course": "law",
+  "lesson": "The doctrine of precedent",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: The doctrine of precedent"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-public-private": {
+  "title": "Public and private law",
+  "caption": "The test is the kind of relationship and right involved, not just who the parties are.",
+  "alt": "Public and private law. Constitutional law (public): the structure and powers of the state; Administrative law (public): control of public bodies, mainly by judicial review; Criminal law (public): the state prosecutes; Human rights law (public): rights against public authorities (s 6); Private law: contract, tort, property, trusts, family, company: enforced by the individual.",
+  "description": [
+   "Constitutional law (public): the structure and powers of the state.",
+   "Administrative law (public): control of public bodies, mainly by judicial review.",
+   "Criminal law (public): the state prosecutes.",
+   "Human rights law (public): rights against public authorities (s 6)",
+   "Private law: contract, tort, property, trusts, family, company: enforced by the individual."
+  ],
+  "course": "law",
+  "lesson": "Public and private law",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Public and private law"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-purposes-tensions": {
+  "title": "Purposes pull against each other",
+  "caption": "Much legal argument is about where to strike these balances.",
+  "alt": "Purposes pull against each other. Certainty, which favours fixed rules, against fairness in the individual case, which favours discretion. Individual liberty against public protection.",
+  "description": [
+   "Certainty favours fixed rules; fairness in the individual case favours discretion.",
+   "Individual liberty pulls against public protection."
+  ],
+  "course": "law",
+  "lesson": "The nature and purposes of law",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: The nature and purposes of law"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-purposes": {
+  "title": "What law is for",
+  "caption": "When you analyse a rule, ask which of these it serves: a purposive reading often explains hard cases.",
+  "alt": "What law is for. Around Law: Order and security (criminal law deters and punishes); Dispute resolution (a peaceful, final settlement); Facilitation (contracts, property, companies); Protection of rights (limits on state power); Regulation (health and safety, data, finance); Social change and justice (equality legislation).",
+  "description": [
+   "Order and security: criminal law deters and punishes.",
+   "Dispute resolution: a peaceful, final settlement.",
+   "Facilitation: contracts, property, companies.",
+   "Protection of rights: limits on state power.",
+   "Regulation: health and safety, data, finance.",
+   "Social change and justice: equality legislation."
+  ],
+  "course": "law",
+  "lesson": "The nature and purposes of law",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: The nature and purposes of law"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Order and security, Dispute resolution, Facilitation, Protection of rights, Regulation, Social change and justice"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-ratio-or-obiter": {
+  "title": "Ratio or obiter?",
+  "caption": "Obiter dicta don't bind, but can be highly persuasive, especially from the Supreme Court.",
+  "alt": "Ratio or obiter?: a decision tree. Was the statement necessary to reach the decision on the material facts? (Wambaugh test: if inverted, would the decision change?) Yes: Ratio decidendi: binds lower courts. Was the statement necessary to reach the decision on the material facts? (Wambaugh test: if inverted, would the decision change?) No: Obiter dictum: persuasive only, sometimes highly (R v Howe [1987], followed in R v Gotts [1992])",
+  "description": [
+   "Was the statement necessary to reach the decision on the material facts? (Wambaugh test: if inverted, would the decision change?) Yes: Ratio decidendi: binds lower courts.",
+   "Was the statement necessary to reach the decision on the material facts? (Wambaugh test: if inverted, would the decision change?) No: Obiter dictum: persuasive only, sometimes highly (R v Howe [1987], followed in R v Gotts [1992])"
+  ],
+  "course": "law",
+  "lesson": "Ratio decidendi and obiter dicta",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Ratio decidendi and obiter dicta"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "law-reserved-activities": {
+  "title": "The six reserved legal activities",
+  "caption": "Only authorised persons may carry them on (Legal Services Act 2007, s 12).",
+  "alt": "The six reserved legal activities. Rights of audience; Conduct of litigation; Reserved instrument activities; Probate activities; Notarial activities; Administration of oaths.",
+  "description": [
+   "Rights of audience.",
+   "Conduct of litigation.",
+   "Reserved instrument activities.",
+   "Probate activities.",
+   "Notarial activities.",
+   "Administration of oaths."
+  ],
+  "course": "law",
+  "lesson": "Legal institutions and regulators",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Legal institutions and regulators"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-rule-kinds": {
+  "title": "Legal, moral and social rules",
+  "caption": "What makes a rule legal is its source and its enforcement, not its content.",
+  "alt": "Legal, moral and social rules. Legal rules: made or recognised by Parliament or the courts, and backed by state enforcement; Moral rules: right and wrong: many overlap with law, many don't (lying to a friend); Social rules and customs: queueing, dress codes: enforced by disapproval, not courts.",
+  "description": [
+   "Legal rules: made or recognised by Parliament or the courts, and backed by state enforcement.",
+   "Moral rules: right and wrong: many overlap with law, many don't (lying to a friend)",
+   "Social rules and customs: queueing, dress codes: enforced by disapproval, not courts."
+  ],
+  "course": "law",
+  "lesson": "What is law?",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: What is law?"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-rule-of-law-accounts": {
+  "title": "Three accounts of the rule of law",
+  "caption": "The rule of law is both an interpretive principle and a standard for criticising government.",
+  "alt": "Three accounts of the rule of law. Dicey: no punishment without a breach of law proved in the ordinary courts; equality before the law; Raz: a formal account: laws prospective, open, clear, stable, applied by independent courts; Bingham: eight principles: accessible law, equality, human rights, access to justice.",
+  "description": [
+   "Dicey: no punishment without a breach of law proved in the ordinary courts; equality before the law.",
+   "Raz: a formal account: laws prospective, open, clear, stable, applied by independent courts.",
+   "Bingham: eight principles: accessible law, equality, human rights, access to justice."
+  ],
+  "course": "law",
+  "lesson": "The rule of law",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: The rule of law"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-rule-of-law-cases": {
+  "title": "The rule of law in the courts",
+  "caption": "Each case limits what the state can do without legal authority.",
+  "alt": "The rule of law in the courts. Entick v Carrington (1765): officials need legal authority to interfere with property: no general warrants; M v Home Office [1994]: ministers can be held in contempt of court; R (UNISON) v Lord Chancellor [2017]: tribunal fees that blocked access to justice were unlawful; R (Miller) v The Prime Minister [2019]: prorogation that frustrated Parliament without justification was unlawful.",
+  "description": [
+   "Entick v Carrington (1765): officials need legal authority to interfere with property: no general warrants.",
+   "M v Home Office [1994]: ministers can be held in contempt of court.",
+   "R (UNISON) v Lord Chancellor [2017]: tribunal fees that blocked access to justice were unlawful.",
+   "R (Miller) v The Prime Minister [2019]: prorogation that frustrated Parliament without justification was unlawful."
+  ],
+  "course": "law",
+  "lesson": "The rule of law",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: The rule of law"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-si-valid": {
+  "title": "Is the statutory instrument valid?",
+  "caption": "That's what makes delegated legislation reviewable when Acts are not.",
+  "alt": "Is the statutory instrument valid?: a decision tree. Is it within the powers the parent Act grants? Yes; Was it made by the procedure the parent Act requires? Yes: Valid delegated legislation. Is it within the powers the parent Act grants? Yes; Was it made by the procedure the parent Act requires? No: Procedural ultra vires. Is it within the powers the parent Act grants? No: Substantive ultra vires (R (Public Law Project) v Lord Chancellor [2016])",
+  "description": [
+   "Is it within the powers the parent Act grants? Yes; Was it made by the procedure the parent Act requires? Yes: Valid delegated legislation.",
+   "Is it within the powers the parent Act grants? Yes; Was it made by the procedure the parent Act requires? No: Procedural ultra vires.",
+   "Is it within the powers the parent Act grants? No: Substantive ultra vires (R (Public Law Project) v Lord Chancellor [2016])"
+  ],
+  "course": "law",
+  "lesson": "Delegated legislation",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Delegated legislation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "law-solicitors-barristers": {
+  "title": "Solicitors and barristers",
+  "caption": "Solicitors manage the matter and the client; barristers provide specialist advocacy and opinion.",
+  "alt": "Solicitors and barristers. Columns: Solicitors, Barristers. Work: Solicitors, advise clients directly; draft; run transactions and litigation; Barristers, specialist advocacy and advice. Instructed by: Solicitors, clients directly; Barristers, solicitors, or the public under public access. Court work: Solicitors, higher rights of audience as solicitor-advocates; Barristers, the cab-rank rule applies. Regulator: Solicitors, SRA; Barristers, BSB; senior barristers may become KC.",
+  "description": [
+   "Work: Solicitors: advise clients directly; draft; run transactions and litigation; Barristers: specialist advocacy and advice.",
+   "Instructed by: Solicitors: clients directly; Barristers: solicitors, or the public under public access.",
+   "Court work: Solicitors: higher rights of audience as solicitor-advocates; Barristers: the cab-rank rule applies.",
+   "Regulator: Solicitors: SRA; Barristers: BSB; senior barristers may become KC."
+  ],
+  "course": "law",
+  "lesson": "The legal profession",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: The legal profession"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-source-hierarchy": {
+  "title": "Which source prevails",
+  "caption": "Where an Act and a common law rule conflict, the Act prevails; case law interprets legislation.",
+  "alt": "Which source prevails, from the top: Acts of Parliament, primary legislation: courts cannot strike them down; Delegated legislation, valid only within the parent Act's powers; Binding case law, common law and equity, through precedent. Arrow: prevails over the layer below.",
+  "description": [
+   "1. Acts of Parliament: primary legislation: courts cannot strike them down.",
+   "2. Delegated legislation: valid only within the parent Act's powers.",
+   "3. Binding case law: common law and equity, through precedent."
+  ],
+  "course": "law",
+  "lesson": "Sources of law",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Sources of law"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Acts of Parliament > Delegated legislation > Binding case law"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-sovereignty-challenges": {
+  "title": "Challenges to sovereignty",
+  "caption": "None of these lets a court hold an Act of Parliament invalid today.",
+  "alt": "Challenges to sovereignty. EU membership: Acts disapplied for EU law (Factortame (No 2) [1991]); ended with Brexit; Human Rights Act 1998: interpret compatibly or declare incompatibility; no striking down; Devolution: the Sewel convention isn't legally enforceable (Miller [2017]); The rule of law: obiter suggestions of limits (Jackson v Attorney General [2005]).",
+  "description": [
+   "EU membership: Acts disapplied for EU law (Factortame (No 2) [1991]); ended with Brexit.",
+   "Human Rights Act 1998: interpret compatibly or declare incompatibility; no striking down.",
+   "Devolution: the Sewel convention isn't legally enforceable (Miller [2017])",
+   "The rule of law: obiter suggestions of limits (Jackson v Attorney General [2005])"
+  ],
+  "course": "law",
+  "lesson": "Parliamentary sovereignty",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Parliamentary sovereignty"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-three-branches": {
+  "title": "The three branches of state",
+  "caption": "The UK model is checks and balances, not strict separation.",
+  "alt": "The three branches of state. Around State power: Legislature (Parliament makes law); Executive (government runs the state; delegated legislation); Judiciary (courts interpret and apply law).",
+  "description": [
+   "Legislature: Parliament makes law.",
+   "Executive: government runs the state; delegated legislation.",
+   "Judiciary: courts interpret and apply law."
+  ],
+  "course": "law",
+  "lesson": "Separation of powers",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Separation of powers"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Legislature, Executive, Judiciary"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-tribunal-structure": {
+  "title": "The tribunal system",
+  "caption": "Appeals on law go from the Upper Tribunal to the Court of Appeal, with permission.",
+  "alt": "The tribunal system. The First-tier Tribunal, organised in chambers, sits below the Upper Tribunal, which hears appeals on points of law. Employment tribunals sit below the Employment Appeal Tribunal, outside the two-tier structure. Appeals on law from both go to the Court of Appeal, with permission.",
+  "description": [
+   "First-tier Tribunal: most first-instance tribunal cases, in chambers such as Social Entitlement, Immigration and Asylum, Tax and Property.",
+   "Upper Tribunal: appeals on points of law from the First-tier Tribunal, and some judicial review; a superior court of record.",
+   "Employment tribunals and the Employment Appeal Tribunal sit outside the two-tier structure.",
+   "Appeals on law go on to the Court of Appeal, with permission."
+  ],
+  "course": "law",
+  "lesson": "Tribunals",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Tribunals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-tribunals-for-against": {
+  "title": "Tribunals: for and against",
+  "caption": "Inequality of arms matters when the state or an employer is represented and the individual isn't.",
+  "alt": "Tribunals: for and against. For: expertise; speed and lower cost; informality. Against: limited legal aid; inequality of arms; delays in some chambers.",
+  "description": [
+   "For: expertise, speed and lower cost, informality.",
+   "Against: limited legal aid, inequality of arms, delays in some chambers."
+  ],
+  "course": "law",
+  "lesson": "Tribunals",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Tribunals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-uk-jurisdictions": {
+  "title": "Three legal systems in the UK",
+  "caption": "Always state the jurisdiction: “English law” usually means the law of England and Wales.",
+  "alt": "Three legal systems in the UK. England and Wales: one common law system; the Senedd makes law for Wales in devolved areas; Scotland: mixed civil-common law system with its own courts; Northern Ireland: common law close to England's, with separate courts and legislation; UK Supreme Court: hears appeals from all three, except Scottish criminal appeals.",
+  "description": [
+   "England and Wales: one common law system; the Senedd makes law for Wales in devolved areas.",
+   "Scotland: mixed civil-common law system with its own courts.",
+   "Northern Ireland: common law close to England's, with separate courts and legislation.",
+   "UK Supreme Court: hears appeals from all three, except Scottish criminal appeals."
+  ],
+  "course": "law",
+  "lesson": "The English legal system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: The English legal system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-what-is-law-theories": {
+  "title": "Three answers to “what is law?”",
+  "caption": "Positivists separate law from morality; natural lawyers connect them; realists watch what courts actually do.",
+  "alt": "Three answers to “what is law?”. Legal positivism: Bentham, Austin, Hart: whatever the recognised sources lay down (Hart's rule of recognition); Natural law: Aquinas, Fuller, Finnis: a grossly unjust rule is defective as law; Legal realism: law is what courts actually do: study decisions, not just rules.",
+  "description": [
+   "Legal positivism: Bentham, Austin, Hart: whatever the recognised sources lay down (Hart's rule of recognition)",
+   "Natural law: Aquinas, Fuller, Finnis: a grossly unjust rule is defective as law.",
+   "Legal realism: law is what courts actually do: study decisions, not just rules."
+  ],
+  "course": "law",
+  "lesson": "What is law?",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: What is law?"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-which-body": {
+  "title": "Which body deals with it?",
+  "caption": "Regulators deal with conduct and standards; the Legal Ombudsman deals with service complaints.",
+  "alt": "Which body deals with it?. Poor service from a lawyer: Legal Ombudsman: can order redress; Serious misconduct by a solicitor: Solicitors Disciplinary Tribunal; Reforming the law: Law Commission; Prosecuting crime: Crown Prosecution Service; Administering legal aid: Legal Aid Agency.",
+  "description": [
+   "Poor service from a lawyer: Legal Ombudsman: can order redress.",
+   "Serious misconduct by a solicitor: Solicitors Disciplinary Tribunal.",
+   "Reforming the law: Law Commission.",
+   "Prosecuting crime: Crown Prosecution Service.",
+   "Administering legal aid: Legal Aid Agency."
+  ],
+  "course": "law",
+  "lesson": "Legal institutions and regulators",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Legal institutions and regulators"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-widening-access": {
+  "title": "Ways of widening access",
+  "caption": "The courts also protect access: R v Lord Chancellor, ex p Witham [1998]; R (UNISON) v Lord Chancellor [2017].",
+  "alt": "Ways of widening access. Funding: legal aid; conditional fee agreements; damages-based agreements; insurance; unions; Free advice: pro bono: law centres, university law clinics, the Bar's Advocate scheme; Cheaper procedure: small claims track; online money claims; fixed recoverable costs; Support in court: McKenzie friends may help litigants in person, but usually not speak.",
+  "description": [
+   "Funding: legal aid; conditional fee agreements; damages-based agreements; insurance; unions.",
+   "Free advice: pro bono: law centres, university law clinics, the Bar's Advocate scheme.",
+   "Cheaper procedure: small claims track; online money claims; fixed recoverable costs.",
+   "Support in court: McKenzie friends may help litigants in person, but usually not speak."
+  ],
+  "course": "law",
+  "lesson": "Access to justice",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Access to justice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "law-writing-faults": {
+  "title": "Common faults and their fixes",
+  "caption": "“It is possible that the client may potentially have a claim” becomes “Mrs Patel has a strong claim in negligence”.",
+  "alt": "Common faults and their fixes. Narrating the facts at length: analyse only the facts that matter; Stating the law without applying it: apply each rule to these facts; Hedging every sentence: answer first, then support it; Legalese (“hereinafter”): Plain English: short sentences, active voice.",
+  "description": [
+   "Narrating the facts at length: analyse only the facts that matter.",
+   "Stating the law without applying it: apply each rule to these facts.",
+   "Hedging every sentence: answer first, then support it.",
+   "Legalese (“hereinafter”): Plain English: short sentences, active voice."
+  ],
+  "course": "law",
+  "lesson": "Legal writing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/law/notes/u01.js: Legal writing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

@@ -1,0 +1,45 @@
+{
+ "id": "law-dicey-limbs",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Parliamentary sovereignty",
+ "title": "Dicey's three limbs of sovereignty",
+ "caption": "Sovereignty is a legal principle: political and practical limits exist, but no court will hold an Act invalid.",
+ "alt": "Dicey's three limbs of sovereignty. Parliament can make or unmake any law whatever; No Parliament can bind its successors; No court or person can override or set aside an Act.",
+ "description": [
+  "Parliament can make or unmake any law whatever.",
+  "No Parliament can bind its successors.",
+  "No court or person can override or set aside an Act."
+ ],
+ "terms": [
+  "Dicey",
+  "make or unmake any law",
+  "bind its successors",
+  "set aside"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Parliament can make or unmake any law whatever",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "No Parliament can bind its successors",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "No court or person can override or set aside an Act",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

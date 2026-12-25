@@ -1,0 +1,78 @@
+{
+ "id": "law-powers-overlap",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Separation of powers",
+ "title": "Where the branches overlap, and the 2005 reforms",
+ "caption": "The Constitutional Reform Act 2005 strengthened the separation without making it strict.",
+ "alt": "Where the branches overlap, and the 2005 reforms. Ministers sit in Parliament: and the government usually controls the Commons; Ministers make delegated legislation: an executive branch making law; Before 2009, the Lord Chancellor: was judge, minister and Speaker of the Lords; Constitutional Reform Act 2005: Lord Chief Justice heads the judiciary; Judicial Appointments Commission; UK Supreme Court.",
+ "description": [
+  "Ministers sit in Parliament: and the government usually controls the Commons.",
+  "Ministers make delegated legislation: an executive branch making law.",
+  "Before 2009, the Lord Chancellor: was judge, minister and Speaker of the Lords.",
+  "Constitutional Reform Act 2005: Lord Chief Justice heads the judiciary; Judicial Appointments Commission; UK Supreme Court."
+ ],
+ "terms": [
+  "Constitutional Reform Act 2005",
+  "Lord Chancellor",
+  "Judicial Appointments Commission",
+  "Supreme Court"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 58,
+ "narrowGrid": true,
+ "narrowRowH": 72,
+ "blocks": [
+  {
+   "label": "Ministers sit in Parliament",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "and the government usually controls the Commons",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ministers make delegated legislation",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "an executive branch making law",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Before 2009, the Lord Chancellor",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "was judge, minister and Speaker of the Lords",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Constitutional Reform Act 2005",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Lord Chief Justice heads the judiciary; Judicial Appointments Commission; UK Supreme Court",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

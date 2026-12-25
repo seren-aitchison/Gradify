@@ -1,0 +1,56 @@
+{
+ "id": "law-argument-building-blocks",
+ "renderer": "radial",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Introduction to legal argument",
+ "title": "Building blocks of legal argument",
+ "caption": "Policy is most persuasive when courts have used it before.",
+ "alt": "Building blocks of legal argument. Around A legal argument: Rules (statute and binding ratio); Analogy (like cases alike); Interpretation (words, context, purpose); Policy (floodgates, certainty, fairness); Principle (rule of law, autonomy).",
+ "description": [
+  "Rules: statute and binding ratio.",
+  "Analogy: like cases alike.",
+  "Interpretation: words, context, purpose.",
+  "Policy: floodgates, certainty, fairness.",
+  "Principle: rule of law, autonomy."
+ ],
+ "terms": [
+  "Rules",
+  "Analogy",
+  "Interpretation",
+  "Policy",
+  "Principle"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "A legal argument"
+ },
+ "arms": [
+  {
+   "label": "Rules",
+   "note": "statute and binding ratio",
+   "dir": 0
+  },
+  {
+   "label": "Analogy",
+   "note": "like cases alike",
+   "dir": 72
+  },
+  {
+   "label": "Interpretation",
+   "note": "words, context, purpose",
+   "dir": 144
+  },
+  {
+   "label": "Policy",
+   "note": "floodgates, certainty, fairness",
+   "dir": 216
+  },
+  {
+   "label": "Principle",
+   "note": "rule of law, autonomy",
+   "dir": 288
+  }
+ ]
+}

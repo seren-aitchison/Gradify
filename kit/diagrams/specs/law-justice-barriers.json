@@ -1,0 +1,65 @@
+{
+ "id": "law-justice-barriers",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Access to justice",
+ "title": "Barriers to justice",
+ "caption": "Early advice stops problems escalating, which is why advice deserts matter.",
+ "alt": "Barriers to justice. Cost: fees and the other side's costs; Complexity: procedure and language; Delay: court backlogs; Advice deserts: no local housing or immigration advice; Digital exclusion: services moving online.",
+ "description": [
+  "Cost: fees and the other side's costs.",
+  "Complexity: procedure and language.",
+  "Delay: court backlogs.",
+  "Advice deserts: no local housing or immigration advice.",
+  "Digital exclusion: services moving online."
+ ],
+ "terms": [
+  "Cost",
+  "Complexity",
+  "Delay",
+  "Advice deserts",
+  "Digital exclusion"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Cost",
+   "note": "fees and the other side's costs",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Complexity",
+   "note": "procedure and language",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Delay",
+   "note": "court backlogs",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Advice deserts",
+   "note": "no local housing or immigration advice",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Digital exclusion",
+   "note": "services moving online",
+   "col": 4,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

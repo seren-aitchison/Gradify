@@ -1,0 +1,65 @@
+{
+ "id": "law-criminal-legal-aid",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Legal aid",
+ "title": "Criminal legal aid",
+ "caption": "Police station advice is free and not means-tested: make sure detained clients know.",
+ "alt": "Criminal legal aid. Advice at the police station: free to anyone detained, whatever their means; Representation: the interests of justice test and, in most cases, a means test; Crown Court: defendants may pay contributions.",
+ "description": [
+  "Advice at the police station: free to anyone detained, whatever their means.",
+  "Representation: the interests of justice test and, in most cases, a means test.",
+  "Crown Court: defendants may pay contributions."
+ ],
+ "terms": [
+  "police station",
+  "interests of justice test",
+  "means test",
+  "contributions"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 58,
+ "narrowGrid": true,
+ "narrowRowH": 72,
+ "blocks": [
+  {
+   "label": "Advice at the police station",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "free to anyone detained, whatever their means",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Representation",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "the interests of justice test and, in most cases, a means test",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Crown Court",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "defendants may pay contributions",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

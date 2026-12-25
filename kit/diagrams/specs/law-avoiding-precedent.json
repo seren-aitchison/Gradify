@@ -1,0 +1,82 @@
+{
+ "id": "law-avoiding-precedent",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "The doctrine of precedent",
+ "title": "Four ways a precedent is not followed",
+ "caption": "Distinguishing keeps the earlier law; overruling declares it wrong.",
+ "alt": "Four ways a precedent is not followed. Distinguishing: material facts differ, so the ratio doesn't apply (Balfour v Balfour; Merritt v Merritt); Overruling: a later case holds the earlier law wrong (R v Shivpuri overruling Anderton v Ryan); Reversing: a higher court overturns the decision in the same case on appeal; Departing: a court declines to follow its own earlier decision, where allowed.",
+ "description": [
+  "Distinguishing: material facts differ, so the ratio doesn't apply (Balfour v Balfour; Merritt v Merritt)",
+  "Overruling: a later case holds the earlier law wrong (R v Shivpuri overruling Anderton v Ryan)",
+  "Reversing: a higher court overturns the decision in the same case on appeal.",
+  "Departing: a court declines to follow its own earlier decision, where allowed."
+ ],
+ "terms": [
+  "Distinguishing",
+  "Overruling",
+  "Reversing",
+  "Departing",
+  "R v Shivpuri",
+  "Anderton v Ryan",
+  "Balfour v Balfour",
+  "Merritt v Merritt"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 58,
+ "narrowGrid": true,
+ "narrowRowH": 72,
+ "blocks": [
+  {
+   "label": "Distinguishing",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "material facts differ, so the ratio doesn't apply (Balfour v Balfour; Merritt v Merritt)",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Overruling",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "a later case holds the earlier law wrong (R v Shivpuri overruling Anderton v Ryan)",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Reversing",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "a higher court overturns the decision in the same case on appeal",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Departing",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "a court declines to follow its own earlier decision, where allowed",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

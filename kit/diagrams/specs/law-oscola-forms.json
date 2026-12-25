@@ -1,0 +1,91 @@
+{
+ "id": "law-oscola-forms",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Legal citation and referencing",
+ "title": "OSCOLA forms at a glance",
+ "caption": "Always cite what you have actually read.",
+ "alt": "OSCOLA forms at a glance. Case, neutral and report: R (Miller) v The Prime Minister [2019] UKSC 41, [2020] AC 373; Law report: [1932] AC 562: year, report, first page; Act: Human Rights Act 1998, s 3: no comma before the year; Statutory instrument: Civil Procedure Rules 1998, SI 1998/3132, r 3.4; Book: Author, Title (edition, Publisher year) page.",
+ "description": [
+  "Case, neutral and report: R (Miller) v The Prime Minister [2019] UKSC 41, [2020] AC 373.",
+  "Law report: [1932] AC 562: year, report, first page.",
+  "Act: Human Rights Act 1998, s 3: no comma before the year.",
+  "Statutory instrument: Civil Procedure Rules 1998, SI 1998/3132, r 3.4.",
+  "Book: Author, Title (edition, Publisher year) page."
+ ],
+ "terms": [
+  "OSCOLA",
+  "[1932] AC 562",
+  "Human Rights Act 1998, s 3",
+  "SI 1998/3132"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 58,
+ "narrowGrid": true,
+ "narrowRowH": 72,
+ "blocks": [
+  {
+   "label": "Case, neutral and report",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "R (Miller) v The Prime Minister [2019] UKSC 41, [2020] AC 373",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Law report",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "[1932] AC 562: year, report, first page",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Act",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Human Rights Act 1998, s 3: no comma before the year",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Statutory instrument",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Civil Procedure Rules 1998, SI 1998/3132, r 3.4",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Book",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Author, Title (edition, Publisher year) page",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

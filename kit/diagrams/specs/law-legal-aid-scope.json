@@ -1,0 +1,95 @@
+{
+ "id": "law-legal-aid-scope",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Legal aid",
+ "title": "Civil legal aid: in and out of scope",
+ "caption": "Scope is fixed by Schedule 1 to LASPO.",
+ "alt": "Civil legal aid: in and out of scope. Columns: In scope (examples), Out of scope (examples). Family: In scope (examples), cases involving domestic abuse or child protection; Out of scope (examples), private disputes without evidence of abuse. Home and money: In scope (examples), housing or debt where a home is at risk; Out of scope (examples), contract. Other: In scope (examples), some immigration and asylum; mental health; judicial review; Out of scope (examples), most personal injury; clinical negligence; employment.",
+ "description": [
+  "Family: In scope (examples): cases involving domestic abuse or child protection; Out of scope (examples): private disputes without evidence of abuse.",
+  "Home and money: In scope (examples): housing or debt where a home is at risk; Out of scope (examples): contract.",
+  "Other: In scope (examples): some immigration and asylum; mental health; judicial review; Out of scope (examples): most personal injury; clinical negligence; employment."
+ ],
+ "terms": [
+  "Schedule 1",
+  "domestic abuse",
+  "personal injury",
+  "clinical negligence"
+ ],
+ "cols": 3,
+ "rows": 4,
+ "cover": false,
+ "rowH": 70,
+ "narrowGrid": true,
+ "narrowRowH": 86,
+ "blocks": [
+  {
+   "label": "In scope (examples)",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Out of scope (examples)",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Family",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "cases involving domestic abuse or child protection",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "private disputes without evidence of abuse",
+   "col": 2,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Home and money",
+   "col": 0,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "housing or debt where a home is at risk",
+   "col": 1,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "contract",
+   "col": 2,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Other",
+   "col": 0,
+   "row": 3,
+   "colour": "muted"
+  },
+  {
+   "label": "some immigration and asylum; mental health; judicial review",
+   "col": 1,
+   "row": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "most personal injury; clinical negligence; employment",
+   "col": 2,
+   "row": 3,
+   "colour": "a3"
+  }
+ ]
+}

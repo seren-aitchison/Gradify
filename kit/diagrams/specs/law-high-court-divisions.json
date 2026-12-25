@@ -1,0 +1,70 @@
+{
+ "id": "law-high-court-divisions",
+ "renderer": "orgchart",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Court structures and jurisdiction",
+ "title": "The three divisions of the High Court",
+ "caption": "The Business and Property Courts sit within the High Court.",
+ "alt": "The three divisions of the High Court. King's Bench: contract and tort, and judicial review in the Administrative Court. Chancery: trusts, land, companies, insolvency and intellectual property. Family.",
+ "description": [
+  "King's Bench Division: contract, tort, and judicial review in the Administrative Court.",
+  "Chancery Division: trusts, land, companies, insolvency and intellectual property.",
+  "Family Division."
+ ],
+ "terms": [
+  "King's Bench",
+  "Chancery",
+  "Family",
+  "Administrative Court"
+ ],
+ "nodes": [
+  {
+   "id": "hc",
+   "label": "High Court"
+  },
+  {
+   "id": "kb",
+   "label": "King's Bench",
+   "parent": "hc"
+  },
+  {
+   "id": "ch",
+   "label": "Chancery",
+   "parent": "hc"
+  },
+  {
+   "id": "fam",
+   "label": "Family",
+   "parent": "hc"
+  },
+  {
+   "id": "kb1",
+   "label": "Contract and tort",
+   "parent": "kb"
+  },
+  {
+   "id": "kb2",
+   "label": "Administrative Court: judicial review",
+   "parent": "kb"
+  },
+  {
+   "id": "ch1",
+   "label": "Trusts, land, companies",
+   "parent": "ch"
+  },
+  {
+   "id": "ch2",
+   "label": "Insolvency, intellectual property",
+   "parent": "ch"
+  }
+ ],
+ "claims": {
+  "levels": 3,
+  "spans": {
+   "hc": 3,
+   "kb": 2,
+   "ch": 2
+  }
+ }
+}

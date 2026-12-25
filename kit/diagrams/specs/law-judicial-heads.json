@@ -1,0 +1,47 @@
+{
+ "id": "law-judicial-heads",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "The judiciary",
+ "title": "Heads of the judiciary",
+ "caption": "The Lord Chief Justice is head of the judiciary of England and Wales.",
+ "alt": "Heads of the judiciary. Lord Chief Justice: head of the judiciary of England and Wales; Master of the Rolls: heads civil justice; President of the Supreme Court: leads that court.",
+ "description": [
+  "Lord Chief Justice: head of the judiciary of England and Wales.",
+  "Master of the Rolls: heads civil justice.",
+  "President of the Supreme Court: leads that court."
+ ],
+ "terms": [
+  "Lord Chief Justice",
+  "Master of the Rolls",
+  "President of the Supreme Court"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Lord Chief Justice",
+   "note": "head of the judiciary of England and Wales",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Master of the Rolls",
+   "note": "heads civil justice",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "President of the Supreme Court",
+   "note": "leads that court",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "id": "law-civil-criminal",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Civil and criminal law",
+ "title": "Criminal and civil cases compared",
+ "caption": "The civil standard is lower, so an acquittal does not stop a civil claim.",
+ "alt": "Criminal and civil cases compared. Columns: Criminal, Civil. Purpose: Criminal, punish and protect the public; Civil, compensate and put matters right. Parties: Criminal, R (the Crown) v Defendant; Civil, Claimant v Defendant. Who starts it: Criminal, usually the Crown Prosecution Service; Civil, the person wronged. Standard of proof: Criminal, beyond reasonable doubt; Civil, balance of probabilities. Outcome: Criminal, guilty or not guilty, then sentence; Civil, liable or not liable, then remedy. Courts: Criminal, magistrates' courts, Crown Court; Civil, county court, High Court.",
+ "description": [
+  "Purpose: Criminal: punish and protect the public; Civil: compensate and put matters right.",
+  "Parties: Criminal: R (the Crown) v Defendant; Civil: Claimant v Defendant.",
+  "Who starts it: Criminal: usually the Crown Prosecution Service; Civil: the person wronged.",
+  "Standard of proof: Criminal: beyond reasonable doubt; Civil: balance of probabilities.",
+  "Outcome: Criminal: guilty or not guilty, then sentence; Civil: liable or not liable, then remedy.",
+  "Courts: Criminal: magistrates' courts, Crown Court; Civil: county court, High Court."
+ ],
+ "terms": [
+  "beyond reasonable doubt",
+  "balance of probabilities",
+  "Crown Prosecution Service",
+  "Claimant",
+  "liable"
+ ],
+ "cols": 3,
+ "rows": 7,
+ "cover": false,
+ "rowH": 58,
+ "narrowGrid": true,
+ "narrowRowH": 74,
+ "blocks": [
+  {
+   "label": "Criminal",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Civil",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Purpose",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "punish and protect the public",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "compensate and put matters right",
+   "col": 2,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Parties",
+   "col": 0,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "R (the Crown) v Defendant",
+   "col": 1,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Claimant v Defendant",
+   "col": 2,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Who starts it",
+   "col": 0,
+   "row": 3,
+   "colour": "muted"
+  },
+  {
+   "label": "usually the Crown Prosecution Service",
+   "col": 1,
+   "row": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "the person wronged",
+   "col": 2,
+   "row": 3,
+   "colour": "a3"
+  },
+  {
+   "label": "Standard of proof",
+   "col": 0,
+   "row": 4,
+   "colour": "muted"
+  },
+  {
+   "label": "beyond reasonable doubt",
+   "col": 1,
+   "row": 4,
+   "colour": "a1"
+  },
+  {
+   "label": "balance of probabilities",
+   "col": 2,
+   "row": 4,
+   "colour": "a3"
+  },
+  {
+   "label": "Outcome",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "guilty or not guilty, then sentence",
+   "col": 1,
+   "row": 5,
+   "colour": "a1"
+  },
+  {
+   "label": "liable or not liable, then remedy",
+   "col": 2,
+   "row": 5,
+   "colour": "a3"
+  },
+  {
+   "label": "Courts",
+   "col": 0,
+   "row": 6,
+   "colour": "muted"
+  },
+  {
+   "label": "magistrates' courts, Crown Court",
+   "col": 1,
+   "row": 6,
+   "colour": "a1"
+  },
+  {
+   "label": "county court, High Court",
+   "col": 2,
+   "row": 6,
+   "colour": "a3"
+  }
+ ]
+}

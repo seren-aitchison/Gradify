@@ -1,0 +1,45 @@
+{
+ "id": "law-is-it-a-legal-duty",
+ "renderer": "decision-tree",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "What is law?",
+ "title": "Is it a legal duty?",
+ "caption": "The red light at 3 a.m.: stopping may achieve nothing, but the duty is legal because of where it comes from and how it is enforced.",
+ "alt": "Is it a legal duty?: a decision tree. Was the rule made or recognised by a legitimate authority, such as Parliament or the courts? Yes; Is it backed by state enforcement: prosecution, damages, injunctions or invalidity? Yes: A legal duty, whatever you think of its merits. Was the rule made or recognised by a legitimate authority, such as Parliament or the courts? Yes; Is it backed by state enforcement: prosecution, damages, injunctions or invalidity? No: Not a legal rule: nothing the state will enforce. Was the rule made or recognised by a legitimate authority, such as Parliament or the courts? No: Not law: at most a moral rule or a social custom.",
+ "description": [
+  "Was the rule made or recognised by a legitimate authority, such as Parliament or the courts? Yes; Is it backed by state enforcement: prosecution, damages, injunctions or invalidity? Yes: A legal duty, whatever you think of its merits.",
+  "Was the rule made or recognised by a legitimate authority, such as Parliament or the courts? Yes; Is it backed by state enforcement: prosecution, damages, injunctions or invalidity? No: Not a legal rule: nothing the state will enforce.",
+  "Was the rule made or recognised by a legitimate authority, such as Parliament or the courts? No: Not law: at most a moral rule or a social custom."
+ ],
+ "terms": [
+  "legitimate authority",
+  "enforcement",
+  "legal duty"
+ ],
+ "start": "q1",
+ "nodes": {
+  "q1": {
+   "q": "Was the rule made or recognised by a legitimate authority, such as Parliament or the courts?",
+   "yes": "q2",
+   "no": "n1"
+  },
+  "n1": {
+   "outcome": "Not law: at most a moral rule or a social custom",
+   "tone": "warn"
+  },
+  "q2": {
+   "q": "Is it backed by state enforcement: prosecution, damages, injunctions or invalidity?",
+   "yes": "y",
+   "no": "n2"
+  },
+  "n2": {
+   "outcome": "Not a legal rule: nothing the state will enforce",
+   "tone": "warn"
+  },
+  "y": {
+   "outcome": "A legal duty, whatever you think of its merits",
+   "tone": "good"
+  }
+ }
+}

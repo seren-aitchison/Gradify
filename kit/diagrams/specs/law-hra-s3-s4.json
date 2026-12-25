@@ -1,0 +1,36 @@
+{
+ "id": "law-hra-s3-s4",
+ "renderer": "decision-tree",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Statutory interpretation",
+ "title": "Reading an Act with Convention rights",
+ "caption": "A declaration of incompatibility doesn't strike the Act down; the choice stays with Parliament.",
+ "alt": "Reading an Act with Convention rights: a decision tree. Can the Act be read compatibly with Convention rights “so far as it is possible to do so”? Yes: Read and give effect to it compatibly (s 3; Ghaidan v Godin-Mendoza [2004]) Can the Act be read compatibly with Convention rights “so far as it is possible to do so”? No: A higher court may make a declaration of incompatibility (s 4)",
+ "description": [
+  "Can the Act be read compatibly with Convention rights “so far as it is possible to do so”? Yes: Read and give effect to it compatibly (s 3; Ghaidan v Godin-Mendoza [2004])",
+  "Can the Act be read compatibly with Convention rights “so far as it is possible to do so”? No: A higher court may make a declaration of incompatibility (s 4)"
+ ],
+ "terms": [
+  "Human Rights Act 1998",
+  "s 3",
+  "declaration of incompatibility",
+  "Ghaidan v Godin-Mendoza"
+ ],
+ "start": "q1",
+ "nodes": {
+  "q1": {
+   "q": "Can the Act be read compatibly with Convention rights “so far as it is possible to do so”?",
+   "yes": "y",
+   "no": "n"
+  },
+  "y": {
+   "outcome": "Read and give effect to it compatibly (s 3; Ghaidan v Godin-Mendoza [2004])",
+   "tone": "good"
+  },
+  "n": {
+   "outcome": "A higher court may make a declaration of incompatibility (s 4)",
+   "tone": "warn"
+  }
+ }
+}

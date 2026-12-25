@@ -1,0 +1,57 @@
+{
+ "id": "law-good-law-checks",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Legal research and authority",
+ "title": "Is it still good law?",
+ "caption": "Anderton v Ryan [1985] was overruled within a year by R v Shivpuri [1987]: citing it alone would mislead.",
+ "alt": "Is it still good law?. In force and as amended?: legislation.gov.uk, revised version; Overruled, doubted or distinguished?: check a citator; Right jurisdiction?: a Scottish case only persuades; Reported, and where?: prefer the official Law Reports.",
+ "description": [
+  "In force and as amended?: legislation.gov.uk, revised version.",
+  "Overruled, doubted or distinguished?: check a citator.",
+  "Right jurisdiction?: a Scottish case only persuades.",
+  "Reported, and where?: prefer the official Law Reports."
+ ],
+ "terms": [
+  "in force",
+  "overruled",
+  "citator",
+  "jurisdiction",
+  "reported"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "In force and as amended?",
+   "note": "legislation.gov.uk, revised version",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Overruled, doubted or distinguished?",
+   "note": "check a citator",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Right jurisdiction?",
+   "note": "a Scottish case only persuades",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Reported, and where?",
+   "note": "prefer the official Law Reports",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

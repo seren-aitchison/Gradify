@@ -1,0 +1,78 @@
+{
+ "id": "law-rule-of-law-cases",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "The rule of law",
+ "title": "The rule of law in the courts",
+ "caption": "Each case limits what the state can do without legal authority.",
+ "alt": "The rule of law in the courts. Entick v Carrington (1765): officials need legal authority to interfere with property: no general warrants; M v Home Office [1994]: ministers can be held in contempt of court; R (UNISON) v Lord Chancellor [2017]: tribunal fees that blocked access to justice were unlawful; R (Miller) v The Prime Minister [2019]: prorogation that frustrated Parliament without justification was unlawful.",
+ "description": [
+  "Entick v Carrington (1765): officials need legal authority to interfere with property: no general warrants.",
+  "M v Home Office [1994]: ministers can be held in contempt of court.",
+  "R (UNISON) v Lord Chancellor [2017]: tribunal fees that blocked access to justice were unlawful.",
+  "R (Miller) v The Prime Minister [2019]: prorogation that frustrated Parliament without justification was unlawful."
+ ],
+ "terms": [
+  "Entick v Carrington",
+  "M v Home Office",
+  "UNISON",
+  "Miller"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 58,
+ "narrowGrid": true,
+ "narrowRowH": 72,
+ "blocks": [
+  {
+   "label": "Entick v Carrington (1765)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "officials need legal authority to interfere with property: no general warrants",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "M v Home Office [1994]",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "ministers can be held in contempt of court",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "R (UNISON) v Lord Chancellor [2017]",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "tribunal fees that blocked access to justice were unlawful",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "R (Miller) v The Prime Minister [2019]",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "prorogation that frustrated Parliament without justification was unlawful",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

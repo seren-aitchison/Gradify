@@ -1,0 +1,79 @@
+{
+ "id": "law-other-sources",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Sources of law",
+ "title": "Other sources and how much they count",
+ "caption": "Only incorporated treaties are part of domestic law; secondary sources never bind.",
+ "alt": "Other sources and how much they count. Custom: rarely a source: immemorial (since 1189), reasonable, certain, continuously observed; Constitutional conventions: binding in politics, not enforced by courts; International law: binds the UK internationally; domestic law only once Parliament incorporates it (dualist); Secondary sources: textbooks, articles, Law Commission reports: persuasive only.",
+ "description": [
+  "Custom: rarely a source: immemorial (since 1189), reasonable, certain, continuously observed.",
+  "Constitutional conventions: binding in politics, not enforced by courts.",
+  "International law: binds the UK internationally; domestic law only once Parliament incorporates it (dualist)",
+  "Secondary sources: textbooks, articles, Law Commission reports: persuasive only."
+ ],
+ "terms": [
+  "Custom",
+  "Constitutional conventions",
+  "International law",
+  "Secondary sources",
+  "dualist"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 58,
+ "narrowGrid": true,
+ "narrowRowH": 72,
+ "blocks": [
+  {
+   "label": "Custom",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "rarely a source: immemorial (since 1189), reasonable, certain, continuously observed",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Constitutional conventions",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "binding in politics, not enforced by courts",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "International law",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "binds the UK internationally; domestic law only once Parliament incorporates it (dualist)",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Secondary sources",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "textbooks, articles, Law Commission reports: persuasive only",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

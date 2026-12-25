@@ -1,0 +1,63 @@
+{
+ "id": "law-purposes",
+ "renderer": "radial",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "The nature and purposes of law",
+ "title": "What law is for",
+ "caption": "When you analyse a rule, ask which of these it serves: a purposive reading often explains hard cases.",
+ "alt": "What law is for. Around Law: Order and security (criminal law deters and punishes); Dispute resolution (a peaceful, final settlement); Facilitation (contracts, property, companies); Protection of rights (limits on state power); Regulation (health and safety, data, finance); Social change and justice (equality legislation).",
+ "description": [
+  "Order and security: criminal law deters and punishes.",
+  "Dispute resolution: a peaceful, final settlement.",
+  "Facilitation: contracts, property, companies.",
+  "Protection of rights: limits on state power.",
+  "Regulation: health and safety, data, finance.",
+  "Social change and justice: equality legislation."
+ ],
+ "terms": [
+  "Order and security",
+  "Dispute resolution",
+  "Facilitation",
+  "Protection of rights",
+  "Regulation",
+  "Social change"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Law"
+ },
+ "arms": [
+  {
+   "label": "Order and security",
+   "note": "criminal law deters and punishes",
+   "dir": 45
+  },
+  {
+   "label": "Dispute resolution",
+   "note": "a peaceful, final settlement",
+   "dir": 105
+  },
+  {
+   "label": "Facilitation",
+   "note": "contracts, property, companies",
+   "dir": 165
+  },
+  {
+   "label": "Protection of rights",
+   "note": "limits on state power",
+   "dir": 225
+  },
+  {
+   "label": "Regulation",
+   "note": "health and safety, data, finance",
+   "dir": 285
+  },
+  {
+   "label": "Social change and justice",
+   "note": "equality legislation",
+   "dir": 345
+  }
+ ]
+}

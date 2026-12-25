@@ -1,0 +1,49 @@
+{
+ "id": "law-els-institutions",
+ "renderer": "radial",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "The English legal system",
+ "title": "Who makes and runs the law",
+ "caption": "Parliament legislates, the government runs the system, and the courts apply and develop the law.",
+ "alt": "Who makes and runs the law. Around The English legal system: Parliament (makes primary legislation); Government (delegated legislation; runs the justice system); Courts and tribunals (apply and develop the law); The legal professions (solicitors, barristers, legal executives).",
+ "description": [
+  "Parliament: makes primary legislation.",
+  "Government: delegated legislation; runs the justice system.",
+  "Courts and tribunals: apply and develop the law.",
+  "The legal professions: solicitors, barristers, legal executives."
+ ],
+ "terms": [
+  "Parliament",
+  "Government",
+  "Courts and tribunals",
+  "legal professions"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "The English legal system"
+ },
+ "arms": [
+  {
+   "label": "Parliament",
+   "note": "makes primary legislation",
+   "dir": 45
+  },
+  {
+   "label": "Government",
+   "note": "delegated legislation; runs the justice system",
+   "dir": 135
+  },
+  {
+   "label": "Courts and tribunals",
+   "note": "apply and develop the law",
+   "dir": 225
+  },
+  {
+   "label": "The legal professions",
+   "note": "solicitors, barristers, legal executives",
+   "dir": 315
+  }
+ ]
+}

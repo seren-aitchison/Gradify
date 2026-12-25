@@ -1,0 +1,47 @@
+{
+ "id": "law-judicial-appointment",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "The judiciary",
+ "title": "Becoming and leaving the bench",
+ "caption": "The Judicial Appointments Commission may use the equal merit provision.",
+ "alt": "Becoming and leaving the bench. Selection: Judicial Appointments Commission, on merit, after fair and open competition; Eligibility: years of post-qualification experience: seven for the High Court; Retirement: mandatory at 75 since 2022.",
+ "description": [
+  "Selection: Judicial Appointments Commission, on merit, after fair and open competition.",
+  "Eligibility: years of post-qualification experience: seven for the High Court.",
+  "Retirement: mandatory at 75 since 2022."
+ ],
+ "terms": [
+  "Judicial Appointments Commission",
+  "seven years",
+  "75"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Selection",
+   "note": "Judicial Appointments Commission, on merit, after fair and open competition",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Eligibility",
+   "note": "years of post-qualification experience: seven for the High Court",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Retirement",
+   "note": "mandatory at 75 since 2022",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": "law-order-of-authority",
+ "renderer": "layers",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Legal research and authority",
+ "title": "The order of authority",
+ "caption": "Good research ends with an answer and its authority, checked as current law.",
+ "alt": "The order of authority, from the top: Statute, as amended and in force, and delegated legislation; Binding case law, from the highest relevant court; Persuasive case law, obiter, lower courts, Privy Council, other jurisdictions; Secondary sources, practitioner texts, textbooks, journals, Law Commission reports. Arrow: more authoritative.",
+ "description": [
+  "1. Statute: as amended and in force, and delegated legislation.",
+  "2. Binding case law: from the highest relevant court.",
+  "3. Persuasive case law: obiter, lower courts, Privy Council, other jurisdictions.",
+  "4. Secondary sources: practitioner texts, textbooks, journals, Law Commission reports."
+ ],
+ "terms": [
+  "Statute",
+  "Binding case law",
+  "Persuasive case law",
+  "Secondary sources"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "more authoritative",
+ "expect": [
+  "Statute",
+  "Binding case law",
+  "Persuasive case law",
+  "Secondary sources"
+ ],
+ "items": [
+  {
+   "label": "Statute",
+   "detail": "as amended and in force, and delegated legislation",
+   "colour": "a1"
+  },
+  {
+   "label": "Binding case law",
+   "detail": "from the highest relevant court",
+   "colour": "a3"
+  },
+  {
+   "label": "Persuasive case law",
+   "detail": "obiter, lower courts, Privy Council, other jurisdictions",
+   "colour": "a4"
+  },
+  {
+   "label": "Secondary sources",
+   "detail": "practitioner texts, textbooks, journals, Law Commission reports",
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "law-judges",
+ "renderer": "layers",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "The judiciary",
+ "title": "Who the judges are",
+ "caption": "Magistrates sit in benches of two or three with a legally qualified legal adviser.",
+ "alt": "Who the judges are, from the top: Superior judges, Supreme Court Justices, Lords and Lady Justices of Appeal, High Court judges; Inferior judges, circuit judges, recorders, district judges, tribunal judges; Magistrates (justices of the peace), unpaid lay volunteers. Arrow: more senior.",
+ "description": [
+  "1. Superior judges: Supreme Court Justices, Lords and Lady Justices of Appeal, High Court judges.",
+  "2. Inferior judges: circuit judges, recorders, district judges, tribunal judges.",
+  "3. Magistrates (justices of the peace): unpaid lay volunteers."
+ ],
+ "terms": [
+  "Superior judges",
+  "Inferior judges",
+  "Magistrates"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "arrowLabel": "more senior",
+ "expect": [
+  "Superior judges",
+  "Inferior judges",
+  "Magistrates (justices of the peace)"
+ ],
+ "items": [
+  {
+   "label": "Superior judges",
+   "detail": "Supreme Court Justices, Lords and Lady Justices of Appeal, High Court judges",
+   "colour": "a1"
+  },
+  {
+   "label": "Inferior judges",
+   "detail": "circuit judges, recorders, district judges, tribunal judges",
+   "colour": "a3"
+  },
+  {
+   "label": "Magistrates (justices of the peace)",
+   "detail": "unpaid lay volunteers",
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "law-judicial-review-route",
+ "renderer": "decision-tree",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Public and private law",
+ "title": "Judicial review or an ordinary claim?",
+ "caption": "Public law challenges normally go by judicial review, with its short time limit and permission stage.",
+ "alt": "Judicial review or an ordinary claim?: a decision tree. Is the claim a challenge to a public body's decision on a public law right? Yes; Is it brought promptly and in any event within three months? Yes: Judicial review under CPR Part 54, with a permission stage. Is the claim a challenge to a public body's decision on a public law right? Yes; Is it brought promptly and in any event within three months? No: Out of time; using an ordinary claim to dodge the limit can be an abuse of process (O'Reilly v Mackman [1983]) Is the claim a challenge to a public body's decision on a public law right? No: An ordinary private law claim: a council can be sued in contract like anyone else.",
+ "description": [
+  "Is the claim a challenge to a public body's decision on a public law right? Yes; Is it brought promptly and in any event within three months? Yes: Judicial review under CPR Part 54, with a permission stage.",
+  "Is the claim a challenge to a public body's decision on a public law right? Yes; Is it brought promptly and in any event within three months? No: Out of time; using an ordinary claim to dodge the limit can be an abuse of process (O'Reilly v Mackman [1983])",
+  "Is the claim a challenge to a public body's decision on a public law right? No: An ordinary private law claim: a council can be sued in contract like anyone else."
+ ],
+ "terms": [
+  "judicial review",
+  "CPR Part 54",
+  "three months",
+  "abuse of process",
+  "O'Reilly v Mackman"
+ ],
+ "start": "q1",
+ "nodes": {
+  "q1": {
+   "q": "Is the claim a challenge to a public body's decision on a public law right?",
+   "yes": "q2",
+   "no": "n1"
+  },
+  "n1": {
+   "outcome": "An ordinary private law claim: a council can be sued in contract like anyone else",
+   "tone": "good"
+  },
+  "q2": {
+   "q": "Is it brought promptly and in any event within three months?",
+   "yes": "y",
+   "no": "n2"
+  },
+  "n2": {
+   "outcome": "Out of time; using an ordinary claim to dodge the limit can be an abuse of process (O'Reilly v Mackman [1983])",
+   "tone": "bad"
+  },
+  "y": {
+   "outcome": "Judicial review under CPR Part 54, with a permission stage",
+   "tone": "good"
+  }
+ }
+}

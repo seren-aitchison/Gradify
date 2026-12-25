@@ -1,0 +1,45 @@
+{
+ "id": "law-source-hierarchy",
+ "renderer": "layers",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Sources of law",
+ "title": "Which source prevails",
+ "caption": "Where an Act and a common law rule conflict, the Act prevails; case law interprets legislation.",
+ "alt": "Which source prevails, from the top: Acts of Parliament, primary legislation: courts cannot strike them down; Delegated legislation, valid only within the parent Act's powers; Binding case law, common law and equity, through precedent. Arrow: prevails over the layer below.",
+ "description": [
+  "1. Acts of Parliament: primary legislation: courts cannot strike them down.",
+  "2. Delegated legislation: valid only within the parent Act's powers.",
+  "3. Binding case law: common law and equity, through precedent."
+ ],
+ "terms": [
+  "Acts of Parliament",
+  "Delegated",
+  "case law"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "arrowLabel": "prevails over the layer below",
+ "expect": [
+  "Acts of Parliament",
+  "Delegated legislation",
+  "Binding case law"
+ ],
+ "items": [
+  {
+   "label": "Acts of Parliament",
+   "detail": "primary legislation: courts cannot strike them down",
+   "colour": "a1"
+  },
+  {
+   "label": "Delegated legislation",
+   "detail": "valid only within the parent Act's powers",
+   "colour": "a3"
+  },
+  {
+   "label": "Binding case law",
+   "detail": "common law and equity, through precedent",
+   "colour": "a4"
+  }
+ ]
+}

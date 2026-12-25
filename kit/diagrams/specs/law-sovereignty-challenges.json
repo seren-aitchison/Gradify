@@ -1,0 +1,78 @@
+{
+ "id": "law-sovereignty-challenges",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Parliamentary sovereignty",
+ "title": "Challenges to sovereignty",
+ "caption": "None of these lets a court hold an Act of Parliament invalid today.",
+ "alt": "Challenges to sovereignty. EU membership: Acts disapplied for EU law (Factortame (No 2) [1991]); ended with Brexit; Human Rights Act 1998: interpret compatibly or declare incompatibility; no striking down; Devolution: the Sewel convention isn't legally enforceable (Miller [2017]); The rule of law: obiter suggestions of limits (Jackson v Attorney General [2005]).",
+ "description": [
+  "EU membership: Acts disapplied for EU law (Factortame (No 2) [1991]); ended with Brexit.",
+  "Human Rights Act 1998: interpret compatibly or declare incompatibility; no striking down.",
+  "Devolution: the Sewel convention isn't legally enforceable (Miller [2017])",
+  "The rule of law: obiter suggestions of limits (Jackson v Attorney General [2005])"
+ ],
+ "terms": [
+  "Factortame",
+  "Human Rights Act 1998",
+  "Sewel convention",
+  "Jackson v Attorney General"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 58,
+ "narrowGrid": true,
+ "narrowRowH": 72,
+ "blocks": [
+  {
+   "label": "EU membership",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Acts disapplied for EU law (Factortame (No 2) [1991]); ended with Brexit",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Human Rights Act 1998",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "interpret compatibly or declare incompatibility; no striking down",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Devolution",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "the Sewel convention isn't legally enforceable (Miller [2017])",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "The rule of law",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "obiter suggestions of limits (Jackson v Attorney General [2005])",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

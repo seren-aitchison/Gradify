@@ -1,0 +1,46 @@
+{
+ "id": "law-neutral-citation",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Legal citation and referencing",
+ "title": "Reading a neutral citation: [2019] UKSC 41",
+ "caption": "Neutral citations, used since 2001, are issued by the court and independent of any law report.",
+ "alt": "Reading a neutral citation: [2019] UKSC 41. [2019]: the year; UKSC: the court: the UK Supreme Court; 41: the judgment's number that year.",
+ "description": [
+  "[2019]: the year.",
+  "UKSC: the court: the UK Supreme Court.",
+  "41: the judgment's number that year."
+ ],
+ "terms": [
+  "Neutral citation",
+  "[2019] UKSC 41"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "[2019]",
+   "note": "the year",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "UKSC",
+   "note": "the court: the UK Supreme Court",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "41",
+   "note": "the judgment's number that year",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

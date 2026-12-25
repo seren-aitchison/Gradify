@@ -1,0 +1,50 @@
+{
+ "id": "law-argument-structure",
+ "renderer": "process",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Introduction to legal argument",
+ "title": "The structure of a legal argument",
+ "caption": "Address your weakest point before your opponent does.",
+ "alt": "The structure of a legal argument. Proposition (what the court should decide) Then Authority (why the law supports it) Then Application (why these facts fit) Then Counter-argument (the strongest opposing point) Then Rebuttal (why it doesn't defeat yours). Result: Conclusion: the order you seek.",
+ "description": [
+  "Step 1, Proposition: what the court should decide.",
+  "Step 2, Authority: why the law supports it.",
+  "Step 3, Application: why these facts fit.",
+  "Step 4, Counter-argument: the strongest opposing point.",
+  "Step 5, Rebuttal: why it doesn't defeat yours.",
+  "Result: Conclusion: the order you seek."
+ ],
+ "terms": [
+  "Proposition",
+  "Authority",
+  "Application",
+  "Counter-argument",
+  "Rebuttal",
+  "Conclusion"
+ ],
+ "kind": "chain",
+ "end": "Conclusion: the order you seek",
+ "steps": [
+  {
+   "label": "Proposition",
+   "note": "what the court should decide"
+  },
+  {
+   "label": "Authority",
+   "note": "why the law supports it"
+  },
+  {
+   "label": "Application",
+   "note": "why these facts fit"
+  },
+  {
+   "label": "Counter-argument",
+   "note": "the strongest opposing point"
+  },
+  {
+   "label": "Rebuttal",
+   "note": "why it doesn't defeat yours"
+  }
+ ]
+}

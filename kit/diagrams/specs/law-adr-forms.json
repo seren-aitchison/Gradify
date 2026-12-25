@@ -1,0 +1,69 @@
+{
+ "id": "law-adr-forms",
+ "renderer": "layers",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Alternative dispute resolution",
+ "title": "Forms of ADR, from party-led to binding",
+ "caption": "Arbitration is enforceable like a judgment, with very limited appeal.",
+ "alt": "Forms of ADR, from party-led to binding, from the top: Negotiation, the parties settle directly; Mediation, a neutral helps; non-binding unless they sign; Conciliation, the conciliator may suggest terms (ACAS); Early neutral evaluation, a non-binding view of the merits; Adjudication, fast, interim-binding: construction; Arbitration, binding private decision (Arbitration Act 1996). Arrow: more binding.",
+ "description": [
+  "1. Negotiation: the parties settle directly.",
+  "2. Mediation: a neutral helps; non-binding unless they sign.",
+  "3. Conciliation: the conciliator may suggest terms (ACAS)",
+  "4. Early neutral evaluation: a non-binding view of the merits.",
+  "5. Adjudication: fast, interim-binding: construction.",
+  "6. Arbitration: binding private decision (Arbitration Act 1996)"
+ ],
+ "terms": [
+  "Negotiation",
+  "Mediation",
+  "Conciliation",
+  "Early neutral evaluation",
+  "Adjudication",
+  "Arbitration"
+ ],
+ "shape": "stack",
+ "count": 6,
+ "arrowLabel": "more binding",
+ "expect": [
+  "Negotiation",
+  "Mediation",
+  "Conciliation",
+  "Early neutral evaluation",
+  "Adjudication",
+  "Arbitration"
+ ],
+ "items": [
+  {
+   "label": "Negotiation",
+   "detail": "the parties settle directly",
+   "colour": "a1"
+  },
+  {
+   "label": "Mediation",
+   "detail": "a neutral helps; non-binding unless they sign",
+   "colour": "a3"
+  },
+  {
+   "label": "Conciliation",
+   "detail": "the conciliator may suggest terms (ACAS)",
+   "colour": "a4"
+  },
+  {
+   "label": "Early neutral evaluation",
+   "detail": "a non-binding view of the merits",
+   "colour": "a5"
+  },
+  {
+   "label": "Adjudication",
+   "detail": "fast, interim-binding: construction",
+   "colour": "a2"
+  },
+  {
+   "label": "Arbitration",
+   "detail": "binding private decision (Arbitration Act 1996)",
+   "colour": "muted"
+  }
+ ]
+}

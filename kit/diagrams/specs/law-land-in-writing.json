@@ -1,0 +1,47 @@
+{
+ "id": "law-land-in-writing",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "The nature and purposes of law",
+ "title": "Why land contracts must be in writing",
+ "caption": "Law of Property (Miscellaneous Provisions) Act 1989, s 2: one rule serving three purposes at once.",
+ "alt": "Why land contracts must be in writing. Facilitation: a clear, provable bargain for a high-value transaction; Certainty: fewer disputes about oral terms; Protection: nobody is bound by a casual conversation.",
+ "description": [
+  "Facilitation: a clear, provable bargain for a high-value transaction.",
+  "Certainty: fewer disputes about oral terms.",
+  "Protection: nobody is bound by a casual conversation."
+ ],
+ "terms": [
+  "Facilitation",
+  "Certainty",
+  "Protection"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Facilitation",
+   "note": "a clear, provable bargain for a high-value transaction",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Certainty",
+   "note": "fewer disputes about oral terms",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Protection",
+   "note": "nobody is bound by a casual conversation",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

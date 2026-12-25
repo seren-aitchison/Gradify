@@ -1,0 +1,67 @@
+{
+ "id": "law-reserved-activities",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Legal institutions and regulators",
+ "title": "The six reserved legal activities",
+ "caption": "Only authorised persons may carry them on (Legal Services Act 2007, s 12).",
+ "alt": "The six reserved legal activities. Rights of audience; Conduct of litigation; Reserved instrument activities; Probate activities; Notarial activities; Administration of oaths.",
+ "description": [
+  "Rights of audience.",
+  "Conduct of litigation.",
+  "Reserved instrument activities.",
+  "Probate activities.",
+  "Notarial activities.",
+  "Administration of oaths."
+ ],
+ "terms": [
+  "Reserved legal activities",
+  "rights of audience",
+  "conduct of litigation",
+  "probate activities",
+  "notarial activities"
+ ],
+ "cols": 6,
+ "rows": 1,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Rights of audience",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Conduct of litigation",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Reserved instrument activities",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Probate activities",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Notarial activities",
+   "col": 4,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Administration of oaths",
+   "col": 5,
+   "row": 0,
+   "colour": "muted"
+  }
+ ]
+}

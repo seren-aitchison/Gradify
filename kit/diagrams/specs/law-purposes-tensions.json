@@ -1,0 +1,65 @@
+{
+ "id": "law-purposes-tensions",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "The nature and purposes of law",
+ "title": "Purposes pull against each other",
+ "caption": "Much legal argument is about where to strike these balances.",
+ "alt": "Purposes pull against each other. Certainty, which favours fixed rules, against fairness in the individual case, which favours discretion. Individual liberty against public protection.",
+ "description": [
+  "Certainty favours fixed rules; fairness in the individual case favours discretion.",
+  "Individual liberty pulls against public protection."
+ ],
+ "terms": [
+  "Certainty",
+  "fairness in the individual case",
+  "discretion",
+  "Individual liberty",
+  "public protection"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 58,
+ "narrowGrid": true,
+ "narrowRowH": 72,
+ "blocks": [
+  {
+   "label": "One side",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "The other side",
+   "col": 1,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Certainty: fixed rules",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Fairness in the individual case: discretion",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Individual liberty",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Public protection",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  }
+ ]
+}

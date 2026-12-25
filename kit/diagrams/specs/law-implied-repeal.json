@@ -1,0 +1,46 @@
+{
+ "id": "law-implied-repeal",
+ "renderer": "decision-tree",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Parliamentary sovereignty",
+ "title": "When does a later Act repeal an earlier one?",
+ "caption": "Implied repeal works only to the extent of the inconsistency.",
+ "alt": "When does a later Act repeal an earlier one?: a decision tree. Is the later Act inconsistent with the earlier one? Yes; Is the earlier Act an ordinary statute (not a constitutional statute)? Yes: Impliedly repealed to the extent of the inconsistency (Ellen Street Estates v Minister of Health [1934]) Is the later Act inconsistent with the earlier one? Yes; Is the earlier Act an ordinary statute (not a constitutional statute)? No: Not impliedly repealed: only express words or necessary implication will do (Thoburn v Sunderland City Council [2002]) Is the later Act inconsistent with the earlier one? No: No repeal: both Acts stand.",
+ "description": [
+  "Is the later Act inconsistent with the earlier one? Yes; Is the earlier Act an ordinary statute (not a constitutional statute)? Yes: Impliedly repealed to the extent of the inconsistency (Ellen Street Estates v Minister of Health [1934])",
+  "Is the later Act inconsistent with the earlier one? Yes; Is the earlier Act an ordinary statute (not a constitutional statute)? No: Not impliedly repealed: only express words or necessary implication will do (Thoburn v Sunderland City Council [2002])",
+  "Is the later Act inconsistent with the earlier one? No: No repeal: both Acts stand."
+ ],
+ "terms": [
+  "Implied repeal",
+  "constitutional statute",
+  "Ellen Street Estates",
+  "Thoburn v Sunderland City Council"
+ ],
+ "start": "q1",
+ "nodes": {
+  "q1": {
+   "q": "Is the later Act inconsistent with the earlier one?",
+   "yes": "q2",
+   "no": "n1"
+  },
+  "n1": {
+   "outcome": "No repeal: both Acts stand",
+   "tone": "good"
+  },
+  "q2": {
+   "q": "Is the earlier Act an ordinary statute (not a constitutional statute)?",
+   "yes": "y",
+   "no": "c"
+  },
+  "y": {
+   "outcome": "Impliedly repealed to the extent of the inconsistency (Ellen Street Estates v Minister of Health [1934])",
+   "tone": "warn"
+  },
+  "c": {
+   "outcome": "Not impliedly repealed: only express words or necessary implication will do (Thoburn v Sunderland City Council [2002])",
+   "tone": "good"
+  }
+ }
+}

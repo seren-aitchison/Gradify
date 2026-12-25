@@ -1,0 +1,91 @@
+{
+ "id": "law-writing-faults",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Legal writing",
+ "title": "Common faults and their fixes",
+ "caption": "“It is possible that the client may potentially have a claim” becomes “Mrs Patel has a strong claim in negligence”.",
+ "alt": "Common faults and their fixes. Narrating the facts at length: analyse only the facts that matter; Stating the law without applying it: apply each rule to these facts; Hedging every sentence: answer first, then support it; Legalese (“hereinafter”): Plain English: short sentences, active voice.",
+ "description": [
+  "Narrating the facts at length: analyse only the facts that matter.",
+  "Stating the law without applying it: apply each rule to these facts.",
+  "Hedging every sentence: answer first, then support it.",
+  "Legalese (“hereinafter”): Plain English: short sentences, active voice."
+ ],
+ "terms": [
+  "Narrating the facts",
+  "Stating the law without applying it",
+  "Hedging",
+  "Legalese",
+  "Plain English"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 58,
+ "narrowGrid": true,
+ "narrowRowH": 72,
+ "blocks": [
+  {
+   "label": "Fault",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Fix",
+   "col": 1,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Narrating the facts at length",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "analyse only the facts that matter",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Stating the law without applying it",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "apply each rule to these facts",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Hedging every sentence",
+   "col": 0,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "answer first, then support it",
+   "col": 1,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Legalese (“hereinafter”)",
+   "col": 0,
+   "row": 4,
+   "colour": "a5"
+  },
+  {
+   "label": "Plain English: short sentences, active voice",
+   "col": 1,
+   "row": 4,
+   "colour": "a5"
+  }
+ ]
+}

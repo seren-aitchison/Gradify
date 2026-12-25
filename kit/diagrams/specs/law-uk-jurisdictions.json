@@ -1,0 +1,78 @@
+{
+ "id": "law-uk-jurisdictions",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "The English legal system",
+ "title": "Three legal systems in the UK",
+ "caption": "Always state the jurisdiction: “English law” usually means the law of England and Wales.",
+ "alt": "Three legal systems in the UK. England and Wales: one common law system; the Senedd makes law for Wales in devolved areas; Scotland: mixed civil-common law system with its own courts; Northern Ireland: common law close to England's, with separate courts and legislation; UK Supreme Court: hears appeals from all three, except Scottish criminal appeals.",
+ "description": [
+  "England and Wales: one common law system; the Senedd makes law for Wales in devolved areas.",
+  "Scotland: mixed civil-common law system with its own courts.",
+  "Northern Ireland: common law close to England's, with separate courts and legislation.",
+  "UK Supreme Court: hears appeals from all three, except Scottish criminal appeals."
+ ],
+ "terms": [
+  "Senedd",
+  "Scotland",
+  "Northern Ireland",
+  "Supreme Court"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 58,
+ "narrowGrid": true,
+ "narrowRowH": 72,
+ "blocks": [
+  {
+   "label": "England and Wales",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "one common law system; the Senedd makes law for Wales in devolved areas",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Scotland",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "mixed civil-common law system with its own courts",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Northern Ireland",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "common law close to England's, with separate courts and legislation",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "UK Supreme Court",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "hears appeals from all three, except Scottish criminal appeals",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

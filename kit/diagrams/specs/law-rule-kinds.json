@@ -1,0 +1,64 @@
+{
+ "id": "law-rule-kinds",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "What is law?",
+ "title": "Legal, moral and social rules",
+ "caption": "What makes a rule legal is its source and its enforcement, not its content.",
+ "alt": "Legal, moral and social rules. Legal rules: made or recognised by Parliament or the courts, and backed by state enforcement; Moral rules: right and wrong: many overlap with law, many don't (lying to a friend); Social rules and customs: queueing, dress codes: enforced by disapproval, not courts.",
+ "description": [
+  "Legal rules: made or recognised by Parliament or the courts, and backed by state enforcement.",
+  "Moral rules: right and wrong: many overlap with law, many don't (lying to a friend)",
+  "Social rules and customs: queueing, dress codes: enforced by disapproval, not courts."
+ ],
+ "terms": [
+  "Legal rules",
+  "Moral rules",
+  "Social rules"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 58,
+ "narrowGrid": true,
+ "narrowRowH": 72,
+ "blocks": [
+  {
+   "label": "Legal rules",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "made or recognised by Parliament or the courts, and backed by state enforcement",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Moral rules",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "right and wrong: many overlap with law, many don't (lying to a friend)",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Social rules and customs",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "queueing, dress codes: enforced by disapproval, not courts",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

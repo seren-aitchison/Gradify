@@ -1,0 +1,78 @@
+{
+ "id": "law-kinds-of-bill",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Parliament and the legislative process",
+ "title": "Four kinds of bill",
+ "caption": "Most public bills are government bills; few Private Members' bills pass without government support.",
+ "alt": "Four kinds of bill. Public bills: change the general law; Private Members' bills: introduced by backbenchers; Private bills: affect particular people or places; Hybrid bills: public bills affecting private interests (HS2).",
+ "description": [
+  "Public bills: change the general law.",
+  "Private Members' bills: introduced by backbenchers.",
+  "Private bills: affect particular people or places.",
+  "Hybrid bills: public bills affecting private interests (HS2)"
+ ],
+ "terms": [
+  "Public bills",
+  "Private Members' bills",
+  "Private bills",
+  "Hybrid bills"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 58,
+ "narrowGrid": true,
+ "narrowRowH": 72,
+ "blocks": [
+  {
+   "label": "Public bills",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "change the general law",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Private Members' bills",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "introduced by backbenchers",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Private bills",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "affect particular people or places",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Hybrid bills",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "public bills affecting private interests (HS2)",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

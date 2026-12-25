@@ -1,0 +1,56 @@
+{
+ "id": "law-pepper-v-hart",
+ "renderer": "decision-tree",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Statutory interpretation",
+ "title": "Can the court look at Hansard?",
+ "caption": "Pepper v Hart [1993]: three conditions, all needed.",
+ "alt": "Can the court look at Hansard?: a decision tree. Is the Act ambiguous? Yes; Is the statement by the minister or promoter of the bill? Yes; Is the statement clear? Yes: Yes: the court may refer to Hansard (Pepper v Hart [1993]) Is the Act ambiguous? Yes; Is the statement by the minister or promoter of the bill? Yes; Is the statement clear? No: No: an unclear statement doesn't help. Is the Act ambiguous? Yes; Is the statement by the minister or promoter of the bill? No: No: other speeches in Parliament can't be used. Is the Act ambiguous? No: No: read the words in their context.",
+ "description": [
+  "Is the Act ambiguous? Yes; Is the statement by the minister or promoter of the bill? Yes; Is the statement clear? Yes: Yes: the court may refer to Hansard (Pepper v Hart [1993])",
+  "Is the Act ambiguous? Yes; Is the statement by the minister or promoter of the bill? Yes; Is the statement clear? No: No: an unclear statement doesn't help.",
+  "Is the Act ambiguous? Yes; Is the statement by the minister or promoter of the bill? No: No: other speeches in Parliament can't be used.",
+  "Is the Act ambiguous? No: No: read the words in their context."
+ ],
+ "terms": [
+  "Hansard",
+  "ambiguous",
+  "minister",
+  "Pepper v Hart"
+ ],
+ "start": "q1",
+ "nodes": {
+  "q1": {
+   "q": "Is the Act ambiguous?",
+   "yes": "q2",
+   "no": "n1"
+  },
+  "n1": {
+   "outcome": "No: read the words in their context",
+   "tone": "warn"
+  },
+  "q2": {
+   "q": "Is the statement by the minister or promoter of the bill?",
+   "yes": "q3",
+   "no": "n2"
+  },
+  "n2": {
+   "outcome": "No: other speeches in Parliament can't be used",
+   "tone": "warn"
+  },
+  "q3": {
+   "q": "Is the statement clear?",
+   "yes": "y",
+   "no": "n3"
+  },
+  "n3": {
+   "outcome": "No: an unclear statement doesn't help",
+   "tone": "warn"
+  },
+  "y": {
+   "outcome": "Yes: the court may refer to Hansard (Pepper v Hart [1993])",
+   "tone": "good"
+  }
+ }
+}

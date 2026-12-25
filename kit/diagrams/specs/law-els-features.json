@@ -1,0 +1,56 @@
+{
+ "id": "law-els-features",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "The English legal system",
+ "title": "Four features of the English legal system",
+ "caption": "A common law system, unlike civil law systems built on comprehensive codes.",
+ "alt": "Four features of the English legal system. Common law system: judges' decisions are a major source of law; Adversarial procedure: the judge is a neutral umpire; Parliamentary sovereignty: courts cannot strike down Acts; Jury trial: for serious criminal cases in the Crown Court.",
+ "description": [
+  "Common law system: judges' decisions are a major source of law.",
+  "Adversarial procedure: the judge is a neutral umpire.",
+  "Parliamentary sovereignty: courts cannot strike down Acts.",
+  "Jury trial: for serious criminal cases in the Crown Court."
+ ],
+ "terms": [
+  "common law system",
+  "Adversarial procedure",
+  "Parliamentary sovereignty",
+  "Jury trial"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Common law system",
+   "note": "judges' decisions are a major source of law",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Adversarial procedure",
+   "note": "the judge is a neutral umpire",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Parliamentary sovereignty",
+   "note": "courts cannot strike down Acts",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Jury trial",
+   "note": "for serious criminal cases in the Crown Court",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

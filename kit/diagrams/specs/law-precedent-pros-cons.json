@@ -1,0 +1,88 @@
+{
+ "id": "law-precedent-pros-cons",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "The doctrine of precedent",
+ "title": "Precedent: strengths and weaknesses",
+ "caption": "Distinguishing gives flexibility, but fine distinctions can look arbitrary.",
+ "alt": "Precedent: strengths and weaknesses. Strengths: certainty; consistency and fairness; efficiency; flexibility through distinguishing. Weaknesses: rigidity; complexity and volume of case law; slow development; fine distinctions that look arbitrary.",
+ "description": [
+  "Strengths: certainty, consistency and fairness, efficiency, flexibility through distinguishing.",
+  "Weaknesses: rigidity, complexity and volume of case law, slow development, fine distinctions that look arbitrary."
+ ],
+ "terms": [
+  "certainty",
+  "consistency",
+  "rigidity",
+  "slow development"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 52,
+ "narrowGrid": true,
+ "narrowRowH": 64,
+ "blocks": [
+  {
+   "label": "Strengths",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Weaknesses",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "certainty",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "consistency and fairness",
+   "col": 0,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "efficiency",
+   "col": 0,
+   "row": 3,
+   "colour": "muted"
+  },
+  {
+   "label": "flexibility through distinguishing",
+   "col": 0,
+   "row": 4,
+   "colour": "muted"
+  },
+  {
+   "label": "rigidity",
+   "col": 1,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "complexity and volume of case law",
+   "col": 1,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "slow development",
+   "col": 1,
+   "row": 3,
+   "colour": "muted"
+  },
+  {
+   "label": "fine distinctions that look arbitrary",
+   "col": 1,
+   "row": 4,
+   "colour": "muted"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "law-delegated-forms",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Delegated legislation",
+ "title": "Forms of delegated legislation",
+ "caption": "Parliament delegates to save time, handle technical detail, change law quickly and use expertise.",
+ "alt": "Forms of delegated legislation. Statutory instruments: made by ministers: the commonest form; Orders in Council: the King on Privy Council advice; Byelaws: local authorities and public bodies; Procedure rules: such as the Civil Procedure Rules.",
+ "description": [
+  "Statutory instruments: made by ministers: the commonest form.",
+  "Orders in Council: the King on Privy Council advice.",
+  "Byelaws: local authorities and public bodies.",
+  "Procedure rules: such as the Civil Procedure Rules."
+ ],
+ "terms": [
+  "Statutory instruments",
+  "Orders in Council",
+  "Byelaws",
+  "Procedure rules"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Statutory instruments",
+   "note": "made by ministers: the commonest form",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Orders in Council",
+   "note": "the King on Privy Council advice",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Byelaws",
+   "note": "local authorities and public bodies",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Procedure rules",
+   "note": "such as the Civil Procedure Rules",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

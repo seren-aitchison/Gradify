@@ -1,0 +1,116 @@
+{
+ "id": "law-solicitors-barristers",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "The legal profession",
+ "title": "Solicitors and barristers",
+ "caption": "Solicitors manage the matter and the client; barristers provide specialist advocacy and opinion.",
+ "alt": "Solicitors and barristers. Columns: Solicitors, Barristers. Work: Solicitors, advise clients directly; draft; run transactions and litigation; Barristers, specialist advocacy and advice. Instructed by: Solicitors, clients directly; Barristers, solicitors, or the public under public access. Court work: Solicitors, higher rights of audience as solicitor-advocates; Barristers, the cab-rank rule applies. Regulator: Solicitors, SRA; Barristers, BSB; senior barristers may become KC.",
+ "description": [
+  "Work: Solicitors: advise clients directly; draft; run transactions and litigation; Barristers: specialist advocacy and advice.",
+  "Instructed by: Solicitors: clients directly; Barristers: solicitors, or the public under public access.",
+  "Court work: Solicitors: higher rights of audience as solicitor-advocates; Barristers: the cab-rank rule applies.",
+  "Regulator: Solicitors: SRA; Barristers: BSB; senior barristers may become KC."
+ ],
+ "terms": [
+  "Solicitors",
+  "Barristers",
+  "SRA",
+  "BSB",
+  "cab-rank rule",
+  "higher rights of audience"
+ ],
+ "cols": 3,
+ "rows": 5,
+ "cover": false,
+ "rowH": 66,
+ "narrowGrid": true,
+ "narrowRowH": 82,
+ "blocks": [
+  {
+   "label": "Solicitors",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Barristers",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Work",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "advise clients directly; draft; run transactions and litigation",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "specialist advocacy and advice",
+   "col": 2,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Instructed by",
+   "col": 0,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "clients directly",
+   "col": 1,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "solicitors, or the public under public access",
+   "col": 2,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Court work",
+   "col": 0,
+   "row": 3,
+   "colour": "muted"
+  },
+  {
+   "label": "higher rights of audience as solicitor-advocates",
+   "col": 1,
+   "row": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "the cab-rank rule applies",
+   "col": 2,
+   "row": 3,
+   "colour": "a3"
+  },
+  {
+   "label": "Regulator",
+   "col": 0,
+   "row": 4,
+   "colour": "muted"
+  },
+  {
+   "label": "SRA",
+   "col": 1,
+   "row": 4,
+   "colour": "a1"
+  },
+  {
+   "label": "BSB; senior barristers may become KC",
+   "col": 2,
+   "row": 4,
+   "colour": "a3"
+  }
+ ]
+}

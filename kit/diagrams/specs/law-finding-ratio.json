@@ -1,0 +1,39 @@
+{
+ "id": "law-finding-ratio",
+ "renderer": "process",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Ratio decidendi and obiter dicta",
+ "title": "Finding the ratio",
+ "caption": "With several judgments, look for the principle a majority agreed on; there may be no single ratio.",
+ "alt": "Finding the ratio. Material facts (which facts did the court rely on?) Then Legal question (and the answer given) Then Necessary reasoning (Wambaugh test: invert it; would the decision change?). Result: The ratio: the legal proposition the outcome depended on.",
+ "description": [
+  "Step 1, Material facts: which facts did the court rely on?",
+  "Step 2, Legal question: and the answer given.",
+  "Step 3, Necessary reasoning: Wambaugh test: invert it; would the decision change?",
+  "Result: The ratio: the legal proposition the outcome depended on."
+ ],
+ "terms": [
+  "material facts",
+  "legal question",
+  "necessary",
+  "Wambaugh test",
+  "ratio"
+ ],
+ "kind": "chain",
+ "end": "The ratio: the legal proposition the outcome depended on",
+ "steps": [
+  {
+   "label": "Material facts",
+   "note": "which facts did the court rely on?"
+  },
+  {
+   "label": "Legal question",
+   "note": "and the answer given"
+  },
+  {
+   "label": "Necessary reasoning",
+   "note": "Wambaugh test: invert it; would the decision change?"
+  }
+ ]
+}

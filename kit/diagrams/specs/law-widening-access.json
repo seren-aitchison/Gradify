@@ -1,0 +1,78 @@
+{
+ "id": "law-widening-access",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Access to justice",
+ "title": "Ways of widening access",
+ "caption": "The courts also protect access: R v Lord Chancellor, ex p Witham [1998]; R (UNISON) v Lord Chancellor [2017].",
+ "alt": "Ways of widening access. Funding: legal aid; conditional fee agreements; damages-based agreements; insurance; unions; Free advice: pro bono: law centres, university law clinics, the Bar's Advocate scheme; Cheaper procedure: small claims track; online money claims; fixed recoverable costs; Support in court: McKenzie friends may help litigants in person, but usually not speak.",
+ "description": [
+  "Funding: legal aid; conditional fee agreements; damages-based agreements; insurance; unions.",
+  "Free advice: pro bono: law centres, university law clinics, the Bar's Advocate scheme.",
+  "Cheaper procedure: small claims track; online money claims; fixed recoverable costs.",
+  "Support in court: McKenzie friends may help litigants in person, but usually not speak."
+ ],
+ "terms": [
+  "conditional fee agreements",
+  "Pro bono",
+  "Small claims",
+  "McKenzie friends"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 58,
+ "narrowGrid": true,
+ "narrowRowH": 72,
+ "blocks": [
+  {
+   "label": "Funding",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "legal aid; conditional fee agreements; damages-based agreements; insurance; unions",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Free advice",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "pro bono: law centres, university law clinics, the Bar's Advocate scheme",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Cheaper procedure",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "small claims track; online money claims; fixed recoverable costs",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Support in court",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "McKenzie friends may help litigants in person, but usually not speak",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

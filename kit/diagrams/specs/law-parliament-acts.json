@@ -1,0 +1,57 @@
+{
+ "id": "law-parliament-acts",
+ "renderer": "decision-tree",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Parliament and the legislative process",
+ "title": "Can a bill pass without the Lords?",
+ "caption": "The Hunting Act 2004 passed this way, and was upheld in R (Jackson) v Attorney General [2005].",
+ "alt": "Can a bill pass without the Lords?: a decision tree. Have the Lords rejected the bill? Yes; Is it a public Bill that doesn't extend Parliament's life? Yes; Has the Commons passed it in two successive sessions, a year after its first second reading? Yes: Royal Assent without Lords consent (Parliament Act 1911, s 2, as amended by the Parliament Act 1949) Have the Lords rejected the bill? Yes; Is it a public Bill that doesn't extend Parliament's life? Yes; Has the Commons passed it in two successive sessions, a year after its first second reading? No: Not yet: the Lords can still delay it. Have the Lords rejected the bill? Yes; Is it a public Bill that doesn't extend Parliament's life? No: The Parliament Acts can't be used. Have the Lords rejected the bill? No: Normal passage to Royal Assent.",
+ "description": [
+  "Have the Lords rejected the bill? Yes; Is it a public Bill that doesn't extend Parliament's life? Yes; Has the Commons passed it in two successive sessions, a year after its first second reading? Yes: Royal Assent without Lords consent (Parliament Act 1911, s 2, as amended by the Parliament Act 1949)",
+  "Have the Lords rejected the bill? Yes; Is it a public Bill that doesn't extend Parliament's life? Yes; Has the Commons passed it in two successive sessions, a year after its first second reading? No: Not yet: the Lords can still delay it.",
+  "Have the Lords rejected the bill? Yes; Is it a public Bill that doesn't extend Parliament's life? No: The Parliament Acts can't be used.",
+  "Have the Lords rejected the bill? No: Normal passage to Royal Assent."
+ ],
+ "terms": [
+  "Parliament Act 1911, s 2",
+  "public Bill",
+  "two successive sessions",
+  "Royal Assent",
+  "Hunting Act 2004"
+ ],
+ "start": "q1",
+ "nodes": {
+  "q1": {
+   "q": "Have the Lords rejected the bill?",
+   "yes": "q2",
+   "no": "n1"
+  },
+  "n1": {
+   "outcome": "Normal passage to Royal Assent",
+   "tone": "good"
+  },
+  "q2": {
+   "q": "Is it a public Bill that doesn't extend Parliament's life?",
+   "yes": "q3",
+   "no": "n2"
+  },
+  "n2": {
+   "outcome": "The Parliament Acts can't be used",
+   "tone": "bad"
+  },
+  "q3": {
+   "q": "Has the Commons passed it in two successive sessions, a year after its first second reading?",
+   "yes": "y",
+   "no": "n3"
+  },
+  "n3": {
+   "outcome": "Not yet: the Lords can still delay it",
+   "tone": "warn"
+  },
+  "y": {
+   "outcome": "Royal Assent without Lords consent (Parliament Act 1911, s 2, as amended by the Parliament Act 1949)",
+   "tone": "good"
+  }
+ }
+}

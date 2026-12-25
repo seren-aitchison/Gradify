@@ -1,0 +1,63 @@
+{
+ "id": "law-judicial-independence",
+ "renderer": "radial",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Judicial independence",
+ "title": "How judicial independence is protected",
+ "caption": "Independence is institutional: it protects the judiciary as a whole.",
+ "alt": "How judicial independence is protected. Around Judicial independence: Security of tenure (removal only on an address of both Houses); Salaries (Consolidated Fund; can't be cut); Statutory duty (Constitutional Reform Act 2005, s 3); Independent appointments (Judicial Appointments Commission); Immunity (for judicial acts in good faith); Conventions (ministers don't criticise judges).",
+ "description": [
+  "Security of tenure: removal only on an address of both Houses.",
+  "Salaries: Consolidated Fund; can't be cut.",
+  "Statutory duty: Constitutional Reform Act 2005, s 3.",
+  "Independent appointments: Judicial Appointments Commission.",
+  "Immunity: for judicial acts in good faith.",
+  "Conventions: ministers don't criticise judges."
+ ],
+ "terms": [
+  "Security of tenure",
+  "Salaries",
+  "Statutory duty",
+  "Independent appointments",
+  "Immunity",
+  "Conventions"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Judicial independence"
+ },
+ "arms": [
+  {
+   "label": "Security of tenure",
+   "note": "removal only on an address of both Houses",
+   "dir": 45
+  },
+  {
+   "label": "Salaries",
+   "note": "Consolidated Fund; can't be cut",
+   "dir": 105
+  },
+  {
+   "label": "Statutory duty",
+   "note": "Constitutional Reform Act 2005, s 3",
+   "dir": 165
+  },
+  {
+   "label": "Independent appointments",
+   "note": "Judicial Appointments Commission",
+   "dir": 225
+  },
+  {
+   "label": "Immunity",
+   "note": "for judicial acts in good faith",
+   "dir": 285
+  },
+  {
+   "label": "Conventions",
+   "note": "ministers don't criticise judges",
+   "dir": 345
+  }
+ ]
+}

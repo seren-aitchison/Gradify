@@ -1,0 +1,81 @@
+{
+ "id": "law-court-structure",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Court structures and jurisdiction",
+ "title": "The courts of England and Wales",
+ "caption": "Trial courts decide facts and law; appeal courts mainly review law and procedure.",
+ "alt": "The courts of England and Wales. At the top, the UK Supreme Court. Criminal side, from the top: Court of Appeal (Criminal Division), Crown Court, magistrates' courts. Civil side, from the top: Court of Appeal (Civil Division), High Court with King's Bench, Chancery and Family divisions, County Court and Family Court.",
+ "description": [
+  "UK Supreme Court: final appeal court; hears points of law of general public importance.",
+  "Criminal: magistrates' courts try summary and most either-way offences; the Crown Court tries cases on indictment with a jury; the Court of Appeal (Criminal Division) hears appeals from the Crown Court.",
+  "Civil: the County Court hears most civil claims and the Family Court most family proceedings; the High Court has three divisions; the Court of Appeal (Civil Division) hears appeals from the High Court and many County Court decisions."
+ ],
+ "terms": [
+  "Supreme Court",
+  "Court of Appeal (Criminal Division)",
+  "Court of Appeal (Civil Division)",
+  "Crown Court",
+  "High Court",
+  "Magistrates' courts",
+  "County Court",
+  "Family Court"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 72,
+ "narrowGrid": true,
+ "narrowRowH": 86,
+ "blocks": [
+  {
+   "label": "UK Supreme Court",
+   "note": "points of law of general public importance",
+   "col": 0,
+   "row": 0,
+   "cs": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "Court of Appeal (Criminal Division)",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Court of Appeal (Civil Division)",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Crown Court",
+   "note": "trial on indictment: judge and jury",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "High Court",
+   "note": "King's Bench, Chancery, Family",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Magistrates' courts",
+   "note": "summary and most either-way offences",
+   "col": 0,
+   "row": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "County Court and Family Court",
+   "note": "most civil claims; most family proceedings",
+   "col": 1,
+   "row": 3,
+   "colour": "a3"
+  }
+ ]
+}

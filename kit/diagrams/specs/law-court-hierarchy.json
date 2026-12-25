@@ -1,0 +1,53 @@
+{
+ "id": "law-court-hierarchy",
+ "renderer": "layers",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "The hierarchy of courts",
+ "title": "Who binds whom",
+ "caption": "Crown Court, County Court and magistrates' decisions bind no one and are rarely reported.",
+ "alt": "Who binds whom, from the top: UK Supreme Court, binds all lower courts; may depart from its own (1966 Practice Statement); Court of Appeal, binds courts below and, generally, itself; High Court, binds lower courts; a single judge only persuades other High Court judges; Crown Court, County Court, magistrates' courts, bind no one. Arrow: binds the courts below.",
+ "description": [
+  "1. UK Supreme Court: binds all lower courts; may depart from its own (1966 Practice Statement)",
+  "2. Court of Appeal: binds courts below and, generally, itself.",
+  "3. High Court: binds lower courts; a single judge only persuades other High Court judges.",
+  "4. Crown Court, County Court, magistrates' courts: bind no one."
+ ],
+ "terms": [
+  "Supreme Court",
+  "Court of Appeal",
+  "High Court",
+  "Practice Statement"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "binds the courts below",
+ "expect": [
+  "UK Supreme Court",
+  "Court of Appeal",
+  "High Court",
+  "Crown Court, County Court, magistrates' courts"
+ ],
+ "items": [
+  {
+   "label": "UK Supreme Court",
+   "detail": "binds all lower courts; may depart from its own (1966 Practice Statement)",
+   "colour": "a1"
+  },
+  {
+   "label": "Court of Appeal",
+   "detail": "binds courts below and, generally, itself",
+   "colour": "a3"
+  },
+  {
+   "label": "High Court",
+   "detail": "binds lower courts; a single judge only persuades other High Court judges",
+   "colour": "a4"
+  },
+  {
+   "label": "Crown Court, County Court, magistrates' courts",
+   "detail": "bind no one",
+   "colour": "a5"
+  }
+ ]
+}

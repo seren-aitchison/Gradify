@@ -1,0 +1,78 @@
+{
+ "id": "law-delegated-controls",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Delegated legislation",
+ "title": "Controls on delegated legislation",
+ "caption": "Henry VIII powers and skeleton bills weaken these controls.",
+ "alt": "Controls on delegated legislation. Negative procedure: law unless annulled within 40 days; Affirmative procedure: needs approval by Parliament; Scrutiny committees: Joint Committee on Statutory Instruments; Secondary Legislation Scrutiny Committee; Judicial review: for being ultra vires, substantive or procedural.",
+ "description": [
+  "Negative procedure: law unless annulled within 40 days.",
+  "Affirmative procedure: needs approval by Parliament.",
+  "Scrutiny committees: Joint Committee on Statutory Instruments; Secondary Legislation Scrutiny Committee.",
+  "Judicial review: for being ultra vires, substantive or procedural."
+ ],
+ "terms": [
+  "negative procedure",
+  "affirmative procedure",
+  "Joint Committee on Statutory Instruments",
+  "ultra vires"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 58,
+ "narrowGrid": true,
+ "narrowRowH": 72,
+ "blocks": [
+  {
+   "label": "Negative procedure",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "law unless annulled within 40 days",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Affirmative procedure",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "needs approval by Parliament",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Scrutiny committees",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Joint Committee on Statutory Instruments; Secondary Legislation Scrutiny Committee",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Judicial review",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "for being ultra vires, substantive or procedural",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

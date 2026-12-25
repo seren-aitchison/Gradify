@@ -1,0 +1,57 @@
+{
+ "id": "law-civil-legal-aid",
+ "renderer": "decision-tree",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Legal aid",
+ "title": "Is civil legal aid available?",
+ "caption": "LASPO cut civil legal aid sharply: most personal injury, contract and employment cases are out of scope.",
+ "alt": "Is civil legal aid available?: a decision tree. Is the matter in Schedule 1 to LASPO? Yes; Does the client pass the means test? Yes; Does the case pass the merits test? Yes: Civil legal aid. Is the matter in Schedule 1 to LASPO? Yes; Does the client pass the means test? Yes; Does the case pass the merits test? No: No civil legal aid. Is the matter in Schedule 1 to LASPO? Yes; Does the client pass the means test? No: No civil legal aid. Is the matter in Schedule 1 to LASPO? No: Out of scope, unless exceptional case funding (s 10) because refusal would breach Convention rights.",
+ "description": [
+  "Is the matter in Schedule 1 to LASPO? Yes; Does the client pass the means test? Yes; Does the case pass the merits test? Yes: Civil legal aid.",
+  "Is the matter in Schedule 1 to LASPO? Yes; Does the client pass the means test? Yes; Does the case pass the merits test? No: No civil legal aid.",
+  "Is the matter in Schedule 1 to LASPO? Yes; Does the client pass the means test? No: No civil legal aid.",
+  "Is the matter in Schedule 1 to LASPO? No: Out of scope, unless exceptional case funding (s 10) because refusal would breach Convention rights."
+ ],
+ "terms": [
+  "Schedule 1",
+  "LASPO",
+  "Exceptional case funding",
+  "means test",
+  "merits test"
+ ],
+ "start": "q1",
+ "nodes": {
+  "q1": {
+   "q": "Is the matter in Schedule 1 to LASPO?",
+   "yes": "q2",
+   "no": "n1"
+  },
+  "n1": {
+   "outcome": "Out of scope, unless exceptional case funding (s 10) because refusal would breach Convention rights",
+   "tone": "warn"
+  },
+  "q2": {
+   "q": "Does the client pass the means test?",
+   "yes": "q3",
+   "no": "n2"
+  },
+  "n2": {
+   "outcome": "No civil legal aid",
+   "tone": "bad"
+  },
+  "q3": {
+   "q": "Does the case pass the merits test?",
+   "yes": "y",
+   "no": "n3"
+  },
+  "n3": {
+   "outcome": "No civil legal aid",
+   "tone": "bad"
+  },
+  "y": {
+   "outcome": "Civil legal aid",
+   "tone": "good"
+  }
+ }
+}

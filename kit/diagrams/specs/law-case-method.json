@@ -1,0 +1,48 @@
+{
+ "id": "law-case-method",
+ "renderer": "process",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Case law analysis",
+ "title": "A method for analysing a case",
+ "caption": "A good case note is short: the facts that matter, the principle, and one line on significance.",
+ "alt": "A method for analysing a case. Facts (which mattered?) Then Issue (the legal question) Then Decision (the answer and the order) Then Reasoning (authorities followed or distinguished) Then Ratio and obiter. Result: Significance: how it changes or confirms the law.",
+ "description": [
+  "Step 1, Facts: which mattered?",
+  "Step 2, Issue: the legal question.",
+  "Step 3, Decision: the answer and the order.",
+  "Step 4, Reasoning: authorities followed or distinguished.",
+  "Step 5: Ratio and obiter.",
+  "Result: Significance: how it changes or confirms the law."
+ ],
+ "terms": [
+  "Facts",
+  "Issue",
+  "Decision",
+  "Reasoning",
+  "Significance"
+ ],
+ "kind": "chain",
+ "end": "Significance: how it changes or confirms the law",
+ "steps": [
+  {
+   "label": "Facts",
+   "note": "which mattered?"
+  },
+  {
+   "label": "Issue",
+   "note": "the legal question"
+  },
+  {
+   "label": "Decision",
+   "note": "the answer and the order"
+  },
+  {
+   "label": "Reasoning",
+   "note": "authorities followed or distinguished"
+  },
+  {
+   "label": "Ratio and obiter"
+  }
+ ]
+}

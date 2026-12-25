@@ -1,0 +1,90 @@
+{
+ "id": "law-carlill-brief",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Case law analysis",
+ "title": "Briefing Carlill v Carbolic Smoke Ball Co",
+ "caption": "Carlill v Carbolic Smoke Ball Co [1893] 1 QB 256 (CA), briefed with the method.",
+ "alt": "Briefing Carlill v Carbolic Smoke Ball Co. Facts: £100 promised to anyone catching flu after using the ball; £1,000 deposited; Issue: was there a binding contract with Mrs Carlill?; Decision: yes: the company was liable; Reasoning: a unilateral offer to the world, accepted by performance; using the ball was consideration; Significance: offers can be made to the world; unilateral contracts are accepted by performance.",
+ "description": [
+  "Facts: £100 promised to anyone catching flu after using the ball; £1,000 deposited.",
+  "Issue: was there a binding contract with Mrs Carlill?",
+  "Decision: yes: the company was liable.",
+  "Reasoning: a unilateral offer to the world, accepted by performance; using the ball was consideration.",
+  "Significance: offers can be made to the world; unilateral contracts are accepted by performance."
+ ],
+ "terms": [
+  "Carlill v Carbolic Smoke Ball Co",
+  "unilateral",
+  "consideration"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 58,
+ "narrowGrid": true,
+ "narrowRowH": 72,
+ "blocks": [
+  {
+   "label": "Facts",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "£100 promised to anyone catching flu after using the ball; £1,000 deposited",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Issue",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "was there a binding contract with Mrs Carlill?",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Decision",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "yes: the company was liable",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Reasoning",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "a unilateral offer to the world, accepted by performance; using the ball was consideration",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Significance",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "offers can be made to the world; unilateral contracts are accepted by performance",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

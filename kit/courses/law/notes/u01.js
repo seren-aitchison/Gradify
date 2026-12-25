@@ -16,11 +16,14 @@ H: Legal rules and other rules
 - **Moral rules** concern right and wrong. Many overlap with law (do not kill, keep promises) but many don't (lying to a friend is not usually unlawful).
 - **Social rules and customs** (queueing, dress codes) are enforced by disapproval, not courts.
 P: Statute shows the difference in practice: the Theft Act 1968 makes dishonestly appropriating another's property a crime enforced by the state, whereas breaking a purely moral rule, such as lying to a friend, carries no legal sanction.
+D: law-rule-kinds
 K: What makes a rule legal is its source and its enforceability, not its content. An unjust law can still be valid law, and a moral duty can exist without any legal duty.
 H: How theorists answer the question
 - **Legal positivism** (Bentham, Austin, Hart): law is whatever the recognised sources lay down. Hart described law as the union of primary rules (duties) and secondary rules, including a "rule of recognition" that identifies valid law.
 - **Natural law** (Aquinas; later Fuller and Finnis): law has a necessary connection with morality; a grossly unjust rule is defective as law.
 - **Legal realism**: law is what courts actually do, so study decisions, not just rules.
+D: law-what-is-law-theories
+D: law-is-it-a-legal-duty
 X: A statute requires drivers to stop at red lights at 3 a.m. on an empty road.
 > Morally, stopping may achieve nothing; socially, nobody would notice.
 > Legally, the rule is valid (made by Parliament) and enforceable (a fine and penalty points).
@@ -57,8 +60,11 @@ H: Main purposes
 - **Protection of rights**: human rights and public law limit state power.
 - **Regulation**: rules on health and safety, data, finance and the environment manage risk.
 - **Social change and justice**: equality legislation, for example, reshapes behaviour as well as reflecting it.
+D: law-purposes
 H: Tensions between purposes
 P: Purposes compete. Certainty favours fixed rules; fairness in the individual case favours discretion. Individual liberty pulls against public protection. Much legal argument is about where to strike these balances.
+D: law-purposes-tensions
+D: law-land-in-writing
 K: When you analyse a rule, ask what it is for. A purposive reading often explains how courts decide hard cases.
 X: Why are contracts for the sale of land required to be in writing (Law of Property (Miscellaneous Provisions) Act 1989, s 2)?
 > Facilitation: it gives a clear, provable bargain for a high-value transaction.
@@ -95,11 +101,14 @@ H: Primary sources
 - **Delegated (secondary) legislation**: statutory instruments, byelaws and orders made under powers in an Act. Valid only within the parent Act's powers.
 - **Case law**: decisions of the courts, binding through the doctrine of precedent; includes the common law and equity.
 - **Assimilated law**: EU-derived law kept after Brexit by the European Union (Withdrawal) Act 2018, renamed "assimilated law" from 1 January 2024 by the Retained EU Law (Revocation and Reform) Act 2023.
+D: law-source-hierarchy
+D: law-assimilated-law
 H: Other sources
 - **Custom**: rarely a source today; a local custom must be immemorial (since 1189), reasonable, certain and continuously observed.
 - **Constitutional conventions**: binding in politics, not enforced by courts.
 - **International law**: treaties bind the UK internationally but are not part of domestic law until Parliament incorporates them (the dualist approach), as the Human Rights Act 1998 did for most ECHR rights.
 - **Secondary sources**: textbooks, articles, Law Commission reports. Persuasive only; never binding.
+D: law-other-sources
 K: Hierarchy: Act of Parliament > delegated legislation (if within powers) > binding case law, with case law interpreting legislation. Where an Act and a common law rule conflict, the Act prevails.
 !: Don't cite a textbook as authority for a legal rule. Cite the statute or the case; use the textbook only for commentary.
 Q: What is "assimilated law"? | EU-derived law kept in UK law after Brexit, renamed from "retained EU law" from 1 January 2024 by the Retained EU Law (Revocation and Reform) Act 2023.
@@ -135,12 +144,15 @@ H: Equity
 - Petitioners went to the Lord Chancellor when the common law gave no fair remedy. The Court of Chancery developed rules based on conscience.
 - Equity created the **trust**, and remedies such as **specific performance**, **injunctions**, **rescission** and **rectification**.
 - Equitable remedies are **discretionary**: a court may refuse them, guided by the maxims.
+D: law-common-law-equity
 H: The maxims (examples)
 - He who comes to equity must come with clean hands.
 - Delay defeats equity (laches).
 - Equity will not assist a volunteer.
 - Equity looks to the substance, not the form.
 - Equity follows the law.
+D: law-equity-maxims
+D: law-equity-history
 K: The Judicature Acts fused the administration of law and equity, not their rules. Where the rules conflict, equity prevails (now Senior Courts Act 1981, s 49); the Earl of Oxford's Case (1615) first settled that priority.
 !: Damages are available as of right; equitable remedies are not. Say "the court may grant" an injunction, not "the claimant is entitled to" one.
 Q: What is the main common law remedy? | Damages, available as of right once liability is established.
@@ -177,9 +189,11 @@ H: The differences
 - **Standard of proof**: criminal: beyond reasonable doubt ("so that you are sure"); civil: on the balance of probabilities.
 - **Outcome**: guilty or not guilty, then sentence; liable or not liable, then remedy (damages, injunction).
 - **Courts**: magistrates' courts and the Crown Court; county court and High Court.
+D: law-civil-criminal
 E: Criminal: sure (beyond reasonable doubt) :: the prosecution bears the burden
 E: Civil: more likely than not (balance of probabilities) :: the claimant usually bears the burden
 H: One set of facts, two cases
+D: law-one-facts-two-cases
 X: A driver runs a red light and injures a cyclist.
 > Criminal: the CPS may prosecute for a driving offence; the result is a fine, disqualification or prison.
 > Civil: the cyclist can sue in negligence for damages for injury and losses.
@@ -220,9 +234,11 @@ H: Public law
 H: Private law
 - Contract, tort, property, trusts, family and succession, company law.
 - Enforced by the individual whose rights are affected.
+D: law-public-private
 H: Why the line matters
 - Challenges to public bodies' decisions usually go by **judicial review** (CPR Part 54), with a short time limit (promptly and in any event within three months) and a permission stage.
 - Using an ordinary claim to dodge those protections can be an abuse of process (O'Reilly v Mackman [1983]), though the courts now take a flexible approach.
+D: law-judicial-review-route
 K: The test is what kind of relationship and what kind of right is involved, not just who the parties are. A council can be sued in contract like anyone else.
 !: Don't assume every claim against a public body is public law. A council's breach of a building contract is a private law claim.
 Q: Is criminal law public or private law? | Public law: the state prosecutes wrongs against society.
@@ -255,16 +271,19 @@ H: Key features
 - **Adversarial procedure**: parties present their cases; the judge acts as a neutral umpire rather than an investigator.
 - **Parliamentary sovereignty**: there is no codified constitution and courts cannot strike down Acts of Parliament.
 - **Jury trial** for serious criminal cases in the Crown Court.
+D: law-els-features
 H: The main institutions
 - **Parliament** (Commons, Lords, the Crown) makes primary legislation.
 - **Government** makes delegated legislation and runs the justice system (the Ministry of Justice; HM Courts and Tribunals Service).
 - **Courts and tribunals** apply and develop the law.
 - **The legal professions**: solicitors, barristers, chartered legal executives and others.
+D: law-els-institutions
 H: Wales
 P: Wales shares a legal system with England, but the Senedd makes laws for Wales in devolved areas, so the law that applies in Wales increasingly differs (for example, the Renting Homes (Wales) Act 2016). Lawyers now speak of "the law of England and Wales" and of "Welsh law" within it.
 K: Always state the jurisdiction. "English law" usually means the law of England and Wales; Scotland and Northern Ireland have their own systems (School 17).
 H: Elsewhere in the UK
 P: Scotland has a mixed civil-common law system with its own courts (Court of Session, High Court of Justiciary, sheriff courts). Northern Ireland has a common law system close to England's but separate courts and much separate legislation. The UK Supreme Court hears appeals from all three, except Scottish criminal appeals, which end in the High Court of Justiciary (subject to devolution and compatibility issues).
+D: law-uk-jurisdictions
 Q: Name two features of the English legal system that distinguish it from civil law systems. | Judge-made case law as a major source, and adversarial (rather than inquisitorial) procedure.
 Q: How many legal systems are there in the UK? | Three: England and Wales, Scotland, and Northern Ireland.
 M1#law-u01-07-q1@1: What role does the judge mainly play in adversarial proceedings? | A neutral umpire deciding on the evidence the parties present | An investigator who gathers and tests the evidence for the court | A prosecutor who presents the state's case against the accused | A representative of the government's view of the public interest | A mediator who must help the parties reach a settlement first | In an adversarial system the parties investigate and present; the judge decides.
@@ -299,6 +318,8 @@ H: Civil courts
 - **High Court**: three divisions: King's Bench (contract, tort, judicial review in the Administrative Court), Chancery (trusts, land, companies, insolvency, intellectual property) and Family. The Business and Property Courts sit within it.
 - **Family Court**: most family proceedings.
 - **Court of Appeal (Civil Division)**: appeals from the High Court and many County Court decisions.
+D: law-court-structure
+D: law-high-court-divisions
 H: The top
 - **The UK Supreme Court**: final appeal court for civil cases throughout the UK and criminal cases from England and Wales and Northern Ireland; hears points of law of general public importance.
 - **Judicial Committee of the Privy Council**: final court for some Commonwealth countries and Crown Dependencies.
@@ -339,11 +360,13 @@ H: From the top
 - **Court of Appeal**: binds courts below it and, generally, itself, subject to the Young v Bristol Aeroplane Co [1944] exceptions. The Criminal Division takes a little more flexibility where liberty is at stake.
 - **High Court**: binds lower courts. A Divisional Court generally follows its own decisions; a single High Court judge's decision persuades but doesn't bind other High Court judges.
 - **Crown Court, County Court, magistrates' courts**: bind no one; their decisions are rarely reported.
+D: law-court-hierarchy
 H: Outside the hierarchy
 - **Privy Council** decisions are persuasive, not binding, but may be followed instead of a Court of Appeal decision where the Board directs that domestic courts should do so (Willers v Joyce [2016] UKSC 44).
 - **European Court of Human Rights**: courts must "take into account" its judgments (Human Rights Act 1998, s 2), not follow them.
 - **Court of Justice of the EU**: since 1 January 2021 its new decisions do not bind; the Supreme Court and Court of Appeal (and some other courts) may depart from retained EU case law.
 P: **Investigate with the lab.** Explore the court hierarchy from the magistrates' courts to the Supreme Court, and identify the routes of appeal.
+D: law-does-it-bind
 IX: courts
 K: Ask two questions: which court made the earlier decision, and which court is deciding now? That tells you whether it binds.
 Q: Is the Supreme Court bound by its own previous decisions? | No. Under the 1966 Practice Statement it may depart from them when it appears right to do so, though it does so sparingly.
@@ -378,15 +401,18 @@ H: Kinds of precedent
 - **Binding**: the ratio of a higher court (or, sometimes, the same court) must be followed.
 - **Persuasive**: obiter dicta, dissenting judgments, decisions of lower courts, the Privy Council and other common law jurisdictions, which a court may follow.
 - **Original**: the first decision on a point (Donoghue v Stevenson [1932] on manufacturers' duty to consumers).
+D: law-precedent-kinds
 H: How courts avoid a precedent
 - **Distinguishing**: the material facts are different enough that the earlier ratio does not apply (Balfour v Balfour and Merritt v Merritt).
 - **Overruling**: a court in a later case decides an earlier decision's law was wrong, as the House of Lords did using the 1966 Practice Statement in R v Shivpuri [1987] (overruling Anderton v Ryan [1985] on impossible attempts).
 - **Reversing**: a higher court overturns the decision in the same case on appeal.
 - **Departing**: a court declines to follow its own earlier decision, where allowed.
+D: law-avoiding-precedent
 H: Strengths and weaknesses
 - Strengths: certainty, consistency, fairness, efficiency, flexibility through distinguishing.
 - Weaknesses: rigidity, complexity and volume of case law, slow development, and fine distinctions that can look arbitrary.
 P: **Investigate with the lab.** Decide whether each earlier decision binds, persuades or must be taken into account, given the courts involved.
+D: law-precedent-pros-cons
 IX: courts
 K: Precedent binds the ratio, not the result. You follow the principle the earlier court used to decide its material facts.
 !: Don't confuse overruling (a different, later case) with reversing (the same case on appeal).
@@ -422,9 +448,12 @@ H: Finding the ratio
 - Identify the **legal question** and the **answer** the court gave.
 - Ask which reasoning was **necessary** to reach that answer. The Wambaugh test: invert the proposition; if the decision would have been different, it was part of the ratio.
 - With several judgments, look for the principle a majority agreed on. There may be no single ratio.
+D: law-finding-ratio
 H: Obiter dicta
 - Statements about hypothetical facts, wider statements than needed, and reasoning in dissents.
 - Can be highly persuasive, especially from the Supreme Court. In R v Howe [1987] the House of Lords said obiter that duress is no defence to attempted murder; the Court of Appeal followed it in R v Gotts [1992].
+D: law-ratio-or-obiter
+D: law-donoghue-ratio
 X: In Donoghue v Stevenson [1932], what is the ratio, and what is obiter?
 > Material facts: a manufacturer's product reached a consumer with no chance of intermediate examination, causing injury.
 > Ratio (narrow): a manufacturer owes a duty of reasonable care to the ultimate consumer of its products in those circumstances.
@@ -463,14 +492,18 @@ H: The traditional rules
 - **Golden rule**: depart from the literal meaning to avoid an absurd or repugnant result (Re Sigsworth [1935]; Adler v George [1964]).
 - **Mischief rule** (Heydon's Case (1584)): find the defect the Act was meant to remedy and interpret to suppress it (Smith v Hughes [1960]).
 - **Purposive approach**: read the words in context to give effect to Parliament's purpose. Now the dominant approach: R (Quintavalle) v Secretary of State for Health [2003] UKHL 13; R (O) v Secretary of State for the Home Department [2022] UKSC 3.
+D: law-interpretation-rules
 H: Aids
 - **Internal**: the long title, headings, the rest of the Act, the explanatory notes in context.
 - **External**: dictionaries, earlier Acts, Law Commission reports, and Hansard where the Act is ambiguous, the statement is by the minister or promoter and it is clear (Pepper v Hart [1993]).
 - **Language rules**: ejusdem generis (general words take colour from a list of specific ones; Powell v Kempton Park (1899)), noscitur a sociis, expressio unius est exclusio alterius.
+D: law-interpretation-aids
+D: law-pepper-v-hart
 H: Presumptions
 - Against changing the common law; requiring mens rea for crimes (Sweet v Parsley [1970]); against retrospective effect; against binding the Crown; against ousting the courts' jurisdiction.
 H: Human rights
 P: Under the Human Rights Act 1998, s 3, legislation must be read and given effect compatibly with Convention rights "so far as it is possible to do so" (Ghaidan v Godin-Mendoza [2004]). If it is not possible, a higher court may make a declaration of incompatibility (s 4).
+D: law-hra-s3-s4
 K: Start from the words, read in their context and with their purpose; use the older rules as labels for reasoning, not as a menu.
 Q: What does the golden rule allow? | A court to depart from the literal meaning to avoid an absurd or repugnant result.
 Q: When may Hansard be used? | Under Pepper v Hart: where the legislation is ambiguous or obscure or leads to absurdity, the statement is by a minister or promoter, and the statement is clear.
@@ -505,15 +538,18 @@ H: Dicey's three limbs
 - Parliament can make or unmake any law whatever.
 - No Parliament can bind its successors.
 - No court or person can override or set aside an Act of Parliament.
+D: law-dicey-limbs
 H: Illustrations
 - Courts apply Acts as enacted, without inquiring into how they were passed: the "enrolled Act rule" (British Railways Board v Pickin [1974]).
 - **Implied repeal**: a later inconsistent Act repeals an earlier one to the extent of the inconsistency (Ellen Street Estates v Minister of Health [1934]).
 - **Constitutional statutes** are not impliedly repealed; only express words or necessary implication will do (Thoburn v Sunderland City Council [2002]).
+D: law-implied-repeal
 H: Challenges and qualifications
 - **EU membership**: courts disapplied Acts that conflicted with EU law (R v Secretary of State for Transport, ex p Factortame (No 2) [1991]), on the basis of the European Communities Act 1972. This ended with Brexit: s 5 of the European Union (Withdrawal) Act 2018 removed EU supremacy for post-exit legislation, and the Retained EU Law (Revocation and Reform) Act 2023 abolished the principle of supremacy in domestic law from the start of 2024.
 - **Human Rights Act 1998**: courts interpret compatibly or declare incompatibility, but cannot strike down Acts.
 - **Devolution**: Westminster keeps the power to legislate on devolved matters; the Sewel convention says it will not normally do so without consent, but this is not legally enforceable (R (Miller) v Secretary of State for Exiting the EU [2017] UKSC 5).
 - **The rule of law**: some judges have suggested, obiter, limits on sovereignty (Jackson v Attorney General [2005]).
+D: law-sovereignty-challenges
 K: Sovereignty is a legal principle. Political, conventional and practical limits exist, but no court will hold an Act invalid.
 Q: What are Dicey's three limbs of parliamentary sovereignty? | Parliament can make or unmake any law; no Parliament can bind its successors; no one can override or set aside an Act.
 Q: What is the enrolled Act rule? | Courts will not inquire into the internal procedure by which an Act was passed (Pickin).
@@ -548,11 +584,13 @@ H: Classic accounts
 - **Dicey**: no punishment except for a distinct breach of law proved before the ordinary courts; equality before the law; constitutional rights flow from judicial decisions.
 - **Raz**: a formal account: laws should be prospective, open, clear, stable, and applied by independent courts.
 - **Bingham** (The Rule of Law, 2010): eight principles, including accessibility of law, equality, protection of human rights, access to justice and compliance with international obligations.
+D: law-rule-of-law-accounts
 H: In the courts
 - **Entick v Carrington (1765)**: officials need legal authority to interfere with property; no general warrants.
 - **M v Home Office [1994]**: ministers can be held in contempt of court.
 - **R (UNISON) v Lord Chancellor [2017] UKSC 51**: employment tribunal fees that blocked access to justice were unlawful.
 - **R (Miller) v The Prime Minister [2019] UKSC 41**: prorogation that frustrated Parliament without justification was unlawful.
+D: law-rule-of-law-cases
 K: The rule of law is both a principle courts use to interpret statutes and a standard for criticising law and government.
 !: The rule of law does not let courts override clear statutory words; it shapes interpretation and the common law.
 Q: Which statute recognises the rule of law? | The Constitutional Reform Act 2005, s 1 (and s 17 for the Lord Chancellor's oath).
@@ -584,6 +622,7 @@ H: The three branches
 - **Legislature**: Parliament (Commons, Lords, the King) makes law.
 - **Executive**: the King's government (Prime Minister, Cabinet, departments, civil service) runs the state and makes delegated legislation.
 - **Judiciary**: the courts interpret and apply law.
+D: law-three-branches
 H: Overlaps in the UK
 - Ministers sit in Parliament, and the government usually controls the Commons.
 - Ministers make delegated legislation.
@@ -591,6 +630,7 @@ H: Overlaps in the UK
 H: Strengthening the separation
 - The **Constitutional Reform Act 2005**: the Lord Chief Justice heads the judiciary; the Judicial Appointments Commission; the UK Supreme Court (from 2009); a statutory duty to uphold judicial independence.
 - Judicial review keeps the executive within its powers; courts respect Parliament's privileges and its legislative supremacy.
+D: law-powers-overlap
 K: The UK model is checks and balances, not strict separation. Each branch limits the others in recognised ways.
 Q: What did the Constitutional Reform Act 2005 change about the Lord Chancellor? | It removed the Lord Chancellor's judicial role, made the Lord Chief Justice head of the judiciary, and created the Supreme Court and the Judicial Appointments Commission.
 Q: Name one overlap between the legislature and the executive in the UK. | Ministers sit in and are drawn from Parliament; the government usually controls the Commons; ministers make delegated legislation.
@@ -626,8 +666,10 @@ H: How it is protected
 - **Independent appointments** through the Judicial Appointments Commission, on merit.
 - **Immunity**: judges are not liable for things done in their judicial capacity in good faith.
 - **Conventions**: ministers don't criticise individual judges; judges stay out of party politics.
+D: law-judicial-independence
 H: Impartiality
 P: Independence protects judges from outside pressure; impartiality concerns bias in a particular case. A judge must not sit where there is actual bias, an interest in the outcome (automatic disqualification: R v Bow Street Magistrate, ex p Pinochet (No 2) [2000]) or apparent bias: would a fair-minded and informed observer conclude there was a real possibility of bias? (Porter v Magill [2001]).
+D: law-can-judge-sit
 K: Independence is institutional (protecting the judiciary); impartiality is individual (protecting the parties in a case).
 Q: How can a High Court judge be removed? | Only by the King on an address presented by both Houses of Parliament.
 Q: What is the test for apparent bias? | Whether a fair-minded and informed observer, having considered the facts, would conclude there was a real possibility that the tribunal was biased (Porter v Magill).
@@ -662,6 +704,7 @@ H: Kinds of bill
 - **Private Members' bills**: introduced by backbenchers; few become law without government support.
 - **Private bills**: affect particular people or places.
 - **Hybrid bills**: public bills that affect particular private interests (for example, HS2).
+D: law-kinds-of-bill
 H: The stages
 - **First reading**: formal introduction; no debate.
 - **Second reading**: debate on the principle.
@@ -671,9 +714,11 @@ H: The stages
 - **The other House**: the same stages.
 - **Ping-pong**: amendments pass between the Houses until agreement.
 - **Royal Assent**: the bill becomes an Act. Commencement may be on Assent, on a set date or by commencement regulations.
+D: law-bill-stages
 H: Limits on the Lords
 P: Under the Parliament Acts 1911 and 1949, the Lords can delay a money bill by one month and most other public bills by about a year; the Commons can then pass them without Lords consent. The Salisbury convention means the Lords don't block manifesto bills at second reading.
 P: The Parliament Acts 1911 and 1949 let the Commons present a bill for Royal Assent without the Lords' consent after a set delay. The Hunting Act 2004 was passed this way, and its validity was upheld in R (Jackson) v Attorney General [2005] UKHL 56.
+D: law-parliament-acts
 K: An Act is not necessarily in force on Royal Assent. Always check commencement.
 Q: What happens at second reading? | The House debates the general principles of the bill.
 Q: How long can the Lords delay most public bills under the Parliament Acts? | About one year (two sessions, with one year between Commons second reading and passing).
@@ -705,11 +750,14 @@ H: Forms
 - **Orders in Council**: made by the King on the advice of the Privy Council, often in emergencies or to transfer functions.
 - **Byelaws**: made by local authorities and public bodies for their areas.
 - **Procedure rules**: such as the Civil Procedure Rules.
+D: law-delegated-forms
 H: Why Parliament delegates
 - Saves parliamentary time; allows technical detail; lets law change quickly; uses expertise and local knowledge.
 H: Controls
 - **Parliamentary**: the negative procedure (law unless annulled within 40 days) or the affirmative procedure (needs approval); the Joint Committee on Statutory Instruments; the Secondary Legislation Scrutiny Committee in the Lords.
 - **Judicial**: judicial review for being ultra vires. **Substantive** ultra vires: beyond the powers granted (R (Public Law Project) v Lord Chancellor [2016] UKSC 39: a legal aid residence test made by statutory instrument was outside the parent Act's powers; R (UNISON) v Lord Chancellor [2017]). **Procedural** ultra vires: required procedure ignored, such as consultation (Agricultural Training Board v Aylesbury Mushrooms [1972]). Also unreasonableness (Strickland v Hayes BC [1896]).
+D: law-delegated-controls
+D: law-si-valid
 H: Concerns
 P: Wide "Henry VIII powers" let ministers amend or repeal Acts by statutory instrument, and "skeleton bills" leave most of the substance to regulations. Both reduce parliamentary scrutiny and have been criticised by parliamentary committees.
 K: Delegated legislation is valid only if made within the parent Act's powers by the right procedure. That's what makes it reviewable when Acts are not.
@@ -744,10 +792,13 @@ H: Who the judges are
 - **Inferior judges**: circuit judges (Crown Court and County Court), recorders (part-time), district judges, district judges (magistrates' courts), tribunal judges.
 - **Magistrates (justices of the peace)**: unpaid lay volunteers who sit in benches of two or three with a legally qualified legal adviser.
 - **Heads**: the Lord Chief Justice is head of the judiciary of England and Wales; the Master of the Rolls heads civil justice; the President of the Supreme Court leads that court.
+D: law-judges
+D: law-judicial-heads
 H: Appointment
 - Through the **Judicial Appointments Commission**, on merit, after fair and open competition (Constitutional Reform Act 2005). Supreme Court justices are chosen by an ad hoc selection commission.
 - Eligibility depends on years of post-qualification legal experience (Tribunals, Courts and Enforcement Act 2007): for example, seven years for High Court appointments.
 - Mandatory retirement age: 75 since 2022 (Public Service Pensions and Judicial Offices Act 2022).
+D: law-judicial-appointment
 H: Diversity
 P: The senior judiciary remains less diverse than the population by sex, ethnicity and background, though it is improving. The JAC may use the "equal merit" provision to prefer a candidate from an under-represented group where candidates are of equal merit.
 H: The judicial role
@@ -783,6 +834,7 @@ H: The structure
 - The **Tribunals, Courts and Enforcement Act 2007** created a unified system: the **First-tier Tribunal** (organised into chambers, such as Social Entitlement, Immigration and Asylum, Tax, Property) and the **Upper Tribunal**, which hears appeals on points of law and some judicial review.
 - **Employment tribunals** and the **Employment Appeal Tribunal** sit outside the two-tier structure but within the same leadership.
 - Appeals on law go from the Upper Tribunal to the Court of Appeal, with permission.
+D: law-tribunal-structure
 H: Features
 - Specialist panels, often a judge plus expert members (doctors, people with workplace experience).
 - Less formal procedure, generally no costs in many jurisdictions, and many parties represent themselves.
@@ -790,6 +842,7 @@ H: Features
 H: Advantages and drawbacks
 - **For**: expertise, speed, lower cost, informality.
 - **Against**: limited legal aid, inequality of arms when the state or an employer is represented and the individual isn't, and delays in some chambers.
+D: law-tribunals-for-against
 K: Upper Tribunal decisions on unappealable matters remain subject to judicial review only in limited circumstances (R (Cart) v Upper Tribunal [2011]), and Parliament later narrowed even that (Judicial Review and Courts Act 2022, s 2).
 !: Employment tribunals have their own fee and costs history: fees were abolished after R (UNISON) v Lord Chancellor [2017]. Check the current position before stating whether fees apply.
 Q: Which Act created the First-tier and Upper Tribunals? | The Tribunals, Courts and Enforcement Act 2007.
@@ -825,10 +878,12 @@ H: Main forms
 - **Early neutral evaluation**: an expert or judge gives a non-binding view of the merits.
 - **Adjudication**: a fast, interim-binding decision in construction disputes (Housing Grants, Construction and Regeneration Act 1996).
 - **Arbitration**: a binding private decision by an arbitrator under the Arbitration Act 1996 (as amended by the Arbitration Act 2025), enforceable like a judgment, with very limited appeal.
+D: law-adr-forms
 H: Courts and ADR
 - Pre-action protocols require parties to consider ADR; unreasonable refusal can be penalised in costs (Halsey v Milton Keynes General NHS Trust [2004]).
 - **Churchill v Merthyr Tydfil County Borough Council [2023] EWCA Civ 1416**: courts can lawfully order parties to engage in non-court dispute resolution, so long as it doesn't impair the essence of the right to a trial and is proportionate. The Civil Procedure Rules were amended from October 2024 to reflect this.
 - Small claims in the County Court are routinely referred to the free mediation service.
+D: law-courts-and-adr
 K: ADR is not an alternative to justice; it is part of the system. Advising a client means assessing both the merits and the best route to resolve the dispute.
 Q: Is a mediator's view binding? | No. A mediator helps the parties reach their own agreement; only a signed settlement binds.
 Q: What did Churchill v Merthyr Tydfil decide? | Courts may order parties to engage in non-court dispute resolution, provided it is proportionate and does not impair the essence of the right to a fair trial.
@@ -860,6 +915,7 @@ H: Government and prosecution
 - **HM Courts and Tribunals Service (HMCTS)**: runs courts and tribunals.
 - **Crown Prosecution Service**: prosecutes most criminal cases, led by the Director of Public Prosecutions, superintended by the Attorney General.
 - **Legal Aid Agency**: administers legal aid.
+D: law-which-body
 H: Law reform
 - **The Law Commission** (Law Commissions Act 1965): independent body that reviews and recommends reform of the law of England and Wales. Scotland has the Scottish Law Commission.
 H: Regulating legal services
@@ -870,6 +926,8 @@ H: Regulating legal services
 - **Reserved legal activities** (s 12): rights of audience, conduct of litigation, reserved instrument activities, probate activities, notarial activities, administration of oaths. Only authorised persons may carry them on.
 - **Legal Ombudsman**: handles complaints about poor service from lawyers.
 - **Solicitors Disciplinary Tribunal**: hears serious disciplinary cases against solicitors.
+D: law-legal-regulators
+D: law-reserved-activities
 K: Regulators deal with conduct and standards; the Legal Ombudsman deals with service complaints and can order redress. They are different routes.
 !: Regulatory arrangements change (the regulation of chartered legal executives has been under review, for example). Check the current regulator before naming it in an answer.
 Q: Name the six reserved legal activities. | Rights of audience, conduct of litigation, reserved instrument activities, probate activities, notarial activities and the administration of oaths (Legal Services Act 2007, s 12).
@@ -906,10 +964,12 @@ H: Barristers
 - Specialist advocates and advisers; most are self-employed in chambers, instructed by solicitors. Some take instructions directly from the public under the public access scheme.
 - Bound by the "cab-rank rule": a self-employed barrister must accept instructions within their competence and availability, whatever they think of the client or cause (subject to exceptions).
 - Regulated by the BSB; senior barristers may be appointed King's Counsel (KC).
+D: law-solicitors-barristers
 H: Others
 - **Chartered legal executives** (CILEx) can specialise and, with the right authorisation, run their own practices and become judges.
 - **Licensed conveyancers**, **costs lawyers**, **notaries**, **patent and trade mark attorneys**.
 - **Alternative business structures** (Legal Services Act 2007) allow non-lawyer ownership of legal businesses.
+D: law-other-lawyers
 K: Who you instruct depends on what the client needs: solicitors manage the matter and the client; barristers provide specialist advocacy and opinion.
 Q: What is the cab-rank rule? | A self-employed barrister must accept instructions in their field and at a proper fee if available, regardless of the client's identity or cause.
 Q: What does KC stand for? | King's Counsel: senior barristers (and some solicitor-advocates) appointed for excellence in advocacy.
@@ -942,11 +1002,13 @@ H: Barriers
 - **Delay**: backlogs in the Crown Court, family courts and some tribunals.
 - **Advice deserts**: areas with little or no legal aid provision for housing or immigration advice.
 - **Digital exclusion** as courts move services online.
+D: law-justice-barriers
 H: Ways of widening access
 - Legal aid (next lesson); conditional fee agreements ("no win, no fee") and damages-based agreements; after-the-event insurance; legal expenses insurance; trade union funding.
 - Pro bono advice (law centres, university law clinics, the Bar's Advocate scheme).
 - Small claims track with limited costs; online money claims; fixed recoverable costs.
 - Litigants in person supported by McKenzie friends (who may help but usually not speak).
+D: law-widening-access
 H: Courts protecting access
 P: The constitutional right of access to the courts is protected at common law: R v Lord Chancellor, ex p Witham [1998] (court fees that blocked access unlawful) and R (UNISON) v Lord Chancellor [2017] (tribunal fees unlawful).
 K: Access to justice is not only about courts; early advice prevents problems from escalating, which is why advice deserts matter.
@@ -980,9 +1042,12 @@ H: Civil legal aid
 - Most personal injury, clinical negligence (except some birth injury), contract, employment and private family disputes (without evidence of abuse) are out of scope.
 - **Exceptional case funding** (s 10) is available where refusing it would breach Convention rights.
 - Usually subject to a **means test** and a **merits test**.
+D: law-civil-legal-aid
+D: law-legal-aid-scope
 H: Criminal legal aid
 - **Advice at the police station**: free to anyone detained, whatever their means.
 - **Representation**: subject to the **interests of justice test** (for example, risk to liberty, a complex point of law, inability to understand proceedings) and, in most cases, a means test. In the Crown Court defendants may pay contributions.
+D: law-criminal-legal-aid
 H: Debates
 P: LASPO cut civil legal aid sharply. Critics point to more litigants in person, advice deserts and pressure on the courts; supporters point to cost control. Fee levels for criminal legal aid lawyers have been a recurring dispute.
 K: Police station advice is free and non-means-tested. Make sure detained clients know that.
@@ -1017,12 +1082,14 @@ H: The order of authority
 - Binding case law, from the highest relevant court.
 - Persuasive case law: obiter, lower courts, Privy Council, other common law jurisdictions.
 - Secondary sources: practitioner texts (such as Chitty on Contracts), textbooks, journals, Law Commission reports.
+D: law-order-of-authority
 H: Checking that law is good law
 - Is the statute **in force** and **as amended**? Use the revised version on legislation.gov.uk and check for outstanding changes.
 - Has the case been **overruled**, **doubted** or **distinguished**? Use a citator in a database.
 - Is the case from the right **jurisdiction**? A Scottish decision persuades but doesn't bind an English court.
 - Is it **reported**, and in which report? Prefer the official Law Reports (AC, QB/KB, Ch, Fam) where available.
 P: Checking later treatment matters: Anderton v Ryan [1985] AC 560 was overruled by the House of Lords in R v Shivpuri [1987] AC 1 within a year, so citing Anderton alone would mislead.
+D: law-good-law-checks
 K: Good research ends with an answer and its authority, checked as current law. Unchecked law is a professional risk.
 !: Don't rely on a single headnote. Read the judgment's relevant passage before citing it.
 Q: Where can you find the current revised text of UK legislation for free? | legislation.gov.uk, checking for changes not yet applied.
@@ -1057,6 +1124,7 @@ H: Reading a law report
 - **Facts and procedural history**: how the case reached this court.
 - **Judgments**: leading, concurring and dissenting. Note who agreed with whom.
 - **Order**: what the court actually did (appeal allowed or dismissed).
+D: law-law-report-parts
 H: A method
 - Facts: which facts mattered to the decision?
 - Issue: what legal question did the court answer?
@@ -1064,6 +1132,8 @@ H: A method
 - Reasoning: why? Which authorities were followed or distinguished?
 - Ratio and obiter (School 1 lesson on ratio).
 - Significance: how does it change or confirm the law? What questions does it leave open?
+D: law-case-method
+D: law-carlill-brief
 X: Briefing Carlill v Carbolic Smoke Ball Co [1893] 1 QB 256 (CA).
 > Facts: an advert promised £100 to anyone who caught flu after using the smoke ball as directed; £1,000 was deposited to show sincerity; Mrs Carlill used it and caught flu.
 > Issue: was there a binding contract with her?
@@ -1101,6 +1171,8 @@ H: Cases
 - **Law report**: [year] volume report first page, for example [1932] AC 562. Square brackets where the year identifies the volume; round brackets where volume numbers do, for example (1868) LR 3 HL 330.
 - OSCOLA order: case name in italics, neutral citation, then the best report: *R (Miller) v The Prime Minister* [2019] UKSC 41, [2020] AC 373.
 - Pinpoint a paragraph with [paragraph number] or a page number.
+D: law-neutral-citation
+D: law-oscola-forms
 H: Legislation
 - Acts: short title and year, no comma: Human Rights Act 1998, s 3.
 - Subsections and paragraphs: s 3(1)(a); sch 1 para 2.
@@ -1144,11 +1216,13 @@ H: Principles
 - **Precision**: use terms of art correctly ("liable" not "guilty" in civil law; "may" versus "must").
 - **Authority**: support each legal proposition with a statute or case; don't over-cite.
 - **Accuracy**: check facts, names, dates and figures.
+D: law-irac
 H: Common faults
 - Narrating the facts at length without analysis.
 - Stating the law without applying it.
 - Hedging every sentence until there is no advice.
 - Legalese ("hereinafter", "the said").
+D: law-writing-faults
 X: Rewrite: "It is the opinion of the writer that it is possible that the client may potentially have a claim."
 > Remove hedging and passive voice.
 > "Mrs Patel has a strong claim in negligence against the council, for these reasons."
@@ -1185,6 +1259,7 @@ H: Building blocks
 - **Interpretation**: what the statutory words mean in context and with their purpose.
 - **Policy**: consequences, coherence, floodgates, fairness, certainty; most persuasive when courts have used it before.
 - **Principle**: wider values such as the rule of law or autonomy.
+D: law-argument-building-blocks
 H: Structure of an argument
 - Proposition: what you want the court to decide.
 - Authority: why the law supports it.
@@ -1192,6 +1267,7 @@ H: Structure of an argument
 - Counter-argument: the strongest opposing point.
 - Rebuttal: why it doesn't defeat yours.
 - Conclusion: the order you seek.
+D: law-argument-structure
 H: Professional limits
 P: Lawyers must not mislead the court. They must draw the court's attention to relevant binding authority even if it is against their client (SRA Code of Conduct for Solicitors, 2.7; similar duties for barristers), and they must not make submissions they know to be untrue.
 K: The strongest argument addresses the weakest point in your case before your opponent does.

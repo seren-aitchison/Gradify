@@ -1,0 +1,78 @@
+{
+ "id": "law-courts-and-adr",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Alternative dispute resolution",
+ "title": "How the courts push ADR",
+ "caption": "ADR is part of the justice system, not an alternative to it.",
+ "alt": "How the courts push ADR. Pre-action protocols: parties must consider ADR; unreasonable refusal costs (Halsey [2004]); Churchill [2023]: courts can order non-court dispute resolution, if proportionate; Civil Procedure Rules, October 2024: amended to reflect Churchill; Small claims: routinely referred to the free mediation service.",
+ "description": [
+  "Pre-action protocols: parties must consider ADR; unreasonable refusal costs (Halsey [2004])",
+  "Churchill [2023]: courts can order non-court dispute resolution, if proportionate.",
+  "Civil Procedure Rules, October 2024: amended to reflect Churchill.",
+  "Small claims: routinely referred to the free mediation service."
+ ],
+ "terms": [
+  "Pre-action protocols",
+  "Halsey",
+  "Churchill v Merthyr Tydfil County Borough Council",
+  "Small claims"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 58,
+ "narrowGrid": true,
+ "narrowRowH": 72,
+ "blocks": [
+  {
+   "label": "Pre-action protocols",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "parties must consider ADR; unreasonable refusal costs (Halsey [2004])",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Churchill [2023]",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "courts can order non-court dispute resolution, if proportionate",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Civil Procedure Rules, October 2024",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "amended to reflect Churchill",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Small claims",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "routinely referred to the free mediation service",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

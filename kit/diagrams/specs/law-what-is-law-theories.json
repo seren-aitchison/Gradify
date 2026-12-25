@@ -1,0 +1,48 @@
+{
+ "id": "law-what-is-law-theories",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "What is law?",
+ "title": "Three answers to “what is law?”",
+ "caption": "Positivists separate law from morality; natural lawyers connect them; realists watch what courts actually do.",
+ "alt": "Three answers to “what is law?”. Legal positivism: Bentham, Austin, Hart: whatever the recognised sources lay down (Hart's rule of recognition); Natural law: Aquinas, Fuller, Finnis: a grossly unjust rule is defective as law; Legal realism: law is what courts actually do: study decisions, not just rules.",
+ "description": [
+  "Legal positivism: Bentham, Austin, Hart: whatever the recognised sources lay down (Hart's rule of recognition)",
+  "Natural law: Aquinas, Fuller, Finnis: a grossly unjust rule is defective as law.",
+  "Legal realism: law is what courts actually do: study decisions, not just rules."
+ ],
+ "terms": [
+  "Legal positivism",
+  "Natural law",
+  "Legal realism",
+  "rule of recognition"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Legal positivism",
+   "note": "Bentham, Austin, Hart: whatever the recognised sources lay down (Hart's rule of recognition)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Natural law",
+   "note": "Aquinas, Fuller, Finnis: a grossly unjust rule is defective as law",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Legal realism",
+   "note": "law is what courts actually do: study decisions, not just rules",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

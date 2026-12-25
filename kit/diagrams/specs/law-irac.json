@@ -1,0 +1,39 @@
+{
+ "id": "law-irac",
+ "renderer": "process",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Legal writing",
+ "title": "IRAC: structuring a problem answer",
+ "caption": "Every paragraph does one job: state a rule, apply it, or conclude.",
+ "alt": "IRAC: structuring a problem answer. Issue (the legal question raised by the facts) Then Rule (the statute or case, with authority) Then Application (the rule applied to these facts). Result: Conclusion: the answer, stated plainly.",
+ "description": [
+  "Step 1, Issue: the legal question raised by the facts.",
+  "Step 2, Rule: the statute or case, with authority.",
+  "Step 3, Application: the rule applied to these facts.",
+  "Result: Conclusion: the answer, stated plainly."
+ ],
+ "terms": [
+  "IRAC",
+  "Issue",
+  "Rule",
+  "Application",
+  "Conclusion"
+ ],
+ "kind": "chain",
+ "end": "Conclusion: the answer, stated plainly",
+ "steps": [
+  {
+   "label": "Issue",
+   "note": "the legal question raised by the facts"
+  },
+  {
+   "label": "Rule",
+   "note": "the statute or case, with authority"
+  },
+  {
+   "label": "Application",
+   "note": "the rule applied to these facts"
+  }
+ ]
+}

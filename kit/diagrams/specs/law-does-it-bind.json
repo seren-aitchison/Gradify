@@ -1,0 +1,56 @@
+{
+ "id": "law-does-it-bind",
+ "renderer": "decision-tree",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "The hierarchy of courts",
+ "title": "Does the earlier decision bind?",
+ "caption": "Ask which court made the earlier decision, and which court is deciding now.",
+ "alt": "Does the earlier decision bind?: a decision tree. Was the earlier decision made by a court in the English hierarchy? Yes; Is the earlier court higher than, or the same as, the court deciding now? Yes; Is the earlier court higher? Yes: Binding: follow its ratio. Was the earlier decision made by a court in the English hierarchy? Yes; Is the earlier court higher than, or the same as, the court deciding now? Yes; Is the earlier court higher? No: Same court: the Supreme Court may depart (1966 Practice Statement); the Court of Appeal is bound subject to the Young v Bristol Aeroplane Co [1944] exceptions. Was the earlier decision made by a court in the English hierarchy? Yes; Is the earlier court higher than, or the same as, the court deciding now? No: Doesn't bind: a lower court's decision persuades at most. Was the earlier decision made by a court in the English hierarchy? No: Doesn't bind: the Privy Council persuades; European Court of Human Rights judgments must be taken into account (Human Rights Act 1998, s 2)",
+ "description": [
+  "Was the earlier decision made by a court in the English hierarchy? Yes; Is the earlier court higher than, or the same as, the court deciding now? Yes; Is the earlier court higher? Yes: Binding: follow its ratio.",
+  "Was the earlier decision made by a court in the English hierarchy? Yes; Is the earlier court higher than, or the same as, the court deciding now? Yes; Is the earlier court higher? No: Same court: the Supreme Court may depart (1966 Practice Statement); the Court of Appeal is bound subject to the Young v Bristol Aeroplane Co [1944] exceptions.",
+  "Was the earlier decision made by a court in the English hierarchy? Yes; Is the earlier court higher than, or the same as, the court deciding now? No: Doesn't bind: a lower court's decision persuades at most.",
+  "Was the earlier decision made by a court in the English hierarchy? No: Doesn't bind: the Privy Council persuades; European Court of Human Rights judgments must be taken into account (Human Rights Act 1998, s 2)"
+ ],
+ "terms": [
+  "Privy Council",
+  "persuasive",
+  "Practice Statement",
+  "Young v Bristol Aeroplane"
+ ],
+ "start": "q1",
+ "nodes": {
+  "q1": {
+   "q": "Was the earlier decision made by a court in the English hierarchy?",
+   "yes": "q2",
+   "no": "n1"
+  },
+  "n1": {
+   "outcome": "Doesn't bind: the Privy Council persuades; European Court of Human Rights judgments must be taken into account (Human Rights Act 1998, s 2)",
+   "tone": "warn"
+  },
+  "q2": {
+   "q": "Is the earlier court higher than, or the same as, the court deciding now?",
+   "yes": "q3",
+   "no": "n2"
+  },
+  "n2": {
+   "outcome": "Doesn't bind: a lower court's decision persuades at most",
+   "tone": "warn"
+  },
+  "q3": {
+   "q": "Is the earlier court higher?",
+   "yes": "y",
+   "no": "same"
+  },
+  "y": {
+   "outcome": "Binding: follow its ratio",
+   "tone": "good"
+  },
+  "same": {
+   "outcome": "Same court: the Supreme Court may depart (1966 Practice Statement); the Court of Appeal is bound subject to the Young v Bristol Aeroplane Co [1944] exceptions",
+   "tone": "warn"
+  }
+ }
+}

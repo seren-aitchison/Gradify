@@ -1,0 +1,55 @@
+{
+ "id": "law-other-lawyers",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "The legal profession",
+ "title": "Other legal professionals",
+ "caption": "Alternative business structures allow non-lawyer ownership of legal businesses.",
+ "alt": "Other legal professionals. Chartered legal executives: can run practices and become judges; Licensed conveyancers; Costs lawyers and notaries; Alternative business structures: non-lawyer ownership.",
+ "description": [
+  "Chartered legal executives: can run practices and become judges.",
+  "Licensed conveyancers.",
+  "Costs lawyers and notaries.",
+  "Alternative business structures: non-lawyer ownership."
+ ],
+ "terms": [
+  "Chartered legal executives",
+  "Licensed conveyancers",
+  "costs lawyers",
+  "notaries",
+  "Alternative business structures"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Chartered legal executives",
+   "note": "can run practices and become judges",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Licensed conveyancers",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Costs lawyers and notaries",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Alternative business structures",
+   "note": "non-lawyer ownership",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

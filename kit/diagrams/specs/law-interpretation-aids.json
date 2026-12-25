@@ -1,0 +1,66 @@
+{
+ "id": "law-interpretation-aids",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Statutory interpretation",
+ "title": "Aids to interpretation",
+ "caption": "Hansard is an external aid, usable only in limited circumstances.",
+ "alt": "Aids to interpretation. Internal aids: long title, headings, the rest of the Act, explanatory notes; External aids: dictionaries, earlier Acts, Law Commission reports, Hansard; Language rules: ejusdem generis; noscitur a sociis; expressio unius est exclusio alterius.",
+ "description": [
+  "Internal aids: long title, headings, the rest of the Act, explanatory notes.",
+  "External aids: dictionaries, earlier Acts, Law Commission reports, Hansard.",
+  "Language rules: ejusdem generis; noscitur a sociis; expressio unius est exclusio alterius."
+ ],
+ "terms": [
+  "Internal",
+  "External",
+  "ejusdem generis",
+  "noscitur a sociis",
+  "expressio unius"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 58,
+ "narrowGrid": true,
+ "narrowRowH": 72,
+ "blocks": [
+  {
+   "label": "Internal aids",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "long title, headings, the rest of the Act, explanatory notes",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "External aids",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "dictionaries, earlier Acts, Law Commission reports, Hansard",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Language rules",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "ejusdem generis; noscitur a sociis; expressio unius est exclusio alterius",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

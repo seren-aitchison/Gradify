@@ -1,0 +1,67 @@
+{
+ "id": "law-legal-regulators",
+ "renderer": "orgchart",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Legal institutions and regulators",
+ "title": "Who regulates legal services",
+ "caption": "The Legal Services Board oversees the approved regulators (Legal Services Act 2007).",
+ "alt": "Who regulates legal services. The Legal Services Board oversees the approved regulators: the Solicitors Regulation Authority for solicitors and firms, the Bar Standards Board for barristers, and other approved regulators for chartered legal executives, licensed conveyancers, costs lawyers and notaries.",
+ "description": [
+  "Legal Services Board: oversees the approved regulators and sets regulatory objectives.",
+  "Solicitors Regulation Authority: regulates solicitors and firms.",
+  "Bar Standards Board: regulates barristers.",
+  "Other approved regulators cover chartered legal executives, licensed conveyancers, costs lawyers, notaries, and patent and trade mark attorneys."
+ ],
+ "terms": [
+  "Legal Services Board",
+  "Solicitors Regulation Authority",
+  "Bar Standards Board",
+  "approved regulators"
+ ],
+ "nodes": [
+  {
+   "id": "lsb",
+   "label": "Legal Services Board"
+  },
+  {
+   "id": "sra",
+   "label": "Solicitors Regulation Authority",
+   "parent": "lsb"
+  },
+  {
+   "id": "bsb",
+   "label": "Bar Standards Board",
+   "parent": "lsb"
+  },
+  {
+   "id": "oth",
+   "label": "Other approved regulators",
+   "parent": "lsb"
+  },
+  {
+   "id": "s1",
+   "label": "Solicitors and firms",
+   "parent": "sra"
+  },
+  {
+   "id": "b1",
+   "label": "Barristers",
+   "parent": "bsb"
+  },
+  {
+   "id": "o1",
+   "label": "Legal executives, conveyancers, costs lawyers, notaries",
+   "parent": "oth"
+  }
+ ],
+ "claims": {
+  "levels": 3,
+  "spans": {
+   "lsb": 3,
+   "sra": 1,
+   "bsb": 1,
+   "oth": 1
+  }
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "id": "law-public-private",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Public and private law",
+ "title": "Public and private law",
+ "caption": "The test is the kind of relationship and right involved, not just who the parties are.",
+ "alt": "Public and private law. Constitutional law (public): the structure and powers of the state; Administrative law (public): control of public bodies, mainly by judicial review; Criminal law (public): the state prosecutes; Human rights law (public): rights against public authorities (s 6); Private law: contract, tort, property, trusts, family, company: enforced by the individual.",
+ "description": [
+  "Constitutional law (public): the structure and powers of the state.",
+  "Administrative law (public): control of public bodies, mainly by judicial review.",
+  "Criminal law (public): the state prosecutes.",
+  "Human rights law (public): rights against public authorities (s 6)",
+  "Private law: contract, tort, property, trusts, family, company: enforced by the individual."
+ ],
+ "terms": [
+  "Constitutional law",
+  "Administrative law",
+  "Criminal law",
+  "Human rights law",
+  "Private law"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 58,
+ "narrowGrid": true,
+ "narrowRowH": 72,
+ "blocks": [
+  {
+   "label": "Constitutional law (public)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "the structure and powers of the state",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Administrative law (public)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "control of public bodies, mainly by judicial review",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Criminal law (public)",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "the state prosecutes",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Human rights law (public)",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "rights against public authorities (s 6)",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Private law",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "contract, tort, property, trusts, family, company: enforced by the individual",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

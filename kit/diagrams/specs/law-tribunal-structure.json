@@ -1,0 +1,66 @@
+{
+ "id": "law-tribunal-structure",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Tribunals",
+ "title": "The tribunal system",
+ "caption": "Appeals on law go from the Upper Tribunal to the Court of Appeal, with permission.",
+ "alt": "The tribunal system. The First-tier Tribunal, organised in chambers, sits below the Upper Tribunal, which hears appeals on points of law. Employment tribunals sit below the Employment Appeal Tribunal, outside the two-tier structure. Appeals on law from both go to the Court of Appeal, with permission.",
+ "description": [
+  "First-tier Tribunal: most first-instance tribunal cases, in chambers such as Social Entitlement, Immigration and Asylum, Tax and Property.",
+  "Upper Tribunal: appeals on points of law from the First-tier Tribunal, and some judicial review; a superior court of record.",
+  "Employment tribunals and the Employment Appeal Tribunal sit outside the two-tier structure.",
+  "Appeals on law go on to the Court of Appeal, with permission."
+ ],
+ "terms": [
+  "First-tier Tribunal",
+  "Upper Tribunal",
+  "Employment tribunals",
+  "Employment Appeal Tribunal",
+  "Court of Appeal"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 80,
+ "narrowGrid": true,
+ "narrowRowH": 94,
+ "blocks": [
+  {
+   "label": "Court of Appeal",
+   "note": "with permission, on points of law",
+   "col": 0,
+   "row": 0,
+   "cs": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "Upper Tribunal",
+   "note": "appeals on law; some judicial review",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Employment Appeal Tribunal",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "First-tier Tribunal",
+   "note": "chambers: Social Entitlement, Immigration and Asylum, Tax, Property",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Employment tribunals",
+   "note": "outside the two tiers",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  }
+ ]
+}

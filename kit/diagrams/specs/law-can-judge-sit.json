@@ -1,0 +1,57 @@
+{
+ "id": "law-can-judge-sit",
+ "renderer": "decision-tree",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Judicial independence",
+ "title": "Can this judge sit?",
+ "caption": "Impartiality is individual: it protects the parties in a particular case.",
+ "alt": "Can this judge sit?: a decision tree. Is the judge free of any interest in the outcome? Yes; Is the judge free of actual bias? Yes; Would a fair-minded and informed observer see no real possibility of bias? Yes: The judge may sit. Is the judge free of any interest in the outcome? Yes; Is the judge free of actual bias? Yes; Would a fair-minded and informed observer see no real possibility of bias? No: Must not sit: apparent bias. Is the judge free of any interest in the outcome? Yes; Is the judge free of actual bias? No: Must not sit: actual bias. Is the judge free of any interest in the outcome? No: Automatic disqualification (R v Bow Street Magistrate, ex p Pinochet (No 2) [2000])",
+ "description": [
+  "Is the judge free of any interest in the outcome? Yes; Is the judge free of actual bias? Yes; Would a fair-minded and informed observer see no real possibility of bias? Yes: The judge may sit.",
+  "Is the judge free of any interest in the outcome? Yes; Is the judge free of actual bias? Yes; Would a fair-minded and informed observer see no real possibility of bias? No: Must not sit: apparent bias.",
+  "Is the judge free of any interest in the outcome? Yes; Is the judge free of actual bias? No: Must not sit: actual bias.",
+  "Is the judge free of any interest in the outcome? No: Automatic disqualification (R v Bow Street Magistrate, ex p Pinochet (No 2) [2000])"
+ ],
+ "terms": [
+  "actual bias",
+  "automatic disqualification",
+  "apparent bias",
+  "fair-minded and informed observer",
+  "ex p Pinochet"
+ ],
+ "start": "q1",
+ "nodes": {
+  "q1": {
+   "q": "Is the judge free of any interest in the outcome?",
+   "yes": "q2",
+   "no": "n1"
+  },
+  "n1": {
+   "outcome": "Automatic disqualification (R v Bow Street Magistrate, ex p Pinochet (No 2) [2000])",
+   "tone": "bad"
+  },
+  "q2": {
+   "q": "Is the judge free of actual bias?",
+   "yes": "q3",
+   "no": "n2"
+  },
+  "n2": {
+   "outcome": "Must not sit: actual bias",
+   "tone": "bad"
+  },
+  "q3": {
+   "q": "Would a fair-minded and informed observer see no real possibility of bias?",
+   "yes": "y",
+   "no": "n3"
+  },
+  "n3": {
+   "outcome": "Must not sit: apparent bias",
+   "tone": "bad"
+  },
+  "y": {
+   "outcome": "The judge may sit",
+   "tone": "good"
+  }
+ }
+}

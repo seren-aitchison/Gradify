@@ -1,0 +1,42 @@
+{
+ "id": "law-three-branches",
+ "renderer": "radial",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Separation of powers",
+ "title": "The three branches of state",
+ "caption": "The UK model is checks and balances, not strict separation.",
+ "alt": "The three branches of state. Around State power: Legislature (Parliament makes law); Executive (government runs the state; delegated legislation); Judiciary (courts interpret and apply law).",
+ "description": [
+  "Legislature: Parliament makes law.",
+  "Executive: government runs the state; delegated legislation.",
+  "Judiciary: courts interpret and apply law."
+ ],
+ "terms": [
+  "Legislature",
+  "Executive",
+  "Judiciary"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "State power"
+ },
+ "arms": [
+  {
+   "label": "Legislature",
+   "note": "Parliament makes law",
+   "dir": 90
+  },
+  {
+   "label": "Executive",
+   "note": "government runs the state; delegated legislation",
+   "dir": 210
+  },
+  {
+   "label": "Judiciary",
+   "note": "courts interpret and apply law",
+   "dir": 330
+  }
+ ]
+}

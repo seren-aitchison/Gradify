@@ -1,0 +1,48 @@
+{
+ "id": "law-precedent-kinds",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "The doctrine of precedent",
+ "title": "Three kinds of precedent",
+ "caption": "Precedent binds the ratio, not the result.",
+ "alt": "Three kinds of precedent. Binding: the ratio of a higher court must be followed; Persuasive: obiter, dissents, lower courts, Privy Council, other common law jurisdictions; Original: the first decision on a point (Donoghue v Stevenson [1932]).",
+ "description": [
+  "Binding: the ratio of a higher court must be followed.",
+  "Persuasive: obiter, dissents, lower courts, Privy Council, other common law jurisdictions.",
+  "Original: the first decision on a point (Donoghue v Stevenson [1932])"
+ ],
+ "terms": [
+  "Binding",
+  "Persuasive",
+  "Original",
+  "Donoghue v Stevenson"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Binding",
+   "note": "the ratio of a higher court must be followed",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Persuasive",
+   "note": "obiter, dissents, lower courts, Privy Council, other common law jurisdictions",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Original",
+   "note": "the first decision on a point (Donoghue v Stevenson [1932])",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

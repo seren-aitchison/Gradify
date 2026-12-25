@@ -1,0 +1,47 @@
+{
+ "id": "law-rule-of-law-accounts",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "The rule of law",
+ "title": "Three accounts of the rule of law",
+ "caption": "The rule of law is both an interpretive principle and a standard for criticising government.",
+ "alt": "Three accounts of the rule of law. Dicey: no punishment without a breach of law proved in the ordinary courts; equality before the law; Raz: a formal account: laws prospective, open, clear, stable, applied by independent courts; Bingham: eight principles: accessible law, equality, human rights, access to justice.",
+ "description": [
+  "Dicey: no punishment without a breach of law proved in the ordinary courts; equality before the law.",
+  "Raz: a formal account: laws prospective, open, clear, stable, applied by independent courts.",
+  "Bingham: eight principles: accessible law, equality, human rights, access to justice."
+ ],
+ "terms": [
+  "Dicey",
+  "Raz",
+  "Bingham"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Dicey",
+   "note": "no punishment without a breach of law proved in the ordinary courts; equality before the law",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Raz",
+   "note": "a formal account: laws prospective, open, clear, stable, applied by independent courts",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Bingham",
+   "note": "eight principles: accessible law, equality, human rights, access to justice",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

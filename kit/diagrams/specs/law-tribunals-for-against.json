@@ -1,0 +1,77 @@
+{
+ "id": "law-tribunals-for-against",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Tribunals",
+ "title": "Tribunals: for and against",
+ "caption": "Inequality of arms matters when the state or an employer is represented and the individual isn't.",
+ "alt": "Tribunals: for and against. For: expertise; speed and lower cost; informality. Against: limited legal aid; inequality of arms; delays in some chambers.",
+ "description": [
+  "For: expertise, speed and lower cost, informality.",
+  "Against: limited legal aid, inequality of arms, delays in some chambers."
+ ],
+ "terms": [
+  "expertise",
+  "speed",
+  "informality",
+  "legal aid",
+  "inequality of arms"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 52,
+ "narrowGrid": true,
+ "narrowRowH": 64,
+ "blocks": [
+  {
+   "label": "For",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Against",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "expertise",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "speed and lower cost",
+   "col": 0,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "informality",
+   "col": 0,
+   "row": 3,
+   "colour": "muted"
+  },
+  {
+   "label": "limited legal aid",
+   "col": 1,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "inequality of arms",
+   "col": 1,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "delays in some chambers",
+   "col": 1,
+   "row": 3,
+   "colour": "muted"
+  }
+ ]
+}

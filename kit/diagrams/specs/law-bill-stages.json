@@ -1,0 +1,56 @@
+{
+ "id": "law-bill-stages",
+ "renderer": "process",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Parliament and the legislative process",
+ "title": "How a bill becomes an Act",
+ "caption": "An Act isn't necessarily in force on Royal Assent: always check commencement.",
+ "alt": "How a bill becomes an Act. First reading (formal, no debate) Then Second reading (debate on the principle) Then Committee stage (line-by-line scrutiny) Then Report stage (the whole House on amendments) Then Third reading (final debate) Then The other House, then ping-pong (same stages; amendments to and fro). Result: Royal Assent: the bill becomes an Act.",
+ "description": [
+  "Step 1, First reading: formal, no debate.",
+  "Step 2, Second reading: debate on the principle.",
+  "Step 3, Committee stage: line-by-line scrutiny.",
+  "Step 4, Report stage: the whole House on amendments.",
+  "Step 5, Third reading: final debate.",
+  "Step 6, The other House, then ping-pong: same stages; amendments to and fro.",
+  "Result: Royal Assent: the bill becomes an Act."
+ ],
+ "terms": [
+  "First reading",
+  "Second reading",
+  "Committee stage",
+  "Report stage",
+  "Third reading",
+  "Ping-pong",
+  "Royal Assent"
+ ],
+ "kind": "chain",
+ "end": "Royal Assent: the bill becomes an Act",
+ "steps": [
+  {
+   "label": "First reading",
+   "note": "formal, no debate"
+  },
+  {
+   "label": "Second reading",
+   "note": "debate on the principle"
+  },
+  {
+   "label": "Committee stage",
+   "note": "line-by-line scrutiny"
+  },
+  {
+   "label": "Report stage",
+   "note": "the whole House on amendments"
+  },
+  {
+   "label": "Third reading",
+   "note": "final debate"
+  },
+  {
+   "label": "The other House, then ping-pong",
+   "note": "same stages; amendments to and fro"
+  }
+ ]
+}

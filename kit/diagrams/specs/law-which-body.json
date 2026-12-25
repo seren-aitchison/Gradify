@@ -1,0 +1,104 @@
+{
+ "id": "law-which-body",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Legal institutions and regulators",
+ "title": "Which body deals with it?",
+ "caption": "Regulators deal with conduct and standards; the Legal Ombudsman deals with service complaints.",
+ "alt": "Which body deals with it?. Poor service from a lawyer: Legal Ombudsman: can order redress; Serious misconduct by a solicitor: Solicitors Disciplinary Tribunal; Reforming the law: Law Commission; Prosecuting crime: Crown Prosecution Service; Administering legal aid: Legal Aid Agency.",
+ "description": [
+  "Poor service from a lawyer: Legal Ombudsman: can order redress.",
+  "Serious misconduct by a solicitor: Solicitors Disciplinary Tribunal.",
+  "Reforming the law: Law Commission.",
+  "Prosecuting crime: Crown Prosecution Service.",
+  "Administering legal aid: Legal Aid Agency."
+ ],
+ "terms": [
+  "Legal Ombudsman",
+  "Solicitors Disciplinary Tribunal",
+  "Law Commission",
+  "Crown Prosecution Service",
+  "Legal Aid Agency"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 58,
+ "narrowGrid": true,
+ "narrowRowH": 72,
+ "blocks": [
+  {
+   "label": "The matter",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "The body",
+   "col": 1,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Poor service from a lawyer",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Legal Ombudsman: can order redress",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Serious misconduct by a solicitor",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Solicitors Disciplinary Tribunal",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Reforming the law",
+   "col": 0,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Law Commission",
+   "col": 1,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Prosecuting crime",
+   "col": 0,
+   "row": 4,
+   "colour": "a5"
+  },
+  {
+   "label": "Crown Prosecution Service",
+   "col": 1,
+   "row": 4,
+   "colour": "a5"
+  },
+  {
+   "label": "Administering legal aid",
+   "col": 0,
+   "row": 5,
+   "colour": "a2"
+  },
+  {
+   "label": "Legal Aid Agency",
+   "col": 1,
+   "row": 5,
+   "colour": "a2"
+  }
+ ]
+}

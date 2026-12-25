@@ -1,0 +1,37 @@
+{
+ "id": "law-assimilated-law",
+ "renderer": "process",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Sources of law",
+ "title": "From EU law to assimilated law",
+ "caption": "EU-derived law stayed on the statute book after Brexit, under a new name from 2024.",
+ "alt": "From EU law to assimilated law. EU-derived law (in force before Brexit) Then European Union (Withdrawal) Act 2018 (keeps it after Brexit) Then Retained EU Law (Revocation and Reform) Act 2023 (renames it). Result: Assimilated law, from 1 January 2024.",
+ "description": [
+  "Step 1, EU-derived law: in force before Brexit.",
+  "Step 2, European Union (Withdrawal) Act 2018: keeps it after Brexit.",
+  "Step 3, Retained EU Law (Revocation and Reform) Act 2023: renames it.",
+  "Result: Assimilated law, from 1 January 2024."
+ ],
+ "terms": [
+  "European Union (Withdrawal) Act 2018",
+  "Retained EU Law (Revocation and Reform) Act 2023",
+  "assimilated law"
+ ],
+ "kind": "chain",
+ "end": "Assimilated law, from 1 January 2024",
+ "steps": [
+  {
+   "label": "EU-derived law",
+   "note": "in force before Brexit"
+  },
+  {
+   "label": "European Union (Withdrawal) Act 2018",
+   "note": "keeps it after Brexit"
+  },
+  {
+   "label": "Retained EU Law (Revocation and Reform) Act 2023",
+   "note": "renames it"
+  }
+ ]
+}

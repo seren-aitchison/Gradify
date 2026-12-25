@@ -1,0 +1,64 @@
+{
+ "id": "law-equity-maxims",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Common law and equity",
+ "title": "Five maxims of equity",
+ "caption": "The maxims guide when a court will refuse an equitable remedy.",
+ "alt": "Five maxims of equity. Clean hands: who comes to equity must come with clean hands; Delay defeats equity: laches; No help for a volunteer: equity will not assist a volunteer; Substance, not form: equity looks to the substance; Equity follows the law.",
+ "description": [
+  "Clean hands: who comes to equity must come with clean hands.",
+  "Delay defeats equity: laches.",
+  "No help for a volunteer: equity will not assist a volunteer.",
+  "Substance, not form: equity looks to the substance.",
+  "Equity follows the law."
+ ],
+ "terms": [
+  "clean hands",
+  "laches",
+  "volunteer",
+  "substance",
+  "Equity follows the law"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Clean hands",
+   "note": "who comes to equity must come with clean hands",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Delay defeats equity",
+   "note": "laches",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "No help for a volunteer",
+   "note": "equity will not assist a volunteer",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Substance, not form",
+   "note": "equity looks to the substance",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Equity follows the law",
+   "col": 4,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

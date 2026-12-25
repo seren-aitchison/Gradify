@@ -1,0 +1,37 @@
+{
+ "id": "law-ratio-or-obiter",
+ "renderer": "decision-tree",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Ratio decidendi and obiter dicta",
+ "title": "Ratio or obiter?",
+ "caption": "Obiter dicta don't bind, but can be highly persuasive, especially from the Supreme Court.",
+ "alt": "Ratio or obiter?: a decision tree. Was the statement necessary to reach the decision on the material facts? (Wambaugh test: if inverted, would the decision change?) Yes: Ratio decidendi: binds lower courts. Was the statement necessary to reach the decision on the material facts? (Wambaugh test: if inverted, would the decision change?) No: Obiter dictum: persuasive only, sometimes highly (R v Howe [1987], followed in R v Gotts [1992])",
+ "description": [
+  "Was the statement necessary to reach the decision on the material facts? (Wambaugh test: if inverted, would the decision change?) Yes: Ratio decidendi: binds lower courts.",
+  "Was the statement necessary to reach the decision on the material facts? (Wambaugh test: if inverted, would the decision change?) No: Obiter dictum: persuasive only, sometimes highly (R v Howe [1987], followed in R v Gotts [1992])"
+ ],
+ "terms": [
+  "ratio",
+  "obiter",
+  "Wambaugh test",
+  "R v Howe",
+  "R v Gotts"
+ ],
+ "start": "q1",
+ "nodes": {
+  "q1": {
+   "q": "Was the statement necessary to reach the decision on the material facts? (Wambaugh test: if inverted, would the decision change?)",
+   "yes": "r",
+   "no": "o"
+  },
+  "r": {
+   "outcome": "Ratio decidendi: binds lower courts",
+   "tone": "good"
+  },
+  "o": {
+   "outcome": "Obiter dictum: persuasive only, sometimes highly (R v Howe [1987], followed in R v Gotts [1992])",
+   "tone": "warn"
+  }
+ }
+}

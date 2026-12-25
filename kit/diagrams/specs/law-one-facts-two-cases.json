@@ -1,0 +1,63 @@
+{
+ "id": "law-one-facts-two-cases",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Civil and criminal law",
+ "title": "One set of facts, two cases",
+ "caption": "A driver runs a red light and injures a cyclist. A conviction can be used as evidence in the civil claim (Civil Evidence Act 1968, s 11).",
+ "alt": "One set of facts, two cases. A driver runs a red light and injures a cyclist. Criminal: the CPS may prosecute, leading to a fine, disqualification or prison. Civil: the cyclist sues in negligence for damages. A conviction can be used as evidence in the civil claim; an acquittal does not bar it, because the civil standard is lower.",
+ "description": [
+  "Criminal: the CPS may prosecute a driving offence; the result is a fine, disqualification or prison.",
+  "Civil: the cyclist can sue in negligence for damages for injury and losses.",
+  "A conviction can be used as evidence in the civil claim (Civil Evidence Act 1968, s 11).",
+  "An acquittal does not prevent a civil claim, because the civil standard of proof is lower."
+ ],
+ "terms": [
+  "Criminal",
+  "Civil",
+  "negligence",
+  "Civil Evidence Act 1968, s 11"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 78,
+ "narrowGrid": true,
+ "narrowRowH": 92,
+ "blocks": [
+  {
+   "label": "A driver runs a red light and injures a cyclist",
+   "col": 0,
+   "row": 0,
+   "cs": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "Criminal: the CPS may prosecute",
+   "note": "a fine, disqualification or prison",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Civil: the cyclist sues in negligence",
+   "note": "damages for injury and losses",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "A conviction is evidence in the civil claim (s 11)",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "An acquittal doesn't bar the civil claim: lower standard",
+   "col": 1,
+   "row": 2,
+   "colour": "a5"
+  }
+ ]
+}

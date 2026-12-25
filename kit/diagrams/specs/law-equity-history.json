@@ -1,0 +1,49 @@
+{
+ "id": "law-equity-history",
+ "renderer": "process",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Common law and equity",
+ "title": "How equity came to prevail",
+ "caption": "The Judicature Acts fused the administration of law and equity, not their rules.",
+ "alt": "How equity came to prevail. No writ, no remedy (the common law's gaps) Then Petitions to the Lord Chancellor Then Court of Chancery (rules based on conscience) Then Earl of Oxford's Case (1615) (equity has priority) Then Judicature Acts (one court system). Result: Where the rules conflict, equity prevails (Senior Courts Act 1981, s 49).",
+ "description": [
+  "Step 1, No writ, no remedy: the common law's gaps.",
+  "Step 2: Petitions to the Lord Chancellor.",
+  "Step 3, Court of Chancery: rules based on conscience.",
+  "Step 4, Earl of Oxford's Case (1615): equity has priority.",
+  "Step 5, Judicature Acts: one court system.",
+  "Result: Where the rules conflict, equity prevails (Senior Courts Act 1981, s 49)"
+ ],
+ "terms": [
+  "writ",
+  "Lord Chancellor",
+  "Court of Chancery",
+  "Earl of Oxford's Case",
+  "Judicature Acts",
+  "Senior Courts Act 1981, s 49"
+ ],
+ "kind": "chain",
+ "end": "Where the rules conflict, equity prevails (Senior Courts Act 1981, s 49)",
+ "steps": [
+  {
+   "label": "No writ, no remedy",
+   "note": "the common law's gaps"
+  },
+  {
+   "label": "Petitions to the Lord Chancellor"
+  },
+  {
+   "label": "Court of Chancery",
+   "note": "rules based on conscience"
+  },
+  {
+   "label": "Earl of Oxford's Case (1615)",
+   "note": "equity has priority"
+  },
+  {
+   "label": "Judicature Acts",
+   "note": "one court system"
+  }
+ ]
+}

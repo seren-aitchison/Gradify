@@ -1,0 +1,49 @@
+{
+ "id": "law-donoghue-ratio",
+ "renderer": "blocks",
+ "course": "law",
+ "unit": "u01",
+ "lesson": "Ratio decidendi and obiter dicta",
+ "title": "Donoghue v Stevenson: ratio and obiter",
+ "caption": "The ratio is never just “the claimant won”: it is the principle the outcome depended on.",
+ "alt": "Donoghue v Stevenson: ratio and obiter. Material facts: a product reached a consumer with no chance of intermediate examination, causing injury; Ratio (narrow): a manufacturer owes the ultimate consumer a duty of reasonable care; Obiter: Lord Atkin's wider neighbour principle, later adopted as a general approach.",
+ "description": [
+  "Material facts: a product reached a consumer with no chance of intermediate examination, causing injury.",
+  "Ratio (narrow): a manufacturer owes the ultimate consumer a duty of reasonable care.",
+  "Obiter: Lord Atkin's wider neighbour principle, later adopted as a general approach."
+ ],
+ "terms": [
+  "Donoghue v Stevenson",
+  "Material facts",
+  "Ratio",
+  "neighbour principle",
+  "obiter"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Material facts",
+   "note": "a product reached a consumer with no chance of intermediate examination, causing injury",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ratio (narrow)",
+   "note": "a manufacturer owes the ultimate consumer a duty of reasonable care",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Obiter",
+   "note": "Lord Atkin's wider neighbour principle, later adopted as a general approach",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}
