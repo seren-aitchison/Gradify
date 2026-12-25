@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  climax: {
+    e: "In Macbeth, the climax is often placed at the banquet scene in Act 3, where Banquo's ghost appears and Macbeth's control begins to unravel. In music, a melody often builds to its highest note near the end, as in the final phrase of a national anthem.",
+    m: "Assuming the climax is always at the end. In many plays the climax is the turning point in the middle, followed by the falling action and resolution.",
+    x: "Identify the climax in a text and explain how the writer builds tension towards it, using structural terms such as rising action and denouement.",
+    q: [["Is the climax the same as the ending?", "No. It is the turning point of highest tension; the resolution usually follows."],
+      ["How do composers create a climax?", "By rising pitch, increasing dynamics, thicker texture and faster rhythms."]],
+  },
+  clustering: {
+    e: "Surveys show people who smoke are also more likely to drink heavily, eat poorly and exercise little. These behaviours cluster most in deprived groups, multiplying their health risk.",
+    m: "Treating each unhealthy behaviour as a separate individual choice. Clustering suggests shared social causes, so policies targeting circumstances may work better than single-issue campaigns.",
+    x: "Explain clustering of health behaviours with data, link it to social determinants of health, and evaluate interventions that tackle several behaviours together.",
+    q: [["Why do unhealthy behaviours cluster?", "Shared causes such as stress, poverty, social norms and access to services."],
+      ["How does clustering affect inequality?", "Risks multiply in the same groups, widening gaps in life expectancy."]],
+  },
+  "comedy-of-manners": {
+    e: "In The Importance of Being Earnest, Wilde mocks upper-class obsessions with marriage, money and appearances: Lady Bracknell judges Jack on his parents and his address rather than his character.",
+    m: "Reading a comedy of manners as light entertainment only. The wit carries social criticism of class, marriage and hypocrisy.",
+    x: "Analyse how wit, epigrams and stock characters satirise society, and link the play to its context, such as Victorian morality or Restoration society.",
+    q: [["What is an epigram?", "A short, witty, often paradoxical saying, a hallmark of Wilde's style."],
+      ["Which periods are known for comedies of manners?", "The Restoration, with writers such as Congreve, and the late Victorian period, with Wilde."]],
+  },
+  conceit: {
+    e: "In A Valediction: Forbidding Mourning, Donne compares two lovers to the legs of a compass: one stays fixed while the other travels, but they remain joined. This surprising comparison is a metaphysical conceit.",
+    m: "Calling any metaphor a conceit. A conceit is extended and surprising, linking very different things through a clever argument.",
+    x: "Analyse how a conceit develops across a poem and what it suggests about the subject, especially in metaphysical poetry.",
+    q: [["What is a metaphysical conceit?", "An ingenious extended comparison used by poets such as Donne and Marvell."],
+      ["What was a Petrarchan conceit?", "A conventional comparison praising a beloved, such as eyes like stars."]],
+  },
+  convention: {
+    e: "A gothic novel such as Dracula uses conventions like a remote castle, a vulnerable heroine and the supernatural. In constitutional law, the convention that the monarch gives royal assent to bills is not legally enforceable but is always followed.",
+    m: "Treating conventions as rules a writer must follow. Writers often subvert conventions for effect, and noticing that is usually worth marks.",
+    x: "In literature, identify genre conventions and explain how a writer follows or subverts them; in law, distinguish conventions from laws and give examples.",
+    q: [["Can courts enforce constitutional conventions?", "No, though they can recognise them, as in the Miller case."],
+      ["Why subvert a convention?", "To surprise readers, challenge expectations or make a point."]],
+  },
+  coulomb: {
+    e: "A current of 2 A flowing for 10 s moves 20 C of charge. One coulomb is the charge of about 6.24 × 10¹⁸ electrons. A lightning strike might transfer about 15 C.",
+    m: "Confusing charge with current. Current is the rate of flow of charge, in coulombs per second (amperes); charge is the total amount, in coulombs.",
+    x: "Use Q = It, E = QV and the charge on an electron in calculations, converting minutes and hours to seconds.",
+    q: [["How many electrons make one coulomb?", "About 6.24 × 10¹⁸, since each carries 1.6 × 10⁻¹⁹ C."],
+      ["What is the link between coulombs and amperes?", "One ampere is one coulomb per second."]],
+  },
+  defamiliarisation: {
+    e: "In Gulliver's Travels, Swift describes European war through the eyes of a horse-like race who find it baffling, making violence seem strange and absurd. Craig Raine's A Martian Sends a Postcard Home describes books as mechanical birds.",
+    m: "Confusing defamiliarisation with simply using unusual images. The point is to make readers notice what habit has made invisible.",
+    x: "Use Shklovsky's idea to explain how a writer makes ordinary things strange, and discuss the effect on the reader's perception.",
+    q: [["Who developed defamiliarisation?", "Viktor Shklovsky, a Russian Formalist, in 1917."],
+      ["How does Brecht use a similar idea?", "His alienation effect stops audiences identifying with characters so they think critically."]],
+  },
+  deindustrialisation: {
+    e: "Between 1980 and 2000, the UK lost millions of manufacturing jobs as coal mines, steelworks and shipyards closed. Towns such as Merthyr Tydfil and Middlesbrough faced high unemployment and population loss.",
+    m: "Assuming deindustrialisation means the economy shrinks. Output may rise as jobs shift to services, but the costs fall heavily on particular regions.",
+    x: "Explain causes such as global competition and automation, and evaluate social effects on communities, class identity and regional inequality.",
+    q: [["What caused UK deindustrialisation?", "Cheaper overseas production, automation, government policy and a shift to services."],
+      ["How did it affect the working class?", "Job loss, weakened unions and communities, and a shift to less secure service work."]],
+  },
+  ellipsis: {
+    e: "To shorten Scrooge's description, a student writes: Scrooge was 'a squeezing, wrenching, grasping... covetous old sinner'. The ellipsis shows words have been left out without changing the meaning.",
+    m: "Using an ellipsis to change the meaning of a quotation, or overusing it so the quotation becomes hard to follow. Keep the sense of the original.",
+    x: "Use ellipses to shorten quotations accurately, and in analysis comment on a writer's own ellipses, which can suggest hesitation, trailing off or suspense.",
+    q: [["How many dots are in an ellipsis?", "Three evenly spaced dots, with no extra full stop added."],
+      ["What effect can an ellipsis have in a text?", "It can suggest hesitation, unfinished thought or suspense."]],
+  },
+  "embedded-quotation": {
+    e: "Instead of writing Priestley says: 'We are members of one body.' and then explaining, a student writes: Priestley presents society as 'one body', suggesting everyone is connected and responsible for one another.",
+    m: "Dropping in long quotations that do not fit the sentence grammatically. Choose short phrases and make sure the sentence still reads correctly.",
+    x: "Use short embedded quotations to keep analysis fluent and focused, then zoom in on key words for their effect.",
+    q: [["Why do examiners like embedded quotations?", "They show control and lead straight into close analysis."],
+      ["How long should they be?", "Usually a few words, the part you want to analyse."]],
+  },
+};

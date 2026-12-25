@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "receivables-days": {
+    e: "A company with trade receivables of 150,000 pounds and annual credit sales of 900,000 pounds has receivables days of 150,000 ÷ 900,000 × 365 ≈ 61 days. If its credit terms are 30 days, customers are paying late and cash is tied up.",
+    m: "Using total sales including cash sales. Use credit sales where possible, because cash sales never create receivables and would make the figure look better than it is.",
+    x: "Calculate receivables days, compare with credit terms, prior years and competitors, and suggest ways to improve, such as discounts for early payment or credit checks.",
+    q: [["Is a lower figure always better?", "Usually, but very strict terms can lose customers, so it must be balanced against sales."],
+      ["How does it affect cash flow?", "Longer receivables days mean cash arrives later, so the business may need more borrowing."]],
+  },
+  remoteness: {
+    e: "In Hadley v Baxendale, a carrier's delay stopped a mill, but the miller could not recover lost profits because the carrier did not know the mill had no spare shaft. In tort, The Wagon Mound limited liability to damage of a reasonably foreseeable kind.",
+    m: "Treating remoteness as the same as causation. A loss can be caused by the breach yet still be too remote to recover.",
+    x: "Apply the two limbs of Hadley v Baxendale in contract and The Wagon Mound test in tort, including the thin skull rule and cases such as The Achilleas.",
+    q: [["What are the two limbs of Hadley v Baxendale?", "Losses arising naturally from the breach, and losses within both parties' contemplation because of special knowledge."],
+      ["What is the thin skull rule?", "If some harm was foreseeable, the defendant is liable for its full extent, even if the claimant was unusually vulnerable."]],
+  },
+  "security-market-line": {
+    e: "With a risk-free rate of 3%, an expected market return of 8% and a share beta of 1.2, the SML gives a required return of 3 + 1.2 × 5 = 9%. A share expected to return 11% lies above the SML and looks undervalued.",
+    m: "Confusing the SML with the capital market line. The SML plots return against beta (systematic risk); the CML plots return against total risk for efficient portfolios.",
+    x: "Use CAPM to calculate required returns, plot shares relative to the SML, and evaluate the model's assumptions and limitations.",
+    q: [["What does a share above the SML mean?", "It offers more return than its beta requires, so it appears undervalued."],
+      ["What does beta measure?", "A share's sensitivity to market movements, its systematic risk."]],
+  },
+  "self-assessment": {
+    e: "A freelance designer registers for Self Assessment, records income and expenses, and files a tax return by 31 January to pay tax for the previous tax year. In class, a pupil checks their essay against a success criteria list and picks one target to improve.",
+    m: "In teaching, asking pupils to rate their work out of ten without criteria. Useful self-assessment compares work with clear criteria or a model and leads to a specific next step.",
+    x: "In tax, explain deadlines, payments on account and penalties; in education, describe how self-assessment supports metacognition and assessment for learning.",
+    q: [["When is the online tax return deadline?", "31 January after the end of the tax year, which ends on 5 April."],
+      ["Why use self-assessment in class?", "It helps pupils understand quality, monitor their own learning and become independent."]],
+  },
+  "separate-legal-personality": {
+    e: "In Salomon v Salomon, Mr Salomon's company went bust, but he was not personally liable for its debts, and as a secured creditor he was repaid before unsecured creditors. The company, not its owner, had incurred the debts.",
+    m: "Thinking the courts often pierce the corporate veil. After Prest v Petrodel, this happens only in narrow cases where a company is used to evade an existing legal obligation.",
+    x: "Explain Salomon, the consequences of incorporation such as limited liability and perpetual succession, and the limited exceptions where the veil may be lifted.",
+    q: [["What is lifting the corporate veil?", "Looking past the company to hold its members liable, now done only in rare cases."],
+      ["What did Lee v Lee's Air Farming show?", "A controlling shareholder can also be an employee of their own company."]],
+  },
+  "social-construction": {
+    e: "Childhood is seen as a social construction: in Victorian Britain, children of eight worked in factories, while today they are seen as needing protection until 18. In accounting, the decision to treat brand value as an asset changes what counts as a company's worth.",
+    m: "Thinking socially constructed means not real. Constructed categories such as money or race have powerful real effects, even though they are created by society.",
+    x: "Apply the idea to childhood, gender, crime statistics or illness, and evaluate it against biological or positivist explanations.",
+    q: [["Is childhood the same everywhere?", "No. Its length and meaning vary across cultures and history, which supports the idea it is constructed."],
+      ["How are crime statistics socially constructed?", "They reflect what is reported, recorded and policed, not simply how much crime occurs."]],
+  },
+  "special-resolution": {
+    e: "A company wanting to change its name or alter its articles of association needs a special resolution: if 1,000 votes are cast, at least 750 must be in favour. An ordinary resolution, such as appointing a director, needs only a simple majority.",
+    m: "Counting 75% of all shareholders rather than 75% of votes cast. On a poll, it is 75% of the votes of those voting, in person or by proxy.",
+    x: "Identify which decisions need special resolutions under the Companies Act 2006, and explain how minority shareholders with over 25% can block them.",
+    q: [["Which decisions need a special resolution?", "Changing the articles or company name, reducing share capital, and disapplying pre-emption rights, among others."],
+      ["Why does 25% matter to minority shareholders?", "Holding over 25% of votes lets them block special resolutions."]],
+  },
+  "avoidable-mortality": {
+    e: "Deaths from lung cancer are largely preventable through stopping smoking, while deaths from appendicitis are treatable with timely surgery. UK rates of avoidable mortality are much higher in deprived areas, showing health inequality.",
+    m: "Assuming avoidable deaths are just a measure of NHS quality. Preventable deaths reflect public health and social conditions, such as diet, smoking and poverty, as well as care.",
+    x: "Use avoidable mortality data to compare regions or countries, distinguish preventable from treatable causes, and explain links with deprivation.",
+    q: [["What is the difference between preventable and treatable?", "Preventable deaths could be avoided by public health measures; treatable ones by timely healthcare."],
+      ["What is the main cause of avoidable deaths in the UK?", "Cancers and cardiovascular disease, with smoking a major factor."]],
+  },
+  "biomedical-model": {
+    e: "Under the biomedical model, depression is seen as a chemical imbalance treated with antidepressants. The biopsychosocial model would also consider stress, relationships, housing and work.",
+    m: "Treating the biomedical model as wrong. It has driven huge advances such as antibiotics and vaccines; critics argue it leaves out social and psychological causes.",
+    x: "Evaluate the biomedical model using sociological critiques, such as those of McKeown and Illich, and compare it with social and biopsychosocial models.",
+    q: [["What did McKeown argue?", "That improved nutrition and living standards, not medicine, caused most of the fall in deaths from infectious disease."],
+      ["What is iatrogenesis?", "Harm caused by medical treatment, a key idea in Illich's critique."]],
+  },
+  blocking: {
+    e: "In the final scene of An Inspector Calls, a director might place the Inspector downstage, isolated, with the Birlings clustered upstage, to show his moral authority. In experiments, testing fertilisers on several fields and comparing treatments within each field removes field-to-field variation.",
+    m: "Treating blocking as fixed stage directions from the playwright. It is usually decided by the director and actors, so different productions block the same scene differently.",
+    x: "In drama, discuss how blocking creates meaning through levels, proximity and focus; in statistics, design blocked experiments and explain what variation they remove.",
+    q: [["How does blocking show power?", "Through height, distance, centrality and who faces the audience."],
+      ["What does blocking remove in experiments?", "Variation from known nuisance factors, making treatment effects easier to detect."]],
+  },
+};

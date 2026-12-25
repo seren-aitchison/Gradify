@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  datum: {
+    e: "In a Pugh matrix for a new kettle, the current best-selling model is the datum. Each concept is scored better (+), same (S) or worse (−) on each criterion relative to it. On an engineering drawing, a machined base face may be datum A from which hole positions are measured.",
+    m: "Choosing a weak datum, which makes every concept look good. Pick a strong, well-understood reference so the comparison is meaningful.",
+    x: "Build a Pugh matrix with a justified datum and criteria, interpret the scores, and on technical drawings dimension features from datum faces to avoid tolerance stacking.",
+    q: [["Why measure from a datum on drawings?", "So errors do not add up across chained dimensions, keeping features accurately located."],
+      ["Can the datum change in Pugh's method?", "Yes. After a round, the best concept can become the new datum for further refinement."]],
+  },
+  deflection: {
+    e: "A simply supported beam with a central load W has maximum deflection WL³/48EI. Doubling the span increases deflection eight times, which is why long floor joists must be deeper. In physics, the Sun bends starlight by 1.75 arcseconds.",
+    m: "Designing only for strength. A beam may be strong enough not to break but still sag so much that plaster cracks or floors feel bouncy; deflection limits such as span/360 apply.",
+    x: "Use standard deflection formulas, explain the effects of span, load, E and I, and check designs against deflection limits as well as stress.",
+    q: [["How can deflection be reduced?", "Use a deeper section, a stiffer material, a shorter span or extra supports."],
+      ["Why does depth matter so much?", "The second moment of area of a rectangle rises with depth cubed."]],
+  },
+  "factor-of-safety": {
+    e: "A lifting chain that breaks at 20 kN and is rated for 4 kN has a factor of safety of 5. Aircraft often use factors around 1.5 to save weight, while lifts and cranes use higher factors because failure is catastrophic and loads are uncertain.",
+    m: "Thinking a bigger factor of safety is always better. It adds weight and cost; the right value balances uncertainty, consequences of failure and efficiency.",
+    x: "Calculate factor of safety from failure and working loads or stresses, and justify the value chosen for a product given its use, materials and risks.",
+    q: [["Why do aircraft use low factors of safety?", "Weight is critical, so they rely on accurate analysis, testing and regular inspection instead."],
+      ["What affects the chosen factor?", "Uncertainty in loads and materials, consequences of failure, and regulations."]],
+  },
+  "hoop-stress": {
+    e: "A gas cylinder of radius 0.1 m and wall thickness 5 mm at 20 MPa has hoop stress pr/t = 20 × 0.1 ÷ 0.005 = 400 MPa, twice the axial stress. This is why overpressurised pipes and sausages split along their length.",
+    m: "Using the axial stress formula pr/2t for hoop stress. Hoop stress is twice the axial stress in a thin-walled cylinder, so it controls design.",
+    x: "Derive and apply hoop and axial stress formulas for thin-walled cylinders and spheres, and calculate the wall thickness needed for a given pressure and allowable stress.",
+    q: [["Why do pipes split lengthwise?", "Hoop stress, acting around the circumference, is twice the axial stress."],
+      ["What is the stress in a thin sphere?", "pr/2t in all directions, half the cylinder's hoop stress."]],
+  },
+  label: {
+    e: "A form field with a visible label Email address, linked to its input, lets screen readers announce the field. In sociology, a pupil labelled as a troublemaker may be treated differently and come to see themselves that way.",
+    m: "In web design, relying on placeholder text instead of a label. Placeholders vanish when typing begins and are often ignored by assistive technology.",
+    x: "In design, apply accessible labelling to forms; in sociology, use Becker's labelling theory to explain deviance and the self-fulfilling prophecy in education.",
+    q: [["What is the self-fulfilling prophecy?", "A label leads to treatment that makes the labelled behaviour more likely to come true."],
+      ["Who developed labelling theory?", "Howard Becker is most associated with it, building on interactionist ideas."]],
+  },
+  "non-exam-assessment": {
+    e: "In A level History, students write a 3,000 to 4,000 word independent investigation on a question they choose, worth 20% of the qualification. In Design and Technology, the NEA is a design-and-make project worth 50% at both GCSE and A level.",
+    m: "Leaving NEA work to the last few weeks. It is assessed on the process as well as the outcome, and teachers can only give limited general feedback.",
+    x: "Plan an NEA timeline, keep evidence of research and development, follow the board's word limits and authentication rules, and use the mark scheme to self-assess.",
+    q: [["Can teachers help with NEA?", "Only with general guidance; they cannot correct or rewrite work."],
+      ["How much is NEA worth?", "It varies by subject, typically 20% in A level History and 50% in Design and Technology."]],
+  },
+  "poissons-ratio": {
+    e: "Stretch a rubber band and it gets thinner: rubber has a Poisson's ratio near 0.5. Steel is about 0.3, and cork almost 0, which is why cork can be pushed into a bottle neck without bulging sideways.",
+    m: "Forgetting the minus sign. Lateral strain is negative when axial strain is positive, so the minus makes ν positive for normal materials.",
+    x: "Calculate Poisson's ratio from strain data, use it with E to find lateral changes in dimensions, and relate it to volume change and to auxetic materials with negative ratios.",
+    q: [["What is an auxetic material?", "One with a negative Poisson's ratio that gets thicker when stretched."],
+      ["Why is 0.5 the upper limit?", "At 0.5 a material keeps constant volume; higher values would mean volume shrinks when stretched."]],
+  },
+  "principal-stresses": {
+    e: "In a shaft carrying both bending and torsion, the stresses on the surface combine. Mohr's circle gives principal stresses, say 120 MPa and −30 MPa, on planes where shear stress is zero; failure checks use these values.",
+    m: "Using only the applied normal stress in a failure check. When shear is present, the maximum normal stress acts on a different plane and is larger.",
+    x: "Find principal stresses using the formula or Mohr's circle, find their directions, and use them in failure criteria such as Tresca or von Mises.",
+    q: [["Why are principal stresses important?", "They give the largest and smallest normal stresses, which control failure."],
+      ["What is Mohr's circle?", "A graphical method for transforming stresses and finding principal stresses and maximum shear."]],
+  },
+  "pyramid-principle": {
+    e: "A consultant's email starts: we recommend closing the Leeds warehouse, saving 1.2 million a year. It then gives three reasons (cost, capacity, location), each supported by data. A busy reader gets the answer in the first line.",
+    m: "Building up chronologically to the conclusion at the end. Readers in work settings want the answer first, then the reasons they need to accept it.",
+    x: "Structure reports and presentations top-down: lead with the governing thought, group supporting points logically, and keep each group MECE (mutually exclusive, collectively exhaustive).",
+    q: [["Who created the Pyramid Principle?", "Barbara Minto, at McKinsey in the 1970s."],
+      ["What does MECE mean?", "Mutually exclusive and collectively exhaustive: points do not overlap and together cover the issue."]],
+  },
+  "qualitative-research": {
+    e: "To understand why students drop out of university, a researcher interviews 20 students in depth and identifies themes such as loneliness, money worries and course mismatch. A survey might show how many leave; interviews show why.",
+    m: "Judging qualitative research by sample size alone. It aims for depth and meaning, not statistical generalisation, so it is judged by rigour, transparency and credibility.",
+    x: "Compare qualitative and quantitative methods, discuss validity, reliability and representativeness, and describe analysis methods such as thematic analysis.",
+    q: [["What are common qualitative methods?", "Unstructured interviews, focus groups, participant observation and analysis of documents."],
+      ["What is its main strength?", "High validity: rich detail about how people see and experience their world."]],
+  },
+};

@@ -7631,20 +7631,6 @@ export const TERM_EXTRAS = {
       ["Why is the first ionisation energy of aluminium lower than magnesium's?", "Aluminium's outer electron is in a 3p subshell, which is higher in energy and slightly shielded by the 3s electrons, so it's easier to remove."],
     ],
   },
-  "avogadro-constant": {
-    title: "Avogadro Constant: Value, Meaning and Examples",
-    updated: "2026-12-18",
-    desc: "The Avogadro constant is the number of particles in one mole, 6.022 × 10²³ per mole. How to use it to count atoms and molecules, with a worked example.",
-    lead: "Named after Amedeo Avogadro; Jean Perrin proposed the name in 1909. Since the 2019 redefinition of the SI units its value is fixed exactly at 6.02214076 × 10²³ mol⁻¹.",
-    example: "9.0 g of water (Mr 18) is 0.50 mol. That's 0.50 × 6.02 × 10²³ = 3.01 × 10²³ molecules. Each molecule has three atoms, so the sample holds 9.03 × 10²³ atoms.",
-    mistake: "Mixing up molecules and atoms. One mole of oxygen gas (O₂) contains 6.02 × 10²³ molecules but twice as many atoms. Read the question for which particle it asks about.",
-    exam: "Use number of particles = moles × Avogadro constant, and find moles from mass ÷ Mr first. Multiply by the number of atoms or ions in each formula unit when asked for those. Give answers in standard form to the significant figures of the data.",
-    faq: [
-      ["What is the value of the Avogadro constant?", "6.02214076 × 10²³ per mole, exactly. Exams usually give it as 6.02 × 10²³ mol⁻¹."],
-      ["How many atoms are in one mole of carbon dioxide?", "One mole of CO₂ has 6.02 × 10²³ molecules, each with three atoms, so 1.81 × 10²⁴ atoms."],
-      ["Why is the Avogadro constant so large?", "Atoms are extremely small, so a sample big enough to weigh on a balance contains an enormous number of them."],
-    ],
-  },
   titration: {
     title: "Titration: Method, Calculation and Concordant Results",
     updated: "2026-12-18",

@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "flawed-consumers": {
+    e: "In a society where identity is shown through what we buy, people on low incomes who cannot afford brands or holidays are seen as failures. Bauman called them flawed consumers, often blamed and policed rather than helped.",
+    m: "Thinking Bauman blamed the poor. He criticised consumer society for defining worth by spending and excluding those who cannot participate.",
+    x: "Apply the concept to poverty, crime (such as the 2011 riots) and social exclusion, and evaluate postmodern accounts of consumption.",
+    q: [["How does the concept relate to crime?", "Exclusion from consumption may push some towards acquisitive crime, as some explained the 2011 riots."],
+      ["What is Bauman's liquid modernity?", "A fluid society where identities, relationships and work are less stable."]],
+  },
+  "hegemonic-masculinity": {
+    e: "In many schools, the most valued boys are tough, sporty and heterosexual, while studious or gentle boys may be mocked. Connell called this dominant ideal hegemonic masculinity, which ranks other masculinities below it.",
+    m: "Assuming most men embody hegemonic masculinity. It is an ideal few fully meet, but it shapes expectations and supports male dominance.",
+    x: "Apply Connell's concept to education, crime and health, and evaluate it against ideas such as inclusive masculinity.",
+    q: [["What is subordinated masculinity?", "Forms of masculinity, such as gay masculinities, that are marginalised by the hegemonic ideal."],
+      ["What is inclusive masculinity?", "Anderson's idea that young men are increasingly open, emotional and less homophobic."]],
+  },
+  individualisation: {
+    e: "Young people today are less likely to follow their parents into the same jobs, religion or neighbourhood. Beck and Giddens argue people must build their own life choices, from careers to relationships, in a more uncertain world.",
+    m: "Assuming individualisation means people are completely free. Class, gender and ethnicity still shape choices, even if people feel responsible for their own outcomes.",
+    x: "Apply individualisation to family diversity, work and identity, and evaluate it against structural explanations of inequality.",
+    q: [["What is the risk society?", "Beck's term for societies preoccupied with managing risks created by modernisation."],
+      ["What is a criticism of individualisation theory?", "It overstates choice and underplays persistent inequalities."]],
+  },
+  "laddish-culture": {
+    e: "Some boys mess around in lessons and avoid being seen revising, because being a swot is seen as uncool and feminine. Francis and Jackson found this can lower achievement, while some secretly work hard to stay cool.",
+    m: "Thinking laddish culture is only about boys. Jackson found some girls adopt ladette behaviour too.",
+    x: "Use laddish culture to explain gender differences in achievement, and link it to the crisis of masculinity and anti-school subcultures.",
+    q: [["Why do some boys avoid visible effort?", "Failing without trying protects self-worth and status."],
+      ["How is it linked to subcultures?", "Like Willis's lads, they reject school values to gain status among peers."]],
+  },
+  mcdonaldization: {
+    e: "Universities that judge courses by league tables and use scripted online modules show McDonaldization: efficiency, calculability, predictability and control. Ritzer argued these principles spread from fast food to education, health and work.",
+    m: "Treating McDonaldization only as a description of fast food. It is a critique of rationalisation across society, linked to Weber's iron cage.",
+    x: "Apply Ritzer's four dimensions to institutions, and evaluate the thesis, including its claims about irrationality.",
+    q: [["What is the irrationality of rationality?", "Systems designed to be efficient can create waste, dehumanisation and frustration."],
+      ["How is it linked to Weber?", "It extends Weber's idea of bureaucratic rationalisation and the iron cage."]],
+  },
+  "moral-panic": {
+    e: "In the 1960s, the media exaggerated clashes between mods and rockers, labelling them folk devils. Cohen showed that coverage increased fear and calls for crackdowns, and may have encouraged more conflict.",
+    m: "Assuming every media scare is a moral panic. The term applies when the reaction is disproportionate to the actual threat.",
+    x: "Apply Cohen's stages, such as folk devils and the deviancy amplification spiral, to examples, and evaluate the concept in the age of social media.",
+    q: [["What is a folk devil?", "A group portrayed as a threat to society's values."],
+      ["What is deviancy amplification?", "When reactions to deviance increase it, through labelling, policing and media attention."]],
+  },
+  patriarchy: {
+    e: "Walby identified six structures of patriarchy, including paid work, household production, violence and culture. Women in the UK still do more unpaid care and housework and earn less on average than men.",
+    m: "Assuming all feminists see patriarchy the same way. Radical feminists see it as the main cause of inequality; Marxist feminists link it to capitalism; liberal feminists focus on discrimination.",
+    x: "Use patriarchy to explain gender inequality in family, work and education, and evaluate feminist perspectives.",
+    q: [["What are Walby's six structures?", "Paid work, household production, culture, sexuality, violence and the state."],
+      ["What is private and public patriarchy?", "Walby's distinction between control within the home and exclusion or segregation in society."]],
+  },
+  "social-closure": {
+    e: "Professions such as law limit entry through expensive qualifications and long training, protecting their high pay. Weber called this social closure. Elite schools and unpaid internships can have similar effects.",
+    m: "Assuming closure is always deliberate. It can operate through networks, cultural capital and costs rather than explicit rules.",
+    x: "Apply Weberian ideas of social closure to professions, education and class, and evaluate their effect on social mobility.",
+    q: [["What is usurpation?", "Attempts by excluded groups to break into a group's privileges."],
+      ["How do unpaid internships create closure?", "Only those who can afford to work unpaid gain the experience and contacts."]],
+  },
+  "social-solidarity": {
+    e: "Durkheim argued that schools teaching shared history and values help create social solidarity. National celebrations and responses to disasters also show people bound by common feelings.",
+    m: "Treating solidarity as the same in all societies. Durkheim distinguished mechanical solidarity, based on sameness, from organic solidarity, based on interdependence.",
+    x: "Use the concept in functionalist accounts of education, religion and crime, and evaluate them.",
+    q: [["What is mechanical solidarity?", "Cohesion based on similarity, typical of small, traditional societies."],
+      ["What is organic solidarity?", "Cohesion based on interdependence through a complex division of labour."]],
+  },
+  stem: {
+    e: "Girls make up about a quarter of A level physics students in England, a gap sociologists link to gender stereotypes and subject image. In Spanish, the stem of hablar is habl-, to which endings such as -o and -amos are added.",
+    m: "In Spanish, forgetting stem-changing verbs. Verbs such as querer change e to ie in most present tense forms (quiero, but queremos).",
+    x: "In sociology, explain gendered subject choice in STEM; in Spanish, conjugate regular and stem-changing verbs.",
+    q: [["Why are girls underrepresented in some STEM subjects?", "Gender stereotypes, subject image, teacher expectations and lack of role models."],
+      ["What is the stem of a multiple-choice question?", "The question or statement that comes before the answer options."]],
+  },
+};

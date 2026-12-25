@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  congruence: {
+    e: "A manager says I am really interested in your idea while checking their phone, and the employee believes the body language over the words. In Rogers's theory, a student who sees themselves as a failure but wants to be a doctor has low congruence between self-concept and ideal self.",
+    m: "Treating congruence only as honesty. In Rogers's terms, it is also about the match between self-concept, ideal self and experience, and in therapy, the therapist being genuine.",
+    x: "Apply Rogers's concept to self-esteem and therapy, and in professional communication explain the importance of matching verbal and non-verbal messages.",
+    q: [["What did Rogers say causes incongruence?", "Conditions of worth, where love or approval depends on meeting others' expectations."],
+      ["What are Rogers's core conditions?", "Congruence, unconditional positive regard and empathy."]],
+  },
+  "daily-hassles": {
+    e: "A nurse deals with traffic jams, a broken printer, and arguments over rotas in the same week. Kanner and colleagues found such everyday hassles predicted psychological symptoms better than major life events.",
+    m: "Assuming only big events like bereavement cause stress. Accumulated minor irritations can have a large effect on health and mood.",
+    x: "Compare daily hassles with life events (Holmes and Rahe's SRRS) as sources of stress, and evaluate the research and its measures.",
+    q: [["What are uplifts?", "Small positive experiences, such as a kind word, that can buffer the effects of hassles."],
+      ["Why might hassles matter more than life events?", "They are frequent, accumulate, and may amplify the stress of major events."]],
+  },
+  depersonalisation: {
+    e: "A burnt-out doctor starts referring to patients as the knee in bed 4 and feels little concern for them. In social identity theory, a football fan in a crowd may see themselves just as a member of the group.",
+    m: "Confusing burnout depersonalisation with the clinical experience of detachment from oneself. They share a name but describe different things.",
+    x: "Describe depersonalisation as a dimension of burnout (Maslach), and distinguish it from depersonalisation in social identity and clinical psychology.",
+    q: [["What are Maslach's three burnout dimensions?", "Emotional exhaustion, depersonalisation and reduced personal accomplishment."],
+      ["How can depersonalisation be reduced at work?", "Manageable workloads, support, autonomy and time for reflection."]],
+  },
+  drive: {
+    e: "Hunger creates an unpleasant drive state that motivates a person to eat; eating reduces the drive. In sport, Hull's drive theory predicts that as arousal rises, performance of the dominant response increases.",
+    m: "Applying drive theory to all performers. It predicts that arousal improves performance of well-learned skills but worsens it for novices whose dominant response may be wrong.",
+    x: "Compare drive theory, inverted-U theory and catastrophe theory of arousal and performance in sport psychology.",
+    q: [["What is the inverted-U hypothesis?", "Performance improves with arousal up to an optimum, then declines."],
+      ["What is a dominant response?", "The response most likely to occur, which is correct for experts but often not for beginners."]],
+  },
+  "easterlin-paradox": {
+    e: "Between the 1950s and 1970s, US income per person rose sharply, but average reported happiness barely changed. Within a country at any time, richer people tend to be happier, which is the paradox.",
+    m: "Concluding that money has no link to happiness. Within countries and across poor countries the link is clear; the paradox concerns long-run national trends.",
+    x: "Explain the Easterlin paradox, possible reasons such as social comparison and adaptation, and evaluate later evidence that challenges it.",
+    q: [["Why might growth not raise happiness?", "People compare themselves with others and adapt to higher incomes."],
+      ["Who challenged the paradox?", "Economists such as Stevenson and Wolfers, who found a consistent link between income and life satisfaction."]],
+  },
+  "executive-summary": {
+    e: "A 40-page report on reducing hospital waiting times opens with a one-page executive summary: the problem, key findings, three recommendations and their costs. A busy board member can decide from it alone.",
+    m: "Writing it as an introduction or putting new information in it. It summarises the whole report and must make sense on its own.",
+    x: "Write a concise executive summary for a report, leading with the purpose and recommendations, and keeping it under about 10% of the report's length.",
+    q: [["When should you write it?", "Last, after the report is complete."],
+      ["How is it different from an abstract?", "An executive summary focuses on decisions and recommendations for managers; an abstract summarises research for academics."]],
+  },
+  "expectancy-value-theory": {
+    e: "A pupil believes they can pass maths (high expectancy) but sees no point to it (low value), so they put in little effort. Showing how maths links to their goal of becoming an electrician raises its value and their motivation.",
+    m: "Focusing only on confidence. If either expectancy or value is near zero, motivation stays low, because they multiply.",
+    x: "Explain Eccles's expectancy-value theory, the types of value (attainment, intrinsic, utility, cost), and apply it to motivation in school and sport.",
+    q: [["What are the components of task value?", "Attainment value, intrinsic value, utility value and cost."],
+      ["How can teachers raise utility value?", "By helping pupils see how the learning connects to their own goals and lives."]],
+  },
+  "experience-sampling-method": {
+    e: "Students receive a phone alert at random times six times a day for a week, each time rating their mood and noting what they are doing. Results show mood is highest when socialising and lowest when commuting.",
+    m: "Assuming people's recollections are as accurate. Retrospective reports are biased; in-the-moment sampling captures experience more accurately.",
+    x: "Evaluate ESM against questionnaires and diaries, discussing ecological validity, participant burden and reactivity.",
+    q: [["What is ecological momentary assessment?", "A similar approach in health research, sampling symptoms and behaviours in daily life."],
+      ["What are its drawbacks?", "It is demanding for participants and the alerts may disrupt the activities being studied."]],
+  },
+  "expressive-suppression": {
+    e: "A nurse breaking bad news hides their own sadness behind a calm face. Gross's research shows suppressing expression reduces visible emotion but not the feeling, and can raise physiological stress and impair memory.",
+    m: "Assuming suppression is always harmful. In some situations, such as professional roles, it can be useful in the short term, but habitual use is linked to poorer wellbeing.",
+    x: "Compare suppression with cognitive reappraisal in Gross's process model of emotion regulation, and evaluate the evidence for their effects.",
+    q: [["What is cognitive reappraisal?", "Changing how you interpret a situation to change its emotional impact."],
+      ["Which strategy is generally healthier?", "Reappraisal, which is linked to better wellbeing and relationships."]],
+  },
+  "facial-feedback-hypothesis": {
+    e: "In Strack's 1988 study, participants holding a pen in their teeth, forcing a smile, rated cartoons as funnier than those holding it in their lips. A large 2016 replication failed to find this, prompting debate.",
+    m: "Treating the effect as firmly established. Replications are mixed, and effects are smaller than early studies suggested.",
+    x: "Explain the facial feedback hypothesis, link it to James–Lange theory, and evaluate the evidence, including the replication crisis.",
+    q: [["How does it relate to James–Lange theory?", "Both suggest bodily changes can produce or shape emotional experience."],
+      ["Is the effect real?", "A 2022 multi-lab study found a small effect for posed smiles, but not in all conditions."]],
+  },
+};

@@ -12,6 +12,7 @@
 // Deploy: supabase functions deploy push-send --no-verify-jwt   (it checks x-cron-secret itself)
 import webpush from "npm:web-push@3.6.7";
 import { createClient } from "npm:@supabase/supabase-js@2.117.0";
+import { sendNative, phoneOf } from "../_shared/native-push.js";
 import { decideNudges, summaryFromRows, localClock, prefsOf, inQuiet } from "../_shared/nudges.js";
 
 const SITE = (Deno.env.get("GRADIFY_SITE_URL") ?? "https://getgradify.com").replace(/\/+$/, "");
@@ -34,6 +35,8 @@ Deno.serve(async (req) => {
   const now = Date.now();
   const { data: subs, error } = await db.from("push_subscriptions").select("*");
   if (error) return new Response(error.message, { status: 500 });
+  // the phone apps' devices are rows here too (their endpoint names the phone's token: phoneOf); nothing is sent to them until APNs/FCM are set up
+  const env = Deno.env.toObject();
 
   const byUser = new Map<string, any[]>();
   for (const s of subs ?? []) if (prefsOf(s.prefs).on) (byUser.get(s.user_id) || byUser.set(s.user_id, []).get(s.user_id)!).push(s);
@@ -70,6 +73,12 @@ Deno.serve(async (req) => {
     const send = kinds.length ? [] : [...nudges, ...extra].slice(0, 1);
     if (!send.length) continue;
     for (const n of send) for (const d of devices) {
+      const phone = phoneOf(d.endpoint);
+      if (phone) {
+        const r = await sendNative({ ...phone, title: n.title, body: n.body, url: `${SITE}/${n.url}`, tag: n.tag, urgent: n.kind === "session" }, env);
+        if (r.ok) sent++; else if (r.gone) { await db.from("push_subscriptions").delete().eq("id", d.id); gone++; }
+        continue;
+      }
       try {
         await webpush.sendNotification({ endpoint: d.endpoint, keys: { p256dh: d.p256dh, auth: d.auth } },
           JSON.stringify({ title: n.title, body: n.body, url: `${SITE}/${n.url}`, tag: n.tag }), { TTL: 3600, urgency: n.kind === "session" ? "high" : "normal" });

@@ -1,8 +1,8 @@
 # Key terms to write up next
 
-These term pages were indexed until December 2026 on the strength of their lesson definitions alone (40+ words across 2+ subjects or 4+ lessons). They're now `noindex, follow` because nothing on them was written for the page. Give a term an entry in `scripts/seo/term-extras.mjs` (an example, the common mistake, how it's examined, two or three FAQs; facts only from well-established sources) and rebuild: it goes back into the index and the sitemap.
+These term pages were indexed until December 2026 on the strength of their lesson definitions alone (40+ words across 2+ subjects or 4+ lessons). They're now `noindex, follow` because nothing on them was written for the page. Give a term written depth (an example, the common mistake, how it's examined and FAQs; facts only from well-established sources) in `scripts/seo/term-extras.mjs` or a batch in `scripts/seo/term-depth/`, and rebuild: it goes back into the index and the sitemap.
 
-Written so far: 32 core GCSE and A level terms (18 December 2026: Le Chatelier's principle, titration, saltatory conduction and others), now indexed again.
+Written so far: 54. Thirty-one core GCSE and A level terms in term-extras.mjs (18 December 2026: Le Chatelier's principle, titration, saltatory conduction and others), and 23 more, the Avogadro constant among them, that term-depth's batches covered.
 
 Pick by hand rather than from the top. The terms taught in the most subjects are often everyday words (register, grade, period, range, model) whose leading definition is a niche sense, and a searcher typing them wants a dictionary. The best candidates are specific curriculum terms a student would search for by name.
 
@@ -141,7 +141,6 @@ Ordered by how many subjects the page covers (a page that compares its meaning a
 | [amplitude](https://getgradify.com/terms/amplitude/) | 4 | 220 |
 | [derivative-claim](https://getgradify.com/terms/derivative-claim/) | 4 | 219 |
 | [red-flag](https://getgradify.com/terms/red-flag/) | 4 | 219 |
-| [abstraction](https://getgradify.com/terms/abstraction/) | 4 | 218 |
 | [resonance](https://getgradify.com/terms/resonance/) | 4 | 218 |
 | [prompt](https://getgradify.com/terms/prompt/) | 4 | 217 |
 | [oncotic-pressure](https://getgradify.com/terms/oncotic-pressure/) | 4 | 216 |
@@ -157,7 +156,6 @@ Ordered by how many subjects the page covers (a page that compares its meaning a
 | [biosimilar](https://getgradify.com/terms/biosimilar/) | 4 | 211 |
 | [trade-off](https://getgradify.com/terms/trade-off/) | 4 | 210 |
 | [villi](https://getgradify.com/terms/villi/) | 4 | 209 |
-| [viscosity](https://getgradify.com/terms/viscosity/) | 4 | 208 |
 | [latency](https://getgradify.com/terms/latency/) | 4 | 207 |
 | [cross-validation](https://getgradify.com/terms/cross-validation/) | 4 | 206 |
 | [cross-product](https://getgradify.com/terms/cross-product/) | 4 | 204 |
@@ -169,7 +167,6 @@ Ordered by how many subjects the page covers (a page that compares its meaning a
 | [standardisation](https://getgradify.com/terms/standardisation/) | 4 | 198 |
 | [truncation-error](https://getgradify.com/terms/truncation-error/) | 4 | 198 |
 | [clearance](https://getgradify.com/terms/clearance/) | 4 | 193 |
-| [hybridisation](https://getgradify.com/terms/hybridisation/) | 4 | 188 |
 | [conjugation](https://getgradify.com/terms/conjugation/) | 4 | 186 |
 | [feedback-loop](https://getgradify.com/terms/feedback-loop/) | 4 | 185 |
 | [reservoir](https://getgradify.com/terms/reservoir/) | 4 | 181 |
@@ -232,13 +229,11 @@ Ordered by how many subjects the page covers (a page that compares its meaning a
 | [menopause](https://getgradify.com/terms/menopause/) | 3 | 215 |
 | [modulation](https://getgradify.com/terms/modulation/) | 3 | 215 |
 | [neural-tube-defect](https://getgradify.com/terms/neural-tube-defect/) | 3 | 215 |
-| [solubility](https://getgradify.com/terms/solubility/) | 3 | 214 |
 | [line-spectrum](https://getgradify.com/terms/line-spectrum/) | 3 | 210 |
 | [second-moment-of-area](https://getgradify.com/terms/second-moment-of-area/) | 3 | 210 |
 | [topology](https://getgradify.com/terms/topology/) | 3 | 210 |
 | [analogy](https://getgradify.com/terms/analogy/) | 3 | 209 |
 | [boundary-layer](https://getgradify.com/terms/boundary-layer/) | 3 | 209 |
-| [mass-number](https://getgradify.com/terms/mass-number/) | 3 | 209 |
 | [maxwells-equations](https://getgradify.com/terms/maxwells-equations/) | 3 | 209 |
 | [modernism](https://getgradify.com/terms/modernism/) | 3 | 209 |
 | [translation](https://getgradify.com/terms/translation/) | 3 | 208 |
@@ -266,25 +261,20 @@ Ordered by how many subjects the page covers (a page that compares its meaning a
 | [meninges](https://getgradify.com/terms/meninges/) | 3 | 197 |
 | [process-capability](https://getgradify.com/terms/process-capability/) | 3 | 197 |
 | [reduction](https://getgradify.com/terms/reduction/) | 3 | 196 |
-| [formula](https://getgradify.com/terms/formula/) | 3 | 194 |
 | [representation](https://getgradify.com/terms/representation/) | 3 | 194 |
 | [bioaccumulation](https://getgradify.com/terms/bioaccumulation/) | 3 | 193 |
 | [transcription](https://getgradify.com/terms/transcription/) | 3 | 193 |
 | [navierstokes-equations](https://getgradify.com/terms/navierstokes-equations/) | 3 | 192 |
-| [ore](https://getgradify.com/terms/ore/) | 3 | 192 |
 | [test-cross](https://getgradify.com/terms/test-cross/) | 3 | 192 |
-| [decomposition](https://getgradify.com/terms/decomposition/) | 3 | 190 |
 | [emulsification](https://getgradify.com/terms/emulsification/) | 3 | 190 |
 | [damping-ratio](https://getgradify.com/terms/damping-ratio/) | 3 | 189 |
 | [troposphere](https://getgradify.com/terms/troposphere/) | 3 | 189 |
-| [crystallisation](https://getgradify.com/terms/crystallisation/) | 3 | 188 |
 | [soliton](https://getgradify.com/terms/soliton/) | 3 | 188 |
 | [dispersion](https://getgradify.com/terms/dispersion/) | 3 | 187 |
 | [displacement-current](https://getgradify.com/terms/displacement-current/) | 3 | 186 |
 | [digital-exclusion](https://getgradify.com/terms/digital-exclusion/) | 3 | 184 |
 | [titre](https://getgradify.com/terms/titre/) | 3 | 184 |
 | [checkpoint](https://getgradify.com/terms/checkpoint/) | 3 | 183 |
-| [coulomb](https://getgradify.com/terms/coulomb/) | 3 | 182 |
 | [gene](https://getgradify.com/terms/gene/) | 3 | 182 |
 | [acetylcholinesterase-inhibitor](https://getgradify.com/terms/acetylcholinesterase-inhibitor/) | 3 | 181 |
 | [variation](https://getgradify.com/terms/variation/) | 3 | 181 |
@@ -296,11 +286,9 @@ Ordered by how many subjects the page covers (a page that compares its meaning a
 | [epidemiology](https://getgradify.com/terms/epidemiology/) | 3 | 174 |
 | [hydrocarbon](https://getgradify.com/terms/hydrocarbon/) | 3 | 174 |
 | [spectrum](https://getgradify.com/terms/spectrum/) | 3 | 174 |
-| [feasible](https://getgradify.com/terms/feasible/) | 3 | 172 |
 | [reversible-reaction](https://getgradify.com/terms/reversible-reaction/) | 3 | 170 |
 | [variable](https://getgradify.com/terms/variable/) | 3 | 170 |
 | [oxidation](https://getgradify.com/terms/oxidation/) | 3 | 169 |
-| [enantiomers](https://getgradify.com/terms/enantiomers/) | 3 | 164 |
 | [antiseptic](https://getgradify.com/terms/antiseptic/) | 3 | 153 |
 | [rejection](https://getgradify.com/terms/rejection/) | 3 | 145 |
 | [advance-decision-to-refuse-treatment](https://getgradify.com/terms/advance-decision-to-refuse-treatment/) | 2 | 245 |
@@ -366,7 +354,6 @@ Ordered by how many subjects the page covers (a page that compares its meaning a
 | [crohns-disease](https://getgradify.com/terms/crohns-disease/) | 2 | 182 |
 | [mobile-phase](https://getgradify.com/terms/mobile-phase/) | 2 | 182 |
 | [quadrat](https://getgradify.com/terms/quadrat/) | 2 | 182 |
-| [dissolved-oxygen](https://getgradify.com/terms/dissolved-oxygen/) | 2 | 181 |
 | [induced-fit](https://getgradify.com/terms/induced-fit/) | 2 | 181 |
 | [recycling](https://getgradify.com/terms/recycling/) | 2 | 181 |
 | [expression](https://getgradify.com/terms/expression/) | 2 | 180 |
@@ -405,8 +392,6 @@ Ordered by how many subjects the page covers (a page that compares its meaning a
 | [prion](https://getgradify.com/terms/prion/) | 2 | 166 |
 | [germination](https://getgradify.com/terms/germination/) | 2 | 165 |
 | [polymer](https://getgradify.com/terms/polymer/) | 2 | 164 |
-| [saturated-solution](https://getgradify.com/terms/saturated-solution/) | 2 | 164 |
-| [combustion](https://getgradify.com/terms/combustion/) | 2 | 163 |
 | [heart-failure](https://getgradify.com/terms/heart-failure/) | 2 | 162 |
 | [lignin](https://getgradify.com/terms/lignin/) | 2 | 162 |
 | [shielding](https://getgradify.com/terms/shielding/) | 2 | 162 |
@@ -423,12 +408,10 @@ Ordered by how many subjects the page covers (a page that compares its meaning a
 | [stain](https://getgradify.com/terms/stain/) | 2 | 152 |
 | [amphoteric](https://getgradify.com/terms/amphoteric/) | 2 | 150 |
 | [reference-range](https://getgradify.com/terms/reference-range/) | 2 | 150 |
-| [fibrin](https://getgradify.com/terms/fibrin/) | 2 | 149 |
 | [barrier-method](https://getgradify.com/terms/barrier-method/) | 2 | 148 |
 | [expanded-octet](https://getgradify.com/terms/expanded-octet/) | 2 | 148 |
 | [weak-acid](https://getgradify.com/terms/weak-acid/) | 2 | 148 |
 | [reducing-agent](https://getgradify.com/terms/reducing-agent/) | 2 | 147 |
-| [strong-acid](https://getgradify.com/terms/strong-acid/) | 2 | 147 |
 | [constant-mass](https://getgradify.com/terms/constant-mass/) | 2 | 146 |
 | [intermediate](https://getgradify.com/terms/intermediate/) | 2 | 145 |
 | [carrier](https://getgradify.com/terms/carrier/) | 2 | 144 |
@@ -437,10 +420,7 @@ Ordered by how many subjects the page covers (a page that compares its meaning a
 | [template-strand](https://getgradify.com/terms/template-strand/) | 2 | 143 |
 | [molecular-ion](https://getgradify.com/terms/molecular-ion/) | 2 | 142 |
 | [substrate](https://getgradify.com/terms/substrate/) | 2 | 142 |
-| [reflux](https://getgradify.com/terms/reflux/) | 2 | 141 |
-| [disproportionation](https://getgradify.com/terms/disproportionation/) | 2 | 140 |
 | [inert-pair-effect](https://getgradify.com/terms/inert-pair-effect/) | 2 | 140 |
-| [electrophile](https://getgradify.com/terms/electrophile/) | 2 | 139 |
 | [lone-pair](https://getgradify.com/terms/lone-pair/) | 2 | 138 |
 | [phenol](https://getgradify.com/terms/phenol/) | 2 | 138 |
 | [inflammation](https://getgradify.com/terms/inflammation/) | 2 | 137 |
@@ -456,7 +436,6 @@ Ordered by how many subjects the page covers (a page that compares its meaning a
 | [gel-electrophoresis](https://getgradify.com/terms/gel-electrophoresis/) | 2 | 129 |
 | [genome](https://getgradify.com/terms/genome/) | 2 | 128 |
 | [delocalisation](https://getgradify.com/terms/delocalisation/) | 2 | 127 |
-| [thermal-decomposition](https://getgradify.com/terms/thermal-decomposition/) | 2 | 127 |
 | [homolytic-fission](https://getgradify.com/terms/homolytic-fission/) | 2 | 126 |
 | [binary-fission](https://getgradify.com/terms/binary-fission/) | 2 | 124 |
 | [racemic-mixture](https://getgradify.com/terms/racemic-mixture/) | 2 | 124 |
@@ -477,7 +456,6 @@ Ordered by how many subjects the page covers (a page that compares its meaning a
 | [microtubule](https://getgradify.com/terms/microtubule/) | 1 | 159 |
 | [coordinate-bond](https://getgradify.com/terms/coordinate-bond/) | 1 | 157 |
 | [ribosome](https://getgradify.com/terms/ribosome/) | 1 | 157 |
-| [relative-molecular-mass](https://getgradify.com/terms/relative-molecular-mass/) | 1 | 156 |
 | [invariant](https://getgradify.com/terms/invariant/) | 1 | 153 |
 | [exocytosis](https://getgradify.com/terms/exocytosis/) | 1 | 151 |
 | [plasma-frequency](https://getgradify.com/terms/plasma-frequency/) | 1 | 150 |

@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "maxwell-boltzmann-distribution": {
+    e: "Raising the temperature of a gas from 300 K to 310 K flattens and shifts the curve right. The area beyond the activation energy grows a lot, which is why rates roughly double.",
+    m: "Drawing the higher-temperature curve with a taller peak, or making it touch the x-axis at the high-energy end. The peak is lower and further right, and the curve never meets the axis.",
+    x: "Sketch distributions at two temperatures with the same area, mark the activation energy, and explain the effect of a catalyst (lower Ea) on the same graph.",
+    q: [["Why does the curve start at the origin?", "No particles have zero energy."],
+      ["Why doesn't the curve meet the x-axis?", "There is no maximum energy; a few particles always have very high energy."]],
+  },
+  "mean-bond-enthalpy": {
+    e: "The mean C–H bond enthalpy is about 413 kJ mol⁻¹, an average over many compounds. In methane, each C–H bond breaks with a slightly different energy.",
+    m: "Expecting bond enthalpy calculations to match experimental values exactly. They're averages, and they assume gases.",
+    x: "Calculate ΔH = bonds broken − bonds formed, and explain why the answer differs from data-book values.",
+    q: [["Why are bond enthalpies averages?", "The energy of a bond varies slightly with its environment in different molecules."],
+      ["Is bond breaking endothermic?", "Yes, breaking bonds needs energy; forming them releases energy."]],
+  },
+  "melting-point": {
+    e: "Pure aspirin melts at about 136 °C. A sample melting over a range from 128 to 133 °C is impure.",
+    m: "Thinking impurities raise the melting point. They lower it and make the substance melt over a wider range of temperatures.",
+    x: "Use melting point to test purity in organic synthesis, and explain melting points from bonding and structure.",
+    q: [["How do you measure melting point?", "With a melting point apparatus, heating a small sample in a capillary tube slowly."],
+      ["Why do impurities lower the melting point?", "They disrupt the regular lattice, so less energy is needed to break it."]],
+  },
+  "metallic-bond": {
+    e: "Magnesium has a higher melting point than sodium: each Mg atom gives two delocalised electrons, and Mg²⁺ ions are smaller and more charged.",
+    m: "Calling metallic bonding attraction between atoms. It's between positive ions and a sea of delocalised electrons.",
+    x: "Explain conductivity, malleability and high melting points using metallic bonding, and compare metals across a period.",
+    q: [["Why do metals conduct electricity?", "Delocalised electrons move through the structure."],
+      ["Why are metals malleable?", "Layers of ions can slide without breaking the bonding."]],
+  },
+  microstate: {
+    e: "Two particles sharing two quanta of energy can be arranged as (2, 0), (0, 2) or (1, 1): three microstates. More particles and energy give vastly more.",
+    m: "Confusing microstates with macrostates. A macrostate is the overall condition (temperature, pressure); many microstates can give the same macrostate.",
+    x: "Use S = k ln W to link entropy to the number of microstates, and explain why spontaneous changes increase W.",
+    q: [["What is Boltzmann's entropy equation?", "S = k ln W, where W is the number of microstates."],
+      ["Why do gases have high entropy?", "Their particles can be arranged in far more ways."]],
+  },
+  "molecular-formula": {
+    e: "Glucose has a molecular formula C₆H₁₂O₆ but an empirical formula CH₂O. Ethane is C₂H₆; its empirical formula is CH₃.",
+    m: "Giving the empirical formula when asked for the molecular formula. You need the Mr to scale up.",
+    x: "Find the molecular formula: work out the empirical formula, divide Mr by the empirical mass, and multiply.",
+    q: [["How do you find a molecular formula from an empirical formula?", "Divide the relative molecular mass by the empirical formula mass and multiply the formula by that number."],
+      ["What is a structural formula?", "One showing how atoms are arranged, such as CH₃CH₂OH."]],
+  },
+  "moment-of-inertia": {
+    e: "A diver tucks into a ball to reduce their moment of inertia and spin faster, then opens out to slow down before entering the water.",
+    m: "Thinking moment of inertia depends only on mass. It depends on how mass is distributed relative to the axis.",
+    x: "Use I = Σmr² and conservation of angular momentum (Iω = constant) to explain changes in spin.",
+    q: [["Why do figure skaters spin faster when they pull their arms in?", "Their moment of inertia falls, so angular velocity rises to conserve angular momentum."],
+      ["How is moment of inertia used in spectroscopy?", "Rotational energy levels depend on I, so microwave spectra give bond lengths."]],
+  },
+  neutron: {
+    e: "James Chadwick discovered the neutron in 1932. Neutrons fired at uranium-235 cause fission in nuclear reactors.",
+    m: "Thinking neutrons affect chemical reactions. Chemistry depends on electrons; neutrons only change mass and nuclear stability.",
+    x: "Calculate neutrons in isotopes, and explain why isotopes have the same chemical properties.",
+    q: [["What is the relative mass of a neutron?", "1, almost the same as a proton."],
+      ["Why are neutrons used to start fission?", "Having no charge, they aren't repelled by the nucleus."]],
+  },
+  nitrile: {
+    e: "Bromoethane reacts with KCN in ethanol to give propanenitrile, adding a carbon to the chain. Reducing it with LiAlH₄ gives propylamine.",
+    m: "Forgetting nitriles lengthen the carbon chain. That's why the reaction is useful in synthesis.",
+    x: "Use nitriles in synthesis routes, naming them by counting the nitrile carbon, and give their hydrolysis and reduction products.",
+    q: [["How do you name nitriles?", "Count all carbons including the C≡N carbon and add -nitrile, such as ethanenitrile."],
+      ["What does hydrolysing a nitrile give?", "A carboxylic acid (in acid) or its salt (in alkali), plus ammonia or an ammonium salt."]],
+  },
+  "noble-gas": {
+    e: "Neon glows red in advertising signs; argon fills light bulbs; helium fills balloons because it's light and doesn't burn.",
+    m: "Thinking noble gases never react. Xenon forms compounds with fluorine and oxygen.",
+    x: "Explain their lack of reactivity using full outer shells, and trends in boiling point down the group.",
+    q: [["Why does boiling point increase down the group?", "Atoms get bigger, so London forces between them get stronger."],
+      ["Why is helium used instead of hydrogen in balloons?", "Helium is unreactive and won't burn."]],
+  },
+};

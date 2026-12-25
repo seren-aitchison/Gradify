@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "goal-structure": {
+    e: "In a mastery-oriented class, the teacher praises improvement and effort, and marks are private. In a performance-oriented class, rankings are posted on the wall. Pupils in mastery classes tend to use deeper strategies and seek help more.",
+    m: "Assuming competition always motivates. Performance structures can motivate high achievers but often make struggling pupils avoid challenge to protect their self-image.",
+    x: "Compare mastery and performance goal structures using achievement goal theory, and suggest how teachers and coaches can build a mastery climate.",
+    q: [["What is a mastery climate in sport?", "A setting where coaches reward effort, improvement and learning rather than winning or comparison."],
+      ["What is the TARGET framework?", "Task, Authority, Recognition, Grouping, Evaluation and Time: areas teachers can adjust to create a mastery climate."]],
+  },
+  "gratitude-letter": {
+    e: "In Seligman's 2005 study, participants who wrote and delivered a letter thanking someone who had helped them showed a large increase in happiness for about a month after the visit.",
+    m: "Expecting gratitude exercises to work for everyone. Effects vary, and for some people, such as those feeling indebted, they may feel uncomfortable.",
+    x: "Evaluate gratitude interventions as positive psychology interventions, including their effect sizes, durability and limitations.",
+    q: [["How long do the effects last?", "In Seligman's study, the boost faded after about a month."],
+      ["Does the letter have to be delivered?", "Delivering it gives a bigger boost, but writing alone can still help."]],
+  },
+  "hedonic-adaptation": {
+    e: "A person who wins a large sum feels ecstatic at first, but within a year or two their everyday happiness is close to where it was before. People also adapt to many setbacks more than they predict.",
+    m: "Assuming adaptation is complete for everything. People adapt less fully to some changes, such as unemployment, chronic pain or noise.",
+    x: "Explain the hedonic treadmill, research such as Brickman's lottery winners study, and strategies that slow adaptation, such as variety and savouring.",
+    q: [["What did Brickman's 1978 study find?", "Lottery winners were not much happier than controls a while later."],
+      ["Can adaptation be slowed?", "Yes, through variety, appreciation, savouring and spending on experiences."]],
+  },
+  incentive: {
+    e: "A gym offers a free month for members who attend 12 times. A coach rewards the player of the week with the captain's armband. Both use external incentives to encourage behaviour.",
+    m: "Assuming rewards always increase motivation. Expected rewards for already enjoyable tasks can reduce intrinsic motivation, the overjustification effect.",
+    x: "Compare incentive theory with drive theory, and evaluate the effects of rewards on intrinsic motivation using self-determination theory.",
+    q: [["What is the overjustification effect?", "When rewards for an enjoyable task reduce intrinsic interest in it."],
+      ["When do incentives work well?", "For routine tasks, or when they feel informational rather than controlling."]],
+  },
+  "introjected-regulation": {
+    e: "A student revises because they would feel guilty letting their parents down, not because they value the subject. An athlete trains to avoid feeling ashamed in front of the team.",
+    m: "Treating any internal pressure as autonomous motivation. Introjected regulation comes from inside but feels pressured, so it is still controlled motivation.",
+    x: "Place introjected regulation on the self-determination continuum between external and identified regulation, and discuss its effects on wellbeing and persistence.",
+    q: [["How is it different from identified regulation?", "Identified regulation means valuing the activity personally, rather than acting from guilt."],
+      ["Is introjection harmful?", "It can drive effort but is linked to anxiety and less persistence than autonomous motivation."]],
+  },
+  "jameslange-theory": {
+    e: "You see a bear, your heart races and you run, and then you feel afraid. James and Lange argued we feel fear because we perceive our bodily changes, not the other way round.",
+    m: "Mixing up the order with everyday intuition. James–Lange says bodily arousal comes first and the emotion follows from perceiving it.",
+    x: "Compare James–Lange, Cannon–Bard and Schachter–Singer theories, and evaluate evidence such as studies of people with spinal cord injuries.",
+    q: [["What did Cannon criticise?", "Bodily changes are too slow and similar across emotions to explain distinct feelings."],
+      ["What supports James–Lange?", "Some studies show that bodily feedback, such as facial expressions, can influence emotion."]],
+  },
+  "learning-goal": {
+    e: "A new salesperson is given a goal to find five ways of opening conversations with customers, rather than a sales target. Latham and Locke found learning goals outperform performance goals on complex, unfamiliar tasks.",
+    m: "Setting specific performance targets for tasks people have not yet learned. Pressure to hit a number can block the exploration needed to find good strategies.",
+    x: "Distinguish learning and performance goals within goal-setting theory, and decide which to use for novices versus experienced performers.",
+    q: [["When are performance goals better?", "When people already have the skills and strategies needed."],
+      ["How do learning goals relate to growth mindset?", "Both focus on developing ability through effort and strategy."]],
+  },
+  mbsr: {
+    e: "Over eight weekly sessions, participants learn a body scan, sitting meditation and gentle yoga, with daily home practice and a one-day retreat. Studies show reductions in stress and anxiety.",
+    m: "Equating MBSR with any mindfulness app. MBSR is a structured, teacher-led course; brief apps may have smaller or different effects.",
+    x: "Describe the structure of MBSR, evaluate the evidence for its effects on stress, pain and wellbeing, and compare it with MBCT.",
+    q: [["Who developed MBSR?", "Jon Kabat-Zinn, at the University of Massachusetts in 1979."],
+      ["What is MBCT?", "Mindfulness-based cognitive therapy, adapted from MBSR to prevent relapse in depression."]],
+  },
+  "misattribution-of-arousal": {
+    e: "In Dutton and Aron's 1974 study, men crossing a high, wobbly bridge were more likely to call a female interviewer afterwards than those on a low, stable bridge, apparently mistaking fear arousal for attraction.",
+    m: "Assuming people always know why they are aroused. Schachter–Singer theory says we label arousal using cues, which can be misleading.",
+    x: "Link misattribution to the two-factor theory of emotion, and evaluate classic studies and their ethics and replicability.",
+    q: [["What is the two-factor theory?", "Emotion results from physiological arousal plus a cognitive label for it."],
+      ["Has the bridge study replicated?", "Results have been mixed, and later work suggests the effect is smaller and context-dependent."]],
+  },
+  nominalisation: {
+    e: "We decided to reduce costs becomes The decision was made to implement a reduction in costs. The second is longer and vaguer. In academic writing, some nominalisation is useful: analysis of the data can be the subject of a sentence.",
+    m: "Piling up nominalisations to sound academic, which hides who did what and makes text hard to read.",
+    x: "Use nominalisation where it helps cohesion or concision, and revise heavy noun phrases back into active verbs for clarity.",
+    q: [["How can you spot nominalisations?", "Look for nouns ending in -tion, -ment, -ance or -ity paired with weak verbs such as make or carry out."],
+      ["Why is nominalisation common in academic writing?", "It packs information densely and lets processes become the subjects of sentences."]],
+  },
+};

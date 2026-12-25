@@ -26,7 +26,7 @@ import { renderWelcome, setupCardHtml, welcomeVariant, welcomeResume, loadCatalo
 import { actionCard } from "../core/action-card.js";
 import { tile, ink } from "../core/colour.js";
 import { LocalStore, CloudStore, cloudConfigured, scopeToSite, authProviders } from "../data/store.js";
-import { describePlan, mySubscription, myAllowance, openPortal, startCheckout, AI_ALLOWANCES, PLAN_PRICES } from "../data/billing.js";
+import { describePlan, mySubscription, myAllowance, openPortal, startCheckout, restorePurchases, storeOf, planOf, AI_ALLOWANCES, PLAN_PRICES } from "../data/billing.js";
 import { retireOffer } from "../data/offer.js";
 import { learnerOf, saveLearner, syncMirror, needsSetup, applyPrefs, PRIOR } from "../data/profile.js";
 import { trackView } from "../core/analytics.js";
@@ -549,7 +549,7 @@ function savePanel(title, line) {
   return `<article class="panel glass save-panel" id="save-panel"><div><h3>${title}</h3><p class="sub">${line}</p></div>
     <form id="save-signin" class="signin"><label class="sr-only" for="save-email">Email</label><input id="save-email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn btn-primary lg btn-sm" type="submit"><span>Email me a link</span></button></form>
     <button type="button" class="btn btn-light lg btn-sm" id="save-google" data-web-only><span>Continue with Google</span></button>
-    <button type="button" class="btn btn-light lg btn-sm" id="save-apple" data-native-only><span>Continue with Apple</span></button>
+    <button type="button" class="btn btn-light lg btn-sm" id="save-apple" data-ios-only><span>Continue with Apple</span></button>
     ${passwordFormHtml("save", { esc })}
     <p class="sub save-fine">Free. No card. Everything on this device moves into your account.</p></article>`;
 }
@@ -785,7 +785,7 @@ async function renderNew(arg) {
   view.innerHTML = `<section class="new">
     ${needsSetup(profile) ? "" : `<span class="kicker">${esc(s.n)}</span>`}
     <h1>Bring your notes</h1>
-    <p class="sub"><b>Checked, not generated.</b> Add PDFs, slides, photos of your notes or a YouTube link, as many as you like, or paste them. Gradify turns them into flashcards, each matched to the line it came from, in about a minute.</p>
+    <p class="sub"><b>Built with AI, checked against the evidence.</b> Add PDFs, slides, photos of your notes or a YouTube link, as many as you like, or paste them. Gradify turns them into flashcards, each matched to the line it came from, in about a minute.</p>
     ${needsSetup(profile) ? `<p class="try-sample"><button type="button" class="btn btn-ghost lg" data-sample-top><span>${icon("sparkles")} No notes to hand? Try it with sample notes</span></button></p>` : ""}
     <div class="engine-note ${ai ? "ai" : ""}">${ai ? `${icon("sparkles")}<span><b>Gradify AI</b> (Claude) will read your notes. Every flashcard is checked against them. <a href="/privacy.html#ai">How Gradify uses AI</a></span>` : `${icon("lock")}<span><b>Working on this device.</b> The quick extractor runs in your browser. It works best on notes written in full sentences or as “term: definition” lines. ${user ? "Gradify AI, for messy notes and scans, isn't switched on yet." : cloudConfigured() ? '<a href="#/account">Sign in</a> to keep your packs on every device.' : ""}</span>`}</div>
     <form id="upload" class="upload panel glass">
@@ -2401,7 +2401,7 @@ async function renderAccount() {
         : cloudConfigured() ? `<h3>Save your progress to a Gradify account</h3><p class="sub">Sign in to keep your notes on every device and to use Gradify AI. Anything on this device moves across.</p>
           <form id="signin" class="signin"><label class="sr-only" for="email">Email</label><input id="email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn btn-primary lg btn-sm" type="submit"><span>Email me a sign-in link</span></button></form>
           <button type="button" class="btn btn-ghost lg btn-sm" id="google" data-web-only><span>Continue with Google</span></button>
-          <button type="button" class="btn btn-ghost lg btn-sm" id="apple" data-native-only><span>Continue with Apple</span></button>
+          <button type="button" class="btn btn-ghost lg btn-sm" id="apple" data-ios-only><span>Continue with Apple</span></button>
           ${passwordFormHtml("acct", { esc })}`
         : `<h3>Saved on this device</h3><p class="sub">Gradify accounts aren't switched on yet, so your notes and progress are saved in this browser${store.persistent ? "" : " for this visit only (this browser is blocking storage)"}. Export a copy below to keep it safe.</p>`}
     </article>
@@ -2491,7 +2491,10 @@ async function renderAccount() {
     location.hash = "#/start";
   });
   $("#delete-account")?.addEventListener("click", async () => {
-    if (!(await confirmDestructive({ title: "Delete your account?", body: "Your sign-in, notes, flashcards, review history, plan, progress and any subscription go for good. Download your data first if you might want it.", confirm: "Delete my account" }))) return;
+    // a subscription bought in the App Store or Google Play can only be cancelled there: deleting the account doesn't stop the charges
+    const sub = await mySubscription(store).catch(() => null), via = planOf(sub) !== "free" ? storeOf(sub) : null;
+    const storeNote = via ? ` Deleting your account does not cancel your ${via === "apple" ? "App Store" : "Google Play"} subscription: cancel it first in your ${via === "apple" ? "Apple ID subscription settings" : "Google Play subscription settings"}, or you will keep being charged.` : "";
+    if (!(await confirmDestructive({ title: "Delete your account?", body: `Your sign-in, notes, flashcards, review history, plan and progress go for good. Download your data first if you might want it.${storeNote}`, confirm: "Delete my account" }))) return;
     try {
       await deleteMyAccount(store);
       clearJots();
@@ -2555,11 +2558,16 @@ async function renderBillingPlan() {
     ? `<ul class="plan-uses">${uses.map((u) => `<li><span>${esc(AI_ALLOWANCES.find((a) => a.feature === u.feature)?.label || u.feature)}</span><b>${u.used} of ${u.allowance}</b></li>`).join("")}</ul><p class="sub">Gradify AI used this month${uses[0]?.period_end ? `, resetting on ${new Date(uses[0].period_end).toLocaleDateString("en-GB", { day: "numeric", month: "long" })}` : ""}.</p>`
     : `<p class="sub">Gradify AI isn't switched on yet. Your allowance will show here when it is.</p>`;
   box.innerHTML = `<div class="panel-head"><div><h3>Your plan: ${esc(p.title)}</h3><p class="sub plan-line ${p.tone}"><span aria-hidden="true">${tone}</span> ${esc(p.line)}</p></div>
-      <div class="row-actions">${p.manage ? `<button type="button" class="btn btn-light lg btn-sm" id="manage-billing"><span>Manage billing</span></button>` : ""}<a class="btn btn-ghost lg btn-sm" href="${pricing}"><span>${p.plan === "free" ? "See Gradify Pro" : "See plans"}</span></a></div></div>
+      <div class="row-actions">${p.manage ? `<button type="button" class="btn btn-light lg btn-sm" id="manage-billing"><span>Manage billing</span></button>` : ""}<button type="button" class="btn btn-ghost lg btn-sm" id="restore-purchases" data-restore><span>Restore purchases</span></button><a class="btn btn-ghost lg btn-sm" href="${pricing}"><span>${p.plan === "free" ? "See Gradify Pro" : "See plans"}</span></a></div></div>
     ${p.plan === "free" && PLUS_ON_SALE && examLine ? `<p class="sub plan-exam">${icon("calendar")}${esc(examLine)}</p>` : ""}
     ${usage}`;
+  $("#restore-purchases")?.addEventListener("click", async (e) => {
+    const b = e.currentTarget; b.disabled = true; b.querySelector("span").textContent = "Restoring…";
+    try { await restorePurchases(store); }
+    catch (err) { b.disabled = false; b.querySelector("span").textContent = "Restore purchases"; toast(esc(err.message)); }
+  });
   $("#manage-billing")?.addEventListener("click", async (e) => {
-    const b = e.currentTarget; b.disabled = true; b.querySelector("span").textContent = "Opening Stripe…";
+    const b = e.currentTarget; b.disabled = true; b.querySelector("span").textContent = "Opening…";
     try { await openPortal(store, `${location.pathname}#/account`); }
     catch (err) { b.disabled = false; b.querySelector("span").textContent = "Manage billing"; toast(esc(err.message)); }
   });

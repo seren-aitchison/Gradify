@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "explanatory-sequential-design": {
+    e: "A survey of 400 nurses shows that those on night shifts report lower job satisfaction. The researcher then interviews 15 night-shift nurses to understand why, finding themes about isolation and lack of breaks.",
+    m: "Running the qualitative phase without linking it to the quantitative results. The second phase should be designed to explain specific findings from the first.",
+    x: "Explain explanatory and exploratory sequential designs, justify the choice for a research question, and describe how the phases are integrated.",
+    q: [["How is exploratory sequential design different?", "It starts with qualitative data to explore a topic, then uses quantitative methods to test or measure what was found."],
+      ["How are participants chosen for the second phase?", "Often from the first-phase sample, selected to explain particular results such as outliers."]],
+  },
+  "functional-assessment": {
+    e: "A child repeatedly throws things during maths. Observation using ABC charts shows it happens when hard tasks are set, and the child is then sent out, so the behaviour serves to escape the task. Support then focuses on making tasks manageable.",
+    m: "Focusing only on stopping the behaviour. Without understanding its function, consequences can accidentally reinforce it, as being sent out did here.",
+    x: "Use ABC (antecedent, behaviour, consequence) recording to identify the function of behaviour, and plan interventions that meet the same need in a better way.",
+    q: [["What are common functions of behaviour?", "Gaining attention, escaping demands, getting something tangible, and sensory stimulation."],
+      ["What is an ABC chart?", "A record of what happened before, during and after a behaviour, used to find patterns."]],
+  },
+  "positive-behaviour-support": {
+    e: "An autistic adult in supported living becomes distressed during noisy mealtimes. Their PBS plan includes eating earlier in a quiet room, a visual schedule and ear defenders, reducing incidents and the use of restraint.",
+    m: "Treating PBS as a set of consequences or rewards. It focuses on understanding behaviour and changing the environment and support to improve quality of life.",
+    x: "Describe the elements of a PBS plan (proactive, active and reactive strategies), its basis in functional assessment, and its role in reducing restrictive practices.",
+    q: [["What are proactive strategies?", "Changes that prevent distress, such as adjusting routines, environments and communication."],
+      ["What are reactive strategies?", "Planned, least restrictive responses to use if behaviour escalates despite support."]],
+  },
+  "practice-assessment-document": {
+    e: "A student nurse on placement meets their practice assessor to agree learning goals, records evidence of proficiencies such as medication administration, and receives feedback in the PAD at the mid-point and end of placement.",
+    m: "Leaving the PAD to the last week of placement. Assessors need time to observe and sign off proficiencies, so goals and evidence should be built up throughout.",
+    x: "Explain the roles of practice supervisor, practice assessor and academic assessor under NMC standards, and how the PAD records progress.",
+    q: [["Who signs off proficiencies?", "The practice assessor, using evidence from supervisors and their own observation."],
+      ["What is the ongoing achievement record?", "A summary of progress across placements that follows the student through the programme."]],
+  },
+  "public-sector-equality-duty": {
+    e: "Before closing a local health clinic, an NHS trust carries out an equality impact assessment showing older and disabled people would struggle to travel further. It adds transport support to meet the duty.",
+    m: "Thinking the duty requires a particular outcome. It requires due regard to equality aims when making decisions, which must be shown in evidence.",
+    x: "Explain the three aims of the duty under section 149 of the Equality Act 2010, and evaluate how equality impact assessments support it.",
+    q: [["What are the three aims?", "Eliminating discrimination, advancing equality of opportunity and fostering good relations between groups."],
+      ["Does it apply to private companies?", "Only when they carry out public functions, such as providing services on behalf of a public body."]],
+  },
+  "time-critical-medicine": {
+    e: "A man with Parkinson's disease is admitted to hospital, and his levodopa doses are delayed by several hours. He becomes rigid, cannot swallow and is at risk of aspiration. Giving doses on time prevents this.",
+    m: "Treating every medicine time as flexible within the drug round. Time-critical medicines must be given within a set window, usually 30 minutes.",
+    x: "List examples of time-critical medicines, explain the risks of delay or omission, and describe strategies such as self-administration and alerts.",
+    q: [["Which medicines are time-critical?", "Parkinson's medicines, insulin, anticonvulsants, some antibiotics, anticoagulants and steroids in adrenal insufficiency."],
+      ["Why are Parkinson's medicines time-critical?", "Delays can cause severe stiffness, swallowing problems and, rarely, a life-threatening reaction."]],
+  },
+  glucocorticoid: {
+    e: "Prednisolone treats asthma attacks and inflammatory diseases by reducing inflammation. Long-term use causes side effects such as raised blood glucose, weight gain, thin skin and osteoporosis. In dogs, glucocorticoids treat allergic skin disease.",
+    m: "Stopping long-term steroids suddenly. Prolonged use suppresses the body's own cortisol, so sudden withdrawal can cause adrenal crisis; doses are tapered.",
+    x: "Explain glucocorticoid actions and adverse effects, the need for a steroid card and tapering, and monitoring such as glucose and bone protection.",
+    q: [["Why are steroids tapered?", "To allow the adrenal glands to recover their own cortisol production."],
+      ["What is a steroid emergency card?", "A card carried by long-term users that alerts clinicians to the risk of adrenal crisis."]],
+  },
+  "pom-v": {
+    e: "A vet examines a dog with an ear infection and prescribes antibiotic ear drops, which are POM-V. The owner cannot buy them over the counter without the vet's prescription.",
+    m: "Assuming a pharmacist or SQP can supply POM-V medicines on request. They need a prescription from a vet who has clinically assessed the animal.",
+    x: "Distinguish veterinary medicine categories (POM-V, POM-VPS, NFA-VPS and AVM-GSL), and explain the prescribing rules and the cascade.",
+    q: [["What is the cascade?", "A system letting vets prescribe medicines not licensed for that species or condition when no authorised product exists."],
+      ["Who can supply POM-VPS medicines?", "A vet, pharmacist or suitably qualified person (SQP)."]],
+  },
+  "reasonable-adjustments": {
+    e: "A pharmacy prints large-print labels for a visually impaired customer, and a university gives a dyslexic student 25% extra exam time. Both remove disadvantages caused by disability.",
+    m: "Waiting for a disabled person to ask for adjustments. Service providers have an anticipatory duty to think ahead about barriers.",
+    x: "Explain the duty under the Equality Act 2010, give examples in health, education and work, and discuss what makes an adjustment reasonable.",
+    q: [["What makes an adjustment reasonable?", "Its effectiveness, practicality, cost and the resources of the organisation."],
+      ["Can disabled people be charged for adjustments?", "No, the cost cannot be passed on to the disabled person."]],
+  },
+  "therapeutic-drug-monitoring": {
+    e: "A patient on gentamicin has blood taken at a set time after the dose, and the next dose is adjusted to keep levels effective without damaging the kidneys or ears. Digoxin, lithium, phenytoin and vancomycin are also monitored.",
+    m: "Taking a sample at the wrong time. Results depend on timing, such as a trough level just before a dose, so a mistimed sample can lead to wrong dose changes.",
+    x: "Explain which drugs need monitoring and why (narrow therapeutic index, variable kinetics), when to sample, and how to interpret levels.",
+    q: [["What is a narrow therapeutic index?", "A small gap between effective and toxic doses."],
+      ["What is a trough level?", "The lowest concentration, measured just before the next dose."]],
+  },
+};

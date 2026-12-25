@@ -11,6 +11,7 @@ import { readFileSync, existsSync } from "node:fs";
 import { specsFor } from "../../kit/specs/index.js";
 import { esc, related, toc, faq, fitDesc, SUBJECT_FIRST, flashcardQuiz, inSentence } from "./shell.mjs";
 import { TERM_EXTRAS } from "./term-extras.mjs";
+import { TERM_DEPTH } from "./term-depth.mjs";
 import { TERM_SERP } from "./term-serp.mjs";
 import { termQuestion, termHeading } from "./term-grammar.mjs";
 import { coverageOf, QUALIFICATIONS, STATUS } from "../../kit/curriculum/coverage.js";
@@ -436,14 +437,14 @@ export function termIndex(all) {
     const courses = [...new Set(e.uses.map((x) => x.c.slug))], defs = [...new Set(e.uses.map((x) => x.d))];
     const words = defs.join(" ").split(/\s+/).length;
     out.set(e.key, { ...e, slug, courses, defs,
-    // Indexed only with hand-written depth (example, common mistake, exam use, FAQs: scripts/seo/term-extras.mjs).
-    // Until December 2026 a term was also indexed if its lesson definitions came to 40+ words across 2+ subjects or
-    // 4+ lessons: 566 pages that were only those definitions stitched together (median 200 words, nothing written
-    // for the page), the near-template pattern Google's helpful-content and scaled-content systems demote site-wide.
-    // They stay live as noindex, follow; writing a term's extras puts it back in the index and the sitemap.
-    // `substantial` keeps the old rule, so scripts can list the terms most worth writing up next.
+    // Indexed only with written depth (example, common mistake, exam use, FAQs): term-extras.mjs for the most-searched
+    // terms, term-depth.mjs for the rest. Until December 2026 a term was also indexed if its lesson definitions came to
+    // 40+ words across 2+ subjects or 4+ lessons: pages that were only those definitions stitched together (median 200
+    // words, nothing written for the page), the near-template pattern Google's helpful-content and scaled-content
+    // systems demote site-wide. They stay live as noindex, follow; writing a term's depth puts it back in the index
+    // and the sitemap. `substantial` keeps the old rule, so scripts can list the terms most worth writing up next.
     substantial: words >= 40 && (courses.length >= 2 || e.uses.length >= 4),
-    indexed: Boolean(TERM_EXTRAS[slug]) && !GLOSSARY_TWIN.has(slug) });
+    indexed: Boolean(TERM_EXTRAS[slug] || TERM_DEPTH[slug]) && !GLOSSARY_TWIN.has(slug) });
   }
   return out;
 }
@@ -471,11 +472,17 @@ export function termTitle(name) {
 // the definition as Google shows it, then what a dictionary can't offer: every term page links a free lesson with
 // flashcards and practice questions (termCta). The term keeps its own case ("Fourier series", "pKa") and the definition
 // carries on the sentence ("Fourier series, explained simply: a representation of …")
-export function termDesc(name, def, courseNames = []) {
+// `depth` (the page has a written example, common mistake and exam advice) adds them to the promise, since they're
+// what a dictionary result lacks; without it the wording is unchanged
+export function termDesc(name, def, courseNames = [], depth = false) {
   const n = courseNames.length, d0 = String(def).trim().replace(/\.+$/, ""), w = d0.split(" ")[0];
   const d = /^[A-Z][a-z]*$/.test(w) && (w.length === 1 || inSentence(w) !== w) ? d0[0].toLowerCase() + d0.slice(1) : d0;
   const they = termQuestion(name).verb === "Are", where = n > 1 ? `How ${they ? "they're" : "it's"} used in ${n} subjects` : n === 1 ? `How ${courseNames[0]} uses ${they ? "them" : "it"}` : "Examples";
   const fit = firstFit([
+    ...(depth ? [`${name}, explained simply: ${d}. An example, the common mistake and exam tips, plus free flashcards.`,
+      `${name}: ${d}. An example, the common mistake and exam tips, plus free flashcards.`,
+      `${name}: ${d}. An example, the common mistake and exam tips.`,
+      `${name}: ${d}. With an example and exam tips.`] : []),
     `${name}, explained simply: ${d}. ${where}, plus free flashcards and practice questions.`,
     `${name}: ${d}. ${where}, plus free flashcards and practice questions.`,
     `${name}: ${d}. ${where}, plus free flashcards.`,
@@ -490,7 +497,11 @@ export function termDesc(name, def, courseNames = []) {
 const TERM_TOOLS = { concentration: ["molarity-calculator", "Molarity calculator"], buffer: ["ph-calculator", "pH calculator"], "standard-deviation": ["standard-deviation-calculator", "Standard deviation calculator"],
   magnification: ["magnification-calculator", "Magnification calculator"], "specific-heat-capacity": ["specific-heat-capacity-calculator", "Specific heat capacity calculator"],
   "significant-figures": ["significant-figures-calculator", "Significant figures calculator"], "standard-form": ["significant-figures-calculator", "Significant figures and standard form calculator"],
-  velocity: ["speed-distance-time-calculator", "Speed, distance and time calculator"], "percentage-change": ["percentage-change-calculator", "Percentage change calculator"] };
+  velocity: ["speed-distance-time-calculator", "Speed, distance and time calculator"], "percentage-change": ["percentage-change-calculator", "Percentage change calculator"],
+  news2: ["news2-score-calculator", "NEWS2 score calculator"], acvpu: ["news2-score-calculator", "NEWS2 score calculator"] };
+// a step-by-step guide for a term whose searches want the method, not only the meaning
+const TERM_GUIDES = { abcde: ["nursegradify/abcde-assessment/", "The ABCDE assessment, step by step", "what to check at each letter, what to do, and how to escalate"] };
+const termGuide = (slug) => (TERM_GUIDES[slug] ? `<p class="term-tool"><b>Step by step:</b> <a href="/${TERM_GUIDES[slug][0]}" data-cta="term-guide">${esc(TERM_GUIDES[slug][1])}</a>: ${esc(TERM_GUIDES[slug][2])}.</p>` : "");
 // the revision hub(s) a term belongs to: the whole topic, with calculators and practice questions
 const termHubs = (slug) => clustersOfTerm(slug).map((c) => `<p class="term-tool"><b>Revise the whole topic:</b> <a href="/revision/${c.slug}/" data-cta="term-hub">${esc(c.h1)}</a>, with ${c.questions.length} practice questions and answers.</p>`).join("");
 const termTool = (slug) => (TERM_TOOLS[slug] ? `<p class="term-tool"><b>Work it out:</b> <a href="/tools/${TERM_TOOLS[slug][0]}/" data-cta="term-tool">${esc(TERM_TOOLS[slug][1])}</a>, free, with every step of the working.</p>` : "");
@@ -554,19 +565,19 @@ function termPage(e, terms) {
   const testCards = pool.slice(0, 4);
   const near = nearTerms(e, terms);
   const courseNames = [...byCourse.keys()].map((c) => c.name);
-  // hand-written depth for the most-searched terms (scripts/seo/term-extras.mjs)
-  const X = TERM_EXTRAS[e.slug] || {}, F = X.faq?.length ? faq(X.faq, `${titleCase(name)}: common questions`) : null;
+  // hand-written depth for the most-searched terms (scripts/seo/term-extras.mjs), then for the rest (term-depth.mjs)
+  const X = TERM_EXTRAS[e.slug] || TERM_DEPTH[e.slug] || {}, F = X.faq?.length ? faq(X.faq, `${titleCase(name)}: common questions`) : null;
   return {
     path: `terms/${e.slug}/index.html`, noindex: !e.indexed, cite: termHeading(name), updated: X.updated || "2026-11-23",
     // a title and description that earn the click, not just repeat the answer: the term in title case, what's
     // different about this page (its meaning in each subject), and what's on it (examples and how to remember it)
     title: S.title || X.title || termTitle(name),
-    description: S.desc || X.desc || termDesc(name, first.d, courseNames),
+    description: S.desc || X.desc || termDesc(name, first.d, courseNames, Boolean(X.example && X.mistake && X.exam)),
     // breadcrumbs follow where the term is mainly taught (its subject and topic), so they lead deeper into that topic
     crumbs: first.u && unitIndexed(first.u) ? [["Subjects", "subjects/"], [first.c.name, `topics/${first.c.slug}/`], [first.u.title, `topics/${first.c.slug}/${first.u.id}/`], [name, `terms/${e.slug}/`]] : [["Key terms", "terms/"], [name, `terms/${e.slug}/`]],
     schema: [{ "@type": "DefinedTerm", name, description: first.d, url: `https://getgradify.com/terms/${e.slug}/`, inDefinedTermSet: { "@type": "DefinedTermSet", name: "Gradify key terms", url: "https://getgradify.com/terms/" } }, ...(F ? [F.schema] : [])],
     body: `<h1>${esc(termHeading(name))}</h1><p class="answer"><b>${esc(name)}</b>: ${esc(first.d)}</p>
-    ${termCta(lower, lessonFor)}${termTool(e.slug)}${termHubs(e.slug)}${X.lead ? `<p>${esc(X.lead)}</p>` : ""}
+    ${termCta(lower, lessonFor)}${termTool(e.slug)}${termGuide(e.slug)}${termHubs(e.slug)}${X.lead ? `<p>${esc(X.lead)}</p>` : ""}
     ${X.example ? `<h2>Example</h2><p>${esc(X.example)}</p>` : ""}${X.mistake ? `<h2>The common mistake</h2><p>${esc(X.mistake)}</p>` : ""}${X.exam ? `<h2>How to use it in an exam</h2><p>${esc(X.exam)}</p>` : ""}
     <p>It comes up in ${e.uses.length} Gradify lessons${courseNames.length > 1 ? ` across ${courseNames.length} subjects (${esc(courseNames.join(", "))}), and the meaning shifts a little with the subject` : ""}.</p>
     ${[...byCourse.entries()].slice(0, 6).map(([c, xs]) => { const cd = xs.map(card).find(Boolean), d = xs.find((x) => x.d !== first.d)?.d; // the subject's own wording, not the definition above again
@@ -641,6 +652,8 @@ function trapsPage(c) {
     path: `exam-traps/${c.slug}/index.html`, title: firstFit([`Common ${c.name} Exam Mistakes and How to Avoid Them`, `Common ${c.name} Exam Mistakes and Traps · Gradify`, `Common ${c.name} Exam Mistakes`]), ogType: "website",
     description: [`The ${items.length} most common ${c.name} mistakes, topic by topic, from Gradify's course notes: what students get wrong and the right idea instead.`, `The ${items.length} most common ${c.name} mistakes, topic by topic: what students get wrong and the right idea instead.`, `The ${items.length} most common ${c.name} mistakes, topic by topic, and the right idea instead.`].find((d) => d.length <= 155) || `The ${items.length} most common ${c.name} mistakes, topic by topic.`,
     crumbs: [["Subjects", "subjects/"], [c.name, `topics/${c.slug}/`], ["Exam traps", `exam-traps/${c.slug}/`]],
+    // Education Q&A markup: a trap written as "the wrong idea" then "the right one" is a flashcard (docs/SEO.md); one that isn't is left out
+    schema: (() => { const q = flashcardQuiz(`${c.name} exam traps`, c.name, items.map((t) => { const s = splitPit(t.x); return s ? [`What's wrong with this: "${s.wrong}"`, s.right] : null; }).filter(Boolean)); return q ? [q] : []; })(),
     body: `<h1>${esc(c.name)}: common exam mistakes</h1><p class="answer">These are the mistakes our ${esc(c.name)} lessons warn about most, grouped by topic. Read each trap, then cover it and explain the right idea from memory.</p>
     ${c.paperTraps?.length ? `<p class="lead">By exam paper: ${c.paperTraps.map(([h, t]) => `<a href="/${h}">${esc(t)}</a>`).join(" · ")}</p>` : ""}
     ${courseCta(c, "traps")}

@@ -141,6 +141,7 @@
   <link rel="modulepreload" href="/kit/core/menu-set.js">
   <link rel="modulepreload" href="/kit/data/functions.js">
   <link rel="modulepreload" href="/kit/core/origin.js">
+  <link rel="modulepreload" href="/kit/native/purchases.js">
   <link rel="modulepreload" href="/kit/core/text.js">
   <link rel="modulepreload" href="/kit/ui/store.js">
   <link rel="modulepreload" href="/kit/ui/icons.js">
@@ -157,6 +158,8 @@
   <link rel="modulepreload" href="/kit/core/subnav.js">
   <link rel="modulepreload" href="/kit/native/bridge.js">
   <link rel="modulepreload" href="/kit/core/accent.js">
+  <link rel="modulepreload" href="/kit/native/push.js">
+  <link rel="modulepreload" href="/kit/native/speech.js">
   <link rel="modulepreload" href="/kit/core/colour.js">
   <!-- /module-preload -->
   <script type="application/ld+json" data-pricing-schema>{"@context":"https://schema.org","@type":["Product","SoftwareApplication"],"@id":"https://getgradify.com/pricing.html#app","name":"Gradify","description":"Exam-board courses checked against the official specification, with flashcards, mind maps and spaced-repetition revision.","url":"https://getgradify.com/app.html","image":"https://getgradify.com/assets/og.png","brand":{"@type":"Brand","name":"Gradify"},"applicationCategory":"EducationalApplication","operatingSystem":"Web","publisher":{"@id":"https://getgradify.com/#org"},"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"GBP","availability":"https://schema.org/InStock","url":"https://getgradify.com/pricing.html","seller":{"@id":"https://getgradify.com/#org"},"description":"Flashcards and mind maps from your notes, spaced-repetition revision and every course, free with no card."},{"@type":"Offer","name":"Gradify Pro","price":"10.00","priceCurrency":"GBP","availability":"https://schema.org/InStock","url":"https://getgradify.com/pricing.html","seller":{"@id":"https://getgradify.com/#org"},"priceSpecification":{"@type":"UnitPriceSpecification","price":"10.00","priceCurrency":"GBP","valueAddedTaxIncluded":true,"billingDuration":"P1M","unitCode":"MON","referenceQuantity":{"@type":"QuantitativeValue","value":1,"unitCode":"MON"}},"description":"Gradify organises, optimises and manages your learning. Cancel any time."}]}</script>
@@ -189,6 +192,7 @@
 
       <div id="season" class="season" hidden></div>
       <div id="status" aria-live="polite"></div>
+      <p class="restore" data-restore><button class="btn btn-ghost lg" id="restore-purchases" type="button">Restore purchases</button></p>
 
       <div class="plans">
         <article class="plan glass" aria-labelledby="free-h">
@@ -286,7 +290,7 @@
   <script type="module">
     import { SUPABASE_URL, SUPABASE_ANON_KEY } from "/gradify.config.js";
     import { joinWaitlist, PRO_LIST, PLUS_LIST } from "/kit/data/waitlist.js";
-    import { PLAN_PRICES, PLUS_ON_SALE, PRO_ON_SALE, planOf, describePlan, clientStore, mySubscription, startCheckout, openPortal, trialFor, PLUS_YEAR_PENCE } from "/kit/data/billing.js";
+    import { PLAN_PRICES, PLUS_ON_SALE, PRO_ON_SALE, planOf, describePlan, clientStore, mySubscription, startCheckout, openPortal, trialFor, PLUS_YEAR_PENCE, inAppPurchases, storePrices, restorePurchases } from "/kit/data/billing.js";
     import { track } from "/kit/core/analytics.js";
     // the Plus funnel: this page opened (anonymous count; kit/core/analytics.js)
     track("pricing_view", "Gradify");
@@ -301,6 +305,8 @@
     const tester = new URLSearchParams(location.search).has("tester");
     const canBuy = { plus: PLUS_ON_SALE || tester, pro: PRO_ON_SALE || tester };
     let store = null, sub = null, signedIn = false, examDate = null;
+    // in the iPhone and Android apps the plans are bought in the App Store or Google Play, at the price the store gives (never the website's)
+    const iap = inAppPurchases(); let storePrice = {};
     // where this visitor came from (utm_* tags), kept until they make an account (kit/core/attribution.js)
     captureFirstTouch();
     // an anonymous page-view count (kit/core/analytics.js): no cookie, no identifier, nothing after ? or #
@@ -330,11 +336,16 @@
     const notifyForm = (id, what) => `<form class="notify" data-list="${esc(what)}" novalidate><label for="${id}">Opening soon. Get one email when it does:</label><div class="notify-row"><input id="${id}" type="email" autocomplete="email" placeholder="you@example.com" required><button class="btn btn-primary lg" type="submit">Notify me</button></div><p class="notify-msg" role="status" aria-live="polite">No payment, no account needed. <a href="/privacy.html#launch-lists">What we keep</a>.</p></form>`;
     function ctaFor(plan, current) {
       const name = plan === "plus" ? "Gradify Pro" : "Gradify Ultra";
-      if (current === plan || (current !== "free" && sub && describePlan(sub).manage)) return `<button class="btn ${plan === "plus" ? "btn-primary" : "btn-ghost"} lg" data-manage type="button">Manage billing</button><p>Change plan, update your card, see invoices or cancel.</p>`;
+      if (current === plan || (current !== "free" && sub && describePlan(sub).manage)) return `<button class="btn ${plan === "plus" ? "btn-primary" : "btn-ghost"} lg" data-manage type="button">Manage billing</button><p>${iap ? "Change plan or cancel in your App Store or Google Play subscription settings." : "Change plan, update your card, see invoices or cancel."}</p>`;
       if (current === "pro" && plan === "plus") return `<p>Included in your Gradify Ultra.</p>`;
       if (!canBuy[plan]) return notifyForm(`notify-${plan}`, plan === "plus" ? PLUS_LIST : PRO_LIST);
       const trial = plan === "plus" ? trialFor(sub) : 0;
       if (!signedIn) return `<a class="btn ${plan === "plus" ? "btn-primary" : "btn-ghost"} lg" data-signin-back href="/app.html#/account">${trial ? `Sign in to start your ${trial}-day free trial` : `Sign in to get ${name}`}</a><p>Sign in first so ${name} is added to your account.</p>`;
+      if (iap) {   // the App Store or Google Play: their price, their billing, no Stripe, no yearly Stripe price
+        const price = storePrice[plan];
+        if (!price) return `<button class="btn ${plan === "plus" ? "btn-primary" : "btn-ghost"} lg" type="button" disabled>Loading the price…</button>`;
+        return `<button class="btn ${plan === "plus" ? "btn-primary" : "btn-ghost"} lg" data-buy="${plan}" type="button">Get ${name} · ${esc(price)} a month</button><p>Billed monthly to your Apple or Google account. Cancel any time in your device's subscription settings.</p>`;
+      }
       const yearly = plan === "plus" && PLUS_YEAR_PENCE ? `<button class="btn btn-ghost lg" data-buy="plus" data-interval="year" type="button">Or ${pounds(PLUS_YEAR_PENCE)} a year${PLAN_PRICES.plus.month * 12 > PLUS_YEAR_PENCE ? ` (save ${pounds(PLAN_PRICES.plus.month * 12 - PLUS_YEAR_PENCE)})` : ""}</button>` : "";
       if (trial) return `<button class="btn btn-primary lg" data-buy="plus" type="button">Start your ${trial}-day free trial</button>${yearly}<p>Free for ${trial} days, then ${pounds(PLAN_PRICES.plus.month)} a month. Stripe asks for a card; cancel before the trial ends and you won't be charged.</p>`;
       return `<button class="btn ${plan === "plus" ? "btn-primary" : "btn-ghost"} lg" data-buy="${plan}" type="button">Get ${name} · ${pounds(PLAN_PRICES[plan].month)} a month</button>${yearly}<p>Secure checkout by Stripe. Cancel any time.</p>`;
@@ -376,9 +387,9 @@
 
     async function go(btn, fn) {
       const was = btn.textContent;
-      btn.disabled = true; btn.textContent = "Opening Stripe…";
+      btn.disabled = true; btn.textContent = iap ? "Opening…" : "Opening Stripe…";
       try { await fn(); }
-      catch (e) { btn.disabled = false; btn.textContent = was; notice("warn", "That didn't work.", e.message); }
+      catch (e) { btn.disabled = false; btn.textContent = was; if (e.cancelled) notice("info", "Cancelled.", e.message); else notice("warn", "That didn't work.", e.message); }
     }
 
 
@@ -420,6 +431,8 @@
     renderCta();
     await loadLearner();
     renderCta();
+    if (iap) storePrices().then((p) => { storePrice = p; renderCta(); });   // the App Store's or Google Play's own prices, in the learner's currency
+    document.getElementById("restore-purchases")?.addEventListener("click", (e) => go(e.currentTarget, () => restorePurchases(store)));
     if (store) await afterCheckout();
   </script>
 </body>

@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  reactivity: {
+    e: "Potassium fizzes violently in water, sodium melts into a ball and skates about, and magnesium barely reacts with cold water at all: reactivity rises down group 1 and falls across a period. In research, reactivity also means participants behaving differently because they know they are being watched.",
+    m: "Assuming reactivity always increases down a group. It does for the group 1 metals but decreases down group 7, because halogens react by gaining an electron, which gets harder as the atom gets bigger.",
+    x: "Explain reactivity trends in terms of electron shells and shielding, use displacement results to build a reactivity series, and predict whether a metal will displace another from a solution of its salt.",
+    q: [["Why are group 1 metals more reactive further down?", "The outer electron is further from the nucleus and more shielded, so it is lost more easily."],
+      ["What does reactivity mean in research?", "Participants changing their behaviour because they know they are being observed, which can bias results."]],
+  },
+  "redox-reaction": {
+    e: "In the reaction Zn + CuSO₄ → ZnSO₄ + Cu, zinc atoms lose two electrons each (oxidation) and copper ions gain them (reduction). Rusting, combustion, respiration and the reactions in every battery are all redox reactions.",
+    m: "Mixing up which species is oxidised and which is the oxidising agent. The oxidising agent is the species that is itself reduced, so in the zinc and copper reaction the copper ions are the oxidising agent.",
+    x: "Write half-equations, combine them into a balanced ionic equation, use oxidation numbers to identify what is oxidised and reduced, and remember OIL RIG: oxidation is loss, reduction is gain of electrons.",
+    q: [["What does OIL RIG stand for?", "Oxidation Is Loss of electrons, Reduction Is Gain of electrons."],
+      ["Can oxidation happen without reduction?", "No. Electrons lost by one species must be gained by another, so the two always happen together."]],
+  },
+  reflux: {
+    e: "To oxidise ethanol fully to ethanoic acid, the mixture with acidified potassium dichromate is heated under reflux for around 30 minutes, so the ethanal formed first stays in the flask and is oxidised further instead of escaping.",
+    m: "Drawing the condenser for reflux as if it were distillation, or sealing the top. The condenser must be vertical and open at the top, otherwise pressure builds up and the apparatus could burst.",
+    x: "Explain why reflux is used (to heat volatile reactants for a long time without losing them), draw and label the apparatus, and contrast it with distillation, which removes a product as it forms.",
+    q: [["Why are anti-bumping granules added?", "They give small bubbles to form on, so the liquid boils smoothly rather than in sudden violent bursts."],
+      ["How is reflux different from distillation?", "Reflux returns vapour to the flask; distillation collects the condensed vapour in a separate container."]],
+  },
+  "relative-molecular-mass": {
+    e: "Water, H₂O, has Mr = (2 × 1.0) + 16.0 = 18.0. Glucose, C₆H₁₂O₆, has Mr = (6 × 12.0) + (12 × 1.0) + (6 × 16.0) = 180.0. Mr links mass to moles through moles = mass ÷ Mr.",
+    m: "Giving Mr a unit of grams. Relative molecular mass has no unit because it is a ratio; molar mass is the same number but in g mol⁻¹.",
+    x: "Calculate Mr from a formula, including brackets such as Ca(OH)₂, and use it in mole, percentage-by-mass and reacting-mass calculations.",
+    q: [["What is the difference between Mr and molar mass?", "They have the same number, but Mr has no units while molar mass is in g mol⁻¹."],
+      ["Is Mr used for ionic compounds?", "Strictly they use relative formula mass, because ionic compounds are not made of molecules, but it is calculated the same way."]],
+  },
+  "repeating-unit": {
+    e: "The repeating unit of poly(ethene) is –CH₂–CH₂–, drawn in brackets with an n and continuation bonds through the brackets. For poly(chloroethene), PVC, it is –CH₂–CHCl–.",
+    m: "Leaving the C=C double bond in the repeating unit. In addition polymerisation the double bond opens up, so every carbon in the chain is joined by single bonds.",
+    x: "Draw the repeating unit from a monomer and the monomer from a repeating unit, and for condensation polymers show the ester or amide link and the small molecule lost.",
+    q: [["Why do the bonds go through the brackets?", "To show that the unit joins on to identical units on either side in the chain."],
+      ["Is the repeating unit the same as the monomer?", "Not quite. In addition polymers it has the same atoms but no double bond; in condensation polymers it has lost atoms that formed water or HCl."]],
+  },
+  "reverse-osmosis": {
+    e: "Desalination plants in the Middle East pump seawater at around 60 times atmospheric pressure through membranes that let water molecules through but hold back about 99% of dissolved salts, producing drinking water.",
+    m: "Thinking reverse osmosis works by filtering out particles like a sieve for sand. It removes dissolved ions, which need a partially permeable membrane and a large pressure to push water against its osmotic gradient.",
+    x: "Compare reverse osmosis with distillation for producing potable water, noting that both need a lot of energy, so they are used mainly where fresh water is scarce.",
+    q: [["Why does reverse osmosis need high pressure?", "Water naturally moves towards the salty side by osmosis, so pressure must exceed the osmotic pressure to push it the other way."],
+      ["What are the drawbacks?", "High energy cost, membrane fouling, and a concentrated brine waste that must be disposed of."]],
+  },
+  "rounding-error": {
+    e: "If you round an Mr of 58.44 to 58 early in a calculation and then multiply by 25.0, the answer drifts by about 11 units. Keeping full values on the calculator and rounding only the final answer avoids it.",
+    m: "Rounding at every step of a multi-step calculation. Small errors compound, so the final answer can fall outside the mark scheme's accepted range even though the method is right.",
+    x: "Keep unrounded values through each step, round the final answer to the number of significant figures in the least precise data, and state the answer to the precision the question asks for.",
+    q: [["When should I round?", "Only at the end, unless the question tells you to give an intermediate value."],
+      ["How do computers produce rounding errors?", "They store numbers with a limited number of binary digits, so values such as 0.1 cannot be stored exactly."]],
+  },
+  saturated: {
+    e: "Ethane, C₂H₆, is saturated: each carbon has as many hydrogens as it can hold. Ethene, C₂H₄, is unsaturated because of its C=C double bond. Animal fats tend to be saturated and solid; vegetable oils are unsaturated and liquid.",
+    m: "Confusing a saturated compound with a saturated solution. In organic chemistry saturated is about single bonds only; in solutions it is about how much solute has dissolved.",
+    x: "Use bromine water to tell saturated from unsaturated compounds: it stays orange with an alkane but is decolourised by an alkene.",
+    q: [["Which test shows a compound is saturated?", "Bromine water stays orange, because there is no C=C bond to add across."],
+      ["Are all alkanes saturated?", "Yes, alkanes contain only single bonds, so they are saturated hydrocarbons."]],
+  },
+  "saturated-solution": {
+    e: "At 20 °C, 100 g of water dissolves about 36 g of sodium chloride. Add more and the extra salt sits at the bottom: the solution is saturated, with solid and dissolved salt in dynamic equilibrium.",
+    m: "Thinking a saturated solution must be concentrated. A saturated solution of a sparingly soluble salt such as calcium sulfate is very dilute; saturated only means no more will dissolve at that temperature.",
+    x: "Read solubility curves to find how much solute dissolves at a temperature, and calculate the mass of crystals that form when a saturated solution cools.",
+    q: [["How can you tell a solution is saturated?", "Undissolved solute remains even after thorough stirring at constant temperature."],
+      ["What happens when a hot saturated solution cools?", "Solubility usually falls, so the excess solute crystallises out."]],
+  },
+  selectivity: {
+    e: "Making ethylene oxide from ethene can also burn some ethene to carbon dioxide. Silver catalysts are chosen to raise the selectivity for ethylene oxide, so less feedstock is wasted. In analysis, a selective method can detect a drug in blood without other compounds interfering.",
+    m: "Treating selectivity as the same as yield or conversion. A reaction can convert almost all the reactant yet have low selectivity if much of it becomes an unwanted product.",
+    x: "Calculate selectivity as moles of desired product divided by moles of reactant converted, and explain how a catalyst or conditions can favour one product over another.",
+    q: [["How is selectivity different from percentage yield?", "Yield compares product with the theoretical maximum; selectivity compares it with how much reactant actually reacted."],
+      ["What does selectivity mean in drug analysis?", "That the method responds to the analyte and not to other substances in the sample."]],
+  },
+};

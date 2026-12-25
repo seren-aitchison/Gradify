@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "eddy-currents": {
+    e: "An induction hob's changing magnetic field induces eddy currents in the iron pan base, heating it directly. Trains and roller coasters use eddy current brakes: magnets near a moving metal fin induce currents that oppose the motion, with no contact or wear.",
+    m: "Making a transformer core from solid iron. Eddy currents would waste energy as heat, so cores are laminated with insulated sheets to break up the current paths.",
+    x: "Explain eddy currents using Faraday's and Lenz's laws, describe how lamination reduces losses, and give applications such as braking, metal detectors and induction heating.",
+    q: [["Why are transformer cores laminated?", "Thin insulated layers limit the paths for eddy currents, reducing heating losses."],
+      ["Why don't induction hobs heat glass pans?", "Glass does not conduct, so no eddy currents are induced in it."]],
+  },
+  emissivity: {
+    e: "A matt black radiator has an emissivity near 0.95 and radiates heat well; polished aluminium is around 0.05. Space blankets use shiny foil so the body radiates less heat, and infrared cameras need the right emissivity setting to read temperatures accurately.",
+    m: "Thinking good emitters are poor absorbers. At the same wavelength, a surface's emissivity equals its absorptivity, so matt black surfaces both absorb and emit well.",
+    x: "Use the Stefan–Boltzmann law with emissivity, P = εσAT⁴, and explain the design of vacuum flasks, solar panels and cooling fins.",
+    q: [["What is the emissivity of a black body?", "Exactly 1, the maximum possible."],
+      ["Why are cooling fins often painted black?", "Higher emissivity increases heat loss by radiation."]],
+  },
+  fatigue: {
+    e: "Bending a paperclip back and forth until it snaps shows fatigue: each bend grows tiny cracks. The Comet airliner crashes of 1954 were caused by fatigue cracks starting at the corners of square windows, which is why aircraft windows are rounded.",
+    m: "Assuming a part loaded below its yield strength will last for ever. Repeated cycles can grow cracks and cause failure, often with no visible warning.",
+    x: "Read S–N curves, explain the endurance limit of steels, describe the features of a fatigue fracture surface, and suggest design changes to reduce stress concentrations.",
+    q: [["What is the endurance limit?", "A stress below which some steels can survive effectively unlimited cycles."],
+      ["How can fatigue life be improved?", "Smooth surfaces, rounded corners, shot peening and lower stress ranges."]],
+  },
+  "froude-number": {
+    e: "A 3 m ship model tested in a tank must move at a speed giving the same Froude number as the 100 m ship it represents, so the waves it makes scale correctly. Animals switch from walking to running at a Froude number of about 0.5.",
+    m: "Matching Reynolds number and Froude number at once in model testing. This is usually impossible with water, so ship tests match Froude number and correct for friction separately.",
+    x: "Calculate Fr = v/√(gL), use it to scale model speeds, and explain the walk–run transition in animals.",
+    q: [["Why does the walk–run transition happen near Fr = 0.5?", "Above it, gravity cannot keep the body on its arc-shaped walking path, so running becomes necessary."],
+      ["What does Fr greater than 1 mean in open channels?", "Supercritical flow, faster than surface waves can travel upstream."]],
+  },
+  inclusion: {
+    e: "An engineering firm lets staff work flexible hours, runs mentoring for women and underrepresented groups, and makes sure everyone gets a voice in meetings. In schools, a pupil with autism may learn in a mainstream class with a quiet space and adapted resources.",
+    m: "Treating inclusion as the same as diversity. Diversity is who is in the room; inclusion is whether they are valued, heard and able to progress.",
+    x: "Explain the business and ethical case for inclusion, describe practical measures, and in education evaluate inclusive provision for pupils with SEND.",
+    q: [["How is inclusion different from integration in schools?", "Integration places pupils in mainstream settings; inclusion adapts the setting so they participate fully."],
+      ["Why does inclusion matter in engineering?", "Diverse, included teams design better products for a wider range of users."]],
+  },
+  "integrating-factor": {
+    e: "For dy/dx + 2y = e^x, the integrating factor is e^(2x). Multiplying through gives d(ye^(2x))/dx = e^(3x), so ye^(2x) = e^(3x)/3 + C and y = e^x/3 + Ce^(−2x).",
+    m: "Forgetting to multiply the right-hand side by the integrating factor, or not writing the equation in standard form first so that the coefficient of dy/dx is 1.",
+    x: "Put a linear first-order equation in standard form, find the integrating factor, integrate, include the constant, and apply initial conditions.",
+    q: [["When can an integrating factor be used?", "For linear first-order equations of the form dy/dx + P(x)y = Q(x)."],
+      ["Do I need a constant in the integrating factor?", "No; any constant cancels, so it can be left out."]],
+  },
+  "key-message": {
+    e: "A research poster's key message might be: daily 10-minute reading sessions raised reading ages by six months in a year. Every chart and paragraph on the poster then supports that one point.",
+    m: "Trying to include every finding as a key message. If the audience remembers only one thing, decide what it should be and put it first.",
+    x: "State the key message in one or two sentences before writing, test it with someone unfamiliar with the work, and repeat it at the start and end of presentations.",
+    q: [["How do you find your key message?", "Ask what you want the audience to remember and do, and say it in under 25 words."],
+      ["Where should it appear?", "In the title or opening, and again in the conclusion."]],
+  },
+  "logarithmic-decrement": {
+    e: "A damped oscillator's peaks are 10 mm then 8 mm. The logarithmic decrement is ln(10/8) ≈ 0.22, giving a damping ratio of about 0.22/2π ≈ 0.035, so the system is lightly damped.",
+    m: "Using peaks that are not one full cycle apart. Successive peaks must be on the same side, one period apart; for n cycles, divide ln(A₀/Aₙ) by n.",
+    x: "Measure peak amplitudes from a free vibration trace, calculate the logarithmic decrement and damping ratio, and use them to classify the damping.",
+    q: [["Why use several cycles?", "Averaging over n cycles reduces measurement error."],
+      ["How does it relate to the damping ratio?", "For light damping, ζ ≈ δ/2π."]],
+  },
+  particle: {
+    e: "In mechanics, a car on a long journey can be modelled as a particle, so rotation and size are ignored. In Japanese, 私は学生です uses は to mark the topic, and りんごを食べる uses を to mark the object.",
+    m: "In mechanics, modelling as a particle when rotation matters, such as a ladder leaning on a wall. In Japanese, confusing は (topic) with が (subject).",
+    x: "In mechanics, state modelling assumptions and their effects; in Japanese, use particles such as は, が, を, に and で correctly.",
+    q: [["What does modelling as a particle ignore?", "Size, shape and rotation; all forces act at one point."],
+      ["What is the difference between は and が?", "は marks the topic being talked about; が marks the grammatical subject, often new or emphasised information."]],
+  },
+  phasor: {
+    e: "In an RC circuit at 50 Hz, the current phasor leads the capacitor voltage phasor by 90°. Adding the resistor and capacitor voltage phasors as vectors gives the supply voltage and phase angle.",
+    m: "Adding AC voltages as plain numbers. Voltages that are out of phase must be added as phasors, so 3 V and 4 V at 90° give 5 V, not 7 V.",
+    x: "Draw phasor diagrams for RL, RC and RLC circuits, calculate impedance and phase angle, and use complex numbers to represent phasors.",
+    q: [["Why do phasors need a fixed frequency?", "They represent amplitude and phase only; the rotation at that frequency is assumed."],
+      ["Which leads in a capacitor, current or voltage?", "Current leads voltage by 90°."]],
+  },
+};

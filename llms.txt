@@ -155,6 +155,7 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 - [Module grade calculator](https://getgradify.com/tools/module-grade-calculator/): Coursework in: what the exam needs for a 2:1 or First.
 - [Grade boundary checker](https://getgradify.com/tools/grade-boundaries/): Your past-paper score against the boundaries.
 - [Drug calculation practice for nurses](https://getgradify.com/tools/drug-calculation-practice/): Tablets, liquids, IV and drip rates, mg/kg doses: worked answers and practice questions.
+- [NEWS2 score calculator](https://getgradify.com/tools/news2-score-calculator/): Score a set of observations on the NEWS2 chart: each parameter, the total, the risk band and the response.
 - [Science unit converter](https://getgradify.com/tools/unit-converter/): mol to mmol, µg to mg, cm³ to dm³, with a sanity check.
 - [Molarity calculator](https://getgradify.com/tools/molarity-calculator/): Mass, Mr and volume to moles and mol/dm³, with the working.
 - [Dilution calculator (C₁V₁ = C₂V₂)](https://getgradify.com/tools/dilution-calculator/): Leave one box blank and it solves for it.
@@ -186,6 +187,9 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 - [Mistake log (error log)](https://getgradify.com/tools/mistake-log/): Log what you got wrong and why; see your pattern.
 - [Syllabus coverage checker](https://getgradify.com/tools/syllabus-checker/): Paste the spec and your notes: see what's missing.
 - [Audit a lesson](https://getgradify.com/tools/audit-a-lesson/): Paste a lesson plan: a score on nine dimensions, flags in plain words, fixes.
+- [Flashcards to SCORM](https://getgradify.com/tools/flashcards-to-scorm/): Paste a set of cards, download a SCORM 1.2 package for your school's LMS.
+- [Flashcards to cmi5](https://getgradify.com/tools/flashcards-to-cmi5/): Paste a set of cards, download a cmi5 package for an xAPI-ready LMS.
+- [Class list to nicknames](https://getgradify.com/tools/class-list-nicknames/): Turn a class list into nicknames, so no full names go into an app.
 - [Check a flashcard](https://getgradify.com/tools/check-a-flashcard/): Is the answer really in your notes? Paste the card and the notes.
 - [Mark scheme checker](https://getgradify.com/tools/mark-scheme-checker/): Which mark-scheme points your answer mentions.
 - [Citation and reference formatter](https://getgradify.com/tools/citation-helper/): Harvard, APA 7, MLA 9, Chicago, Vancouver and IEEE, with the in-text form.

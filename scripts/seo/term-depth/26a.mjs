@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  moderator: {
+    e: "In most UK nuclear reactors, graphite or water slows fast neutrons from fission so they are more likely to split further uranium-235 nuclei. In a focus group on school meals, a moderator keeps discussion on topic and makes sure quieter students are heard.",
+    m: "Confusing a moderator with control rods. The moderator slows neutrons to sustain the chain reaction; control rods absorb neutrons to slow it down.",
+    x: "Explain the roles of moderator, control rods and coolant in a reactor, and in research describe how a moderator's skills and influence affect focus group data.",
+    q: [["Why do neutrons need slowing down?", "Slow, thermal neutrons are much more likely to cause fission in uranium-235."],
+      ["What is a moderator variable in research?", "A variable that changes the strength or direction of the relationship between two others."]],
+  },
+  "normal-modes": {
+    e: "Two pendulums joined by a spring have two normal modes: swinging together at one frequency, and swinging in opposite directions at a higher frequency. Any motion is a mix of these. A CO₂ molecule has 3N − 5 = 4 vibrational modes.",
+    m: "Thinking every motion of a coupled system is a single normal mode. General motion is a superposition, which is why energy can pass back and forth between coupled pendulums.",
+    x: "Find normal mode frequencies by solving eigenvalue equations, sketch mode shapes, and relate molecular modes to infrared and Raman spectroscopy.",
+    q: [["Why does energy swap between coupled pendulums?", "The two modes beat against each other because their frequencies differ slightly."],
+      ["How many vibrational modes does water have?", "Three, because it has three atoms and is not linear: 3N − 6 = 3."]],
+  },
+  "open-access": {
+    e: "A university researcher publishes in a journal under gold open access, paying a fee so anyone can read the article free. Under green open access, they instead deposit the accepted manuscript in the university repository.",
+    m: "Assuming open access means lower quality or no peer review. Many open access journals use the same peer review as subscription journals.",
+    x: "Compare gold, green and diamond open access, explain funders' requirements such as UKRI's policy, and discuss who benefits and who pays.",
+    q: [["What is diamond open access?", "Journals that are free both to read and to publish in, usually funded by institutions."],
+      ["Why do funders require open access?", "Publicly funded research should be freely available to the public and other researchers."]],
+  },
+  "optical-tweezers": {
+    e: "A focused laser beam traps a tiny plastic bead attached to a single kinesin motor protein. As the motor walks along a microtubule, the bead's displacement shows it takes 8 nm steps with forces of a few piconewtons.",
+    m: "Thinking optical tweezers push objects with light pressure alone. Trapping relies mainly on gradient forces pulling objects towards the most intense part of the beam.",
+    x: "Explain how gradient forces trap particles, how traps are calibrated as springs, and applications in biophysics and quantum computing with neutral atoms.",
+    q: [["Who won the Nobel Prize for optical tweezers?", "Arthur Ashkin, who shared the 2018 Nobel Prize in Physics."],
+      ["How is force measured?", "By treating the trap as a spring and measuring the bead's displacement."]],
+  },
+  "order-parameter": {
+    e: "In a magnet, magnetisation is zero above the Curie temperature and becomes non-zero below it. For fireflies flashing in synchrony, the Kuramoto order parameter r rises from 0 to near 1 as they synchronise.",
+    m: "Treating the order parameter as always a simple number. It can be a vector or complex field, as in superconductors or nematic liquid crystals.",
+    x: "Identify order parameters for different phase transitions, and use Landau theory to describe continuous transitions.",
+    q: [["What is the order parameter for liquid–gas transitions?", "The difference in density between liquid and gas."],
+      ["How does it behave near a continuous transition?", "It falls continuously to zero, following a power law with a critical exponent."]],
+  },
+  overtones: {
+    e: "A guitar string's fundamental might be 110 Hz, with overtones at 220, 330 and 440 Hz. A drum's overtones are not whole-number multiples, giving its less definite pitch. In infrared spectra, overtone bands appear weakly near twice a fundamental frequency.",
+    m: "Mixing up overtone and harmonic numbering. The first overtone is the second harmonic in a string, because the fundamental is the first harmonic.",
+    x: "Relate overtones and harmonics to standing waves, explain timbre, and identify overtone bands in vibrational spectroscopy.",
+    q: [["Why do instruments sound different?", "They have different mixes of overtones, giving different timbres."],
+      ["Do closed pipes have all harmonics?", "No, a pipe closed at one end has only odd harmonics."]],
+  },
+  "pair-production": {
+    e: "A gamma ray of 2 MeV passing near a lead nucleus can turn into an electron and positron, with the leftover energy becoming their kinetic energy. When the positron later meets an electron, they annihilate into two 511 keV gamma rays, used in PET scans.",
+    m: "Thinking pair production can happen in empty space. A nucleus or other particle is needed to conserve momentum.",
+    x: "Calculate threshold energy (1.022 MeV), apply conservation laws, and describe pair production and annihilation in particle physics and medical imaging.",
+    q: [["Why is the threshold 1.022 MeV?", "It is the combined rest mass energy of an electron and a positron."],
+      ["How is annihilation used in medicine?", "PET scans detect the two gamma rays from positron annihilation."]],
+  },
+  phonons: {
+    e: "Diamond conducts heat extremely well because its stiff, light lattice carries phonons quickly with little scattering. In superconductors, phonons provide the attraction that binds electrons into Cooper pairs.",
+    m: "Thinking phonons are real particles like electrons. They are quasiparticles: quantised packets of vibration of the whole lattice.",
+    x: "Explain phonons' role in heat capacity (Debye model), thermal conductivity, and superconductivity, and the effects of temperature and impurities.",
+    q: [["Why does diamond conduct heat well?", "Its strong bonds and light atoms give fast, weakly scattered phonons."],
+      ["What is the Debye model?", "A model of heat capacity treating lattice vibrations as phonons up to a cut-off frequency."]],
+  },
+  pitch: {
+    e: "A screw with a pitch of 1 mm advances 1 mm per turn; with a 20 cm handle, its velocity ratio is about 1,257. A violin's A string sounds at 440 Hz; a cello's lowest note is at about 65 Hz, much lower in pitch.",
+    m: "Confusing pitch with loudness. Pitch depends mainly on frequency; loudness depends on amplitude.",
+    x: "Link pitch to frequency in sound, explain how instruments change pitch, and in mechanics use the pitch to calculate velocity ratios of screws.",
+    q: [["How can a guitarist raise pitch?", "By shortening the string, tightening it or using a thinner string."],
+      ["What frequencies can humans hear?", "About 20 Hz to 20,000 Hz, falling with age."]],
+  },
+  quadrature: {
+    e: "A length measured with a ruler has an uncertainty of 0.3 mm from reading and 0.4 mm from calibration. Combined in quadrature, the total is √(0.3² + 0.4²) = 0.5 mm, not 0.7 mm.",
+    m: "Adding independent uncertainties directly. This overestimates the total; independent errors partly cancel, so they combine in quadrature.",
+    x: "Combine independent uncertainties in quadrature, propagate them through formulas, and in numerical methods use quadrature rules such as Simpson's rule.",
+    q: [["When should uncertainties be added directly?", "When they are not independent, or for a simple worst-case estimate."],
+      ["What is Gaussian quadrature?", "A numerical integration method choosing sample points to maximise accuracy."]],
+  },
+};

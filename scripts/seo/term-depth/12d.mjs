@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "reference-group": {
+    e: "A teenager wants trainers worn by a group of popular older students. Brands use influencers as reference groups to shape buying decisions.",
+    m: "Thinking a reference group must be one you belong to. It can be an aspirational group you'd like to join.",
+    x: "In marketing, explain how reference groups influence consumer behaviour. In sociology, link to relative deprivation.",
+    q: [["What is an aspirational group?", "A reference group a person wants to belong to."],
+      ["What is relative deprivation?", "Feeling deprived compared with a reference group, rather than in absolute terms."]],
+  },
+  "referent-power": {
+    e: "A popular team leader persuades colleagues to work late because they like and respect her, not because she can reward or punish them.",
+    m: "Confusing referent power with expert power. Referent power comes from being liked; expert power from knowledge.",
+    x: "Name French and Raven's bases of power (legitimate, reward, coercive, expert, referent) and evaluate which last longest.",
+    q: [["Who identified the bases of power?", "John French and Bertram Raven, in 1959."],
+      ["Why do celebrities endorse products?", "They have referent power; fans want to identify with them."]],
+  },
+  regulation: {
+    e: "Ofgem caps energy prices for households. In UK law, regulations are statutory instruments made by ministers under powers in an Act. In the EU, a regulation applies directly in every member state.",
+    m: "Confusing EU regulations with directives. Regulations apply directly; directives must be put into national law.",
+    x: "In business, evaluate regulation's costs and benefits. In law, explain delegated legislation and its controls.",
+    q: [["What is a statutory instrument?", "A form of delegated legislation, often called regulations or an order."],
+      ["What is an EU directive?", "A law that sets goals but lets each country decide how to achieve them."]],
+  },
+  royalty: {
+    e: "A musician earns a royalty each time their song is streamed. A franchisee pays a percentage of monthly sales to the franchisor as a royalty.",
+    m: "Confusing royalties with one-off fees. Royalties are ongoing payments based on use or sales.",
+    x: "Explain royalties in franchising and intellectual property, and evaluate them for both owner and licensee.",
+    q: [["What is a royalty in publishing?", "A percentage of book sales paid to the author."],
+      ["Do franchisees pay royalties?", "Yes, usually a percentage of turnover, in addition to an initial fee."]],
+  },
+  satisficing: {
+    e: "A manager hiring for a role picks the first applicant who meets all the criteria rather than interviewing everyone to find the very best.",
+    m: "Treating satisficing as laziness. It's rational when gathering more information costs time and money.",
+    x: "Use Herbert Simon's bounded rationality to explain satisficing, and evaluate it against profit maximisation.",
+    q: [["Who coined satisficing?", "Herbert Simon, combining satisfy and suffice."],
+      ["What is bounded rationality?", "The idea that decisions are limited by information, time and mental capacity."]],
+  },
+  "scientific-management": {
+    e: "At Bethlehem Steel, F. W. Taylor timed workers loading pig iron and redesigned the job, sharply raising output. Henry Ford's assembly line applied similar ideas.",
+    m: "Assuming scientific management ignores pay. Taylor believed workers were motivated mainly by money and used piece-rate pay.",
+    x: "Evaluate Taylor's ideas: higher productivity against boring, deskilled jobs and poor motivation, leading to the human relations school.",
+    q: [["Who developed scientific management?", "Frederick Winslow Taylor, in the early 20th century."],
+      ["Is scientific management used today?", "Yes, in fast food, call centres and warehouses with timed tasks."]],
+  },
+  "smart-objective": {
+    e: "Instead of 'improve fitness', a runner sets 'run 5 km in under 25 minutes by 1 June'. A business might aim to 'increase online sales by 10% within 12 months'.",
+    m: "Writing objectives that aren't measurable, like 'do better'. Without a measure, you can't tell if it's been achieved.",
+    x: "Rewrite vague goals as SMART objectives, explain why each element helps, and evaluate the limits: rigid targets can discourage creativity or encourage gaming.",
+    q: [["What does SMART stand for?", "Specific, measurable, achievable, relevant (or realistic) and time-bound."],
+      ["Who created SMART?", "George Doran, in a 1981 management article."]],
+  },
+  "social-enterprise": {
+    e: "The Big Issue sells magazines through homeless and vulnerably housed vendors, who keep part of the price. Profits support its social mission.",
+    m: "Thinking social enterprises don't make profits. They do, but they mainly reinvest them in their mission.",
+    x: "Compare social enterprises with charities and private businesses, and evaluate challenges such as balancing profit and purpose.",
+    q: [["What legal forms can social enterprises take?", "Community interest companies, co-operatives, charities and ordinary companies."],
+      ["What is a B Corp?", "A certification for businesses meeting standards of social and environmental performance."]],
+  },
+  strategy: {
+    e: "Aldi's strategy is cost leadership: a limited range, own brands and simple stores. In maths, a strategy for a hard problem might be to try small cases first.",
+    m: "Confusing strategy with tactics. Strategy is long-term direction; tactics are short-term actions to carry it out.",
+    x: "Use models such as Porter's generic strategies or Ansoff's matrix to analyse and recommend a strategy.",
+    q: [["What are Porter's generic strategies?", "Cost leadership, differentiation and focus."],
+      ["What is Ansoff's matrix?", "A model of growth strategies: market penetration, market development, product development and diversification."]],
+  },
+  "strategy-map": {
+    e: "A strategy map shows that training staff (learning) leads to faster service (process), which raises customer satisfaction, which increases revenue (financial).",
+    m: "Drawing objectives without links. The value of a strategy map is showing cause and effect.",
+    x: "Link objectives across the balanced scorecard perspectives and explain how they support the overall strategy.",
+    q: [["Who created strategy maps?", "Robert Kaplan and David Norton, extending the balanced scorecard."],
+      ["Why use a strategy map?", "To communicate how everyday objectives connect to long-term goals."]],
+  },
+};

@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "triose-phosphate": {
+    e: "In the Calvin cycle, glycerate 3-phosphate is reduced to triose phosphate using ATP and reduced NADP. For every six molecules made, five regenerate RuBP and one is used to make glucose, amino acids or lipids.",
+    m: "Thinking all triose phosphate becomes glucose. Most is recycled to regenerate RuBP so the cycle can continue.",
+    x: "Trace carbon through the Calvin cycle (CO₂ + RuBP → GP → TP → RuBP or products) and explain what happens to GP and TP levels when light or CO₂ changes.",
+    q: [["What happens to TP if light is reduced?", "Less ATP and reduced NADP are made, so less GP is reduced to TP and TP levels fall."],
+      ["Is triose phosphate made in respiration too?", "Yes, glycolysis splits glucose into two triose phosphates."]],
+  },
+  "trophic-cascade": {
+    e: "When wolves were reintroduced to Yellowstone in 1995, they reduced elk numbers and changed where elk grazed. Willow and aspen recovered along rivers, benefiting beavers and birds.",
+    m: "Assuming effects only pass up a food chain. In a trophic cascade, a top predator's effects pass down through several levels.",
+    x: "Explain the cascade step by step, and use it to argue for protecting or reintroducing top predators. Note that scientists still debate how strong the Yellowstone effect was.",
+    q: [["What is a keystone species?", "A species with a much larger effect on its ecosystem than its numbers suggest, like wolves or sea otters."],
+      ["How do sea otters cause a trophic cascade?", "They eat sea urchins, which would otherwise eat kelp forests."]],
+  },
+  tropism: {
+    e: "Shoots grow towards light (positive phototropism) and away from gravity (negative gravitropism). Roots do the reverse.",
+    m: "Confusing tropisms with taxes or kineses. Tropisms are growth responses in plants; taxes and kineses are movements of whole organisms.",
+    x: "Name the stimulus and direction for each tropism, and explain each with auxin and cell elongation.",
+    q: [["What is thigmotropism?", "Growth in response to touch, as when pea tendrils coil around a support."],
+      ["Why are tropisms useful?", "They help plants reach light, water and support for survival."]],
+  },
+  tsh: {
+    e: "A patient feeling tired and cold has a high TSH and low thyroxine, showing an underactive thyroid. The pituitary is releasing more TSH to try to stimulate the failing gland.",
+    m: "Thinking high TSH means an overactive thyroid. High TSH usually means the thyroid is underactive; low TSH usually means it's overactive.",
+    x: "Explain negative feedback between TRH, TSH and thyroxine, and how TSH is used to adjust levothyroxine doses.",
+    q: [["What does TSH stand for?", "Thyroid-stimulating hormone, from the anterior pituitary gland."],
+      ["Why is TSH used to monitor thyroid treatment?", "It responds sensitively to thyroxine levels, so it shows whether the dose is right."]],
+  },
+  tumour: {
+    e: "Mutations in genes controlling the cell cycle let a cell divide without limit, forming a lump. A benign tumour stays put; a malignant tumour invades and can spread.",
+    m: "Using tumour and cancer as if they mean the same. Only malignant tumours are cancers; benign tumours don't invade or spread.",
+    x: "Compare benign and malignant tumours, and explain how oncogenes and tumour suppressor genes are involved.",
+    q: [["What is an oncogene?", "A mutated gene that stimulates excessive cell division."],
+      ["What is a tumour suppressor gene?", "A gene that normally slows cell division or repairs DNA, such as p53."]],
+  },
+  "type-1-diabetes": {
+    e: "A teenager loses weight, is always thirsty and urinates often. Tests show high blood glucose; their immune system has destroyed the insulin-producing beta cells, so they need insulin injections for life.",
+    m: "Saying type 1 diabetes is caused by diet. It's autoimmune and not caused by lifestyle.",
+    x: "Compare type 1 and type 2 diabetes on cause, onset and treatment, and explain the symptoms using osmosis and glucose in urine.",
+    q: [["How is type 1 diabetes treated?", "With insulin by injection or pump, carbohydrate counting and glucose monitoring."],
+      ["Can type 1 diabetes be prevented?", "Not at present, though a drug, teplizumab, can delay it in some at-risk people."]],
+  },
+  ultrafiltration: {
+    e: "Blood arrives at the glomerulus under high pressure because the afferent arteriole is wider than the efferent one. Water, glucose, urea and salts are forced into the Bowman's capsule; cells and proteins stay in the blood.",
+    m: "Saying glucose is a waste product because it's filtered. It's filtered but normally all reabsorbed in the proximal tubule.",
+    x: "Name the three layers the filtrate passes through (capillary endothelium, basement membrane and podocytes) and compare the composition of filtrate and plasma.",
+    q: [["Why is pressure high in the glomerulus?", "The arteriole leaving it is narrower than the one entering."],
+      ["Why is protein in urine a concern?", "It suggests the filter is damaged, for example by kidney disease."]],
+  },
+  urea: {
+    e: "After a high-protein meal, excess amino acids are deaminated in the liver. The amino groups become ammonia, which is converted to less toxic urea and excreted by the kidneys.",
+    m: "Saying urea is made in the kidneys. It's made in the liver and removed by the kidneys.",
+    x: "Explain deamination and the ornithine cycle in outline, and why converting ammonia to urea matters: ammonia is very toxic.",
+    q: [["Why don't we store excess amino acids?", "The body can't store them, so the nitrogen part is removed and excreted."],
+      ["How do fish remove nitrogen waste?", "Many excrete ammonia directly into the water."]],
+  },
+  urinalysis: {
+    e: "A pregnant woman's urine shows protein at an antenatal check, which along with high blood pressure can be a sign of pre-eclampsia. Glucose in urine can indicate diabetes.",
+    m: "Treating a dipstick result as a diagnosis. It's a screening test; abnormal results need follow-up tests.",
+    x: "Explain what each finding might indicate and how urinalysis is used in screening, diagnosis and drug testing.",
+    q: [["What does protein in urine suggest?", "Possible kidney damage or, in pregnancy, pre-eclampsia."],
+      ["What does a positive nitrite test suggest?", "A urinary tract infection by bacteria that convert nitrate to nitrite."]],
+  },
+  "vascular-bundle": {
+    e: "In a stem cross-section, vascular bundles are arranged in a ring, with xylem towards the centre and phloem towards the outside. In roots, xylem forms a central X shape.",
+    m: "Mixing up which tissue is where. In stems, xylem is on the inside of each bundle and phloem on the outside.",
+    x: "Draw and label vascular bundles in roots, stems and leaves, and link their arrangement to support and transport.",
+    q: [["Why is xylem in the centre of a root?", "It resists the pulling forces as the plant is pushed by wind."],
+      ["What is the vein of a leaf?", "A vascular bundle, carrying water in and sugar out."]],
+  },
+};

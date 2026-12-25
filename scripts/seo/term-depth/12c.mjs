@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  omnichannel: {
+    e: "A customer browses a jacket on a retailer's app, reserves it online, tries it on in store and returns it by post, and their basket, order history and loyalty points follow them throughout.",
+    m: "Confusing omnichannel with multichannel. Multichannel means having several channels; omnichannel means they're joined up so the customer has one experience.",
+    x: "Evaluate omnichannel strategy: higher customer loyalty and data, against the cost of integrating systems and stock across channels.",
+    q: [["What is click and collect?", "Ordering online and picking up in store, a common omnichannel service."],
+      ["Why does omnichannel need shared data?", "So stock, orders and customer details are the same wherever the customer interacts."]],
+  },
+  "organisational-culture": {
+    e: "A tech start-up with flat structures, casual dress and freedom to experiment has a very different culture from a traditional bank with strict hierarchy and formal procedures.",
+    m: "Thinking culture can be changed quickly by a new mission statement. Culture is deep-rooted and changes slowly through behaviour, leadership and systems.",
+    x: "Use Handy's four cultures (power, role, task, person) or Schein's levels to analyse a case, and explain why culture affects mergers and change.",
+    q: [["What are Handy's four cultures?", "Power, role, task and person cultures."],
+      ["Why do mergers fail because of culture?", "Staff from different cultures may clash over values and ways of working."]],
+  },
+  perishability: {
+    e: "An empty seat on a flight that leaves today can never be sold again. Airlines and hotels use dynamic pricing and overbooking to reduce losses from perishability.",
+    m: "Thinking perishability only applies to food. In marketing, it's a feature of services, which can't be stored.",
+    x: "Name the characteristics of services (intangibility, inseparability, variability, perishability) and explain how firms manage demand for perishable services.",
+    q: [["How do businesses deal with perishability?", "Dynamic pricing, off-peak discounts, reservations and overbooking."],
+      ["What is yield management?", "Adjusting prices to fill capacity and maximise revenue from perishable services."]],
+  },
+  principal: {
+    e: "In agency theory, shareholders are principals and managers their agents. A loan's principal is the amount borrowed, before interest. In criminal law, the principal is the person who commits the act.",
+    m: "Mixing up principal and principle. Principal is a person or sum of money; principle is a rule or belief.",
+    x: "In business, explain the principal-agent problem and ways to reduce it, such as performance-related pay. In law, distinguish principals from accessories.",
+    q: [["What is the principal-agent problem?", "When agents act in their own interests rather than the principal's."],
+      ["Who is an accessory in criminal law?", "Someone who aids, abets, counsels or procures the principal."]],
+  },
+  "prior-knowledge": {
+    e: "A teacher starts a lesson on photosynthesis by asking what pupils know about how plants get food, then builds on and corrects their answers. An entrepreneur's experience in catering helps them spot a gap in the market.",
+    m: "Assuming prior knowledge is always accurate. Misconceptions need to be found and addressed, or they get in the way of new learning.",
+    x: "In teaching, explain how retrieval and diagnostic questions activate prior knowledge, linking to schema theory and Ausubel's work.",
+    q: [["Who said prior knowledge is the most important factor in learning?", "David Ausubel, in his 1968 book Educational Psychology: A Cognitive View."],
+      ["How can teachers check prior knowledge?", "With quizzes, questioning, concept maps or diagnostic tests."]],
+  },
+  privatisation: {
+    e: "In the 1980s, the Thatcher government privatised British Telecom, British Gas and British Airways, selling shares to the public.",
+    m: "Assuming privatisation always improves efficiency. Results vary, and private monopolies may need regulation.",
+    x: "Evaluate privatisation: competition, efficiency and investment against job losses, higher prices and loss of public control.",
+    q: [["What is nationalisation?", "Bringing private firms into state ownership."],
+      ["Why are privatised utilities regulated?", "Many are natural monopolies, so regulators like Ofwat control prices and quality."]],
+  },
+  "protected-disclosure": {
+    e: "A nurse reports to the Care Quality Commission that a ward is dangerously understaffed. Because it's a qualifying disclosure to a prescribed person, she's protected from being dismissed or treated badly for it.",
+    m: "Thinking any complaint is protected. It must be about a qualifying matter, such as danger to health or a crime, and the worker must reasonably believe it's in the public interest.",
+    x: "Explain the Public Interest Disclosure Act 1998 and who disclosures can be made to, and discuss why whistleblowing remains difficult.",
+    q: [["Which law protects whistleblowers?", "The Public Interest Disclosure Act 1998, part of the Employment Rights Act 1996."],
+      ["What is a prescribed person?", "A regulator or body listed in law to whom workers can make protected disclosures."]],
+  },
+  "public-sector": {
+    e: "NHS hospitals, state schools, the police and local councils are in the public sector, funded mainly by taxes.",
+    m: "Assuming the public sector aims to make profit. Its aims are usually providing services and meeting needs.",
+    x: "Compare the public, private and third sectors on ownership, aims and funding, and evaluate arguments about whether services are better run publicly or privately.",
+    q: [["What is the private sector?", "Businesses owned by individuals or shareholders, usually aiming for profit."],
+      ["What is the third sector?", "Charities, voluntary groups and social enterprises."]],
+  },
+  "quality-assurance": {
+    e: "A car manufacturer checks every stage of production to stop faults happening, rather than only testing finished cars. In dental radiography, regular equipment checks and audits are quality assurance.",
+    m: "Confusing quality assurance with quality control. Quality control inspects finished products; quality assurance builds quality into every stage.",
+    x: "Compare QA with QC and total quality management, and evaluate their costs and benefits.",
+    q: [["What is TQM?", "Total quality management: everyone in the organisation is responsible for quality."],
+      ["What is ISO 9001?", "An international standard for quality management systems."]],
+  },
+  "question-mark": {
+    e: "A firm launches a new plant-based snack in a fast-growing market but has a small share. In the Boston Matrix, it's a question mark that needs investment to become a star.",
+    m: "Assuming question marks are failures. They have potential in growing markets, but need investment and may fail.",
+    x: "Place products in the Boston Matrix and recommend strategies, such as invest, harvest or divest.",
+    q: [["What are the four Boston Matrix categories?", "Stars, cash cows, question marks and dogs."],
+      ["What is another name for a question mark?", "A problem child, in Boston Consulting Group's original terms."]],
+  },
+};

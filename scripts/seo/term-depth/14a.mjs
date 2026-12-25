@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "catalyst-poisoning": {
+    e: "Lead in petrol poisoned the platinum and rhodium in car catalytic converters, which is one reason leaded petrol was phased out. Sulfur impurities poison the iron catalyst in the Haber process.",
+    m: "Thinking a poison is used up like a reactant. It binds strongly to the catalyst's surface, blocking active sites so reactants can't adsorb.",
+    x: "Explain heterogeneous catalysis (adsorption, reaction, desorption) and how poisoning blocks the first step, raising costs because catalysts must be cleaned or replaced.",
+    q: [["How is catalyst poisoning prevented?", "By purifying the reactants before they reach the catalyst, for example removing sulfur from feedstock."],
+      ["Why are catalytic converters expensive to replace?", "They contain precious metals such as platinum, palladium and rhodium."]],
+  },
+  cathode: {
+    e: "In electrolysis of molten lead bromide, lead ions gain electrons at the cathode and silver-grey lead forms. In electroplating, the object to be plated is the cathode.",
+    m: "Thinking the cathode is always negative. In electrolysis it is negative, but in a battery discharging it's the positive terminal; reduction always happens there.",
+    x: "Write half-equations at the cathode, and predict products in aqueous electrolysis: hydrogen forms unless the metal is less reactive than hydrogen.",
+    q: [["What happens at the cathode?", "Reduction: positive ions gain electrons."],
+      ["Why is hydrogen often formed at the cathode in solutions?", "H⁺ ions from water are discharged instead of ions of reactive metals like sodium."]],
+  },
+  cell: {
+    e: "A Daniell cell with zinc and copper half-cells produces about 1.1 V. In a spreadsheet or notebook, a cell holds one value or block of code. A 1.5 V AA battery is a single cell.",
+    m: "Calling a single cell a battery. Strictly, a battery is two or more cells connected together.",
+    x: "In chemistry, calculate cell EMF from standard electrode potentials (E cell = E positive − E negative) and draw cell diagrams.",
+    q: [["What is the difference between a cell and a battery?", "A cell is one unit; a battery is several cells connected."],
+      ["How do fuel cells differ from batteries?", "Fuel cells keep producing electricity while fuel is supplied, rather than storing a fixed amount."]],
+  },
+  ceramic: {
+    e: "Porcelain, brick, glass and silicon carbide are ceramics. Ceramic tiles on spacecraft protect them from high temperatures on re-entry.",
+    m: "Thinking ceramics are weak. They're very strong in compression and hard, but brittle in tension.",
+    x: "Relate properties (hard, brittle, high melting point, insulating) to bonding, and compare ceramics with metals and polymers.",
+    q: [["Why are ceramics brittle?", "Their ionic or covalent bonds don't let layers slide, so cracks spread instead of the material bending."],
+      ["What are advanced ceramics used for?", "Engine parts, cutting tools, body armour, medical implants and electronics."]],
+  },
+  "chemical-shift": {
+    e: "In ¹H NMR of ethanol, the CH₃ protons appear near 1.2 ppm, the CH₂ next to oxygen near 3.7 ppm, and the OH proton at a variable position.",
+    m: "Thinking chemical shift tells you how many hydrogens there are. That's the peak area; chemical shift tells you their environment.",
+    x: "Use chemical shift tables to match peaks to environments, combined with splitting (n + 1 rule) and integration.",
+    q: [["Why is TMS used as a reference?", "It gives a single strong peak, is inert, and its protons are well shielded, at δ = 0."],
+      ["Why does oxygen increase chemical shift?", "It pulls electron density away, deshielding nearby protons."]],
+  },
+  chiral: {
+    e: "Your hands are chiral: mirror images that can't be superimposed. In chemistry, a carbon bonded to four different groups is a chiral centre, as in the amino acid alanine.",
+    m: "Marking any carbon in a molecule as a chiral centre. It must have four different groups attached, so a carbon with two identical groups is not chiral.",
+    x: "Identify chiral centres with an asterisk, draw both enantiomers, and explain how they rotate plane-polarised light in opposite directions.",
+    q: [["Why does chirality matter in drugs?", "Enantiomers can have different effects in the body, because receptors are chiral too."],
+      ["Is glycine chiral?", "No; its central carbon has two hydrogens."]],
+  },
+  "critical-point": {
+    e: "Above 31 °C and 74 atmospheres, carbon dioxide becomes a supercritical fluid used to decaffeinate coffee. In calculus, y = x² has a critical point at x = 0.",
+    m: "In maths, assuming every critical point is a maximum or minimum. Some are points of inflection.",
+    x: "In maths, find critical points by solving f′(x) = 0 and classify them. In chemistry, explain supercritical fluids from a phase diagram.",
+    q: [["What is a supercritical fluid?", "A substance above its critical temperature and pressure, with properties of both liquid and gas."],
+      ["How do you classify a critical point?", "Use the second derivative or check the sign of f′ either side."]],
+  },
+  crystallisation: {
+    e: "To get copper sulfate crystals, heat the solution to evaporate some water, then leave it to cool so crystals form. In law, a floating charge crystallises into a fixed charge when the company goes into liquidation.",
+    m: "Evaporating all the water. That gives powder and can decompose the crystals; evaporate until saturated, then cool.",
+    x: "Describe the steps of making a pure, dry salt, and in company law explain events that crystallise a floating charge.",
+    q: [["How do you know a solution is saturated?", "Crystals form on a glass rod dipped in and taken out."],
+      ["What is a floating charge?", "Security over changing assets, such as stock, which the company can still deal with until it crystallises."]],
+  },
+  "detailed-balance": {
+    e: "At equilibrium, for every molecule converting from A to B, on average one converts from B to A by the same route. In Monte Carlo simulations, the Metropolis algorithm is built to satisfy this.",
+    m: "Confusing detailed balance with overall balance. Detailed balance requires each process to balance its own reverse, not just totals.",
+    x: "Use detailed balance to explain equilibrium constants as ratios of forward and reverse rates, and in simulation explain why the Metropolis acceptance rule works.",
+    q: [["How does detailed balance link to equilibrium constants?", "At equilibrium, forward rate = reverse rate, so K = k forward ÷ k reverse."],
+      ["What is the Metropolis algorithm?", "A Monte Carlo method that accepts or rejects moves so states appear with Boltzmann probabilities."]],
+  },
+  disproportionation: {
+    e: "When chlorine reacts with cold dilute sodium hydroxide, chlorine (0) goes to chloride (−1) and chlorate(I) (+1): Cl₂ + 2NaOH → NaCl + NaClO + H₂O. That's how bleach is made.",
+    m: "Forgetting to check oxidation numbers. Disproportionation only applies if the same element in the same species goes both up and down.",
+    x: "Assign oxidation numbers to the element in reactant and products to show it both rises and falls, then write the two half-equations and combine them.",
+    q: [["What happens to copper(I) in water?", "It disproportionates into copper metal and copper(II) ions."],
+      ["What is the reverse of disproportionation?", "Comproportionation, where two oxidation states of an element form one in between."]],
+  },
+};

@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  hearsay: {
+    e: "A witness says in court: my neighbour told me she saw the defendant break the window. If offered to prove the defendant broke the window, that is hearsay, because the neighbour is not giving evidence herself. In Japanese, そうです after a verb, as in 雨が降るそうです, signals reported information: I hear it will rain.",
+    m: "Assuming hearsay is never admissible. Under the Criminal Justice Act 2003, it can be admitted under statutory exceptions, such as when a witness has died, or in the interests of justice.",
+    x: "Identify hearsay, apply the statutory exceptions in criminal and civil proceedings, and in Japanese use そうです and らしい to report what you have heard.",
+    q: [["Why is hearsay treated with caution?", "The original speaker cannot be cross-examined, so its reliability is hard to test."],
+      ["How do you say I heard that in Japanese?", "Add そうです to the plain form, as in 明日は休みだそうです."]],
+  },
+  scanning: {
+    e: "To find the price of a train ticket in a Spanish timetable, you scan for numbers with euro signs, ignoring the rest. Reading a journal article, you scan the results section for the sample size.",
+    m: "Reading every word when a question asks for one detail. Scanning saves time by looking only for keywords, numbers or names.",
+    x: "Use scanning in reading exams to locate specific answers quickly, then read closely around them to check meaning.",
+    q: [["How is scanning different from skimming?", "Scanning looks for specific details; skimming gets the general idea."],
+      ["What should I scan for?", "Keywords from the question, synonyms, numbers, dates and names."]],
+  },
+  skimming: {
+    e: "Before answering questions on a Spanish article about holidays, you read the title, first lines of paragraphs and conclusion to grasp the main points in under a minute. Students skim research papers by reading the abstract first.",
+    m: "Skimming when the question needs close reading. Skimming gives an overview, but precise answers about tone or detail need careful reading.",
+    x: "Skim a text first to understand its structure and gist, then scan or read closely as the questions require.",
+    q: [["What parts of a text should I skim?", "Titles, headings, first and last sentences of paragraphs, and any images or captions."],
+      ["When is skimming useful?", "When previewing a text, deciding if a source is relevant, or getting the gist under time pressure."]],
+  },
+  theme: {
+    e: "In thematic analysis of interviews with nurses, a theme might be feeling undervalued, built from codes such as low pay, lack of recognition and short staffing. For GCSE Japanese, themes include identity and culture, and local and global areas of interest.",
+    m: "In research, presenting a topic area or interview question as a theme. A theme captures a pattern of shared meaning, supported by data from several participants.",
+    x: "Apply Braun and Clarke's six phases of thematic analysis, from familiarisation to writing up, and illustrate themes with quotations.",
+    q: [["What are Braun and Clarke's six phases?", "Familiarisation, coding, generating themes, reviewing themes, defining and naming them, and writing up."],
+      ["How is a code different from a theme?", "A code labels a feature of the data; a theme groups codes into a wider pattern of meaning."]],
+  },
+  "assimilated-law": {
+    e: "The Working Time Regulations 1998, which implemented an EU directive, remained in UK law after Brexit as retained EU law. From 1 January 2024, they are called assimilated law and no longer have EU-style supremacy over Acts of Parliament.",
+    m: "Assuming EU-derived laws ended with Brexit. Most remain in force as assimilated law unless amended or revoked by UK legislation.",
+    x: "Explain the Retained EU Law (Revocation and Reform) Act 2023, the end of supremacy and general principles of EU law, and how courts may now depart from retained case law.",
+    q: [["What changed on 1 January 2024?", "Retained EU law was renamed assimilated law, and the principle of EU supremacy ended."],
+      ["Can courts depart from EU case law?", "Yes. The Supreme Court and certain appeal courts can depart from retained EU case law under set tests."]],
+  },
+  authority: {
+    e: "A Supreme Court decision is binding authority on lower courts, while a High Court decision from Australia is only persuasive authority. In practice, a solicitor checks that an attorney has authority under a lasting power of attorney before taking instructions.",
+    m: "Citing a source without considering its authority. A Court of Appeal case binds the High Court, but an academic article or foreign case can only persuade.",
+    x: "Rank sources by authority in the hierarchy of courts, distinguish binding from persuasive precedent, and check authority to act in client matters.",
+    q: [["What is persuasive authority?", "A source a court may consider but need not follow, such as obiter dicta or foreign decisions."],
+      ["Why check a client's authority?", "To make sure the person giving instructions is entitled to do so, avoiding acting without authority."]],
+  },
+  independence: {
+    e: "A solicitor refuses a referral fee arrangement that would pressure them to recommend a particular firm, protecting their independence. In nursing, helping a stroke patient relearn to dress supports their independence. In Jane Eyre, Jane's inheritance lets her return to Rochester as an equal.",
+    m: "In nursing, doing everything for a patient to save time. Encouraging them to do what they can maintains skills and dignity.",
+    x: "In law, explain the SRA principle of independence; in literature, analyse how texts link independence to money, gender and class.",
+    q: [["Why is independence an SRA principle?", "Clients and the public must trust that a solicitor's advice is not compromised by other interests."],
+      ["How does money relate to independence in Jane Eyre?", "Jane's inheritance gives her the freedom to choose Rochester without depending on him."]],
+  },
+  necessity: {
+    e: "In Re A (Conjoined Twins), doctors were allowed to separate twins knowing one would die, because necessity justified saving the other. In R v Dudley and Stephens, eating a cabin boy to survive at sea was not excused by necessity.",
+    m: "Assuming necessity is a defence to murder. Dudley and Stephens rejected it; Re A was an exceptional case in a medical context.",
+    x: "Explain the elements of necessity and duress of circumstances, apply case law, and in modal logic use □ to express necessity across possible worlds.",
+    q: [["How is duress of circumstances different?", "It applies where threats of death or serious injury arise from circumstances, and is recognised in cases such as R v Martin."],
+      ["What does □p mean in logic?", "That p is necessarily true: true in every accessible possible world."]],
+  },
+  oscola: {
+    e: "Under OSCOLA, a case is cited as Donoghue v Stevenson [1932] AC 562 (HL), with the case name in italics, and footnotes rather than in-text references. Statutes are cited without a full stop, as Human Rights Act 1998, s 3.",
+    m: "Mixing OSCOLA with Harvard by putting citations in brackets in the text. OSCOLA uses footnotes, minimal punctuation and a separate bibliography.",
+    x: "Reference cases, statutes, books and articles in OSCOLA format, use short forms in later footnotes, and compile a bibliography with separate tables of cases and legislation.",
+    q: [["Does OSCOLA use full stops in abbreviations?", "No. It uses minimal punctuation, so writing s 3 rather than s. 3."],
+      ["Where do citations go?", "In footnotes, marked with a superscript number in the text."]],
+  },
+  rectification: {
+    e: "Two parties agree to sell a field for 50,000 pounds, but the contract mistakenly says 5,000. A court can rectify the document to match what they agreed. In electronics, a bridge rectifier of four diodes converts AC to DC for a phone charger.",
+    m: "Thinking rectification lets a court change a bad bargain. It only corrects a document that fails to record what the parties actually agreed.",
+    x: "In law, apply the requirements for rectification for common and unilateral mistake, and for wills under s 20 Administration of Justice Act 1982; in physics, sketch half-wave and full-wave rectified outputs.",
+    q: [["What does a smoothing capacitor do?", "It reduces the ripple in rectified DC by charging and slowly discharging."],
+      ["Can wills be rectified?", "Yes, for clerical errors or failure to understand instructions, under s 20 of the 1982 Act."]],
+  },
+};

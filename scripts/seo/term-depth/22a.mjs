@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "sleep-restriction": {
+    e: "Someone with insomnia spends 9 hours in bed but sleeps only 5.5. Their therapist sets a window of 6 hours, from 12:30 am to 6:30 am. As sleep becomes more solid, the window is extended by 15 minutes a week.",
+    m: "Confusing sleep restriction therapy with simply sleeping less. It is a structured, temporary method that builds sleep drive, then gradually extends time in bed.",
+    x: "Explain how sleep restriction works within CBT-I, its effect on sleep efficiency, and why it is not suitable for people with conditions such as bipolar disorder or epilepsy.",
+    q: [["Does sleep restriction make you tired at first?", "Yes, daytime sleepiness often rises for a week or two before sleep improves."],
+      ["What is sleep efficiency?", "Time asleep divided by time in bed, usually aimed at 85% or more."]],
+  },
+  "vascular-shunt": {
+    e: "At rest, muscles receive about 15 to 20% of cardiac output; during intense exercise this can rise to over 80%, while blood flow to the gut and kidneys falls. That redistribution is the vascular shunt.",
+    m: "Saying blood vessels to muscles expand because of the heart. Local vasodilation in muscle arterioles and vasoconstriction elsewhere, controlled by the vasomotor centre, redirect flow.",
+    x: "Explain the vascular shunt mechanism with vasodilation, vasoconstriction and precapillary sphincters, and why eating just before exercise can cause problems.",
+    q: [["Why shouldn't you eat a big meal before exercise?", "Blood is diverted from the gut, so digestion slows and cramps or discomfort can occur."],
+      ["Which part of the brain controls it?", "The vasomotor centre in the medulla oblongata."]],
+  },
+  heliocentric: {
+    e: "Copernicus published his Sun-centred model in 1543. Galileo's observations of Jupiter's moons and the phases of Venus supported it, but led to his trial by the Inquisition in 1633.",
+    m: "Thinking Copernicus's model was immediately more accurate. It still used circular orbits; Kepler's elliptical orbits made the heliocentric model predict better.",
+    x: "Explain the change from the geocentric to the heliocentric model, the evidence involved, and how the scientific revolution changed views of authority and knowledge.",
+    q: [["What evidence did Galileo give?", "Moons orbiting Jupiter and the full set of phases of Venus."],
+      ["Why was the heliocentric model controversial?", "It challenged the Church's teaching and the ancient authority of Aristotle and Ptolemy."]],
+  },
+  ideology: {
+    e: "Marxists argue that the idea that anyone can succeed through hard work is ruling-class ideology: it makes inequality seem fair and natural. In history, communism and fascism were competing ideologies in interwar Europe.",
+    m: "Thinking only extreme or political views are ideologies. In sociology, everyday common-sense beliefs about family, gender or success can be ideological.",
+    x: "Use the concept to analyse texts, institutions and political movements, and compare Marxist, feminist and functionalist views of ideology.",
+    q: [["What did Marx mean by ruling-class ideology?", "Ideas that serve the interests of the ruling class while appearing natural to everyone."],
+      ["How can literature reflect ideology?", "Through which characters are rewarded, which voices are heard, and what is presented as normal."]],
+  },
+  impeachment: {
+    e: "In 1641, Parliament impeached Charles I's minister Strafford, then passed an act of attainder to execute him. In the US, Andrew Johnson, Bill Clinton and Donald Trump were impeached by the House but acquitted by the Senate.",
+    m: "Thinking impeachment means removal from office. It is the bringing of charges; removal needs a conviction, in the US by a two-thirds Senate vote.",
+    x: "Explain impeachment's role in seventeenth-century struggles between Crown and Parliament, and compare it with the US constitutional process.",
+    q: [["Has a US president been removed by impeachment?", "No. All impeached presidents were acquitted by the Senate."],
+      ["When was impeachment last used in Britain?", "Against Lord Melville in 1806."]],
+  },
+  "learning-curve": {
+    e: "Historians such as Gary Sheffield argue that the British army that won the Hundred Days in 1918 used combined arms, creeping barrages and tanks far better than the army that attacked on the Somme in 1916.",
+    m: "Treating the learning curve as a defence of every decision by generals. It argues that tactics improved, not that the costs were justified.",
+    x: "Evaluate the learning curve interpretation against the lions led by donkeys view, using evidence from battles such as the Somme, Arras, Cambrai and Amiens.",
+    q: [["What does the learning curve show in sport?", "Rapid improvement early in practice, then slower gains or plateaus."],
+      ["Who criticises the learning curve view?", "Historians who stress the scale of losses and argue that learning was slow or uneven."]],
+  },
+  "lend-lease": {
+    e: "From March 1941, the US supplied Britain and later the USSR with weapons, food, trucks and oil worth about 50 billion dollars. Britain only made its final repayment in 2006.",
+    m: "Thinking Lend-Lease meant the US was at war in March 1941. It was officially neutral until Pearl Harbor in December, though Lend-Lease ended any pretence of impartiality.",
+    x: "Assess how significant Lend-Lease was to the Allied victory and to the shift in US policy away from isolationism.",
+    q: [["Why did Roosevelt call the US the arsenal of democracy?", "Because it supplied the materials for the Allies to fight fascism."],
+      ["How did it help the USSR?", "Trucks, food and raw materials helped the Red Army advance and keep its industry running."]],
+  },
+  "line-of-argument": {
+    e: "Asked whether the Treaty of Versailles caused the Second World War, a student argues from the start that it created grievances but Hitler's aims were decisive. Every paragraph tests this judgement, and the conclusion confirms it.",
+    m: "Arguing both sides evenly and only deciding at the end. A clear judgement from the introduction lets the examiner follow and reward your reasoning.",
+    x: "State your argument in the introduction, signpost it in each paragraph's opening sentence, weigh counter-arguments, and reach a clear, justified conclusion.",
+    q: [["Can I change my mind in the essay?", "Better not. Plan first so that your argument stays consistent."],
+      ["How do I show my line of argument?", "Use topic sentences that link each point back to the question and your judgement."]],
+  },
+  quarantine: {
+    e: "In October 1962, Kennedy called his naval blockade of Cuba a quarantine, because a blockade is an act of war. On farms, new sheep are kept apart for about three weeks and treated for worms and scab before joining the flock.",
+    m: "Confusing quarantine with isolation. Quarantine separates animals or people who may have been exposed; isolation separates those known to be infected.",
+    x: "In history, explain why Kennedy chose a quarantine over an air strike; in veterinary work, design a quarantine protocol for incoming animals.",
+    q: [["Why did Kennedy call it a quarantine?", "A blockade would be an act of war under international law, and the term sounded less aggressive."],
+      ["What treatments are given during farm quarantine?", "Often anthelmintic drenches, treatments for external parasites, and testing for disease."]],
+  },
+  revisionism: {
+    e: "Conrad Russell and other revisionists argued the English Civil War was not inevitable, rejecting Whig and Marxist long-term explanations. They stressed short-term causes such as the problems of ruling three kingdoms.",
+    m: "Using revisionist to mean dishonest. In history, revisionism is a normal process of challenging accepted views; Holocaust denial is not legitimate revisionism.",
+    x: "Compare orthodox, revisionist and post-revisionist interpretations of a topic, and evaluate them using evidence.",
+    q: [["What is post-revisionism?", "Work that combines revisionist insights with renewed attention to long-term causes and ideas."],
+      ["Why do interpretations change?", "New evidence, new questions, different methods and the historian's own context."]],
+  },
+};
