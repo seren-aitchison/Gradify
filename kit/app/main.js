@@ -6,7 +6,6 @@ import { canSpeak, speak, stopSpeaking } from "../ai/voice.js";
 import { GOOGLE_MARK, OUTLOOK_MARK, APPLE_MARK } from "../ui/provider-icons.js";
 import { examSeasonLine } from "../data/compare.js";
 import { passwordFormHtml, wirePasswordForm } from "./password-form.js";
-import { heroArt } from "../ui/art.js";
 import { markNative } from "../native/bridge.js";
 markNative();   // inside the phone app: tells the page (CSS hides website-only chrome)
 import { toast as uiToast } from "../ui/feedback.js";
@@ -39,7 +38,7 @@ import { watchSavePrompt, recordSavePrompt } from "../core/save-prompt.js";
 import { takeHandoff } from "../data/handoff.js";
 captureFirstTouch();
 applyPrefs();
-import { currentSite, nameHtml, pathOf } from "../core/site.js";
+import { currentSite, nameHtml, pathOf, accentOf, accentOnLight } from "../core/site.js";
 // on a sub-site (getgradify.com/medgradify/), the app belongs to that site
 const SITE = currentSite();
 // the Pro launch offer is retired (P06, no blanket discounts): clear any copy this browser kept (kit/data/offer.js)
@@ -1796,15 +1795,14 @@ async function renderToday() {
   if (X.sn.kind === "fallow") { await renderCards(view, spineCtx(X, { reviews })); return; }
   // Gradify Intelligence: one question at most (kit/intel/state.js), and on Sunday evening the week's insight in the Compass
   const offerNow = firstRun ? null : todayOffer(X, M), sgNow = firstRun ? null : (() => { try { return todaySignals(X, M, { taken: Boolean(offerNow) }); } catch (e) { console.warn("Signals", e); return null; } })();
-  const frame = firstRun ? null : framing(Date.now(), { examIn });
   const insightNow = !firstRun && compassTime() ? insightFor(X, reviews) : null;
   // one alert above the fold, in order of what can't wait; the others are a tap away in the drawer
   const first = pickAlert(firstRun ? [] : [recoveryCardHtml(recoveryNow(X, reviews)), offerHtml(offerNow) || signalsHtml(sgNow), compassTime() ? compassCardHtml(X, reviews, insightNow) : "", sgNow?.oneThing ? oneThingHtml(M.prio?.items?.[0]) : ""]);
   view.innerHTML = `<section class="today">
-    <div class="today-head"><div><span class="kicker lo-kicker">${icon("home")}Command Centre · ${fmtDate(Date.now(), { weekday: "long", day: "numeric", month: "long" })}</span>
-      <h1>${hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"}${profile.display_name ? `, ${esc(profile.display_name)}` : ""} <span class="wave" aria-hidden="true">👋</span></h1>
-      <p class="sub lo-hello">${s.cards.length ? `${n0(s.cards.length)} flashcards across ${n0(s.docs.length)} study ${s.docs.length === 1 ? "pack" : "packs"}${mo.n ? `<span class="g-pts"> · ${mo.n} of the last ${mo.of} days</span>` : ""}.` : "Nice to have you here."}</p>${frame ? `<p class="small muted lo-frame">${esc(frame)}</p>` : ""}</div>
-      ${heroArt(firstRun ? "path" : mo.n ? "streak" : "cards", { cls: "today-art" })}</div>
+    <div class="today-head"><div><span class="kicker lo-kicker">${fmtDate(Date.now(), { weekday: "long", day: "numeric", month: "long" })}</span>
+      <h1>Today</h1>
+      <p class="sub lo-hello">${s.cards.length ? `${s.due.length ? `${n0(s.due.length)} ${s.due.length === 1 ? "card" : "cards"} due` : "Nothing due"} · ${store.mode === "cloud" ? "Synced to your account" : "Saved on this device"}` : "Add your first notes to begin."}</p></div></div>
+    ${resumeHtml(s)}
     <div class="ct-slot" data-pane="overview">${continueHtml(continueItems(contInputs(todayBlocks = ahead.filter((b) => b.day === today()))), { appPath: location.pathname })}</div>
     ${dotStripHtml(recentDays(s.byDay, reviews))}
     ${first.alert}
@@ -1842,6 +1840,15 @@ async function renderToday() {
   wireTell(view, M, apctx());
   wireNotifyAsk(view, M, apctx());
   wireBoard(view, { ...apctx(), complete, chosen: boardIds, reviewOne, startTimer, reload: boardData }, boardD);
+}
+
+// Today's one action: the topic with the most cards due, by name
+function resumeHtml(s) {
+  if (!s.due.length) return "";
+  const due = new Map();
+  for (const c of s.due) { const k = `${c.document_id}|${c.topic || "Cards"}`; due.set(k, (due.get(k) || 0) + 1); }
+  const top = [...due].sort((a, b) => b[1] - a[1])[0][0], t = s.topics.find((x) => x.key === top);
+  return `<a class="td-go" href="${t ? studyHref(t.key) : "#/study"}"><span>${t ? `Resume · ${esc(t.topic)}` : "Review what's due"}</span><span aria-hidden="true">→</span></a>`;
 }
 
 // ---------- LifeOS: across every Gradify site ----------
@@ -2873,9 +2880,11 @@ async function start() {
     if (profile.goal && profile.site !== fromSite) { profile = await store.saveProfile({ site: fromSite }); toast(`Switched to ${esc(fromSite)}.`); }
     history.replaceState(null, "", location.pathname + location.hash);
   }
-  // a sub-site's own name and icon in the top bar
+  // a sub-site's own name, icon and colour: its assigned accent, not Gradify's (kit/styles/base.css)
   if (SITE) {
-    const s = siteOf(SITE), brand = $(".brand");
+    const s = siteOf(SITE), brand = $(".brand"), root = document.documentElement;
+    root.setAttribute("data-site", SITE);
+    root.style.setProperty("--site-l", accentOnLight(s)); root.style.setProperty("--site-d", accentOf(s));
     if (brand) brand.innerHTML = `<span class="icon" style="--c:#${s.c};--tile:${tile(s.c)};--ink:${ink(s.c)}">${icon(s.i)}</span>${nameHtml(s)}`;
     document.title = SITE;
   }

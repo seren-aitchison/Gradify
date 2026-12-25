@@ -59,6 +59,8 @@ const minuteNow = () => { const d = new Date(); return d.getHours() * 60 + d.get
 // Only important things interrupt then
 const studying = () => /#\/(lesson|study|review|target|tools\/quiz|tools\/cards\/[^/]+\/review)/.test(location.hash) || document.documentElement.classList.contains("co-reading") || document.documentElement.dataset.aFocus === "on" || document.documentElement.classList.contains("life-focus"); // Life Focus: only while a session is open
 function maybePop(it) {
+  // cards due are already on Today and behind the bell: they never float over the screen
+  if (it.kind === "due") return;
   // points, levels and Momentum hidden (the reading panel): achievements wait quietly in the centre, never pop up
   if (it.kind === "progress" && document.documentElement.dataset.aGame === "hide") return;
   const s = inboxSettings(), rec = read();

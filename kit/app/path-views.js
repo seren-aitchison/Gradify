@@ -37,7 +37,7 @@ export function nodeHtml(nd, i, p, docId) {
   return `<li class="pm-node pm-is-${nd.state}">
     <button type="button" class="pm-head" aria-expanded="${open}" aria-controls="${pid}"><span class="pm-dot" style="--p:${nd.pct}" aria-hidden="true">${nd.state === "done" ? icon("check") : nd.state === "current" ? icon("play") : i + 1}</span><span class="pm-t">${esc(nd.topic)}<span class="sr-only">, ${STATE_WORDS[nd.state]}</span></span></button>
     <div class="pm-body" id="${pid}"><div class="pm-inner">
-      <div class="pm-acts"><a class="btn btn-primary pp-btn" href="#/study/t:${key}">Drill this topic</a><a class="btn btn-ghost pp-btn" href="#/topic/${key}">Open topic</a><a class="btn btn-ghost pp-btn" href="#/sheet/${encodeURIComponent(docId)}">Study sheet</a></div>
+      <div class="pm-acts"><a class="btn btn-primary pp-btn" href="#/study/t:${key}">Drill</a><a class="btn btn-ghost pp-btn" href="#/topic/${key}">Open topic</a><a class="btn btn-ghost pp-btn" href="#/sheet/${encodeURIComponent(docId)}">Study sheet</a></div>
       <details class="pm-more"><summary>Details</summary><dl><div><dt>Mastery</dt><dd>${nd.pct}%</dd></div><div><dt>Cards</dt><dd>${nd.cards}</dd></div><div><dt>Level</dt><dd>${esc(LEVELS[p?.level]?.label || "Not started")}</dd></div><div><dt>Last practised</dt><dd>${seen}</dd></div></dl></details>
     </div></div></li>`;
 }
