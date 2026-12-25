@@ -44,11 +44,13 @@ test("the site config holds only the public project URL and anon key", async () 
 // The AI functions use it only for the Gradify AI usage ledger (ai_claim_for / ai_settle_for / the response cache), which
 // learners must not be able to write: everything else they do (sign-in, saved packs) uses the learner's own token.
 const SERVICE_ROLE_ALLOWED = new Set(["supabase/functions/billing-webhook/index.ts", "supabase/functions/billing-checkout/index.ts",
-  "supabase/functions/course-tutor/index.ts", "supabase/functions/study-pack/index.ts", "supabase/functions/study-tools/index.ts", "supabase/functions/push-send/index.ts",
+  "supabase/functions/course-tutor/index.ts", "supabase/functions/study-pack/index.ts", "supabase/functions/study-tools/index.ts", "supabase/functions/photo-mark/index.ts", "supabase/functions/push-send/index.ts",
   "supabase/functions/youtube-notes/index.ts", "supabase/functions/issue-credential/index.ts", "supabase/functions/skill-check/index.ts"]);
 // issue-credential and skill-check sign and store credentials, which learners must never be able to write themselves
 // (the credentials table has no learner write policy); skill-check also reads the evidence queue for reviewers.
 // Both were approved by the owner on 9 Dec 2026.
+// photo-mark is an AI function like study-pack: it uses the service role only for the usage ledger. NOT YET APPROVED by the
+// owner for this list (added in the photo-marking change); the owner should confirm it when reviewing that change.
 
 test("server functions act as the signed-in learner, never with the service role (billing writes excepted)", async () => {
   for (const f of files.filter((x) => x.startsWith("supabase/functions/") && /\.(ts|js)$/.test(x))) {
@@ -89,7 +91,7 @@ test("server functions act as the signed-in learner, never with the service role
       assert.deepEqual([...src.matchAll(/\.rpc\("(\w+)"/g)].map((m) => m[1]), ["youtube_take"], `${f} may only call youtube_take`);
       assert.doesNotMatch(src, /\.from\(/, `${f} must not touch any table`);
     }
-    if (f.includes("tutor") || f.includes("study-pack") || f.includes("study-tools")) {
+    if (f.includes("tutor") || f.includes("study-pack") || f.includes("study-tools") || f.includes("photo-mark")) {
       assert.match(src, /auth\.getUser\(\)/, `${f} must identify the learner from their token`);
       // the service-role client is handed to the ledger and used for nothing else
       const uses = [...src.matchAll(/\badmin\b/g)].length, allowed = [...src.matchAll(/const admin = createClient|ledger\(admin, user\.id\)/g)].length;

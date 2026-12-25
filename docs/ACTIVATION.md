@@ -304,3 +304,6 @@ To open it, in this order, each needing the owner's approval:
 5. Set `INSTITUTIONS_ON = true` in `kit/institutions/flag.js` (this shows `admin.html`, the `#/work` screen and the Work card), and rebuild.
 
 Decisions for the owner: whether an institution keeps an audit copy after a person switches access off or leaves (built as: it doesn't, the row reads "Access withdrawn"); whether completion needs an institution co-signature (then the record could be graded `partner`; today it is `self`, recorded by the person); how invitations reach people (the in-app card exists, a push notification needs the push-send function wired to `my_work()`).
+
+## Photo marking (built, off)
+Needs the `photo-mark` function deployed, the secret `GRADIFY_PHOTO_MARK=on`, and `PHOTO_MARK_LIVE = true` in `kit/ai/flags.js`. No migration: it counts as an AI tutor use. Costs start only when both switches are on. Full steps, and the check on real handwriting to do first: `docs/PHOTO-MARKING.md`. Deploy it in the same batch as `push-send` and `issue-credential`.
