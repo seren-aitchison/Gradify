@@ -56,6 +56,14 @@ export async function journeySummary({ store = null, now = Date.now() } = {}) {
     readyToClaim: Q.filter((q) => q.done && !q.paid).length, nextAchievement: (() => { const a = nextAchievement(achievements(s)); return a && { name: a.name, d: a.d, n: a.n, of: a.of }; })() };
 }
 
+/** Every milestone with its progress, and when it was unlocked where the Journey has recorded that (for Me). */
+export async function milestones({ store = null } = {}) {
+  store = await resolveStore(store);
+  const [courses, extra] = await Promise.all([loadCourses(store), outsideActivity(store)]);
+  const game = read(GAME_KEY) || {};
+  return achievements(gameState(courses, game, { extra })).map((a) => ({ ...a, at: game.paid?.[a.key]?.t || null }));
+}
+
 // store: the learner's store, when the page already has one (the LifeOS app); otherwise this device's, or the account's
 // dotsEl: where Your year in Gradify goes when the page has its own place for it (the app's Progress, first tab)
 export async function mountJourney(root, { embedded = false, store = null, dotsEl = null } = {}) {

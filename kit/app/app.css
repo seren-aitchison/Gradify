@@ -3408,3 +3408,36 @@ html[data-life-calm="1"] :is(.lg-glass, .lg-page .panel, .life-page .panel){-web
 /* on a phone the deck's one header replaces the breadcrumb row and the section's screens */
 @media (max-width: 1099px) { :root body.app-body:has(.pm-deck) :is(.lo-crumbs, .sec-screens) { display: none; } }
 @media (min-width: 1100px) { .pm .pm-top { top: 64px; } }
+
+/* ---------- Me: who, three figures, milestones ---------- */
+.me-head { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+.me-av { flex: none; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; border: 1px solid var(--border-subtle); background: var(--bg-well); font: 600 22px var(--sans); }
+.me-av svg { width: 24px; height: 24px; stroke-width: 1.5px; }
+.me-head div { min-width: 0; }
+:root:not(#gl) .hub .me-head h1 { margin: 0; font-size: 26px; overflow-wrap: anywhere; }
+.me-head a { display: inline-flex; align-items: center; min-height: 32px; color: var(--ink-muted); font: 500 13px var(--mono); text-decoration: none; }
+.me-mile { margin: 14px 0; padding: 14px; border: 1px solid var(--border-hairline); border-radius: 18px; background: var(--bg-surface); }
+.me-mile > header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+:root:not(#gl) .me-mile h2 { margin: 0; font-size: 17px; }
+.me-mile header p { margin: 2px 0 0; font: 500 12px var(--mono); font-variant-numeric: tabular-nums; color: var(--ink-muted); }
+.me-seg { display: flex; padding: 3px; border: 1px solid var(--border-hairline); border-radius: 999px; background: var(--bg-well); }
+:root:not(#gl) .me-seg button { position: relative; min-height: 32px; padding: 0 14px; border: 0; border-radius: 999px; background: none; color: var(--ink-muted); font: 600 13px var(--sans); cursor: pointer; }
+:root:not(#gl) .me-seg button::after { content: ""; position: absolute; inset: -6px 0; }
+:root:not(#gl) .me-seg button[aria-pressed="true"] { background: var(--bg-surface); color: var(--ink-primary); box-shadow: 0 0 0 1px var(--border-subtle); }
+.me-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 8px; list-style: none; margin: 14px 0 8px; padding: 0; }
+.me-badge { display: grid; justify-items: center; align-content: start; gap: 5px; min-width: 0; text-align: center; }
+.me-badge b { font-size: 12.5px; line-height: 1.3; overflow-wrap: anywhere; }
+.me-badge small { display: inline-flex; align-items: center; gap: 4px; font: 500 11px var(--mono); font-variant-numeric: tabular-nums; color: var(--ink-muted); }
+.me-badge small svg { width: 11px; height: 11px; }
+.me-mark { --tier: #6d6aff; display: grid; place-items: center; width: 68px; height: 68px; border-radius: 20px; font: 600 18px var(--mono); }
+.me-mark svg { width: 26px; height: 26px; stroke-width: 1.5px; }
+.is-earned .me-mark { border: 2px solid var(--tier); background: color-mix(in srgb, var(--tier) 12%, var(--bg-surface)); color: var(--ink-primary); box-shadow: inset 0 0 0 4px var(--bg-surface), inset 0 0 0 5px color-mix(in srgb, var(--tier) 55%, transparent); }
+.is-locked .me-mark { border: 1px solid var(--border-hairline); background: var(--bg-well); color: var(--ink-muted); }
+.is-locked b { color: var(--ink-muted); font-weight: 500; }
+.me-bar { width: 44px; height: 3px; border-radius: 2px; overflow: hidden; background: var(--border-subtle); }
+.me-bar i { display: block; height: 100%; background: var(--ink-primary); }
+.me-more { display: block; width: 100%; min-height: var(--tap); border: 0; background: none; color: var(--ink-primary); font: 600 13px var(--sans); cursor: pointer; }
+.me-more[hidden] { display: none; }
+:root:not(#gl) .hub .me-mile .td-dots { margin: 6px 0 0; padding-top: 6px; border: 0; border-top: 1px solid var(--border-hairline); }
+@media (min-width: 700px) { .me-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+

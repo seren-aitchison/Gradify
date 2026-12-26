@@ -44,3 +44,11 @@ test("mastery and mock exams", () => {
   assert.ok(s.mastered >= 1 && badge("understood", s) && !badge("solid", s));
   assert.equal(understandingStats([], { mocks: { gcse: [{ pass: false }, { pass: true }], whole: [{ pass: false }] } }).mocks, 1);
 });
+
+test("Me's badges: earned first, then the closest; a date only when one was recorded", async () => {
+  const { badgeHtml, byNearest } = await import("../kit/app/me-views.js");
+  const list = [{ name: "Far", d: "d", of: 100, n: 1, done: false }, { name: "Near", d: "d", of: 10, n: 9, done: false }, { name: "Got <it>", d: "d", of: 1, n: 1, done: true, icon: "award", at: null }];
+  assert.deepEqual(byNearest(list).map((a) => a.name), ["Got <it>", "Near", "Far"]);
+  assert.match(badgeHtml(list[2]), /is-earned[\s\S]*Got &lt;it&gt;[\s\S]*<small>Earned<\/small>/);
+  assert.match(badgeHtml(list[1]), /is-locked[\s\S]*9 \/ 10[\s\S]*width:90%/);
+});

@@ -22,8 +22,8 @@ class GradifyViewController: CAPBridgeViewController {
     }
 }
 
-/// Tells the Home Screen widget how many cards are due: the page calls GradifyWidget.setDue({ count }), this writes it into the
-/// shared App Group and asks WidgetKit to redraw. Nothing else is shared with the widget.
+/// Feeds the Home Screen widget: the page calls GradifyWidget.setDue({ count, next, nextDue, mastery }), this writes them
+/// into the shared App Group and asks WidgetKit to redraw. Nothing else is shared with the widget.
 @objc(GradifyWidgetPlugin)
 public class GradifyWidgetPlugin: CAPPlugin, CAPBridgedPlugin {
     public let identifier = "GradifyWidgetPlugin"
@@ -33,6 +33,10 @@ public class GradifyWidgetPlugin: CAPPlugin, CAPBridgedPlugin {
     @objc func setDue(_ call: CAPPluginCall) {
         let defaults = UserDefaults(suiteName: "group.com.getgradify.app")
         defaults?.set(max(0, call.getInt("count") ?? 0), forKey: "due")
+        // left out means there is none, so last time's is cleared rather than left on the Home Screen
+        if let next = call.getString("next") { defaults?.set(next, forKey: "next") } else { defaults?.removeObject(forKey: "next") }
+        defaults?.set(max(0, call.getInt("nextDue") ?? 0), forKey: "nextDue")
+        if let mastery = call.getInt("mastery") { defaults?.set(mastery, forKey: "mastery") } else { defaults?.removeObject(forKey: "mastery") }
         defaults?.set(Date().timeIntervalSince1970, forKey: "updated")
         WidgetCenter.shared.reloadAllTimelines()
         call.resolve()

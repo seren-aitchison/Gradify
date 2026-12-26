@@ -1804,6 +1804,10 @@ async function renderToday() {
   const insightNow = !firstRun && compassTime() ? insightFor(X, reviews) : null;
   // one alert above the fold, in order of what can't wait; the others are a tap away in the drawer
   const first = pickAlert(firstRun ? [] : [recoveryCardHtml(recoveryNow(X, reviews)), offerHtml(offerNow) || signalsHtml(sgNow), compassTime() ? compassCardHtml(X, reviews, insightNow) : "", sgNow?.oneThing ? oneThingHtml(M.prio?.items?.[0]) : ""]);
+  // the Home Screen widget (kit/native/widget.js; does nothing outside the iPhone app): everything due, what's next, mastery
+  const widgetTop = dueByTopic(s)[0];
+  pushDue(s.due.length + courses.reduce((a, c) => a + (c.dueCards || 0) + (c.revisit || 0), 0), undefined,
+    { next: widgetTop?.t?.topic, nextDue: widgetTop?.n, mastery: s.cards.length ? Math.round(shareMastered(s.topics) * 100) : null });
   view.innerHTML = `<section class="today">
     ${todayHeadHtml(s, reviews)}
     ${resumeHtml(s)}
@@ -1915,23 +1919,6 @@ function proCard(sub) {
     <h3>Let Gradify run your studying</h3>
     <p class="sub">Smart Plan autopilot, readiness forecasts, exam preparation, calendar sync and every device${PLUS_ON_SALE ? "" : ". Until Pro opens, everything on Gradify is free"}.</p>
     <a class="btn btn-ghost lg btn-sm" href="${PRICING}"><span>See plans</span></a></article>`;
-}
-
-// everything waiting for review today, wherever it lives: course flashcards and questions, and decks from notes
-function dueHtml(s, courses) {
-  const rows = [
-    ...courses.filter((c) => c.dueCards || c.revisit).map((c) => ({ label: c.name, site: c.site, n: (c.dueCards || 0) + (c.revisit || 0), what: [c.dueCards ? `${c.dueCards} flashcard${c.dueCards === 1 ? "" : "s"}` : "", c.revisit ? `${c.revisit} question${c.revisit === 1 ? "" : "s"}` : ""].filter(Boolean).join(" · "), href: c.href ? `${c.href}#/review` : "#/learning" })),
-    ...(s.due.length ? [{ label: "Your notes", site: "Library", n: s.due.length, what: `${s.due.length} flashcard${s.due.length === 1 ? "" : "s"}`, href: "#/study" }] : []),
-  ].sort((a, b) => b.n - a.n);
-  const total = rows.reduce((a, r) => a + r.n, 0);
-  pushDue(total);   // the Home Screen widget shows this number (kit/native/widget.js; does nothing outside the iPhone app)
-  // today's ring: reviews done out of done plus still waiting. It only fills, then it is full.
-  const done = s.doneToday || 0, share = done + total ? done / (done + total) : 0;
-  const ring = done + total ? `<div class="lo-ring" role="img" aria-label="${done} of ${done + total} reviews done today"><svg width="72" height="72" viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="30" fill="none" stroke="var(--line-strong)" stroke-width="7"/><circle cx="36" cy="36" r="30" fill="none" stroke="var(--g-accent, #4f6bff)" stroke-width="7" stroke-linecap="round" stroke-dasharray="${(188.5 * share).toFixed(1)} 188.5" transform="rotate(-90 36 36)"/></svg><b>${Math.round(share * 100)}%</b></div>` : "";
-  return `<article class="panel glass lo-due"><div class="panel-head"><h3>Due for review</h3><span class="pill-dark">${total ? `${total} today` : "all clear"}</span></div>${ring}
-    ${rows.length ? `<ul class="lo-courses">${rows.slice(0, 5).map((r) => `<li><a href="${esc(r.href)}"><span><b>${esc(r.label)}</b><em>${esc(r.what)}</em></span><span></span><em>Review</em></a></li>`).join("")}</ul><p class="sub">Reviewing just before you'd forget is what makes learning last.</p>`
-      : `<p class="sub">Nothing is due anywhere. Reviews appear here as flashcards and questions come back round.</p>`}
-  </article>`;
 }
 
 // ---------- Goals ----------
