@@ -25,8 +25,11 @@ test("a sheet uses only real cards, in order, and counts honestly", () => {
 });
 
 import { readFile } from "node:fs/promises";
-test("today's ring only fills: no miss, no red", async () => {
+test("today's rings only fill: no miss, no red", async () => {
   const m = await readFile(new URL("../kit/app/main.js", import.meta.url), "utf8");
-  const i = m.indexOf("today's ring:"); const chunk = m.slice(i, i + 1200);
-  assert.match(chunk, /done \+ total/); assert.doesNotMatch(chunk, /red|miss|behind|streak/i);
+  const i = m.indexOf("function todayHeadHtml("); assert.ok(i > 0);
+  const head = m.slice(i, m.indexOf("\n}\n", i));
+  assert.match(head, /ringHtml\(share\)/); assert.doesNotMatch(head, /\bred\b|miss|behind|streak/i);
+  const { ringHtml } = await import("../kit/app/today-focus.js");
+  for (const share of [-1, 0, 0.4, 1, 2]) assert.doesNotMatch(ringHtml(share), /\bred\b|miss|behind|streak/i);
 });
