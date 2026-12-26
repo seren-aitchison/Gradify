@@ -24,6 +24,6 @@ test("this week runs Monday to Sunday, marks today and the days with study", () 
   assert.deepEqual(days.filter((d) => d.active).map((d) => d.date), [22]);
 });
 test("a status pill always says its state in words", () => {
-  for (const [state, word] of [["done", "Done"], ["progress", "In progress"], ["due", "Due"], ["locked", "Locked"], ["review", "Review"]]) assert.match(pill(state), new RegExp(`st-${state}.*${word}`));
+  for (const [state, word] of [["done", "Done"], ["progress", "In progress"], ["due", "Due"], ["upcoming", "Upcoming"], ["review", "Review"]]) assert.match(pill(state), new RegExp(`st-${state}.*${word}`));
   assert.equal(pill(""), "");
 });

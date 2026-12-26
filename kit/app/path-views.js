@@ -1,6 +1,6 @@
 // Study path (#/path, #/path/<deck id>): the decks as tracks, and a deck's topics on one vertical rail, filtered by
-// state. A topic opens in place (one at a time) with what to do there. "Locked" marks what comes later; every topic
-// still opens. Built from the learner's own cards (kit/learning/pathmap.js).
+// state. A topic opens in place (one at a time) with what to do there. "Upcoming" marks what comes later; every topic
+// opens. Built from the learner's own cards (kit/learning/pathmap.js).
 import { pill, ringHtml } from "./today-focus.js";
 import { esc } from "../core/text.js";
 import { wireChipbar } from "../ui/disclosure.js";
@@ -34,15 +34,15 @@ export async function renderPath(view, ctx, arg) {
   wireFilter(view.querySelector(".pm-deck"));
 }
 
-const FILTERS = [["all", "All"], ["active", "Active"], ["completed", "Completed"], ["locked", "Locked"]];
-const GROUP = { done: "completed", current: "active", next: "locked" };
+const FILTERS = [["all", "All"], ["active", "Active"], ["completed", "Completed"], ["upcoming", "Upcoming"]];
+const GROUP = { done: "completed", current: "active", next: "upcoming" };
 const STATE_WORDS = { done: "done", current: "in progress", next: "upcoming" };
 /** one topic: its mark, title and figures, and where it stands; opened, what to do there */
 export function nodeHtml(nd, i, p, docId) {
   const open = nd.state === "current", key = encodeURIComponent(nd.key), pid = `pm-n${i}`;
   const seen = p?.lastSeen ? new Date(p.lastSeen).toLocaleDateString("en-GB", { day: "numeric", month: "short" }) : "Not yet";
-  const tag = nd.state === "done" ? (p?.due > 0 ? "review" : "done") : nd.state === "current" ? "progress" : p?.due > 0 ? "due" : "locked";
-  const mark = nd.state === "done" ? icon("check") : nd.state === "current" ? ringHtml(nd.pct / 100) : icon("lock");
+  const tag = nd.state === "done" ? (p?.due > 0 ? "review" : "done") : nd.state === "current" ? "progress" : p?.due > 0 ? "due" : "upcoming";
+  const mark = nd.state === "done" ? icon("check") : nd.state === "current" ? ringHtml(nd.pct / 100) : "";
   return `<li class="pm-node pm-is-${nd.state}" data-group="${GROUP[nd.state]}">
     <button type="button" class="pm-head" aria-expanded="${open}" aria-controls="${pid}"><span class="pm-ic" aria-hidden="true">${icon("layers")}</span><span class="pm-txt"><span class="pm-t">${esc(nd.topic)}<span class="sr-only">, ${STATE_WORDS[nd.state]}</span></span><span class="pm-sub"><span>${nd.cards} ${nd.cards === 1 ? "card" : "cards"} · ${nd.pct}%</span>${pill(tag)}</span></span><span class="pm-mark" aria-hidden="true">${mark}</span></button>
     <div class="pm-body" id="${pid}"><div class="pm-inner">

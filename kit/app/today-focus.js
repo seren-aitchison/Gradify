@@ -19,7 +19,7 @@ export function pickAlert(candidates = []) {
   return { alert: at < 0 ? "" : candidates[at], rest: candidates.filter((c, i) => i !== at && String(c || "").trim()).join("\n") };
 }
 
-const STATES = { done: ["check", "Done"], progress: ["play", "In progress"], due: ["clock", "Due"], locked: ["lock", "Locked"], review: ["layers", "Review"] };
+const STATES = { done: ["check", "Done"], progress: ["play", "In progress"], due: ["clock", "Due"], upcoming: ["route", "Upcoming"], review: ["layers", "Review"] };
 /** a status pill: an icon and a word, so the state never rests on colour alone */
 export function pill(state) {
   const [ic, word] = STATES[state] || [];

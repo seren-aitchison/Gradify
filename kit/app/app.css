@@ -3333,7 +3333,7 @@ html[data-life-calm="1"] :is(.lg-glass, .lg-page .panel, .life-page .panel){-web
 .st-progress { --c: light-dark(#0a5f8a, #6fd3ff); }
 .st-due { --c: light-dark(#8a4b00, #ffc46b); }
 .st-review { --c: light-dark(#6b2fb5, #c9a7ff); }
-.st-locked { --c: var(--ink-muted); }
+.st-upcoming { --c: var(--ink-muted); }
 :root:not(#gl) .hub .td-dots { margin: 0 0 14px; }
 :root:not(#gl) .hub .td-dots i { flex: 0 0 6px; width: 6px; height: 6px; min-width: 0; }
 :root:not(#gl) .hub .td-dots > span { gap: 6px; }
@@ -3440,4 +3440,5 @@ html[data-life-calm="1"] :is(.lg-glass, .lg-page .panel, .life-page .panel){-web
 .me-more[hidden] { display: none; }
 :root:not(#gl) .hub .me-mile .td-dots { margin: 6px 0 0; padding-top: 6px; border: 0; border-top: 1px solid var(--border-hairline); }
 @media (min-width: 700px) { .me-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-
+/* an upcoming topic: an empty dashed circle, waiting to fill */
+.pm .pm-is-next .pm-mark { width: 26px; height: 26px; margin: 0 2px; border: 1.5px dashed var(--border-subtle); }
