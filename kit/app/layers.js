@@ -1,7 +1,8 @@
 // "Your Gradify": the layers, as a stack of cards that springs out of the G button beside the tab bar, over the page
-// blurred. The layers, their colours and how each is earned are the card registry's (kit/cards/registry.js); the
+// dimmed, laid out like a phone's wallet. The layers, their colours and how each is earned are the card registry's (kit/cards/registry.js); the
 // Wallet joins them. Each card's edge carries one real figure, so the stack reads as a dashboard. Tap or drag to bring
-// a card forward, tap the front one's button to go there. Layers not earned yet wait in one folded deck at the back.
+// a card forward, tap the front one's button to go there. Each card is its layer's colour as a metal card, with white
+// or black writing, whichever reads better on it.
 import { cardById } from "../cards/registry.js";
 import { icon } from "../core/icons.js";
 import { haptic } from "../core/haptics.js";
@@ -15,8 +16,8 @@ const ABOUT = {
 };
 const HOME = { learn: "#/today", habits: "#/habits", fitness: "#/fitness", wellbeing: "#/wellbeing", life_admin: "#/admin", wallet: "#/wallet" };
 const WALLET = { id: "wallet", name: "Wallet", icon: "wallet", colour: "#e5307a", status: "active" };
-// back to front: what's ready to add, then what's on; the primary card is nearest the thumb
-const RANK = { available: 0, active: 1 };
+// back to front: not yet open, not yet earned, ready to add, on; the primary card is nearest the thumb
+const RANK = { coming_soon: 0, locked: 1, available: 2, active: 3 };
 const calm = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 /** "Resume · Membrane transport" and each shorter way to say it, ending at a whole word: the chip takes the first that fits. */
 export function shorter(label) {
@@ -42,6 +43,30 @@ export function metricOf(id, x) {
   return null;
 }
 
+const rgb = (hex) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+const hex = (c) => `#${c.map((v) => Math.round(v).toString(16).padStart(2, "0")).join("")}`;
+const mix = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t);
+const lum = (c) => c.map((v) => { const s = v / 255; return s <= 0.04045 ? s / 12.92 : ((s + 0.055) / 1.055) ** 2.4; }).reduce((t, v, i) => t + v * [0.2126, 0.7152, 0.0722][i], 0);
+export const contrast = (a, b) => { const [hi, lo] = [lum(rgb(a)), lum(rgb(b))].sort((p, q) => q - p); return (hi + 0.05) / (lo + 0.05); };
+/** A pale colour made solid: the same hue, no lighter than a mid tone, a little richer. */
+function solid(c) {
+  const [r, g, b] = c.map((v) => v / 255), max = Math.max(r, g, b), min = Math.min(r, g, b), d = max - min;
+  const h = !d ? 0 : max === r ? ((g - b) / d + 6) % 6 : max === g ? (b - r) / d + 2 : (r - g) / d + 4;
+  const l = Math.min((max + min) / 2, 0.56), s = d ? Math.min(1, (d / (1 - Math.abs(max + min - 1))) * 1.12) : 0;
+  const k = s * Math.min(l, 1 - l);
+  return [0, 8, 4].map((n) => { const a = (n + h * 2) % 12; return 255 * (l - k * Math.max(-1, Math.min(a - 3, 9 - a, 1))); });
+}
+/** The metal of one card: its writing (white or black, whichever contrasts better) and the three tones of its sheen,
+ *  each kept far enough from the writing to read. */
+export function metal(colour) {
+  let base = solid(rgb(/^#[0-9a-f]{6}$/i.test(colour) ? colour : "#64748b"));
+  const ink = contrast(hex(base), "#ffffff") >= contrast(hex(base), "#000000") ? "#ffffff" : "#000000";
+  const away = ink === "#ffffff" ? [0, 0, 0] : [255, 255, 255];
+  while (contrast(hex(base), ink) < 6.4) base = mix(base, away, 0.04);
+  return { ink, hi: hex(mix(base, [255, 255, 255], 0.14)), base: hex(base), lo: hex(mix(base, [0, 0, 0], ink === "#ffffff" ? 0.3 : 0.12)) };
+}
+const paint = (colour) => { const m = metal(colour); return `--card-ink: ${m.ink}; --hi: ${m.hi}; --base: ${m.base}; --lo: ${m.lo}`; };
+
 /** A damped spring (stiffness 320, damping 26) as a CSS easing; a close curve where linear() isn't known. */
 export function springEasing(k = 320, c = 26, seconds = 0.5) {
   const w = Math.sqrt(k), z = c / (2 * w), wd = w * Math.sqrt(1 - z * z);
@@ -58,7 +83,7 @@ export async function openLayers(button, load) {
   d.className = "gl";
   d.setAttribute("aria-label", "Your Gradify");
   d.innerHTML = `<div class="gl-blur"></div>
-    <div class="gl-head"><span class="gl-mark" aria-hidden="true">${button.innerHTML}</span><h2>Your Gradify</h2></div>
+    <div class="gl-head"><h2>Your Gradify</h2></div>
     <div class="gl-stack">${'<div class="gl-skel"></div>'.repeat(3)}<div class="gl-skel is-front"></div></div>
     <button type="button" class="gl-close" aria-label="Close"><span class="gl-g" aria-hidden="true">${button.innerHTML}</span><span class="gl-x" aria-hidden="true">${icon("x")}</span></button>`;
   document.body.append(d);
@@ -97,10 +122,11 @@ export async function openLayers(button, load) {
     haptic("start");
     const r = card.getBoundingClientRect(), hero = document.createElement("div");
     hero.className = "gl-hero";
-    hero.style.cssText = `--tile: ${card.style.getPropertyValue("--tile")}`;
+    hero.style.cssText = card.style.cssText;
+    hero.style.marginTop = "0";
     hero.innerHTML = `<b>${esc(card.querySelector(".gl-top b").textContent)}</b>`;
     d.append(hero);
-    await hero.animate([{ top: `${r.top}px`, left: `${r.left}px`, width: `${r.width}px`, height: `${r.height}px`, borderRadius: "20px" }, { top: "0px", left: "0px", width: "100%", height: "100%", borderRadius: "0px" }], { duration: 420, easing: spring(), fill: "forwards" }).finished.catch(() => {});
+    await hero.animate([{ top: `${r.top}px`, left: `${r.left}px`, width: `${r.width}px`, height: `${r.height}px`, borderRadius: "14px" }, { top: "0px", left: "0px", width: "100%", height: "100%", borderRadius: "0px" }], { duration: 420, easing: spring(), fill: "forwards" }).finished.catch(() => {});
     document.body.append(hero);
     d.close(); d.remove();
     button.setAttribute("aria-expanded", "false");
@@ -119,17 +145,14 @@ export async function openLayers(button, load) {
   const { x } = data;
   const colour = (c) => x.learner.studio?.cards?.[c.id]?.colour || c.colour;
   const all = [...x.states.filter((c) => c.status !== "hidden"), WALLET].map((c) => ({ ...c, colour: colour(c) }));
-  const cards = all.filter((c) => c.status in RANK).sort((a, b) => (a.id === x.primary) - (b.id === x.primary) || RANK[a.status] - RANK[b.status]);
-  const later = all.filter((c) => !(c.status in RANK));
+  const cards = all.sort((a, b) => (a.id === x.primary) - (b.id === x.primary) || RANK[a.status] - RANK[b.status]);
 
   const edge = (c) => metricOf(c.id, x) ?? (c.status === "available" ? "Add" : c.status === "coming_soon" ? "Soon" : c.status === "locked" ? "Later" : "");
-  const cardHtml = (c) => `<section class="gl-card st-${c.status}" data-id="${c.id}" style="--tile:${esc(c.colour)}">
+  const cardHtml = (c) => `<section class="gl-card st-${c.status}" data-id="${c.id}" style="${paint(c.colour)}">
     <button type="button" class="gl-top" aria-expanded="false"><span class="gl-badge" aria-hidden="true">${icon(c.icon)}</span><b>${esc(c.name)}</b><span class="gl-metric">${esc(c.status === "available" ? "Add" : edge(c))}</span></button>
     <div class="gl-body" hidden></div></section>`;
-  stack.innerHTML = `${later.length ? `<button type="button" class="gl-deck" aria-expanded="false" aria-label="${later.length} layers for later: ${esc(later.map((c) => c.name).join(", "))}">${later.map((c) => `<i style="--tile:${esc(c.colour)}"></i>`).join("")}<span>${later.length} for later</span></button>` : ""}${cards.map(cardHtml).join("")}`;
+  stack.innerHTML = cards.map(cardHtml).join("");
   const byId = (id) => all.find((c) => c.id === id);
-  // cards behind step in from the edges, the nearest widest
-  const inset = () => { const list = [...stack.querySelectorAll(":scope > .gl-card, :scope > .gl-deck")]; list.forEach((k, i) => { k.style.marginInline = `${Math.min(list.length - 1 - i, 8) * 4}px`; }); };
   const places = () => new Map([...stack.children].map((k) => [k, k.getBoundingClientRect().top]));
   const settle = (before) => { if (!calm()) before.forEach((top, k) => { const dy = top - k.getBoundingClientRect().top; if (dy && k.isConnected) k.animate([{ transform: `translateY(${dy}px)` }, { transform: "none" }], { duration: 500, easing: spring() }); }); };
 
@@ -143,7 +166,6 @@ export async function openLayers(button, load) {
       k.querySelector(".gl-body").hidden = !on;
     });
     stack.append(el);
-    inset();
     // dragging takes over the headers only while the whole stack is on screen; a taller one keeps its scroll
     const fits = () => stack.classList.toggle("can-scrub", stack.scrollHeight <= stack.clientHeight + 1);
     requestAnimationFrame(fits);
@@ -161,7 +183,7 @@ export async function openLayers(button, load) {
       long.setAttribute("aria-label", long.textContent);
       for (const text of shorter(long.textContent)) { long.textContent = text; if (long.scrollWidth <= long.clientWidth) break; }
     }
-    if (!quick?.length && c.id !== "wallet" && c.status in RANK) {
+    if (!quick?.length && c.id !== "wallet" && (c.status === "active" || c.status === "available")) {
       const f = await data.face(c.id).catch(() => null);
       const next = body.querySelector(".gl-next");
       if (f?.action && next?.isConnected) { next.textContent = f.action; next.hidden = false; }
@@ -208,14 +230,6 @@ export async function openLayers(button, load) {
   stack.addEventListener("click", async (e) => {
     if (dragged) { dragged = false; return; }
     const card = e.target.closest(".gl-card"), b = e.target.closest("button");
-    if (b?.matches(".gl-deck")) {
-      // unfold the ones for later behind the rest
-      haptic("tap");
-      const before = places();
-      b.insertAdjacentHTML("afterend", later.map(cardHtml).join(""));
-      b.remove(); inset(); settle(before);
-      return stack.querySelector(".gl-top").focus({ preventScroll: true });
-    }
     if (!card || !b) { if (e.target === stack) close(); return; }
     const id = card.dataset.id;
     if (b.matches(".gl-top")) return bring(id);
