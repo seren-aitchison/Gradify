@@ -17,7 +17,7 @@ export const FILES = ["kit/styles/base.css", "kit/styles/body.css", "kit/styles/
   "kit/styles/maths-labs.css", "kit/styles/model.css", "kit/styles/social-labs.css", "kit/styles/subsite.css", "kit/styles/ui.css", "kit/app/app.css", "kit/app/life.css", "kit/app/fitness.css", "assets/styles.css"];
 // the glass diagrams (.gd) and the Plus banner (.lim-) are drawn on their own coloured glass, like the icons, and the
 // teaching diagram cards (.vx, .vx-full) are white glass in both themes
-const SKIP_SEL = /g3d|\.gd\b|\.gd-|\.lim-|\.vx\b|\.vx-full|aurora|theme-tokens-skip|:root|\[data-theme/;
+const SKIP_SEL = /\.fx-sheet|\.fx-lines|\.fx-sh-head|\.fx-clip|\.fp-strip|\.fx-dd|\[data-dd\]|g3d|\.gd\b|\.gd-|\.lim-|\.vx\b|\.vx-full|aurora|theme-tokens-skip|:root|\[data-theme/;
 // things that stay dark in light mode too (a 3D stage, a map at night, a lab canvas, the app pictured on the homepage):
 // their colours are left alone and base.css gives them the dark tokens ("dark islands")
 export const ISLANDS = [".earth-map", ".tree-wrap", ".isle3d", ".isle-tag", ".forest", ".fs-key", ".mv-stage", ".mv-studio", ".sm-3d-art", ".tablet", ".shot-frame", ".vc-", ".holo", ".sphere", ".spotlight", ".bi-stage", ".mv-labels", ".mv-tip", ".mv-controls", ".mv-info", ".gj-ring", ".hb-", ".glass-coach", ".gc-", ".cx-fcard", ".cx-bcover", ".cx-rings", ".cx-wok"];

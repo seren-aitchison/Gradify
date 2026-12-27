@@ -31,7 +31,6 @@ export async function renderFitnessApp(view, c, tab) {
   addEventListener("hashchange", () => { if (!location.hash.startsWith("#/fitness")) { document.documentElement.classList.remove("fit-route"); cleanup?.(); cleanup = null; } });
   view.innerHTML = `<section class="fp fp-tab-${tab}" aria-labelledby="fp-h">
     <header class="fp-top"><h1 id="fp-h">${TITLES[tab]}</h1><a class="fp-brand" href="#/today" aria-label="Back to Gradify"><b>GL</b> Gradify</a></header>
-    ${STRIPS[tab] ? doodleStrip(...STRIPS[tab]) : ""}
     <div class="fp-body" tabindex="-1"><p class="fp-loading">Loading…</p></div>
     ${tab === "progress" ? `<form class="fp-ask" data-ask role="search"><input name="q" type="text" placeholder="Ask your coach …" aria-label="Ask your coach" autocomplete="off" maxlength="400"><button type="button" class="fp-ic" data-mic aria-label="Speak your question" hidden>${svg("mic")}</button></form>` : ""}
     <nav class="fp-tabs" aria-label="Fitness">${TABS.map(([id, label]) => `<a class="fp-tab ${id === tab ? "on" : ""}" href="#/fitness/${id === "home" ? "" : id}" ${id === tab ? 'aria-current="page"' : ""}>${svg(id)}<span>${label}</span></a>`).join("")}</nav>

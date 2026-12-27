@@ -160,7 +160,7 @@ html.fp-logging .fp-ask, html.fp-logging .fp-tabs { display: none; }
 .fp-paths .btn { flex-direction: column; align-items: flex-start; height: auto; padding: 10px 14px; text-align: left; line-height: 1.25; border-radius: 12px; }
 .fp-saved { list-style: none; margin: 0; padding: 0; display: grid; } .fp-saved li { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 11px 0; border-bottom: 1px solid var(--fp-edge); } .fp-saved li:last-child { border-bottom: 0; }
 .fp-saved b { display: block; font-size: 15px; font-weight: 600; } .fp-saved small { display: block; font-size: 12.5px; color: rgba(var(--ink-rgb), .55); } .fp-saved .fp-names { margin-top: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 36ch; }
-.fp-saved-act { display: inline-flex; flex: none; gap: 6px; } .fp-mini.go { background: var(--fp-coral); border-color: transparent; color: var(--fg); }
+.fp-saved-act { display: inline-flex; flex: none; gap: 6px; } .fp-mini.fx-go { background: var(--fp-coral); border-color: transparent; color: var(--fg); }
 .fp-mset { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; } .fp-mset li { display: grid; grid-template-columns: 7.5em 1fr 2.6em; align-items: center; gap: 10px; font-size: 13.5px; } .fp-mset b { text-align: right; font-weight: 650; font-variant-numeric: tabular-nums; }
 .fp-mset .fp-bar { position: relative; } .fp-mset .fp-bar::after { content: ""; position: absolute; top: -2px; bottom: -2px; left: 60%; width: 1.5px; background: rgba(var(--ink-rgb), .45); }
 .fp-todaycard .fp-row2 { margin-top: 4px; }
@@ -182,16 +182,21 @@ html:root:not(#calm) .fp .btn.btn-ghost { background: rgba(var(--ink-rgb), .07);
 /* light theme: the accent is forest green instead of orange */
 :root:not([data-theme="dark"]) .fp { --fp-coral: #0e665c; --fp-coral-2: #3fb59f; }
 
-/* ---------- fine-line gym doodles (kit/app/fitness-doodles.css, scripts/make-fitness-doodles.py) ---------- */
-.fp-strip { flex: none; display: flex; justify-content: space-between; gap: 6px; padding: 0 20px 6px; }
-.fp-strip i, .fx-dd, .fp-card[data-dd]::after { background: var(--fp-coral); -webkit-mask: var(--m) center / contain no-repeat; mask: var(--m) center / contain no-repeat; }
-.fp-strip i { width: 26px; height: 26px; opacity: .6; } .fp-strip i:nth-child(odd) { transform: rotate(-8deg); } .fp-strip i:nth-child(even) { transform: rotate(7deg) translateY(2px); }
+/* ---------- gym doodles on liquid-glass tiles (kit/app/fitness-doodles.css, scripts/make-fitness-doodles.py) ---------- */
+.fp-strip i, .fp-card[data-dd]::after, .fx-dd { display: block; border-radius: 10px; background:
+  radial-gradient(120% 90% at 20% 0%, rgba(255,255,255,.55), transparent 55%), linear-gradient(145deg, var(--fp-coral-2), var(--fp-coral));
+  box-shadow: inset 0 1.5px 0 rgba(255,255,255,.75), inset 0 -5px 8px -4px rgba(0,0,0,.28), 0 0 0 1px color-mix(in srgb, var(--fp-coral) 55%, transparent), 0 7px 12px -6px color-mix(in srgb, var(--fp-coral) 80%, transparent); }
+/* the white drawing on the tile */
+.fp-card[data-dd]::before, .fx-dd::before { content: ""; position: absolute; inset: 19%; background: #fff; -webkit-mask: var(--m) center / contain no-repeat; mask: var(--m) center / contain no-repeat; filter: drop-shadow(0 1px 1px rgba(0,0,0,.3)); }
+/* one tiny tile in the top right corner of a card */
 .fp-card[data-dd] { position: relative; }
-.fp-card[data-dd]::after { content: ""; position: absolute; right: 10px; top: 8px; width: 58px; height: 58px; opacity: .22; transform: rotate(9deg); pointer-events: none; --m: var(--dd-dumbbell); }
-.fp-card[data-dd="pulse"]::after { --m: var(--dd-pulse); } .fp-card[data-dd="headphones"]::after { --m: var(--dd-headphones); } .fp-card[data-dd="kettlebell"]::after { --m: var(--dd-kettlebell); }
-.fp-card[data-dd="shades"]::after { --m: var(--dd-shades); } .fp-card[data-dd="clipboard"]::after { --m: var(--dd-clipboard); } .fp-card[data-dd="barbell"]::after { --m: var(--dd-barbell); width: 72px; }
-.fp-card[data-dd="egg"]::after { --m: var(--dd-egg); } .fp-card[data-dd="protein"]::after { --m: var(--dd-protein); } .fp-card[data-dd="bottle"]::after { --m: var(--dd-bottle); } .fp-card[data-dd="bag"]::after { --m: var(--dd-bag); }
-.fp-todaycard .fp-kicker, .fp-card[data-dd] .fp-kicker { position: relative; }
+.fp-card[data-dd]::after { content: ""; position: absolute; right: 9px; top: 9px; width: 28px; height: 28px; pointer-events: none; }
+.fp-card[data-dd]::before { content: ""; position: absolute; z-index: 1; right: 9px; top: 9px; width: 28px; height: 28px; inset: 9px 9px auto auto; pointer-events: none; -webkit-mask: var(--m) center / 56% no-repeat; mask: var(--m) center / 56% no-repeat; background: #fff; filter: drop-shadow(0 1px 1px rgba(0,0,0,.3)); }
+.fp-card[data-dd] .fp-kicker { position: relative; }
+.fp-card[data-dd="pulse"] { --m: var(--dd-pulse); } .fp-card[data-dd="headphones"] { --m: var(--dd-headphones); } .fp-card[data-dd="kettlebell"] { --m: var(--dd-kettlebell); } .fp-card[data-dd="shades"] { --m: var(--dd-shades); } .fp-card[data-dd="clipboard"] { --m: var(--dd-clipboard); } .fp-card[data-dd="barbell"] { --m: var(--dd-barbell); } .fp-card[data-dd="egg"] { --m: var(--dd-egg); } .fp-card[data-dd="protein"] { --m: var(--dd-protein); } .fp-card[data-dd="bottle"] { --m: var(--dd-bottle); } .fp-card[data-dd="bag"] { --m: var(--dd-bag); }
+    
+    
+.fp-card[data-dd] .fp-kicker { position: relative; }
 
 /* ---------- folders on glass shelves (the syllabus look from the course pages) ---------- */
 .fx-shelves { display: grid; gap: 26px; padding-top: 12px; }
@@ -214,7 +219,7 @@ html:root:not(#calm) .fp .btn.btn-ghost { background: rgba(var(--ink-rgb), .07);
   background: linear-gradient(180deg, rgba(var(--ink-rgb), .16), rgba(var(--ink-rgb), .03)), rgba(var(--surface-rgb), .6); -webkit-backdrop-filter: blur(18px) saturate(170%); backdrop-filter: blur(18px) saturate(170%);
   border: 1px solid rgba(var(--ink-rgb), .28); box-shadow: inset 0 1.5px 0 rgba(255,255,255,.55), 0 10px 24px -14px rgba(0,0,0,.55); transition: transform .35s cubic-bezier(.2, .9, .3, 1.1), box-shadow .35s; }
 :root:not([data-theme="dark"]) .fx-ffront { background: linear-gradient(180deg, rgba(255,255,255,.82), rgba(255,255,255,.6)); border-color: #fff; box-shadow: inset 0 1.5px 0 #fff, 0 12px 26px -16px rgba(14, 102, 92, .5); }
-.fx-dd { position: absolute; right: 10px; top: 8px; width: 42px; height: 42px; opacity: .3; transform: rotate(8deg); pointer-events: none; }
+.fx-dd { position: absolute; right: 9px; top: 9px; width: 28px; height: 28px; transform: rotate(6deg); pointer-events: none; }
 .fx-fhead b { position: relative; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 15.5px; line-height: 1.25; letter-spacing: -.01em; color: var(--fg); padding-right: 30px; }
 .fx-fmeta { display: flex; align-items: center; justify-content: space-between; gap: 8px; } .fx-fmeta small { font-size: 12px; color: var(--mute); }
 .fx-fbtn { flex: none; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--invert-bg); color: var(--invert-fg); box-shadow: 0 6px 14px -6px rgba(0,0,0,.6); transition: transform .3s; }
@@ -229,3 +234,18 @@ html:root:not(#calm) .fp .btn.btn-ghost { background: rgba(var(--ink-rgb), .07);
 @media (prefers-reduced-motion: reduce) { .fx-fpaper, .fx-ffront, .fx-fbtn { transition: none; } }
 /* the 3D stage is always dark, so the chips floating over it keep dark-theme colours in the light theme too */
 .fp-chip, .fp-round, .fp-pick { --fg: #fff; --mute: rgba(255,255,255,.7); --ink-rgb: 255, 255, 255; --surface-rgb: 18, 18, 20; color: var(--fg); background: rgba(var(--surface-rgb), .8); border-color: rgba(var(--ink-rgb), .14); }
+
+/* workouts on paper sheets inside the open folder */
+.fx-sheets { list-style: none; margin: 4px 0 2px; padding: 0; display: grid; gap: 14px; }
+.fx-sheet { --ink: #1d2a28; --rule: rgba(14, 102, 92, .16); position: relative; display: grid; gap: 6px; padding: 14px 14px 12px 40px; border-radius: 6px 6px 8px 8px; color: var(--ink);
+  background: linear-gradient(90deg, transparent 31px, rgba(226, 70, 60, .5) 31px 32px, transparent 32px), repeating-linear-gradient(180deg, transparent 0 25px, var(--rule) 25px 26px), #fdfcf7;
+  box-shadow: 0 1px 0 #fff inset, 0 10px 18px -12px rgba(0,0,0,.55), 0 1px 3px rgba(0,0,0,.18); transform: rotate(var(--tilt, 0deg)); }
+.fx-sheet::before { content: ""; position: absolute; left: 11px; top: 14px; bottom: 14px; width: 9px; background: radial-gradient(circle, rgba(0,0,0,.28) 0 3px, transparent 3.5px) 0 0 / 9px 26px repeat-y; opacity: .55; }
+.fx-clip { position: absolute; top: -9px; right: 22px; width: 16px; height: 30px; border: 2.5px solid #9aa3a1; border-radius: 8px 8px 8px 8px; border-bottom-color: transparent; transform: rotate(8deg); box-shadow: 1px 1px 0 rgba(0,0,0,.12); }
+.fx-sh-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding-bottom: 2px; border-bottom: 2px solid var(--fp-coral); } .fx-sh-head b { font-size: 16px; color: var(--ink); } .fx-sh-head small { font: 500 11.5px var(--mono, monospace); color: #5d6b69; white-space: nowrap; }
+.fx-lines { list-style: none; margin: 0; padding: 0; display: grid; } .fx-lines li { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; height: 26px; line-height: 26px; font-size: 14px; color: var(--ink); } .fx-lines li span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fx-lines em { flex: none; font: 600 13px var(--mono, monospace); font-style: normal; color: var(--fp-coral); } :root[data-theme="dark"] .fx-lines em { color: #d94a26; } .fx-lines .more span { color: #5d6b69; font-style: italic; }
+.fx-sheet .fp-saved-act { justify-content: flex-end; padding-top: 4px; } .fx-sheet .fp-mini { background: rgba(0,0,0,.06); color: var(--ink); border-color: rgba(0,0,0,.14); } .fx-sheet .fp-mini.fx-go { background: var(--fp-coral); color: #fff; border-color: transparent; }
+.fp-card[data-dd] .fp-split { padding-right: 36px; }
+:root[data-theme="dark"] .fx-ffront { background: linear-gradient(180deg, rgba(255,255,255,.34), rgba(255,255,255,.12)); border-color: rgba(255,255,255,.35); }
+:root[data-theme="dark"] .fx-fhead b { text-shadow: 0 1px 2px rgba(0,0,0,.5); } :root[data-theme="dark"] .fx-fmeta small { color: rgba(255,255,255,.88); text-shadow: 0 1px 2px rgba(0,0,0,.5); }
