@@ -3216,18 +3216,22 @@ dialog.gl { position: fixed; inset: 0; width: 100%; height: 100%; max-width: 100
 dialog.gl[open] { display: flex; flex-direction: column; }
 dialog.gl::backdrop { background: transparent; }
 .gl-blur { position: absolute; inset: 0; background: color-mix(in srgb, var(--bg) 90%, transparent); -webkit-backdrop-filter: blur(30px); backdrop-filter: blur(30px); }
-.gl-head { position: relative; width: 100%; max-width: 460px; margin-inline: auto; padding: calc(20px + env(safe-area-inset-top, 0px)) 16px 4px; pointer-events: none; }
+.gl-head { position: relative; display: flex; align-items: center; gap: 10px; width: 100%; max-width: 460px; margin-inline: auto; padding: calc(20px + env(safe-area-inset-top, 0px)) 16px 4px; pointer-events: none; }
 .gl-head h2 { margin: 0; font-size: 32px; font-weight: 800; letter-spacing: -.03em; }
+.gl-mark { flex: none; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 9px; background: color-mix(in srgb, black 96%, white); }
+.gl-mark svg { width: 68%; height: 68%; }
 .gl-stack { position: relative; flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; display: flex; flex-direction: column; width: 100%; max-width: 460px; margin-inline: auto; padding: 16px 12px calc(78px + env(safe-area-inset-bottom, 0px)); }
-.gl-stack > :first-child { margin-top: auto; }
 /* metal cards, as in a phone's wallet: one width, each overlapping the one behind, its colour brushed with a band of
    light. --hi, --base, --lo and --card-ink come from metal() in kit/app/layers.js, which keeps the writing readable. */
-.gl-card, .gl-hero { color: var(--card-ink); background: linear-gradient(115deg, transparent 30%, color-mix(in srgb, var(--hi) 90%, transparent) 46%, transparent 62%), repeating-linear-gradient(90deg, color-mix(in srgb, var(--hi) 22%, transparent) 0 1px, transparent 1px 3px), linear-gradient(165deg, var(--base) 35%, var(--lo)); }
+.gl-card, .gl-hero, .gl-welcome { color: var(--card-ink); background: linear-gradient(115deg, transparent 30%, color-mix(in srgb, var(--hi) 90%, transparent) 46%, transparent 62%), repeating-linear-gradient(90deg, color-mix(in srgb, var(--hi) 22%, transparent) 0 1px, transparent 1px 3px), linear-gradient(165deg, var(--base) 35%, var(--lo)); }
 .gl-card { position: relative; flex: none; margin-top: -12px; padding-bottom: 12px; border-radius: 14px; box-shadow: 0 -3px 10px color-mix(in srgb, black 22%, transparent), inset 0 1px 0 color-mix(in srgb, var(--hi) 80%, transparent), inset 0 0 0 1px color-mix(in srgb, var(--card-ink) 10%, transparent); transition: transform .3s cubic-bezier(.2, 1.3, .35, 1); }
-.gl-card.is-front { display: flex; flex-direction: column; min-height: 236px; padding-bottom: 14px; box-shadow: 0 -4px 14px color-mix(in srgb, black 26%, transparent), 0 14px 30px color-mix(in srgb, black 24%, transparent), inset 0 1px 0 color-mix(in srgb, var(--hi) 80%, transparent); }
+.gl-card.is-front { margin: 0 0 18px; display: flex; flex-direction: column; min-height: 236px; padding-bottom: 14px; box-shadow: 0 -4px 14px color-mix(in srgb, black 26%, transparent), 0 14px 30px color-mix(in srgb, black 24%, transparent), inset 0 1px 0 color-mix(in srgb, var(--hi) 80%, transparent); }
+.gl-card.is-front + .gl-card { margin-top: 0; }
+.gl-card:last-child { flex: none; padding-bottom: 20px; }
+.gl-top b, .gl-metric, .gl-welcome h3 { text-shadow: 0 0 6px color-mix(in srgb, white 70%, transparent), 0 0 14px color-mix(in srgb, white 40%, transparent); }
 .gl-top { display: grid; grid-template-columns: 22px 1fr auto; align-items: center; gap: 10px; width: 100%; min-height: 56px; padding: 0 16px; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
 .gl-stack.can-scrub .gl-top { touch-action: none; }
-.gl-top:focus-visible, .gl-go:focus-visible, .gl-chip:focus-visible { outline: 3px solid var(--card-ink); outline-offset: -4px; }
+.gl-top:focus-visible, .gl-pin:focus-visible, .gl-go:focus-visible, .gl-chip:focus-visible { outline: 3px solid var(--card-ink); outline-offset: -4px; }
 .gl-top b { font-size: 18px; font-weight: 700; letter-spacing: -.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .gl-card.is-front .gl-top { min-height: 62px; }
 .gl-card.is-front .gl-top b { font-size: 22px; }
@@ -3237,6 +3241,10 @@ dialog.gl::backdrop { background: transparent; }
 .gl-body { flex: 1; display: flex; flex-direction: column; align-items: stretch; gap: 10px; padding: 0 14px; }
 .gl-body[hidden] { display: none; }
 .gl-body p { margin: 0; }
+.gl-row { flex: 1; display: flex; align-items: flex-start; gap: 8px; }
+.gl-pin { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; border: 1px solid color-mix(in srgb, var(--card-ink) 55%, transparent); background: none; color: inherit; cursor: pointer; }
+.gl-pin[aria-pressed="true"] { background: var(--card-ink); color: var(--base); }
+.gl-pin svg { width: 18px; height: 18px; }
 .gl-about { flex: 1; min-height: 34px; padding-inline: 2px; font-size: 15px; font-weight: 600; }
 .gl-next { font-size: 15px; font-weight: 700; padding-inline: 2px; }
 .gl-next[hidden] { display: none; }
@@ -3248,6 +3256,15 @@ dialog.gl::backdrop { background: transparent; }
 .gl-error { margin: auto; text-align: center; }
 .gl-skel { flex: none; height: 56px; margin-top: -12px; border-radius: 14px; border: 1px solid var(--border-subtle); background: var(--bg-surface); }
 .gl-skel.is-front { height: 236px; }
+.gl-welcome { position: absolute; z-index: 3; inset: calc(12px + env(safe-area-inset-top, 0px)) 12px calc(78px + env(safe-area-inset-bottom, 0px)); max-width: 436px; margin-inline: auto; display: flex; flex-direction: column; gap: 14px; overflow-y: auto; padding: 28px 22px 16px; border-radius: 22px; box-shadow: 0 20px 50px color-mix(in srgb, black 32%, transparent); }
+.gl-welcome-ic svg { width: 56px; height: 56px; }
+.gl-welcome h3 { margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -.03em; }
+.gl-welcome ul { flex: 1; list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 14px; align-content: start; }
+.gl-welcome li { display: flex; gap: 10px; align-items: flex-start; font-size: 17px; font-weight: 700; line-height: 1.35; }
+.gl-welcome li svg { flex: none; width: 20px; height: 20px; margin-top: 2px; }
+.gl-welcome p { margin: 0; }
+.gl-welcome .gl-go { flex: none; }
+.gl-later { min-height: 44px; border: 0; background: none; color: inherit; font: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; }
 .gl-hero { position: fixed; z-index: 200; display: grid; justify-items: center; align-content: start; overflow: hidden; pointer-events: none; }
 .gl-hero b { padding-top: calc(22px + env(safe-area-inset-top, 0px)); font-size: 24px; letter-spacing: -.02em; }
 .gl-close { position: absolute; right: 8px; bottom: calc(8px + env(safe-area-inset-bottom, 0px)); width: 58px; height: 58px; padding: 0; border: 1px solid var(--line-strong); border-radius: 12px; background: color-mix(in srgb, black 96%, white); color: #f4f4fa; cursor: pointer; }

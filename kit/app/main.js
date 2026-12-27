@@ -2247,6 +2247,12 @@ async function spineData() {
   return { x: spineContext({ s, m, profile, learner: learnerOf(profile), events, reviews }), reviews, attempts, names };
 }
 // the G beside the tab bar: every layer as a stack of cards (kit/app/layers.js, loaded when first pressed)
+// the layer last visited by any route, so its card comes out first next time (kit/app/layers.js)
+const LAYER_ROUTES = { study: "learn", habits: "habits", fitness: "fitness", wellbeing: "wellbeing", admin: "life_admin", wallet: "wallet", qualifications: "qualifications", career: "career" };
+addEventListener("hashchange", () => {
+  const id = LAYER_ROUTES[location.hash.split("/")[1]?.split("?")[0]];
+  if (id) try { localStorage.setItem("gradify.layers.last", JSON.stringify(id)); } catch { /* not remembered */ }
+});
 function mountLayersButton() {
   const mark = document.querySelector(".brand svg");
   if (!document.querySelector(".tabbar") || document.querySelector("body > .gl-btn") || !mark) return;

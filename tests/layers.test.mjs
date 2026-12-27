@@ -1,7 +1,7 @@
 // The figures on the edges of the layer cards, and the spring they move on (kit/app/layers.js).
 import test from "node:test";
 import assert from "node:assert/strict";
-import { metricOf, springEasing, shorter, metal, contrast } from "../kit/app/layers.js";
+import { metricOf, springEasing, shorter, metal, contrast, featured } from "../kit/app/layers.js";
 import { CARDS } from "../kit/cards/registry.js";
 
 const x = (o = {}) => ({ s: { due: [], cards: [] }, ev: [], learner: {}, ...o });
@@ -29,7 +29,15 @@ test("a long shortcut is shortened at whole words, never mid-word", () => {
 test("every card's writing reads on every tone of its metal", () => {
   for (const colour of [...Object.values(CARDS).map((c) => c.colour), "#e5307a", "#ffffff", "#000000", "#ffff00", "nonsense"]) {
     const m = metal(colour);
-    assert.ok(["#ffffff", "#000000"].includes(m.ink), colour);
+    assert.equal(m.ink, "#000000", colour);
     for (const tone of [m.hi, m.base, m.lo]) assert.ok(contrast(tone, m.ink) >= 4.5, `${colour}: ${m.ink} on ${tone} is ${contrast(tone, m.ink).toFixed(2)}`);
   }
+});
+
+test("the pinned card comes out on top, else the last used, else the main one", () => {
+  const ids = ["learn", "wallet", "habits"];
+  assert.equal(featured(ids, { pin: "wallet", last: "habits" }), "wallet");
+  assert.equal(featured(ids, { last: "habits", primary: "learn" }), "habits");
+  assert.equal(featured(ids, { pin: "fitness", primary: "wallet" }), "wallet");
+  assert.equal(featured(ids), "learn");
 });
