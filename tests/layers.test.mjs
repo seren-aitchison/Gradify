@@ -1,7 +1,7 @@
 // The figures on the edges of the layer cards, and the spring they move on (kit/app/layers.js).
 import test from "node:test";
 import assert from "node:assert/strict";
-import { metricOf, springEasing } from "../kit/app/layers.js";
+import { metricOf, springEasing, shorter } from "../kit/app/layers.js";
 
 const x = (o = {}) => ({ s: { due: [], cards: [] }, ev: [], learner: {}, ...o });
 
@@ -18,4 +18,9 @@ test("the spring starts at rest, overshoots and settles", () => {
   assert.equal(points[0], 0);
   assert.equal(points.at(-1), 1);
   assert.ok(Math.max(...points) > 1 && Math.max(...points) < 1.1);
+});
+
+test("a long shortcut is shortened at whole words, never mid-word", () => {
+  assert.deepEqual(shorter("Resume · Membrane transport"), ["Resume · Membrane transport", "Resume · Membrane", "Resume"]);
+  assert.deepEqual(shorter("Resume · Enzymes and metabolic pathways"), ["Resume · Enzymes and metabolic pathways", "Resume · Enzymes and metabolic", "Resume · Enzymes", "Resume"]);
 });

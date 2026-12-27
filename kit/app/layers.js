@@ -18,6 +18,18 @@ const WALLET = { id: "wallet", name: "Wallet", icon: "wallet", colour: "#e5307a"
 // back to front: what's ready to add, then what's on; the primary card is nearest the thumb
 const RANK = { available: 0, active: 1 };
 const calm = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+/** "Resume · Membrane transport" and each shorter way to say it, ending at a whole word: the chip takes the first that fits. */
+export function shorter(label) {
+  const [head, ...rest] = label.split(" · "), words = rest.join(" · ").split(" ").filter(Boolean), out = [label];
+  for (let i = words.length - 1; i > 0; i--) {
+    const cut = words.slice(0, i);
+    while (cut.length && /^(and|or|of|the|a|an|in|to|for|&)$/i.test(cut.at(-1))) cut.pop();
+    const next = `${head} · ${cut.join(" ").replace(/[,:;]$/, "")}`;
+    if (cut.length && next !== out.at(-1)) out.push(next);
+  }
+  if (words.length) out.push(head);
+  return out;
+}
 const n = (v, one, many) => `${v} ${v === 1 ? one : many}`;
 /** The one figure on a card's edge, from the learner's own record. null where there's nothing to count yet. */
 export function metricOf(id, x) {
@@ -144,6 +156,11 @@ export async function openLayers(button, load) {
     // Learn gets its two ways straight back in: the due cards, and the stop the Path's car is at
     const quick = c.id === "learn" ? await data.quick?.().catch(() => []) : [];
     body.innerHTML = `<p class="gl-about">${esc(ABOUT[c.id] || "")}</p><p class="gl-next" hidden></p>${quick?.length ? `<div class="gl-chips">${quick.map((q) => `<button type="button" class="gl-chip" data-to="${esc(q.href)}">${esc(q.label)}</button>`).join("")}</div>` : ""}${act}`;
+    const long = body.querySelectorAll(".gl-chip")[1];
+    if (long) {
+      long.setAttribute("aria-label", long.textContent);
+      for (const text of shorter(long.textContent)) { long.textContent = text; if (long.scrollWidth <= long.clientWidth) break; }
+    }
     if (!quick?.length && c.id !== "wallet" && c.status in RANK) {
       const f = await data.face(c.id).catch(() => null);
       const next = body.querySelector(".gl-next");

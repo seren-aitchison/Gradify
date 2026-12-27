@@ -3237,7 +3237,7 @@ dialog.gl::backdrop { background: transparent; }
 .gl-deck i { display: block; height: 3px; border-radius: 2px; background: var(--tile); opacity: .75; }
 .gl-deck i:nth-child(odd) { margin-inline: 10px; }
 .gl-deck span { font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; padding-top: 3px; }
-.gl-body { display: grid; justify-items: center; gap: 10px; padding: 0 16px; text-align: center; }
+.gl-body { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 10px; padding: 0 16px; text-align: center; }
 .gl-body[hidden] { display: none; }
 .gl-body p { margin: 0; }
 .gl-about { font-size: 14px; color: var(--mute); }
