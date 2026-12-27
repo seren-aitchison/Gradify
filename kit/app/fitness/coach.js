@@ -14,7 +14,7 @@ export function programmeHtml(p) {
 export async function drawCoach(root, ctx) {
   const ins = insights(ctx.workouts, ctx.checkins);
   root.innerHTML = `<div class="fp-chat" aria-live="polite" data-log></div>
-    <section class="fp-card fp-start"><span class="fp-kicker">Ask about your own training</span><p class="fp-sub">The coach reads your logged workouts, so answers use your numbers, not generic advice. It can't see sleep, food or heart rate unless you enter them.</p>
+    <section class="fp-card fp-start" data-dd="clipboard"><span class="fp-kicker">Ask about your own training</span><p class="fp-sub">The coach reads your logged workouts, so answers use your numbers, not generic advice. It can't see sleep, food or heart rate unless you enter them.</p>
       <p class="fp-chips">${CHIPS.map((c) => `<button type="button" class="gx-chip" data-chip>${esc(c)}</button>`).join("")}</p></section>
     ${ins.length ? `<section class="fp-card"><span class="fp-kicker">What stands out</span><ul class="fp-ins">${ins.slice(0, 5).map((i) => `<li class="k-${i.kind}"><span>${esc(i.text)}</span>${tag(i.basis)}</li>`).join("")}</ul></section>` : ""}
     <form class="fp-composer" data-form><input name="q" type="text" placeholder="Ask anything about your training …" aria-label="Your question" autocomplete="off" maxlength="400"><button class="btn btn-primary pp-btn" type="submit">Ask</button></form>

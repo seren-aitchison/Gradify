@@ -11,7 +11,7 @@ import { readiness, todaysPlan, insights, KIT_NAMES } from "../../sport/coach.js
 import { targets, dayTotals, remaining } from "../../sport/nutrition.js";
 import { MUSCLES } from "../../sport/exercises.js";
 import { today, tag, acc, pct, bar } from "./ui.js";
-import { foldersOf, saveWorkoutSheet } from "./folders.js";
+import { foldersOf, saveWorkoutSheet, shelfHtml, wireShelf } from "./folders.js";
 
 const ring = (score) => `<span class="fp-ring2" style="--p:${score}" role="img" aria-label="Readiness ${score} out of 100"><b>${score}</b><small>Readiness</small></span>`;
 const ASKS = ["What should I train today?", "Am I training my back enough?", "What should I eat tonight?"];
@@ -37,26 +37,26 @@ export async function drawHome(root, ctx, { go }) {
     const region = ([id, name]) => { const ks = Object.keys(MUSCLES).filter((k) => MUSCLES[k].region === id && mw[k]?.weekly > 0).sort((a, b) => mw[b].weekly - mw[a].weekly); return ks.length ? `<h4 class="fp-h4">${name}</h4><ul class="fp-mset">${ks.map((k) => `<li><span>${esc(MUSCLES[k].name.replace(/ \(.*\)/, ""))}</span>${bar(Math.min(1, mw[k].weekly / 20))}<b style="color:${tierOf(mw[k].weekly).hex}">${Math.round(mw[k].weekly * 10) / 10}</b></li>`).join("")}</ul>` : ""; };
     const muscles = REGIONS.map(region).join("");
     root.innerHTML = `<p class="fp-date">${esc(date)}</p>
-      <section class="fp-card fp-brief">${ring(r.score)}<div class="fp-briefgrid">
+      <section class="fp-card fp-brief" data-dd="pulse">${ring(r.score)}<div class="fp-briefgrid">
         <div class="fp-stat wide"><b>${esc(r.label)}</b><span>${tag("estimated")}</span></div>
         <div class="fp-stat"><b>${d.sleep_h ? `${d.sleep_h} h` : "–"}</b><span>Sleep</span></div>
         <div class="fp-stat"><b>${wk.done}/${wk.target}</b><span>Workouts</span></div>
         <div class="fp-stat"><b>${weeksRun}</b><span>Weeks in a row</span></div></div></section>
-      <section class="fp-card fp-askbox"><span class="fp-kicker">Ask</span>
+      <section class="fp-card fp-askbox" data-dd="headphones"><span class="fp-kicker">Ask</span>
         <form class="fp-askrow" data-ask2><input name="q" type="text" placeholder="Ask about your training …" aria-label="Your question" autocomplete="off" maxlength="400"><button type="submit" class="btn btn-primary pp-btn" data-path="logs">Ask</button></form>
         <p class="fp-chips">${ASKS.map((q) => `<button type="button" class="gx-chip" data-q="${esc(q)}">${esc(q)}</button>`).join("")}</p>
         ${acc("ai", "Use Gradify AI instead", `<p class="fp-note"><b>My logs</b> answers from your workouts on this device, instantly and privately. <b>Gradify AI</b> (Claude) can talk through anything in general terms, such as technique, food or recovery, and needs you to be signed in. It only sees your question, plus the summary below if you tick the box.</p>
           <label class="fp-share"><input type="checkbox" data-share><span>Include a short summary of my training</span></label>
           <p class="fp-sum" data-sum hidden>${esc(summary)}</p>
           <p class="fp-paths"><button type="button" class="btn btn-ghost pp-btn" data-path="ai"><span>Ask Gradify AI</span><small>General, not medical advice</small></button><button type="button" class="btn btn-ghost pp-btn" data-path="logs"><span>Ask my logs</span><small>Stays on this device</small></button></p>`)}</section>
-      ${n === 0 ? `<section class="fp-card fp-empty"><h2>Log your first workout</h2><p>Your readiness, ranks and recommendations are all worked out from what you log. It takes a minute.</p><a class="btn btn-primary pp-btn" href="#/fitness/training">Start a workout</a></section>` : ""}
-      <section class="fp-card fp-today fp-todaycard"><span class="fp-kicker">Today's workout ${tag("calculated")}</span>
+      ${n === 0 ? `<section class="fp-card fp-empty" data-dd="shades"><h2>Log your first workout</h2><p>Your readiness, ranks and recommendations are all worked out from what you log. It takes a minute.</p><a class="btn btn-primary pp-btn" href="#/fitness/training">Start a workout</a></section>` : ""}
+      <section class="fp-card fp-today fp-todaycard" data-dd="kettlebell"><span class="fp-kicker">Today's workout ${tag("calculated")}</span>
         ${!plan ? `<h2>No session to suggest</h2><p class="fp-note">Try a different equipment setting in Training.</p>` : plan.rest ? `<h2>${esc(plan.title)}</h2><p>${esc(plan.why[0])}</p>` : `<h2>${esc(plan.title)}</h2>
         <p class="fp-sub">${plan.minutes} minutes · ${plan.exercises.length} exercises · ${esc(KIT_NAMES[kit])}</p>
         <ol class="fp-ex">${plan.exercises.slice(0, 5).map((e) => `<li><span>${esc(e.name)}</span><b>${e.sets}×${e.reps}${e.kg ? ` · ${e.kg} kg` : ""}</b></li>`).join("")}</ol>
-        <p class="fp-row2"><button type="button" class="btn btn-primary pp-btn" data-start>Start workout</button><button type="button" class="btn btn-ghost pp-btn" data-save>Save to a folder</button></p>`}</section>
+        <p class="fp-row2"><button type="button" class="btn btn-primary pp-btn" data-startplan>Start workout</button><button type="button" class="btn btn-ghost pp-btn" data-save>Save to a folder</button></p>`}</section>
       <div class="fp-accs">
-        ${acc("saved", "Saved workouts", fs.length ? `${fs.map((f) => `<details class="gx-acc fp-acc" data-acc="home-folder-${esc(f.id)}"><summary><span>${esc(f.name)}</span><small>${f.items.length}</small></summary><div class="fp-acc-body">${f.items.length ? `<ul class="fp-saved">${f.items.map((it) => `<li><div><b>${esc(it.name)}</b><small>${it.exercises.length} exercises</small></div><button type="button" class="fp-mini go" data-run="${esc(f.id)}:${esc(it.id)}">Start</button></li>`).join("")}</ul>` : `<p class="fp-note">Empty.</p>`}</div></details>`).join("")}<a class="fp-link" href="#/fitness/training" data-saved-link>Manage folders in Training →</a>` : `<p class="fp-note">Keep the sessions you repeat in folders: Push, Pull, Legs, Travel. Save today's workout above, or any finished session from History.</p><a class="fp-link" href="#/fitness/training" data-saved-link>Open Saved workouts →</a>`, { meta: saved ? String(saved) : "" })}
+        ${acc("saved", "Saved workouts", fs.length ? `${shelfHtml(fs)}<a class="fp-link" href="#/fitness/training" data-saved-link>Manage folders in Training →</a>` : `<p class="fp-note">Keep the sessions you repeat in folders: Push, Pull, Legs, Travel. Save today's workout above, or any finished session from History.</p><a class="fp-link" href="#/fitness/training" data-saved-link>Open Saved workouts →</a>`, { meta: saved ? String(saved) : "", open: Boolean(saved) })}
         ${acc("food", "Calories and protein", T ? `<div class="fp-nsum"><div class="fp-nbig"><b>${Math.max(0, left.kcal)}</b><span>kcal left of ${T.kcal}</span></div>${bar(T.kcal ? Math.min(1, eaten.kcal / T.kcal) : 0, eaten.kcal > T.kcal ? "over" : "")}
           <div class="fp-macros">${[["Protein", eaten.p, T.protein, "p"], ["Carbs", eaten.c, T.carbs, "c"], ["Fat", eaten.f, T.fat, "f"]].map(([nm, v, t, k]) => `<div class="m-${k}"><small>${nm}</small><b>${v}<u> / ${t} g</u></b>${bar(t ? Math.min(1, v / t) : 0)}</div>`).join("")}</div></div><p class="fp-note">${tag("estimated")} Targets are estimates from your details.</p><a class="fp-link" href="#/fitness/nutrition">Log food →</a>` : `<p class="fp-note">Add your height, age, activity and goal and Gradify works out calories and protein for you.</p><a class="fp-link" href="#/fitness/nutrition">Set my targets →</a>`, { meta: T ? `${Math.max(0, left.kcal)} left` : "" })}
         ${acc("muscles", "Muscles this week", muscles ? `<p class="fp-note">Hard sets a week, from your recent training ${tag("calculated")}. The line marks about 12, the middle of the usual 10–20 a week.</p>${muscles}<a class="fp-link" href="#/fitness/progress">Open the 3D body →</a>` : `<p class="fp-note">Log a workout and each muscle you train shows up here with its sets for the week.</p>`)}
@@ -70,9 +70,10 @@ export async function drawHome(root, ctx, { go }) {
         ${acc("month", "Your numbers", `<ul class="fp-rl"><li><span>Workouts, all time</span><b>${tot.workouts}</b></li><li><span>Rank</span><b>${esc(rank)}</b></li><li><span>Strength, 30 days</span><b>${s30.change != null ? pct(s30.change) : "–"}</b></li><li><span>New records, 30 days</span><b>${records(w, Date.now(), 30).recent.length}</b></li></ul>`)}</div>`;
     wireAccordion(root, { scope: "fitness", key: "home" });
     const startPlan = (p) => { sessionStorage.setItem("fp-start", JSON.stringify(p)); haptic("start"); go("training"); };
-    root.querySelector("[data-start]")?.addEventListener("click", () => startPlan(plan));
+    root.querySelector("[data-startplan]")?.addEventListener("click", () => startPlan(plan));
     root.querySelector("[data-save]")?.addEventListener("click", () => saveWorkoutSheet(ctx, { name: plan.title, exercises: plan.exercises }, draw));
-    root.querySelectorAll("[data-run]").forEach((b) => b.addEventListener("click", () => { const [fid, iid] = b.dataset.run.split(":"), it = fs.find((f) => f.id === fid)?.items.find((i) => i.id === iid); if (it) startPlan({ title: it.name, exercises: it.exercises }); }));
+    wireShelf(root);
+    root.querySelectorAll("[data-start*=':']").forEach((b) => b.addEventListener("click", () => { const [fid, iid] = b.dataset.start.split(":"), it = fs.find((f) => f.id === fid)?.items.find((i) => i.id === iid); if (it) startPlan({ title: it.name, exercises: it.exercises }); }));
     // Ask: "logs" goes to the Coach tab (answered on this device); "ai" goes to Ask Gradify, with the summary only if ticked
     const input = root.querySelector("[data-ask2] input"), share = root.querySelector("[data-share]"), sum = root.querySelector("[data-sum]");
     share?.addEventListener("change", () => { sum.hidden = !share.checked; });

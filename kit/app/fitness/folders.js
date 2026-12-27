@@ -40,16 +40,46 @@ export function saveWorkoutSheet(ctx, { name = "", exercises = [] }, after = () 
   });
 }
 
+const DOODLES = ["dumbbell", "kettlebell", "barbell", "plate", "bottle", "sneaker", "stopwatch", "towel"];
+const OPEN = "fp-fopen";
+const openSet = () => { try { return new Set(JSON.parse(sessionStorage.getItem(OPEN) || "[]")); } catch { return new Set(); } };
+const stats = (f) => ({ n: f.items.length, sets: f.items.reduce((a, it) => a + it.exercises.reduce((b, e) => b + e.sets, 0), 0) });
+
+/** The folders as they stand on a glass shelf, two to a row (the same look as the course syllabus). Each folder opens
+ *  a panel under its shelf listing the saved workouts. manage: show rename/delete (the Saved tab); otherwise just Start. */
+export function shelfHtml(fs, { manage = false } = {}) {
+  const open = openSet(), per = 2, shelves = [];
+  const cells = fs.map((f, i) => {
+    const st = stats(f), isOpen = open.has(f.id), pid = `fx-${f.id}`;
+    const folder = `<div class="fx-folder fx-c${i % 4}${isOpen ? " open" : ""}" data-folder="${esc(f.id)}"><button type="button" class="fx-fsum" aria-expanded="${isOpen}" aria-controls="${pid}" data-fopen="${esc(f.id)}"><span class="fx-fback" aria-hidden="true"></span><span class="fx-fpaper" aria-hidden="true"></span>
+      <span class="fx-ffront"><i class="fx-dd" style="--m:var(--dd-${DOODLES[i % DOODLES.length]})" aria-hidden="true"></i><span class="fx-fhead"><b>${esc(f.name)}</b></span>
+      <span class="fx-fmeta"><small>${st.n} workout${st.n === 1 ? "" : "s"}${st.sets ? ` · ${st.sets} sets` : ""}</small><span class="fx-fbtn" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span></span></button></div>`;
+    const panel = `<section class="fx-panel fx-c${i % 4}" id="${pid}" data-panel="${esc(f.id)}" aria-label="${esc(f.name)}"${isOpen ? "" : " hidden"}><header><b>${esc(f.name)}</b><small>${st.n}</small><button type="button" class="fx-close" data-fopen="${esc(f.id)}" aria-label="Close ${esc(f.name)}">&times;</button></header>
+      ${f.items.length ? `<ul class="fp-saved">${f.items.map((it) => `<li><div><b>${esc(it.name)}</b><small>${it.exercises.length} exercises · ${it.exercises.reduce((a, e) => a + e.sets, 0)} sets</small><small class="fp-names">${esc(it.exercises.map((e) => EXERCISES[e.id]?.name).filter(Boolean).join(" · "))}</small></div>
+        <span class="fp-saved-act"><button type="button" class="fp-mini go" data-start="${esc(f.id)}:${esc(it.id)}">Start</button>${manage ? `<button type="button" class="fp-mini" data-mv="${esc(f.id)}:${esc(it.id)}" aria-label="Move ${esc(it.name)} to another folder">Move</button><button type="button" class="fp-mini" data-rmi="${esc(f.id)}:${esc(it.id)}" aria-label="Delete ${esc(it.name)}">Delete</button>` : ""}</span></li>`).join("")}</ul>` : `<p class="fp-note">Empty. Save today's workout or a finished session here.</p>`}
+      ${manage ? `<p class="fp-row2"><button type="button" class="fp-mini" data-ren="${esc(f.id)}">Rename folder</button><button type="button" class="fp-mini" data-rmf="${esc(f.id)}">Delete folder</button></p>` : ""}</section>`;
+    return { folder, panel };
+  });
+  for (let i = 0; i < cells.length; i += per) { const m = cells.slice(i, i + per); shelves.push(`<div class="fx-shelf"><div class="fx-shelfrow">${m.map((x) => x.folder).join("")}</div><div class="fx-plank" aria-hidden="true"></div>${m.map((x) => x.panel).join("")}</div>`); }
+  return `<div class="fx-shelves">${shelves.join("")}</div>`;
+}
+/** Folders open and close without redrawing; which are open is remembered for the visit. */
+export function wireShelf(host) {
+  host.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-fopen]"); if (!b) return;
+    const id = b.dataset.fopen, set = openSet(), folder = host.querySelector(`.fx-folder[data-folder="${CSS.escape(id)}"]`), panel = host.querySelector(`[data-panel="${CSS.escape(id)}"]`);
+    if (!folder || !panel) return;
+    const now = !set.has(id); now ? set.add(id) : set.delete(id);
+    sessionStorage.setItem(OPEN, JSON.stringify([...set])); folder.classList.toggle("open", now); panel.hidden = !now; folder.querySelector(".fx-fsum").setAttribute("aria-expanded", now);
+    haptic("tap");
+  });
+}
+
 export function drawSaved(host, ctx, { begin, again }) {
   const draw = () => {
     const fs = foldersOf(ctx), n = fs.reduce((a, f) => a + f.items.length, 0);
-    host.innerHTML = `<section class="fp-card"><div class="fp-split"><div><span class="fp-kicker">Saved workouts</span><p class="fp-note">${n ? `${n} workout${n === 1 ? "" : "s"} in ${fs.length} folder${fs.length === 1 ? "" : "s"}` : "Keep the sessions you repeat, in folders."}</p></div><button type="button" class="btn btn-ghost pp-btn" data-newf>New folder</button></div>
-      ${fs.length ? `<div class="fp-accs">${fs.map((f) => `<details class="gx-acc fp-acc" data-acc="folder-${esc(f.id)}"><summary><span>${esc(f.name)}</span><small>${f.items.length}</small></summary><div class="fp-acc-body">
-        ${f.items.length ? `<ul class="fp-saved">${f.items.map((it) => `<li><div><b>${esc(it.name)}</b><small>${it.exercises.length} exercises · ${it.exercises.reduce((a, e) => a + e.sets, 0)} sets</small><small class="fp-names">${esc(it.exercises.map((e) => EXERCISES[e.id]?.name).filter(Boolean).join(" · "))}</small></div>
-          <span class="fp-saved-act"><button type="button" class="fp-mini go" data-start="${esc(f.id)}:${esc(it.id)}">Start</button><button type="button" class="fp-mini" data-mv="${esc(f.id)}:${esc(it.id)}" aria-label="Move ${esc(it.name)} to another folder">Move</button><button type="button" class="fp-mini" data-rmi="${esc(f.id)}:${esc(it.id)}" aria-label="Delete ${esc(it.name)}">Delete</button></span></li>`).join("")}</ul>` : `<p class="fp-note">Empty. Save today's workout or a finished session here.</p>`}
-        <p class="fp-row2"><button type="button" class="fp-mini" data-ren="${esc(f.id)}">Rename folder</button><button type="button" class="fp-mini" data-rmf="${esc(f.id)}">Delete folder</button></p></div></details>`).join("")}</div>`
-      : `<div class="gx-empty compact"><b>No folders yet</b><span>Make one, then save a workout into it from Today or History.</span></div>`}</section>`;
-    wireAccordion(host, { scope: "fitness", key: "folders" });
+    host.innerHTML = `<section class="fp-card" data-dd="clipboard"><div class="fp-split"><div><span class="fp-kicker">Saved workouts</span><p class="fp-note">${n ? `${n} workout${n === 1 ? "" : "s"} in ${fs.length} folder${fs.length === 1 ? "" : "s"}` : "Keep the sessions you repeat, in folders."}</p></div><button type="button" class="btn btn-ghost pp-btn" data-newf>New folder</button></div></section>
+      ${fs.length ? shelfHtml(fs, { manage: true }) : `<section class="fp-card fx-empty" data-dd="bag"><b>No folders yet</b><p class="fp-note">Make one, then save a workout into it from Today or History: Push, Pull, Legs, Travel, Home.</p></section>`}`;
   };
   const save = (list) => ctx.saveFit({ folders: list }).then(draw);
   const find = (s) => { const [fid, iid] = s.split(":"), f = foldersOf(ctx).find((x) => x.id === fid); return { f, it: f?.items.find((x) => x.id === iid) }; };
@@ -66,5 +96,6 @@ export function drawSaved(host, ctx, { begin, again }) {
       m.box.addEventListener("click", async (ev) => { const to = ev.target.closest("[data-to]")?.dataset.to; if (!to) return; m.close(); await save(list().map((x) => (x.id === f.id ? { ...x, items: x.items.filter((i) => i.id !== it.id) } : x.id === to ? { ...x, items: [...x.items, it] } : x))); });
     }
   });
+  wireShelf(host);
   draw();
 }

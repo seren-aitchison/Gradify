@@ -17,7 +17,7 @@ export const tag = (b) => (b && BASIS[b] ? `<i class="fp-tag" title="${esc(BASIS
 // the stylesheet loads with the first Fitness screen, not with the rest of the app
 export function ensureCss() {
   if (document.getElementById("fp-css")) return;
-  const l = document.createElement("link"); l.id = "fp-css"; l.rel = "stylesheet"; l.href = new URL("../fitness.css", import.meta.url).href; document.head.append(l);
+  for (const [id, f] of [["fp-css", "../fitness.css"], ["fp-dd-css", "../fitness-doodles.css"]]) { const l = document.createElement("link"); l.id = id; l.rel = "stylesheet"; l.href = new URL(f, import.meta.url).href; document.head.append(l); }
 }
 
 const FOOD = "gradify.fitness.food.v1";
@@ -42,6 +42,8 @@ export async function loadCtx(c) {
   return ctx;
 }
 
+/** A row of small fine-line gym doodles, decoration only: doodleStrip("dumbbell", "bottle", …) */
+export const doodleStrip = (...names) => `<div class="fp-strip" aria-hidden="true">${names.map((n) => `<i style="--m:var(--dd-${n})"></i>`).join("")}</div>`;
 export const kicker = (t, extra = "") => `<span class="fp-kicker">${esc(t)}${extra}</span>`;
 /** A Gradify accordion row: <details> that the app remembers open or closed (wireAccordion, scope "fitness") */
 export const acc = (id, title, body, { meta = "", open = false } = {}) => `<details class="gx-acc fp-acc" data-acc="${esc(id)}"${open ? " data-acc-here" : ""}><summary><span>${esc(title)}</span>${meta ? `<small>${meta}</small>` : ""}</summary><div class="fp-acc-body">${body}</div></details>`;
