@@ -344,6 +344,8 @@ body.map-embedded .aurora { display: none; }
 @media (max-width: 560px) {
   :root:not(#gl) .sub-hero .sub-window, :root:not(#gl) .sm-iconbar, :root:not(#gl) #day, :root:not(#gl) .sm-levels, :root:not(#gl) .sm-3d .sm-3d-art, :root:not(#gl) .sub-course .g-art { display: none !important; }
   :root:not(#gl) .sub-hero { padding-bottom: 8px; min-height: 0; }
+  /* the picture is hidden here, so the room kept above the words for it goes too */
+  :root:not(#gl) body .sub-courses .sub-course { padding-top: 22px; }
   :root:not(#gl) .sm-3d p, :root:not(#gl) .sub-course > span:not(.sc-k, .sc-go) { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
   :root:not(#gl) .aud-pro ul, :root:not(#gl) .aud-pro > p ~ p { display: none; }
   :root:not(#gl) .sm-sec { margin-top: 36px; }

@@ -170,7 +170,7 @@ document.addEventListener("click", function (e) {
   if (document.readyState === "complete") later(); else addEventListener("load", later);
 })();
 
-// "Make your free account" (kit/ui/join.js): the sign-up screen a signed-out visitor sees after 30 seconds on Gradify.
+// "Make your free account" (kit/ui/join.js): a small offer a signed-out visitor sees after 30 seconds on Gradify.
 // Its module (and everything it needs) loads only for someone signed out, once the page is quiet.
 (function () {
   var src = (document.currentScript && document.currentScript.src) || "";

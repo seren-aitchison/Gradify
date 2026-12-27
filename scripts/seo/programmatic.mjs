@@ -12,6 +12,7 @@ import { specsFor } from "../../kit/specs/index.js";
 import { esc, related, toc, faq, fitDesc, SUBJECT_FIRST, flashcardQuiz, inSentence } from "./shell.mjs";
 import { TERM_EXTRAS } from "./term-extras.mjs";
 import { TERM_DEPTH } from "./term-depth.mjs";
+import { TERM_KEEP } from "./term-keep.mjs";
 import { TERM_SERP } from "./term-serp.mjs";
 import { termQuestion, termHeading } from "./term-grammar.mjs";
 import { coverageOf, QUALIFICATIONS, STATUS } from "../../kit/curriculum/coverage.js";
@@ -436,9 +437,11 @@ export function termIndex(all) {
     const slug = termSlug(e.key); if (slug.length < 3 || taken.has(slug)) continue; taken.add(slug);
     const courses = [...new Set(e.uses.map((x) => x.c.slug))], defs = [...new Set(e.uses.map((x) => x.d))];
     const words = defs.join(" ").split(/\s+/).length;
-    out.set(e.key, { ...e, slug, courses, defs, // a term with hand-written depth (example, common mistake, exam use, FAQs: scripts/seo/term-extras.mjs) has
-    // plenty of its own content, so it clears the quality floor however few lessons use it
-    indexed: (Boolean(TERM_EXTRAS[slug] || TERM_DEPTH[slug]) && !GLOSSARY_TWIN.has(slug)) || (words >= 40 && (courses.length >= 2 || e.uses.length >= 4)) });
+    // a term with hand-written depth (term-extras.mjs, term-depth.mjs) has content of its own, so it clears the floor
+    // however few lessons use it
+    out.set(e.key, { ...e, slug, courses, defs,
+    // indexed only if chosen (term-keep.mjs) and past that floor
+    indexed: TERM_KEEP.has(slug) && ((Boolean(TERM_EXTRAS[slug] || TERM_DEPTH[slug]) && !GLOSSARY_TWIN.has(slug)) || (words >= 40 && (courses.length >= 2 || e.uses.length >= 4))) });
   }
   return out;
 }
@@ -530,7 +533,8 @@ function nearTerms(e, terms) {
       }
     }
   }
-  return NEAR_LISTS.get(e.key) || [];
+  // a page outside the index still points readers (and crawlers) to the indexed terms taught with it
+  return NEAR_LISTS.get(e.key) || [...nearCandidates(e, terms)].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, NEAR).map(([k]) => k);
 }
 function termPage(e, terms) {
   const byCourse = new Map(); for (const x of e.uses) { if (!byCourse.has(x.c)) byCourse.set(x.c, []); byCourse.get(x.c).push(x); }
@@ -538,7 +542,18 @@ function termPage(e, terms) {
   const S = TERM_SERP[e.slug] || {}, first = (S.first && e.uses.find((x) => x.c.name === S.first)) || e.uses[0], name = e.name, lower = inSentence(name);
   const card = (x) => x.l.cards.find(([q]) => new RegExp(`\\b${name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i").test(plain(q)));
   const near = nearTerms(e, terms);
+  // the definition the page leads with: written for the page where the first lesson's wording doesn't suit it
+  const lead = (TERM_EXTRAS[e.slug] || TERM_DEPTH[e.slug])?.def || first.d;
   const courseNames = [...byCourse.keys()].map((c) => c.name);
+  // subjects that define the term in the same words share one section, led by the subject the page leads with
+  const same = new Map();
+  for (const [c, xs] of [...byCourse].sort((a, b) => (b[0] === first.c) - (a[0] === first.c))) { const k = xs[0].d.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim(); if (!same.has(k)) same.set(k, []); same.get(k).push([c, xs]); }
+  const listed = (names) => (names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names.at(-1)}` : names[0]);
+  const sections = [...same.values()].slice(0, 6).map((group) => {
+    const cd = group.flatMap(([, xs]) => xs).map(card).find(Boolean), each = group.length > 1 ? 2 : 4;
+    const links = group.flatMap(([c, xs]) => [...new Map(xs.map((x) => [x.u.id, x])).values()].slice(0, each).map((x) => `<li><a href="/topics/${c.slug}/${x.u.id}/">${esc(x.u.title)}</a>: ${esc(x.l.title)}${group.length > 1 ? ` (${esc(c.name)})` : ""}</li>`)).slice(0, 8);
+    return `<h2>${esc(name)} in ${esc(listed(group.map(([c]) => c.name)))}</h2><p>${esc(group[0][1][0].d)}</p><ul>${links.join("")}</ul>${cd ? `<details class="flash"><summary>${inline(cd[0])}</summary><p>${inline(cd[1])}</p></details>` : ""}`;
+  });
   // hand-written depth for the most-searched terms (scripts/seo/term-extras.mjs), then for the rest (term-depth.mjs)
   const X = TERM_EXTRAS[e.slug] || TERM_DEPTH[e.slug] || {}, F = X.faq?.length ? faq(X.faq, `${titleCase(name)}: common questions`) : null;
   return {
@@ -546,15 +561,15 @@ function termPage(e, terms) {
     // a title and description that earn the click, not just repeat the answer: the term in title case, what's
     // different about this page (its meaning in each subject), and what's on it (examples and how to remember it)
     title: S.title || X.title || termTitle(name),
-    description: S.desc || X.desc || termDesc(name, first.d, courseNames, Boolean(X.example && X.mistake && X.exam)),
+    description: S.desc || X.desc || termDesc(name, lead, courseNames, Boolean(X.example && X.mistake && X.exam)),
     // breadcrumbs follow where the term is mainly taught (its subject and topic), so they lead deeper into that topic
     crumbs: first.u && unitIndexed(first.u) ? [["Subjects", "subjects/"], [first.c.name, `topics/${first.c.slug}/`], [first.u.title, `topics/${first.c.slug}/${first.u.id}/`], [name, `terms/${e.slug}/`]] : [["Key terms", "terms/"], [name, `terms/${e.slug}/`]],
-    schema: [{ "@type": "DefinedTerm", name, description: first.d, url: `https://getgradify.com/terms/${e.slug}/`, inDefinedTermSet: { "@type": "DefinedTermSet", name: "Gradify key terms", url: "https://getgradify.com/terms/" } }, ...(F ? [F.schema] : [])],
-    body: `<h1>${esc(termHeading(name))}</h1><p class="answer"><b>${esc(name)}</b>: ${esc(first.d)}</p>
+    schema: [{ "@type": "DefinedTerm", name, description: lead, url: `https://getgradify.com/terms/${e.slug}/`, inDefinedTermSet: { "@type": "DefinedTermSet", name: "Gradify key terms", url: "https://getgradify.com/terms/" } }, ...(F ? [F.schema] : [])],
+    body: `<h1>${esc(termHeading(name))}</h1><p class="answer"><b>${esc(name)}</b>: ${esc(lead)}</p>
     ${termCta(lower, first)}${termTool(e.slug)}${termGuide(e.slug)}${termHubs(e.slug)}${X.lead ? `<p>${esc(X.lead)}</p>` : ""}
     ${X.example ? `<h2>Example</h2><p>${esc(X.example)}</p>` : ""}${X.mistake ? `<h2>The common mistake</h2><p>${esc(X.mistake)}</p>` : ""}${X.exam ? `<h2>How to use it in an exam</h2><p>${esc(X.exam)}</p>` : ""}
-    <p>It comes up in ${e.uses.length} Gradify lessons${courseNames.length > 1 ? ` across ${courseNames.length} subjects (${esc(courseNames.join(", "))}), and the meaning shifts a little with the subject` : ""}.</p>
-    ${[...byCourse.entries()].slice(0, 6).map(([c, xs]) => { const cd = xs.map(card).find(Boolean); return `<h2>${esc(name)} in ${esc(c.name)}</h2><p>${esc(xs[0].d)}</p><ul>${[...new Map(xs.map((x) => [x.u.id, x])).values()].slice(0, 4).map((x) => `<li><a href="/topics/${c.slug}/${x.u.id}/">${esc(x.u.title)}</a>: ${esc(x.l.title)}</li>`).join("")}</ul>${cd ? `<details class="flash"><summary>${inline(cd[0])}</summary><p>${inline(cd[1])}</p></details>` : ""}`; }).join("")}
+    <p>It comes up in ${e.uses.length} Gradify lessons${courseNames.length > 1 ? ` across ${courseNames.length} subjects (${esc(courseNames.join(", "))})${same.size > 1 ? ", and the wording of the definition differs between them" : ""}` : ""}.</p>
+    ${sections.join("")}
     ${F ? F.html : ""}${termNext(first)}
     ${near.length ? `<h2>Related terms</h2><ul class="cards">${near.map((k) => `<li><a href="/terms/${terms.get(k).slug}/">${esc(terms.get(k).name)}</a></li>`).join("")}</ul>` : ""}
     <h2>How to remember it</h2><p>Write the definition from memory, then check it word for word: mark schemes reward the exact key terms. Turn it into a flashcard and review it after 1, 3 and 7 days (<a href="/glossary/spaced-repetition/">spaced repetition</a>), or <a href="/pdf-to-flashcards/">make cards from your own notes</a>.</p>`,
