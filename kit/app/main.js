@@ -1,8 +1,11 @@
 // Gradify app: bring your notes, get a checked study pack, revise it, and watch your progress.
 // Every screen reads and writes the same store, so they always agree.
+import { pushDue } from "../native/widget.js";
+import { explainWhy } from "../ai/tools.js";
+import { canSpeak, speak, stopSpeaking } from "../ai/voice.js";
+import { GOOGLE_MARK, OUTLOOK_MARK, APPLE_MARK } from "../ui/provider-icons.js";
 import { examSeasonLine } from "../data/compare.js";
 import { passwordFormHtml, wirePasswordForm } from "./password-form.js";
-import { heroArt } from "../ui/art.js";
 import { markNative } from "../native/bridge.js";
 markNative();   // inside the phone app: tells the page (CSS hides website-only chrome)
 import { toast as uiToast } from "../ui/feedback.js";
@@ -35,7 +38,7 @@ import { watchSavePrompt, recordSavePrompt } from "../core/save-prompt.js";
 import { takeHandoff } from "../data/handoff.js";
 captureFirstTouch();
 applyPrefs();
-import { currentSite, nameHtml, pathOf } from "../core/site.js";
+import { currentSite, nameHtml, pathOf, accentOf, accentOnLight } from "../core/site.js";
 // on a sub-site (getgradify.com/medgradify/), the app belongs to that site
 const SITE = currentSite();
 // the Pro launch offer is retired (P06, no blanket discounts): clear any copy this browser kept (kit/data/offer.js)
@@ -81,6 +84,19 @@ const { renderWork } = lazyModule(() => import("./work-views.js"), ["renderWork"
 const { renderSocial, renderId, renderConnect, renderPeople, renderCircles, renderProofOfDay, renderSwipe } = lazyModule(() => import("./social-views.js"), ["renderSocial", "renderId", "renderConnect", "renderPeople", "renderCircles", "renderProofOfDay", "renderSwipe"]);
 const { renderPrint } = lazyModule(() => import("./print-views.js"), ["renderPrint"]);
 const { renderLive } = lazyModule(() => import("./live-views.js"), ["renderLive"]);
+const { renderRoom } = lazyModule(() => import("./room-views.js"), ["renderRoom"]);
+const { renderExplainBack } = lazyModule(() => import("./explain-back-views.js"), ["renderExplainBack"]);
+const { renderTempo } = lazyModule(() => import("./tempo-views.js"), ["renderTempo"]);
+const { renderGrades } = lazyModule(() => import("./grades-views.js"), ["renderGrades"]);
+const { renderSheet } = lazyModule(() => import("./sheet-views.js"), ["renderSheet"]);
+const { renderInsights, renderRank, renderPrefs } = lazyModule(() => import("./growth-views.js"), ["renderInsights", "renderRank", "renderPrefs"]);
+const { renderPath } = lazyModule(() => import("./path-views.js"), ["renderPath"]);
+const { renderMe } = lazyModule(() => import("./me-views.js"), ["renderMe"]);
+const { renderAsk } = lazyModule(() => import("./ask-views.js"), ["renderAsk"]);
+const { renderDay } = lazyModule(() => import("./day-views.js"), ["renderDay"]);
+const { renderPapers } = lazyModule(() => import("./papers-views.js"), ["renderPapers"]);
+const { renderPass } = lazyModule(() => import("./pass-views.js"), ["renderPass"]);
+const { renderFood } = lazyModule(() => import("./food-views.js"), ["renderFood"]);
 const { renderClasses, renderClassStudent } = lazyModule(() => import("./class-views.js"), ["renderClasses", "renderClassStudent"]);
 const { renderAiTools } = lazyModule(() => import("./ai-views.js"), ["renderAiTools"]);
 const { renderStudio, renderVision, firstMinute } = lazyModule(() => import("./studio-views.js"), ["renderStudio", "renderVision", "firstMinute"]);
@@ -122,9 +138,9 @@ import { renderMy, MY_CHILD } from "./my-views.js";
 const $ = (s, el = document) => el.querySelector(s);
 import { esc } from "../core/text.js";
 import { mountAppNav, allScreens, appActions } from "./app-nav.js";
-import { mountQuickDock, startTimer } from "../ui/quick-dock.js";
+import { mountQuickDock, openQuick, startTimer } from "../ui/quick-dock.js";
 import { openModal } from "../ui/overlay.js";
-import { mountQuickKeys, setPageOps, deferredDelete, undoable, download, cardsCsv, fileName, mountMultiSelect, stopMultiSelect, saveMany, sendOrKeep, renameInPlace } from "../ui/quick-actions.js";
+import { mountQuickKeys, setPageOps, deferredDelete, undoable, download, cardsCsv, fileName, mountMultiSelect, stopMultiSelect, saveMany, sendOrKeep, renameInPlace, feedbackDialog } from "../ui/quick-actions.js";
 import { LIFE_SCREENS } from "./life-routes.js";
 import { attachAccount, exportState, list as stateList, batch as stateBatch, SYNCED, subscribe as subscribeState } from "../data/learner-state.js";
 import { segmentedHtml, wireSegmented } from "../ui/disclosure.js";
@@ -142,6 +158,9 @@ import { toTrash } from "../data/organise.js";
 import { mountConnections } from "../ui/connections.js";
 import { mountResourceActions } from "../ui/resource-actions.js";
 import { mistakes, mistakesByLesson, forget, retitle } from "../data/links.js";
+import { wireAccordion } from "../ui/disclosure.js";
+import { quickContext, QUICK_ALWAYS } from "./quick-context.js";
+import { recentDays, weekDays, weekHtml, ringHtml, pill, pickAlert } from "./today-focus.js";
 import { resource, rid as makeRid } from "../core/resource.js";
 import { logEvent, history as activity } from "../ui/history.js";
 import { pickUp, switchTo, workspace } from "../ui/workspace.js";
@@ -197,6 +216,7 @@ async function stats() {
   return {
     cards: live, due, learned, docs, acts, byDay, streak, longest, momentum: momentum(Object.keys(byDay)), learningDays: Object.keys(byDay).length,
     accuracy: reviews.length ? right / reviews.length : null, reviews30: reviews.length,
+    doneToday: allReviews.filter((r) => dayKey(Date.parse(r.reviewed_at)) === dayKey(Date.now())).length,
     // readiness: average mastery across topics, weighted by how many cards each has
     topics: topicProfiles(live, allReviews, { examDate: profile.exam_date || null }),
     get readiness() { const t = this.topics, n = t.reduce((a, x) => a + x.cards, 0); return n ? t.reduce((a, x) => a + x.mastery * x.cards, 0) / n : 0; },
@@ -205,29 +225,29 @@ async function stats() {
 }
 
 // ---------- LifeOS sections ----------
-// One navigation for every Gradify site's app, drawn here so the 33 app pages share it. Five sections, each a plain
-// group of the screens it holds, so every screen is one click from anywhere and nothing waits behind a "More":
-//   Today     what to do now and when        Learn     what you study from
-//   Study     what you practise with         Library   what you keep        Progress  how it's going
+// One navigation for every Gradify site's app, drawn here so the 33 app pages share it. Four destinations, the same
+// on the website and in the phone apps; every screen belongs to exactly one of them, so its tab is lit:
+//   Today     what to do now              Path      the mastery spine and what you learn from
+//   Studio    everything you make with    Me        progress, proof and your account
+// Gradify Life is a fifth group in the sidebar and drawer only (tab: false): on a phone's tab bar it sits under Today.
 // Settings sits on its own at the end (and behind the account button in the top bar). Every screen keeps its own URL.
 // [section id, label, icon, [[route, label, icon], …]]; a section opens its first screen
 const SECTIONS = [
-  ["today", "Today", "home", [["today", "Today", "home"], ["search", "Search", "search"], ...(MY_CHILD.test(SITE || "") ? [] : [["my", "MyGradify", "cap"]]), ["plan", "Smart Plan", "calendar"], ["goals", "Path", "route"]]],
-  ["learn", "Learn", "cap", [["learning", "Courses", "cap"], ["curriculum", "My curriculum", "book"], ["knowledge", "My Knowledge", "brain"], ["earth", "Earth", "globe"]]],
-  ["study", "Study", "layers", [["study", "Flashcards", "layers"], ["revise", "Revision Centre", "checklist"], ["tools", "Tools", "forge"], ["ai", "Gradify AI", "bulb"]]],
-  ["library", "Library", "book", [["notes", "Notes", "feather"], ["library", "Your library", "book"], ["collections", "Collections", "board"], ["new", "Add notes", "upload"], ["community", "Community", "people"]]],
-  ["progress", "Progress", "trend", [["progress", "Progress", "trend"], ["intel", "Intelligence", "sparkles"], ["history", "History", "clock"]]],
+  ["today", "Today", "home", [["today", "Today", "home"], ["plan", "Smart Plan", "calendar"], ["day", "Day", "clock"], ["search", "Search", "search"]]],
+  ["path", "Path", "route", [["path", "Path", "route"], ["learning", "Courses", "cap"], ["curriculum", "My curriculum", "book"], ["goals", "Goals", "star"], ["knowledge", "My Knowledge", "brain"], ["earth", "Earth", "globe"]]],
+  ["studio", "Studio", "forge", [["tools", "Studio", "forge"], ["study", "Flashcards", "layers"], ["notes", "Notes", "feather"], ["library", "Your library", "book"], ["new", "Add notes", "upload"], ["sheet", "Study sheet", "book"], ["papers", "Past papers", "checklist"], ["revise", "Revision Centre", "checklist"], ["ask", "Ask", "sparkles"], ["ai", "Gradify AI", "bulb"], ["collections", "Collections", "board"]]],
+  ["me", "Me", "cap", [["@me", "Me", "cap"], ["progress", "Progress", "trend"], ...(MY_CHILD.test(SITE || "") ? [] : [["my", "MyGradify", "cap"]]), ["wallet", "Evidence wallet", "lock"], ["grades", "Grade tracker", "star"], ["insights", "Insights", "trend"], ["rank", "Rank and skills", "trophy"], ["intel", "Intelligence", "sparkles"], ["history", "History", "clock"], ["community", "Community", "people"], ["prefs", "Study preferences", "clock"]]],
   // Gradify Life: the rest of a life in the same plan (kit/app/life-views.js, docs/product/LIFEOS.md)
   ["life", "Life", "sparkles", [["life", "Life", "home"], ["lifeinbox", "Life inbox", "upload"], ["lifetasks", "Tasks", "checklist"], ["lifesearch", "Search", "search"], ["lifereview", "Weekly review", "checklist"], ["focus", "Focus", "clock"], ["lifeanalytics", "Analytics", "trend"],
     ["balance", "Reality check", "scales"], ["timeline", "Timeline", "route"], ["graph", "Connections", "share"], ["journal", "Journal", "feather"], ["decisions", "Decisions", "scales"],
-    ["future", "Future self", "star"], ["seasons", "Seasons", "leaf"], ["automations", "Automations", "forge"], ["vault", "Emergency vault", "lock"], ["lifeprivacy", "Life privacy", "shield"], ["lifeshared", "Shared spaces", "people"], ["lifesecurity", "Life security", "lock"], ["lifesettings", "Life settings", "cog"]]],
+    ["future", "Future self", "star"], ["seasons", "Seasons", "leaf"], ["automations", "Automations", "forge"], ["vault", "Emergency vault", "lock"], ["lifeprivacy", "Life privacy", "shield"], ["lifeshared", "Shared spaces", "people"], ["lifesecurity", "Life security", "lock"], ["lifesettings", "Life settings", "cog"]], { tab: false }],
 ];
 const SETTINGS = ["account", "Settings", "cog"];
 // progressive disclosure: these wait behind each section's "N more" in the sidebar until the learner opens the extras
 // or uses one, then stay (kit/app/app-nav.js). The rest are what most learners need most days.
-const ADVANCED = new Set(["my", "goals", "curriculum", "knowledge", "earth", "community", "intel", "history", "balance", "timeline", "graph", "journal", "decisions", "future", "seasons", "automations", "vault", "lifeprivacy", "lifeanalytics", "lifesecurity", "lifesettings", "lifeshared"]);
+const ADVANCED = new Set(["day", "search", "curriculum", "goals", "knowledge", "earth", "sheet", "papers", "revise", "ask", "ai", "collections", "my", "wallet", "grades", "insights", "rank", "intel", "history", "community", "prefs", "balance", "timeline", "graph", "journal", "decisions", "future", "seasons", "automations", "vault", "lifeprivacy", "lifeanalytics", "lifesecurity", "lifesettings", "lifeshared"]);
 // screens that belong to another screen's place in the navigation (a pack lives in your library, a topic in Progress)
-const SCREEN_OF = { academic: "my", deck: "library", import: "library", jot: "notes", topic: "progress", goal: "goals", session: "study", lifesetup: "life" };
+const SCREEN_OF = { me: "@me", academic: "my", deck: "library", import: "library", jot: "notes", topic: "path", goal: "goals", session: "study", lifesetup: "life", explainback: "tools", id: "@me", qualifications: "@me", bring: "@me", request: "@me", chapter: "@me", pass: "@me", cards: "@me" };
 const screenOf = (route) => SCREEN_OF[route] || route;
 const sectionOf = (route) => SECTIONS.find(([, , , screens]) => screens.some(([r]) => r === screenOf(route)))?.[0] || null;
 const screenLabel = (route) => (route === "account" ? SETTINGS[1] : SECTIONS.flatMap(([, , , x]) => x).find(([r]) => r === screenOf(route))?.[1]) || "";
@@ -245,7 +265,8 @@ function markLocks() {
 // ⌘K search: kit/app/app-nav.js
 const appNav = mountAppNav({ sections: SECTIONS, settings: SETTINGS, screenOf, sectionOf, icon, haptic, appName: SITE || "Gradify", afterPaint: () => markLocks(), advanced: ADVANCED, store: async () => store });
 // the floating quick tools: a timer that keeps running between screens, a quick note, capture and search
-mountQuickDock({ app: location.pathname, store: async () => store });
+mountQuickDock({ app: location.pathname, store: async () => store, context: () => ({ ...quickContext(location.hash), always: QUICK_ALWAYS }) });
+mountLayersButton();
 // "From your phone" on Today: the workspace tab opens at the same point on the page it was at on the other device
 // and when the other device's tabs arrive after Today has drawn (the first sync after opening), Today shows them. Only
 // that tile changes, in place and at once: nothing waits on data, so it can't land on a screen opened meanwhile
@@ -264,7 +285,7 @@ subscribeState((kinds) => {
   if (!slot || !todayBlocks) return;   // Today isn't drawn (yet): its next drawing picks the tab up
   // the whole list again, from the same inputs as Today's own drawing, so one place is never offered twice and a
   // tile the other device's had stood in for comes back when it goes
-  slot.innerHTML = continueHtml(continueItems(contInputs(todayBlocks)), { appPath: location.pathname });
+  slot.innerHTML = continueHtml(continueItems(contInputs(todayBlocks)).filter((x) => x.kind !== "plan"), { appPath: location.pathname });
 });
 document.addEventListener("click", (e) => {
   const a = e.target.closest?.("a.ct-tile[data-ws]"); if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
@@ -298,6 +319,28 @@ const routes = { invite: renderInvite, library: renderLibraryRoute, review: rend
   ai: (a) => renderSupport((v, c) => renderAiTools(v, c, a)),
   // live quiz game (kit/app/live-views.js, kit/live/): host from a flashcard set, players join with a code
   live: (a, more) => renderSupport((v, c) => renderLive(v, c, a, more)),
+  // study rooms (kit/app/room-views.js, kit/live/room.js): work alongside others, anonymous symbols, no scores
+  room: (a) => renderSupport((v, c) => renderRoom(v, c, a)),
+  // explain it back, teach a classmate, write a question (kit/app/explain-back-views.js): checked against your own notes, on the device
+  explainback: () => renderSupport(renderExplainBack),
+  // tempo timer, time under tension and range of motion (kit/app/tempo-views.js, kit/sport/tempo.js)
+  tempo: () => renderSupport(renderTempo),
+  // grade tracker: current against goal, history and one next step (kit/app/grades-views.js, kit/learning/grades.js)
+  grades: () => renderSupport(renderGrades),
+  // past papers: the boards' own pages, a timed sitting and your marks (kit/app/papers-views.js)
+  papers: () => renderSupport(renderPapers),
+  day: (a) => renderSupport((v, c) => renderDay(v, c, a)),
+  ask: () => renderSupport(renderAsk),
+  // study path (a deck as a winding trail) and the quick tools launcher (kit/app/path-views.js)
+  path: (a) => renderSupport((v, c) => renderPath(v, c, a)), "@me": () => renderSupport(renderMe), me: () => renderSupport(renderMe),
+  // insights, rank and skills, study preferences (kit/app/growth-views.js)
+  insights: () => renderSupport(renderInsights), rank: (a) => renderSupport((v, c) => renderRank(v, c, a)), prefs: () => renderSupport(renderPrefs),
+  // study sheet: a deck as one short numbered sheet, with study mode and Listen (kit/app/sheet-views.js)
+  sheet: (a) => renderSupport((v, c) => renderSheet(v, c, a)),
+  // the offline pass: show or check a signed QR credential with no internet (kit/app/pass-views.js, kit/wallet/pass.js)
+  pass: () => renderSupport(renderPass),
+  // food log: photo on the device, optional numbers, no targets (kit/app/food-views.js, kit/sport/food.js)
+  food: () => renderSupport(renderFood),
   // teacher classes (kit/app/class-views.js): a teacher sets flashcard sets as tasks; students join with a code and a nickname
   classes: (a) => renderSupport((v, c) => renderClasses(v, c, a)),
   class: (a, more) => renderSupport((v) => renderClassStudent(v, a, more)),
@@ -310,7 +353,6 @@ const routes = { invite: renderInvite, library: renderLibraryRoute, review: rend
 // one matching the tab's selectors; anything else (the page's heading) shows on every tab. The tab a learner was on
 // is remembered for each section during the visit.
 const SECTION_TABS = {
-  today: [["overview", "Overview", ".cp-welcome, .notify-ask, .ap-brief, .ap-catch, .i-resched, .i-next"], ["widgets", "Widgets", ".board"]],
   intel: [["overview", "Overview", ".intel-strip"], ["readiness", "Readiness", ""], ["free", "Free time", ""], ["evidence", "Concepts", ""], ["cards", "Card coach", ""], ["learning", "How you study", ""], ["control", "Controls", ""], ["log", "Activity", ""]],
   plan: [["day", "Day", ".ap-catch, .i-resched, .i-dayplan"], ["tell", "Tell Gradify", ".ap-tell"], ["week", "Calendar", "h2.lo-h, .add-block, .pc"], ["month", "Coming up", ".cal-top"], ["calendars", "Calendars", ".cal-sync"]],
   revise: [["queue", "Queue", ".seg-chips, .r-list, .revise-page > article.panel:not([data-pane])"], ["breakdown", "Break it down", ""], ["ease", "Ease off", ""]],
@@ -436,6 +478,10 @@ function stageFor(seq) {
     has(_, k) { return k in at(); },
   });
 }
+let lastScreen = "";   // the screen under the quick-tools sheet
+// each tab keeps its place: coming back to Today, Path, Studio or Me shows it where it was left
+const TAB_ROOT = /^#\/(today|path|tools|@me)$/, places = new Map();
+let drawn = "";   // the screen that has finished drawing, so its scroll position means something
 async function route() {
   // every navigation gets a number: work started for an earlier screen (a slow Life render) checks it before writing
   globalThis.__gradifyRoute = (globalThis.__gradifyRoute || 0) + 1;
@@ -457,6 +503,16 @@ async function route() {
   // app.html guessed before the first paint whether set-up or the welcome opens (html.onb hides the bars): any other
   // screen shows them
   if (name !== "welcome" && name !== "start") document.documentElement.classList.remove("onb");
+  // #/quick is a sheet, not a screen: it opens over wherever the learner was (which keeps its tab), and the address goes back
+  if (name === "quick") {
+    history.replaceState(null, "", lastScreen || "#/today");
+    if (!lastScreen) await route();
+    openQuick();
+    return;
+  }
+  lastScreen = location.hash || "#/today";
+  if (TAB_ROOT.test(drawn)) places.set(drawn, scrollY);
+  drawn = "";
   appNav.markCurrent();
   // a Pro prompt belongs to the screen that opened it: leaving the screen closes it
   document.querySelector("dialog.plus-prompt")?.close();
@@ -495,14 +551,17 @@ async function route() {
   // 3D glass icons from the learner's subject set (kit/core/glass-icons.js), matched to each card, pack and lesson
   glassIcons(view, profile.site || "Gradify").catch(() => {});
   // Google sign-in is offered only when the project has it switched on (see authProviders in kit/data/store.js)
-  if (view.querySelector("#google, #save-google, #apple, #save-apple")) authProviders().then((p) => {
+  if (view.querySelector("#google, #save-google, #microsoft, #save-microsoft, #apple, #save-apple")) authProviders().then((p) => {
     if (!p.google) view.querySelectorAll("#google, #save-google").forEach((b) => { b.hidden = true; });
+    else import("../data/google-web.js").then((g) => view.querySelectorAll("#google, #save-google").forEach((b) => g.mount(b, (t, n) => store.signInWithGoogleToken(t, n).catch((err) => toast(esc(err.message)))))).catch(() => {});   // the website: Google's own button and account popup
+    if (!p.azure) view.querySelectorAll("#microsoft, #save-microsoft").forEach((b) => { b.hidden = true; });   // Outlook (Hotmail, Live, work and school accounts)
     if (!p.apple) view.querySelectorAll("#apple, #save-apple").forEach((b) => { b.hidden = true; });   // hidden until Supabase's Apple provider is on
   });
   view.focus({ preventScroll: true });
   // "q" (capture into Life) from another screen: focus the capture box once this route has finished, if it's still the one asked for
   if (nav === globalThis.__gradifyRoute && globalThis.__lifeFocusCapture && globalThis.__lifeFocusCapture === location.hash.split("?")[0]) { globalThis.__lifeFocusCapture = null; view.querySelector(".l-cap input")?.focus(); }
-  scrollTo(0, 0);
+  drawn = location.hash || "#/today";
+  scrollTo(0, (TAB_ROOT.test(drawn) && places.get(drawn)) || 0);
 }
 
 // ---------- First-time setup ----------
@@ -548,8 +607,9 @@ const pickBtn = (s) => `<button type="button" class="site-pick ${profile.site ==
 function savePanel(title, line) {
   return `<article class="panel glass save-panel" id="save-panel"><div><h3>${title}</h3><p class="sub">${line}</p></div>
     <form id="save-signin" class="signin"><label class="sr-only" for="save-email">Email</label><input id="save-email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn btn-primary lg btn-sm" type="submit"><span>Email me a link</span></button></form>
-    <button type="button" class="btn btn-light lg btn-sm" id="save-google" data-web-only><span>Continue with Google</span></button>
-    <button type="button" class="btn btn-light lg btn-sm" id="save-apple" data-ios-only><span>Continue with Apple</span></button>
+    <button type="button" class="btn btn-light lg btn-sm" id="save-google">${GOOGLE_MARK}<span>Continue with Google</span></button>
+    <button type="button" class="btn btn-light lg btn-sm" id="save-microsoft">${OUTLOOK_MARK}<span>Continue with Outlook</span></button>
+    <button type="button" class="btn btn-light lg btn-sm" id="save-apple">${APPLE_MARK}<span>Continue with Apple</span></button>
     ${passwordFormHtml("save", { esc })}
     <p class="sub save-fine">Free. No card. Everything on this device moves into your account.</p></article>`;
 }
@@ -565,6 +625,7 @@ function wireSavePanel(root) {
   const sp = $("#save-panel");
   if (sp) wirePasswordForm(sp, { store, toast: (m) => toast(esc(m)), onConfirm: (email) => { sp.innerHTML = `<div><h3>Check your email</h3><p class="sub">We've sent a message to ${esc(email)}. Open it on this device to confirm your account, then sign in and your pack is saved.</p></div>`; } });
   $("#save-google")?.addEventListener("click", () => store.signInWithGoogle().catch((err) => toast(esc(err.message))));
+  $("#save-microsoft")?.addEventListener("click", () => store.signInWithMicrosoft().catch((err) => toast(esc(err.message))));
   $("#save-apple")?.addEventListener("click", () => store.signInWithApple().catch((err) => toast(esc(err.message))));
 }
 // the same save prompt on any other screen that has made something worth keeping (the Tools results: a video's notes,
@@ -1327,11 +1388,19 @@ routes.library = renderNotes;
 routes.notes = async (arg, more, view) => (await import("../notes/kb/view.js")).renderNotesKb(view, { store, toast, site: profile.site || SITE || "Gradify", profile });
 routes.jot = (arg, more, view) => renderJot(view, arg, { toast });
 // Tools (kit/tools): the lesson search, mind map creator, flashcard creator and notes converter, loaded when opened
-routes.tools = async (arg, more, view) => (await import("../tools/tools.js")).renderTools(view, { store, toast, site: profile.site || "Gradify", pricing: PRICING, savePrompt: mountSavePrompt });
+routes.tools = async (arg, more, view) => { const r = await (await import("../tools/tools.js")).renderTools(view, { store, toast, site: profile.site || "Gradify", pricing: PRICING, savePrompt: mountSavePrompt }); view.firstElementChild?.classList.add("lg-page"); return r; };
 
 // ---------- Revision session ----------
 // Answering a card: first say how sure you are (that's evidence too: confident wrong answers point
 // to misconceptions), then see the answer and rate it.
+// a checkpoint's clock: counts down on screen and leaves with the screen; running out doesn't stop the test
+function countdown(secs) {
+  document.querySelector(".cp-clock")?.remove();
+  const el = Object.assign(document.createElement("aside"), { className: "cp-clock" }); el.setAttribute("aria-label", "Time left");
+  const end = Date.now() + secs * 1000, here = location.hash;
+  const tick = () => { if (location.hash !== here) { clearInterval(t); el.remove(); return; } const left = Math.max(0, Math.round((end - Date.now()) / 1000)); el.textContent = left ? `${Math.floor(left / 60)}:${String(left % 60).padStart(2, "0")}` : "Time"; };
+  const t = setInterval(tick, 1000); tick(); document.body.append(el);
+}
 const SURE_BUTTONS = [["sure", "I know it", "J"], ["unsure", "Not sure", "K"], ["guess", "No idea", "L"]];
 async function renderStudy(arg) {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
@@ -1341,11 +1410,13 @@ async function renderStudy(arg) {
   // #/study/kb:<rem id>|<mode>: cards from Gradify Notes (kit/notes/kb/view-study.js studyQueue)
   const kbSpec = arg?.startsWith("kb:") ? decodeURIComponent(arg.slice(3)) : null;
   // #/study/min:<n>: a micro-session, the due cards that fit in n minutes (2, 5, 10…), for when there's only a moment
+  // #/study/cp:<deck id>|<from>|<to>: a checkpoint on the Path road, a short mixed test over those topics
+  const cp = arg?.startsWith("cp:") ? decodeURIComponent(arg.slice(3)).split("|") : null;
   const minSpec = arg?.startsWith("min:") ? Math.max(1, Math.min(60, Number(arg.slice(4)) || 5)) : null;
   // #/study/card:<id>: just one card (Today's 10-second win, kit/intel/daily.js tenSecondWin)
   const oneCard = arg?.startsWith("card:") ? decodeURIComponent(arg.slice(5)) : null;
   if (minSpec || oneCard) arg = null;
-  const deckId = kbSpec ? null : topicKey ? topicKey.split("|")[0] : arg;
+  const deckId = kbSpec ? null : cp ? cp[0] : topicKey ? topicKey.split("|")[0] : arg;
   // Free: 5 flashcard sets in all (kit/data/limits.js), once Pro is on sale
   const { gate, lockedHtml } = await import("../data/limits.js");
   if (!(await gate("flashcards", deckId || (kbSpec ? "notes" : "due"), { store, pricing: PRICING }))) { view.innerHTML = lockedHtml("flashcards", { pricing: PRICING }); return; }
@@ -1353,6 +1424,10 @@ async function renderStudy(arg) {
   let queue, practice = false, topicName = null, kb = null;
   if (oneCard) {
     queue = all.filter((c) => String(c.id) === oneCard); practice = true;
+  } else if (cp) {
+    const topics = [...new Set(all.filter((c) => !c.suspended).map((c) => c.topic || "Cards"))].slice(Number(cp[1]), Number(cp[2]));
+    queue = all.filter((c) => !c.suspended && topics.includes(c.topic || "Cards")).sort(() => Math.random() - 0.5).slice(0, 10);
+    practice = true; topicName = "Checkpoint"; countdown(180);
   } else if (kbSpec) {
     kb = await (await import("../notes/kb/view-study.js")).studyQueue(kbSpec, all);
     ({ queue, practice } = kb); topicName = kb.label;
@@ -1371,7 +1446,7 @@ async function renderStudy(arg) {
   // builds on them, sure-but-wrong cards early, new cards capped, topics interleaved, fitted to the learner's minutes.
   // Practice and topic sessions keep their own order.
   let ordered = false;
-  if (!topicKey && !kb && !practice && queue.length > 1 && ACCESS.has("intelligence")) {
+  if (!topicKey && !kb && !cp && !practice && queue.length > 1 && ACCESS.has("intelligence")) {
     try {
       const reviews = await store.listReviews(400), concepts = learnerMemory({ cards: all, reviews, examDate: profile.exam_date || null });
       const edges = usable(weightedGraph({ noteEdges: dependencyGraph(all), concepts }));
@@ -1403,6 +1478,7 @@ async function renderStudy(arg) {
   let i = 0, shown = false, sure = null, t0 = Date.now(), xp = 0;
   const again = [];
   let attempt = "";
+  const whys = new Map();   // "Explain why" text per card, so a card is asked once
   let grade = null;   // how close a typed answer was (kit/learning/typed.js), once the card is turned over
   const reveal = () => {
     const c = queue[i];
@@ -1425,6 +1501,7 @@ async function renderStudy(arg) {
         ${shown && grade ? `<div class="fc-typed v-${grade.verdict}" role="status"><b>${VERDICT_TEXT[grade.verdict]}</b><span>You typed “${esc(attempt)}”</span></div>` : ""}
         ${shown ? `${deep && attempt.trim() ? `<div class="fc-compare"><span>Your answer</span><p>${esc(attempt)}</p></div><span class="fc-model">Model answer</span>` : ""}<p class="fc-back">${esc(c.back)}</p>${c.source_quote ? `<p class="c-src">From your notes: “${esc(c.source_quote)}”</p>` : ""}${deep ? `<p class="c-src">Rate how close your ${c.kind === "why" ? "explanation" : "reasoning"} was, not just the result.</p>` : ""}` : ""}
       </article>
+      ${shown && !deep ? `<div class="fc-why">${whys.has(queue[i].id) ? `<p class="fc-why-t" role="status"><span class="fc-pill">Why</span>${esc(whys.get(queue[i].id))}</p>` : ""}<button type="button" class="fc-explain" data-why>${whys.has(queue[i].id) ? "Hide the reason" : "Explain why"}</button><span class="fc-mini">${canSpeak() ? `<button type="button" data-say aria-label="Read the card aloud">Listen</button>` : ""}<button type="button" data-report aria-label="Report a problem with this card">Report</button></span></div>` : ""}
       ${shown ? `<div class="rate4" role="group" aria-label="How well did you know it?">${RATINGS.map((r, k) => `<button type="button" class="r-${r}${grade?.suggest === r ? " suggested" : ""}" data-r="${r}"${grade?.suggest === r ? ' aria-describedby="suggest-note"' : ""}><b>${r[0].toUpperCase() + r.slice(1)}</b><span>${fmtInterval(p[r])}</span><kbd>${k + 1}</kbd></button>`).join("")}${grade ? `<p class="suggest-note" id="suggest-note">Suggested from what you typed</p>` : ""}</div>`
         : `<div class="sure" role="group" aria-label="How sure are you? Choosing one shows the answer.">
             <span class="sure-q">How sure are you?</span>
@@ -1485,7 +1562,7 @@ async function renderStudy(arg) {
         <div class="g-pts"><b>Level ${levelOf(s.xp)}</b><span>${s.xp} XP</span></div>
       </div>
       <div class="rate-sum">${RATINGS.map((r) => `<span class="r-${r}"><b>${results[r]}</b>${r}</span>`).join("")}</div>
-      ${topicKey ? `<div class="row-actions"><a class="btn btn-primary lg" href="#/topic/${encodeURIComponent(topicKey)}"><span>See ${esc(topicName)}'s mastery</span></a><a class="btn btn-ghost lg" href="#/today"><span>Back to Today</span></a></div>`
+      ${topicKey ? `<div class="row-actions"><a class="btn btn-primary lg" href="#/topic/${encodeURIComponent(topicKey)}"><span>See ${esc(topicName)}'s mastery</span></a><a class="btn btn-ghost lg" href="#/path/${esc(topicKey.split("|")[0])}"><span>Back to the path</span></a><a class="btn btn-ghost lg" href="#/today"><span>Back to Today</span></a></div>`
         : `<div class="row-actions"><a class="btn btn-primary lg" href="#/today"><span>Back to Today</span></a><a class="btn btn-ghost lg" href="#/progress"><span>See progress</span></a></div>`}
     </section>`;
   };
@@ -1511,6 +1588,16 @@ async function renderStudy(arg) {
     if (e.target.closest("#reveal")) { reveal(); return; }
     const sb = e.target.closest("[data-sure]");
     if (sb) { haptic("tap"); sure = sb.dataset.sure; reveal(); return; }
+    if (e.target.closest("[data-say]")) { stopSpeaking(); speak(`${queue[i].front}. ${queue[i].back}`).catch(() => {}); return; }
+    if (e.target.closest("[data-report]")) { feedbackDialog({ about: `Flashcard: ${String(queue[i].front).slice(0, 50)}`, site: profile.site, store }); return; }
+    const why = e.target.closest("[data-why]");
+    if (why) {
+      const c = queue[i];
+      if (whys.has(c.id)) { whys.delete(c.id); draw(); return; }
+      why.disabled = true; why.textContent = "Thinking…";
+      explainWhy(store, c.front, c.back).then((t) => { whys.set(c.id, t || "No reason came back. Try once more."); }).catch((err) => { whys.set(c.id, err?.message || "Gradify AI isn't available right now."); }).finally(() => { if (queue[i] === c) draw(); });
+      return;
+    }
     const r = e.target.closest("[data-r]");
     if (r) rate(r.dataset.r);
   }, { signal: session.signal });
@@ -1660,6 +1747,8 @@ function missedLately(cards, reviews, now = Date.now()) {
   return [...last].filter(([, v]) => v.again).sort((a, b) => b[1].t - a[1].t).map(([id]) => byId.get(id)).filter((c) => c && !c.suspended);
 }
 const accuracyOf = (reviews) => (reviews.length >= 10 ? reviews.filter((r) => r.rating !== "again").length / reviews.length : null);
+// a folder in Today's drawer, or nothing when there's nothing to put in it
+const drawerFolder = (id, title, html) => (html.trim() ? `<details class="hub-folder" data-acc="${id}"><summary>${title}</summary><div class="td-body">${html}</div></details>` : "");
 async function renderToday() {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
   const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
@@ -1727,36 +1816,41 @@ async function renderToday() {
   if (X.sn.kind === "fallow") { await renderCards(view, spineCtx(X, { reviews })); return; }
   // Gradify Intelligence: one question at most (kit/intel/state.js), and on Sunday evening the week's insight in the Compass
   const offerNow = firstRun ? null : todayOffer(X, M), sgNow = firstRun ? null : (() => { try { return todaySignals(X, M, { taken: Boolean(offerNow) }); } catch (e) { console.warn("Signals", e); return null; } })();
-  const frame = firstRun ? null : framing(Date.now(), { examIn });
   const insightNow = !firstRun && compassTime() ? insightFor(X, reviews) : null;
+  // one alert above the fold, in order of what can't wait; the others are a tap away in the drawer
+  const first = pickAlert(firstRun ? [] : [recoveryCardHtml(recoveryNow(X, reviews)), offerHtml(offerNow) || signalsHtml(sgNow), sgNow?.oneThing ? oneThingHtml(M.prio?.items?.[0]) : ""]);
+  // the Home Screen widget (kit/native/widget.js; does nothing outside the iPhone app): everything due, what's next, mastery
+  const widgetTop = dueByTopic(s)[0];
+  pushDue(s.due.length + courses.reduce((a, c) => a + (c.dueCards || 0) + (c.revisit || 0), 0), undefined,
+    { next: widgetTop?.t?.topic, nextDue: widgetTop?.n, mastery: s.cards.length ? Math.round(shareMastered(s.topics) * 100) : null });
   view.innerHTML = `<section class="today">
-    <div class="today-head"><div><span class="kicker lo-kicker">${icon("home")}Command Centre · ${fmtDate(Date.now(), { weekday: "long", day: "numeric", month: "long" })}</span>
-      <h1>${hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"}${profile.display_name ? `, ${esc(profile.display_name)}` : ""} <span class="wave" aria-hidden="true">👋</span></h1>
-      <p class="sub lo-hello">${s.cards.length ? `${n0(s.cards.length)} flashcards across ${n0(s.docs.length)} study ${s.docs.length === 1 ? "pack" : "packs"}${mo.n ? `<span class="g-pts"> · ${mo.n} of the last ${mo.of} days</span>` : ""}.` : "Nice to have you here."}</p>${frame ? `<p class="small muted lo-frame">${esc(frame)}</p>` : ""}</div>
-      ${heroArt(firstRun ? "path" : mo.n ? "streak" : "cards", { cls: "today-art" })}</div>
-    <div class="ct-slot" data-pane="overview">${continueHtml(continueItems(contInputs(todayBlocks = ahead.filter((b) => b.day === today()))), { appPath: location.pathname })}</div>
-    ${firstRun ? "" : dailyLoopHtml({ s, m: M, ahead, missedCards: missedLately(s.cards, reviews), accuracy: accuracyOf(reviews) })}
-    ${!firstRun && compassTime() ? compassCardHtml(X, reviews, insightNow) : ""}
-    ${firstRun ? "" : recoveryCardHtml(recoveryNow(X, reviews))}
-    ${sgNow?.oneThing ? oneThingHtml(M.prio?.items?.[0]) : ""}
-    ${offerHtml(offerNow) || signalsHtml(sgNow)}
-    ${sgNow?.microGoal ? microGoalHtml(sgNow.microGoal, sgNow.progress) : ""}
-    ${firstRun ? "" : `<a class="panel glass sw-entry" href="#/swipe">${icon("layers")}<span><b>Learn swipe</b><span class="small muted">10 quick items, then it stops. Every answer counts.</span></span></a>`}
-    ${microHtml(s)}
-    ${setupCardHtml(learnerOf(profile).welcome, welcomeCourse, { icon, esc })}
-    ${trialBannerHtml()}
-    ${examSeasonCardHtml()}
-    ${needsSetup(profile) ? setupNudgeHtml("Your goal and exam date in. A study plan out.") : ""}
-    <div id="ctx-ask"></div><div id="drafts-slot"></div><div id="paths-slot"></div>
+    ${todayHeadHtml(s, reviews)}
+    ${resumeHtml(s)}
+    ${first.alert}
+    ${weekFoldHtml(s, reviews, compassTime() ? compassCardHtml(X, reviews, insightNow) : "")}
+    ${scheduleHtml(s, todayBlocks = ahead.filter((b) => b.day === today()))}
+    <div class="ct-slot" data-pane="overview">${continueHtml(continueItems(contInputs(todayBlocks)).filter((x) => x.kind !== "plan"), { appPath: location.pathname })}</div>
     ${firstRun ? welcomeHtml(profile.display_name) : ""}
-    ${ACCESS.has("calendar") ? notifyAskHtml(M) : ""}
-    ${ACCESS.has("intelligence") ? `${briefingHtml(M, { made: M.made || [] })}
-    ${catchUpHtml(M) || rescheduleHtml(M)}` : ""}
-    ${firstRun ? "" : nextHtml(M)}
-    ${firstRun ? "" : plannerHtml(M)}
-    ${boardHtml(boardD, boardIds)}
-    ${ACCESS.has("intelligence") ? "" : plusPanelHtml("intelligence", { pricing: PRICING, compact: true })}
+    <div class="td-drawer">
+      ${drawerFolder("loop", "Today's check-in", `${firstRun ? "" : dailyLoopHtml({ s, m: M, ahead, missedCards: missedLately(s.cards, reviews), accuracy: accuracyOf(reviews) })}${first.rest}
+        ${sgNow?.microGoal ? microGoalHtml(sgNow.microGoal, sgNow.progress) : ""}
+        ${firstRun ? "" : `<a class="panel glass sw-entry" href="#/swipe">${icon("layers")}<span><b>Learn swipe</b><span class="small muted">10 quick items, then it stops. Every answer counts.</span></span></a>`}
+        ${microHtml(s)}`)}
+      ${drawerFolder("plan", "Plan and next steps", `<div id="ctx-ask"></div><div id="drafts-slot"></div><div id="paths-slot"></div>
+        ${ACCESS.has("intelligence") ? `${briefingHtml(M, { made: M.made || [] })}${catchUpHtml(M) || rescheduleHtml(M)}` : ""}
+        ${firstRun ? "" : nextHtml(M)}
+        ${firstRun ? "" : plannerHtml(M)}`)}
+      ${drawerFolder("widgets", "Widgets", boardHtml(boardD, boardIds))}
+      ${drawerFolder("setup", "Set-up and offers", `${setupCardHtml(learnerOf(profile).welcome, welcomeCourse, { icon, esc })}
+        ${trialBannerHtml()}
+        ${examSeasonCardHtml()}
+        ${needsSetup(profile) ? setupNudgeHtml("Your goal and exam date in. A study plan out.") : ""}
+        ${ACCESS.has("calendar") ? notifyAskHtml(M) : ""}
+        ${ACCESS.has("intelligence") ? "" : plusPanelHtml("intelligence", { pricing: PRICING, compact: true })}`)}
+    </div>
   </section>`;
+  wireAccordion(view.querySelector(".td-drawer"), { scope: "today", key: "drawer" });
+  wireAccordion(view.querySelector(".td-weekfold"), { scope: "today", key: "week" });
   contextAskInto(view.querySelector("#ctx-ask"), asked).catch(() => {}); draftsInto(view.querySelector("#drafts-slot")).catch(() => {});
   pathsPanel?.stop(); pathsPanel = pathwaysPanel(view.querySelector("#paths-slot"), { here: lastLessonCtx(), store: async () => store });
   wireDailyLoop(view, apctx()); haptic("home");
@@ -1771,6 +1865,42 @@ async function renderToday() {
   wireTell(view, M, apctx());
   wireNotifyAsk(view, M, apctx());
   wireBoard(view, { ...apctx(), complete, chosen: boardIds, reviewOne, startTimer, reload: boardData }, boardD);
+}
+
+// Today's head: the mastery ring and the date, this week, and three figures
+const shareMastered = (topics) => { const n = topics.reduce((a, t) => a + t.cards, 0); return n ? topics.reduce((a, t) => a + t.mastery * t.cards, 0) / n : 0; };
+function todayHeadHtml(s, reviews) {
+  const share = shareMastered(s.topics), now = Date.now(), recent = recentDays(s.byDay, reviews), active = recent.filter((d) => d.count).length;
+  const mastered = s.topics.filter((t) => t.level === "mastered").length, total = s.cards.length;
+  const metric = (href, label, num, fill) => `<a href="${href}">${ringHtml(fill)}<span class="td-num">${num}</span><small>${label}</small></a>`;
+  return `<header class="td-head"><a class="td-score" href="#/progress" aria-label="Mastery ${Math.round(share * 100)}%. Open progress">${ringHtml(share)}<span class="td-num" aria-hidden="true">${Math.round(share * 100)}</span></a>
+      <h1>${fmtDate(now, { day: "numeric", month: "short" })} <span>${fmtDate(now, { weekday: "long" })}</span></h1><a class="td-icon" href="#/plan" aria-label="Smart Plan" title="Smart Plan">${icon("calendar")}</a></header>
+    ${total ? `<div class="td-trio">${metric("#/study", "Cards due", s.due.length, 1 - s.due.length / total)}${metric("#/path", "Mastered", `${mastered} / ${s.topics.length}`, s.topics.length ? mastered / s.topics.length : 0)}${metric("#/progress", "Days of 14", active, active / 14)}</div>` : `<p class="sub lo-hello">Add your first notes to begin.</p>`}`;
+}
+// the week, shut until asked for: the days studied, and on Sunday evening the Compass
+function weekFoldHtml(s, reviews, compassCard) {
+  const days = weekDays(s.byDay, reviews), on = days.filter((d) => d.active).length;
+  return `<div class="td-weekfold"><details class="hub-folder" data-acc="week"><summary><span>This week</span><span class="td-num">${on} / 7 d</span></summary>${weekHtml(days)}${compassCard}</details></div>`;
+}
+// the topics with cards due, most first
+function dueByTopic(s) {
+  const due = new Map();
+  for (const c of s.due) { const k = `${c.document_id}|${c.topic || "Cards"}`; due.set(k, (due.get(k) || 0) + 1); }
+  return [...due].sort((a, b) => b[1] - a[1]).map(([k, n]) => ({ n, t: s.topics.find((x) => x.key === k) }));
+}
+// Today's one action: the topic with the most cards due, by name
+function resumeHtml(s) {
+  const top = dueByTopic(s)[0];
+  if (!top) return "";
+  const { t, n } = top;
+  return `<a class="td-hero" href="${t ? studyHref(t.key) : "#/study"}">${pill("due")}<b>${t ? esc(t.topic) : "Your due cards"}</b><span class="td-num">${n} ${n === 1 ? "card" : "cards"}${t ? ` · ${Math.round(t.mastery * 100)}%` : ""}</span><span class="td-go">${t ? `Resume · ${esc(t.topic)}` : "Review what's due"}</span></a>`;
+}
+// the day in order: today's plan blocks by time, then the other topics with cards due
+function scheduleHtml(s, blocks) {
+  const at = (m) => `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
+  const rows = [...blocks].sort((a, b) => a.start_min - b.start_min).map((b) => `<li><a href="#/plan"><span>${esc(b.title)}</span>${b.done ? pill("done") : ""}<time>${at(b.start_min)}</time></a></li>`)
+    .concat(dueByTopic(s).slice(1, 4).filter((x) => x.t).map(({ t, n }) => `<li><a href="${studyHref(t.key)}"><span>${esc(t.topic)}</span>${pill("due")}<time>${n}</time></a></li>`));
+  return rows.length ? `<section class="td-time" aria-label="Today's schedule"><h2 class="lo-h">Schedule</h2><ol>${rows.join("")}</ol></section>` : "";
 }
 
 // ---------- LifeOS: across every Gradify site ----------
@@ -1810,19 +1940,6 @@ function proCard(sub) {
     <h3>Let Gradify run your studying</h3>
     <p class="sub">Smart Plan autopilot, readiness forecasts, exam preparation, calendar sync and every device${PLUS_ON_SALE ? "" : ". Until Pro opens, everything on Gradify is free"}.</p>
     <a class="btn btn-ghost lg btn-sm" href="${PRICING}"><span>See plans</span></a></article>`;
-}
-
-// everything waiting for review today, wherever it lives: course flashcards and questions, and decks from notes
-function dueHtml(s, courses) {
-  const rows = [
-    ...courses.filter((c) => c.dueCards || c.revisit).map((c) => ({ label: c.name, site: c.site, n: (c.dueCards || 0) + (c.revisit || 0), what: [c.dueCards ? `${c.dueCards} flashcard${c.dueCards === 1 ? "" : "s"}` : "", c.revisit ? `${c.revisit} question${c.revisit === 1 ? "" : "s"}` : ""].filter(Boolean).join(" · "), href: c.href ? `${c.href}#/review` : "#/learning" })),
-    ...(s.due.length ? [{ label: "Your notes", site: "Library", n: s.due.length, what: `${s.due.length} flashcard${s.due.length === 1 ? "" : "s"}`, href: "#/study" }] : []),
-  ].sort((a, b) => b.n - a.n);
-  const total = rows.reduce((a, r) => a + r.n, 0);
-  return `<article class="panel glass lo-due"><div class="panel-head"><h3>Due for review</h3><span class="pill-dark">${total ? `${total} today` : "all clear"}</span></div>
-    ${rows.length ? `<ul class="lo-courses">${rows.slice(0, 5).map((r) => `<li><a href="${esc(r.href)}"><span><b>${esc(r.label)}</b><em>${esc(r.what)}</em></span><span></span><em>Review</em></a></li>`).join("")}</ul><p class="sub">Reviewing just before you'd forget is what makes learning last.</p>`
-      : `<p class="sub">Nothing is due anywhere. Reviews appear here as flashcards and questions come back round.</p>`}
-  </article>`;
 }
 
 // ---------- Goals ----------
@@ -2043,7 +2160,7 @@ async function renderLearning() {
     ${L?.next?.length ? `<article class="panel glass"><div class="panel-head"><h3>Do next, across your learning</h3><span class="pill-dark">ranked by what matters most</span></div>${nextList(L.next.slice(0, 5))}</article>` : ""}
     <h2 class="lo-h">Courses</h2>
     ${courses.length ? `<div class="lo-grid">${courses.map(courseCard).join("")}</div>`
-      : `<article class="panel glass lo-empty"><h3>No courses started yet</h3><p class="sub">Open any Gradify course and finish a lesson: it appears here with your progress and pace.</p><div class="lo-chips">${startCourses(L)}</div></article>`}
+      : `<article class="panel glass lo-empty"><h3>Start your first lesson</h3><p class="sub">Pick a subject and finish one lesson. It shows up here with your progress and pace, so you can pick up exactly where you stopped.</p><div class="lo-chips">${startCourses(L)}</div></article>`}
     <h2 class="lo-h">Flashcards from your notes</h2>
     ${s.cards.length ? `<article class="panel glass"><div class="deck-stats">
         <div><b>${s.docs.length}</b><span>${s.docs.length === 1 ? "deck" : "decks"}</span></div><div><b>${s.cards.length}</b><span>cards</span></div>
@@ -2129,6 +2246,38 @@ async function spineData() {
   const names = Object.fromEntries((catalogue || []).map((c) => [c.slug, c.name]));
   return { x: spineContext({ s, m, profile, learner: learnerOf(profile), events, reviews }), reviews, attempts, names };
 }
+// the G beside the tab bar: every layer as a stack of cards (kit/app/layers.js, loaded when first pressed)
+// the layer last visited by any route, so its card comes out first next time (kit/app/layers.js)
+const LAYER_ROUTES = { study: "learn", habits: "habits", fitness: "fitness", wellbeing: "wellbeing", admin: "life_admin", wallet: "wallet", qualifications: "qualifications", career: "career" };
+addEventListener("hashchange", () => {
+  const id = LAYER_ROUTES[location.hash.split("/")[1]?.split("?")[0]];
+  if (id) try { localStorage.setItem("gradify.layers.last", JSON.stringify(id)); } catch { /* not remembered */ }
+});
+function mountLayersButton() {
+  const mark = document.querySelector(".brand svg");
+  if (!document.querySelector(".tabbar") || document.querySelector("body > .gl-btn") || !mark) return;
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "gl-btn"; b.setAttribute("aria-label", "Your Gradify layers"); b.setAttribute("aria-haspopup", "dialog"); b.setAttribute("aria-expanded", "false");
+  // its own gradient ids: the header's mark is hidden on a phone, and a hidden gradient paints nothing
+  // the mark is the button: its square is the button's own black, so only the G is drawn
+  b.innerHTML = mark.outerHTML.replace(/<rect[^>]*?(\/>|><\/rect>)/, "").replace(/id="([^"]+)"/g, 'id="gl-$1"').replace(/url\(#([^)]+)\)/g, "url(#gl-$1)");
+  document.body.append(b);
+  b.addEventListener("click", async () => {
+    const [{ openLayers }, { faceOf }] = await Promise.all([import("./layers.js"), import("./cards-view.js"), loadViews()]);
+    openLayers(b, async () => {
+      const { x } = await spineData();
+      const { nodesOf, tracksOf } = await import("../learning/pathmap.js");
+      const quick = async () => {
+        const due = x.s.due?.length || 0, deck = tracksOf(x.s.topics, x.s.cards, x.s.docs)[0]?.id;
+        const at = deck ? nodesOf(x.s.topics, x.s.cards, deck).nodes.find((t) => t.state !== "done") : null;
+        return [...(due ? [{ label: `${Math.max(1, Math.round((due * 8) / 60))} min · ${due} ${due === 1 ? "card" : "cards"}`, href: "#/study" }] : []),
+          ...(at ? [{ label: `Resume · ${at.topic}`, href: "#/path" }] : [])];
+      };
+      return { x, quick, face: (id) => faceOf(id, x),
+        add: async (id) => { const cur = x.learner.cards || {}; await saveLearner(store, { cards: { ...cur, added: [...new Set([...(cur.added || []), id])] } }); profile = await store.getProfile(); } };
+    });
+  });
+}
 async function renderCardsRoute() {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
   const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
@@ -2170,7 +2319,7 @@ async function renderProgress() {
     <h1>Your progress</h1>
     <p class="sub lo-intro">Your activity on every Gradify site, mastery of the topics in your own notes, and below it your level, quests and achievements.</p>
     <p class="share-progress"><button type="button" class="btn btn-ghost btn-sm" id="share-progress">Share my progress (image)</button></p>
-    <article class="panel glass"><div class="panel-head"><h3>Your year</h3><span class="pill-dark">${Object.keys(s.byDay).length} active days</span></div><div class="hm-scroll">${heatmap(s.byDay, 52)}</div></article>
+    <article class="panel glass"><div class="panel-head"><h3>Your year</h3><span class="pill-dark">${(() => { const n = Object.keys(s.byDay).length; return n ? `${n} active ${n === 1 ? "day" : "days"}` : "Starts with your first day"; })()}</span></div><div class="hm-scroll">${heatmap(s.byDay, 52)}</div></article>
     <article class="panel glass tree-panel lo-tree" data-pane="year"><div class="panel-head"><div><h3>Your Gradify Tree</h3><p class="sub">It grows from what you actually do: a limb for every Gradify site you've studied on, filling out with your last 30 days there, on an island whose grass is your last 60 days.</p></div><span class="pill-dark">${s.acts.filter((a) => Date.now() - Date.parse(a.at) < 30 * DAY).length} activities in 30 days</span></div>
       <div class="grow-body"><div class="tree-wrap" id="lo-tree-svg"></div><aside class="grow-side" id="lo-tree-side"></aside></div></article>
     <div class="prog-grid">
@@ -2395,23 +2544,27 @@ async function renderAccount() {
   const s = siteOf(profile.site);
   view.innerHTML = `<section class="account">
     <h1>Account</h1>
-    <article class="panel glass">
-      ${user ? `<div class="panel-head"><div><h3>Signed in</h3><p class="sub">${esc(user.email)} · your notes and progress are saved to your Gradify account.</p></div><button type="button" class="btn btn-ghost lg btn-sm" id="signout"><span>Sign out</span></button></div>
+    <article class="panel glass acct-hero${user ? " is-in" : ""}">
+      ${user ? `<div class="panel-head"><div><h3>${icon("shield")}<span>Signed in</span></h3><p class="sub">${esc(user.email)} · your notes and progress are saved to your Gradify account.</p></div><button type="button" class="btn btn-ghost lg btn-sm" id="signout"><span>Sign out</span></button></div>
         <form id="newpw" class="signin pw-form" novalidate><label for="newpw-pass">Set or change your password</label><span class="pw-wrap"><input id="newpw-pass" type="password" minlength="8" autocomplete="new-password" aria-describedby="newpw-hint"><button type="button" class="btn btn-ghost btn-sm" id="newpw-show" aria-controls="newpw-pass" aria-pressed="false">Show password</button></span><p class="sub" id="newpw-hint">At least 8 characters. This is also where you land after a password reset email.</p><p class="pw-err" role="alert"></p><button class="btn btn-primary lg btn-sm" type="submit"><span>Save password</span></button></form>`
-        : cloudConfigured() ? `<h3>Save your progress to a Gradify account</h3><p class="sub">Sign in to keep your notes on every device and to use Gradify AI. Anything on this device moves across.</p>
-          <form id="signin" class="signin"><label class="sr-only" for="email">Email</label><input id="email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn btn-primary lg btn-sm" type="submit"><span>Email me a sign-in link</span></button></form>
-          <button type="button" class="btn btn-ghost lg btn-sm" id="google" data-web-only><span>Continue with Google</span></button>
-          <button type="button" class="btn btn-ghost lg btn-sm" id="apple" data-ios-only><span>Continue with Apple</span></button>
-          ${passwordFormHtml("acct", { esc })}`
+        : cloudConfigured() ? `<div class="acct-hero-head"><span class="acct-hero-ic">${icon("cloud")}</span><div><h3>Save your progress to a Gradify account</h3><p class="sub">Sign in to keep your notes on every device and to use Gradify AI. Anything on this device moves across.</p></div></div>
+          <ul class="acct-perks"><li>${icon("check")}<span>Notes on every device</span></li><li>${icon("check")}<span>Gradify AI</span></li><li>${icon("check")}<span>Your progress kept safe</span></li></ul>
+          <div class="acct-signin"><form id="signin" class="signin"><label class="sr-only" for="email">Email</label><input id="email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn btn-primary lg btn-sm" type="submit"><span>Email me a sign-in link</span></button></form>
+          <button type="button" class="btn btn-ghost lg btn-sm" id="google">${GOOGLE_MARK}<span>Continue with Google</span></button>
+          <button type="button" class="btn btn-ghost lg btn-sm" id="microsoft">${OUTLOOK_MARK}<span>Continue with Outlook</span></button>
+          <button type="button" class="btn btn-ghost lg btn-sm" id="apple">${APPLE_MARK}<span>Continue with Apple</span></button>
+          ${passwordFormHtml("acct", { esc })}</div>`
         : `<h3>Saved on this device</h3><p class="sub">Gradify accounts aren't switched on yet, so your notes and progress are saved in this browser${store.persistent ? "" : " for this visit only (this browser is blocking storage)"}. Export a copy below to keep it safe.</p>`}
     </article>
-    ${user ? `<article class="panel glass plan-panel" id="plan-panel" aria-live="polite"><h3>Your plan</h3><p class="sub">Checking your plan…</p></article>` : ""}
+    ${user ? `<article class="panel glass plan-panel acct-wide" id="plan-panel" aria-live="polite"><h3>${icon("award")}<span>Your plan</span></h3><p class="sub">Checking your plan…</p></article>` : ""}
     ${academicPanelHtml(learnerOf(profile), { site: SITE || profile.site })}
-    <article class="panel glass"><div class="panel-head"><div><h3>Live quiz</h3><p class="sub">Run a quiz from a flashcard set for your class or study group. Everyone joins on their own phone with a code, answers against the clock and sees the leaderboard. No accounts needed to play.</p></div><a class="btn btn-ghost pp-btn" href="#/live">${icon("people")}<span>Host or join</span></a></div></article>
-    <article class="panel glass"><div class="panel-head"><div><h3>Classes</h3><p class="sub">Teachers: make a class, set a flashcard set as a task and see who has done it. Students join with a code and a nickname, no account.</p></div><a class="btn btn-ghost pp-btn" href="#/classes">${icon("people")}<span>Your classes</span></a> <a class="btn btn-ghost pp-btn" href="#/class">${icon("book")}<span>My tasks</span></a></div></article>
-    <article class="panel glass"><div class="panel-head"><div><h3>AI study tools</h3><p class="sub">Summarise a lecture, predict your exam and plan revision, make a practice exam or a podcast from your notes, and check your notes against your syllabus. A free voice quiz reads your flashcards aloud.</p></div><a class="btn btn-ghost pp-btn" href="#/ai">${icon("sparkles")}<span>Open</span></a></div></article>
-    <article class="panel glass"><div class="panel-head"><div><h3>Studio</h3><p class="sub">Colours, app icon, notification sound, widgets on your cards, and a setup to share or remix. All free.</p></div><a class="btn btn-ghost pp-btn" href="#/studio">${icon("palette")}<span>Studio</span></a></div></article>
-    ${user && !/^JuniorGradify$/.test(SITE || profile.site || "") ? `<article class="panel glass"><div class="panel-head"><div><h3>Visibility and people</h3><p class="sub">Solo by default. Connect with people you choose by Gradify ID, give props, join a circle. No counts, no rankings, no directory.</p></div><a class="btn btn-ghost pp-btn" href="#/social">${icon("lock")}<span>Visibility</span></a></div></article>` : ""}
+    <div class="acct-tiles">
+      <article class="panel glass acct-tile"><h3>${icon("trophy")}<span>Live quiz</span></h3><p class="sub">Run a quiz from a flashcard set. Everyone joins on their own phone with a code and sees the leaderboard. No accounts needed.</p><div class="acct-btns"><a class="btn btn-ghost pp-btn" href="#/live">${icon("people")}<span>Host or join</span></a><a class="btn btn-ghost pp-btn" href="#/room">${icon("clock")}<span>Study room</span></a></div></article>
+      <article class="panel glass acct-tile"><h3>${icon("people")}<span>Classes</span></h3><p class="sub">Make a class and set flashcards as a task. Students join with a code.</p><div class="acct-btns"><a class="btn btn-primary pp-btn" href="#/classes">${icon("people")}<span>Your classes</span></a><a class="btn btn-ghost pp-btn" href="#/class">${icon("book")}<span>My tasks</span></a></div></article>
+      <article class="panel glass acct-tile"><h3>${icon("sparkles")}<span>AI study tools</span></h3><p class="sub">Summarise a lecture, predict your exam, make a practice exam or podcast, and check your notes against your syllabus. A free voice quiz reads your flashcards aloud.</p><div class="acct-btns"><a class="btn btn-ghost pp-btn" href="#/ai">${icon("sparkles")}<span>Open</span></a><a class="btn btn-ghost pp-btn" href="#/explainback">${icon("mic")}<span>Explain it back</span></a></div></article>
+      <article class="panel glass acct-tile"><h3>${icon("palette")}<span>Studio</span></h3><p class="sub">Colours, app icon, notification sound and widgets for your cards, plus a setup to share or remix. All free.</p><div class="acct-btns"><a class="btn btn-ghost pp-btn" href="#/studio">${icon("palette")}<span>Studio</span></a></div></article>
+    </div>
+    ${user && !/^JuniorGradify$/.test(SITE || profile.site || "") ? `<article class="panel glass acct-wide"><div class="panel-head"><div><h3>${icon("lock")}<span>Visibility and people</span></h3><p class="sub">Solo by default. Connect with people you choose by Gradify ID, give props, join a circle. No counts, no rankings, no directory.</p></div><a class="btn btn-ghost pp-btn" href="#/social">${icon("lock")}<span>Visibility</span></a></div></article>` : ""}
     <form class="panel glass setup-form" id="prefs">
       <h3>Your learning</h3>
       <label><span>Goal</span><select name="goal">${GOALS.map((g) => `<option value="${g.id}" ${profile.goal === g.id ? "selected" : ""}>${g.t}</option>`).join("")}</select></label>
@@ -2516,6 +2669,7 @@ async function renderAccount() {
     try { await store.updatePassword(f.value); f.value = ""; err.textContent = ""; toast("Password saved."); } catch (x) { err.textContent = x.message; }
   });
   $("#google")?.addEventListener("click", () => store.signInWithGoogle().catch((err) => toast(esc(err.message))));
+  $("#microsoft")?.addEventListener("click", () => store.signInWithMicrosoft().catch((err) => toast(esc(err.message))));
   $("#apple")?.addEventListener("click", () => store.signInWithApple().catch((err) => toast(esc(err.message))));
   // signing out forgets this device's recent and saved searches too, so the next person on it doesn't see them
   // this device's personal leftovers go first, so the reload that follows sign-out can't leave any behind
@@ -2557,7 +2711,7 @@ async function renderBillingPlan() {
   const usage = uses.length && on
     ? `<ul class="plan-uses">${uses.map((u) => `<li><span>${esc(AI_ALLOWANCES.find((a) => a.feature === u.feature)?.label || u.feature)}</span><b>${u.used} of ${u.allowance}</b></li>`).join("")}</ul><p class="sub">Gradify AI used this month${uses[0]?.period_end ? `, resetting on ${new Date(uses[0].period_end).toLocaleDateString("en-GB", { day: "numeric", month: "long" })}` : ""}.</p>`
     : `<p class="sub">Gradify AI isn't switched on yet. Your allowance will show here when it is.</p>`;
-  box.innerHTML = `<div class="panel-head"><div><h3>Your plan: ${esc(p.title)}</h3><p class="sub plan-line ${p.tone}"><span aria-hidden="true">${tone}</span> ${esc(p.line)}</p></div>
+  box.innerHTML = `<div class="panel-head"><div><h3>${icon("award")}<span>Your plan: ${esc(p.title)}</span></h3><p class="sub plan-line ${p.tone}"><span aria-hidden="true">${tone}</span> ${esc(p.line)}</p></div>
       <div class="row-actions">${p.manage ? `<button type="button" class="btn btn-light lg btn-sm" id="manage-billing"><span>Manage billing</span></button>` : ""}<button type="button" class="btn btn-ghost lg btn-sm" id="restore-purchases" data-restore><span>Restore purchases</span></button><a class="btn btn-ghost lg btn-sm" href="${pricing}"><span>${p.plan === "free" ? "See Gradify Pro" : "See plans"}</span></a></div></div>
     ${p.plan === "free" && PLUS_ON_SALE && examLine ? `<p class="sub plan-exam">${icon("calendar")}${esc(examLine)}</p>` : ""}
     ${usage}`;
@@ -2746,7 +2900,7 @@ async function start() {
     cloudP = null;   // let the next try load it again
     throw new Error("Couldn't reach sign-in. Check your connection and try again.");
   }));
-  store = user ? cloud : (cloudConfigured() ? Object.assign(local, { signInWithEmail: (e) => signIn().then((c) => c.signInWithEmail(e)), signInWithGoogle: () => signIn().then((c) => c.signInWithGoogle()), signInWithApple: () => signIn().then((c) => c.signInWithApple()), signUpWithPassword: (e, p) => signIn().then((c) => c.signUpWithPassword(e, p)), signInWithPassword: (e, p) => signIn().then((c) => c.signInWithPassword(e, p)), resetPassword: (e) => signIn().then((c) => c.resetPassword(e)) }) : local);
+  store = user ? cloud : (cloudConfigured() ? Object.assign(local, { signInWithEmail: (e) => signIn().then((c) => c.signInWithEmail(e)), signInWithGoogle: () => signIn().then((c) => c.signInWithGoogle()), signInWithGoogleToken: (t, n) => signIn().then((c) => c.signInWithGoogleToken(t, n)), signInWithMicrosoft: () => signIn().then((c) => c.signInWithMicrosoft()), signInWithApple: () => signIn().then((c) => c.signInWithApple()), signUpWithPassword: (e, p) => signIn().then((c) => c.signUpWithPassword(e, p)), signInWithPassword: (e, p) => signIn().then((c) => c.signInWithPassword(e, p)), resetPassword: (e) => signIn().then((c) => c.resetPassword(e)) }) : local);
   // Free studies on one active device: on any other, everything stays readable and nothing is changed (kit/data/plan.js)
   const device = user ? await within(deviceStatus(cloud), 8000, "Checking this device").catch(() => ({ active: true })) : { active: true };
   if (user && device.active && local.hasData() && !localStorage.getItem(`gradify.moved.${user.id}`)) {
@@ -2793,9 +2947,11 @@ async function start() {
     if (profile.goal && profile.site !== fromSite) { profile = await store.saveProfile({ site: fromSite }); toast(`Switched to ${esc(fromSite)}.`); }
     history.replaceState(null, "", location.pathname + location.hash);
   }
-  // a sub-site's own name and icon in the top bar
+  // a sub-site's own name, icon and colour: its assigned accent, not Gradify's (kit/styles/base.css)
   if (SITE) {
-    const s = siteOf(SITE), brand = $(".brand");
+    const s = siteOf(SITE), brand = $(".brand"), root = document.documentElement;
+    root.setAttribute("data-site", SITE);
+    root.style.setProperty("--site-l", accentOnLight(s)); root.style.setProperty("--site-d", accentOf(s));
     if (brand) brand.innerHTML = `<span class="icon" style="--c:#${s.c};--tile:${tile(s.c)};--ink:${ink(s.c)}">${icon(s.i)}</span>${nameHtml(s)}`;
     document.title = SITE;
   }

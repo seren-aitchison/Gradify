@@ -168,9 +168,9 @@ export function dumpLines(text, { max = 12 } = {}) {
 
 // ---------- Micro-celebrations ----------
 export const CELEBRATIONS = {
-  season_complete: { id: "season_complete", line: "That season is done. Look at what it left in your wallet.", ms: 2500 },
-  personal_best: { id: "personal_best", line: "A personal best. Yours, compared with you.", ms: 2500 },
-  comeback: { id: "comeback", line: "Welcome back. The companion's awake.", ms: 2000 },
+  season_complete: { id: "season_complete", title: "Season complete", icon: "trophy", line: "That season is done. Look at what it left in your wallet.", ms: 2500 },
+  personal_best: { id: "personal_best", title: "A personal best", icon: "star", line: "A personal best. Yours, compared with you.", ms: 2500 },
+  comeback: { id: "comeback", title: "Welcome back", icon: "sparkles", line: "Welcome back. The companion's awake.", ms: 2000 },
 };
 /** A celebration once per milestone, never repeated (`seen` holds "kind:ref" strings), skippable, 2 to 3 seconds. */
 export function celebration(kind, ref, seen = []) {

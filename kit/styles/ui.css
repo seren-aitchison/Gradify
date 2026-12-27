@@ -1166,3 +1166,16 @@ html.has-wf .cx-player { bottom: calc(84px + env(safe-area-inset-bottom)); }
 :root:not(#gl) .gx-ex-site:hover { border-color: color-mix(in srgb, var(--k, #4641ff) 70%, transparent); }
 :root:not(#gl) .gx-ex-site li a:hover, :root:not(#gl) .gx-ex-site li a:focus-visible { border-color: color-mix(in srgb, var(--k, #4641ff) 55%, var(--line, #ddd)); }
 :root[data-theme="dark"]:not(#gl) .gx-ex-site { box-shadow: 0 2px 0 color-mix(in srgb, var(--k, #4641ff) 35%, transparent); }
+
+/* the quick tools' first tab: what suits this screen */
+.qd-p { grid-template-columns: minmax(0, 1fr); max-height: calc(100vh - 160px); overflow-y: auto; }
+.qd-tabs { min-width: 0; }
+.qd-tabs [data-qtab] { padding-inline: 6px; white-space: nowrap; }
+.qd-x { flex: none; position: sticky; right: 0; background: light-dark(#fff, #141416); }
+.qd-tabs { overflow-x: auto; scrollbar-width: none; }
+.qd-tabs [data-qtab] { flex: none; }
+.qd-go { display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 6px 4px; color: var(--fg); text-decoration: none; border-bottom: var(--hairline); }
+.qd-go svg { width: 20px; height: 20px; flex: none; }
+.qd-go small { display: block; color: var(--mute); }
+.qd-always .qd-go { min-height: 44px; }
+.qd-always .qd-go small { display: none; }

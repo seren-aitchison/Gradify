@@ -84,7 +84,7 @@ export function cardHtml(c) {
   const visual = c.visual.diagram
     ? `<div class="dg"><img src="/kit/diagrams/svg/${c.visual.diagram}.wide.svg" alt=""></div>`
     : `<div class="ic">${glassSymbol(ICONS[c.visual.icon] || ICONS.sparkles, { size: 300, seed: c.visual.seed, colours: [a, b] })}</div>`;
-  return `<!doctype html><html><head><meta charset="utf-8">
+  return `<!doctype html><html data-theme="dark"><head><meta charset="utf-8">
 <link rel="stylesheet" href="/kit/styles/base.css"><link rel="stylesheet" href="/kit/styles/components.css">
 <style>
 @font-face { font-family: Inter; src: url(/assets/fonts/Inter-Variable.woff2) format("woff2"); font-weight: 100 900; }

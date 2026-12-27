@@ -64,7 +64,7 @@ test("Pro learners get the Pro allowance for their billing period", async () => 
   const r = await claim(x, A, "pack");
   assert.equal(r.reason, "allowance"); assert.equal(r.plan, "pro"); assert.equal(r.allowance, 5);
   const mine = await x.as(A, "select * from public.my_ai_allowance()");
-  assert.deepEqual(mine.map((m) => [m.feature, m.allowance]).sort(), [["explain", 25], ["pack", 5], ["quiz", 8], ["tools", 20], ["tutor", 40]]);
+  assert.deepEqual(mine.map((m) => [m.feature, m.allowance]).sort(), [["explain", 25], ["food", 60], ["pack", 5], ["quiz", 8], ["tools", 20], ["tutor", 40]]);
   // a cancelled subscription whose period has ended falls back to free
   await x.owner(`update public.subscriptions set status = 'canceled', current_period_end = now() - interval '10 days'`);
   assert.equal((await x.as(A, "select * from public.my_ai_allowance()")).find((m) => m.feature === "tutor").allowance, 5);

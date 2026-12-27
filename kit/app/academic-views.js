@@ -242,7 +242,7 @@ function stripDraft(d) { return Object.fromEntries(Object.entries(d).filter(([k,
 export function academicPanelHtml(learner, { site } = {}) {
   if (CHILD.test(site || "")) return "";
   const a = academicOf(learner), c = completeness(a);
-  return `<article class="panel glass ac-account" id="your-course">
+  return `<article class="panel glass ac-account acct-wide" id="your-course">
     <div class="panel-head"><div><h3>${icon("cap")} Your course</h3><p class="sub">${a ? esc(summary(a)) || "Started, not finished" : "Tell Gradify what and where you study, and it plans around your actual course."}</p></div>${a ? `<span class="pill-dark">${c.filled} of ${c.total}</span>` : ""}</div>
     ${a ? `<p class="sub">Entered by you${(a.units || []).length ? ` · ${(a.units || []).length} module${a.units.length === 1 ? "" : "s"}` : ""}. Gradify doesn't check it with your university.</p>` : ""}
     <div class="row-actions"><a class="btn btn-light lg btn-sm" href="#/academic/${a ? 7 : 1}"><span>${a ? "Edit" : "Add your course"}</span></a>${a ? `<button type="button" class="btn btn-ghost lg btn-sm" data-ac-remove><span>Remove</span></button>` : ""}</div>

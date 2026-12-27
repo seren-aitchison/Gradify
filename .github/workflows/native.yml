@@ -31,7 +31,7 @@ jobs:
       - run: npm ci --no-audit --no-fund
       - run: node scripts/build-app.mjs
       # a normal install, not --no-save: `cap sync` only links plugins listed in package.json (the runner's copy only; nothing is committed)
-      - run: npm i --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/android@$CAP @capacitor/haptics@$CAP @capacitor/share@$CAP @capacitor/status-bar@$CAP @capacitor/keyboard@$CAP @capacitor/app@$CAP @capacitor/push-notifications@$CAP @capacitor-community/speech-recognition@7 @revenuecat/purchases-capacitor@11.3.3
+      - run: npm i --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/android@$CAP @capacitor/haptics@$CAP @capacitor/share@$CAP @capacitor/status-bar@$CAP @capacitor/keyboard@$CAP @capacitor/app@$CAP @capacitor/browser@$CAP @capgo/capacitor-social-login@7 @capacitor/push-notifications@$CAP @capacitor-community/speech-recognition@7 @revenuecat/purchases-capacitor@11.3.3
       - run: npx cap add android
       # the web features that ask the phone for the microphone (recording a lecture) and the camera (scanning notes): Android only
       # lets the web view ask if the app declares it
@@ -40,6 +40,25 @@ jobs:
           f=android/app/src/main/AndroidManifest.xml
           for p in RECORD_AUDIO MODIFY_AUDIO_SETTINGS CAMERA; do grep -q "android.permission.$p" $f || sed -i "s|</manifest>|    <uses-permission android:name=\"android.permission.$p\" />\n</manifest>|" $f; done
           grep -c "uses-permission" $f
+      # the link the provider's browser window returns to (Google, Microsoft sign-in): com.getgradify.app://auth
+      - name: Declare the sign-in return link
+        run: |
+          f=android/app/src/main/AndroidManifest.xml
+          grep -q 'android:scheme="com.getgradify.app"' $f || sed -i 's|</activity>|        <intent-filter>\n            <action android:name="android.intent.action.VIEW" />\n            <category android:name="android.intent.category.DEFAULT" />\n            <category android:name="android.intent.category.BROWSABLE" />\n            <data android:scheme="com.getgradify.app" android:host="auth" />\n        </intent-filter>\n    </activity>|' $f
+          grep -c 'com.getgradify.app' $f
+          # the Google sign-in plugin asks for androidx.browser 1.9.0, which needs compileSdk 36 and a newer Gradle plugin than Capacitor 7's project: use 1.8.0, which the plugin compiles against
+          grep -q "androidx.browser:browser:1.8.0" android/build.gradle || printf "\nallprojects { configurations.configureEach { resolutionStrategy.force 'androidx.browser:browser:1.8.0' } }\n" >> android/build.gradle
+      # one fixed debug key, so Google sign-in's Android client (which is registered against the key's SHA-1) works in every test build.
+      # Gradle signs debug builds with ~/.android/debug.keystore (alias androiddebugkey, password android): put the saved key there.
+      # Without the ANDROID_DEBUG_KEYSTORE_B64 secret, Gradle makes a fresh random key each run (everything else still works).
+      - name: Use the fixed debug signing key
+        env:
+          KS: ${{ secrets.ANDROID_DEBUG_KEYSTORE_B64 }}
+        run: |
+          if [ -n "$KS" ]; then
+            mkdir -p ~/.android && echo "$KS" | base64 -d > ~/.android/debug.keystore
+            keytool -list -keystore ~/.android/debug.keystore -storepass android -alias androiddebugkey | grep -i "fingerprint\|androiddebugkey"
+          else echo "No ANDROID_DEBUG_KEYSTORE_B64 secret: a new debug key is made for this build."; fi
       - run: npx cap sync android
       - name: Build the debug APK
         working-directory: android
@@ -60,9 +79,20 @@ jobs:
       - run: npm ci --no-audit --no-fund
       - run: node scripts/build-app.mjs
       # a normal install (not --no-save): `cap sync` only links plugins listed in package.json. This changes the runner's copy only; nothing is committed.
-      - run: npm i --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/ios@$CAP @capacitor/haptics@$CAP @capacitor/share@$CAP @capacitor/status-bar@$CAP @capacitor/keyboard@$CAP @capacitor/app@$CAP @capacitor/push-notifications@$CAP @capacitor-community/speech-recognition@7 @revenuecat/purchases-capacitor@11.3.3 @capacitor-community/apple-sign-in@7
+      - run: npm i --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/ios@$CAP @capacitor/haptics@$CAP @capacitor/share@$CAP @capacitor/status-bar@$CAP @capacitor/keyboard@$CAP @capacitor/app@$CAP @capacitor/browser@$CAP @capgo/capacitor-social-login@7 @capacitor/push-notifications@$CAP @capacitor-community/speech-recognition@7 @revenuecat/purchases-capacitor@11.3.3 @capacitor-community/apple-sign-in@7
       # the Xcode project is committed (ios/), with its entitlement and privacy manifest; only add it if it's missing
       - run: test -d ios || npx cap add ios
+      # Google's own account sheet needs the iPhone client id (public, from gradify.config.js) as GIDClientID, and its reversed form as a URL scheme
+      - name: Google sign-in client id (iPhone)
+        run: |
+          id=$(grep -o 'GOOGLE_IOS_CLIENT_ID *= *"[^"]*"' gradify.config.js | sed 's/.*"\(.*\)"/\1/')
+          if [ -n "$id" ]; then
+            rev=$(echo "$id" | awk -F. '{for(i=NF;i>0;i--) printf "%s%s",$i,(i>1?".":"")}')
+            plist=ios/App/App/Info.plist
+            /usr/libexec/PlistBuddy -c "Add :GIDClientID string $id" $plist
+            /usr/libexec/PlistBuddy -c "Add :CFBundleURLTypes:1 dict" -c "Add :CFBundleURLTypes:1:CFBundleURLSchemes array" -c "Add :CFBundleURLTypes:1:CFBundleURLSchemes:0 string $rev" $plist
+            echo "Google iPhone client id set"
+          else echo "No GOOGLE_IOS_CLIENT_ID: the app uses Google's page in the browser window"; fi
       - run: npx cap sync ios
       - name: Build for the iPhone simulator (unsigned)
         run: |

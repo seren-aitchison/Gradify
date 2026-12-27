@@ -140,6 +140,25 @@ export function matchActions(list, raw) {
 // ---------- the page ----------
 const P = "app";   // prefs scope
 
+/** the sections that have a place in the phone's tab bar (at most four) */
+export const tabSections = (sections) => sections.filter((s) => s[4]?.tab !== false).slice(0, 4);
+/** the one tab that is lit: the screen's section, or the first tab for a section kept to the sidebar (or for no section) */
+export const tabOf = (section, sections) => { const tabs = tabSections(sections); return (tabs.find(([id]) => id === section) || tabs[0])?.[0] ?? null; };
+/** the sibling screens shown as chips: a section's everyday screens and this one, so each stays two taps away on a phone */
+export function chipsFor(section, screen, advanced = new Set()) {
+  if (!section) return [];
+  return section[3].filter(([r]) => r === screen || !advanced.has(r));
+}
+
+/** A row of chips that scrolls sideways: bring the current chip into view, and fade the edge(s) that have more, so a cut-off label reads as "scroll" */
+export function fadeRow(row) {
+  const edge = () => { row.classList.toggle("more-left", row.scrollLeft > 4); row.classList.toggle("more-right", row.scrollLeft + row.clientWidth < row.scrollWidth - 4); };
+  if (!row.dataset.fade) { row.dataset.fade = "1"; row.addEventListener("scroll", edge, { passive: true }); }
+  const now = row.querySelector('[aria-current="page"]');
+  if (now && row.scrollWidth > row.clientWidth) row.scrollLeft = Math.max(0, now.offsetLeft - (row.clientWidth - now.offsetWidth) / 2);
+  edge();
+}
+
 export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, haptic = () => {}, home = "#/today", appName = "Gradify", afterPaint = () => {}, advanced = new Set(), store = null }) {
   ensureStyles();
   const view = document.querySelector("#view"), shell = view?.parentElement;
@@ -179,6 +198,7 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
     side.innerHTML = `<div class="lo-side-head"><span class="lo-side-title">${esc(appName)}</span>
         <button type="button" class="lo-rail" data-rail aria-pressed="${rail}" aria-label="${rail ? "Expand the sidebar" : "Collapse the sidebar to icons"}" title="${rail ? "Expand" : "Collapse"} sidebar ([)">${uiIcon(rail ? "right" : "left")}</button>
         <button type="button" class="lo-close" data-close aria-label="Close menu">${uiIcon("close")}</button></div>
+      <button type="button" class="lo-quick" data-quicktools>${icon("bolt")}<span>Quick tools</span></button>
       <button type="button" class="lo-new" data-new title="Create something new (C)">${uiIcon("plus")}<span>New</span></button>
       <button type="button" class="lo-find" data-find title="Search (${isMac() ? "⌘K" : "Ctrl+K"})">${uiIcon("search")}<span>Search or jump to…</span><kbd>${isMac() ? "⌘K" : "/"}</kbd></button>
       ${mine.length ? group("pinned", "Pinned", mine.map((p, i) => placeRow(p, "pin", i)).join(""), { open: !folded.has("pinned"), cls: "lo-mine" }) : ""}
@@ -208,7 +228,8 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
     side.querySelectorAll("a[data-route]").forEach((a) => a.setAttribute("aria-current", a.dataset.route === screen ? "page" : "false"));
     side.querySelectorAll("a[data-place]").forEach((a) => a.classList.toggle("on", a.dataset.place === at));
     document.querySelectorAll(".sec-screens a").forEach((a) => a.setAttribute("aria-current", a.dataset.route === screen ? "page" : "false"));
-    document.querySelectorAll(".tabbar a").forEach((a) => a.setAttribute("aria-current", String(a.dataset.section === section)));
+    const tab = tabOf(section, sections);
+    document.querySelectorAll(".tabbar a").forEach((a) => a.setAttribute("aria-current", String(a.dataset.section === tab)));
     side.querySelectorAll(".lo-sec[data-section]").forEach((g) => {
       const mine = g.dataset.section === section;
       g.classList.toggle("open", mine);
@@ -225,8 +246,10 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
       row.addEventListener("click", (e) => { if (e.target.closest("a")) haptic("tap"); });
     }
     const sec = sections.find(([id]) => id === section), screen = screenOf(currentRoute());
-    row.hidden = !sec || sec[3].length < 2;
-    row.innerHTML = sec ? sec[3].map(([r, label]) => `<a class="chip" href="#/${r}" data-route="${r}" aria-current="${r === screen ? "page" : "false"}">${esc(label)}</a>`).join("") : "";
+    const list = chipsFor(sec, screen, advanced);
+    row.hidden = list.length < 2;
+    row.innerHTML = list.map(([r, label]) => `<a class="chip" href="#/${r}" data-route="${r}" aria-current="${r === screen ? "page" : "false"}">${esc(label)}</a>`).join("");
+    fadeRow(row);
   }
 
   side.addEventListener("click", (e) => {
@@ -239,6 +262,7 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
       return;
     }
     if (e.target.closest("[data-rail]")) { setRail(!isRail()); return; }
+    if (e.target.closest("[data-quicktools]")) { e.stopPropagation(); closeDrawer(); setTimeout(() => document.querySelector(".qd-b")?.click(), 0); return; }
     if (e.target.closest("[data-customise]")) { closeDrawer(); customise(); return; }
     const m = e.target.closest("[data-more]");
     if (m) {
@@ -286,6 +310,18 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
   menu.setAttribute("aria-label", "Menu"); menu.setAttribute("aria-controls", "lo-side"); menu.setAttribute("aria-expanded", "false");
   menu.innerHTML = uiIcon("menu");
   bar?.prepend(menu);
+  // on a phone there is one trigger at the left: the site's own mark opens the menu on the four tabs, and a screen
+  // below one of them has a way back there instead
+  const mark = bar?.querySelector(".brand")?.firstElementChild?.cloneNode(true);
+  if (mark) { mark.classList.add("lo-mark"); mark.setAttribute("aria-hidden", "true"); menu.append(mark); }
+  const back = Object.assign(document.createElement("a"), { className: "lo-back" });
+  back.innerHTML = uiIcon("left"); bar?.prepend(back);
+  const place = () => {
+    const r = currentRoute(), sec = sections.find(([id]) => id === sectionOf(r)) || sections[0], home = sec[3][0][0];
+    document.body.toggleAttribute("data-root", sections.some(([, , , x]) => x[0][0] === screenOf(r)));
+    back.href = `#/${home}`; back.setAttribute("aria-label", `Back to ${sec[1]}`);
+  };
+  addEventListener("hashchange", place); place();
   menu.addEventListener("click", () => (document.body.classList.contains("side-open") ? closeDrawer(true) : openDrawer()));
   scrim.addEventListener("click", () => closeDrawer(true));
   function openDrawer() {
@@ -414,10 +450,10 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
     { keys: "q", label: "Capture anything into Life", group: "Life", run: () => { const f = () => document.querySelector(".l-cap input")?.focus(); if (document.querySelector(".l-cap input")) { f(); return; } globalThis.__lifeFocusCapture = "#/lifeinbox"; location.hash = "#/lifeinbox"; } }, // the route focuses it when it's done
   ]);
 
-  // ----- phones and tablets: the five sections in the tab bar, each opening its first screen -----
+  // ----- phones and tablets: the four destinations in the tab bar, each opening its first screen -----
   for (const nav of document.querySelectorAll(".tabbar")) {
-    nav.innerHTML = sections.map(([id, label, ic, list]) => `<a href="#/${list[0][0]}" data-section="${id}">${icon(ic)}<span>${esc(label)}</span></a>`).join("");
-    nav.addEventListener("click", (e) => { if (e.target.closest("a, button")) haptic("tap"); });
+    nav.innerHTML = tabSections(sections).map(([id, label, ic, list]) => `<a href="#/${list[0][0]}" data-section="${id}">${icon(ic)}<span>${esc(label)}</span></a>`).join("");
+    nav.addEventListener("click", (e) => { if (e.target.closest("a")) haptic("tap"); });
   }
 
   onPlacesChange(() => { paint(); paintCrumbs(lastTitle); });

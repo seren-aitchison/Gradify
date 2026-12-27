@@ -201,14 +201,16 @@ To switch it on (7 days shown; 1 to 31 allowed):
 
 To switch it off: remove the secret and set `TRIAL_DAYS = 0`.
 
-## Yearly price (off until a yearly price exists)
+## Yearly prices (the Monthly / Yearly switch)
 
-1. Stripe › Products › Gradify Pro › Add price: recurring, yearly, GBP, VAT included, at the price you choose.
-2. Supabase secret `STRIPE_PRICE_PLUS_YEAR = price_…`, then `supabase functions deploy billing-checkout`.
-3. Set `PLUS_YEAR_PENCE` in `kit/data/billing.js` to the same amount in pence (e.g. `6000` for £60) and deploy the site.
+The pricing page has a Monthly / Yearly switch (website and, once the yearly store products exist, the apps). Yearly is two months free:
+Gradify Pro £100 a year (£120 over twelve months) and Gradify Ultra £150 a year (£180). The amounts are `YEAR_PRICES` in
+`kit/data/billing.js`; change them there, in Stripe and in the stores together.
 
-The pricing page then offers "Or £60 a year (save £60)" under the monthly button; checkout's note says "A yearly
-membership: £60 a year…". Without the secret, a yearly checkout is refused ("isn't on sale yet").
+1. Stripe › Products › Gradify Pro › Add price: recurring, yearly, GBP, £100 (VAT included). Same on Gradify Ultra at £150.
+2. Supabase secrets `STRIPE_PRICE_PLUS_YEAR = price_…` and `STRIPE_PRICE_PRO_YEAR = price_…`, then `node scripts/deploy-functions.mjs billing-checkout`. Without a secret, that yearly checkout is refused ("isn't on sale yet").
+3. Stores: add a yearly product per plan (docs/RELEASE.md and "In-app purchase" below). Until the apps' offering has yearly packages, the apps show no switch.
+4. To hide the switch entirely, set `YEARLY_ON = false`.
 
 ## Reverse trial (earned by a first study pack)
 
@@ -265,9 +267,9 @@ Rules the code follows (tests: `tests/store-billing.test.mjs`, `tests/purchases.
 
 ### What you need to do (in this order)
 1. **RevenueCat:** create a project; add an iOS app (`com.getgradify.app`) and an Android app (same id); copy the two *public SDK keys* (`appl_…`, `goog_…`) into `REVENUECAT_IOS_KEY` and `REVENUECAT_ANDROID_KEY` in `gradify.config.js` (they are meant to ship in the app).
-2. **App Store Connect:** accept the Paid Apps Agreement and add banking and tax details; create a subscription group "Gradify" with two auto-renewing monthly products, `com.getgradify.app.plus.monthly` (Gradify Pro) and `com.getgradify.app.pro.monthly` (Gradify Ultra: leave it unsubmitted until Ultra is on sale); set price points (they need not equal the website's; Apple and Google take their cut, so consider whether the price should be higher in the apps); add the App Store Connect API key to RevenueCat.
-3. **Google Play Console:** create the same two subscriptions (same product ids) with a monthly base plan; link the Play service-account credentials in RevenueCat.
-4. **RevenueCat:** add both products, create one offering named `default` with two packages whose identifiers are `plus` and `pro` (the app reads the plan from the package identifier or product id: a whole word `plus` or `pro`).
+2. **App Store Connect:** accept the Paid Apps Agreement and add banking and tax details; create a subscription group "Gradify" with auto-renewing products `com.getgradify.app.plus.monthly` and `com.getgradify.app.plus.yearly` (Gradify Pro) and `com.getgradify.app.pro.monthly` and `com.getgradify.app.pro.yearly` (Gradify Ultra: leave these unsubmitted until Ultra is on sale); set price points (they need not equal the website's; Apple and Google take their cut, so consider whether the price should be higher in the apps); add the App Store Connect API key to RevenueCat.
+3. **Google Play Console:** create the same subscriptions (same product ids), each with one base plan (monthly or yearly); link the Play service-account credentials in RevenueCat.
+4. **RevenueCat:** add both products, create one offering named `default` with packages for each product. The app reads the plan from the package identifier or product id (a whole word `plus` or `pro`) and the billing period from the word `annual`/`yearly` (RevenueCat's `$rc_annual` works too); anything else is monthly. Suggested identifiers: `plus_monthly`, `plus_annual`, `pro_monthly`, `pro_annual`.
 5. **RevenueCat webhook:** URL `https://<project>.supabase.co/functions/v1/billing-webhook?source=store`, Authorization header `Bearer <a long random string>`.
 6. **Supabase:** apply migration `20261231230000_store_subscriptions.sql`; set secret `REVENUECAT_WEBHOOK_SECRET` to that same string; `STORE_PRODUCTS_PLUS` / `STORE_PRODUCTS_PRO` only if your product ids differ from the two above; deploy `billing-webhook` and `billing-portal`.
 7. **Test in the sandbox** (TestFlight and Google Play internal testing use sandbox purchases, which the webhook accepts): buy Pro, see Plus features switch on, cancel, let it expire, restore on a second device. Sandbox events are accepted on purpose so beta testers can buy; there is no production exposure because real money is not involved.

@@ -4,8 +4,8 @@
 //   memoryHub()                       the same thing inside one page, for tests and for trying the game offline
 export const MAX_MESSAGE = 4000;   // characters; anything bigger is dropped on both ends
 
-export async function realtimeTransport(client, code, { timeoutMs = 8000 } = {}) {
-  const ch = client.channel(`live:${code}`, { config: { broadcast: { self: false, ack: false } } });
+export async function realtimeTransport(client, code, { timeoutMs = 8000, prefix = "live" } = {}) {
+  const ch = client.channel(`${prefix}:${code}`, { config: { broadcast: { self: false, ack: false } } });
   let handler = () => {};
   ch.on("broadcast", { event: "m" }, ({ payload }) => { try { if (JSON.stringify(payload).length <= MAX_MESSAGE) handler(payload); } catch { /* not something we sent */ } });
   await new Promise((resolve, reject) => {

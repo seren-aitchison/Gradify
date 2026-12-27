@@ -35,7 +35,7 @@ export const CARDS = [
   { id: "wellbeing", name: "Wellbeing", icon: "sun", colour: "#a78bfa", status: "available", trigger: { kind: "load", signal: "wellbeing" }, requires: ["learn"],
     evidence: [], shareable: false, owner: "self", widgets: ["weather"], module: () => import("./wellbeing/index.js"),
     prompt: () => "You've been going hard lately. Want a quieter card for how your head's doing? One word a day, no forms." },
-  { id: "life_admin", name: "Life Admin", icon: "checklist", colour: "#14b8a6", status: "available", trigger: { kind: "sessions", count: 5 }, requires: ["learn"],
+  { id: "life_admin", name: "Life Admin", icon: "checklist", colour: "#a9b4c6", status: "available", trigger: { kind: "sessions", count: 5 }, requires: ["learn"],
     evidence: ["habit_done"], shareable: true, owner: "self", widgets: ["tasks_due"], module: () => import("./life_admin/index.js"),
     prompt: () => "Got life admin piling up? Type one thing and Gradify fills in the rest." },
   // the Work card: assigned by a school, college or employer the learner joined (kit/cards/compliance/), tagged "Work"

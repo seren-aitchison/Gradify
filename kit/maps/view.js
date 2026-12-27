@@ -454,7 +454,9 @@ export function scene(mind) {
     const tag = t.querySelector(".tags span"), gi = t.querySelector(".g3d");
     // a glass icon: its colours, where its pane sits and its symbol, drawn again in the export
     const icon = gi ? { ...at(gi.querySelector(".g3d-pane").getBoundingClientRect()), a: gi.style.getPropertyValue("--a"), b: gi.style.getPropertyValue("--b"), svg: gi.querySelector("svg").innerHTML } : null;
-    boxes.push({ ...b, r: parseFloat(cs.borderTopLeftRadius) || 0, fill: cs.backgroundColor, stroke: cs.borderTopColor, sw: parseFloat(cs.borderTopWidth) || 0,
+    // a diagram dropped into the learner's own map
+    const pic = t.querySelector("img"), image = pic ? { ...at(pic.getBoundingClientRect()), el: pic } : null;
+    boxes.push({ ...b, image, r: parseFloat(cs.borderTopLeftRadius) || 0, fill: cs.backgroundColor, stroke: cs.borderTopColor, sw: parseFloat(cs.borderTopWidth) || 0,
       color: cs.color, font: `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`, size: parseFloat(cs.fontSize), weight: cs.fontWeight, family: cs.fontFamily, italic: cs.fontStyle === "italic", lines,
       icon, tag: tag ? { text: tag.textContent, ...at(tag.getBoundingClientRect()), fill: getComputedStyle(tag).backgroundColor, color: getComputedStyle(tag).color } : null });
   });
@@ -473,6 +475,14 @@ export function scene(mind) {
   return { x: x0 - pad, y: y0 - pad, w: x1 - x0 + pad * 2, h: y1 - y0 + pad * 2, paths, boxes, bg: dark ? "#0b0b10" : "#f6f6fa", title: plain(open?.L?.title || ""), map: open?.r?.maps[open.i]?.title || "" };
 }
 
+// a picture inside a standalone SVG: its own pixels, so the file needs nothing from Gradify to open
+function inline(img) {
+  try {
+    const c = document.createElement("canvas"); c.width = img.naturalWidth * 3; c.height = img.naturalHeight * 3;
+    c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+    return c.toDataURL("image/png");
+  } catch { return ""; }
+}
 const visible = (c) => c && c !== "transparent" && !/rgba\([^)]*,\s*0\)$/.test(c);
 /** A standalone, scalable SVG of the map. */
 export function toSvg(s) {
@@ -486,6 +496,7 @@ export function toSvg(s) {
       const ic = b.icon, gid = `g${parts.length}`;
       parts.push(`<defs><linearGradient id="${gid}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${t(ic.a)}"/><stop offset="1" stop-color="${t(ic.b)}"/></linearGradient></defs><rect x="${ic.x.toFixed(1)}" y="${ic.y.toFixed(1)}" width="${ic.w.toFixed(1)}" height="${ic.h.toFixed(1)}" rx="${(ic.w * 0.26).toFixed(1)}" fill="url(#${gid})"/><rect x="${ic.x.toFixed(1)}" y="${ic.y.toFixed(1)}" width="${ic.w.toFixed(1)}" height="${ic.h.toFixed(1)}" rx="${(ic.w * 0.26).toFixed(1)}" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".5" stroke-width="1"/><svg x="${(ic.x + ic.w * 0.18).toFixed(1)}" y="${(ic.y + ic.h * 0.18).toFixed(1)}" width="${(ic.w * 0.64).toFixed(1)}" height="${(ic.h * 0.64).toFixed(1)}" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${ic.svg}</svg>`);
     }
+    if (b.image) parts.push(`<rect x="${b.image.x.toFixed(1)}" y="${b.image.y.toFixed(1)}" width="${b.image.w.toFixed(1)}" height="${b.image.h.toFixed(1)}" fill="#fff"/><image href="${inline(b.image.el)}" x="${b.image.x.toFixed(1)}" y="${b.image.y.toFixed(1)}" width="${b.image.w.toFixed(1)}" height="${b.image.h.toFixed(1)}" preserveAspectRatio="xMidYMid meet"/>`);
     for (const l of b.lines) parts.push(`<text x="${l.x.toFixed(1)}" y="${(l.y + l.h * 0.78).toFixed(1)}" fill="${b.color}" font-family="${t(b.family)}" font-size="${b.size}" font-weight="${b.weight}"${b.italic ? ' font-style="italic"' : ""}>${t(l.text)}</text>`);
     if (b.tag) parts.push(`<rect x="${b.tag.x.toFixed(1)}" y="${b.tag.y.toFixed(1)}" width="${b.tag.w.toFixed(1)}" height="${b.tag.h.toFixed(1)}" rx="${(b.tag.h / 2).toFixed(1)}" fill="${b.tag.fill}"/><text x="${(b.tag.x + b.tag.w / 2).toFixed(1)}" y="${(b.tag.y + b.tag.h * 0.72).toFixed(1)}" text-anchor="middle" fill="${b.tag.color}" font-family="${t(b.family)}" font-size="${(b.tag.h * 0.62).toFixed(1)}">${t(b.tag.text)}</text>`);
   }
@@ -518,6 +529,10 @@ export async function toPng(s, { width = 3840, height = 2160 } = {}) {
       g.fillStyle = grad; g.beginPath(); g.roundRect(ic.x, ic.y, ic.w, ic.h, ic.w * 0.26); g.fill();
       g.fillStyle = "rgba(255,255,255,.14)"; g.fill(); g.strokeStyle = "rgba(255,255,255,.5)"; g.lineWidth = 1; g.stroke();
       const img = symbolOf.get(b); if (img) g.drawImage(img, ic.x + ic.w * 0.18, ic.y + ic.h * 0.18, ic.w * 0.64, ic.h * 0.64);
+    }
+    if (b.image?.el.naturalWidth) {
+      const { el, x, y, w, h } = b.image, f = Math.min(w / el.naturalWidth, h / el.naturalHeight), iw = el.naturalWidth * f, ih = el.naturalHeight * f;
+      g.fillStyle = "#fff"; g.fillRect(x, y, w, h); g.drawImage(el, x + (w - iw) / 2, y + (h - ih) / 2, iw, ih);
     }
     g.fillStyle = b.color; g.font = b.font; g.textBaseline = "alphabetic";
     for (const l of b.lines) g.fillText(l.text, l.x, l.y + l.h * 0.78);

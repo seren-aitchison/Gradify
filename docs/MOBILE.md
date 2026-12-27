@@ -13,9 +13,9 @@ Two rules hold throughout:
 
 | # | Feature | How it works |
 |---|---|---|
-| 311 | Responsive navigation | Wide screens have the sidebar, which collapses to a rail. Below 1100px, the five sections are a bottom tab bar, one tap away. The sidebar becomes a drawer, and the section you're in is a row of chips under the top bar (`kit/app/app-nav.js`). Below 480px the top bar is one row: light or dark moves into the Aa panel. Where your work is saved becomes the sync tick, and Settings stays in the menu. |
+| 311 | Responsive navigation | Wide screens have the sidebar, which collapses to a rail. Below 1100px, four destinations are a bottom tab bar: Today, Path, Studio and Me, the same in the phone apps. The tab lit comes from the address alone (`kit/app/app-nav.js` `tabOf`). Gradify Life is a group in the sidebar and drawer and sits under Today. The section's everyday screens are a row of chips under the top bar. Below 480px the top bar is one row: light or dark moves into the Aa panel, where your work is saved becomes the sync tick, and Settings is on Me and in the menu. |
 | 312 | Mobile navigation drawer | The menu button opens the sidebar as a drawer with search at the top. Focus moves into it and returns to the button, and Escape or the × closes it. |
-| 313 | Mobile quick actions | The round quick-tools button is on every study page (`kit/ui/quick-dock.js`): timer, note, capture, search and New. A lesson's dock has Outline, Previous, Next, Tools and Gradify AI in thumb reach. |
+| 313 | Mobile quick actions | The round quick-tools button is on every study page (`kit/ui/quick-dock.js`): timer, note, capture, search and New. In the app it opens first on **Go**, the actions that suit the screen (`kit/app/quick-context.js`); `#/quick` opens the same sheet over the current screen. A lesson's dock has Outline, Previous, Next, Tools and Gradify AI in thumb reach. |
 | 314 | Touch-friendly controls | On touch screens (`pointer: coarse`), small controls grow to at least 32–44px. This covers suggestion chips, chip ×, plan ticks and day headings, notes fold arrows, lesson section tools and the audio player. Axe's WCAG 2.2 target-size rule passes on every main screen. |
 | 315 | Mobile accordion behaviour | Accordions use `kit/ui/disclosure.js`: at most two levels, remembered open or closed, and an "expand all" button. The sidebar's sections fold the same way. |
 | 316 | Mobile reading controls | The Aa button in every top bar opens text size, font, spacing, line length, tint and read aloud (`docs/ACCESSIBILITY.md`). Lessons have their own reading view. |
@@ -36,6 +36,7 @@ Two rules hold throughout:
 
 ## Checking
 
+- `npm run parity` (`scripts/product/parity.cjs`, in CI): the four destinations as the website and as the phone app with an iPhone's safe areas, light and dark. It checks the four tabs and which is lit, sideways scrolling, tap sizes, the tab bar above the home indicator and no web footers in the app. It runs in Chromium, so a real device or the Simulator still has the last word.
 - `tests/responsive.test.mjs`:
   - how each device is named;
   - when a table gets its own scroll;

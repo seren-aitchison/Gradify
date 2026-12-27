@@ -1,5 +1,47 @@
 import UIKit
 import Capacitor
+import WidgetKit
+
+/// The one place native code touches the page: it keeps the page from bouncing past its ends or sliding sideways, so the app
+/// scrolls like an app and not like a web page. The safe areas are handled by the page's own CSS (contentInset is "never").
+@objc(GradifyViewController)
+class GradifyViewController: CAPBridgeViewController {
+    override func capacitorDidLoad() {
+        bridge?.registerPluginInstance(GradifyWidgetPlugin())
+    }
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        guard let scroll = webView?.scrollView else { return }
+        scroll.bounces = false
+        scroll.alwaysBounceVertical = false
+        scroll.alwaysBounceHorizontal = false
+        scroll.showsHorizontalScrollIndicator = false
+        scroll.isDirectionalLockEnabled = true
+        scroll.contentInsetAdjustmentBehavior = .never
+    }
+}
+
+/// Feeds the Home Screen widget: the page calls GradifyWidget.setDue({ count, next, nextDue, mastery }), this writes them
+/// into the shared App Group and asks WidgetKit to redraw. Nothing else is shared with the widget.
+@objc(GradifyWidgetPlugin)
+public class GradifyWidgetPlugin: CAPPlugin, CAPBridgedPlugin {
+    public let identifier = "GradifyWidgetPlugin"
+    public let jsName = "GradifyWidget"
+    public let pluginMethods: [CAPPluginMethod] = [CAPPluginMethod(name: "setDue", returnType: CAPPluginReturnPromise)]
+
+    @objc func setDue(_ call: CAPPluginCall) {
+        let defaults = UserDefaults(suiteName: "group.com.getgradify.app")
+        defaults?.set(max(0, call.getInt("count") ?? 0), forKey: "due")
+        // left out means there is none, so last time's is cleared rather than left on the Home Screen
+        if let next = call.getString("next") { defaults?.set(next, forKey: "next") } else { defaults?.removeObject(forKey: "next") }
+        defaults?.set(max(0, call.getInt("nextDue") ?? 0), forKey: "nextDue")
+        if let mastery = call.getInt("mastery") { defaults?.set(mastery, forKey: "mastery") } else { defaults?.removeObject(forKey: "mastery") }
+        defaults?.set(Date().timeIntervalSince1970, forKey: "updated")
+        WidgetCenter.shared.reloadAllTimelines()
+        call.resolve()
+    }
+}
 
 @UIApplicationMain
 class AppDelegate: UIResponder, UIApplicationDelegate {
@@ -9,6 +51,14 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
         // Override point for customization after application launch.
         return true
+    }
+
+    /// Home Screen quick actions (press and hold the icon): handed to the page as com.getgradify.app://go/<screen>
+    func application(_ application: UIApplication, performActionFor shortcutItem: UIApplicationShortcutItem, completionHandler: @escaping (Bool) -> Void) {
+        if let path = shortcutItem.userInfo?["path"] as? String, let url = URL(string: "com.getgradify.app://" + path) {
+            _ = ApplicationDelegateProxy.shared.application(application, open: url, options: [:])
+        }
+        completionHandler(true)
     }
 
     func applicationWillResignActive(_ application: UIApplication) {
