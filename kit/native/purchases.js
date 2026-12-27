@@ -32,18 +32,24 @@ export function planOfPackage(pkg) {
   return null;
 }
 
+/** "year" for a yearly package (RevenueCat's $rc_annual, or a product id naming annual / yearly), otherwise "month" */
+export function intervalOfPackage(pkg) {
+  const text = `${pkg?.identifier ?? ""} ${pkg?.product?.identifier ?? ""}`.toLowerCase();
+  return /annual|year/.test(text) ? "year" : "month";
+}
+
 /** the plans on offer, with the store's own localised price strings: [{ plan, priceString, price, currency, pkg }] */
 export async function packages() {
   if (!available()) return [];
   const { current } = await plugin().getOfferings();
-  return (current?.availablePackages ?? []).flatMap((pkg) => { const plan = planOfPackage(pkg); return plan ? [{ plan, priceString: pkg.product?.priceString ?? "", price: pkg.product?.price ?? null, currency: pkg.product?.currencyCode ?? "", pkg }] : []; });
+  return (current?.availablePackages ?? []).flatMap((pkg) => { const plan = planOfPackage(pkg); return plan ? [{ plan, interval: intervalOfPackage(pkg), priceString: pkg.product?.priceString ?? "", price: pkg.product?.price ?? null, currency: pkg.product?.currencyCode ?? "", pkg }] : []; });
 }
 /** { plus: "£9.99", pro: "£14.99" }: what the store charges, which is what the app must show (never the website's price) */
-export async function prices() { const out = {}; for (const p of await packages()) if (p.priceString && !out[p.plan]) out[p.plan] = p.priceString; return out; }
+export async function prices(interval = "month") { const out = {}; for (const p of await packages()) if (p.interval === interval && p.priceString && !out[p.plan]) out[p.plan] = p.priceString; return out; }
 
 /** buy a plan. Resolves { cancelled: true } if the person backed out; throws a message otherwise. */
-export async function purchase(plan) {
-  const found = (await packages()).find((p) => p.plan === plan);
+export async function purchase(plan, interval = "month") {
+  const found = (await packages()).find((p) => p.plan === plan && p.interval === interval);
   if (!found) throw new Error("That plan isn't available in the app right now. Please try again in a minute.");
   try { await plugin().purchasePackage({ aPackage: found.pkg }); return { cancelled: false }; }
   catch (e) { if (e?.userCancelled) return { cancelled: true }; throw new Error(e?.message || "The purchase didn't go through. You haven't been charged."); }

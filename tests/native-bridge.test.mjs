@@ -38,3 +38,16 @@ test("a download (an <a download> with a blob) goes to the share sheet in the ap
   Object.defineProperty(globalThis, "navigator", { value: { canShare: () => true, share: async (a) => { shared.push(a.files[0].name); } }, configurable: true });
   assert.equal(await saveDownload({ href: "data:text/csv;base64,YSxiCg==", getAttribute: () => "t.csv" }), true); assert.equal(shared.at(-1), "t.csv"); reset();
 });
+
+test("printHtml: a new window on the website; a full-screen Share or save page in the app", async () => {
+  const { printHtml } = await import("../kit/native/bridge.js");
+  const wrote = []; globalThis.open = () => ({ document: { write: (h) => wrote.push(h), close() {} }, print() { wrote.push("PRINT"); } });
+  delete globalThis.Capacitor;
+  assert.equal(printHtml("<p>Hello</p>", { title: "T" }), true); assert.match(wrote[0], /<p>Hello<\/p>/); assert.equal(wrote[1], "PRINT");
+  globalThis.Capacitor = { isNativePlatform: () => true };
+  const made = []; const el = (tag) => { const e = { tag, children: [], className: "", attrs: {}, listeners: {}, setAttribute(k, v) { this.attrs[k] = v; }, addEventListener(t, f) { this.listeners[t] = f; }, append(...c) { this.children.push(...c); }, remove() {}, }; made.push(e); return e; };
+  const doc = { querySelector: () => null, createElement: el, body: el("body") };
+  assert.equal(printHtml("<p>Poster</p>", { title: "Join Biology", doc }), true);
+  assert.ok(made.some((e) => e.className === "pv-share")); assert.ok(made.some((e) => e.className === "pv-frame" && /Poster/.test(e.srcdoc)));
+  delete globalThis.Capacitor; delete globalThis.open;
+});

@@ -33,7 +33,12 @@
   background: rgba(var(--surface-rgb), .94); border: 1px solid var(--line-strong); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
 }
 .tabbar a { flex: 1; text-align: center; padding: 9px 4px; border-radius: 12px; font-size: 13px; color: var(--mute); text-decoration: none; }
-.tabbar a[aria-current="true"] { color: var(--fg); background: rgba(var(--ink-rgb), .12); }
+.tabbar a[aria-current="true"], .tabbar .tab-more-btn[aria-current="true"] { color: var(--fg); background: rgba(var(--ink-rgb), .12); }
+.tabbar .tab-more-btn { flex: 1; text-align: center; padding: 9px 4px; border: 0; border-radius: 12px; font: inherit; font-size: 13px; color: var(--mute); background: none; cursor: pointer; }
+.tabbar .tab-more { position: absolute; right: 8px; bottom: calc(100% + 8px); min-width: 210px; display: grid; gap: 2px; padding: 8px; border-radius: 16px; background: rgba(var(--surface-rgb), .98); border: 1px solid var(--line-strong); box-shadow: 0 14px 40px rgba(0, 0, 0, .22); }
+.tabbar .tab-more[hidden] { display: none; }
+.tabbar:has(.tab-more:not([hidden])) { z-index: 120; }
+.tabbar .tab-more a { flex: none; display: flex; align-items: center; gap: 12px; padding: 12px 14px; font-size: 16px; text-align: left; color: var(--fg); }
 
 /* Setup */
 .setup { max-width: 860px; }
@@ -327,10 +332,11 @@ kbd { font: 11px var(--mono); padding: 1px 6px; border-radius: 5px; border: 1px 
 .plan-uses b { font-variant-numeric: tabular-nums; white-space: nowrap; }
 
 /* ---------- LifeOS: sections, Command Centre, My Learning ---------- */
-.app-nav a, .tabbar a { display: inline-flex; align-items: center; gap: 7px; }
+.app-nav a, .tabbar a, .tabbar .tab-more-btn { display: inline-flex; align-items: center; gap: 7px; }
 .app-nav a svg { width: 15px; height: 15px; opacity: .8; }
-.tabbar a { flex-direction: column; gap: 3px; font-size: 11px; padding: 7px 2px; }
-.tabbar a svg { width: 19px; height: 19px; }
+.tabbar > a, .tabbar .tab-more-btn { flex-direction: column; gap: 3px; font-size: 11px; padding: 7px 2px; }
+.tabbar a svg, .tabbar .tab-more-btn svg { width: 19px; height: 19px; }
+.tabbar .tab-more a { flex-direction: row; gap: 12px; font-size: 16px; padding: 12px 14px; justify-content: flex-start; }
 .lo-kicker { display: inline-flex; margin-bottom: 6px; }
 .lo-head { margin-bottom: 18px; }
 .lo-head h1 { margin: 6px 0 6px; }
@@ -456,7 +462,7 @@ kbd { font: 11px var(--mono); padding: 1px 6px; border-radius: 5px; border: 1px 
 .gf-steps li label { flex: 1; display: flex; gap: 8px; align-items: center; }
 .gf-step { flex: 1; }
 .gf-errors { color: #ff7a6b; color: light-dark(#b81300, #ff7a6b); min-height: 1em; }
-@media (max-width: 640px) { .goal-form { grid-template-columns: 1fr; } .tabbar a { font-size: 10px; } }
+@media (max-width: 640px) { .goal-form { grid-template-columns: 1fr; } .tabbar > a, .tabbar .tab-more-btn { font-size: 10px; } }
 .goal { text-align: left; align-items: stretch; }
 .goal .goal-bar { width: 100%; }
 .goal .hb-week { align-self: flex-start; }
@@ -2828,8 +2834,8 @@ html.onb .app-body main#view, html.onb body.app-body main#view { background: non
 /* ---- phones: the section's screens and the tab bar mark where you are the same way the sidebar does ---- */
 :root .sec-screens .chip { background: var(--gl-sheet); border-color: var(--gl-sheet-edge); color: var(--fg); box-shadow: none !important; }
 :root .sec-screens .chip[aria-current="page"] { color: var(--g-accent); background: color-mix(in srgb, var(--g-accent) 13%, var(--gl-sheet)) !important; border-color: color-mix(in srgb, var(--g-accent) 35%, transparent); font-weight: 650; box-shadow: none !important; }
-:root body .tabbar a[aria-current="true"] { color: var(--g-accent) !important; background: color-mix(in srgb, var(--g-accent) 13%, transparent) !important; box-shadow: none !important; }
-:root body .tabbar a[aria-current="true"] svg { color: var(--g-accent); }
+:root body .tabbar :is(a, .tab-more-btn)[aria-current="true"] { color: var(--g-accent) !important; background: color-mix(in srgb, var(--g-accent) 13%, transparent) !important; box-shadow: none !important; }
+:root body .tabbar :is(a, .tab-more-btn)[aria-current="true"] svg { color: var(--g-accent); }
 @media (max-width: 1099px) { :root body.app-body header.app-bar.bar.glass { border-color: var(--gl-sheet-edge) !important; box-shadow: none !important; } }
 
 /* ---------- set-up, December 2026: subjects in their own colours, quieter skips, a lighter placeholder ---------- */
@@ -3073,3 +3079,118 @@ html.onb .app-body main#view, html.onb body.app-body main#view { background: non
 :root:not(#gl) .pc { grid-template-columns: minmax(0, 1fr); }
 :root:not(#gl) .pc > * { min-width: 0; }
 :root:not(#gl) .pc-bar { flex-wrap: wrap; }
+
+/* The first-run setup's fixed Continue bar must never sit on top of what you are typing: leave room under the content and keep a focused field in view */
+html.onb #view { padding-bottom: calc(170px + env(safe-area-inset-bottom, 0px)); }
+html.onb input, html.onb textarea { scroll-margin-bottom: 200px; }
+/* Rows of chips that scroll sideways (Today, Search, MyGradify, ...): snap to a chip, and fade the edge that has more, so a cut-off label reads as "scroll" and not as a mistake (kit/app/app-nav.js sets .more-left / .more-right) */
+.sec-screens { scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch; scroll-padding: 0 24px; }
+.sec-screens .chip { scroll-snap-align: start; }
+.sec-screens.more-right { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 36px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 36px), transparent); }
+.sec-screens.more-left { -webkit-mask-image: linear-gradient(270deg, #000 calc(100% - 36px), transparent); mask-image: linear-gradient(270deg, #000 calc(100% - 36px), transparent); }
+.sec-screens.more-left.more-right { -webkit-mask-image: linear-gradient(90deg, transparent, #000 36px, #000 calc(100% - 36px), transparent); mask-image: linear-gradient(90deg, transparent, #000 36px, #000 calc(100% - 36px), transparent); }
+/* The strip of open screens (a desktop idea) crowds a phone: in the app it goes, and the tab bar and the top bar do its job */
+@media (max-width: 640px) { html[data-native] .lo-tabs { display: none !important; } }
+/* An empty screen is an invitation: a little more air and a clear first step */
+.lo-empty { padding: 22px 20px; }
+.lo-empty h3 { font-size: 20px; letter-spacing: -.01em; }
+.lo-empty .sub { line-height: 1.55; }
+
+/* The first question has to fit a phone with its text field clear of the Continue button: tighter chips and a shorter speech bubble */
+@media (max-width: 430px) { html.onb .wel-chips-solo { gap: 6px; } html.onb .wel-chips-solo .wel-chip { min-height: 38px; padding: 5px 14px; } html.onb .onb-say { padding: 10px 14px; } html.onb .onb-say h1, html.onb .onb-say h2 { font-size: 22px; line-height: 1.2; margin: 0 0 4px; } html.onb .wel-own { margin-top: 10px; } }
+
+/* Sign-in providers: one tidy column of equal buttons, each with its own mark (kit/ui/provider-icons.js); Google's own button on the website
+   (kit/data/google-web.js) takes the same width */
+#google, #microsoft, #apple, #save-google, #save-microsoft, #save-apple, #wel-google, #wel-microsoft, #wel-apple { display: flex; align-items: center; justify-content: center; gap: 12px; width: 100%; max-width: 400px; min-height: 44px; }
+.prov-ic { flex: none; width: 20px; height: 20px; }
+.gsi-host { width: 100%; max-width: 400px; justify-content: flex-start !important; margin: 2px 0; }
+/* Account: the whole content width. The save-your-progress card on top (with the shiny border of the "All caught up" box), "Your course" and
+   "Your plan" as thin full-width boxes, then four equal tiles (a symbol before each larger title, text, buttons centred at the foot). */
+:root section.account { max-width: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; align-items: stretch; }
+:root section.account > * { grid-column: 1 / -1; }
+:root section.account > * { margin: 0; max-width: none; width: auto; }
+:root section.account h3 { display: flex; align-items: center; gap: 10px; font-size: 21px; letter-spacing: -.01em; margin: 0 0 12px; line-height: 1.25; }
+:root section.account h3 .ico { width: 24px; height: 24px; color: var(--accent, #6a5bff); flex: none; }
+.acct-wide .panel-head, .acct-tile .panel-head { align-items: center; }
+.acct-wide .sub { margin: 0; }
+.acct-tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.acct-tile { display: flex; flex-direction: column; margin: 0; padding: 22px 20px; }
+.acct-tile .sub { flex: 1; margin: 0 0 18px; line-height: 1.5; }
+.acct-btns { display: grid; gap: 10px; }
+.acct-btns .btn, .acct-wide .pp-btn { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 0 18px; text-align: center; white-space: nowrap; }
+@media (max-width: 1180px) { .acct-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .acct-tiles { grid-template-columns: 1fr; } .acct-wide .panel-head { flex-direction: column; align-items: stretch; } .acct-wide .pp-btn { width: 100%; } }
+/* the hero: shiny border, a cloud mark, the three things an account gives, and a centred column of sign-in buttons */
+.acct-hero { position: relative; padding: 28px 26px; border-color: transparent !important; overflow: hidden; }
+.acct-hero::before { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 2px; background: var(--g-brand); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; pointer-events: none; }
+.acct-hero::after { content: ""; position: absolute; inset: -40% -10% auto auto; width: 60%; height: 90%; background: radial-gradient(closest-side, rgba(240, 85, 221, .16), transparent); pointer-events: none; }
+.acct-hero > * { position: relative; z-index: 1; }
+.acct-hero:not(.is-in) { text-align: center; }
+.acct-hero-head { display: grid; justify-items: center; gap: 12px; max-width: 560px; margin: 0 auto 16px; }
+.acct-hero-head h3 { justify-content: center; font-size: 26px; margin: 0 0 8px; }
+.acct-hero-ic { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 16px; color: #fff; background: var(--g-brand); box-shadow: 0 8px 24px rgba(155, 60, 240, .3); }
+:root .acct-hero-ic .ico { width: 28px; height: 28px; color: #fff; }
+.acct-perks { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 10px; list-style: none; margin: 0 0 22px; padding: 0; }
+.acct-perks li { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; font-size: 14px; font-weight: 600; background: rgba(var(--ink-rgb), .06); }
+.acct-perks .ico { width: 16px; height: 16px; color: #19a974; }
+.acct-signin { display: grid; justify-items: center; gap: 12px; max-width: 420px; margin: 0 auto; text-align: left; }
+.acct-signin > * { width: 100%; }
+.acct-signin .signin { flex-direction: column; flex-wrap: nowrap; }
+.acct-signin .signin input, .acct-signin .signin .btn { width: 100%; flex: none; }
+.acct-signin #google, .acct-signin #microsoft, .acct-signin #apple { max-width: none; }
+.acct-signin .gsi-host { justify-content: center !important; max-width: none; }
+.plan-exam { display: flex; gap: 8px; align-items: flex-start; }
+.acct-signin .pw-wrap { display: flex; gap: 8px; width: 100%; min-width: 0; }
+.acct-signin .pw-wrap input { flex: 1; min-width: 0; width: auto; }
+.acct-signin .pw-wrap .btn { flex: none; width: auto; white-space: nowrap; }
+.acct-signin form, .acct-signin label { min-width: 0; max-width: 100%; }
+
+/* Less scrolling on a wide screen: Your plan and Your course share a row (signed in), and the hero's quick sign-in sits beside the password form */
+@media (min-width: 900px) {
+  :root section.account:has(.plan-panel) > .plan-panel, :root section.account:has(.plan-panel) > #your-course { grid-column: span 1; }
+  .acct-signin { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 900px; column-gap: 48px; align-content: start; grid-auto-rows: min-content; }
+  .acct-signin > .pw-form { grid-column: 2; grid-row: 1 / span 8; padding-left: 48px; border-left: 1px solid rgba(var(--ink-rgb), .12); }
+  .acct-signin > :not(.pw-form) { grid-column: 1; }
+}
+@media (max-width: 899px) { .acct-hero { padding: 22px 16px; } .acct-hero-head h3 { font-size: 22px; } }
+.acct-wide .panel-head > * { min-width: 0; }
+.acct-wide .row-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+@media (max-width: 640px) {
+  .acct-wide .row-actions { width: 100%; } .acct-wide .row-actions .btn { flex: 1 1 140px; justify-content: center; white-space: nowrap; }
+  .acct-perks { gap: 6px; margin-bottom: 18px; } .acct-perks li { padding: 5px 10px; font-size: 13px; }
+}
+
+.fc-why{display:grid;gap:10px;margin:12px 0}.fc-why-t{margin:0;padding:14px 16px;border-radius:16px;background:rgba(var(--ink-rgb),.07);font-size:16px;line-height:1.5;text-align:left}.fc-pill{display:inline-block;margin-right:8px;padding:2px 10px;border-radius:999px;font:700 11px/1.6 var(--mono,ui-monospace,monospace);letter-spacing:.12em;text-transform:uppercase;color:#0a7a4a;background:rgba(31,174,140,.18)}
+.fc-explain{min-height:52px;border:0;border-radius:18px;font:700 16px/1 var(--sans);color:var(--invert-fg);background:var(--invert-bg);box-shadow:0 0 0 1px rgba(255,255,255,.7),0 10px 28px -10px rgba(139,61,255,.7)}:root[data-theme=dark] .fc-explain{box-shadow:0 0 22px -2px rgba(240,85,221,.55)}
+.fc-mini{display:flex;justify-content:center;gap:18px}.fc-mini button{min-height:36px;border:0;background:transparent;color:var(--mute);font:600 13px/1 var(--sans);text-decoration:underline;text-underline-offset:3px}
+.lo-ring{position:relative;width:72px;height:72px;float:right;margin:-4px 0 6px 10px}.lo-ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:15px}
+
+/* ---------- Liquid Glass utilities: one shared pass (the flashcard review, Life, tasks and the study screens use these) ----------
+   .lg-page (or any .life-page) sets the tokens and a soft spectrum wash; a page's top-level .panel cards and anything marked
+   .lg-glass become frosted glass with a fine STATIC rainbow rim and a bright top edge. Rules that keep phones fast and text legible:
+   - only top-level cards are glass; a panel inside a panel, or a row inside a card, stays flat (no glass in glass)
+   - .lg-dense (day timeline, study sheet, long lists): no backdrop blur, a stronger fill and a fainter wash
+   - the rim never turns (a turning conic gradient repaints every frame) */
+:is(.lg-page, .life-page){--lg-spectrum:conic-gradient(from 210deg,#4641ff,#8b3dff,#f055dd,#ff5a4d,#ff8a00,#ffc002,#1fae8c,#3c78d8,#4641ff);--lg-fill:light-dark(rgba(255,255,255,.62),rgba(24,24,34,.5));--lg-fill-strong:light-dark(rgba(255,255,255,.88),rgba(30,30,42,.86));--lg-hi:light-dark(rgba(255,255,255,.95),rgba(255,255,255,.3));--lg-lo:light-dark(rgba(22,22,48,.08),rgba(0,0,0,.35));position:relative;isolation:isolate}
+:is(.lg-page, .life-page)::before{content:"";position:absolute;z-index:-1;inset:0 -20px auto;height:520px;pointer-events:none;background:radial-gradient(45% 40% at 18% 20%,rgba(70,65,255,.5),transparent 70%),radial-gradient(40% 36% at 85% 14%,rgba(240,85,221,.4),transparent 70%),radial-gradient(38% 34% at 70% 62%,rgba(255,138,0,.28),transparent 70%);filter:blur(54px);opacity:light-dark(.5,.62)}
+:is(.lg-page, .life-page).lg-dense::before{height:300px;opacity:light-dark(.28,.36);filter:blur(60px)}
+:is(.lg-glass, .lg-page>.panel, .lg-page :is(.life-col,.lg-col,.tl-grid)>.panel, .life-page>.panel, .life-page :is(.life-col,.lg-col,.tl-grid)>.panel){position:relative;isolation:isolate;border:0;background:var(--lg-fill);-webkit-backdrop-filter:blur(26px) saturate(190%);backdrop-filter:blur(26px) saturate(190%);box-shadow:inset 0 1px 0 var(--lg-hi),inset 0 -1px 0 var(--lg-lo),inset 0 0 0 .5px rgba(255,255,255,.14),0 22px 44px -26px rgba(70,65,255,.5),0 2px 6px -2px rgba(0,0,0,.18)}
+:is(.lg-glass, .lg-page>.panel, .lg-page :is(.life-col,.lg-col,.tl-grid)>.panel, .life-page>.panel, .life-page :is(.life-col,.lg-col,.tl-grid)>.panel)::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;padding:1.25px;pointer-events:none;background:var(--lg-spectrum);opacity:.85;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+:is(.lg-glass, .lg-page>.panel, .lg-page :is(.life-col,.lg-col,.tl-grid)>.panel, .life-page>.panel, .life-page :is(.life-col,.lg-col,.tl-grid)>.panel)::after{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;background:radial-gradient(120% 60% at 16% -14%,var(--lg-hi),transparent 46%),radial-gradient(70% 55% at 104% 108%,rgba(240,85,221,.16),transparent 62%),radial-gradient(60% 50% at -4% 104%,rgba(70,65,255,.16),transparent 62%)}
+:is(.lg-dense, .lg-dense .lg-glass) :is(.lg-glass, .panel){-webkit-backdrop-filter:none;backdrop-filter:none}
+.lg-dense :is(.lg-glass, .lg-page>.panel, .lg-page :is(.life-col,.lg-col,.tl-grid)>.panel, .life-page>.panel){background:var(--lg-fill-strong)}
+/* the type that goes with it: a gradient page title and small spaced mono labels */
+.lg-page :is(.sup-head h2, h1.lg-title), .life-page :is(.lo-head h1, .deck-head h1){font-weight:800;letter-spacing:-.035em;background:linear-gradient(100deg,var(--fg) 40%,#4641ff 70%,#f055dd);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+:is(.lg-page, .life-page) :is(.kicker, .lg-mono){font-family:var(--mono,ui-monospace,monospace);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.lg-page .lg-stat b, .lg-stat b{font:700 26px/1.1 var(--mono,ui-monospace,monospace);letter-spacing:-.04em}
+/* calm mode (Life's setting) and the system's "reduce transparency" switch off the blur on every glass card, Life or study */
+html[data-life-calm="1"] :is(.lg-glass, .lg-page .panel, .life-page .panel){-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--lg-fill-strong)}
+@media (prefers-reduced-transparency: reduce){:is(.lg-glass, .lg-page .panel, .life-page .panel){-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--lg-fill-strong)}}
+
+/* milestone card: a hero, a bold title, one small card with the line and the month, and Got it */
+.cele{left:16px;right:16px;bottom:auto;top:50%;transform:translateY(-50%);max-width:380px;justify-items:stretch;text-align:center;padding:0 0 18px;border:0;border-radius:28px;overflow:hidden;box-shadow:0 40px 90px -30px rgba(70,65,255,.7),0 2px 10px rgba(0,0,0,.25)}
+.cele-hero{position:relative;display:grid;place-items:center;height:150px;color:#fff;background:radial-gradient(80% 90% at 30% 10%,rgba(var(--ink-rgb), .35),transparent 60%),linear-gradient(135deg,#4641ff,#8b3dff 55%,#f055dd)}.cele-hero>svg{width:56px;height:56px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.3))}
+.cele h2{margin:6px 18px 0;font-size:26px;letter-spacing:-.03em}.cele-card{margin:0 18px;padding:12px 14px;border-radius:16px;background:rgba(var(--ink-rgb),.07);text-align:left}.cele-card p{margin:0 0 6px;font-size:16px;line-height:1.45}.cele-card small{font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}.cele>.btn,.cele>button{margin:0 18px}
+
+/* the floating quick-actions button never sits on a card: every glass page keeps room under its last card */
+:is(.lg-page, .life-page){padding-bottom:calc(96px + env(safe-area-inset-bottom, 0px))}

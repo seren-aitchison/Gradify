@@ -217,6 +217,7 @@ export async function renderWallet(view, ctx) {
     ${seasonsHtml(x, cal)}
     ${creds}
     ${proofHtml(ctx, live)}
+    <p class="sub"><a href="#/pass">Offline pass: show or check a pass with no internet</a></p>
   </section>`;
   wireWallet(view, ctx, { wk, q, live }); wireCredentials(view, ctx); if (comp?.kind === "insight") wireInsight(view, ins, ctx);
   // a learner who signed in before the ledger existed: their history becomes evidence once (silently)

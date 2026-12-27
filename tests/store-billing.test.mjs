@@ -57,3 +57,12 @@ test("the webhook function and the table are wired: same function and writer as 
   const sql = readFileSync(new URL("../supabase/migrations/20261231230000_store_subscriptions.sql", import.meta.url), "utf8");
   for (const c of ["store", "store_product_id", "store_transaction_id", "store_event_ms"]) assert.match(sql, new RegExp(`add column if not exists ${c} `));
 });
+
+test("yearly store products map to the same plans and record a yearly interval", async () => {
+  const { planForProduct, intervalForProduct, storeRow } = await import("../supabase/functions/_shared/store-billing.js");
+  assert.equal(planForProduct("com.getgradify.app.plus.yearly"), "plus"); assert.equal(planForProduct("com.getgradify.app.pro.yearly"), "pro");
+  assert.equal(intervalForProduct("com.getgradify.app.plus.yearly"), "year"); assert.equal(intervalForProduct("com.getgradify.app.plus.monthly"), "month");
+  assert.equal(intervalForProduct("com.getgradify.app.pro.yearly:annual"), "year");
+  const now = Date.now(), row = storeRow({ type: "INITIAL_PURCHASE", store: "APP_STORE", product_id: "com.getgradify.app.plus.yearly", app_user_id: "11111111-1111-1111-1111-111111111111", expiration_at_ms: now + 3e8, purchased_at_ms: now }, {}, now);
+  assert.equal(row.plan, "plus"); assert.equal(row.billing_interval, "year");
+});

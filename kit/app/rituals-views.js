@@ -1,3 +1,5 @@
+  const when = new Date().toLocaleDateString(undefined, { month: "long", year: "numeric" });
+  el.innerHTML = `<div class="cele-hero">${icon(cel.icon || "star")}${reduced() ? "" : `<span class="cele-dots" aria-hidden="true">${Array.from({ length: 14 }, (_, i) => `<i style="--i:${i}"></i>`).join("")}</span>`}</div><h2>${esc(cel.title || "Well done")}</h2><div class="cele-card"><p>${esc(cel.line)}</p><small>Unlocked ${esc(when)}</small></div>${btn("Got it", "data-cele-skip")}`;
 // The small rituals on screen (docs/STRATEGY-BUILD-PLAN.md "the Studio and delight"; strategy minutes §25, §26): #/rituals,
 // plus three things that show up elsewhere: the First Minute (Today, once a day, skippable), the One-Thing note on the
 // primary card, and a short celebration. The logic is in kit/delight/rituals.js; everything private stays in learner.rituals
@@ -56,7 +58,7 @@ export async function celebrate(c, kind, ref) {
   const el = document.createElement("div"); el.className = "cele"; el.setAttribute("role", "status"); el.dataset.still = String(reduced());
   el.innerHTML = `<p>${esc(cel.line)}</p>${reduced() ? "" : `<span class="cele-dots" aria-hidden="true">${Array.from({ length: 14 }, (_, i) => `<i style="--i:${i}"></i>`).join("")}</span>`}${btn("Skip", "data-cele-skip")}`;
   document.body.append(el);
-  const done = () => { clearTimeout(t); el.remove(); }, t = setTimeout(done, cel.ms);
+  const done = () => { clearTimeout(t); el.remove(); }, t = setTimeout(done, Math.max(cel.ms, 9000));
   el.querySelector("[data-cele-skip]").addEventListener("click", done);
   if (!soft) { haptic("milestone"); playCue(normalise(c.x.learner.studio).sound); }
   ev_("celebration", { kind });

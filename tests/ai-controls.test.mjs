@@ -284,7 +284,7 @@ test("each feature names its model: Opus for tutoring and explanations, Sonnet f
   assert.equal((await x.as(A, "select * from public.ai_feature_models")).length, 0);
   // the starting allowances
   const lim = await x.owner("select feature, plan, per_period from public.ai_limits order by plan, feature");
-  assert.deepEqual(lim.map((r) => `${r.plan} ${r.feature} ${r.per_period}`), ["free explain 5", "free pack 1", "free quiz 2", "free tools 2", "free tutor 5", "pro explain 25", "pro pack 5", "pro quiz 8", "pro tools 20", "pro tutor 40"]);
+  assert.deepEqual(lim.map((r) => `${r.plan} ${r.feature} ${r.per_period}`), ["free explain 5", "free food 3", "free pack 1", "free quiz 2", "free tools 2", "free tutor 5", "pro explain 25", "pro food 60", "pro pack 5", "pro quiz 8", "pro tools 20", "pro tutor 40"]);
   const caps = await x.owner("select plan, monthly_pence from public.ai_plan_caps order by plan");
   assert.deepEqual(caps.map((r) => [r.plan, Number(r.monthly_pence)]), [["free", 100], ["pro", 500]]);
   await x.close();

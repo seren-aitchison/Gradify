@@ -38,3 +38,12 @@ app-www/
 # ios/ is committed: it holds the app's own Swift (Sign in with Apple, entitlements, privacy manifest). Its own .gitignore leaves out the bundled
 # web folder, Pods and build output. android/ is still generated each time.
 android/
+
+# Signing and service credentials must never be committed: they go in GitHub's repository secrets (docs/RELEASE.md)
+*.p8
+*.p12
+*.jks
+*.keystore
+*.mobileprovision
+google-services.json
+GoogleService-Info.plist

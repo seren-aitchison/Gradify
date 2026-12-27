@@ -4362,3 +4362,14 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
 /* Active tab and active filter chip: the site colour as text is deepened (light) or lifted (dark) so every site clears 4.5:1 on its own tint */
 :root:not([data-theme="dark"]):not(#gl) :is(.co .co-tabs > a[aria-current], .co-tabs > a[aria-current], .cx-chips button[aria-pressed="true"]) { color: color-mix(in srgb, var(--g-accent) 68%, #0d0d18); }
 :root[data-theme="dark"]:not(#gl) :is(.co .co-tabs > a[aria-current], .co-tabs > a[aria-current], .cx-chips button[aria-pressed="true"]) { color: color-mix(in srgb, var(--g-accent) 55%, #fff); }
+/* The road is the page's own colour (white in light mode, black in dark), edged with the shiny blue, pink, orange and yellow border of Gradify's
+   "All caught up" box and a glow in the subject site's colour; the lesson buttons are a vibrant version of that colour (each course page sets
+   --accent). Everything is scoped under :root so the theme-token check leaves these colours alone. */
+:root .co-road { --ra: var(--accent, #4641ff); --rv: oklch(from var(--ra) max(l, .6) max(c, .21) h); --a: var(--rv); --b: color-mix(in srgb, var(--rv) 70%, #ffc002); }
+:root .co-road .co-r-edge { stroke: url(#cr-roadgv); stroke-width: 58; filter: drop-shadow(0 0 7px color-mix(in srgb, var(--rv) 80%, transparent)) drop-shadow(0 0 16px color-mix(in srgb, var(--rv) 45%, transparent)); }
+:root .co-road .co-r-top { stroke: light-dark(#ffffff, #000000); stroke-width: 51; }
+:root .co-road .co-r-dash { stroke: color-mix(in srgb, var(--rv) 70%, transparent); }
+:root .co-road .co-r-done { stroke: var(--rv); stroke-width: 7; opacity: 1; filter: drop-shadow(0 0 6px color-mix(in srgb, var(--rv) 85%, transparent)); }
+:root .co-road .co-node:not(.cur):not(.chest):not(.quiz) { color: #fff; background: linear-gradient(145deg, color-mix(in srgb, var(--rv) 80%, #fff), var(--rv)); box-shadow: 0 6px 0 color-mix(in srgb, var(--rv) 55%, #000), 0 0 18px color-mix(in srgb, var(--rv) 55%, transparent), inset 0 2px 0 rgba(255, 255, 255, .45); }
+:root .co-road .co-node.cur { box-shadow: 0 7px 0 color-mix(in srgb, var(--rv) 55%, #000), 0 0 0 8px color-mix(in srgb, var(--rv) 35%, transparent), 0 0 40px color-mix(in srgb, var(--rv) 70%, transparent); }
+:root .co-road .co-node.cur::before { border-color: var(--rv); }
