@@ -4075,8 +4075,8 @@ export const PUBLISHED = {
    ],
    "publishedOn": "2026-12-08",
    "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "5821756c087dae71"
+   "approvedOn": "2026-12-27",
+   "approvedHash": "af682a0aa1e278fd"
   },
   "u15-225": {
    "topic": "biology/incomplete-dominance-and-codominance",
@@ -4112,8 +4112,8 @@ export const PUBLISHED = {
    ],
    "publishedOn": "2026-12-08",
    "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "5cafe4692d86fcba"
+   "approvedOn": "2026-12-27",
+   "approvedHash": "793a2d1f30dcb73b"
   },
   "u15-228": {
    "topic": "biology/heavy-metals-in-food-chains",
