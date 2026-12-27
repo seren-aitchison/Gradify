@@ -67,7 +67,7 @@ export function updateFab(x) {
 }
 
 // a card's one action today (each card's own module; a card never reaches into another's folder)
-async function faceOf(id, x) {
+export async function faceOf(id, x) {
   const c = cardById(id); if (!c?.module) return null;
   const mod = await c.module(), top = x.m?.prio?.items?.[0];
   const academic = x.learner.academic || {};

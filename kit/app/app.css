@@ -3207,6 +3207,45 @@ html.onb input, html.onb textarea { scroll-margin-bottom: 200px; }
 .cp-clock { position: fixed; z-index: 60; top: calc(10px + env(safe-area-inset-top, 0px)); left: 50%; translate: -50% 0; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--bg); color: var(--fg); font: 600 14px var(--mono); pointer-events: none; }
 @media (prefers-reduced-motion: reduce) { .rd-car.is-driving { transition: none; } .rd-stop.is-ready, .rd-stop.is-ready::after { animation: none; } .rd-stop.is-ready::after { display: none; } }
 
+/* ---------- "Your Gradify": the G beside the tab bar and the stack of layers it opens (kit/app/layers.js) ---------- */
+.gl-btn { display: none; }
+.gl-btn svg { width: 34px; height: 34px; }
+@media (max-width: 1099px) {
+  :root:not(#gl) body.app-body .tabbar { right: 74px; height: 58px; }
+  body > .gl-btn { display: grid; place-items: center; position: fixed; right: 8px; bottom: calc(8px + env(safe-area-inset-bottom, 0px)); z-index: 31; width: 58px; height: 58px; padding: 0; border-radius: 12px; border: 1px solid var(--line-strong); background: rgba(var(--surface-rgb), .94); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); cursor: pointer; }
+  :root:not(#gl) body.app-body .card-fab { display: none; }
+  :root:not(#gl) body.app-body .qd { right: 14px; bottom: calc(74px + env(safe-area-inset-bottom, 0px)); }
+  :root:is(.onb, .mm-typing) body > .gl-btn, :root:has(.study-session) body > .gl-btn, :root:has(.cstack) body > .gl-btn { display: none; }
+}
+dialog.gl { position: fixed; inset: 0; width: 100%; height: 100%; max-width: 100%; max-height: 100%; margin: 0; padding: 0; border: 0; background: transparent; color: var(--fg); overflow: hidden; }
+dialog.gl[open] { display: flex; flex-direction: column; }
+dialog.gl::backdrop { background: transparent; }
+.gl-blur { position: absolute; inset: 0; background: color-mix(in srgb, var(--bg) 62%, transparent); -webkit-backdrop-filter: blur(24px) saturate(1.5); backdrop-filter: blur(24px) saturate(1.5); }
+.gl-head { position: relative; display: grid; justify-items: center; gap: 8px; padding: calc(22px + env(safe-area-inset-top, 0px)) 16px 8px; pointer-events: none; }
+.gl-head h2 { margin: 0; font-size: 20px; letter-spacing: -.02em; }
+.gl-mark svg { width: 44px; height: 44px; }
+.gl-stack { position: relative; flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; display: flex; flex-direction: column; width: 100%; max-width: 460px; margin-inline: auto; padding: 8px 8px calc(80px + env(safe-area-inset-bottom, 0px)); }
+.gl-card { flex: none; margin-top: -14px; padding-bottom: 14px; border-radius: 20px; color: white; background: linear-gradient(160deg, color-mix(in oklch, var(--tile) 92%, black), color-mix(in oklch, var(--tile) 80%, black)); box-shadow: 0 -5px 16px color-mix(in srgb, black 22%, transparent), inset 0 1px 0 color-mix(in srgb, white 34%, transparent); }
+.gl-card:first-child { margin-top: auto; }
+.gl-card.is-front { padding-bottom: 18px; }
+.gl-top { display: grid; grid-template-columns: 62px 1fr 62px; align-items: center; gap: 8px; width: 100%; min-height: 56px; padding: 0 14px; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
+.gl-top b { font-size: 20px; font-weight: 800; letter-spacing: -.02em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.gl-card.is-front .gl-top { min-height: 68px; }
+.gl-card.is-front .gl-top b { font-size: 26px; }
+.gl-pill { justify-self: start; padding: 4px 10px; border-radius: 999px; background: color-mix(in srgb, white 90%, var(--tile)); color: color-mix(in srgb, black 88%, var(--tile)); font-size: 12px; font-weight: 700; white-space: nowrap; }
+.gl-ic { justify-self: end; display: grid; place-items: center; padding: 5px 9px; }
+.gl-ic svg { width: 16px; height: 16px; }
+.gl-body { display: grid; justify-items: center; gap: 10px; padding: 0 18px; text-align: center; }
+.gl-body[hidden] { display: none; }
+.gl-body p { margin: 0; }
+.gl-about { font-size: 14px; font-weight: 600; }
+.gl-next { width: 100%; padding: 10px 14px; border-radius: 14px; background: color-mix(in srgb, black 24%, transparent); font-size: 15px; font-weight: 700; }
+.gl-next[hidden] { display: none; }
+.gl-go { min-height: 48px; min-width: 70%; padding: 0 22px; border: 0; border-radius: 999px; background: color-mix(in srgb, black 88%, var(--tile)); color: white; font: inherit; font-size: 16px; font-weight: 800; cursor: pointer; }
+.gl-note { font-size: 14px; font-weight: 700; padding: 8px 0; }
+.gl-error { margin: auto; text-align: center; }
+dialog.gl .gl-close { display: grid; place-items: center; position: absolute; right: 8px; bottom: calc(8px + env(safe-area-inset-bottom, 0px)); width: 58px; height: 58px; padding: 0; border-radius: 12px; border: 1px solid var(--line-strong); background: rgba(var(--surface-rgb), .96); cursor: pointer; }
+
 /* ---------- Liquid Glass utilities: one shared pass (the flashcard review, Life, tasks and the study screens use these) ----------
    .lg-page (or any .life-page) sets the tokens and a soft spectrum wash; a page's top-level .panel cards and anything marked
    .lg-glass become frosted glass with a fine STATIC rainbow rim and a bright top edge. Rules that keep phones fast and text legible:

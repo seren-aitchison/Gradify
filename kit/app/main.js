@@ -266,6 +266,7 @@ function markLocks() {
 const appNav = mountAppNav({ sections: SECTIONS, settings: SETTINGS, screenOf, sectionOf, icon, haptic, appName: SITE || "Gradify", afterPaint: () => markLocks(), advanced: ADVANCED, store: async () => store });
 // the floating quick tools: a timer that keeps running between screens, a quick note, capture and search
 mountQuickDock({ app: location.pathname, store: async () => store, context: () => ({ ...quickContext(location.hash), always: QUICK_ALWAYS }) });
+mountLayersButton();
 // "From your phone" on Today: the workspace tab opens at the same point on the page it was at on the other device
 // and when the other device's tabs arrive after Today has drawn (the first sync after opening), Today shows them. Only
 // that tile changes, in place and at once: nothing waits on data, so it can't land on a screen opened meanwhile
@@ -2244,6 +2245,24 @@ async function spineData() {
   // course slugs to names, so the wallet and credentials say "Law", not "law"
   const names = Object.fromEntries((catalogue || []).map((c) => [c.slug, c.name]));
   return { x: spineContext({ s, m, profile, learner: learnerOf(profile), events, reviews }), reviews, attempts, names };
+}
+// the G beside the tab bar: every layer as a stack of cards (kit/app/layers.js, loaded when first pressed)
+function mountLayersButton() {
+  const mark = document.querySelector(".brand svg");
+  if (!document.querySelector(".tabbar") || document.querySelector("body > .gl-btn") || !mark) return;
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "gl-btn"; b.setAttribute("aria-label", "Your Gradify layers"); b.setAttribute("aria-haspopup", "dialog"); b.setAttribute("aria-expanded", "false");
+  // its own gradient ids: the header's mark is hidden on a phone, and a hidden gradient paints nothing
+  b.innerHTML = mark.outerHTML.replace(/id="([^"]+)"/g, 'id="gl-$1"').replace(/url\(#([^)]+)\)/g, "url(#gl-$1)");
+  document.body.append(b);
+  b.addEventListener("click", async () => {
+    const [{ openLayers }, { faceOf }] = await Promise.all([import("./layers.js"), import("./cards-view.js"), loadViews()]);
+    openLayers(b, async () => {
+      const { x } = await spineData();
+      return { x, face: (id) => faceOf(id, x),
+        add: async (id) => { const cur = x.learner.cards || {}; await saveLearner(store, { cards: { ...cur, added: [...new Set([...(cur.added || []), id])] } }); profile = await store.getProfile(); } };
+    });
+  });
 }
 async function renderCardsRoute() {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
