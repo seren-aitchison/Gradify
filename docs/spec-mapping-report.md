@@ -57,7 +57,7 @@ Course lessons: 957. Lessons with no requirement link to any specification: 391 
 | 4.1.3.2 | Osmosis | MAPPED | MEDIUM | 4/4 | u15-11, u15-26 |
 | 4.1.3.3 | Active transport | MAPPED | MEDIUM | 4/4 | u15-12 |
 | 4.2.1 | Principles of organisation | MAPPED | MEDIUM | 4/4 | u15-13, u15-118 |
-| 4.2.2.1 | The human digestive system | MAPPED | MEDIUM | 16/16 | u15-13, u15-224, u15-227, u15-14, u15-118, u15-15 +4 |
+| 4.2.2.1 | The human digestive system | MAPPED | MEDIUM | 16/16 | u15-13, u15-14, u15-118, u15-15, u15-298, u15-299 +2 |
 | 4.2.2.2 | The heart and blood vessels | MAPPED | MEDIUM | 6/6 | u15-17, u15-18 |
 | 4.2.2.3 | Blood | MAPPED | MEDIUM | 3/3 | u15-19 |
 | 4.2.2.4 | Coronary heart disease | MAPPED | MEDIUM | 4/4 | u15-20 |

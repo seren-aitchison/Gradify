@@ -3617,7 +3617,6 @@ O: Describe the main symptoms of hypertension and of respiratory disorders such 
 O: Describe two disorders of the digestive system, and explain the impacts of long-term disorders on the individual, the family and society
 O: Describe food allergies and malabsorption disorders, and explain why nutrients may not enter the body
 O: Describe digestion as hydrolysis, and explain how problems with hydrolysis can lead to disorders
-REQ: aqa-gcse-biology:4.2.2.1.a @2
 REQ: ocr-cambridge-advanced-national-human-biology-h049:1.2.1.6 @1
 REQ: ocr-cambridge-advanced-national-human-biology-h049:1.2.1.8 @1,2
 REQ: ocr-cambridge-advanced-national-human-biology-h049:2.2.2.7 @3
@@ -3707,7 +3706,6 @@ S: Animals take in food in very different ways, and their guts range from a simp
 LV: A level
 O: Describe the sac-like gut of Hydra and the limitations of a gut with one opening
 O: Explain how a tube gut with specialised regions, as in an earthworm or a human, is better adapted for nutrition
-REQ: aqa-gcse-biology:4.2.2.1.a @2
 REQ: eduqas-a-level-biology:section-b.402 @1,2
 REQ: wjec-a-level-biology:section-b.248 @1,2
 PRE: Organisation and the digestive system

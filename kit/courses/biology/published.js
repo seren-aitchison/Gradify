@@ -4068,7 +4068,6 @@ export const PUBLISHED = {
    "tier": "Expert-reviewed",
    "hash": "3499ba35b7749842",
    "reqs": [
-    "aqa-gcse-biology:4.2.2.1.a",
     "ocr-cambridge-advanced-national-human-biology-h049:1.2.1.6",
     "ocr-cambridge-advanced-national-human-biology-h049:1.2.1.8",
     "ocr-cambridge-advanced-national-human-biology-h049:2.2.2.7",
@@ -4108,7 +4107,6 @@ export const PUBLISHED = {
    "tier": "Expert-reviewed",
    "hash": "3fc23d77ba0415a2",
    "reqs": [
-    "aqa-gcse-biology:4.2.2.1.a",
     "eduqas-a-level-biology:section-b.402",
     "wjec-a-level-biology:section-b.248"
    ],
