@@ -1017,7 +1017,7 @@ main.seo .topic-exam .ex-from { font-size: 13px; color: rgba(var(--ink-rgb), .7)
   :root:not(#gl) main.seo .g-action.cta-box .g-action-text > p { display: none; }
   :root:not(#gl) main.seo .g-action.cta-box .g-title { font-size: 19px; margin: 2px 0 12px; }
   :root:not(#gl) main.seo .g-action.cta-box .g-action-buttons { display: flex; flex-wrap: wrap; gap: 8px; }
-  :root:not(#gl) main.seo .answer.gp-clamp { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+  :root:not(#gl) main.seo .answer.gp-clamp { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; padding-bottom: 0; border-bottom: 12px solid var(--gl-sheet, #fff); }
   :root:not(#gl) main.seo .gp-introbtn { display: inline-flex; align-items: center; min-height: 36px; margin: 6px 0 0; padding: 0 12px; border: 0; border-radius: 12px; background: color-mix(in srgb, var(--g-accent, #4641ff) 9%, transparent); color: var(--g-accent, #4641ff); font: 650 13.5px/1 var(--sans); cursor: pointer; }
   :root[data-theme="dark"]:not(#gl) main.seo .gp-introbtn { color: #b9b6ff; }
 }
