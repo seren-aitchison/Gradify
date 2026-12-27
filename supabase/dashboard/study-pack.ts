@@ -4,6 +4,7 @@
 import Anthropic from "npm:@anthropic-ai/sdk@0.133.0";
 import { createClient } from "npm:@supabase/supabase-js@2.117.0";
 import { runAi, ledger, estimateTokens, sha256, fail, PLAN_LABEL } from "../_shared/ai.js";
+import { attachmentTokens, pdfPages, MAX_PDF_PAGES } from "../_shared/uploads.js";
 
 // ---------- Shared pack logic ----------
 // Shared, dependency-free logic (plain JavaScript, so the browser can import it too) for the study-pack pipeline: the knowledge-pack schema sent
@@ -545,6 +546,7 @@ Use only what the fact and notes say. Front under 25 words, back under 40. Never
     const hasImages = images.length > 0;
     if (!text.trim() && !hasPdf && !hasImages) return json(req, { error: "No notes were sent." }, 400);
     if (hasPdf && body.pdfBase64.length > 30_000_000) return json(req, { error: "That PDF is too large." }, 413);
+    if (hasPdf && pdfPages(body.pdfBase64) > MAX_PDF_PAGES) return json(req, { error: `That PDF has more than ${MAX_PDF_PAGES} pages. Split it and add one part at a time.` }, 413);
     if (mode === "questions" && !text.trim()) return json(req, { error: "These notes have no text to write questions from." }, 400);
     const topics = (Array.isArray(body.topics) ? body.topics : []).map(String).slice(0, 20);
     // the learner's focus changes what's written, so it's part of what makes a request the same as an earlier one
@@ -617,8 +619,8 @@ The learner already has recall flashcards for these notes. Write only the deeper
     };
     return send(await runAi(deps, {
       mode, site, check, maxOutput: MAX_OUTPUT.pack + (REVIEW_ON ? MAX_OUTPUT.review : 0),
-      // a scanned page costs roughly 1,500 to 3,000 tokens; reserve generously. The review reads the notes again.
-      estInput: estimateTokens(SYSTEM_PROMPT, prompt) * (REVIEW_ON ? 2 : 1) + (REVIEW_ON ? estimateTokens(REVIEW_PROMPT) : 0) + (sendPdf ? Math.ceil(body.pdfBase64.length / 40) : 0) + images.length * 1800,
+      // attached pages and photos are set aside generously (_shared/uploads.js). The review reads the notes again.
+      estInput: estimateTokens(SYSTEM_PROMPT, prompt) * (REVIEW_ON ? 2 : 1) + (REVIEW_ON ? estimateTokens(REVIEW_PROMPT) : 0) + attachmentTokens({ pdfBase64: sendPdf ? body.pdfBase64 : "", images: images.length }),
       model: MODEL, call: generateAndReview,
       parse: async (msg: Anthropic.Beta.BetaMessage) => {
         const pack = JSON.parse(textOf(msg));

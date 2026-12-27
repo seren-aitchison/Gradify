@@ -70,7 +70,9 @@ Plan ids: `plus` is sold as Gradify Pro, `pro` as Gradify Ultra. Read this befor
   compares). A feature only Ultra has gets a `pro` limit and none for `plus`.
 - **A plan's own model:** `insert into public.ai_plan_models (feature, plan, model) values ('tutor', 'plus', '…');`
 - **Recording-to-text** needs the plan and consent too, and stops at `ai_plan_caps.audio_minutes` a month. Its cost is
-  OpenAI's and is **not** inside the fair-use cap or the budgets.
+  OpenAI's, is worked out from `ai_settings.audio_pence_per_minute` (0.474, from $0.006), and counts towards the same
+  fair-use cap and budgets. The function measures each piece's length itself. **OpenAI marks `whisper-1` deprecated**:
+  a third-party report says it stops on 26 February 2027 (not confirmed). Check, and set `TRANSCRIBE_MODEL`.
 
 **Release order:** run the migration, then deploy the functions (`course-tutor`, `study-pack`, `study-tools`,
 `transcribe`, `billing-checkout`, `billing-webhook`), then merge the site.
@@ -177,4 +179,4 @@ supabase secrets set TRANSCRIBE_ENABLED=1 OPENAI_API_KEY=sk-...
 supabase functions deploy transcribe
 ```
 
-`TRANSCRIBE_MODEL` (default `whisper-1`) and `TRANSCRIBE_URL` (default OpenAI's transcription endpoint; any compatible one works) are optional. Run migration `20261231140000_transcribe.sql`: it counts seconds, and limits each learner to 30 minutes a day and everyone together to 100 hours a day. Worst case cost is therefore bounded by those two numbers times your provider's per-minute price. Only the sound is sent, for that request; Gradify stores neither the audio nor the text. Until it is switched on, learners are told to paste a transcript instead. Needs a Gradify sign-in.
+`TRANSCRIBE_MODEL` (default `whisper-1`) and `TRANSCRIBE_URL` (default OpenAI's transcription endpoint; any compatible one works) are optional. Run migration `20261231140000_transcribe.sql`: it counts seconds, and limits each learner to 30 minutes a day and everyone together to 100 hours a day. Worst case cost is therefore bounded by those two numbers times your provider's per-minute price. Only the sound is sent, for that request; Gradify stores neither the audio nor the text. Until it is switched on, learners are told to paste a transcript instead. Needs a Gradify sign-in. Then run `20270101090000_ai_paid_only.sql`, which adds the plan, consent, minutes and cost limits, and **redeploy the function**: the older one stops working once that migration has run (learners can no longer count or give back their own seconds).

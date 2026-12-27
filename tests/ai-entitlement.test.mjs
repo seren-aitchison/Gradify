@@ -6,6 +6,10 @@ import assert from "node:assert/strict";
 import { readdir, readFile } from "node:fs/promises";
 import { tempDb } from "../scripts/pg-rehearsal.mjs";
 import { callFunction } from "../kit/data/functions.js";
+import { wavBytes } from "../kit/notes/audio.js";
+import { wavSeconds, pdfPages, attachmentTokens, MAX_PDF_PAGES } from "../supabase/functions/_shared/uploads.js";
+import { handleStripeEvent } from "../supabase/functions/_shared/billing.js";
+import { createHmac } from "node:crypto";
 
 const A = "00000000-0000-4000-8000-00000000000a", B = "00000000-0000-4000-8000-00000000000b";
 
@@ -167,9 +171,9 @@ test("answer reports: your own request is linked, someone else's isn't, 30 a day
   await x.close();
 });
 
-test("recording-to-text needs a paid plan and consent, and stops at the plan's minutes for the month", async () => {
+test("recording-to-text needs a paid plan and consent, and stops at the plan's minutes", async () => {
   const x = await db();
-  const take = async (s = 600) => (await x.as(A, `select public.transcribe_take(${s}) as t`))[0].t;
+  const take = async (s = 600) => (await x.svc(`select public.transcribe_take_for('${A}', ${s}) as t`))[0].t;
   assert.equal((await take()).reason, "plan_required");
   await x.sub(A);
   assert.equal((await take()).reason, "consent_required");
@@ -179,6 +183,60 @@ test("recording-to-text needs a paid plan and consent, and stops at the plan's m
   const over = await take();
   assert.equal(over.reason, "monthly"); assert.equal(over.left, 300);
   await x.close();
+});
+
+test("recordings and model requests share one fair-use cap, which renews with the billing period", async () => {
+  const x = await db();
+  await x.agree(A); await x.sub(A);
+  const take = async () => (await x.svc(`select public.transcribe_take_for('${A}', 600) as t`))[0].t;
+  // 10 minutes at 0.474p a minute is 4.74p
+  assert.equal((await take()).ok, true);
+  assert.equal(Number(await x.one(`select public.ai_user_spend_pence('${A}', now() - interval '10 days')`)), 4.74);
+  assert.equal(Number(await x.one("select public.ai_month_spend_pence()")), 4.74, "the owner's budgets see it too");
+  await x.d.sql("update public.ai_plan_caps set monthly_pence = 5 where plan = 'plus'");
+  assert.equal((await take()).reason, "fair_use");
+  assert.equal((await x.claim(A, "explain")).reason, "fair_use", "the recording's cost counts against requests");
+  // a failed piece gives back its cost as well as its seconds
+  await x.svc(`select public.transcribe_give_back_for('${A}', 600)`);
+  assert.equal(Number(await x.one("select public.ai_month_spend_pence()")), 0);
+  // spend from before the current period began doesn't count, even in the same calendar month
+  await x.d.sql(`insert into public.tutor_usage (user_id, mode, status, cost_pence, created_at) values ('${A}', 'explain', 'ok', 999, now() - interval '11 days')`);
+  assert.ok((await x.claim(A, "explain")).usage_id);
+  await x.close();
+});
+
+test("the length of a recording is measured from the audio, and only the recorder's format is taken", () => {
+  assert.equal(wavSeconds(wavBytes(new Float32Array(16000 * 120))), 120);
+  assert.equal(wavSeconds(wavBytes(new Float32Array(16000 * 120), 8000)), null, "a lower rate would hide minutes");
+  const lied = wavBytes(new Float32Array(16000 * 30));
+  new DataView(lied.buffer).setUint32(40, 32000, true);   // a header claiming one second
+  assert.equal(wavSeconds(lied), 30);
+  assert.equal(wavSeconds(new Uint8Array(2000)), null);
+});
+
+test("attached files are set aside for generously, and a long PDF is counted", () => {
+  const pdf = btoa("%PDF /Type /Pages " + "<< /Type /Page >> ".repeat(120));
+  assert.equal(pdfPages(pdf), 120); assert.ok(pdfPages(pdf) > MAX_PDF_PAGES);
+  assert.equal(pdfPages("not base64!"), 0);
+  assert.equal(attachmentTokens({ images: 5 }), 25000);
+  assert.equal(attachmentTokens({ pdfBase64: pdf }), 360000);
+});
+
+test("an unrecognised Stripe price never moves someone already on it, and gives a new buyer the lower plan", async () => {
+  const sub = { id: "sub_1", customer: "cus_1", status: "active", metadata: { gradify_user_id: "u" }, items: { data: [{ price: { id: "price_old" } }] } };
+  const saved = async (stored) => {
+    let row;
+    const payload = JSON.stringify({ id: "evt", type: "customer.subscription.updated", data: { object: { id: "sub_1" } } }), t = Math.floor(Date.now() / 1000);
+    const sig = createHmac("sha256", "whsec").update(`${t}.${payload}`).digest("hex");
+    await handleStripeEvent(payload, `t=${t},v1=${sig}`, { whsec: "whsec", env: {}, getSubscription: async () => sub, claimEvent: async () => "new", releaseEvent: async () => {},
+      storedFor: async () => stored, userForCustomer: async () => "u", save: async (_u, r) => { row = r; } });
+    return row.plan;
+  };
+  const same = { stripe_subscription_id: "sub_1", price_id: "price_old", status: "active" };
+  assert.equal(await saved({ ...same, plan: "pro" }), "pro");
+  assert.equal(await saved({ ...same, plan: null }), "pro", "from before there were two plans");
+  assert.equal(await saved(null), "plus");
+  assert.equal(await saved({ ...same, price_id: "price_other", plan: "pro" }), "plus", "they changed price");
 });
 
 // ---------- the client's one door ----------

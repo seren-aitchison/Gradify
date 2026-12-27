@@ -10,8 +10,8 @@
 --    A plan has a feature when ai_limits has a row for it above 0. ai_plan_models can give a plan a different model.
 -- 3. Consent: no request is claimed until the learner has agreed to the current wording (ai_settings.consent_version).
 -- 4. Answer reports and feedback (ai_feedback).
--- 5. Recording-to-text (the transcribe function, a second AI provider) needs the same plan and consent, with a monthly
---    number of minutes per plan.
+-- 5. Recording-to-text (the transcribe function, a second AI provider) needs the same plan and consent, has a number of
+--    minutes per plan, and its cost counts towards the same caps and budgets.
 --
 -- Run after 20261231230000_store_subscriptions.sql.
 
@@ -201,6 +201,29 @@ grant execute on function public.grant_ai_consent(integer) to authenticated;
 grant execute on function public.withdraw_ai_consent() to authenticated;
 grant execute on function public.my_ai_access() to authenticated;
 
+-- ---------- one budget: model requests and recording-to-text ----------
+-- what recording-to-text costs, so it counts towards the same caps and budgets as everything else ($0.006 a minute)
+alter table public.ai_settings add column audio_pence_per_minute numeric not null default 0.474 check (audio_pence_per_minute >= 0);
+alter table public.transcribe_usage add column pence numeric not null default 0 check (pence >= 0);
+
+create or replace function public.ai_month_spend_pence() returns numeric
+language sql stable security definer set search_path = public as $$
+  select coalesce((select sum(public.ai_row_pence(u.status, u.cost_pence, u.est_pence)) from public.tutor_usage u where u.created_at >= date_trunc('month', now())), 0)
+       + coalesce((select sum(t.pence) from public.transcribe_usage t where t.day >= date_trunc('month', now())::date), 0);
+$$;
+create or replace function public.ai_day_spend_pence() returns numeric
+language sql stable security definer set search_path = public as $$
+  select coalesce((select sum(public.ai_row_pence(u.status, u.cost_pence, u.est_pence)) from public.tutor_usage u where u.created_at >= date_trunc('day', now())), 0)
+       + coalesce((select sum(t.pence) from public.transcribe_usage t where t.day >= date_trunc('day', now())::date), 0);
+$$;
+-- one learner's cost since their allowance window began, so the cap renews when the allowances do
+create or replace function public.ai_user_spend_pence(uid uuid, since timestamptz) returns numeric
+language sql stable security definer set search_path = public as $$
+  select coalesce((select sum(public.ai_row_pence(u.status, u.cost_pence, u.est_pence)) from public.tutor_usage u where u.user_id = uid and u.created_at >= since), 0)
+       + coalesce((select sum(t.pence) from public.transcribe_usage t where t.user_id = uid and t.day >= (since at time zone 'utc')::date), 0);
+$$;
+revoke all on function public.ai_user_spend_pence(uuid, timestamptz) from public, anon, authenticated;
+
 -- ---------- the claim: every AI request goes through here ----------
 -- Refusals, in order: signed_out, unknown_mode, ai_off, plan_required (not on a paid plan), consent_required,
 -- not_in_plan (this plan doesn't have the feature), budget, rate, busy, conversation_long, allowance, fair_use.
@@ -263,7 +286,7 @@ begin
   end if;
   -- the learner's fair-use cap: what their requests have cost this month (in-flight ones at their worst case) plus
   -- this request's worst case must fit, so the cap can't be passed by starting one more request just under it
-  if public.ai_user_month_spend_pence(p_uid) + est > caps.monthly_pence then
+  if public.ai_user_spend_pence(p_uid, per.period_start) + est > caps.monthly_pence then
     return query select null::bigint, 'fair_use', per.plan, n, coalesce(lim, 0), per.period_end, false, null::text; return;
   end if;
   perform set_config('gradify.ai_claim', 'on', true);
@@ -330,31 +353,58 @@ $$;
 revoke all on function public.ai_admin_feedback(integer) from public, anon;
 grant execute on function public.ai_admin_feedback(integer) to authenticated;
 
--- ---------- recording-to-text: paid plans, consent, minutes a month ----------
-create or replace function public.transcribe_take(p_seconds integer) returns jsonb language plpgsql volatile security definer set search_path = public as $$
+-- ---------- recording-to-text: paid plans, consent, minutes and money ----------
+-- Only the transcribe function (service role) may count or give back seconds: it measures the audio itself. The older
+-- functions let a learner give their own seconds back, so learners lose them.
+revoke all on function public.transcribe_take(integer) from authenticated;
+revoke all on function public.transcribe_give_back(integer) from authenticated;
+
+create or replace function public.transcribe_take_for(p_uid uuid, p_seconds integer) returns jsonb language plpgsql volatile security definer set search_path = public as $$
 declare
-  uid uuid := auth.uid();
   today date := (now() at time zone 'utc')::date;
-  mine integer; total integer; month_used integer; month_cap integer; pl text;
+  mine integer; total integer; period_used integer; period_cap integer; pl text;
+  per record; caps public.ai_plan_caps; st public.ai_settings; est numeric;
   per_user constant integer := 1800; per_day constant integer := 360000;
 begin
-  if uid is null then return jsonb_build_object('ok', false, 'reason', 'signed out'); end if;
-  pl := public.ai_plan(uid);
+  if p_uid is null then return jsonb_build_object('ok', false, 'reason', 'signed out'); end if;
+  pl := public.ai_plan(p_uid);
   if pl = 'free' then return jsonb_build_object('ok', false, 'reason', 'plan_required'); end if;
-  if not public.ai_has_consent(uid) then return jsonb_build_object('ok', false, 'reason', 'consent_required'); end if;
+  if not public.ai_has_consent(p_uid) then return jsonb_build_object('ok', false, 'reason', 'consent_required'); end if;
   if p_seconds is null or p_seconds < 1 or p_seconds > 900 then return jsonb_build_object('ok', false, 'reason', 'bad length'); end if;
-  select c.audio_minutes * 60 into month_cap from public.ai_plan_caps c where c.plan = pl;
-  perform pg_advisory_xact_lock(hashtext('transcribe_take'));
+  select * into per from public.ai_period(p_uid);
+  select * into caps from public.ai_plan_caps c where c.plan = pl;
+  select * into st from public.ai_settings;
+  period_cap := coalesce(caps.audio_minutes, 0) * 60;
+  -- the same locks as ai_claim_for, so a request and a recording can't both take the last of a cap or budget
+  perform pg_advisory_xact_lock(hashtextextended(p_uid::text, 0));
+  perform pg_advisory_xact_lock(hashtextextended('gradify.ai.budget', 0));
+  est := p_seconds * st.audio_pence_per_minute / 60.0;
   select coalesce(sum(seconds), 0) into total from public.transcribe_usage where day = today;
-  select coalesce(sum(seconds) filter (where day = today), 0), coalesce(sum(seconds), 0) into mine, month_used
-    from public.transcribe_usage where user_id = uid and day >= date_trunc('month', today)::date;
-  if month_used + p_seconds > coalesce(month_cap, 0) then return jsonb_build_object('ok', false, 'reason', 'monthly', 'left', greatest(0, coalesce(month_cap, 0) - month_used)); end if;
+  select coalesce(sum(seconds) filter (where day = today), 0), coalesce(sum(seconds), 0) into mine, period_used
+    from public.transcribe_usage where user_id = p_uid and day >= (per.period_start at time zone 'utc')::date;
+  if period_used + p_seconds > period_cap then return jsonb_build_object('ok', false, 'reason', 'monthly', 'left', greatest(0, period_cap - period_used)); end if;
   if total + p_seconds > per_day then return jsonb_build_object('ok', false, 'reason', 'busy'); end if;
   if mine + p_seconds > per_user then return jsonb_build_object('ok', false, 'reason', 'daily', 'left', greatest(0, per_user - mine)); end if;
-  insert into public.transcribe_usage (user_id, day, seconds) values (uid, today, p_seconds)
-  on conflict (user_id, day) do update set seconds = public.transcribe_usage.seconds + p_seconds;
-  return jsonb_build_object('ok', true, 'left', least(per_user - mine, month_cap - month_used) - p_seconds);
+  if public.ai_month_spend_pence() + est > st.monthly_budget_pence or public.ai_day_spend_pence() + est > st.daily_budget_pence then
+    return jsonb_build_object('ok', false, 'reason', 'busy'); end if;
+  if public.ai_user_spend_pence(p_uid, per.period_start) + est > caps.monthly_pence then return jsonb_build_object('ok', false, 'reason', 'fair_use'); end if;
+  insert into public.transcribe_usage (user_id, day, seconds, pence) values (p_uid, today, p_seconds, est)
+  on conflict (user_id, day) do update set seconds = public.transcribe_usage.seconds + p_seconds, pence = public.transcribe_usage.pence + est;
+  return jsonb_build_object('ok', true, 'left', least(per_user - mine, period_cap - period_used) - p_seconds);
 end $$;
+
+-- a piece that failed: its seconds and cost come off again
+create or replace function public.transcribe_give_back_for(p_uid uuid, p_seconds integer) returns boolean language plpgsql volatile security definer set search_path = public as $$
+declare s integer := least(900, greatest(0, coalesce(p_seconds, 0)));
+begin
+  update public.transcribe_usage set pence = case when seconds > s then pence * (seconds - s) / seconds else 0 end, seconds = greatest(0, seconds - s)
+  where user_id = p_uid and day = (now() at time zone 'utc')::date;
+  return found;
+end $$;
+revoke all on function public.transcribe_take_for(uuid, integer) from public, anon, authenticated;
+revoke all on function public.transcribe_give_back_for(uuid, integer) from public, anon, authenticated;
+grant execute on function public.transcribe_take_for(uuid, integer) to service_role;
+grant execute on function public.transcribe_give_back_for(uuid, integer) to service_role;
 
 -- ---------- the owner's overview, labelled by the plan Gradify AI sees ----------
 create or replace function public.ai_usage_overview() returns jsonb

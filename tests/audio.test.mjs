@@ -26,7 +26,7 @@ test("transcribing sends each piece with its length, in order, and joins the tex
 test("the function is off until switched on, needs a sign-in, and counts before it sends", () => {
   const f = readFileSync(new URL("../supabase/functions/transcribe/index.ts", import.meta.url), "utf8");
   assert.ok(f.indexOf('TRANSCRIBE_ENABLED') < f.indexOf("auth.getUser()"), "off is decided before anything else");
-  assert.ok(f.indexOf("transcribe_take") < f.indexOf('Deno.env.get("OPENAI_API_KEY")'), "the allowance is claimed before the provider is called"); assert.match(f, /transcribe_give_back/);
+  assert.ok(f.indexOf("transcribe_take_for") < f.indexOf('Deno.env.get("OPENAI_API_KEY")'), "the allowance is claimed before the provider is called"); assert.match(f, /transcribe_give_back/);
 });
 
 test("cancelling stops before the next piece is sent and keeps nothing", async () => {

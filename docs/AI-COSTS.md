@@ -25,7 +25,7 @@ Tutor conversation by mode on Opus 5.5 (typical): socratic 6.2p, examiner 4.8p, 
 | Gradify Ultra | 60 / 40 / 8 / 12 / 30 | typical | £3.75 | £6.37 | £7.50 |
 | Gradify Ultra | 60 / 40 / 8 / 12 / 30 | every use | £6.25 | £10.61 | £7.50 |
 
-The cap is the most one learner can cost in a calendar month, in estimated spend. A learner who uses every allowance with typical replies stays under it; with long replies the cap stops them before the counts do.
+The cap is the most one learner can cost between one allowance reset and the next, in estimated spend. A learner who uses every allowance with typical replies stays under it; with long replies the cap stops them before the counts do.
 
 ## What's left of the price
 
@@ -34,12 +34,14 @@ The cap is the most one learner can cost in a calendar month, in estimated spend
 | Gradify Pro | £10.00 | £9.58 | £8.50 | £8.12 / £7.04 | £6.08 / £5.00 |
 | Gradify Ultra | £15.00 | £14.47 | £12.75 | £10.72 / £9.00 | £6.97 / £5.25 |
 
-Not included: recording-to-text (OpenAI, 120 and 300 minutes a month, billed outside the cap; at an assumed $0.006 a minute, not checked, up to £0.57 and £1.42), Supabase, hosting, email, refunds, chargebacks and tax on profits.
+Recording-to-text counts towards the same fair-use cap and budgets. At $0.006 a minute (OpenAI's listed price for whisper-1, checked 27 December 2026), all of the 120 and 300 minutes would add up to £0.57 and £1.42.
+
+Not included: Supabase, hosting, email, refunds, chargebacks and tax on profits.
 
 ## What can make these wrong
 
 - **Thinking is billed as output.** It can't be turned off on these models, and its length on Gradify's prompts has not been measured. Short tutor turns are the most exposed.
-- **PDFs and photos** of notes are read by the model but aren't in the estimate the cap reserves before a request. The real cost is recorded afterwards, so one large upload can pass the cap once.
+- **PDFs and photos** of notes are set aside at a generous estimate before the request and recorded at real cost after it. The estimate is from file size and page count, so a densely compressed scan can still cost more than was set aside.
 - **Quality on the cheaper model** hasn't been compared. Run `node scripts/eval-notes.mjs --compare --long` with `ANTHROPIC_API_KEY` set.
 
 ## The measured inputs

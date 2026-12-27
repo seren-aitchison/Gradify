@@ -133,7 +133,11 @@ export async function handleStripeEvent(payload, header, deps, opts = {}) {
     const row = subscriptionRow(sub, deps.env || {});
     const user = (event.type === "checkout.session.completed" ? userOf(obj) : null) || userOf(sub) || (await deps.userForCustomer(row.stripe_customer_id));
     if (!user) throw new Error(`no Gradify user for customer ${row.stripe_customer_id}`);
-    if (!shouldApply(await deps.storedFor(user), row)) return { status: 200, body: "Older subscription; kept the current one." };
+    const stored = await deps.storedFor(user);
+    // A price no setting names never moves someone already on it: the same subscription at the same price keeps the plan
+    // it has (a row from before there were two paid plans has none, and was 'pro')
+    if (!planForPrice(row.price_id, deps.env || {}) && stored?.stripe_subscription_id === row.stripe_subscription_id && stored.price_id === row.price_id) row.plan = stored.plan ?? "pro";
+    if (!shouldApply(stored, row)) return { status: 200, body: "Older subscription; kept the current one." };
     await deps.save(user, row);
     return { status: 200, body: "OK" };
   } catch (e) {

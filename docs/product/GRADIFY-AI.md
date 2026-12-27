@@ -109,6 +109,44 @@ Not confirmed either way: Klar's platforms (iPhone, Android, Mac, extension) and
 Paid-only means someone comparing the two can try Klar's AI free and cannot try Gradify's. A free trial would answer
 that; `TRIAL_DAYS` in `kit/data/billing.js` already supports one and is off.
 
+### The wider field, and what to take from it
+
+From the owner's research (27 December 2026). **None of these descriptions has been checked from this repository**;
+try each product before copying a mechanic.
+
+| Product | The mechanic worth having | Where Gradify stands | When |
+|---|---|---|---|
+| NotebookLM | Quote-level citations from your own files; audio overviews | Cards are scored against the notes; answers carry no anchors | 1 |
+| Klare AI | Re-teaches a lecture, flags what matters for the exam, a second pass for missed points | Packs get a second-model card review, not a coverage audit | 1 |
+| Khanmigo | Holds back the answer; finds the missing prerequisite | Socratic and diagnose modes exist; no prerequisite step | 1 |
+| Morso | A question before the explanation continues | Lesson checks exist; the tutor doesn't pace by them | 2 |
+| RemNote | A note becomes a card in place, on a spaced schedule | Notes and FSRS exist; cards from a tutor chat don't | 1 |
+| StudyFetch, Knowt, Coconote, Mindgrasp, Turbo AI | Recording, PDF or video to pack and practice test | Built, with recording-to-text off | 1 |
+| StudentHub | On-device lecture transcription with a planner | Planner exists; transcription is server-side | 2 |
+| StudyPrime, SketchMind, StudySim, Penseum | A narrated whiteboard drawn step by step, with voice | Diagrams and labs are interactive, not drawn and narrated live | 4 |
+| ChatGPT Study Mode, Gemini Guided Learning | Guided steps across any subject | Grounded in Gradify lessons and the learner's notes | 2 |
+| Brainly, Gauth | Photo of homework to steps | Photos become notes; marking takes typed answers | 2 |
+
+Ideas to build, in order:
+
+1. **Learner intelligence service** (`docs/architecture/LEARNER-INTELLIGENCE.md`), including "step back to this
+   prerequisite" after two misses on one idea. Never writes mastery evidence.
+2. **Attempt first:** a guess, a first step or a photo of working before the next hint.
+3. **Citations that open the passage,** and a coverage check of notes against the course: covered, thin, missing.
+4. **Save cards after a session.** Suggested in the same reply where possible, so it isn't a second model call.
+5. **Ultra's own features** (proposed): photo of a written answer marked point by point, and "explain it back"
+   aloud. Then the narrated board.
+
+Cautions on those ideas:
+
+- **Mark schemes belong to the exam boards.** Mark against Gradify's own marking points unless a board has licensed
+  theirs.
+- **On-device transcription is native app work,** and the website can't count on it: browser speech recognition
+  listens live, not to a file, and may send audio to the browser's maker. It doesn't remove the server route.
+- **Explain-it-back costs transcription and a model call** each time.
+- **A parent or teacher summary shares a child's data** and needs its own consent design.
+- **Age:** a stated minimum age and an age question come before switch-on. Checking age properly is a bigger job.
+
 ## 4. Devices
 
 One codebase: the website, shipped inside the iPhone and Android apps (Capacitor). One account, one record. A device

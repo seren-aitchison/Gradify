@@ -174,7 +174,7 @@ Tutor conversation by mode on Opus 5.5 (typical): ${Object.entries(T.by[opus].mo
 |---|---|---|---|---|---|
 ${["plus", "pro"].flatMap((plan) => Object.entries(ASSUME.usage).map(([name, share]) => `| ${NAME[plan]} | ${AI_ALLOWANCES.map((a) => a[plan]).join(" / ")} | ${name} | ${money(monthOf(plan, share, T.hybrid))} | ${money(monthOf(plan, share, H.hybrid))} | ${money(ASSUME.capsPence[plan] / 100)} |`)).join("\n")}
 
-The cap is the most one learner can cost in a calendar month, in estimated spend. A learner who uses every allowance with typical replies stays under it; with long replies the cap stops them before the counts do.
+The cap is the most one learner can cost between one allowance reset and the next, in estimated spend. A learner who uses every allowance with typical replies stays under it; with long replies the cap stops them before the counts do.
 
 ## What's left of the price
 
@@ -182,12 +182,14 @@ The cap is the most one learner can cost in a calendar month, in estimated spend
 |---|---|---|---|---|---|
 ${["plus", "pro"].map((plan) => { const r = revenue(plan), t = monthOf(plan, ASSUME.usage.typical, T.hybrid), c = ASSUME.capsPence[plan] / 100; return `| ${NAME[plan]} | ${money(r.gross)} | ${money(r.web)} | ${money(r.store)} | ${money(r.web - t)} / ${money(r.store - t)} | ${money(r.web - c)} / ${money(r.store - c)} |`; }).join("\n")}
 
-Not included: recording-to-text (OpenAI, ${AI_LIMITS.plus.audioMinutes} and ${AI_LIMITS.pro.audioMinutes} minutes a month, billed outside the cap; at an assumed $0.006 a minute, not checked, up to ${money(gbp(AI_LIMITS.plus.audioMinutes * 0.006))} and ${money(gbp(AI_LIMITS.pro.audioMinutes * 0.006))}), Supabase, hosting, email, refunds, chargebacks and tax on profits.
+Recording-to-text counts towards the same fair-use cap and budgets. At $0.006 a minute (OpenAI's listed price for whisper-1, checked 27 December 2026), all of the ${AI_LIMITS.plus.audioMinutes} and ${AI_LIMITS.pro.audioMinutes} minutes would add up to ${money(gbp(AI_LIMITS.plus.audioMinutes * 0.006))} and ${money(gbp(AI_LIMITS.pro.audioMinutes * 0.006))}.
+
+Not included: Supabase, hosting, email, refunds, chargebacks and tax on profits.
 
 ## What can make these wrong
 
 - **Thinking is billed as output.** It can't be turned off on these models, and its length on Gradify's prompts has not been measured. Short tutor turns are the most exposed.
-- **PDFs and photos** of notes are read by the model but aren't in the estimate the cap reserves before a request. The real cost is recorded afterwards, so one large upload can pass the cap once.
+- **PDFs and photos** of notes are set aside at a generous estimate before the request and recorded at real cost after it. The estimate is from file size and page count, so a densely compressed scan can still cost more than was set aside.
 - **Quality on the cheaper model** hasn't been compared. Run \`node scripts/eval-notes.mjs --compare --long\` with \`ANTHROPIC_API_KEY\` set.
 
 ## The measured inputs

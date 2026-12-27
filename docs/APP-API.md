@@ -65,7 +65,7 @@ Every successful reply carries the learner's position:
 | `not_in_plan` | 403 | this plan doesn't have the feature | show `error`; if `upgrade`, offer Ultra |
 | `allowance` | 429 | this feature's monthly allowance is used | show `error`; if `upgrade`, offer Gradify Ultra |
 | `conversation_long` | 429 | the conversation reached its turn limit | offer to start a new conversation |
-| `fair_use` | 429 | this request's worst-case cost doesn't fit what's left of the learner's monthly fair-use limit (they may be just under it) | show `error` (says a shorter request may fit, and when it resets). Here `resetsAt` is the 1st of next month (UTC), when the fair-use spend resets, not the learner's allowance period |
+| `fair_use` | 429 | this request's worst-case cost doesn't fit what's left of the learner's fair-use limit (they may be just under it) | show `error` (says a shorter request may fit, and when it resets). `resetsAt` is when the learner's allowances renew |
 | `rate` | 429 | too many requests in a minute or an hour | ask the learner to wait a minute |
 | `busy`, `budget` | 503 | Gradify AI is paused or overloaded for everyone | show `error`, try later |
 | (none) | 4xx/5xx | the request itself failed (too long, Claude unavailable) | show `error`; the use was given back |
@@ -76,5 +76,5 @@ Every successful reply carries the learner's position:
 
 Show `error` as written: it is plain English for learners. To show allowances before a request, call the
 `my_ai_allowance` database function (`POST {SUPABASE_URL}/rest/v1/rpc/my_ai_allowance`, learner's token): one row per
-feature with `feature, plan, used, allowance, period_end, enabled`. Allowances are monthly on both paid plans, on the monthly anniversary of the billing period (the
-fair-use cap counts calendar months). Free has none.
+feature with `feature, plan, used, allowance, period_end, enabled`. Allowances are monthly on both paid plans, on the monthly anniversary of the billing period,
+and so does the fair-use cap. Free has none.
