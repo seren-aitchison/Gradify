@@ -990,7 +990,8 @@ main.seo .topic-exam .ex-from { font-size: 13px; color: rgba(var(--ink-rgb), .7)
 }
 @media (max-width: 640px) {
   /* cards that are only a name (key terms, topics) sit two to a row */
-  :root:not(#gl) main.seo ul.cards:not(:has(li > span)) { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  :root:not(#gl) main.seo ul.cards:not(:has(li > span)) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; }
+  :root:not(#gl) main.seo ul.cards:not(:has(li > span)) > li { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
   :root:not(#gl) main.seo ul.cards:not(:has(li > span)) li { margin: 0; }
 }
 

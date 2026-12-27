@@ -542,6 +542,8 @@ function termPage(e, terms) {
   const S = TERM_SERP[e.slug] || {}, first = (S.first && e.uses.find((x) => x.c.name === S.first)) || e.uses[0], name = e.name, lower = inSentence(name);
   const card = (x) => x.l.cards.find(([q]) => new RegExp(`\\b${name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i").test(plain(q)));
   const near = nearTerms(e, terms);
+  // the definition the page leads with: written for the page where the first lesson's wording doesn't suit it
+  const lead = (TERM_EXTRAS[e.slug] || TERM_DEPTH[e.slug])?.def || first.d;
   const courseNames = [...byCourse.keys()].map((c) => c.name);
   // subjects that define the term in the same words share one section, led by the subject the page leads with
   const same = new Map();
@@ -559,11 +561,11 @@ function termPage(e, terms) {
     // a title and description that earn the click, not just repeat the answer: the term in title case, what's
     // different about this page (its meaning in each subject), and what's on it (examples and how to remember it)
     title: S.title || X.title || termTitle(name),
-    description: S.desc || X.desc || termDesc(name, first.d, courseNames, Boolean(X.example && X.mistake && X.exam)),
+    description: S.desc || X.desc || termDesc(name, lead, courseNames, Boolean(X.example && X.mistake && X.exam)),
     // breadcrumbs follow where the term is mainly taught (its subject and topic), so they lead deeper into that topic
     crumbs: first.u && unitIndexed(first.u) ? [["Subjects", "subjects/"], [first.c.name, `topics/${first.c.slug}/`], [first.u.title, `topics/${first.c.slug}/${first.u.id}/`], [name, `terms/${e.slug}/`]] : [["Key terms", "terms/"], [name, `terms/${e.slug}/`]],
-    schema: [{ "@type": "DefinedTerm", name, description: first.d, url: `https://getgradify.com/terms/${e.slug}/`, inDefinedTermSet: { "@type": "DefinedTermSet", name: "Gradify key terms", url: "https://getgradify.com/terms/" } }, ...(F ? [F.schema] : [])],
-    body: `<h1>${esc(termHeading(name))}</h1><p class="answer"><b>${esc(name)}</b>: ${esc(first.d)}</p>
+    schema: [{ "@type": "DefinedTerm", name, description: lead, url: `https://getgradify.com/terms/${e.slug}/`, inDefinedTermSet: { "@type": "DefinedTermSet", name: "Gradify key terms", url: "https://getgradify.com/terms/" } }, ...(F ? [F.schema] : [])],
+    body: `<h1>${esc(termHeading(name))}</h1><p class="answer"><b>${esc(name)}</b>: ${esc(lead)}</p>
     ${termCta(lower, first)}${termTool(e.slug)}${termGuide(e.slug)}${termHubs(e.slug)}${X.lead ? `<p>${esc(X.lead)}</p>` : ""}
     ${X.example ? `<h2>Example</h2><p>${esc(X.example)}</p>` : ""}${X.mistake ? `<h2>The common mistake</h2><p>${esc(X.mistake)}</p>` : ""}${X.exam ? `<h2>How to use it in an exam</h2><p>${esc(X.exam)}</p>` : ""}
     <p>It comes up in ${e.uses.length} Gradify lessons${courseNames.length > 1 ? ` across ${courseNames.length} subjects (${esc(courseNames.join(", "))})${same.size > 1 ? ", and the wording of the definition differs between them" : ""}` : ""}.</p>
