@@ -265,3 +265,8 @@ The History point list is coarse on purpose for now: six points, each standing f
 - Six of the eight were stale duplicates in the mapping store, left when Chemistry lessons were renumbered. `scripts/curriculum/reconcile-published.mjs` removes a published link to a lesson that doesn't declare the statement, only when the statement keeps a lesson that does. Removed: GCSE Chemistry 52 entries, A level Chemistry 360, A level Biology 1. Nothing else changed, and a new test keeps the four decided stores clean.
 - GCSE Biology's two A level lessons declare the GCSE requirement themselves, so they stay until the owner decides (drop the requirement from the lessons, or accept it).
 - Found: A level Chemistry and A level Biology stores lack `specVersion`, so their decisions are invisible on the Specification Mastery pages. Left as is: setting it would show 630 provisional links to learners. Owner's call.
+
+## A level Chemistry and A level Biology links now show (27 Dec 2026, owner decision)
+
+- Set `specVersion` in `kit/curriculum/maps/aqa-a-level-chemistry.json` (1.1) and `aqa-a-level-biology.json` (1.5) to the committed index's version. Every statement hash already matched, so no decision was altered. The Specification Mastery pages for those two now show their AI-confirmed links: Chemistry 91 of 91 points, Biology 47 full and 6 partial. They are labelled provisional ("ai-mapped"): none is verified by a person and none counts as coverage or alignment.
+- This follows the removal of the stale duplicate links, so the learner-visible A level Chemistry links are the right-level lessons.
