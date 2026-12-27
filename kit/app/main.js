@@ -84,6 +84,7 @@ const { renderLive } = lazyModule(() => import("./live-views.js"), ["renderLive"
 const { renderClasses, renderClassStudent } = lazyModule(() => import("./class-views.js"), ["renderClasses", "renderClassStudent"]);
 const { renderAiTools } = lazyModule(() => import("./ai-views.js"), ["renderAiTools"]);
 const { renderPath, renderMake, renderMe } = lazyModule(() => import("./phone-views.js"), ["renderPath", "renderMake", "renderMe"]);
+const { renderMark } = lazyModule(() => import("./photomark-views.js"), ["renderMark"]);
 const { renderStudio, renderVision, firstMinute } = lazyModule(() => import("./studio-views.js"), ["renderStudio", "renderVision", "firstMinute"]);
 const { renderCareer } = lazyModule(() => import("./career-views.js"), ["renderCareer"]);
 const { renderExchange } = lazyModule(() => import("./exchange-views.js"), ["renderExchange"]);
@@ -302,6 +303,8 @@ const routes = { invite: renderInvite, library: renderLibraryRoute, review: rend
   ai: (a) => renderSupport((v, c) => renderAiTools(v, c, a)),
   // the phone shell's screens (kit/app/phone-views.js): Path, Studio and Me, beside Today
   path: () => renderSupport(renderPath), make: () => renderSupport(renderMake), me: () => renderSupport(renderMe),
+  // photo marking (kit/app/photomark-views.js): photograph a handwritten answer, marked against the mark scheme; behind PHOTO_MARK_LIVE
+  mark: () => renderSupport((v, c) => renderMark(v, c)),
   // live quiz game (kit/app/live-views.js, kit/live/): host from a flashcard set, players join with a code
   live: (a, more) => renderSupport((v, c) => renderLive(v, c, a, more)),
   // teacher classes (kit/app/class-views.js): a teacher sets flashcard sets as tasks; students join with a code and a nickname
