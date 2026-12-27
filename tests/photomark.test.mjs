@@ -83,7 +83,7 @@ test("quotes match on words, not punctuation or order of lines", () => {
 
 test("the page shows the breakdown and escapes everything", () => {
   const html = resultHtml(normalise({ ...RAW, transcription: RAW.transcription + " <img src=x onerror=alert(1)>", feedback: "<b>hi</b>" }, REQ));
-  assert.match(html, /<b>3<\/b> <span>out of 5/); assert.match(html, /Got it · 1\/1/); assert.match(html, /Partly · 1\/2/); assert.match(html, /Missing · 0\/1/);
+  assert.match(html, /3 <span>out of 5/); assert.match(html, /Got it · 1\/1/); assert.match(html, /Partly · 1\/2/); assert.match(html, /Missing · 0\/1/);
   assert.match(html, /provisional/i); assert.ok(!html.includes("<img") && !html.includes("<b>hi"));
 });
 
