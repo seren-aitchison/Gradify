@@ -3228,7 +3228,8 @@ dialog.gl::backdrop { background: transparent; }
 .gl-card.is-front { margin: 0 0 18px; display: flex; flex-direction: column; min-height: 236px; padding-bottom: 14px; box-shadow: 0 -4px 14px color-mix(in srgb, black 26%, transparent), 0 14px 30px color-mix(in srgb, black 24%, transparent), inset 0 1px 0 color-mix(in srgb, var(--hi) 80%, transparent); }
 .gl-card.is-front + .gl-card { margin-top: 0; }
 .gl-card:last-child { flex: none; padding-bottom: 20px; }
-.gl-top b, .gl-metric, .gl-welcome h3 { text-shadow: 0 0 6px color-mix(in srgb, white 70%, transparent), 0 0 14px color-mix(in srgb, white 40%, transparent); }
+/* a one-pixel light edge under the lettering, as if pressed into the metal */
+.gl-top b, .gl-metric, .gl-welcome h3 { text-shadow: 0 1px 0 color-mix(in srgb, white 38%, transparent); }
 .gl-top { display: grid; grid-template-columns: 22px 1fr auto; align-items: center; gap: 10px; width: 100%; min-height: 56px; padding: 0 16px; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
 .gl-stack.can-scrub .gl-top { touch-action: none; }
 .gl-top:focus-visible, .gl-pin:focus-visible, .gl-go:focus-visible, .gl-chip:focus-visible { outline: 3px solid var(--card-ink); outline-offset: -4px; }
