@@ -202,8 +202,8 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
   const jaw = new THREE.Box3(); for (const m of take(byKey, "mandible")) jaw.expandByObject(m);
   // matte, slightly warm and finely pitted so it reads as skin and not moulded plastic: no clearcoat, little specular, soft velvet sheen
   const headSrc = take(byKey, "head_surface");
-  const headCut = { value: jaw.isEmpty() ? 1.55 : jaw.min.y - (headSrc.length ? 0.17 : 0.09) };   // the neck skin runs well below the jaw and dissolves into the body (the scanned head's neck runs into the trapezius)
-  const headFade = { value: headSrc.length ? 0.08 : 0.075 };
+  const headCut = { value: jaw.isEmpty() ? 1.55 : jaw.min.y - (headSrc.length ? 0.10 : 0.09) };   // the neck skin runs well below the jaw and dissolves into the body (the scanned head's neck runs into the trapezius)
+  const headFade = { value: headSrc.length ? 0.09 : 0.075 };
   const jawC = jaw.isEmpty() ? new THREE.Vector3(0, 1.5, 0.03) : jaw.getCenter(new THREE.Vector3());
   const neckCyl = { value: new THREE.Vector4(0, jawC.z - 0.05, headSrc.length ? 0.16 : 0.082, jaw.isEmpty() ? 1.55 : jaw.min.y - 0.02) };   // axis x, axis z, radius, height below which it applies
   const headMat = new THREE.MeshPhysicalMaterial({ color: clean ? "#a69f9b" : "#7d7471", roughness: 0.9, clearcoat: 0, specularIntensity: 0.3, sheen: 0.55, sheenRoughness: 0.8, sheenColor: new THREE.Color("#f0cfc0"), bumpMap: helpers.detail("tissue"), bumpScale: 0.22, vertexColors: true, transparent: true });   // transparent: the neck skin fades out by alpha, so it blends into the muscles under it
@@ -211,7 +211,7 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
     sh.uniforms.uCut = headCut; sh.uniforms.uFade = headFade; sh.uniforms.uNeck = neckCyl;
     sh.vertexShader = sh.vertexShader.replace("void main() {", "varying float vWY; varying vec2 vWXZ;\nvoid main() {").replace("#include <project_vertex>", "#include <project_vertex>\n  vec4 wp = modelMatrix * vec4(transformed, 1.0); vWY = wp.y; vWXZ = wp.xz;");
     // below the jaw only a neck-sized cylinder survives: the skin there also holds the shoulder slopes, which would show as thin flaps
-    sh.fragmentShader = sh.fragmentShader.replace("void main() {", "uniform float uCut; uniform float uFade; uniform vec4 uNeck; varying float vWY; varying vec2 vWXZ;\nvoid main() {\n  if (vWY < uCut || (vWY < uNeck.w && length(vWXZ - uNeck.xy) > uNeck.z)) discard;").replace("#include <color_fragment>", "#include <color_fragment>\n  diffuseColor.a *= smoothstep(uCut, uCut + uFade, vWY);");
+    sh.fragmentShader = sh.fragmentShader.replace("void main() {", "uniform float uCut; uniform float uFade; uniform vec4 uNeck; varying float vWY; varying vec2 vWXZ;\nvoid main() {\n  float cutB = uCut + 0.07 * smoothstep(0.0, 0.05, uNeck.y - 0.01 - vWXZ.y);\n  if (vWY < cutB || (vWY < uNeck.w && length(vWXZ - uNeck.xy) > uNeck.z)) discard;").replace("#include <color_fragment>", "#include <color_fragment>\n  diffuseColor.a *= smoothstep(cutB, cutB + uFade, vWY);");
   };
   headMat.customProgramCacheKey = () => "bi-head-surface";
   const headMeshes = headSrc.length ? headSrc : skinMeshes;   // the male model carries a finer head surface (scripts/make-male-head.py)
