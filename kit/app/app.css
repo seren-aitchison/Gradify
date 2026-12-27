@@ -3211,7 +3211,7 @@ html.onb input, html.onb textarea { scroll-margin-bottom: 200px; }
    The button is the Gradify mark itself, a black square as tall as the tab bar with the same corners. */
 .gl-btn { display: none; }
 body > .gl-btn svg, .gl-close svg { display: block; }
-body > .gl-btn svg { width: 100%; height: 100%; }
+body > .gl-btn svg { width: 68%; height: 68%; margin: auto; }
 dialog.gl { position: fixed; inset: 0; width: 100%; height: 100%; max-width: 100%; max-height: 100%; margin: 0; padding: 0; border: 0; background: transparent; color: var(--fg); overflow: hidden; }
 dialog.gl[open] { display: flex; flex-direction: column; }
 dialog.gl::backdrop { background: transparent; }
@@ -3243,8 +3243,9 @@ dialog.gl::backdrop { background: transparent; }
 .gl-about { font-size: 14px; color: var(--mute); }
 .gl-next { width: 100%; padding: 10px 14px; border-radius: 14px; background: var(--bg-well); font-size: 15px; font-weight: 700; }
 .gl-next[hidden] { display: none; }
-.gl-chips { display: flex; flex-wrap: wrap; gap: 8px; width: 100%; }
-.gl-chip { flex: 1 1 130px; min-width: 0; min-height: 44px; padding: 6px 12px; border-radius: 12px; border: 1px solid color-mix(in srgb, var(--tile) 36%, transparent); background: color-mix(in srgb, var(--tile) 10%, transparent); color: var(--fg); font: inherit; font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; cursor: pointer; }
+.gl-chips { display: flex; gap: 8px; width: 100%; }
+.gl-chip { flex: none; height: 44px; padding: 0 8px; white-space: nowrap; border-radius: 12px; border: 1px solid color-mix(in srgb, var(--tile) 36%, transparent); background: color-mix(in srgb, var(--tile) 10%, transparent); color: var(--fg); font: inherit; font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; cursor: pointer; }
+.gl-chip + .gl-chip { flex: 1 1 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 .gl-go { width: 100%; min-height: 48px; padding: 0 22px; border: 0; border-radius: 14px; background: color-mix(in oklch, var(--tile) 78%, black); color: white; font: inherit; font-size: 16px; font-weight: 800; cursor: pointer; }
 .gl-note { font-size: 14px; font-weight: 700; padding: 8px 0; }
 .gl-error { margin: auto; text-align: center; }
@@ -3254,7 +3255,7 @@ dialog.gl::backdrop { background: transparent; }
 .gl-hero b { padding-top: calc(22px + env(safe-area-inset-top, 0px)); font-size: 24px; letter-spacing: -.02em; }
 .gl-close { position: absolute; right: 8px; bottom: calc(8px + env(safe-area-inset-bottom, 0px)); width: 58px; height: 58px; padding: 0; border: 1px solid var(--line-strong); border-radius: 12px; background: color-mix(in srgb, black 96%, white); color: #f4f4fa; cursor: pointer; }
 .gl-close span { position: absolute; inset: 0; display: grid; place-items: center; transition: opacity .25s ease, transform .35s cubic-bezier(.2, 1.3, .35, 1); }
-.gl-close .gl-g svg { width: 100%; height: 100%; }
+.gl-close .gl-g svg { width: 68%; height: 68%; }
 .gl-close .gl-x { opacity: 0; transform: rotate(-90deg) scale(.5); }
 .gl-close .gl-x svg { width: 24px; height: 24px; }
 dialog.gl.is-open .gl-g { opacity: 0; transform: rotate(90deg) scale(.5); }
@@ -3447,7 +3448,7 @@ html[data-life-calm="1"] :is(.lg-glass, .lg-page .panel, .life-page .panel){-web
   :root:not(#gl) body.app-body .qd-b { width: 44px; height: 44px; border: 1px solid var(--border-hairline); background: color-mix(in srgb, var(--bg-surface) 90%, transparent); -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); }
   :root:not(#gl) body.app-body .qd .qd-p { top: auto; bottom: calc(100% + 10px); }
   :root body.app-body header.app-bar.bar.glass { padding-right: 12px; }
-  :root:not(#gl) body.app-body { padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px)); }
+  :root:not(#gl) body.app-body { padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
 }
 
 /* a row of filters: never wraps or clips a label mid-word; fades while there's more to scroll to */

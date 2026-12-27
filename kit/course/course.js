@@ -14,6 +14,7 @@ import { REASONS, missCard, missCards, reasonPattern, blindWords, drillKeys, rea
 import { LocalStore, CloudStore, scopeToSite } from "../data/store.js";
 import { roadDefs, car } from "./road.js";
 import { parseNotes, lessonHtml, lessonText, lessonFrame, authorityCards, esc, inline, norm } from "./notes.js";
+import { conceptHtml, lessonMapHtml } from "./visuals.js";
 import { renderQuestion, wireQuestions, normalize, answerText, TYPES as QTYPES } from "../assess/questions.js";
 import { makeAttempt, analyse } from "../assess/attempts.js";
 import { evidenceFromAttempts, sixProfiles, revisionQueue, labPractice, SIX } from "../learning/mastery.js";
@@ -1986,14 +1987,15 @@ export function mountCourse(root, cfg) {
       body = `<span class="ls-kicker">Before you start</span><h1 class="ls-title" tabindex="-1">What do you already know?</h1><p class="ls-lead">A quick check. It doesn't count against you: it shows what to focus on.</p>${qBlock(s.questions)}`;
       needsAnswer = s.questions.length;
     } else if (s.kind === "block") {
-      const B = s.block, partsHtml = lessonHtml({ blocks: B.parts }), ob = B.objectives.length ? `<p class="ls-obtag">${ic("target")} <span class="ls-obtx">${B.objectives.map((o) => N.objectives[o - 1] ? inline(N.objectives[o - 1]) : `Objective ${o}`).join(" · ")}</span></p>` : "";
+      const B = s.block, partsHtml = conceptHtml(B.parts, B.title || l.title), ob = B.objectives.length ? `<p class="ls-obtag">${ic("target")} <span class="ls-obtx">${B.objectives.map((o) => N.objectives[o - 1] ? inline(N.objectives[o - 1]) : `Objective ${o}`).join(" · ")}</span></p>` : "";
       body = `<span class="ls-kicker">Concept ${s.n} of ${s.of}</span><h1 class="ls-title" tabindex="-1">${inline(B.title || l.title)}</h1>${ob}
         ${B.hook ? `<div class="ls-hook"><b>Think first</b><p>${inline(B.hook)}</p></div>` : ""}
         <div class="co-read"><div class="ls-teach co-prose">${partsHtml}</div></div>
         ${B.more.length ? `<details class="ls-more"><summary>${ic("more")} More detail</summary>${B.more.map((x) => `<p>${inline(x)}</p>`).join("")}</details>` : ""}
         <div class="ls-tools"><button type="button" class="ls-tool" data-explain aria-expanded="false">${ic("sparkles")} Explain it differently</button><button type="button" class="ls-tool" data-capture>${ic("save")} ${S.saved[id] ? "Saved to your notes ✓" : "Save to my notes"}</button></div>
         <div class="ls-explain" hidden aria-live="polite"></div>
-        ${B.checks.length ? `<section class="ls-check" aria-label="Check your understanding"><h2>${ic("target")} Check your understanding</h2>${qBlock(B.checks)}</section>` : ""}`;
+        ${B.checks.length ? `<section class="ls-check" aria-label="Check your understanding"><h2>${ic("target")} Check your understanding</h2>${qBlock(B.checks)}</section>` : ""}
+        ${lessonMapHtml(l.title, F.blocks, { current: F.blocks.indexOf(B), href: (i) => href(steps.findIndex((x) => x.block === F.blocks[i])) })}`;
       needsAnswer = B.checks.length;
     } else if (s.kind === "practise") {
       body = `<span class="ls-kicker">Practise</span><h1 class="ls-title" tabindex="-1">Put it together</h1><p class="ls-lead">These get harder as you go. A hint and another explanation are there if you're stuck.</p>${qBlock(s.questions)}`;
