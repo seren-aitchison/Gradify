@@ -57,6 +57,20 @@ const CSS = `
 .ph-mile .ph-ico{width:60px;height:60px;border-radius:20px}
 .ph-mile.off .ph-ico{background:var(--g-edge);color:var(--g-sub)}
 .ph-mile small{font:400 11px var(--sans);color:var(--g-sub)}
+.ph-cta{width:100%;min-height:54px;font-size:17px;font-weight:700;text-align:center}
+.pt-top{display:grid;gap:16px}
+.pt-date{display:flex;align-items:center;gap:14px}
+.pt-date .ph-ring{width:48px;height:48px;font-size:14px}
+.pt-date h1{margin:0;flex:1}.pt-date small{font:700 .55em var(--sans);letter-spacing:-.02em}
+.pt-cal{display:grid;place-items:center;width:46px;height:46px;border-radius:15px;border:1px solid var(--g-edge);background:var(--g-tile);color:var(--g-ink)}
+.pt-stats .ph-stat{text-align:center}.pt-stats .ph-stat b{display:block;font-size:22px}
+.pt-next{border-color:color-mix(in srgb,var(--g-btn) 35%,var(--g-edge));background:color-mix(in srgb,var(--g-btn) 7%,var(--g-tile))}
+.pt-next h2{margin:0;font:800 22px/1.2 var(--sans);letter-spacing:-.02em}.pt-next p{margin:0;color:var(--g-sub);font-size:15px}
+.pt-badge{justify-self:start;padding:3px 10px;border-radius:999px;background:color-mix(in srgb,#ffb44d 25%,transparent);font:700 12px var(--sans);color:var(--g-ink)}
+.pt-week summary{display:flex;justify-content:space-between;font:700 17px var(--sans);cursor:pointer}.pt-week summary span{font:600 14px var(--sans);color:var(--g-sub)}
+.pt-days{display:flex;justify-content:space-between;margin:12px 0 0}.pt-days span{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1px solid var(--g-edge);font:700 12px var(--sans);color:var(--g-sub)}.pt-days span.on{background:var(--g-btn);color:#fff;border-color:transparent}
+.pt-sched h2{margin:0;font:800 22px var(--sans)}.pt-sched ul{list-style:none;margin:0;padding:0}.pt-sched li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid var(--g-edge);font:600 16px var(--sans)}.pt-sched li:first-child{border-top:0}.pt-sched li.done span{text-decoration:line-through;color:var(--g-sub)}.pt-sched time{color:var(--g-sub);font-variant-numeric:tabular-nums}
+.ph-note{margin:0;color:var(--g-sub);font-size:14px}
 `;
 export function phStyle(doc = globalThis.document) {
   if (!doc || doc.getElementById("ph-style")) return;

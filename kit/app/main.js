@@ -1735,11 +1735,14 @@ async function renderToday() {
   const offerNow = firstRun ? null : todayOffer(X, M), sgNow = firstRun ? null : (() => { try { return todaySignals(X, M, { taken: Boolean(offerNow) }); } catch (e) { console.warn("Signals", e); return null; } })();
   const frame = firstRun ? null : framing(Date.now(), { examIn });
   const insightNow = !firstRun && compassTime() ? insightFor(X, reviews) : null;
+  // on the phone shell the top of Today is the new one (kit/app/phone-today.js); everything below it is unchanged
+  const PT = PHONE_SHELL_LIVE && matchMedia("(max-width: 700px)").matches
+    ? await Promise.all([import("./phone-today.js"), import("./phone-style.js")]).then(([t, st]) => { st.phStyle(); return t.phoneTodayHtml({ lv, into, need, due: s.due.length, topics: s.topics, byDay: s.byDay, next, blocks }); }).catch(() => "") : "";
   view.innerHTML = `<section class="today">
-    <div class="today-head"><div><span class="kicker lo-kicker">${icon("home")}Command Centre · ${fmtDate(Date.now(), { weekday: "long", day: "numeric", month: "long" })}</span>
+    ${PT || `<div class="today-head"><div><span class="kicker lo-kicker">${icon("home")}Command Centre · ${fmtDate(Date.now(), { weekday: "long", day: "numeric", month: "long" })}</span>
       <h1>${hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"}${profile.display_name ? `, ${esc(profile.display_name)}` : ""} <span class="wave" aria-hidden="true">👋</span></h1>
       <p class="sub lo-hello">${s.cards.length ? `${n0(s.cards.length)} flashcards across ${n0(s.docs.length)} study ${s.docs.length === 1 ? "pack" : "packs"}${mo.n ? `<span class="g-pts"> · ${mo.n} of the last ${mo.of} days</span>` : ""}.` : "Nice to have you here."}</p>${frame ? `<p class="small muted lo-frame">${esc(frame)}</p>` : ""}</div>
-      ${heroArt(firstRun ? "path" : mo.n ? "streak" : "cards", { cls: "today-art" })}</div>
+      ${heroArt(firstRun ? "path" : mo.n ? "streak" : "cards", { cls: "today-art" })}</div>`}
     <div class="ct-slot" data-pane="overview">${continueHtml(continueItems(contInputs(todayBlocks = ahead.filter((b) => b.day === today()))), { appPath: location.pathname })}</div>
     ${firstRun ? "" : dailyLoopHtml({ s, m: M, ahead, missedCards: missedLately(s.cards, reviews), accuracy: accuracyOf(reviews) })}
     ${!firstRun && compassTime() ? compassCardHtml(X, reviews, insightNow) : ""}
