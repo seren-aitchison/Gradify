@@ -22,7 +22,7 @@ const RANK = { active: 0, available: 1, locked: 2, coming_soon: 3 };
 const WELCOME = {
   learn: ["Courses and your own notes, with flashcards", "Today's due cards, ready when you are", "Your Path shows where you are"],
   qualifications: ["What you've earned or are working towards", "Expiry dates and UCAS points", "The deadlines that come with them"],
-  habits: ["A Starter Board, already switched on", "Turn off what you don't like, add your own", "No streak to break"],
+  habits: ["A Starter Board, already switched on", "Turn off what you don't like, add your own", "Miss a day and nothing is lost"],
   career: ["Practise \u201ctell me about a time you\u2026\u201d", "Built from your own evidence", "Not open yet"],
   fitness: ["Notices when study load is high", "Offers one small way to recover", "Never a target to hit"],
   wellbeing: ["One word a day", "Sounds to study to: rain, caf\u00e9, fire", "Not a health assessment"],
