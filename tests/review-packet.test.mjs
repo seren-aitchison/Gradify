@@ -43,11 +43,17 @@ test("GCSE Computer Science review queue: all 62 level-matched proposals are tag
   const queue = JSON.parse(readFileSync(new URL("../docs/spec-review/aqa-gcse-computer-science-queue.json", import.meta.url), "utf8"));
   const store = JSON.parse(readFileSync(new URL("../kit/curriculum/maps/aqa-gcse-computer-science.json", import.meta.url), "utf8"));
   const p = await packetFor("aqa-gcse-computer-science");
-  assert.deepEqual(Object.keys(queue.queue).sort(), p.rows.filter((r) => /^GCSE/.test(r.level || "")).map((r) => r.ref).sort());
+  // the packet lists only undecided proposals; the queue also holds the rows since decided
+  const open = p.rows.filter((r) => /^GCSE/.test(r.level || "")).map((r) => r.ref), decided = Object.keys(queue.queue).filter((r) => store.links[r].status === "ai-confirmed");
+  assert.deepEqual(Object.keys(queue.queue).sort(), [...open, ...decided].sort());
+  assert.equal(decided.length, 27);
   const perLesson = {};
   for (const [ref, v] of Object.entries(queue.queue)) {
     assert.ok(queue.tags[v.tag], ref);
-    assert.ok(!["ai-confirmed", "verified"].includes(store.links[ref].status), `${ref} must stay a proposal`);
+    const HELD = ["3.2.2.t", "3.2.2.u", "3.2.8.c", "3.2.8.g", "3.2.11.b", "3.3.6.p"], L = store.links[ref];
+    if (v.tag === "READY_PARTIAL" && !HELD.includes(ref)) {
+      assert.equal(L.status, "ai-confirmed", ref); assert.equal(L.lessons.length, 1); assert.equal(L.lessons[0].id, v.lesson); assert.equal(L.lessons[0].coverage, "partial");
+    } else assert.ok(!["ai-confirmed", "verified"].includes(L.status), `${ref} must stay a proposal`);
     if (v.tag === "READY_PARTIAL") perLesson[v.lesson] = (perLesson[v.lesson] || 0) + 1;
   }
   for (const [lesson, n] of Object.entries(perLesson)) assert.ok(n <= 3, `${lesson} stands for ${n} READY_PARTIAL statements`);
