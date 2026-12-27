@@ -1462,3 +1462,10 @@ html[data-native] nav.crumbs, html[data-native] .hub-main > .updated, html[data-
 :root:not([data-site]):not([data-studio="on"]):not(#gl) { --g-accent: #5b46f6; --g-btn: #5b46f6; --calm-solid: #5b46f6; --calm-on-solid: #fff; --gl-ink-btn: #5b46f6; --gl-ledge: #5b46f6; }
 :root[data-theme="dark"]:not([data-site]):not([data-studio="on"]):not(#gl) { --g-accent: #9686ff; }
 
+/* the level picker on a phone: the mark above the name, so a long name has the tile's whole width */
+@media (max-width: 640px) {
+  :root:not(#gl):not(#q) .sp-pane .sp-opt.sp-lv { grid-template-columns: minmax(0, 1fr); align-items: start; align-content: start; row-gap: 6px; padding: 10px 12px; }
+  :root:not(#gl):not(#q) .sp-pane .sp-opt.sp-lv::after { display: none; }
+}
+
+@media (max-width: 370px) { :root:not(#gl):not(#q) .sp-pane .sp-opt.sp-lv { padding: 10px 8px; } :root:not(#gl):not(#q) .sp-pane .sp-opt.sp-lv b { font-size: 13px; } }

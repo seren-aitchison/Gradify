@@ -2970,7 +2970,7 @@ html.onb .app-body main#view, html.onb body.app-body main#view { background: non
 :root:not(#gl) .pc-day .pc-empty:hover { border-color: var(--g-accent, #4641ff); color: var(--g-accent, #4641ff); background: color-mix(in srgb, var(--g-accent, #4641ff) 5%, transparent); }
 :root[data-theme="dark"]:not(#gl) .pc-day.today .pc-dname b { color: color-mix(in srgb, var(--g-accent, #8b87ff) 55%, #fff); }
 /* the primary start card's description stays readable on its indigo in both themes */
-:root:not(#gl) .start-card.primary > span:nth-child(3) { color: rgba(255, 250, 246, .96); }
+:root:not(#gl) .start-card.primary > span:nth-child(3) { color: var(--calm-on-solid, #fff); }
 
 /* ---------- Smart Plan, tidied: the composer's labels in one column (On, At, For), the time's presets beside it
    rather than under it, the add button at the bottom right; the quick add one white field with its + inside; today's
