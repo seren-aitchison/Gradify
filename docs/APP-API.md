@@ -78,3 +78,7 @@ Show `error` as written: it is plain English for learners. To show allowances be
 `my_ai_allowance` database function (`POST {SUPABASE_URL}/rest/v1/rpc/my_ai_allowance`, learner's token): one row per
 feature with `feature, plan, used, allowance, period_end, enabled`. Allowances are monthly on both paid plans, on the monthly anniversary of the billing period,
 and so does the fair-use cap. Free has none.
+
+## POST /functions/v1/explain-back
+
+Explain it back (docs/EXPLAIN-IT-BACK.md). Ultra only. Body: `{ reference: { topic, points[], terms[], pitfalls[] }, said }` (text only). Reply: `{ result: { points[], misconceptions[], missingTerms[], covered, partly, of, feedback, nextStep, cards[], proposedOnly }, usage }`. Off by default: `503 { reason: "feature_off" }` until `GRADIFY_EXPLAIN_BACK` is `on`. Writes nothing. Refusals are the usual `{ error, reason, ... }`.

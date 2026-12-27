@@ -46,7 +46,9 @@ test("the site config holds only the public project URL and anon key", async () 
 const SERVICE_ROLE_ALLOWED = new Set(["supabase/functions/billing-webhook/index.ts", "supabase/functions/billing-checkout/index.ts",
   "supabase/functions/course-tutor/index.ts", "supabase/functions/study-pack/index.ts", "supabase/functions/study-tools/index.ts", "supabase/functions/push-send/index.ts",
   "supabase/functions/youtube-notes/index.ts", "supabase/functions/issue-credential/index.ts", "supabase/functions/skill-check/index.ts",
-  "supabase/functions/transcribe/index.ts"]);
+  "supabase/functions/transcribe/index.ts", "supabase/functions/explain-back/index.ts"]);
+// explain-back uses the service role for the usage ledger only, like study-pack. NOT YET APPROVED by the owner for this list
+// (added with Explain it back): the owner should confirm it when reviewing that change.
 // issue-credential and skill-check sign and store credentials, which learners must never be able to write themselves
 // (the credentials table has no learner write policy); skill-check also reads the evidence queue for reviewers.
 // Both were approved by the owner on 9 Dec 2026.

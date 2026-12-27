@@ -12,7 +12,7 @@ import { SUPABASE_URL, SUPABASE_ANON_KEY } from "../../gradify.config.js";
 
 export const TIMEOUT_MS = 90_000;
 // the functions that send a learner's material to an AI model, and whose replies are answers to rate
-const AI_ANSWERS = new Set(["course-tutor", "study-pack", "study-tools"]);
+const AI_ANSWERS = new Set(["course-tutor", "study-pack", "study-tools", "explain-back"]);
 const askOnScreen = async (store) => (globalThis.document ? (await import("../ui/ai-consent.js")).askAiConsent(store) : false);
 const rateOnScreen = async (store, body) => {
   if (!globalThis.document || body.reused) return;   // a saved pack isn't a new answer

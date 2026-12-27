@@ -3073,3 +3073,25 @@ html.onb .app-body main#view, html.onb body.app-body main#view { background: non
 :root:not(#gl) .pc { grid-template-columns: minmax(0, 1fr); }
 :root:not(#gl) .pc > * { min-width: 0; }
 :root:not(#gl) .pc-bar { flex-wrap: wrap; }
+
+/* Explain it back (kit/app/explainback-views.js) */
+.eb-topic { font-size: 1.15rem; margin: 0 0 8px; }
+.eb-notes { margin: 8px 0 12px; padding-left: 1.2em; color: var(--mute); }
+#eb-state { color: var(--mute); margin-left: 8px; }
+.eb-total p { font-size: 1.4rem; margin: 4px 0 0; }
+.eb-points { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.eb-point { border: 1px solid var(--line); border-left: 4px solid var(--line-strong); border-radius: 12px; padding: 12px 14px; display: grid; gap: 6px; }
+.eb-point.eb-covered { border-left-color: light-dark(#0a7a3d, #4ade80); }
+.eb-point.eb-partly { border-left-color: light-dark(#b86a00, #ffb44d); }
+.eb-point.eb-missing { border-left-color: light-dark(#b80000, #ff8a8a); }
+.eb-badge { font-size: .8rem; color: var(--mute); }
+.eb-point blockquote { margin: 0; padding-left: 10px; border-left: 2px solid var(--line-strong); font-style: italic; color: var(--mute); }
+.eb-point p { margin: 0; }
+.eb-terms { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }
+.eb-terms span { border: 1px solid var(--line-strong); border-radius: 999px; padding: 2px 10px; }
+.eb-card { display: flex; gap: 10px; align-items: flex-start; padding: 8px 0; }
+.eb-card input { margin-top: 4px; }
+.eb .field { display: grid; gap: 6px; margin: 12px 0; }
+.eb .field textarea, .eb .field input { width: 100%; box-sizing: border-box; font: inherit; }
+#eb-out { display: grid; gap: 16px; }
+#eb-out:empty { display: none; }
