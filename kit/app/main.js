@@ -83,6 +83,7 @@ const { renderPrint } = lazyModule(() => import("./print-views.js"), ["renderPri
 const { renderLive } = lazyModule(() => import("./live-views.js"), ["renderLive"]);
 const { renderClasses, renderClassStudent } = lazyModule(() => import("./class-views.js"), ["renderClasses", "renderClassStudent"]);
 const { renderAiTools } = lazyModule(() => import("./ai-views.js"), ["renderAiTools"]);
+const { renderPath, renderMake, renderMe } = lazyModule(() => import("./phone-views.js"), ["renderPath", "renderMake", "renderMe"]);
 const { renderStudio, renderVision, firstMinute } = lazyModule(() => import("./studio-views.js"), ["renderStudio", "renderVision", "firstMinute"]);
 const { renderCareer } = lazyModule(() => import("./career-views.js"), ["renderCareer"]);
 const { renderExchange } = lazyModule(() => import("./exchange-views.js"), ["renderExchange"]);
@@ -122,6 +123,7 @@ import { renderMy, MY_CHILD } from "./my-views.js";
 const $ = (s, el = document) => el.querySelector(s);
 import { esc } from "../core/text.js";
 import { mountAppNav, allScreens, appActions } from "./app-nav.js";
+import { PHONE_SHELL_LIVE } from "./phone-flag.js";
 import { mountQuickDock, startTimer } from "../ui/quick-dock.js";
 import { openModal } from "../ui/overlay.js";
 import { mountQuickKeys, setPageOps, deferredDelete, undoable, download, cardsCsv, fileName, mountMultiSelect, stopMultiSelect, saveMany, sendOrKeep, renameInPlace } from "../ui/quick-actions.js";
@@ -244,6 +246,8 @@ function markLocks() {
 // the sidebar (a rail of icons, folding sections, Pinned and Recent), the phone's drawer and tab bar, breadcrumbs and
 // ⌘K search: kit/app/app-nav.js
 const appNav = mountAppNav({ sections: SECTIONS, settings: SETTINGS, screenOf, sectionOf, icon, haptic, appName: SITE || "Gradify", afterPaint: () => markLocks(), advanced: ADVANCED, store: async () => store });
+// the phone shell (docs/PHONE-SHELL.md): four tabs and the Gradify card stack on a phone. Off until PHONE_SHELL_LIVE is true.
+if (PHONE_SHELL_LIVE) import("./phone-shell.js").then(async (m) => { (await import("./phone-style.js")).phStyle(); m.mountPhoneDock({ getStates: async () => (await spineData()).x.states, haptic }); }).catch((e) => console.warn("Phone shell", e?.message));
 // the floating quick tools: a timer that keeps running between screens, a quick note, capture and search
 mountQuickDock({ app: location.pathname, store: async () => store });
 // "From your phone" on Today: the workspace tab opens at the same point on the page it was at on the other device
@@ -296,6 +300,8 @@ const routes = { invite: renderInvite, library: renderLibraryRoute, review: rend
   // the Studio, the small things and vision boards (kit/app/studio-views.js)
   // Gradify AI study tools (kit/app/ai-views.js): summariser, exam predictor, practice exam, podcast, notes assistant, gaps, voice quiz
   ai: (a) => renderSupport((v, c) => renderAiTools(v, c, a)),
+  // the phone shell's screens (kit/app/phone-views.js): Path, Studio and Me, beside Today
+  path: () => renderSupport(renderPath), make: () => renderSupport(renderMake), me: () => renderSupport(renderMe),
   // live quiz game (kit/app/live-views.js, kit/live/): host from a flashcard set, players join with a code
   live: (a, more) => renderSupport((v, c) => renderLive(v, c, a, more)),
   // teacher classes (kit/app/class-views.js): a teacher sets flashcard sets as tasks; students join with a code and a nickname
