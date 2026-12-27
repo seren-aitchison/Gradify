@@ -266,16 +266,16 @@ Course lessons: 600. Lessons with no requirement link to any specification: 460 
 | 4.9.3.1 | Atmospheric pollutants from fuels | MAPPED | MEDIUM | 4/4 | u21-64 |
 | 4.9.3.2 | Properties and effects of atmospheric pollutants | MAPPED | MEDIUM | 4/4 | u21-64 |
 | 4.10.1.1 | Using the Earth's resources and sustainable development | MAPPED | MEDIUM | 6/6 | u21-65 |
-| 4.10.1.2 | Potable water | MAPPED | MEDIUM | 7/7 | u21-131, u21-66 |
-| 4.10.1.3 | Waste water treatment | MAPPED | MEDIUM | 3/3 | u21-132, u21-67 |
-| 4.10.1.4 | Alternative methods of extracting metals | MAPPED | MEDIUM | 6/6 | u21-132, u21-67 |
-| 4.10.2.1 | Life cycle assessment | MAPPED | MEDIUM | 2/2 | u21-133, u21-68 |
-| 4.10.2.2 | Ways of reducing the use of resources | MAPPED | MEDIUM | 5/5 | u21-133, u21-68 |
-| 4.10.3.1 | Corrosion and its prevention | MAPPED | MEDIUM | 4/4 | u21-66, u21-69 |
-| 4.10.3.2 | Alloys as useful materials | MAPPED | MEDIUM | 6/6 | u21-67, u21-70 |
-| 4.10.3.3 | Ceramics, polymers and composites | MAPPED | MEDIUM | 8/8 | u21-68, u21-71 |
-| 4.10.4.1 | The Haber process | MAPPED | HIGH | 5/5 | u21-69, u21-72 |
-| 4.10.4.2 | Production and uses of NPK fertilisers | MAPPED | MEDIUM | 6/6 | u21-70, u21-73 |
+| 4.10.1.2 | Potable water | MAPPED | MEDIUM | 7/7 | u21-66 |
+| 4.10.1.3 | Waste water treatment | MAPPED | MEDIUM | 3/3 | u21-67 |
+| 4.10.1.4 | Alternative methods of extracting metals | MAPPED | MEDIUM | 6/6 | u21-67 |
+| 4.10.2.1 | Life cycle assessment | MAPPED | MEDIUM | 2/2 | u21-68 |
+| 4.10.2.2 | Ways of reducing the use of resources | MAPPED | MEDIUM | 5/5 | u21-68 |
+| 4.10.3.1 | Corrosion and its prevention | MAPPED | MEDIUM | 4/4 | u21-69 |
+| 4.10.3.2 | Alloys as useful materials | MAPPED | MEDIUM | 6/6 | u21-70 |
+| 4.10.3.3 | Ceramics, polymers and composites | MAPPED | MEDIUM | 8/8 | u21-71 |
+| 4.10.4.1 | The Haber process | MAPPED | HIGH | 5/5 | u21-72 |
+| 4.10.4.2 | Production and uses of NPK fertilisers | MAPPED | MEDIUM | 6/6 | u21-73 |
 
 ## AQA GCSE Physics (8463)
 
@@ -567,96 +567,96 @@ Course lessons: 600. Lessons with no requirement link to any specification: 460 
 
 | Point | Title | Status | Confidence | Statements taught | Lessons |
 |---|---|---|---|---|---|
-| 3.1.1.1 | Fundamental particles | MAPPED | LOW | 3/3 | u21-71, u21-74 |
-| 3.1.1.2 | Mass number and isotopes | MAPPED | LOW | 7/7 | u21-72, u21-75 |
-| 3.1.1.3 | Electron configuration | MAPPED | LOW | 3/3 | u21-73, u21-76 |
-| 3.1.2.1 | Relative atomic mass and relative molecular mass | MAPPED | LOW | 3/3 | u21-74, u21-77 |
-| 3.1.2.2 | The mole and the Avogadro constant | MAPPED | LOW | 4/4 | u21-74, u21-77 |
-| 3.1.2.3 | The ideal gas equation | MAPPED | LOW | 2/2 | u21-75, u21-78 |
-| 3.1.2.4 | Empirical and molecular formula | MAPPED | LOW | 4/4 | u21-75, u21-78 |
-| 3.1.2.5 | Balanced equations and associated calculations | MAPPED | LOW | 5/5 | u21-76, u21-79 |
-| 3.1.3.1 | Ionic bonding | MAPPED | LOW | 3/3 | u21-77, u21-80 |
-| 3.1.3.2 | Nature of covalent and dative covalent bonds | MAPPED | LOW | 4/4 | u21-77, u21-80 |
-| 3.1.3.3 | Metallic bonding | MAPPED | LOW | 1/1 | u21-78, u21-81 |
-| 3.1.3.4 | Bonding and physical properties | MAPPED | LOW | 3/3 | u21-78, u21-81 |
-| 3.1.3.5 | Shapes of simple molecules and ions | MAPPED | LOW | 4/4 | u21-78, u21-81 |
-| 3.1.3.6 | Bond polarity | MAPPED | LOW | 3/3 | u21-79, u21-82 |
-| 3.1.3.7 | Forces between molecules | MAPPED | LOW | 4/4 | u21-79, u21-82 |
-| 3.1.4.1 | Enthalpy change | MAPPED | LOW | 4/4 | u21-80, u21-83 |
-| 3.1.4.2 | Calorimetry | MAPPED | LOW | 3/3 | u21-80, u21-83 |
-| 3.1.4.3 | Applications of Hess’s law | MAPPED | LOW | 2/2 | u21-81, u21-84 |
-| 3.1.4.4 | Bond enthalpies | MAPPED | LOW | 2/2 | u21-81, u21-84 |
-| 3.1.5.1 | Collision theory | MAPPED | LOW | 3/3 | u21-82, u21-85 |
-| 3.1.5.2 | Maxwell–Boltzmann distribution | MAPPED | LOW | 2/2 | u21-82, u21-85 |
-| 3.1.5.3 | Effect of temperature on reaction rate | MAPPED | LOW | 4/4 | u21-83, u21-86 |
-| 3.1.5.4 | Effect of concentration and pressure | MAPPED | LOW | 3/3 | u21-83, u21-86 |
-| 3.1.5.5 | Catalysts | MAPPED | LOW | 3/3 | u21-84, u21-87 |
-| 3.1.6.1 | Chemical equilibria and Le Chatelier's principle | MAPPED | LOW | 5/5 | u21-85, u21-88 |
-| 3.1.6.2 | Equilibrium constant K c for homogeneous systems | MAPPED | LOW | 2/2 | u21-85, u21-88 |
-| 3.1.7 | Oxidation, reduction and redox equations | MAPPED | LOW | 4/4 | u21-86, u21-89 |
-| 3.1.8.1 | Born–Haber cycles | MAPPED | LOW | 5/5 | u21-87, u21-90 |
-| 3.1.8.2 | Gibbs free-energy change, ∆G, and entropy change, ∆S | MAPPED | LOW | 6/6 | u21-88, u21-91 |
-| 3.1.9.1 | Rate equations | MAPPED | LOW | 4/4 | u21-89, u21-92 |
-| 3.1.9.2 | Determination of rate equation | MAPPED | LOW | 4/4 | u21-89, u21-92 |
-| 3.1.10 | Equilibrium constant K p for homogeneous systems | MAPPED | LOW | 3/3 | u21-90, u21-93 |
-| 3.1.11.1 | Electrode potentials and cells | MAPPED | LOW | 8/8 | u21-91, u21-94 |
-| 3.1.11.2 | Commercial applications of electrochemical cells | MAPPED | LOW | 6/6 | u21-92, u21-95 |
-| 3.1.12.1 | Brønsted–Lowry acid–base equilibria in aqueous solution | MAPPED | LOW | 3/3 | u21-93, u21-96 |
-| 3.1.12.2 | Definition and determination of pH | MAPPED | LOW | 1/1 | u21-93, u21-96 |
-| 3.1.12.3 | The ionic product of water, K w | MAPPED | LOW | 4/4 | u21-93, u21-96 |
-| 3.1.12.4 | Weak acids and bases K a for weak acids | MAPPED | LOW | 2/2 | u21-94, u21-97 |
-| 3.1.12.5 | pH curves, titrations and indicators | MAPPED | LOW | 5/5 | u21-94, u21-97 |
-| 3.1.12.6 | Buffer action | MAPPED | LOW | 2/2 | u21-94, u21-97 |
-| 3.2.1.1 | Classification | MAPPED | LOW | 1/1 | u21-95, u21-98 |
-| 3.2.1.2 | Physical properties of Period 3 elements | MAPPED | LOW | 2/2 | u21-95, u21-98 |
-| 3.2.2 | Group 2, the alkaline earth metals | MAPPED | LOW | 9/9 | u21-96, u21-99 |
-| 3.2.3.1 | Trends in properties | MAPPED | LOW | 7/7 | u21-97, u21-100 |
-| 3.2.3.2 | Uses of chlorine and chlorate(I) | MAPPED | LOW | 7/7 | u21-98, u21-101 |
-| 3.2.4 | Properties of Period 3 elements and their oxides | MAPPED | LOW | 4/4 | u21-99, u21-102 |
-| 3.2.5.1 | General properties of transition metals | MAPPED | LOW | 5/5 | u21-100, u21-103 |
-| 3.2.5.2 | Substitution reactions | MAPPED | LOW | 12/12 | u21-101, u21-104 |
-| 3.2.5.3 | Shapes of complex ions | MAPPED | LOW | 2/2 | u21-102, u21-105 |
-| 3.2.5.4 | Formation of coloured ions | MAPPED | LOW | 5/5 | u21-102, u21-105 |
-| 3.2.5.5 | Variable oxidation states | MAPPED | LOW | 5/5 | u21-103, u21-106 |
-| 3.2.5.6 | Catalysts | MAPPED | LOW | 9/9 | u21-104, u21-107 |
-| 3.2.6 | Reactions of ions in aqueous solution | MAPPED | LOW | 2/2 | u21-105, u21-108 |
-| 3.3.1.1 | Nomenclature | MAPPED | LOW | 4/4 | u21-106, u21-109 |
-| 3.3.1.2 | Reaction mechanisms | MAPPED | LOW | 5/5 | u21-106, u21-109 |
-| 3.3.1.3 | Isomerism | MAPPED | LOW | 4/4 | u21-107, u21-110 |
-| 3.3.2.1 | Fractional distillation of crude oil | MAPPED | LOW | 2/2 | u21-108, u21-111 |
-| 3.3.2.2 | Modification of alkanes by cracking | MAPPED | LOW | 4/4 | u21-108, u21-111 |
-| 3.3.2.3 | Combustion of alkanes | MAPPED | LOW | 6/6 | u21-109, u21-112 |
-| 3.3.2.4 | Chlorination of alkanes | MAPPED | LOW | 2/2 | u21-109, u21-112 |
-| 3.3.3.1 | Nucleophilic substitution | MAPPED | LOW | 2/2 | u21-110, u21-113 |
-| 3.3.3.2 | Elimination | MAPPED | LOW | 2/2 | u21-110, u21-113 |
-| 3.3.3.3 | Ozone depletion | MAPPED | LOW | 5/5 | u21-110, u21-113 |
-| 3.3.4.1 | Structure, bonding and reactivity | MAPPED | LOW | 2/2 | u21-111, u21-114 |
-| 3.3.4.2 | Addition reactions of alkenes | MAPPED | LOW | 3/3 | u21-111, u21-114 |
-| 3.3.4.3 | Addition polymers | MAPPED | LOW | 7/7 | u21-112, u21-115 |
-| 3.3.5.1 | Alcohol production | MAPPED | LOW | 4/4 | u21-113, u21-116 |
-| 3.3.5.2 | Oxidation of alcohols | MAPPED | LOW | 2/2 | u21-113, u21-116 |
-| 3.3.5.3 | Elimination | MAPPED | LOW | 4/4 | u21-114, u21-117 |
-| 3.3.6.1 | Identification of functional groups by test-tube reactions | MAPPED | LOW | 3/3 | u21-115, u21-118 |
-| 3.3.6.2 | Mass spectrometry | MAPPED | LOW | 2/2 | u21-115, u21-118 |
-| 3.3.6.3 | Infrared spectroscopy | MAPPED | LOW | 4/4 | u21-116, u21-119 |
-| 3.3.7 | Optical isomerism | MAPPED | LOW | 3/3 | u21-117, u21-120 |
-| 3.3.8 | Aldehydes and ketones | MAPPED | LOW | 7/7 | u21-118, u21-121 |
-| 3.3.9.1 | Carboxylic acids and esters | MAPPED | LOW | 8/8 | u21-119, u21-122 |
-| 3.3.9.2 | Acylation | MAPPED | LOW | 5/5 | u21-120, u21-123 |
-| 3.3.10.1 | Bonding | MAPPED | LOW | 3/3 | u21-121, u21-124 |
-| 3.3.10.2 | Electrophilic substitution | MAPPED | LOW | 4/4 | u21-121, u21-124 |
-| 3.3.11.1 | Preparation | MAPPED | LOW | 2/2 | u21-122, u21-125 |
-| 3.3.11.2 | Base properties | MAPPED | LOW | 3/3 | u21-122, u21-125 |
-| 3.3.11.3 | Nucleophilic properties | MAPPED | LOW | 5/5 | u21-123, u21-126 |
-| 3.3.12.1 | Condensation polymers | MAPPED | LOW | 4/4 | u21-124, u21-127 |
-| 3.3.12.2 | Biodegradability and disposal of polymers | MAPPED | LOW | 4/4 | u21-124, u21-127 |
-| 3.3.13.1 | Amino acids | MAPPED | LOW | 2/2 | u21-125, u21-128 |
-| 3.3.13.2 | Proteins | MAPPED | LOW | 7/7 | u21-125, u21-128 |
-| 3.3.13.3 | Enzymes | MAPPED | LOW | 5/5 | u21-126, u21-129 |
-| 3.3.13.4 | DNA | MAPPED | LOW | 5/5 | u21-127, u21-130 |
-| 3.3.13.5 | Action of anticancer drugs | MAPPED | LOW | 4/4 | u21-128, u21-131 |
-| 3.3.14 | Organic synthesis | MAPPED | LOW | 2/2 | u21-129, u21-132 |
-| 3.3.15 | Nuclear magnetic resonance spectroscopy | MAPPED | LOW | 7/7 | u21-130, u21-133 |
+| 3.1.1.1 | Fundamental particles | MAPPED | LOW | 3/3 | u21-74 |
+| 3.1.1.2 | Mass number and isotopes | MAPPED | LOW | 7/7 | u21-75 |
+| 3.1.1.3 | Electron configuration | MAPPED | LOW | 3/3 | u21-76 |
+| 3.1.2.1 | Relative atomic mass and relative molecular mass | MAPPED | LOW | 3/3 | u21-77 |
+| 3.1.2.2 | The mole and the Avogadro constant | MAPPED | LOW | 4/4 | u21-77 |
+| 3.1.2.3 | The ideal gas equation | MAPPED | LOW | 2/2 | u21-78 |
+| 3.1.2.4 | Empirical and molecular formula | MAPPED | LOW | 4/4 | u21-78 |
+| 3.1.2.5 | Balanced equations and associated calculations | MAPPED | LOW | 5/5 | u21-79 |
+| 3.1.3.1 | Ionic bonding | MAPPED | LOW | 3/3 | u21-80 |
+| 3.1.3.2 | Nature of covalent and dative covalent bonds | MAPPED | LOW | 4/4 | u21-80 |
+| 3.1.3.3 | Metallic bonding | MAPPED | LOW | 1/1 | u21-81 |
+| 3.1.3.4 | Bonding and physical properties | MAPPED | LOW | 3/3 | u21-81 |
+| 3.1.3.5 | Shapes of simple molecules and ions | MAPPED | LOW | 4/4 | u21-81 |
+| 3.1.3.6 | Bond polarity | MAPPED | LOW | 3/3 | u21-82 |
+| 3.1.3.7 | Forces between molecules | MAPPED | LOW | 4/4 | u21-82 |
+| 3.1.4.1 | Enthalpy change | MAPPED | LOW | 4/4 | u21-83 |
+| 3.1.4.2 | Calorimetry | MAPPED | LOW | 3/3 | u21-83 |
+| 3.1.4.3 | Applications of Hess’s law | MAPPED | LOW | 2/2 | u21-84 |
+| 3.1.4.4 | Bond enthalpies | MAPPED | LOW | 2/2 | u21-84 |
+| 3.1.5.1 | Collision theory | MAPPED | LOW | 3/3 | u21-85 |
+| 3.1.5.2 | Maxwell–Boltzmann distribution | MAPPED | LOW | 2/2 | u21-85 |
+| 3.1.5.3 | Effect of temperature on reaction rate | MAPPED | LOW | 4/4 | u21-86 |
+| 3.1.5.4 | Effect of concentration and pressure | MAPPED | LOW | 3/3 | u21-86 |
+| 3.1.5.5 | Catalysts | MAPPED | LOW | 3/3 | u21-87 |
+| 3.1.6.1 | Chemical equilibria and Le Chatelier's principle | MAPPED | LOW | 5/5 | u21-88 |
+| 3.1.6.2 | Equilibrium constant K c for homogeneous systems | MAPPED | LOW | 2/2 | u21-88 |
+| 3.1.7 | Oxidation, reduction and redox equations | MAPPED | LOW | 4/4 | u21-89 |
+| 3.1.8.1 | Born–Haber cycles | MAPPED | LOW | 5/5 | u21-90 |
+| 3.1.8.2 | Gibbs free-energy change, ∆G, and entropy change, ∆S | MAPPED | LOW | 6/6 | u21-91 |
+| 3.1.9.1 | Rate equations | MAPPED | LOW | 4/4 | u21-92 |
+| 3.1.9.2 | Determination of rate equation | MAPPED | LOW | 4/4 | u21-92 |
+| 3.1.10 | Equilibrium constant K p for homogeneous systems | MAPPED | LOW | 3/3 | u21-93 |
+| 3.1.11.1 | Electrode potentials and cells | MAPPED | LOW | 8/8 | u21-94 |
+| 3.1.11.2 | Commercial applications of electrochemical cells | MAPPED | LOW | 6/6 | u21-95 |
+| 3.1.12.1 | Brønsted–Lowry acid–base equilibria in aqueous solution | MAPPED | LOW | 3/3 | u21-96 |
+| 3.1.12.2 | Definition and determination of pH | MAPPED | LOW | 1/1 | u21-96 |
+| 3.1.12.3 | The ionic product of water, K w | MAPPED | LOW | 4/4 | u21-96 |
+| 3.1.12.4 | Weak acids and bases K a for weak acids | MAPPED | LOW | 2/2 | u21-97 |
+| 3.1.12.5 | pH curves, titrations and indicators | MAPPED | LOW | 5/5 | u21-97 |
+| 3.1.12.6 | Buffer action | MAPPED | LOW | 2/2 | u21-97 |
+| 3.2.1.1 | Classification | MAPPED | LOW | 1/1 | u21-98 |
+| 3.2.1.2 | Physical properties of Period 3 elements | MAPPED | LOW | 2/2 | u21-98 |
+| 3.2.2 | Group 2, the alkaline earth metals | MAPPED | LOW | 9/9 | u21-99 |
+| 3.2.3.1 | Trends in properties | MAPPED | LOW | 7/7 | u21-100 |
+| 3.2.3.2 | Uses of chlorine and chlorate(I) | MAPPED | LOW | 7/7 | u21-101 |
+| 3.2.4 | Properties of Period 3 elements and their oxides | MAPPED | LOW | 4/4 | u21-102 |
+| 3.2.5.1 | General properties of transition metals | MAPPED | LOW | 5/5 | u21-103 |
+| 3.2.5.2 | Substitution reactions | MAPPED | LOW | 12/12 | u21-104 |
+| 3.2.5.3 | Shapes of complex ions | MAPPED | LOW | 2/2 | u21-105 |
+| 3.2.5.4 | Formation of coloured ions | MAPPED | LOW | 5/5 | u21-105 |
+| 3.2.5.5 | Variable oxidation states | MAPPED | LOW | 5/5 | u21-106 |
+| 3.2.5.6 | Catalysts | MAPPED | LOW | 9/9 | u21-107 |
+| 3.2.6 | Reactions of ions in aqueous solution | MAPPED | LOW | 2/2 | u21-108 |
+| 3.3.1.1 | Nomenclature | MAPPED | LOW | 4/4 | u21-109 |
+| 3.3.1.2 | Reaction mechanisms | MAPPED | LOW | 5/5 | u21-109 |
+| 3.3.1.3 | Isomerism | MAPPED | LOW | 4/4 | u21-110 |
+| 3.3.2.1 | Fractional distillation of crude oil | MAPPED | LOW | 2/2 | u21-111 |
+| 3.3.2.2 | Modification of alkanes by cracking | MAPPED | LOW | 4/4 | u21-111 |
+| 3.3.2.3 | Combustion of alkanes | MAPPED | LOW | 6/6 | u21-112 |
+| 3.3.2.4 | Chlorination of alkanes | MAPPED | LOW | 2/2 | u21-112 |
+| 3.3.3.1 | Nucleophilic substitution | MAPPED | LOW | 2/2 | u21-113 |
+| 3.3.3.2 | Elimination | MAPPED | LOW | 2/2 | u21-113 |
+| 3.3.3.3 | Ozone depletion | MAPPED | LOW | 5/5 | u21-113 |
+| 3.3.4.1 | Structure, bonding and reactivity | MAPPED | LOW | 2/2 | u21-114 |
+| 3.3.4.2 | Addition reactions of alkenes | MAPPED | LOW | 3/3 | u21-114 |
+| 3.3.4.3 | Addition polymers | MAPPED | LOW | 7/7 | u21-115 |
+| 3.3.5.1 | Alcohol production | MAPPED | LOW | 4/4 | u21-116 |
+| 3.3.5.2 | Oxidation of alcohols | MAPPED | LOW | 2/2 | u21-116 |
+| 3.3.5.3 | Elimination | MAPPED | LOW | 4/4 | u21-117 |
+| 3.3.6.1 | Identification of functional groups by test-tube reactions | MAPPED | LOW | 3/3 | u21-118 |
+| 3.3.6.2 | Mass spectrometry | MAPPED | LOW | 2/2 | u21-118 |
+| 3.3.6.3 | Infrared spectroscopy | MAPPED | LOW | 4/4 | u21-119 |
+| 3.3.7 | Optical isomerism | MAPPED | LOW | 3/3 | u21-120 |
+| 3.3.8 | Aldehydes and ketones | MAPPED | LOW | 7/7 | u21-121 |
+| 3.3.9.1 | Carboxylic acids and esters | MAPPED | LOW | 8/8 | u21-122 |
+| 3.3.9.2 | Acylation | MAPPED | LOW | 5/5 | u21-123 |
+| 3.3.10.1 | Bonding | MAPPED | LOW | 3/3 | u21-124 |
+| 3.3.10.2 | Electrophilic substitution | MAPPED | LOW | 4/4 | u21-124 |
+| 3.3.11.1 | Preparation | MAPPED | LOW | 2/2 | u21-125 |
+| 3.3.11.2 | Base properties | MAPPED | LOW | 3/3 | u21-125 |
+| 3.3.11.3 | Nucleophilic properties | MAPPED | LOW | 5/5 | u21-126 |
+| 3.3.12.1 | Condensation polymers | MAPPED | LOW | 4/4 | u21-127 |
+| 3.3.12.2 | Biodegradability and disposal of polymers | MAPPED | LOW | 4/4 | u21-127 |
+| 3.3.13.1 | Amino acids | MAPPED | LOW | 2/2 | u21-128 |
+| 3.3.13.2 | Proteins | MAPPED | LOW | 7/7 | u21-128 |
+| 3.3.13.3 | Enzymes | MAPPED | LOW | 5/5 | u21-129 |
+| 3.3.13.4 | DNA | MAPPED | LOW | 5/5 | u21-130 |
+| 3.3.13.5 | Action of anticancer drugs | MAPPED | LOW | 4/4 | u21-131 |
+| 3.3.14 | Organic synthesis | MAPPED | LOW | 2/2 | u21-132 |
+| 3.3.15 | Nuclear magnetic resonance spectroscopy | MAPPED | LOW | 7/7 | u21-133 |
 | 3.3.16 | Chromatography | MAPPED | LOW | 6/6 | u21-134 |
 
 ## AQA A level Physics (7408)

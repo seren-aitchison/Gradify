@@ -9,14 +9,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-71",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-74",
      "coverage": "full",
      "objectives": [
@@ -33,14 +25,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-71",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-74",
      "coverage": "full",
@@ -59,14 +43,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-71",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-74",
      "coverage": "full",
      "objectives": [
@@ -84,14 +60,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-72",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-75",
      "coverage": "full",
      "objectives": [
@@ -108,15 +76,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-72",
-     "coverage": "full",
-     "objectives": [
-      1,
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-75",
      "coverage": "full",
@@ -136,14 +95,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-72",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-75",
      "coverage": "full",
      "objectives": [
@@ -160,15 +111,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-72",
-     "coverage": "full",
-     "objectives": [
-      3,
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-75",
      "coverage": "full",
@@ -188,14 +130,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-72",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-75",
      "coverage": "full",
      "objectives": [
@@ -212,14 +146,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-72",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-75",
      "coverage": "full",
@@ -238,14 +164,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-72",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-75",
      "coverage": "full",
      "objectives": [
@@ -262,14 +180,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-73",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-76",
      "coverage": "full",
@@ -288,15 +198,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-73",
-     "coverage": "full",
-     "objectives": [
-      2,
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-76",
      "coverage": "full",
      "objectives": [
@@ -314,16 +215,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-73",
-     "coverage": "full",
-     "objectives": [
-      2,
-      3,
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-76",
      "coverage": "full",
@@ -344,14 +235,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-74",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-77",
      "coverage": "full",
      "objectives": [
@@ -368,14 +251,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-74",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-77",
      "coverage": "full",
@@ -394,14 +269,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-74",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-77",
      "coverage": "full",
      "objectives": [
@@ -418,14 +285,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-74",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-77",
      "coverage": "full",
@@ -444,14 +303,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-74",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-77",
      "coverage": "full",
      "objectives": [
@@ -469,14 +320,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-74",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-77",
      "coverage": "full",
      "objectives": [
@@ -493,16 +336,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-74",
-     "coverage": "full",
-     "objectives": [
-      2,
-      3,
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-77",
      "coverage": "full",
@@ -523,14 +356,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-75",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-78",
      "coverage": "full",
      "objectives": [
@@ -547,14 +372,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-75",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-78",
      "coverage": "full",
@@ -573,14 +390,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-75",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-78",
      "coverage": "full",
      "objectives": [
@@ -598,14 +407,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-75",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-78",
      "coverage": "full",
      "objectives": [
@@ -622,15 +423,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-75",
-     "coverage": "full",
-     "objectives": [
-      3,
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-78",
      "coverage": "full",
@@ -650,15 +442,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-75",
-     "coverage": "full",
-     "objectives": [
-      3,
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-78",
      "coverage": "full",
      "objectives": [
@@ -677,14 +460,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-76",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-79",
      "coverage": "full",
      "objectives": [
@@ -701,14 +476,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-76",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-79",
      "coverage": "full",
@@ -727,14 +494,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-76",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-79",
      "coverage": "full",
      "objectives": [
@@ -751,16 +510,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-76",
-     "coverage": "full",
-     "objectives": [
-      2,
-      3,
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-79",
      "coverage": "full",
@@ -781,14 +530,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-76",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-79",
      "coverage": "full",
      "objectives": [
@@ -805,14 +546,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-77",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-80",
      "coverage": "full",
@@ -831,14 +564,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-77",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-80",
      "coverage": "full",
      "objectives": [
@@ -855,15 +580,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-77",
-     "coverage": "full",
-     "objectives": [
-      1,
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-80",
      "coverage": "full",
@@ -883,14 +599,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-77",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-80",
      "coverage": "full",
      "objectives": [
@@ -907,14 +615,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-77",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-80",
      "coverage": "full",
@@ -933,14 +633,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-77",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-80",
      "coverage": "full",
      "objectives": [
@@ -957,15 +649,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-77",
-     "coverage": "full",
-     "objectives": [
-      3,
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-80",
      "coverage": "full",
@@ -985,14 +668,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-78",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-81",
      "coverage": "full",
      "objectives": [
@@ -1009,14 +684,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-78",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-81",
      "coverage": "full",
@@ -1035,14 +702,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-78",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-81",
      "coverage": "full",
      "objectives": [
@@ -1059,15 +718,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-78",
-     "coverage": "full",
-     "objectives": [
-      2,
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-81",
      "coverage": "full",
@@ -1087,14 +737,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-78",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-81",
      "coverage": "full",
      "objectives": [
@@ -1111,14 +753,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-78",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-81",
      "coverage": "full",
@@ -1137,14 +771,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-78",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-81",
      "coverage": "full",
      "objectives": [
@@ -1161,14 +787,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-78",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-81",
      "coverage": "full",
@@ -1187,14 +805,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-79",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-82",
      "coverage": "full",
      "objectives": [
@@ -1211,15 +821,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-79",
-     "coverage": "full",
-     "objectives": [
-      1,
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-82",
      "coverage": "full",
@@ -1239,15 +840,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-79",
-     "coverage": "full",
-     "objectives": [
-      1,
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-82",
      "coverage": "full",
      "objectives": [
@@ -1266,14 +858,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-79",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-82",
      "coverage": "full",
      "objectives": [
@@ -1290,14 +874,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-79",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-82",
      "coverage": "full",
@@ -1316,14 +892,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-79",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-82",
      "coverage": "full",
      "objectives": [
@@ -1340,15 +908,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-79",
-     "coverage": "full",
-     "objectives": [
-      3,
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-82",
      "coverage": "full",
@@ -1368,14 +927,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-80",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-83",
      "coverage": "full",
      "objectives": [
@@ -1392,14 +943,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-80",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-83",
      "coverage": "full",
@@ -1418,14 +961,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-80",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-83",
      "coverage": "full",
      "objectives": [
@@ -1442,14 +977,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-80",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-83",
      "coverage": "full",
@@ -1468,14 +995,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-80",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-83",
      "coverage": "full",
      "objectives": [
@@ -1492,14 +1011,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-80",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-83",
      "coverage": "full",
@@ -1518,14 +1029,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-80",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-83",
      "coverage": "full",
      "objectives": [
@@ -1542,14 +1045,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-81",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-84",
      "coverage": "full",
@@ -1568,14 +1063,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-81",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-84",
      "coverage": "full",
      "objectives": [
@@ -1593,14 +1080,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-81",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-84",
      "coverage": "full",
      "objectives": [
@@ -1617,15 +1096,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-81",
-     "coverage": "full",
-     "objectives": [
-      2,
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-84",
      "coverage": "full",
@@ -1645,14 +1115,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-82",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-85",
      "coverage": "full",
      "objectives": [
@@ -1669,14 +1131,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-82",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-85",
      "coverage": "full",
@@ -1695,14 +1149,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-82",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-85",
      "coverage": "full",
      "objectives": [
@@ -1720,14 +1166,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-82",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-85",
      "coverage": "full",
      "objectives": [
@@ -1744,15 +1182,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-82",
-     "coverage": "full",
-     "objectives": [
-      2,
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-85",
      "coverage": "full",
@@ -1772,14 +1201,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-83",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-86",
      "coverage": "full",
      "objectives": [
@@ -1796,14 +1217,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-83",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-86",
      "coverage": "full",
@@ -1822,14 +1235,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-83",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-86",
      "coverage": "full",
      "objectives": [
@@ -1846,14 +1251,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-83",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-86",
      "coverage": "full",
@@ -1872,14 +1269,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-83",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-86",
      "coverage": "full",
      "objectives": [
@@ -1896,14 +1285,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-83",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-86",
      "coverage": "full",
@@ -1922,14 +1303,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-83",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-86",
      "coverage": "full",
      "objectives": [
@@ -1946,14 +1319,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-84",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-87",
      "coverage": "full",
@@ -1972,14 +1337,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-84",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-87",
      "coverage": "full",
      "objectives": [
@@ -1996,14 +1353,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-84",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-87",
      "coverage": "full",
@@ -2022,14 +1371,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-85",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-88",
      "coverage": "full",
      "objectives": [
@@ -2046,14 +1387,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-85",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-88",
      "coverage": "full",
@@ -2072,14 +1405,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-85",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-88",
      "coverage": "full",
      "objectives": [
@@ -2097,14 +1422,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-85",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-88",
      "coverage": "full",
      "objectives": [
@@ -2121,15 +1438,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-85",
-     "coverage": "full",
-     "objectives": [
-      2,
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-88",
      "coverage": "full",
@@ -2149,14 +1457,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-85",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-88",
      "coverage": "full",
      "objectives": [
@@ -2173,14 +1473,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-85",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-88",
      "coverage": "full",
@@ -2199,14 +1491,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-86",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-89",
      "coverage": "full",
      "objectives": [
@@ -2223,14 +1507,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-86",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-89",
      "coverage": "full",
@@ -2249,14 +1525,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-86",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-89",
      "coverage": "full",
      "objectives": [
@@ -2273,15 +1541,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-86",
-     "coverage": "full",
-     "objectives": [
-      2,
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-89",
      "coverage": "full",
@@ -2301,14 +1560,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-87",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-90",
      "coverage": "full",
      "objectives": [
@@ -2325,15 +1576,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-87",
-     "coverage": "full",
-     "objectives": [
-      1,
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-90",
      "coverage": "full",
@@ -2352,16 +1594,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-87",
-     "coverage": "full",
-     "objectives": [
-      1,
-      2,
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-90",
      "coverage": "full",
@@ -2382,14 +1614,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-87",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-90",
      "coverage": "full",
      "objectives": [
@@ -2406,14 +1630,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-87",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-90",
      "coverage": "full",
@@ -2432,14 +1648,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-88",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-91",
      "coverage": "full",
      "objectives": [
@@ -2456,14 +1664,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-88",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-91",
      "coverage": "full",
@@ -2482,14 +1682,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-88",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-91",
      "coverage": "full",
      "objectives": [
@@ -2506,14 +1698,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-88",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-91",
      "coverage": "full",
@@ -2532,14 +1716,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-88",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-91",
      "coverage": "full",
      "objectives": [
@@ -2556,16 +1732,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-88",
-     "coverage": "full",
-     "objectives": [
-      2,
-      3,
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-91",
      "coverage": "full",
@@ -2586,14 +1752,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-89",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-92",
      "coverage": "full",
      "objectives": [
@@ -2610,14 +1768,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-89",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-92",
      "coverage": "full",
@@ -2636,14 +1786,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-89",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-92",
      "coverage": "full",
      "objectives": [
@@ -2660,15 +1802,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-89",
-     "coverage": "full",
-     "objectives": [
-      1,
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-92",
      "coverage": "full",
@@ -2688,14 +1821,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-89",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-92",
      "coverage": "full",
      "objectives": [
@@ -2712,14 +1837,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-89",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-92",
      "coverage": "full",
@@ -2738,14 +1855,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-89",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-92",
      "coverage": "full",
      "objectives": [
@@ -2762,14 +1871,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-89",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-92",
      "coverage": "full",
@@ -2788,14 +1889,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-90",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-93",
      "coverage": "full",
      "objectives": [
@@ -2812,15 +1905,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-90",
-     "coverage": "full",
-     "objectives": [
-      1,
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-93",
      "coverage": "full",
@@ -2839,16 +1923,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-90",
-     "coverage": "full",
-     "objectives": [
-      1,
-      2,
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-93",
      "coverage": "full",
@@ -2869,14 +1943,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-91",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-94",
      "coverage": "full",
      "objectives": [
@@ -2893,14 +1959,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-91",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-94",
      "coverage": "full",
@@ -2919,14 +1977,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-91",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-94",
      "coverage": "full",
      "objectives": [
@@ -2943,14 +1993,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-91",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-94",
      "coverage": "full",
@@ -2969,14 +2011,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-91",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-94",
      "coverage": "full",
      "objectives": [
@@ -2994,14 +2028,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-91",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-94",
      "coverage": "full",
      "objectives": [
@@ -3018,15 +2044,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-91",
-     "coverage": "full",
-     "objectives": [
-      1,
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-94",
      "coverage": "full",
@@ -3046,14 +2063,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-91",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-94",
      "coverage": "full",
      "objectives": [
@@ -3071,14 +2080,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-92",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-95",
      "coverage": "full",
      "objectives": [
@@ -3095,15 +2096,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-92",
-     "coverage": "full",
-     "objectives": [
-      1,
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-95",
      "coverage": "full",
@@ -3123,15 +2115,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-92",
-     "coverage": "full",
-     "objectives": [
-      1,
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-95",
      "coverage": "full",
      "objectives": [
@@ -3150,14 +2133,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-92",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-95",
      "coverage": "full",
      "objectives": [
@@ -3174,14 +2149,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-92",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-95",
      "coverage": "full",
@@ -3200,14 +2167,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-92",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-95",
      "coverage": "full",
      "objectives": [
@@ -3224,14 +2183,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-93",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-96",
      "coverage": "full",
@@ -3250,14 +2201,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-93",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-96",
      "coverage": "full",
      "objectives": [
@@ -3274,14 +2217,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-93",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-96",
      "coverage": "full",
@@ -3300,14 +2235,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-93",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-96",
      "coverage": "full",
      "objectives": [
@@ -3324,14 +2251,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-93",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-96",
      "coverage": "full",
@@ -3350,14 +2269,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-93",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-96",
      "coverage": "full",
      "objectives": [
@@ -3374,15 +2285,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-93",
-     "coverage": "full",
-     "objectives": [
-      3,
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-96",
      "coverage": "full",
@@ -3402,14 +2304,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-93",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-96",
      "coverage": "full",
      "objectives": [
@@ -3426,14 +2320,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-94",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-97",
      "coverage": "full",
@@ -3452,14 +2338,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-94",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-97",
      "coverage": "full",
      "objectives": [
@@ -3476,14 +2354,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-94",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-97",
      "coverage": "full",
@@ -3502,14 +2372,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-94",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-97",
      "coverage": "full",
      "objectives": [
@@ -3526,14 +2388,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-94",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-97",
      "coverage": "full",
@@ -3552,14 +2406,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-94",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-97",
      "coverage": "full",
      "objectives": [
@@ -3576,15 +2422,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-94",
-     "coverage": "full",
-     "objectives": [
-      2,
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-97",
      "coverage": "full",
@@ -3604,14 +2441,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-94",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-97",
      "coverage": "full",
      "objectives": [
@@ -3628,14 +2457,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-94",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-97",
      "coverage": "full",
@@ -3654,14 +2475,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-95",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-98",
      "coverage": "full",
      "objectives": [
@@ -3678,15 +2491,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-95",
-     "coverage": "full",
-     "objectives": [
-      2,
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-98",
      "coverage": "full",
@@ -3706,15 +2510,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-95",
-     "coverage": "full",
-     "objectives": [
-      2,
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-98",
      "coverage": "full",
      "objectives": [
@@ -3732,16 +2527,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-96",
-     "coverage": "full",
-     "objectives": [
-      1,
-      2,
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-99",
      "coverage": "full",
@@ -3762,14 +2547,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-96",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-99",
      "coverage": "full",
      "objectives": [
@@ -3786,14 +2563,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-96",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-99",
      "coverage": "full",
@@ -3812,14 +2581,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-96",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-99",
      "coverage": "full",
      "objectives": [
@@ -3836,14 +2597,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-96",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-99",
      "coverage": "full",
@@ -3862,14 +2615,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-96",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-99",
      "coverage": "full",
      "objectives": [
@@ -3886,14 +2631,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-96",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-99",
      "coverage": "full",
@@ -3912,14 +2649,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-96",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-99",
      "coverage": "full",
      "objectives": [
@@ -3936,14 +2665,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-96",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-99",
      "coverage": "full",
@@ -3962,14 +2683,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-97",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-100",
      "coverage": "full",
      "objectives": [
@@ -3986,14 +2699,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-97",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-100",
      "coverage": "full",
@@ -4012,14 +2717,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-97",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-100",
      "coverage": "full",
      "objectives": [
@@ -4036,14 +2733,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-97",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-100",
      "coverage": "full",
@@ -4062,14 +2751,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-97",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-100",
      "coverage": "full",
      "objectives": [
@@ -4086,14 +2767,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-97",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-100",
      "coverage": "full",
@@ -4112,14 +2785,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-97",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-100",
      "coverage": "full",
      "objectives": [
@@ -4136,14 +2801,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-98",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-101",
      "coverage": "full",
@@ -4162,14 +2819,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-98",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-101",
      "coverage": "full",
      "objectives": [
@@ -4186,14 +2835,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-98",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-101",
      "coverage": "full",
@@ -4212,14 +2853,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-98",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-101",
      "coverage": "full",
      "objectives": [
@@ -4236,14 +2869,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-98",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-101",
      "coverage": "full",
@@ -4262,14 +2887,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-98",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-101",
      "coverage": "full",
      "objectives": [
@@ -4286,14 +2903,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-98",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-101",
      "coverage": "full",
@@ -4312,14 +2921,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-99",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-102",
      "coverage": "full",
      "objectives": [
@@ -4336,16 +2937,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-99",
-     "coverage": "full",
-     "objectives": [
-      1,
-      2,
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-102",
      "coverage": "full",
@@ -4366,14 +2957,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-99",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-102",
      "coverage": "full",
      "objectives": [
@@ -4390,16 +2973,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-99",
-     "coverage": "full",
-     "objectives": [
-      2,
-      3,
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-102",
      "coverage": "full",
@@ -4420,14 +2993,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-100",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-103",
      "coverage": "full",
      "objectives": [
@@ -4444,14 +3009,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-100",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-103",
      "coverage": "full",
@@ -4470,14 +3027,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-100",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-103",
      "coverage": "full",
      "objectives": [
@@ -4494,14 +3043,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-100",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-103",
      "coverage": "full",
@@ -4520,14 +3061,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-100",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-103",
      "coverage": "full",
      "objectives": [
@@ -4544,14 +3077,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-101",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-104",
      "coverage": "full",
@@ -4570,14 +3095,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-101",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-104",
      "coverage": "full",
      "objectives": [
@@ -4594,14 +3111,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-101",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-104",
      "coverage": "full",
@@ -4620,14 +3129,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-101",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-104",
      "coverage": "full",
      "objectives": [
@@ -4644,14 +3145,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-101",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-104",
      "coverage": "full",
@@ -4670,14 +3163,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-101",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-104",
      "coverage": "full",
      "objectives": [
@@ -4694,14 +3179,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-101",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-104",
      "coverage": "full",
@@ -4720,14 +3197,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-101",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-104",
      "coverage": "full",
      "objectives": [
@@ -4744,14 +3213,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-101",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-104",
      "coverage": "full",
@@ -4770,14 +3231,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-101",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-104",
      "coverage": "full",
      "objectives": [
@@ -4794,14 +3247,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-101",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-104",
      "coverage": "full",
@@ -4820,14 +3265,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-101",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-104",
      "coverage": "full",
      "objectives": [
@@ -4845,14 +3282,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-102",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-105",
      "coverage": "full",
      "objectives": [
@@ -4869,15 +3298,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-102",
-     "coverage": "full",
-     "objectives": [
-      1,
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-105",
      "coverage": "full",
@@ -4897,14 +3317,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-102",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-105",
      "coverage": "full",
      "objectives": [
@@ -4921,14 +3333,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-102",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-105",
      "coverage": "full",
@@ -4947,14 +3351,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-102",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-105",
      "coverage": "full",
      "objectives": [
@@ -4971,14 +3367,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-102",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-105",
      "coverage": "full",
@@ -4997,14 +3385,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-102",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-105",
      "coverage": "full",
      "objectives": [
@@ -5021,14 +3401,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-103",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-106",
      "coverage": "full",
@@ -5047,14 +3419,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-103",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-106",
      "coverage": "full",
      "objectives": [
@@ -5071,14 +3435,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-103",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-106",
      "coverage": "full",
@@ -5097,14 +3453,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-103",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-106",
      "coverage": "full",
      "objectives": [
@@ -5122,14 +3470,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-103",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-106",
      "coverage": "full",
      "objectives": [
@@ -5146,15 +3486,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-104",
-     "coverage": "full",
-     "objectives": [
-      1,
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-107",
      "coverage": "full",
@@ -5174,14 +3505,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-104",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-107",
      "coverage": "full",
      "objectives": [
@@ -5199,14 +3522,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-104",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-107",
      "coverage": "full",
      "objectives": [
@@ -5223,15 +3538,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-104",
-     "coverage": "full",
-     "objectives": [
-      1,
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-107",
      "coverage": "full",
@@ -5251,14 +3557,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-104",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-107",
      "coverage": "full",
      "objectives": [
@@ -5275,14 +3573,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-104",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-107",
      "coverage": "full",
@@ -5301,14 +3591,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-104",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-107",
      "coverage": "full",
      "objectives": [
@@ -5325,14 +3607,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-104",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-107",
      "coverage": "full",
@@ -5351,14 +3625,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-104",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-107",
      "coverage": "full",
      "objectives": [
@@ -5375,15 +3641,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-105",
-     "coverage": "full",
-     "objectives": [
-      1,
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-108",
      "coverage": "full",
@@ -5403,15 +3660,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-105",
-     "coverage": "full",
-     "objectives": [
-      2,
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-108",
      "coverage": "full",
      "objectives": [
@@ -5430,14 +3678,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-106",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-109",
      "coverage": "full",
      "objectives": [
@@ -5454,14 +3694,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-106",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-109",
      "coverage": "full",
@@ -5480,14 +3712,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-106",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-109",
      "coverage": "full",
      "objectives": [
@@ -5504,15 +3728,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-106",
-     "coverage": "full",
-     "objectives": [
-      1,
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-109",
      "coverage": "full",
@@ -5532,15 +3747,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-106",
-     "coverage": "full",
-     "objectives": [
-      3,
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-109",
      "coverage": "full",
      "objectives": [
@@ -5559,14 +3765,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-106",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-109",
      "coverage": "full",
      "objectives": [
@@ -5583,14 +3781,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-106",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-109",
      "coverage": "full",
@@ -5609,14 +3799,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-106",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-109",
      "coverage": "full",
      "objectives": [
@@ -5633,14 +3815,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-106",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-109",
      "coverage": "full",
@@ -5659,14 +3833,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-107",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-110",
      "coverage": "full",
      "objectives": [
@@ -5683,14 +3849,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-107",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-110",
      "coverage": "full",
@@ -5709,14 +3867,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-107",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-110",
      "coverage": "full",
      "objectives": [
@@ -5733,16 +3883,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-107",
-     "coverage": "full",
-     "objectives": [
-      1,
-      2,
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-110",
      "coverage": "full",
@@ -5763,14 +3903,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-108",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-111",
      "coverage": "full",
      "objectives": [
@@ -5787,14 +3919,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-108",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-111",
      "coverage": "full",
@@ -5813,14 +3937,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-108",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-111",
      "coverage": "full",
      "objectives": [
@@ -5837,14 +3953,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-108",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-111",
      "coverage": "full",
@@ -5863,14 +3971,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-108",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-111",
      "coverage": "full",
      "objectives": [
@@ -5887,14 +3987,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-108",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-111",
      "coverage": "full",
@@ -5913,14 +4005,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-109",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-112",
      "coverage": "full",
      "objectives": [
@@ -5937,14 +4021,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-109",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-112",
      "coverage": "full",
@@ -5963,14 +4039,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-109",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-112",
      "coverage": "full",
      "objectives": [
@@ -5987,14 +4055,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-109",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-112",
      "coverage": "full",
@@ -6013,14 +4073,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-109",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-112",
      "coverage": "full",
      "objectives": [
@@ -6037,14 +4089,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-109",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-112",
      "coverage": "full",
@@ -6063,14 +4107,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-109",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-112",
      "coverage": "full",
      "objectives": [
@@ -6087,14 +4123,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-109",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-112",
      "coverage": "full",
@@ -6113,14 +4141,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-110",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-113",
      "coverage": "full",
      "objectives": [
@@ -6137,15 +4157,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-110",
-     "coverage": "full",
-     "objectives": [
-      1,
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-113",
      "coverage": "full",
@@ -6165,14 +4176,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-110",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-113",
      "coverage": "full",
      "objectives": [
@@ -6189,14 +4192,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-110",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-113",
      "coverage": "full",
@@ -6215,14 +4210,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-110",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-113",
      "coverage": "full",
      "objectives": [
@@ -6239,14 +4226,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-110",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-113",
      "coverage": "full",
@@ -6265,14 +4244,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-110",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-113",
      "coverage": "full",
      "objectives": [
@@ -6289,14 +4260,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-110",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-113",
      "coverage": "full",
@@ -6315,14 +4278,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-110",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-113",
      "coverage": "full",
      "objectives": [
@@ -6339,14 +4294,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-111",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-114",
      "coverage": "full",
@@ -6365,14 +4312,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-111",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-114",
      "coverage": "full",
      "objectives": [
@@ -6389,14 +4328,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-111",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-114",
      "coverage": "full",
@@ -6415,14 +4346,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-111",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-114",
      "coverage": "full",
      "objectives": [
@@ -6439,15 +4362,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-111",
-     "coverage": "full",
-     "objectives": [
-      2,
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-114",
      "coverage": "full",
@@ -6467,14 +4381,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-112",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-115",
      "coverage": "full",
      "objectives": [
@@ -6491,14 +4397,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-112",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-115",
      "coverage": "full",
@@ -6517,14 +4415,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-112",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-115",
      "coverage": "full",
      "objectives": [
@@ -6541,14 +4431,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-112",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-115",
      "coverage": "full",
@@ -6567,14 +4449,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-112",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-115",
      "coverage": "full",
      "objectives": [
@@ -6592,14 +4466,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-112",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-115",
      "coverage": "full",
      "objectives": [
@@ -6616,15 +4482,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-112",
-     "coverage": "full",
-     "objectives": [
-      2,
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-115",
      "coverage": "full",
@@ -6644,14 +4501,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-113",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-116",
      "coverage": "full",
      "objectives": [
@@ -6668,14 +4517,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-113",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-116",
      "coverage": "full",
@@ -6694,14 +4535,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-113",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-116",
      "coverage": "full",
      "objectives": [
@@ -6718,15 +4551,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-113",
-     "coverage": "full",
-     "objectives": [
-      1,
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-116",
      "coverage": "full",
@@ -6746,14 +4570,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-113",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-116",
      "coverage": "full",
      "objectives": [
@@ -6770,15 +4586,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-113",
-     "coverage": "full",
-     "objectives": [
-      3,
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-116",
      "coverage": "full",
@@ -6798,14 +4605,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-114",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-117",
      "coverage": "full",
      "objectives": [
@@ -6822,14 +4621,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-114",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-117",
      "coverage": "full",
@@ -6848,14 +4639,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-114",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-117",
      "coverage": "full",
      "objectives": [
@@ -6872,14 +4655,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-114",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-117",
      "coverage": "full",
@@ -6898,14 +4673,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-115",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-118",
      "coverage": "full",
      "objectives": [
@@ -6922,14 +4689,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-115",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-118",
      "coverage": "full",
@@ -6948,14 +4707,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-115",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-118",
      "coverage": "full",
      "objectives": [
@@ -6972,15 +4723,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-115",
-     "coverage": "full",
-     "objectives": [
-      3,
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-118",
      "coverage": "full",
@@ -7000,14 +4742,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-115",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-118",
      "coverage": "full",
      "objectives": [
@@ -7024,14 +4758,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-116",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-119",
      "coverage": "full",
@@ -7050,14 +4776,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-116",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-119",
      "coverage": "full",
      "objectives": [
@@ -7074,14 +4792,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-116",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-119",
      "coverage": "full",
@@ -7100,14 +4810,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-116",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-119",
      "coverage": "full",
      "objectives": [
@@ -7124,14 +4826,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-117",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-120",
      "coverage": "full",
@@ -7150,14 +4844,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-117",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-120",
      "coverage": "full",
      "objectives": [
@@ -7174,16 +4860,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-117",
-     "coverage": "full",
-     "objectives": [
-      1,
-      2,
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-120",
      "coverage": "full",
@@ -7204,14 +4880,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-118",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-121",
      "coverage": "full",
      "objectives": [
@@ -7228,14 +4896,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-118",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-121",
      "coverage": "full",
@@ -7254,14 +4914,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-118",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-121",
      "coverage": "full",
      "objectives": [
@@ -7278,14 +4930,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-118",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-121",
      "coverage": "full",
@@ -7304,14 +4948,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-118",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-121",
      "coverage": "full",
      "objectives": [
@@ -7329,14 +4965,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-118",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-121",
      "coverage": "full",
      "objectives": [
@@ -7353,16 +4981,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-118",
-     "coverage": "full",
-     "objectives": [
-      2,
-      3,
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-121",
      "coverage": "full",
@@ -7383,14 +5001,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-119",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-122",
      "coverage": "full",
      "objectives": [
@@ -7407,14 +5017,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-119",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-122",
      "coverage": "full",
@@ -7433,14 +5035,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-119",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-122",
      "coverage": "full",
      "objectives": [
@@ -7457,14 +5051,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-119",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-122",
      "coverage": "full",
@@ -7483,14 +5069,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-119",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-122",
      "coverage": "full",
      "objectives": [
@@ -7507,14 +5085,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-119",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-122",
      "coverage": "full",
@@ -7533,14 +5103,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-119",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-122",
      "coverage": "full",
      "objectives": [
@@ -7557,14 +5119,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-119",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-122",
      "coverage": "full",
@@ -7583,14 +5137,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-120",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-123",
      "coverage": "full",
      "objectives": [
@@ -7607,14 +5153,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-120",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-123",
      "coverage": "full",
@@ -7633,14 +5171,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-120",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-123",
      "coverage": "full",
      "objectives": [
@@ -7657,14 +5187,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-120",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-123",
      "coverage": "full",
@@ -7683,14 +5205,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-120",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-123",
      "coverage": "full",
      "objectives": [
@@ -7708,14 +5222,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-121",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-124",
      "coverage": "full",
      "objectives": [
@@ -7732,15 +5238,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-121",
-     "coverage": "full",
-     "objectives": [
-      1,
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-124",
      "coverage": "full",
@@ -7760,14 +5257,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-121",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-124",
      "coverage": "full",
      "objectives": [
@@ -7784,14 +5273,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-121",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-124",
      "coverage": "full",
@@ -7810,14 +5291,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-121",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-124",
      "coverage": "full",
      "objectives": [
@@ -7834,14 +5307,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-121",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-124",
      "coverage": "full",
@@ -7860,14 +5325,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-121",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-124",
      "coverage": "full",
      "objectives": [
@@ -7884,14 +5341,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-122",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-125",
      "coverage": "full",
@@ -7910,14 +5359,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-122",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-125",
      "coverage": "full",
      "objectives": [
@@ -7934,14 +5375,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-122",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-125",
      "coverage": "full",
@@ -7960,14 +5393,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-122",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-125",
      "coverage": "full",
      "objectives": [
@@ -7984,14 +5409,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-122",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-125",
      "coverage": "full",
@@ -8010,14 +5427,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-123",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-126",
      "coverage": "full",
      "objectives": [
@@ -8034,14 +5443,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-123",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-126",
      "coverage": "full",
@@ -8060,14 +5461,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-123",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-126",
      "coverage": "full",
      "objectives": [
@@ -8085,14 +5478,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-123",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-126",
      "coverage": "full",
      "objectives": [
@@ -8109,15 +5494,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-123",
-     "coverage": "full",
-     "objectives": [
-      1,
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-126",
      "coverage": "full",
@@ -8137,14 +5513,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-124",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-127",
      "coverage": "full",
      "objectives": [
@@ -8161,14 +5529,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-124",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-127",
      "coverage": "full",
@@ -8187,14 +5547,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-124",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-127",
      "coverage": "full",
      "objectives": [
@@ -8211,14 +5563,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-124",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-127",
      "coverage": "full",
@@ -8237,14 +5581,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-124",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-127",
      "coverage": "full",
      "objectives": [
@@ -8261,14 +5597,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-124",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-127",
      "coverage": "full",
@@ -8287,14 +5615,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-124",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-127",
      "coverage": "full",
      "objectives": [
@@ -8311,14 +5631,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-124",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-127",
      "coverage": "full",
@@ -8337,14 +5649,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-125",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-128",
      "coverage": "full",
      "objectives": [
@@ -8361,14 +5665,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-125",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-128",
      "coverage": "full",
@@ -8387,14 +5683,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-125",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-128",
      "coverage": "full",
      "objectives": [
@@ -8411,14 +5699,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-125",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-128",
      "coverage": "full",
@@ -8437,14 +5717,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-125",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-128",
      "coverage": "full",
      "objectives": [
@@ -8461,14 +5733,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-125",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-128",
      "coverage": "full",
@@ -8487,14 +5751,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-125",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-128",
      "coverage": "full",
      "objectives": [
@@ -8512,14 +5768,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-125",
-     "coverage": "full",
-     "objectives": [
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-128",
      "coverage": "full",
      "objectives": [
@@ -8536,16 +5784,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-125",
-     "coverage": "full",
-     "objectives": [
-      2,
-      3,
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-128",
      "coverage": "full",
@@ -8566,14 +5804,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-126",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-129",
      "coverage": "full",
      "objectives": [
@@ -8590,14 +5820,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-126",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-129",
      "coverage": "full",
@@ -8616,14 +5838,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-126",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-129",
      "coverage": "full",
      "objectives": [
@@ -8640,14 +5854,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-126",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-129",
      "coverage": "full",
@@ -8666,14 +5872,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-126",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-129",
      "coverage": "full",
      "objectives": [
@@ -8690,14 +5888,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-127",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
     {
      "id": "u21-130",
      "coverage": "full",
@@ -8716,14 +5906,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-127",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-130",
      "coverage": "full",
      "objectives": [
@@ -8740,14 +5922,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-127",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-130",
      "coverage": "full",
@@ -8766,14 +5940,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-127",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-130",
      "coverage": "full",
      "objectives": [
@@ -8790,14 +5956,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-127",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-130",
      "coverage": "full",
@@ -8816,14 +5974,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-128",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-131",
      "coverage": "full",
      "objectives": [
@@ -8840,14 +5990,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-128",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-131",
      "coverage": "full",
@@ -8866,14 +6008,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-128",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
-    {
      "id": "u21-131",
      "coverage": "full",
      "objectives": [
@@ -8890,15 +6024,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-128",
-     "coverage": "full",
-     "objectives": [
-      2,
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-131",
      "coverage": "full",
@@ -8918,14 +6043,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-129",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-132",
      "coverage": "full",
      "objectives": [
@@ -8942,15 +6059,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-129",
-     "coverage": "full",
-     "objectives": [
-      2,
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-132",
      "coverage": "full",
@@ -8970,15 +6078,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-130",
-     "coverage": "full",
-     "objectives": [
-      1,
-      4
-     ],
-     "published": true
-    },
-    {
      "id": "u21-133",
      "coverage": "full",
      "objectives": [
@@ -8997,14 +6096,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-130",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-133",
      "coverage": "full",
      "objectives": [
@@ -9021,14 +6112,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-130",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
     {
      "id": "u21-133",
      "coverage": "full",
@@ -9047,14 +6130,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-130",
-     "coverage": "full",
-     "objectives": [
-      2
-     ],
-     "published": true
-    },
-    {
      "id": "u21-133",
      "coverage": "full",
      "objectives": [
@@ -9071,14 +6146,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-130",
-     "coverage": "full",
-     "objectives": [
-      3
-     ],
-     "published": true
-    },
     {
      "id": "u21-133",
      "coverage": "full",
@@ -9097,14 +6164,6 @@
    "on": "2026-12-08",
    "lessons": [
     {
-     "id": "u21-130",
-     "coverage": "full",
-     "objectives": [
-      1
-     ],
-     "published": true
-    },
-    {
      "id": "u21-133",
      "coverage": "full",
      "objectives": [
@@ -9121,17 +6180,6 @@
    "by": "claude-code (agent mode)",
    "on": "2026-12-08",
    "lessons": [
-    {
-     "id": "u21-130",
-     "coverage": "full",
-     "objectives": [
-      1,
-      2,
-      3,
-      4
-     ],
-     "published": true
-    },
     {
      "id": "u21-133",
      "coverage": "full",

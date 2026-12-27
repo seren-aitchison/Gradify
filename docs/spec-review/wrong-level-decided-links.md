@@ -19,3 +19,12 @@ Notes for the audit:
 - The A level Chemistry lessons are GCSE-tagged lessons that declare GCSE requirements, and are linked to A level statements by the store. A level may need its own, deeper lesson.
 - GCSE Biology's two lessons also declare other boards' A level requirements; 4.2.2.1.a is the only GCSE statement they are linked to.
 - Fixing these (revoke or re-decide the links) is a mapping-store change, which needs the owner's go-ahead. The generated `LINKS` would change with it.
+
+## Fixed on 27 Dec 2026
+
+Cause found: for the six Chemistry lessons the store held an old duplicate entry beside the right one (for example 3.1.1.1.a listed u21-71 Ceramics, polymers and composites beside u21-74 Protons, neutrons and electrons). The lessons were renumbered and the old entries stayed behind, linking GCSE statements to A level lessons and the reverse. The lessons' own requirement lines name only the right one, so `scripts/curriculum/reconcile-published.mjs --apply` removed the stale entries, only where the statement kept a lesson that declares it. Removed: GCSE Chemistry 52 entries, A level Chemistry 360, A level Biology 1 (a stale entry beside the right lesson). No statement lost its last link, and nothing else in the store changed.
+
+Not changed, for the owner:
+
+- **GCSE Biology u15-224 and u15-227** (A level lessons) are linked to 4.2.2.1.a because the lessons themselves declare that requirement in their `REQ:` lines. That is the lessons' metadata, not a store error, and a republish would put the link back. It needs a decision: drop the GCSE requirement from those two lessons, or accept an A level lesson on that GCSE statement.
+- **A level Chemistry and A level Biology decisions don't show anywhere.** Their stores have no `specVersion`, so every AI-confirmed decision reads as awaiting and the Specification Mastery pages show those two specifications as unchecked. Adding the version (the index's, 1.1 and 1.5, and all statement hashes already match) would make 366 and 264 provisional links appear on learners' heatmaps. I did not do that, because it changes what learners see.
