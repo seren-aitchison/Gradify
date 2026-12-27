@@ -6,7 +6,7 @@
 //   pricingParts()    { "plus-amt", "pro-amt", free, plus, pro, missing, allow, faq }: an HTML string for each marker
 //   pricingSchema()   the page's JSON-LD: Gradify as a Product (and SoftwareApplication) with an Offer for each plan
 //                     you can buy today (Free, Pro once PLUS_ON_SALE, Ultra only once PRO_ON_SALE)
-import { PLAN_PRICES, AI_ALLOWANCES, PLUS_ON_SALE, PRO_ON_SALE, uses } from "./billing.js";
+import { PLAN_PRICES, AI_ALLOWANCES, AI_LIMITS, AI_LIVE, PLUS_ON_SALE, PRO_ON_SALE, uses } from "./billing.js";
 import { withoutPro } from "./compare.js";
 import { FREE } from "./limits.js";
 import { pounds } from "./plan.js";
@@ -19,6 +19,7 @@ const group = (title, items) => `<h3>${esc(title)}</h3><ul>${items.map(([t, sub]
 
 export const FAQ = () => [
   ["When am I charged?", `Straight away when you subscribe, then on the same date each month: ${pounds(PLAN_PRICES.plus.month)} a month for Gradify Pro, ${pounds(PLAN_PRICES.pro.month)} a month for Gradify Ultra. Your Account page shows the next renewal date.`],
+  ["Is Gradify AI free?", "No. Gradify AI is part of Gradify Pro and Ultra. Free keeps everything else it has: its lessons, flashcards, mind maps, tools and progress, and making a study pack from your notes on your own device."],
   ["Can I switch between Pro and Ultra?", "Yes, from Manage billing on your Account page, once Gradify Ultra opens. Stripe adjusts the price for the time left in your current month."],
   ["How do I cancel?", "From Manage billing on your Account page, any time, in two clicks. You keep your plan until the end of the month you've already paid for, then move to Free. Nothing you've made is deleted."],
   ["What happens when Pro ends?", "You move to Free. Every note, flashcard, mind map and bit of progress stays in your account. You study on one device again, and can choose which; the others can still open everything."],
@@ -40,23 +41,25 @@ export function pricingParts() {
       li(tick, "Basic revision and progress", "Due cards, Momentum, personal bests, XP and the Gradify road"),
       li(tick, "Manual study planning"),
       li(tick, "One study device", "Your work is kept in your account and you can look at it anywhere; you study on one device at a time, and can move it once a week"),
-      li(spark, "A taste of Gradify AI, when it launches", AI_ALLOWANCES.map((a) => uses(a, a.free)).join(" · ") + " a month"),
     ].join(""),
     plus: [
       group("No limits", [["Every lesson in every course"], ["Every flashcard set and mind map"], ["Every tool, as often as you like", "Lesson search, the mind map and flashcard creators, and the notes converter"]]),
       group("Gradify Intelligence", [["Smart Plan autopilot", "Your week planned and kept on track for you"], ["Readiness forecasts"], ["Cards ordered by Gradify", "What matters most and is fading comes first"], ["Adaptive card suggestions and revision recommendations"]]),
       group("Exam preparation", [["Timed exams", "Over each part of a course and the whole course, with weak areas identified"], ["The complete question bank for every course"]]),
       group("Calendar and productivity", [["Calendar import", "Plan around a calendar file from Google, Apple, Outlook or your timetable, and export your plan to them"], ["Reminders, even when Gradify is closed"], ["Automatic study-block scheduling"]]),
+      group(AI_LIVE ? "Gradify AI, a month" : "Gradify AI, a month, when it launches", AI_ALLOWANCES.map((a) => [uses(a, a.plus)])),
       group("Every device", [["Study on all your devices", "Notes, flashcards, mind maps, progress and revision history, up to date everywhere"]]),
     ].join(""),
     pro: [
-      li(spark, "Gradify AI", "Coming soon"),
-      ...AI_ALLOWANCES.map((a) => li(spark, uses(a, a.pro), `a month, instead of ${a.free}`)),
+      li(spark, "Much more Gradify AI", AI_LIVE ? "" : "Coming soon"),
+      ...AI_ALLOWANCES.map((a) => li(spark, uses(a, a.pro), `a month, instead of ${a.plus}`)),
+      li(spark, "Longer conversations and larger sets of notes", `${AI_LIMITS.pro.turns} turns a conversation and ${AI_LIMITS.pro.packChars / 1000}k characters a request, instead of ${AI_LIMITS.plus.turns} and ${AI_LIMITS.plus.packChars / 1000}k`),
+      li(spark, `${AI_LIMITS.pro.audioMinutes} minutes of recording-to-text`, `a month, instead of ${AI_LIMITS.plus.audioMinutes}, once it's switched on`),
       li(spark, "More AI-powered learning as it arrives"),
     ].join(""),
     // what's missing without Pro: the real Free limits (kit/data/limits.js) and the Pro features
     missing: withoutPro().map(([what, free, pro]) => `<tr><th scope="row">${esc(what)}</th><td>${esc(free)}</td><td>${esc(pro)}</td></tr>`).join(""),
-    allow: AI_ALLOWANCES.map((a) => `<tr><th scope="row">${esc(a.label)}</th><td class="n">${a.free}</td><td class="n">${a.free}</td><td class="n">${a.pro}</td></tr>`).join(""),
+    allow: AI_ALLOWANCES.map((a) => `<tr><th scope="row">${esc(a.label)}</th><td class="n">None</td><td class="n">${a.plus}</td><td class="n">${a.pro}</td></tr>`).join(""),
     faq: FAQ().map(([q, a]) => `<details class="glass"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join(""),
   };
 }
@@ -72,7 +75,7 @@ export function pricingSchema() {
   });
   const offers = [offer("Free", 0, "Flashcards and mind maps from your notes, spaced-repetition revision and every course, free with no card.")];
   if (PLUS_ON_SALE) offers.push(offer("Gradify Pro", PLAN_PRICES.plus.month, "Gradify organises, optimises and manages your learning. Cancel any time.", true));
-  if (PRO_ON_SALE) offers.push(offer("Gradify Ultra", PLAN_PRICES.pro.month, "Everything in Gradify Pro, with Gradify AI. Cancel any time.", true));
+  if (PRO_ON_SALE) offers.push(offer("Gradify Ultra", PLAN_PRICES.pro.month, "Everything in Gradify Pro, with much more Gradify AI. Cancel any time.", true));
   return {
     "@context": "https://schema.org", "@type": ["Product", "SoftwareApplication"], "@id": `${SITE}/pricing.html#app`,
     name: "Gradify", description: "Exam-board courses checked against the official specification, with flashcards, mind maps and spaced-repetition revision.",

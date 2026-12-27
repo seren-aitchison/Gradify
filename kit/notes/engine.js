@@ -7,8 +7,10 @@ import { cardsFromPack, packStats, questionCards } from "./pack.js";
 
 // When Gradify AI can't help (switched off, over budget, allowance used, offline), a learner with text
 // still gets a pack from the in-browser extractor, with a note saying why, instead of nothing at all.
+// The same goes for a learner on Free, or who hasn't allowed Gradify AI: making a pack on the device is theirs anyway.
 // Only a refusal about the request itself (notes too long, bad input) or a sign-in problem is passed on.
-const usable = (err) => !err?.expired && !err?.signin && !(err?.status >= 400 && err?.status < 500 && !["allowance", "fair_use", "rate"].includes(err?.reason));
+const ON_DEVICE_INSTEAD = ["allowance", "fair_use", "rate", "plan_required", "consent_required", "not_in_plan"];
+const usable = (err) => !err?.expired && !err?.signin && !(err?.status >= 400 && err?.status < 500 && !ON_DEVICE_INSTEAD.includes(err?.reason));
 
 export async function generate({ text, pdfBase64, images = [], title, site, level, store, focus = [] }) {
   const session = store.mode === "cloud" ? await store.session().catch(() => null) : null;

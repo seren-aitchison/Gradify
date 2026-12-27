@@ -560,5 +560,15 @@
   "reason": "Logged late. The homepage title and description were changed on 2026-12-17 (commit 9e9d08af99, the one-app taglines) to say Gradify is one free app for everything you're learning, because the product now covers study, life organisation, fitness and food, not only courses. It is a positioning change, not a search-snippet test.",
   "evidence": "No search data behind it: this was a product-positioning decision, not a CTR experiment, so there is nothing to measure it against. The previous entry for this page was 2026-12-13, so the 28-day cooldown was also not observed; see override. Before: \"Gradify: Free GCSE and A-level Courses for Your Exam Board\". After: \"Gradify: One Free App for Everything You’re Learning\".",
   "override": "a product change (the app is no longer courses only), made 2026-12-17, 4 days after the 2026-12-13 change; logged on 2026-12-25 so the record is complete"
+ },
+ {
+  "date": "2026-12-27",
+  "pages": [
+   "pricing.html"
+  ],
+  "field": "description",
+  "reason": "Gradify AI moved to the paid plans: it is part of Gradify Pro, and Gradify Ultra has much more of it. The old description (\"Gradify Ultra adds Gradify AI\") would now be wrong.",
+  "evidence": "No search data behind it: a product change, not a CTR experiment, so there is nothing to measure it against.",
+  "override": "a factual correction for a product change"
  }
 ]

@@ -72,9 +72,9 @@ export function planForPrice(priceId, env = {}) {   // → "plus" | "pro" | null
 export function subscriptionRow(sub, env = {}) {
   const item = sub.items?.data?.[0] || {};
   const price = item.price || sub.plan || {};
-  // Pro by its price; anything else is Ultra, as every subscription was before there were two plans (only Gradify's
-  // own checkout creates subscriptions, so a learner can't bring their own price)
-  const plan = planForPrice(price.id, env) ?? "pro";
+  // The plan by its price. A price no secret names gets the lower paid plan ('plus', Gradify Pro), so a missing or
+  // mistyped secret can't hand out Ultra's allowances; Ultra's older prices are STRIPE_PRICE_MONTH and _YEAR.
+  const plan = planForPrice(price.id, env) ?? "plus";
   return {
     plan,
     stripe_customer_id: typeof sub.customer === "string" ? sub.customer : sub.customer?.id ?? null,

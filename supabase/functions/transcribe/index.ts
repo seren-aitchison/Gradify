@@ -3,7 +3,8 @@
 // Turns a recording (a lecture, a video's sound, a voice note) into text so "Bring your notes" can use it as a source.
 // The browser cuts the recording into pieces and sends them one at a time (kit/notes/audio.js).
 // OFF until the owner sets TRANSCRIBE_ENABLED=1 and OPENAI_API_KEY (docs/AI.md): until then every request is refused before
-// anything is sent anywhere. Needs a Gradify sign-in. Counted per learner per day (public.transcribe_take: 30 minutes) and
+// anything is sent anywhere. Needs a paid plan and the learner's AI permission. Counted per learner per month (the plan's
+// minutes) and day (public.transcribe_take: 30 minutes) and
 // across everyone (100 hours); a failed piece is given back. The audio is sent to the speech-to-text provider for that
 // request only and is never stored by Gradify; the text isn't stored either.
 import { createClient } from "npm:@supabase/supabase-js@2.117.0";
@@ -35,7 +36,10 @@ Deno.serve(async (req) => {
 
   const { data: claim } = await db.rpc("transcribe_take", { p_seconds: seconds });
   if (!claim?.ok) {
-    const msg = claim?.reason === "daily" ? "You've used today's 30 minutes of recording-to-text. It resets tomorrow; meanwhile you can paste a transcript." : claim?.reason === "busy" ? "Recording-to-text is busy today. Try again tomorrow, or paste a transcript." : "That recording can't be sent.";
+    // the same paid plan and permission as the rest of Gradify AI (supabase/migrations/20270101090000_ai_paid_only.sql)
+    if (claim?.reason === "plan_required") return json(req, { error: "Turning recordings into text is part of Gradify Pro and Ultra. You can paste a transcript instead.", reason: "plan_required", upgrade: true }, 403);
+    if (claim?.reason === "consent_required") return json(req, { error: "Gradify AI needs your permission before your recording can be sent.", reason: "consent_required" }, 403);
+    const msg = claim?.reason === "monthly" ? "You've used this month's recording-to-text minutes. They reset on the 1st; meanwhile you can paste a transcript." : claim?.reason === "daily" ? "You've used today's 30 minutes of recording-to-text. It resets tomorrow; meanwhile you can paste a transcript." : claim?.reason === "busy" ? "Recording-to-text is busy today. Try again tomorrow, or paste a transcript." : "That recording can't be sent.";
     return json(req, { error: msg, reason: claim?.reason ?? "refused", left: claim?.left ?? 0 }, claim?.reason === "bad length" ? 400 : 429);
   }
   try {

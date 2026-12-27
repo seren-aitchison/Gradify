@@ -11,6 +11,8 @@ import { readFile, readdir, writeFile } from "node:fs/promises";
 import { buildRequest, MODEL } from "../kit/assess/tutor.js";
 import { canonicalLesson } from "../kit/assess/canon.js";
 import { SYSTEM_PROMPT, userPrompt } from "../supabase/functions/_shared/pack.js";
+import { AI_ALLOWANCES, AI_LIMITS, PLAN_PRICES } from "../kit/data/billing.js";
+import { MIN_OUTPUT_TOKENS } from "../supabase/functions/_shared/ai.js";
 
 const root = new URL("../", import.meta.url);
 const CHARS_PER_TOKEN = 3.5;
@@ -19,20 +21,20 @@ const tok = (s) => Math.ceil((typeof s === "string" ? s : JSON.stringify(s)).len
 // ---------- assumptions (edit these) ----------
 export const ASSUME = {
   // which model answers each feature (public.ai_feature_models), and Anthropic's published prices per million tokens
-  featureModel: { tutor: "claude-opus-5-5", explain: "claude-opus-5-5", pack: "claude-sonnet-5-5", quiz: "claude-sonnet-5-5" },
+  featureModel: { tutor: "claude-opus-5-5", explain: "claude-opus-5-5", pack: "claude-sonnet-5-5", quiz: "claude-sonnet-5-5", tools: "claude-sonnet-5-5" },
   prices: {
     "claude-opus-5-5": { input: 4, output: 20, cacheRead: 0.2, cacheWrite: 5 },
     "claude-sonnet-5-5": { input: 2, output: 10, cacheRead: 0.1, cacheWrite: 2.5 },
   },
   price: { input: 4, output: 20, cacheRead: 0.2, cacheWrite: 5 },   // the model being costed (set per feature below)
   gbpPerUsd: 0.79,                     // exchange rate: an assumption, check before deciding (public.ai_settings.gbp_per_usd)
-  cacheMinTokens: 4096,                // prompts shorter than this are assumed not to be cached (the minimum varies by model)
+  cacheMinTokens: 512,                 // prompts shorter than this aren't cached (the minimum on the 5.5 models)
   // output tokens per request (visible reply + adaptive thinking at the mode's effort), typical and high; never above
   // max_tokens. Assumed the same on Sonnet as on Opus: measure both (scripts/eval-notes.mjs --compare) before relying on it.
   output: {
     explain: [600, 1500], diagnose: [700, 1500], socratic: [300, 500], examiner: [350, 500], roleplay: [180, 400],
     challenge: [1600, 3000], connect: [500, 1500], mark: [2000, 4000], debrief: [2000, 4000], director: [1200, 2000],
-    card: [400, 1200], pack: [12000, 24000], questions: [6000, 12000],
+    card: [400, 1200], pack: [12000, 24000], questions: [6000, 12000], tools: [4000, 9000],
   },
   // one tutor "conversation" (one use) by mode: share of uses, turns per use, and words a learner types per turn
   tutorMix: { socratic: [0.30, 8], examiner: [0.15, 6], roleplay: [0.10, 10], diagnose: [0.15, 1], challenge: [0.10, 1], mark: [0.12, 1], connect: [0.04, 1], director: [0.04, 1] },
@@ -41,18 +43,13 @@ export const ASSUME = {
   explainMix: { explain: 0.85, card: 0.15 }, explainCacheHit: 0.10,
   // a learner's own notes for a study pack, in characters (about 3, 7 and 12 pages of typed notes)
   packChars: { short: 10000, typical: 25000, long: 40000 },
-  // allowances a month [tutor, explanations, packs, quizzes] (public.ai_limits) and fair-use caps in pence (public.ai_plan_caps)
-  allowance: { free: [5, 5, 1, 2], pro: [40, 25, 5, 8] },
-  caps: { free: 100, pro: 500 },
-  // uses a month: [tutor, explanations, packs, quizzes], within the allowances
-  usage: {
-    "Free, light": [2, 2, 0, 0], "Free, active": [4, 4, 1, 1], "Free, uses everything": [5, 5, 1, 2],
-    "Pro, light": [10, 6, 1, 2], "Pro, typical": [25, 15, 3, 5], "Pro, every use": [40, 25, 5, 8],
-  },
-  // Gradify Pro prices (VAT included): today's live prices and the proposal. Stripe's standard UK card fee
-  // (1.5% + 20p) and Stripe Billing (0.7%) are assumptions: check your own rates in the Stripe dashboard.
-  pricePoints: { "Today: £7.99 / £63.99": { month: 7.99, year: 63.99 }, "Proposed: £14.99 / £119.99": { month: 14.99, year: 119.99 } },
-  revenue: { vat: 0.2, cardPct: 0.015, cardFixed: 0.20, billingPct: 0.007 },
+  // the plans' allowances, caps and prices come from kit/data/billing.js (which tests hold to the database)
+  capsPence: { plus: 350, pro: 750 },          // public.ai_plan_caps.monthly_pence
+  // how much of an allowance a learner uses
+  usage: { light: 0.25, typical: 0.6, "every use": 1 },
+  // what Gradify keeps: not VAT-registered, so no VAT; Stripe's standard UK card fee (1.5% + 20p) and Stripe Billing
+  // (0.7%) on the web; a 15% store fee (the small-business rate) in the apps. Check your own rates.
+  revenue: { cardPct: 0.015, cardFixed: 0.20, billingPct: 0.007, storePct: 0.15 },
 };
 
 const usd = (inp, out, cr = 0, cw = 0) => (inp * ASSUME.price.input + out * ASSUME.price.output + cr * ASSUME.price.cacheRead + cw * ASSUME.price.cacheWrite) / 1e6;
@@ -128,7 +125,9 @@ export function perUse(m, level = 0) {
   const explain = (1 - ASSUME.explainCacheHit) * (ASSUME.explainMix.explain * explainOne) + ASSUME.explainMix.card * cardOne;
   const pack = usd(m.pack.typical, out("pack"));
   const quiz = usd(m.pack.typical + 200, out("questions"));
-  return { modes, tutor, explain, explainOne, cardOne, pack, packShort: usd(m.pack.short, out("pack")), packLong: usd(m.pack.long, out("pack")), quiz };
+  // a study tool (summary, practice exam, predictions, podcast script…) reads about as much as a pack
+  const tools = usd(m.pack.typical, out("tools"));
+  return { modes, tutor, explain, explainOne, cardOne, pack, packShort: usd(m.pack.short, out("pack")), packLong: usd(m.pack.long, out("pack")), quiz, tools };
 }
 
 // ---------- costs by model, and the hybrid ----------
@@ -137,13 +136,14 @@ function withPrice(model, fn) { const saved = ASSUME.price; ASSUME.price = ASSUM
 export function costs(m, level = 0) {
   const by = Object.fromEntries(Object.keys(ASSUME.prices).map((model) => [model, withPrice(model, () => perUse(m, level))]));
   const pick = (f, key) => by[ASSUME.featureModel[f]][key];
-  return { by, hybrid: { tutor: pick("tutor", "tutor"), explain: pick("explain", "explain"), pack: pick("pack", "pack"), quiz: pick("quiz", "quiz") } };
+  return { by, hybrid: Object.fromEntries(Object.entries(ASSUME.featureModel).map(([f]) => [f, pick(f, f)])) };
 }
-const monthOf = (u, c) => gbp(u[0] * c.tutor + u[1] * c.explain + u[2] * c.pack + u[3] * c.quiz);
+/** A month's cost in pounds for a plan, using this share of every allowance. */
+export const monthOf = (plan, share, c) => gbp(AI_ALLOWANCES.reduce((n, a) => n + a[plan] * share * c[a.feature], 0));
 
-export function revenue(point) {
-  const R = ASSUME.revenue, net = (gross) => gross / (1 + R.vat) - (gross * (R.cardPct + R.billingPct) + R.cardFixed);
-  return { month: net(point.month), year: net(point.year) / 12 };
+export function revenue(plan) {
+  const R = ASSUME.revenue, gross = PLAN_PRICES[plan].month / 100;
+  return { gross, web: gross - (gross * (R.cardPct + R.billingPct) + R.cardFixed), store: gross * (1 - R.storePct) };
 }
 
 const money = (x) => `${x < 0 ? "–" : ""}£${Math.abs(x).toFixed(2)}`;
@@ -154,81 +154,51 @@ const short = (model) => model.replace("claude-", "").replace(/-(\d)-(\d)$/, " $
 export async function report() {
   const m = await measure(), T = costs(m, 0), H = costs(m, 1);
   const opus = "claude-opus-5-5", son = "claude-sonnet-5-5";
-  const allOpus = (c) => ({ tutor: c.by[opus].tutor, explain: c.by[opus].explain, pack: c.by[opus].pack, quiz: c.by[opus].quiz });
-  const cap = (name) => (name.startsWith("Pro") ? ASSUME.caps.pro : ASSUME.caps.free) / 100;
-  const rows = Object.entries(ASSUME.usage).map(([name, use]) => {
-    const typical = monthOf(use, T.hybrid), high = monthOf(use, H.hybrid);
-    return { name, use, typical, high, opusTypical: monthOf(use, allOpus(T)), capped: Math.min(high, cap(name)) };
-  });
-  const pro = rows.filter((r) => r.name.startsWith("Pro")), free = rows.filter((r) => r.name.startsWith("Free"));
-  const freeActive = rows.find((r) => r.name === "Free, active").typical;
+  const NAME = { plus: "Gradify Pro", pro: "Gradify Ultra" };
   const out = [];
   out.push(`# Gradify AI: estimated Anthropic cost per learner
 
-Generated by \`scripts/ai-cost-model.mjs\` on ${new Date().toISOString().slice(0, 10)}. **Estimates, not measurements of real use.** Input sizes are measured from Gradify's real prompts and lesson notes; reply lengths, usage, the exchange rate and fees are assumptions (listed at the end). Once Gradify AI is in use, \`ai-usage.html\` and \`scripts/ai-usage.mjs\` show the real cost per request: replace these assumptions with those figures.
+Generated by \`node scripts/ai-cost-model.mjs --write\` on ${new Date().toISOString().slice(0, 10)}. **Estimates, not measurements of real use: no request has been sent to Claude, because no API key is set.** Input sizes are measured from Gradify's real prompts and lesson notes. Reply and thinking lengths, conversation lengths, usage, the exchange rate (${ASSUME.gbpPerUsd} £/$) and fees are assumptions, listed at the end.
 
-**Modelled:** ${Object.entries(ASSUME.featureModel).map(([f, mo]) => `${f} on ${short(mo)}`).join(", ")}. Allowances a month: Free ${ASSUME.allowance.free.join(" / ")}, Pro ${ASSUME.allowance.pro.join(" / ")} (tutor / explanations / packs / quizzes). Fair-use caps: Free ${money(ASSUME.caps.free / 100)}, Pro ${money(ASSUME.caps.pro / 100)} a month. £${ASSUME.gbpPerUsd} per $.
+## Cost of one use
 
-## Cost of one use: Opus 5.5 against Sonnet 5.5
-
-Same prompts, same assumed reply lengths; Sonnet 5.5 costs half as much per token ($2 / $10 against $4 / $20 per million). Bold is the model each feature now uses.
-
-| Use | Opus 5.5 typical | Sonnet 5.5 typical | Opus 5.5 high | Sonnet 5.5 high |
-|---|---|---|---|---|
-${[["AI tutor conversation", "tutor", "tutor"], ["Explanation", "explain", "explain"], [`Study pack (${ASSUME.packChars.typical / 1000}k characters of notes)`, "pack", "pack"], ["AI-written quiz", "quiz", "quiz"]].map(([label, f, key]) => {
-  const b = (model, v) => (ASSUME.featureModel[f] === model ? `**${p(gbp(v))}**` : p(gbp(v)));
-  return `| ${label} | ${b(opus, T.by[opus][key])} | ${b(son, T.by[son][key])} | ${b(opus, H.by[opus][key])} | ${b(son, H.by[son][key])} |`;
-}).join("\n")}
-
-Moving packs and quizzes to Sonnet saves about ${p(gbp(T.by[opus].pack - T.by[son].pack))} a pack and ${p(gbp(T.by[opus].quiz - T.by[son].quiz))} a quiz. Keeping tutoring and explanations on Opus costs about ${p(gbp(T.by[opus].tutor - T.by[son].tutor))} more a conversation and ${p(gbp(T.by[opus].explain - T.by[son].explain))} more an explanation than Sonnet would.
-
-## Cost per learner per month (hybrid)
-
-| Learner | Tutor / explanations / packs / quizzes | Typical | High | High, after the fair-use cap | All on Opus (typical) |
-|---|---|---|---|---|---|
-${rows.map((r) => `| ${r.name} | ${r.use.join(" / ")} | ${money(r.typical)} | ${money(r.high)} | ${money(r.capped)} | ${money(r.opusTypical)} |`).join("\n")}
-
-With these allowances the worst case for one Pro learner is the high column for "every use"; the fair-use cap (${money(ASSUME.caps.pro / 100)}) ${pro.at(-1).high > ASSUME.caps.pro / 100 ? "takes effect only there" : "is never reached at these allowances, even with long replies: it is a backstop against abuse and estimate errors"}. A Free learner who uses everything costs at most ${money(free.at(-1).high)}, ${free.at(-1).high > ASSUME.caps.free / 100 ? "so Free's £1 cap can apply in the worst case" : "under Free's £1 cap"}.
-
-## Margin per Pro subscriber
-
-What a subscriber brings in a month after VAT (20%) and Stripe's fees, less their AI cost. The worst case uses the high cost of a learner who uses every Pro allowance, after the cap.
-`);
-  for (const [label, point] of Object.entries(ASSUME.pricePoints)) {
-    const rev = revenue(point);
-    out.push(`### ${label}
-
-Net income a month: ${money(rev.month)} on monthly billing, ${money(rev.year)} on yearly (${money(point.year)} ÷ 12; ${pct(point.month * 12 - point.year, point.month * 12)} off twelve monthly payments).
-
-| Pro learner | AI cost | Left from monthly | Left from yearly |
+| Use | Model | Typical | Long replies |
 |---|---|---|---|
-${pro.map((r) => `| ${r.name.replace("Pro, ", "")} (typical replies) | ${money(r.typical)} | ${money(rev.month - r.typical)} (${pct(rev.month - r.typical, rev.month)}) | ${money(rev.year - r.typical)} (${pct(rev.year - r.typical, rev.year)}) |`).join("\n")}
-| Worst case (every use, long replies, capped) | ${money(pro.at(-1).capped)} | ${money(rev.month - pro.at(-1).capped)} (${pct(rev.month - pro.at(-1).capped, rev.month)}) | ${money(rev.year - pro.at(-1).capped)} (${pct(rev.year - pro.at(-1).capped, rev.year)}) |
+${AI_ALLOWANCES.map((a) => `| ${a.one} | ${short(ASSUME.featureModel[a.feature])} | ${p(gbp(T.hybrid[a.feature]))} | ${p(gbp(H.hybrid[a.feature]))} |`).join("\n")}
 
-A typical Pro subscriber's margin on yearly billing covers about ${Math.floor((rev.year - pro.find((r) => r.name === "Pro, typical").typical) / freeActive)} active Free learners (${money(freeActive)} each).
-`);
-  }
-  out.push(`Not included: Supabase, hosting and email costs, refunds, chargebacks, and tax on profits.
+Tutor conversation by mode on Opus 5.5 (typical): ${Object.entries(T.by[opus].modes).map(([k, v]) => `${k} ${p(gbp(v))}`).join(", ")}. The same tutor use on Sonnet 5.5 would be ${p(gbp(T.by[son].tutor))} against ${p(gbp(T.by[opus].tutor))}.
 
-## Quality: what is and isn't known
+## A month, by plan
 
-The cost side is estimated from real prompts; the quality side can't be estimated from prompts and **has not been measured yet** (Gradify has no Anthropic key set, so no comparison could be run). What is known:
+| Plan | ${AI_ALLOWANCES.map((a) => a.feature).join(" / ")} | Learner | AI cost, typical replies | AI cost, long replies | Fair-use cap |
+|---|---|---|---|---|---|
+${["plus", "pro"].flatMap((plan) => Object.entries(ASSUME.usage).map(([name, share]) => `| ${NAME[plan]} | ${AI_ALLOWANCES.map((a) => a[plan]).join(" / ")} | ${name} | ${money(monthOf(plan, share, T.hybrid))} | ${money(monthOf(plan, share, H.hybrid))} | ${money(ASSUME.capsPence[plan] / 100)} |`)).join("\n")}
 
-- **Study packs are checked mechanically whichever model writes them.** Every card carries a quote from the learner's notes and is scored against them (\`groundingScore\`), structured output fixes the shape, and the deck shows how much of each card was found in the notes. A weaker pack shows up as fewer grounded cards, which can be measured.
-- **Tutoring and explanations are judged by people**, so they stay on Opus 5.5 until real conversations say otherwise.
-- **Before relying on Sonnet for packs and quizzes,** run \`node scripts/eval-notes.mjs --compare --long\` (with \`ANTHROPIC_API_KEY\` set): the same notes through both models, comparing valid output, grounded cards, cards and topics per pack, why/apply questions, real tokens and real cost. A run (three short sample notes and one lecture-length sample, through both models) costs about ${money(2 * gbp(T.by[opus].pack + T.by[son].pack))} at the typical estimates. If Sonnet's packs are clearly worse, switch back without a deploy: \`update public.ai_feature_models set model = 'claude-opus-5-5' where feature in ('pack', 'quiz');\`
+The cap is the most one learner can cost in a calendar month, in estimated spend. A learner who uses every allowance with typical replies stays under it; with long replies the cap stops them before the counts do.
+
+## What's left of the price
+
+| Plan | Price | Kept on the web | Kept in the apps | Left after a typical learner's AI (web / app) | Left after the cap (web / app) |
+|---|---|---|---|---|---|
+${["plus", "pro"].map((plan) => { const r = revenue(plan), t = monthOf(plan, ASSUME.usage.typical, T.hybrid), c = ASSUME.capsPence[plan] / 100; return `| ${NAME[plan]} | ${money(r.gross)} | ${money(r.web)} | ${money(r.store)} | ${money(r.web - t)} / ${money(r.store - t)} | ${money(r.web - c)} / ${money(r.store - c)} |`; }).join("\n")}
+
+Not included: recording-to-text (OpenAI, ${AI_LIMITS.plus.audioMinutes} and ${AI_LIMITS.pro.audioMinutes} minutes a month, billed outside the cap; at an assumed $0.006 a minute, not checked, up to ${money(gbp(AI_LIMITS.plus.audioMinutes * 0.006))} and ${money(gbp(AI_LIMITS.pro.audioMinutes * 0.006))}), Supabase, hosting, email, refunds, chargebacks and tax on profits.
+
+## What can make these wrong
+
+- **Thinking is billed as output.** It can't be turned off on these models, and its length on Gradify's prompts has not been measured. Short tutor turns are the most exposed.
+- **PDFs and photos** of notes are read by the model but aren't in the estimate the cap reserves before a request. The real cost is recorded afterwards, so one large upload can pass the cap once.
+- **Quality on the cheaper model** hasn't been compared. Run \`node scripts/eval-notes.mjs --compare --long\` with \`ANTHROPIC_API_KEY\` set.
 
 ## The measured inputs
 
-${m.lessons} lessons with published notes in law, maths, nursing, pharmacy, history, psychology and sociology; every third one (${m.sampled}) measured. Lesson notes sent to the tutor: median ${m.notesTokens.median.toLocaleString()} tokens, 90th percentile ${m.notesTokens.p90.toLocaleString()}.
+${m.lessons} lessons with published notes; every third one (${m.sampled}) measured. Lesson notes sent to the tutor: median ${m.notesTokens.median.toLocaleString()} tokens, 90th percentile ${m.notesTokens.p90.toLocaleString()}.
 
-| Mode | Instructions + notes (median tokens) | Message (median) | max_tokens |
+| Mode | Instructions + notes (median tokens) | Message (median) | max_tokens in the request |
 |---|---|---|---|
-${Object.entries(m.sizes).map(([k, v]) => `| ${k} | ${median(v.map((x) => x.system)).toLocaleString()} | ${median(v.map((x) => x.messages)).toLocaleString()} | ${v[0].max.toLocaleString()} |`).join("\n")}
+${Object.entries(m.sizes).map(([k, v]) => `| ${k} | ${median(v.map((x) => x.system)).toLocaleString()} | ${median(v.map((x) => x.messages)).toLocaleString()} | ${Math.max(v[0].max, MIN_OUTPUT_TOKENS).toLocaleString()} |`).join("\n")}
 
 Study pack prompt (instructions + notes): ${Object.entries(m.pack).map(([k, v]) => `${k} ${v.toLocaleString()} tokens`).join(", ")}; max_tokens 32,000.
-
-Tutor conversation by mode on Opus 5.5 (typical): ${Object.entries(T.by[opus].modes).map(([k, v]) => `${k} ${p(gbp(v))}`).join(", ")}.
 
 ## Assumptions
 
@@ -236,7 +206,7 @@ Tutor conversation by mode on Opus 5.5 (typical): ${Object.entries(T.by[opus].mo
 ${JSON.stringify({ ...ASSUME, price: undefined }, null, 2)}
 \`\`\`
 `);
-  return { md: out.join("\n"), m, T, H, rows };
+  return { md: out.join("\n"), m, T, H };
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {

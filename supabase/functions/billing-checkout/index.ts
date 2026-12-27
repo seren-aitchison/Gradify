@@ -40,8 +40,11 @@ Deno.serve(async (req) => {
     const { data: sub } = await admin.from("subscriptions").select("*").eq("user_id", user.id).maybeSingle();
     const plan = body.plan === "pro" ? "pro" : "plus";
     // already paying: change plan or billing in Stripe's portal (it switches between the plans' prices, with proration)
-    const { data: current } = await admin.rpc("plan_of", { uid: user.id });
-    if (current && current !== "free" && sub?.stripe_customer_id) {
+    // paid_plan, not plan_of: someone on the free reverse trial has nothing to manage and must be able to buy
+    // Until migration 20270101090000 has run, paid_plan doesn't exist: fall back, so nobody can be charged twice.
+    const paid = await admin.rpc("paid_plan", { uid: user.id });
+    const current = paid.error ? (await admin.rpc("plan_of", { uid: user.id })).data : paid.data;
+    if (current && sub?.stripe_customer_id) {
       const portal = await stripe(secret, "POST", "/billing_portal/sessions", { customer: sub.stripe_customer_id, return_url: returnUrl(SITE, back) });
       return json(req, { url: portal.url, alreadySubscribed: current });
     }

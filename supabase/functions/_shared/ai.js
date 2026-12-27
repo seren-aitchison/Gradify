@@ -3,7 +3,7 @@
 //
 // Every request:
 //   1. is claimed in the server-only usage ledger (public.ai_claim_for): AI on (or a tester), spending caps, rate
-//      limits, the learner's fair-use cap, conversation turns, and the Free or Ultra allowance, in one locked step;
+//      limits, the learner's fair-use cap, conversation turns, their paid plan, consent and allowance, in one locked step;
 //   2. may be answered from the response cache (explanations of a lesson's own notes, lesson links): no Claude call,
 //      no cost, and the use is given back;
 //   3. calls Claude, then settles the claim with the real model, token counts and cost (public.ai_settle_for).
@@ -25,6 +25,12 @@ export const CONVERSATION_MODES = ["roleplay", "socratic", "examiner", "chemistr
 
 const day = (iso) => (iso ? new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "long", timeZone: "Europe/London" }) : null);
 const plural = (f, n) => (LABEL[f] ? LABEL[f][n === 1 ? 0 : 1] : "uses");
+/** what each plan id is sold as ('plus' and 'pro' are older than the names) */
+export const PLAN_LABEL = { free: "Free", plus: "Gradify Pro", pro: "Gradify Ultra" };
+/** Room for the model's thinking, which counts towards max_tokens and can't be turned off on these models: a smaller
+ *  limit can be used up before any answer is written. Reply length is set by each prompt. */
+export const MIN_OUTPUT_TOKENS = 2000;
+export const outputCap = (n) => Math.max(n, MIN_OUTPUT_TOKENS);
 
 /** When the fair-use spend resets: the 1st of next month, 00:00 UTC. ai_user_month_spend_pence counts from
  * date_trunc('month', now()) in the database's time zone (UTC on Supabase), not from the learner's billing period. */
@@ -48,9 +54,12 @@ export function refusal(claim, mode, now = Date.now()) {
     // refused when this request's worst case doesn't fit what's left of the cap, so the learner may be just under it
     case "fair_use": return { status: 429, body: { ...base, error: `This request would go over this month's fair-use limit for Gradify AI. A shorter request may still fit.${on ? ` The limit resets on ${on}.` : ""}` } };
     case "conversation_long": return { status: 429, body: { ...base, error: "This conversation has reached its length limit. Start a new one to keep going." } };
+    case "plan_required": return { status: 403, body: { ...base, upgrade: true, error: "Gradify AI is part of Gradify Pro and Ultra. Everything you use on Free stays as it is." } };
+    case "consent_required": return { status: 403, body: { ...base, error: "Gradify AI needs your permission before it can use your material." } };
+    case "not_in_plan": return { status: 403, body: { ...base, upgrade: claim.plan === "plus", error: `That isn't part of ${PLAN_LABEL[claim.plan] ?? "your plan"}.` } };
     case "allowance": {
-      const n = claim.allowance ?? 0, free = claim.plan !== "pro";
-      return { status: 429, body: { ...base, upgrade: free, error: `You've used ${free ? "your" : "this month's"} ${n} ${free ? "free " : ""}${plural(feature, n)}${free ? " this month" : ""}.${on ? ` ${free ? "They" : "Your allowance"} reset${free ? "" : "s"} on ${on}.` : ""}${free ? " Gradify Ultra has many more." : ""}` } };
+      const n = claim.allowance ?? 0, more = claim.plan === "plus";
+      return { status: 429, body: { ...base, upgrade: more, error: `You've used this month's ${n} ${plural(feature, n)}.${on ? ` Your allowance resets on ${on}.` : ""}${more ? " Gradify Ultra has more." : ""}` } };
     }
     default: return { status: 503, body: { ...base, error: "Gradify AI isn't available right now." } };
   }
@@ -93,7 +102,7 @@ export const fail = (status, message, why = message) => { throw new Failure(stat
 export async function runAi(deps, job) {
   const claim = await deps.claim({ mode: job.mode, site: job.site ?? null, conversationId: job.conversationId ?? null, estInput: job.estInput ?? 0, maxOutput: job.maxOutput ?? 0 });
   if (!claim?.usage_id) return refusal(claim ?? { reason: "unavailable" }, job.mode);
-  const usage = { feature: FEATURE_OF[job.mode] ?? null, plan: claim.plan, used: claim.used, allowance: claim.allowance, resetsAt: claim.period_end ?? null, counted: claim.counted !== false };
+  const usage = { requestId: claim.usage_id, feature: FEATURE_OF[job.mode] ?? null, plan: claim.plan, used: claim.used, allowance: claim.allowance, resetsAt: claim.period_end ?? null, counted: claim.counted !== false };
   const giveBack = { ...usage, used: usage.counted ? usage.used - 1 : usage.used };
   let tokens = { model: null, input: 0, output: 0, cacheRead: 0, cacheWrite: 0 };
   const settle = (outcome, error) => deps.settle(claim.usage_id, { ...tokens, outcome, error: error ?? null }).catch((e) => console.error("ai settle", e?.message));

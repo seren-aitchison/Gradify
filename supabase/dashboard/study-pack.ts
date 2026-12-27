@@ -3,7 +3,7 @@
 // Don't edit this file by hand; edit those two and run: npm run sync
 import Anthropic from "npm:@anthropic-ai/sdk@0.133.0";
 import { createClient } from "npm:@supabase/supabase-js@2.117.0";
-import { runAi, ledger, estimateTokens, sha256, fail } from "../_shared/ai.js";
+import { runAi, ledger, estimateTokens, sha256, fail, PLAN_LABEL } from "../_shared/ai.js";
 
 // ---------- Shared pack logic ----------
 // Shared, dependency-free logic (plain JavaScript, so the browser can import it too) for the study-pack pipeline: the knowledge-pack schema sent
@@ -568,7 +568,7 @@ Use only what the fact and notes say. Front under 25 words, back under 40. Never
     const check = async (claim: { plan: string }) => {
       const { data } = await db.from("ai_plan_caps").select("pack_chars").eq("plan", claim.plan).maybeSingle();
       const limit = data?.pack_chars ?? 40_000;
-      if (text.length > limit) fail(413, `These notes are too long for one ${mode === "questions" ? "question set" : "study pack"} (${Math.round(text.length / 1000)}k characters; the ${claim.plan === "pro" ? "Ultra" : "Free"} limit is ${Math.round(limit / 1000)}k). Try one lecture at a time.`, "too_long");
+      if (text.length > limit) fail(413, `These notes are too long for one ${mode === "questions" ? "question set" : "study pack"} (${Math.round(text.length / 1000)}k characters; the ${PLAN_LABEL[claim.plan as keyof typeof PLAN_LABEL] ?? "plan"} limit is ${Math.round(limit / 1000)}k). Try one lecture at a time.`, "too_long");
     };
 
     if (mode === "questions") {

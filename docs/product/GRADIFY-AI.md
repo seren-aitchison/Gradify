@@ -42,10 +42,11 @@ Plan names, and the ids the code uses (**they differ; do not mix them up**):
 | Gradify Pro | £10 | `plus` | Yes, standard allowance |
 | Gradify Ultra | £15 | `pro` | Yes, higher allowance |
 
-### What changes from today
+### Built in Phase 0 (not yet merged, migrated or switched on)
 
-Today `pricing.html` promises Free "a taste of Gradify AI", Gradify Pro gets the same AI allowance as Free, and only
-Ultra gets more. `is_pro()` in the database means Ultra only.
+Free gets no AI, Pro gets an allowance, Ultra a larger one, enforced in the database
+(`20270101090000_ai_paid_only.sql`). The free 7-day reverse trial unlocks Pro's other features but not AI. Consent is
+asked before first use, and every answer can be rated or reported.
 
 ### Capabilities by plan
 
@@ -65,31 +66,26 @@ Ultra gets more. `is_pro()` in the database means Ultra only.
 **Never say "unlimited" about anything that calls a model.** Show the number. Every AI use has an allowance and a
 monthly fair-use cap.
 
-### Proposed monthly allowances
+### Monthly allowances (starting figures, changed by editing a row)
 
 | Use | Free | Pro | Ultra |
 |---|---|---|---|
-| Tutor conversations | 0 | 25 | 40 |
-| Explanations | 0 | 15 | 25 |
-| Study packs from your material | 0 | 3 | 5 |
-| AI-written quizzes | 0 | 5 | 8 |
-| Study tools | 0 | 10 | 20 |
-| Fair-use cap on model cost | £0 | £3.50 | £5.00 |
+| Tutor conversations | 0 | 25 | 60 |
+| Explanations | 0 | 15 | 40 |
+| Study packs from your material | 0 | 3 | 8 |
+| AI-written quizzes | 0 | 5 | 12 |
+| Study tools | 0 | 10 | 30 |
+| Recording-to-text, minutes | 0 | 120 | 300 |
+| Turns in one tutor conversation | 0 | 20 | 30 |
+| Characters of notes in one request | 0 | 80,000 | 120,000 |
+| Fair-use cap on model cost | £0 | £3.50 | £7.50 |
 
-Ultra's row is what is built now. These are starting figures, to be replaced by real usage.
+Ultra's figures are more than twice Pro's, so that it is clearly the bigger plan. Costs and margins are in
+`docs/AI-COSTS.md`: estimates from Gradify's real prompts, not measurements of use. Keeping £10 and £15 works on
+those estimates; app-store subscribers leave the least.
 
-Estimated model cost, from `docs/AI-COSTS.md` (dated 10 November 2026; not measured use, and study tools are not
-included in the estimate): a learner using all of Pro's tutor, explanation, pack and quiz numbers costs about £2.19 a
-month (£3.46 with long replies). The same for Ultra is about £3.54 (£5.00 at the cap).
-
-| | Pro £10 | Ultra £15 |
-|---|---|---|
-| Net from web (Stripe fees only; Gradify isn't VAT registered) | about £9.58 | about £14.47 |
-| Net from a UK app store (VAT taken by the store, 15% fee) | about £7.08 | about £10.63 |
-
-So app-store subscribers leave much less margin, and a 30% store fee would leave less again. `AI-COSTS.md` still
-models older prices and VAT: rerun `scripts/ai-cost-model.mjs` with these allowances, today's model prices and these
-prices before launch.
+Ultra does not yet have any capability Pro lacks, only more of everything. The way to add one is there
+(`not_in_plan`), and voice and research are the natural first.
 
 ## 3. Klar: the benchmark
 
@@ -209,6 +205,8 @@ Infrastructure         Supabase · Edge Functions · models · speech · revisio
 
 Rules:
 
+0. **One learner intelligence.** Every feature reads the same learner and adds to the same record:
+   `docs/architecture/LEARNER-INTELLIGENCE.md`.
 1. **One content system.** The tutor, lessons, exams and plans read the same courses. No AI-only copy of content.
 2. **One learner record.** Every AI feature reads it, and writes evidence back only from answers the learner gave.
 3. **One door to models.** Every call goes through `ai_claim_for` and `ai_settle_for` (`_shared/ai.js`): switch,
@@ -231,7 +229,7 @@ three device classes, tests and cost tracking.
 
 | Phase | Deliverable | Exit test |
 |---|---|---|
-| 0. Paid only | Free allowance 0; Pro allowance for `plus`; refusals offer the upgrade; pricing, app screens and billing tests updated; AI consent screen; report-an-answer button | A Free account is refused by every AI function; a Pro account succeeds and is counted |
+| 0. Paid only (**built**) | Free allowance 0; Pro allowance for `plus`; refusals offer the upgrade; pricing, app screens and tests updated; consent; answer reports; feature registry; learner-intelligence design | A Free account is refused by every AI function; a Pro account succeeds and is counted |
 | 0b. Switch on | Anthropic key and spend cap, model comparison, testers, then on sale | Real cost and quality measured on real material |
 | 1. Foundation | Course Brain, ingestion (including Word and audio), retrieval with citations, learner memory the learner can edit | A question about an uploaded lecture is answered with a citation that opens the right page |
 | 2. Learning | One tutor over Course Brain and lessons; packs, exams and guides from a whole course | The loop in section 1 works end to end |
@@ -246,6 +244,7 @@ so putting it behind Ultra is a product choice to confirm before it is published
 
 ## 8. What is true today
 
+- **Phase 0 is on a branch.** Until it's merged, migrated and deployed, the live site and database behave as before.
 - **Gradify AI is switched off for everyone.** There is no Anthropic key. Every AI request is refused (`docs/AI.md`).
 - **Gradify Ultra is not on sale.** `PRO_ON_SALE` is `false`.
 - Nothing in this document is promised to learners until it is built, switched on and tested. Public pages describe
@@ -266,7 +265,7 @@ so putting it behind Ultra is a product choice to confirm before it is published
 
 ## 10. Open decisions for the owner
 
-1. Pro's allowances (section 2), and whether to offer a trial.
+1. The allowances (section 2), and whether to offer a trial. A free AI taster is the obvious answer to Klar's free tier.
 2. The minimum age for Gradify AI.
 3. Whether the browser extension is Ultra only.
 4. Which speech and audio provider, once voice is costed.
