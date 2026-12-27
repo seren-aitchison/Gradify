@@ -35,9 +35,9 @@
    ]
   },
   "3.1.1.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u01-03",
      "coverage": "partial",
@@ -49,6 +49,16 @@
       "decomposition",
       "problem"
      ]
+    }
+   ],
+   "hash": "f96572e599d7bc01",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -89,9 +99,9 @@
    ]
   },
   "3.1.1.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u01-02",
      "coverage": "partial",
@@ -105,6 +115,16 @@
       "removing",
       "problem"
      ]
+    }
+   ],
+   "hash": "e26e6a13c3999bee",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -1129,9 +1149,9 @@
    ]
   },
   "3.2.2.m": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u02-02",
      "coverage": "partial",
@@ -1143,6 +1163,16 @@
       "variabl",
       "constant"
      ]
+    }
+   ],
+   "hash": "4fb6633ffc2d20ba",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u02-02",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -1450,9 +1480,9 @@
    ]
   },
   "3.2.3.g": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u02-05",
      "coverage": "partial",
@@ -1463,6 +1493,16 @@
       "division",
       "arithmetic"
      ]
+    }
+   ],
+   "hash": "afd43ce315ef79a9",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u02-05",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -1500,9 +1540,9 @@
    ]
   },
   "3.2.3.i": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u02-05",
      "coverage": "partial",
@@ -1514,6 +1554,16 @@
       "division",
       "arithmetic"
      ]
+    }
+   ],
+   "hash": "6f05c87073af9d9f",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u02-05",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -2482,9 +2532,9 @@
    ]
   },
   "3.2.10.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u02-13",
      "coverage": "partial",
@@ -2496,6 +2546,16 @@
       "parameter",
       "data"
      ]
+    }
+   ],
+   "hash": "4971da39644b3ad4",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u02-13",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -2516,9 +2576,9 @@
    ]
   },
   "3.2.10.f": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u02-13",
      "coverage": "partial",
@@ -2530,6 +2590,16 @@
       "return",
       "valu"
      ]
+    }
+   ],
+   "hash": "70650bb7225caa3b",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u02-13",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -3002,9 +3072,9 @@
    ]
   },
   "3.3.1.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-02",
      "coverage": "partial",
@@ -3015,6 +3085,16 @@
       "hexadecimal",
       "base"
      ]
+    }
+   ],
+   "hash": "a8af36c5a68a0ce5",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u06-02",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -3123,9 +3203,9 @@
    ]
   },
   "3.3.2.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-02",
      "coverage": "partial",
@@ -3137,6 +3217,16 @@
       "converting",
       "valu"
      ]
+    }
+   ],
+   "hash": "09e066abe4ee5ab3",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u06-02",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -3204,9 +3294,9 @@
    ]
   },
   "3.3.2.g": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-02",
      "coverage": "partial",
@@ -3218,6 +3308,16 @@
       "converting",
       "binary"
      ]
+    }
+   ],
+   "hash": "d05ebe81451f2646",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u06-02",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -3370,9 +3470,9 @@
    ]
   },
   "3.3.3.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-07",
      "coverage": "partial",
@@ -3383,6 +3483,16 @@
       "byte",
       "unit"
      ]
+    }
+   ],
+   "hash": "b5add1e7f5f906cb",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u06-07",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -3451,9 +3561,9 @@
    ]
   },
   "3.3.3.i": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-07",
      "coverage": "partial",
@@ -3465,6 +3575,16 @@
       "byt",
       "unit"
      ]
+    }
+   ],
+   "hash": "208cbc9b0ac4bbef",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u06-07",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -3500,9 +3620,9 @@
    ]
   },
   "3.3.3.k": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-07",
      "coverage": "partial",
@@ -3514,6 +3634,16 @@
       "kilobyt",
       "unit"
      ]
+    }
+   ],
+   "hash": "67ee1d4b6b642397",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u06-07",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -3669,9 +3799,9 @@
    ]
   },
   "3.3.4.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-04",
      "coverage": "partial",
@@ -3686,12 +3816,22 @@
       "binary"
      ]
     }
+   ],
+   "hash": "4377cff2a96f9343",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u06-04",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.3.4.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-04",
      "coverage": "partial",
@@ -3704,12 +3844,22 @@
       "binary"
      ]
     }
+   ],
+   "hash": "feee48c0985fee3f",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u06-04",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.3.4.f": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-04",
      "coverage": "partial",
@@ -3736,6 +3886,16 @@
       "power",
       "arithmetic"
      ]
+    }
+   ],
+   "hash": "90a3b565a5d4cab2",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u06-04",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -3774,9 +3934,9 @@
    ]
   },
   "3.3.5.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-08",
      "coverage": "partial",
@@ -3790,12 +3950,22 @@
       "bit"
      ]
     }
+   ],
+   "hash": "b9f5a68863b749bc",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u06-08",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.3.5.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-08",
      "coverage": "partial",
@@ -3806,6 +3976,16 @@
       "unicode",
       "character"
      ]
+    }
+   ],
+   "hash": "049410685a7d75a1",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u06-08",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -3849,9 +4029,9 @@
    ]
   },
   "3.3.5.g": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-08",
      "coverage": "partial",
@@ -3862,6 +4042,16 @@
       "ascii",
       "character"
      ]
+    }
+   ],
+   "hash": "ddc1309b1d44411c",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u06-08",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -4011,9 +4201,9 @@
    ]
   },
   "3.3.6.h": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-09",
      "coverage": "partial",
@@ -4026,6 +4216,16 @@
       "imag",
       "bit"
      ]
+    }
+   ],
+   "hash": "865f4cd3a1fe892f",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u06-09",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -4047,9 +4247,9 @@
    ]
   },
   "3.3.6.j": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-09",
      "coverage": "partial",
@@ -4060,6 +4260,16 @@
       "bitmap",
       "imag"
      ]
+    }
+   ],
+   "hash": "e6aa882a2a170e83",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u06-09",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -4229,9 +4439,9 @@
    ]
   },
   "3.3.7.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-11",
      "coverage": "partial",
@@ -4242,6 +4452,16 @@
       "sample",
       "sound"
      ]
+    }
+   ],
+   "hash": "4cc1cdf9c4c91f16",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u06-11",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -4297,9 +4517,9 @@
    ]
   },
   "3.3.7.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-11",
      "coverage": "partial",
@@ -4311,12 +4531,22 @@
       "sound"
      ]
     }
+   ],
+   "hash": "d2a4d76e2e604fc2",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u06-11",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.3.7.f": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-11",
      "coverage": "partial",
@@ -4328,6 +4558,16 @@
       "sound",
       "resolution"
      ]
+    }
+   ],
+   "hash": "4123b496a0896b65",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u06-11",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -4654,9 +4894,9 @@
    ]
   },
   "3.4.2.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u01-11",
      "coverage": "partial",
@@ -4670,12 +4910,22 @@
       "logic"
      ]
     }
+   ],
+   "hash": "ef7af604e3dc2d2a",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.4.2.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u01-11",
      "coverage": "partial",
@@ -4687,6 +4937,16 @@
       "boolean",
       "logic"
      ]
+    }
+   ],
+   "hash": "2d0980cc92d7ca25",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -4714,9 +4974,9 @@
    ]
   },
   "3.4.2.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u01-11",
      "coverage": "partial",
@@ -4729,6 +4989,16 @@
       "logic",
       "tabl"
      ]
+    }
+   ],
+   "hash": "22515e5f1c00ede8",
+   "by": "owner-confirmed 27 Dec 2026",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },

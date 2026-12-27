@@ -270,3 +270,9 @@ The History point list is coarse on purpose for now: six points, each standing f
 
 - Set `specVersion` in `kit/curriculum/maps/aqa-a-level-chemistry.json` (1.1) and `aqa-a-level-biology.json` (1.5) to the committed index's version. Every statement hash already matched, so no decision was altered. The Specification Mastery pages for those two now show their AI-confirmed links: Chemistry 91 of 91 points, Biology 47 full and 6 partial. They are labelled provisional ("ai-mapped"): none is verified by a person and none counts as coverage or alignment.
 - This follows the removal of the stale duplicate links, so the learner-visible A level Chemistry links are the right-level lessons.
+
+## GCSE Computer Science: 27 provisional partial links recorded (27 Dec 2026, owner decision)
+
+- The owner confirmed 27 of the 33 READY_PARTIAL rows (`docs/spec-review/aqa-gcse-computer-science-confirm-sheet.md`) and recorded them as AI-confirmed, partial links on the statement's current hash. They are provisional: not verified, not coverage. Each lesson stands for at most 3 statements.
+- Held out as proposals, because the statement wording isn't in the checkout and each risked pointing at the wrong lesson: 3.2.2.t, 3.2.2.u (naming and constants), 3.2.8.c, 3.2.8.g (string handling; the alternative is u02-11), 3.2.11.b (length validation), 3.3.6.p (image file size). Someone with the AQA text should check them against it.
+- Objectives are left empty: the lessons' objective numbers haven't been mapped to these statements.

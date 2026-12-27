@@ -28,7 +28,10 @@ test("GCSE Physics review queue: the 15 that meet the filter are tagged, none is
   assert.deepEqual(Object.keys(queue.queue).sort(), filtered);
   for (const [ref, v] of Object.entries(queue.queue)) {
     assert.ok(queue.tags[v.tag], ref);
-    assert.ok(!["ai-confirmed", "verified"].includes(store.links[ref].status), `${ref} must stay a proposal`);
+    const HELD = ["3.2.2.t", "3.2.2.u", "3.2.8.c", "3.2.8.g", "3.2.11.b", "3.3.6.p"], L = store.links[ref];
+    if (v.tag === "READY_PARTIAL" && !HELD.includes(ref)) {
+      assert.equal(L.status, "ai-confirmed", ref); assert.equal(L.lessons.length, 1); assert.equal(L.lessons[0].id, v.lesson); assert.equal(L.lessons[0].coverage, "partial");
+    } else assert.ok(!["ai-confirmed", "verified"].includes(L.status), `${ref} must stay a proposal`);
   }
   // the hard requirement: no proposal is GCSE-level, so none can be promoted without a GCSE lesson or a level check
   assert.ok(p.rows.every((r) => /^Year \d/.test(r.level || "")), "every proposed lesson carries a university-year level");
@@ -36,7 +39,7 @@ test("GCSE Physics review queue: the 15 that meet the filter are tagged, none is
   for (const [, v] of Object.entries(queue.queue).filter(([, v]) => v.lesson === "u46-08")) assert.ok(v.hub);
 });
 
-test("GCSE Computer Science review queue: all 62 level-matched proposals are tagged, the 3-statement cap holds, and nothing is a decided link", async () => {
+test("GCSE Computer Science review queue: all 62 level-matched proposals are tagged, the 3-statement cap holds, and only the 27 owner-confirmed rows are decided links (partial, AI-checked, never verified)", async () => {
   const queue = JSON.parse(readFileSync(new URL("../docs/spec-review/aqa-gcse-computer-science-queue.json", import.meta.url), "utf8"));
   const store = JSON.parse(readFileSync(new URL("../kit/curriculum/maps/aqa-gcse-computer-science.json", import.meta.url), "utf8"));
   const p = await packetFor("aqa-gcse-computer-science");
