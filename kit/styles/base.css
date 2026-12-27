@@ -1452,3 +1452,27 @@ html[data-native] nav.crumbs, html[data-native] .hub-main > .updated, html[data-
 }
 
 @media (max-width: 370px) { :root:not(#gl):not(#q) .sp-pane .sp-opt.sp-lv { padding: 10px 8px; } :root:not(#gl):not(#q) .sp-pane .sp-opt.sp-lv b { font-size: 13px; } }
+
+/* The four tabs in colour: rainbow titles and gradient tiles. Paint only, so nothing changes size or place.
+   The title stops are deep in light mode and bright in dark, so large text keeps its contrast. */
+:root { --title-rainbow: linear-gradient(90deg, #4641ff, #8c27ca 35%, #c0266e 68%, #b45309); }
+:root[data-theme="dark"] { --title-rainbow: linear-gradient(90deg, #8a87ff, #e46ae8 35%, #ff7a63 68%, #ffc002); }
+:root:not(#gl):not(#q) :is(.td-head h1, .pm #pm-h, .st-head h1, .me-head h1) { width: fit-content; max-width: 100%; background: var(--title-rainbow); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+:root:not(#gl):not(#q) .td-head h1 span { -webkit-text-fill-color: transparent; }
+
+:root:not(#gl):not(#q) :is(.st-quick span, .st-art, .st-peek i, .pm .pm-ic, .me-av, .hub .hub-row > svg) {
+  --kk: oklch(from var(--k, var(--ga-indigo)) max(l, .6) max(c, .18) h);
+  background: linear-gradient(165deg, color-mix(in oklch, var(--kk) 72%, white), var(--kk) 46%, color-mix(in oklch, var(--kk) 68%, #1a1240));
+  border-color: transparent; color: #fff; }
+:root:not(#gl):not(#q) :is(.st-quick span, .st-art, .st-peek i, .pm .pm-ic, .me-av) svg { color: #fff; }
+/* a row's mark has no box of its own: paint one around it, and take the same space back */
+:root:not(#gl):not(#q) .hub .hub-row > svg { box-sizing: content-box; width: 20px; height: 20px; padding: 6px; margin: -6px; border-radius: 9px; }
+/* a different colour for each neighbour */
+:root:not(#gl) :is(.st-quick a, .st-tile, .st-row, .pm-card, .hub-row, .me-badge, .st-peek i):nth-of-type(6n+2), :root:not(#gl) .me-grid > :nth-child(6n+2) { --k: var(--ga-pink); }
+:root:not(#gl) :is(.st-quick a, .st-tile, .st-row, .pm-card, .hub-row, .me-badge, .st-peek i):nth-of-type(6n+3), :root:not(#gl) .me-grid > :nth-child(6n+3) { --k: var(--ga-orange); }
+:root:not(#gl) :is(.st-quick a, .st-tile, .st-row, .pm-card, .hub-row, .me-badge, .st-peek i):nth-of-type(6n+4), :root:not(#gl) .me-grid > :nth-child(6n+4) { --k: var(--ga-teal); }
+:root:not(#gl) :is(.st-quick a, .st-tile, .st-row, .pm-card, .hub-row, .me-badge, .st-peek i):nth-of-type(6n+5), :root:not(#gl) .me-grid > :nth-child(6n+5) { --k: var(--ga-sky); }
+:root:not(#gl) :is(.st-quick a, .st-tile, .st-row, .pm-card, .hub-row, .me-badge, .st-peek i):nth-of-type(6n), :root:not(#gl) .me-grid > :nth-child(6n) { --k: var(--ga-violet); }
+/* a milestone not yet earned is only tinted, so it never looks won */
+:root:not(#gl):not(#q) .is-locked .me-mark { background: color-mix(in srgb, var(--k, var(--ga-indigo)) 14%, var(--bg-surface)); border-color: color-mix(in srgb, var(--k, var(--ga-indigo)) 40%, transparent); color: var(--ink-primary); }
+@media (forced-colors: active) { :root:not(#gl):not(#q) :is(.td-head h1, .td-head h1 span, .pm #pm-h, .st-head h1, .me-head h1) { background: none; -webkit-text-fill-color: currentColor; } }
