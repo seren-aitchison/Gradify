@@ -146,3 +146,44 @@ html.fp-logging .fp-ask, html.fp-logging .fp-tabs { display: none; }
 
 .fp-credit { margin: 18px 0 8px; color: #6f6f76; font-size: 11px; line-height: 1.5; }
 .fp-credit a { color: inherit; text-decoration: underline; }
+
+/* ---------- Home ("Today"): a light page of dark and white cards ---------- */
+html:root:root .fp.fp-tab-home.fp { --fg: #111; --mute: #6b6b68; --faint: #8a8a86; --ink-rgb: 17,17,17; --line: rgba(0,0,0,.1); --edge: rgba(0,0,0,.08); color-scheme: light; background: #f2f2f0; color: #111; border-color: rgba(0,0,0,.08); }
+.fp-tab-home::before { display: none; }
+.fp-tab-home .fp-top { justify-content: center; position: relative; }
+.fp-tab-home .fp-brand { position: absolute; right: 16px; color: #111; } .fp-tab-home .fp-brand b { border-color: #111; }
+.fp-word { font-size: 17px; font-weight: 500; letter-spacing: .18em; white-space: nowrap; } .fp-vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.fp-tab-home .fp-body { padding-bottom: 96px; gap: 14px; scrollbar-color: rgba(0,0,0,.2) transparent; }
+.fp-tab-home .fp-tabs { background: rgba(242,242,240,.96); border-top-color: rgba(0,0,0,.08); } .fp-tab-home .fp-tab { color: rgba(0,0,0,.45); } .fp-tab-home .fp-tab.on { color: #111; }
+.fp-tab-home .fp-note { color: #6b6b68; } .fp-tab-home .fp-link, .fp-tab-home .fp-linkbtn { color: #c4412e; }
+.fp-tab-home :focus-visible { outline-color: #111; }
+.fp-tab-home .fp-card { background: #fff; border-color: rgba(0,0,0,.08); color: #111; } .fp-tab-home .fp-accs, .fp-tab-home .fp-acc { border-color: rgba(0,0,0,.1); }
+.fp-tab-home .fp-tag { color: #6b6b68; } .fp-tab-home .fp-why, .fp-tab-home .fp-rl small { color: #6b6b68; } .fp-tab-home .fp-rl li { border-color: rgba(0,0,0,.08); }
+.fp-tab-home .fp-bar { background: rgba(0,0,0,.1); }
+.fh { display: grid; gap: 14px; }
+.fh-date { margin: 6px 0 -8px; font-size: 11px; letter-spacing: .2em; color: #6b6b68; font-weight: 600; }
+.fh-hi { margin: 0; font-size: 32px; font-weight: 600; letter-spacing: -.03em; }
+.fh-ask { display: flex; align-items: center; gap: 10px; height: 52px; padding: 0 16px; border-radius: 999px; background: #e7e7e4; } .fh-ask span { color: #111; }
+.fh-ask input { flex: 1; min-width: 0; height: 100%; border: 0; outline: 0; background: none; color: #111; font: 500 15.5px/1 var(--sans, inherit); } .fh-ask input::placeholder { color: #6b6b68; }
+.fh-chips { display: flex; gap: 8px; margin: 0; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+.fh-chips button { flex: none; height: 38px; padding: 0 14px; border-radius: 999px; border: 1px solid rgba(0,0,0,.12); background: #fff; color: #111; font: 500 13.5px var(--sans, inherit); cursor: pointer; }
+.fh-card { display: grid; gap: 10px; padding: 18px; border-radius: 22px; background: #fff; border: 1px solid rgba(0,0,0,.06); box-shadow: 0 6px 22px rgba(0,0,0,.05); }
+.fh-card.inv { --fg: #fff; color: #fff; background: #0d0f10; color: #fff; border: 0; box-shadow: none; }
+.fh-card h3 { margin: 0; font-size: 24px; font-weight: 600; letter-spacing: -.02em; } .fh-card p { margin: 0; }
+.fh-sm { font-size: 13px; line-height: 1.5; color: #77776f; } .inv .fh-sm, .inv p { color: rgba(255,255,255,.62); }
+.fh-k { font-size: 10.5px; letter-spacing: .18em; color: #77776f; font-weight: 600; } .inv .fh-k { color: rgba(255,255,255,.5); }
+.fh-dial { --p: 0; position: relative; flex: none; display: grid; place-content: center; text-align: center; width: 92px; height: 92px; border-radius: 50%; background: conic-gradient(#fff calc(var(--p) * 1%), rgba(255,255,255,.14) 0); }
+.fh-dial::before { content: ""; position: absolute; inset: 7px; border-radius: 50%; background: #0d0f10; } .fh-dial b, .fh-dial small { position: relative; }
+.fh-dial b { font-size: 25px; font-weight: 600; line-height: 1; } .fh-dial small { font-size: 10.5px; color: rgba(255,255,255,.6); }
+.fh-card.fh-goal { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 16px; background: linear-gradient(160deg, #1b3a3c, #0d0f10 70%); } .fh-goal .fh-more { grid-column: 1 / -1; }
+.fh-goal .fh-more { display: block; } .fh-more { border-radius: 14px; background: rgba(255,255,255,.07); } .fh-more summary { padding: 14px 16px; cursor: pointer; font-size: 14.5px; } .fh-more ul { margin: 0; padding: 0 16px 6px 34px; font-size: 13px; color: rgba(255,255,255,.7); } .fh-more p { padding: 4px 16px 14px; font-size: 12.5px; }
+.fh-work ol { list-style: none; margin: 4px 0 0; padding: 0; display: grid; } .fh-work li { display: grid; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.1); font-size: 15.5px; } .fh-work li small { color: rgba(255,255,255,.55); font-size: 13px; }
+.fh-go { display: flex; justify-content: space-between; align-items: center; height: 54px; padding: 0 18px; border: 0; border-radius: 14px; background: #fff; color: #111; font: 600 15.5px var(--sans, inherit); cursor: pointer; margin-top: 6px; }
+.fh-calrow { display: flex; justify-content: space-between; align-items: center; gap: 12px; } .fh-calrow b { display: block; font-size: 38px; font-weight: 500; letter-spacing: -.03em; line-height: 1.1; } .fh-calrow b.s { font-size: 24px; } .fh-calrow small { display: block; font-size: 13px; color: #77776f; margin-bottom: 8px; }
+.fh-cal .fh-dial { background: conic-gradient(#111 calc(var(--p) * 1%), rgba(0,0,0,.12) 0); } .fh-cal .fh-dial::before { background: #fff; }
+.fh-mac { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; font-size: 12px; color: #77776f; } .fh-mac .fp-bar { margin-top: 6px; } .fh-mac .fp-bar i { background: #111; }
+.fh-tabs { display: grid; grid-template-columns: 1fr 1fr; padding: 3px; border-radius: 10px; background: #ececea; } .fh-tabs button { height: 34px; border: 0; border-radius: 8px; background: none; font: 600 13.5px var(--sans, inherit); color: #77776f; cursor: pointer; } .fh-tabs button.on { background: #fff; color: #111; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+.fh-body { display: grid; grid-template-columns: minmax(0, 150px) 1fr; gap: 18px; align-items: center; }
+.fg { width: 100%; height: auto; } .fg-base { fill: #ecece8; stroke: #cfcfca; stroke-width: .6; } .fg-m path { fill: #f26a3d; stroke: #d9532a; stroke-width: .4; }
+.fh-sets { list-style: none; margin: 0; padding: 0; display: grid; } .fh-sets li { display: flex; justify-content: space-between; padding: 9px 0; border-bottom: 1px solid rgba(0,0,0,.07); font-size: 14px; } .fh-sets b { font-weight: 600; }
+@media (prefers-reduced-motion: no-preference) { .fh-go:active, .fh-chips button:active { transform: scale(.98); } }
