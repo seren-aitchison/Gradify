@@ -2253,13 +2253,21 @@ function mountLayersButton() {
   const b = document.createElement("button");
   b.type = "button"; b.className = "gl-btn"; b.setAttribute("aria-label", "Your Gradify layers"); b.setAttribute("aria-haspopup", "dialog"); b.setAttribute("aria-expanded", "false");
   // its own gradient ids: the header's mark is hidden on a phone, and a hidden gradient paints nothing
-  b.innerHTML = mark.outerHTML.replace(/id="([^"]+)"/g, 'id="gl-$1"').replace(/url\(#([^)]+)\)/g, "url(#gl-$1)");
+  // the mark is the button: its square is the button's own black, so only the G is drawn
+  b.innerHTML = mark.outerHTML.replace(/<rect[^>]*?(\/>|><\/rect>)/, "").replace(/id="([^"]+)"/g, 'id="gl-$1"').replace(/url\(#([^)]+)\)/g, "url(#gl-$1)");
   document.body.append(b);
   b.addEventListener("click", async () => {
     const [{ openLayers }, { faceOf }] = await Promise.all([import("./layers.js"), import("./cards-view.js"), loadViews()]);
     openLayers(b, async () => {
       const { x } = await spineData();
-      return { x, face: (id) => faceOf(id, x),
+      const { nodesOf, tracksOf } = await import("../learning/pathmap.js");
+      const quick = async () => {
+        const due = x.s.due?.length || 0, deck = tracksOf(x.s.topics, x.s.cards, x.s.docs)[0]?.id;
+        const at = deck ? nodesOf(x.s.topics, x.s.cards, deck).nodes.find((t) => t.state !== "done") : null;
+        return [...(due ? [{ label: `${Math.max(1, Math.round((due * 8) / 60))} min · ${due} ${due === 1 ? "card" : "cards"}`, href: "#/study" }] : []),
+          ...(at ? [{ label: `Resume · ${at.topic}`, href: "#/path" }] : [])];
+      };
+      return { x, quick, face: (id) => faceOf(id, x),
         add: async (id) => { const cur = x.learner.cards || {}; await saveLearner(store, { cards: { ...cur, added: [...new Set([...(cur.added || []), id])] } }); profile = await store.getProfile(); } };
     });
   });

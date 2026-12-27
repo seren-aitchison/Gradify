@@ -4,6 +4,7 @@
 import { roadDefs, car } from "../course/road.js";
 import { esc } from "../core/text.js";
 import { icon } from "../core/icons.js";
+import { haptic } from "../core/haptics.js";
 
 export const CHEST_XP = 15;
 export const CLUSTER = 2;
@@ -64,7 +65,7 @@ function sheet(s, onClaim) {
   d.innerHTML = `<button type="button" class="rd-x" data-x aria-label="Close">${icon("x")}</button><span class="rd-ic rd-${s.type}" aria-hidden="true">${icon(ICON[s.type])}</span><b>${esc(s.title)}</b><span class="rd-meta">${s.meta}</span>${main}`;
   document.body.append(d);
   const shut = () => { d.close(); d.remove(); };
-  d.addEventListener("click", (e) => { if (e.target === d || e.target.closest("[data-x], a")) shut(); else if (e.target.closest("[data-claim]")) { shut(); onClaim(s); } });
+  d.addEventListener("click", (e) => { if (e.target === d || e.target.closest("[data-x], a")) shut(); else if (e.target.closest("[data-claim]")) { shut(); haptic("saved"); onClaim(s); } });
   d.addEventListener("close", () => d.remove());
   addEventListener("hashchange", () => d.remove(), { once: true });
   d.showModal();
@@ -73,13 +74,15 @@ function sheet(s, onClaim) {
 /** draw the car, open a stop on tap, and drive on from where the car was last time */
 export function wireRoad(root, road, { docId, onClaim }) {
   roadDefs();
-  root.querySelector(".rd-stops").addEventListener("click", (e) => { const b = e.target.closest("[data-stop]"); if (b) sheet(road.stops[Number(b.dataset.stop)], onClaim); });
+  root.querySelector(".rd-stops").addEventListener("click", (e) => { const b = e.target.closest("[data-stop]"); if (b) { haptic("tap"); sheet(road.stops[Number(b.dataset.stop)], onClaim); } });
   const el = root.querySelector(".rd-car"), key = `gradify.road.${docId}`;
   let was = null;
   try { was = JSON.parse(localStorage.getItem(key)); localStorage.setItem(key, JSON.stringify(road.at)); } catch { /* this visit only */ }
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches || document.documentElement.dataset.aMotion === "reduce";
   const arrive = () => el.scrollIntoView({ block: "center", behavior: "instant" });
   if (still || !Number.isInteger(was) || was >= road.at) { if (road.at > 2) setTimeout(arrive, 0); return; }
+  // a stop cleared since last time: a knock as the car pulls away
+  haptic("start");
   const from = carAt(was), to = carAt(road.at);
   el.style.cssText = place(from);
   setTimeout(() => { arrive(); requestAnimationFrame(() => { el.classList.add("is-driving"); el.style.cssText = place(to); }); }, 250);

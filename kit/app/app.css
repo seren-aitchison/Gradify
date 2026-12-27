@@ -3207,44 +3207,59 @@ html.onb input, html.onb textarea { scroll-margin-bottom: 200px; }
 .cp-clock { position: fixed; z-index: 60; top: calc(10px + env(safe-area-inset-top, 0px)); left: 50%; translate: -50% 0; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--bg); color: var(--fg); font: 600 14px var(--mono); pointer-events: none; }
 @media (prefers-reduced-motion: reduce) { .rd-car.is-driving { transition: none; } .rd-stop.is-ready, .rd-stop.is-ready::after { animation: none; } .rd-stop.is-ready::after { display: none; } }
 
-/* ---------- "Your Gradify": the G beside the tab bar and the stack of layers it opens (kit/app/layers.js) ---------- */
+/* ---------- "Your Gradify": the G beside the tab bar and the stack of layers it opens (kit/app/layers.js) ----------
+   The button is the Gradify mark itself, a black square as tall as the tab bar with the same corners. */
 .gl-btn { display: none; }
-.gl-btn svg { width: 34px; height: 34px; }
-@media (max-width: 1099px) {
-  :root:not(#gl) body.app-body .tabbar { right: 74px; height: 58px; }
-  body > .gl-btn { display: grid; place-items: center; position: fixed; right: 8px; bottom: calc(8px + env(safe-area-inset-bottom, 0px)); z-index: 31; width: 58px; height: 58px; padding: 0; border-radius: 12px; border: 1px solid var(--line-strong); background: rgba(var(--surface-rgb), .94); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); cursor: pointer; }
-  :root:not(#gl) body.app-body .card-fab { display: none; }
-  :root:not(#gl) body.app-body .qd { right: 14px; bottom: calc(74px + env(safe-area-inset-bottom, 0px)); }
-  :root:is(.onb, .mm-typing) body > .gl-btn, :root:has(.study-session) body > .gl-btn, :root:has(.cstack) body > .gl-btn { display: none; }
-}
+body > .gl-btn svg, .gl-close svg { display: block; }
+body > .gl-btn svg { width: 100%; height: 100%; }
 dialog.gl { position: fixed; inset: 0; width: 100%; height: 100%; max-width: 100%; max-height: 100%; margin: 0; padding: 0; border: 0; background: transparent; color: var(--fg); overflow: hidden; }
 dialog.gl[open] { display: flex; flex-direction: column; }
 dialog.gl::backdrop { background: transparent; }
 .gl-blur { position: absolute; inset: 0; background: color-mix(in srgb, var(--bg) 62%, transparent); -webkit-backdrop-filter: blur(24px) saturate(1.5); backdrop-filter: blur(24px) saturate(1.5); }
 .gl-head { position: relative; display: grid; justify-items: center; gap: 8px; padding: calc(22px + env(safe-area-inset-top, 0px)) 16px 8px; pointer-events: none; }
 .gl-head h2 { margin: 0; font-size: 20px; letter-spacing: -.02em; }
-.gl-mark svg { width: 44px; height: 44px; }
-.gl-stack { position: relative; flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; display: flex; flex-direction: column; width: 100%; max-width: 460px; margin-inline: auto; padding: 8px 8px calc(80px + env(safe-area-inset-bottom, 0px)); }
-.gl-card { flex: none; margin-top: -14px; padding-bottom: 14px; border-radius: 20px; color: white; background: linear-gradient(160deg, color-mix(in oklch, var(--tile) 92%, black), color-mix(in oklch, var(--tile) 80%, black)); box-shadow: 0 -5px 16px color-mix(in srgb, black 22%, transparent), inset 0 1px 0 color-mix(in srgb, white 34%, transparent); }
-.gl-card:first-child { margin-top: auto; }
-.gl-card.is-front { padding-bottom: 18px; }
-.gl-top { display: grid; grid-template-columns: 62px 1fr 62px; align-items: center; gap: 8px; width: 100%; min-height: 56px; padding: 0 14px; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
-.gl-top b { font-size: 20px; font-weight: 800; letter-spacing: -.02em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.gl-card.is-front .gl-top { min-height: 68px; }
-.gl-card.is-front .gl-top b { font-size: 26px; }
-.gl-pill { justify-self: start; padding: 4px 10px; border-radius: 999px; background: color-mix(in srgb, white 90%, var(--tile)); color: color-mix(in srgb, black 88%, var(--tile)); font-size: 12px; font-weight: 700; white-space: nowrap; }
-.gl-ic { justify-self: end; display: grid; place-items: center; padding: 5px 9px; }
-.gl-ic svg { width: 16px; height: 16px; }
-.gl-body { display: grid; justify-items: center; gap: 10px; padding: 0 18px; text-align: center; }
+.gl-mark svg { width: 44px; height: 44px; border-radius: 12px; background: color-mix(in srgb, black 96%, white); }
+.gl-stack { position: relative; flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; display: flex; flex-direction: column; width: 100%; max-width: 460px; margin-inline: auto; padding: 16px 8px calc(78px + env(safe-area-inset-bottom, 0px)); }
+.gl-stack > :first-child { margin-top: auto; }
+/* porcelain in light, matte obsidian in dark: the layer's colour is a lit top edge, a faint glow and its badge */
+.gl-card { position: relative; flex: none; margin-top: -14px; padding-bottom: 14px; border-radius: 20px; color: var(--fg); background: var(--bg-surface); border: 1px solid var(--border-subtle); border-top: 2px solid var(--tile); box-shadow: 0 -6px 18px color-mix(in srgb, var(--tile) 16%, transparent), 0 -2px 10px color-mix(in srgb, black 10%, transparent); transition: transform .3s cubic-bezier(.2, 1.3, .35, 1); }
+.gl-card.is-front { padding-bottom: 18px; box-shadow: 0 -8px 34px color-mix(in srgb, var(--tile) 30%, transparent), 0 10px 30px color-mix(in srgb, black 16%, transparent); }
+.gl-card.is-peek { box-shadow: 0 -8px 30px color-mix(in srgb, var(--tile) 40%, transparent); }
+.gl-top { display: grid; grid-template-columns: 30px 1fr auto; align-items: center; gap: 12px; width: 100%; min-height: 50px; padding: 0 14px; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.gl-stack.can-scrub .gl-top { touch-action: none; }
+.gl-top b { font-size: 17px; font-weight: 800; letter-spacing: -.02em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.gl-card.is-front .gl-top { min-height: 60px; }
+.gl-card.is-front .gl-top b { font-size: 24px; }
+.gl-badge { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 9px; background: color-mix(in srgb, var(--tile) 18%, transparent); color: color-mix(in srgb, var(--tile) 60%, var(--fg)); }
+.gl-badge svg { width: 16px; height: 16px; }
+.gl-metric { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; color: color-mix(in srgb, var(--tile) 45%, var(--fg)); }
+.gl-deck { flex: none; position: relative; display: grid; gap: 3px; justify-items: stretch; padding: 8px 10px 20px; margin-bottom: 0; border: 1px solid var(--border-subtle); border-radius: 18px; background: var(--bg-surface); color: var(--mute); font: inherit; cursor: pointer; }
+.gl-deck i { display: block; height: 3px; border-radius: 2px; background: var(--tile); opacity: .75; }
+.gl-deck i:nth-child(odd) { margin-inline: 10px; }
+.gl-deck span { font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; padding-top: 3px; }
+.gl-body { display: grid; justify-items: center; gap: 10px; padding: 0 16px; text-align: center; }
 .gl-body[hidden] { display: none; }
 .gl-body p { margin: 0; }
-.gl-about { font-size: 14px; font-weight: 600; }
-.gl-next { width: 100%; padding: 10px 14px; border-radius: 14px; background: color-mix(in srgb, black 24%, transparent); font-size: 15px; font-weight: 700; }
+.gl-about { font-size: 14px; color: var(--mute); }
+.gl-next { width: 100%; padding: 10px 14px; border-radius: 14px; background: var(--bg-well); font-size: 15px; font-weight: 700; }
 .gl-next[hidden] { display: none; }
-.gl-go { min-height: 48px; min-width: 70%; padding: 0 22px; border: 0; border-radius: 999px; background: color-mix(in srgb, black 88%, var(--tile)); color: white; font: inherit; font-size: 16px; font-weight: 800; cursor: pointer; }
+.gl-chips { display: flex; flex-wrap: wrap; gap: 8px; width: 100%; }
+.gl-chip { flex: 1 1 130px; min-width: 0; min-height: 44px; padding: 6px 12px; border-radius: 12px; border: 1px solid color-mix(in srgb, var(--tile) 36%, transparent); background: color-mix(in srgb, var(--tile) 10%, transparent); color: var(--fg); font: inherit; font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; cursor: pointer; }
+.gl-go { width: 100%; min-height: 48px; padding: 0 22px; border: 0; border-radius: 14px; background: color-mix(in oklch, var(--tile) 78%, black); color: white; font: inherit; font-size: 16px; font-weight: 800; cursor: pointer; }
 .gl-note { font-size: 14px; font-weight: 700; padding: 8px 0; }
 .gl-error { margin: auto; text-align: center; }
-dialog.gl .gl-close { display: grid; place-items: center; position: absolute; right: 8px; bottom: calc(8px + env(safe-area-inset-bottom, 0px)); width: 58px; height: 58px; padding: 0; border-radius: 12px; border: 1px solid var(--line-strong); background: rgba(var(--surface-rgb), .96); cursor: pointer; }
+.gl-skel { flex: none; height: 50px; margin-top: -14px; border-radius: 20px; border: 1px solid var(--border-subtle); background: var(--bg-surface); }
+.gl-skel.is-front { height: 236px; }
+.gl-hero { position: fixed; z-index: 200; display: grid; justify-items: center; align-content: start; overflow: hidden; pointer-events: none; background: var(--bg-surface); border-top: 2px solid var(--tile); color: var(--fg); }
+.gl-hero b { padding-top: calc(22px + env(safe-area-inset-top, 0px)); font-size: 24px; letter-spacing: -.02em; }
+.gl-close { position: absolute; right: 8px; bottom: calc(8px + env(safe-area-inset-bottom, 0px)); width: 58px; height: 58px; padding: 0; border: 1px solid var(--line-strong); border-radius: 12px; background: color-mix(in srgb, black 96%, white); color: #f4f4fa; cursor: pointer; }
+.gl-close span { position: absolute; inset: 0; display: grid; place-items: center; transition: opacity .25s ease, transform .35s cubic-bezier(.2, 1.3, .35, 1); }
+.gl-close .gl-g svg { width: 100%; height: 100%; }
+.gl-close .gl-x { opacity: 0; transform: rotate(-90deg) scale(.5); }
+.gl-close .gl-x svg { width: 24px; height: 24px; }
+dialog.gl.is-open .gl-g { opacity: 0; transform: rotate(90deg) scale(.5); }
+dialog.gl.is-open .gl-x { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .gl-card, .gl-close span { transition: none; } }
 
 /* ---------- Liquid Glass utilities: one shared pass (the flashcard review, Life, tasks and the study screens use these) ----------
    .lg-page (or any .life-page) sets the tokens and a soft spectrum wash; a page's top-level .panel cards and anything marked
@@ -3423,8 +3438,12 @@ html[data-life-calm="1"] :is(.lg-glass, .lg-page .panel, .life-page .panel){-web
 
 /* ---------- the phone dock: the four tabs and quick tools side by side, nothing over the page's end ---------- */
 @media (max-width: 1099px) {
-  :root:not(#gl) body.app-body .tabbar { left: 8px; right: 60px; bottom: calc(8px + env(safe-area-inset-bottom, 0px)); min-height: 56px; padding: 4px; }
-  :root:not(#gl) body.app-body .qd { top: auto; right: 8px; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); transform: none; opacity: 1; pointer-events: auto; }
+  :root:not(#gl) body.app-body .tabbar { left: 8px; right: 74px; bottom: calc(8px + env(safe-area-inset-bottom, 0px)); box-sizing: border-box; height: 58px; min-height: 58px; padding: 4px; border-radius: 12px; }
+  :root:not(#gl) body.app-body .tabbar > a { min-width: 0; }
+  body > .gl-btn { display: block; position: fixed; right: 8px; bottom: calc(8px + env(safe-area-inset-bottom, 0px)); z-index: 31; box-sizing: border-box; width: 58px; height: 58px; padding: 0; overflow: hidden; border-radius: 12px; border: 1px solid var(--line-strong); background: color-mix(in srgb, black 96%, white); cursor: pointer; }
+  :root:not(#gl) body.app-body .card-fab { display: none; }
+  :root:is(.onb, .mm-typing) body > .gl-btn, :root:has(.study-session) body > .gl-btn, :root:has(.cstack) body > .gl-btn { display: none; }
+  :root:not(#gl) body.app-body .qd { top: auto; right: 14px; bottom: calc(74px + env(safe-area-inset-bottom, 0px)); transform: none; opacity: 1; pointer-events: auto; }
   :root:not(#gl) body.app-body .qd-b { width: 44px; height: 44px; border: 1px solid var(--border-hairline); background: color-mix(in srgb, var(--bg-surface) 90%, transparent); -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); }
   :root:not(#gl) body.app-body .qd .qd-p { top: auto; bottom: calc(100% + 10px); }
   :root body.app-body header.app-bar.bar.glass { padding-right: 12px; }

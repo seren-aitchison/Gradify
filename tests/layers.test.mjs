@@ -1,0 +1,21 @@
+// The figures on the edges of the layer cards, and the spring they move on (kit/app/layers.js).
+import test from "node:test";
+import assert from "node:assert/strict";
+import { metricOf, springEasing } from "../kit/app/layers.js";
+
+const x = (o = {}) => ({ s: { due: [], cards: [] }, ev: [], learner: {}, ...o });
+
+test("each card shows a figure from the learner's record, or none", () => {
+  assert.equal(metricOf("learn", x({ s: { due: [1, 2], cards: [1, 2] } })), "2 due");
+  assert.equal(metricOf("learn", x({ s: { due: [], cards: [1] } })), "All clear");
+  assert.equal(metricOf("wallet", x({ ev: [{}] })), "1 proof");
+  assert.equal(metricOf("life_admin", x({ learner: { admin: { tasks: [{}, { done: true }] } } })), "1 to do");
+  for (const id of ["learn", "wallet", "life_admin", "qualifications", "fitness", "career"]) assert.equal(metricOf(id, x()), null, id);
+});
+
+test("the spring starts at rest, overshoots and settles", () => {
+  const points = springEasing().slice(7, -1).split(", ").map(Number);
+  assert.equal(points[0], 0);
+  assert.equal(points.at(-1), 1);
+  assert.ok(Math.max(...points) > 1 && Math.max(...points) < 1.1);
+});
