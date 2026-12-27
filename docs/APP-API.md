@@ -61,7 +61,7 @@ Every successful reply carries the learner's position:
 | `signed_out` | 401 | no or expired token | refresh the session once, then ask the learner to sign in |
 | `ai_off` | 503 | Gradify AI isn't switched on (or not for this learner yet) | hide or disable AI features |
 | `plan_required` | 403 | not on a paid plan | show `error`; offer the plans (in the apps, through in-app purchase) |
-| `consent_required` | 403 | the learner hasn't agreed to the current AI terms | show them (words in `kit/data/ai-access.js`), call `grant_ai_consent(p_version)`, send the request again |
+| `consent_required` | 403 | the learner hasn't agreed to the current AI terms | show them (words in `kit/data/ai-access.js`), call `grant_ai_consent(p_version, p_age_band)` with `'13-17'` or `'18+'` (ask, with nothing preselected; under 13s can't use Gradify AI), send the request again |
 | `not_in_plan` | 403 | this plan doesn't have the feature | show `error`; if `upgrade`, offer Ultra |
 | `allowance` | 429 | this feature's monthly allowance is used | show `error`; if `upgrade`, offer Gradify Ultra |
 | `conversation_long` | 429 | the conversation reached its turn limit | offer to start a new conversation |

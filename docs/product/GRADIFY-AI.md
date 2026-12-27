@@ -145,7 +145,7 @@ Cautions on those ideas:
   listens live, not to a file, and may send audio to the browser's maker. It doesn't remove the server route.
 - **Explain-it-back costs transcription and a model call** each time.
 - **A parent or teacher summary shares a child's data** and needs its own consent design.
-- **Age:** a stated minimum age and an age question come before switch-on. Checking age properly is a bigger job.
+- **Age:** 13 and over, asked with consent (built). Checking age properly is a bigger job.
 
 ## 4. Devices
 
@@ -291,9 +291,11 @@ so putting it behind Ultra is a product choice to confirm before it is published
 
 ## 9. Safeguards before launch
 
-- **Under-18s.** Gradify serves GCSE and younger learners. Set a minimum age for Gradify AI, and age-appropriate
-  behaviour and reporting above it, before it is switched on. Check the model provider's rules for products used by
-  minors.
+- **Age (decided 27 December 2026).** Gradify AI is for people aged 13 and over, the UK age of consent for online
+  services. It's asked with consent, with nothing preselected, and the server enforces the answer. It is self-declared,
+  not verified. For 13 to 17: nothing optional is on by default and there is no profiling for other purposes. Still to
+  do before switch-on: under-18 answering behaviour and anti-cheating modes, checking the model provider's rules for
+  products used by minors, and a proper review against the ICO Children's Code.
 - **App stores.** Ask permission before sending a learner's data to a third-party AI, naming the provider, and give a
   way to report an AI answer. Check Apple's and Google's current rules at submission.
 - **Subjects with real-world risk.** Keep the existing per-subject rules: law is not legal advice; nursing and
@@ -304,6 +306,6 @@ so putting it behind Ultra is a product choice to confirm before it is published
 ## 10. Open decisions for the owner
 
 1. The allowances (section 2), and whether to offer a trial. A free AI taster is the obvious answer to Klar's free tier.
-2. The minimum age for Gradify AI.
+2. ~~The minimum age for Gradify AI.~~ 13.
 3. Whether the browser extension is Ultra only.
 4. Which speech and audio provider, once voice is costed.

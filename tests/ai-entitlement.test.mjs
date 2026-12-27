@@ -32,7 +32,7 @@ async function db() {
   const sub = (uid, { plan = "plus", status = "active", end = "now() + interval '20 days'" } = {}) => d.sql(`insert into public.subscriptions (user_id, status, plan, current_period_start, current_period_end)
     values ('${uid}', '${status}', ${plan ? `'${plan}'` : "null"}, now() - interval '10 days', ${end})
     on conflict (user_id) do update set status = excluded.status, plan = excluded.plan, current_period_end = excluded.current_period_end`);
-  const agree = (uid) => as(uid, "select public.grant_ai_consent(1) as ok");
+  const agree = (uid) => as(uid, "select public.grant_ai_consent(1, '18+') as ok");
   return { d, as, svc, claim, sub, agree, one: async (q) => Object.values((await d.sql(q))[0])[0], close: d.close };
 }
 
@@ -114,7 +114,10 @@ test("consent: asked before the first use, only the current wording counts, with
   const x = await db();
   await x.sub(A);
   assert.equal((await x.claim(A)).reason, "consent_required");
-  assert.equal((await x.as(A, "select public.grant_ai_consent(2) as ok"))[0].ok, false, "a version that isn't current");
+  assert.equal((await x.as(A, "select public.grant_ai_consent(2, '13-17') as ok"))[0].ok, false, "a version that isn't current");
+  assert.equal((await x.claim(A)).reason, "consent_required");
+  // 13 and over only: no answer, or any other, agrees to nothing
+  for (const age of ["null", "'under13'", "'12'", "''"]) assert.equal((await x.as(A, `select public.grant_ai_consent(1, ${age}) as ok`))[0].ok, false, age);
   assert.equal((await x.claim(A)).reason, "consent_required");
   assert.equal((await x.agree(A))[0].ok, true);
   assert.ok((await x.claim(A)).usage_id);
@@ -123,7 +126,7 @@ test("consent: asked before the first use, only the current wording counts, with
   await x.agree(A);
   await x.d.sql("update public.ai_settings set consent_version = 2");
   assert.equal((await x.claim(A)).reason, "consent_required", "the wording changed");
-  assert.equal((await x.as(A, "select public.grant_ai_consent(2) as ok"))[0].ok, true);
+  assert.equal((await x.as(A, "select public.grant_ai_consent(2, '13-17') as ok"))[0].ok, true);
   assert.ok((await x.claim(A)).usage_id);
   assert.equal((await x.as(B, "select * from public.ai_consents")).length, 0, "nobody else's history");
   const mine = (await x.as(A, "select public.my_ai_access() as a"))[0].a;

@@ -24,7 +24,9 @@ const rpc = async (store, fn, args) => {
 
 /** { plan, entitled, enabled, consented, consent_version } for the signed-in learner, or null */
 export const aiAccess = (store) => rpc(store, "my_ai_access");
-export const grantConsent = async (store) => (await rpc(store, "grant_ai_consent", { p_version: CONSENT_VERSION })) === true;
+/** The age question asked with consent: Gradify AI is for people aged 13 and over (the server refuses anything else). */
+export const AGE_BANDS = [["under13", "Under 13"], ["13-17", "13 to 17"], ["18+", "18 or over"]];
+export const grantConsent = async (store, ageBand) => (await rpc(store, "grant_ai_consent", { p_version: CONSENT_VERSION, p_age_band: ageBand })) === true;
 export const withdrawConsent = (store) => rpc(store, "withdraw_ai_consent");
 
 export const FEEDBACK_REASONS = [["incorrect", "It's wrong"], ["unsupported", "It says things my material doesn't"], ["unhelpful", "It didn't help"], ["unsafe", "It's harmful or inappropriate"], ["other", "Something else"]];

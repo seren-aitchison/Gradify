@@ -151,6 +151,7 @@ create table public.ai_consents (
   id bigint generated always as identity primary key,
   user_id uuid not null references auth.users (id) on delete cascade,
   version integer not null,
+  age_band text check (age_band in ('13-17', '18+')),   -- what the learner said when agreeing
   granted_at timestamptz not null default now(),
   withdrawn_at timestamptz
 );
@@ -167,14 +168,17 @@ $$;
 revoke all on function public.ai_has_consent(uuid) from public, anon, authenticated;
 grant execute on function public.ai_has_consent(uuid) to service_role;
 
--- agree to the wording shown (its version must be the current one, so an old page can't agree to new terms)
-create or replace function public.grant_ai_consent(p_version integer) returns boolean
+-- agree to the wording shown (its version must be the current one, so an old page can't agree to new terms). Gradify AI
+-- is for people aged 13 and over (the UK age of consent for online services): the learner says which band they're in, and
+-- no other answer is accepted. Under-18s get the same protections as everyone: nothing optional is on by default.
+create or replace function public.grant_ai_consent(p_version integer, p_age_band text) returns boolean
 language plpgsql volatile security definer set search_path = public as $$
 declare uid uuid := auth.uid();
 begin
   if uid is null or p_version is distinct from (select consent_version from public.ai_settings) then return false; end if;
+  if p_age_band is null or p_age_band not in ('13-17', '18+') then return false; end if;
   perform pg_advisory_xact_lock(hashtextextended(uid::text, 1));
-  if not public.ai_has_consent(uid) then insert into public.ai_consents (user_id, version) values (uid, p_version); end if;
+  if not public.ai_has_consent(uid) then insert into public.ai_consents (user_id, version, age_band) values (uid, p_version, p_age_band); end if;
   return true;
 end;
 $$;
@@ -194,10 +198,10 @@ language sql stable security definer set search_path = public as $$
     'consent_version', (select consent_version from public.ai_settings))
   where auth.uid() is not null;
 $$;
-revoke all on function public.grant_ai_consent(integer) from public, anon;
+revoke all on function public.grant_ai_consent(integer, text) from public, anon;
 revoke all on function public.withdraw_ai_consent() from public, anon;
 revoke all on function public.my_ai_access() from public, anon;
-grant execute on function public.grant_ai_consent(integer) to authenticated;
+grant execute on function public.grant_ai_consent(integer, text) to authenticated;
 grant execute on function public.withdraw_ai_consent() to authenticated;
 grant execute on function public.my_ai_access() to authenticated;
 
