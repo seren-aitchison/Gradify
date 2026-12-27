@@ -37,7 +37,12 @@ const SIZES = [["desktop", { viewport: { width: 1280, height: 860 } }], ["tablet
         await p.locator(`.lo-side a[data-route="${screen}"]`).click(); n = 1;
       } else {
         await p.locator(`.tabbar a[data-section="${section}"]`).click(); n = 1; await p.waitForTimeout(900);
-        if (!new URL(p.url()).hash.startsWith(`#/${screen}`)) { await p.locator(`.sec-screens a[data-route="${screen}"]`).click(); n = 2; }
+        if (!new URL(p.url()).hash.startsWith(`#/${screen}`)) {
+          // one top bar on a phone: a link on the tab's own page, or else the menu behind the mark
+          const link = p.locator(`#view a[href="#/${screen}"]`).filter({ visible: true }).first();
+          if (await link.count()) { await link.click(); n = 2; }
+          else { await p.locator(".lo-menu").click(); await p.locator(`.lo-side a[data-route="${screen}"]`).click(); n = 3; }
+        }
       }
       await p.waitForTimeout(1400);
       const at = new URL(p.url()).hash;

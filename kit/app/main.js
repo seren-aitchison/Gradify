@@ -1392,6 +1392,14 @@ routes.tools = async (arg, more, view) => { const r = await (await import("../to
 // ---------- Revision session ----------
 // Answering a card: first say how sure you are (that's evidence too: confident wrong answers point
 // to misconceptions), then see the answer and rate it.
+// a checkpoint's clock: counts down on screen and leaves with the screen; running out doesn't stop the test
+function countdown(secs) {
+  document.querySelector(".cp-clock")?.remove();
+  const el = Object.assign(document.createElement("aside"), { className: "cp-clock" }); el.setAttribute("aria-label", "Time left");
+  const end = Date.now() + secs * 1000, here = location.hash;
+  const tick = () => { if (location.hash !== here) { clearInterval(t); el.remove(); return; } const left = Math.max(0, Math.round((end - Date.now()) / 1000)); el.textContent = left ? `${Math.floor(left / 60)}:${String(left % 60).padStart(2, "0")}` : "Time"; };
+  const t = setInterval(tick, 1000); tick(); document.body.append(el);
+}
 const SURE_BUTTONS = [["sure", "I know it", "J"], ["unsure", "Not sure", "K"], ["guess", "No idea", "L"]];
 async function renderStudy(arg) {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
@@ -1401,11 +1409,13 @@ async function renderStudy(arg) {
   // #/study/kb:<rem id>|<mode>: cards from Gradify Notes (kit/notes/kb/view-study.js studyQueue)
   const kbSpec = arg?.startsWith("kb:") ? decodeURIComponent(arg.slice(3)) : null;
   // #/study/min:<n>: a micro-session, the due cards that fit in n minutes (2, 5, 10…), for when there's only a moment
+  // #/study/cp:<deck id>|<from>|<to>: a checkpoint on the Path road, a short mixed test over those topics
+  const cp = arg?.startsWith("cp:") ? decodeURIComponent(arg.slice(3)).split("|") : null;
   const minSpec = arg?.startsWith("min:") ? Math.max(1, Math.min(60, Number(arg.slice(4)) || 5)) : null;
   // #/study/card:<id>: just one card (Today's 10-second win, kit/intel/daily.js tenSecondWin)
   const oneCard = arg?.startsWith("card:") ? decodeURIComponent(arg.slice(5)) : null;
   if (minSpec || oneCard) arg = null;
-  const deckId = kbSpec ? null : topicKey ? topicKey.split("|")[0] : arg;
+  const deckId = kbSpec ? null : cp ? cp[0] : topicKey ? topicKey.split("|")[0] : arg;
   // Free: 5 flashcard sets in all (kit/data/limits.js), once Pro is on sale
   const { gate, lockedHtml } = await import("../data/limits.js");
   if (!(await gate("flashcards", deckId || (kbSpec ? "notes" : "due"), { store, pricing: PRICING }))) { view.innerHTML = lockedHtml("flashcards", { pricing: PRICING }); return; }
@@ -1413,6 +1423,10 @@ async function renderStudy(arg) {
   let queue, practice = false, topicName = null, kb = null;
   if (oneCard) {
     queue = all.filter((c) => String(c.id) === oneCard); practice = true;
+  } else if (cp) {
+    const topics = [...new Set(all.filter((c) => !c.suspended).map((c) => c.topic || "Cards"))].slice(Number(cp[1]), Number(cp[2]));
+    queue = all.filter((c) => !c.suspended && topics.includes(c.topic || "Cards")).sort(() => Math.random() - 0.5).slice(0, 10);
+    practice = true; topicName = "Checkpoint"; countdown(180);
   } else if (kbSpec) {
     kb = await (await import("../notes/kb/view-study.js")).studyQueue(kbSpec, all);
     ({ queue, practice } = kb); topicName = kb.label;
@@ -1431,7 +1445,7 @@ async function renderStudy(arg) {
   // builds on them, sure-but-wrong cards early, new cards capped, topics interleaved, fitted to the learner's minutes.
   // Practice and topic sessions keep their own order.
   let ordered = false;
-  if (!topicKey && !kb && !practice && queue.length > 1 && ACCESS.has("intelligence")) {
+  if (!topicKey && !kb && !cp && !practice && queue.length > 1 && ACCESS.has("intelligence")) {
     try {
       const reviews = await store.listReviews(400), concepts = learnerMemory({ cards: all, reviews, examDate: profile.exam_date || null });
       const edges = usable(weightedGraph({ noteEdges: dependencyGraph(all), concepts }));
@@ -1803,7 +1817,7 @@ async function renderToday() {
   const offerNow = firstRun ? null : todayOffer(X, M), sgNow = firstRun ? null : (() => { try { return todaySignals(X, M, { taken: Boolean(offerNow) }); } catch (e) { console.warn("Signals", e); return null; } })();
   const insightNow = !firstRun && compassTime() ? insightFor(X, reviews) : null;
   // one alert above the fold, in order of what can't wait; the others are a tap away in the drawer
-  const first = pickAlert(firstRun ? [] : [recoveryCardHtml(recoveryNow(X, reviews)), offerHtml(offerNow) || signalsHtml(sgNow), compassTime() ? compassCardHtml(X, reviews, insightNow) : "", sgNow?.oneThing ? oneThingHtml(M.prio?.items?.[0]) : ""]);
+  const first = pickAlert(firstRun ? [] : [recoveryCardHtml(recoveryNow(X, reviews)), offerHtml(offerNow) || signalsHtml(sgNow), sgNow?.oneThing ? oneThingHtml(M.prio?.items?.[0]) : ""]);
   // the Home Screen widget (kit/native/widget.js; does nothing outside the iPhone app): everything due, what's next, mastery
   const widgetTop = dueByTopic(s)[0];
   pushDue(s.due.length + courses.reduce((a, c) => a + (c.dueCards || 0) + (c.revisit || 0), 0), undefined,
@@ -1812,6 +1826,7 @@ async function renderToday() {
     ${todayHeadHtml(s, reviews)}
     ${resumeHtml(s)}
     ${first.alert}
+    ${weekFoldHtml(s, reviews, compassTime() ? compassCardHtml(X, reviews, insightNow) : "")}
     ${scheduleHtml(s, todayBlocks = ahead.filter((b) => b.day === today()))}
     <div class="ct-slot" data-pane="overview">${continueHtml(continueItems(contInputs(todayBlocks)).filter((x) => x.kind !== "plan"), { appPath: location.pathname })}</div>
     ${firstRun ? welcomeHtml(profile.display_name) : ""}
@@ -1834,6 +1849,7 @@ async function renderToday() {
     </div>
   </section>`;
   wireAccordion(view.querySelector(".td-drawer"), { scope: "today", key: "drawer" });
+  wireAccordion(view.querySelector(".td-weekfold"), { scope: "today", key: "week" });
   contextAskInto(view.querySelector("#ctx-ask"), asked).catch(() => {}); draftsInto(view.querySelector("#drafts-slot")).catch(() => {});
   pathsPanel?.stop(); pathsPanel = pathwaysPanel(view.querySelector("#paths-slot"), { here: lastLessonCtx(), store: async () => store });
   wireDailyLoop(view, apctx()); haptic("home");
@@ -1857,9 +1873,13 @@ function todayHeadHtml(s, reviews) {
   const mastered = s.topics.filter((t) => t.level === "mastered").length, total = s.cards.length;
   const metric = (href, label, num, fill) => `<a href="${href}">${ringHtml(fill)}<span class="td-num">${num}</span><small>${label}</small></a>`;
   return `<header class="td-head"><a class="td-score" href="#/progress" aria-label="Mastery ${Math.round(share * 100)}%. Open progress">${ringHtml(share)}<span class="td-num" aria-hidden="true">${Math.round(share * 100)}</span></a>
-      <h1>${fmtDate(now, { day: "numeric", month: "short" })} <span>${fmtDate(now, { weekday: "long" })}</span></h1></header>
-    ${weekHtml(weekDays(s.byDay, reviews))}
+      <h1>${fmtDate(now, { day: "numeric", month: "short" })} <span>${fmtDate(now, { weekday: "long" })}</span></h1><a class="td-icon" href="#/plan" aria-label="Smart Plan" title="Smart Plan">${icon("calendar")}</a></header>
     ${total ? `<div class="td-trio">${metric("#/study", "Cards due", s.due.length, 1 - s.due.length / total)}${metric("#/path", "Mastered", `${mastered} / ${s.topics.length}`, s.topics.length ? mastered / s.topics.length : 0)}${metric("#/progress", "Days of 14", active, active / 14)}</div>` : `<p class="sub lo-hello">Add your first notes to begin.</p>`}`;
+}
+// the week, shut until asked for: the days studied, and on Sunday evening the Compass
+function weekFoldHtml(s, reviews, compassCard) {
+  const days = weekDays(s.byDay, reviews), on = days.filter((d) => d.active).length;
+  return `<div class="td-weekfold"><details class="hub-folder" data-acc="week"><summary><span>This week</span><span class="td-num">${on} / 7 d</span></summary>${weekHtml(days)}${compassCard}</details></div>`;
 }
 // the topics with cards due, most first
 function dueByTopic(s) {

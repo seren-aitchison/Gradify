@@ -298,10 +298,12 @@ function wireWallet(view, ctx, { wk, q }) {
 // the days with learning past 10pm, for the Weather Report's pattern
 const lateDays = (acts = []) => new Set(acts.map((a) => new Date(Date.parse(a.at || a.created_at))).filter((d) => d.getHours() >= 22).map((d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`));
 const weatherOf = (x) => weatherPattern(x.learner.wellbeing || {}, { late: lateDays(x.s.acts) });
+const DAY_MS = 864e5;
 /** Today, Sunday evening: the Compass in one line (the wallet has it all week). */
 export function compassCardHtml(x, reviews, insight = null) {
   const c = compass(weekReview({ ev: x.ev, reviews }), { memory: x.learner.compass || [], weather: weatherOf(x), insight });
   if (!c) return "";
-  return `<aside class="daily compass-card"><span class="ten-win-ico" aria-hidden="true">${icon("compass") || icon("sparkles")}</span><div><b>This week</b><span class="small">${esc(c.line)}</span>${insightAskHtml(c)}</div>${link("Open your wallet", "#/wallet")}</aside>`;
+  const n = reviews.filter((r) => Date.now() - Date.parse(r.reviewed_at) < 7 * DAY_MS).length;
+  return `<div class="daily compass-card"><div><span class="td-num">${n} ${n === 1 ? "answer" : "answers"}</span>${insightAskHtml(c)}</div>${link("Wallet", "#/wallet")}</div>`;
 }
 export const CARD_IDS = CARDS.map((c) => c.id);

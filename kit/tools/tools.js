@@ -114,7 +114,7 @@ async function hub(view, ctx) {
     return `<a class="st-tile" href="${t.href}" data-find><span class="st-art" aria-hidden="true">${icon(t.icon)}</span><span class="st-front"><b>${esc(t.name)}</b><span class="st-line">${esc(t.line)}</span>${counts[t.id] || left ? `<span class="st-count">${esc(counts[t.id] || left)}</span>` : ""}</span></a>`;
   };
   view.innerHTML = `<div class="tl tl-hub">
-    <header class="st-head"><h1>Studio</h1></header>
+    <header class="st-head"><h1>Studio</h1><nav aria-label="Your things"><a class="td-icon" href="#/notes" aria-label="Notes" title="Notes">${icon("feather")}</a><a class="td-icon" href="#/library" aria-label="Your library" title="Your library">${icon("book")}</a></nav></header>
     <div class="st-search"><span aria-hidden="true">${icon("search")}</span><input type="search" aria-label="Find a tool or deck" placeholder="Find a tool or deck" autocomplete="off" value="${esc(typed)}"><kbd aria-hidden="true">${isMac() ? "⌘K" : "Ctrl K"}</kbd></div>
     <nav class="st-quick" aria-label="Quick tools">${QUICK.map(([ic, label, href]) => `<a href="${href}"><span aria-hidden="true">${icon(ic)}</span>${label}</a>`).join("")}</nav>
     <div class="chipbar" role="group" aria-label="Show">${[["all", "All"], ...GROUPS, ["mine", "My work"]].map(([k, label]) => `<button type="button" data-show="${k}" aria-pressed="${k === shownGroup}">${label}</button>`).join("")}</div>

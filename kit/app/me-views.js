@@ -8,7 +8,7 @@ import { wireAccordion } from "../ui/disclosure.js";
 import { recentDays, dotStripHtml } from "./today-focus.js";
 import { dayKey } from "../learning/insights.js";
 
-const row = (href, label, sub, ic) => `<a class="hub-row" href="${href}">${icon(ic)}<span><b>${label}</b><small>${sub}</small></span></a>`;
+const row = (href, label, ic, meta = "") => `<a class="hub-row" href="${href}">${icon(ic)}<span><b>${label}</b></span>${meta ? `<em class="hub-meta">${meta}</em>` : ""}</a>`;
 const folder = (id, title, body) => `<details class="hub-folder" data-acc="${id}"><summary>${title}</summary><div class="hub-rows">${body}</div></details>`;
 
 // badges shown before "Show all": three rows on a phone, two on a wider screen
@@ -63,7 +63,7 @@ export async function renderMe(view, ctx) {
   const off = [!CAREER_LIVE && "Career card", !EMPLOYER_FLOW_LIVE && "Sharing skills with employers"].filter(Boolean);
   view.innerHTML = `<section class="sup hub lg-page" aria-labelledby="me-h">
     <header class="me-head"><span class="me-av" aria-hidden="true">${name ? esc(name[0].toUpperCase()) : icon("people")}</span><div><h1 id="me-h">${esc(name || "Your progress")}</h1><a href="#/id">Gradify ID<span aria-hidden="true"> ›</span></a></div></header>
-    <dl class="hub-stats"><div><dt>Mastery</dt><dd>${n ? `${share}%` : "–"}<small>${n ? `of ${n} ${n === 1 ? "card" : "cards"}` : "no cards yet"}</small></dd></div><div><dt>Topics</dt><dd>${mastered} / ${topics.length}<small>mastered</small></dd></div><div><dt>Answers</dt><dd>${reviews.length}<small>${week} this week</small></dd></div></dl>
+    <dl class="hub-stats"><div><dt>Mastery</dt><dd>${n ? `${share}%` : "–"}<small>${n} ${n === 1 ? "card" : "cards"}</small></dd></div><div><dt>Topics</dt><dd>${mastered} / ${topics.length}<small>mastered</small></dd></div><div><dt>Answers</dt><dd>${reviews.length}<small>${week} / wk</small></dd></div></dl>
     <section class="me-mile" aria-labelledby="me-mile-h">
       ${list.length ? `<header><div><h2 id="me-mile-h">Milestones</h2><p>${earned} of ${list.length} earned</p></div><div class="me-seg" role="group" aria-label="Show milestones"><button type="button" data-show="earned" aria-pressed="false">Earned</button><button type="button" data-show="all" aria-pressed="true">All</button></div></header>
       <ul class="me-grid"></ul>
@@ -71,11 +71,11 @@ export async function renderMe(view, ctx) {
       <button type="button" class="me-more" hidden></button>` : `<header><div><h2 id="me-mile-h">Last 14 days</h2></div></header>`}
       ${dotStripHtml(recentDays(byDay, reviews))}
     </section>
-    <div class="hub-rows">${row("#/progress", "Progress", "Your year and every topic", "trend")}${row("#/wallet", "Evidence wallet", "What you've earned, to check or share", "lock")}${row("#/account", "Settings", "Sign in, sync, plan and data", "cog")}</div>
-    ${folder("proof", "Evidence &amp; exports", row("#/qualifications", "Qualifications", "Your record, in one place", "cap") + row("#/bring", "Bring a credential", "Add one you already hold", "upload") + row("#/pass", "Offline pass", "Show a signed credential with no internet", "shield") + row("#/grades", "Grade tracker", "Current against goal", "star"))}
-    ${folder("more", "Insights and history", row("#/insights", "Insights", "XP and plan blocks over time", "trend") + row("#/rank", "Rank and skills", "With the breakdown", "trophy") + row("#/history", "History", "Where you've been", "clock") + row("#/life", "Gradify Life", "Tasks, focus and the rest of your week", "sparkles"))}
-    ${folder("account", "Account &amp; sync", `<button type="button" class="hub-row" data-reading>${icon("book")}<span><b>Display and reading</b><small>Theme, text and motion</small></span></button>` + row("#/prefs", "Study preferences", "How much, and which days", "clock") + row("/privacy.html", "Privacy", "What Gradify keeps, and your choices", "shield") + row("/terms.html", "Terms", "The terms of use", "checklist"))}
-    ${off.length ? folder("soon", "Not switched on yet", off.map((x) => `<p class="hub-off"><b>${esc(x)}</b><small>Built, but not available. There's nothing to open yet.</small></p>`).join("")) : ""}
+    <div class="hub-rows">${row("#/progress", "Progress", "trend", n ? `${share}%` : "")}${row("#/wallet", "Evidence wallet", "lock")}${row("#/account", "Settings", "cog")}</div>
+    ${folder("proof", "Evidence &amp; exports", row("#/qualifications", "Qualifications", "cap") + row("#/bring", "Bring a credential", "upload") + row("#/pass", "Offline pass", "shield") + row("#/grades", "Grade tracker", "star"))}
+    ${folder("more", "Insights and history", row("#/insights", "Insights", "trend") + row("#/rank", "Rank and skills", "trophy") + row("#/history", "History", "clock") + row("#/life", "Gradify Life", "sparkles"))}
+    ${folder("account", "Account &amp; sync", `<button type="button" class="hub-row" data-reading>${icon("book")}<span><b>Display</b></span></button>` + row("#/prefs", "Study preferences", "clock") + row("/privacy.html", "Privacy", "shield") + row("/terms.html", "Terms", "checklist"))}
+    ${off.length ? folder("soon", "Not switched on yet", off.map((x) => `<p class="hub-off"><b>${esc(x)}</b><small>Off</small></p>`).join("")) : ""}
   </section>`;
   // the reading panel's own button is out of the phone's top bar; this is the way to it there
   view.querySelector("[data-reading]")?.addEventListener("click", (e) => { e.stopPropagation(); document.querySelector(".access-btn")?.click(); });
