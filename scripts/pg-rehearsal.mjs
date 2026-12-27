@@ -46,7 +46,7 @@ export async function snapshot(c) {
   };
   for (const t of tables) {
     snap.counts[t] = Number((await q(`select count(*)::int as n from public.${t}`))[0].n);
-    snap.rows[t] = (await q(`select coalesce(json_agg(t), '[]'::json) as rows from public.${t} t`))[0].rows;
+    snap.rows[t] = (await q(`select coalesce(json_agg(_row.*), '[]'::json) as rows from public.${t} _row`))[0].rows;   // _row.*: a column named like the alias would replace the whole row
   }
   return snap;
 }
