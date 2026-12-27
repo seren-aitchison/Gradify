@@ -29,4 +29,4 @@ Once both are on, the normal Gradify AI controls apply (`_shared/ai.js`): the ow
 The client reads a 404 as "not available yet" and `feature_off` as "isn't switched on yet", and a sign-out as a sign-in prompt. Nothing else on Gradify is affected.
 
 ## Owner decision
-`tests/secrets.test.mjs` lists the functions allowed the service role. `photo-mark` was added to that list for the usage ledger only, like the other AI functions. That list says additions need the owner's approval, so please confirm.
+`tests/secrets.test.mjs` lists the functions allowed the service role. `photo-mark` is on that list for the usage ledger only, like the other AI functions. The owner approved this on 27 Dec 2026.

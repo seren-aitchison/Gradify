@@ -49,8 +49,8 @@ const SERVICE_ROLE_ALLOWED = new Set(["supabase/functions/billing-webhook/index.
 // issue-credential and skill-check sign and store credentials, which learners must never be able to write themselves
 // (the credentials table has no learner write policy); skill-check also reads the evidence queue for reviewers.
 // Both were approved by the owner on 9 Dec 2026.
-// photo-mark is an AI function like study-pack: it uses the service role only for the usage ledger. NOT YET APPROVED by the
-// owner for this list (added in the photo-marking change); the owner should confirm it when reviewing that change.
+// photo-mark is an AI function like study-pack: it uses the service role only for the usage ledger. Approved by the owner
+// on 27 Dec 2026.
 
 test("server functions act as the signed-in learner, never with the service role (billing writes excepted)", async () => {
   for (const f of files.filter((x) => x.startsWith("supabase/functions/") && /\.(ts|js)$/.test(x))) {
