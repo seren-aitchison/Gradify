@@ -12,6 +12,7 @@
 // every point against the current version. Non-exam assessment is marked by the school, which a lesson can only prepare for.
 // Nothing is flagged and no option is offered.
 // Which lessons teach a point comes only from the mapping store, through the generated LINKS (scripts/curriculum/spec-view.mjs).
+// Wording check (27 Dec 2026, AI-assisted, not a person's verification): section numbers and headings compared with AQA's published subject-content pages, and each summary's distinctive terms looked up in them; claims the pages don't make were reworded. Not a sentence-by-sentence reading. `verified` stays null.
 import { LINKS } from "./aqa-a-level-design-and-technology-product-design-7552.links.js";
 const P = (id, title, text) => {
   const L = LINKS[id] || { lessons: [], partial: [], evidence: null, state: "unchecked", statements: null };
@@ -33,7 +34,7 @@ export default {
   topics: [
     { id: "technical", title: "Technical principles", groups: [
       { id: "3.1.1", title: "Materials and their applications", points: [
-        P("3.1.1", "Materials and their applications", "The materials designers use, such as papers, timber, metals, polymers and textiles, and what each is used for."),
+        P("3.1.1", "Materials and their applications", "Choosing materials for a wide range of applications and justifying why a material or combination suits a product's function, aesthetics and working characteristics."),
       ] },
       { id: "3.1.2", title: "Performance characteristics of materials", points: [
         P("3.1.2", "Performance characteristics of materials", "How the properties of materials, such as strength, hardness and stiffness, decide which one suits a product."),
@@ -82,7 +83,7 @@ export default {
         P("3.2.2", "Design theory", "Design theory: the ideas and methods designers draw on, and the work of influential designers."),
       ] },
       { id: "3.2.3", title: "How technology and cultural changes can impact on the work of", points: [
-        P("3.2.3", "Technology, culture and the work of designers", "How changes in technology and culture affect what designers do and what people want."),
+        P("3.2.3", "How technology and cultural changes can impact on the work of designers", "How changes in technology and culture affect what designers do and what people want."),
         P("3.2.3.4", "Product life cycle", "The stages a product goes through from raw material to disposal, and how designers can reduce its impact."),
       ] },
       { id: "3.2.4", title: "Design processes", points: [

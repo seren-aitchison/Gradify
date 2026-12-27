@@ -10,6 +10,7 @@
 // point is hidden. Add the flags when someone has checked the specification.
 // Which lessons teach a point comes only from the mapping store (kit/curriculum/maps/aqa-a-level-biology.json), through the generated
 // LINKS (scripts/curriculum/spec-view.mjs). A point with no lessons is reported as "not yet covered by Gradify".
+// Wording check (27 Dec 2026, AI-assisted, not a person's verification): section numbers and headings compared with AQA's published subject-content pages, and each summary's distinctive terms looked up in them; claims the pages don't make were reworded. Not a sentence-by-sentence reading. `verified` stays null.
 import { LINKS } from "./aqa-a-level-biology-7402.links.js";
 const P = (id, title, text, { sep = false } = {}) => {
   const L = LINKS[id] || { lessons: [], partial: [], evidence: null, state: "unchecked", statements: null };
@@ -47,7 +48,7 @@ export default {
       ] },
       { id: "3.1.5", title: "Nucleic acids are important information-carrying molecules", points: [
         P("3.1.5.1", "Structure of DNA and RNA", "Describe the structure of DNA, RNA and ATP-related nucleotides and how DNA and RNA differ."),
-        P("3.1.5.2", "DNA replication", "Explain semi-conservative DNA replication and the evidence from Meselson and Stahl."),
+        P("3.1.5.2", "DNA replication", "Explain semi-conservative DNA replication and why it ensures genetic continuity between generations of cells."),
       ] },
       { id: "3.1.6", title: "ATP", points: [
         P("3.1.6", "ATP", "Describe the structure of ATP, how it is made and broken down, and why it is a useful energy source in cells."),
@@ -129,16 +130,16 @@ export default {
     ] },
     { id: "3.6", title: "Organisms respond to changes in their internal and external environments", groups: [
       { id: "3.6.1", title: "Stimuli, both internal and external, are detected and lead to a response", points: [
-        P("3.6.1.1", "Survival and response", "Describe how organisms respond to stimuli, including taxes, kineses and tropisms, and how plant growth substances act."),
+        P("3.6.1.1", "Survival and response", "Describe how organisms respond to stimuli, including plant growth factors, taxes and kineses."),
         P("3.6.1.2", "Receptors", "Describe how receptors work, including the Pacinian corpuscle and the rods and cones of the eye."),
         P("3.6.1.3", "Control of heart rate", "Describe how the heart rate is controlled by the nervous system and by chemical changes."),
       ] },
       { id: "3.6.2", title: "Nervous coordination", points: [
         P("3.6.2.1", "Nerve impulses", "Describe the structure of a neurone, the resting potential, action potentials and how impulses are conducted."),
-        P("3.6.2.2", "Synaptic transmission", "Describe how synapses transmit impulses, excitatory and inhibitory effects, and how drugs affect synapses."),
+        P("3.6.2.2", "Synaptic transmission", "Describe how synapses transmit impulses, summation and inhibition at synapses, and how drugs affect synapses."),
       ] },
       { id: "3.6.3", title: "Skeletal muscles are stimulated to contract by nerves and act as effectors", points: [
-        P("3.6.3", "Skeletal muscles are stimulated to contract by nerves and act as effectors", "Describe the structure of skeletal muscle, the sliding filament theory and the roles of ATP and phosphocreatine."),
+        P("3.6.3", "Skeletal muscles are stimulated to contract by nerves and act as effectors", "Describe the structure of skeletal muscle and the roles of actin, myosin, calcium ions, ATP and phosphocreatine in contraction."),
       ] },
       { id: "3.6.4", title: "Homeostasis is the maintenance of a stable internal environment", points: [
         P("3.6.4.1", "Principles of homeostasis and negative feedback", "Describe homeostasis, negative feedback, and why control of internal conditions matters."),
@@ -173,7 +174,7 @@ export default {
         P("3.8.3", "Using genome projects", "Describe how genome projects allow the sequencing of DNA and the comparison of genomes, and the use of simpler organisms and proteomics."),
       ] },
       { id: "3.8.4", title: "Gene technologies allow the study and alteration of gene function allowing a better understanding of organism function and the design of new industrial and medical processes", points: [
-        P("3.8.4.1", "Recombinant DNA technology", "Describe how recombinant DNA technology produces transformed organisms, including the use of vectors and gene editing, and the ethical issues."),
+        P("3.8.4.1", "Recombinant DNA technology", "Describe how recombinant DNA technology produces transformed organisms, including the use of vectors, and the ethical, financial and social issues."),
         P("3.8.4.2", "Differences in DNA between individuals of the same species can be exploited for identification and diagnosis of heritable conditions", "Describe how DNA probes, DNA hybridisation and the polymerase chain reaction are used to identify and diagnose heritable conditions."),
         P("3.8.4.3", "Genetic fingerprinting", "Describe genetic fingerprinting using gel electrophoresis and VNTRs, and its uses in forensics and medicine."),
       ] },

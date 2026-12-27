@@ -12,6 +12,7 @@
 // every point against the current version. Non-exam assessment is marked by the school, which a lesson can only prepare for.
 // Nothing is flagged and no option is offered.
 // Which lessons teach a point comes only from the mapping store, through the generated LINKS (scripts/curriculum/spec-view.mjs).
+// Wording check (27 Dec 2026, AI-assisted, not a person's verification): section numbers and headings compared with AQA's published subject-content pages, and each summary's distinctive terms looked up in them; claims the pages don't make were reworded. Not a sentence-by-sentence reading. `verified` stays null.
 import { LINKS } from "./aqa-a-level-environmental-science-7447.links.js";
 const P = (id, title, text) => {
   const L = LINKS[id] || { lessons: [], partial: [], evidence: null, state: "unchecked", statements: null };
@@ -35,12 +36,12 @@ export default {
       { id: "3.1", title: "The living environment", points: [
         P("3.1", "The living environment", "The living environment: an overview of the content in this topic."),
       ] },
-      { id: "3.1.1", title: "Life on Earth: conditions and history", points: [
+      { id: "3.1.1", title: "Conditions for life on Earth", points: [
         P("3.1.1.1", "The conditions that allowed early life to develop", "How conditions on early Earth allowed life to develop and survive."),
         P("3.1.1.2", "How life changed the environment", "How the presence of life has changed the environment of the Earth."),
         P("3.1.1.3", "Monitoring historical conditions for life", "How conditions for life in the past are monitored through evidence."),
       ] },
-      { id: "3.1.2", title: "Biodiversity and conservation", points: [
+      { id: "3.1.2", title: "Conservation of biodiversity", points: [
         P("3.1.2.1.1", "Resources and sustainable habitat management", "Resources, and how sustainable habitat management can secure them."),
         P("3.1.2.1.2", "Decisions about habitat management", "How decisions over habitat management are made and what they affect."),
         P("3.1.2.1.3", "Ecosystem services", "Ecosystem services and how they interact with each other."),
@@ -52,13 +53,13 @@ export default {
         P("3.1.2.3.5", "The importance of ecological monitoring", "Why ecological monitoring matters in conservation."),
         P("3.1.2.3.6", "New technologies for conservation", "How new technologies are being developed to support conservation."),
       ] },
-      { id: "3.1.3", title: "Species, succession and populations", points: [
+      { id: "3.1.3", title: "Life processes in the biosphere and conservation planning", points: [
         P("3.1.3.1", "Adaptation and habitat requirements", "How adaptation to the environment affects a species' habitat requirements."),
         P("3.1.3.2", "The roles of living organisms", "The terms used to describe the roles organisms play in ecosystems."),
         P("3.1.3.3", "Ecological succession and conservation", "How ecological succession is controlled in conservation."),
         P("3.1.3.4", "Population control and management", "How populations are controlled and managed."),
       ] },
-      { id: "3.1.4", title: "Opportunities for skills development and i", points: [
+      { id: "3.1.4", title: "Opportunities for skills development and independent thinking", points: [
         P("3.1.4", "Skills development: the living environment", "Opportunities to develop skills and think independently about the living environment."),
       ] },
     ] },
@@ -66,13 +67,13 @@ export default {
       { id: "3.2", title: "The physical environment", points: [
         P("3.2", "The physical environment", "The physical environment: an overview of the content in this topic."),
       ] },
-      { id: "3.2.1", title: "The atmosphere and climate", points: [
+      { id: "3.2.1", title: "The atmosphere", points: [
         P("3.2.1.1", "Atmospheric energy processes", "How atmospheric energy processes involving ultraviolet and infrared radiation work."),
         P("3.2.1.2", "Global climate change", "Global climate change and how its causes and effects interconnect."),
         P("3.2.1.3", "Ozone depletion", "Ozone depletion: its causes, effects and control."),
         P("3.2.1.4", "Skills development: the atmosphere and climate", "Opportunities to develop skills and think independently about the atmosphere and climate."),
       ] },
-      { id: "3.2.2", title: "Oceans and water", points: [
+      { id: "3.2.2", title: "The hydrosphere", points: [
         P("3.2.2.3", "Ocean currents and thermohaline circulation", "Why ocean currents and thermohaline circulation matter."),
         P("3.2.2.4", "Increasing sustainability by treating contaminated water", "How treating contaminated water increases sustainability."),
         P("3.2.2.5", "Using water economically", "How economical use of water increases sustainability."),
@@ -88,11 +89,11 @@ export default {
         P("3.2.3.7", "Strategies to secure future mineral supplies", "Strategies to secure future supplies of minerals."),
         P("3.2.3.8", "Skills development: mineral resources", "Opportunities to develop skills and think independently about mineral resources."),
       ] },
-      { id: "3.2.4", title: "Nutrient cycles", points: [
+      { id: "3.2.4", title: "Biogeochemical cycles", points: [
         P("3.2.4.2", "The carbon cycle including human influences", "The carbon cycle, including how people influence it."),
         P("3.2.4.3", "The nitrogen cycle including human influences", "The nitrogen cycle, including how people influence it."),
         P("3.2.4.4", "The phosphorus cycle", "The phosphorus cycle, including how people influence it."),
-        P("3.2.4.5", "Skills development: nutrient cycles", "Opportunities to develop skills and think independently about nutrient cycles."),
+        P("3.2.4.5", "Skills development: biogeochemical cycles", "Opportunities to develop skills and think independently about biogeochemical cycles."),
       ] },
       { id: "3.2.5", title: "Soils", points: [
         P("3.2.5.1", "How human activities affect soil fertility", "How human activities affect soil fertility."),
@@ -108,20 +109,20 @@ export default {
       { id: "3.3.1", title: "The importance of energy supplies in the development of society", points: [
         P("3.3.1", "The importance of energy supplies in the development of society", "Why energy supplies matter to the development of society."),
       ] },
-      { id: "3.3.2", title: "The impact of the features of energy resources on their us", points: [
+      { id: "3.3.2", title: "The impact of the features of energy resources on their use", points: [
         P("3.3.2", "How energy resources' features affect their use", "How the features of an energy resource affect how it is used."),
       ] },
       { id: "3.3.3", title: "The sustainability of current energy resource exploitation", points: [
         P("3.3.3", "The sustainability of current energy resource exploitation", "Whether current ways of exploiting energy resources are sustainable."),
       ] },
-      { id: "3.3.4", title: "Strategies to secure future energy suppli", points: [
+      { id: "3.3.4", title: "Strategies to secure future energy supplies", points: [
         P("3.3.4", "Securing future energy supplies", "Strategies to secure future energy supplies."),
         P("3.3.4.1", "Improved ways to extract and use energy", "Evaluating improved extraction, harnessing and processing technologies for energy."),
         P("3.3.4.2.1", "Transport energy conservation", "Saving energy in transport."),
         P("3.3.4.2.2", "Building energy conservation", "Saving energy in buildings."),
         P("3.3.4.2.3", "Industrial energy conservation", "Saving energy in industry."),
       ] },
-      { id: "3.3.5", title: "Opportunities for skills development and independent thinki", points: [
+      { id: "3.3.5", title: "Opportunities for skills development and independent thinking", points: [
         P("3.3.5", "Skills development: energy resources", "Opportunities to develop skills and think independently about energy resources."),
       ] },
     ] },
@@ -132,16 +133,16 @@ export default {
       { id: "3.4.1", title: "The properties of pollutants", points: [
         P("3.4.1", "The properties of pollutants", "The properties of pollutants and how they affect their impact."),
       ] },
-      { id: "3.4.2", title: "How environmental features affect the seve", points: [
+      { id: "3.4.2", title: "How environmental features affect the severity of pollution", points: [
         P("3.4.2", "How the environment affects a pollutant's impact", "How features of the environment affect the severity of a pollutant's effects."),
         P("3.4.2.1", "Factors that affect dispersal", "The factors that affect how a pollutant disperses."),
         P("3.4.2.2", "Environmental factors that affect rates of degradation", "The environmental factors that affect how fast a pollutant degrades."),
       ] },
-      { id: "3.4.3", title: "Strategies to control pollutants based on their properties", points: [
+      { id: "3.4.3", title: "Strategies to control pollutants based on their properties and features of the environment", points: [
         P("3.4.3", "Strategies to control pollutants based on their properties", "Strategies to control pollutants based on their properties."),
         P("3.4.3.1", "Principles of control", "The principles of pollution control."),
       ] },
-      { id: "3.4.3.2", title: "Selection of control technologies: to reduce production,", points: [
+      { id: "3.4.3.2", title: "Selection of control technologies: to reduce production, reduce release and mitigate damage caused", points: [
         P("3.4.3.2", "Choosing control technologies", "How control technologies are chosen to reduce the production, release and effects of pollutants."),
         P("3.4.3.2.1", "Smoke/PM10 (Particulate matter less than 10 microns in diameter)", "Smoke and fine particulate matter (PM10): sources, effects and control."),
         P("3.4.3.2.2", "Acid precipitation", "Acid precipitation: sources, effects and control."),
@@ -158,10 +159,10 @@ export default {
         P("3.4.3.2.13", "Noise", "Noise pollution: sources, effects and control."),
         P("3.4.3.2.14", "Ionising radiation", "Ionising radiation: sources, effects and control."),
       ] },
-      { id: "3.4.3.3", title: "The use of scientific knowledge to develop", points: [
+      { id: "3.4.3.3", title: "The use of scientific knowledge to develop new pollution control technologies", points: [
         P("3.4.3.3", "Scientific knowledge and pollution control", "How scientific knowledge is used to develop ways of controlling pollution."),
       ] },
-      { id: "3.4.4", title: "Opportunities for skills development and independent think", points: [
+      { id: "3.4.4", title: "Opportunities for skills development and independent thinking", points: [
         P("3.4.4", "Skills development: pollution", "Opportunities to develop skills and think independently about pollution."),
       ] },
     ] },
@@ -232,12 +233,12 @@ export default {
       { id: "3.7.1", title: "Scientific methodologies", points: [
         P("3.7.1", "Scientific methodologies", "The scientific methods used in environmental science."),
       ] },
-      { id: "3.7.2", title: "Research techniques", points: [
+      { id: "3.7.2", title: "Sampling techniques", points: [
         P("3.7.2.1", "Standard environmental techniques", "The standard techniques used in environmental science."),
         P("3.7.2.2", "Fieldwork and laboratory activities", "Fieldwork and laboratory activities."),
         P("3.7.2.3", "Specialist techniques", "The specialist techniques used in environmental science."),
       ] },
-      { id: "3.7.3", title: "Opportunities for skills development and in", points: [
+      { id: "3.7.3", title: "Opportunities for skills development and independent thinking", points: [
         P("3.7.3", "Skills development: research methods", "Opportunities to develop skills and think independently about research methods."),
       ] },
     ] },

@@ -11,6 +11,7 @@
 // every point against the current version.
 // Nothing is flagged and no option is offered: the headings do not say.
 // Which lessons teach a point comes only from the mapping store, through the generated LINKS (scripts/curriculum/spec-view.mjs).
+// Wording check (27 Dec 2026, AI-assisted, not a person's verification): section numbers and headings compared with AQA's published subject-content pages, and each summary's distinctive terms looked up in them; claims the pages don't make were reworded. Not a sentence-by-sentence reading. `verified` stays null.
 import { LINKS } from "./aqa-gcse-sociology-8192.links.js";
 const P = (id, title, text) => {
   const L = LINKS[id] || { lessons: [], partial: [], evidence: null, state: "unchecked", statements: null };
@@ -62,8 +63,8 @@ export default {
       { id: "3.4.1", title: "Roles and functions of education", points: [
         P("3.4.1", "Roles and functions of education", "What education is for: the roles and functions that schools and colleges are said to perform."),
       ] },
-      { id: "3.4.2", title: "Education and the economy", points: [
-        P("3.4.2", "Education and the economy", "How education relates to the economy and the wider structure of society, according to different perspectives."),
+      { id: "3.4.2", title: "The relationship between education and capitalism", points: [
+        P("3.4.2", "The relationship between education and capitalism", "How education relates to the economy and the wider structure of society, according to different perspectives."),
       ] },
       { id: "3.4.3", title: "Educational achievement", points: [
         P("3.4.3", "Educational achievement", "Differences in educational achievement by social class, gender and ethnicity, and the reasons suggested for them."),

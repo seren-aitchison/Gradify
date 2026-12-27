@@ -10,6 +10,7 @@
 // options when someone has checked the specification.
 // Which lessons teach a point comes only from the mapping store (kit/curriculum/maps/aqa-a-level-physics.json), through the generated
 // LINKS (scripts/curriculum/spec-view.mjs). A point with no lessons is reported as "not yet covered by Gradify".
+// Wording check (27 Dec 2026, AI-assisted, not a person's verification): section numbers and headings compared with AQA's published subject-content pages, and each summary's distinctive terms looked up in them; claims the pages don't make were reworded. Not a sentence-by-sentence reading. `verified` stays null.
 import { LINKS } from "./aqa-a-level-physics-7408.links.js";
 const P = (id, title, text, { sep = false } = {}) => {
   const L = LINKS[id] || { lessons: [], partial: [], evidence: null, state: "unchecked", statements: null };
@@ -174,11 +175,11 @@ export default {
     ] },
     { id: "3.10", title: "Medical physics", groups: [
       { id: "3.10.1", title: "Physics of the eye", points: [
-        P("3.10.1.1", "Physics of vision", "Describe the structure of the eye and how it forms images, including the iris, lens and retina."),
+        P("3.10.1.1", "Physics of vision", "Describe the eye as an optical refracting system, its sensitivity and spatial resolution, and the roles of rods and cones."),
         P("3.10.1.2", "Defects of vision and their correction using lenses", "Describe defects of vision and how they are corrected using lenses, with lens power calculations."),
       ] },
       { id: "3.10.2", title: "Physics of the ear", points: [
-        P("3.10.2.1", "Ear as a sound detection system", "Describe the ear as a sound detection system, including intensity and the decibel scale."),
+        P("3.10.2.1", "Ear as a sound detection system", "Describe the simple structure of the ear as a sound detection system and how sound is transmitted."),
         P("3.10.2.2", "Sensitivity and frequency response", "Describe the sensitivity and frequency response of the ear."),
         P("3.10.2.3", "Defects of hearing", "Describe defects of hearing and hearing aids."),
       ] },
@@ -216,7 +217,7 @@ export default {
       ] },
       { id: "3.11.2", title: "Thermodynamics and engines", points: [
         P("3.11.2.1", "First law of thermodynamics", "State and use the first law of thermodynamics."),
-        P("3.11.2.2", "Non-flow processes", "Describe isothermal, adiabatic, isobaric and isovolumetric non-flow processes."),
+        P("3.11.2.2", "Non-flow processes", "Describe isothermal, adiabatic, constant-pressure and constant-volume changes in non-flow processes."),
         P("3.11.2.3", "The p–V diagram", "Use p-V diagrams to find work done and describe cycles."),
         P("3.11.2.4", "Engine cycles", "Describe engine cycles, indicator diagrams and efficiency, including the Otto and diesel cycles."),
         P("3.11.2.5", "Second Law and engines", "State the second law of thermodynamics and calculate maximum theoretical efficiency."),

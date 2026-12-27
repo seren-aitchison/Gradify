@@ -10,6 +10,7 @@
 // point is hidden. Add the flags when someone has checked the specification.
 // Which lessons teach a point comes only from the mapping store (kit/curriculum/maps/aqa-a-level-chemistry.json), through the generated
 // LINKS (scripts/curriculum/spec-view.mjs). A point with no lessons is reported as "not yet covered by Gradify".
+// Wording check (27 Dec 2026, AI-assisted, not a person's verification): section numbers and headings compared with AQA's published subject-content pages, and each summary's distinctive terms looked up in them; claims the pages don't make were reworded. Not a sentence-by-sentence reading. `verified` stays null.
 import { LINKS } from "./aqa-a-level-chemistry-7405.links.js";
 const P = (id, title, text, { sep = false } = {}) => {
   const L = LINKS[id] || { lessons: [], partial: [], evidence: null, state: "unchecked", statements: null };
@@ -89,7 +90,7 @@ export default {
         P("3.1.11.2", "Commercial applications of electrochemical cells", "Describe the commercial uses of electrochemical cells, including fuel cells and rechargeable batteries."),
       ] },
       { id: "3.1.12", title: "Acids and bases", points: [
-        P("3.1.12.1", "Brønsted–Lowry acid–base equilibria in aqueous solution", "Describe acids and bases as proton donors and acceptors, and conjugate acid-base pairs."),
+        P("3.1.12.1", "Brønsted–Lowry acid–base equilibria in aqueous solution", "Describe acids as proton donors and bases as proton acceptors, and acid–base equilibria as the transfer of protons."),
         P("3.1.12.2", "Definition and determination of pH", "Define pH and calculate it for strong acids and bases."),
         P("3.1.12.3", "The ionic product of water, K w", "Use the ionic product of water Kw to calculate pH of strong bases."),
         P("3.1.12.4", "Weak acids and bases K a for weak acids", "Use Ka and pKa to calculate the pH of weak acids and describe weak bases."),
@@ -127,7 +128,7 @@ export default {
     { id: "3.3", title: "Organic chemistry", groups: [
       { id: "3.3.1", title: "Introduction to organic chemistry", points: [
         P("3.3.1.1", "Nomenclature", "Name organic compounds and draw their structural, displayed and skeletal formulae."),
-        P("3.3.1.2", "Reaction mechanisms", "Describe reaction mechanisms using curly arrows, and name the types of reaction and bond fission."),
+        P("3.3.1.2", "Reaction mechanisms", "Describe reaction mechanisms: free-radical mechanisms, and curly arrows to show the movement of electron pairs in other mechanisms."),
         P("3.3.1.3", "Isomerism", "Describe structural isomerism and E-Z stereoisomerism, including CIP priority rules."),
       ] },
       { id: "3.3.2", title: "Alkanes", points: [
@@ -143,17 +144,17 @@ export default {
       ] },
       { id: "3.3.4", title: "Alkenes", points: [
         P("3.3.4.1", "Structure, bonding and reactivity", "Describe the bonding in alkenes, including sigma and pi bonds, and why they are reactive."),
-        P("3.3.4.2", "Addition reactions of alkenes", "Describe electrophilic addition to alkenes, Markownikoff's rule, and the stability of carbocations."),
+        P("3.3.4.2", "Addition reactions of alkenes", "Describe electrophilic addition to alkenes, the bromine test, and major and minor products explained by carbocation stability."),
         P("3.3.4.3", "Addition polymers", "Describe addition polymerisation and the properties and uses of poly(alkenes)."),
       ] },
       { id: "3.3.5", title: "Alcohols", points: [
-        P("3.3.5.1", "Alcohol production", "Describe the production of ethanol by fermentation and by hydration of ethene, and biofuels."),
+        P("3.3.5.1", "Alcohol production", "Describe the production of alcohols by hydration of alkenes and of ethanol by fermentation, and biofuels."),
         P("3.3.5.2", "Oxidation of alcohols", "Describe the oxidation of primary, secondary and tertiary alcohols and the products."),
-        P("3.3.5.3", "Elimination", "Describe the dehydration of alcohols to alkenes."),
+        P("3.3.5.3", "Elimination", "Describe the acid-catalysed elimination of water from alcohols to form alkenes."),
       ] },
       { id: "3.3.6", title: "Organic analysis", points: [
-        P("3.3.6.1", "Identification of functional groups by test-tube reactions", "Use test-tube reactions to identify alkenes, haloalkanes, alcohols, aldehydes and carboxylic acids."),
-        P("3.3.6.2", "Mass spectrometry", "Use mass spectrometry to find relative molecular mass and identify fragments."),
+        P("3.3.6.1", "Identification of functional groups by test-tube reactions", "Use test-tube reactions to identify the functional groups listed in the specification."),
+        P("3.3.6.2", "Mass spectrometry", "Use mass spectrometry with precise masses to determine the molecular formula of a compound."),
         P("3.3.6.3", "Infrared spectroscopy", "Use infrared spectroscopy to identify functional groups, and describe its uses."),
       ] },
       { id: "3.3.7", title: "Optical isomerism", points: [
@@ -177,7 +178,7 @@ export default {
       ] },
       { id: "3.3.12", title: "Polymers", points: [
         P("3.3.12.1", "Condensation polymers", "Describe condensation polymers such as polyesters and polyamides, and how to draw them."),
-        P("3.3.12.2", "Biodegradability and disposal of polymers", "Describe the biodegradability and disposal of polymers, including recycling and incineration."),
+        P("3.3.12.2", "Biodegradability and disposal of polymers", "Describe the biodegradability and disposal of polymers, including recycling."),
       ] },
       { id: "3.3.13", title: "Amino acids, proteins and DNA", points: [
         P("3.3.13.1", "Amino acids", "Describe the structure of amino acids, zwitterions and acid-base behaviour."),

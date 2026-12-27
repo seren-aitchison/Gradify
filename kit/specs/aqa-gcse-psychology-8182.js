@@ -10,6 +10,7 @@
 // and may not match the specification's exact list.
 // Nothing is flagged and no option is offered: the headings do not say.
 // Which lessons teach a point comes only from the mapping store, through the generated LINKS (scripts/curriculum/spec-view.mjs).
+// Wording check (27 Dec 2026, AI-assisted, not a person's verification): section numbers and headings compared with AQA's published subject-content pages, and each summary's distinctive terms looked up in them; claims the pages don't make were reworded. Not a sentence-by-sentence reading. `verified` stays null.
 import { LINKS } from "./aqa-gcse-psychology-8182.links.js";
 const P = (id, title, text) => {
   const L = LINKS[id] || { lessons: [], partial: [], evidence: null, state: "unchecked", statements: null };
@@ -31,7 +32,7 @@ export default {
   topics: [
     { id: "3.1", title: "Cognition and behaviour", groups: [
       { id: "3.1.1", title: "Memory", points: [
-        P("3.1.1", "Memory", "How memory works: the multi-store and working memory models, types of long-term memory, forgetting and what affects recall, including eyewitness testimony."),
+        P("3.1.1", "Memory", "How memory works: the processes and types of memory, the multi-store model, serial position effects, reconstructive memory and what affects accuracy."),
       ] },
       { id: "3.1.2", title: "Perception", points: [
         P("3.1.2", "Perception", "How we perceive the world: sensory processing, depth cues, visual constancies, illusions, and the effects of expectation and experience."),

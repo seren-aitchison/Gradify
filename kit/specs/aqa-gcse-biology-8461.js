@@ -15,6 +15,7 @@
 // Which lessons teach a point comes only from the mapping store (kit/curriculum/maps/aqa-gcse-biology.json), through
 // the generated LINKS (scripts/curriculum/spec-view.mjs): owner's decision 6, 25 Nov 2026. The lessons written by hand
 // below are kept as `proposed`, for reviewers, and never shown as coverage.
+// Wording check (27 Dec 2026, AI-assisted, not a person's verification): section numbers and headings compared with AQA's published subject-content pages, and each summary's distinctive terms looked up in them; claims the pages don't make were reworded. Not a sentence-by-sentence reading. `verified` stays null.
 import { LINKS } from "./aqa-gcse-biology-8461.links.js";
 const P = (id, title, text, lessons, { partial = [], ht = false, sep = false } = {}) => {
   const L = LINKS[id] || { lessons: [], partial: [], evidence: null, state: "unchecked", statements: null };
@@ -72,7 +73,7 @@ export default {
         P("4.2.2.3", "Blood", "Describe what blood is made of and explain how red cells, white cells and platelets are adapted to their functions.", ["u07-15"], { partial: ["u07-20"] }),
         P("4.2.2.4", "Coronary heart disease", "Describe coronary heart disease and evaluate the treatments for it, such as stents, statins and replacement valves.", ["u07-11"]),
         P("4.2.2.5", "Health issues", "Describe health and how communicable and non-communicable diseases and other factors interact to affect it.", [], { partial: ["u09-17", "u07-11"] }),
-        P("4.2.2.6", "Lifestyle and non-communicable diseases", "Explain how diet, smoking, alcohol and exercise affect the risk of non-communicable diseases, and interpret the data.", ["u07-11", "u07-17"], { partial: ["u05-12"] }),
+        P("4.2.2.6", "The effect of lifestyle on some non-communicable diseases", "Explain how diet, smoking, alcohol and exercise affect the risk of non-communicable diseases, and interpret the data.", ["u07-11", "u07-17"], { partial: ["u05-12"] }),
         P("4.2.2.7", "Cancer", "Describe cancer as the result of uncontrolled cell division, the difference between benign and malignant tumours, and the risk factors.", ["u05-12", "u05-13"]),
       ] },
       { id: "4.2.3", title: "Plant tissues, organs and systems", points: [
@@ -97,7 +98,7 @@ export default {
         P("4.3.2.2", "Uses of monoclonal antibodies", "Describe the uses of monoclonal antibodies in diagnosis, research and treatment, and evaluate their advantages and disadvantages.", ["u10-27", "u12-21"], { sep: true }),
       ] },
       { id: "4.3.3", title: "Plant disease", points: [
-        P("4.3.3.1", "Detecting and identifying plant diseases", "Describe the signs of plant disease and how to identify it, including ion deficiencies and pests such as aphids.", [], { partial: ["u08-11", "u08-08"], sep: true }),
+        P("4.3.3.1", "Detection and identification of plant diseases", "Describe the signs of plant disease and how to identify it, including ion deficiencies and pests such as aphids.", [], { partial: ["u08-11", "u08-08"], sep: true }),
         P("4.3.3.2", "Plant defence responses", "Describe the physical, chemical and mechanical ways plants defend themselves.", [], { partial: ["u08-33"], sep: true }),
       ] },
     ] },
@@ -141,7 +142,7 @@ export default {
       { id: "4.6.1", title: "Reproduction", points: [
         P("4.6.1.1", "Sexual and asexual reproduction", "Compare sexual and asexual reproduction, and the role of gametes and mitosis in each.", [], { partial: ["u08-32", "u05-04"] }),
         P("4.6.1.2", "Meiosis", "Explain how meiosis halves the number of chromosomes and produces genetically different gametes.", ["u05-04", "u05-05"], { partial: ["u05-16"] }),
-        P("4.6.1.3", "Sexual and asexual reproduction compared", "Evaluate the advantages and disadvantages of sexual and asexual reproduction, including organisms that use both.", [], { partial: ["u08-32", "u06-05"], sep: true }),
+        P("4.6.1.3", "Advantages and disadvantages of sexual and asexual reproduction", "Evaluate the advantages and disadvantages of sexual and asexual reproduction, including organisms that use both.", [], { partial: ["u08-32", "u06-05"], sep: true }),
         P("4.6.1.4", "DNA and the genome", "Describe DNA, genes and the genome, and why studying the human genome matters.", ["u04-01", "u04-07"], { partial: ["u04-33"] }),
         P("4.6.1.5", "DNA structure", "Describe the structure of DNA and explain how its base sequence codes for proteins, and how mutations change them.", ["u04-02", "u04-12", "u04-13"], { partial: ["u04-17"], sep: true }),
         P("4.6.1.6", "Genetic inheritance", "Explain dominant and recessive alleles, genotype and phenotype, and use Punnett squares and genetic crosses.", ["u04-20", "u04-21", "u04-22", "u04-23"]),
@@ -155,7 +156,7 @@ export default {
         P("4.6.2.4", "Genetic engineering", "Describe how genes are transferred between organisms, and evaluate the benefits and risks of GM crops and gene therapy.", ["u12-02", "u12-03", "u12-05"], { partial: ["u08-34", "u12-19"] }),
         P("4.6.2.5", "Cloning", "Describe tissue culture, cuttings, embryo transplants and adult cell cloning, and evaluate their use.", [], { partial: ["u08-34", "u08-32"], sep: true }),
       ] },
-      { id: "4.6.3", title: "Genetics and evolution: how understanding developed", points: [
+      { id: "4.6.3", title: "The development of understanding of genetics and evolution", points: [
         P("4.6.3.1", "Theory of evolution", "Describe Darwin's theory and why it was slow to be accepted, and compare it with Lamarck's ideas.", ["u06-01"], { sep: true }),
         P("4.6.3.2", "Speciation", "Explain how new species form, including Wallace's work on speciation.", ["u06-12", "u06-13", "u06-14"], { sep: true }),
         P("4.6.3.3", "Understanding of genetics", "Describe how Mendel's work led to our modern understanding of genes and chromosomes.", ["u04-20"], { partial: ["u04-01"], sep: true }),
@@ -181,7 +182,7 @@ export default {
         P("4.7.2.3", "Decomposition", "Explain how temperature, water and oxygen affect the rate of decay, and how compost and biogas are made.", ["u11-11"], { partial: ["u11-04"], sep: true }),
         P("4.7.2.4", "Impact of environmental change", "Evaluate how environmental change affects the distribution of species.", ["u11-26"], { ht: true, sep: true }),
       ] },
-      { id: "4.7.3", title: "Biodiversity and human interaction", points: [
+      { id: "4.7.3", title: "Biodiversity and the effect of human interaction on ecosystems", points: [
         P("4.7.3.1", "Biodiversity", "Explain what biodiversity is and why it matters for the stability of ecosystems.", ["u11-21", "u11-22"]),
         P("4.7.3.2", "Waste management", "Describe how human waste pollutes water, air and land.", ["u11-27"]),
         P("4.7.3.3", "Land use", "Describe how building, farming and peat extraction reduce the land for other animals and plants.", [], { partial: ["u11-12"] }),

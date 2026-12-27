@@ -13,6 +13,7 @@
 // every point against the current version. Practical performance is assessed by the school, which a lesson can only prepare for.
 // Nothing is flagged and no option is offered.
 // Which lessons teach a point comes only from the mapping store, through the generated LINKS (scripts/curriculum/spec-view.mjs).
+// Wording check (27 Dec 2026, AI-assisted, not a person's verification): section numbers and headings compared with AQA's published subject-content pages, and each summary's distinctive terms looked up in them; claims the pages don't make were reworded. Not a sentence-by-sentence reading. `verified` stays null.
 import { LINKS } from "./aqa-a-level-physical-education-7582.links.js";
 const P = (id, title, text) => {
   const L = LINKS[id] || { lessons: [], partial: [], evidence: null, state: "unchecked", statements: null };
@@ -106,7 +107,7 @@ export default {
         P("3.2.4.4", "Violence in sport", "Violence in sport: its causes and what is done about it."),
         P("3.2.4.5", "Drugs in sport", "Drugs in sport: why performers use them, their effects and how use is controlled."),
         P("3.2.4.6", "Sport and the law", "How the law applies to sport and its participants."),
-        P("3.2.4.7", "Commercialisation, the media and sponsorship", "The effects of commercialisation on sport and the relationship between sport, the media and sponsorship."),
+        P("3.2.4.7", "Impact of commercialisation on physical activity and sport and the relationship between sport and the media", "The effects of commercialisation on sport and the relationship between sport, the media and sponsorship."),
         P("3.2.4.8", "The role of technology in physical activity and sport", "How technology is used in physical activity and sport, and its benefits and drawbacks."),
       ] },
     ] },

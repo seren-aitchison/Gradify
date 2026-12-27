@@ -13,6 +13,7 @@
 // every point against the current version. Practical cooking is assessed by the school, which a lesson can only prepare for.
 // Nothing is flagged and no option is offered.
 // Which lessons teach a point comes only from the mapping store, through the generated LINKS (scripts/curriculum/spec-view.mjs).
+// Wording check (27 Dec 2026, AI-assisted, not a person's verification): section numbers and headings compared with AQA's published subject-content pages, and each summary's distinctive terms looked up in them; claims the pages don't make were reworded. Not a sentence-by-sentence reading. `verified` stays null.
 import { LINKS } from "./aqa-gcse-food-preparation-and-nutrition-8585.links.js";
 const P = (id, title, text) => {
   const L = LINKS[id] || { lessons: [], partial: [], evidence: null, state: "unchecked", statements: null };
@@ -110,12 +111,12 @@ export default {
       { id: "3.6", title: "Food provenance", points: [
         P("3.6", "Food provenance", "Where food comes from and what that means for people and the planet."),
       ] },
-      { id: "3.6.1", title: "Food sources, the environment and sustainability", points: [
+      { id: "3.6.1", title: "Environmental impact and sustainability of food", points: [
         P("3.6.1.1", "Food Sources", "The sources of food, from plants and animals to the ways it is grown, reared and caught."),
         P("3.6.1.2", "Food and the environment", "How producing and moving food affects the environment, including food miles and packaging."),
         P("3.6.1.3", "Sustainability of food", "How food can be produced more sustainably and how waste can be cut."),
       ] },
-      { id: "3.6.2", title: "Food production and technology", points: [
+      { id: "3.6.2", title: "Food processing and production", points: [
         P("3.6.2.1", "Food production", "How food is produced, processed and manufactured."),
         P("3.6.2.2", "Technological developments associated with better health and food production", "How new technology has changed food production and the health benefits it can bring."),
       ] },

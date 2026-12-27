@@ -13,6 +13,7 @@
 // every point against the current version. Practical performance is assessed by the school, which a lesson can only prepare for.
 // Nothing is flagged and no option is offered.
 // Which lessons teach a point comes only from the mapping store, through the generated LINKS (scripts/curriculum/spec-view.mjs).
+// Wording check (27 Dec 2026, AI-assisted, not a person's verification): section numbers and headings compared with AQA's published subject-content pages, and each summary's distinctive terms looked up in them; claims the pages don't make were reworded. Not a sentence-by-sentence reading. `verified` stays null.
 import { LINKS } from "./aqa-gcse-physical-education-8582.links.js";
 const P = (id, title, text) => {
   const L = LINKS[id] || { lessons: [], partial: [], evidence: null, state: "unchecked", statements: null };
@@ -50,7 +51,7 @@ export default {
       ] },
       { id: "3.1.3", title: "Physical training", points: [
         P("3.1.3", "Physical training", "Physical training: how fitness is developed and kept."),
-        P("3.1.3.1", "Health, fitness and the role of exercise", "How health and fitness relate, and what part exercise plays in them."),
+        P("3.1.3.1", "The relationship between health and fitness and the role that exercise plays in both", "How health and fitness relate, and what part exercise plays in them."),
         P("3.1.3.2", "The components of fitness", "The components of fitness, why each matters for sport and how each is tested."),
         P("3.1.3.3", "The principles of training and their application to personal exercise/training", "The principles of training and how to apply them to a personal exercise programme."),
         P("3.1.3.4", "How to optimise training and prevent injury", "How to get the most from training and how to prevent injury."),

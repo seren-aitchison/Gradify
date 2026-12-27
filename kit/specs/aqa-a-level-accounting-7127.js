@@ -11,6 +11,7 @@
 // AQA's wording, and has not been checked against AQA's published specification: set `verified` only once someone has checked
 // every point against the current version.
 // Which lessons teach a point comes only from the mapping store, through the generated LINKS (scripts/curriculum/spec-view.mjs).
+// Wording check (27 Dec 2026, AI-assisted, not a person's verification): section numbers and headings compared with AQA's published subject-content pages, and each summary's distinctive terms looked up in them; claims the pages don't make were reworded. Not a sentence-by-sentence reading. `verified` stays null.
 import { LINKS } from "./aqa-a-level-accounting-7127.links.js";
 const P = (id, title, text) => {
   const L = LINKS[id] || { lessons: [], partial: [], evidence: null, state: "unchecked", statements: null };
@@ -85,11 +86,11 @@ export default {
       { id: "3.16", title: "Accounting for limited companies", points: [
         P("3.16", "Accounting for limited companies", "Further company accounts: share issues, redemption, reserves and the statement of cash flows."),
       ] },
-      { id: "3.17", title: "Interpreting and communicating financial information", points: [
-        P("3.17", "Interpreting and communicating financial information", "Interpret, analyse and communicate financial information to users, including by ratios and reports."),
+      { id: "3.17", title: "Interpretation, analysis and communication of accounting information", points: [
+        P("3.17", "Interpretation, analysis and communication of accounting information", "Interpret, analyse and communicate financial information to users, including by ratios and reports."),
       ] },
-      { id: "3.18", title: "Ethical considerations in accounting", points: [
-        P("3.18", "Ethical considerations in accounting", "The ethical considerations accountants and businesses face, and how they affect accounting decisions."),
+      { id: "3.18", title: "The impact of ethical considerations", points: [
+        P("3.18", "The impact of ethical considerations", "The ethical considerations accountants and businesses face, and how they affect accounting decisions."),
       ] },
     ] },
   ],
