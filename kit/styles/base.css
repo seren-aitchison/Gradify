@@ -1361,8 +1361,8 @@ html[data-native] nav.crumbs, html[data-native] .hub-main > .updated, html[data-
   --lift: 0 1px 2px rgba(0, 0, 0, .4);
 }
 :root:not([data-theme="dark"]) {
-  --bg-canvas: #f5f4f1; --bg-surface: #ffffff; --bg-well: #efece6; --bg-elevated: #efece6;
-  --border-hairline: rgba(17, 17, 20, .08); --border-subtle: rgba(17, 17, 20, .14);
+  --bg-canvas: #f8f9fc; --bg-surface: #ffffff; --bg-well: #f1f3f9; --bg-elevated: #f1f3f9;
+  --border-hairline: rgba(17, 17, 24, .08); --border-subtle: rgba(17, 17, 24, .14);
   --ink-primary: #141417; --ink-secondary: #525158; --ink-muted: #68676e;
   --fg: #141417; --mute: #525158; --faint: #68676e;
   --lift: 0 1px 2px rgba(17, 17, 20, .06);
@@ -1455,3 +1455,10 @@ html[data-native] nav.crumbs, html[data-native] .hub-main > .updated, html[data-
 :root:not(#gl):not(#q) .cx-dock [data-ai-open] :is(svg, .co-ic) { margin: 0; transform: none; position: static; }
 /* diagrams sit on white in both themes, so a caption's bold lead takes the caption's ink, not the page's */
 :root:not(#gl):not(#q) figure.vx figcaption b { color: inherit; }
+
+/* Gradify's own violet, on the main site only: a subject site keeps its colour, and a learner's Studio colour wins */
+:root { --wash-b: #ff6a2b; }
+:root[data-site] { --wash-b: var(--g-accent); }
+:root:not([data-site]):not([data-studio="on"]):not(#gl) { --g-accent: #5b46f6; --g-btn: #5b46f6; --calm-solid: #5b46f6; --calm-on-solid: #fff; --gl-ink-btn: #5b46f6; --gl-ledge: #5b46f6; }
+:root[data-theme="dark"]:not([data-site]):not([data-studio="on"]):not(#gl) { --g-accent: #9686ff; }
+
