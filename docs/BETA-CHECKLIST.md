@@ -47,5 +47,11 @@ Run "Release the phone apps" (iOS, upload to TestFlight) once step 2 is done, in
 - **Widget:** add Cards due to the Home Screen; the count matches the app and updates after a review.
 - **Gradify AI screens** (Ask, Explain why): only after step 1 has Gradify AI on.
 
-## What waits until this pass is green
-Live Activity timer (guarded `@available(iOS 16.1, *)`, so the iOS 15 floor stays), Siri/Shortcuts through App Intents, and Spotlight. They share the widget extension and App Group, so they are built after the widget has been seen to compile and run.
+## Written, never compiled: Live Activity, Siri/Shortcuts, Spotlight
+The code is in the branch (`ios/App/App/GradifyNative.swift`, `FocusAttributes.swift`, `ios/Widget/FocusLiveActivity.swift`, `GradifyWidgets.swift`; page side `kit/native/activity.js` and `shortcuts.js`). Nothing Swift in this branch has been through Xcode yet, so expect the first CI build to be where a typo shows up. Everything newer than iOS 15 is behind an availability check, so the iOS 15 floor stays. Live Activities need the widget extension, so they only exist once step 2 is done; Siri and Spotlight work without it.
+
+Device checks, after the build is on the phone:
+- **Focus timer:** start one in Focus, lock the phone: the clock counts down on the Lock Screen and in the Dynamic Island. Pause and resume change it; Done, a new length, or leaving Focus removes it. Finishing a block ends it. Tapping it opens Focus. (If the app is suspended when a block ends, the activity stays at 0:00 until you open the app: there is no push to end it.)
+- **Siri and Shortcuts:** open the Shortcuts app and find Gradify's four (Review my cards, Start a focus timer, Show my day, Ask a study question). Say "Review my cards in Gradify" (it uses the app's name as installed). Each opens its screen, from a cold start and from the background.
+- **Spotlight:** swipe down on the Home Screen and search a deck's name: it appears, and tapping it opens the deck. Only deck names are indexed, never card text. To turn it off: `localStorage["gradify.spotlight"] = "off"` (there is no switch in Settings yet).
+- **Lock Screen privacy:** the focus task's title (first 40 characters) is shown on the Lock Screen, which anyone holding the phone can read.

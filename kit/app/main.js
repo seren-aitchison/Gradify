@@ -1,6 +1,7 @@
 // Gradify app: bring your notes, get a checked study pack, revise it, and watch your progress.
 // Every screen reads and writes the same store, so they always agree.
 import { pushDue } from "../native/widget.js";
+import { indexDecks } from "../native/shortcuts.js";
 import { explainWhy } from "../ai/tools.js";
 import { canSpeak, speak, stopSpeaking } from "../ai/voice.js";
 import { GOOGLE_MARK, OUTLOOK_MARK, APPLE_MARK } from "../ui/provider-icons.js";
@@ -194,6 +195,7 @@ function toast(msg, opts = {}) { return uiToast(typeof msg === "string" ? { html
 // ---------- Derived numbers (one place, used by every screen) ----------
 async function stats() {
   const [cards, acts, allReviews, docs] = await Promise.all([store.listCards(), store.listActivity(400), store.listReviews(400), store.listDocuments()]);
+  indexDecks(docs);   // Spotlight finds your decks by name (kit/native/shortcuts.js; does nothing outside the iPhone app)
   const reviews = allReviews.filter((r) => Date.parse(r.reviewed_at) >= Date.now() - 30 * DAY);
   const byDay = {};
   for (const a of acts) { const k = dayKey(a.at); byDay[k] = (byDay[k] || 0) + 1; }

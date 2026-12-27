@@ -3,6 +3,7 @@ import { available as purchasesOn } from "./purchases.js";
 import { onOpen as onNotificationOpen } from "./push.js";
 import { install as installSpeech } from "./speech.js";
 import { isAuthReturn } from "./browser.js";
+import { wireShortcuts } from "./shortcuts.js";
 // What the phone app can do that a web page can't, with a sensible fallback on the web, so every screen asks for the
 // same thing and the app and the website behave alike. Capacitor plugins are used when they're there (the wrapper adds
 // @capacitor/haptics, @capacitor/share, @capacitor/status-bar, @capacitor/keyboard); nothing here needs them.
@@ -97,7 +98,7 @@ export async function saveDownload(a) {
 let wired = false;
 /** the page behaves like an app: downloads, links to the website and links from outside all stay in the app */
 function wireNative() {
-  if (wired) return; wired = true; trackBlobs(); installSpeech(); wireFeel();
+  if (wired) return; wired = true; trackBlobs(); installSpeech(); wireFeel(); wireShortcuts();
   const click = HTMLAnchorElement.prototype.click;
   HTMLAnchorElement.prototype.click = function () {   // the site's ~20 export buttons make an <a download> and click it
     if (this.hasAttribute("download") && /^(blob|data):/.test(this.href)) { saveDownload(this).then((ok) => { if (!ok) click.call(this); }); return; }

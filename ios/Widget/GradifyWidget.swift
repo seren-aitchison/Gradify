@@ -62,7 +62,6 @@ struct DueView: View {
     }
 }
 
-@main
 struct GradifyWidget: Widget {
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: "GradifyDue", provider: DueProvider()) { entry in DueView(entry: entry) }

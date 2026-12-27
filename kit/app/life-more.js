@@ -14,6 +14,7 @@
 import { esc } from "../core/text.js";
 import { icon } from "../core/icons.js";
 import { haptic } from "../core/haptics.js";
+import { startActivity, pauseActivity, resumeActivity, endActivity } from "../native/activity.js";
 import { openModal, confirmDestructive } from "../ui/overlay.js";
 import { DOMAINS, domainOf } from "../life/domains.js";
 import { weeklyReview, timeline, balance, minutesByDomain, resetPlan, localDay } from "../life/intel.js";
@@ -55,7 +56,7 @@ function renderFocus({ view, ctx }, id) {
   clearInterval(focusTimer);
   if (!rec) { view.innerHTML = `<section class="lifeos-page life-page">${widget({ title: "Focus", state: "empty", empty: "Nothing open to focus on. Capture something on the Life dashboard.", actions: `<a class="btn btn-light lg btn-sm" href="#/life"><span>Life</span></a>` })}</section>`; return; }
   const steps = rec.extra?.checklist || [], nextStep = steps.find((x) => !x.done)?.text || "";
-  let left = (rec.mins || 25) * 60, total = left, rounds = 0, running = false, worked = 0, since = 0; // seconds actually spent, for planned vs actual
+  let left = (rec.mins || 25) * 60, total = left, rounds = 0, running = false, worked = 0, since = 0, onLock = false; // seconds actually spent, for planned vs actual
   const tally = () => { if (since) { worked += (Date.now() - since) / 1000; since = 0; } };
   const fmt = (s) => `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
   document.documentElement.classList.add("life-focus");
@@ -72,17 +73,18 @@ function renderFocus({ view, ctx }, id) {
     <p class="sub">Notifications that can wait are held until you leave.</p></div></div>`;
   const clock = view.querySelector("#fc-clock"), go = view.querySelector("#fc-go"), ticks = view.querySelector("#fc-ticks"), dotsEl = view.querySelector("#fc-dots"), noteEl = view.querySelector("#fc-note");
   view.querySelector("#fc-notebtn").addEventListener("click", (e) => { noteEl.hidden = !noteEl.hidden; e.currentTarget.textContent = noteEl.hidden ? "+ Add a note" : "Hide the note"; if (!noteEl.hidden) noteEl.focus(); });
-  const stop = () => { clearInterval(focusTimer); tally(); running = false; go.querySelector("span").textContent = "Resume"; };
+  const stop = () => { clearInterval(focusTimer); tally(); running = false; if (onLock) pauseActivity(left); go.querySelector("span").textContent = "Resume"; };
   go.addEventListener("click", () => {
     if (running) { stop(); return; }
     running = true; since = Date.now(); go.querySelector("span").textContent = "Pause"; haptic("tap");
+    if (onLock) resumeActivity(left); else onLock = startActivity(rec.title, left);   // the Lock Screen and Dynamic Island clock (iPhone, iOS 16.1+)
     const end = Date.now() + left * 1000;
-    focusTimer = setInterval(() => { left = Math.max(0, Math.round((end - Date.now()) / 1000)); clock.textContent = fmt(left); ticks.style.setProperty("--p", String(1 - left / total)); if (!left) { rounds++; dotsEl.innerHTML = dots(rounds); stop(); haptic("complete"); clock.textContent = "Time"; go.querySelector("span").textContent = "Start another"; go.disabled = true; ctx.say(`Focus block finished: ${rec.title}. Pick a length to start another.`); } }, 500);
+    focusTimer = setInterval(() => { left = Math.max(0, Math.round((end - Date.now()) / 1000)); clock.textContent = fmt(left); ticks.style.setProperty("--p", String(1 - left / total)); if (!left) { rounds++; dotsEl.innerHTML = dots(rounds); stop(); endActivity(); onLock = false; haptic("complete"); clock.textContent = "Time"; go.querySelector("span").textContent = "Start another"; go.disabled = true; ctx.say(`Focus block finished: ${rec.title}. Pick a length to start another.`); } }, 500);
   });
-  view.querySelectorAll("[data-m]").forEach((b) => b.addEventListener("click", () => { if (running) return; left = total = Number(b.dataset.m) * 60; ticks.style.setProperty("--p", "0"); go.disabled = false; go.querySelector("span").textContent = "Start"; clock.textContent = fmt(left); view.querySelectorAll("[data-m]").forEach((x) => x.classList.toggle("on", x === b)); haptic("select"); }));
-  view.querySelector("#fc-done").addEventListener("click", () => { clearInterval(focusTimer); tally(); const note = noteEl.value.trim(); if (note) { const c0 = ctx.repo.get(rec.id); if (c0) ctx.repo.save({ ...c0, notes: `${c0.notes ? `${c0.notes}\n` : ""}${note}`.slice(0, 4000) }, { what: "note from Focus" }); }
+  view.querySelectorAll("[data-m]").forEach((b) => b.addEventListener("click", () => { if (running) return; endActivity(); onLock = false; left = total = Number(b.dataset.m) * 60; ticks.style.setProperty("--p", "0"); go.disabled = false; go.querySelector("span").textContent = "Start"; clock.textContent = fmt(left); view.querySelectorAll("[data-m]").forEach((x) => x.classList.toggle("on", x === b)); haptic("select"); }));
+  view.querySelector("#fc-done").addEventListener("click", () => { clearInterval(focusTimer); tally(); endActivity(); const note = noteEl.value.trim(); if (note) { const c0 = ctx.repo.get(rec.id); if (c0) ctx.repo.save({ ...c0, notes: `${c0.notes ? `${c0.notes}\n` : ""}${note}`.slice(0, 4000) }, { what: "note from Focus" }); }
     const cur = ctx.repo.get(rec.id), actual = Math.round(worked / 60); if (cur && cur.status !== "done") complete(ctx, cur, { extra: actual ? { actualMins: (cur.extra?.actualMins || 0) + actual } : {}, what: actual ? `done in Focus (${actual} min)` : "done in Focus" }); haptic("complete"); ctx.say(`Done: ${rec.title}`, { undo: () => { ctx.repo.undo(); } }); location.hash = "#/life"; });
-  addEventListener("hashchange", () => { clearInterval(focusTimer); document.documentElement.classList.remove("life-focus"); }, { once: true });
+  addEventListener("hashchange", () => { clearInterval(focusTimer); endActivity(); document.documentElement.classList.remove("life-focus"); }, { once: true });
 }
 
 // ---------- timeline ----------

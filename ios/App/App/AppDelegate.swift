@@ -1,6 +1,7 @@
 import UIKit
 import Capacitor
 import WidgetKit
+import CoreSpotlight
 
 /// The one place native code touches the page: it keeps the page from bouncing past its ends or sliding sideways, so the app
 /// scrolls like an app and not like a web page. The safe areas are handled by the page's own CSS (contentInset is "never").
@@ -8,6 +9,8 @@ import WidgetKit
 class GradifyViewController: CAPBridgeViewController {
     override func capacitorDidLoad() {
         bridge?.registerPluginInstance(GradifyWidgetPlugin())
+        bridge?.registerPluginInstance(GradifyActivityPlugin())
+        bridge?.registerPluginInstance(GradifyShortcutsPlugin())
     }
 
     override func viewDidLoad() {
@@ -86,6 +89,11 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     }
 
     func application(_ application: UIApplication, continue userActivity: NSUserActivity, restorationHandler: @escaping ([UIUserActivityRestoring]?) -> Void) -> Bool {
+        // A deck found in Spotlight: remember which, and the page opens it (GradifyShortcuts, kit/native/shortcuts.js)
+        if userActivity.activityType == CSSearchableItemActionType, let id = userActivity.userInfo?[CSSearchableItemActivityIdentifier] as? String {
+            GradifyRoute.set(id)
+            return true
+        }
         // Called when the app was launched with an activity, including Universal Links.
         // Feel free to add additional processing here, but if you want the App API to support
         // tracking app url opens, make sure to keep this call
