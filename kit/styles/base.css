@@ -1377,13 +1377,10 @@ html[data-native] nav.crumbs, html[data-native] .hub-main > .updated, html[data-
 :root:not(#gl) :is(.kicker, .lo-kicker, .g-kicker, .eyebrow) { font: 600 11px/1.4 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-muted); }
 :root:not(#gl) :is(.kicker, .lo-kicker) > svg { display: none; }
 
-/* no washes, rims or gradient text */
 :root:not(#gl) :is(.lg-page, .life-page)::before, :root:not(#gl) :is(.lg-glass, .lg-page > .panel, .lg-page :is(.life-col, .lg-col, .tl-grid) > .panel, .life-page > .panel)::before,
 :root:not(#gl) :is(.lg-glass, .lg-page > .panel, .lg-page :is(.life-col, .lg-col, .tl-grid) > .panel, .life-page > .panel)::after,
 :root:not(#gl) .g-action::before, :root:not(#gl) .gx-tile::after, :root:not(#gl) .sp-lv .sp-ic::after, :root:not(#gl) .g-sq::after, :root:not(#gl) .start-icon::after { content: none; }
 :root:not(#gl) :is(.lg-glass, .lg-page > .panel, .lg-page :is(.life-col, .lg-col, .tl-grid) > .panel, .life-page > .panel) { background: var(--bg-surface); border: 1px solid var(--border-hairline); -webkit-backdrop-filter: none; backdrop-filter: none; }
-:root:not(#gl) :is(.grad, .ds-spectrum, .sub-hero .fade) { background: none; -webkit-text-fill-color: currentColor; color: var(--accent-l, var(--g-accent)); }
-:root[data-theme="dark"]:not(#gl) :is(.grad, .ds-spectrum, .sub-hero .fade) { color: var(--accent, var(--g-accent)); }
 /* the coloured rims and glints: a hairline instead */
 :root:not(#gl):not(#q) :is(.panel.glass, .tl-tile)::before, :root:not(#gl):not(#q) :is(.panel.glass, .tl-tile)::after { content: none; }
 :root:not(#gl):not(#q) :is(.panel, .panel.glass, .cp-welcome) { border: 1px solid var(--border-hairline); box-shadow: none; }
@@ -1401,28 +1398,14 @@ html[data-native] nav.crumbs, html[data-native] .hub-main > .updated, html[data-
 :root:not(#gl) :is(.btn, .ds-btn, .g-act, .dt-btn):active { transform: none; filter: brightness(.95); }
 :root:not(#gl) header:is(.bar, .sub-nav).glass { box-shadow: none !important; border-color: var(--border-hairline) !important; }
 
-/* one icon grammar: a line mark on a well. No tilted tiles, gloss, glow or bobbing */
-:root:not(#gl) .g3d-back, :root:not(#gl) .g3d-glow, :root:not(#gl) .g3d-pane::before, :root:not(#gl) .g3d-pane::after { display: none; }
-:root:not(#gl) .g3d, :root:not(#gl) .g3d-pane { animation: none; transform: none; }
-:root:not(#gl) .g3d-pane { inset: 0; width: 100%; height: 100%; background: var(--bg-well); border: 1px solid var(--border-hairline); border-radius: 10px; color: var(--ink-primary); box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
-:root:not(#gl) .g3d-pane svg { filter: none; stroke-width: 1.5px; }
-:root:not(#gl) :is(.gx-tile, .sp-lv .sp-ic, .app-body .dz-ico, .start-icon, .g-sq) { background: var(--bg-well); border: 1px solid var(--border-hairline); box-shadow: none; color: var(--ink-primary); }
-:root:not(#gl) :is(.gx-tile, .sp-lv .sp-ic, .start-icon, .g-sq) > svg { filter: none; stroke-width: 1.5px; }
-:root:not(#gl) .sp-opt { border-color: var(--border-hairline); }
-:root:not(#gl) .sp-opt:hover { border-color: var(--border-subtle); }
-:root:not(#gl) .sp-opt::after { content: "›"; background: none; box-shadow: none; color: var(--ink-muted); font: 400 18px/24px var(--sans); text-align: center; }
-
 /* a sub-site's app wears its own colour (kit/app/main.js sets --site-l and --site-d); a chosen studio look still wins */
 :root[data-site]:not([data-studio="on"]) { --g-accent: var(--site-l); --g-btn: var(--site-l); --calm-solid: var(--site-l); --calm-on-solid: #fff; --gl-ink-btn: var(--site-l); --gl-ledge: var(--site-l); }
 :root[data-site][data-theme="dark"]:not([data-studio="on"]) { --g-accent: var(--site-d); --g-btn: var(--site-d); --calm-solid: var(--site-d); --calm-on-solid: #101014; --gl-ink-btn: var(--site-d); --gl-ledge: var(--site-d); }
 /* state colours that only decorated a tile or a card give way to the hairline */
 :root:not(#gl):not(#q) :is(.panel.glass, .panel.flow, .tl-tile, .tl-tile + .tl-tile) { border-color: var(--border-hairline) !important; box-shadow: none !important; }
 
-/* the rainbow that marked things up is now the page's one accent */
-:root:not(#gl):not(#q) { --spectrum: linear-gradient(var(--g-accent), var(--g-accent)); --g-brand: linear-gradient(var(--g-accent), var(--g-accent)); }
 :root:not(#gl) :is(.bar .sections a, .sub-links a)::after { background: var(--accent-l, var(--g-accent)); }
 :root[data-theme="dark"]:not(#gl) :is(.bar .sections a, .sub-links a)::after { background: var(--accent, var(--g-accent)); }
-:root:not(#gl):not(#q) h1 em { background: none; -webkit-text-fill-color: currentColor; color: var(--g-accent); font-style: normal; }
 
 /* course pages: the same hairline paper as everywhere else. No coloured ledges, rims or decorative ribbons */
 :root:not(#gl):not(#q) .g-motifs { display: none; }
@@ -1465,7 +1448,7 @@ html[data-native] nav.crumbs, html[data-native] .hub-main > .updated, html[data-
 /* the level picker on a phone: the mark above the name, so a long name has the tile's whole width */
 @media (max-width: 640px) {
   :root:not(#gl):not(#q) .sp-pane .sp-opt.sp-lv { grid-template-columns: minmax(0, 1fr); align-items: start; align-content: start; row-gap: 6px; padding: 10px 12px; }
-  :root:not(#gl):not(#q) .sp-pane .sp-opt.sp-lv::after { display: none; }
+  :root:not(#gl):not(#q) .sp-pane .sp-opt.sp-lv::after { top: 24px; }
 }
 
 @media (max-width: 370px) { :root:not(#gl):not(#q) .sp-pane .sp-opt.sp-lv { padding: 10px 8px; } :root:not(#gl):not(#q) .sp-pane .sp-opt.sp-lv b { font-size: 13px; } }
