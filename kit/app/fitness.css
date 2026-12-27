@@ -228,4 +228,4 @@ html:root:not(#calm) .fp .btn.btn-ghost { background: rgba(var(--ink-rgb), .07);
 .fx-empty { text-align: left; } .fx-empty b { font-size: 17px; }
 @media (prefers-reduced-motion: reduce) { .fx-fpaper, .fx-ffront, .fx-fbtn { transition: none; } }
 /* the 3D stage is always dark, so the chips floating over it keep dark-theme colours in the light theme too */
-.fp-chip, .fp-round, .fp-pick { --fg: #fff; --mute: rgba(255,255,255,.7); --ink-rgb: 255, 255, 255; color: var(--fg); background: rgba(var(--surface-rgb), .8); border-color: rgba(var(--ink-rgb), .14); }
+.fp-chip, .fp-round, .fp-pick { --fg: #fff; --mute: rgba(255,255,255,.7); --ink-rgb: 255, 255, 255; --surface-rgb: 18, 18, 20; color: var(--fg); background: rgba(var(--surface-rgb), .8); border-color: rgba(var(--ink-rgb), .14); }
