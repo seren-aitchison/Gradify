@@ -30,8 +30,9 @@ Paid plan, Gradify AI consent and the age 13+ question, the owner's AI switch, m
 3. Set `EXPLAIN_BACK_LIVE = true` and deploy the site.
 4. Try real explanations first. This was built and tested without a live model call, so how well it judges real, rambling speech is unmeasured.
 
-## Owner decision
-`tests/secrets.test.mjs` lists the functions allowed the service role. `explain-back` is added for the usage ledger only, like `study-pack`. **It needs the owner's approval.**
+## Owner decisions (approved 27 Dec 2026)
+- `explain-back` is on the service-role list in `tests/secrets.test.mjs`, for the usage ledger only, like `study-pack`.
+- `ai_features` and `ai_modes` are in `CONFIG_TABLES` in `scripts/supabase-admin.mjs`, so a migration may add a catalogue row with `on conflict do nothing`. Insert-only: it can't overwrite an existing row.
 
 ## Not covered
 Reference points come from Gradify's own lesson recaps. A lesson with no summary uses its objectives, and one with neither can't be used. There's no spoken reply, and no tracking of improvement over time (that would be evidence, and belongs to the learner-intelligence service).
