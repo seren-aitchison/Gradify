@@ -14,6 +14,7 @@ import { records, totals } from "../../sport/stats.js";
 import { todaysPlan, suggestLoad, programme, equipmentOf, KIT_NAMES, GOALS } from "../../sport/coach.js";
 import { today, tag, kg1, dayLabel } from "./ui.js";
 import { programmeHtml } from "./coach.js";
+import { drawSaved, saveWorkoutSheet, fromLogged } from "./folders.js";
 
 const primary = (id) => Object.entries(EXERCISES[id].muscles).sort((a, b) => b[1] - a[1])[0][0];
 const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
@@ -107,19 +108,21 @@ function openLogger(root, ctx, start, onDone) {
 export async function drawTraining(root, ctx, { go, root: shell }) {
   let view = sessionStorage.getItem("fp-view") || "today";
   const frame = () => {
-    root.innerHTML = `<div class="fp-seg">${segmentedHtml("tv", [["today", "Today"], ["programme", "Programme"], ["library", "Library"], ["history", "History"]], view, "Training")}</div><div class="fp-tv"></div>`;
+    root.innerHTML = `<div class="fp-seg">${segmentedHtml("tv", [["today", "Today"], ["saved", "Saved"], ["programme", "Programme"], ["library", "Library"], ["history", "History"]], view, "Training")}</div><div class="fp-tv"></div>`;
     wireSegmented(root, (v) => { view = v; sessionStorage.setItem("fp-view", v); body(); });
     body();
   };
   const host = () => root.querySelector(".fp-tv");
   const begin = (plan) => openLogger(shell, ctx, plan, () => { frame(); });
 
+  function saved_() { drawSaved(host(), ctx, { begin }); }
   function today_() {
     const minutes = ctx.fit.minutes || 45, kit = ctx.fit.kit || "gym", plan = todaysPlan(ctx.workouts, { checkins: ctx.checkins, minutes, kit, focus: ({ glutes: "gluteal", shoulders: "deltoid" })[ctx.fit.goal] || null });
     host().innerHTML = `<section class="fp-card fp-today"><span class="fp-kicker">Today ${tag("calculated")}</span>
       <div class="fp-two"><label>Time<select data-min>${[20, 30, 45, 60, 90].map((m) => `<option value="${m}" ${m === minutes ? "selected" : ""}>${m} min</option>`).join("")}</select></label><label>Equipment<select data-kit>${Object.entries(KIT_NAMES).map(([k, n]) => `<option value="${k}" ${k === kit ? "selected" : ""}>${esc(n)}</option>`).join("")}</select></label></div>
       ${!plan ? `<p class="fp-note">No session fits that equipment.</p>` : plan.rest ? `<h2>${esc(plan.title)}</h2><p>${esc(plan.why[0])}</p>` : `<h2>${esc(plan.title)}</h2><ol class="fp-ex">${plan.exercises.map((e) => `<li><span>${esc(e.name)}<small>${esc(e.basis)}</small></span><b>${e.sets}×${e.reps}${e.kg ? ` · ${e.kg} kg` : ""}</b></li>`).join("")}</ol><ul class="fp-why">${plan.why.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`}
-      <p class="fp-row2">${plan && !plan.rest ? `<button type="button" class="btn btn-primary pp-btn" data-go>Start this workout</button>` : ""}<button type="button" class="btn btn-ghost pp-btn" data-empty>Start an empty workout</button></p></section>`;
+      <p class="fp-row2">${plan && !plan.rest ? `<button type="button" class="btn btn-primary pp-btn" data-go>Start this workout</button>` : ""}<button type="button" class="btn btn-ghost pp-btn" data-empty>Start an empty workout</button>${plan && !plan.rest ? `<button type="button" class="btn btn-ghost pp-btn" data-save>Save to a folder</button>` : ""}</p></section>`;
+    host().querySelector("[data-save]")?.addEventListener("click", () => saveWorkoutSheet(ctx, { name: plan.title, exercises: plan.exercises }));
     host().querySelector("[data-go]")?.addEventListener("click", () => begin(plan));
     host().querySelector("[data-empty]").addEventListener("click", () => begin(null));
     host().addEventListener("change", async (e) => { if (e.target.matches("[data-min]")) { await ctx.saveFit({ minutes: Number(e.target.value) }); today_(); } if (e.target.matches("[data-kit]")) { await ctx.saveFit({ kit: e.target.value }); today_(); } }, { once: true });
@@ -163,14 +166,15 @@ export async function drawTraining(root, ctx, { go, root: shell }) {
   }
   function history_() {
     const ws = [...ctx.workouts].sort((a, b) => b.date.localeCompare(a.date)), tot = totals(ctx.workouts);
-    host().innerHTML = `${ws.length ? `<ul class="fp-hist">${ws.slice(0, 60).map((w) => { const vol = (w.sets || []).reduce((a, s) => a + (Number(s.reps) || 0) * (Number(s.load_kg) || 0), 0), names = [...new Set((w.sets || []).map((s) => EXERCISES[s.exercise]?.name).filter(Boolean))]; return `<li><div><b>${esc(w.name || names.slice(0, 2).join(", ") || "Workout")}</b><small>${esc(w.date)} · ${(w.sets || []).length} sets · ${Math.round(vol).toLocaleString()} kg${w.minutes ? ` · ${w.minutes} min` : ""}</small></div><button type="button" class="fp-mini" data-del="${esc(w.id)}" aria-label="Delete the workout from ${esc(w.date)}">Delete</button></li>`; }).join("")}</ul><p class="fp-note">${tot.workouts} workouts in total.</p><button type="button" class="btn btn-ghost pp-btn" data-export>Download my workouts (JSON)</button>` : `<div class="gx-empty compact"><b>No workouts yet</b><span class="fp-note">Start one on the Today tab, or add past sessions on the <a href="/sportgradify/body.html">Body Intelligence page</a>.</span></div>`}`;
+    host().innerHTML = `${ws.length ? `<ul class="fp-hist">${ws.slice(0, 60).map((w) => { const vol = (w.sets || []).reduce((a, s) => a + (Number(s.reps) || 0) * (Number(s.load_kg) || 0), 0), names = [...new Set((w.sets || []).map((s) => EXERCISES[s.exercise]?.name).filter(Boolean))]; return `<li><div><b>${esc(w.name || names.slice(0, 2).join(", ") || "Workout")}</b><small>${esc(w.date)} · ${(w.sets || []).length} sets · ${Math.round(vol).toLocaleString()} kg${w.minutes ? ` · ${w.minutes} min` : ""}</small></div><span class="fp-saved-act"><button type="button" class="fp-mini" data-savew="${esc(w.id)}">Save</button><button type="button" class="fp-mini" data-del="${esc(w.id)}" aria-label="Delete the workout from ${esc(w.date)}">Delete</button></span></li>`; }).join("")}</ul><p class="fp-note">${tot.workouts} workouts in total.</p><button type="button" class="btn btn-ghost pp-btn" data-export>Download my workouts (JSON)</button>` : `<div class="gx-empty compact"><b>No workouts yet</b><span class="fp-note">Start one on the Today tab, or add past sessions on the <a href="/sportgradify/body.html">Body Intelligence page</a>.</span></div>`}`;
     host().addEventListener("click", async (e) => {
+      const sv = e.target.closest("[data-savew]"); if (sv) { const w = ctx.workouts.find((x) => x.id === sv.dataset.savew); if (w) saveWorkoutSheet(ctx, { name: w.name || "", exercises: fromLogged(w) }); return; }
       const d = e.target.closest("[data-del]");
       if (d && await confirmDestructive({ title: "Delete this workout?", body: "It goes from your log for good, and your ranks and records update.", confirm: "Delete the workout" })) { await ctx.store.deleteWorkout(d.dataset.del); await ctx.reload(); history_(); toast("Deleted."); }
       if (e.target.closest("[data-export]")) { const blob = new Blob([JSON.stringify(await ctx.store.exportAll(), null, 2)], { type: "application/json" }), a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(blob), download: `gradify-workouts-${today()}.json` }); a.click(); URL.revokeObjectURL(a.href); }
     });
   }
-  const body = () => { root.querySelector(".fp-tv").replaceWith(Object.assign(document.createElement("div"), { className: "fp-tv" })); return ({ today: today_, programme: programme_, library: library_, history: history_ })[view](); };
+  const body = () => { root.querySelector(".fp-tv").replaceWith(Object.assign(document.createElement("div"), { className: "fp-tv" })); return ({ today: today_, saved: saved_, programme: programme_, library: library_, history: history_ })[view](); };
   frame();
   const st = sessionStorage.getItem("fp-start");
   if (st) { sessionStorage.removeItem("fp-start"); try { begin(JSON.parse(st)); } catch { /* a stale plan: ignore it */ } }
