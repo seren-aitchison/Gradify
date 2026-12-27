@@ -40,7 +40,7 @@ export function saveWorkoutSheet(ctx, { name = "", exercises = [] }, after = () 
   });
 }
 
-const DOODLES = ["dumbbell", "kettlebell", "barbell", "plate", "bottle", "sneaker", "stopwatch", "towel"];
+const DOODLES = ["dumbbell", "kettlebell", "barbell", "plate", "bottle", "sneaker", "stopwatch", "towel", "bicep", "chalk"];
 const OPEN = "fp-fopen";
 const openSet = () => { try { return new Set(JSON.parse(sessionStorage.getItem(OPEN) || "[]")); } catch { return new Set(); } };
 const stats = (f) => ({ n: f.items.length, sets: f.items.reduce((a, it) => a + it.exercises.reduce((b, e) => b + e.sets, 0), 0) });
@@ -51,10 +51,10 @@ export function shelfHtml(fs, { manage = false } = {}) {
   const open = openSet(), per = 2, shelves = [];
   const cells = fs.map((f, i) => {
     const st = stats(f), isOpen = open.has(f.id), pid = `fx-${f.id}`;
-    const folder = `<div class="fx-folder fx-c${i % 4}${isOpen ? " open" : ""}" data-folder="${esc(f.id)}"><button type="button" class="fx-fsum" aria-expanded="${isOpen}" aria-controls="${pid}" data-fopen="${esc(f.id)}"><span class="fx-fback" aria-hidden="true"></span><span class="fx-fpaper" aria-hidden="true"></span>
+    const folder = `<div class="fx-folder fx-c${[0, 1, 4, 2, 5, 3][i % 6]}${isOpen ? " open" : ""}" data-folder="${esc(f.id)}"><button type="button" class="fx-fsum" aria-expanded="${isOpen}" aria-controls="${pid}" data-fopen="${esc(f.id)}"><span class="fx-fback" aria-hidden="true"></span><span class="fx-fpaper" aria-hidden="true"></span>
       <span class="fx-ffront"><i class="fx-dd" style="--m:var(--dd-${DOODLES[i % DOODLES.length]})" aria-hidden="true"></i><span class="fx-fhead"><b>${esc(f.name)}</b></span>
       <span class="fx-fmeta"><small>${st.n} workout${st.n === 1 ? "" : "s"}${st.sets ? ` · ${st.sets} sets` : ""}</small><span class="fx-fbtn" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span></span></button></div>`;
-    const panel = `<section class="fx-panel fx-c${i % 4}" id="${pid}" data-panel="${esc(f.id)}" aria-label="${esc(f.name)}"${isOpen ? "" : " hidden"}><header><b>${esc(f.name)}</b><small>${st.n}</small><button type="button" class="fx-close" data-fopen="${esc(f.id)}" aria-label="Close ${esc(f.name)}">&times;</button></header>
+    const panel = `<section class="fx-panel fx-c${[0, 1, 4, 2, 5, 3][i % 6]}" id="${pid}" data-panel="${esc(f.id)}" aria-label="${esc(f.name)}"${isOpen ? "" : " hidden"}><header><b>${esc(f.name)}</b><small>${st.n}</small><button type="button" class="fx-close" data-fopen="${esc(f.id)}" aria-label="Close ${esc(f.name)}">&times;</button></header>
       ${f.items.length ? `<ul class="fx-sheets">${f.items.map((it, k) => `<li class="fx-sheet" style="--tilt:${k % 2 ? .5 : -.5}deg"><span class="fx-clip" aria-hidden="true"></span><div class="fx-sh-head"><b>${esc(it.name)}</b><small>${it.exercises.length} exercises · ${it.exercises.reduce((a, e) => a + e.sets, 0)} sets</small></div>
         <ol class="fx-lines">${it.exercises.slice(0, 5).map((e) => `<li><span>${esc(EXERCISES[e.id]?.name || e.id)}</span><em>${e.sets} × ${e.reps}${e.kg ? ` · ${e.kg} kg` : ""}</em></li>`).join("")}${it.exercises.length > 5 ? `<li class="more"><span>+ ${it.exercises.length - 5} more</span></li>` : ""}</ol>
         <span class="fp-saved-act"><button type="button" class="fp-mini fx-go" data-start="${esc(f.id)}:${esc(it.id)}">Start</button>${manage ? `<button type="button" class="fp-mini" data-mv="${esc(f.id)}:${esc(it.id)}" aria-label="Move ${esc(it.name)} to another folder">Move</button><button type="button" class="fp-mini" data-rmi="${esc(f.id)}:${esc(it.id)}" aria-label="Delete ${esc(it.name)}">Delete</button>` : ""}</span></li>`).join("")}</ul>` : `<p class="fp-note">Empty. Save today's workout or a finished session here.</p>`}
@@ -79,8 +79,8 @@ export function wireShelf(host) {
 export function drawSaved(host, ctx, { begin, again }) {
   const draw = () => {
     const fs = foldersOf(ctx), n = fs.reduce((a, f) => a + f.items.length, 0);
-    host.innerHTML = `<section class="fp-card" data-dd="clipboard"><div class="fp-split"><div><span class="fp-kicker">Saved workouts</span><p class="fp-note">${n ? `${n} workout${n === 1 ? "" : "s"} in ${fs.length} folder${fs.length === 1 ? "" : "s"}` : "Keep the sessions you repeat, in folders."}</p></div><button type="button" class="btn btn-ghost pp-btn" data-newf>New folder</button></div></section>
-      ${fs.length ? shelfHtml(fs, { manage: true }) : `<section class="fp-card fx-empty" data-dd="bag"><b>No folders yet</b><p class="fp-note">Make one, then save a workout into it from Today or History: Push, Pull, Legs, Travel, Home.</p></section>`}`;
+    host.innerHTML = `<section class="fp-card" data-dd="clipboard" data-tone="sky"><div class="fp-split"><div><span class="fp-kicker">Saved workouts</span><p class="fp-note">${n ? `${n} workout${n === 1 ? "" : "s"} in ${fs.length} folder${fs.length === 1 ? "" : "s"}` : "Keep the sessions you repeat, in folders."}</p></div><button type="button" class="btn btn-ghost pp-btn" data-newf>New folder</button></div></section>
+      ${fs.length ? shelfHtml(fs, { manage: true }) : `<section class="fp-card fx-empty" data-dd="chalk"><b>No folders yet</b><p class="fp-note">Make one, then save a workout into it from Today or History: Push, Pull, Legs, Travel, Home.</p></section>`}`;
   };
   const save = (list) => ctx.saveFit({ folders: list }).then(draw);
   const find = (s) => { const [fid, iid] = s.split(":"), f = foldersOf(ctx).find((x) => x.id === fid); return { f, it: f?.items.find((x) => x.id === iid) }; };

@@ -42,14 +42,14 @@ export async function drawHome(root, ctx, { go }) {
         <div class="fp-stat"><b>${d.sleep_h ? `${d.sleep_h} h` : "–"}</b><span>Sleep</span></div>
         <div class="fp-stat"><b>${wk.done}/${wk.target}</b><span>Workouts</span></div>
         <div class="fp-stat"><b>${weeksRun}</b><span>Weeks in a row</span></div></div></section>
-      <section class="fp-card fp-askbox" data-dd="headphones"><span class="fp-kicker">Ask</span>
+      <section class="fp-card fp-askbox" data-dd="headphones" data-tone="violet"><span class="fp-kicker">Ask</span>
         <form class="fp-askrow" data-ask2><input name="q" type="text" placeholder="Ask about your training …" aria-label="Your question" autocomplete="off" maxlength="400"><button type="submit" class="btn btn-primary pp-btn" data-path="logs">Ask</button></form>
         <p class="fp-chips">${ASKS.map((q) => `<button type="button" class="gx-chip" data-q="${esc(q)}">${esc(q)}</button>`).join("")}</p>
         ${acc("ai", "Use Gradify AI instead", `<p class="fp-note"><b>My logs</b> answers from your workouts on this device, instantly and privately. <b>Gradify AI</b> (Claude) can talk through anything in general terms, such as technique, food or recovery, and needs you to be signed in. It only sees your question, plus the summary below if you tick the box.</p>
           <label class="fp-share"><input type="checkbox" data-share><span>Include a short summary of my training</span></label>
           <p class="fp-sum" data-sum hidden>${esc(summary)}</p>
           <p class="fp-paths"><button type="button" class="btn btn-ghost pp-btn" data-path="ai"><span>Ask Gradify AI</span><small>General, not medical advice</small></button><button type="button" class="btn btn-ghost pp-btn" data-path="logs"><span>Ask my logs</span><small>Stays on this device</small></button></p>`)}</section>
-      ${n === 0 ? `<section class="fp-card fp-empty" data-dd="shades"><h2>Log your first workout</h2><p>Your readiness, ranks and recommendations are all worked out from what you log. It takes a minute.</p><a class="btn btn-primary pp-btn" href="#/fitness/training">Start a workout</a></section>` : ""}
+      ${n === 0 ? `<section class="fp-card fp-empty" data-dd="arm"><h2>Log your first workout</h2><p>Your readiness, ranks and recommendations are all worked out from what you log. It takes a minute.</p><a class="btn btn-primary pp-btn" href="#/fitness/training">Start a workout</a></section>` : ""}
       <section class="fp-card fp-today fp-todaycard" data-dd="kettlebell"><span class="fp-kicker">Today's workout ${tag("calculated")}</span>
         ${!plan ? `<h2>No session to suggest</h2><p class="fp-note">Try a different equipment setting in Training.</p>` : plan.rest ? `<h2>${esc(plan.title)}</h2><p>${esc(plan.why[0])}</p>` : `<h2>${esc(plan.title)}</h2>
         <p class="fp-sub">${plan.minutes} minutes · ${plan.exercises.length} exercises · ${esc(KIT_NAMES[kit])}</p>
