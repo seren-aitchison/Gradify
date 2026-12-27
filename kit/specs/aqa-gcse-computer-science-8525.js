@@ -6,11 +6,13 @@
 // not list (3.2.7 and 3.4.1 have no statements in it) are not here. 3.5 Fundamentals of computer networks and 3.8 Ethical, legal
 // and environmental impacts have no sub-sections, so each is a point, and their topic ids ("networks", "impacts") are Gradify's own
 // because a topic id may not equal a point id. Under 3.6.2 the two numbered sub-sections are points of the same group.
-// The index cuts two headings short (3.2.10 and 3.8), so those points carry Gradify's own titles until someone checks the
-// headings against AQA's document.
+// Wording check (27 Dec 2026, AI-assisted, not a person's verification): every heading was compared with AQA's published subject-content
+// pages (3.2.10 and 3.8 now carry AQA's full titles) and every summary was corrected where it claimed something the pages don't say
+// (overflow, bit depth, global variables, lossy/lossless, topologies, worms and ransomware, firewalls under 3.6.3). The pages read
+// are the current edition; statement hashes match Version 1.5 for 179 of 375 statements. `verified` stays null until a named person
+// signs it off.
 // The one-line description of each point is Gradify's own short summary written from the heading (wording: "paraphrased"), not
-// AQA's wording, and has not been checked against AQA's published specification: set `verified` only once someone has checked
-// every point against the current version.
+// AQA's wording. Set `verified` only once a named person has checked every point against the current version.
 // Nothing is flagged and no option is offered: the headings do not say.
 // Which lessons teach a point comes only from the mapping store, through the generated LINKS (scripts/curriculum/spec-view.mjs).
 import { LINKS } from "./aqa-gcse-computer-science-8525.links.js";
@@ -37,7 +39,7 @@ export default {
         P("3.1.1", "Representing algorithms", "Show how an algorithm works using decomposition, abstraction, flowcharts, pseudocode and trace tables."),
       ] },
       { id: "3.1.2", title: "Efficiency of algorithms", points: [
-        P("3.1.2", "Efficiency of algorithms", "Compare algorithms by how much time and memory they need, and why efficiency matters."),
+        P("3.1.2", "Efficiency of algorithms", "Compare how efficiently algorithms solve the same problem; the specification limits this to time efficiency."),
       ] },
       { id: "3.1.3", title: "Searching algorithms", points: [
         P("3.1.3", "Searching algorithms", "How linear and binary search work, when each can be used and how they compare."),
@@ -71,8 +73,8 @@ export default {
       { id: "3.2.9", title: "Random number generation in a programming language", points: [
         P("3.2.9", "Random number generation in a programming language", "Generate random numbers in a program and use them."),
       ] },
-      { id: "3.2.10", title: "Structured programming and subroutines", points: [
-        P("3.2.10", "Structured programming and subroutines", "Break programs into subroutines with parameters and return values, and use local and global variables."),
+      { id: "3.2.10", title: "Structured programming and subroutines (procedures and functions)", points: [
+        P("3.2.10", "Structured programming and subroutines (procedures and functions)", "Break programs into subroutines with parameters and return values, and use local variables."),
       ] },
       { id: "3.2.11", title: "Robust and secure programming", points: [
         P("3.2.11", "Robust and secure programming", "Write programs that cope with bad input and misuse, using validation, authentication and testing."),
@@ -89,19 +91,19 @@ export default {
         P("3.3.3", "Units of information", "Units of information, from bits and bytes up to terabytes, and how to compare them."),
       ] },
       { id: "3.3.4", title: "Binary arithmetic", points: [
-        P("3.3.4", "Binary arithmetic", "Add binary numbers, shift them and understand overflow."),
+        P("3.3.4", "Binary arithmetic", "Add up to three binary numbers and use logical binary shifts, including to multiply and divide by powers of 2."),
       ] },
       { id: "3.3.5", title: "Character encoding", points: [
         P("3.3.5", "Character encoding", "How characters are stored in binary using character sets such as ASCII and Unicode."),
       ] },
       { id: "3.3.6", title: "Representing images", points: [
-        P("3.3.6", "Representing images", "How images are stored as pixels, with resolution and colour depth, and how file size follows from them."),
+        P("3.3.6", "Representing images", "How images are stored as pixels, with image size and colour depth, and how file size follows from them."),
       ] },
       { id: "3.3.7", title: "Representing sound", points: [
-        P("3.3.7", "Representing sound", "How sound is stored by sampling, and how sample rate and bit depth affect quality and size."),
+        P("3.3.7", "Representing sound", "How sound is stored by sampling, and how sampling rate and sample resolution affect file size."),
       ] },
       { id: "3.3.8", title: "Data compression", points: [
-        P("3.3.8", "Data compression", "Why and how data is compressed, including lossy and lossless methods."),
+        P("3.3.8", "Data compression", "Why data is compressed, and how Huffman coding and run length encoding compress it."),
       ] },
     ] },
     { id: "3.4", title: "Computer systems", groups: [
@@ -115,12 +117,12 @@ export default {
         P("3.4.4", "Classification of programming languages and translators", "Low-level and high-level languages, and how compilers, interpreters and assemblers translate them."),
       ] },
       { id: "3.4.5", title: "Systems architecture", points: [
-        P("3.4.5", "Systems architecture", "How a computer is built and works: CPU components, the fetch-decode-execute cycle, memory and storage."),
+        P("3.4.5", "Systems architecture", "How a computer is built and works: CPU components, the fetch-execute cycle, memory and storage."),
       ] },
     ] },
     { id: "networks", title: "Fundamentals of computer networks", groups: [
       { id: "3.5", title: "Fundamentals of computer networks", points: [
-        P("3.5", "Fundamentals of computer networks", "How computers are connected: network types and topologies, protocols, layers and how data is sent and kept secure."),
+        P("3.5", "Fundamentals of computer networks", "How computers are connected: LANs and WANs, wired and wireless networks, protocols, the TCP/IP layers and network security."),
       ] },
     ] },
     { id: "3.6", title: "Cyber security", groups: [
@@ -130,13 +132,13 @@ export default {
       { id: "3.6.2", title: "Cyber security threats", points: [
         P("3.6.2", "Cyber security threats", "The main threats to computer systems and data, and how they work."),
         P("3.6.2.1", "Social engineering", "Social engineering: tricking people into giving away access or data, such as by phishing."),
-        P("3.6.2.2", "Malicious code (malware)", "Malicious code such as viruses, worms and ransomware, and what each does."),
+        P("3.6.2.2", "Malicious code (malware)", "Malicious code such as computer viruses, trojans and spyware, and what each does."),
       ] },
       { id: "3.6.3", title: "Methods to detect and prevent cyber security threats", points: [
-        P("3.6.3", "Methods to detect and prevent cyber security threats", "Ways to detect and prevent threats, such as penetration testing, firewalls, encryption and passwords."),
+        P("3.6.3", "Methods to detect and prevent cyber security threats", "Ways to detect and prevent threats, such as penetration testing, biometric measures and password systems."),
       ] },
     ] },
-    { id: "3.7", title: "Relational databases and structured query language", groups: [
+    { id: "3.7", title: "Relational databases and structured query language (SQL)", groups: [
       { id: "3.7.1", title: "Relational databases", points: [
         P("3.7.1", "Relational databases", "What a relational database is: tables, records, fields and keys, and how tables link."),
       ] },
@@ -144,9 +146,9 @@ export default {
         P("3.7.2", "Structured query language (SQL)", "Use SQL to retrieve, insert, update and delete data."),
       ] },
     ] },
-    { id: "impacts", title: "Ethical, legal and environmental impacts", groups: [
-      { id: "3.8", title: "Ethical, legal and environmental impacts", points: [
-        P("3.8", "Ethical, legal and environmental impacts", "The ethical, legal and environmental effects of digital technology on individuals, organisations and society."),
+    { id: "impacts", title: "Ethical, legal and environmental impacts of digital technology on wider society, including issues of privacy", groups: [
+      { id: "3.8", title: "Ethical, legal and environmental impacts of digital technology on wider society, including issues of privacy", points: [
+        P("3.8", "Ethical, legal and environmental impacts of digital technology on wider society, including issues of privacy", "The ethical, legal and environmental effects of digital technology on individuals, organisations and society."),
       ] },
     ] },
   ],

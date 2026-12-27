@@ -1344,9 +1344,9 @@
    ]
   },
   "3.2.2.t": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u02-02",
      "coverage": "partial",
@@ -1358,12 +1358,22 @@
       "variabl"
      ]
     }
+   ],
+   "hash": "f41ca3a0016df443",
+   "by": "owner-confirmed 27 Dec 2026 (checked against AQA text)",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u02-02",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.2.2.u": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u02-02",
      "coverage": "partial",
@@ -1374,6 +1384,16 @@
       "nam",
       "constant"
      ]
+    }
+   ],
+   "hash": "498f55f2115717aa",
+   "by": "owner-confirmed 27 Dec 2026 (checked against AQA text)",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u02-02",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -2151,9 +2171,9 @@
    ]
   },
   "3.2.8.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u02-03",
      "coverage": "partial",
@@ -2175,6 +2195,16 @@
       "string",
       "operation"
      ]
+    }
+   ],
+   "hash": "77e95cb864e559c0",
+   "by": "owner-confirmed 27 Dec 2026 (checked against AQA text)",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -2254,9 +2284,9 @@
    ]
   },
   "3.2.8.g": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u02-03",
      "coverage": "partial",
@@ -2278,6 +2308,16 @@
       "string",
       "operation"
      ]
+    }
+   ],
+   "hash": "2271bbf536d93853",
+   "by": "owner-confirmed 27 Dec 2026 (checked against AQA text)",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -2781,9 +2821,9 @@
    ]
   },
   "3.2.11.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u03-11",
      "coverage": "partial",
@@ -2794,6 +2834,16 @@
       "entered",
       "length"
      ]
+    }
+   ],
+   "hash": "54f84475aa2ed779",
+   "by": "owner-confirmed 27 Dec 2026 (checked against AQA text)",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u03-11",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -4377,9 +4427,9 @@
    ]
   },
   "3.3.6.p": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-09",
      "coverage": "partial",
@@ -4396,6 +4446,16 @@
       "imag",
       "bit"
      ]
+    }
+   ],
+   "hash": "f292858436b406a7",
+   "by": "owner-confirmed 27 Dec 2026 (checked against AQA text)",
+   "on": "2026-12-27",
+   "lessons": [
+    {
+     "id": "u06-09",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },

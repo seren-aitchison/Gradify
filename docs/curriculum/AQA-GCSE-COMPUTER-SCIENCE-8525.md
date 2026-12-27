@@ -35,15 +35,15 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-348 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-12-09): **37 strong** (a lesson that very likely teaches it), **160 moderate** (a related lesson, which may teach all or part of it) and **151 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+342 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-12-09): **31 strong** (a lesson that very likely teaches it), **160 moderate** (a related lesson, which may teach all or part of it) and **151 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
 | Topic | Statements | Reviewed | Strong | Moderate | Likely gap |
 |---|---|---|---|---|---|
 | 3.1 Fundamentals of algorithms | 25 | 2 | 0 | 16 | 7 |
-| 3.2 Programming | 98 | 5 | 5 | 60 | 28 |
-| 3.3 Fundamentals of data representation | 81 | 17 | 22 | 32 | 10 |
+| 3.2 Programming | 98 | 10 | 0 | 60 | 28 |
+| 3.3 Fundamentals of data representation | 81 | 18 | 21 | 32 | 10 |
 | 3.4 Computer systems | 69 | 3 | 8 | 18 | 40 |
 | 3.5 Fundamentals of computer networks | 40 | 0 | 0 | 14 | 26 |
 | 3.6 Cyber security | 33 | 0 | 1 | 6 | 26 |
@@ -216,17 +216,17 @@ A lesson proposed for many statements is either central to the specification or 
 |---|---|---|---|
 | u01-01 What is computer science? | 22 | 0 | 3.4.3.b, 3.4.3.c, 3.4.3.d, 3.4.3.e, 3.4.3.f, 3.4.3.j, 3.4.3.k, 3.5.d, 3.5.e, 3.5.v, 3.5.ae, 3.5.ai, 3.6.1.a, 3.6.2.2.b, 3.6.3.b, 3.8.a, 3.8.c, 3.8.d, 3.8.e, 3.8.h, 3.8.i, 3.8.j |
 | u02-01 Programs and the Python interpreter | 16 | 5 | 3.1.3.e, 3.1.3.f, 3.1.4.e, 3.2.2.g, 3.2.4.a, 3.2.9.a, 3.4.4.b, 3.4.4.c, 3.4.4.e, 3.4.4.i, 3.4.4.k, 3.4.4.n, 3.4.4.q, 3.4.4.s, 3.4.4.t, 3.4.4.w |
-| u06-09 Bitmap images | 15 | 13 | 3.3.6.a, 3.3.6.b, 3.3.6.c, 3.3.6.d, 3.3.6.e, 3.3.6.f, 3.3.6.g, 3.3.6.i, 3.3.6.k, 3.3.6.m, 3.3.6.n, 3.3.6.o, 3.3.6.p, 3.3.6.q, 3.3.6.r |
-| u02-03 Data types and casting | 14 | 2 | 3.2.1.a, 3.2.1.b, 3.2.1.c, 3.2.1.d, 3.2.1.f, 3.2.8.a, 3.2.8.c, 3.2.8.e, 3.2.8.g, 3.2.8.i, 3.2.8.j, 3.2.8.k, 3.2.8.l, 3.3.1.e |
+| u06-09 Bitmap images | 14 | 12 | 3.3.6.a, 3.3.6.b, 3.3.6.c, 3.3.6.d, 3.3.6.e, 3.3.6.f, 3.3.6.g, 3.3.6.i, 3.3.6.k, 3.3.6.m, 3.3.6.n, 3.3.6.o, 3.3.6.q, 3.3.6.r |
+| u02-03 Data types and casting | 12 | 0 | 3.2.1.a, 3.2.1.b, 3.2.1.c, 3.2.1.d, 3.2.1.f, 3.2.8.a, 3.2.8.e, 3.2.8.i, 3.2.8.j, 3.2.8.k, 3.2.8.l, 3.3.1.e |
 | u06-07 Units of data | 11 | 3 | 3.3.1.a, 3.3.2.f, 3.3.3.a, 3.3.3.b, 3.3.3.c, 3.3.3.d, 3.3.3.g, 3.3.3.h, 3.3.3.l, 3.3.3.m, 3.3.3.o |
 | u01-02 Abstraction | 10 | 0 | 3.5.j, 3.5.v, 3.5.ad, 3.5.ae, 3.5.ag, 3.5.ah, 3.5.ai, 3.5.aj, 3.5.ak, 3.5.an |
 | u06-02 Hexadecimal | 10 | 2 | 3.3.1.a, 3.3.1.b, 3.3.1.e, 3.3.2.a, 3.3.2.b, 3.3.2.c, 3.3.2.f, 3.3.2.i, 3.3.2.j, 3.3.2.k |
 | u02-05 Arithmetic operators | 9 | 0 | 3.2.3.a, 3.2.3.b, 3.2.3.c, 3.2.3.d, 3.2.3.e, 3.2.3.f, 3.2.3.j, 3.2.4.a, 3.2.4.g |
-| u02-11 Strings: indexing, slicing and methods | 9 | 0 | 3.2.8.a, 3.2.8.c, 3.2.8.e, 3.2.8.f, 3.2.8.g, 3.2.8.i, 3.2.8.j, 3.2.8.k, 3.2.8.l |
-| u02-02 Variables and assignment | 8 | 2 | 3.2.2.a, 3.2.2.c, 3.2.2.e, 3.2.2.f, 3.2.2.g, 3.2.2.i, 3.2.2.t, 3.2.2.u |
 | u03-14 Testing: normal, boundary and erroneous data | 8 | 0 | 3.2.11.f, 3.2.11.g, 3.2.11.h, 3.2.11.j, 3.2.11.k, 3.2.11.l, 3.6.2.i, 3.6.2.j |
 | u01-08 Flowcharts | 7 | 0 | 3.1.1.a, 3.1.1.f, 3.1.1.h, 3.1.1.i, 3.1.1.j, 3.2.4.c, 3.2.4.g |
 | u01-11 Logic gates and truth tables | 7 | 3 | 3.4.2.d, 3.4.2.g, 3.4.2.i, 3.4.2.j, 3.4.5.b, 3.4.5.v, 3.4.5.w |
+| u02-11 Strings: indexing, slicing and methods | 7 | 0 | 3.2.8.a, 3.2.8.e, 3.2.8.f, 3.2.8.i, 3.2.8.j, 3.2.8.k, 3.2.8.l |
+| u02-02 Variables and assignment | 6 | 0 | 3.2.2.a, 3.2.2.c, 3.2.2.e, 3.2.2.f, 3.2.2.g, 3.2.2.i |
 | u02-13 Parameters, arguments and return values | 6 | 0 | 3.2.10.a, 3.2.10.b, 3.2.10.e, 3.2.10.g, 3.2.10.k, 3.2.10.l |
 | u04-09 Comparing algorithm complexity | 6 | 0 | 3.1.3.b, 3.1.3.d, 3.1.3.f, 3.1.4.b, 3.1.4.d, 3.1.4.f |
 | u06-08 Character sets: ASCII and Unicode | 6 | 1 | 3.3.5.a, 3.3.5.b, 3.3.5.e, 3.3.5.f, 3.3.5.h, 3.3.8.g |
@@ -234,9 +234,9 @@ A lesson proposed for many statements is either central to the specification or 
 | u01-09 Trace tables | 5 | 0 | 3.1.1.a, 3.1.1.e, 3.1.1.f, 3.1.1.k, 3.2.11.n |
 | u01-10 Boolean logic | 5 | 0 | 3.2.4.a, 3.2.5.a, 3.2.5.b, 3.4.2.i, 3.4.2.j |
 | u02-12 Defining and calling functions | 5 | 1 | 3.2.2.l, 3.2.10.a, 3.2.10.b, 3.4.3.f, 3.6.2.1.g |
-| u03-11 Input validation and defensive design | 5 | 1 | 3.2.11.a, 3.2.11.b, 3.2.11.d, 3.2.11.e, 3.2.11.i |
 | u06-14 Huffman coding | 5 | 1 | 3.3.8.a, 3.3.8.c, 3.3.8.e, 3.3.8.f, 3.3.8.g |
 | u03-10 CSV files | 4 | 0 | 3.7.1.b, 3.7.1.d, 3.7.1.f, 3.7.1.h |
+| u03-11 Input validation and defensive design | 4 | 0 | 3.2.11.a, 3.2.11.d, 3.2.11.e, 3.2.11.i |
 | u05-02 Arrays and records | 4 | 0 | 3.2.6.b, 3.2.6.d, 3.7.1.d, 3.7.1.f |
 | u06-01 Binary and denary | 4 | 0 | 3.3.1.a, 3.3.1.e, 3.3.8.g, 3.6.2.2.b |
 | u02-09 Indefinite iteration: while loops | 3 | 0 | 3.2.2.h, 3.2.2.q, 3.2.2.r |
@@ -313,8 +313,8 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.2.2.q | Programming concepts | content | 13 | Awaiting verification | moderate | u02-09 |
 | 3.2.2.r | Programming concepts | content | 13 | Awaiting verification | moderate | u02-10, u02-09 |
 | 3.2.2.s | Programming concepts | content | 13 | Awaiting verification | likely gap | none (nearest u02-10) |
-| 3.2.2.t | Programming concepts | content | 13 | Awaiting verification | strong | u02-02 |
-| 3.2.2.u | Programming concepts | content | 13 | Awaiting verification | strong | u02-02 |
+| 3.2.2.t | Programming concepts | content | 13 | Provisionally mapped in part — awaiting verification | strong | u02-02 |
+| 3.2.2.u | Programming concepts | content | 13 | Provisionally mapped in part — awaiting verification | strong | u02-02 |
 | 3.2.3.a | Arithmetic operations in a programming language | content | 14 | Awaiting verification | moderate | u02-05 |
 | 3.2.3.b | Arithmetic operations in a programming language | content | 14 | Awaiting verification | moderate | u02-05 |
 | 3.2.3.c | Arithmetic operations in a programming language | content | 14 | Awaiting verification | moderate | u02-05 |
@@ -344,11 +344,11 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.2.6.e | Data structures | content | 15 | Awaiting verification | likely gap | none (nearest u05-02) |
 | 3.2.8.a | String handling operations in a programming language | content | 15 | Awaiting verification | moderate | u02-11, u02-03 |
 | 3.2.8.b | String handling operations in a programming language | content | 15 | Awaiting verification | likely gap | none (nearest u03-11) |
-| 3.2.8.c | String handling operations in a programming language | content | 15 | Awaiting verification | strong | u02-03, u02-11 |
+| 3.2.8.c | String handling operations in a programming language | content | 15 | Provisionally mapped in part — awaiting verification | strong | u02-03 |
 | 3.2.8.d | String handling operations in a programming language | content | 15 | Awaiting verification | likely gap | none (nearest u02-08) |
 | 3.2.8.e | String handling operations in a programming language | content | 15 | Awaiting verification | moderate | u02-11, u02-03 |
 | 3.2.8.f | String handling operations in a programming language | content | 15 | Awaiting verification | moderate | u02-11 |
-| 3.2.8.g | String handling operations in a programming language | content | 15 | Awaiting verification | strong | u02-03, u02-11 |
+| 3.2.8.g | String handling operations in a programming language | content | 15 | Provisionally mapped in part — awaiting verification | strong | u02-03 |
 | 3.2.8.h | String handling operations in a programming language | content | 15 | Awaiting verification | likely gap | none (nearest u02-01) |
 | 3.2.8.i | String handling operations in a programming language | content | 15 | Awaiting verification | moderate | u02-11, u02-03 |
 | 3.2.8.j | String handling operations in a programming language | content | 15 | Awaiting verification | moderate | u02-11, u02-03 |
@@ -369,7 +369,7 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.2.10.l | Structured programming and subroutines (procedures and | content | 16 | Awaiting verification | moderate | u02-13 |
 | 3.2.10.m | Structured programming and subroutines (procedures and | content | 16 | Awaiting verification | likely gap | none (nearest u04-18) |
 | 3.2.11.a | Robust and secure programming | skill | 17 | Awaiting verification | moderate | u03-11 |
-| 3.2.11.b | Robust and secure programming | content | 17 | Awaiting verification | strong | u03-11 |
+| 3.2.11.b | Robust and secure programming | content | 17 | Provisionally mapped in part — awaiting verification | strong | u03-11 |
 | 3.2.11.c | Robust and secure programming | content | 17 | Awaiting verification | likely gap | none (nearest u04-02) |
 | 3.2.11.d | Robust and secure programming | content | 17 | Awaiting verification | moderate | u03-11 |
 | 3.2.11.e | Robust and secure programming | skill | 17 | Awaiting verification | moderate | u03-11 |
@@ -442,7 +442,7 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.3.6.m | Representing images | content | 20 | Awaiting verification | strong | u06-09 |
 | 3.3.6.n | Representing images | content | 20 | Awaiting verification | strong | u06-09 |
 | 3.3.6.o | Representing images | content | 20 | Awaiting verification | strong | u06-09 |
-| 3.3.6.p | Representing images | content | 20 | Awaiting verification | strong | u06-09 |
+| 3.3.6.p | Representing images | content | 20 | Provisionally mapped in part — awaiting verification | strong | u06-09 |
 | 3.3.6.q | Representing images | content | 21 | Awaiting verification | moderate | u06-09 |
 | 3.3.6.r | Representing images | content | 21 | Awaiting verification | strong | u06-09 |
 | 3.3.7.a | Representing sound | content | 21 | Provisionally mapped in part — awaiting verification | strong | u06-11 |
