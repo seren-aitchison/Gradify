@@ -1,5 +1,6 @@
 // Me (#/@me): who you are here, three figures, your milestones, where the proof is, and your account. There is no
 // leaderboard: nobody is ranked against anyone.
+import { badgeArt, rosette } from "./badge-art.js";
 import { esc } from "../core/text.js";
 import { icon } from "../core/icons.js";
 import { topicProfiles } from "../learning/mastery.js";
@@ -16,7 +17,7 @@ const firstRows = () => (globalThis.matchMedia?.("(min-width: 700px)").matches ?
 const count = (x) => (x >= 1000 ? `${x / 1000}k` : String(x));
 /** one badge: earned ones are crisp and dated when the date is known; the rest sit back, with a lock and how far along */
 export function badgeHtml(a) {
-  const mark = a.of > 1 ? count(a.of) : icon(a.icon) || icon("award");
+  const mark = `${badgeArt(a.id)}${a.of > 1 ? `<em>${count(a.of)}</em>` : ""}${rosette(a.tier, a.done)}`;
   const when = a.at ? new Date(a.at).toLocaleDateString("en-GB", { day: "numeric", month: "short" }) : "Earned";
   const foot = a.done ? `<small>${when}</small>` : `<small class="me-lock">${icon("lock")}<span>${count(a.n)} / ${count(a.of)}</span></small><span class="me-bar" aria-hidden="true"><i style="width:${Math.round((100 * a.n) / a.of)}%"></i></span>`;
   return `<li class="me-badge ${a.done ? "is-earned" : "is-locked"}" title="${esc(a.d)}"><span class="me-mark" aria-hidden="true">${mark}</span><b>${esc(a.name)}</b><span class="sr-only">${esc(a.d)} ${a.done ? "Earned" : "Locked"}.</span>${foot}</li>`;

@@ -3429,10 +3429,14 @@ html[data-life-calm="1"] :is(.lg-glass, .lg-page .panel, .life-page .panel){-web
 .me-badge b { font-size: 12.5px; line-height: 1.3; overflow-wrap: anywhere; }
 .me-badge small { display: inline-flex; align-items: center; gap: 4px; font: 500 11px var(--mono); font-variant-numeric: tabular-nums; color: var(--ink-muted); }
 .me-badge small svg { width: 11px; height: 11px; }
-.me-mark { --tier: var(--g-accent); display: grid; place-items: center; width: 68px; height: 68px; border-radius: 20px; font: 600 18px var(--mono); }
-.me-mark svg { width: 26px; height: 26px; stroke-width: 1.5px; }
-.is-earned .me-mark { border: 2px solid var(--tier); background: color-mix(in srgb, var(--tier) 12%, var(--bg-surface)); color: var(--ink-primary); box-shadow: inset 0 0 0 4px var(--bg-surface), inset 0 0 0 5px color-mix(in srgb, var(--tier) 55%, transparent); }
-.is-locked .me-mark { border: 1px solid var(--border-hairline); background: var(--bg-well); color: var(--ink-muted); }
+.me-mark { position: relative; display: grid; place-items: center; width: 76px; height: 76px; margin: 4px 0 6px; border-radius: 22px; }
+.me-mark .me-art { width: 44px; height: 44px; filter: drop-shadow(0 2px 2px rgba(10, 8, 30, .35)); }
+.me-mark em { position: absolute; bottom: -7px; left: 50%; translate: -50% 0; padding: 0 7px; border-radius: 999px; font: 700 11px/17px var(--mono); font-style: normal; background: #fff; color: #17171c; box-shadow: 0 1px 4px rgba(10, 8, 30, .35); }
+.me-ros { position: absolute; top: -9px; right: -10px; width: 28px; height: 34px; filter: drop-shadow(0 1px 2px rgba(10, 8, 30, .4)); }
+.me-ros .ring { fill: var(--ros); } .me-ros .tail { fill: color-mix(in srgb, var(--ros) 75%, #000); }
+.me-bronze { --ros: #d9772f; } .me-silver { --ros: #8fa3bd; } .me-gold { --ros: #ffb800; }
+/* earned: the same bright badge inside a gold ring */
+.is-earned .me-mark { outline: 3px solid #ffc933; outline-offset: 2px; }
 .is-locked b { color: var(--ink-muted); font-weight: 500; }
 .me-bar { width: 44px; height: 3px; border-radius: 2px; overflow: hidden; background: var(--border-subtle); }
 .me-bar i { display: block; height: 100%; background: var(--g-accent); }
@@ -3491,6 +3495,8 @@ html[data-life-calm="1"] :is(.lg-glass, .lg-page .panel, .life-page .panel){-web
 :root .rd-edge { stroke: url(#cr-roadgv); stroke-width: 40; }
 :root .rd-top { stroke: #1c1c24; stroke-width: 34; }
 :root .rd-dash { stroke: rgba(255, 255, 255, .55); stroke-width: 2; stroke-dasharray: 8 12; }
+:root:not([data-theme="dark"]) .rd-top { stroke: #fff; }
+:root:not([data-theme="dark"]) .rd-dash { stroke: rgba(17, 17, 24, .28); }
 .rd-car { position: absolute; z-index: 3; width: 96px; height: 96px; margin: -48px 0 0 -48px; pointer-events: none; overflow: visible; }
 .rd-car.is-driving { transition: left 1.4s cubic-bezier(.45, 0, .2, 1), top 1.4s cubic-bezier(.45, 0, .2, 1); }
 .rd-stops { list-style: none; margin: 0; padding: 0; }

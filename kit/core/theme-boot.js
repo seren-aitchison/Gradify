@@ -223,3 +223,27 @@ document.addEventListener("click", function (e) {
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", apply); else apply();
   window.addEventListener("storage", function (e) { if (e.key === "gradify.appicon") apply(); });
 })();
+
+// Rainbow headlines: four neighbouring colours from a random place on the wheel, new for each headline and each screen.
+// Two sets per headline, deep for light mode and bright for dark, so either keeps its contrast (kit/styles/base.css).
+(function () {
+  var LIGHT = ["#4641ff", "#8c27ca", "#b0208f", "#d1154a", "#c2410c", "#a16207", "#0b7a67", "#0a66c2"];
+  var DARK = ["#8a87ff", "#c98bff", "#f573e0", "#ff6b8b", "#ff8a4c", "#ffc002", "#40d4b1", "#4cc3ff"];
+  var HEADS = ".grad, .ds-spectrum, .hero h1 em, .td-head h1, .pm #pm-h, .st-head h1, .me-head h1";
+  function paint(el) {
+    var start = Math.floor(Math.random() * LIGHT.length), n = Math.random() < 0.5 ? 3 : 4, way = Math.random() < 0.5 ? 1 : -1;
+    [["--rb-l", LIGHT], ["--rb-d", DARK]].forEach(function (p) {
+      var stops = []; for (var i = 0; i < n; i++) stops.push(p[1][(start + way * i + p[1].length * 4) % p[1].length]);
+      el.style.setProperty(p[0], "linear-gradient(90deg, " + stops.join(", ") + ")");
+    });
+    el.setAttribute("data-rb", "");
+  }
+  function sweep() { var all = document.querySelectorAll(HEADS); for (var i = 0; i < all.length; i++) if (!all[i].hasAttribute("data-rb")) paint(all[i]); }
+  var queued = 0;
+  function mount() {
+    sweep();
+    // screens drawn later (the app) get theirs as they appear
+    if (window.MutationObserver) new MutationObserver(function () { if (!queued) queued = requestAnimationFrame(function () { queued = 0; sweep(); }); }).observe(document.body, { childList: true, subtree: true });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mount); else mount();
+})();
