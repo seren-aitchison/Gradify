@@ -17,11 +17,11 @@ Live Activity, Siri/Shortcuts and Spotlight are deliberately not built yet; see 
 
 **Redeploy study-tools** (Gradify AI, Ask and Explain why depend on it): `node scripts/deploy-functions.mjs study-tools`. Then, per `docs/AI.md`: set `ANTHROPIC_API_KEY`, add yourself to `ai_testers`, and read the answers for invented content before switching Gradify AI on for anyone else.
 
-**RevenueCat** (steps in `docs/BILLING.md`)
-1. Create a project with an iOS app and an Android app, both `com.getgradify.app`.
-2. Put the two public SDK keys in `REVENUECAT_IOS_KEY` and `REVENUECAT_ANDROID_KEY` (where BILLING.md says).
-3. Set the secret `REVENUECAT_WEBHOOK_SECRET` in Supabase to the same string the RevenueCat webhook uses.
-4. Create the store products and attach them to the entitlements.
+**RevenueCat** (full steps in `docs/BILLING.md`, "Store billing")
+1. Create a RevenueCat project with an iOS app and an Android app, both `com.getgradify.app`. Copy the two public SDK keys (`appl_...`, `goog_...`) into `REVENUECAT_IOS_KEY` and `REVENUECAT_ANDROID_KEY` in `gradify.config.js` (they are meant to ship in the app).
+2. App Store Connect: accept the Paid Apps Agreement, add banking and tax details, and create the subscription group "Gradify" with `com.getgradify.app.plus.monthly`, `.plus.yearly`, `.pro.monthly`, `.pro.yearly` (leave the pro ones unsubmitted until Ultra is on sale). Google Play: the same product ids.
+3. In RevenueCat add the products and one offering named `default`, with packages `plus_monthly`, `plus_annual`, `pro_monthly`, `pro_annual`.
+4. Webhook: URL `https://<project>.supabase.co/functions/v1/billing-webhook?source=store`, header `Authorization: Bearer <a long random string>`. Set the Supabase secret `REVENUECAT_WEBHOOK_SECRET` to that same string, and deploy `billing-webhook` and `billing-portal`.
 
 ## 2. Apple widget setup and GitHub secrets (so the Cards due widget compiles in CI)
 
