@@ -82,3 +82,7 @@ and so does the fair-use cap. Free has none.
 ## POST /functions/v1/explain-back
 
 Explain it back (docs/EXPLAIN-IT-BACK.md). Ultra only. Body: `{ reference: { topic, points[], terms[], pitfalls[] }, said }` (text only). Reply: `{ result: { points[], misconceptions[], missingTerms[], covered, partly, of, feedback, nextStep, cards[], proposedOnly }, usage }`. Off by default: `503 { reason: "feature_off" }` until `GRADIFY_EXPLAIN_BACK` is `on`. Writes nothing. Refusals are the usual `{ error, reason, ... }`.
+
+## POST /functions/v1/photo-mark
+
+Photo marking (docs/PHOTO-MARKING.md). Body: `{ question, scheme, subject?, level?, images: [{ data, type }], answerText? }`, up to 3 JPEG/PNG/WebP photos. Reply: `{ result: { legible, awarded, outOf, points[], transcription, feedback, nextStep, concerns, provisional }, model, usage }`. Off by default: `503 { reason: "feature_off" }` until the server secret `GRADIFY_PHOTO_MARK` is `on`. Needs Gradify Pro or Ultra and the learner's consent, like every AI request. Counts as one AI tutor use. Refusals are the usual `{ error, reason, ... }`.

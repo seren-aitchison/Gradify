@@ -92,6 +92,20 @@ test("card order: fits the minutes, caps new cards, and never runs a topic more 
   assert.ok(!runs.slice(0, 4).every((x) => x.k === "A"), "a fourth card of one topic waits for another topic");
 });
 
+test("card order: as an exam nears, what would be gone by the day comes first, and new cards ease off", () => {
+  const day = (n) => { const d = new Date(NOW + n * DAY); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
+  // "weak" is a little fresher today but has a much weaker memory, so far more of it will be gone in two weeks
+  const cards = [card("strong", "A", { ago: 40, S: 120 }), card("weak", "B", { ago: 1, S: 5 })];
+  const first = (examDate) => orderCards(cards, { examDate, minutes: 10, now: NOW });
+  assert.equal(first(null).queue[0].id, "strong");
+  assert.equal(first(day(14)).queue[0].id, "weak");
+  assert.ok(first(day(14)).why.get("weak").includes("likely to have faded by your exam, in 14 days"));
+  for (const off of [day(200), day(-1), "soon"]) assert.equal(first(off).queue[0].id, "strong", `${off} weighs nothing`);
+  const fresh = Array.from({ length: 40 }, (_, i) => ({ ...card(`n${i}`, "N"), reps: 0 }));
+  const count = (examDate) => orderCards(fresh, { examDate, minutes: 10, now: NOW }).queue.length;
+  assert.ok(count(day(3)) >= 1 && count(day(3)) <= count(null) / 2, "half the new cards in the last week");
+});
+
 // ---------- the learning opportunity engine ----------
 test("free time: short windows get quick recall, long ones get new material, nothing overruns", () => {
   const m = { prio: { items: [

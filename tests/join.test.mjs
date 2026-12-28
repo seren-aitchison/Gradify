@@ -7,7 +7,7 @@ import { eligible, DUE_MS, AWAY_MS } from "../kit/ui/join.js";
 const now = Date.UTC(2026, 11, 16);
 const base = { path: "/", ua: "Mozilla/5.0 (Macintosh) Safari/605", now };
 
-test("a signed-out visitor is eligible; it opens after 30 seconds and stays away a week once closed", () => {
+test("a signed-out visitor is eligible; the offer comes after 30 seconds and stays away a week once closed", () => {
   assert.equal(DUE_MS, 30_000);
   assert.equal(eligible(base), true);
   assert.equal(eligible({ ...base, last: now - 864e5 }), false);
@@ -34,6 +34,13 @@ test("Escape and clicks outside don't close it; the way on says what it does; no
   assert.match(src, /key === "Escape"\) \{ e\.preventDefault\(\)/);
   assert.match(src, /aria-modal", "true"/);
   assert.doesNotMatch(src, /★/, "what Gradify does, never star ratings or reviews");
+});
+
+test("unasked, only a small bar appears: the full screen opens from its button, never on the timer", () => {
+  const src = readFileSync("kit/ui/join.js", "utf8");
+  assert.match(src, /clearInterval\(tick\); showBanner\(\);/);
+  assert.doesNotMatch(src, /openJoin\(\{ reason: "time" \}\)/);
+  assert.match(src, /openJoin\(\{ reason: "banner" \}\)/);
 });
 
 test("every page can load it: theme-boot imports it only for a signed-out visitor, outside an embed", () => {
