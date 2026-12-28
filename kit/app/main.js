@@ -282,6 +282,7 @@ mountQuickKeys({ app: location.pathname, store: async () => store });
 const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/pricing.html" : "https://getgradify.com/pricing.html";
 
 // ---------- Router ----------
+const NO_SPOTS = new Set(["welcome", "start", "study", "swipe", "review", "print", "card", "id", "invite", "shared"]);   // screens that are a session or a card, not a page
 const routes = { invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a, more, view) => renderWelcome(a, welcomeDeps(view)), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute, cards: renderCardsRoute, wallet: renderWalletRoute,
   habits: () => renderSupport(renderHabits), wellbeing: () => renderSupport(renderWellbeing), recovery: () => renderSupport(renderFitness), fitness: (a) => renderSupport((v, c) => import("./fitness/shell.js").then((m) => m.renderFitnessApp(v, c, a))), admin: () => renderSupport(renderAdmin),
   // the optional social layer and the Learn swipe feed (kit/app/social-views.js)
@@ -470,8 +471,6 @@ async function route() {
   try {
     if (name !== "welcome" && name !== "start") await loadViews();
     await (routes[name] || renderToday)(arg, more, routeStage);
-    if (document.documentElement.classList.contains("card-route")) decorateCard(view.firstElementChild || view);
-    if (document.documentElement.classList.contains("card-route")) fillCardGap(view.firstElementChild || view, name + (new URLSearchParams(location.hash.split("?")[1] || "").get("s") ? "?s=" + new URLSearchParams(location.hash.split("?")[1]).get("s") : ""));
   } catch (e) {
     if (seq !== routeSeq) return; console.error(e);
     // the same error state as every tool: what went wrong, and Try again (this screen once more) or back to Today
@@ -484,6 +483,9 @@ async function route() {
   if (!viewsP) (globalThis.requestIdleCallback || setTimeout)(() => loadViews().catch(() => {}));
   decorate(view);
   tabify(name);
+  // small drawings dotted about every screen (kit/ui/spot.js), then the quiet illustration for any empty stretch above a card bar
+  if (!NO_SPOTS.has(name)) try { decorateCard(view.firstElementChild || view, name); } catch (e) { console.warn("spots", e); }
+  if (document.documentElement.classList.contains("card-route")) fillCardGap(view.firstElementChild || view, name + (new URLSearchParams(location.hash.split("?")[1] || "").get("s") ? "?s=" + new URLSearchParams(location.hash.split("?")[1]).get("s") : ""));
   appNav.arrived(name);
   sessionPill(name);
   // 3D glass icons from the learner's subject set (kit/core/glass-icons.js), matched to each card, pack and lesson

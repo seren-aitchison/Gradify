@@ -49,7 +49,7 @@ export async function renderFitnessApp(view, c, tab) {
     const draw = await drawers[tab]();
     host.innerHTML = "";
     cleanup = (await draw(host, ctx, { go: (t) => { location.hash = `#/fitness/${t === "home" ? "" : t}`; }, root })) || null;
-    if (tab !== "progress") decorateCard(host);
+    decorateCard(host);
     if (tab !== "progress") fillCardGap(host, tab === "home" ? "fitness" : tab, { viewport: false, reserve: 96 });
   } catch (e) { host.innerHTML = `<p class="fp-note">Something went wrong loading Fitness. Reload the page and try again.</p>`; console.error(e); }
 

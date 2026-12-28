@@ -1,4 +1,5 @@
-import { art, artFor } from "./art.js";
+import { art } from "./art.js";
+import { spots } from "./spot.js";
 // Screens inside a card (the card bar's buttons): the same page, showing only the part that screen is about.
 // A route's own renderer calls screenParam() and then keepOnly(); nothing here touches data.
 export const screenParam = () => new URLSearchParams(location.hash.split("?")[1] || "").get("s") || "";
@@ -17,14 +18,14 @@ export function weekGridHtml(rows, done, esc, now = Date.now()) {
 // Where a card screen is short, the empty stretch above the bar gets a quiet spot illustration (kit/ui/art.js) and a line.
 // [illustration, line] per screen, keyed by "route" or "route?s=screen"; anything else gets the default.
 const GAP = {
-  habits: ["done", "Small things, ticked at your own pace."], "habits?s=week": ["progress", "Your week fills in as you tick things off."], "habits?s=list": ["modules", "Your list, your rules."],
-  admin: ["plan", "One thing at a time. Done tasks disappear."], "admin?s=cal": ["plan", "Dated tasks gather here."], "admin?s=big": ["path", "Big events become a short, dated list."], "admin?s=household": ["modules", "Share a list with the people you live with."],
-  wellbeing: ["brain", "No score. Just a check in."], "wellbeing?s=sounds": ["music", "Made on your device as you listen."], "wellbeing?s=alter": ["tutor", "Be as you are today."],
-  wallet: ["progress", "Everything here is worked out from what you've done."], "wallet?s=evidence": ["done", "Every item says how it was proven."], "wallet?s=seasons": ["path", "Focus for a stretch, then rest."], "wallet?s=sharing": ["upload", "Nothing is shared unless you make a link."],
-  qualifications: ["book", "Your record, kept in one place."], bring: ["upload", "Bring in a credential and it joins your record."], plan: ["plan", "Plan a little, then begin."], chapter: ["book", "Your year, one page at a time."],
-  learning: ["course", "Courses you start show up here."], study: ["cards", "Flashcards from your own notes."], revise: ["target", "The most useful things first."], progress: ["progress", "Your progress builds here."],
-  journal: ["feather", "Private. Never shared."], focus: ["target", "One thing in focus."], goals: ["path", "Goals that update themselves."], career: ["course", "The next move, when you are ready."],
-  fitness: ["sport", "Train, eat, recover."], training: ["sport", "Log a set and it all counts."], nutrition: ["ecology", "Food and water, no judgement."], coach: ["tutor", "Ask about your own training."], timer: ["sport", "Rest well between sets."], history: ["sport", "Your workouts collect here."],
+  habits: ["done", "streak", "Small things, ticked at your own pace."], "habits?s=week": ["progress", "search", "Your week fills in as you tick things off."], "habits?s=list": ["modules", "plan", "Your list, your rules."],
+  admin: ["plan", "book", "One thing at a time. Done tasks disappear."], "admin?s=cal": ["plan", "bell", "Dated tasks gather here."], "admin?s=big": ["path", "plan", "Big events become a short, dated list."], "admin?s=household": ["people", "house", "Share a list with the people you live with."],
+  wellbeing: ["sun", "moon", "No score. Just a check in."], "wellbeing?s=sounds": ["music", "drop", "Made on your device as you listen."], "wellbeing?s=alter": ["tutor", "brain", "Be as you are today."],
+  wallet: ["progress", "search", "Everything here is worked out from what you've done."], "wallet?s=evidence": ["done", "streak", "Every item says how it was proven."], "wallet?s=seasons": ["path", "plan", "Focus for a stretch, then rest."], "wallet?s=sharing": ["people", "mail", "Nothing is shared unless you make a link."],
+  qualifications: ["book", "lesson", "Your record, kept in one place."], bring: ["upload", "mail", "Bring in a credential and it joins your record."], plan: ["plan", "book", "Plan a little, then begin."], chapter: ["book", "journal", "Your year, one page at a time."],
+  learning: ["course", "cards", "Courses you start show up here."], study: ["cards", "target", "Flashcards from your own notes."], revise: ["target", "progress", "The most useful things first."], progress: ["progress", "search", "Your progress builds here."],
+  journal: ["book", "lesson", "Private. Never shared."], focus: ["target", "progress", "One thing in focus."], goals: ["path", "plan", "Goals that update themselves."], career: ["course", "cards", "The next move, when you are ready."],
+  fitness: ["dumbbell", "sun", "Train, eat, recover."], training: ["dumbbell", "stopwatch", "Log a set and it all counts."], nutrition: ["bowl", "drop", "Food and water, no judgement."], coach: ["tutor", "brain", "Ask about your own training."], timer: ["stopwatch", "moon", "Rest well between sets."], history: ["sport", "search", "Your workouts collect here."],
 };
 export function fillCardGap(host, key, { reserve = 110, viewport = true } = {}) {
   if (!host) return;
@@ -34,29 +35,16 @@ export function fillCardGap(host, key, { reserve = 110, viewport = true } = {}) 
     const bottom = last.getBoundingClientRect().bottom, room = viewport ? innerHeight - reserve : host.getBoundingClientRect().bottom - reserve;
     const gap = room - bottom;
     if (gap < 140) return;
-    const [name, line] = GAP[key] || GAP[key.split("?")[0]] || ["lesson", "Nothing more here for now."];
+    const [a1, a2, line] = GAP[key] || GAP[key.split("?")[0]] || ["lesson", "search", "Nothing more here for now."], taken = new Set([...document.querySelectorAll(".cb-sp[data-art]")].map((e) => e.dataset.art)), name = taken.has(a1) ? a2 : a1;
     host.insertAdjacentHTML("beforeend", `<div class="cb-gap" style="min-height:${Math.floor(gap - 24)}px;--gh:${Math.floor(Math.min(gap - 70, 190))}px">${art(name)}<p>${line}</p></div>`);
   });
 }
 
-// Small drawings dotted about: beside a panel's heading (left), tucked into its first line (right), above it (up) or below
-// it (down), each picked from the words next to it. Calm and decorative; at most six a screen, and none on short panels.
-const DEFAULT_ART = { habits: "done", life_admin: "plan", wellbeing: "brain", wallet: "progress", qualifications: "book", learn: "course", career: "business", fitness: "sport" };
-const SPREAD = { fitness: ["target", "cards", "plan", "progress", "sport"], habits: ["done", "plan", "progress"], wellbeing: ["brain", "music", "tutor"], wallet: ["progress", "path", "upload"] };
-export function decorateCard(host) {
-  if (!host) return;
-  const card = document.documentElement.dataset.card || "fitness", slots = ["l", "r", "u", "d"];
-  let n = 0;
-  const panels = [...host.querySelectorAll(".panel, .fp-card, .sup-card")].filter((e) => !e.parentElement.closest(".panel, .fp-card, .sup-card, .cb-gap") && !e.dataset.cb && !e.matches(".fp-brief, .fp-askbox") && e.offsetHeight > 96 && e.offsetParent !== null);
-  for (const el of panels) {
-    if (n >= (card === "fitness" ? 3 : 6)) break;
-    const head = el.querySelector("h1, h2, h3"), text = `${head?.textContent || ""} ${el.querySelector("p")?.textContent || ""}`;
-    const base = DEFAULT_ART[card] || "lesson", name = artFor(text, (SPREAD[card] || [base])[n % (SPREAD[card] || [base]).length]), svg = art(name), slot = slots[n % 4]; n++;
-    el.dataset.cb = slot;
-    const p = [...el.querySelectorAll("p")].find((x) => x.textContent.trim().length > 30);
-    if (slot === "l" && head) head.insertAdjacentHTML("afterbegin", `<span class="cb-sp cb-l">${svg}</span>`);
-    else if (slot === "r" && p) p.insertAdjacentHTML("afterbegin", `<span class="cb-sp cb-r">${svg}</span>`);
-    else if (slot === "d") el.insertAdjacentHTML("beforeend", `<span class="cb-sp cb-d">${svg}</span>`);
-    else el.insertAdjacentHTML("afterbegin", `<span class="cb-sp cb-u">${svg}</span>`);
-  }
+// Small drawings dotted about every screen (kit/ui/spot.js picks each from the words beside it). A card's own screens fall
+// back to a drawing of that card only where the words give none.
+const POOL = { habits: ["streak", "done"], life_admin: ["plan"], wellbeing: ["sun", "brain"], wallet: ["shield"], qualifications: ["book"], learn: ["course"], career: ["business"], fitness: ["dumbbell"] };
+export function decorateCard(host, route = "") {
+  if (!host) return 0;
+  const card = document.documentElement.classList.contains("card-route") ? document.documentElement.dataset.card : "";
+  return spots(host, { max: card ? 10 : 14, pool: POOL[card] || [] });
 }

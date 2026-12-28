@@ -2856,3 +2856,8 @@ html.card-route:not([data-theme="dark"]) .sup .panel::after, html.card-route:not
 .fp-card h2:has(.cb-l) { display: flex; align-items: center; gap: 8px; }
 .sup-h .cb-sp svg, .cb-sp svg.g-art { width: auto; max-width: none; max-height: none; margin: 0; vertical-align: baseline; }
 .cb-l .g-art { height: 40px; }
+/* spot drawings, v2 (kit/ui/spot.js): beside a heading, in a paragraph's first line, or at a panel's foot */
+.cb-hd { display: flex; align-items: center; gap: 10px; } .cb-hd > .cb-t { min-width: 0; flex: 1 1 auto; }
+.cb-hd > .cb-l { flex: none; } .cb-l { margin: 0; } .cb-l .g-art { height: 40px; width: auto; }
+.cb-empty { display: grid; justify-items: center; gap: 4px; text-align: center; } .cb-empty .g-art { height: 76px; width: auto; }
+p:has(> .cb-r) { display: flow-root; min-height: 54px; }

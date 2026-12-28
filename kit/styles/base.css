@@ -938,3 +938,9 @@ body.ds { font-family: var(--ds-font-text); }
    One base colour the learner picked: the main action and the accent take its solid for this theme, checked to 4.5:1. */
 :root[data-studio="on"] { --calm-solid: var(--studio-l); --calm-on-solid: var(--studio-l-on); --g-accent: var(--studio-l); --g-btn: var(--studio-l); }
 :root[data-studio="on"][data-theme="dark"] { --calm-solid: var(--studio-d); --calm-on-solid: var(--studio-d-on); --g-accent: var(--studio-d); --g-btn: var(--studio-d); }
+/* spot drawings beside section headings (kit/ui/spot.js) */
+.cb-hd { display: flex; align-items: center; gap: 12px; } .cb-hd > .cb-t { min-width: 0; flex: 0 1 auto; } .cb-hd > .cb-sp { flex: none; margin: 0; }
+.cb-sp { display: block; pointer-events: none; } .cb-sp .g-art { height: 44px; width: auto; display: block; }
+.cb-r { float: right; margin: 0 0 4px 12px; } .cb-r .g-art { height: 58px; }
+.cb-d { margin: 6px 0 -4px auto; width: max-content; } .cb-d .g-art { height: 52px; }
+p:has(> .cb-r) { display: flow-root; }
