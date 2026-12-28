@@ -28,7 +28,7 @@ jobs:
         run: |
           missing=""; for v in KEYSTORE_B64 KEYSTORE_PASSWORD KEY_ALIAS KEY_PASSWORD; do [ -n "${!v}" ] || missing="$missing ANDROID_$v"; done
           if [ -n "$missing" ]; then echo "::error::Missing repository secrets (see docs/RELEASE.md):$missing"; exit 1; fi
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v5
         with: { node-version: 22 }
       - uses: actions/setup-java@v5
@@ -85,7 +85,7 @@ jobs:
           missing=""; for v in CERT_B64 CERT_PASSWORD PROFILE_B64 PROFILE_NAME TEAM_ID; do [ -n "${!v}" ] || missing="$missing $v"; done
           if [ "${{ inputs.upload_testflight }}" = "true" ]; then for v in ASC_KEY_ID ASC_ISSUER ASC_KEY_P8; do [ -n "${!v}" ] || missing="$missing $v"; done; fi
           if [ -n "$missing" ]; then echo "::error::Missing repository secrets (names in docs/RELEASE.md):$missing"; exit 1; fi
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v5
         with: { node-version: 22 }
       - run: npm ci --no-audit --no-fund
