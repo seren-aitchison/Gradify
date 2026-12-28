@@ -26,7 +26,7 @@ import { renderWelcome, setupCardHtml, welcomeVariant, welcomeResume, loadCatalo
 import { actionCard } from "../core/action-card.js";
 import { tile, ink } from "../core/colour.js";
 import { LocalStore, CloudStore, cloudConfigured, scopeToSite, authProviders } from "../data/store.js";
-import { describePlan, mySubscription, myAllowance, openPortal, startCheckout, restorePurchases, storeOf, planOf, AI_ALLOWANCES, PLAN_PRICES } from "../data/billing.js";
+import { describePlan, mySubscription, myAllowance, featureLabel, openPortal, startCheckout, restorePurchases, storeOf, planOf, AI_ALLOWANCES, PLAN_PRICES } from "../data/billing.js";
 import { aiAccess, withdrawConsent, deleteMyFeedback } from "../data/ai-access.js";
 import { askAiConsent } from "../ui/ai-consent.js";
 import { openAiReport } from "../ui/ai-feedback.js";
@@ -86,6 +86,7 @@ const { renderPrint } = lazyModule(() => import("./print-views.js"), ["renderPri
 const { renderLive } = lazyModule(() => import("./live-views.js"), ["renderLive"]);
 const { renderClasses, renderClassStudent } = lazyModule(() => import("./class-views.js"), ["renderClasses", "renderClassStudent"]);
 const { renderAiTools } = lazyModule(() => import("./ai-views.js"), ["renderAiTools"]);
+const { renderExplain } = lazyModule(() => import("./explainback-views.js"), ["renderExplain"]);
 const { renderPath, renderMake, renderMe } = lazyModule(() => import("./phone-views.js"), ["renderPath", "renderMake", "renderMe"]);
 const { renderMark } = lazyModule(() => import("./photomark-views.js"), ["renderMark"]);
 const { renderStudio, renderVision, firstMinute } = lazyModule(() => import("./studio-views.js"), ["renderStudio", "renderVision", "firstMinute"]);
@@ -304,6 +305,7 @@ const routes = { invite: renderInvite, library: renderLibraryRoute, review: rend
   // the Studio, the small things and vision boards (kit/app/studio-views.js)
   // Gradify AI study tools (kit/app/ai-views.js): summariser, exam predictor, practice exam, podcast, notes assistant, gaps, voice quiz
   ai: (a) => renderSupport((v, c) => renderAiTools(v, c, a)),
+  explain: () => renderSupport((v, c) => renderExplain(v, c)),
   // the phone shell's screens (kit/app/phone-views.js): Path, Studio and Me, beside Today
   path: () => renderSupport(renderPath), make: () => renderSupport(renderMake), me: () => renderSupport(renderMe),
   // photo marking (kit/app/photomark-views.js): photograph a handwritten answer, marked against the mark scheme; behind PHOTO_MARK_LIVE
@@ -1684,7 +1686,7 @@ async function renderToday() {
   const [s, L, sub, G, GO] = await Promise.all([stats(), learnerAcross(), store.mode === "cloud" ? mySubscription(store).catch(() => null) : null, journeySummary({ store }).catch(() => null), loadGoals().catch(() => ({ goals: [], progress: {}, unavailable: "x" }))]);
   const blocks = (await ensureReviewBlock(s)).sort((a, b) => a.start_min - b.start_min);
   const [reviews, ahead] = await Promise.all([store.listReviews(400).catch(() => []), store.listBlocks(today(), dayKey(Date.now() + 14 * DAY)).catch(() => [])]);
-  const allowance = store.mode === "cloud" ? myAllowance(store).then((u) => u.map((x) => ({ ...x, label: AI_ALLOWANCES.find((a) => a.feature === x.feature)?.label || x.feature }))) : null;
+  const allowance = store.mode === "cloud" ? myAllowance(store).then((u) => u.map((x) => ({ ...x, label: featureLabel(x.feature) }))) : null;
   const site = siteOf(profile.site);
   // level and Momentum as the Journey works them out, so every screen agrees
   const gxp = G ? G.xp : s.xp, mo = G?.momentum || s.momentum;
@@ -2570,7 +2572,7 @@ async function renderBillingPlan() {
   // the exam-season line (kit/data/compare.js): the time to the learner's own exam, never a deadline for buying
   const examLine = examSeasonLine(profile.exam_date);
   const usage = uses.length && on
-    ? `<ul class="plan-uses">${uses.map((u) => `<li><span>${esc(AI_ALLOWANCES.find((a) => a.feature === u.feature)?.label || u.feature)}</span><b>${u.used} of ${u.allowance}</b></li>`).join("")}</ul><p class="sub">Gradify AI used this month${uses[0]?.period_end ? `, resetting on ${new Date(uses[0].period_end).toLocaleDateString("en-GB", { day: "numeric", month: "long" })}` : ""}.</p>`
+    ? `<ul class="plan-uses">${uses.map((u) => `<li><span>${esc(featureLabel(u.feature))}</span><b>${u.used} of ${u.allowance}</b></li>`).join("")}</ul><p class="sub">Gradify AI used this month${uses[0]?.period_end ? `, resetting on ${new Date(uses[0].period_end).toLocaleDateString("en-GB", { day: "numeric", month: "long" })}` : ""}.</p>`
     : access && !access.entitled ? `<p class="sub">Gradify AI is part of Gradify Pro and Ultra.</p>`
     : `<p class="sub">Gradify AI isn't switched on yet. Your allowance will show here when it is.</p>`;
   // permission and reports (kit/data/ai-access.js). Reports stay open after leaving a paid plan.
@@ -2647,7 +2649,7 @@ async function renderAi(arg) {
     ${askHtml(arg ? decodeURIComponent(arg) : "")}
     <article class="panel glass ai-allow">
       ${user && access && !access.entitled ? `<h3>Gradify AI is part of Gradify Pro and Ultra</h3><p class="sub">Everything you use on Free stays as it is, including making study packs on this device.</p><a class="btn btn-light lg btn-sm" href="${PRICING}"><span>See plans</span></a>`
-      : user ? (on.length ? `<div class="panel-head"><h3>This month</h3><a class="see" href="${PRICING}">Plans</a></div><ul class="plan-uses">${on.map((u) => `<li><span>${esc(AI_ALLOWANCES.find((a) => a.feature === u.feature)?.label || u.feature)}</span><b>${u.used} of ${u.allowance}</b></li>`).join("")}</ul>`
+      : user ? (on.length ? `<div class="panel-head"><h3>This month</h3><a class="see" href="${PRICING}">Plans</a></div><ul class="plan-uses">${on.map((u) => `<li><span>${esc(featureLabel(u.feature))}</span><b>${u.used} of ${u.allowance}</b></li>`).join("")}</ul>`
         : `<h3>Gradify AI isn't switched on yet</h3><p class="sub">Your allowance will show here when it is. Everything else in Gradify works now.</p>`)
       : `<h3>Sign in to use Gradify AI</h3><p class="sub">It's part of Gradify Pro and Ultra. Your notes and cards on this device move into your account.</p><a class="btn btn-light lg btn-sm" href="#/account"><span>Sign in</span></a>`}
     </article>

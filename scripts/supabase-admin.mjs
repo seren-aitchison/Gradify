@@ -137,7 +137,8 @@ const ROW_EVALUATED = /\b(default|check|generated always as)\b[^,]*\bpublic\.\w+
 // to plain literals, e.g. update public.ai_limits set per_period = 40 where feature = 'tutor' and plan = 'pro'.
 // Rows in these tables that a migration updates are left out of the "existing values unchanged" comparison;
 // every other table, and every other row count, is still checked.
-export const CONFIG_TABLES = ["ai_limits", "ai_plan_caps", "ai_settings", "ai_prices", "ai_feature_models"];
+// ai_features and ai_modes are the catalogue of features: a new row (on conflict do nothing) can never change an existing one (approved by the owner on 27 Dec 2026)
+export const CONFIG_TABLES = ["ai_limits", "ai_plan_caps", "ai_settings", "ai_prices", "ai_feature_models", "ai_features", "ai_modes"];
 const LITERAL = String.raw`(?:'[^']*'|-?\d+(?:\.\d+)?|true|false)`;
 const CONFIG_UPDATE = new RegExp(String.raw`^update public\.(${CONFIG_TABLES.join("|")}) set \w+ = ${LITERAL}(?:, \w+ = ${LITERAL})* where \w+ = ${LITERAL}(?: and \w+ = ${LITERAL})*$`, "i");
 /** The owner settings tables a migration updates (their changed values are intended). */

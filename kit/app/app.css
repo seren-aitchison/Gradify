@@ -3073,3 +3073,5 @@ html.onb .app-body main#view, html.onb body.app-body main#view { background: non
 :root:not(#gl) .pc { grid-template-columns: minmax(0, 1fr); }
 :root:not(#gl) .pc > * { min-width: 0; }
 :root:not(#gl) .pc-bar { flex-wrap: wrap; }
+/* Explain it back: the shared look is kit/app/fx-style.js */
+.eb-topic{margin:0;font:700 20px/1.25 var(--sans)}.eb-notes{margin:0;padding-left:1.2em;color:var(--g-sub)}.eb-card{display:flex;gap:10px;align-items:flex-start;padding:6px 0}.eb-card input{margin-top:4px}

@@ -10,6 +10,9 @@
 //     notes: (unitId) => import(`./notes/${unitId}.js`).then((m) => m.default), written: ["u01", …], extras: [...] });
 // written lists the units whose notes files exist, so the others aren't requested.
 import { schedule, isDue, preview, fmtInterval } from "../learning/srs.js";
+import { EXPLAIN_BACK_LIVE } from "../ai/explainback-flag.js";
+import { stashReference } from "../ai/explainback.js";
+import { referenceFromLesson } from "../learning/explainback.js";
 import { REASONS, missCard, missCards, reasonPattern, blindWords, drillKeys, reasonLabel } from "../learning/blindspots.js";
 import { LocalStore, CloudStore, scopeToSite } from "../data/store.js";
 import { roadDefs, car } from "./road.js";
@@ -957,6 +960,9 @@ export function mountCourse(root, cfg) {
     // the outline's Flashcards button opens the lesson's own
     if (e.target.closest("[data-cards]")) main.querySelector("[data-cards]")?.click();
   });
+  // Explain it back (docs/EXPLAIN-IT-BACK.md): the lesson's own recap goes to the app through this tab, once. Off until the flag is on.
+  let ebRef = null;
+  main.addEventListener("click", (e) => { if (ebRef && e.target.closest("[data-explainback]")) stashReference(ebRef); });
   addEventListener("keydown", (e) => { if (e.key === "Escape" && treeEl.classList.contains("open")) drawer(false); });
   // find inside the lesson being read (Shift+F, or "In this lesson" in quick search: kit/search/find.js)
   const finder = mountFind({ root: () => main.querySelector(".co-lesson .co-notes") || main.querySelector(".co-lesson"), label: "Find in this lesson" });
@@ -2020,7 +2026,9 @@ export function mountCourse(root, cfg) {
         ${C.summary.length ? `<section class="ls-card"><h2>Summary</h2><ul>${C.summary.map((x) => `<li>${inline(x)}</li>`).join("")}</ul></section>` : ""}
         ${C.terms.length ? `<section class="ls-card"><h2>Key terms</h2><dl class="co-terms">${C.terms.map(([a, b]) => `<dt>${inline(a)}</dt><dd>${inline(b)}</dd>`).join("")}</dl></section>` : ""}
         ${C.pitfalls.length ? `<section class="ls-card ls-pits"><h2>Common mistakes</h2><ul>${C.pitfalls.map((x) => `<li>${inline(x)}</li>`).join("")}</ul></section>` : ""}
-        ${C.cards ? `<button type="button" class="ls-tool" data-cards>${ic("cards")} Flashcards (${C.cards})</button>` : ""}`;
+        ${C.cards ? `<button type="button" class="ls-tool" data-cards>${ic("cards")} Flashcards (${C.cards})</button>` : ""}
+        ${EXPLAIN_BACK_LIVE && C.summary.length ? `<a class="ls-tool" data-explainback href="${appHref}#/explain">${ic("sparkles")} Explain it back</a>` : ""}`;
+      ebRef = referenceFromLesson({ title: l.title, summary: C.summary, terms: C.terms, pitfalls: C.pitfalls });
     } else if (s.kind === "prove") {
       body = `<span class="ls-kicker">Prove it</span><h1 class="ls-title" tabindex="-1">The final check</h1><p class="ls-lead">No hints this time. Answer them all to finish the lesson.</p>${qBlock(s.questions, { confidence: true })}`;
       needsAnswer = s.questions.length;

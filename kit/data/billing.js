@@ -47,6 +47,11 @@ export const AI_ALLOWANCES = [
   { feature: "quiz", label: "AI-written quizzes", one: "AI-written quiz", many: "AI-written quizzes", plus: 5, pro: 12 },
   { feature: "tools", label: "AI study tools: summaries, practice exams, exam prediction, podcasts", one: "AI study tool use", many: "AI study tool uses", plus: 10, pro: 30 },
 ];
+/** Ultra-only features, kept off the pricing page until they launch (docs/EXPLAIN-IT-BACK.md). The server lists them in the
+ *  learner's usage (my_ai_allowance); this gives them a name there. */
+export const ULTRA_ONLY = { explainback: "Explain it back" };
+/** A feature's plain name for the usage lists. */
+export const featureLabel = (feature) => AI_ALLOWANCES.find((a) => a.feature === feature)?.label || ULTRA_ONLY[feature] || feature;
 /** Minutes of recording-to-text a month, and how much one tutor conversation or pack takes (public.ai_plan_caps). */
 export const AI_LIMITS = { plus: { audioMinutes: 120, turns: 20, packChars: 80_000 }, pro: { audioMinutes: 300, turns: 30, packChars: 120_000 } };
 /** "1 study pack from your notes", "20 study packs from your notes" */
