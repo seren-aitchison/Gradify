@@ -307,3 +307,7 @@ html:root:not(#calm) .fp .btn.btn-ghost { background: rgba(var(--ink-rgb), .07);
   .fp-logger { position: fixed; z-index: 140; }
   .fp::before { position: fixed; }
 }
+
+/* the app bar already names the card and the bottom bar names the screen, so Fitness has no second title row */
+.fp-top { display: none; }
+html.fit-route .fp { padding-top: 6px; }
