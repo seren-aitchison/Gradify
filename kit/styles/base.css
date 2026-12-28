@@ -58,7 +58,9 @@
 :root:not([data-theme="dark"]) body { background: var(--bg); }
 /* ---------- Base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 160px; }
+html { scroll-behavior: smooth; scroll-padding-top: 160px; overflow-x: clip; overscroll-behavior-x: none; }
+/* the app changes screens and jumps to the top itself: a smooth scroll there fights the reader's thumb and feels sticky */
+html:has(body.app-body) { scroll-behavior: auto; }
 body {
   margin: 0;
   min-height: 100vh;
@@ -66,7 +68,7 @@ body {
   color: var(--fg);
   font: 16px/1.6 var(--sans);
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  overflow-x: clip;   /* clip, not hidden: hidden makes the body a scroll container, which iOS lets drift sideways and which stops sticky headers sticking */
 }
 a { color: inherit; }
 [hidden] { display: none !important; }

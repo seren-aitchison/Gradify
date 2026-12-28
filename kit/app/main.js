@@ -282,7 +282,7 @@ mountQuickKeys({ app: location.pathname, store: async () => store });
 const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/pricing.html" : "https://getgradify.com/pricing.html";
 
 // ---------- Router ----------
-const NO_SPOTS = new Set(["welcome", "start", "study", "swipe", "review", "print", "card", "id", "invite", "shared"]);   // screens that are a session or a card, not a page
+const NO_SPOTS = new Set(["cards", "welcome", "start", "study", "swipe", "review", "print", "card", "id", "invite", "shared"]);   // screens that are a session or a card, not a page
 const routes = { invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a, more, view) => renderWelcome(a, welcomeDeps(view)), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute, cards: renderCardsRoute, wallet: renderWalletRoute,
   habits: () => renderSupport(renderHabits), wellbeing: () => renderSupport(renderWellbeing), recovery: () => renderSupport(renderFitness), fitness: (a) => renderSupport((v, c) => import("./fitness/shell.js").then((m) => m.renderFitnessApp(v, c, a))), admin: () => renderSupport(renderAdmin),
   // the optional social layer and the Learn swipe feed (kit/app/social-views.js)
@@ -456,6 +456,9 @@ async function route() {
   const seq = ++routeSeq;
   studySession?.abort();   // a study session stops answering the keyboard as soon as another opening starts
   reserveTabRow(name);
+  // a screen change never leaves the page locked: if no dialog is open, any scroll lock left behind is cleared
+  if (!document.querySelector('[aria-modal="true"], .gx-ov')) { document.documentElement.classList.remove("gx-lock"); }
+  if (!document.querySelector(".cx-tree.open")) document.documentElement.classList.remove("cx-lock");
   view.innerHTML = '<div class="loading" aria-busy="true"></div>';
   routeStage = stageFor(seq);
   // the section's tabs (hiding the panes not shown) as soon as the screen writes its page, not once it has finished:

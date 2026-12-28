@@ -2865,3 +2865,14 @@ p:has(> .cb-r) { display: flow-root; min-height: 54px; }
 
 /* a form's selects and inputs never stretch their grid column past the screen (found by the 320px overflow sweep) */
 .adm-preview label { min-width: 0; } .adm-preview :is(select, input, textarea) { width: 100%; min-width: 0; max-width: 100%; box-sizing: border-box; }
+/* swipeable rows (kit/app/life-tools.js): sideways is the row's own swipe, up and down is always the page's scroll */
+.l-swipe { touch-action: pan-y; }
+/* nothing in the app pans the page sideways */
+.app-body { overscroll-behavior-x: none; }
+/* the card stack: a drawing fills the empty top of the primary card; each card in the stack carries a small one */
+.pcard:has(> .pcard-art) { align-content: stretch; grid-template-rows: minmax(0, 1fr); }
+.pcard-art { display: grid; place-items: center; min-height: 120px; padding-top: 8px; }
+.pcard-art .g-art { height: clamp(150px, 30dvh, 250px); width: auto; max-width: 100%; filter: drop-shadow(0 18px 24px color-mix(in srgb, var(--card) 28%, transparent)); }
+.scard { position: relative; }
+.scard-art { position: absolute; right: 14px; top: 10px; pointer-events: none; } .scard-art .g-art { height: 58px; width: auto; display: block; }
+.scard-top { padding-right: 70px; }

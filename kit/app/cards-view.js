@@ -6,6 +6,7 @@
 //   the card selector: a round button, bottom right, from session 3 (kit/cards/registry.js selectorState).
 // Silent capture: nothing here says "saved!". Buttons are .pp-btn (44px, 15px, 12px corners). Events are consent-gated.
 import { esc } from "../core/text.js";
+import { art } from "../ui/art.js";
 import { icon } from "../core/icons.js";
 import { haptic } from "../core/haptics.js";
 import { CARDS, cardById, cardStates, selectorState, primaryOf, stackOrder } from "../cards/registry.js";
@@ -110,6 +111,11 @@ export function slotsHtml(x, cardId) {
 }
 const lookOf = (x, id, colour) => { const l = x.learner.studio?.cards?.[id] || {}; return { colour: l.colour || colour, pat: l.pattern && l.pattern !== "plain" ? ` pat-${l.pattern}` : "" }; };
 
+// a drawing for each card, in the style of the lesson diagrams (kit/ui/art.js): large on the primary card, small on each card in the stack
+const CARD_ART = { learn: "course", wallet: "medal", qualifications: "certificate", habits: "streak", life_admin: "plan", wellbeing: "sun", career: "business", fitness: "dumbbell", compliance: "shield", fallow: "moon" };
+const heroArt = (id) => `<div class="pcard-art" aria-hidden="true">${art(CARD_ART[id] || "lesson")}</div>`;
+const miniArt = (id) => `<span class="scard-art" aria-hidden="true">${art(CARD_ART[id] || "lesson")}</span>`;
+
 // ---------- #/cards: the Primary Card Stack ----------
 export async function renderCards(view, ctx) {
   const x = ctx.x, order = stackOrder(x.states, { primary: x.primary, lastUsed: x.lastUsed }), pc = cardById(x.primary);
@@ -118,11 +124,11 @@ export async function renderCards(view, ctx) {
   const offer = examSuggestion({ examDate: x.profile.exam_date || null, seasons: x.seasons, primary: x.primary });
   const seasonLine = x.sn.kind === "season" ? `${esc(x.sn.season.name)} · week ${x.sn.week} of ${x.sn.of}` : "";
   const primaryHtml = fallow
-    ? `<article class="pcard fallow" style="--card:#64748b" aria-labelledby="pc-h"><span class="pcard-kicker">${icon("moon")}Fallow</span>
+    ? `<article class="pcard fallow" style="--card:#64748b" aria-labelledby="pc-h">${heroArt("fallow")}<span class="pcard-kicker">${icon("moon")}Fallow</span>
         <h1 id="pc-h">${esc(x.sn.season.name)} is done. The daily loop is resting.</h1>
         <p class="pcard-why">Nothing is asked of you for ${x.sn.daysLeft === 1 ? "another day" : `${x.sn.daysLeft} more days`}. Your wallet keeps everything you did.</p>
         <div class="pp-actions">${link("Open your wallet", "#/wallet", true)}${btn("I'm ready again", "data-ready")}${link("Start a new season", "#/wallet#seasons")}</div></article>`
-    : `<article class="pcard${lookOf(x, pc.id, pc.colour).pat}" style="--card:${lookOf(x, pc.id, pc.colour).colour}" aria-labelledby="pc-h"><span class="pcard-kicker">${icon(pc.icon)}${esc(pc.name)}${seasonLine ? ` · ${seasonLine}` : ""}</span>
+    : `<article class="pcard${lookOf(x, pc.id, pc.colour).pat}" style="--card:${lookOf(x, pc.id, pc.colour).colour}" aria-labelledby="pc-h">${heroArt(pc.id)}<span class="pcard-kicker">${icon(pc.icon)}${esc(pc.name)}${seasonLine ? ` · ${seasonLine}` : ""}</span>
         <h1 id="pc-h">${esc(f.action)}</h1>${f.why ? `<p class="pcard-why">${esc(f.why)}</p>` : ""}
         <div class="pp-actions">${link(esc(f.cta), f.href, true, 'data-start')}</div>
         ${offer ? `<p class="pcard-offer">${esc(offer.line)} ${btn("Start exam season", "data-exam-season")}</p>` : ""}
@@ -134,7 +140,7 @@ export async function renderCards(view, ctx) {
       : c.status === "available" ? `<p>${esc(c.prompt || "")}</p><div class="pp-actions">${btn("Add card", `data-add="${c.id}"`, true)}</div>`
       : c.status === "coming_soon" ? `<form class="scard-wait" data-wait="${c.id}"><label><span class="sr-only">Email for ${esc(c.name)}</span><input type="email" name="e" placeholder="Email me when it opens" autocomplete="email" required></label>${`<button class="btn btn-ghost pp-btn" type="submit">Tell me</button>`}</form>`
       : `<p class="small muted">${m.trigger.kind === "record" ? "Opens once you've added a qualification." : `Opens after ${m.trigger.count || 5} review sessions.`}</p>`;
-    return `<article class="scard ${dim || paused ? "dim" : ""} st-${c.status}${lookOf(x, c.id, c.colour).pat}" style="--card:${lookOf(x, c.id, c.colour).colour}" aria-labelledby="sc-${c.id}"><div class="scard-top"><span class="scard-ic" aria-hidden="true">${icon(c.icon)}</span><h2 id="sc-${c.id}">${esc(c.name)}</h2><span class="scard-st">${{ active: "", available: "New", coming_soon: "Coming soon", locked: "Locked" }[c.status]}</span></div>${body}</article>`;
+    return `<article class="scard ${dim || paused ? "dim" : ""} st-${c.status}${lookOf(x, c.id, c.colour).pat}" style="--card:${lookOf(x, c.id, c.colour).colour}" aria-labelledby="sc-${c.id}">${miniArt(c.id)}<div class="scard-top"><span class="scard-ic" aria-hidden="true">${icon(c.icon)}</span><h2 id="sc-${c.id}">${esc(c.name)}</h2><span class="scard-st">${{ active: "", available: "New", coming_soon: "Coming soon", locked: "Locked" }[c.status]}</span></div>${body}</article>`;
   }).join("");
   view.innerHTML = `<section class="cstack" data-open="false">
     ${primaryHtml}

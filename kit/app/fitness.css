@@ -287,3 +287,23 @@ html:root:not(#calm) .fp .btn.btn-ghost { background: rgba(var(--ink-rgb), .07);
 .fp-card[data-dd="stopwatch"] { --m: var(--dd-stopwatch); } .fp-card[data-dd="flame"] { --m: var(--dd-flame); } .fp-card[data-dd="trophy"] { --m: var(--dd-trophy); }
 .fp-badge svg { width: 22px; height: 22px; }
 .fp-body > .cb-gap { color: rgba(var(--ink-rgb), .55); }
+
+/* ---------- phones: Fitness scrolls as a page, like every other card ----------
+   It used to be a fixed full-screen frame with its own inner scroller (and a 3D canvas that took every touch), which is
+   what made it feel stuck: the page behind didn't move, the inner area stopped chaining at its ends. Now the page scrolls,
+   the header stays at the top and the bar stays at the bottom. */
+@media (max-width: 1099px) {
+  html.fit-route .app-bar, html.fit-route .tabbar, html.fit-route .qd, html.fit-route .card-fab { display: none !important; }
+  html.fit-route .lo-crumbs, html.fit-route .sec-screens { display: none !important; }
+  html.fit-route body { padding: 0 0 calc(100px + env(safe-area-inset-bottom, 0px)); }
+  html.fit-route .lo-shell { padding-top: 0; }
+  .fp { position: relative; inset: auto; z-index: auto; height: auto; min-height: 100dvh; overflow: visible; border: 0; border-radius: 0; margin: 0 auto; }
+  .fp-top { position: sticky; top: 0; z-index: 8; background: var(--bg); }
+  .fp-main { flex: none; display: block; }
+  .fp-body, .fp-main > .fp-body { overflow: visible; flex: none; overscroll-behavior: auto; }
+  .fp-tabs { position: fixed; left: 12px; right: 12px; max-width: 536px; margin-inline: auto; z-index: 9; }
+  .fp-ask { position: fixed; max-width: 532px; margin-inline: auto; z-index: 9; }
+  .fp-rest { position: fixed; z-index: 141; max-width: 532px; margin-inline: auto; }
+  .fp-logger { position: fixed; z-index: 140; }
+  .fp::before { position: fixed; }
+}

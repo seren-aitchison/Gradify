@@ -114,6 +114,7 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
   controls.target.copy(TARGET);
   Object.assign(controls, { enableDamping: true, dampingFactor: 0.08, minDistance: 0.25, maxDistance: 7, zoomToCursor: true, zoomSpeed: 1.15, screenSpacePanning: true, maxPolarAngle: Math.PI * 0.94, autoRotateSpeed: 1.0 });
   controls.touches = { ONE: THREE.TOUCH.ROTATE, TWO: THREE.TOUCH.DOLLY_PAN };
+  canvas.style.touchAction = "pan-y";   // OrbitControls sets "none", which swallows every swipe over the model: now up and down scrolls the page, sideways turns the body, two fingers zoom
   // the app look draws through a multisampled composer, with ambient occlusion on capable devices (contact shadow between
   // muscles). Without a GPU (SwiftShader, a VM) it draws straight, as kit/models/viewer.js does. ?quality=high forces it.
   const forced = (() => { try { return new URLSearchParams(location.search).get("quality") === "high"; } catch { return false; } })();
