@@ -8,7 +8,7 @@ export const TABS = [["today", "Today", "home", "today"], ["path", "Path", "rout
 
 const OF = {
   today: ["today", "plan", "search", "start", "welcome"],
-  path: ["path", "future", "goals", "learning", "curriculum", "knowledge", "earth", "deck", "topic", "revise", "review"],
+  path: ["path", "classroom", "future", "goals", "learning", "curriculum", "knowledge", "earth", "deck", "topic", "revise", "review"],
   studio: ["make", "new", "tools", "ai", "explain", "mark", "study", "cards", "notes", "library", "vault", "collections", "print", "live", "live-host", "swipe"],
   me: ["me", "my", "seasons", "automations", "progress", "account", "studio", "intel", "history", "wallet", "habits", "wellbeing", "fitness", "admin", "work", "life", "community", "social", "id", "connect", "people", "circles"],
 };
@@ -17,7 +17,7 @@ const LIFE = /^life|^(focus|balance|timeline|graph|journal|decisions|reality)$/;
 export const tabOf = (route) => { const r = String(route || "today").split(/[/?]/)[0]; return Object.keys(OF).find((t) => OF[t].includes(r)) || (LIFE.test(r) ? "me" : null); };
 
 /** Where each card in the stack goes. */
-export const CARD_ROUTE = { learn: "#/learning", qualifications: "#/cards", habits: "#/habits", career: "#/cards", fitness: "#/fitness", wellbeing: "#/wellbeing", life_admin: "#/admin", compliance: "#/work" };
+export const CARD_ROUTE = { learn: "/learn.html", qualifications: "#/cards", habits: "#/habits", career: "#/cards", fitness: "#/fitness", wellbeing: "#/wellbeing", life_admin: "#/admin", compliance: "#/work" };
 
 /** The card stack's rows from the learner's card states: the active cards, then the ones to add, then the rest ("N for later"). */
 export function stackRows(states = []) {
