@@ -271,7 +271,7 @@ html:root:not(#calm) .fp .btn.btn-ghost { background: rgba(var(--ink-rgb), .07);
 .fp-main > .fp-body { padding: 14px 14px 92px; }
 .fp-tab-progress .fp-main > .fp-body { padding: 0 0 150px; }
 .fp-tabs { grid-template-columns: repeat(4, 1fr) 64px; align-items: center; gap: 2px; }
-.fp-gl { justify-self: center; display: grid; place-items: center; width: 50px; height: 50px; border-radius: 16px; background: var(--invert-bg, #fff); color: var(--invert-fg, #000); font: 800 15px/1 var(--sans, inherit); letter-spacing: -.04em; text-decoration: none; box-shadow: 0 6px 16px -6px rgba(0,0,0,.5); }
+.fp-gl { justify-self: center; display: grid; place-items: center; width: 50px; height: 50px; border-radius: 16px; background: #0b0b0b; box-shadow: 0 6px 16px -6px rgba(0,0,0,.5), inset 0 0 0 1px rgba(255,255,255,.18); }
 .fp-tab.on { background: color-mix(in srgb, var(--fp-coral) 14%, transparent); }
 .fp-quick { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .fp-quick a { display: grid; justify-items: center; gap: 5px; padding: 12px 4px; border-radius: 12px; background: var(--fp-card); border: 1px solid var(--fp-edge); color: var(--fg); text-decoration: none; font: 600 13px/1 var(--sans, inherit); }

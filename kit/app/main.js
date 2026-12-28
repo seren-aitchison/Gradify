@@ -7,6 +7,7 @@ import { toast as uiToast } from "../ui/feedback.js";
 import { errorState, wireEmpty } from "../ui/states.js";
 import { GROUPS, canonicalSite } from "../core/sites.js";
 import { icon } from "../core/icons.js";
+import { syncCardBar } from "../ui/card-bar.js";
 import { ONB_LEVELS, WEEK, levelFor, onboardingPatch } from "./onboarding.js";
 import { shareLink, cardsFrom, PENDING as PENDING_PACK } from "../data/share-pack.js";
 import { claimIfReferred, myCode, myStats, myProgress, linkFor, REWARDS_ON } from "../data/referrals.js";
@@ -447,6 +448,7 @@ async function route() {
   // screen shows them
   if (name !== "welcome" && name !== "start") document.documentElement.classList.remove("onb");
   appNav.markCurrent();
+  syncCardBar(name, icon);
   // a Pro prompt belongs to the screen that opened it: leaving the screen closes it
   document.querySelector("dialog.plus-prompt")?.close();
   const seq = ++routeSeq;
