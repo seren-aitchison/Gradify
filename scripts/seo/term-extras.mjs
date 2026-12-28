@@ -72,6 +72,7 @@ export const TERM_EXTRAS = {
     ],
   },
   saturation: {
+    def: "Being as full or as strong as possible. A saturated solution can dissolve no more; a saturated molecule has only single carbon to carbon bonds; in colour, saturation is how intense a hue is",
     title: "What Is Saturation? Meaning in Chemistry, Biology and Art",
     desc: "Saturation means holding the most possible: a solution that can dissolve no more, or carbon chains with only single bonds. Plus oxygen and colour.",
     example: "Stir sugar into tea until no more dissolves and crystals sit at the bottom: the tea is a saturated solution at that temperature. In the body, haemoglobin in healthy lungs is about 95 to 100% saturated with oxygen. In art, a pure red is fully saturated; mixing in grey lowers its saturation.",
@@ -3298,6 +3299,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "hydrogen-bond": {
+    def: "An attraction between a δ+ hydrogen bonded to N, O or F and a lone pair on an N, O or F atom, usually in another molecule. It is much weaker than a covalent bond",
     title: "Hydrogen Bonding: Meaning, Examples and Effects",
     desc: "Hydrogen bonds explained: when they form, how they form, why water has a high boiling point, and their role in DNA and proteins.",
     example: "In water, the slightly positive hydrogen of one molecule is attracted to a lone pair on the oxygen of another. These hydrogen bonds explain why water boils at 100 °C, far higher than hydrogen sulfide, and why ice floats.",
@@ -6370,6 +6372,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "steady-state": {
+    def: "A condition in which the quantities being measured stay constant over time, often because what goes in matches what goes out",
     title: "Steady State Meaning: Drugs, Circuits and Maths Explained",
     desc: "Steady state is when a system stops changing: drug input equals elimination after about five half-lives, or a circuit's currents settle. With examples.",
     example: "A drug with a half-life of 8 hours, given regularly, reaches steady state after about five half-lives, roughly 40 hours: the amount given with each dose then equals the amount eliminated. During steady jogging, heart rate rises then plateaus once oxygen supply meets demand.",
@@ -7432,6 +7435,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "rate-of-reaction": {
+    def: "How quickly reactants are used up or products are formed: the change in amount divided by the time taken",
     updated: "2026-12-14",
     title: "Rate of Reaction: Definition, Formula and Factors",
     desc: "Rate of reaction = amount used or made ÷ time. A worked example, how to measure it, the factors that change it, and how collision theory explains them.",

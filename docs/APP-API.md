@@ -78,3 +78,7 @@ Show `error` as written: it is plain English for learners. To show allowances be
 `my_ai_allowance` database function (`POST {SUPABASE_URL}/rest/v1/rpc/my_ai_allowance`, learner's token): one row per
 feature with `feature, plan, used, allowance, period_end, enabled`. Allowances are monthly on both paid plans, on the monthly anniversary of the billing period,
 and so does the fair-use cap. Free has none.
+
+## POST /functions/v1/photo-mark
+
+Photo marking (docs/PHOTO-MARKING.md). Body: `{ question, scheme, subject?, level?, images: [{ data, type }], answerText? }`, up to 3 JPEG/PNG/WebP photos. Reply: `{ result: { legible, awarded, outOf, points[], transcription, feedback, nextStep, concerns, provisional }, model, usage }`. Off by default: `503 { reason: "feature_off" }` until the server secret `GRADIFY_PHOTO_MARK` is `on`. Needs Gradify Pro or Ultra and the learner's consent, like every AI request. Counts as one AI tutor use. Refusals are the usual `{ error, reason, ... }`.
