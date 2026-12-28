@@ -58,7 +58,7 @@ practice and the plan sit side by side in the app, and there are courses from ag
 3. **No fake urgency (§7, R64).** No "last chance", "hurry", "only 3 left", "offer ends tonight", or invented deadlines. The honest Verified roadmap does the urgency job.
 4. **No guilt, no comparison (§17, §19, §26, R26).** No "you haven't...", no "top X%", no leaderboards in copy. Compare the user to their past self, if at all.
 5. **Humour is permission (§26).** Aim the joke at ourselves, the bed, the exam, the rain. Never at the user's lapse. If a line would sting on a bad day, cut it. No jokes in errors that lose someone's work, in anything about money or privacy, or in exam-day messages.
-6. **Small things count (§26, §33).** Celebrate the bare minimum without sarcasm: "The bare minimum. No judgement."
+6. **Small things count (§26, §33).** Count the small things plainly, without cheering: "Small things for today."
 7. **Quiet hours and one nudge (§17, §26).** A notification is the routine, not a nag. Ignoring it costs nothing.
 
 ## Example lines to match (§26)

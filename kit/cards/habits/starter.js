@@ -6,7 +6,7 @@
 const DAY = 864e5;
 const key = (t) => { const x = new Date(t); return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, "0")}-${String(x.getDate()).padStart(2, "0")}`; };
 
-export const HEADER = "The bare minimum. No judgement. You're doing great.";
+export const HEADER = "Small things for today.";
 export const EMPTY = "You don't have to think of anything. I already did. Scroll down and turn off the ones you hate.";
 export const STARTER = [
   { id: "bed", label: "Made your bed", xp: 5, line: "+5 XP. The bed is made. The day is yours." },
@@ -70,14 +70,14 @@ export function addOwn(state = {}, label, { now = Date.now(), xp = 5 } = {}) {
 export const removeOwn = (state = {}, id) => ({ ...state, own: (state.own || []).filter((h) => h.id !== id) });
 
 /**
- * The one line the board says when it opens, at most once a day: a week of the bare minimum, or a gentle word about
+ * The one line the board says when it opens, at most once a day: a week with something every day, or a gentle word about
  * yesterday's bed. Never a count of misses.
  */
 export function boardLine(state = {}, { now = Date.now() } = {}) {
   const today = key(now), y = key(now - DAY), off = new Set(state.off || []);
   const any = (d) => (state.done?.[d] || []).length > 0;
   const week = Array.from({ length: 7 }, (_, i) => key(now - (i + 1) * DAY));
-  if (week.every(any) && state.seen?.week !== today) return { id: "week", line: "You did the bare minimum for 7 days. This is not an insult. This is how it starts." };
+  if (week.every(any) && state.seen?.week !== today) return { id: "week", line: "Something ticked off every day for 7 days." };
   if (state.started && state.started < y && !off.has("bed") && !(state.done?.[y] || []).includes("bed") && !(state.done?.[today] || []).includes("bed"))
     return { id: "bed", line: "You didn't make your bed yesterday. The bed is fine. The bed doesn't have feelings. You're fine. Want to start again today?" };
   return null;
