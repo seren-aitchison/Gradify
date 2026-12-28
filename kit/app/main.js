@@ -2288,7 +2288,7 @@ async function renderWalletRoute() {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
   const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   const mine = routeSeq, { x, reviews, attempts, names } = await spineData(); if (mine !== routeSeq) return;
-  updateFab(x); await renderWallet(view, spineCtx(x, { reviews, attempts, names }));
+  updateFab(x); toneView(view); await renderWallet(view, spineCtx(x, { reviews, attempts, names }));
   if (location.hash.endsWith("#seasons")) $("#seasons")?.scrollIntoView({ block: "start" });
 }
 // the support cards (kit/app/support-views.js): Habits, Wellbeing, Fitness, Life Admin
@@ -2298,10 +2298,15 @@ const social = (draw) => async (view, c) => {
   if (await communityOpen(store?.mode === "cloud" ? store.db : null)) return draw(view, c);
   view.innerHTML = `<section class="community-route cm">${pausedPanel()}</section>`;
 };
+// a layer's screens take its colour (kit/app/app.css, "layer screens in colour")
+function toneView(view) {
+  const layer = { habits: "habits", fitness: "fitness", wellbeing: "wellbeing", admin: "life_admin", wallet: "wallet", qualifications: "qualifications", career: "career" }[location.hash.split("/")[1]?.split("?")[0]];
+  if (layer) view.dataset.tone = layer; else delete view.dataset.tone;
+}
 async function renderSupport(draw) {
   const view = routeStage;   // the route's own view, taken before anything loads (see route)
   const mine = routeSeq, { x, reviews, attempts, names } = await spineData(); if (mine !== routeSeq) return;
-  updateFab(x); await draw(view, spineCtx(x, { reviews, attempts, names }));
+  updateFab(x); toneView(view); await draw(view, spineCtx(x, { reviews, attempts, names }));
 }
 async function renderProgress() {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)

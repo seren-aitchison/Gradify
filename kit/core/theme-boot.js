@@ -229,7 +229,7 @@ document.addEventListener("click", function (e) {
 (function () {
   var LIGHT = ["#4641ff", "#8c27ca", "#b0208f", "#d1154a", "#c2410c", "#a16207", "#0b7a67", "#0a66c2"];
   var DARK = ["#8a87ff", "#c98bff", "#f573e0", "#ff6b8b", "#ff8a4c", "#ffc002", "#40d4b1", "#4cc3ff"];
-  var HEADS = ".grad, .ds-spectrum, .hero h1 em, .td-head h1, .pm #pm-h, .st-head h1, .me-head h1";
+  var HEADS = ".grad, .ds-spectrum, .hero h1 em, .td-head h1, .pm #pm-h, .st-head h1, .me-head h1, [data-tone] h1";
   function paint(el) {
     var start = Math.floor(Math.random() * LIGHT.length), n = Math.random() < 0.5 ? 3 : 4, way = Math.random() < 0.5 ? 1 : -1;
     [["--rb-l", LIGHT], ["--rb-d", DARK]].forEach(function (p) {
