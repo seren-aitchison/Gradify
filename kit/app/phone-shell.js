@@ -9,8 +9,8 @@ export const TABS = [["today", "Today", "home", "today"], ["path", "Path", "rout
 const OF = {
   today: ["today", "plan", "search", "start", "welcome"],
   path: ["path", "classroom", "future", "goals", "learning", "curriculum", "knowledge", "earth", "deck", "topic", "revise", "review"],
-  studio: ["make", "new", "tools", "ai", "explain", "mark", "study", "cards", "notes", "library", "vault", "collections", "print", "live", "live-host", "swipe"],
-  me: ["me", "my", "seasons", "automations", "progress", "account", "studio", "intel", "history", "wallet", "habits", "wellbeing", "fitness", "admin", "work", "life", "community", "social", "id", "connect", "people", "circles"],
+  studio: ["make", "new", "tools", "ai", "explain", "mark", "papers", "study", "cards", "notes", "library", "vault", "collections", "print", "live", "live-host", "swipe"],
+  me: ["me", "my", "seasons", "automations", "progress", "account", "share-progress", "studio", "intel", "history", "wallet", "habits", "wellbeing", "fitness", "admin", "work", "life", "community", "social", "id", "connect", "people", "circles"],
 };
 /** The tab a route belongs to; unknown routes stay on whatever the learner was on (null). */
 const LIFE = /^life|^(focus|balance|timeline|graph|journal|decisions|reality)$/;   // Gradify Life

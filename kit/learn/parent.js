@@ -22,6 +22,7 @@ export async function parent(root, [tab = "story", arg = ""], alive) {
   };
   if (tab === "join" || !kids.length) {
     root.innerHTML = `<section class="ln-card"><h1>Parent or carer</h1><p>Ask your child's teacher for a family code. No account needed, and nobody sees your phone number or email.</p>${joinForm(arg)}
+      <p><a href="#/revision">Follow your child's own revision instead</a></p>
       <p class="ln-meta">By joining, you'll see your own child's points, attendance and approved work, and the class's posts.</p></section>`;
     return void wire(root, { forms: { join } });
   }

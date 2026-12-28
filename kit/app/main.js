@@ -89,6 +89,8 @@ const { renderAiTools } = lazyModule(() => import("./ai-views.js"), ["renderAiTo
 const { renderExplain } = lazyModule(() => import("./explainback-views.js"), ["renderExplain"]);
 const { renderPath, renderMake, renderMe } = lazyModule(() => import("./phone-views.js"), ["renderPath", "renderMake", "renderMe"]);
 const { renderMark } = lazyModule(() => import("./photomark-views.js"), ["renderMark"]);
+const { renderPapers } = lazyModule(() => import("./papers-view.js"), ["renderPapers"]);
+const { renderShareProgress } = lazyModule(() => import("./share-progress-view.js"), ["renderShareProgress"]);
 const { renderStudio, renderVision, firstMinute } = lazyModule(() => import("./studio-views.js"), ["renderStudio", "renderVision", "firstMinute"]);
 const { renderCareer } = lazyModule(() => import("./career-views.js"), ["renderCareer"]);
 const { renderExchange } = lazyModule(() => import("./exchange-views.js"), ["renderExchange"]);
@@ -221,9 +223,9 @@ async function stats() {
 const SECTIONS = [
   ["today", "Today", "home", [["today", "Today", "home"], ["search", "Search", "search"], ...(MY_CHILD.test(SITE || "") ? [] : [["my", "MyGradify", "cap"]]), ["plan", "Smart Plan", "calendar"], ["goals", "Path", "route"]]],
   ["learn", "Learn", "cap", [["learning", "Courses", "cap"], ["curriculum", "My curriculum", "book"], ["classroom", "Gradify Learn", "people"], ["knowledge", "My Knowledge", "brain"], ["earth", "Earth", "globe"]]],
-  ["study", "Study", "layers", [["study", "Flashcards", "layers"], ["revise", "Revision Centre", "checklist"], ["tools", "Tools", "forge"], ["ai", "Gradify AI", "bulb"]]],
+  ["study", "Study", "layers", [["study", "Flashcards", "layers"], ["revise", "Revision Centre", "checklist"], ["tools", "Tools", "forge"], ["ai", "Gradify AI", "bulb"], ["papers", "Past papers", "book"]]],
   ["library", "Library", "book", [["notes", "Notes", "feather"], ["library", "Your library", "book"], ["collections", "Collections", "board"], ["new", "Add notes", "upload"], ["community", "Community", "people"]]],
-  ["progress", "Progress", "trend", [["progress", "Progress", "trend"], ["intel", "Intelligence", "sparkles"], ["history", "History", "clock"]]],
+  ["progress", "Progress", "trend", [["progress", "Progress", "trend"], ["intel", "Intelligence", "sparkles"], ["history", "History", "clock"], ["share-progress", "Share with a parent", "people"]]],
   // Gradify Life: the rest of a life in the same plan (kit/app/life-views.js, docs/product/LIFEOS.md)
   ["life", "Life", "sparkles", [["life", "Life", "home"], ["lifeinbox", "Life inbox", "upload"], ["lifetasks", "Tasks", "checklist"], ["lifesearch", "Search", "search"], ["lifereview", "Weekly review", "checklist"], ["focus", "Focus", "clock"], ["lifeanalytics", "Analytics", "trend"],
     ["balance", "Reality check", "scales"], ["timeline", "Timeline", "route"], ["graph", "Connections", "share"], ["journal", "Journal", "feather"], ["decisions", "Decisions", "scales"],
@@ -312,6 +314,8 @@ const routes = { invite: renderInvite, library: renderLibraryRoute, review: rend
   path: () => renderSupport(renderPath), make: () => renderSupport(renderMake), me: () => renderSupport(renderMe),
   // photo marking (kit/app/photomark-views.js): photograph a handwritten answer, marked against the mark scheme; behind PHOTO_MARK_LIVE
   mark: () => renderSupport((v, c) => renderMark(v, c)),
+  // exam boards' own past paper pages, and sharing a study summary with a parent
+  papers: () => renderSupport(renderPapers), "share-progress": () => renderSupport(renderShareProgress),
   // live quiz game (kit/app/live-views.js, kit/live/): host from a flashcard set, players join with a code
   live: (a, more) => renderSupport((v, c) => renderLive(v, c, a, more)),
   // teacher classes (kit/app/class-views.js): a teacher sets flashcard sets as tasks; students join with a code and a nickname

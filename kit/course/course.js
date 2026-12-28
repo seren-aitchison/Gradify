@@ -460,7 +460,25 @@ export function mountCourse(root, cfg) {
       if (it.l && !res.self) { const credited = wayAnswered(it.l.id, res.correct); if (credited) logWay("explanation_outcome", credited, it.l.id, res.correct); }
       if (!res.correct && !res.self && it.l && !box.querySelector(".co-anotherw")) offerAnotherWay(box, Q, it);
       if (!res.correct && !res.self && Q.options && it.l && !box.querySelector(".co-whyw")) offerDiagnosis(box, Q, it, meta.response);
+      if (!res.correct && !res.self && it.l && !box.querySelector(".co-provew")) offerProof(box, it, context, contextId);
       if (first && res.score >= 0.7 && !S.solved[it.key]) { S.solved[it.key] = Date.now(); save(); award(xp, "check", it.key); }
+    });
+  }
+
+  // Understand it, then prove it: after a miss, a fresh question from the same lesson (unsolved ones first).
+  function offerProof(box, it, context, contextId) {
+    const unit = units.find((u) => u.lessons.some((l) => l.id === it.l.id)); if (!unit) return;
+    const wrap = document.createElement("div"); wrap.className = "co-provew";
+    wrap.innerHTML = `<button type="button" class="btn btn-light btn-sm"><span>Prove it: try a fresh question on this</span></button><div aria-live="polite"></div>`;
+    box.append(wrap);
+    wrap.querySelector("button").addEventListener("click", async (e) => {
+      e.currentTarget.hidden = true;
+      const slot = wrap.querySelector("div"), all = (await unitNotes(unit))[it.l.id]?.items || [];
+      const fresh = all.filter((x) => x.key !== it.key && !pageQs.has(x.key));
+      const next = fresh.find((x) => !S.solved[x.key]) || fresh[0];
+      if (!next) { slot.innerHTML = `<p class="co-empty">You've seen every question on this lesson. Come back to it in a day or two.</p>`; return; }
+      slot.innerHTML = qHtml({ ...next, l: next.l || it.l });
+      wirePractice(slot, context, contextId);
     });
   }
 
@@ -3295,6 +3313,20 @@ export function mountCourse(root, cfg) {
     }
     return out;
   }
+  // mock events (supabase/migrations/20270104090000_progress_and_mocks.sql): everyone sits the same paper in a window
+  const mockDb = async () => { const s = await Promise.resolve(store()).catch(() => null); return s?.mode === "cloud" ? s.db : null; };
+  async function paintMocks(at) {
+    const db = await mockDb(); if (!db || !at.isConnected) return;
+    const { data } = await db.rpc("mock_list", { p_course: cfg.slug });
+    if (!data?.length || !at.isConnected) return;
+    const day = (t) => new Date(t).toLocaleDateString();
+    at.innerHTML = `<h3>Mock events</h3><p class="co-empty">Everyone gets the same paper. You can sit it once; results with the average appear after it closes, if at least ten people took part.</p><div class="co-grid">${data.map((e) => `<div class="co-pcard"><h3>${esc(e.title)}</h3><small>${day(e.opens)} to ${day(e.closes)}</small>${e.open && !e.sat ? `<a class="btn btn-light lg btn-sm" href="#/exam/${esc(e.exam)}~${esc(e.id)}"><span>Sit it now</span></a>` : e.sat ? `<button type="button" class="btn btn-light btn-sm" data-report="${esc(e.id)}"><span>${new Date(e.closes) > new Date() ? "Sat. Results after it closes" : "See results"}</span></button><div aria-live="polite"></div>` : `<p class="co-empty">Opens ${day(e.opens)}</p>`}</div>`).join("")}</div>`;
+    at.querySelectorAll("[data-report]").forEach((b) => b.addEventListener("click", async () => {
+      const { data: r } = await db.rpc("mock_report", { p_event: b.dataset.report }), slot = b.nextElementSibling, pc = (x) => `${Math.round(x * 100)}%`;
+      if (!r?.ok) { slot.textContent = "Results appear when the event closes."; return; }
+      slot.innerHTML = `<p>You: <b>${pc(r.score)}</b>${r.average != null ? ` · average of ${r.entrants}: <b>${pc(r.average)}</b>` : " · too few entrants for an average"}</p><ul>${(r.topics || []).map((t) => `<li>${esc(t.label)}: ${pc(t.pct)}${r.topic_average?.[t.label] != null ? ` (average ${pc(r.topic_average[t.label])})` : ""}</li>`).join("")}</ul>`;
+    }));
+  }
   async function viewExams() {
     const exams = cfg.exams;
     const rows = await Promise.all(exams.map(async (e) => { const p = e.path && cfg.paths.find((x) => x.id === e.path); const pool = await examPool(e.units || p?.units || [], p); return { e, n: buildExam(pool, e, 1).length }; }));
@@ -3302,16 +3334,19 @@ export function mountCourse(root, cfg) {
       <div class="co-grid">${rows.map(({ e, n }) => { const hist = S.mocks[e.id] || [], best = hist.length ? Math.max(...hist.map((h) => h.score)) : null;
         return `<div class="co-pcard"><h3>${esc(e.title)}</h3><p>${esc(e.sub || "")}</p><small>${FORMATS[e.format || "mixed"].label} · ${Math.min(e.count, n)} questions · ${e.minutes} minutes · practice pass mark ${Math.round((e.pass ?? 0.6) * 100)}%${best !== null ? ` · best ${Math.round(best * 100)}%` : ""}</small>
         ${n ? `<a class="btn btn-light lg btn-sm" href="#/exam/${e.id}"><span>Start exam</span></a>` : `<p class="co-empty">Opens when the ${u1}s it covers have notes.</p>`}
-        ${hist.length ? `<details><summary>Past attempts (${hist.length})</summary><ul>${hist.slice(-5).reverse().map((h) => `<li>${new Date(h.t).toLocaleDateString()}: ${Math.round(h.score * 100)}%${h.pass ? " · passed" : ""}</li>`).join("")}</ul></details>` : ""}</div>`; }).join("")}</div>`;
+        ${hist.length ? `<details><summary>Past attempts (${hist.length})</summary><ul>${hist.slice(-5).reverse().map((h) => `<li>${new Date(h.t).toLocaleDateString()}: ${Math.round(h.score * 100)}%${h.pass ? " · passed" : ""}</li>`).join("")}</ul></details>` : ""}</div>`; }).join("")}</div><section class="co-mocks"></section>`;
+    paintMocks(main.querySelector(".co-mocks"));
   }
-  async function viewExam(id) {
+  async function viewExam(route) {
+    const [id, event] = String(route).split("~");   // "exam~event" sits a mock event
     const e = cfg.exams?.find((x) => x.id === id); if (!e) return go("exams");
     const p = e.path && cfg.paths.find((x) => x.id === e.path);
-    const items = buildExam(await examPool(e.units || p?.units || [], p), e);
+    const items = buildExam(await examPool(e.units || p?.units || [], p), e, event ? parseInt(event.slice(0, 8), 16) : undefined);
     if (!items.length) return go("exams");
     side.hidden = true; root.querySelector(".co-body").classList.add("wide");
     runExam(main, { ...e, minutes: e.minutes, levels: LEVELS }, items, (summary, again) => {
-      if (again) return viewExam(id);
+      if (again) return event ? go("exams") : viewExam(id);
+      if (event) mockDb().then((db) => db?.rpc("mock_submit", { p_event: event, p_score: summary.score, p_topics: summary.groups.map((g) => ({ label: g.label, pct: g.pct })) })).then((r) => toast(r && !r.error && r.data?.ok ? "Your result is in." : "Your result couldn't be sent. It still counts here."));
       // every exam answer is an attempt record; the summary keeps only scores and weak areas
       for (const r of summary.items || []) if (r.item && !r.unanswered) record(r.item, "exam", e.id, r, { response: r.response, ms: r.ms, attempt: 1 });
       track("exam_finish", cfg.site);
