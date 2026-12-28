@@ -26,8 +26,8 @@ export function cardHeadHtml(card, route, icon) {
 export const cardOf = (route) => Object.entries(CARD_BARS).find(([, [routes]]) => routes.includes(route))?.[0] || null;
 
 const MARK = '<svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true"><defs><linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4641ff"/><stop offset=".35" stop-color="#f055dd"/><stop offset=".7" stop-color="#ff5600"/><stop offset="1" stop-color="#ffc002"/></linearGradient></defs><path d="M22.9 10.9A8.6 8.6 0 1 0 24.6 16H16.4" fill="none" stroke="url(#cbg)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-// the Gradify mark on its own, in white, for the card tile in the header (the tile takes the card's colour)
-export const GMARK = '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M22.9 10.9A8.6 8.6 0 1 0 24.6 16H16.4" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+// the Gradify mark on its own (its own colours, with a white edge so it holds on any card colour), for the card tile in the header (the tile takes the card's colour)
+export const GMARK = '<svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="cbgm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4641ff"/><stop offset=".35" stop-color="#f055dd"/><stop offset=".7" stop-color="#ff5600"/><stop offset="1" stop-color="#ffc002"/></linearGradient></defs><path d="M22.9 10.9A8.6 8.6 0 1 0 24.6 16H16.4" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M22.9 10.9A8.6 8.6 0 1 0 24.6 16H16.4" fill="none" stroke="url(#cbgm)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 export const glButtonHtml = () => `<a class="cbar-gl" href="#/cards" aria-label="Gradify: back to your cards">${MARK}</a>`;
 
 const isOn = (r, route, sc) => { const [name, q] = r.split("?s="); return name === route && (q || "") === sc; };
@@ -37,11 +37,15 @@ export function cardBarHtml(card, route, icon) {
   return `<nav class="cbar" aria-label="${card.replace("_", " ")}"><div class="cbar-pill">${spec[1].map(([r, label, ic]) => `<a class="cbar-tab ${isOn(r, route, sc) ? "on" : ""}" href="#/${r}${r.includes("?") ? "&" : "?"}card=${card}" ${isOn(r, route, sc) ? 'aria-current="page"' : ""}>${icon(ic) || ""}<span>${label}</span></a>`).join("")}</div>${glButtonHtml()}</nav>`;
 }
 
+// the fine-line doodles are masks (kit/app/fitness-doodles.css), loaded once when a card screen first opens
+function ensureDoodles() { if (document.getElementById("cb-dd")) return; const l = Object.assign(document.createElement("link"), { id: "cb-dd", rel: "stylesheet", href: new URL("../app/fitness-doodles.css", import.meta.url).href }); document.head.append(l); }
+
 /** Called by the router for every screen: draws the bar when the route belongs to a card, removes it otherwise. */
 export function syncCardBar(route, icon) {
   document.querySelector(".cbar")?.remove(); document.querySelector(".cbar-head")?.remove();
   const asked = new URLSearchParams((location.hash.split("?")[1] || "")).get("card"), card = CARD_BARS[asked] ? asked : cardOf(route), root = document.documentElement;
   const live = card && (card !== "career" || CAREER_LIVE);
   root.classList.toggle("card-route", Boolean(live));
+  if (live) { root.dataset.card = card; root.style.setProperty("--cc", CARD_META[card][2]); ensureDoodles(); } else { delete root.dataset.card; root.style.removeProperty("--cc"); }
   if (live) { document.body.insertAdjacentHTML("beforeend", cardBarHtml(card, route, icon)); document.body.insertAdjacentHTML("afterbegin", cardHeadHtml(card, route, icon)); }
 }

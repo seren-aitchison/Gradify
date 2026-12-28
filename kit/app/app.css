@@ -2794,3 +2794,47 @@ html.card-route .sup-back { display: none; }
 .pp-btn svg, .btn svg { width: 18px; height: 18px; flex: none; }
 .wb-comp-btn svg.companion { width: 88px; height: auto; }
 .cbar::before { content: ""; position: absolute; z-index: -1; inset: -30px -12px 0; background: linear-gradient(transparent, rgb(var(--surface-rgb)) 70%); pointer-events: none; }
+
+/* ---------- card screens: card-coloured controls, fine-line doodles on glass tiles, calmer headings, roomier inputs ---------- */
+html.card-route { --tone-violet-1: #a99bff; --tone-violet-2: #5b55ff; --tone-sky-1: #7fd0ff; --tone-sky-2: #2a78ff; --tone-gold-1: #ffe27a; --tone-gold-2: #f29a1f; --tone-rose-1: #ff9cc0; --tone-rose-2: #e0409f; }
+html.card-route .btn-primary { background: var(--cc); border-color: transparent; color: #fff; }
+html.card-route .sup-title, html.card-route h1.sup-h { font-size: 24px; font-weight: 600; letter-spacing: -.015em; line-height: 1.2; }
+html.card-route .sup-h { font-weight: 600; }
+html.card-route input[type="checkbox"], html.card-route input[type="radio"], html.card-route input[type="range"] { accent-color: var(--cc); }
+html.card-route .panel.sup-card, html.card-route .wallet .panel, html.card-route .w-profile { border-left: 3px solid color-mix(in srgb, var(--cc) 70%, transparent); }
+html.card-route .kicker, html.card-route .lo-kicker { color: color-mix(in srgb, var(--cc) 75%, var(--fg)); }
+html.card-route .hab-box { border-color: color-mix(in srgb, var(--cc) 60%, transparent); }
+html.card-route .input, html.card-route .sup input:not([type="checkbox"]):not([type="range"]):not([type="radio"]), html.card-route .sup textarea, html.card-route .sup select, html.card-route .wallet input:not([type="checkbox"]):not([type="radio"]), html.card-route .wallet textarea, html.card-route .wallet select { padding: 12px 16px; min-height: 46px; }
+html.card-route .input::placeholder, html.card-route .sup input::placeholder, html.card-route .sup textarea::placeholder { padding-left: 2px; opacity: .55; }
+html.card-route .sup .panel, html.card-route .wallet .panel { position: relative; padding-right: 58px; }
+html.card-route .sup .panel::before, html.card-route .wallet .panel::before { content: ""; position: absolute; top: 12px; right: 12px; width: 30px; height: 30px; border-radius: 9px; pointer-events: none; z-index: 1;
+  background: radial-gradient(120% 90% at 20% 0%, rgba(var(--ink-rgb), .6), transparent 55%), linear-gradient(145deg, var(--t1, color-mix(in srgb, var(--cc) 55%, #fff)), var(--t2, var(--cc)));
+  box-shadow: inset 0 1.5px 0 rgba(255,255,255,.75), inset 0 -5px 8px -4px rgba(0,0,0,.28), 0 0 0 1px color-mix(in srgb, var(--t2, var(--cc)) 55%, transparent), 0 6px 10px -5px color-mix(in srgb, var(--t2, var(--cc)) 80%, transparent); }
+html.card-route .sup .panel::after, html.card-route .wallet .panel::after { content: ""; position: absolute; top: 12px; right: 12px; width: 30px; height: 30px; pointer-events: none; z-index: 2; background: #fff; -webkit-mask: var(--m) center / 78% no-repeat; mask: var(--m) center / 78% no-repeat; filter: drop-shadow(0 1px 1px rgba(0,0,0,.3)); }
+html.card-route .sup .panel:nth-of-type(4n+2), html.card-route .wallet .panel:nth-of-type(4n+2) { --t1: var(--tone-violet-1); --t2: var(--tone-violet-2); }
+html.card-route .sup .panel:nth-of-type(4n+3), html.card-route .wallet .panel:nth-of-type(4n+3) { --t1: var(--tone-sky-1); --t2: var(--tone-sky-2); }
+html.card-route .sup .panel:nth-of-type(4n), html.card-route .wallet .panel:nth-of-type(4n) { --t1: var(--tone-gold-1); --t2: var(--tone-gold-2); }
+html[data-card="habits"] .panel:nth-of-type(3n+1) { --m: var(--dd-tick); }
+html[data-card="habits"] .panel:nth-of-type(3n+2) { --m: var(--dd-journal); }
+html[data-card="habits"] .panel:nth-of-type(3n+3) { --m: var(--dd-spark); }
+html[data-card="life_admin"] .panel:nth-of-type(4n+1) { --m: var(--dd-list); }
+html[data-card="life_admin"] .panel:nth-of-type(4n+2) { --m: var(--dd-calendar); }
+html[data-card="life_admin"] .panel:nth-of-type(4n+3) { --m: var(--dd-house); }
+html[data-card="life_admin"] .panel:nth-of-type(4n+4) { --m: var(--dd-clock); }
+html[data-card="wellbeing"] .panel:nth-of-type(4n+1) { --m: var(--dd-moon); }
+html[data-card="wellbeing"] .panel:nth-of-type(4n+2) { --m: var(--dd-speaker); }
+html[data-card="wellbeing"] .panel:nth-of-type(4n+3) { --m: var(--dd-spark); }
+html[data-card="wellbeing"] .panel:nth-of-type(4n+4) { --m: var(--dd-heart); }
+html[data-card="wallet"] .panel:nth-of-type(3n+1) { --m: var(--dd-coin); }
+html[data-card="wallet"] .panel:nth-of-type(3n+2) { --m: var(--dd-book); }
+html[data-card="wallet"] .panel:nth-of-type(3n+3) { --m: var(--dd-spark); }
+html[data-card="qualifications"] .panel:nth-of-type(3n+1) { --m: var(--dd-cap); }
+html[data-card="qualifications"] .panel:nth-of-type(3n+2) { --m: var(--dd-case); }
+html[data-card="qualifications"] .panel:nth-of-type(3n+3) { --m: var(--dd-book); }
+html[data-card="learn"] .panel:nth-of-type(3n+1) { --m: var(--dd-book); }
+html[data-card="learn"] .panel:nth-of-type(3n+2) { --m: var(--dd-cap); }
+html[data-card="learn"] .panel:nth-of-type(3n+3) { --m: var(--dd-spark); }
+html[data-card="career"] .panel:nth-of-type(3n+1) { --m: var(--dd-case); }
+html[data-card="career"] .panel:nth-of-type(3n+2) { --m: var(--dd-spark); }
+html[data-card="career"] .panel:nth-of-type(3n+3) { --m: var(--dd-cap); }
+html.card-route .sup .panel:not([style*="--m"]) { --m: var(--dd-spark); }
