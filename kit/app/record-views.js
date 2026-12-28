@@ -38,11 +38,11 @@ export async function renderQualifications(view, c) {
   view.innerHTML = `<section class="sup" aria-labelledby="q-h">
     ${head("badge", "Qualifications", "The record of what you've earned. You add these yourself, so they show as self-reported; where Gradify's marked answers back one, that shows too.")}
     <h1 id="q-h" class="sup-title">${quals.length ? (t.any ? `${t.achieved ? `${t.achieved} UCAS points achieved` : "No UCAS points achieved yet"}${t.predicted > t.achieved ? `, ${t.predicted} with predictions` : ""}.` : `${quals.length} on your record.`) : "Add what you've earned, or what you're working towards."}</h1>
-    ${t.any ? `<p class="sup-sub">UCAS Tariff points, from UCAS's tables. Universities often make offers in grades instead, so check each course's entry requirements.</p>` : ""}
-    ${quals.some((q) => levelOf(q)) ? `<p class="sup-sub">Levels are from the official qualification frameworks. An EQF level helps compare across Europe; recognising a qualification is up to whoever receives it.</p>` : ""}
-    ${ex.length ? `<div class="sup-note">${ex.map((e) => esc(e.line)).join(". ")}.</div>` : ""}
-    ${quals.length ? `<ul class="adm-list">${sorted(quals).map(row).join("")}</ul>` : ""}
-    <form class="panel glass sup-card q-form" data-qual>
+    ${t.any ? `<p class="sup-sub" data-pg="main">UCAS Tariff points, from UCAS's tables. Universities often make offers in grades instead, so check each course's entry requirements.</p>` : ""}
+    ${quals.some((q) => levelOf(q)) ? `<p class="sup-sub" data-pg="main">Levels are from the official qualification frameworks. An EQF level helps compare across Europe; recognising a qualification is up to whoever receives it.</p>` : ""}
+    ${ex.length ? `<div class="sup-note" data-pg="main">${ex.map((e) => esc(e.line)).join(". ")}.</div>` : ""}
+    ${quals.length ? `<ul class="adm-list" data-pg="main">${sorted(quals).map(row).join("")}</ul>` : ""}
+    <form class="panel glass sup-card q-form" data-qual data-pg="add">
       <h2 class="sup-h">Add one</h2>
       <div class="adm-preview">
         <label>Subject or name<input class="input" name="subject" maxlength="80" required placeholder="e.g. Biology, First aid at work"></label>
@@ -55,8 +55,8 @@ export async function renderQualifications(view, c) {
         <div class="sup-row">${btn("Add it", 'type="submit"', true)}</div>
       </div>
     </form>
-    <div class="pp-actions"><a class="btn btn-ghost pp-btn" href="#/bring">${icon("award")}<span>Bring in a credential from elsewhere</span></a></div>
-    ${x.deadline ? `<p class="sup-sub">Next deadline: ${esc(x.deadline.title)}, ${x.deadline.days === 0 ? "today" : x.deadline.days === 1 ? "tomorrow" : `in ${x.deadline.days} days`}. <a href="#/plan">Open the plan</a></p>` : ""}
+    <div class="pp-actions" data-pg="bring"><a class="btn btn-ghost pp-btn" href="#/bring">${icon("award")}<span>Bring in a credential from elsewhere</span></a></div>
+    ${x.deadline ? `<p class="sup-sub" data-pg="main">Next deadline: ${esc(x.deadline.title)}, ${x.deadline.days === 0 ? "today" : x.deadline.days === 1 ? "tomorrow" : `in ${x.deadline.days} days`}. <a href="#/plan">Open the plan</a></p>` : ""}
   </section>`;
   const root = view.firstElementChild, form = root.querySelector("[data-qual]");
   const grades = form.querySelector("#q-grades"), kindSel = form.querySelector("[name=kind]");
@@ -65,7 +65,9 @@ export async function renderQualifications(view, c) {
   form.addEventListener("submit", async (e) => {
     e.preventDefault(); const q = newQual(Object.fromEntries(new FormData(form)));
     if (!q.subject) return form.querySelector("[name=subject]").focus();
-    await save([...(c.x.learner.quals || []), q].slice(-80)); haptic("saved"); ev_("qualification_added", { kind: q.kind, status: q.status, expires: Boolean(q.expires) }); c.rerender();
+    await save([...(c.x.learner.quals || []), q].slice(-80)); haptic("saved"); ev_("qualification_added", { kind: q.kind, status: q.status, expires: Boolean(q.expires) });
+    // added from the Add page: show it on the record
+    if (location.hash === "#/qualifications/add") location.hash = "#/qualifications"; else c.rerender();
   });
   root.addEventListener("click", async (e) => {
     const r = e.target.closest("[data-remove]"); if (!r) return;

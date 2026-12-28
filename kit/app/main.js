@@ -1,5 +1,6 @@
 // Gradify app: bring your notes, get a checked study pack, revise it, and watch your progress.
 // Every screen reads and writes the same store, so they always agree.
+import { sectionAt, syncSection, drawPage } from "./section.js";
 import { pushDue } from "../native/widget.js";
 import { explainWhy } from "../ai/tools.js";
 import { canSpeak, speak, stopSpeaking } from "../ai/voice.js";
@@ -2247,6 +2248,9 @@ async function spineData() {
   return { x: spineContext({ s, m, profile, learner: learnerOf(profile), events, reviews }), reviews, attempts, names };
 }
 // the G beside the tab bar: every layer as a stack of cards (kit/app/layers.js, loaded when first pressed)
+// a layer's section has its own toolbars, put up and taken down by the address (kit/app/section.js)
+addEventListener("hashchange", () => syncSection());
+queueMicrotask(() => syncSection());
 // the layer last visited by any route, so its card comes out first next time (kit/app/layers.js)
 const LAYER_ROUTES = { study: "learn", habits: "habits", fitness: "fitness", wellbeing: "wellbeing", admin: "life_admin", wallet: "wallet", qualifications: "qualifications", career: "career" };
 addEventListener("hashchange", () => {
@@ -2300,13 +2304,13 @@ const social = (draw) => async (view, c) => {
 };
 // a layer's screens take its colour (kit/app/app.css, "layer screens in colour")
 function toneView(view) {
-  const layer = { habits: "habits", fitness: "fitness", wellbeing: "wellbeing", admin: "life_admin", wallet: "wallet", qualifications: "qualifications", career: "career" }[location.hash.split("/")[1]?.split("?")[0]];
-  if (layer) view.dataset.tone = layer; else delete view.dataset.tone;
+  const at = sectionAt(location.hash);
+  if (at) Object.assign(view.dataset, { tone: at.id, page: at.page.id }); else { delete view.dataset.tone; delete view.dataset.page; }
 }
 async function renderSupport(draw) {
   const view = routeStage;   // the route's own view, taken before anything loads (see route)
   const mine = routeSeq, { x, reviews, attempts, names } = await spineData(); if (mine !== routeSeq) return;
-  updateFab(x); toneView(view); await draw(view, spineCtx(x, { reviews, attempts, names }));
+  updateFab(x); toneView(view); const ctx = spineCtx(x, { reviews, attempts, names }); if (!drawPage(view, ctx)) await draw(view, ctx);
 }
 async function renderProgress() {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)

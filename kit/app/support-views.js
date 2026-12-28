@@ -43,10 +43,10 @@ export async function renderHabits(view, c) {
     <h1 id="hab-h" class="sup-title">${esc(HEADER)}</h1>
     ${alter ? `<p class="sup-note">${esc(alter.line)} Just these three today.</p>` : ""}
     ${line ? `<p class="sup-note" data-line="${line.id}">${esc(line.line)}</p>` : ""}
-    ${on.length ? `<ul class="hab-list">${on.map(item).join("")}</ul>` : `<p class="sup-sub">${esc(EMPTY)}</p>`}
-    ${sug ? `<div class="panel glass sup-card"><p>${esc(sug.line)}</p><div class="sup-row">${btn("Add it", `data-sug-yes="${sug.id}"`, true)}${btn(sug.id === "sunday" ? "Stop suggesting it" : "No thanks", `data-sug-no="${sug.id}"`)}</div></div>` : ""}
-    ${wk.ticks ? `<p class="sup-sub">This week: ${wk.ticks} small ${wk.ticks === 1 ? "thing" : "things"} on ${wk.days} ${wk.days === 1 ? "day" : "days"}, ${wk.xp} XP.</p>` : ""}
-    <details class="sup-more"><summary>Turn some off, or add your own</summary>
+    ${on.length ? `<ul class="hab-list" data-pg="main">${on.map(item).join("")}</ul>` : `<p class="sup-sub" data-pg="main">${esc(EMPTY)}</p>`}
+    ${sug ? `<div class="panel glass sup-card" data-pg="main"><p>${esc(sug.line)}</p><div class="sup-row">${btn("Add it", `data-sug-yes="${sug.id}"`, true)}${btn(sug.id === "sunday" ? "Stop suggesting it" : "No thanks", `data-sug-no="${sug.id}"`)}</div></div>` : ""}
+    ${wk.ticks ? `<p class="sup-sub" data-pg="main">This week: ${wk.ticks} small ${wk.ticks === 1 ? "thing" : "things"} on ${wk.days} ${wk.days === 1 ? "day" : "days"}, ${wk.xp} XP.</p>` : ""}
+    <details class="sup-more" data-pg="list"${location.hash.startsWith("#/habits/list") ? " open" : ""}><summary>Turn some off, or add your own</summary>
       <ul class="hab-edit">${rows.map((h) => `<li><label><input type="checkbox" data-toggle="${esc(h.id)}" ${h.on ? "checked" : ""}> ${esc(h.label)}</label>${h.own ? btn("Remove", `data-remove="${esc(h.id)}"`) : ""}</li>`).join("")}</ul>
       <form class="sup-row" data-own><label class="sr-only" for="hab-own">Your own small habit</label><input id="hab-own" class="input" maxlength="60" placeholder="e.g. Opened the window" autocomplete="off">${btn("Add", 'type="submit"')}</form>
       ${off.length ? `<p class="sup-sub">${off.length} turned off. They'll stay off.</p>` : ""}
@@ -119,19 +119,21 @@ export async function renderWellbeing(view, c) {
   const levels = sound.levels || PRESETS[sound.preset || "focus"].mix;
   view.innerHTML = `<section class="sup" aria-labelledby="wb-h">
     ${head("sun", "Wellbeing", "Small talk, not data entry. None of this is an assessment, and none of it leaves your account.")}
-    <div class="wb-companion"><button type="button" class="wb-comp-btn" data-companion aria-expanded="false" aria-controls="wb-insight" aria-label="The companion: tap for one line about your rhythm">${companionSvg(comp.mood)}</button><div><p class="sup-note">${esc(comp.line)}</p><p class="sup-sub" id="wb-insight" role="status" aria-live="polite" hidden></p></div></div>
-    <div class="panel glass sup-card" aria-labelledby="wb-h"><h1 id="wb-h" class="sup-h">${esc(WEATHER_Q)}</h1>
+    <div class="wb-companion" data-pg="main"><button type="button" class="wb-comp-btn" data-companion aria-expanded="false" aria-controls="wb-insight" aria-label="The companion: tap for one line about your rhythm">${companionSvg(comp.mood)}</button><div><p class="sup-note">${esc(comp.line)}</p><p class="sup-sub" id="wb-insight" role="status" aria-live="polite" hidden></p></div></div>
+    <div class="panel glass sup-card" data-pg="main" aria-labelledby="wb-h"><h1 id="wb-h" class="sup-h">${esc(WEATHER_Q)}</h1>
       <div class="wb-words" role="group" aria-label="One word">${WEATHER.map((w) => `<button type="button" class="btn ${w === word ? "btn-primary" : "btn-ghost"} pp-btn" data-word="${w}" aria-pressed="${w === word}">${esc(w)}</button>`).join("")}</div>
       <p class="sup-reply" role="status" aria-live="polite"></p></div>
-    <div class="panel glass sup-card"><h2 class="sup-h">Alter Ego</h2><p class="sup-sub">${esc(ALTER_SUB)} It lasts until tonight, and only you see it.</p>
+    <h1 class="sr-only" data-pg="alter">Alter ego</h1>
+    <div class="panel glass sup-card" data-pg="alter"><h2 class="sup-h">Alter Ego</h2><p class="sup-sub">${esc(ALTER_SUB)} It lasts until tonight, and only you see it.</p>
       <div class="sup-row">${ALTER_EGOS.map((a) => btn(esc(a.name), `data-alter="${a.id}" aria-pressed="${alter?.id === a.id}"`, alter?.id === a.id)).join("")}${alter ? btn("Back to normal", 'data-alter=""') : ""}</div>
       ${alter ? `<p class="sup-note">${esc(alter.line)}</p>` : ""}</div>
-    <div class="panel glass sup-card"><h2 class="sup-h">${icon("sound")}Study Soundscape</h2>
+    <h1 class="sr-only" data-pg="sounds">Sounds</h1>
+    <div class="panel glass sup-card" data-pg="sounds"><h2 class="sup-h">${icon("sound")}Study Soundscape</h2>
       ${soundSupported() ? `<div class="sup-row" role="group" aria-label="Presets">${Object.entries(PRESETS).map(([id, p]) => btn(esc(p.label), `data-preset="${id}"`, sound.preset === id)).join("")}${btn(`${icon("stop")}<span>Stop</span>`, "data-sound-stop")}</div>
       <div class="wb-mixer">${LAYERS.map((l) => `<label class="wb-layer"><span>${esc(l.label)}</span><input type="range" min="0" max="100" step="5" value="${Math.round((levels[l.id] || 0) * 100)}" data-layer="${l.id}"></label>`).join("")}</div>
       <label class="sup-check"><input type="checkbox" data-with-sessions ${sound.withSessions ? "checked" : ""}> Start it with my study sessions, and fade it out at the end</label>
       <p class="sup-sub">Made on this device as you listen: nothing is streamed or downloaded.</p>` : `<p class="sup-sub">This browser can't play the soundscape.</p>`}</div>
-    <div class="panel glass sup-card"><h2 class="sup-h">When it's a lot</h2><div class="sup-row">${link(`${icon("heart")}<span>Reset</span>`, "#/today?reset")}${link(`${icon("moon")}<span>Quiet Mode</span>`, "#/today?quiet")}${new Date().getHours() >= 21 ? link(`${icon("moon")}<span>Wind Down</span>`, "#/today?wind") : ""}</div>
+    <div class="panel glass sup-card" data-pg="main"><h2 class="sup-h">When it's a lot</h2><div class="sup-row">${link(`${icon("heart")}<span>Reset</span>`, "#/today?reset")}${link(`${icon("moon")}<span>Quiet Mode</span>`, "#/today?quiet")}${new Date().getHours() >= 21 ? link(`${icon("moon")}<span>Wind Down</span>`, "#/today?wind") : ""}</div>
       ${new Date().getHours() >= 21 ? "" : '<p class="sup-sub">Wind Down appears on Today from 9pm.</p>'}
       <p class="sup-sub">If things feel bigger than study, talk to someone: in the UK, Samaritans answer any time on <a href="tel:116123">116 123</a>, and NHS 111 can advise.</p></div>
   </section>`;
@@ -215,7 +217,6 @@ export async function renderFitness(view, c) {
       <div class="sup-row">${r.kind === "sleep" ? link(esc(r.cta), "#/today?wind", true) : r.href ? link(esc(r.cta), r.href, true) : btn(esc(r.cta), "data-walk", true)}${btn("Not now", "data-skip")}</div></div>`
       : `<div class="panel glass sup-card"><h1 id="fit-h" class="sup-h">Nothing to recover from right now</h1><p class="sup-sub">This card speaks up when a study day runs past ${4} hours, your accuracy slips late in a session, a mock is close, or you've been away a while before an exam.</p></div>`}
     <p class="sup-sub">Today: ${today.hours ? `${today.hours} hours of studying` : "no study yet"}.${resets ? ` ${resets} recovery ${resets === 1 ? "reset" : "resets"} this week.` : ""}</p>
-    <p>${link("Count a set with the tempo timer", "#/tempo")} ${link("Food log", "#/food")}</p>
   </section>`;
   const mark = async () => {
     const fitness = { ...(x.learner.fitness || {}), done: [...(x.learner.fitness?.done || []), `${key(Date.now())}:${r.kind}`].slice(-60) };
@@ -269,11 +270,11 @@ export async function renderAdmin(view, c) {
   view.innerHTML = `<section class="sup" aria-labelledby="adm-h">
     ${head("checklist", "Life Admin")}
     <h1 id="adm-h" class="sup-title">${v.empty ? "Type one thing you've been putting off." : "Everything in the next 90 days."}</h1>
-    <form class="adm-add" data-add><label class="sr-only" for="adm-in">A task, in your own words</label>
+    <form class="adm-add" data-add data-pg="main"><label class="sr-only" for="adm-in">A task, in your own words</label>
       <input id="adm-in" class="input" maxlength="120" autocomplete="off" placeholder="e.g. Pay council tax £65 by Friday">${btn("Add", 'type="submit"', true)}</form>
-    <div data-slot></div>
-    ${v.overload ? `<p class="sup-note">${esc(v.overload)}${shared ? "" : " Tick \"show on the household link\" on a task to share it."}</p>` : ""}
-    ${v.tasks.length ? `<ul class="adm-list">${v.tasks.map((t) => `<li class="adm-task${t.days < 0 ? " is-late" : ""}" data-id="${esc(t.id)}">
+    <div data-slot data-pg="main"></div>
+    ${v.overload ? `<p class="sup-note" data-pg="main">${esc(v.overload)}${shared ? "" : " Tick \"show on the household link\" on a task to share it."}</p>` : ""}
+    ${v.tasks.length ? `<ul class="adm-list" data-pg="main">${v.tasks.map((t) => `<li class="adm-task${t.days < 0 ? " is-late" : ""}" data-id="${esc(t.id)}">
       <button type="button" class="adm-done" data-done="${esc(t.id)}" aria-label="Done: ${esc(t.title)}"><span class="hab-box" aria-hidden="true"></span></button>
       <div class="adm-body"><strong>${esc(t.title)}</strong><span class="adm-meta">${esc(t.when)}${t.time != null ? ` at ${hhmm(t.time)}` : ""} · ${t.mins} min${t.estimated ? " (est.)" : ""}${t.cost ? ` · £${t.cost}` : ""}${t.claimedBy ? ` · ${esc(t.claimedBy)} has this` : ""}</span>
         ${t.prep ? `<span class="adm-meta">Before you start: ${esc(t.prep)}</span>` : ""}${t.link ? `<a class="adm-meta" href="${esc(t.link)}" target="_blank" rel="noopener">Official guidance</a>` : ""}
@@ -282,12 +283,12 @@ export async function renderAdmin(view, c) {
           : slots[t.id] ? `<span class="adm-slot"><span>Good time: ${esc(slots[t.id].line)}</span> ${btn("Plan it", `data-plan-slot="${esc(t.id)}"`)}</span><span class="adm-meta">${esc(slots[t.id].why)}</span>` : ""}</div>
       <label class="adm-share"><input type="checkbox" data-share="${esc(t.id)}" ${t.share ? "checked" : ""}><span class="sr-only">Show ${esc(t.title)} on the household link</span>${icon("share")}</label>
       ${t.claimedBy ? btn("Clear claim", `data-unclaim="${esc(t.id)}"`) : ""}</li>`).join("")}</ul>` : ""}
-    ${v.clearedThisWeek ? `<p class="sup-sub">${v.clearedThisWeek} cleared this week. They're gone: that's the point.</p>` : ""}
-    <details class="sup-more"><summary>Something big coming up?</summary>
+    ${v.clearedThisWeek ? `<p class="sup-sub" data-pg="main">${v.clearedThisWeek} cleared this week. They're gone: that's the point.</p>` : ""}
+    <details class="sup-more" data-pg="events"${location.hash.startsWith("#/admin/events") ? " open" : ""}><summary>Something big coming up?</summary>
       <form class="adm-add" data-life><label class="sr-only" for="adm-life">What's happening</label><input id="adm-life" class="input" maxlength="80" placeholder="e.g. Moving house" autocomplete="off">
       <label class="sr-only" for="adm-life-day">When</label><input id="adm-life-day" class="input" type="date" value="${key(Date.now() + 30 * DAY)}">${btn("Make the list", 'type="submit"')}</form>
       <p class="sup-sub">One of: ${Object.values(CHECKLISTS).map((l) => esc(l.label.toLowerCase())).join(", ")}. Each comes as dated tasks you can edit or delete.</p></details>
-    <div class="panel glass sup-card" id="household"><h2 class="sup-h">${icon("home")}The household link</h2>
+    <div class="panel glass sup-card" data-pg="household" id="household"><h2 class="sup-h">${icon("home")}The household link</h2>
       ${!signedIn ? `<p class="sup-sub">Sign in to share a link with the people you live with. Everything else here works on this device.</p>`
         : `<p class="sup-sub">One link for the people you live with: the tasks you mark ${icon("share")} for this week and next, and who's handling what. They can claim one by name, without an account. Amounts only if you choose.</p>
         <label class="sup-check"><input type="checkbox" data-cost ${admin.showCost ? "checked" : ""}> Show amounts</label>

@@ -201,7 +201,7 @@ export async function renderWallet(view, ctx) {
     <span class="kicker lo-kicker">${icon("lock")}Your wallet · private</span>
     <h1>What your record shows</h1>
     <p class="sub">Everything here is worked out from what you've done, and kept private. Nothing is shared unless you make a link.</p>
-    <div class="wallet-grid">
+    <div class="wallet-grid" data-pg="main">
       <article class="panel glass w-profile" aria-labelledby="w-prof"><h2 id="w-prof">Living profile</h2>
         <p class="w-big">${prof ? esc(prof) : "This fills in on its own as you make packs and review them."}</p>${prof ? `<p>${gradeChip("self")} <span class="small muted">Flashcard recall you rated, and packs you made</span></p>` : ""}</article>
       <article class="panel glass" aria-labelledby="w-pog"><h2 id="w-pog">Proof of Growth</h2>
@@ -213,11 +213,11 @@ export async function renderWallet(view, ctx) {
         ${comp ? `<p class="w-big">${esc(comp.line)}</p>${insightAskHtml(comp)}` : ""}
         ${q ? `<form class="w-dir" data-dir><label><span>${esc(q)}</span><textarea name="a" rows="2" maxlength="280" placeholder="One sentence is enough. Or ignore it.">${answered ? esc(answered.a) : ""}</textarea></label><div class="pp-actions"><button class="btn btn-ghost pp-btn" type="submit">${answered ? "Update" : "Keep it"}</button></div></form>` : ""}</article>
     </div>
-    ${evidenceHtml(x, ctx.attempts || [], ctx.names || {})}
-    ${seasonsHtml(x, cal)}
-    ${creds}
-    ${proofHtml(ctx, live)}
-    <p class="sub"><a href="#/pass">Offline pass: show or check a pass with no internet</a></p>
+    <div data-pg="evidence">${evidenceHtml(x, ctx.attempts || [], ctx.names || {})}</div>
+    <div data-pg="seasons">${seasonsHtml(x, cal)}</div>
+    <div data-pg="sharing">${creds}
+    ${proofHtml(ctx, live)}</div>
+    <p class="sub" data-pg="main"><a href="#/pass">Offline pass: show or check a pass with no internet</a></p>
   </section>`;
   wireWallet(view, ctx, { wk, q, live }); wireCredentials(view, ctx); if (comp?.kind === "insight") wireInsight(view, ins, ctx);
   // a learner who signed in before the ledger existed: their history becomes evidence once (silently)

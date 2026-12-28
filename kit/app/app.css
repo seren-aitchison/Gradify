@@ -3235,6 +3235,59 @@ html.onb input, html.onb textarea { scroll-margin-bottom: 200px; }
 :root:not(#gl):not(#q) [data-tone] :is(.btn-ghost, .wb-words .btn) { border-color: color-mix(in srgb, var(--k, var(--tile)) 55%, transparent); background: color-mix(in srgb, var(--k, var(--tile)) 14%, var(--bg-surface)); }
 :root:not(#gl):not(#q) [data-tone] .companion-body { fill: color-mix(in srgb, var(--tile) 26%, var(--bg-surface)); stroke: var(--tile); }
 
+/* ---------- a layer's section: its top toolbar and left toolbar (kit/app/section.js) ---------- */
+body.has-sec { --sec-rail: 68px; --sec-top: calc(56px + env(safe-area-inset-top, 0px)); }
+[data-tone="habits"], .sec-rail { --tile: var(--ga-indigo); }
+#sec[data-tone="habits"] .sec-bar, #sec[data-tone="habits"] .sec-rail { --tile: #10b981; }
+#sec[data-tone="qualifications"] .sec-bar, #sec[data-tone="qualifications"] .sec-rail { --tile: #0ea5e9; }
+#sec[data-tone="fitness"] .sec-bar, #sec[data-tone="fitness"] .sec-rail { --tile: #ef4444; }
+#sec[data-tone="wellbeing"] .sec-bar, #sec[data-tone="wellbeing"] .sec-rail { --tile: #8b5cf6; }
+#sec[data-tone="life_admin"] .sec-bar, #sec[data-tone="life_admin"] .sec-rail { --tile: #4f7df3; }
+#sec[data-tone="wallet"] .sec-bar, #sec[data-tone="wallet"] .sec-rail { --tile: #e5307a; }
+/* the section's toolbar stands in for the app's header and trail, and its own screens' headers */
+:root:not(#gl):not(#q) body.has-sec :is(header.app-bar, .gt, .sup-head .sup-back, .sup-head .kicker, .qd) { display: none; }
+.sec-bar { position: fixed; top: 0; left: 0; right: 0; z-index: 30; display: flex; align-items: center; gap: 8px; height: var(--sec-top); padding: env(safe-area-inset-top, 0px) 8px 0; background: linear-gradient(120deg, color-mix(in srgb, var(--tile) 26%, var(--bg-surface)), var(--bg-surface) 70%); border-bottom: 2px solid var(--tile); }
+.sec-btn { flex: none; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 12px; background: none; color: var(--fg); cursor: pointer; }
+.sec-btn:hover { background: color-mix(in srgb, var(--tile) 16%, transparent); }
+.sec-btn svg { width: 22px; height: 22px; }
+.sec-title { flex: 1; min-width: 0; display: flex; align-items: center; gap: 8px; margin: 0; white-space: nowrap; }
+.sec-title span { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 9px; background: color-mix(in oklch, var(--tile) 75%, black); color: white; }
+.sec-title svg { width: 17px; height: 17px; }
+.sec-title b { font-size: 18px; letter-spacing: -.02em; overflow: hidden; text-overflow: ellipsis; }
+.sec-title small { font-size: 13px; font-weight: 600; color: var(--mute); overflow: hidden; text-overflow: ellipsis; }
+.sec-rail { position: fixed; z-index: 29; top: var(--sec-top); bottom: 0; left: 0; width: var(--sec-rail); display: flex; flex-direction: column; gap: 4px; padding: 8px 4px calc(78px + env(safe-area-inset-bottom, 0px)); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; background: var(--bg-surface); border-right: 1px solid var(--border-subtle); }
+.sec-rail a { flex: none; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 58px; padding: 4px 2px; border-radius: 12px; color: var(--mute); font-size: 11px; font-weight: 650; line-height: 1.15; text-align: center; text-decoration: none; }
+.sec-rail a svg { width: 21px; height: 21px; }
+.sec-rail a[aria-current="page"] { background: color-mix(in srgb, var(--tile) 18%, transparent); color: var(--fg); box-shadow: inset 3px 0 0 var(--tile); }
+.sec-btn:focus-visible, .sec-rail a:focus-visible { outline: 3px solid var(--tile); outline-offset: -3px; }
+:root:not(#gl):not(#q) body.has-sec main { padding-top: calc(var(--sec-top) + 12px); padding-left: calc(var(--sec-rail) + 8px); padding-right: 8px; }
+/* the section's left toolbar stands in for the app's sidebar */
+:root:not(#gl):not(#q) body.has-sec :is(.lo-side, .lo-scrim) { display: none; }
+:root:not(#gl):not(#q) body.has-sec .lo-shell { display: block; }
+@media (min-width: 900px) {
+  body.has-sec { --sec-rail: 208px; }
+  .sec-rail { padding: 12px 10px; }
+  .sec-rail a { flex-direction: row; justify-content: flex-start; gap: 12px; min-height: 46px; padding: 8px 12px; font-size: 14.5px; text-align: left; }
+}
+/* a section's introduction belongs on its first page */
+[data-tone="qualifications"]:not([data-page="main"]) .sup-head .sup-sub, [data-tone="wellbeing"]:not([data-page="main"]) .sup-head .sup-sub, [data-tone="wallet"]:not([data-page="main"]) .wallet > p.sub:not([data-pg]) { display: none; }
+body.has-sec main :is(input, select, textarea):not([type="checkbox"], [type="radio"]) { min-width: 0; max-width: 100%; }
+body.has-sec main textarea { width: 100%; }
+/* the narrowest phones: the left toolbar already says which page is open */
+@media (max-width: 359px) { .sec-title small { display: none; } }
+[data-tone="qualifications"] .q-form .adm-preview { grid-template-columns: minmax(0, 1fr); }
+[data-tone="qualifications"] .q-form :is(.adm-preview label, .input) { min-width: 0; max-width: 100%; }
+.sec-bars { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.sec-bars li { display: grid; grid-template-columns: minmax(0, 7.5em) minmax(0, 1fr) auto; align-items: center; gap: 8px; font-size: 13px; }
+.sec-bars span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sec-bars i { height: 10px; border-radius: 6px; background: linear-gradient(90deg, var(--k, var(--tile)) var(--w), rgba(var(--ink-rgb), .08) var(--w)); }
+.sec-bars b { font-variant-numeric: tabular-nums; }
+.sec-scroll { overflow-x: auto; }
+.sec-week { width: 100%; border-collapse: separate; border-spacing: 3px; font-size: 13px; }
+.sec-week th[scope="row"] { text-align: left; font-weight: 600; min-width: 92px; }
+.sec-week td { width: 22px; height: 28px; border-radius: 6px; background: rgba(var(--ink-rgb), .07); }
+.sec-week td.on { background: var(--tile); }
+
 /* ---------- "Your Gradify": the G beside the tab bar and the stack of layers it opens (kit/app/layers.js) ----------
    The button is the Gradify mark itself, a black square as tall as the tab bar with the same corners. */
 .gl-btn { display: none; }
