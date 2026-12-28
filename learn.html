@@ -16,10 +16,13 @@
 
   <!-- module-preload: written by scripts/preload-modules.mjs; run it after changing imports -->
   <link rel="modulepreload" href="/kit/learn/app.js">
+  <link rel="modulepreload" href="/kit/core/icons.js">
+  <link rel="modulepreload" href="/kit/ui/card-bar.js">
   <link rel="modulepreload" href="/kit/learn/teacher.js">
   <link rel="modulepreload" href="/kit/learn/student.js">
   <link rel="modulepreload" href="/kit/learn/parent.js">
   <link rel="modulepreload" href="/kit/learn/revision.js">
+  <link rel="modulepreload" href="/kit/cards/career/flags.js">
   <link rel="modulepreload" href="/kit/learn/common.js">
   <link rel="modulepreload" href="/kit/learn/rules.js">
   <link rel="modulepreload" href="/kit/learn/avatar.js">
@@ -36,14 +39,11 @@
   <link rel="modulepreload" href="/kit/data/social.js">
   <!-- /module-preload --></head>
 <body>
-  <header class="ln-top">
-    <a class="ln-brand" href="/app.html">Gradify <b>Learn</b></a>
-    <nav class="ln-who" aria-label="View"></nav>
-  </header>
+  <header class="cbar-head"><a class="cbar-back" href="/app.html#/cards" aria-label="Back to your cards">‹</a><span class="cbar-badge"></span><p class="cbar-title">Learn <small></small></p></header>
   <main id="learn" class="ln-main"><noscript><p>Gradify Learn needs JavaScript.</p></noscript></main>
   <script type="module">
     import { mountLearn } from "/kit/learn/app.js";
-    mountLearn(document.getElementById("learn"), document.querySelector(".ln-who"));
+    mountLearn(document.getElementById("learn"));
   </script>
 </body>
 </html>

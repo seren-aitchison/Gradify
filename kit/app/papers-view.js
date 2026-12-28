@@ -16,5 +16,5 @@ export const BOARDS = [
 
 export function renderPapers(view) {
   view.innerHTML = `<section class="sup" aria-labelledby="pp-h"><header class="sup-head"><h1 id="pp-h">Past papers</h1><p class="sup-sub">These open the exam board's own website. When you've answered a question, check it in <a href="#/mark">Mark my answer</a> against the board's mark scheme.</p></header>
-    <div class="grid">${BOARDS.map(([name, what, url]) => `<a class="panel glass" href="${esc(url)}" target="_blank" rel="noopener noreferrer"><h3>${esc(name)}</h3><p class="sub">${esc(what)}</p></a>`).join("")}</div></section>`;
+    <div class="grid">${BOARDS.map(([name, what, url]) => `<a class="panel glass" style="text-decoration:none" href="${esc(url)}" target="_blank" rel="noopener noreferrer"><h3>${esc(name)}</h3><p class="sub">${esc(what)}</p></a>`).join("")}</div></section>`;
 }

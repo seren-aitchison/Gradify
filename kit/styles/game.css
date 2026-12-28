@@ -209,7 +209,7 @@ button.hb-px { cursor: pointer; } button.hb-px:hover { filter: brightness(1.25);
 .dt-select::after { right: 14px; }
 .dt-board option { color: #111; }
 /* cards */
-.dt-stack2, .dt-view { display: grid; gap: 12px; }
+.dt-stack2, .dt-view { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
 .dt-card2 { min-width: 0; padding: 22px 24px; border-radius: 12px; background: var(--dt-card); box-shadow: 0 0 0 1px var(--dt-line), 0 18px 40px -30px rgba(0, 0, 0, .4); }
 .dt-board .dt-card2 h3 { margin: 0; font: 600 15px var(--sans); letter-spacing: 0; text-transform: none; color: var(--dt-mute); }
 /* the summary: tracker as the card's title, the headline number, three stats under one hairline */
@@ -318,12 +318,12 @@ button.hb-px { cursor: pointer; } button.hb-px:hover { filter: brightness(1.25);
 .dt-board .dt-intro h3 { color: var(--dt-ink); font: 700 19px var(--sans); letter-spacing: -.01em; margin-bottom: 4px; }
 .dt-intro p { margin: 0; max-width: 52ch; color: var(--dt-mute); font-size: 14px; line-height: 1.5; }
 /* Year: today's check-in */
-.dt-today { display: grid; gap: 12px; }
+.dt-today { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
 .dt-thead { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
 .dt-board .dt-thead h3 { color: var(--dt-ink); font: 700 20px var(--sans); letter-spacing: -.015em; }
 .dt-thead span { color: var(--dt-mute); font-size: 14px; } .dt-thead b { color: var(--dt-ink); font-size: 17px; }
 .dt-tbar { height: 6px; border-radius: 3px; background: var(--dt-track); overflow: hidden; } .dt-tbar i { display: block; height: 100%; border-radius: 3px; background: var(--dt-accent); transition: width .4s cubic-bezier(.2, .8, .2, 1); }
-.dt-cdays { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.dt-cdays { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
 .dt-cdays button { display: grid; justify-items: center; gap: 2px; padding: 7px 0 8px; border: 0; border-radius: 12px; background: none; color: var(--dt-ink); cursor: pointer; font: inherit; }
 .dt-cdays small { font-size: 11px; color: var(--dt-mute); } .dt-cdays b { font-size: 16px; }
 .dt-cdays i { width: 22px; height: 3px; margin-top: 3px; border-radius: 2px; background: linear-gradient(90deg, var(--dt-accent) var(--p), var(--dt-track) 0); }
@@ -457,7 +457,7 @@ body:has(.dt-sheetbg) .gx-toasts { visibility: hidden; }
 .dt-board { container: dots / inline-size; }
 .dt-card2 { box-shadow: 0 0 0 1px var(--dt-line), inset 0 1px 0 rgb(255 255 255 / 4%), 0 18px 40px -30px rgb(0 0 0 / 40%); }
 .dt-w { box-shadow: 0 0 0 1px color-mix(in srgb, var(--hue) 22%, var(--dt-line)), inset 0 1px 0 rgb(255 255 255 / 5%), 0 18px 40px -30px rgb(0 0 0 / 40%); }
-.dt-otop { display: grid; gap: 12px; }
+.dt-otop { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
 .dt-tbar i { background: linear-gradient(90deg, var(--dt-accent2), var(--dt-accent)); box-shadow: 0 0 12px color-mix(in srgb, var(--dt-accent) 45%, transparent); }
 .dt-mreview { position: relative; overflow: hidden; background: radial-gradient(120% 90% at 100% 0%, color-mix(in srgb, var(--dt-accent) 20%, transparent), transparent 60%), var(--dt-card);
   box-shadow: 0 0 0 1px color-mix(in srgb, var(--dt-accent) 28%, var(--dt-line)), inset 0 1px 0 rgb(255 255 255 / 6%), 0 18px 40px -30px rgb(0 0 0 / 40%); }
@@ -1825,3 +1825,7 @@ html.dt-peeking { -webkit-user-select: none; user-select: none; }
 .dt-wrpill svg { width: 13px; height: 13px; } .dt-wrpill.more { color: var(--dt-mute); background: color-mix(in srgb, var(--dt-ink) 6%, transparent); }
 .dt-wrline { display: flex; gap: 8px; align-items: center; margin: 0; font-size: 14px; } .dt-wrline svg { width: 15px; height: 15px; flex: none; color: var(--dt-accent); }
 .dt-wract { display: flex; flex-wrap: wrap; gap: 8px; } .dt-wract .dt-btn { border-radius: 12px; min-height: 40px; display: inline-flex; align-items: center; gap: 6px; } .dt-wract svg { width: 15px; height: 15px; }
+/* the week strip fits a 320px phone: seven days share the row, and each day's ring shrinks to its column (overflow sweep) */
+.dt-cdays button { min-width: 0; } .dt-cdays .dt-dring { width: min(40px, 100%); height: auto; aspect-ratio: 1; }
+.dt-top { flex-wrap: wrap; } .dt-topb { flex-wrap: wrap; min-width: 0; max-width: 100%; }
+.dt-energy { flex-wrap: wrap; row-gap: 6px; }

@@ -48,7 +48,7 @@ export async function startBodyApp(root) {
       </details>
       <div class="bi-tip" hidden></div>
       <div class="bi-loading">Loading the anatomy model…</div>
-      <p class="bi-credit">${esc(ATTRIBUTION)} <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p>
+      <p class="bi-credit">${esc(ATTRIBUTION)} <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></p>
     </div>
     <aside class="bi-side">
       <div class="bi-tabs" role="tablist">${[["muscle", "Body"], ["log", "Log workout"], ["check", "Check-in"], ["tests", "Tests"], ["ex", "Exercises"]].map(([k, n], i) => `<button role="tab" type="button" data-tab="${k}" aria-selected="${i === 0}">${n}</button>`).join("")}</div>

@@ -2,6 +2,8 @@
    assets/fonts/OFL-Inter.txt, OFL-Geist.txt), subset to Latin, Greek, punctuation, arrows and maths symbols. One variable
    file per family covers every weight; Inter's optical-size axis gives headlines its tighter Display cut automatically. */
 @font-face { font-family: "Inter"; src: url("/assets/fonts/Inter-Variable.woff2") format("woff2"); font-weight: 400 800; font-style: normal; font-display: swap; }
+/* the zero in the mono face is drawn by Inter: a plain 0, no slash or dot */
+@font-face { font-family: "Zero"; src: url("/assets/fonts/Inter-Variable.woff2") format("woff2"); font-weight: 100 900; unicode-range: U+0030; font-display: swap; }
 @font-face { font-family: "Geist Mono"; src: url("/assets/fonts/GeistMono-Variable.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
 /* Gradify Kit: base styles. Tokens, background, glass, liquid glass, buttons, pills and the top bar.
    Every Gradify site loads this first. Dark only. */
@@ -34,7 +36,7 @@
   --gutter: 32px;      /* space between the content and the window edge */
   --bar-bleed: 20px;   /* the top bar reaches this much further than the content */
   --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
-  --mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --mono: "Zero", "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
   color-scheme: dark;
 }
 /* light mode: a soft lavender-white page, white glass, near-black ink; the spectrum and rainbow edges stay */
@@ -56,7 +58,9 @@
 :root:not([data-theme="dark"]) body { background: var(--bg); }
 /* ---------- Base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 160px; }
+html { scroll-behavior: smooth; scroll-padding-top: 160px; overflow-x: clip; overscroll-behavior-x: none; }
+/* the app changes screens and jumps to the top itself: a smooth scroll there fights the reader's thumb and feels sticky */
+html:has(body.app-body) { scroll-behavior: auto; }
 body {
   margin: 0;
   min-height: 100vh;
@@ -64,7 +68,7 @@ body {
   color: var(--fg);
   font: 16px/1.6 var(--sans);
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  overflow-x: clip;   /* clip, not hidden: hidden makes the body a scroll container, which iOS lets drift sideways and which stops sticky headers sticking */
 }
 a { color: inherit; }
 [hidden] { display: none !important; }
@@ -1253,3 +1257,11 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 /* Active filter chip: the site colour as text, deepened (light) or lifted (dark) to clear 4.5:1 on its tint */
 :root:not([data-theme="dark"]):not(#gl) .cx-chips button[aria-pressed="true"] { color: color-mix(in srgb, var(--g-accent) 68%, #0d0d18); }
 :root[data-theme="dark"]:not(#gl) .cx-chips button[aria-pressed="true"] { color: color-mix(in srgb, var(--g-accent) 55%, #fff); }
+/* spot drawings beside section headings (kit/ui/spot.js) */
+.cb-hd { display: flex; align-items: center; gap: 12px; } .cb-hd > .cb-t { min-width: 0; flex: 0 1 auto; } .cb-hd > .cb-sp { flex: none; margin: 0; }
+.cb-sp { display: block; pointer-events: none; } .cb-sp .g-art { height: 44px; width: auto; display: block; }
+.cb-r { float: right; margin: 0 0 4px 12px; } .cb-r .g-art { height: 58px; }
+.cb-d { margin: 6px 0 -4px auto; width: max-content; } .cb-d .g-art { height: 52px; }
+p:has(> .cb-r) { display: flow-root; }
+.cb-u { margin: 0 0 4px; } .cb-u .g-art { height: 44px; width: auto; }
+.cb-i { float: right; margin: 0 0 4px 12px; } .cb-i .g-art { height: 38px; width: auto; } li:has(> .cb-i) { min-height: 42px; }

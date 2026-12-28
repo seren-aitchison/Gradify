@@ -9,6 +9,8 @@ import { toast as uiToast } from "../ui/feedback.js";
 import { errorState, wireEmpty } from "../ui/states.js";
 import { GROUPS, canonicalSite } from "../core/sites.js";
 import { icon } from "../core/icons.js";
+import { syncCardBar } from "../ui/card-bar.js";
+import { fillCardGap, decorateCard } from "../ui/card-screens.js";
 import { ONB_LEVELS, WEEK, levelFor, onboardingPatch } from "./onboarding.js";
 import { shareLink, cardsFrom, PENDING as PENDING_PACK } from "../data/share-pack.js";
 import { claimIfReferred, myCode, myStats, myProgress, linkFor, REWARDS_ON } from "../data/referrals.js";
@@ -226,6 +228,8 @@ const SECTIONS = [
   ["study", "Study", "layers", [["study", "Flashcards", "layers"], ["revise", "Revision Centre", "checklist"], ["tools", "Tools", "forge"], ["ai", "Gradify AI", "bulb"], ["papers", "Past papers", "book"]]],
   ["library", "Library", "book", [["notes", "Notes", "feather"], ["library", "Your library", "book"], ["collections", "Collections", "board"], ["new", "Add notes", "upload"], ["community", "Community", "people"]]],
   ["progress", "Progress", "trend", [["progress", "Progress", "trend"], ["intel", "Intelligence", "sparkles"], ["history", "History", "clock"], ["share-progress", "Share with a parent", "people"]]],
+  // Fitness: Home, Training, Nutrition, Progress (the 3D body) and the AI Coach (kit/app/fitness/)
+  ["fitness", "Fitness", "dumbbell", [["fitness", "Fitness", "dumbbell"], ["recovery", "Study recovery", "heart"]]],
   // Gradify Life: the rest of a life in the same plan (kit/app/life-views.js, docs/product/LIFEOS.md)
   ["life", "Life", "sparkles", [["life", "Life", "home"], ["lifeinbox", "Life inbox", "upload"], ["lifetasks", "Tasks", "checklist"], ["lifesearch", "Search", "search"], ["lifereview", "Weekly review", "checklist"], ["focus", "Focus", "clock"], ["lifeanalytics", "Analytics", "trend"],
     ["balance", "Reality check", "scales"], ["timeline", "Timeline", "route"], ["graph", "Connections", "share"], ["journal", "Journal", "feather"], ["decisions", "Decisions", "scales"],
@@ -234,7 +238,7 @@ const SECTIONS = [
 const SETTINGS = ["account", "Settings", "cog"];
 // progressive disclosure: these wait behind each section's "N more" in the sidebar until the learner opens the extras
 // or uses one, then stay (kit/app/app-nav.js). The rest are what most learners need most days.
-const ADVANCED = new Set(["my", "goals", "curriculum", "knowledge", "earth", "community", "intel", "history", "balance", "timeline", "graph", "journal", "decisions", "future", "seasons", "automations", "vault", "lifeprivacy", "lifeanalytics", "lifesecurity", "lifesettings", "lifeshared"]);
+const ADVANCED = new Set(["recovery", "my", "goals", "curriculum", "knowledge", "earth", "community", "intel", "history", "balance", "timeline", "graph", "journal", "decisions", "future", "seasons", "automations", "vault", "lifeprivacy", "lifeanalytics", "lifesecurity", "lifesettings", "lifeshared"]);
 // screens that belong to another screen's place in the navigation (a pack lives in your library, a topic in Progress)
 const SCREEN_OF = { academic: "my", deck: "library", import: "library", jot: "notes", topic: "progress", goal: "goals", session: "study", lifesetup: "life" };
 const screenOf = (route) => SCREEN_OF[route] || route;
@@ -295,10 +299,11 @@ mountQuickKeys({ app: location.pathname, store: async () => store });
 const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/pricing.html" : "https://getgradify.com/pricing.html";
 
 // ---------- Router ----------
+const NO_SPOTS = new Set(["cards", "welcome", "start", "study", "swipe", "review", "print", "card", "id", "invite", "shared"]);   // screens that are a session or a card, not a page
 const routes = { invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a, more, view) => renderWelcome(a, welcomeDeps(view)), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute, cards: renderCardsRoute, wallet: renderWalletRoute,
   // Gradify Learn (learn.html, docs/LEARN.md) is its own page: students and parents use it without an account
   classroom: (a, more, view) => location.replace("/learn.html"),
-  habits: () => renderSupport(renderHabits), wellbeing: () => renderSupport(renderWellbeing), fitness: () => renderSupport(renderFitness), admin: () => renderSupport(renderAdmin),
+  habits: () => renderSupport(renderHabits), wellbeing: () => renderSupport(renderWellbeing), recovery: () => renderSupport(renderFitness), fitness: (a) => renderSupport((v, c) => import("./fitness/shell.js").then((m) => m.renderFitnessApp(v, c, a))), admin: () => renderSupport(renderAdmin),
   // the optional social layer and the Learn swipe feed (kit/app/social-views.js)
   social: () => renderSupport(social(renderSocial)), id: () => renderSupport(social(renderId)), connect: (a) => renderSupport(social((v, c) => renderConnect(v, c, a))),
   people: () => renderSupport(social(renderPeople)), circles: (a) => renderSupport(social((v, c) => renderCircles(v, c, a))), "proof-of-day": () => renderSupport(social(renderProofOfDay)),
@@ -478,11 +483,15 @@ async function route() {
   // screen shows them
   if (name !== "welcome" && name !== "start") document.documentElement.classList.remove("onb");
   appNav.markCurrent();
+  syncCardBar(name, icon);
   // a Pro prompt belongs to the screen that opened it: leaving the screen closes it
   document.querySelector("dialog.plus-prompt")?.close();
   const seq = ++routeSeq;
   studySession?.abort();   // a study session stops answering the keyboard as soon as another opening starts
   reserveTabRow(name);
+  // a screen change never leaves the page locked: if no dialog is open, any scroll lock left behind is cleared
+  if (!document.querySelector('[aria-modal="true"], .gx-ov')) { document.documentElement.classList.remove("gx-lock"); }
+  if (!document.querySelector(".cx-tree.open")) document.documentElement.classList.remove("cx-lock");
   view.innerHTML = '<div class="loading" aria-busy="true"></div>';
   routeStage = stageFor(seq);
   // the section's tabs (hiding the panes not shown) as soon as the screen writes its page, not once it has finished:
@@ -510,6 +519,9 @@ async function route() {
   if (!viewsP) (globalThis.requestIdleCallback || setTimeout)(() => loadViews().catch(() => {}));
   decorate(view);
   tabify(name);
+  // small drawings dotted about every screen (kit/ui/spot.js), then the quiet illustration for any empty stretch above a card bar
+  if (!NO_SPOTS.has(name)) try { decorateCard(view.firstElementChild || view, name); } catch (e) { console.warn("spots", e); }
+  if (document.documentElement.classList.contains("card-route")) fillCardGap(view.firstElementChild || view, name + (new URLSearchParams(location.hash.split("?")[1] || "").get("s") ? "?s=" + new URLSearchParams(location.hash.split("?")[1]).get("s") : ""));
   appNav.arrived(name);
   sessionPill(name);
   // 3D glass icons from the learner's subject set (kit/core/glass-icons.js), matched to each card, pack and lesson
@@ -2835,6 +2847,7 @@ async function start() {
   // a sub-site's own name and icon in the top bar
   if (SITE) {
     const s = siteOf(SITE), brand = $(".brand");
+    if (brand) brand.dataset.sub = "1";
     if (brand) brand.innerHTML = `<span class="icon" style="--c:#${s.c};--tile:${tile(s.c)};--ink:${ink(s.c)}">${icon(s.i)}</span>${nameHtml(s)}`;
     document.title = SITE;
   }

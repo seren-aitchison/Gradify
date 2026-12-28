@@ -92,7 +92,7 @@ test("Fitness: recovery when load is high, sleep before a mock, a warm-up after 
   const e = recoveryEvidence(r, now);
   assert.equal(e.event, "habit_done"); assert.equal(e.card, "fitness"); assert.equal(e.grade, "self"); assert.equal(e.ref, `recovery:${day(0)}:stop`);
   assert.equal(hoursByDay(answers, { now: D(2026, 12, 8, 13) })[day(0)], 5);
-  assert.equal(fitnessFace({ rec: r }).href, "#/fitness");
+  assert.equal(fitnessFace({ rec: r }).href, "#/recovery");
 });
 
 test("Life Admin: the title is the form", () => {
@@ -137,7 +137,8 @@ test("Life Admin: 90-day horizon, done tasks disappear, nudges, overload, househ
 
 test("support views: routes registered, the household page is noindex and never asks who it belongs to", async () => {
   const main = await readFile(new URL("../kit/app/main.js", import.meta.url), "utf8");
-  for (const r of ["habits", "wellbeing", "fitness", "admin"]) assert.match(main, new RegExp(`\\b${r}: \\(\\) => renderSupport`));
+  for (const r of ["habits", "wellbeing", "recovery", "admin"]) assert.match(main, new RegExp(`\\b${r}: \\(\\) => renderSupport`));
+  assert.match(main, /\bfitness: \(a\) => renderSupport/);
   const page = await readFile(new URL("../household.html", import.meta.url), "utf8");
   assert.match(page, /<meta name="robots" content="noindex">/);
   assert.match(page, /household_view/); assert.doesNotMatch(page, /user_id|email/);

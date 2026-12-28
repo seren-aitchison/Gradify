@@ -12,6 +12,7 @@
 // colour: the page's accent (--art-a, the site's colour) leads, with the Gradify pink, orange, amber and teal
 // (--art-p, --art-o, --art-c, --art-t; kit/styles/base.css) as clear, saturated tints under firm ink lines.
 import { subjectArt } from "./subject-art.js";
+import more from "./art-more.js";
 const C = { i: "var(--art-a, #4641ff)", p: "var(--art-p, #ec3f8c)", o: "var(--art-o, #ff7a1a)", a: "var(--art-c, #f5b400)", t: "var(--art-t, #12b5a5)" };
 // a tint (flat fill), an ink line, a filled dot
 const tint = (c, o = 0.22) => `fill="${c}" fill-opacity="${Math.min(0.85, 0.3 + o * 1.2).toFixed(2)}"`;
@@ -137,7 +138,45 @@ const DRAW = {
     <path d="m60 22 3 6 6 1-4 4 1 6-6-3-6 3 1-6-4-4 6-1z" fill="${C.o}"/>${spark(100, 54, C.p)}${spark(20, 54, C.t, 0.8)}`,
   teaching: `${ground}<rect x="14" y="16" width="70" height="46" rx="5" ${tint(C.t, 0.2)}/><rect x="14" y="16" width="70" height="46" rx="5" ${ink}/><path d="M30 62 22 80M68 62l8 18M24 30h30M24 40h20" ${ink}/><path d="m58 34 6 6 10-12" ${line(C.p)}/>
     <path d="M98 50c-6-8-18-2-14 10 3 9 9 14 14 14s11-5 14-14c4-12-8-18-14-10z" ${tint(C.p, 0.55)}/><path d="M98 50c-6-8-18-2-14 10 3 9 9 14 14 14s11-5 14-14c4-12-8-18-14-10zM98 50c0-6 2-9 6-10" ${ink}/>`,
+
+  // ---- spot drawings for the dotted-about pass (kit/ui/card-screens.js decorateCard) ----
+  // a stopwatch: timers, rest, focus sessions
+  stopwatch: `${ground}<rect x="53" y="12" width="14" height="8" rx="2.5" ${tint(C.p)}/><rect x="53" y="12" width="14" height="8" rx="2.5" ${ink}/><path d="M60 20v6M88 26l6-6" ${ink}/>
+    <circle cx="60" cy="54" r="29" ${tint(C.t)}/><circle cx="60" cy="54" r="29" ${ink}/><circle cx="60" cy="54" r="21" fill="var(--art-bg, #fff)" fill-opacity=".75"/>
+    <path d="M60 54V38M60 54l11 7" ${ink}/><path d="M60 29a25 25 0 0 1 21 12" ${line(C.o)} stroke-width="3.2"/><circle cx="60" cy="54" r="3" fill="${C.p}"/>`,
+  // a dumbbell: training, lifting, sets and reps
+  dumbbell: `${ground}<rect x="30" y="44" width="60" height="8" rx="4" ${tint(C.a)}/><rect x="30" y="44" width="60" height="8" rx="4" ${ink}/>
+    <rect x="21" y="28" width="12" height="40" rx="4" ${tint(C.p)}/><rect x="21" y="28" width="12" height="40" rx="4" ${ink}/><rect x="87" y="28" width="12" height="40" rx="4" ${tint(C.p)}/><rect x="87" y="28" width="12" height="40" rx="4" ${ink}/>
+    <rect x="11" y="36" width="10" height="24" rx="3" ${tint(C.o)}/><rect x="11" y="36" width="10" height="24" rx="3" ${ink}/><rect x="99" y="36" width="10" height="24" rx="3" ${tint(C.o)}/><rect x="99" y="36" width="10" height="24" rx="3" ${ink}/>`,
+  // a bowl of food: meals, nutrition
+  bowl: `${ground}<circle cx="42" cy="46" r="12" ${tint(C.t)}/><circle cx="42" cy="46" r="12" ${ink}/><circle cx="66" cy="40" r="14" ${tint(C.a)}/><circle cx="66" cy="40" r="14" ${ink}/><circle cx="86" cy="47" r="10" ${tint(C.p)}/><circle cx="86" cy="47" r="10" ${ink}/>
+    <path d="M22 52h76c0 22-15 34-38 34S22 74 22 52z" ${tint(C.o)}/><path d="M22 52h76c0 22-15 34-38 34S22 74 22 52z" ${ink}/><path d="M38 62c4 8 11 12 20 12" ${line("#fff")}/>`,
+  // a crescent moon and stars: sleep, evenings, rest
+  moon: `${ground}<path d="M68 14a34 34 0 1 0 28 54A28 28 0 0 1 68 14z" ${tint(C.i)}/><path d="M68 14a34 34 0 1 0 28 54A28 28 0 0 1 68 14z" ${ink}/>
+    <path d="M92 20v10M87 25h10" ${line(C.a)}/><path d="M104 46v6M101 49h6" ${line(C.p)}/><circle cx="84" cy="38" r="2.4" fill="${C.a}"/><circle cx="40" cy="44" r="3" fill="#fff" fill-opacity=".6"/><circle cx="52" cy="66" r="4.5" fill="#fff" fill-opacity=".45"/>`,
+  // a house: home, household, moving
+  house: `${ground}<rect x="34" y="46" width="52" height="38" rx="3" ${tint(C.a)}/><rect x="34" y="46" width="52" height="38" rx="3" ${ink}/><path d="M24 50 60 18l36 32z" ${tint(C.p)}/><path d="M24 50 60 18l36 32z" ${ink}/>
+    <rect x="53" y="62" width="15" height="22" rx="2.5" ${tint(C.i)}/><rect x="53" y="62" width="15" height="22" rx="2.5" ${ink}/><rect x="39" y="54" width="10" height="10" rx="2" fill="#fff" fill-opacity=".7"/><rect x="39" y="54" width="10" height="10" rx="2" ${ink}/><path d="M76 28V18h7v16" ${ink}/>`,
+  // two people: sharing, friends, circles, a team
+  people: `${ground}<circle cx="44" cy="34" r="11" ${tint(C.i)}/><circle cx="44" cy="34" r="11" ${ink}/><path d="M24 80c0-15 8-24 20-24s20 9 20 24z" ${tint(C.i)}/><path d="M24 80c0-15 8-24 20-24s20 9 20 24z" ${ink}/>
+    <circle cx="80" cy="38" r="9.5" ${tint(C.p)}/><circle cx="80" cy="38" r="9.5" ${ink}/><path d="M64 80c0-13 6-20 16-20s16 7 16 20z" ${tint(C.p)}/><path d="M64 80c0-13 6-20 16-20s16 7 16 20z" ${ink}/><path d="M92 20c4 2 6 6 5 11" ${line(C.a)}/>`,
+  // a shield with a tick: private, verified, safe
+  shield: `${ground}<path d="M60 14 90 25v24c0 20-12 32-30 40C42 81 30 69 30 49V25z" ${tint(C.t)}/><path d="M60 14 90 25v24c0 20-12 32-30 40C42 81 30 69 30 49V25z" ${ink}/>
+    <path d="M46 50l10 10 19-21" ${ink} stroke-width="2.4"/>`,
+  // a bell: reminders, nudges, alerts
+  bell: `${ground}<path d="M60 20c-16 0-25 12-25 28v14l-9 9h68l-9-9V48c0-16-9-28-25-28z" ${tint(C.a)}/><path d="M60 20c-16 0-25 12-25 28v14l-9 9h68l-9-9V48c0-16-9-28-25-28z" ${ink}/>
+    <circle cx="60" cy="14" r="3.5" ${tint(C.o)}/><circle cx="60" cy="14" r="3.5" ${ink}/><path d="M52 77c1 6 4 9 8 9s7-3 8-9z" ${tint(C.o)}/><path d="M52 77c1 6 4 9 8 9s7-3 8-9z" ${ink}/><path d="M22 34c-3 5-4 10-3 15M98 34c3 5 4 10 3 15" ${line(C.p)}/>`,
+  // a sun: mornings, mood, check ins
+  sun: `${ground}<circle cx="60" cy="46" r="17" ${tint(C.a)}/><circle cx="60" cy="46" r="17" ${ink}/><path d="M60 16v8M60 68v8M30 46h8M82 46h8M39 25l6 6M75 61l6 6M81 25l-6 6M45 61l-6 6" ${ink}/>
+    <path d="M30 82c0-7 6-12 13-12 2-7 8-10 14-10 8 0 14 5 15 12 6 0 10 4 10 10z" ${tint(C.i)}/><path d="M30 82c0-7 6-12 13-12 2-7 8-10 14-10 8 0 14 5 15 12 6 0 10 4 10 10z" ${ink}/>`,
+  // a water drop: hydration, rain
+  drop: `${ground}<path d="M60 12C52 30 34 46 34 62a26 26 0 0 0 52 0C86 46 68 30 60 12z" ${tint(C.i)}/><path d="M60 12C52 30 34 46 34 62a26 26 0 0 0 52 0C86 46 68 30 60 12z" ${ink}/>
+    <path d="M46 62a14 14 0 0 0 10 13" ${line("#fff")} stroke-width="3"/><path d="M95 34c3 5 5 8 5 11a5 5 0 0 1-10 0c0-3 2-6 5-11z" ${tint(C.t)}/><path d="M95 34c3 5 5 8 5 11a5 5 0 0 1-10 0c0-3 2-6 5-11z" ${ink}/>`,
+  // an envelope: messages, invites, sending
+  mail: `${ground}<rect x="22" y="28" width="76" height="52" rx="6" ${tint(C.a)}/><rect x="22" y="28" width="76" height="52" rx="6" ${ink}/><path d="M24 32l36 26 36-26" ${ink}/>
+    <path d="M60 14c3-4 9-1 7 4-1 3-7 7-7 7s-6-4-7-7c-2-5 4-8 7-4z" ${tint(C.p)}/><path d="M60 14c3-4 9-1 7 4-1 3-7 7-7 7s-6-4-7-7c-2-5 4-8 7-4z" ${ink}/>`,
 };
+Object.assign(DRAW, more({ C, tint, ink, line, ground }));
 export const ART = Object.keys(DRAW);
 
 /** One illustration as inline SVG. `size` is its width in CSS pixels (height follows, 120 × 96). */

@@ -35,3 +35,12 @@ if (bar && btn && menu && !bar.dataset.wired) {
 
 // the footer's year, on every hub page
 document.querySelectorAll(".hub-year").forEach((y) => { y.textContent = String(new Date().getFullYear()); });
+
+// small spot drawings beside the section headings of the marketing and guide pages (kit/ui/spot.js); never on lessons,
+// questions, worksheets or texts, where the page is the study material itself
+if (!/^\/(lessons|revision|questions|worksheets|poems|set-texts|topics|subjects|glossary|a-level|gcse|ks2|ap|reference|content|library|poc|labs|tools\/.+|verify|proof|pack|send|app|site-map|404|status|changelog|feed|llms)\b/.test(location.pathname) && !matchMedia("(prefers-reduced-data: reduce)").matches) {
+  (globalThis.requestIdleCallback || setTimeout)(() => import("../ui/spot.js").then((m) => {
+    const main = document.querySelector("main") || document.body;
+    m.spots(main, { max: 10, only: "main h2, article h2, section > h2, main h3", gap: 220, minWords: 2, items: "main li", itemMax: 14 });
+  }).catch(() => {}));
+}

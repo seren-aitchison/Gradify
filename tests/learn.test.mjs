@@ -48,7 +48,8 @@ test("the Learn card opens Gradify Learn, which offers the three views; the tool
   Object.assign(globalThis, { document: dom.window.document, window: dom.window, location: dom.window.location, localStorage: dom.window.localStorage, addEventListener: () => {} });
   const { mountLearn } = await import("../kit/learn/app.js");
   const main = document.querySelector("main");
-  await mountLearn(main, document.querySelector("nav"));
+  await mountLearn(main);
+  assert.deepEqual([...document.querySelectorAll(".cbar-tab span")].map((s) => s.textContent), ["Student", "Teacher", "Parent", "Revision"]);
   assert.deepEqual([...main.querySelectorAll(".ln-door b")].map((b) => b.textContent), ["Student", "Teacher or school", "Parent or carer"]);
   const { mountTool, TOOLS } = await import("../kit/learn/tools.js");
   for (const [id] of TOOLS) {

@@ -1,7 +1,7 @@
 // The support cards on screen (docs/STRATEGY-BUILD-PLAN.md batch 6; strategy minutes §10, §13, §25, §26, §29):
 //   #/habits     the Starter Board: pre-loaded, pre-toggled, XP for the bare minimum, one suggestion at a time
 //   #/wellbeing  the Weather Report (one word), Alter Ego, the companion, the Study Soundscape, Reset / Quiet / Wind Down
-//   #/fitness    one recovery action when study load is high, a 10-minute walk timer, sleep before a mock
+//   #/recovery   one recovery action when study load is high, a 10-minute walk timer, sleep before a mock
 //   #/admin      Life Admin: the title is the form, a 90-day horizon, done tasks disappear, the household link
 // Triggered by load, never by diagnosis. Silent capture: nothing says "saved!". Buttons are .pp-btn (44px, 15px,
 // 12px corners). Events are consent-gated (globalThis.gradifyConsent).
@@ -16,6 +16,7 @@ import { loadToday, recovery, recoveryEvidence } from "../cards/fitness/index.js
 import { inferTask, newTask, complete, edit, addTasks, adminView, householdSnapshot, checklistFor, checklistTasks, CHECKLISTS, TYPES, HORIZON } from "../cards/life_admin/index.js";
 import { rhythmMap, adminSlot, clock } from "../intel/rhythm.js";
 import { toastLine } from "../ui/feedback.js";   // their status lines go to the one toast
+import { screenParam, keepOnly, weekGridHtml } from "../ui/card-screens.js";
 
 const ev_ = (n, p) => { try { globalThis.gradifyConsent?.event(n, p); } catch { /* analytics off */ } };
 const btn = (label, attrs = "", primary = false) => `<button ${/\btype=/.test(attrs ?? "") ? "" : 'type="button" '}class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
@@ -52,6 +53,9 @@ export async function renderHabits(view, c) {
       ${off.length ? `<p class="sup-sub">${off.length} turned off. They'll stay off.</p>` : ""}
     </details>
   </section>`;
+  { const sc = screenParam(), sec = view.firstElementChild;
+    if (sc === "week") { keepOnly(sec, ".sup-head"); sec.insertAdjacentHTML("beforeend", `<h1 class="sup-title">Your week</h1>${weekGridHtml(on, st.done, esc)}<p class="sup-sub">${wk.ticks ? `${wk.ticks} small ${wk.ticks === 1 ? "thing" : "things"} on ${wk.days} ${wk.days === 1 ? "day" : "days"}, ${wk.xp} XP.` : "Nothing ticked yet this week. That is fine."}</p>`); }
+    if (sc === "list") { keepOnly(sec, ".sup-head, .sup-more"); sec.querySelector(".sup-more")?.setAttribute("open", ""); sec.insertAdjacentHTML("afterbegin", ""); } }
   const say = (t) => { const el = toastLine(); if (el) el.textContent = t || ""; };
   const live = () => c.x.learner.habits || st;
   const save = async (habits, extra = {}) => { c.x.learner = { ...c.x.learner, habits }; await c.saveLearner({ habits, ...touch(x, "habits"), ...extra }); };
@@ -135,6 +139,10 @@ export async function renderWellbeing(view, c) {
       ${new Date().getHours() >= 21 ? "" : '<p class="sup-sub">Wind Down appears on Today from 9pm.</p>'}
       <p class="sup-sub">If things feel bigger than study, talk to someone: in the UK, Samaritans answer any time on <a href="tel:116123">116 123</a>, and NHS 111 can advise.</p></div>
   </section>`;
+  { const sc = screenParam(), sec = view.firstElementChild, panels = [...sec.querySelectorAll(":scope > .panel")];
+    if (sc === "sounds") keepOnly(sec, (el) => el.matches(".sup-head") || el === panels[2]);
+    else if (sc === "alter") keepOnly(sec, (el) => el.matches(".sup-head") || el === panels[1]);
+    else keepOnly(sec, (el) => !panels.slice(1, 3).includes(el)); }
   const saveWb = (next, extra = {}) => c.saveLearner({ wellbeing: next, ...touch(x, "wellbeing"), ...extra });
   let cur = wb;
   view.firstElementChild.addEventListener("click", async (e) => {
@@ -186,7 +194,7 @@ export async function renderWellbeing(view, c) {
   addEventListener("hashchange", () => { if (!location.hash.startsWith("#/study")) stopSound({ fade: 1 }); }, { once: true });
 }
 
-// ---------- #/fitness ----------
+// ---------- #/recovery (the Fitness screen is kit/app/fitness-progress.js) ----------
 /** The recovery to offer now, from the study data the app already loaded. */
 export function recoveryNow(x, reviews = []) {
   const done = new Set((x.learner.fitness?.done || []).filter((d) => d.startsWith(key(Date.now()))));
@@ -202,7 +210,7 @@ function mockAt(x) {
 
 /** Today's recovery card (Today screen, kit/app/main.js), or "". */
 export const recoveryCardHtml = (r) => !r ? "" : `<article class="panel glass sup-card recovery" aria-labelledby="rec-h"><span class="kicker">${icon("dumbbell")}Recovery</span>
-  <h2 id="rec-h" class="sup-h">${esc(r.title)}</h2><p class="sup-sub">${esc(r.body)}</p><div class="sup-row">${link(esc(r.cta), r.href || "#/fitness", true)}</div></article>`;
+  <h2 id="rec-h" class="sup-h">${esc(r.title)}</h2><p class="sup-sub">${esc(r.body)}</p><div class="sup-row">${link(esc(r.cta), r.href || "#/recovery", true)}</div></article>`;
 
 export async function renderFitness(view, c) {
   const { x, store } = c, r = recoveryNow(x, c.reviews);
@@ -294,6 +302,13 @@ export async function renderAdmin(view, c) {
         ${url ? `<div class="adm-qr">${qrSvg(url, { label: "QR code for the household link", size: 148 })}<p class="sup-sub">Stick it on the fridge. ${shared} ${shared === 1 ? "task is" : "tasks are"} shared.</p></div>` : ""}`}
     </div>
   </section>`;
+  { const sc = screenParam(), sec = view.firstElementChild;
+    if (sc === "household") keepOnly(sec, ".sup-head, #household");
+    else if (sc === "big") { keepOnly(sec, ".sup-head, .sup-more"); sec.querySelector(".sup-more")?.setAttribute("open", ""); }
+    else if (sc === "cal") {
+      const byDay = {}; for (const t of v.tasks) (byDay[t.when || "Someday"] ||= []).push(t);
+      keepOnly(sec, ".sup-head"); sec.insertAdjacentHTML("beforeend", `<h1 class="sup-title">Calendar</h1>${v.tasks.length ? Object.entries(byDay).map(([d, ts]) => `<div class="panel glass sup-card adm-day"><h2 class="sup-h">${esc(d)}</h2>${ts.map((t) => `<p class="adm-cal"><b>${esc(t.title)}</b><span class="adm-meta">${t.time != null ? `${hhmm(t.time)} · ` : ""}${t.mins} min</span></p>`).join("")}</div>`).join("") : `<p class="sup-sub">Nothing dated yet. Add a task in Tasks.</p>`}`);
+    } else keepOnly(sec, (el) => el.id !== "household" && !el.matches(".sup-more")); }
   const say = (t) => { const el = toastLine(); if (el) el.textContent = t || ""; };
   const save = async (next) => { admin = next; c.x.learner = { ...c.x.learner, admin }; await c.saveLearner({ admin, ...touch(x, "life_admin") }); };
   const history = () => (admin.cleared || []).filter((h) => !h.estimated);

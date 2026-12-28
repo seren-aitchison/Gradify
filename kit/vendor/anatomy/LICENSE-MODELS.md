@@ -22,3 +22,9 @@ are not suitable for diagnosis or any clinical decision.
 **Creative Commons Attribution-ShareAlike 4.0 International**
 (https://creativecommons.org/licenses/by-sa/4.0/legalcode). Adaptations of that
 file must be shared under the same licence. Credit text: see ATTRIBUTION.md.
+
+## Exception: `anatomy-male-smooth.glb` and `anatomy-female-smooth.glb` — CC BY-SA 4.0
+
+Their muscle layer comes from Z-Anatomy (ShareAlike), so each whole file is licensed under
+**Creative Commons Attribution-ShareAlike 4.0 International**. Adaptations of it must be shared under the same
+licence. The standard files stay CC BY 4.0. Credit text: see ATTRIBUTION.md.

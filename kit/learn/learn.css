@@ -1,17 +1,31 @@
 /* Gradify Learn (learn.html). Uses the kit's tokens, so light and dark follow. */
 body { background: var(--bg); }
-.ln-top { max-width: 1100px; margin: 0 auto; padding: calc(14px + env(safe-area-inset-top)) 16px 0; display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center; }
-.ln-brand { color: var(--fg); text-decoration: none; font-size: 18px; }
-.ln-who, .ln-tabs { display: flex; gap: 4px; overflow-x: auto; max-width: 100%; }
-.ln-who a, .ln-tabs a { white-space: nowrap; padding: 10px 12px; color: var(--mute); text-decoration: none; border-bottom: 2px solid transparent; font-size: 14px; }
-.ln-who a[aria-current], .ln-tabs a[aria-current] { color: var(--fg); border-bottom-color: #6c5ce7; font-weight: 650; }
+/* the card header and floating toolbar every Gradify card app wears (kit/app/app.css, "the card toolbar") */
+:root { --cc: #6c5ce7; }
+body { padding-bottom: calc(100px + env(safe-area-inset-bottom, 0px)); padding-top: calc(62px + env(safe-area-inset-top, 0px)); }
+.cbar-head { position: fixed; z-index: 131; inset: 0 0 auto 0; height: calc(62px + env(safe-area-inset-top, 0px)); padding: env(safe-area-inset-top, 0px) 14px 0 8px; display: flex; align-items: center; gap: 10px; background: linear-gradient(90deg, color-mix(in srgb, var(--cc) 24%, rgb(var(--surface-rgb))), rgb(var(--surface-rgb)) 85%); border-bottom: 2px solid var(--cc); }
+.cbar-title { margin: 0; font-size: 21px; font-weight: 700; letter-spacing: -.02em; } .cbar-title small { font-size: 15px; font-weight: 500; color: rgba(var(--ink-rgb), .6); letter-spacing: 0; }
+.cbar-back { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; color: var(--fg); text-decoration: none; font-size: 28px; }
+.cbar-badge { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; background: var(--cc); box-shadow: inset 0 1.5px 0 rgba(255,255,255,.45), 0 4px 10px -4px var(--cc); flex: none; } .cbar-badge svg { width: 24px; height: 24px; }
+.cbar { position: fixed; z-index: 130; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); display: grid; grid-template-columns: 1fr 70px; gap: 10px; align-items: center; max-width: 536px; margin: 0 auto; height: 70px; }
+.cbar::before { content: ""; position: absolute; z-index: -1; inset: -30px -12px 0; background: linear-gradient(transparent, rgb(var(--surface-rgb)) 70%); pointer-events: none; }
+.cbar-pill { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; height: 70px; padding: 6px; border-radius: 18px; background: rgba(var(--surface-rgb), .94); border: 1px solid var(--line-strong); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); box-shadow: 0 10px 26px -12px rgba(0,0,0,.45); }
+.cbar-tab { display: grid; justify-items: center; align-content: center; gap: 3px; font-size: 11.5px; font-weight: 500; color: rgba(var(--ink-rgb), .55); text-decoration: none; border-radius: 13px; }
+.cbar-tab svg { width: 23px; height: 23px; } .cbar-tab.on { color: var(--fg); font-weight: 650; background: rgba(var(--ink-rgb), .09); }
+.cbar-gl { justify-self: end; display: grid; place-items: center; background: #0b0b0b; border: 1px solid rgba(255,255,255,.28); border-radius: 16px; width: 70px; height: 70px; box-shadow: 0 10px 26px -8px rgba(0,0,0,.6), 0 0 22px -6px rgba(140,110,255,.45); }
+.cbar-gl svg { width: 38px; height: 38px; }
+.ln-tabs { display: flex; gap: 8px; overflow-x: auto; max-width: 100%; padding-bottom: 2px; }
+.ln-tabs a { white-space: nowrap; padding: 10px 16px; border-radius: 99px; border: 1px solid var(--line); color: var(--mute); text-decoration: none; font-size: 14px; }
+.ln-tabs a[aria-current] { color: var(--fg); border-color: var(--line-strong); background: rgba(var(--ink-rgb), .09); font-weight: 650; }
+.ln-view .btn { border-radius: 99px; }
+.ln-view .btn-primary { background: var(--cc); border-color: transparent; color: #fff; }
 .ln-main { max-width: 1100px; margin: 0 auto; padding: 18px 16px 90px; }
 .ln-view { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); }
 .ln-view h1 { margin: 0; font-size: clamp(26px, 4vw, 36px); letter-spacing: -.02em; }
 .ln-view h2 { margin: 0; font-size: 18px; }
 .ln-view h3, .ln-view p, .ln-view ul { margin: 0; }
 .ln-kicker, .ln-meta { color: var(--mute); font-size: 13px; }
-.ln-card { border: 1px solid var(--line); border-radius: 14px; background: var(--panel); padding: 16px; display: grid; gap: 10px; align-content: start; min-width: 0; }
+.ln-card { border: 1px solid var(--line); border-left: 3px solid color-mix(in srgb, var(--cc) 70%, transparent); border-radius: 18px; background: var(--panel); padding: 16px; display: grid; gap: 10px; align-content: start; min-width: 0; }
 .ln-card > .btn { justify-self: start; }
 .ln-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .ln-spread { justify-content: space-between; }
@@ -67,5 +81,5 @@ body { background: var(--bg); }
 @keyframes ln-hop { 50% { transform: translateY(-14px); } }
 @keyframes ln-tilt { 50% { transform: rotate(9deg); } }
 @media (prefers-reduced-motion: reduce) { .ln-scene span { animation: none; } .ln-noise span { transition: none; transform: none; } }
-@media print { .ln-top, .ln-tabs, .btn, form, details { display: none !important; } .ln-card { break-inside: avoid; } }
+@media print { .cbar-head, .cbar, .ln-tabs, .btn, form, details { display: none !important; } .ln-card { break-inside: avoid; } }
 [data-kit] { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }

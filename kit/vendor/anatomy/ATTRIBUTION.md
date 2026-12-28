@@ -33,6 +33,14 @@ Source: https://cdn.humanatlas.io/digital-objects/ref-organ/united-female/v1.10/
 Used for the female-specific organs: breast (mammary glandular) tissue,
 uterus, ovaries, fallopian tubes and vagina.
 
+### Lee Perry-Smith head scan — male head (CC BY 3.0)
+
+"Infinite" 3D head scan by Lee Perry-Smith (Infinite Realities / Triple Gangers, https://www.triplegangers.com),
+licensed under **CC BY 3.0**, as distributed in the three.js examples (MIT repository; licence text in
+`scripts/vendor/LeePerrySmith_License.txt`). Used for the male head surface in `anatomy-male-smooth.glb`: scaled and
+fitted to the male skull, its neck straightened and thickened, trimmed to the head and a short neck and Loop-subdivided
+twice (`scripts/make-male-head-scan.py`). Modified by Gradify.
+
 ### MakeHuman — female model
 
 hm08 base mesh, female targets and default rig/weights, **CC0 1.0**
@@ -75,3 +83,25 @@ the 28 teeth were taken from Z-Anatomy's Blender atlas with modifiers applied,
 fitted onto `anatomy-male.glb` with one similarity transform (scale 1.022),
 welded, subdivided once (Catmull-Clark), given weighted normals, merged into
 one mesh per structure, and compressed with gltfpack (`EXT_meshopt_compression`).
+
+## Muscle layer — `anatomy-male-smooth.glb` and `anatomy-female-smooth.glb` (CC BY-SA 4.0)
+
+The models Gradify loads on capable devices (`kit/models/anatomy-glb.js`, `wantsHD()`) replace all 41 muscle meshes
+of the standard model with the individual muscles of Z-Anatomy. Those files therefore combine CC BY material
+(BodyParts3D, open-anatomy-3d, MakeHuman CC0, HRA, and for the male the Lee Perry-Smith head scan, CC BY 3.0) with CC BY-SA material and are **shared under CC BY-SA 4.0**.
+
+> Muscles: Z-Anatomy (Gauthier Kervyn, Marcin Zielinski),
+> https://github.com/Z-Anatomy/Models-of-human-anatomy, CC BY-SA 4.0, derived
+> from BodyParts3D © DBCLS. Modified by Gradify; this file is shared under
+> CC BY-SA 4.0.
+
+What was changed (`scripts/build-anatomy-zmuscles.sh`, `scripts/blender/build-muscles.py`, then
+`scripts/build-anatomy-smooth.sh`): about 330 of Z-Anatomy's named muscles (facial, eye, tongue, throat and fascia,
+bursa, ligament and tendon-sheath objects left out) were grouped into the catalog's 41 muscle keys, fitted onto the
+standard model with one similarity transform (scale 1.007), welded, decimated to a budget of 900,000 triangles,
+shaded smooth, given baked cavity and occlusion shading, and compressed with gltfpack. The other structures in the
+file (bones, organs, vessels, skin) are the standard model's, smoothed by one level of Loop subdivision where coarse.
+The female file has the same muscles warped onto the female body: a thin-plate-spline fitted on the bounding boxes of
+the 125 structures the two models share (`scripts/warp-zmuscles-female.py`, median box error 11 mm). It is a
+female-proportioned version of the male musculature, not female-specific anatomy. The standard files
+(`anatomy-male.glb`, `anatomy-female.glb`) stay CC BY 4.0.

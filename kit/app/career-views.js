@@ -86,6 +86,10 @@ export async function renderCareer(view, c) {
       <details class="sup-more panel glass sup-card" data-employer><summary>For employers: publish the skills a role needs</summary>${employerHtml()}</details></div>` : ""}
   </section>`;
   const root = view.firstElementChild, $ = (s) => root.querySelector(s);
+  // the card's three screens (the bottom bar): Next step, Practise, Mirror. Hidden rather than removed, so everything stays wired
+  { const sc = new URLSearchParams(location.hash.split("?")[1] || "").get("s") || "", pn = [...root.querySelectorAll(":scope > .panel")], mirror = root.querySelector("#mirror"), prac = pn.filter((el) => el !== mirror), step1 = [...root.querySelectorAll(":scope > h1, :scope > .sup-sub, :scope > .sup-row")];
+    const show = (list, on) => list.forEach((el) => { el.hidden = !on; });
+    show(step1, !sc); show(prac, sc === "practise"); show(mirror ? [mirror] : [], sc === "mirror"); if (!sc) show(prac, false); }
 
   // practise
   root.addEventListener("input", (e) => { const ta = e.target.closest("textarea"); if (!ta) return; const st = answerStats(ta.value); ta.closest(".car-body").querySelector(".car-stats").textContent = st.words ? `${st.words} ${st.words === 1 ? "word" : "words"}${st.hasNumber ? "" : ". No numbers yet: a figure from your record makes it concrete."}` : ""; });

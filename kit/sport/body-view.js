@@ -17,6 +17,11 @@
 import * as THREE from "../vendor/three/three.module.min.js";
 import { OrbitControls } from "../vendor/three/OrbitControls.js";
 import { RoomEnvironment } from "../vendor/three/addons/RoomEnvironment.js";
+import { EffectComposer } from "../vendor/three/addons/EffectComposer.js";
+import { RenderPass } from "../vendor/three/addons/RenderPass.js";
+import { OutputPass } from "../vendor/three/addons/OutputPass.js";
+import { GTAOPass } from "../vendor/three/addons/GTAOPass.js";
+import { qualityTier } from "../core/render-quality.js";
 import { loadAnatomy, take, inflate, ATTRIBUTION } from "../models/anatomy-glb.js";
 import { helpers } from "../models/viewer.js";
 import { ALL_KEYS, muscleOfKey } from "./body-intel.js";
@@ -56,13 +61,17 @@ function splitParts(mesh, group) {
     const remap = new Map(), newIdx = [];
     for (const i of tris) for (let k = 0; k < 3; k++) { const v = idx[i + k]; let nv = remap.get(v); if (nv === undefined) remap.set(v, (nv = remap.size)); newIdx.push(nv); }
     const sub = new THREE.BufferGeometry();
-    for (const [name, at] of Object.entries(g.attributes)) { const arr = new Float32Array(remap.size * at.itemSize); for (const [o, nv] of remap) for (let j = 0; j < at.itemSize; j++) arr[nv * at.itemSize + j] = at.array[o * at.itemSize + j]; sub.setAttribute(name, new THREE.BufferAttribute(arr, at.itemSize)); }
+    for (const [name, at] of Object.entries(g.attributes)) { const arr = new Float32Array(remap.size * at.itemSize), k = at.normalized && at.array instanceof Uint8Array ? 1 / 255 : 1; for (const [o, nv] of remap) for (let j = 0; j < at.itemSize; j++) arr[nv * at.itemSize + j] = at.array[o * at.itemSize + j] * k; sub.setAttribute(name, new THREE.BufferAttribute(arr, at.itemSize)); }
     sub.setIndex(newIdx); sub.computeBoundingSphere(); sub.computeBoundingBox();
     return { part, geometry: sub };
   });
 }
 
-export async function mountBody(stage, { onSelect = () => {}, onHover = () => {} } = {}) {
+// look: "studio" (the default: the lit stage of the Body Intelligence page) or "app" (a transparent canvas with no stage
+// rings and the skeleton hidden, so the figure sits on the app's own background: the Fitness Progress screen). frame > 1
+// stands the camera further back, leaving room around the figure for floating cards.
+export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}, look = "studio", frame = 1, sex = "male" } = {}) {
+  const clean = look === "app";
   const canvas = document.createElement("canvas");
   canvas.className = "bi-canvas";
   canvas.setAttribute("aria-label", "Your body in 3D. Drag to turn, pinch or scroll to zoom, two fingers to pan, tap a muscle to see its data.");
@@ -71,6 +80,7 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
 
   // ---------- renderer: studio lighting, soft shadows, filmic tone mapping ----------
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: "high-performance" });
+  if (clean) NO_DATA.set("#8c8c92");   // the app look: a pale mannequin grey for muscles with no rank, like a product render
   const maxDpr = () => Math.min(innerWidth < 700 ? 2 : 2.5, devicePixelRatio || 1);
   renderer.setPixelRatio(maxDpr());
   renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -79,6 +89,7 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
   const scene = new THREE.Scene();
   const bg = document.createElement("canvas"); bg.width = bg.height = 512;
   { const g = bg.getContext("2d"), r = g.createRadialGradient(256, 190, 10, 256, 260, 420); r.addColorStop(0, "#34363d"); r.addColorStop(0.45, "#1a1b20"); r.addColorStop(1, "#08080a"); g.fillStyle = r; g.fillRect(0, 0, 512, 512); }
+  if (clean) { const g = bg.getContext("2d"), r = g.createRadialGradient(256, 200, 10, 256, 230, 330); r.addColorStop(0, "#3a1210"); r.addColorStop(0.5, "#160807"); r.addColorStop(1, "#000000"); g.fillStyle = r; g.fillRect(0, 0, 512, 512); }
   scene.background = new THREE.CanvasTexture(bg); scene.background.colorSpace = THREE.SRGBColorSpace;
   const pmrem = new THREE.PMREMGenerator(renderer);
   scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture; scene.environmentIntensity = 0.25;
@@ -96,15 +107,33 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
   const rimWarm = new THREE.SpotLight("#ffc9a3", 7, 7, Math.PI / 5, 0.6); rimWarm.position.set(1.9, 1.2, -2.0); rimWarm.target.position.set(0, 0.9, 0); scene.add(rimWarm, rimWarm.target);
   const floor = new THREE.Mesh(new THREE.CircleGeometry(1.6, 96), new THREE.ShadowMaterial({ opacity: 0.4 }));
   floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; scene.add(floor);
-  for (const [r, o] of [[0.62, 0.45], [0.75, 0.18]]) { const ring = new THREE.Mesh(new THREE.RingGeometry(r, r + 0.012, 160), new THREE.MeshBasicMaterial({ color: "#7c818d", transparent: true, opacity: o })); ring.rotation.x = -Math.PI / 2; ring.position.y = 0.001; scene.add(ring); }
+  if (!clean) for (const [r, o] of [[0.62, 0.45], [0.75, 0.18]]) { const ring = new THREE.Mesh(new THREE.RingGeometry(r, r + 0.012, 160), new THREE.MeshBasicMaterial({ color: "#7c818d", transparent: true, opacity: o })); ring.rotation.x = -Math.PI / 2; ring.position.y = 0.001; scene.add(ring); }
 
   const camera = new THREE.PerspectiveCamera(28, 1, 0.01, 60);
   const controls = new OrbitControls(camera, canvas);
   controls.target.copy(TARGET);
   Object.assign(controls, { enableDamping: true, dampingFactor: 0.08, minDistance: 0.25, maxDistance: 7, zoomToCursor: true, zoomSpeed: 1.15, screenSpacePanning: true, maxPolarAngle: Math.PI * 0.94, autoRotateSpeed: 1.0 });
   controls.touches = { ONE: THREE.TOUCH.ROTATE, TWO: THREE.TOUCH.DOLLY_PAN };
+  canvas.style.touchAction = "pan-y";   // OrbitControls sets "none", which swallows every swipe over the model: now up and down scrolls the page, sideways turns the body, two fingers zoom
+  // the app look draws through a multisampled composer, with ambient occlusion on capable devices (contact shadow between
+  // muscles). Without a GPU (SwiftShader, a VM) it draws straight, as kit/models/viewer.js does. ?quality=high forces it.
+  const forced = (() => { try { return new URLSearchParams(location.search).get("quality") === "high"; } catch { return false; } })();
+  const software = (() => { try { const gl = renderer.getContext(), d = gl.getExtension("WEBGL_debug_renderer_info"); return /swiftshader|llvmpipe|softpipe|software|basic render/i.test(String(gl.getParameter(d ? d.UNMASKED_RENDERER_WEBGL : gl.RENDERER))); } catch { return false; } })();
+  let composer = null;
+  if (clean && (!software || forced)) {
+    const tier = qualityTier();
+    composer = new EffectComposer(renderer, new THREE.WebGLRenderTarget(1, 1, { type: THREE.HalfFloatType, samples: tier === "high" ? 4 : 2 }));
+    composer.addPass(new RenderPass(scene, camera));
+    if (tier === "high" || forced) {
+      const gtao = new GTAOPass(scene, camera, 1, 1);
+      gtao.updateGtaoMaterial({ radius: 0.05, distanceExponent: 1.5, thickness: 0.1, distanceFallOff: 1, scale: 1.2, samples: 16, screenSpaceRadius: false });
+      gtao.updatePdMaterial({ lumaPhi: 10, depthPhi: 2, normalPhi: 3, radius: 6, rings: 2, samples: 16 });
+      gtao.blendIntensity = 0.85; composer.addPass(gtao);
+    }
+    composer.addPass(new OutputPass());
+  }
   // distance that fits the whole figure (1.8 m tall, about 0.8 m wide with arms) in the stage
-  const fitDistance = () => { const v = THREE.MathUtils.degToRad(camera.fov / 2), h = 2 * Math.atan(Math.tan(v) * camera.aspect) / 2; return Math.max(1.05 / Math.tan(v), 0.55 / Math.tan(h)); };
+  const fitDistance = () => { const v = THREE.MathUtils.degToRad(camera.fov / 2), h = 2 * Math.atan(Math.tan(v) * camera.aspect) / 2; return Math.max(1.05 / Math.tan(v), (clean ? 0.4 : 0.55) / Math.tan(h)) * frame; };
   const viewPos = (name) => { const d = fitDistance(), dir = { front: [0, 0.05, 1], back: [0, 0.05, -1], left: [1, 0.05, 0], right: [-1, 0.05, 0] }[name] || [0, 0.05, 1]; return new THREE.Vector3(...dir).normalize().multiplyScalar(d).add(TARGET); };
 
   // ---------- materials ----------
@@ -113,7 +142,7 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
   // faint edge light, which separates overlapping muscles and reads their shape
   function muscleMat() {
     // low clearcoat and sheen: strong white reflections would wash the heat colours out to pastels
-    const m = new THREE.MeshPhysicalMaterial({ color: MUSCLE_BASE.clone(), roughness: 0.58, metalness: 0, clearcoat: 0.12, clearcoatRoughness: 0.45, sheen: 0.04, sheenRoughness: 0.7, sheenColor: new THREE.Color("#ffd2c6"), emissive: new THREE.Color("#000000") });
+    const m = new THREE.MeshPhysicalMaterial({ color: MUSCLE_BASE.clone(), roughness: 0.58, metalness: 0, clearcoat: 0.12, clearcoatRoughness: 0.45, sheen: 0.04, sheenRoughness: 0.7, sheenColor: new THREE.Color("#ffd2c6"), emissive: new THREE.Color("#000000"), vertexColors: true });   // vertexColors: the baked cavity / occlusion shading
     m.bumpMap = fibre; m.bumpScale = 0.55;
     m.userData.rim = { value: new THREE.Color("#8a96ad").multiplyScalar(0.22) };
     m.onBeforeCompile = (sh) => {
@@ -124,14 +153,14 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
     m.customProgramCacheKey = () => "bi-muscle-rim";
     return m;
   }
-  const boneMat = new THREE.MeshPhysicalMaterial({ color: "#a39a86", roughness: 0.66, clearcoat: 0.1, bumpMap: boneTex, bumpScale: 0.7 });
-  const organMat = (c) => new THREE.MeshPhysicalMaterial({ color: c, roughness: 0.4, clearcoat: 0.6, clearcoatRoughness: 0.25, sheen: 0.3, sheenColor: new THREE.Color("#ffd0c8") });
+  const boneMat = new THREE.MeshPhysicalMaterial({ color: "#a39a86", roughness: 0.66, clearcoat: 0.1, bumpMap: boneTex, bumpScale: 0.7, vertexColors: true });
+  const organMat = (c) => new THREE.MeshPhysicalMaterial({ color: c, roughness: 0.4, clearcoat: 0.6, clearcoatRoughness: 0.25, sheen: 0.3, sheenColor: new THREE.Color("#ffd0c8"), vertexColors: true });
   // selection outline: the selected muscle drawn again, slightly inflated, back faces only
   const outlineMat = new THREE.MeshBasicMaterial({ color: "#ffffff", side: THREE.BackSide, transparent: true, opacity: 0.9, depthWrite: false });
   outlineMat.onBeforeCompile = (sh) => { sh.vertexShader = sh.vertexShader.replace("#include <begin_vertex>", "vec3 transformed = position + normal * 0.0035;"); };
 
   // ---------- the model ----------
-  const { byKey } = await loadAnatomy();
+  const { byKey } = await loadAnatomy(sex);
   const body = new THREE.Group(); scene.add(body);
   // Layer registry. Every mesh gets exactly one anatomical classification (userData.layer) and
   // visibility is applied per mesh from that classification, never by hiding parent groups, so a
@@ -146,7 +175,7 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
   //              muscles (its only head structures are the skull, organs and skin), so without this
   //              the muscle figure would be headless whenever the skeleton is hidden.
   const LAYERS = ["muscles", "skeleton", "organs", "skin", "head"];
-  const shown = { muscles: true, skeleton: true, organs: false, skin: false, head: true };
+  const shown = { muscles: true, skeleton: !clean, organs: false, skin: false, head: true };
   const registry = [];   // every mesh in the figure, each with userData.layer
   const register = (mesh, layer) => { mesh.userData.layer = layer; registry.push(mesh); body.add(mesh); return mesh; };
   const meshes = {}, pickables = [], partsOf = {};
@@ -172,15 +201,22 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
   for (const mesh of skinMeshes) { mesh.material = skinMat; mesh.renderOrder = 3; mesh.userData = { key: "skin" }; register(mesh, "skin"); }
   // the head surface: the same skin geometry, kept only above the jaw (discarded below in the shader)
   const jaw = new THREE.Box3(); for (const m of take(byKey, "mandible")) jaw.expandByObject(m);
-  const headCut = { value: jaw.isEmpty() ? 1.55 : jaw.min.y - 0.015 };
-  const headMat = new THREE.MeshPhysicalMaterial({ color: "#7d7471", roughness: 0.62, clearcoat: 0.08, sheen: 0.2, sheenColor: new THREE.Color("#e8d6cc") });
+  // matte, slightly warm and finely pitted so it reads as skin and not moulded plastic: no clearcoat, little specular, soft velvet sheen
+  const headSrc = take(byKey, "head_surface");
+  const headCut = { value: jaw.isEmpty() ? 1.55 : jaw.min.y - (headSrc.length ? 0.10 : 0.09) };   // the neck skin runs well below the jaw and dissolves into the body (the scanned head's neck runs into the trapezius)
+  const headFade = { value: headSrc.length ? 0.09 : 0.075 };
+  const jawC = jaw.isEmpty() ? new THREE.Vector3(0, 1.5, 0.03) : jaw.getCenter(new THREE.Vector3());
+  const neckCyl = { value: new THREE.Vector4(0, jawC.z - 0.05, headSrc.length ? 0.16 : 0.082, jaw.isEmpty() ? 1.55 : jaw.min.y - 0.02) };   // axis x, axis z, radius, height below which it applies
+  const headMat = new THREE.MeshPhysicalMaterial({ color: clean ? "#a69f9b" : "#7d7471", roughness: 0.9, clearcoat: 0, specularIntensity: 0.3, sheen: 0.55, sheenRoughness: 0.8, sheenColor: new THREE.Color("#f0cfc0"), bumpMap: helpers.detail("tissue"), bumpScale: 0.22, vertexColors: true, transparent: true });   // transparent: the neck skin fades out by alpha, so it blends into the muscles under it
   headMat.onBeforeCompile = (sh) => {
-    sh.uniforms.uCut = headCut;
-    sh.vertexShader = sh.vertexShader.replace("void main() {", "varying float vWY;\nvoid main() {").replace("#include <project_vertex>", "#include <project_vertex>\n  vWY = (modelMatrix * vec4(transformed, 1.0)).y;");
-    sh.fragmentShader = sh.fragmentShader.replace("void main() {", "uniform float uCut; varying float vWY;\nvoid main() {\n  if (vWY < uCut) discard;");
+    sh.uniforms.uCut = headCut; sh.uniforms.uFade = headFade; sh.uniforms.uNeck = neckCyl;
+    sh.vertexShader = sh.vertexShader.replace("void main() {", "varying float vWY; varying vec2 vWXZ;\nvoid main() {").replace("#include <project_vertex>", "#include <project_vertex>\n  vec4 wp = modelMatrix * vec4(transformed, 1.0); vWY = wp.y; vWXZ = wp.xz;");
+    // below the jaw only a neck-sized cylinder survives: the skin there also holds the shoulder slopes, which would show as thin flaps
+    sh.fragmentShader = sh.fragmentShader.replace("void main() {", "uniform float uCut; uniform float uFade; uniform vec4 uNeck; varying float vWY; varying vec2 vWXZ;\nvoid main() {\n  float cutB = uCut + 0.07 * smoothstep(0.0, 0.05, uNeck.y - 0.01 - vWXZ.y);\n  if (vWY < cutB || (vWY < uNeck.w && length(vWXZ - uNeck.xy) > uNeck.z)) discard;").replace("#include <color_fragment>", "#include <color_fragment>\n  diffuseColor.a *= smoothstep(cutB, cutB + uFade, vWY);");
   };
   headMat.customProgramCacheKey = () => "bi-head-surface";
-  for (const src of skinMeshes) { const mesh = new THREE.Mesh(src.geometry, headMat); mesh.position.copy(src.position); mesh.castShadow = true; mesh.receiveShadow = true; mesh.userData = { key: "head" }; register(mesh, "head"); }
+  const headMeshes = headSrc.length ? headSrc : skinMeshes;   // the male model carries a finer head surface (scripts/make-male-head.py)
+  for (const src of headMeshes) { const mesh = new THREE.Mesh(src.geometry, headMat); mesh.position.copy(src.position); mesh.castShadow = true; mesh.receiveShadow = true; mesh.userData = { key: "head" }; register(mesh, "head"); }
 
   // apply visibility and x-ray from the registry; each mesh depends only on its own layer
   function applyLayers() {
@@ -222,7 +258,7 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
     }
     // outlines around the selection
     for (const o of outlines.splice(0)) o.removeFromParent();
-    if (state.selected && !state.xray) for (const list of Object.values(meshes)) for (const mesh of list) if (isSel(mesh.userData)) { const o = new THREE.Mesh(mesh.geometry, outlineMat); o.position.copy(mesh.position); o.renderOrder = -1; body.add(o); outlines.push(o); }
+    if (state.selected && !state.xray) for (const list of Object.values(meshes)) for (const mesh of list) if (isSel(mesh.userData)) { const o = new THREE.Mesh(mesh.geometry, outlineMat); o.position.copy(mesh.position); o.scale.copy(mesh.scale); o.userData.src = mesh; o.renderOrder = -1; body.add(o); outlines.push(o); }
   }
   refresh(); applyLayers();
 
@@ -282,7 +318,7 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
   new IntersectionObserver(([en]) => { visible = en.isIntersecting; if (visible) loop(); }).observe(stage);
   function resize() {
     const w = stage.clientWidth, h = stage.clientHeight; if (!w || !h) return;
-    renderer.setPixelRatio(maxDpr()); renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix();
+    renderer.setPixelRatio(maxDpr()); renderer.setSize(w, h, false); if (composer) { composer.setPixelRatio(maxDpr()); composer.setSize(w, h); } camera.aspect = w / h; camera.updateProjectionMatrix();
     if (!sized) { camera.position.copy(viewPos("front")); sized = true; }
   }
   new ResizeObserver(resize).observe(stage); resize();
@@ -295,6 +331,19 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
     pin.hidden = false;
     pin.style.transform = `translate(${((tmp.x + 1) / 2) * stage.clientWidth}px, ${((1 - tmp.y) / 2) * stage.clientHeight}px)`;
   }
+  // muscle growth: each muscle eases towards a size set by how much it has been trained (0 = lean, 1 = fully developed)
+  const gTarget = {}, gNow = {}; let gOn = false;
+  const gScale = (g) => 0.92 + 0.15 * g;
+  function growStep() {
+    let moving = false;
+    for (const [k, list] of Object.entries(meshes)) {
+      const t = gTarget[k] ?? 0, c = gNow[k] ?? 0, d = t - c; if (Math.abs(d) < 0.002) { if (d) gNow[k] = t; else continue; } else { gNow[k] = c + d * 0.045 + Math.sign(d) * 0.0006; moving = true; }
+      const sx = gScale(gNow[k]), sy = 1 + (sx - 1) * 0.35;
+      for (const m of list) m.scale.set(sx, sy, sx);
+    }
+    for (const o of outlines) if (o.userData.src) o.scale.copy(o.userData.src.scale);
+    gOn = moving;
+  }
   function loop() {
     cancelAnimationFrame(raf);
     if (!visible || document.hidden) return;
@@ -304,12 +353,14 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
       camera.position.lerpVectors(tween.p0, tween.p1, s); controls.target.lerpVectors(tween.t0, tween.t1, s);
       if (f >= 1) tween = null;
     }
-    controls.update(); renderer.render(scene, camera); placePin();
+    if (gOn) growStep();
+    controls.update(); if (composer) composer.render(); else renderer.render(scene, camera); placePin();
   }
   document.addEventListener("visibilitychange", loop);
   loop();
 
   return {
+    grow(map = {}, instant = false) { for (const k of Object.keys(meshes)) gTarget[k] = map[k] || 0; if (instant) for (const k of Object.keys(meshes)) gNow[k] = gTarget[k]; gOn = true; if (instant) growStep(); },
     paint(colours = {}, organColours = {}, partColours = {}) { state.colours = colours; state.organColours = organColours; state.partColours = partColours; refresh(); },
     select(m, { part = null, zoom = false } = {}) {
       state.selected = m; state.selPart = part; state.preview = null; refresh();
@@ -330,6 +381,8 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
     view(name) { flyTo(viewPos(name === "reset" ? "front" : name), TARGET); },
     zoom(f) { const d = camera.position.clone().sub(controls.target); d.setLength(THREE.MathUtils.clamp(d.length() * f, controls.minDistance, controls.maxDistance)); flyTo(controls.target.clone().add(d), controls.target.clone()); },
     spin(on) { controls.autoRotate = on && !reduce; },
+    // stop drawing and give the GPU its memory back (before mounting another body in the same stage)
+    dispose() { cancelAnimationFrame(raf); visible = false; document.removeEventListener("visibilitychange", loop); controls.dispose(); scene.traverse((o) => { o.geometry?.dispose?.(); }); composer?.dispose?.(); renderer.dispose(); canvas.remove(); pin.remove(); },
     focus: focusSelection,
     // for tests and screenshots
     _debug: { meshes, camera, controls, state, registry, shown, renderer, scene, render: () => renderer.render(scene, camera) },
