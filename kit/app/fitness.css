@@ -5,7 +5,7 @@
 
 /* ---------- the screen ---------- */
 html.fit-route .tabbar, html.fit-route .qd { display: none; }
-.fp { --fp-coral: #f2553f; --fp-card: rgba(var(--ink-rgb), .045); --fp-edge: rgba(var(--ink-rgb), .1); --fp-coral-2: #ff9a4d; position: relative; display: flex; flex-direction: column; max-width: 560px; margin: 0 auto; height: min(calc(100dvh - 76px), 940px); min-height: 620px; overflow: hidden; border-radius: 16px; border: 1px solid var(--fp-edge); color: var(--fg); background: var(--bg); isolation: isolate; font-family: var(--sans, inherit); }
+.fp { --fp-coral: #ff7a2f; --fp-card: rgba(var(--ink-rgb), .045); --fp-edge: rgba(var(--ink-rgb), .1); --fp-coral-2: #ff9a4d; position: relative; display: flex; flex-direction: column; max-width: 560px; margin: 0 auto; height: min(calc(100dvh - 76px), 940px); min-height: 620px; overflow: hidden; border-radius: 16px; border: 1px solid var(--fp-edge); color: var(--fg); background: var(--bg); isolation: isolate; font-family: var(--sans, inherit); }
 @media (max-width: 1099px) { .fp { position: fixed; inset: 0; z-index: 130; width: min(100%, 560px); height: auto; min-height: 0; margin: 0 auto; border-radius: 0; border-top: 0; border-bottom: 0; } }
 .fp::before { content: ""; position: absolute; z-index: 4; inset: 0 0 auto 0; height: 2px; background: var(--spectrum); opacity: .55; pointer-events: none; }
 .fp-top { flex: none; display: flex; align-items: center; justify-content: space-between; padding: 14px 18px 8px; }
@@ -180,7 +180,7 @@ html:root:not(#calm) .fp .btn.btn-ghost { background: rgba(var(--ink-rgb), .07);
 .fp-briefgrid { align-items: start; } .fp-briefgrid .fp-stat span { white-space: nowrap; font-size: 12px; }
 
 /* light theme: the accent is forest green instead of orange */
-:root:not([data-theme="dark"]) .fp { --fp-coral: #0e665c; --fp-coral-2: #3fb59f; }
+:root:not([data-theme="dark"]) .fp { --fp-coral: #e8590c; --fp-coral-2: #ff9a4d; }
 
 /* ---------- gym doodles on liquid-glass tiles (kit/app/fitness-doodles.css, scripts/make-fitness-doodles.py) ---------- */
 .fp-strip i, .fp-card[data-dd]::after, .fx-dd { display: block; border-radius: 6px; background:
@@ -202,12 +202,12 @@ html:root:not(#calm) .fp .btn.btn-ghost { background: rgba(var(--ink-rgb), .07);
 .fx-shelves { display: grid; gap: 26px; padding-top: 12px; }
 .fx-shelf { position: relative; min-width: 0; }
 .fx-shelfrow { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; padding: 0 8px; }
-.fx-c0 { --a: #ffb04d; --b: #f2553f; } .fx-c1 { --a: #ff7a45; --b: #c2321f; } .fx-c2 { --a: #ffd08a; --b: #ff8a3d; } .fx-c3 { --a: #f2553f; --b: #a8261a; }
-:root:not([data-theme="dark"]) .fx-c0 { --a: #0e665c; --b: #3fb59f; } :root:not([data-theme="dark"]) .fx-c1 { --a: #1b8f7a; --b: #8ad8c3; } :root:not([data-theme="dark"]) .fx-c2 { --a: #0a4f48; --b: #2c9484; } :root:not([data-theme="dark"]) .fx-c3 { --a: #3fb59f; --b: #0e665c; }
+.fx-c0 { --a: #ffb04d; --b: #f2701f; } .fx-c1 { --a: #ff9a4d; --b: #d9480f; } .fx-c2 { --a: #ffd08a; --b: #ff8a3d; } .fx-c3 { --a: #f2553f; --b: #a8261a; }
+:root:not([data-theme="dark"]) .fx-c0 { --a: #ffb04d; --b: #e8590c; } :root:not([data-theme="dark"]) .fx-c1 { --a: #ff9a4d; --b: #c2410c; } :root:not([data-theme="dark"]) .fx-c2 { --a: #ffd08a; --b: #f2701f; } :root:not([data-theme="dark"]) .fx-c3 { --a: #f2701f; --b: #a8330a; }
 .fx-plank { position: relative; height: 22px; margin: -6px 0 0; border-radius: 12px; border: 1px solid rgba(var(--ink-rgb), .2);
   background: linear-gradient(180deg, rgba(var(--ink-rgb), .28) 0 1.5px, rgba(var(--ink-rgb), .1) 1.5px 8px, transparent 8px), rgba(var(--ink-rgb), .06);
   box-shadow: inset 0 1.5px 0 rgba(var(--ink-rgb), .3), 0 20px 24px -16px rgba(0, 0, 0, .6); }
-:root:not([data-theme="dark"]) .fx-plank { background: linear-gradient(180deg, #fff 0 8px, rgba(14, 102, 92, .1) 8px), #fff; border-color: rgba(14, 102, 92, .18); box-shadow: inset 0 1.5px 0 #fff, 0 16px 22px -14px rgba(14, 102, 92, .45); }
+:root:not([data-theme="dark"]) .fx-plank { background: linear-gradient(180deg, #fff 0 8px, rgba(232, 89, 12, .1) 8px), #fff; border-color: rgba(232, 89, 12, .18); box-shadow: inset 0 1.5px 0 #fff, 0 16px 22px -14px rgba(232, 89, 12, .45); }
 .fx-folder { min-width: 0; border-radius: 12px; }
 .fx-fsum { position: relative; display: block; width: 100%; height: 132px; padding: 0; margin: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; border-radius: 12px; -webkit-tap-highlight-color: transparent; }
 .fx-fsum:focus-visible { outline: 3px solid var(--fg); outline-offset: 4px; }
@@ -218,7 +218,7 @@ html:root:not(#calm) .fp .btn.btn-ghost { background: rgba(var(--ink-rgb), .07);
 .fx-ffront { position: absolute; inset: 46px 0 0; z-index: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 6px; padding: 12px 12px 10px 14px; border-radius: 12px; overflow: hidden;
   background: linear-gradient(180deg, rgba(var(--ink-rgb), .16), rgba(var(--ink-rgb), .03)), rgba(var(--surface-rgb), .6); -webkit-backdrop-filter: blur(18px) saturate(170%); backdrop-filter: blur(18px) saturate(170%);
   border: 1px solid rgba(var(--ink-rgb), .28); box-shadow: inset 0 1.5px 0 rgba(255,255,255,.55), 0 10px 24px -14px rgba(0,0,0,.55); transition: transform .35s cubic-bezier(.2, .9, .3, 1.1), box-shadow .35s; }
-:root:not([data-theme="dark"]) .fx-ffront { background: linear-gradient(180deg, rgba(255,255,255,.82), rgba(255,255,255,.6)); border-color: #fff; box-shadow: inset 0 1.5px 0 #fff, 0 12px 26px -16px rgba(14, 102, 92, .5); }
+:root:not([data-theme="dark"]) .fx-ffront { background: linear-gradient(180deg, rgba(255,255,255,.82), rgba(255,255,255,.6)); border-color: #fff; box-shadow: inset 0 1.5px 0 #fff, 0 12px 26px -16px rgba(232, 89, 12, .5); }
 .fx-dd { position: absolute; right: 8px; top: 8px; width: 24px; height: 24px; transform: rotate(6deg); pointer-events: none; }
 .fx-fhead b { position: relative; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 15.5px; line-height: 1.25; letter-spacing: -.01em; color: var(--fg); padding-right: 30px; }
 .fx-fmeta { display: flex; align-items: center; justify-content: space-between; gap: 8px; } .fx-fmeta small { font-size: 12px; color: var(--mute); }
@@ -237,14 +237,14 @@ html:root:not(#calm) .fp .btn.btn-ghost { background: rgba(var(--ink-rgb), .07);
 
 /* workouts on paper sheets inside the open folder */
 .fx-sheets { list-style: none; margin: 4px 0 2px; padding: 0; display: grid; gap: 14px; }
-.fx-sheet { --ink: #1d2a28; --rule: rgba(14, 102, 92, .16); position: relative; display: grid; gap: 6px; padding: 14px 14px 12px 40px; border-radius: 6px 6px 8px 8px; color: var(--ink);
+.fx-sheet { --ink: #1d2a28; --rule: rgba(232, 89, 12, .16); position: relative; display: grid; gap: 6px; padding: 14px 14px 12px 40px; border-radius: 6px 6px 8px 8px; color: var(--ink);
   background: linear-gradient(90deg, transparent 31px, rgba(226, 70, 60, .5) 31px 32px, transparent 32px), repeating-linear-gradient(180deg, transparent 0 25px, var(--rule) 25px 26px), #fdfcf7;
   box-shadow: 0 1px 0 #fff inset, 0 10px 18px -12px rgba(0,0,0,.55), 0 1px 3px rgba(0,0,0,.18); transform: rotate(var(--tilt, 0deg)); }
 .fx-sheet::before { content: ""; position: absolute; left: 11px; top: 14px; bottom: 14px; width: 9px; background: radial-gradient(circle, rgba(0,0,0,.28) 0 3px, transparent 3.5px) 0 0 / 9px 26px repeat-y; opacity: .55; }
 .fx-clip { position: absolute; top: -9px; right: 22px; width: 16px; height: 30px; border: 2.5px solid #9aa3a1; border-radius: 8px 8px 8px 8px; border-bottom-color: transparent; transform: rotate(8deg); box-shadow: 1px 1px 0 rgba(0,0,0,.12); }
 .fx-sh-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding-bottom: 2px; border-bottom: 2px solid var(--fp-coral); } .fx-sh-head b { font-size: 16px; color: var(--ink); } .fx-sh-head small { font: 500 11.5px var(--mono, monospace); color: #5d6b69; white-space: nowrap; }
 .fx-lines { list-style: none; margin: 0; padding: 0; display: grid; } .fx-lines li { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; height: 26px; line-height: 26px; font-size: 14px; color: var(--ink); } .fx-lines li span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.fx-lines em { flex: none; font: 600 13px var(--mono, monospace); font-style: normal; color: var(--fp-coral); } :root[data-theme="dark"] .fx-lines em { color: #d94a26; } .fx-lines .more span { color: #5d6b69; font-style: italic; }
+.fx-lines em { flex: none; font: 600 13px var(--mono, monospace); font-style: normal; color: var(--fp-coral); } :root[data-theme="dark"] .fx-lines em { color: #ff7a2f; } .fx-lines .more span { color: #5d6b69; font-style: italic; }
 .fx-sheet .fp-saved-act { justify-content: flex-end; padding-top: 4px; } .fx-sheet .fp-mini { background: rgba(0,0,0,.06); color: var(--ink); border-color: rgba(0,0,0,.14); } .fx-sheet .fp-mini.fx-go { background: var(--fp-coral); color: #fff; border-color: transparent; }
 .fp-card[data-dd] .fp-split { padding-right: 36px; }
 :root[data-theme="dark"] .fx-ffront { background: linear-gradient(180deg, rgba(255,255,255,.34), rgba(255,255,255,.12)); border-color: rgba(255,255,255,.35); }
@@ -293,12 +293,12 @@ html:root:not(#calm) .fp .btn.btn-ghost { background: rgba(var(--ink-rgb), .07);
    what made it feel stuck: the page behind didn't move, the inner area stopped chaining at its ends. Now the page scrolls,
    the header stays at the top and the bar stays at the bottom. */
 @media (max-width: 1099px) {
-  html.fit-route .app-bar, html.fit-route .tabbar, html.fit-route .qd, html.fit-route .card-fab { display: none !important; }
+  html.fit-route .tabbar, html.fit-route .qd, html.fit-route .card-fab { display: none !important; }
   html.fit-route .lo-crumbs, html.fit-route .sec-screens { display: none !important; }
-  html.fit-route body { padding: 0 0 calc(100px + env(safe-area-inset-bottom, 0px)); }
+  html.fit-route body { padding-bottom: calc(100px + env(safe-area-inset-bottom, 0px)); }
   html.fit-route .lo-shell { padding-top: 0; }
   .fp { position: relative; inset: auto; z-index: auto; height: auto; min-height: 100dvh; overflow: visible; border: 0; border-radius: 0; margin: 0 auto; }
-  .fp-top { position: sticky; top: 0; z-index: 8; background: var(--bg); }
+  .fp-top { position: relative; }
   .fp-main { flex: none; display: block; }
   .fp-body, .fp-main > .fp-body { overflow: visible; flex: none; overscroll-behavior: auto; }
   .fp-tabs { position: fixed; left: 12px; right: 12px; max-width: 536px; margin-inline: auto; z-index: 9; }

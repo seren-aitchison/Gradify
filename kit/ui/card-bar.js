@@ -16,7 +16,7 @@ export const CARD_BARS = {
 };
 // the card's name, icon and colour (the same as kit/cards/registry.js) for the header over every one of its screens
 export const CARD_META = { learn: ["Learn", "book", "#6c5ce7"], wallet: ["Wallet", "star", "#ec4899"], qualifications: ["Qualifications", "badge", "#0ea5e9"], habits: ["Habits", "check", "#10b981"],
-  life_admin: ["Life Admin", "checklist", "#4f6ef7"], wellbeing: ["Wellbeing", "sun", "#a78bfa"], career: ["Career", "briefcase", "#f59e0b"], fitness: ["Fitness", "dumbbell", "#ef4444"] };
+  life_admin: ["Life Admin", "checklist", "#4f6ef7"], wellbeing: ["Wellbeing", "sun", "#a78bfa"], career: ["Career", "briefcase", "#f59e0b"], fitness: ["Fitness", "dumbbell", "#f2701f"] };
 /** The header: back to the cards, the card's tile, its name and the screen's name. */
 export function cardHeadHtml(card, route, icon) {
   const meta = CARD_META[card], screen = CARD_BARS[card]?.[1].find(([r]) => isOn(r, route, new URLSearchParams(location.hash.split("?")[1] || "").get("s") || ""))?.[1] || route.replace(/^./, (c) => c.toUpperCase());
@@ -47,5 +47,16 @@ export function syncCardBar(route, icon) {
   const live = card && (card !== "career" || CAREER_LIVE);
   root.classList.toggle("card-route", Boolean(live));
   if (live) { root.dataset.card = card; root.style.setProperty("--cc", CARD_META[card][2]); ensureDoodles(); } else { delete root.dataset.card; root.style.removeProperty("--cc"); }
-  if (live) { document.body.insertAdjacentHTML("beforeend", cardBarHtml(card, route, icon)); document.body.insertAdjacentHTML("afterbegin", cardHeadHtml(card, route, icon)); }
+  if (live) document.body.insertAdjacentHTML("beforeend", cardBarHtml(card, route, icon));
+  brandFor(live ? card : /^#\/fitness(\/|\?|$)/.test(location.hash) ? "fitness" : null);
+}
+
+/** The standard Gradify header on every card screen: its brand becomes a coloured G and the card's name (back to the cards). */
+const GCOLOUR = (c) => `<svg viewBox="0 0 32 32" aria-hidden="true"><rect x=".75" y=".75" width="30.5" height="30.5" rx="9" fill="#0b0b0b" stroke="rgba(255,255,255,.22)" stroke-width="1.5"/><path d="M22.9 10.9A8.6 8.6 0 1 0 24.6 16H16.4" fill="none" stroke="${c}" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+function brandFor(card) {
+  const b = document.querySelector(".app-bar .brand"); if (!b) return;
+  if (b.dataset.sub) return; // a sub-site keeps its own name
+  if (!b.dataset.home) { b.dataset.home = b.innerHTML; b.dataset.href = b.getAttribute("href") || ""; b.dataset.title = b.getAttribute("title") || ""; }
+  if (card) { b.innerHTML = `${GCOLOUR(CARD_META[card][2])}<span class="brand-card">${CARD_META[card][0]}</span>`; b.setAttribute("href", "#/cards"); b.setAttribute("title", "Back to your cards"); b.classList.add("is-card"); }
+  else if (b.classList.contains("is-card")) { b.innerHTML = b.dataset.home; b.setAttribute("href", b.dataset.href); b.setAttribute("title", b.dataset.title); b.classList.remove("is-card"); }
 }

@@ -2683,6 +2683,7 @@ async function start() {
   // a sub-site's own name and icon in the top bar
   if (SITE) {
     const s = siteOf(SITE), brand = $(".brand");
+    if (brand) brand.dataset.sub = "1";
     if (brand) brand.innerHTML = `<span class="icon" style="--c:#${s.c};--tile:${tile(s.c)};--ink:${ink(s.c)}">${icon(s.i)}</span>${nameHtml(s)}`;
     document.title = SITE;
   }
