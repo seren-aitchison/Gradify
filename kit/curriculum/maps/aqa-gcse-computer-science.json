@@ -5535,9 +5535,9 @@
    ]
   },
   "3.4.4.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u02-01",
      "coverage": "partial",
@@ -5549,6 +5549,16 @@
       "language",
       "programming"
      ]
+    }
+   ],
+   "hash": "ef7349e855acee16",
+   "by": "owner-confirmed 28 Dec 2026 (checked against AQA text)",
+   "on": "2026-12-28",
+   "lessons": [
+    {
+     "id": "u08-07",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -5770,9 +5780,9 @@
    ]
   },
   "3.4.4.n": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u02-01",
      "coverage": "partial",
@@ -5783,6 +5793,16 @@
       "interpreter",
       "programming"
      ]
+    }
+   ],
+   "hash": "9666d9e889944773",
+   "by": "owner-confirmed 28 Dec 2026 (checked against AQA text)",
+   "on": "2026-12-28",
+   "lessons": [
+    {
+     "id": "u08-08",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },

@@ -341,3 +341,7 @@ Nothing in the store changed. These are lesson-writing gaps to pass to the exter
 
 - GCSE R6 stays unmapped: u01-19's objectives don't state it, and the objective-match rule stays strict. The gaps (GCSE P2, R6; A level F1, D6, J5, N3, E2, E9, H4) are listed for the external writer in `docs/spec-review/maths-content-gaps-for-writer.md`. u07-28 stays out until level-checked.
 - A level Law 7162 has no queue to review: every proposed lesson is tagged University, so none is level-matched. It needs lessons written for A level. The level audit now lists level-matched proposals only for GCSE History (coarse, skipped by rule), GCSE Computer Science (the 29 not recorded) and the 14 unrecorded Maths rows.
+
+## Computer Science swaps reviewed (28 Dec 2026)
+
+Of the 5 BETTER_LESSON_EXISTS rows (all section 3.4.4, proposed against the Python interpreter lesson u02-01), 2 are recorded as provisional partial links, owner-confirmed and AI-checked against AQA's text: **3.4.4.e** (high-level language) to u08-07 (GCSE · Foundation) and **3.4.4.n** (interpreter) to u08-08 (GCSE · Application). Both were matched to AQA's statement text by hash. **3.4.4.b, q and s** stay proposals: their text doesn't match by hash (the importer merged lines), so I couldn't read them exactly; either u08-07 or u08-08 is likely and a person should confirm. Nothing else changed.
