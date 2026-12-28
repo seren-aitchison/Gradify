@@ -2847,3 +2847,12 @@ html.card-route:not([data-theme="dark"]) .sup .panel::after, html.card-route:not
 /* the quiet illustration that fills an empty stretch on a card screen (kit/ui/card-screens.js fillCardGap) */
 .cb-gap { display: grid; place-content: center; justify-items: center; gap: 6px; padding: 10px 24px; text-align: center; color: var(--mute); }
 .cb-gap .g-art { height: var(--gh, 150px); width: auto; } .cb-gap p { margin: 0; font-size: 14px; max-width: 28ch; }
+/* small drawings dotted about a card screen (kit/ui/card-screens.js decorateCard) */
+.cb-sp { display: block; pointer-events: none; } .cb-sp .g-art { height: 52px; width: auto; display: block; }
+.cb-l { display: inline-grid; margin-right: 2px; flex: none; } .cb-l .g-art { height: 34px; }
+.cb-r { float: right; margin: 0 0 4px 10px; } .cb-r .g-art { height: 58px; }
+.cb-u { margin: -2px 0 2px; } .cb-u .g-art { height: 44px; }
+.cb-d { margin: 4px 0 -4px auto; width: max-content; } .cb-d .g-art { height: 50px; }
+.fp-card h2:has(.cb-l) { display: flex; align-items: center; gap: 8px; }
+.sup-h .cb-sp svg, .cb-sp svg.g-art { width: auto; max-width: none; max-height: none; margin: 0; vertical-align: baseline; }
+.cb-l .g-art { height: 40px; }

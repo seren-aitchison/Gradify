@@ -25,7 +25,7 @@ const PARENT = { coach: "home", timer: "training", history: "training" }, ROUTES
 const TITLES = { home: "Today", training: "Training", nutrition: "Nutrition", progress: "Progress", coach: "AI Coach", timer: "Timer", history: "History" };
 
 import { glButtonHtml, GMARK } from "../../ui/card-bar.js";
-import { fillCardGap } from "../../ui/card-screens.js";
+import { fillCardGap, decorateCard } from "../../ui/card-screens.js";
 const GLMARK = glButtonHtml().replace(/^<a[^>]*>|<\/a>$/g, "");
 let cleanup = null;
 const drawers = { timer: () => import("./timer.js").then((m) => m.drawTimer), history: () => import("./history.js").then((m) => m.drawHistory), home: () => import("./home.js").then((m) => m.drawHome), training: () => import("./training.js").then((m) => m.drawTraining), nutrition: () => import("./nutrition.js").then((m) => m.drawNutrition), progress: () => import("./progress.js").then((m) => m.drawProgress), coach: () => import("./coach.js").then((m) => m.drawCoach) };
@@ -49,6 +49,7 @@ export async function renderFitnessApp(view, c, tab) {
     const draw = await drawers[tab]();
     host.innerHTML = "";
     cleanup = (await draw(host, ctx, { go: (t) => { location.hash = `#/fitness/${t === "home" ? "" : t}`; }, root })) || null;
+    if (tab !== "progress") decorateCard(host);
     if (tab !== "progress") fillCardGap(host, tab === "home" ? "fitness" : tab, { viewport: false, reserve: 96 });
   } catch (e) { host.innerHTML = `<p class="fp-note">Something went wrong loading Fitness. Reload the page and try again.</p>`; console.error(e); }
 

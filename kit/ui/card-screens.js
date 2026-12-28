@@ -1,4 +1,4 @@
-import { art } from "./art.js";
+import { art, artFor } from "./art.js";
 // Screens inside a card (the card bar's buttons): the same page, showing only the part that screen is about.
 // A route's own renderer calls screenParam() and then keepOnly(); nothing here touches data.
 export const screenParam = () => new URLSearchParams(location.hash.split("?")[1] || "").get("s") || "";
@@ -18,7 +18,7 @@ export function weekGridHtml(rows, done, esc, now = Date.now()) {
 // [illustration, line] per screen, keyed by "route" or "route?s=screen"; anything else gets the default.
 const GAP = {
   habits: ["done", "Small things, ticked at your own pace."], "habits?s=week": ["progress", "Your week fills in as you tick things off."], "habits?s=list": ["modules", "Your list, your rules."],
-  admin: ["plan", "One thing at a time. Done tasks disappear."], "admin?s=cal": ["plan", "Dated tasks gather here."], "admin?s=big": ["path", "Big events become a short, dated list."], "admin?s=household": ["library", "Share a list with the people you live with."],
+  admin: ["plan", "One thing at a time. Done tasks disappear."], "admin?s=cal": ["plan", "Dated tasks gather here."], "admin?s=big": ["path", "Big events become a short, dated list."], "admin?s=household": ["modules", "Share a list with the people you live with."],
   wellbeing: ["brain", "No score. Just a check in."], "wellbeing?s=sounds": ["music", "Made on your device as you listen."], "wellbeing?s=alter": ["tutor", "Be as you are today."],
   wallet: ["progress", "Everything here is worked out from what you've done."], "wallet?s=evidence": ["done", "Every item says how it was proven."], "wallet?s=seasons": ["path", "Focus for a stretch, then rest."], "wallet?s=sharing": ["upload", "Nothing is shared unless you make a link."],
   qualifications: ["book", "Your record, kept in one place."], bring: ["upload", "Bring in a credential and it joins your record."], plan: ["plan", "Plan a little, then begin."], chapter: ["book", "Your year, one page at a time."],
@@ -37,4 +37,26 @@ export function fillCardGap(host, key, { reserve = 110, viewport = true } = {}) 
     const [name, line] = GAP[key] || GAP[key.split("?")[0]] || ["lesson", "Nothing more here for now."];
     host.insertAdjacentHTML("beforeend", `<div class="cb-gap" style="min-height:${Math.floor(gap - 24)}px;--gh:${Math.floor(Math.min(gap - 70, 190))}px">${art(name)}<p>${line}</p></div>`);
   });
+}
+
+// Small drawings dotted about: beside a panel's heading (left), tucked into its first line (right), above it (up) or below
+// it (down), each picked from the words next to it. Calm and decorative; at most six a screen, and none on short panels.
+const DEFAULT_ART = { habits: "done", life_admin: "plan", wellbeing: "brain", wallet: "progress", qualifications: "book", learn: "course", career: "business", fitness: "sport" };
+const SPREAD = { fitness: ["target", "cards", "plan", "progress", "sport"], habits: ["done", "plan", "progress"], wellbeing: ["brain", "music", "tutor"], wallet: ["progress", "path", "upload"] };
+export function decorateCard(host) {
+  if (!host) return;
+  const card = document.documentElement.dataset.card || "fitness", slots = ["l", "r", "u", "d"];
+  let n = 0;
+  const panels = [...host.querySelectorAll(".panel, .fp-card, .sup-card")].filter((e) => !e.parentElement.closest(".panel, .fp-card, .sup-card, .cb-gap") && !e.dataset.cb && !e.matches(".fp-brief, .fp-askbox") && e.offsetHeight > 96 && e.offsetParent !== null);
+  for (const el of panels) {
+    if (n >= (card === "fitness" ? 3 : 6)) break;
+    const head = el.querySelector("h1, h2, h3"), text = `${head?.textContent || ""} ${el.querySelector("p")?.textContent || ""}`;
+    const base = DEFAULT_ART[card] || "lesson", name = artFor(text, (SPREAD[card] || [base])[n % (SPREAD[card] || [base]).length]), svg = art(name), slot = slots[n % 4]; n++;
+    el.dataset.cb = slot;
+    const p = [...el.querySelectorAll("p")].find((x) => x.textContent.trim().length > 30);
+    if (slot === "l" && head) head.insertAdjacentHTML("afterbegin", `<span class="cb-sp cb-l">${svg}</span>`);
+    else if (slot === "r" && p) p.insertAdjacentHTML("afterbegin", `<span class="cb-sp cb-r">${svg}</span>`);
+    else if (slot === "d") el.insertAdjacentHTML("beforeend", `<span class="cb-sp cb-d">${svg}</span>`);
+    else el.insertAdjacentHTML("afterbegin", `<span class="cb-sp cb-u">${svg}</span>`);
+  }
 }

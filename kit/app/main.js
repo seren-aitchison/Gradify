@@ -8,7 +8,7 @@ import { errorState, wireEmpty } from "../ui/states.js";
 import { GROUPS, canonicalSite } from "../core/sites.js";
 import { icon } from "../core/icons.js";
 import { syncCardBar } from "../ui/card-bar.js";
-import { fillCardGap } from "../ui/card-screens.js";
+import { fillCardGap, decorateCard } from "../ui/card-screens.js";
 import { ONB_LEVELS, WEEK, levelFor, onboardingPatch } from "./onboarding.js";
 import { shareLink, cardsFrom, PENDING as PENDING_PACK } from "../data/share-pack.js";
 import { claimIfReferred, myCode, myStats, myProgress, linkFor, REWARDS_ON } from "../data/referrals.js";
@@ -470,6 +470,7 @@ async function route() {
   try {
     if (name !== "welcome" && name !== "start") await loadViews();
     await (routes[name] || renderToday)(arg, more, routeStage);
+    if (document.documentElement.classList.contains("card-route")) decorateCard(view.firstElementChild || view);
     if (document.documentElement.classList.contains("card-route")) fillCardGap(view.firstElementChild || view, name + (new URLSearchParams(location.hash.split("?")[1] || "").get("s") ? "?s=" + new URLSearchParams(location.hash.split("?")[1]).get("s") : ""));
   } catch (e) {
     if (seq !== routeSeq) return; console.error(e);
