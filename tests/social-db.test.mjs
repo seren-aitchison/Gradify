@@ -104,6 +104,18 @@ test("circles: up to 10, one shared total, your own share only, and it dissolves
   assert.equal((await one(as(ANA, `select public.circle_join('${c.code}')`))).reason, "missing");
 });
 
+test("a workout circle counts the workouts its members save, and only the total", async () => {
+  const { d, as, one, save } = await db();
+  await save(ANA, "Ana"); await save(BEN, "Ben");
+  const c = await one(as(ANA, "select public.circle_create('Gym crew', 'workouts', 4, 14)"));
+  assert.equal(c.ok, true);
+  await one(as(BEN, `select public.circle_join('${c.code}')`));
+  await d.sql(`insert into public.activity (user_id, kind, detail, at) values ('${ANA}', 'workout', '{"sets":9}', now()), ('${ANA}', 'workout', '{"sets":6}', now()), ('${BEN}', 'workout', '{"sets":5}', now()), ('${BEN}', 'session', '{"cards":5}', now())`);
+  const v = await one(as(BEN, `select public.circle_view('${c.id}')`));
+  assert.deepEqual([v.total, v.mine, v.goal, v.dissolved_at], [3, 1, "workouts", null], "workouts only: a review session isn't one");
+  assert.ok(v.members.every((m) => m.n === undefined && m.mine === undefined));
+});
+
 test("Proof of Day: posting needs a sharing mode, 16+ and the policy; connections only; 48 hours; Shield hides it and flags it", async () => {
   const { d, as, one, save } = await db();
   await save(ANA, "Ana", "selective", "open", `'{"learn":"connections"}', true, true`); await save(BEN, "Ben"); await save(CAT, "Cat", "private_profile", "open", "'{}', false, false");

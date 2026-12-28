@@ -340,3 +340,7 @@ html.fit-route .fp { padding-top: 6px; }
 .fp-pace span { display: block; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--fp-edge); background: var(--fp-card); font-weight: 600; font-variant-numeric: tabular-nums; }
 .fp-pace input:checked + span { background: var(--fp-coral); border-color: transparent; color: var(--fg); } .fp-pace input:focus-visible + span { outline: 2px solid var(--fp-coral); outline-offset: 2px; }
 html.fp-logging .app-bar, html.fp-logging .fp-tabs { display: none !important; }
+.fp-aifood textarea { width: 100%; min-height: 64px; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--fp-edge); background: var(--fp-card); color: var(--fg); font: inherit; resize: vertical; }
+.fp-aiitems li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; align-items: center; } .fp-aiitems label { display: flex; gap: 8px; align-items: center; min-width: 0; } .fp-aiitems small { grid-column: 1 / -1; color: rgba(var(--ink-rgb), .6); }
+.fp-aikcal { width: 76px; padding: 6px 8px; border-radius: 10px; border: 1px solid var(--fp-edge); background: var(--fp-card); color: var(--fg); font: inherit; text-align: right; }
+.fp-aitotal { margin: 8px 0 0; }

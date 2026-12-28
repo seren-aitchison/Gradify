@@ -237,6 +237,8 @@ export async function renderCircles(view, c, id) {
       <div class="sup-row"><input class="input" name="code" maxlength="12" autocapitalize="characters" autocomplete="off" placeholder="Circle code" aria-label="Circle code" required>${btn("Join", 'type="submit"', true)}</div></form>
   </section>`;
   const root = view.firstElementChild, t = toastLine();
+  { const want = new URLSearchParams(location.hash.split("?")[1] || "").get("goal"); // Fitness links here with ?goal=workouts
+    if (want && GOALS[want]) { const sel = root.querySelector('[name="goal"]'); sel.value = want; root.querySelector("[data-goal-line]").textContent = GOALS[want].line; if (want === "workouts") { root.querySelector('[name="target"]').value = 12; root.querySelector('[name="name"]').placeholder = "Gym crew, this fortnight"; } } }
   root.querySelector('[name="goal"]').addEventListener("change", (e) => { root.querySelector("[data-goal-line]").textContent = GOALS[e.target.value].line; });
   root.addEventListener("submit", async (e) => {
     e.preventDefault(); const f = new FormData(e.target);

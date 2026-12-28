@@ -57,6 +57,9 @@ export async function drawHome(root, ctx, { go }) {
         <p class="fp-sub">${plan.minutes} minutes · ${plan.exercises.length} exercises · ${esc(KIT_NAMES[kit])}</p>
         <ol class="fp-ex">${plan.exercises.slice(0, 5).map((e) => `<li><span>${esc(e.name)}</span><b>${e.sets}×${e.reps}${e.kg ? ` · ${e.kg} kg` : ""}</b></li>`).join("")}</ol>
         <p class="fp-row2"><button type="button" class="btn btn-primary pp-btn" data-startplan>Start workout</button><button type="button" class="btn btn-ghost pp-btn" data-save>Save to a folder</button></p>`}</section>
+      <section class="fp-card fp-together" data-dd="trophy" data-tone="gold"><span class="fp-kicker">Train together</span><h2>A circle for your workouts</h2>
+        <p class="fp-note">Start a circle of 2 to 10 people with one shared bar of workouts. Nobody's own number is shown, and it dissolves when you reach the goal.</p>
+        <p class="fp-row2"><a class="btn btn-primary pp-btn" href="#/circles?goal=workouts">Start a workout circle</a><a class="btn btn-ghost pp-btn" href="#/circles">Join with a code</a></p></section>
       <div class="fp-accs">
         ${acc("saved", "Saved workouts", fs.length ? `${shelfHtml(fs)}<a class="fp-link" href="#/fitness/training" data-saved-link>Manage folders in Training →</a>` : `<p class="fp-note">Keep the sessions you repeat in folders: Push, Pull, Legs, Travel. Save today's workout above, or any finished session from History.</p><a class="fp-link" href="#/fitness/training" data-saved-link>Open Saved workouts →</a>`, { meta: saved ? String(saved) : "", open: Boolean(saved) })}
         ${acc("food", "Calories and protein", T ? `<div class="fp-nsum"><div class="fp-nbig"><b>${Math.max(0, left.kcal)}</b><span>kcal left of ${T.kcal}</span></div>${bar(T.kcal ? Math.min(1, eaten.kcal / T.kcal) : 0, eaten.kcal > T.kcal ? "over" : "")}

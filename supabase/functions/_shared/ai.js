@@ -17,8 +17,9 @@ export const FEATURE_OF = {
   connect: "tutor", examiner: "tutor", director: "tutor", coach: "tutor", degree: "tutor", chemistry: "tutor", interview: "tutor",
   explain: "explain", card: "explain",
   pack: "pack", questions: "quiz",
+  food: "food",
 };
-const LABEL = { tutor: ["AI tutor conversation", "AI tutor conversations"], explain: ["explanation", "explanations"], pack: ["study pack", "study packs"], quiz: ["AI-written quiz", "AI-written quizzes"] };
+const LABEL = { tutor: ["AI tutor conversation", "AI tutor conversations"], explain: ["explanation", "explanations"], pack: ["study pack", "study packs"], quiz: ["AI-written quiz", "AI-written quizzes"], food: ["food estimate", "food estimates"] };
 /** Multi-turn tutor modes: turns of one conversation share a single use. */
 export const CONVERSATION_MODES = ["roleplay", "socratic", "examiner", "chemistry", "interview"];
 

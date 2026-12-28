@@ -38,6 +38,7 @@ export const AI_ALLOWANCES = [
   { feature: "explain", label: "Explanations", one: "explanation", many: "explanations", free: 5, pro: 25 },
   { feature: "pack", label: "Study packs from your notes", one: "study pack from your notes", many: "study packs from your notes", free: 1, pro: 5 },
   { feature: "quiz", label: "AI-written quizzes", one: "AI-written quiz", many: "AI-written quizzes", free: 2, pro: 8 },
+  { feature: "food", label: "Meals logged from a sentence", one: "meal logged from a sentence", many: "meals logged from a sentence", free: 3, pro: 90 },
 ];
 /** "1 study pack from your notes", "20 study packs from your notes" */
 export const uses = (a, n) => `${n} ${n === 1 ? a.one : a.many}`;

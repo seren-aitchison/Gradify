@@ -35,7 +35,7 @@
 
 export const MODEL = "claude-opus-5-5";
 // requests per learner per rolling 24 hours, by mode
-export const DAILY = { mark: 20, roleplay: 150, debrief: 10, explain: 40, diagnose: 40, socratic: 120, challenge: 15, connect: 20, examiner: 100, director: 6, coach: 30, degree: 30, chemistry: 80, interview: 40 };
+export const DAILY = { mark: 20, roleplay: 150, debrief: 10, explain: 40, diagnose: 40, socratic: 120, challenge: 15, connect: 20, examiner: 100, director: 6, coach: 30, degree: 30, chemistry: 80, interview: 40, food: 60 };
 // modes whose reply is rubric feedback (returned as { feedback }); the rest return their fields directly
 export const FEEDBACK_MODES = ["mark", "debrief"];
 const CAP = { lab: 2000, answer: 8000, lesson: 30000, question: 1000, turn: 1500, turns: 40, field: 4000, candidates: 400, title: 200 };
@@ -139,6 +139,7 @@ export function buildRequest(body) {
   if (mode === "chemistry") return chemistryRequest(body);
   if (mode === "degree") return degreeRequest(body, rules);
   if (mode === "interview") return interviewRequest(body);
+  if (mode === "food") return foodRequest(body);
 
   if (mode === "mark") {
     checkTask(body.task);
@@ -355,6 +356,41 @@ function interviewRequest(body) {
   return { mode: "interview", system, messages: [{ role: "user", content: user }], schema: INTERVIEW_FEEDBACK_SCHEMA, effort: "medium", maxTokens: 1000 };
 }
 
+// ---------- food: Gradify AI turns a sentence into a meal's calories and macros (Fitness > Food) ----------
+// What leaves the device is the sentence the learner typed, and nothing else. The answer is an ESTIMATE: every item says
+// whether its portion was guessed, the learner edits or removes anything before it's added, and cleanFood() below
+// bounds every number and makes calories agree with the macros, so a wild reply can't reach the log.
+export const FOOD_SCHEMA = {
+  type: "object", additionalProperties: false, required: ["meal", "items", "note"],
+  properties: {
+    meal: { type: "string" },
+    items: { type: "array", items: { type: "object", additionalProperties: false, required: ["name", "grams", "kcal", "p", "c", "f", "guess"], properties: { name: { type: "string" }, grams: { type: "number" }, kcal: { type: "number" }, p: { type: "number" }, c: { type: "number" }, f: { type: "number" }, guess: { type: "boolean" } } } },
+    note: { type: "string" },
+  },
+};
+function foodRequest(body) {
+  const text = cut(body.text, 600).replace(/[<>]/g, "").trim();
+  if (text.length < 3) throw bad("Say what you ate first.");
+  const system = `You estimate the calories and macronutrients of a meal a learner describes in a sentence, for their own food log in Gradify's Fitness card. List each food as its own item with a typical portion in grams: use the amount they said, and where they gave none use an ordinary adult portion and set "guess" to true. "kcal", "p" (protein), "c" (carbohydrate) and "f" (fat) are for that portion, using typical values for the food as usually prepared; if cooking or a sauce was not mentioned, assume plain cooking with a little oil at most. "meal" is breakfast, lunch, dinner or snack if they said or it's obvious, otherwise "snack". "note" is at most one short sentence on what you were unsure about, such as the portion or how it was cooked. Give estimates, never certainty. Do not give diet, weight-loss or health advice, do not comment on whether the food is good or bad, and never mention calories as something to avoid. If the text isn't about food, return no items and say so in "note". Up to 12 items.`;
+  return { mode: "food", system, messages: [{ role: "user", content: `WHAT THE LEARNER ATE:\n${text}` }], schema: FOOD_SCHEMA, effort: "low", maxTokens: 900 };
+}
+const num = (v, max) => { const n = Number(v); return Number.isFinite(n) && n >= 0 ? Math.min(max, Math.round(n * 10) / 10) : null; };
+/** The reply, made safe: at most 12 items, every number a bounded non-negative figure, calories within a third of what the
+ *  macros add up to (else they're replaced by that sum and the item is marked as a guess). Items that can't be read are dropped. */
+export function cleanFood(data) {
+  const items = [];
+  for (const x of (Array.isArray(data?.items) ? data.items : []).slice(0, 12)) {
+    const name = String(x?.name ?? "").replace(/[<>]/g, "").trim().slice(0, 60), grams = num(x?.grams, 3000), p = num(x?.p, 300), c = num(x?.c, 600), f = num(x?.f, 300);
+    let kcal = num(x?.kcal, 3000), guess = Boolean(x?.guess);
+    if (!name || kcal == null || p == null || c == null || f == null) continue;
+    const sum = 4 * p + 4 * c + 9 * f;
+    if (Math.abs(kcal - sum) > Math.max(30, sum / 3)) { kcal = Math.round(sum); guess = true; }
+    items.push({ name, grams: grams ?? 0, kcal: Math.round(kcal), p: Math.round(p), c: Math.round(c), f: Math.round(f), guess });
+  }
+  const meal = ["breakfast", "lunch", "dinner", "snack"].includes(String(data?.meal).toLowerCase()) ? String(data.meal).toLowerCase() : "snack";
+  return { meal, items, note: String(data?.note ?? "").slice(0, 240) };
+}
+
 export const DEGREE_SCHEMA = {
   type: "object", additionalProperties: false, required: ["answer", "facts", "estimates", "action"],
   properties: {
@@ -418,6 +454,7 @@ export function checkReply(mode, data, body) {
     const ok = new Set((Array.isArray(body.degree?.actions) ? body.degree.actions : []).map((a) => cut(a?.id, 40)));
     return { ...out, action: ok.has(data.action?.id) ? { id: data.action.id, why: String(data.action.why || "").slice(0, 300) } : null };
   }
+  if (mode === "food") return cleanFood(data);
   if (mode === "interview") {
     const ev = evidenceOf(body), ids = new Set(ev.map((e) => e.id));
     const allowed = numbersIn(`${evidenceText(ev)} ${cut(body.question, 400)} ${cut(body.answer, CAP.answer)} ${cut(body.role, 80)}`);

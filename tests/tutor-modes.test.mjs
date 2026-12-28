@@ -18,7 +18,7 @@ test("every mode has a daily limit, and the usage table accepts every mode", asy
   const allowed = sql.match(/add constraint tutor_usage_mode_check\s+check \(mode in \(([^)]*)\)\)/)?.[1] || "";
   const feature = sql.match(/when mode in \(([^)]*)\) then 'tutor'/)?.[1] || "";
   for (const m of Object.keys(DAILY)) assert.match(allowed, new RegExp(`'${m}'`), `${m} missing from ${latest}'s allowed modes`);
-  for (const m of Object.keys(DAILY).filter((x) => !["explain"].includes(x))) assert.match(feature, new RegExp(`'${m}'`), `${m} isn't counted as tutor use in ${latest}`);
+  for (const m of Object.keys(DAILY).filter((x) => !["explain", "food"].includes(x))) assert.match(feature, new RegExp(`'${m}'`), `${m} isn't counted as tutor use in ${latest}`);
 });
 
 test("lesson modes carry the notes and the subject's safety rules", () => {

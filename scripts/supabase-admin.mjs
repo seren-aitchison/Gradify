@@ -140,15 +140,18 @@ const ROW_EVALUATED = /\b(default|check|generated always as)\b[^,]*\bpublic\.\w+
 export const CONFIG_TABLES = ["ai_limits", "ai_plan_caps", "ai_settings", "ai_prices", "ai_feature_models"];
 const LITERAL = String.raw`(?:'[^']*'|-?\d+(?:\.\d+)?|true|false)`;
 const CONFIG_UPDATE = new RegExp(String.raw`^update public\.(${CONFIG_TABLES.join("|")}) set \w+ = ${LITERAL}(?:, \w+ = ${LITERAL})* where \w+ = ${LITERAL}(?: and \w+ = ${LITERAL})*$`, "i");
+// New keyed rows may also be added to those tables (a new allowance or model for a new feature), as plain literals:
+// inserting a row can't change or remove an existing one, and these tables hold no learner data.
+const INSERT_CONFIG = new RegExp(String.raw`^insert into public\.(${CONFIG_TABLES.join("|")}) \(\w+(?:, \w+)*\) values \(${LITERAL}(?:, ${LITERAL})*\)(?:, \(${LITERAL}(?:, ${LITERAL})*\))*$`, "i");
 /** The owner settings tables a migration updates (their changed values are intended). */
-export const configUpdates = (sql) => [...new Set(statements(sql).map((st) => st.match(CONFIG_UPDATE)?.[1]?.toLowerCase()).filter(Boolean))];
+export const configUpdates = (sql) => [...new Set(statements(sql).map((st) => (st.match(CONFIG_UPDATE) || st.match(INSERT_CONFIG))?.[1]?.toLowerCase()).filter(Boolean))];
 export function destructive(sql) {
   const found = [], stmts = statements(sql);
   // seed rows may go only into tables this same migration creates (which have no existing rows to change)
   const created = new Set(stmts.map((s) => s.match(/^create table (?:if not exists )?public\.(\w+) \(/i)?.[1]?.toLowerCase()).filter(Boolean));
   for (const st of stmts) {
     const lower = st.toLowerCase();
-    if (CONFIG_UPDATE.test(st)) continue;
+    if (CONFIG_UPDATE.test(st) || INSERT_CONFIG.test(st)) continue;
     const ins = st.match(/^insert into public\.(\w+) \(/i);
     if (ins) { if (!created.has(ins[1].toLowerCase())) found.push(`insert into an existing table: ${st.slice(0, 100)}`); continue; }
     if (/^alter table public\.\w+ /i.test(st) && !/ enable row level security$/i.test(st)) {

@@ -32,6 +32,7 @@ export const PROP_HOURS = 48;
 export const GOALS = {
   study_days: { label: "Study days", unit: (n) => `${n} study day${n === 1 ? "" : "s"}`, line: "Each day someone studies counts once for them." },
   sessions: { label: "Review sessions", unit: (n) => `${n} session${n === 1 ? "" : "s"}`, line: "Every finished review session (not practice) counts." },
+  workouts: { label: "Workouts", unit: (n) => `${n} workout${n === 1 ? "" : "s"}`, line: "Every workout someone saves in Fitness counts. Only the total is shown." },
   packs: { label: "Study packs", unit: (n) => `${n} pack${n === 1 ? "" : "s"}`, line: "Every study pack made from notes counts." },
 };
 export const CIRCLE_SIZE = { min: 2, max: 10 };
