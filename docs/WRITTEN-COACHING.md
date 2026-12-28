@@ -14,4 +14,5 @@ Point-by-point coaching on a typed exam-style answer, against Gradify's own mark
 3. Set `WRITTEN_COACH_LIVE = true` in `kit/ai/written-flag.js` and deploy the site.
 4. Try real answers first: this has not been run against a live model.
 
-Not built yet: timed paper walkthroughs.
+## Timed papers
+`#/paper/<unit>` in a course: up to 20 marks of the unit's exam-style questions, timed at 1.2 minutes a mark. Mark schemes are hidden until the learner finishes or time runs out; then each question is self-marked, with coaching available. It shares the `WRITTEN_COACH_LIVE` switch. The Ultra check is in the browser only (the questions are already in the lessons); the coaching inside it is enforced by the server.

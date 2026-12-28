@@ -34,7 +34,7 @@ import { trackView, track } from "../core/analytics.js";
 import { SITES } from "../core/site.js";
 import { applyHarmony } from "../core/harmony.js";
 import { callFunction } from "../data/functions.js";
-import { AI_LIVE } from "../data/billing.js";
+import { AI_LIVE, includes } from "../data/billing.js";
 import { mergeProgress, cloudCopy, mergeAttempts, queueAttempt, outboxAttempts, confirmAttempts, carrySolved } from "./progress.js";
 import { access, plusPanelHtml, promptPlus } from "../data/plan.js";
 import { gate, lockedHtml } from "../data/limits.js";
@@ -45,6 +45,7 @@ import { gradeTyped, VERDICT_TEXT } from "../learning/typed.js";
 import { tutorEvent } from "../intel/experiments.js";
 import { feedbackHtml, coachingHtml, paras } from "../assess/tutor-view.js";
 import { WRITTEN_COACH_LIVE } from "../ai/written-flag.js";
+import { buildPaper, clock as paperClock } from "./paper.js";
 import { mountAssistant } from "./assistant.js";
 import { readLab, labState, labTry as nextLabTry, labLeave } from "./lab-state.js";
 import { SUPABASE_URL } from "../../gradify.config.js";
@@ -2237,6 +2238,7 @@ export function mountCourse(root, cfg) {
       if (ex.length) {
         main.querySelector("#co-check").insertAdjacentHTML("afterend", `<section class="co-check co-exam" id="co-exam" aria-label="Exam practice"><header><h3 class="co-part">${ic("notes")} Exam practice</h3></header><p class="co-examintro">Answer as you would in the exam, then open the mark scheme and tick the points you made. ${ex.length} question${ex.length > 1 ? "s" : ""}, ${ex.reduce((a, q) => a + Number(q.querySelector(".aq-marks")?.textContent.match(/\d+/)?.[0] || 0), 0)} marks.</p></section>`);
         main.querySelector("#co-exam").append(...ex);
+        if (WRITTEN_COACH_LIVE) main.querySelector("#co-exam").insertAdjacentHTML("beforeend", `<p><a class="btn btn-ghost lg btn-sm" href="#/paper/${esc(l.unit.id)}">${ic("clock")} Timed paper for this ${esc(U.toLowerCase())} · Ultra</a></p>`);
         wireExam(main.querySelector("#co-exam"), l);
       }
     }
@@ -2456,6 +2458,46 @@ export function mountCourse(root, cfg) {
     requestAnimationFrame(() => requestAnimationFrame(() => { const b = d.querySelector(".cx-donelv .co-bar i"); if (b) b.style.width = `${Math.min(1, to) * 100}%`; }));
   }
 // ---------- the AI tutor (kit/assess/tutor.js → supabase/functions/course-tutor) and written practice ----------
+  // Ultra: a timed paper from one unit's exam-style questions (kit/course/paper.js). No mark scheme until time is up or
+  // the learner finishes; then they mark it themselves, question by question, with coaching on each.
+  async function viewPaper(uid) {
+    const u = units.find((x) => x.id === uid);
+    if (!u || !WRITTEN_COACH_LIVE) return go("learn");
+    const [notes, a] = await Promise.all([unitNotes(u), access(store)]);
+    const paper = buildPaper(u.lessons.flatMap((x) => notes[x.id]?.items || []));
+    const head = `<header><h1>Timed paper: ${esc(u.title)}</h1><p><a href="#/learn/${esc(u.id)}">Back to the ${esc(U.toLowerCase())}</a></p></header>`;
+    if (a.enforced && !includes(a.plan, "pro")) { main.innerHTML = `<section class="co-paper">${head}<p>Timed papers are part of Gradify Ultra. <a href="${cfg.app || "app.html"}#/account">Sign in or see your plan</a>.</p></section>`; return; }
+    if (!paper.items.length) { main.innerHTML = `<section class="co-paper">${head}<p>This ${esc(U.toLowerCase())} has no exam-style questions yet.</p></section>`; return; }
+    main.innerHTML = `<section class="co-paper">${head}
+      <p>${paper.items.length} questions, ${paper.marks} marks, ${paper.minutes} minutes. Written by Gradify, not an exam board's paper. Leaving this page ends the paper.</p>
+      <button type="button" class="btn btn-light lg" data-paper-start>Start the paper</button></section>`;
+    main.querySelector("[data-paper-start]").addEventListener("click", () => sitPaper(u, paper, head));
+  }
+  function sitPaper(u, paper, head) {
+    main.innerHTML = `<section class="co-paper sitting">${head}
+      <div class="co-paperbar"><span role="timer" aria-label="Time left" data-paper-clock></span><button type="button" class="btn btn-light lg btn-sm" data-paper-finish>Finish</button></div>
+      <p class="co-paperdone" role="status" hidden></p>
+      ${paper.items.map((it, i) => `<div class="co-paperq"><h2>Question ${i + 1}</h2>${qHtml(it, { confidence: false })}</div>`).join("")}</section>`;
+    const sec = main.querySelector(".co-paper"), time = sec.querySelector("[data-paper-clock]"), ends = Date.now() + paper.minutes * 60_000;
+    wirePractice(sec, "exam", u.id);
+    wireExam(sec, { title: u.title });
+    let tick = 0;
+    const finish = () => {
+      clearInterval(tick);
+      if (!sec.classList.contains("sitting")) return;
+      sec.classList.remove("sitting");
+      sec.querySelector(".co-paperbar").hidden = true;
+      sec.querySelectorAll(".aq-text").forEach((t) => { t.readOnly = true; });
+      sec.querySelectorAll(".aq-submit").forEach((b) => { b.disabled = false; b.click(); });
+      const done = sec.querySelector(".co-paperdone");
+      done.textContent = "Time to mark it: tick the points each answer makes, then record your mark."; done.hidden = false;
+      done.scrollIntoView({ block: "center" });
+    };
+    const paint = () => { const left = Math.ceil((ends - Date.now()) / 1000); time.textContent = `${paperClock(left)} left`; if (left <= 0) finish(); };
+    sec.querySelector("[data-paper-finish]").addEventListener("click", finish);
+    tick = setInterval(paint, 500); routeStop = () => clearInterval(tick);
+    paint(); scrollTo(0, 0);
+  }
   // Ultra: point-by-point coaching on a written answer (the tutor's "written" mode). The server refuses anyone without
   // Ultra and says so. It coaches only: the learner still ticks their own points and records their own mark.
   function wireCoaching(sec, l) {
@@ -3577,6 +3619,8 @@ export function mountCourse(root, cfg) {
     // open when the learner leaves is recorded first, against the place they're leaving and in that sitting
     const moved = location.hash !== routedHash;
     if (moved) { endTries(); routedHash = location.hash; labLeave(labTries); }
+    // a redraw of the same place (an account sync) must not wipe a timed paper being sat
+    if (!moved && main.querySelector(".co-paper.sitting")) return;
     unmountIx();
     lt.stop();
     lessonRail = null; readStop?.(); routeStop?.(); routeStop = null;
@@ -3589,7 +3633,7 @@ export function mountCourse(root, cfg) {
     const home = cfg.overview && !started ? "overview" : "home";
     // a query after the route (#/lesson/x/co-check?q=…) names one thing on the page; it isn't part of the route
     const [v0, arg, sec, how] = location.hash.replace(/^#\/?/, "").split("?")[0].split("/"), v = v0 || home;
-    const view = VIEWS.some(([id]) => id === v) || ["lesson", "step", "quiz", "exam", "target"].includes(v) ? v : home;
+    const view = VIEWS.some(([id]) => id === v) || ["lesson", "step", "quiz", "exam", "target", "paper"].includes(v) ? v : home;
     const tab = TAB_OF[view] || view;
     // the front page draws without them; any other view waits for them (a moment, the first time only)
     if (view !== "home" && view !== "overview") await lazyModules();
@@ -3601,7 +3645,7 @@ export function mountCourse(root, cfg) {
     const inMore = MORE.some(([id]) => id === view) && !PRIMARY.some(([id]) => id === tab);
     moreBtn.classList.toggle("on", inMore); moreMenu.querySelectorAll("a").forEach((a) => a.toggleAttribute("aria-current", a.dataset.v === view));
     showTab(); closeMore(); drawer(false);
-    const wide = ["home", "qual", "me", "spec", "features", "leaderboard", "bests", "tracks", "paths", "exams", "exam", "practice", "overview", "target", cfg.workspace?.route].includes(view);
+    const wide = ["home", "qual", "me", "spec", "features", "leaderboard", "bests", "tracks", "paths", "exams", "exam", "practice", "overview", "target", "paper", cfg.workspace?.route].includes(view);
     side.hidden = wide; root.querySelector(".co-body").classList.toggle("wide", wide);
     // the course outline stays beside a lesson or a quiz (a drawer on smaller screens)
     root.dataset.view = view;
@@ -3623,6 +3667,7 @@ export function mountCourse(root, cfg) {
     // Google Analytics, with consent (kit/core/consent.js): a lesson or quiz opened, not a redraw of the same place
     if (moved && (view === "lesson" || view === "quiz" || view === "exam")) globalThis.gradifyConsent?.event(view === "lesson" ? "lesson_start" : `${view}_start`);
     if (view === "learn") { if (arg) openUnit(arg); viewLearn(arg); }
+    else if (view === "paper") await viewPaper(arg);
     else if (view === "step") await viewStep(arg, Number(sec) || 0);
     else if (view === "lesson") {
       await viewLesson(arg);
