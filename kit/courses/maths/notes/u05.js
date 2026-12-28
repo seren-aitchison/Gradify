@@ -33,6 +33,7 @@ M2#maths-u05-01-q2@2: Which result depends on the parallel postulate? | The angl
 
 ## Plane Geometry
 S: Plane geometry studies two-dimensional figures (points, lines, angles, polygons and circles) and their measurements. It's the geometry of GCSE, drawing, design and architecture.
+LV: GCSE · Foundation and Higher
 O: Identify and describe 2D shapes and their properties
 O: Use properties of shapes to find missing lengths and angles
 T: Plane | A flat surface extending infinitely in two dimensions
@@ -65,6 +66,7 @@ M2#maths-u05-02-q2@2: Which shape always has exactly one pair of parallel sides?
 
 ## Points, Lines and Planes
 S: Points, lines and planes are the basic undefined objects of geometry. Everything else (angles, shapes, solids) is built from them, and their relationships (intersecting, parallel, skew) structure 2D and 3D space.
+LV: GCSE · Foundation and Higher
 O: Describe how points, lines and planes relate in two and three dimensions
 O: Distinguish intersecting, parallel and skew lines
 T: Collinear | Points that lie on the same straight line
@@ -96,6 +98,7 @@ M2#maths-u05-03-q2@2: Two distinct planes that aren't parallel meet in: | A line
 
 ## Angles
 S: An angle measures the amount of turn between two lines meeting at a point. Angle facts (on a line, around a point, vertically opposite) are the foundation of every geometric argument.
+LV: GCSE · Foundation and Higher
 O: Classify angles and apply basic angle facts
 O: Calculate missing angles with reasons
 T: Vertically opposite angles | The equal angles opposite each other where two lines cross
@@ -131,6 +134,7 @@ M2#maths-u05-04-q3@2: Angle ABC is formed by points A, B and C. Where is the ver
 
 ## Parallel and Perpendicular Lines
 S: Parallel lines never meet; perpendicular lines meet at right angles. A line crossing two parallel lines creates equal alternate and corresponding angles, a key tool in geometric proof.
+LV: GCSE · Foundation and Higher
 O: Use alternate, corresponding and co-interior angles
 O: Identify parallel and perpendicular lines, including from gradients
 T: Transversal | A line crossing two or more other lines
@@ -162,6 +166,7 @@ M2#maths-u05-05-q2@2: Corresponding angles on parallel lines are 4x − 20 and 2
 
 ## Triangles
 S: Triangles are the simplest polygons and the building blocks of all others. Their angle facts, types and the exterior angle theorem appear in almost every geometry problem.
+LV: GCSE · Foundation and Higher
 O: Classify triangles and use their angle properties
 O: Apply the exterior angle theorem
 T: Exterior angle | The angle between one side of a triangle and the extension of an adjacent side
@@ -195,6 +200,7 @@ M2#maths-u05-06-q3@2: An isosceles triangle has one angle of 100°. What are the
 
 ## Congruence and Similarity
 S: Congruent shapes are identical in size and shape; similar shapes have the same shape but may differ in size. Similarity is the geometry of scale drawings, maps and enlargements, and links lengths, areas and volumes.
+LV: GCSE · Foundation and Higher
 O: Prove triangles congruent using SSS, SAS, ASA and RHS
 O: Use scale factors for lengths, areas and volumes of similar shapes
 T: Congruent | Identical in shape and size: corresponding sides and angles are equal
@@ -226,6 +232,7 @@ M3#maths-u05-07-q3@2: Two similar cones have volumes 54 cm³ and 16 cm³. The la
 
 ## Quadrilaterals
 S: Quadrilaterals are four-sided polygons: squares, rectangles, parallelograms, rhombuses, trapeziums and kites. Each is defined by its sides, angles, diagonals and symmetry, and they form a family tree of special cases.
+LV: GCSE · Foundation and Higher
 O: Describe the properties of the special quadrilaterals
 O: Use quadrilateral properties to solve problems
 T: Parallelogram | A quadrilateral with both pairs of opposite sides parallel
@@ -260,6 +267,7 @@ M2#maths-u05-08-q3@2: Which statement about the quadrilateral family is true? | 
 
 ## Polygons
 S: A polygon is a closed shape with straight sides. The angle sums of polygons follow from splitting them into triangles, and regular polygons have elegant formulas for their interior and exterior angles.
+LV: GCSE · Foundation and Higher
 O: Calculate interior and exterior angle sums of polygons
 O: Find the angles and number of sides of regular polygons
 T: Regular polygon | A polygon with all sides equal and all angles equal
@@ -294,6 +302,7 @@ M3#maths-u05-09-q3@2: Can a regular polygon have interior angles of 145°? | No:
 
 ## Pythagorean Theorem
 S: Pythagoras' theorem says that in a right-angled triangle, the square on the hypotenuse equals the sum of the squares on the other two sides. It's one of the most used results in mathematics, from building to navigation to distances in coordinates.
+LV: GCSE · Foundation and Higher
 O: Use Pythagoras' theorem to find missing sides in 2D and 3D
 O: Use the converse to test for right angles
 T: Hypotenuse | The longest side of a right-angled triangle, opposite the right angle
@@ -329,6 +338,7 @@ NUM1#maths-u05-10-q4@1: A right-angled triangle has hypotenuse 13 and one side 5
 
 ## Circles
 S: A circle is the set of points at a fixed distance from a centre. Its circumference and area involve π, the ratio of circumference to diameter, one of mathematics' most famous constants.
+LV: GCSE · Foundation and Higher
 O: Name the parts of a circle
 O: Calculate circumferences and areas of circles
 T: Radius | The distance from the centre to the circle; the diameter is twice the radius
@@ -362,6 +372,7 @@ M2#maths-u05-11-q3@2: What is the region between a chord and its arc called? | A
 
 ## Chords and Tangents
 S: Chords and tangents connect lines and circles. A tangent meets a circle at exactly one point, and the radius there is perpendicular to it; the perpendicular from the centre to a chord bisects it.
+LV: GCSE · Foundation and Higher
 O: Use properties of chords and tangents to find lengths and angles
 O: Find equations of tangents to circles in coordinate geometry
 T: Tangent | A straight line that touches a circle at exactly one point
@@ -396,6 +407,7 @@ M2#maths-u05-12-q3@2: The centre of a circle is (2, 1) and P(5, 5) is on it. Wha
 
 ## Circle Theorems
 S: The circle theorems describe the angles formed by chords, tangents and radii in a circle. They're elegant, provable from basic facts, and a staple of GCSE Higher geometry.
+LV: GCSE · Foundation and Higher
 O: State and apply the circle theorems with correct reasons
 O: Prove a circle theorem using isosceles triangles
 T: Cyclic quadrilateral | A quadrilateral whose four vertices lie on a circle
@@ -431,6 +443,7 @@ M3#maths-u05-13-q3@2: The angle between a tangent and chord AB at A is 52°. Wha
 
 ## Constructions
 S: Geometric constructions use only a straight edge and compasses to draw accurate figures: perpendicular bisectors, angle bisectors, perpendiculars and triangles. They show how geometry follows from the properties of circles.
+LV: GCSE · Foundation and Higher
 O: Construct perpendicular bisectors, angle bisectors and perpendiculars
 O: Construct triangles from given information
 T: Perpendicular bisector | The line at right angles to a segment through its midpoint: every point on it is equidistant from the segment's ends
@@ -461,6 +474,7 @@ M2#maths-u05-14-q2@2: Which angle can't be constructed with compasses and a stra
 
 ## Loci
 S: A locus is the set of all points satisfying a rule, such as "always 3 m from a tree". Loci combine with constructions to solve practical problems about regions and boundaries.
+LV: GCSE · Foundation and Higher
 O: Draw loci for standard rules
 O: Combine loci to identify regions satisfying several conditions
 T: Locus | The set of points that satisfy a given condition (plural: loci)
@@ -493,6 +507,7 @@ M2#maths-u05-15-q2@2: Points equidistant from (0, 0) and (6, 0) lie on which lin
 
 ## Bearings
 S: A bearing gives a direction as a three-figure angle measured clockwise from north. Bearings are used in navigation, orienteering, aviation and surveying, and combine with trigonometry to find distances.
+LV: GCSE · Foundation and Higher
 O: Measure and calculate bearings
 O: Find back bearings and solve bearing problems with trigonometry
 T: Bearing | An angle measured clockwise from north, written with three figures, such as 045°
@@ -525,6 +540,7 @@ M2#maths-u05-16-q3@2: A walker goes 5 km north and 5 km east. What is her bearin
 
 ## Perimeter
 S: The perimeter is the total distance around the outside of a shape. It's what you'd need for fencing, edging or a frame, and calculating it carefully means accounting for every edge, including curved ones.
+LV: GCSE · Foundation and Higher
 O: Calculate perimeters of polygons and compound shapes
 O: Calculate perimeters involving arcs and circles
 T: Perimeter | The total length of the boundary of a 2D shape
@@ -556,6 +572,7 @@ M2#maths-u05-17-q3@2: Which rectangle with perimeter 24 cm has the largest area?
 
 ## Area
 S: Area measures the amount of surface a 2D shape covers, in square units. Formulas for rectangles, triangles, parallelograms, trapeziums and circles combine to find the area of almost any shape.
+LV: GCSE · Foundation and Higher
 O: Use area formulas for standard shapes
 O: Find areas of compound shapes and convert area units
 T: Area | The size of a 2D surface, measured in square units such as cm^{2} or m^{2}
@@ -589,6 +606,7 @@ M2#maths-u05-18-q3@2: How many mm² are in 1 m²? | 1,000,000 | 1,000 | 10,000 |
 
 ## Arc Length
 S: An arc is part of a circle's circumference. Its length is a fraction of the whole circumference, set by the angle at the centre, and in radians the formula is especially simple.
+LV: GCSE and A level · Application
 O: Calculate arc lengths and sector perimeters in degrees and radians
 O: Find angles or radii from given arc lengths
 T: Arc | A part of the circumference of a circle
@@ -624,6 +642,7 @@ M2#maths-u05-19-q3@2: What is the area of a sector with r = 4 cm and θ = 0.75 r
 
 ## Solid Geometry
 S: Solid geometry studies three-dimensional shapes: prisms, pyramids, cylinders, cones and spheres. Visualising them through nets, plans and elevations, and measuring them, is essential in design, engineering and science.
+LV: GCSE · Foundation and Higher
 O: Name and describe common 3D solids
 O: Use nets, plans and elevations to represent solids
 T: Prism | A solid with the same cross-section along its length
@@ -687,6 +706,7 @@ M2#maths-u05-21-q3@2: Which Platonic solid has pentagonal faces? | Dodecahedron 
 
 ## Surface Area
 S: The surface area of a solid is the total area of all its faces or curved surfaces. It matters for packaging, painting, heat loss and biology, where the surface-area-to-volume ratio is crucial.
+LV: GCSE · Foundation and Higher
 O: Calculate surface areas of prisms, pyramids, cylinders, cones and spheres
 O: Use nets to find surface areas
 T: Surface area | The total area of the outer surface of a 3D shape
@@ -720,6 +740,7 @@ M2#maths-u05-22-q3@2: What is the curved surface area of a hemisphere of radius 
 
 ## Volume
 S: Volume measures the space a 3D object occupies, in cubic units. Formulas for prisms, pyramids, cones and spheres let us compute capacities, masses (with density) and costs.
+LV: GCSE · Foundation and Higher
 O: Calculate volumes of prisms, cylinders, pyramids, cones and spheres
 O: Convert volume and capacity units
 T: Volume | The amount of space inside a 3D shape, measured in cubic units
@@ -753,6 +774,7 @@ M3#maths-u05-23-q3@2: A cone and a cylinder have the same radius and the same vo
 
 ## Geometric Transformations
 S: Transformations move or change shapes: translations, reflections, rotations and enlargements. Describing them precisely, and combining them, links geometry with vectors, matrices and symmetry.
+LV: GCSE · Foundation and Higher
 O: Perform and describe the four basic transformations
 O: Describe combined transformations as single transformations where possible
 T: Isometry | A transformation preserving lengths and angles (translation, reflection, rotation)
@@ -788,6 +810,7 @@ M2#maths-u05-24-q3@2: What does the matrix [[3, 0], [0, 3]] do to shapes? | Enla
 
 ## Transformations and Symmetry
 S: A shape has symmetry if a transformation maps it onto itself. Line (reflection) and rotational symmetry describe the shapes of letters, logos, crystals and molecules, and lead to group theory.
+LV: GCSE · Foundation and Higher
 O: Identify lines of symmetry and the order of rotational symmetry
 O: Connect symmetry with transformations
 T: Line of symmetry | A mirror line that reflects a shape onto itself
@@ -849,6 +872,7 @@ M2#maths-u05-26-q2@2: Which combination of regular polygons fits exactly around 
 
 ## Coordinate Geometry
 S: Coordinate geometry describes points, lines and shapes with numbers, so geometric problems can be solved with algebra. It was Descartes' great idea, and it underlies graphs, computer graphics and GPS.
+LV: GCSE and A level · Application
 O: Find midpoints, distances and gradients of line segments
 O: Find and use equations of straight lines
 T: Gradient | The steepness of a line: change in y ÷ change in x
@@ -883,6 +907,7 @@ M2#maths-u05-27-q3@2: Where do y = 2x + 1 and y = −x + 7 meet? | (2, 5) | (1, 
 
 ## Analytic Geometry
 S: Analytic geometry studies curves through their equations: lines, circles and the conics, in two and three dimensions. It answers geometric questions (tangents, intersections, distances) with algebra.
+LV: GCSE and A level · Application
 O: Use the equation of a circle and find tangents and intersections
 O: Find the distance from a point to a line
 T: Analytic geometry | Geometry using coordinates and equations, also called Cartesian geometry
@@ -915,6 +940,7 @@ M3#maths-u05-28-q3@2: Does the line y = x + 5 meet the circle x^{2} + y^{2} = 4?
 
 ## Vectors in Geometry
 S: Vectors have size and direction, and they make geometric proofs remarkably clean. Representing points and directions as vectors turns geometry into algebra with arrows.
+LV: GCSE and A level · Application
 O: Add, subtract and scale vectors, and find magnitudes
 O: Use vectors to prove geometric results such as parallel lines and ratios
 T: Vector | A quantity with magnitude and direction, written a, AB or as a column (x, y)

@@ -3,6 +3,7 @@
 export default `
 ## Historical development of equity
 S: Equity grew up to correct the rigidity of the common law. Petitioners appealed to the King's conscience through the Lord Chancellor, and the Court of Chancery developed its own rules and remedies. Since the Judicature Acts 1873–75, common law and equity are administered in the same courts, but remain distinct bodies of rules.
+LV: University · Degree level
 O: Explain why equity developed alongside the common law
 O: Describe the effect of the Judicature Acts and the rule that equity prevails
 T: Equity | The body of rules developed by the Court of Chancery to supplement the common law
@@ -35,6 +36,7 @@ M2#law-u09-01-q2@2: What is the "two streams" view of fusion? | Law and equity r
 
 ## Equitable principles
 S: Equity's maxims summarise the principles guiding equitable intervention. They aren't rules to be applied mechanically, but they explain why equity acts on conscience, why its remedies are discretionary, and when relief will be refused.
+LV: University · Degree level
 O: State and explain the main maxims of equity
 O: Apply the maxims to decide whether equitable relief is available
 T: Maxims of equity | Short statements of the principles behind equitable intervention
@@ -67,6 +69,7 @@ M2#law-u09-02-q2@2: A creditor is pressured into accepting less than owed becaus
 
 ## Trusts
 S: A trust arises where a trustee holds property for the benefit of beneficiaries or for a permitted purpose. The trustee has legal title; the beneficiaries have equitable rights enforceable against the trustee and, often, against third parties. Trusts are used for families, pensions, investment and charity.
+LV: University · Degree level
 O: Define a trust and identify its parties
 O: Distinguish trusts from contracts, gifts, agency and powers
 T: Settlor | The person who creates a trust
@@ -101,6 +104,7 @@ M2#law-u09-03-q2@2: Property is held on trust for A, aged 30, absolutely. A want
 
 ## Express trusts
 S: An express trust is deliberately created by a settlor, either by declaring themselves trustee or by transferring property to trustees. It must satisfy the three certainties and any formalities, and it must be properly constituted.
+LV: University · Degree level
 O: Identify the methods of creating an express trust
 O: Apply the formality requirements for trusts and dispositions
 T: Declaration of trust | A statement by the owner that they hold property on trust
@@ -135,6 +139,7 @@ M2#law-u09-04-q2@2: A beneficiary orally directs the trustees to hold her equita
 
 ## Implied trusts
 S: Implied trusts arise without an express declaration. They are resulting trusts and constructive trusts, which arise by operation of law to give effect to presumed intentions or to prevent unconscionable conduct. They are exempt from the writing requirements of s 53.
+LV: University · Degree level
 O: Distinguish resulting and constructive trusts
 O: Explain why implied trusts are exempt from formalities
 T: Resulting trust | A trust where the beneficial interest "jumps back" to the transferor or contributor
@@ -165,6 +170,7 @@ M2#law-u09-05-q2@2: A buys a house in B's sole name, paying the whole price. No 
 
 ## Resulting trusts
 S: Resulting trusts carry the beneficial interest back to the person who provided the property. Presumed resulting trusts depend on presumptions about intention that can be rebutted; automatic resulting trusts arise where an express trust fails to dispose of the whole beneficial interest.
+LV: University · Degree level
 O: Apply the presumption of resulting trust and the presumption of advancement
 O: Apply automatic resulting trusts, including Quistclose trusts
 T: Presumption of advancement | A presumption that a transfer from father to child or husband to wife was a gift
@@ -196,6 +202,7 @@ M3#law-u09-06-q2@2: A company borrows money "solely to pay employees' wages" and
 
 ## Constructive trusts
 S: A constructive trust is imposed by law where it would be unconscionable for the legal owner to deny another's beneficial interest. English law treats it as institutional, arising from the facts, rather than as a discretionary remedy.
+LV: University · Degree level
 O: Identify the main situations in which constructive trusts arise
 O: Distinguish institutional and remedial constructive trusts
 T: Institutional constructive trust | A trust arising automatically when the relevant facts occur
@@ -228,6 +235,7 @@ M2#law-u09-07-q2@2: A buys land and orally agrees with the seller to let the sel
 
 ## Certainty of intention
 S: The first of the three certainties is that the settlor must intend to create a trust: to impose a binding obligation on the trustee, not merely express a hope or wish. Courts look at the substance of the words and conduct, not the use of the word "trust".
+LV: University · Degree level
 O: Apply the test for certainty of intention
 O: Distinguish trusts from precatory words and other arrangements
 T: Three certainties | Certainty of intention, subject matter and objects (Knight v Knight)
@@ -259,6 +267,7 @@ M2#law-u09-08-q2@2: A will leaves a house to the testator's wife "in full confid
 
 ## Certainty of subject matter
 S: A trust must identify the property held on trust and, where relevant, each beneficiary's share. Tangible property usually needs to be segregated from a larger bulk; intangible, fungible property such as shares may not need to be.
+LV: University · Degree level
 O: Apply the rules on certainty of trust property
 O: Apply the rules on certainty of beneficial shares
 T: Segregation | Separating the trust property from other property
@@ -292,6 +301,7 @@ M2#law-u09-09-q2@2: A wine merchant sells cases of wine "held in store" but neve
 
 ## Certainty of objects
 S: A private trust must have beneficiaries who can be identified with sufficient certainty. The test depends on the type of trust: fixed trusts need a complete list, while discretionary trusts and powers use the "is or is not" test.
+LV: University · Degree level
 O: Apply the complete list test to fixed trusts
 O: Apply the McPhail v Doulton test to discretionary trusts
 O: Distinguish conceptual and evidential uncertainty and administrative unworkability
@@ -324,6 +334,7 @@ M2#law-u09-10-q2@2: Trustees have a discretion to pay income to "any of my emplo
 
 ## Constitution of trusts
 S: A trust is completely constituted only when the trust property is vested in the trustees. Equity won't perfect an incomplete gift or trust for a volunteer, but there are important exceptions where the settlor has done all they could, or where it would be unconscionable to deny the gift.
+LV: University · Degree level
 O: Apply the rule in Milroy v Lord
 O: Apply the exceptions, including Re Rose and Pennington v Waine
 O: Apply the rules on donationes mortis causa and Strong v Bird
@@ -358,6 +369,7 @@ M2#law-u09-11-q2@2: A completes a share transfer form, gives it to B, and sends 
 
 ## Trustees' duties
 S: Trustees must follow the trust terms, act in the beneficiaries' best interests, and meet the standards of care set by statute and equity. Breach of these duties exposes trustees to personal liability.
+LV: University · Degree level
 O: Describe the trustee's main duties
 O: Apply the statutory duty of care and the investment duties
 T: Statutory duty of care | Reasonable care and skill, considering the trustee's knowledge and experience (Trustee Act 2000, s 1)
@@ -394,6 +406,7 @@ M2#law-u09-12-q2@2: Trustees invest the whole fund in one company's shares witho
 
 ## Trustees' powers
 S: Trustees have powers to invest, delegate, maintain and advance, and appoint new trustees. The powers come from the trust instrument and from statute, notably the Trustee Act 1925 and the Trustee Act 2000. Powers must be exercised properly and for their proper purpose.
+LV: University · Degree level
 O: Describe trustees' statutory powers of investment and delegation
 O: Apply the powers of maintenance and advancement
 T: Power of maintenance | Power to use income for a minor beneficiary's maintenance, education or benefit (Trustee Act 1925, s 31)
@@ -426,6 +439,7 @@ M2#law-u09-13-q2@2: A beneficiary aged 22 with a contingent interest asks for ca
 
 ## Fiduciary duties
 S: A fiduciary is someone who has undertaken to act for another in circumstances giving rise to a relationship of trust and confidence. Fiduciaries owe a duty of loyalty: they must not place themselves in a position of conflict, nor make unauthorised profits from their position.
+LV: University · Degree level
 O: Identify fiduciary relationships
 O: Apply the no-conflict and no-profit rules
 O: Apply the self-dealing and fair-dealing rules
@@ -461,6 +475,7 @@ M3#law-u09-14-q2@2: A trustee buys a house from the trust at its full market val
 
 ## Breach of trust
 S: A trustee who breaches the trust is personally liable to restore the trust fund or compensate the beneficiaries. Liability is joint and several, and trustees may have defences, including statutory relief, exemption clauses and limitation.
+LV: University · Degree level
 O: Apply the measure of equitable compensation for breach of trust
 O: Apply the defences available to trustees
 T: Equitable compensation | Compensation restoring the trust fund to the position it would have been in without the breach
@@ -493,6 +508,7 @@ M2#law-u09-15-q2@2: A lay trustee follows a solicitor's advice in good faith but
 
 ## Equitable remedies
 S: Equity provides remedies the common law can't: specific performance, injunctions, rescission, rectification and account of profits. All are discretionary and are granted where damages are inadequate, subject to equitable bars.
+LV: University · Degree level
 O: Identify the main equitable remedies and when they are available
 O: Apply the American Cyanamid principles for interim injunctions
 T: Interim injunction | A temporary injunction granted before trial
@@ -525,6 +541,7 @@ M2#law-u09-16-q2@1: Parties agree a lease at £10,000 a year, but the signed lea
 
 ## Tracing
 S: Tracing is the process of identifying new property as a substitute for the original, so that a claimant can assert proprietary rights in it. Equitable tracing allows claimants to follow trust money through mixed funds, using rules that favour the beneficiary over the wrongdoer.
+LV: University · Degree level
 O: Distinguish following, tracing and claiming
 O: Apply the rules for tracing into mixed funds
 O: Identify defences and limits to tracing
@@ -559,6 +576,7 @@ M3#law-u09-17-q2@2: A trustee mixes £10,000 of trust money with £10,000 of his
 
 ## Knowing receipt
 S: A person who receives trust property transferred in breach of trust, for their own benefit, is personally liable to account for it if their knowledge makes it unconscionable to retain the benefit. This is knowing (or unconscionable) receipt.
+LV: University · Degree level
 O: State the elements of knowing receipt
 O: Apply the Akindele test of unconscionability
 T: Knowing receipt | Liability for receiving trust property in breach of trust with knowledge making retention unconscionable
@@ -590,6 +608,7 @@ M2#law-u09-18-q2@2: A director pays company money into his friend's account in b
 
 ## Dishonest assistance
 S: A person who dishonestly assists a breach of trust or fiduciary duty is personally liable for the loss, even if they never received any trust property. The key requirement is the assistant's own dishonesty, judged objectively.
+LV: University · Degree level
 O: State the elements of dishonest assistance
 O: Apply the objective test of dishonesty
 T: Dishonest assistance | Liability for dishonestly helping a breach of trust or fiduciary duty
@@ -623,6 +642,7 @@ M3#law-u09-19-q2@2: An accountant helps a trustee move trust money offshore, sus
 
 ## Charitable trusts
 S: Charitable trusts are purpose trusts for the public benefit. They enjoy tax advantages, exemption from the beneficiary principle and some perpetuity rules, and can be saved by cy-près if their purpose fails. To be charitable, a purpose must fall within a statutory head and be for the public benefit.
+LV: University · Degree level
 O: Identify the charitable purposes in the Charities Act 2011
 O: Apply the public benefit requirement
 O: Apply the cy-près doctrine
@@ -656,6 +676,7 @@ M2#law-u09-20-q2@2: A trust provides scholarships for children of employees of a
 
 ## Purpose trusts
 S: A private trust must generally have human beneficiaries who can enforce it: the beneficiary principle. Trusts for non-charitable purposes are usually void, but there are anomalous exceptions, and gifts to unincorporated associations are often saved by treating them as gifts to members.
+LV: University · Degree level
 O: Apply the beneficiary principle
 O: Identify the exceptions, including Re Denley trusts and anomalous purpose trusts
 O: Apply the contract-holding theory to gifts to unincorporated associations
@@ -688,6 +709,7 @@ M2#law-u09-21-q2@2: A testator leaves money "to the Little Town Chess Club", an 
 
 ## Secret trusts
 S: Secret trusts allow a testator to leave property by will to someone who has agreed to hold it on trust for another, without the trust appearing in the will. They may be fully secret (the will shows no trust) or half-secret (the will shows a trust, but not its terms).
+LV: University · Degree level
 O: State the requirements of fully secret and half-secret trusts
 O: Explain the justifications for enforcing secret trusts
 T: Fully secret trust | A trust where the will leaves property to the trustee absolutely, with no sign of a trust
@@ -722,6 +744,7 @@ M2#law-u09-22-q2@1: A will leaves £50,000 "to X on trust for purposes I have to
 
 ## Trusts of land
 S: Trusts of land are governed by the Trusts of Land and Appointment of Trustees Act 1996. This lesson looks at TOLATA from the trustees' perspective: their powers, the limits on them, delegation to beneficiaries, and the protection of purchasers.
+LV: University · Degree level
 O: Describe the powers and functions of trustees of land
 O: Apply TOLATA's rules on consents, delegation and purchasers
 T: Trust of land | Any trust of property that consists of or includes land
@@ -752,6 +775,7 @@ M2#law-u09-23-q2@2: Trustees of land sell without consulting an adult beneficiar
 
 ## Co-ownership
 S: When couples or families share a home, equity decides who owns the beneficial interest and in what shares. The courts use common intention constructive trusts, considering the parties' whole course of dealing, and distinguish domestic homes from investment properties.
+LV: University · Degree level
 O: Apply the common intention constructive trust where one party holds legal title
 O: Apply the quantification approach from Jones v Kernott
 T: Common intention | A shared understanding, express or inferred, about beneficial ownership
@@ -782,6 +806,7 @@ M3#law-u09-24-q2@2: A man tells his partner she can't be on the title because sh
 
 ## Wills and testamentary trusts
 S: Many trusts are created by will. A valid will must meet the formalities of the Wills Act 1837. Testamentary trusts often give life interests, protect minors or vulnerable beneficiaries, and plan for inheritance tax.
+LV: University · Degree level
 O: State the formal requirements for a valid will
 O: Describe common testamentary trusts and the statutory powers that support them
 T: Testamentary trust | A trust created by will, taking effect on death
@@ -815,6 +840,7 @@ M2#law-u09-25-q2@2: A will leaves the house to the surviving wife for life, then
 
 ## Equitable interests
 S: Equitable interests arise under trusts and other equitable doctrines. They differ from legal rights in how they are created, transferred and enforced, and in their vulnerability to a bona fide purchaser. Mere equities, such as rights to rescind or rectify, are weaker still.
+LV: University · Degree level
 O: Explain the nature of equitable interests
 O: Apply the rules on dealing with equitable interests, including priority between assignees
 T: Mere equity | A right to an equitable remedy, such as rescission, weaker than an equitable interest
@@ -844,6 +870,7 @@ M2#law-u09-26-q2@2: A beneficiary assigns her interest to X, then to Y. Y notifi
 
 ## Remedies and defences
 S: Claimants for breach of trust and fiduciary duty can bring personal claims against wrongdoers and recipients, and proprietary claims against identifiable assets. Choosing the right claim, and anticipating defences such as change of position, limitation and laches, decides the practical outcome.
+LV: University · Degree level
 O: Distinguish personal and proprietary claims in equity
 O: Apply the main defences to equitable claims
 T: Personal claim | A claim against a person to pay money, which fails if they are insolvent

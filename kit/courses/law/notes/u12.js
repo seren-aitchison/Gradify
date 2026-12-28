@@ -4,6 +4,7 @@
 export default `
 ## Civil justice system
 S: Civil disputes in England and Wales are resolved under the Civil Procedure Rules 1998 (CPR), which aim to deal with cases justly and at proportionate cost. Cases are heard in the County Court or the High Court, and are allocated to tracks that set the level of procedure.
+LV: University · Degree level
 O: Explain the overriding objective and the court structure
 O: Identify the four tracks and their thresholds
 T: Overriding objective | The aim of dealing with cases justly and at proportionate cost (CPR 1.1)
@@ -36,6 +37,7 @@ M2#law-u12-01-q2@1: A party ignores court directions, causing delay and expense.
 
 ## Pre-action protocols
 S: Before issuing proceedings, parties are expected to exchange information, try to settle and consider ADR. The Practice Direction on Pre-Action Conduct and Protocols sets general expectations, and specific protocols apply to particular types of claim.
+LV: University · Degree level
 O: Explain the aims of pre-action conduct
 O: Identify the specific protocols and the sanctions for non-compliance
 T: Pre-action protocol | A set of steps parties are expected to take before issuing a particular type of claim
@@ -66,6 +68,7 @@ M2#law-u12-02-q2@2: A claimant issues proceedings without any pre-action letter 
 
 ## Letter before claim
 S: The letter before claim is the claimant's formal statement of the claim before proceedings. It should give enough information for the defendant to understand and investigate the claim, and invite a response within a reasonable time.
+LV: University · Degree level
 O: Identify the contents of a letter before claim
 O: Apply the response periods and the specific rules for debt claims
 T: Letter before claim | The claimant's pre-action letter setting out the claim
@@ -96,6 +99,7 @@ M2#law-u12-03-q2@2: A business is owed £5,000 by an individual customer. What m
 
 ## Limitation
 S: Limitation periods set time limits for bringing claims. If a claim is issued outside the period, the defendant can raise limitation as a defence. The Limitation Act 1980 sets the main periods, with special rules for personal injury, latent damage, disability and concealment.
+LV: University · Degree level
 O: State the main limitation periods
 O: Apply the rules on date of knowledge, latent damage and extensions
 T: Limitation period | The time within which a claim must be brought
@@ -129,6 +133,7 @@ M2#law-u12-04-q2@2: A child is injured at age 8. When does the 3-year personal i
 
 ## Jurisdiction
 S: Jurisdiction decides which court can hear a case. Domestically, it means choosing between the County Court and High Court. Internationally, since Brexit, English courts apply common law rules and Hague Conventions rather than the Brussels regime.
+LV: University · Degree level
 O: Decide whether a claim should be issued in the County Court or High Court
 O: Apply the rules on international jurisdiction after Brexit
 T: Service out of the jurisdiction | Serving proceedings on a defendant abroad
@@ -159,6 +164,7 @@ M2#law-u12-05-q2@1: A claimant wants to sue for £40,000 for breach of contract.
 
 ## Commencing proceedings
 S: Proceedings begin when the court issues a claim form. The claim form must then be served on the defendant within strict time limits, followed by the particulars of claim. The defendant has set periods to acknowledge service and file a defence.
+LV: University · Degree level
 O: Apply the rules on issuing and serving the claim form
 O: Calculate the time for acknowledgment of service and defence
 T: Claim form | The document that starts proceedings (CPR Part 7, form N1)
@@ -191,6 +197,7 @@ M3#law-u12-06-q2@2: Particulars are served on 1 March. The defendant files an ac
 
 ## Particulars of claim
 S: The particulars of claim set out the claimant's case: the facts relied on, the legal basis and the remedy sought. They define the issues for the rest of the case, so they must be concise, complete and verified by a statement of truth.
+LV: University · Degree level
 O: Identify the required contents of particulars of claim
 O: Apply the rules on statements of truth and claims for interest
 T: Particulars of claim | The statement of case setting out the claimant's claim
@@ -221,6 +228,7 @@ M2#law-u12-07-q2@2: A claim for breach of a written contract is pleaded without 
 
 ## Defence and counterclaims
 S: The defence responds to each allegation in the particulars of claim. A defendant may also bring a counterclaim or claim against third parties under Part 20. Failing to respond can lead to default judgment.
+LV: University · Degree level
 O: Apply the rules on responding to allegations in a defence
 O: Describe counterclaims, Part 20 claims and replies
 T: Admission | Accepting an allegation as true
@@ -250,6 +258,7 @@ M2#law-u12-08-q2@2: A defendant doesn't know whether the claimant's goods were d
 
 ## Statements of case
 S: Statements of case are the formal documents setting out each party's case: the claim form, particulars of claim, defence, counterclaim, reply and further information. They define the issues, and the rules allow them to be amended, clarified or challenged.
+LV: University · Degree level
 O: Identify the statements of case and their role
 O: Apply the rules on amendment and requests for further information
 T: Statement of case | A claim form, particulars of claim, defence, Part 20 claim or reply, including further information (CPR 2.3)
@@ -283,6 +292,7 @@ M2#law-u12-09-q2@2: Two weeks before trial, a claimant wants to add a new cause 
 
 ## Case management
 S: Courts actively manage cases to further the overriding objective. They allocate tracks, set directions and timetables, control costs through budgeting, and enforce compliance with sanctions. Relief from sanctions follows the three-stage Denton test.
+LV: University · Degree level
 O: Describe the court's case management powers
 O: Apply the Denton test for relief from sanctions
 T: Directions | Court orders setting the steps and timetable to trial
@@ -316,6 +326,7 @@ M3#law-u12-10-q2@2: A party serves witness statements one day late because of a 
 
 ## Disclosure
 S: Disclosure is the process by which parties reveal documents relevant to the issues. Standard disclosure under CPR 31 is the default in most cases, while the Business and Property Courts use the more tailored regime in Practice Direction 57AD. Privileged documents are disclosed but not inspected.
+LV: University · Degree level
 O: Apply standard disclosure under CPR 31
 O: Describe disclosure in the Business and Property Courts and the duty to preserve
 T: Standard disclosure | Disclosing documents relied on and those that adversely affect or support a party's case (CPR 31.6)
@@ -351,6 +362,7 @@ M2#law-u12-11-q2@2: A client finds an internal email admitting it delivered late
 
 ## Evidence
 S: Evidence proves the facts in dispute. The court controls what evidence it will hear, which issues need evidence, and how. Key rules cover the burden and standard of proof, hearsay, opinion evidence and privilege.
+LV: University · Degree level
 O: Apply the burden and standard of proof in civil cases
 O: Apply the rules on hearsay and privilege
 T: Balance of probabilities | The civil standard of proof: more likely than not
@@ -385,6 +397,7 @@ M2#law-u12-12-q2@2: During settlement talks, the defendant's letter marked "with
 
 ## Witness statements
 S: Witness statements set out the evidence a witness will give at trial, in their own words. They usually stand as evidence in chief. Practice Direction 32 sets formal requirements, and the Business and Property Courts apply stricter rules in Practice Direction 57AC.
+LV: University · Degree level
 O: Apply the formal requirements for witness statements
 O: Explain the rules against shaping a witness's evidence
 T: Evidence in chief | A witness's main evidence, usually given by their statement
@@ -416,6 +429,7 @@ M2#law-u12-13-q2@2: A solicitor drafting a statement adds that the witness "clea
 
 ## Expert witnesses
 S: Expert evidence helps the court with matters outside its own knowledge. Under CPR Part 35, experts owe an overriding duty to the court, the court controls whether expert evidence is allowed, and single joint experts are encouraged where proportionate.
+LV: University · Degree level
 O: Apply the expert's overriding duty and the court's control of expert evidence
 O: Describe the procedures for single joint experts, questions and expert discussions
 T: Overriding duty | An expert's duty to help the court, which overrides any obligation to the instructing party (CPR 35.3)
@@ -448,6 +462,7 @@ M2#law-u12-14-q2@2: In a £20,000 claim, both parties want separate experts on o
 
 ## Interim applications
 S: Interim applications ask the court for orders before trial, such as directions, injunctions, interim payments or security for costs. They are made under CPR Part 23 by application notice, usually on notice to the other side.
+LV: University · Degree level
 O: Apply the procedure for interim applications
 O: Identify common interim remedies and their tests
 T: Application notice | The form used to apply for an interim order (form N244)
@@ -480,6 +495,7 @@ M2#law-u12-15-q2@2: A defendant has admitted liability for a car accident but di
 
 ## Summary judgment
 S: Summary judgment lets the court decide a claim or issue without a trial where one side has no real prospect of success and there's no other compelling reason for a trial. It saves time and costs where the result is clear.
+LV: University · Degree level
 O: Apply the test for summary judgment under CPR Part 24
 O: Apply the procedure and possible orders
 T: Summary judgment | Judgment without a full trial (CPR Part 24)
@@ -512,6 +528,7 @@ M2#law-u12-16-q2@1: A defendant's only defence to a debt claim is a vague assert
 
 ## Strike-out
 S: The court can strike out all or part of a statement of case that discloses no reasonable grounds, is an abuse of process, or follows failure to comply with rules or orders. Strike-out focuses on the pleading itself, while summary judgment considers evidence.
+LV: University · Degree level
 O: Apply the grounds for striking out under CPR 3.4(2)
 O: Distinguish strike-out from summary judgment
 T: Strike-out | Removing all or part of a statement of case (CPR 3.4)
@@ -543,6 +560,7 @@ M2#law-u12-17-q2@2: After losing a claim, C sues the same defendant on the same 
 
 ## Settlement
 S: Most civil cases settle. Settlement can happen through negotiation, ADR or formal offers. Part 36 offers carry strong costs consequences that encourage parties to make and accept reasonable proposals; other offers (Calderbank offers) can also affect costs.
+LV: University · Degree level
 O: Apply the formal requirements and consequences of Part 36 offers
 O: Describe ways of recording a settlement
 T: Part 36 offer | A formal settlement offer under CPR Part 36 with costs consequences
@@ -573,6 +591,7 @@ M3#law-u12-18-q2@1: A defendant makes a valid Part 36 offer of £50,000. The cla
 
 ## Mediation
 S: Mediation is a confidential, voluntary process in which a neutral mediator helps the parties negotiate a settlement. Courts strongly encourage it, may order parties to engage in it, and can penalise unreasonable refusals in costs.
+LV: University · Degree level
 O: Describe the mediation process and its advantages
 O: Apply the courts' approach to refusing or ordering mediation
 T: Mediator | A neutral third party who facilitates negotiation but doesn't decide
@@ -606,6 +625,7 @@ M3#law-u12-19-q2@2: A winning defendant refused all invitations to mediate witho
 
 ## Trial preparation
 S: Preparing for trial means complying with final directions, completing the pre-trial checklist, preparing bundles and skeleton arguments, and making sure witnesses and counsel are ready. Good preparation affects both the outcome and costs.
+LV: University · Degree level
 O: Describe the steps in preparing a case for trial
 O: Identify the documents needed for trial
 T: Pre-trial checklist | The listing questionnaire confirming readiness for trial
@@ -637,6 +657,7 @@ M2#law-u12-20-q2@2: A key witness has stopped returning calls a month before tri
 
 ## Trial procedure
 S: At trial, each party presents its case through evidence and submissions, and the judge decides the facts and the law. The usual order is opening, claimant's evidence, defendant's evidence, and closing submissions, followed by judgment.
+LV: University · Degree level
 O: Describe the order of proceedings at a civil trial
 O: Explain examination, cross-examination and re-examination
 T: Cross-examination | Questioning a witness called by the other side
@@ -668,6 +689,7 @@ M2#law-u12-21-q2@2: In closing, counsel argues that the claimant's witness lied 
 
 ## Costs
 S: In civil litigation, the general rule is that the losing party pays the winner's costs, but the court has a wide discretion. Costs may be assessed on the standard or indemnity basis, fixed costs apply in many cases, and funding arrangements affect what clients pay.
+LV: University · Degree level
 O: Apply the general rule and the court's discretion on costs
 O: Distinguish standard and indemnity costs, and fixed recoverable costs
 O: Describe the main funding options
@@ -702,6 +724,7 @@ M3#law-u12-22-q2@2: A party conducts litigation unreasonably, ignoring orders an
 
 ## Enforcement
 S: Winning a judgment doesn't guarantee payment. If the debtor doesn't pay, the judgment creditor must use enforcement methods: taking control of goods, third party debt orders, charging orders, attachment of earnings, or insolvency proceedings.
+LV: University · Degree level
 O: Identify the main methods of enforcing a money judgment
 O: Choose an appropriate enforcement method based on the debtor's assets
 T: Judgment creditor | The party entitled to payment under a judgment
@@ -732,6 +755,7 @@ M2#law-u12-23-q2@2: A debtor owns a house with equity but little cash. What enfo
 
 ## Appeals
 S: An appeal challenges a decision of a lower court. Permission is usually required, appeals are reviews rather than rehearings, and strict time limits apply. Second appeals face a higher threshold.
+LV: University · Degree level
 O: Apply the test for permission to appeal
 O: Identify appeal routes and time limits
 T: Permission to appeal | Leave required from the lower or appeal court to bring an appeal (CPR 52.3)
@@ -761,6 +785,7 @@ M2#law-u12-24-q2@1: A party lost at trial because the judge preferred the other 
 
 ## Alternative dispute resolution
 S: Alternative dispute resolution covers methods other than court trial: negotiation, mediation, early neutral evaluation, expert determination, adjudication, arbitration and ombudsman schemes. ADR is now part of the CPR's overriding objective, and courts can order it.
+LV: University · Degree level
 O: Compare the main forms of ADR
 O: Choose an appropriate ADR method for a dispute
 T: Arbitration | A binding private determination by an arbitrator, governed by the Arbitration Act 1996
@@ -793,6 +818,7 @@ M2#law-u12-25-q2@2: Two businesses in different countries want a confidential, b
 
 ## Professional conduct in litigation
 S: Litigation tests a solicitor's duties most sharply. The duty to the court overrides the duty to the client, and solicitors must not mislead the court, abuse its processes, coach witnesses or pursue improper litigation tactics such as SLAPPs.
+LV: University · Degree level
 O: Apply the SRA's duties to the court and to third parties in litigation
 O: Identify improper litigation tactics and their consequences
 T: Duty to the court | The overriding obligation not to mislead or abuse the court's process (SRA Code, section 2)

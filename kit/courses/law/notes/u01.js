@@ -3,6 +3,7 @@
 export default `
 ## What is law?
 S: Law is a system of rules, recognised and enforced by the state, that governs how people, organisations and the state itself behave. This lesson separates legal rules from moral and social ones and introduces the questions legal theory asks.
+LV: University · Degree level
 O: Distinguish legal rules from moral, social and other rules
 O: Compare theoretical accounts of what law is
 T: Legal positivism | The view that law is a matter of social fact, separate from morality
@@ -43,6 +44,7 @@ Q: What error about legality and morality should exam answers avoid? | Assuming 
 
 ## The nature and purposes of law
 S: Law serves several purposes at once: keeping order, settling disputes, protecting rights, regulating activity and expressing a society's values. Seeing these purposes helps explain why rules take the shape they do.
+LV: University · Degree level
 O: Identify the main purposes of law
 O: Analyse tensions between those purposes
 T: Social control | Using law to maintain order and regulate behaviour
@@ -82,6 +84,7 @@ Q: Why does 'the purpose of law is justice' score poorly in an exam? | It is too
 
 ## Sources of law
 S: The sources of law in England and Wales are legislation, case law (common law and equity), retained or assimilated law from the UK's EU membership, and, less directly, custom, conventions and international law. Knowing which source a rule comes from tells you how much weight it carries.
+LV: University · Degree level
 O: Identify the sources of law in England and Wales
 O: Explain the status of assimilated law and secondary sources
 T: Primary legislation | Acts of Parliament
@@ -120,6 +123,7 @@ Q: What happens when an Act and a common law rule conflict? | The Act prevails.
 
 ## Common law and equity
 S: The common law is the law developed by judges in the royal courts from the twelfth century; equity grew up in the Court of Chancery to soften its rigidity. Since the Judicature Acts 1873–75 the same courts administer both, and where they conflict, equity prevails.
+LV: University · Degree level
 O: Explain the origins of the common law and equity
 O: Apply equitable maxims and remedies
 T: Equity | A body of rules developed in the Court of Chancery to soften the common law
@@ -162,6 +166,7 @@ Q: Which provision now states that equity prevails over the common law? | Senior
 
 ## Civil and criminal law
 S: Criminal law deals with wrongs against society, prosecuted by the state and punished; civil law deals with disputes between private parties, usually ended with compensation or another remedy. The same facts can give rise to both.
+LV: University · Degree level
 O: Distinguish civil and criminal law by parties, purpose, standard of proof and outcome
 O: Apply both to a single set of facts
 T: Burden of proof | The obligation to prove a case
@@ -203,6 +208,7 @@ Q: What status do compensation orders have in criminal courts? | They are ancill
 
 ## Public and private law
 S: Public law governs the state's relationship with individuals and the organisation of the state itself; private law governs relationships between individuals and organisations. The line matters because it decides which procedures, remedies and principles apply.
+LV: University · Degree level
 O: Distinguish public law from private law
 O: Explain why the distinction matters procedurally
 T: Public law | Law governing the state and its relationship with individuals
@@ -242,6 +248,7 @@ Q: Why does the public/private line matter? | It decides which procedures, remed
 
 ## The English legal system
 S: The English legal system is the law, institutions and people that make, interpret and apply law in England and Wales. It is one of three legal systems in the UK, alongside Scotland and Northern Ireland.
+LV: University · Degree level
 O: Describe the key features of the English legal system
 O: Distinguish it from the legal systems of Scotland and Northern Ireland
 T: Common law system | A legal system in which judicial decisions are a major source of law
@@ -282,6 +289,7 @@ Q: Where do Scottish criminal appeals end? | In the High Court of Justiciary, no
 
 ## Court structures and jurisdiction
 S: Courts in England and Wales are divided into civil and criminal, and into trial (first instance) and appellate courts. A court's jurisdiction is the range of cases it has power to hear.
+LV: University · Degree level
 O: Describe the criminal and civil courts of England and Wales
 O: Identify which court has jurisdiction over a case
 T: First instance court | A court where a case is first tried
@@ -325,6 +333,7 @@ Q: How do the roles of trial courts and appeal courts differ? | Trial courts dec
 
 ## The hierarchy of courts
 S: Courts are arranged in a hierarchy that decides which decisions bind which courts. Under precedent, a court is bound by courts above it and, sometimes, by its own earlier decisions.
+LV: University · Degree level
 O: Describe the hierarchy of courts for the purposes of precedent
 O: Determine which decisions bind which courts
 T: Binding precedent | A decision a lower court must follow
@@ -365,6 +374,7 @@ Q: Which two questions decide whether an earlier decision binds? | Which court m
 
 ## The doctrine of precedent
 S: Under the doctrine of precedent (stare decisis, "to stand by things decided"), courts follow the legal principles in earlier decisions of higher courts so that like cases are treated alike. It gives the common law its consistency and its capacity to develop.
+LV: University · Degree level
 O: Explain stare decisis and the kinds of precedent
 O: Apply techniques for avoiding a precedent
 T: Stare decisis | Standing by things decided: following earlier decisions
@@ -408,6 +418,7 @@ Q: Which part of an earlier decision binds under precedent? | The ratio, not the
 
 ## Ratio decidendi and obiter dicta
 S: The ratio decidendi ("reason for deciding") is the legal principle necessary for the decision on the material facts, and it is the binding part of a judgment. Obiter dicta ("things said by the way") are everything else, and they persuade but don't bind.
+LV: University · Degree level
 O: Identify the ratio decidendi of a case
 O: Distinguish obiter dicta and explain their persuasive weight
 T: Ratio decidendi | The legal principle necessary for the decision on the material facts
@@ -448,6 +459,7 @@ Q: Why is 'the claimant won' never the ratio of a case? | The ratio is the legal
 
 ## Statutory interpretation
 S: Statutory interpretation is how courts work out what an Act means when it is applied to facts. The modern approach is contextual and purposive, informed by older rules, presumptions and permitted aids.
+LV: University · Degree level
 O: Describe the traditional rules and the modern purposive approach
 O: Apply aids, presumptions and section 3 of the Human Rights Act 1998
 T: Purposive approach | Interpreting legislation to give effect to its purpose
@@ -491,6 +503,7 @@ Q: What does s 3 of the Human Rights Act 1998 require? | Legislation must be rea
 
 ## Parliamentary sovereignty
 S: Parliamentary sovereignty means the King in Parliament can make or unmake any law, and no court or other body can set aside an Act of Parliament. It is the central principle of the UK constitution.
+LV: University · Degree level
 O: Explain Dicey's account of parliamentary sovereignty
 O: Evaluate challenges and qualifications to sovereignty
 T: Parliamentary sovereignty | The principle that Parliament can make or unmake any law
@@ -533,6 +546,7 @@ Q: Which case contains obiter suggestions that the rule of law may limit soverei
 
 ## The rule of law
 S: The rule of law is the principle that everyone, including government, is subject to the law, and that law should be clear, public, stable and applied fairly by independent courts. It is recognised in statute (Constitutional Reform Act 2005, s 1) and protected by the courts.
+LV: University · Degree level
 O: Compare classic accounts of the rule of law
 O: Explain how the courts uphold the rule of law
 T: Rule of law | The principle that everyone, including government, is subject to the law
@@ -572,6 +586,7 @@ Q: What are the two roles of the rule of law, according to the lesson? | A princ
 
 ## Separation of powers
 S: The separation of powers divides state power between the legislature, the executive and the judiciary so that no one branch holds unchecked power. The UK has a partial separation with significant overlaps and strong checks and balances.
+LV: University · Degree level
 O: Describe the three branches of state power
 O: Analyse overlaps and reforms in the UK
 T: Separation of powers | Dividing state power between legislature, executive and judiciary
@@ -609,6 +624,7 @@ Q: Why does the UK have only a partial separation of powers? | The branches over
 
 ## Judicial independence
 S: Judicial independence means judges decide cases free from pressure by government, Parliament, parties, the media or anyone else. It is essential to the rule of law and protected by statute and convention.
+LV: University · Degree level
 O: Explain how judicial independence is protected
 O: Apply the test for apparent bias
 T: Judicial independence | Judges deciding cases free from outside pressure
@@ -646,6 +662,7 @@ Q: How does independence differ from impartiality? | Independence is institution
 
 ## Parliament and the legislative process
 S: Parliament makes primary legislation through a structured process of readings, committee scrutiny and Royal Assent. Understanding the stages helps you read legislative history and judge how much scrutiny a provision received.
+LV: University · Degree level
 O: Describe the kinds of bill and the stages of the legislative process
 O: Explain the limits on the House of Lords
 T: Royal Assent | The monarch's formal agreement that turns a bill into an Act
@@ -692,6 +709,7 @@ Q: What did R (Jackson) v Attorney General [2005] decide? | The Parliament Act 1
 
 ## Delegated legislation
 S: Delegated (secondary) legislation is law made by a person or body other than Parliament, under powers given by an Act (the parent or enabling Act). It is now far more voluminous than primary legislation.
+LV: University · Degree level
 O: Describe the forms of delegated legislation and why Parliament delegates
 O: Explain parliamentary and judicial controls
 T: Statutory instrument | The most common form of delegated legislation
@@ -731,6 +749,7 @@ Q: What is a skeleton bill? | A bill that leaves most of the substance to regula
 
 ## The judiciary
 S: The judiciary is the body of judges and magistrates who decide cases. Its structure, appointment and diversity affect public confidence in the justice system.
+LV: University · Degree level
 O: Describe the structure and appointment of the judiciary
 O: Evaluate judicial diversity and the judicial role
 T: Judicial Appointments Commission | The body that selects candidates for judicial office in England and Wales
@@ -770,6 +789,7 @@ Q: What tension runs through debates on judicial law-making? | Judges declare an
 
 ## Tribunals
 S: Tribunals decide disputes in specialist areas, mostly between individuals and the state (benefits, immigration, tax) and some between private parties (employment).
+LV: University · Degree level
 O: Describe the structure of the tribunal system
 O: Evaluate the advantages and drawbacks of tribunals
 T: First-tier Tribunal | The tribunal that hears most first-instance tribunal cases
@@ -809,6 +829,7 @@ Q: What did R (Cart) v Upper Tribunal [2011] decide, and how was it later change
 
 ## Alternative dispute resolution
 S: Alternative dispute resolution (ADR) covers ways of settling disputes outside a court trial: negotiation, mediation, conciliation, early neutral evaluation, adjudication and arbitration. The civil justice system now actively expects parties to consider it.
+LV: University · Degree level
 O: Describe the main forms of ADR
 O: Explain the courts' approach to encouraging ADR
 T: Mediation | A neutral third party helping parties reach their own settlement
@@ -847,6 +868,7 @@ Q: Where are County Court small claims routinely referred? | To the free mediati
 
 ## Legal institutions and regulators
 S: A web of institutions supports the legal system: government departments, prosecutors, law reform bodies and professional regulators. Knowing who does what is part of commercial awareness and is tested on SQE1 under Legal Services.
+LV: University · Degree level
 O: Identify the main government and prosecution bodies
 O: Describe the bodies responsible for law reform and regulating legal services
 T: Crown Prosecution Service | The main public prosecutor in England and Wales
@@ -889,6 +911,7 @@ Q: How does the Legal Ombudsman's role differ from a regulator's? | Regulators d
 
 ## The legal profession
 S: The legal profession in England and Wales is split mainly between solicitors and barristers, with chartered legal executives and other authorised professionals. The roles overlap more than they used to, but differences remain.
+LV: University · Degree level
 O: Describe the roles of solicitors, barristers and other authorised professionals
 O: Explain how each branch qualifies and is regulated
 T: Solicitors Qualifying Examination | The SRA's centralised assessment for qualifying as a solicitor
@@ -928,6 +951,7 @@ Q: How do solicitors' and barristers' roles typically differ? | Solicitors manag
 
 ## Access to justice
 S: Access to justice means people can understand their rights, get advice and bring or defend claims fairly, whatever their means. It is a principle of the rule of law and a practical problem of cost, complexity and delay.
+LV: University · Degree level
 O: Identify barriers to access to justice
 O: Evaluate ways of widening access, including court protection
 T: Access to justice | People's ability to understand their rights and resolve legal problems fairly
@@ -967,6 +991,7 @@ Q: Why do advice deserts matter even beyond the courts? | Early advice prevents 
 
 ## Legal aid
 S: Legal aid is public funding for legal advice and representation for people who cannot afford it. In England and Wales it is governed by the Legal Aid, Sentencing and Punishment of Offenders Act 2012 (LASPO) and administered by the Legal Aid Agency.
+LV: University · Degree level
 O: Describe civil and criminal legal aid under LASPO 2012
 O: Evaluate debates about the scope of legal aid
 T: Legal aid | Public funding for legal advice and representation
@@ -1004,6 +1029,7 @@ Q: What do supporters of LASPO's cuts point to? | Cost control.
 
 ## Legal research and authority
 S: Legal research is finding the law that applies to a question and judging how much weight each source carries. Authority is the reason a source counts: a binding statute or ratio outranks a persuasive judgment, which outranks commentary.
+LV: University · Degree level
 O: Rank sources by authority
 O: Check that a source is still good law
 T: Authority | The reason a legal source carries weight
@@ -1042,6 +1068,7 @@ Q: Why should you not rely on a single headnote? | You should read the judgment'
 
 ## Case law analysis
 S: Case law analysis is reading a judgment to extract the material facts, the issues, the decision, the ratio, and how the case fits with others. It is the core skill of common law study and practice.
+LV: University · Degree level
 O: Read a law report and identify its parts
 O: Apply a method for analysing a judgment
 T: Law report | A published account of a judgment with headnote and citation
@@ -1088,6 +1115,7 @@ Q: What should a good case note contain? | The facts that matter, the principle 
 
 ## Legal citation and referencing
 S: Legal citation identifies sources precisely so a reader can find them. Most UK law schools use OSCOLA (the Oxford University Standard for the Citation of Legal Authorities); courts have their own practice directions.
+LV: University · Degree level
 O: Cite cases, legislation and secondary sources using OSCOLA
 O: Apply court practice on citation of judgments
 T: OSCOLA | The Oxford University Standard for the Citation of Legal Authorities
@@ -1128,6 +1156,7 @@ Q: Which report should be used in court for a case reported in the official Law 
 
 ## Legal writing
 S: Legal writing must be accurate, clear and organised for its reader, whether that is an examiner, a judge or a client. Good legal writing makes the answer and its authority easy to find.
+LV: University · Degree level
 O: Apply the principles of clear, accurate legal writing
 O: Identify and correct common faults
 T: IRAC | Issue, rule, application, conclusion: a structure for legal problem answers
@@ -1171,6 +1200,7 @@ Q: What job should each legal paragraph do? | One job: state a rule, apply it, o
 
 ## Introduction to legal argument
 S: Legal argument persuades a decision-maker that the law, applied to the facts, produces a particular result. It combines rules, authorities, reasoning by analogy and policy, and must deal honestly with the other side's best points.
+LV: University · Degree level
 O: Identify the building blocks of legal argument
 O: Structure an argument within professional limits
 T: Reasoning by analogy | Arguing that like cases should be treated alike

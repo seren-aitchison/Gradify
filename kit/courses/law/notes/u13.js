@@ -3,6 +3,7 @@
 export default `
 ## Human rights theory
 S: Human rights theory asks what rights are, where they come from and why they matter. Different traditions ground rights in nature, law, interests or choices, and debate whether rights are universal and how they can be limited.
+LV: University · Degree level
 O: Compare natural law, positivist and modern theories of rights
 O: Classify rights as absolute, limited or qualified, and negative or positive
 T: Natural rights | Rights held by virtue of being human, independent of law
@@ -48,6 +49,7 @@ Q: What is the common mistake about the balancing of Convention rights? | Treati
 
 ## Universal human rights
 S: International human rights law began with the Universal Declaration of Human Rights in 1948. Binding treaties followed, monitored by UN bodies. The UK is party to many treaties, but as a dualist state they don't form part of domestic law unless incorporated.
+LV: University · Degree level
 O: Describe the main UN human rights instruments and bodies
 O: Explain the effect of unincorporated treaties in UK law
 T: Universal Declaration of Human Rights | The 1948 UN General Assembly declaration of fundamental rights
@@ -89,6 +91,7 @@ Q: What did R (SC) v Secretary of State for Work and Pensions stress about uninc
 
 ## European Convention on Human Rights
 S: The ECHR protects civil and political rights across 46 Council of Europe states. Its rights are found in Articles 2 to 14 and the Protocols. The Strasbourg court interprets them as practical and effective, using autonomous concepts that don't depend on national labels.
+LV: University · Degree level
 O: Describe the structure of the Convention and its Protocols
 O: Apply the Convention's interpretive principles
 T: Autonomous concept | A Convention term with its own meaning, independent of national law
@@ -130,6 +133,7 @@ Q: What is the common mistake about "criminal charge" under the ECHR? | Assuming
 
 ## Human Rights Act 1998
 S: The Human Rights Act 1998 brings Convention rights into UK law. This lesson focuses on how claimants use the Act: the rights it covers, the time limit for claims, damages, and special rules on expression and religion.
+LV: University · Degree level
 O: Identify the rights the HRA incorporates and its procedural rules
 O: Apply the HRA's special provisions on freedom of expression and religion
 T: Schedule 1 | The schedule setting out the Convention rights given effect by the HRA
@@ -174,6 +178,7 @@ Q: What does s 2 Human Rights Act 1998 require courts to do with Strasbourg judg
 
 ## Convention rights
 S: The Convention protects a set of core civil and political rights. Each has its own structure: some are absolute, some limited, some qualified. Understanding the overall map helps identify which rights are engaged in a problem and what test applies.
+LV: University · Degree level
 O: Identify the main Convention rights and their category
 O: Choose the correct test for each type of right
 T: Engagement | Whether the facts fall within the scope of a right
@@ -219,6 +224,7 @@ Q: What is the common mistake about justifying interference with Article 3? | Ap
 
 ## Article 2: the right to life
 S: Article 2 protects the right to life. It forbids intentional killing by the state except in narrowly defined circumstances, and imposes positive duties to protect life and to investigate deaths.
+LV: University · Degree level
 O: Apply the negative duty and the use of force exceptions
 O: Apply the positive operational duty and the duty to investigate
 T: Operational duty | The duty to take reasonable steps to protect a person from a real and immediate risk to life the state knew or ought to have known about
@@ -261,6 +267,7 @@ Q: What is the common mistake in applying the Osman duty? | Applying it where th
 
 ## Article 3: prohibition of torture
 S: Article 3 prohibits torture and inhuman or degrading treatment or punishment. It is absolute: no derogation, no balancing against public interest. It also prevents removing people to countries where they face a real risk of such treatment, and imposes positive duties.
+LV: University · Degree level
 O: Distinguish torture, inhuman treatment and degrading treatment
 O: Apply Article 3 to removal cases and positive duties
 T: Minimum level of severity | The threshold ill-treatment must reach to fall within Article 3
@@ -304,6 +311,7 @@ Q: Can a state derogate from Article 3? | No. It is absolute: no derogation and 
 
 ## Article 4: slavery and forced labour
 S: Article 4 prohibits slavery and servitude absolutely, and forbids forced or compulsory labour, subject to listed exceptions. It imposes positive obligations to criminalise and combat trafficking and exploitation, reflected in the Modern Slavery Act 2015.
+LV: University · Degree level
 O: Distinguish slavery, servitude and forced labour
 O: Apply the positive obligations under Article 4, including in trafficking cases
 T: Servitude | A particularly serious form of denial of freedom, including an obligation to live on another's property
@@ -343,6 +351,7 @@ Q: What is the common mistake about prison work under Article 4? | Treating comp
 
 ## Article 5: liberty and security
 S: Article 5 protects against arbitrary detention. A deprivation of liberty is lawful only if it falls within one of the exhaustive grounds in Article 5(1) and follows a procedure prescribed by law, with procedural safeguards in Article 5(2) to (5).
+LV: University · Degree level
 O: Distinguish deprivation of liberty from restriction of movement
 O: Apply the Article 5(1) grounds and the procedural rights
 T: Deprivation of liberty | Confinement that goes beyond a mere restriction on movement
@@ -384,6 +393,7 @@ Q: What is the common mistake about comfortable care home placements under Artic
 
 ## Article 6: fair trial
 S: Article 6 guarantees a fair and public hearing within a reasonable time by an independent and impartial tribunal, in the determination of civil rights and obligations or criminal charges. It contains express and implied rights, with extra guarantees in criminal cases.
+LV: University · Degree level
 O: Identify when Article 6 applies and its core guarantees
 O: Apply implied rights and the criminal guarantees, including on hearsay
 T: Equality of arms | Each party must have a reasonable opportunity to present their case without substantial disadvantage
@@ -425,6 +435,7 @@ Q: What is the common mistake about hearsay and Article 6? | Assuming any relian
 
 ## Article 8: private and family life
 S: Article 8 protects respect for private and family life, home and correspondence. It is a qualified right: interference must be in accordance with the law, pursue a legitimate aim and be necessary in a democratic society. It covers areas from privacy and data to immigration and family relationships.
+LV: University · Degree level
 O: Identify the interests Article 8 protects
 O: Apply the justification test to interferences with Article 8
 T: Private life | A broad concept covering physical and psychological integrity, identity, personal data and relationships
@@ -467,6 +478,7 @@ Q: What is the common mistake about "in accordance with the law" under Article 8
 
 ## Article 9: thought, conscience and religion
 S: Article 9 protects freedom of thought, conscience and religion. Holding a belief is absolutely protected, but manifesting it in worship, teaching, practice and observance can be limited under Article 9(2). Courts consider whether there has been an interference and whether it is justified.
+LV: University · Degree level
 O: Distinguish holding a belief from manifesting it
 O: Apply Article 9 to workplace and dress cases
 T: Forum internum | The inner realm of belief, absolutely protected
@@ -507,6 +519,7 @@ Q: What is the common mistake about workplace dress rules and Article 9? | Treat
 
 ## Article 10: freedom of expression
 S: Article 10 protects freedom of expression, including the press and the right to receive information. It covers speech that offends, shocks or disturbs. Restrictions must be prescribed by law, for a legitimate aim and necessary; political speech gets the strongest protection.
+LV: University · Degree level
 O: Apply the scope of Article 10 and the justification test
 O: Apply the strong protection of political speech and press freedom
 T: Political expression | Speech on matters of public interest, given the highest protection
@@ -549,6 +562,7 @@ Q: What is the common mistake about offensive speech and Article 10? | Assuming 
 
 ## Article 11: assembly and association
 S: Article 11 protects peaceful assembly and freedom of association, including forming and joining trade unions. It is qualified, and the state has positive duties to protect peaceful protest. Recent UK cases and legislation have narrowed protection for disruptive protest.
+LV: University · Degree level
 O: Apply the scope of Article 11 to protest and association
 O: Analyse recent UK case law and legislation on protest
 T: Peaceful assembly | A gathering that isn't intended to be violent, even if disruptive
@@ -589,6 +603,7 @@ Q: What is the common mistake about crimes committed during protests? | Assuming
 
 ## Article 14: discrimination
 S: Article 14 prohibits discrimination in the enjoyment of Convention rights. It isn't freestanding: the facts must fall within the ambit of another right. Differential treatment is discriminatory unless it has an objective and reasonable justification.
+LV: University · Degree level
 O: Apply the structure of an Article 14 claim
 O: Apply the standard of justification, including in welfare cases
 T: Ambit | The scope of another Convention right, which the facts must fall within
@@ -630,6 +645,7 @@ Q: What is the common mistake in bringing Article 14 claims? | Bringing a claim 
 
 ## Protocol 1 Article 1: property
 S: Article 1 of Protocol 1 protects the peaceful enjoyment of possessions. The state may deprive people of property or control its use in the public interest, subject to conditions, and states have a wide margin of appreciation in economic and social policy.
+LV: University · Degree level
 O: Identify the three rules in Protocol 1 Article 1
 O: Apply the fair balance test to interferences with possessions
 T: Possessions | An autonomous concept including property, contractual rights and some welfare benefits
@@ -671,6 +687,7 @@ Q: What is the common mistake about regulating property use? | Assuming any cont
 
 ## Positive obligations
 S: Convention rights don't just stop the state interfering; they can require it to act. Positive obligations require states to put in place legal frameworks, take operational measures to protect people, and investigate serious violations, including those by private individuals.
+LV: University · Degree level
 O: Identify the main types of positive obligation
 O: Apply the limits on positive obligations
 T: Positive obligation | A duty on the state to take action to secure a right
@@ -711,6 +728,7 @@ Q: What is the common mistake about harm by private individuals? | Assuming stat
 
 ## Proportionality
 S: Proportionality is central to qualified rights. This lesson focuses on how courts decide whether an interference is "necessary in a democratic society", including the role of the court, the weight given to decision-makers, and the margin of appreciation at Strasbourg.
+LV: University · Degree level
 O: Apply "necessary in a democratic society" and the pressing social need test
 O: Explain the domestic court's role and the discretionary area of judgment
 T: Pressing social need | The requirement that an interference respond to a real need, not merely be useful
@@ -753,6 +771,7 @@ Q: What is the common mistake about proportionality review? | Treating it as ask
 
 ## Derogations
 S: Article 15 allows states to derogate from some Convention obligations in time of war or other public emergency threatening the life of the nation, to the extent strictly required. Some rights can never be derogated from, and derogations are subject to judicial scrutiny.
+LV: University · Degree level
 O: State the conditions for a valid derogation under Article 15
 O: Identify the non-derogable rights and the role of the courts
 T: Derogation | A temporary suspension of certain Convention obligations in an emergency
@@ -796,6 +815,7 @@ Q: What is the common mistake about Article 3 in emergencies? | Believing a stat
 
 ## Remedies
 S: Remedies for breaches of Convention rights include declarations of incompatibility, damages under the HRA, quashing unlawful decisions, and, at Strasbourg, findings of violation and just satisfaction. Remedies are often modest in money terms but can drive legal change.
+LV: University · Degree level
 O: Identify domestic remedies for breaches of Convention rights
 O: Describe Strasbourg remedies and the execution of judgments
 T: Just satisfaction | Compensation awarded under Article 41 or HRA s 8
@@ -839,6 +859,7 @@ Q: What is the common mistake about HRA damages? | Expecting substantial damages
 
 ## Public authorities
 S: Section 6 of the HRA makes it unlawful for a public authority to act incompatibly with Convention rights. This lesson focuses on the defences, omissions, the position of courts and Parliament, and how private parties are affected indirectly.
+LV: University · Degree level
 O: Apply s 6 HRA, including the s 6(2) defence and omissions
 O: Explain how Convention rights affect disputes between private parties
 T: Section 6(2) defence | Protection for an authority that couldn't have acted differently because of primary legislation
@@ -881,6 +902,7 @@ Q: What is the common mistake about suing private companies under the HRA? | Sui
 
 ## Human rights litigation
 S: Human rights claims can be brought as standalone HRA claims, through judicial review, or raised in other proceedings. Claimants must be victims, meet time limits and choose the right forum. Strategic litigation by NGOs and interveners plays a significant role.
+LV: University · Degree level
 O: Identify the routes for bringing human rights claims in the UK
 O: Explain the requirements for taking a case to Strasbourg
 T: Victim | A person directly affected by the act complained of (HRA, s 7; ECHR, art 34)
@@ -921,6 +943,7 @@ Q: Which body is given as an example of an influential intervener? | The Equalit
 
 ## International human rights frameworks
 S: Beyond the ECHR, human rights are protected by the UN system, regional systems in the Americas and Africa, international criminal law, and customary international law. These frameworks influence UK law and practice, even where not directly enforceable.
+LV: University · Degree level
 O: Describe the UN, regional and international criminal frameworks
 O: Explain how international human rights law interacts with UK law
 T: Jus cogens | Peremptory norms of international law from which no derogation is permitted, such as the prohibition of torture

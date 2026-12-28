@@ -4,6 +4,7 @@
 export default `
 ## Introduction to succession law
 S: Succession law decides what happens to a person's property on death. Property passes under a valid will or, if there isn't one, under the intestacy rules, and some assets pass outside both. Personal representatives collect the estate, pay debts and tax, and distribute what remains.
+LV: University · Degree level
 O: Identify the routes by which property passes on death
 O: Distinguish probate and non-probate assets
 T: Testate | Dying with a valid will
@@ -40,6 +41,7 @@ M2#law-u10-01-q2@2: A deceased left a will, a home owned jointly with her husban
 
 ## Testamentary freedom
 S: English law gives testators broad freedom to leave their property as they wish. There is no forced heirship, but the freedom is limited by claims under the Inheritance (Provision for Family and Dependants) Act 1975, and by doctrines such as proprietary estoppel and mutual wills.
+LV: University · Degree level
 O: Explain the principle of testamentary freedom
 O: Identify the limits on testamentary freedom
 T: Testamentary freedom | The freedom to leave property by will as one chooses
@@ -71,6 +73,7 @@ M2#law-u10-02-q2@2: A widower wants to leave everything to an animal charity and
 
 ## Capacity to make a will
 S: A testator must have testamentary capacity when making a will, and must know and approve its contents. The test comes from Banks v Goodfellow (1870). Solicitors should follow the "golden rule" when an elderly or ill client makes a will.
+LV: University · Degree level
 O: Apply the Banks v Goodfellow test for testamentary capacity
 O: Apply the requirement of knowledge and approval and the golden rule
 T: Testamentary capacity | The mental ability to make a valid will
@@ -105,6 +108,7 @@ M2#law-u10-03-q2@2: A solicitor drafts a will leaving most of the estate to hims
 
 ## Formalities of wills
 S: A will is valid only if it meets the formalities of s 9 of the Wills Act 1837. The requirements protect against fraud and ensure the testator intends the document to be their will. Courts apply them strictly, though rectification can sometimes correct mistakes.
+LV: University · Degree level
 O: Apply the s 9 formalities
 O: Apply the rules on witnesses who are beneficiaries
 T: Attestation | The witnesses' signing of the will
@@ -140,6 +144,7 @@ M2#law-u10-04-q2@2: A will leaves £10,000 to the testator's friend, whose husba
 
 ## Revocation
 S: A will can be revoked by a later will or codicil, by written declaration executed like a will, by destruction with intention to revoke, and (in England and Wales) by marriage or civil partnership. Divorce doesn't revoke a will but affects gifts to the former spouse.
+LV: University · Degree level
 O: Apply the methods of revocation in s 20 Wills Act 1837
 O: Apply the effect of marriage and divorce on a will
 T: Revocation clause | A clause in a new will revoking earlier wills
@@ -173,6 +178,7 @@ M2#law-u10-05-q2@1: A testator draws lines through her will and writes "cancelle
 
 ## Alteration and rectification
 S: Changes made to a will after execution are only valid if executed like a will. Where a will doesn't carry out the testator's intentions because of a clerical error or a failure to understand instructions, the court can rectify it under s 20 of the Administration of Justice Act 1982.
+LV: University · Degree level
 O: Apply the rules on alterations after execution
 O: Apply the grounds and time limit for rectification
 T: Alteration | A change to a will made after it was signed
@@ -204,6 +210,7 @@ M2#law-u10-06-q2@2: A will drafted by a firm leaves a house to "my nephew Tom" w
 
 ## Interpretation of wills
 S: When the meaning of a will is disputed, the court seeks to identify the testator's intention from the words used, read in context. Statute allows extrinsic evidence in limited cases, and default rules fill gaps, such as gifts to children who predecease.
+LV: University · Degree level
 O: Apply the modern approach to interpreting wills
 O: Apply statutory rules on extrinsic evidence, timing and gifts to issue
 T: Armchair principle | Reading the will as if sitting in the testator's position, knowing the surrounding circumstances
@@ -236,6 +243,7 @@ M2#law-u10-07-q2@1: A will leaves "my car" to a friend. The testator had replace
 
 ## Gifts and legacies
 S: Gifts in a will are classified as specific, general, demonstrative, pecuniary or residuary. The classification matters when gifts fail through ademption or lapse, or when the estate is insufficient and gifts must abate.
+LV: University · Degree level
 O: Classify gifts in a will
 O: Apply the rules on ademption, lapse, abatement and survivorship
 T: Ademption | Failure of a specific gift because the property is no longer in the estate at death
@@ -271,6 +279,7 @@ M2#law-u10-08-q2@2: A will leaves "my Rolex watch" to Sam. The testator sold the
 
 ## Intestacy
 S: When someone dies without a valid will, or a will that doesn't dispose of everything, the intestacy rules in s 46 of the Administration of Estates Act 1925 decide who inherits. The rules favour spouses and civil partners, then children and other relatives; unmarried partners get nothing automatically.
+LV: University · Degree level
 O: Apply the intestacy rules where there is a surviving spouse or civil partner
 O: Apply the order of entitlement where there is no spouse
 T: Statutory legacy | The fixed sum a surviving spouse takes where there are issue
@@ -303,6 +312,7 @@ M3#law-u10-09-q2@2: An intestate leaves a wife, two adult children and an estate
 
 ## Personal representatives
 S: Personal representatives (PRs) administer a deceased person's estate. They are executors if appointed by the will, or administrators if appointed by the court. PRs owe duties to collect, administer and distribute the estate, and can be personally liable for breaches.
+LV: University · Degree level
 O: Describe the duties and powers of personal representatives
 O: Apply the protections available to PRs
 T: Personal representative | An executor or administrator responsible for an estate
@@ -340,6 +350,7 @@ M2#law-u10-10-q2@2: PRs distribute an estate after a month without advertising f
 
 ## Executors and administrators
 S: Executors are appointed by the will; administrators are appointed by the court where there is no will or no executor able and willing to act. The Non-Contentious Probate Rules set the order of priority for who can take a grant.
+LV: University · Degree level
 O: Distinguish executors and administrators and their sources of authority
 O: Apply the order of priority for grants under the Non-Contentious Probate Rules 1987
 T: Executor | A person appointed by the will to administer the estate
@@ -374,6 +385,7 @@ M2#law-u10-11-q2@2: The sole executor named in a will has died before the testat
 
 ## Grants of representation
 S: A grant of representation is the court document confirming who has authority to deal with a deceased person's estate. There are three main types. A grant isn't always needed, but most banks and HM Land Registry require one for significant assets.
+LV: University · Degree level
 O: Identify the types of grant and when each is used
 O: Explain when a grant is not required
 T: Grant of probate | A grant to executors named in a will
@@ -408,6 +420,7 @@ M3#law-u10-12-q2@2: A relative believes a will was forged and wants to stop the 
 
 ## Probate procedure
 S: Applying for a grant is now mostly done online with HM Courts and Tribunals Service. The applicant provides the will, information about the deceased and the estate, and confirms that any inheritance tax due has been dealt with.
+LV: University · Degree level
 O: Describe the steps in applying for a grant
 O: Explain the relationship between inheritance tax and the grant application
 T: Legal statement | The statement of truth by the applicant, replacing the old executor's oath
@@ -438,6 +451,7 @@ M2#law-u10-13-q2@2: An estate owes IHT but the cash is in the deceased's bank ac
 
 ## Estate administration
 S: After the grant, personal representatives collect the assets, pay debts, expenses and tax, and then distribute the estate. Careful record-keeping, communication with beneficiaries and attention to timing protect both the estate and the PRs.
+LV: University · Degree level
 O: Describe the stages of estate administration after the grant
 O: Apply the rules on interest on legacies and estate accounts
 T: Estate accounts | Accounts showing the estate's assets, liabilities, income and distributions
@@ -471,6 +485,7 @@ M2#law-u10-14-q2@2: Residuary beneficiaries press the PRs to distribute three we
 
 ## Inheritance tax
 S: Inheritance tax is charged on the value of a person's estate on death and on some lifetime gifts. Reliefs, exemptions and nil-rate bands reduce or remove the tax for most estates. The rules are complex and change frequently.
+LV: University · Degree level
 O: Calculate inheritance tax on a straightforward estate using the nil-rate bands and main exemptions
 O: Apply the rules on lifetime gifts, including potentially exempt transfers
 T: Nil-rate band | The amount taxed at 0%, currently £325,000
@@ -506,6 +521,7 @@ M2#law-u10-15-q2@2: A widow dies leaving £700,000, including a home left to her
 
 ## Estate liabilities
 S: Personal representatives must pay the deceased's debts and the estate's expenses before distributing. Secured debts usually follow the property charged. If the estate is insolvent, a statutory order of payment applies and PRs must take particular care.
+LV: University · Degree level
 O: Identify the liabilities of an estate and how they are paid
 O: Apply the rules for insolvent estates
 T: Funeral, testamentary and administration expenses | Costs of the funeral and of administering the estate
@@ -536,6 +552,7 @@ M2#law-u10-16-q2@2: A will leaves a mortgaged house to a daughter and the residu
 
 ## Distribution of estates
 S: Distribution is the final stage: PRs transfer gifts and residue to beneficiaries. They must know who is entitled, deal with minors and missing beneficiaries, and produce final accounts. Mistakes can make PRs personally liable.
+LV: University · Degree level
 O: Apply the rules on distributing to beneficiaries, including minors and missing beneficiaries
 O: Prepare for final distribution and closing the estate
 T: Receipt | A beneficiary's acknowledgment of payment, discharging the PRs
@@ -567,6 +584,7 @@ M2#law-u10-17-q2@2: Four months after the grant, a cohabitant tells the PRs she 
 
 ## Family provision claims
 S: The Inheritance (Provision for Family and Dependants) Act 1975 allows certain people to apply to court for reasonable financial provision from an estate where the will or intestacy doesn't make it. The court weighs statutory factors, and the standard of provision depends on the applicant.
+LV: University · Degree level
 O: Identify who can claim under the 1975 Act and the time limit
 O: Apply the standards of provision and the s 3 factors
 T: Reasonable financial provision | The provision the court considers appropriate under the Act
@@ -600,6 +618,7 @@ M3#law-u10-18-q2@2: A cohabitant of three years receives nothing under her partn
 
 ## Proprietary estoppel in succession
 S: Proprietary estoppel often arises in families where someone was promised they would inherit property, relied on that promise, and was then left out of the will. It can override the will and the intestacy rules, and remedies are flexible.
+LV: University · Degree level
 O: Apply the elements of proprietary estoppel to inheritance promises
 O: Compare estoppel claims with 1975 Act claims and mutual wills
 T: Inheritance promise | An assurance that the claimant will inherit property
@@ -633,6 +652,7 @@ M3#law-u10-19-q2@1: A niece cared for her aunt for 15 years, giving up work, aft
 
 ## Professional responsibilities
 S: Private client work raises conduct issues: identifying the client, assessing capacity and undue influence, conflicts when a beneficiary instructs, gifts to the drafter, confidentiality after death, and duties to beneficiaries who lose out through a negligent will.
+LV: University · Degree level
 O: Identify the client and manage conflicts and undue influence in will-making
 O: Apply the duty owed to intended beneficiaries
 T: Undue influence | Coercion overpowering the testator's free will

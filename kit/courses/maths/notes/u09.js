@@ -3,6 +3,7 @@
 export default `
 ## Real Analysis
 S: Real analysis puts calculus on rigorous foundations: precise definitions of limits, continuity and convergence, built on the completeness of the real numbers. It's where students learn to write ε–δ proofs and to see why the theorems of calculus are true.
+LV: University · Degree level
 O: Prove limits of sequences using the ε–N definition
 O: State key theorems such as completeness and Bolzano–Weierstrass
 T: Limit of a sequence | a_{n} → L if for every ε > 0 there is N with |a_{n} − L| < ε for all n > N
@@ -49,6 +50,7 @@ Q: What mistake is made when choosing N in an ε–N proof? | Choosing N that de
 
 ## Complex Analysis
 S: Complex analysis studies differentiable functions of a complex variable. Complex differentiability is so strong that such functions are infinitely differentiable and given by power series, and contour integration evaluates real integrals that resist other methods.
+LV: University · Degree level
 O: Test functions with the Cauchy–Riemann equations
 O: Evaluate integrals using Cauchy's theorem and residues
 T: Holomorphic function | A function complex-differentiable on an open set
@@ -97,6 +99,7 @@ Q: What is ∫_{−∞}^{∞} dx/(1 + x^{2}) by residues? | π, from the pole at
 
 ## Harmonic Analysis
 S: Harmonic analysis decomposes functions into basic waves and studies how well the pieces reconstruct the whole. Beginning with Fourier series, it now spans Fourier transforms on groups, wavelets and deep convergence theorems.
+LV: University · Degree level
 O: Use Parseval's identity and orthogonality in Fourier analysis
 O: Describe convergence results and modern developments
 T: Parseval's identity | For f in L^{2}, the energy (1/π)∫|f|^{2} equals a₀^{2}/2 + Σ (a_{n}^{2} + b_{n}^{2})
@@ -141,6 +144,7 @@ Q: What mistake is made about Fourier series convergence? | Assuming every Fouri
 
 ## Measure Theory
 S: Measure theory generalises length, area and probability to assign sizes to very complicated sets. It underlies modern integration and probability, and it explains surprises such as uncountable sets with zero length.
+LV: University · Degree level
 O: Define σ-algebras and measures
 O: Calculate measures of simple sets and recognise sets of measure zero
 T: σ-algebra | A collection of sets closed under complements and countable unions, containing the whole space
@@ -186,6 +190,7 @@ Q: What does "almost surely" mean? | Except on a set of probability 0.
 
 ## Lebesgue Integration
 S: Lebesgue integration slices the range of a function rather than its domain. It integrates far more functions than the Riemann integral, and its convergence theorems make it safe to swap limits and integrals, which is essential in probability and PDEs.
+LV: University · Degree level
 O: Explain the Lebesgue integral and compare it with the Riemann integral
 O: Apply the monotone and dominated convergence theorems
 T: Simple function | A finite combination Σ c_{i} 1_{A_{i}} of indicator functions of measurable sets
@@ -231,6 +236,7 @@ Q: Why can't you swap limit and integral for f_{n} = n on (0, 1/n)? | There is n
 
 ## Distribution Theory
 S: Distributions, or generalised functions, give rigorous meaning to objects like the Dirac delta, which physicists used long before mathematicians could justify them. Every distribution can be differentiated, making PDE theory much more flexible.
+LV: University · Degree level
 O: Work with the Dirac delta and test functions
 O: Differentiate distributions such as the Heaviside function
 T: Test function | A smooth function that vanishes outside a bounded set
@@ -276,6 +282,7 @@ Q: Who developed distribution theory? | Laurent Schwartz, around 1950, winning a
 
 ## Functional Analysis
 S: Functional analysis studies infinite-dimensional vector spaces of functions, equipped with norms or inner products, and the linear maps between them. It provides the framework for PDEs, quantum mechanics, optimisation and signal processing.
+LV: University · Degree level
 O: Recognise normed function spaces and how infinite dimensions differ from finite ones
 O: State the main theorems of functional analysis
 T: Normed space | A vector space with a norm ‖·‖ measuring the size of vectors
@@ -320,6 +327,7 @@ Q: Give three uses of functional analysis. | Existence of PDE solutions, quantum
 
 ## Banach Spaces
 S: A Banach space is a complete normed vector space: Cauchy sequences always converge. Completeness is what makes iterative methods, series and fixed-point arguments work, including the proof that ordinary differential equations have solutions.
+LV: University · Degree level
 O: Recognise Banach spaces and incomplete normed spaces
 O: Apply the Banach fixed-point theorem
 T: Banach space | A normed vector space in which every Cauchy sequence converges
@@ -364,6 +372,7 @@ Q: When does a series converge in a Banach space? | When the series of norms con
 
 ## Hilbert Spaces
 S: A Hilbert space is a complete space with an inner product, so it has lengths, angles and orthogonal projections, even in infinite dimensions. L^{2} is the main example, and Hilbert spaces are the setting for Fourier series and quantum mechanics.
+LV: University · Degree level
 O: Use inner products, orthonormal bases and projections in Hilbert spaces
 O: Apply Parseval's identity and the Riesz representation theorem
 T: Hilbert space | A complete inner product space
@@ -409,6 +418,7 @@ Q: What mistake is made with Fourier basis functions? | Forgetting to normalise,
 
 ## Operator Theory
 S: Operator theory studies linear maps between infinite-dimensional spaces: their norms, adjoints, inverses and special classes such as compact, self-adjoint and unitary operators. These are the infinite-dimensional matrices of analysis and physics.
+LV: University · Degree level
 O: Calculate operator norms and adjoints in simple cases
 O: Classify operators as self-adjoint, unitary, normal or compact
 T: Operator norm | ‖T‖ = sup{‖Tx‖ : ‖x‖ ≤ 1}
@@ -453,6 +463,7 @@ Q: How is quantum time evolution described in operator theory? | By unitary oper
 
 ## Spectral Theory
 S: Spectral theory generalises eigenvalues to operators on infinite-dimensional spaces. The spectrum may include continuous ranges as well as eigenvalues, and the spectral theorem diagonalises self-adjoint operators, which is the mathematics of quantum measurement.
+LV: University · Degree level
 O: Find spectra of simple operators and matrices
 O: State the spectral theorem for compact self-adjoint operators
 T: Spectrum | σ(T), the set of λ for which T − λI has no bounded inverse
@@ -499,6 +510,7 @@ Q: What mistake is made about the spectrum? | Thinking every point of the spectr
 
 ## Banach Algebras
 S: A Banach algebra is a Banach space with a multiplication compatible with the norm. Bounded operators, continuous functions and convolution algebras are examples, and Gelfand's theory turns commutative Banach algebras into algebras of functions.
+LV: University · Degree level
 O: Recognise Banach algebras and compute spectra of elements
 O: Use the Neumann series and state the Gelfand–Mazur theorem
 T: Banach algebra | A Banach space with an associative multiplication satisfying ‖xy‖ ≤ ‖x‖‖y‖
@@ -544,6 +556,7 @@ Q: What condition is often forgotten in defining a Banach algebra? | The submult
 
 ## C*-Algebras
 S: A C*-algebra is a Banach algebra with an adjoint operation whose norm obeys ‖x*x‖ = ‖x‖^{2}. They abstract algebras of operators on Hilbert space, and the commutative ones are exactly algebras of continuous functions, leading to "noncommutative geometry".
+LV: University · Degree level
 O: Check the C*-identity in simple examples
 O: State the Gelfand–Naimark theorems
 T: C*-algebra | A Banach algebra with an involution x ↦ x* satisfying ‖x*x‖ = ‖x‖^{2}
@@ -588,6 +601,7 @@ Q: What is the confusion about the C*-identity? | Confusing it with the weaker s
 
 ## Operator Algebras
 S: Operator algebras are algebras of operators on Hilbert space closed under adjoints and suitable limits: C*-algebras and von Neumann algebras. Murray and von Neumann's classification of factors led to deep connections with quantum physics, knot theory and quantum information.
+LV: University · Degree level
 O: Define von Neumann algebras and the double commutant theorem
 O: Describe the classification of factors and some applications
 T: Commutant | M′ = {T : TS = ST for all S in M}

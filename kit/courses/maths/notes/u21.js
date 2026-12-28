@@ -52,6 +52,7 @@ Q: Which regulatory frameworks are named as relying on financial models? | Basel
 
 ## Simple Interest
 S: Simple interest is paid only on the original principal, so it grows by the same amount every period. It's used for short-term loans, some bonds and as a basis for comparing with compound growth.
+LV: GCSE · Foundation and Higher
 O: Calculate simple interest, amounts and rates
 O: Compare simple and compound interest over time
 T: Simple interest | I = Prt, for principal P, annual rate r and time t in years
@@ -99,6 +100,7 @@ Q: Name three uses of simple interest. | Short-term loans and Treasury bills, sa
 
 ## Compound Interest
 S: Compound interest adds each period's interest to the principal, so interest earns interest. Growth is exponential, and the frequency of compounding and the effective annual rate determine how fast money grows.
+LV: GCSE · Foundation and Higher
 O: Calculate compound amounts with different compounding frequencies
 O: Convert between nominal and effective rates and use continuous compounding
 T: Effective annual rate | AER = (1 + r/m)^{m} − 1 for nominal rate r compounded m times a year

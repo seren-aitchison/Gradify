@@ -17,7 +17,7 @@ export function categoryOf(lv) {
   if (/^(A level|AS)/i.test(lv)) return "A level";
   if (/^Level 3/i.test(lv)) return "Level 3";
   if (/^Year \d+ to Year \d+/i.test(lv)) return "primary";
-  if (/^(Year \d|Postgraduate|BDS|Clinical|Preclinical)/i.test(lv)) return "university";
+  if (/^(Year \d|University|Postgraduate|BDS|Clinical|Preclinical)/i.test(lv)) return "university";
   if (/^(Introductory|Intermediate|Advanced|Core)/i.test(lv)) return "generic";
   return "other";
 }

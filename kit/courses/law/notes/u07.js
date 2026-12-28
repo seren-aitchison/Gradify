@@ -3,6 +3,7 @@
 export default `
 ## Introduction to land law
 S: Land law governs the rights people can hold in land: who owns it, who can use it, and whose rights win when they conflict. Modern land law rests on the 1925 property legislation and the Land Registration Act 2002.
+LV: University · Degree level
 O: Describe the scope and purposes of land law
 O: Identify the key statutes and the distinction between estates and interests
 T: Estate | A right to possess land for a period of time
@@ -35,6 +36,7 @@ M2#law-u07-01-q2@1: A neighbour lets you cross her field as a favour. She sells 
 
 ## Nature of land
 S: "Land" in law means more than the soil. It includes buildings, fixtures, some rights, and the airspace and subsoil to the extent reasonably necessary. Whether an object is a fixture (part of the land) or a chattel (personal property) matters on every sale.
+LV: University · Degree level
 O: Apply the statutory definition of land
 O: Distinguish fixtures from chattels using the two tests
 O: Explain the limits of ownership of airspace and subsoil
@@ -70,6 +72,7 @@ M2#law-u07-02-q2@2: A seller removes a fitted kitchen and a freestanding fridge 
 
 ## Estates in land
 S: English law doesn't recognise outright ownership of land by anyone but the Crown. Instead, people own estates: rights to possess land for a period. Since 1925, only two estates can exist at law: the fee simple absolute in possession and the term of years absolute.
+LV: University · Degree level
 O: Explain the doctrine of tenure and estates
 O: Identify the two legal estates under s 1(1) LPA 1925
 T: Doctrine of tenure | All land is held, directly or indirectly, from the Crown
@@ -102,6 +105,7 @@ M2#law-u07-03-q2@1: What does the doctrine of tenure say about land ownership? |
 
 ## Freehold estates
 S: The fee simple absolute in possession is the freehold estate: the largest estate in land, lasting indefinitely and freely transferable. "Absolute" and "in possession" have particular meanings that determine whether a freehold is legal.
+LV: University · Degree level
 O: Explain the meaning of each part of "fee simple absolute in possession"
 O: Distinguish absolute, determinable and conditional fees
 T: Fee simple | An estate that can be inherited and lasts as long as there are successors
@@ -132,6 +136,7 @@ M2#law-u07-04-q2@2: Land is given "to A until the church is closed". What kind o
 
 ## Leasehold estates
 S: The term of years absolute is the leasehold estate. A lease gives the tenant exclusive possession of land for a certain term, usually in return for rent. Leases can be legal or equitable depending on how they are created.
+LV: University · Degree level
 O: State the formalities for creating legal and equitable leases
 O: Apply the rule in Walsh v Lonsdale
 T: Term of years absolute | A lease for a fixed or periodic term, including terms of less than a year
@@ -162,6 +167,7 @@ M2#law-u07-05-q2@2: L and T sign a written agreement for a five-year lease conta
 
 ## Legal and equitable interests
 S: Interests in land can be legal or equitable. Section 1(2) of the LPA 1925 lists the interests capable of being legal; all others are equitable. Whether an interest is legal or equitable affects how it is created, protected and enforced.
+LV: University · Degree level
 O: Identify the legal interests listed in s 1(2) LPA 1925
 O: Explain the formalities for creating legal and equitable interests
 O: Explain why the distinction matters for third parties
@@ -197,6 +203,7 @@ M2#law-u07-06-q2@3: A grants B a right of way for B's lifetime by deed. Is the e
 
 ## Registered land
 S: Most land in England and Wales is now registered under the Land Registration Act 2002. The register records the title, the owner and many third-party rights, so buyers can rely on it. Three principles describe the system: the mirror, curtain and insurance principles.
+LV: University · Degree level
 O: Explain the three principles of land registration
 O: Describe the structure of the register and the effect of registration
 T: Mirror principle | The register should reflect all the rights affecting the land
@@ -229,6 +236,7 @@ M2#law-u07-07-q2@2: In which part of the register would you find a mortgage over
 
 ## Unregistered land
 S: A shrinking minority of land is still unregistered. Title is proved by title deeds, and third-party rights are protected by registration as land charges under the Land Charges Act 1972, by the doctrine of notice, or by overreaching.
+LV: University · Degree level
 O: Describe how unregistered title is proved
 O: Apply the Land Charges Act 1972 to third-party interests
 O: Identify where the doctrine of notice still applies
@@ -263,6 +271,7 @@ M2#law-u07-08-q2@3: In unregistered land, a son buys his father's farm for a fra
 
 ## Land registration
 S: Land registration involves first registration of unregistered land and the registration of later dealings. The Land Registration Act 2002 sets out what must be registered, how third-party interests are protected, and the classes of title the registrar can grant.
+LV: University · Degree level
 O: Identify when first registration is compulsory
 O: Distinguish the classes of title and methods of protecting interests
 T: Compulsory first registration | The duty to register title after a triggering event (LRA 2002, s 4)
@@ -297,6 +306,7 @@ M2#law-u07-09-q2@1: A buys unregistered land but forgets to apply for first regi
 
 ## Title investigation
 S: Title investigation is the buyer's solicitor checking that the seller owns the land and can sell it free of unexpected burdens. In registered land this centres on official copies of the register; in unregistered land it means examining the deeds from a good root of title.
+LV: University · Degree level
 O: Investigate a registered title using official copies
 O: Investigate an unregistered title from a good root
 O: Raise requisitions on title
@@ -329,6 +339,7 @@ M2#law-u07-10-q2@2: Official copies show a restriction requiring the consent of 
 
 ## Co-ownership
 S: Co-ownership arises whenever two or more people own land at the same time. Since 1925, co-owned land is always held on a trust of land: the legal title is held by up to four trustees as joint tenants, while the beneficial interests may be held as joint tenants or tenants in common.
+LV: University · Degree level
 O: Explain the trust structure that underlies all co-ownership
 O: Distinguish co-ownership of the legal and equitable titles
 T: Trust of land | Any trust of property that consists of or includes land (TOLATA 1996, s 1)
@@ -360,6 +371,7 @@ M2#law-u07-11-q2@2: Five friends buy a house together. How many can be legal own
 
 ## Joint tenancy
 S: A joint tenancy treats co-owners as a single owner: each owns the whole, and no one has a separate share. Its defining feature is the right of survivorship. A joint tenancy needs the four unities of possession, interest, title and time.
+LV: University · Degree level
 O: State the four unities
 O: Apply the right of survivorship
 T: Four unities | Possession, interest, title and time: all required for a joint tenancy
@@ -394,6 +406,7 @@ M2#law-u07-12-q2@2: A and B are beneficial joint tenants. A dies, leaving everyt
 
 ## Tenancy in common
 S: Tenants in common each have a distinct share in the land, which they can sell, mortgage or leave by will. There is no survivorship. A tenancy in common can exist only in equity, and arises from words of severance or from circumstances showing that the parties intended separate shares.
+LV: University · Degree level
 O: Identify when a beneficial tenancy in common arises
 O: Apply the presumptions in domestic and commercial cases, including Stack v Dowden
 T: Tenancy in common | Co-ownership in distinct, undivided shares without survivorship
@@ -425,6 +438,7 @@ M2#law-u07-13-q2@2: An unmarried couple bought a house in joint names with no de
 
 ## Severance
 S: Severance converts a beneficial joint tenancy into a tenancy in common, so that the severing co-owner's share no longer passes by survivorship. It can happen by written notice under s 36(2) LPA 1925 or by the methods in Williams v Hensman. The legal title can never be severed.
+LV: University · Degree level
 O: Apply severance by written notice under s 36(2)
 O: Apply the Williams v Hensman methods of severance
 T: Severance | Converting a beneficial joint tenancy into a tenancy in common
@@ -459,6 +473,7 @@ M2#law-u07-14-q2@1: W posts a written notice of severance to H, then changes her
 
 ## Trusts of land
 S: The Trusts of Land and Appointment of Trustees Act 1996 governs trusts of land, including all co-owned land. It sets out trustees' powers, beneficiaries' rights to occupy, and how disputes about sale or occupation are resolved by the court under ss 14 and 15.
+LV: University · Degree level
 O: Describe trustees' powers and beneficiaries' rights under TOLATA 1996
 O: Apply ss 14 and 15 to applications for sale
 O: Apply the special rule in bankruptcy cases
@@ -491,6 +506,7 @@ M2#law-u07-15-q2@2: A bank with a charge over one co-owner's share applies for s
 
 ## Overreaching
 S: Overreaching allows a buyer of trust land to take free of the beneficiaries' interests, which shift from the land into the purchase money. It works only if the purchase money is paid to at least two trustees or a trust corporation.
+LV: University · Degree level
 O: Explain how overreaching works
 O: Apply the two-trustee rule and its consequences
 T: Overreaching | The process by which beneficial interests are detached from land and attach to the proceeds
@@ -523,6 +539,7 @@ M3#law-u07-16-q2@2: H, the sole registered owner, mortgages the house to a bank.
 
 ## Easements
 S: An easement is a right enjoyed by one piece of land (the dominant tenement) over another (the servient tenement), such as a right of way or a right to light. To be an easement, a right must meet the four Re Ellenborough Park requirements, and it must be validly created.
+LV: University · Degree level
 O: Apply the four characteristics of an easement
 O: Identify how easements are created expressly, impliedly and by prescription
 O: Apply limits such as ouster and recreational use
@@ -561,6 +578,7 @@ M3#law-u07-17-q3@3: When A sells part of his land to B, A's tenant on that part 
 
 ## Covenants
 S: A covenant is a promise in a deed. In land law, the key question is whether a covenant's benefit and burden pass to later owners. The rules differ between leasehold covenants (governed by privity of estate and statute) and freehold covenants (governed by common law and equity).
+LV: University · Degree level
 O: Distinguish leasehold and freehold covenants
 O: Outline when the benefit and burden of covenants run with land
 T: Covenantor | The person who makes the promise
@@ -591,6 +609,7 @@ M2#law-u07-18-q2@2: A tenant under a 2005 lease assigns it lawfully with the lan
 
 ## Mortgages
 S: A mortgage is security for a debt: the borrower (mortgagor) grants the lender (mortgagee) rights over land that can be enforced if the loan isn't repaid. Today, legal mortgages are created as a charge by deed by way of legal mortgage, and equity protects the borrower's right to redeem.
+LV: University · Degree level
 O: Describe how legal mortgages are created and protected
 O: Apply the rules protecting the equity of redemption
 O: Apply the lender's remedies and the court's powers to protect borrowers
@@ -626,6 +645,7 @@ M3#law-u07-19-q3@3: A lender sells a repossessed house quickly at auction withou
 
 ## Proprietary estoppel
 S: Proprietary estoppel prevents a landowner from going back on an assurance that someone would have rights in land, where that person relied on it to their detriment and it would be unconscionable to deny the right. The court then decides the remedy needed to satisfy the equity.
+LV: University · Degree level
 O: State the elements of proprietary estoppel
 O: Apply the approach to remedies from Guest v Guest
 T: Assurance | A representation or promise that the claimant has or will have a right in land
@@ -660,6 +680,7 @@ M3#law-u07-20-q3@2: A son worked on his parents' farm for decades on the promise
 
 ## Adverse possession
 S: Adverse possession allows a person in long, factual possession of another's land, with the intention to possess, to acquire title. The rules differ: in unregistered land, the owner's title is extinguished after 12 years; in registered land, the squatter can apply after 10 years but the owner is notified and can usually object.
+LV: University · Degree level
 O: Apply the requirements of factual possession and intention to possess
 O: Apply the regimes for unregistered and registered land
 T: Factual possession | A sufficient degree of physical control, dealing with the land as an occupying owner would
@@ -694,6 +715,7 @@ M3#law-u07-21-q2@2: A squatter on registered land applies after 11 years. The ow
 
 ## Leases
 S: A lease gives exclusive possession of land for a term certain. Whether an arrangement is a lease or a licence depends on substance, not labels: Street v Mountford established that exclusive possession for a term at a rent normally creates a tenancy.
+LV: University · Degree level
 O: Apply the essential characteristics of a lease
 O: Distinguish leases from licences, including sham terms
 T: Exclusive possession | The right to exclude everyone, including the landlord
@@ -727,6 +749,7 @@ M2#law-u07-22-q2@2: An owner lets a self-contained flat to a single occupier for
 
 ## Licences
 S: A licence is a permission to be on land that would otherwise be a trespass. Licences are generally personal rights that don't bind third parties, though some types are irrevocable and estoppel can sometimes give a licensee a proprietary right.
+LV: University · Degree level
 O: Distinguish the types of licence
 O: Apply the rules on revocation and effect on third parties
 T: Bare licence | A gratuitous permission to enter land, revocable at will
@@ -758,6 +781,7 @@ M2#law-u07-23-q2@2: A company has a contractual licence to put advertising on a 
 
 ## Landlord and tenant relationships
 S: The landlord and tenant relationship is shaped by the lease, implied covenants and a large body of statute. Key issues are repair, quiet enjoyment, assignment and forfeiture, with separate statutory regimes for business and residential tenancies.
+LV: University · Degree level
 O: Identify the main implied and statutory covenants in leases
 O: Apply the rules on forfeiture and relief
 O: Outline the statutory regimes for business and residential tenancies
@@ -794,6 +818,7 @@ M3#law-u07-24-q3@3: A residential landlord changes the locks while the tenant is
 
 ## Priorities and third-party rights
 S: Priority rules decide whether a buyer or lender takes land subject to an existing third-party right. In registered land, the Land Registration Act 2002 sets a basic rule and a special rule for registered dispositions for value; overriding interests bind even without appearing on the register.
+LV: University · Degree level
 O: Apply the basic and special priority rules in registered land
 O: Apply overriding interests, especially actual occupation
 T: Registered disposition | A disposition, such as a transfer or legal charge, completed by registration
@@ -828,6 +853,7 @@ M3#law-u07-25-q2@2: B has an unregistered equitable lease of a house and lives t
 
 ## Restrictive covenants
 S: A restrictive covenant is a promise not to do something on land, such as not to build or not to run a business. Since Tulk v Moxhay, the burden can bind later owners in equity if conditions are met. The benefit must also have passed to the claimant.
+LV: University · Degree level
 O: Apply the conditions for the burden of a restrictive covenant to run
 O: Apply annexation, assignment and building schemes for the benefit
 O: Describe remedies and discharge or modification
@@ -863,6 +889,7 @@ M2#law-u07-26-q2@2: A covenant "not to build more than one house" was registered
 
 ## Freehold covenants
 S: Positive freehold covenants, such as obligations to repair or contribute to costs, don't bind later owners of the burdened land. Lawyers use a range of workarounds, including the benefit and burden principle, chains of indemnity covenants, estate rentcharges and long leases or commonhold.
+LV: University · Degree level
 O: Explain why the burden of positive covenants doesn't run
 O: Apply the benefit and burden principle and other workarounds
 O: Explain how the benefit of a freehold covenant passes at common law
@@ -895,6 +922,7 @@ M2#law-u07-27-q2@2: A buyer uses a private estate road that the original owner c
 
 ## Land disputes
 S: Land disputes include boundary disputes, rights of way, trespass, nuisance and disagreements between co-owners. Many are resolved by negotiation or mediation, while others go to the First-tier Tribunal (Property Chamber) or the courts.
+LV: University · Degree level
 O: Identify common types of land dispute and their forums
 O: Apply the general boundaries rule and related procedures
 T: General boundaries rule | The register's boundaries are general, not precise, unless determined (LRA 2002, s 60)
@@ -926,6 +954,7 @@ M2#law-u07-28-q2@2: Neighbours dispute a fence line worth a few thousand pounds 
 
 ## Property transactions
 S: A property transaction moves through three main stages: pre-contract, exchange of contracts and completion, followed by post-completion steps. Each stage has legal requirements and practical risks that the buyer's and seller's solicitors manage.
+LV: University · Degree level
 O: Describe the stages of a residential property transaction
 O: Identify the legal requirements at exchange and completion
 T: Exchange of contracts | The point at which a binding contract for sale is formed
@@ -957,6 +986,7 @@ M2#law-u07-29-q2@1: A buyer and seller agree the sale by email, but only the sel
 
 ## Conveyancing fundamentals
 S: Conveyancing is the legal work of transferring land. It draws on land law, contract, tax and professional conduct. Solicitors must protect their clients and lenders, avoid conflicts, comply with money laundering rules and guard against fraud.
+LV: University · Degree level
 O: Describe the conveyancer's core tasks and documents
 O: Identify the professional conduct and risk issues in conveyancing
 T: TR1 | The HM Land Registry form for transferring the whole of a registered title

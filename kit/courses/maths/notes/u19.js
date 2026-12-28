@@ -330,6 +330,7 @@ M2#maths-u19-09-q4@2: Which method in the lab is guaranteed to converge once it 
 
 ## Bisection Method
 S: The bisection method halves an interval containing a sign change, keeping the half where the sign still changes. It's slow but completely reliable, and you can predict in advance exactly how many steps are needed for any accuracy.
+LV: A level · AS and A level
 O: Carry out bisection steps
 O: Calculate the number of iterations for a given tolerance
 T: Intermediate value theorem | A continuous function with f(a) and f(b) of opposite signs has a root in (a, b)
@@ -370,6 +371,7 @@ NUM1#maths-u19-10-q4@1: Bisection starts on an interval of width 1. How wide is 
 
 ## Newton–Raphson Method
 S: The Newton–Raphson method finds roots by following the tangent line to where it crosses the axis. Near a simple root it converges quadratically, so it's the method of choice when derivatives are available and a good starting guess is known.
+LV: A level · AS and A level
 O: Apply Newton–Raphson iterations
 O: Analyse convergence and failure modes
 T: Newton–Raphson iteration | x_{n+1} = xₙ − f(xₙ)/f′(xₙ)
@@ -446,6 +448,7 @@ M2#maths-u19-12-q4@2: What does the secant method use instead of f′(x)? | The 
 
 ## Fixed-Point Iteration
 S: Fixed-point iteration rewrites f(x) = 0 as x = g(x) and repeats xₙ₊₁ = g(xₙ). It converges when g is a contraction near the fixed point, and the same idea underlies Newton's method, iterative linear solvers and many algorithms in analysis.
+LV: A level · AS and A level
 O: Rewrite equations in fixed-point form and test convergence
 O: Use the contraction mapping theorem and estimate rates
 T: Fixed point | A value x* with g(x*) = x*

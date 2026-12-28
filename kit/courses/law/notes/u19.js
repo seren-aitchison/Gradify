@@ -4,6 +4,7 @@
 export default `
 ## How the SQE2 stations work
 S: Each SQE2 station gives you a short case file, a task and a strict time limit, and expects the work a competent newly qualified solicitor would produce. This school gives you one practice file per skill, with a model approach and the professional conduct points to spot.
+LV: University · Degree level
 O: Describe the format and marking of SQE2 stations
 O: Plan an approach to a written or oral station
 T: Station | A single SQE2 task with a case file and time limit
@@ -31,6 +32,7 @@ M2#law-u19-01-q2@2: A station asks for a letter to a lay client. Your draft is t
 
 ## Client interview: a residential purchase
 S: In this simulation you interview a client who is buying her first home. You must take instructions, identify the issues, give initial advice and spot a professional conduct issue, in 25 minutes.
+LV: University · Degree level
 O: Take instructions and identify issues in a residential purchase interview
 O: Spot and deal with conduct issues such as undisclosed funding
 T: Gifted deposit | Money given towards a purchase, which the lender usually needs to know about
@@ -66,6 +68,7 @@ M2#law-u19-02-q2@2: The client says, "My uncle wants his name kept out of it, bu
 
 ## Attendance note: recording the interview
 S: After an interview, the SQE2 asks you to write an attendance note or legal analysis recording the meeting and your advice. It must be accurate, organised and useful to a colleague picking up the file.
+LV: University · Degree level
 O: Write an accurate, organised attendance note
 O: Record advice on conduct issues
 T: Attendance note | A record of a meeting or call and the advice given
@@ -97,6 +100,7 @@ M2#law-u19-03-q2@2: The client asked you not to tell the lender about the loan. 
 
 ## Client interview: a contract dispute
 S: In this simulation you interview a business owner whose supplier has delivered faulty goods. You must find out the facts, identify the legal issues, give initial advice on options and costs, and handle a sensitive conduct point.
+LV: University · Degree level
 O: Identify legal issues in a consumer goods dispute
 O: Recognise conflicts of interest arising during an interview
 T: Satisfactory quality | An implied term that goods meet the standard a reasonable person would regard as satisfactory
@@ -129,6 +133,7 @@ M2#law-u19-04-q2@2: The client mentions his wife is a director of Heatline's par
 
 ## Advocacy: an interim application
 S: In this simulation you make a short oral application to a district judge for relief from sanctions, after your client missed a deadline. Advocacy stations test structure, persuasion, accurate use of law and candour with the court.
+LV: University · Degree level
 O: Make a structured application for relief from sanctions
 O: Present the facts candidly in line with duties to the court
 T: Relief from sanctions | An application under CPR 3.9 to escape a sanction for non-compliance
@@ -164,6 +169,7 @@ M2#law-u19-05-q2@2: The fee-earner's illness only partly explains the delay; a d
 
 ## Advocacy: a bail application
 S: In this simulation you apply for bail in the magistrates' court for a client charged with an either-way offence. You must apply the Bail Act 1976, deal with the prosecution's objections and propose conditions.
+LV: University · Degree level
 O: Apply the Bail Act 1976 to a bail application
 O: Propose conditions and respond to conduct issues in court
 T: Presumption of bail | The right to bail under section 4 of the Bail Act 1976, subject to exceptions
@@ -199,6 +205,7 @@ M3#law-u19-06-q2@2: The client tells you privately that he did miss a second hea
 
 ## Case and matter analysis: a business dispute
 S: A case and matter analysis station gives you a file and asks for a written analysis for a supervising partner: the legal issues, the evidence, the options and a recommendation, with any conduct issues identified.
+LV: University · Degree level
 O: Analyse a business dispute file for issues, evidence and remedies
 O: Advise on disclosure obligations
 T: Case and matter analysis | A written analysis of a file for a supervising partner
@@ -232,6 +239,7 @@ M3#law-u19-07-q2@2: A partner asks whether Greystone should disclose an internal
 
 ## Case and matter analysis: an estate
 S: In this simulation you analyse a probate file and advise the partner on who inherits, the executor's next steps and a potential claim against the estate.
+LV: University · Degree level
 O: Analyse who inherits and the executor's next steps
 O: Identify potential claims under the Inheritance Act 1975
 T: Executor | The person appointed by a will to administer the estate
@@ -263,6 +271,7 @@ M2#law-u19-08-q2@2: Sam phones the firm asking what Clara intends to do with the
 
 ## Legal research: a limitation question
 S: Legal research stations give you a question from a partner and a set of sources (some irrelevant), and ask for a research note with a clear answer, the authorities and how they apply.
+LV: University · Degree level
 O: Find and apply the law on limitation periods
 O: Write a research note with a clear answer
 T: Limitation period | The time limit for bringing a claim
@@ -292,6 +301,7 @@ M2#law-u19-09-q2@2: The partner asks you to include s 14A of the Limitation Act 
 
 ## Legal research: a property question
 S: This research simulation asks you to find and apply the law on a neighbour's claimed right of way over a client's land, using a supplied set of sources.
+LV: University · Degree level
 O: Research the acquisition of easements by prescription
 O: Apply the effect of permission on a claimed right of way
 T: Prescription | Acquiring an easement by long use
@@ -321,6 +331,7 @@ M2#law-u19-10-q2@2: Lewis's seller's file shows a letter to Ms Ward's mother in 
 
 ## Legal writing: a letter of advice
 S: A legal writing station asks for a letter to a client or another party. It is marked on clarity, structure, tone, accuracy and whether it gives the reader what they need to make a decision.
+LV: University · Degree level
 O: Write a clear letter of advice for a lay client
 O: Handle a client request that would breach conduct rules
 T: Letter of advice | A letter explaining the law and options to a client
@@ -353,6 +364,7 @@ M2#law-u19-11-q2@2: Mr Price asks you to write to Oakview threatening to report 
 
 ## Legal writing: a letter to the other side
 S: Letters to the other side must be accurate, firm and professional. They are often read by a judge later, so tone and precision matter, and conduct rules apply.
+LV: University · Degree level
 O: Write a firm, accurate letter to the other side
 O: Respond correctly when a represented party contacts you directly
 T: Without prejudice | Communications made in a genuine attempt to settle, not admissible at trial
@@ -384,6 +396,7 @@ M2#law-u19-12-q2@2: Before the letter is sent, Mr Stokes emails your firm direct
 
 ## Legal drafting: a clause in a commercial agreement
 S: Drafting stations ask you to draft or amend a legal document, such as a clause in a commercial agreement, so that it achieves the client's aims precisely, using clear and consistent language.
+LV: University · Degree level
 O: Draft a limitation of liability clause that achieves the client's aims
 O: Advise on limits imposed by law, such as liability for fraud
 T: Limitation clause | A clause capping or limiting liability
@@ -416,6 +429,7 @@ M2#law-u19-13-q2@2: The client asks you to add "The Supplier shall have no liabi
 
 ## Legal drafting: a witness statement
 S: In this simulation you draft a witness statement for civil proceedings from a client's interview notes. It must be in the witness's own words, comply with the rules and be accurate.
+LV: University · Degree level
 O: Draft a witness statement in the witness's own words
 O: Apply the rules for statements in the Business and Property Courts
 T: Witness statement | A written statement of the evidence a witness will give
@@ -448,6 +462,7 @@ M2#law-u19-14-q2@2: The partner suggests adding that Mr Barlow "admitted the deb
 
 ## Ethics in the skills assessments
 S: Professional conduct issues are built into SQE2 stations without warning. Spotting them, and dealing with them correctly before or alongside the legal task, is part of what separates a competent answer from an excellent one.
+LV: University · Degree level
 O: Identify common professional conduct issues in SQE2 files
 O: Deal with conduct issues correctly in an answer
 T: Conduct issue | A professional ethics problem built into an assessment task

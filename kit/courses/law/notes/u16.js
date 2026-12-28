@@ -3,6 +3,7 @@
 export default `
 ## Finding primary legal sources
 S: Primary sources are the law itself: legislation and case law. Knowing where to find authoritative, up-to-date versions, and how to check their status, is the foundation of reliable legal research.
+LV: University · Degree level
 O: Locate legislation and case law from authoritative sources
 O: Choose the most authoritative version of a source for citation
 T: Primary source | The law itself, such as statutes, statutory instruments and judgments
@@ -45,6 +46,7 @@ Q: What is the common mistake in citing cases from the media? | Citing a newspap
 
 ## Finding secondary legal sources
 S: Secondary sources explain, analyse and comment on the law: textbooks, practitioner works, encyclopaedias, journals and law reform reports. They aren't binding, but they help you understand an area quickly and find the primary sources you need.
+LV: University · Degree level
 O: Identify the main types of secondary source and their uses
 O: Assess the weight of secondary sources
 T: Secondary source | A source that explains or comments on the law, such as a textbook or article
@@ -88,6 +90,7 @@ Q: What is the common mistake in using textbooks? | Quoting a textbook's summary
 
 ## Legislation research
 S: Researching legislation means finding the right provision, checking that it is in force and up to date, understanding how it has been amended, and interpreting it correctly using permitted aids.
+LV: University · Degree level
 O: Check whether legislation is in force and up to date
 O: Use aids to interpretation, including explanatory notes and the Interpretation Act 1978
 T: Commencement | The coming into force of a provision, often by commencement order
@@ -130,6 +133,7 @@ Q: What is the common mistake about amended legislation? | Relying on an amended
 
 ## Case law research
 S: Case law research means finding relevant judgments, identifying the binding authorities, and checking that they are still good law. The status of a case can change through appeals, overruling or later statutes.
+LV: University · Degree level
 O: Find relevant cases efficiently by name, citation or subject
 O: Check the subsequent history and authority of a case
 T: Subsequent history | What has happened to a case later, such as appeal, approval or overruling
@@ -172,6 +176,7 @@ Q: What is the common mistake about checking cases? | Relying on an overruled ca
 
 ## Legal databases
 S: Legal research relies on free and subscription databases. Each has strengths, and researchers must understand their coverage, search tools and limits. Generative AI tools can help but can also invent authorities, which courts have warned about.
+LV: University · Degree level
 O: Compare free and subscription legal databases
 O: Use search techniques and verify results, including from AI tools
 T: Boolean search | Searching with operators such as AND, OR and NOT to combine terms
@@ -217,6 +222,7 @@ Q: What is the common mistake with AI-suggested cases? | Citing them without che
 
 ## Westlaw and LexisNexis concepts
 S: Westlaw and LexisNexis are the main subscription legal research platforms in the UK. They share core concepts: full-text primary sources, case analysis and status signals, journal indexes, current awareness and know-how. Understanding these concepts makes research faster and more reliable.
+LV: University · Degree level
 O: Describe the main features common to subscription platforms
 O: Interpret case status signals and use them properly
 T: Case analysis | A page summarising a case and its later treatment
@@ -260,6 +266,7 @@ Q: What is the common mistake about a red flag status signal? | Treating it as m
 
 ## Research methodology
 S: Good legal research follows a method: define the question, identify the issues and facts, plan sources, search systematically, update, record the trail, and know when to stop. A clear method saves time and reduces the risk of missing key law.
+LV: University · Degree level
 O: Plan and carry out a systematic research task
 O: Record and present research findings reliably
 T: Research trail | A record of sources searched, terms used and results found
@@ -301,6 +308,7 @@ Q: What is the common mistake in starting research? | Running random keyword sea
 
 ## Case analysis
 S: Case analysis goes beyond reading a single judgment. Lawyers must synthesise lines of authority, work out the ratio of appellate decisions with several judgments, distinguish unhelpful cases and follow how principles develop over time.
+LV: University · Degree level
 O: Extract the ratio from multi-judgment appellate decisions
 O: Synthesise a line of authority and distinguish cases
 T: Majority reasoning | The reasoning shared by most judges, which forms the ratio
@@ -342,6 +350,7 @@ Q: What is the common mistake about concurring judgments? | Treating a single co
 
 ## Legal memoranda
 S: A legal memorandum is an internal document analysing a legal question for a supervisor or colleague. It must be objective, well organised and properly supported, giving a clear answer and identifying risks.
+LV: University · Degree level
 O: Structure a legal memorandum
 O: Write objective analysis supported by authority
 T: Question presented | A concise statement of the legal issue to be answered
@@ -384,6 +393,7 @@ Q: What is the common mistake in writing a memo? | Arguing only the client's sid
 
 ## Opinion writing
 S: An opinion is a formal written advice, traditionally from counsel, on a client's legal position and prospects. It must answer the questions asked, assess merits and evidence realistically, and advise on next steps.
+LV: University · Degree level
 O: Structure a written legal opinion
 O: Assess and express prospects of success and evidential needs
 T: Counsel's opinion | A barrister's written advice on a legal question
@@ -426,6 +436,7 @@ Q: What is the common mistake about prospects in an opinion? | Overstating prosp
 
 ## Client letters
 S: Client letters explain the law and options in a way the client understands and can act on. They should answer the client's question first, use plain English, explain costs and risks, and confirm next steps.
+LV: University · Degree level
 O: Write a clear, client-focused letter of advice
 O: Include the information clients need under the SRA Code
 T: Plain English | Clear, direct language without unnecessary jargon
@@ -472,6 +483,7 @@ Q: What is the common mistake in writing to lay clients? | Writing as if writing
 
 ## Legal drafting
 S: Legal drafting produces documents that create rights and obligations: contracts, wills, deeds and statements of case. Good drafting is precise, consistent and clear, so that the document does exactly what the client intends and is interpreted that way.
+LV: University · Degree level
 O: Apply the principles of clear and precise drafting
 O: Use definitions, structure and precedents effectively
 T: Defined term | A word given a specific meaning throughout a document
@@ -514,6 +526,7 @@ Q: What is the common mistake in using precedents? | Copying a precedent without
 
 ## Negotiation
 S: Negotiation is the most common way legal disputes and transactions are resolved. Effective negotiators prepare thoroughly, understand interests as well as positions, know their alternatives and act within professional duties.
+LV: University · Degree level
 O: Compare positional and principled negotiation
 O: Prepare for a negotiation and act within professional duties
 T: BATNA | Best alternative to a negotiated agreement
@@ -558,6 +571,7 @@ Q: What is the common mistake about stating a client's minimum? | Saying the cli
 
 ## Advocacy
 S: Advocacy is presenting a client's case persuasively to a court or tribunal. It requires preparation, clear structure, respect for the court and opponents, and strict compliance with the duty not to mislead.
+LV: University · Degree level
 O: Plan and deliver a structured oral submission
 O: Apply the rules of examination and the advocate's duties to the court
 T: Leading question | A question suggesting the answer, not allowed in examination in chief
@@ -603,6 +617,7 @@ Q: What is the common mistake in examination in chief? | Asking leading question
 
 ## Interviewing clients
 S: Client interviews gather facts, understand the client's goals and give initial advice. Effective interviewing uses a clear structure, active listening and careful questioning, while dealing with conduct issues and recording what was said.
+LV: University · Degree level
 O: Plan and conduct a structured client interview
 O: Use questioning techniques and identify conduct issues
 T: Active listening | Listening attentively and showing understanding
@@ -649,6 +664,7 @@ Q: What is the common mistake in interviewing? | Jumping to closed questions bef
 
 ## Taking instructions
 S: Taking instructions means confirming who the client is, what they want, the scope of the work and the authority to act. Instructions must come from the client or someone properly authorised, and should be confirmed in writing.
+LV: University · Degree level
 O: Identify who can give instructions and confirm authority
 O: Define and record the scope of the retainer
 T: Retainer | The contract between solicitor and client defining the work
@@ -690,6 +706,7 @@ Q: What is the common mistake about relatives' instructions? | Acting on a relat
 
 ## Legal problem solving
 S: Legal problem solving turns facts into legal answers and practical advice. It means identifying the issues, finding and applying the law, dealing with uncertainty and missing facts, and focusing on what the client actually needs.
+LV: University · Degree level
 O: Break a problem into legal issues and apply the law to the facts
 O: Address missing facts, alternatives and practical outcomes
 T: Issue spotting | Identifying the legal questions raised by the facts
@@ -733,6 +750,7 @@ Q: What is the common mistake in answering problem questions? | Listing every ru
 
 ## Applying IRAC
 S: IRAC (Issue, Rule, Application, Conclusion) is a simple structure for answering legal problems. Used well, it keeps analysis focused and complete; used mechanically, it can become repetitive. Variations such as CREAC put the conclusion first.
+LV: University · Degree level
 O: Apply IRAC to structure legal analysis
 O: Adapt IRAC for different tasks and avoid common pitfalls
 T: IRAC | Issue, Rule, Application, Conclusion
@@ -777,6 +795,7 @@ Q: What is the common mistake with IRAC headings? | Writing the headings with no
 
 ## Legal argumentation
 S: Legal argument persuades a decision-maker using different kinds of reasoning: text, purpose, precedent, principle and policy. Strong arguments anticipate counter-arguments and explain why the preferred reading is better.
+LV: University · Degree level
 O: Identify and use different types of legal argument
 O: Build arguments that anticipate and answer counter-arguments
 T: Textual argument | An argument from the words of a statute or document
@@ -821,6 +840,7 @@ Q: What is the common mistake in legal argument? | Ignoring the other side's str
 
 ## Professional communication
 S: Lawyers communicate constantly by email, letter, phone and in meetings. Professional communication is accurate, courteous, confidential and appropriate to the audience, and follows rules on dealing with the other side, the court and the public.
+LV: University · Degree level
 O: Apply standards of professional communication with clients, opponents and courts
 O: Manage confidentiality, data protection and social media risks
 T: Confidentiality | The duty to keep client information private

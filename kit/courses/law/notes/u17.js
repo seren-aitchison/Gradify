@@ -3,6 +3,7 @@
 export default `
 ## Three legal systems in one UK
 S: The United Kingdom has three legal systems: England and Wales, Scotland, and Northern Ireland. Each has its own courts, legal professions and much of its own law, under one sovereign Parliament at Westminster.
+LV: University · Degree level
 O: Explain why the UK has three legal systems
 O: Identify what is shared and what differs between them
 T: Jurisdiction | A territory with its own legal system and courts
@@ -31,6 +32,7 @@ M2#law-u17-01-q2@2: A client in Glasgow asks whether an English Court of Appeal 
 
 ## Scots law: a mixed legal system
 S: Scots law is a "mixed" or "hybrid" legal system, drawing on both the civilian (Roman law) tradition of continental Europe and the common law tradition shared with England.
+LV: University · Degree level
 O: Explain the civilian and common law influences on Scots law
 O: Identify the sources of Scots law, including the institutional writers
 T: Mixed legal system | A system combining civilian and common law traditions
@@ -61,6 +63,7 @@ M2#law-u17-02-q2@2: A Scottish court faces a novel issue not covered by statute 
 
 ## The Scottish courts
 S: Scotland has its own hierarchy of civil and criminal courts, with distinct names, procedures and personnel.
+LV: University · Degree level
 O: Describe the Scottish civil and criminal courts
 O: Identify Scottish judges and prosecutors
 T: Court of Session | Scotland's supreme civil court
@@ -90,6 +93,7 @@ M2#law-u17-03-q2@2: A business in Edinburgh is owed £3,000 by a customer. Which
 
 ## The Scottish Parliament and devolved law
 S: The Scotland Act 1998 created the Scottish Parliament, which can make primary legislation (Acts of the Scottish Parliament) on all matters not reserved to Westminster. Its powers were extended by the Scotland Acts 2012 and 2016.
+LV: University · Degree level
 O: Explain the legislative competence of the Scottish Parliament
 O: Describe the checks on devolved legislation
 T: Legislative competence | The range of matters on which a devolved legislature may make law
@@ -117,6 +121,7 @@ M3#law-u17-04-q2@2: What did the UK Supreme Court decide in the 2022 independenc
 
 ## Scots contract law and promise
 S: Scots contract law shares many principles with English law, but differs in important ways: it has no doctrine of consideration, it enforces unilateral promises, and its rules on formation have been reformed by statute.
+LV: University · Degree level
 O: Explain the absence of consideration and the enforceability of promises in Scots law
 O: Compare Scots formation, third-party and remedy rules with English law
 T: Unilateral promise | A binding promise without acceptance, enforceable in Scots law
@@ -146,6 +151,7 @@ M2#law-u17-05-q2@2: An English student applies Foakes v Beer to a Scottish debt 
 
 ## Delict: the Scots law of wrongs
 S: Delict is the Scots law of civil wrongs, equivalent in function to the English law of tort. It is based on general principles of fault (culpa) rather than a list of separate torts, though in practice the results are often similar.
+LV: University · Degree level
 O: Describe the general principles of delict
 O: Compare delict with English tort
 T: Delict | The Scots law of civil wrongs
@@ -172,6 +178,7 @@ M2#law-u17-06-q2@2: A Scottish newspaper defames a person in Edinburgh. Which st
 
 ## Scots criminal law and procedure
 S: Scots criminal law is largely common law, defined by the courts and the institutional writer Hume, with growing statutory reform. Its procedure differs significantly from England's.
+LV: University · Degree level
 O: Describe the sources of Scots criminal law
 O: Identify distinctive features of Scottish criminal procedure
 T: Not proven | A former third verdict in Scottish criminal trials, abolished by legislation in 2025
@@ -200,6 +207,7 @@ M2#law-u17-07-q2@2: An English textbook says a defendant can be convicted on the
 
 ## Scots property law and land registration
 S: Scots property law has its own concepts and terminology. It distinguishes heritable (land) from moveable property and corporeal from incorporeal property, and recognises real rights rather than English legal and equitable estates.
+LV: University · Degree level
 O: Explain key concepts of Scots property law
 O: Describe land registration and the process of buying property in Scotland
 T: Heritable property | Land and buildings in Scots law
@@ -230,6 +238,7 @@ M3#law-u17-08-q2@2: A student applies the English doctrine of overreaching to a 
 
 ## Succession in Scotland
 S: Scots succession law limits testamentary freedom more than English law: a surviving spouse, civil partner and children have "legal rights" to part of the moveable estate whatever the will says. Estates are administered by executors under a grant called confirmation.
+LV: University · Degree level
 O: Explain legal rights in Scots succession
 O: Apply intestacy and will rules
 T: Legal rights | Fixed shares of moveable estate for a surviving spouse, civil partner and children
@@ -258,6 +267,7 @@ M2#law-u17-09-q2@2: A Scottish testator leaves everything to a friend, leaving o
 
 ## Northern Ireland's legal system
 S: Northern Ireland has a common law legal system closely related to England's, but with its own courts, legal professions, legislature and a substantial body of separate legislation.
+LV: University · Degree level
 O: Identify the sources of Northern Ireland law
 O: Describe its constitutional setting and distinctive areas
 T: Order in Council | Legislation for Northern Ireland made by the UK government during periods without an Assembly
@@ -287,6 +297,7 @@ M2#law-u17-10-q2@2: A client in Belfast relies on the Equality Act 2010. What sh
 
 ## The Northern Ireland courts
 S: Northern Ireland has its own court system, structured much like England and Wales, with the UK Supreme Court as the final appeal court.
+LV: University · Degree level
 O: Describe the Northern Ireland courts
 O: Identify their distinctive features and legal professions
 T: Court of Judicature | The superior courts of Northern Ireland
@@ -316,6 +327,7 @@ M2#law-u17-11-q2@2: A solicitor qualified in England wants to appear in a Belfas
 
 ## The Northern Ireland Assembly and devolved law
 S: The Northern Ireland Assembly makes laws for Northern Ireland on transferred matters, under a power-sharing system established by the Northern Ireland Act 1998.
+LV: University · Degree level
 O: Distinguish transferred, reserved and excepted matters
 O: Explain power-sharing and its effect on law-making
 T: Excepted matter | A matter permanently kept at Westminster under the Northern Ireland Act 1998
@@ -344,6 +356,7 @@ M3#law-u17-12-q2@2: Why did Westminster legislate on abortion in Northern Irelan
 
 ## Northern Ireland criminal law and procedure
 S: Northern Ireland's criminal law and procedure are close to England's but contained in separate legislation, with some important differences in practice and structure.
+LV: University · Degree level
 O: Identify the sources of Northern Ireland criminal law and procedure
 O: Recognise distinctive features of Northern Ireland criminal justice
 T: PACE (NI) Order 1989 | The Northern Ireland equivalent of the Police and Criminal Evidence Act 1984
@@ -372,6 +385,7 @@ M2#law-u17-13-q2@2: A student cites PACE 1984, s 24 for an arrest in Derry. What
 
 ## Northern Ireland land law and conveyancing
 S: Northern Ireland land law shares English common law roots but retains older features and has its own registration system and conveyancing practice.
+LV: University · Degree level
 O: Identify distinctive features of Northern Ireland land law
 O: Describe conveyancing and registration in Northern Ireland
 T: Fee farm grant | A distinctive form of freehold with a perpetual rent, found in Northern Ireland
@@ -396,6 +410,7 @@ M2#law-u17-14-q2@2: A student applies the Land Registration Act 2002 to a Belfas
 
 ## Cross-border issues within the UK
 S: Because the UK has three legal systems, lawyers must decide which courts have jurisdiction, which law applies and how judgments are enforced when a matter crosses internal borders.
+LV: University · Degree level
 O: Determine civil jurisdiction between UK legal systems
 O: Identify choice of law and enforcement issues in civil, criminal and family matters
 T: Intra-UK jurisdiction | Rules deciding which UK legal system's courts hear a case
@@ -422,6 +437,7 @@ M3#law-u17-15-q2@2: A Glasgow company and a Manchester company sign a contract c
 
 ## Qualifying and practising in Scotland and Northern Ireland
 S: Each UK jurisdiction has its own legal professions and qualification routes. Qualifying in England and Wales doesn't automatically entitle a lawyer to practise in Scotland or Northern Ireland.
+LV: University · Degree level
 O: Describe routes to qualify as a lawyer in Scotland and Northern Ireland
 O: Explain how lawyers move between UK jurisdictions
 T: Diploma in Professional Legal Practice | The postgraduate stage of solicitor training in Scotland

@@ -3,6 +3,7 @@
 export default `
 ## Elementary Set Theory
 S: A set is a collection of distinct objects, called its elements. Sets are the basic building blocks of modern mathematics: numbers, functions and spaces are all built from them, so fluency with set notation pays off everywhere.
+LV: GCSE · Foundation and Higher
 O: Read and write set notation, including set-builder notation
 O: Decide membership and subset relations between sets
 T: Set | A well-defined collection of distinct objects; order and repetition don't matter
@@ -73,6 +74,7 @@ M3#maths-u16-02-q3@2: Why is the Kuratowski definition (a, b) = {{a}, {a, b}} us
 
 ## Set Operations
 S: Set operations combine sets into new ones: union, intersection, difference, complement and symmetric difference. They obey algebraic laws much like arithmetic, and the same laws reappear in logic, probability and Boolean circuits.
+LV: GCSE · Foundation and Higher
 O: Compute unions, intersections, differences and symmetric differences
 O: Use the algebraic laws of set operations
 T: Set difference | A \\ B = {x : x ∈ A and x ∉ B}
@@ -111,6 +113,7 @@ M2#maths-u16-03-q3@2: Which description fits the symmetric difference A Δ B? | 
 
 ## Union and Intersection
 S: Union collects everything in either set; intersection keeps only what's common. These two operations extend from pairs to whole families of sets, and they correspond to "or" and "and" in logic.
+LV: GCSE · Foundation and Higher
 O: Compute unions and intersections of finite and indexed families
 O: Link union and intersection to logical "or" and "and"
 T: Union | A ∪ B = {x : x ∈ A or x ∈ B}
@@ -149,6 +152,7 @@ M2#maths-u16-04-q3@2: If A ∪ B = B, what must be true? | A ⊆ B | B ⊆ A | A
 
 ## Complements
 S: The complement of a set is everything not in it, relative to a chosen universal set. De Morgan's laws show how complements turn unions into intersections and back, which is the set version of negating "or" and "and".
+LV: GCSE · Foundation and Higher
 O: Find complements relative to a universal set
 O: Apply De Morgan's laws for sets
 T: Complement | Aᶜ = U \\ A = {x ∈ U : x ∉ A}
@@ -1026,6 +1030,7 @@ M2#maths-u16-29-q3@2: What is the error in "for n = 1, 2, 3 the formula works, s
 
 ## Direct Proof
 S: A direct proof starts from the hypotheses and moves step by step to the conclusion using definitions and known results. Most proofs in mathematics are direct, and writing them well means unpacking definitions carefully.
+LV: A level · AS and A level
 O: Write direct proofs from definitions
 O: Structure a proof clearly with stated assumptions and conclusions
 T: Direct proof | Assume P and deduce Q through a chain of valid steps
@@ -1095,6 +1100,7 @@ M2#maths-u16-31-q3@2: Why is contraposition natural for "if xy is irrational the
 
 ## Proof by Contradiction
 S: Proof by contradiction assumes the statement is false and derives something impossible. It gives the classic proofs that √2 is irrational and that there are infinitely many primes, and it's a powerful tool when there's no obvious direct route.
+LV: A level · AS and A level
 O: Structure a proof by contradiction
 O: Reproduce classic contradiction proofs
 T: Proof by contradiction | Assume ¬P, derive a contradiction (some R and ¬R), and conclude P

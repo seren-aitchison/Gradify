@@ -4,6 +4,7 @@
 export default `
 ## The criminal justice system
 S: The criminal justice system investigates, prosecutes and tries offences, and punishes and rehabilitates offenders. It involves the police, the Crown Prosecution Service, the courts, defence lawyers, probation and prisons, working under the Criminal Procedure Rules.
+LV: University · Degree level
 O: Describe the main institutions of the criminal justice system
 O: Classify offences and explain the overriding objective of the Criminal Procedure Rules
 T: Summary offence | An offence triable only in the magistrates' court
@@ -47,6 +48,7 @@ Q: Who funds many defence lawyers in criminal cases? | Legal aid.
 
 ## Police powers
 S: The Police and Criminal Evidence Act 1984 (PACE) and its Codes of Practice regulate police powers to stop, search, enter premises, seize evidence, arrest, detain and question. Breaches can affect the admissibility of evidence.
+LV: University · Degree level
 O: Identify the main police powers under PACE and the Codes of Practice
 O: Apply the powers to enter and search premises
 T: Codes of Practice | Guidance issued under PACE (Codes A to H) governing police powers
@@ -87,6 +89,7 @@ Q: Does a breach of PACE automatically exclude evidence? | No, but the court may
 
 ## Stop and search
 S: Stop and search allows police to search people and vehicles in public for prohibited items. The main power, in s 1 of PACE, requires reasonable grounds for suspicion. Other powers, such as s 60 of the Criminal Justice and Public Order Act 1994, allow searches without suspicion in limited circumstances.
+LV: University · Degree level
 O: Apply the reasonable suspicion requirement for s 1 PACE searches
 O: Describe the procedural safeguards and suspicionless search powers
 T: Reasonable grounds for suspicion | An objective basis for suspicion, not based on personal factors alone
@@ -127,6 +130,7 @@ Q: What is a common mistake about grounds for stop and search? | Treating a pers
 
 ## Arrest
 S: A police officer may arrest without warrant under s 24 of PACE if they have reasonable grounds to suspect an offence and believe arrest is necessary for a listed reason. Members of the public have narrower powers. The person must be told they are under arrest and why.
+LV: University · Degree level
 O: Apply the conditions for arrest without warrant under s 24 PACE
 O: Identify the information and procedures required on arrest
 T: Necessity criteria | The reasons in s 24(5) PACE that make an arrest necessary
@@ -168,6 +172,7 @@ Q: What must follow telling a person they are under arrest? | They must be cauti
 
 ## Detention and questioning
 S: After arrest, the custody officer decides whether to detain the suspect without charge. PACE sets strict time limits and reviews, and the suspect has rights to legal advice, to have someone informed, and to proper treatment under Code C.
+LV: University · Degree level
 O: Apply the rules on detention without charge and time limits
 O: Identify the suspect's rights in custody
 T: Custody officer | The officer responsible for the detained person's welfare and detention (s 36)
@@ -211,6 +216,7 @@ Q: Who needs an appropriate adult in custody? | Juveniles and vulnerable adults.
 
 ## Police interviews
 S: A police interview is the questioning of a suspect about their involvement in an offence, under caution and recorded. The defence solicitor advises on whether to answer questions, give a prepared statement or stay silent, bearing in mind the risk of adverse inferences.
+LV: University · Degree level
 O: Apply the rules on adverse inferences from silence
 O: Advise a client on interview strategy
 T: Caution | "You do not have to say anything. But it may harm your defence if you do not mention when questioned something which you later rely on in court. Anything you do say may be given in evidence."
@@ -257,6 +263,7 @@ Q: What should the solicitor assess before an interview? | The police disclosure
 
 ## PACE
 S: The Police and Criminal Evidence Act 1984 is the central statute on police powers and the treatment of suspects. Besides creating powers and safeguards, it gives the courts tools to exclude evidence obtained unfairly, especially ss 76 and 78.
+LV: University · Degree level
 O: Describe the structure and purpose of PACE
 O: Apply ss 76 and 78 to evidence obtained in breach of PACE
 T: Section 78 | The court's discretion to exclude prosecution evidence that would have an adverse effect on the fairness of proceedings
@@ -300,6 +307,7 @@ Q: Which PACE part covers detention? | Part IV.
 
 ## Disclosure
 S: Disclosure in criminal cases ensures the defence receives material that might undermine the prosecution or assist the defence. It is governed by the Criminal Procedure and Investigations Act 1996 (CPIA), its Code of Practice and the Attorney General's Guidelines.
+LV: University · Degree level
 O: Apply the prosecution's duty of initial and continuing disclosure
 O: Apply the rules on defence statements and adverse inferences
 T: Unused material | Material gathered in the investigation that the prosecution doesn't rely on
@@ -344,6 +352,7 @@ Q: Which CrimPR part requires initial details of the prosecution case? | CrimPR 
 
 ## Bail
 S: Bail is release from custody while proceedings continue. Under the Bail Act 1976, defendants have a general right to bail, which can be refused only on statutory grounds. Courts can attach conditions to address risks.
+LV: University · Degree level
 O: Apply the presumption of bail and the grounds for refusal
 O: Apply bail conditions, repeat applications and appeals
 T: Presumption of bail | The general right to bail in s 4 Bail Act 1976
@@ -387,6 +396,7 @@ Q: What is absconding? | Failing to surrender to custody without reasonable caus
 
 ## Charging decisions
 S: Charging decisions are made by the police for minor offences and by the CPS for most others, applying the Code for Crown Prosecutors. The Full Code Test has an evidential stage and a public interest stage; the Threshold Test allows charge in urgent cases.
+LV: University · Degree level
 O: Apply the Full Code Test
 O: Apply the Threshold Test and identify alternatives to prosecution
 T: Full Code Test | The test of a realistic prospect of conviction and the public interest
@@ -426,6 +436,7 @@ Q: What does the evidential stage of the Full Code Test ask? | Whether there is 
 
 ## Prosecution
 S: Most prosecutions are brought by the Crown Prosecution Service, which must act fairly, independently and in the public interest. Other bodies, and private individuals, can also prosecute. The CPS can discontinue cases and must review decisions on request in some circumstances.
+LV: University · Degree level
 O: Describe the role and duties of the prosecution
 O: Identify other prosecutors and the CPS's powers to discontinue
 T: Minister of justice | The prosecutor's role in presenting the case fairly rather than seeking conviction at all costs
@@ -469,6 +480,7 @@ Q: What is a common mistake about the prosecutor's role? | Treating it as winnin
 
 ## Magistrates' Court
 S: Magistrates' courts deal with almost all criminal cases at first, and try most summary and many either-way offences. Cases are heard by lay justices or a District Judge, advised by a legal adviser, with limited sentencing powers.
+LV: University · Degree level
 O: Describe the composition and jurisdiction of magistrates' courts
 O: Explain the first hearing and sentencing powers
 T: Lay justices | Unpaid magistrates, usually sitting in panels of three
@@ -513,6 +525,7 @@ Q: What is a common mistake about magistrates' sentencing powers? | Assuming the
 
 ## Crown Court
 S: The Crown Court tries indictable offences before a judge and jury, and hears either-way offences sent or elected for trial. It also deals with appeals from magistrates and committals for sentence. Cases are managed through the Plea and Trial Preparation Hearing.
+LV: University · Degree level
 O: Describe the Crown Court's jurisdiction and procedure
 O: Apply the rules on jury verdicts
 T: Plea and Trial Preparation Hearing | The first main hearing in the Crown Court, where pleas are taken and directions given
@@ -555,6 +568,7 @@ Q: What other work does the Crown Court do besides trials? | Appeals from magist
 
 ## Allocation of offences
 S: Either-way offences can be tried in the magistrates' court or the Crown Court. The allocation procedure starts with the defendant indicating a plea; if not guilty, the magistrates decide whether summary trial is suitable, and the defendant may still elect Crown Court trial.
+LV: University · Degree level
 O: Apply the plea before venue and allocation procedures
 O: Advise a defendant on electing trial
 T: Plea before venue | The defendant's indication of plea before allocation (Magistrates' Courts Act 1980, s 17A)
@@ -595,6 +609,7 @@ Q: Which provision allows committal for sentence after summary conviction? | Sen
 
 ## Plea and trial preparation
 S: Effective case preparation means early identification of the issues, timely disclosure and pleas. Defendants who plead guilty get a reduction in sentence depending on when they plead, and courts can give indications of sentence in some circumstances.
+LV: University · Degree level
 O: Apply the guilty plea reduction guideline
 O: Describe Goodyear indications, bases of plea and Newton hearings
 T: Credit for guilty plea | A reduction in sentence for pleading guilty, larger for earlier pleas
@@ -636,6 +651,7 @@ Q: What happened in R v Newton? | He pleaded guilty but said his wife consented;
 
 ## Evidence
 S: Criminal evidence law decides what facts must be proved, by whom, and what evidence can be used to prove them. The prosecution must prove guilt beyond reasonable doubt, and the court can exclude evidence that would make the trial unfair.
+LV: University · Degree level
 O: Apply the burden and standard of proof in criminal cases
 O: Identify types of evidence and the rules on competence and special measures
 T: Legal burden | The duty to prove a fact to the required standard
@@ -678,6 +694,7 @@ Q: What is a common mistake about the standard of proof? | Telling the jury that
 
 ## Hearsay
 S: Hearsay is a statement made out of court and offered to prove the truth of what it says. In criminal proceedings it is admissible only through the gateways in the Criminal Justice Act 2003, which balance fairness to the defendant against the need for relevant evidence.
+LV: University · Degree level
 O: Identify hearsay evidence
 O: Apply the CJA 2003 gateways for admitting hearsay
 T: Hearsay | A statement not made in oral evidence, relied on as evidence of the matter stated
@@ -721,6 +738,7 @@ Q: What is a common mistake about hearsay in criminal trials? | Assuming it is a
 
 ## Confessions
 S: A confession is any statement adverse to the person who made it. Confessions are powerful evidence, but PACE requires the court to exclude those obtained by oppression or in circumstances likely to make them unreliable, and gives a wider discretion to exclude unfairly obtained confessions.
+LV: University · Degree level
 O: Apply s 76 PACE to exclude confessions
 O: Apply s 78 PACE and the rules on facts discovered through excluded confessions
 T: Confession | Any statement wholly or partly adverse to its maker (PACE, s 82)
@@ -764,6 +782,7 @@ Q: What is a common mistake about signed confessions? | Treating them as automat
 
 ## Identification evidence
 S: Eyewitness identification is a leading cause of wrongful convictions. Code D of PACE sets procedures for identification, and the Turnbull guidelines require judges to warn juries about the special need for caution where the case depends substantially on disputed identification.
+LV: University · Degree level
 O: Apply Code D on when and how identification procedures should be held
 O: Apply the Turnbull guidelines
 T: Video identification | An identification procedure using video images of the suspect and similar people
@@ -805,6 +824,7 @@ Q: What is a common mistake about identification procedures? | Skipping a proced
 
 ## Bad character evidence
 S: Evidence of a defendant's or witness's bad character, such as previous convictions, is admissible only through the gateways in the Criminal Justice Act 2003. The aim is to admit relevant character evidence while protecting defendants from unfair prejudice.
+LV: University · Degree level
 O: Apply the s 101 gateways for a defendant's bad character
 O: Apply the rules on propensity and on non-defendants' bad character
 T: Bad character | Evidence of, or a disposition towards, misconduct (s 98)
@@ -846,6 +866,7 @@ Q: Which CrimPR part requires notice of bad character evidence? | CrimPR Part 21
 
 ## Witnesses
 S: Witnesses give oral evidence that is tested by cross-examination. The law governs who must give evidence, how vulnerable witnesses are supported, and limits on questioning, especially about complainants' sexual history.
+LV: University · Degree level
 O: Apply the rules on competence and compellability, including spouses
 O: Apply restrictions on cross-examination and the rules on refreshing memory
 T: Compellability | Whether a witness can be required to give evidence
@@ -890,6 +911,7 @@ Q: What must advocates not do in cross-examination? | Mislead or ask questions m
 
 ## Expert evidence
 S: Expert evidence gives the court opinions on matters beyond ordinary knowledge, such as forensic science or medicine. Experts must be qualified, independent and reliable, and the Criminal Procedure Rules impose duties and notice requirements.
+LV: University · Degree level
 O: Apply the conditions for admitting expert evidence
 O: Apply the expert's duties and the reliability factors
 T: Expert evidence | Opinion evidence from a person with specialised knowledge
@@ -930,6 +952,7 @@ Q: What is a common mistake with expert evidence? | Accepting an expert's opinio
 
 ## Trial procedure
 S: A criminal trial follows a set structure: the prosecution opens and calls evidence, the defence may submit there is no case to answer, then presents its evidence, and both sides make closing speeches. In the Crown Court the judge sums up before the jury retires.
+LV: University · Degree level
 O: Describe the stages of a Crown Court trial
 O: Apply the test for a submission of no case to answer
 T: Submission of no case to answer | An application that the prosecution evidence is insufficient for a conviction
@@ -974,6 +997,7 @@ Q: What is a common mistake about no case submissions? | Making one just because
 
 ## Sentencing
 S: Sentencing is governed by the Sentencing Act 2020 (the Sentencing Code) and Sentencing Council guidelines. Courts assess seriousness by culpability and harm, consider aggravating and mitigating factors, apply guilty plea credit, and choose from a range of disposals.
+LV: University · Degree level
 O: Apply the purposes and structure of sentencing
 O: Identify the main types of sentence and their thresholds
 T: Sentencing Council guidelines | Guidelines that courts must follow unless contrary to the interests of justice
@@ -1018,6 +1042,7 @@ Q: What is a common mistake in mitigation? | Ignoring the relevant Sentencing Co
 
 ## Appeals
 S: Criminal appeals allow convictions and sentences to be challenged. Routes depend on where the case was tried: from the magistrates' court to the Crown Court or High Court, and from the Crown Court to the Court of Appeal. The Criminal Cases Review Commission investigates possible miscarriages of justice.
+LV: University · Degree level
 O: Identify appeal routes from the magistrates' court and Crown Court
 O: Apply the grounds and time limits for appeals
 T: Unsafe conviction | The ground for allowing an appeal against conviction (Criminal Appeal Act 1968, s 2)
@@ -1059,6 +1084,7 @@ Q: Is leave needed to appeal from the Crown Court to the Court of Appeal? | Yes.
 
 ## Criminal legal aid
 S: Criminal legal aid funds advice and representation for people suspected or accused of crimes. Advice at the police station is free for everyone; representation in court depends on an interests of justice test and, in most cases, a means test.
+LV: University · Degree level
 O: Describe the availability of legal aid at the police station and in court
 O: Apply the interests of justice and means tests
 T: Representation order | The grant of criminal legal aid for court proceedings
@@ -1097,6 +1123,7 @@ Q: Which Act provides free police station advice? | The Legal Aid, Sentencing an
 
 ## Professional conduct in criminal practice
 S: Criminal defence work raises distinctive ethical issues. Defence lawyers must fearlessly protect the client's interests without misleading the court. They must handle confessions of guilt, co-defendant conflicts and incorrect information given to the court with care.
+LV: University · Degree level
 O: Apply the rules when a client admits guilt but wants to plead not guilty
 O: Identify conflicts between co-defendants and duties when the court is misled
 T: Putting the prosecution to proof | Testing whether the prosecution can prove its case, without asserting a positive false defence

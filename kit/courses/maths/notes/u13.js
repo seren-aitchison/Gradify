@@ -3,6 +3,7 @@
 export default `
 ## Descriptive Statistics
 S: Descriptive statistics summarise data with a few numbers and pictures: where the centre is, how spread out the values are, and what shape they make. Every analysis starts here, because a good summary reveals errors, outliers and patterns.
+LV: GCSE and A level · Application
 O: Calculate and choose measures of centre and spread
 O: Identify outliers and describe the shape of a distribution
 T: Measures of centre | Mean (sum ÷ count), median (middle value) and mode (most common value)
@@ -39,6 +40,7 @@ M2#maths-u13-01-q3@2: Q1 = 20 and Q3 = 30. Which value would the 1.5 × IQR rule
 
 ## Correlation
 S: Correlation measures the strength and direction of a linear relationship between two variables. It's one of the most used and most misused statistics: a strong correlation doesn't show that one variable causes the other.
+LV: A level · AS and A level
 O: Calculate and interpret Pearson's and Spearman's correlation coefficients
 O: Explain the limitations of correlation, including confounding
 T: Pearson's correlation coefficient | r = S_{xy}/√(S_{xx}S_{yy}), between −1 and 1
@@ -78,6 +80,7 @@ M2#maths-u13-02-q4@2: Data lie exactly on y = x^{2} for x from −3 to 3. What i
 
 ## Data Interpretation
 S: Data interpretation is reading charts, tables and statistics critically: what they show, what they hide and how they might mislead. It's an essential skill for citizens, journalists, managers and scientists.
+LV: GCSE and A level · Application
 O: Read and critique graphs and tables
 O: Distinguish relative and absolute risk, and percentages from percentage points
 T: Relative risk | The ratio of risks in two groups, such as 1.5 (a 50% increase)
@@ -114,6 +117,7 @@ M2#maths-u13-03-q3@2: Treatment cuts the risk of an illness from 4% to 3%. What 
 
 ## Statistics in Everyday Life
 S: Statistics shape everyday decisions: inflation figures set pay rises and benefits, polls guide elections, weather forecasts plan days out, and medical risks inform treatment. Knowing how they're produced helps you use them well.
+LV: GCSE and A level · Application
 O: Interpret official statistics, polls and forecasts
 O: Recognise uncertainty in everyday statistics
 T: Margin of error | The likely size of sampling error, often given as ±3 percentage points for a poll of about 1,000
@@ -220,6 +224,7 @@ M2#maths-u13-06-q3@2: Which framework treats an unknown parameter as having a pr
 
 ## Sampling Theory
 S: Sampling theory designs ways to choose samples so that they represent the population and give precise estimates for a given cost. The design decides what conclusions are possible before any data arrive.
+LV: GCSE and A level · Application
 O: Describe the main sampling methods and their uses
 O: Calculate the sample size needed for a given margin of error
 T: Sampling frame | The list from which a sample is drawn, ideally covering the whole population
@@ -294,6 +299,7 @@ NUM1#maths-u13-08-q4@1: Quadrupling the sample size changes the standard error o
 
 ## Sampling Bias
 S: Sampling bias happens when the way a sample is chosen makes it unrepresentative. Unlike random error, bias doesn't shrink with a larger sample, and a huge biased sample can be confidently wrong.
+LV: GCSE and A level · Application
 O: Identify common sources of sampling bias
 O: Explain why larger samples don't fix bias
 T: Selection bias | Systematic differences between those sampled and the population
@@ -434,6 +440,7 @@ M2#maths-u13-12-q3@2: Compared with maximum likelihood, the method of moments is
 
 ## Hypothesis Testing
 S: A hypothesis test asks whether data are consistent with a claim about a population. It sets up a null hypothesis, measures how surprising the data would be if it were true, and decides whether the evidence is strong enough to reject it.
+LV: A level · AS and A level
 O: Set up hypotheses and carry out a test using a critical region or p-value
 O: State conclusions in context with appropriate caution
 T: Null hypothesis | H₀, the default claim (no effect, no difference) tested against the data
@@ -504,6 +511,7 @@ M2#maths-u13-14-q2@2: Why can a tiny effect be statistically significant? | With
 
 ## P-Values
 S: A p-value is the probability, assuming the null hypothesis is true, of getting data at least as extreme as those observed. It measures how surprising the data are under H₀, and it's frequently misinterpreted.
+LV: A level · AS and A level
 O: Calculate p-values for one- and two-tailed tests
 O: Interpret p-values correctly, following the ASA principles
 T: p-value | P(data at least as extreme as observed ∣ H₀ true)
@@ -1166,6 +1174,7 @@ M2#maths-u13-33-q3@2: An outcome is rare (1%). How do the OR and RR compare? | T
 
 ## Contingency Tables
 S: A contingency table cross-tabulates counts for two or more categorical variables. Reading it well, with row and column percentages and attention to hidden variables, reveals associations and avoids paradoxes.
+LV: GCSE and A level · Application
 O: Construct and read contingency tables with conditional percentages
 O: Recognise Simpson's paradox and measure strength of association
 T: Contingency table | A table of counts for combinations of categories of two or more variables
@@ -1239,6 +1248,7 @@ M2#maths-u13-35-q3@2: What does a curved pattern in the residuals suggest? | The
 
 ## Linear Regression
 S: Simple linear regression fits the straight line ŷ = a + bx that minimises the sum of squared residuals. It's the most widely used statistical model, giving an interpretable slope, predictions and a measure of fit.
+LV: A level · AS and A level
 O: Calculate the least squares regression line
 O: Interpret the slope, intercept and R^{2}, and check residuals
 T: Least squares | Choosing a and b to minimise Σ(y − a − bx)^{2}

@@ -3,6 +3,7 @@
 export default `
 ## Multivariable Calculus
 S: Multivariable calculus extends derivatives and integrals to functions of several variables, like temperature across a room or profit depending on price and advertising. Partial derivatives measure change in one direction at a time, and tangent planes give linear approximations.
+LV: University · Degree level
 O: Calculate partial derivatives, including mixed second derivatives
 O: Find tangent planes and linear approximations
 T: Partial derivative | ∂f/∂x: the rate of change of f as x varies with the other variables held fixed
@@ -48,6 +49,7 @@ Q: For f = x^{2}y + 3xy^{2}, what are f_{x} and f_{y} at (1, 2)? | f_{x} = 16 an
 
 ## Directional Derivatives
 S: A directional derivative measures how fast a function changes as you move in any chosen direction, not just along the axes. It's the gradient dotted with a unit vector, and it explains why the gradient points uphill.
+LV: University · Degree level
 O: Calculate directional derivatives using the gradient
 O: Find the direction and size of the greatest rate of increase
 T: Directional derivative | D_{u}f = ∇f · u, the rate of change of f in the direction of the unit vector u
@@ -94,6 +96,7 @@ Q: What do directional derivatives reduce to along the axes? | The partial deriv
 
 ## Gradient
 S: The gradient ∇f collects all the partial derivatives of a function into a vector. It points in the direction of steepest increase, is perpendicular to level curves and surfaces, and is the basis of optimisation algorithms and conservative force fields.
+LV: University · Degree level
 O: Calculate gradients and use them to find normals to curves and surfaces
 O: Interpret gradient fields physically
 T: Gradient | ∇f = (∂f/∂x, ∂f/∂y, ∂f/∂z)
@@ -139,6 +142,7 @@ Q: What mistake is made with the gradient and level curves? | Using the gradient
 
 ## Multiple Integrals
 S: Multiple integrals add up quantities over areas and volumes: mass from density, probability from a joint density, average temperature over a region. They're computed as repeated single integrals, one variable at a time.
+LV: University · Degree level
 O: Evaluate multiple integrals over rectangles and boxes using Fubini's theorem
 O: Use multiple integrals for mass, averages and probabilities
 T: Double integral | ∬_{R} f dA, the limit of Riemann sums over small rectangles in R
@@ -182,6 +186,7 @@ Q: Where is the separable shortcut common? | In probability with independent var
 
 ## Double Integrals
 S: Double integrals over general regions need careful limits, and some become easy only after swapping the order of integration or switching to polar coordinates. Polar coordinates even evaluate the famous Gaussian integral.
+LV: University · Degree level
 O: Set up double integrals over general regions and reverse the order of integration
 O: Evaluate double integrals in polar coordinates
 T: Type I region | A region a ≤ x ≤ b, g₁(x) ≤ y ≤ g₂(x), integrated dy then dx
@@ -227,6 +232,7 @@ Q: Which constant of the normal distribution comes from the Gaussian integral? |
 
 ## Triple Integrals
 S: Triple integrals add up quantities over solid regions: volume, mass and centre of mass. Cylindrical and spherical coordinates make them manageable for cylinders, cones and balls.
+LV: University · Degree level
 O: Evaluate triple integrals in Cartesian, cylindrical and spherical coordinates
 O: Calculate volumes, masses and centres of mass of solids
 T: Cylindrical coordinates | (r, θ, z) with dV = r dr dθ dz
@@ -273,6 +279,7 @@ Q: What mistake is made with φ in spherical coordinates? | Letting it run from 
 
 ## Jacobians
 S: The Jacobian matrix collects all first partial derivatives of a transformation, and its determinant measures how the transformation stretches area or volume. It's the key to changing variables in integrals and to inverting functions locally.
+LV: University · Degree level
 O: Calculate Jacobian matrices and determinants
 O: Interpret the Jacobian determinant as a local scaling factor
 T: Jacobian matrix | For (x, y) = T(u, v), the matrix [[∂x/∂u, ∂x/∂v], [∂y/∂u, ∂y/∂v]]
@@ -319,6 +326,7 @@ Q: Where else do Jacobians appear? | In Newton's method for systems and in robot
 
 ## Change of Variables
 S: Changing variables in a multiple integral replaces awkward regions or integrands with simple ones, at the cost of a Jacobian factor. It's how polar, cylindrical and spherical coordinates work, and it handles ellipses, parallelograms and more.
+LV: University · Degree level
 O: Apply the change of variables formula to double integrals
 O: Choose substitutions that simplify a region or integrand
 T: Change of variables formula | ∬_{R} f(x, y) dx dy = ∬_{S} f(x(u, v), y(u, v)) |∂(x, y)/∂(u, v)| du dv
@@ -362,6 +370,7 @@ Q: What mistakes are made when changing variables? | Forgetting the Jacobian fac
 
 ## Vector Calculus
 S: Vector calculus studies vector fields, such as wind velocity, electric fields and fluid flow, using three differential operators (gradient, divergence and curl) and integral theorems that link them. It's the mathematical language of electromagnetism and fluid dynamics.
+LV: University · Degree level
 O: Describe vector fields and the operators grad, div and curl
 O: Verify key identities such as curl(grad f) = 0
 T: Vector field | A function assigning a vector to each point, such as F(x, y, z) = (P, Q, R)
@@ -406,6 +415,7 @@ Q: What mistake is made with grad and curl in elementary vector calculus? | Taki
 
 ## Divergence
 S: The divergence of a vector field measures how much it spreads out from a point: positive at sources, negative at sinks, zero for an incompressible flow. It's central to fluid dynamics, heat flow and Gauss's law for electric fields.
+LV: University · Degree level
 O: Calculate the divergence of a vector field
 O: Interpret divergence as net outflow per unit volume
 T: Divergence | ∇ · F = ∂P/∂x + ∂Q/∂y + ∂R/∂z for F = (P, Q, R)
@@ -451,6 +461,7 @@ Q: What mistake is made when computing divergence? | Differentiating a component
 
 ## Curl
 S: The curl of a vector field measures its local rotation: the axis and strength of the swirl a tiny paddle wheel would feel. It describes vorticity in fluids and the relationship between electric and magnetic fields.
+LV: University · Degree level
 O: Calculate the curl of a vector field using the determinant form
 O: Interpret curl as rotation and link it to conservative fields
 T: Curl | ∇ × F = (∂R/∂y − ∂Q/∂z, ∂P/∂z − ∂R/∂x, ∂Q/∂x − ∂P/∂y)
@@ -496,6 +507,7 @@ Q: What does the curl component along n give? | Circulation per unit area around
 
 ## Laplacian Operator
 S: The Laplacian ∇^{2}f is the divergence of the gradient: it compares a function's value at a point with its average nearby. It appears in the heat, wave, Laplace and Schrödinger equations, and its solutions (harmonic functions) are remarkably smooth.
+LV: University · Degree level
 O: Calculate the Laplacian in Cartesian coordinates
 O: Recognise harmonic functions and the PDEs built on the Laplacian
 T: Laplacian | ∇^{2}f = ∂^{2}f/∂x^{2} + ∂^{2}f/∂y^{2} + ∂^{2}f/∂z^{2}
@@ -540,6 +552,7 @@ Q: What mistake is made when computing a Laplacian? | Including mixed partial de
 
 ## Line Integrals
 S: A line integral adds up a quantity along a curve: the mass of a wire, or the work done by a force along a path. For conservative fields, the work depends only on the endpoints, a vector version of the fundamental theorem of calculus.
+LV: University · Degree level
 O: Evaluate scalar and vector line integrals by parametrising curves
 O: Use potential functions to evaluate line integrals of conservative fields
 T: Line integral of a vector field | ∫_{C} F · dr = ∫ₐ^{b} F(r(t)) · r′(t) dt, the work done by F along C
@@ -585,6 +598,7 @@ Q: What factor is often forgotten in line integrals? | r′(t), or its length fo
 
 ## Surface Integrals
 S: Surface integrals add up quantities over curved surfaces: the area of a dome, the mass of a shell, or the flux of a fluid or field through a membrane. Flux integrals are the surface version of work integrals.
+LV: University · Degree level
 O: Parametrise surfaces and calculate surface area
 O: Calculate the flux of a vector field through a surface
 T: Surface element | dS = |r_{u} × r_{v}| du dv for a parametrised surface r(u, v)
@@ -629,6 +643,7 @@ Q: Why does orientation matter in a flux integral? | Ignoring it can flip the si
 
 ## Volume Integrals
 S: Volume integrals add a scalar or vector quantity over a three-dimensional region: total mass, charge, energy or the volume itself. In vector calculus they appear on one side of the divergence theorem, balancing flux through the boundary.
+LV: University · Degree level
 O: Set up volume integrals for mass, charge and energy
 O: Relate volume integrals to fluxes through boundaries
 T: Volume integral | ∭_{V} f dV, the total of a scalar density f over a region V
@@ -673,6 +688,7 @@ Q: What units mistake is made in volume integrals? | Mixing units, such as a den
 
 ## Green's Theorem
 S: Green's theorem links a line integral around a closed plane curve with a double integral over the region inside. It turns circulation into total curl, and it explains how a planimeter measures area by tracing a boundary.
+LV: University · Degree level
 O: State and apply Green's theorem
 O: Use Green's theorem to compute areas from boundary integrals
 T: Green's theorem | ∮_{C} (P dx + Q dy) = ∬_{D} (∂Q/∂x − ∂P/∂y) dA, with C traversed anticlockwise
@@ -718,6 +734,7 @@ Q: What happens if the curve is traversed clockwise? | The sign flips.
 
 ## Stokes' Theorem
 S: Stokes' theorem says the circulation of a field around a closed curve equals the flux of its curl through any surface bounded by that curve. It generalises Green's theorem to curved surfaces in space and underlies Faraday's law of induction.
+LV: University · Degree level
 O: State and apply Stokes' theorem with correct orientation
 O: Use Stokes' theorem to swap between line and surface integrals
 T: Stokes' theorem | ∮_{C} F · dr = ∬_{S} (∇ × F) · n dS, where C is the boundary of S
@@ -762,6 +779,7 @@ Q: What mistake is made when applying Stokes' theorem? | Mismatching the orienta
 
 ## Divergence Theorem
 S: The divergence theorem says that the total outward flux through a closed surface equals the integral of the divergence over the volume inside. It's the mathematical form of conservation laws and of Gauss's law for electric fields.
+LV: University · Degree level
 O: State and apply the divergence theorem
 O: Use it to compute fluxes and derive conservation laws
 T: Divergence theorem | ∯_{S} F · n dS = ∭_{V} ∇ · F dV, with n the outward normal of the closed surface S
@@ -806,6 +824,7 @@ Q: Which equations are derived using the divergence theorem? | The heat and diff
 
 ## Matrix Calculus
 S: Matrix calculus differentiates functions of vectors and matrices with respect to those vectors and matrices. It's essential in statistics, optimisation and machine learning, where gradients of losses with millions of parameters drive training.
+LV: University · Degree level
 O: Compute gradients of linear and quadratic forms
 O: Derive the least squares normal equations using matrix calculus
 T: Gradient with respect to a vector | ∇_{x}f, the vector of partial derivatives ∂f/∂x_{i}
@@ -851,6 +870,7 @@ Q: Where is matrix calculus essential? | In statistics, optimisation and machine
 
 ## Tensor Calculus
 S: Tensor calculus extends vector calculus to curved spaces and to quantities with several indices, like stress or curvature. It uses index notation and the metric tensor, and it's the language of general relativity and continuum mechanics.
+LV: University · Degree level
 O: Use index notation with the Einstein summation convention
 O: Describe the metric tensor and covariant differentiation
 T: Einstein summation convention | A repeated index in a term is summed over: a_{i}b_{i} means Σ a_{i}b_{i}
@@ -896,6 +916,7 @@ Q: What is the metric tensor for plane polar coordinates? | diag(1, r^{2}), from
 
 ## Calculus of Variations
 S: The calculus of variations finds functions that make an integral as small or large as possible: the shortest path, the fastest slide, the shape of a hanging chain. Its Euler–Lagrange equation also generates the equations of motion in physics.
+LV: University · Degree level
 O: Derive the Euler–Lagrange equation for a functional
 O: Solve classic problems such as the shortest path
 T: Functional | A rule assigning a number to a function, such as J[y] = ∫ L(x, y, y′) dx
@@ -941,6 +962,7 @@ Q: What mistake is made with partial derivatives of L? | Treating y and y′ as 
 
 ## Fractional Calculus
 S: Fractional calculus defines derivatives and integrals of non-integer order, such as a half-derivative. These operators have memory (they depend on the whole history of a function), which makes them useful for modelling viscoelastic materials and anomalous diffusion.
+LV: University · Degree level
 O: Use the Riemann–Liouville integral and the fractional power rule
 O: Explain why fractional operators are non-local and where they're used
 T: Riemann–Liouville integral | I^{α}f(x) = (1/Γ(α)) ∫₀^{x} (x − t)^{α−1} f(t) dt, for α > 0

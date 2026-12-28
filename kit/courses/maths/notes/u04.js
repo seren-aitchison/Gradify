@@ -3,6 +3,7 @@
 export default `
 ## Abstract Algebra
 S: Abstract algebra studies structures defined by rules (axioms) rather than by particular numbers: groups, rings, fields, modules. Proving a theorem once for a structure proves it for every example, from clock arithmetic to symmetries of molecules.
+LV: University · Degree level
 O: Explain what abstract algebra studies and why abstraction is useful
 O: Check the group axioms for simple examples
 T: Axiom | A rule assumed to hold in a structure, from which theorems are proved
@@ -37,6 +38,7 @@ M2#maths-u04-01-q3@2: Why is it useful to prove theorems for groups in general? 
 
 ## Algebraic Structures
 S: An algebraic structure is a set with one or more operations satisfying axioms. A hierarchy runs from magmas and semigroups through monoids and groups to rings, fields and vector spaces, each adding rules and gaining theorems.
+LV: University · Degree level
 O: Identify magmas, semigroups, monoids and groups
 O: Recognise rings, fields and vector spaces from their axioms
 T: Monoid | A set with an associative operation and an identity element
@@ -72,6 +74,7 @@ M2#maths-u04-02-q3@2: Strings of letters under concatenation form which structur
 
 ## Group Theory
 S: Group theory studies symmetry. A group is a set with an associative operation, an identity and inverses; groups describe rotations, permutations, solutions of equations and particle physics, and simple counting theorems such as Lagrange's reveal a lot about their structure.
+LV: University · Degree level
 O: Find orders of elements and subgroups
 O: Apply Lagrange's theorem and work with cyclic, symmetric and dihedral groups
 T: Order | The number of elements of a group; the order of an element g is the smallest k > 0 with g^{k} = e
@@ -108,6 +111,7 @@ M3#maths-u04-03-q3@2: What is the order of 9 in ℤ₁₂? | 4 | 3 | 9 | 12 | 2 
 
 ## Homomorphisms
 S: A homomorphism is a map between algebraic structures that respects their operations. Homomorphisms reveal how structures relate, and the first isomorphism theorem turns every homomorphism into a quotient.
+LV: University · Degree level
 O: Check whether a map is a homomorphism and find its kernel and image
 O: Apply the first isomorphism theorem
 T: Homomorphism | A map φ: G → H with φ(ab) = φ(a)φ(b) for all a, b in G
@@ -144,6 +148,7 @@ M2#maths-u04-04-q3@2: A homomorphism from a group of order 12 has image of order
 
 ## Isomorphisms
 S: An isomorphism is a bijective homomorphism: it shows two structures are "the same" apart from the names of their elements. Deciding whether two groups are isomorphic, and classifying groups up to isomorphism, is a central task in algebra.
+LV: University · Degree level
 O: Show two groups are isomorphic or prove they aren't using invariants
 O: Classify small groups up to isomorphism
 T: Isomorphism | A bijective homomorphism; its inverse is also a homomorphism
@@ -178,6 +183,7 @@ M3#maths-u04-05-q3@2: Is ℤ₂ × ℤ₄ isomorphic to ℤ₈? | No: ℤ₂ × 
 
 ## Automorphisms
 S: An automorphism is an isomorphism from a structure to itself: a symmetry of the structure. The automorphisms of a group form a group, which measures how symmetric the group is and connects to conjugation and Galois theory.
+LV: University · Degree level
 O: Find the automorphism group of small cyclic groups
 O: Distinguish inner and outer automorphisms
 T: Automorphism group | Aut(G), the group of isomorphisms G → G under composition
@@ -212,6 +218,7 @@ M2#maths-u04-06-q3@2: Why does complex conjugation count as a field automorphism
 
 ## Quotient Structures
 S: A quotient structure "divides out" a substructure, treating elements as equal when they differ by something in it. Quotient groups and rings, such as ℤ/nℤ and ℝ[x]/(x^{2} + 1) ≅ ℂ, build new structures and explain modular arithmetic.
+LV: University · Degree level
 O: Form quotient groups by normal subgroups and quotient rings by ideals
 O: Identify quotients using the first isomorphism theorem
 T: Normal subgroup | A subgroup N with gNg^{−1} = N for every g; exactly the subgroups that give quotient groups
@@ -248,6 +255,7 @@ M2#maths-u04-07-q3@2: In ℝ[x]/(x^{2} + 1), what is x^{2}? | −1 | 1 | 0 | x |
 
 ## Direct Products
 S: The direct product combines two structures into one by working component by component. Direct products build bigger groups from smaller ones, and every finite abelian group is a direct product of cyclic groups.
+LV: University · Degree level
 O: Calculate orders of elements in direct products
 O: Use the classification of finite abelian groups
 T: Direct product | G × H, the set of pairs (g, h) with (g, h)(g′, h′) = (gg′, hh′)
@@ -282,6 +290,7 @@ M3#maths-u04-08-q3@2: Which group is cyclic? | ℤ₉ × ℤ₄ | ℤ₂ × ℤ�
 
 ## Free Groups
 S: A free group on a set of generators has no relations except those forced by the group axioms. Every group is a quotient of a free group, which is why groups can be described by presentations: generators plus relations.
+LV: University · Degree level
 O: Reduce words in a free group
 O: Write and interpret group presentations
 T: Free group | F(S), the group of reduced words in the generators S and their inverses, multiplied by concatenation and cancellation
@@ -316,6 +325,7 @@ M2#maths-u04-09-q3@2: Why is every group a quotient of a free group? | Mapping g
 
 ## Ring Theory
 S: A ring has addition and multiplication, linked by the distributive law. Rings include the integers, polynomials, matrices and integers mod n, and studying their units, zero divisors and ideals generalises the arithmetic of whole numbers.
+LV: University · Degree level
 O: Identify units, zero divisors and integral domains
 O: Recognise ideals and their role in ring theory
 T: Zero divisor | A non-zero a with ab = 0 for some non-zero b
@@ -351,6 +361,7 @@ M3#maths-u04-10-q3@2: Why is every finite integral domain a field? | Multiplying
 
 ## Field Theory
 S: Field theory studies fields and their extensions: bigger fields containing smaller ones, like ℚ ⊂ ℚ(√2) ⊂ ℝ. Measuring extensions by their degree answered ancient questions: angles can't be trisected and cubes can't be doubled with ruler and compass.
+LV: University · Degree level
 O: Find degrees of field extensions using minimal polynomials and the tower law
 O: Explain classical impossibility results
 T: Degree of an extension | [K : F], the dimension of K as a vector space over F
@@ -386,6 +397,7 @@ M2#maths-u04-11-q3@2: Why can't a cube be doubled with ruler and compass? | ∛2
 
 ## Modules
 S: A module is like a vector space but with scalars from a ring instead of a field. Abelian groups, ideals and vector spaces with a linear map are all modules, and the structure theorem over principal ideal domains unifies the classification of abelian groups and the Jordan normal form.
+LV: University · Degree level
 O: Recognise modules and how they differ from vector spaces
 O: State the structure theorem for finitely generated modules over a PID
 T: R-module | An abelian group M with scalar multiplication by a ring R satisfying the vector-space-style axioms
@@ -421,6 +433,7 @@ M2#maths-u04-12-q3@2: What does the structure theorem give when R = F[x]? | Cano
 
 ## Algebras
 S: An algebra over a field is a vector space with a compatible multiplication. Matrix algebras, polynomial algebras and Hamilton's quaternions are the classic examples, and only three associative division algebras exist over the reals.
+LV: University · Degree level
 O: Recognise algebras over a field and compute in the quaternions
 O: State Frobenius's theorem on real division algebras
 T: Algebra over a field | A vector space A over F with a bilinear multiplication; associative if (ab)c = a(bc)
@@ -456,6 +469,7 @@ M3#maths-u04-13-q3@2: Why are unit quaternions used for 3D rotations in graphics
 
 ## Commutative Algebra
 S: Commutative algebra studies commutative rings and their ideals. Prime and maximal ideals generalise prime numbers, and the subject is the algebraic foundation of algebraic geometry and algebraic number theory.
+LV: University · Degree level
 O: Identify prime and maximal ideals
 O: Use quotients to test whether an ideal is prime or maximal
 T: Prime ideal | P ≠ R such that ab ∈ P implies a ∈ P or b ∈ P
@@ -491,6 +505,7 @@ M2#maths-u04-14-q3@2: Why is every maximal ideal prime? | A field is an integral
 
 ## Galois Theory
 S: Galois theory links field extensions to groups: the symmetries of the roots of a polynomial form its Galois group. The fundamental theorem matches subgroups with intermediate fields, and it explains why there's no general formula for solving quintic equations.
+LV: University · Degree level
 O: Find Galois groups of simple extensions
 O: State the fundamental theorem and the criterion for solvability by radicals
 T: Galois group | Gal(K/F), the automorphisms of K that fix every element of F
@@ -525,6 +540,7 @@ M3#maths-u04-15-q3@2: In the fundamental theorem, what does a subgroup of order 
 
 ## Homological Algebra
 S: Homological algebra studies sequences of algebraic objects and maps, measuring how far they fail to be exact. It grew from algebraic topology and now provides tools (homology, Ext and Tor) used throughout algebra, geometry and topology.
+LV: University · Degree level
 O: Check exactness of sequences and compute simple homology groups
 O: Describe derived functors such as Ext and Tor
 T: Chain complex | A sequence of modules and maps … → C_{n+1} → C_{n} → C_{n−1} → … with each composite of two maps zero (∂^{2} = 0)
@@ -559,6 +575,7 @@ M2#maths-u04-16-q3@2: What is Tor(ℤ₄, ℤ₆)? | ℤ₂ | ℤ₄ | ℤ₆ | 
 
 ## Universal Algebra
 S: Universal algebra studies algebraic structures in general: sets with operations satisfying identities. It explains why groups, rings and lattices share theorems such as the isomorphism theorems, and which classes of structures can be defined by equations alone.
+LV: University · Degree level
 O: Describe algebras, signatures and varieties
 O: Use closure properties to decide whether a class is a variety
 T: Signature | The list of operation symbols and their arities, such as (·, ⁻¹, e) for groups
@@ -593,6 +610,7 @@ M2#maths-u04-17-q3@2: Why can't integral domains be defined by identities alone?
 
 ## Representation Theory
 S: Representation theory studies abstract algebraic objects by making them act as linear maps on vector spaces. Matrices can be computed with, so representations turn hard questions about groups and algebras into linear algebra, with applications from chemistry to particle physics.
+LV: University · Degree level
 O: Define a representation and give simple examples
 O: Explain why representations are useful and what irreducibility means
 T: Representation | A homomorphism from a group (or algebra) to the invertible linear maps on a vector space
@@ -628,6 +646,7 @@ M2#maths-u04-18-q3@2: Why does representation theory help with chemistry? | Mole
 
 ## Group Representations
 S: The representations of a finite group are captured by characters: the traces of the representing matrices. Character tables summarise everything about a group's representations in a small square array.
+LV: University · Degree level
 O: Use the counting formulas for irreducible representations
 O: Read and construct small character tables
 T: Character | χ(g) = trace of ρ(g); it's constant on conjugacy classes
@@ -664,6 +683,7 @@ M3#maths-u04-19-q3@2: The standard 2-dimensional character of S₃ takes which v
 
 ## Ring Representations
 S: A representation of a ring is the same thing as a module: the ring acts on an abelian group by linear maps. Group representations become modules over the group algebra, and the Artin–Wedderburn theorem describes semisimple rings as products of matrix rings.
+LV: University · Degree level
 O: Relate group representations to modules over the group algebra
 O: State the Artin–Wedderburn theorem and apply it to ℂ[G]
 T: Group algebra | F[G], the vector space with basis G, multiplied using the group operation
@@ -698,6 +718,7 @@ M2#maths-u04-20-q3@2: When is the group algebra F[G] not semisimple? | When the 
 
 ## Lie Groups
 S: A Lie group is a group that's also a smooth space, with smooth multiplication and inversion. Rotations, the circle, invertible matrices and the symmetry groups of physics are Lie groups, combining algebra, geometry and analysis.
+LV: University · Degree level
 O: Recognise common Lie groups and find their dimensions
 O: Explain the role of Lie groups in describing continuous symmetry
 T: Lie group | A group that's a smooth manifold, with smooth group operations
@@ -733,6 +754,7 @@ M2#maths-u04-21-q3@2: According to Noether's theorem, which conservation law com
 
 ## Lie Algebras
 S: A Lie algebra captures the infinitesimal structure of a Lie group: its tangent space at the identity with the bracket [X, Y] = XY − YX. Simple Lie algebras were completely classified by Killing and Cartan, one of the great achievements of mathematics.
+LV: University · Degree level
 O: Compute Lie brackets of matrices and check the axioms
 O: Describe sl₂ and the classification of simple Lie algebras
 T: Lie algebra | A vector space with a bilinear bracket that's antisymmetric and satisfies the Jacobi identity

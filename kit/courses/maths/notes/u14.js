@@ -230,6 +230,7 @@ Q: What mistake overcounts selections by a factor of r!? | Using permutations wh
 
 ## Binomial Theorem
 S: The binomial theorem expands (a + b)ⁿ using binomial coefficients, connecting algebra to counting. Pascal's triangle displays the coefficients, and Newton's generalisation to any power gives important series.
+LV: A level · AS and A level
 O: Expand (a + b)ⁿ and find specific coefficients
 O: Use the general binomial series for approximations
 T: Binomial theorem | (a + b)ⁿ = Σ_{k=0}^{n} C(n, k) a^{n−k}b^{k}

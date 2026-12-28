@@ -4,6 +4,7 @@
 export default `
 ## Residential conveyancing
 S: Residential conveyancing is the legal process of buying and selling homes. It follows a familiar sequence, guided by the Law Society's Conveyancing Protocol and the Standard Conditions of Sale, with lenders' requirements shaping much of the buyer's solicitor's work.
+LV: University · Degree level
 O: Describe the framework for residential conveyancing
 O: Identify the main roles and standard documents
 T: Conveyancing Protocol | The Law Society's recommended practice for residential transactions
@@ -37,6 +38,7 @@ M2#law-u08-01-q2@2: A sale is in a chain of four. The seller's onward purchase i
 
 ## Commercial conveyancing
 S: Commercial conveyancing covers buying, selling and leasing business premises. It shares the basic structure of residential work, but uses the Standard Commercial Property Conditions, wider due diligence, and raises VAT, planning and environmental issues.
+LV: University · Degree level
 O: Identify the differences between commercial and residential conveyancing
 O: Describe the main due diligence and tax issues in commercial transactions
 T: Standard Commercial Property Conditions | Standard terms for commercial sales, currently the third edition (2018 revision)
@@ -69,6 +71,7 @@ M2#law-u08-02-q2@2: A buyer purchases a let office building from a seller who ha
 
 ## Client onboarding
 S: Onboarding is the set of checks and steps a firm completes before acting: conflict checks, identifying the client and their authority, risk assessment and anti-money laundering checks, and setting out terms of engagement.
+LV: University · Degree level
 O: Identify the steps in onboarding a property client
 O: Apply the rules on conflicts in conveyancing
 T: Conflict check | A check that the firm can act without a conflict of interest
@@ -100,6 +103,7 @@ M2#law-u08-03-q2@2: A married couple buying a home in joint names ask about how 
 
 ## Identity verification
 S: Verifying identity is a legal requirement under the Money Laundering Regulations 2017 and a key defence against property fraud. Conveyancers must identify their clients, verify identity from reliable sources, and stay alert to impersonation.
+LV: University · Degree level
 O: Apply customer due diligence requirements to property clients
 O: Explain the risks of identity fraud and solicitors' liability
 T: Customer due diligence | Identifying and verifying the client and understanding the business relationship
@@ -133,6 +137,7 @@ M3#law-u08-04-q2@2: A seller of an empty, mortgage-free flat insists on completi
 
 ## Source of funds and source of wealth
 S: Conveyancers must understand where the money for a purchase comes from. Source of funds is the immediate origin of the money for the transaction; source of wealth is how the client accumulated their overall wealth. Checks protect against money laundering and satisfy lenders.
+LV: University · Degree level
 O: Distinguish source of funds from source of wealth
 O: Apply checks to common funding sources, including gifted deposits
 T: Source of funds | The origin of the specific money used in the transaction
@@ -167,6 +172,7 @@ M2#law-u08-05-q2@2: A buyer's deposit arrives from an overseas company the buyer
 
 ## Anti-money laundering
 S: Property is a common target for money laundering. Conveyancers are in the regulated sector and must comply with the Proceeds of Crime Act 2002 and the Money Laundering Regulations 2017, including reporting suspicions and avoiding tipping off.
+LV: University · Degree level
 O: Identify the principal money laundering offences and the regulated sector offences
 O: Apply the defences of authorised disclosure and the rules on tipping off
 T: Suspicious activity report | A disclosure to the National Crime Agency about suspected money laundering
@@ -203,6 +209,7 @@ M3#law-u08-06-q2@2: A solicitor suspects the purchase money is criminal property
 
 ## Instructions and client care
 S: Taking full instructions at the start of a matter avoids problems later. The client care letter then confirms the scope of work, costs, who is responsible and how to complain, as the SRA Code and Transparency Rules require.
+LV: University · Degree level
 O: Identify the information needed when taking property instructions
 O: Apply the SRA client care and transparency requirements
 T: Client care letter | The letter confirming the terms of engagement, costs and complaints procedure
@@ -236,6 +243,7 @@ M2#law-u08-07-q2@2: A buyer mentions she already owns a buy-to-let flat. Why is 
 
 ## Searches and enquiries
 S: Searches and enquiries reveal information that a buyer can't get from inspecting the property or the title. Because of caveat emptor, the buyer must find out about problems before exchange; the seller generally needn't volunteer them.
+LV: University · Degree level
 O: Identify the main pre-contract searches and what they reveal
 O: Apply the caveat emptor principle and the role of pre-contract enquiries
 T: Caveat emptor | Let the buyer beware: the seller generally needn't disclose physical defects
@@ -268,6 +276,7 @@ M2#law-u08-08-q2@2: A property is in a former coalfield area. Which additional s
 
 ## Official copies and title documents
 S: Title investigation starts with the official copies of the register and title plan for registered land, and the deeds for unregistered land. This lesson focuses on practical reading of the register and spotting issues to raise with the seller.
+LV: University · Degree level
 O: Read and interpret the entries on official copies
 O: Identify common title problems and how to resolve them
 T: Title plan | The plan showing the general extent of the registered land
@@ -300,6 +309,7 @@ M2#law-u08-09-q2@2: Official copies show the seller's late mother as registered 
 
 ## Contract packages
 S: The seller's solicitor prepares a contract package for the buyer's solicitor at the start of the transaction. Under the Conveyancing Protocol it includes the draft contract, title evidence and property information forms, allowing the buyer to begin investigations promptly.
+LV: University · Degree level
 O: List the contents of a residential contract package
 O: Explain the drafting of the draft contract and special conditions
 T: Contract package | The draft contract and supporting documents sent by the seller's solicitor
@@ -333,6 +343,7 @@ M2#law-u08-10-q2@2: Executors selling a deceased person's house offer limited ti
 
 ## Raising enquiries
 S: After reviewing the contract package and search results, the buyer's solicitor raises additional enquiries targeted at issues specific to the property. Good enquiries are relevant, precise and proportionate; replies must be reported to the client and lender.
+LV: University · Degree level
 O: Draft targeted pre-contract enquiries
 O: Explain the legal effect of replies to enquiries
 T: Additional enquiries | Specific questions raised beyond the standard property information forms
@@ -364,6 +375,7 @@ M2#law-u08-11-q2@2: The local search shows the road serving the property is unad
 
 ## Mortgage finance
 S: Most buyers fund their purchase with a mortgage. The buyer's solicitor usually also acts for the lender, following its instructions in the UK Finance Mortgage Lenders' Handbook, and must protect the lender's security as well as the buyer's interests.
+LV: University · Degree level
 O: Describe the solicitor's role when acting for a lender
 O: Apply the lender's requirements on title, occupiers and reporting
 T: Mortgage offer | The lender's formal offer of a loan, often with conditions
@@ -393,6 +405,7 @@ M3#law-u08-12-q2@2: A buyer's father will live in the property and has contribut
 
 ## Exchange of contracts
 S: Exchange of contracts makes the sale binding. Before exchanging, the buyer's solicitor must be satisfied on title, searches, finance and insurance, and must have the client's authority. Exchange is usually by telephone using the Law Society formulae.
+LV: University · Degree level
 O: List the steps to complete before exchange
 O: Describe the Law Society exchange formulae and the deposit
 T: Exchange | The point at which the contract becomes binding
@@ -428,6 +441,7 @@ M2#law-u08-13-q2@2: The buyer's mortgage offer hasn't arrived, but the chain wan
 
 ## Completion
 S: Completion is when the purchase money is paid and the seller hands over the transfer deed and keys. Before completion, the buyer's solicitor does final searches and arranges funds; the seller's solicitor prepares to redeem the mortgage, usually on an undertaking.
+LV: University · Degree level
 O: List the pre-completion steps for buyer and seller
 O: Apply the rules on late completion and notice to complete
 T: Completion statement | A statement showing the sums due on completion
@@ -460,6 +474,7 @@ M3#law-u08-14-q2@2: The seller fails to complete on the agreed date. The buyer i
 
 ## Post-completion formalities
 S: After completion, both solicitors have important tasks. The seller's solicitor redeems the mortgage and accounts to the client; the buyer's solicitor pays SDLT, registers the transfer and charge within the priority period, and sends notices.
+LV: University · Degree level
 O: List the seller's and buyer's post-completion steps
 O: Explain the importance of the priority period and SDLT deadline
 T: SDLT return | The return to HMRC that must be filed within 14 days of completion
@@ -492,6 +507,7 @@ M2#law-u08-15-q2@2: A buyer's solicitor applies to register a transfer two month
 
 ## Stamp Duty Land Tax
 S: Stamp Duty Land Tax is payable by buyers of land in England and Northern Ireland. Wales and Scotland have their own taxes. Rates depend on the price, whether the property is residential, and the buyer's circumstances, such as being a first-time buyer or owning other dwellings.
+LV: University · Degree level
 O: Calculate SDLT using the residential bands and reliefs
 O: Identify when higher rates and non-residential rates apply
 T: Higher rates for additional dwellings | A surcharge on residential purchases by people who will own more than one dwelling
@@ -526,6 +542,7 @@ M2#law-u08-16-q2@2: A first-time buyer buys a flat for £550,000. Can they claim
 
 ## Land Registry applications
 S: Registration completes the buyer's legal title and the lender's security. Applications to HM Land Registry must be made on the correct forms, with the right documents, evidence of identity and fees, and within the priority period where a search has been made.
+LV: University · Degree level
 O: Identify the main Land Registry forms and their uses
 O: Apply the rules on priority, requisitions and identity evidence
 T: Requisition | A request from HM Land Registry for more information to complete an application
@@ -561,6 +578,7 @@ M2#law-u08-17-q2@2: A buyer completes a purchase from an unrepresented private s
 
 ## Leasehold transactions
 S: Buying or selling a leasehold property, usually a flat, adds layers to conveyancing: checking the lease, the landlord's consent, service charges, ground rent, management information and the length of the lease. Recent reforms are changing leasehold law.
+LV: University · Degree level
 O: Identify the key issues in a leasehold purchase
 O: Apply the rules on consent to assignment, service charges and lease length
 T: Assignment | Transferring a lease to a new tenant
@@ -596,6 +614,7 @@ M2#law-u08-18-q2@2: A flat's lease has 62 years left. The buyer needs a mortgage
 
 ## New-build property
 S: Buying a newly built home involves a developer's standard documentation, a property that may not be finished at exchange, and extra checks on roads, drainage, warranties and estate charges. Consumer codes give buyers some protection.
+LV: University · Degree level
 O: Identify the special features of new-build purchases
 O: Advise on warranties, adoption of roads and sewers, and completion arrangements
 T: Reservation agreement | A short agreement taking a plot off the market for a fee
@@ -630,6 +649,7 @@ M2#law-u08-19-q2@2: A new estate road isn't covered by any adoption agreement or
 
 ## Remortgaging
 S: A remortgage replaces an existing mortgage with a new one, without a sale. The solicitor usually acts for the new lender and the borrower, redeems the old mortgage, and registers the new charge.
+LV: University · Degree level
 O: Describe the steps in a remortgage
 O: Identify the risks and conduct issues in remortgaging
 T: Remortgage | Replacing one mortgage on a property with another
@@ -662,6 +682,7 @@ M2#law-u08-20-q2@2: One of two registered co-owners wants to remortgage alone, s
 
 ## Transfers of equity
 S: A transfer of equity adds or removes a person from the ownership of a property without a sale to an outsider: for example, adding a partner or transferring a home on separation. It raises issues of conflict, lender consent and SDLT.
+LV: University · Degree level
 O: Describe the steps in a transfer of equity
 O: Apply the conflict and SDLT rules to transfers of equity
 T: Transfer of equity | A transfer that changes who owns a property between existing and new owners
@@ -694,6 +715,7 @@ M2#law-u08-21-q2@2: A man adds his partner to the title; she takes on half of a 
 
 ## Commercial leases
 S: Commercial leases are negotiated contracts with terms on rent, repair, use, alienation and ending the lease. The Landlord and Tenant Act 1954 gives business tenants security of tenure unless the parties contract out, and the RICS Code encourages fair leasing.
+LV: University · Degree level
 O: Identify the key terms of a commercial lease
 O: Apply the rules on security of tenure and contracting out
 T: Rent review | A clause adjusting the rent periodically, often to open market value
@@ -727,6 +749,7 @@ M3#law-u08-22-q2@2: A tenant exercising a break clause conditional on paying "al
 
 ## Property taxation
 S: Property transactions raise several taxes beyond SDLT: VAT on commercial property, capital gains tax on disposals, income tax on rents, inheritance tax, and the annual tax on enveloped dwellings. Conveyancers must spot tax issues and refer complex matters to specialists.
+LV: University · Degree level
 O: Identify the taxes relevant to property transactions
 O: Apply private residence relief and the 60-day CGT reporting rule
 T: Private residence relief | Relief from CGT on the sale of a person's only or main residence
@@ -758,6 +781,7 @@ M2#law-u08-23-q2@2: A client sells a flat they let to tenants for ten years and 
 
 ## Professional conduct
 S: Property work raises frequent conduct issues: conflicts, undertakings, contract races, referral arrangements, confidentiality and fraud prevention. The SRA Principles and Code apply throughout, and property is one of the highest-risk areas for claims against solicitors.
+LV: University · Degree level
 O: Identify common conduct issues in property transactions
 O: Apply the rules on undertakings, contract races and referral arrangements
 T: Undertaking | A statement by which a solicitor agrees to do or not do something, enforceable by the court and the SRA
@@ -787,6 +811,7 @@ M2#law-u08-24-q2@2: A seller tells their solicitor to send contracts to two buye
 
 ## Solicitors' accounts in property transactions
 S: Property transactions involve large sums of client money: deposits, mortgage advances, purchase money and sale proceeds. The SRA Accounts Rules govern how firms receive, hold and pay out this money, and breaches are treated seriously.
+LV: University · Degree level
 O: Apply the SRA Accounts Rules to money in property transactions
 O: Prepare and check completion statements and transfers of costs
 T: Client money | Money held for clients or third parties relating to regulated services (Rule 2.1)

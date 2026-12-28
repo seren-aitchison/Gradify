@@ -4,6 +4,7 @@
 export default `
 ## Business organisations
 S: Businesses can be run through several legal structures: sole traders, partnerships, limited partnerships, limited liability partnerships and companies. The choice affects liability, tax, formality, privacy and how the business can raise money.
+LV: University · Degree level
 O: Compare the main forms of business organisation
 O: Advise on choosing a business structure
 T: Unlimited liability | Personal liability for all the business's debts
@@ -37,6 +38,7 @@ M2#law-u11-01-q2@2: A client wants to start a small business with a friend, prot
 
 ## Sole traders
 S: A sole trader runs a business personally, without a separate legal entity. It is the simplest and cheapest structure, but the owner is personally liable for all business debts and pays income tax on all profits.
+LV: University · Degree level
 O: Describe the legal position of a sole trader
 O: Identify the advantages and disadvantages of trading as a sole trader
 T: Sole trader | An individual who carries on business on their own account
@@ -70,6 +72,7 @@ M2#law-u11-02-q2@2: A sole trader's business owes suppliers £60,000 it can't pa
 
 ## Partnerships
 S: A partnership is the relation between persons carrying on a business in common with a view of profit (Partnership Act 1890, s 1). It can arise without any formal agreement. Partners are agents of the firm and are personally liable for its debts.
+LV: University · Degree level
 O: Apply the definition of partnership in s 1 PA 1890
 O: Apply the default rules on management, profits and liability
 O: Explain the importance of a partnership agreement
@@ -104,6 +107,7 @@ M2#law-u11-03-q2@2: A retires from a firm but no notice is given to existing cus
 
 ## Limited liability partnerships
 S: A limited liability partnership is a body corporate with separate legal personality, created under the Limited Liability Partnerships Act 2000. Members have limited liability, but the LLP is taxed like a partnership and has flexible internal arrangements.
+LV: University · Degree level
 O: Describe how an LLP is formed and regulated
 O: Compare LLPs with partnerships and companies
 T: Member | A person who belongs to an LLP, broadly equivalent to a partner
@@ -136,6 +140,7 @@ M2#law-u11-04-q2@2: Three accountants want limited liability, flexible profit sh
 
 ## Companies
 S: A registered company is a legal person separate from its members, created by registration under the Companies Act 2006. Companies may be limited by shares or guarantee, private or public, and are governed by their articles and the Act.
+LV: University · Degree level
 O: Distinguish the types of company
 O: Describe the company's constitution and its effect
 T: Articles of association | The company's internal rules
@@ -171,6 +176,7 @@ M2#law-u11-05-q2@2: The articles say X will be the company's solicitor. X isn't 
 
 ## Company formation
 S: A company is formed by sending an application for registration to Companies House. On registration, the registrar issues a certificate of incorporation and the company exists. After incorporation, the directors complete practical and statutory steps.
+LV: University · Degree level
 O: List the documents and information needed to register a company
 O: Describe post-incorporation steps
 T: Memorandum of association | A statement by the subscribers that they wish to form a company (s 8)
@@ -207,6 +213,7 @@ M2#law-u11-06-q2@1: A promoter signs a lease "for and on behalf of Newco Ltd" a 
 
 ## Corporate personality
 S: A registered company is a legal person separate from its shareholders and directors. It owns its property, makes contracts, sues and is sued, and its debts are its own. The courts will look behind this "veil of incorporation" only in narrow circumstances.
+LV: University · Degree level
 O: Explain the principle of separate legal personality
 O: Apply the limited grounds for piercing or lifting the corporate veil
 T: Veil of incorporation | The separation between a company and its members
@@ -238,6 +245,7 @@ M3#law-u11-07-q2@2: A former employee bound by a non-compete covenant sets up a 
 
 ## Directors
 S: Directors manage the company's business. The Companies Act 2006 governs their appointment, removal and disclosure, and the articles usually give them general authority to run the company. People who act as directors without formal appointment may be treated as de facto or shadow directors.
+LV: University · Degree level
 O: Describe the appointment and removal of directors
 O: Identify de facto and shadow directors
 T: De facto director | A person who acts as a director without being validly appointed
@@ -274,6 +282,7 @@ M2#law-u11-08-q2@2: Shareholders holding 60% want to remove a director who holds
 
 ## Directors' duties
 S: Directors owe general duties to the company, codified in ss 171–177 of the Companies Act 2006. They are owed to the company, not individual shareholders, and are enforced by the company or by shareholders through a derivative claim.
+LV: University · Degree level
 O: State the seven general duties of directors
 O: Apply the duties to conflicts and transactions with the company
 O: Explain ratification, derivative claims and the creditor duty
@@ -312,6 +321,7 @@ M3#law-u11-09-q3@2: A director sells his land to the company for £250,000 witho
 
 ## Shareholders
 S: Shareholders own the company but don't manage it. Their rights come from the Companies Act 2006, the articles and any shareholders' agreement. Minority shareholders have statutory protections, especially the unfair prejudice remedy.
+LV: University · Degree level
 O: Identify shareholders' rights and voting thresholds
 O: Apply minority shareholder remedies
 T: Ordinary resolution | Passed by a simple majority (s 282)
@@ -349,6 +359,7 @@ M3#law-u11-10-q2@2: In a family company run as a quasi-partnership, two sharehol
 
 ## Share capital
 S: Share capital is the money members invest in exchange for shares. The Companies Act 2006 regulates how shares are allotted, protects existing shareholders through pre-emption rights, and maintains capital to protect creditors.
+LV: University · Degree level
 O: Apply the rules on allotment and pre-emption rights
 O: Apply the capital maintenance rules, including buy-backs and reductions
 T: Allotment | Creating and issuing new shares to a person
@@ -380,6 +391,7 @@ M2#law-u11-11-q2@2: A private company with one class of shares wants to issue mo
 
 ## Corporate governance
 S: Corporate governance is the system by which companies are directed and controlled. Beyond the Companies Act 2006, listed companies follow the UK Corporate Governance Code on a "comply or explain" basis, and large private companies report against governance principles.
+LV: University · Degree level
 O: Describe the purpose and sources of corporate governance
 O: Apply the comply-or-explain approach of the UK Corporate Governance Code
 T: Comply or explain | Companies either follow the Code's provisions or explain why not
@@ -413,6 +425,7 @@ M2#law-u11-12-q2@2: A listed company combines the roles of chair and chief execu
 
 ## Company decision-making
 S: Company decisions are made either by the board of directors or by the shareholders. Knowing which body must decide, what type of resolution is needed, and what filings follow is essential practical knowledge.
+LV: University · Degree level
 O: Identify which decisions require board or shareholder approval
 O: Apply the procedures for written resolutions
 T: Board resolution | A decision of the directors at a board meeting or in writing
@@ -443,6 +456,7 @@ M2#law-u11-13-q2@1: A private company wants to remove a director quickly without
 
 ## Company meetings
 S: Shareholders make decisions at general meetings unless they use written resolutions. The Companies Act 2006 regulates notice, quorum, voting and proxies, and public companies must hold an annual general meeting.
+LV: University · Degree level
 O: Apply the rules on calling and holding general meetings
 O: Apply the rules on notice, quorum, voting and proxies
 T: Clear days | Notice periods excluding the day of service and the day of the meeting
@@ -475,6 +489,7 @@ M2#law-u11-14-q2@2: A private company wants a general meeting in five days. Shar
 
 ## Dividends
 S: Dividends are distributions of profit to shareholders. A company may pay dividends only out of profits available for the purpose, and the procedure depends on whether the dividend is interim or final. Unlawful dividends can be recovered from shareholders and directors.
+LV: University · Degree level
 O: Apply the rule that distributions must come from distributable profits
 O: Distinguish interim and final dividends and their procedures
 T: Distributable profits | Accumulated realised profits less accumulated realised losses (s 830)
@@ -507,6 +522,7 @@ M2#law-u11-15-q2@2: Directors pay a dividend though the accounts show accumulate
 
 ## Company accounts
 S: Companies must keep accounting records, prepare annual accounts and reports, and file them at Companies House. The requirements vary with company size, and smaller companies benefit from exemptions, including from audit.
+LV: University · Degree level
 O: Describe the obligations to keep records and prepare and file accounts
 O: Apply the size-based exemptions and filing deadlines
 T: Accounting records | Records sufficient to show and explain the company's transactions (s 386)
@@ -541,6 +557,7 @@ M2#law-u11-16-q2@2: A small company qualifies for audit exemption, but a shareho
 
 ## Corporate finance
 S: Companies raise money through equity (shares) or debt (loans, overdrafts and bonds). Lenders usually take security, often fixed and floating charges, which must be registered at Companies House to be effective in insolvency.
+LV: University · Degree level
 O: Compare equity and debt finance
 O: Distinguish fixed and floating charges and apply the registration rules
 T: Fixed charge | Security over specific assets that the company can't deal with freely
@@ -574,6 +591,7 @@ M2#law-u11-17-q2@2: A bank takes a "fixed charge" over a company's book debts, b
 
 ## Business contracts
 S: Business contracts are governed by general contract law, with commercial terms that allocate risk: payment, delivery, liability limits, boilerplate clauses and dispute resolution. Courts generally respect commercial bargains between businesses.
+LV: University · Degree level
 O: Identify key terms in commercial contracts
 O: Apply controls on exclusion clauses and statutory interest for late payment
 T: Boilerplate | Standard clauses such as entire agreement, notices and governing law
@@ -606,6 +624,7 @@ M2#law-u11-18-q2@2: A supplier agrees by phone to vary a written contract that c
 
 ## Commercial transactions
 S: Businesses use a range of commercial arrangements to sell goods and services: agency, distribution, franchising, licensing and joint ventures. Each allocates risk and control differently, and some are affected by competition law and specific regulations.
+LV: University · Degree level
 O: Distinguish agency, distribution, franchising and licensing
 O: Identify the legal issues in common commercial arrangements
 T: Distribution agreement | An agreement where a distributor buys goods and resells them on its own account
@@ -637,6 +656,7 @@ M2#law-u11-19-q2@2: A principal ends a long-running commercial agency selling it
 
 ## Agency
 S: Agency arises when one person (the agent) is authorised to act on behalf of another (the principal) and to affect the principal's legal relations with third parties. The principal is bound by acts within the agent's actual or apparent authority, and can ratify unauthorised acts.
+LV: University · Degree level
 O: Distinguish actual and apparent authority
 O: Apply the rules on ratification and the agent's liability
 T: Actual authority | Authority the principal has given the agent, expressly or impliedly
@@ -669,6 +689,7 @@ M2#law-u11-20-q2@2: A board lets a director act as managing director without app
 
 ## Sale of goods
 S: Business-to-business sales of goods are governed by the Sale of Goods Act 1979. It implies terms about title, description, quality and fitness for purpose, and sets rules on when property and risk pass. Consumer sales are now governed by the Consumer Rights Act 2015.
+LV: University · Degree level
 O: Apply the implied terms in ss 12–15 SGA 1979
 O: Apply the rules on passing of property and risk
 O: Apply the nemo dat rule and its exceptions
@@ -702,6 +723,7 @@ M2#law-u11-21-q2@2: A business buyer finds a trivial defect in machinery that do
 
 ## Supply of goods and services
 S: Contracts for services and for work and materials between businesses are governed by the Supply of Goods and Services Act 1982. It implies terms about care and skill, time and price, alongside terms about any goods supplied.
+LV: University · Degree level
 O: Apply the implied terms in services contracts between businesses
 O: Distinguish B2B and consumer regimes for services
 T: Reasonable care and skill | The implied standard for supply of services (SGSA 1982, s 13)
@@ -732,6 +754,7 @@ M2#law-u11-22-q2@2: A consultant agrees to produce a report but no deadline or f
 
 ## Consumer protection
 S: Businesses dealing with consumers face stricter rules than in B2B contracts. The Consumer Rights Act 2015, the Consumer Contracts Regulations 2013, the Digital Markets, Competition and Consumers Act 2024 and product safety law protect consumers and give regulators strong enforcement powers.
+LV: University · Degree level
 O: Identify the main consumer protection regimes affecting businesses
 O: Apply the consequences of non-compliance for a business client
 T: Consumer | An individual acting for purposes wholly or mainly outside their trade, business, craft or profession
@@ -763,6 +786,7 @@ M2#law-u11-23-q2@2: An online retailer posts fake five-star reviews for its prod
 
 ## Business taxation
 S: Business structure affects tax. Sole traders and partners pay income tax on profits; companies pay corporation tax, and owners pay further tax on salaries and dividends. VAT, capital gains tax and reliefs on selling a business also matter. Rates change regularly.
+LV: University · Degree level
 O: Compare the taxation of unincorporated businesses and companies
 O: Identify VAT and capital gains issues for businesses
 T: Corporation tax | Tax on a company's taxable profits
@@ -797,6 +821,7 @@ M2#law-u11-24-q2@2: A sole trader's taxable turnover rises above the VAT thresho
 
 ## Insolvency
 S: A company is insolvent when it can't pay its debts as they fall due or its liabilities exceed its assets. Insolvency triggers a range of procedures and exposes directors to personal risks. Understanding the tests and options is essential for advising directors and creditors.
+LV: University · Degree level
 O: Apply the tests of insolvency
 O: Identify the main insolvency procedures and directors' liabilities
 T: Cash flow test | Inability to pay debts as they fall due
@@ -832,6 +857,7 @@ M3#law-u11-25-q2@2: Directors realise their company can't avoid insolvent liquid
 
 ## Liquidation
 S: Liquidation (winding up) ends a company's life: a liquidator collects and sells its assets, distributes the proceeds to creditors in a statutory order, and the company is dissolved. Liquidation may be voluntary or compulsory, solvent or insolvent.
+LV: University · Degree level
 O: Distinguish compulsory, creditors' voluntary and members' voluntary liquidation
 O: Apply the statutory order of distribution
 T: Members' voluntary liquidation | A solvent winding up, supported by a declaration of solvency
@@ -866,6 +892,7 @@ M3#law-u11-26-q2@2: In a liquidation, there is £500,000 from floating charge as
 
 ## Administration
 S: Administration is a rescue procedure under Schedule B1 to the Insolvency Act 1986. An administrator takes control of the company to pursue a statutory objective, protected by a moratorium against creditor action. Pre-packaged sales are common but regulated.
+LV: University · Degree level
 O: State the objectives of administration
 O: Describe the routes into administration and the effect of the moratorium
 T: Administrator | An insolvency practitioner appointed to manage the company to achieve the statutory objective
@@ -898,6 +925,7 @@ M3#law-u11-27-q2@2: During administration, a landlord wants to forfeit the compa
 
 ## Restructuring
 S: Restructuring tools let financially distressed companies compromise their debts and continue trading. The main tools are the Part A1 moratorium, company voluntary arrangements, schemes of arrangement and the restructuring plan introduced in 2020.
+LV: University · Degree level
 O: Describe the main restructuring procedures
 O: Compare CVAs, schemes and restructuring plans
 T: Company voluntary arrangement | A binding compromise with creditors approved by 75% by value (Insolvency Act 1986, Part I)
@@ -929,6 +957,7 @@ M2#law-u11-28-q2@2: A company needs to bind a dissenting class of secured lender
 
 ## Corporate transactions
 S: Corporate transactions include buying and selling companies or businesses, investments, mergers and joint ventures. A buyer can buy the shares of the company or its assets, and the choice affects liabilities, tax, employees and the documents needed.
+LV: University · Degree level
 O: Compare share purchases and asset purchases
 O: Describe the main stages and documents in a corporate acquisition
 T: Due diligence | Investigation of the target's legal, financial and commercial position
@@ -961,6 +990,7 @@ M3#law-u11-29-q2@2: A buyer wants a business but not its historic litigation lia
 
 ## Professional responsibilities
 S: Business lawyers face particular professional conduct issues: identifying who the client is, avoiding conflicts between a company and its directors or shareholders, keeping confidences, preventing money laundering, and handling inside information.
+LV: University · Degree level
 O: Identify the client and manage conflicts in corporate work
 O: Apply AML, confidentiality and market abuse obligations
 T: Client identity | Knowing whether the client is the company, its directors or its shareholders

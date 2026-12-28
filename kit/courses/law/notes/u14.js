@@ -4,6 +4,7 @@
 export default `
 ## Foundations of EU law
 S: The European Union grew from post-war economic cooperation into a union with its own legal order. Its law rests on the Treaty on European Union (TEU) and the Treaty on the Functioning of the European Union (TFEU), as amended by the Lisbon Treaty. The UK was a member from 1973 to 2020.
+LV: University · Degree level
 O: Outline the development of the EU and its treaties
 O: Apply the principles of conferral, subsidiarity and proportionality
 T: Conferral | The EU acts only within the competences the member states confer on it (Article 5 TEU)
@@ -47,6 +48,7 @@ Q: When did the Brexit transition period end? | 31 December 2020.
 
 ## EU institutions
 S: The EU's institutions make, implement and interpret EU law. The Commission proposes legislation, the Parliament and Council adopt it, the European Council sets direction, and the Court of Justice ensures the law is observed.
+LV: University · Degree level
 O: Describe the role and composition of the main EU institutions
 O: Explain the ordinary legislative procedure and the preliminary reference procedure
 T: Commission | The EU's executive, which proposes legislation and enforces the Treaties
@@ -89,6 +91,7 @@ Q: What is the common mistake about the Council of the EU? | Confusing it with t
 
 ## Sources of EU law
 S: EU law has several sources. Primary law consists of the Treaties and the Charter; secondary law consists of regulations, directives and decisions; general principles and Court of Justice case law fill gaps; and international agreements bind the EU and its institutions.
+LV: University · Degree level
 O: Identify the primary and secondary sources of EU law
 O: Explain the role of general principles and the Charter
 T: Primary law | The Treaties and the Charter of Fundamental Rights
@@ -128,6 +131,7 @@ Q: What is the common mistake about recommendations and opinions? | Treating the
 
 ## EU legislation
 S: The main EU legislative acts are regulations, directives and decisions. They differ in how they apply in member states: regulations apply directly, directives must be transposed into national law by a deadline, and decisions bind those to whom they are addressed.
+LV: University · Degree level
 O: Distinguish regulations, directives and decisions
 O: Explain transposition and the consequences of failure to transpose
 T: Regulation | A binding act directly applicable in all member states
@@ -167,6 +171,7 @@ Q: What is the common mistake about directives? | Assuming a directive applies a
 
 ## Direct effect
 S: Direct effect allows individuals to rely on EU provisions in national courts. Established in Van Gend en Loos, it applies to clear, precise and unconditional provisions. Treaty articles can have vertical and horizontal effect; directives generally have only vertical effect, supplemented by indirect effect.
+LV: University · Degree level
 O: Apply the conditions for direct effect
 O: Distinguish vertical and horizontal direct effect, and apply indirect effect
 T: Vertical direct effect | Reliance on EU law against the state or an emanation of the state
@@ -211,6 +216,7 @@ Q: What were the facts of Marshall v Southampton AHA? | A dietitian was forced t
 
 ## Supremacy
 S: Supremacy means EU law takes precedence over conflicting national law in member states. The Court of Justice established it in Costa v ENEL, and national courts must set aside conflicting national provisions. In the UK, supremacy was given effect by the European Communities Act 1972 and has now been abolished.
+LV: University · Degree level
 O: Explain the doctrine of supremacy and its development
 O: Explain the end of supremacy in UK law after Brexit
 T: Supremacy | The priority of EU law over conflicting national law
@@ -255,6 +261,7 @@ Q: What is the common mistake about supremacy and UK law today? | Saying EU supr
 
 ## State liability
 S: State liability allows individuals to claim damages from a member state for loss caused by its breach of EU law. Established in Francovich and refined in Brasserie du Pêcheur, it requires a rule intended to confer rights, a sufficiently serious breach and a causal link. It no longer applies in the UK for new claims.
+LV: University · Degree level
 O: Apply the conditions for state liability
 O: Identify what makes a breach sufficiently serious
 T: State liability | A member state's liability in damages for breach of EU law
@@ -299,6 +306,7 @@ Q: What is the common mistake about EU law breaches and damages? | Assuming any 
 
 ## Free movement
 S: The internal market rests on the four freedoms: free movement of goods, persons, services and capital. The Court of Justice has interpreted them broadly, while allowing justified restrictions. Since Brexit, the UK is outside the internal market.
+LV: University · Degree level
 O: Apply the rules on free movement of goods, including MEQRs and justifications
 O: Outline free movement of workers, services, establishment and capital
 T: Measure having equivalent effect | A national rule capable of hindering trade between member states (Article 34 TFEU)
@@ -341,6 +349,7 @@ Q: What does the Trade and Cooperation Agreement not provide that the single mar
 
 ## EU citizenship
 S: EU citizenship is held by every national of a member state. It gives rights to move and reside freely within the EU, to vote in local and European elections, and to non-discrimination on grounds of nationality. UK nationals lost EU citizenship on Brexit, with protections for those already resident.
+LV: University · Degree level
 O: Identify the rights attached to EU citizenship
 O: Apply the Citizens' Rights Directive and its limits
 T: EU citizenship | Status held by nationals of member states, additional to national citizenship (Article 20 TFEU)
@@ -385,6 +394,7 @@ Q: What is the common mistake about EU citizens and social assistance? | Assumin
 
 ## Competition law
 S: EU competition law prohibits anti-competitive agreements (Article 101 TFEU), abuse of a dominant position (Article 102 TFEU) and controls mergers. UK competition law mirrors these rules in the Competition Act 1998, enforced by the Competition and Markets Authority.
+LV: University · Degree level
 O: Apply Articles 101 and 102 TFEU
 O: Describe the UK competition regime and recent digital markets reforms
 T: Cartel | An agreement between competitors to fix prices, share markets or limit output
@@ -427,6 +437,7 @@ Q: What is the common mistake about dominance in competition law? | Assuming bei
 
 ## UK-EU relationship
 S: Since leaving the EU, the UK's relationship with it is governed mainly by the Withdrawal Agreement (with the Northern Ireland arrangements now known as the Windsor Framework) and the Trade and Cooperation Agreement. These shape trade, citizens' rights, cooperation and dispute settlement.
+LV: University · Degree level
 O: Describe the main features of the Withdrawal Agreement and the Windsor Framework
 O: Describe the Trade and Cooperation Agreement and its governance
 T: Withdrawal Agreement | The 2020 treaty governing the UK's exit, including citizens' rights and Northern Ireland
@@ -471,6 +482,7 @@ Q: What is the common mistake about the Trade and Cooperation Agreement? | Assum
 
 ## Retained and assimilated law
 S: To avoid gaps on Brexit, the European Union (Withdrawal) Act 2018 converted EU law into domestic "retained EU law". The Retained EU Law (Revocation and Reform) Act 2023 revoked some of it, renamed the rest "assimilated law" and removed EU-derived principles such as supremacy.
+LV: University · Degree level
 O: Explain the categories of retained EU law under the 2018 Act
 O: Apply the 2023 Act's changes and the rules on departing from retained case law
 T: Retained EU law | EU-derived law preserved in UK law after exit by the 2018 Act
@@ -513,6 +525,7 @@ Q: What is the common mistake about post-Brexit CJEU judgments? | Treating them 
 
 ## International law sources
 S: Public international law governs relations between states and other international actors. Its sources are listed in Article 38(1) of the Statute of the International Court of Justice: treaties, custom, general principles, and, as subsidiary means, judicial decisions and the teachings of eminent publicists.
+LV: University · Degree level
 O: Identify the sources of international law in Article 38(1) ICJ Statute
 O: Explain hierarchy, including jus cogens and Article 103 of the UN Charter
 T: Article 38(1) | The provision listing the sources the ICJ applies
@@ -554,6 +567,7 @@ Q: What is the common mistake about UN General Assembly resolutions? | Treating 
 
 ## Treaties
 S: Treaties are written agreements between states (and international organisations) governed by international law. The Vienna Convention on the Law of Treaties 1969 sets the rules on making, interpreting, reserving, invalidating and ending treaties. In the UK, treaties need legislation to take effect domestically.
+LV: University · Degree level
 O: Apply the Vienna Convention rules on interpretation, reservations and termination
 O: Explain how treaties are made and given effect in the UK
 T: Pacta sunt servanda | Every treaty in force binds the parties and must be performed in good faith (art 26)
@@ -595,6 +609,7 @@ Q: What happened in JH Rayner v Department of Trade and Industry? | Creditors of
 
 ## Customary international law
 S: Customary international law arises from general state practice accepted as law (opinio juris). It binds all states, except persistent objectors, and in the UK is part of the common law unless inconsistent with statute.
+LV: University · Degree level
 O: Apply the two elements of customary international law
 O: Explain the status of custom in UK law
 T: State practice | The consistent conduct of states, including actions and statements
@@ -636,6 +651,7 @@ Q: What is the common mistake about creating custom? | Assuming widespread pract
 
 ## State responsibility
 S: A state is responsible under international law for its internationally wrongful acts. The International Law Commission's Articles on State Responsibility (2001) set out when conduct is attributable to a state, when wrongfulness is precluded, and what reparation is owed.
+LV: University · Degree level
 O: Apply the elements of an internationally wrongful act, including attribution
 O: Identify circumstances precluding wrongfulness and forms of reparation
 T: Internationally wrongful act | Conduct attributable to a state that breaches an international obligation
@@ -678,6 +694,7 @@ Q: What is the common mistake about attributing private groups' acts to states? 
 
 ## International courts
 S: International courts and tribunals settle disputes and develop international law. The International Court of Justice decides disputes between states and gives advisory opinions; other bodies include the International Criminal Court, the International Tribunal for the Law of the Sea, human rights courts, and WTO dispute settlement.
+LV: University · Degree level
 O: Describe the jurisdiction of the International Court of Justice
 O: Compare other international courts and tribunals
 T: Contentious jurisdiction | The ICJ's power to decide disputes between consenting states
@@ -720,6 +737,7 @@ Q: What does the Permanent Court of Arbitration do? | It administers inter-state
 
 ## Jurisdiction in international law
 S: Jurisdiction in international law concerns a state's power to make, apply and enforce laws. States may legislate on recognised bases such as territory and nationality, but enforcement is generally territorial. Immunities protect foreign states and diplomats from local courts.
+LV: University · Degree level
 O: Apply the bases of prescriptive jurisdiction
 O: Apply the rules on state and diplomatic immunity in UK law
 T: Prescriptive jurisdiction | The power to make laws applying to persons or conduct
@@ -763,6 +781,7 @@ Q: What is the common mistake about foreign state immunity? | Assuming a foreign
 
 ## International human rights
 S: International human rights law imposes obligations on states through treaties and custom, enforced mainly through monitoring rather than courts. This lesson focuses on how those obligations bind the UK and how they are enforced internationally, including refugee protection.
+LV: University · Degree level
 O: Explain how international human rights obligations are enforced
 O: Apply key protections such as non-refoulement under the Refugee Convention
 T: Treaty body | A committee of experts monitoring state compliance with a human rights treaty
@@ -805,6 +824,7 @@ Q: Why should asylum law be checked before advising? | It changes frequently, so
 
 ## International dispute resolution
 S: International disputes can be resolved by diplomatic means or by legal methods. The UN Charter requires states to settle disputes peacefully. Options include negotiation, mediation, inter-state arbitration, the ICJ, investor-state arbitration and international commercial arbitration.
+LV: University · Degree level
 O: Identify the methods of peaceful settlement of international disputes
 O: Compare inter-state, investor-state and commercial arbitration
 T: Peaceful settlement | The obligation to settle disputes without force (UN Charter, arts 2(3) and 33)

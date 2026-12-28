@@ -4,6 +4,7 @@
 export default `
 ## Professional ethics
 S: Professional ethics are the standards of behaviour expected of lawyers because of their special role: they serve clients, but also the courts, the rule of law and the public. Ethics is tested throughout the SQE, not in a separate paper.
+LV: University · Degree level
 O: Explain why lawyers owe duties beyond those to their clients
 O: Identify the sources of solicitors' and barristers' professional obligations
 T: Officer of the court | A solicitor's status carrying duties to the administration of justice
@@ -41,6 +42,7 @@ Q: How do barristers' duties compare with solicitors' duties? | They are similar
 
 ## SRA Principles
 S: The seven SRA Principles are the fundamental ethical requirements for everyone the SRA regulates. They apply at all times, including in some circumstances outside practice.
+LV: University · Degree level
 O: State the seven SRA Principles
 O: Apply the tests for honesty and integrity and resolve conflicts between Principles
 T: SRA Principles | The seven fundamental ethical requirements for SRA-regulated people and firms
@@ -85,6 +87,7 @@ Q: Is Principle 7, the client's best interests, the top-ranking Principle? | No;
 
 ## SRA Codes of Conduct
 S: The SRA has two Codes of Conduct: one for individuals (solicitors, registered European and foreign lawyers) and one for firms. They set out the standards of professionalism expected and are shorter and more principle-based than the old rulebook.
+LV: University · Degree level
 O: Describe the two SRA Codes of Conduct and their main sections
 O: Explain how the SRA enforces the Codes
 T: Code of Conduct for Solicitors | The SRA's standards for individual solicitors, RELs, RFLs and RSLs
@@ -124,6 +127,7 @@ Q: What sanctions can the Solicitors Disciplinary Tribunal impose? | Striking of
 
 ## Client confidentiality
 S: Solicitors must keep the affairs of current and former clients confidential unless disclosure is required or permitted by law or the client consents (Code, para 6.3). The duty lasts after the retainer ends and after the client's death.
+LV: University · Degree level
 O: State the duty of confidentiality and its exceptions
 O: Apply the duty of disclosure and the rules on acting against former clients
 T: Confidentiality | The duty to keep clients' affairs confidential
@@ -163,6 +167,7 @@ Q: Why was KPMG restrained in Prince Jefri Bolkiah v KPMG? | Its information bar
 
 ## Legal professional privilege
 S: Legal professional privilege (LPP) protects certain communications between lawyers and clients from disclosure, even to a court. It is a fundamental right of the client, not the lawyer, and is distinct from (though related to) confidentiality.
+LV: University · Degree level
 O: Distinguish legal advice privilege and litigation privilege
 O: Apply the limits of privilege, including the iniquity exception
 T: Legal advice privilege | Protection for confidential lawyer-client communications for legal advice
@@ -203,6 +208,7 @@ Q: How does privilege relate to confidentiality? | All privileged material is co
 
 ## Conflicts of interest
 S: A solicitor must not act where there is a conflict of interests, or a significant risk of one, unless a narrow exception applies. Conflicts can arise between the solicitor and the client (own-interest) or between two or more clients (client conflict).
+LV: University · Degree level
 O: Distinguish own-interest conflicts and client conflicts
 O: Apply the exceptions for client conflicts
 T: Own-interest conflict | A conflict between the solicitor's own interests and the client's
@@ -245,6 +251,7 @@ Q: When should conflict checks be made? | Before accepting instructions, and con
 
 ## Client money
 S: Client money is money held or received by a firm for or on behalf of a client or third party (and certain other categories). The SRA Accounts Rules 2019 protect it by requiring it to be kept separate, used only for proper purposes and returned promptly.
+LV: University · Degree level
 O: Identify client money under the SRA Accounts Rules
 O: Apply the core obligations for holding and returning client money
 T: Client money | Money held or received for or on behalf of a client or third party
@@ -285,6 +292,7 @@ Q: Why should client money be treated as trust money? | Because it belongs to so
 
 ## Solicitors' accounts
 S: The SRA Accounts Rules require firms to keep accurate accounting records, reconcile client accounts regularly and, in most cases, obtain an accountant's report. Solicitors' Accounts is assessed in SQE1 FLK2, including the double-entry recording of transactions.
+LV: University · Degree level
 O: Describe the record-keeping and reconciliation requirements
 O: Apply rules on billing, transfers and accountant's reports
 T: Reconciliation | Comparing client ledger, cash book and bank statements
@@ -322,6 +330,7 @@ Q: Who is responsible for compliance with the Accounts Rules? | All managers, jo
 
 ## Client care
 S: Client care is about giving clients the information and service they need: who will do the work, what it will cost, what will happen and how to complain. The SRA Code and the Transparency Rules set minimum requirements.
+LV: University · Degree level
 O: Identify information solicitors must give clients
 O: Apply the complaints and transparency requirements
 T: Client care letter | A letter setting out terms, costs and complaints information
@@ -360,6 +369,7 @@ Q: Is a client care letter compulsory in every case? | No, but it is the best wa
 
 ## Competence
 S: Solicitors must provide a proper standard of service, be competent to carry out their role and keep their professional knowledge and skills up to date (Code paras 3.2–3.6).
+LV: University · Degree level
 O: State the competence requirements of the SRA Code
 O: Respond when you lack the competence for a matter
 T: Continuing competence | The SRA's requirement to keep skills and knowledge up to date
@@ -397,6 +407,7 @@ Q: Give an example of a client attribute to consider under para 3.4. | Vulnerabi
 
 ## Honesty and integrity
 S: Honesty and integrity are among the most important requirements of being a solicitor. Dishonesty almost always leads to striking off; lack of integrity is also treated very seriously.
+LV: University · Degree level
 O: Apply the tests for dishonesty and lack of integrity
 O: Explain the sanctions that follow
 T: Dishonesty | Conduct dishonest by the standards of ordinary decent people
@@ -436,6 +447,7 @@ Q: Was the solicitor in Bolton v Law Society dishonest? | No, but his suspension
 
 ## Independence
 S: Solicitors must act with independence (Principle 3): their professional judgement must not be compromised by the interests of third parties, introducers, funders, employers or their own interests.
+LV: University · Degree level
 O: Identify threats to a solicitor's independence
 O: Apply the rules on inducements and referrals
 T: Independence | Professional judgement free from compromise by others' interests
@@ -472,6 +484,7 @@ Q: What warning sign suggests independence is at stake? | A third party who send
 
 ## Professional duties to the court
 S: Solicitors and barristers owe duties to the court that override their duties to clients. The duty not to mislead the court is central to the administration of justice.
+LV: University · Degree level
 O: State the duties owed to the court under the SRA Code
 O: Apply them to common litigation scenarios
 T: Duty not to mislead | The duty not to mislead or attempt to mislead the court
@@ -512,6 +525,7 @@ Q: What is the difference between silence and misleading the court? | A solicito
 
 ## Undertakings
 S: An undertaking is a statement, given orally or in writing, by which a solicitor (or someone in a firm) agrees to do or not do something. Solicitors must perform all undertakings given, within the agreed timescale or within a reasonable time (Code para 1.3).
+LV: University · Degree level
 O: Describe the key features of undertakings
 O: Give and comply with undertakings safely
 T: Undertaking | A statement by which a solicitor agrees to do or not do something
@@ -551,6 +565,7 @@ Q: What should a solicitor do if unable to comply with an undertaking? | Seek re
 
 ## Anti-money laundering
 S: Solicitors are a target for money launderers because they handle large sums and give credibility to transactions. Anti-money laundering (AML) law imposes criminal offences and regulatory duties, and the SRA treats AML compliance as a priority.
+LV: University · Degree level
 O: Describe the main offences under the Proceeds of Crime Act 2002
 O: Apply customer due diligence and recognise red flags
 T: Customer due diligence | Checks to identify and verify clients and understand transactions
@@ -589,6 +604,7 @@ Q: Name four money laundering red flags. | Unexplained funds, cash, third-party 
 
 ## Financial crime
 S: Beyond money laundering, solicitors must understand other financial crimes that can affect their practice or their clients: fraud, bribery, sanctions breaches, tax evasion facilitation and terrorist financing.
+LV: University · Degree level
 O: Describe fraud, bribery and sanctions offences relevant to practice
 O: Recognise scams that target law firms
 T: Failure to prevent bribery | A corporate offence under section 7 of the Bribery Act 2010
@@ -626,6 +642,7 @@ Q: What does a firm need to fight financial crime besides individual vigilance? 
 
 ## Equality and diversity
 S: Solicitors must act in a way that encourages equality, diversity and inclusion (Principle 6), and must not unfairly discriminate (Code para 1.1). Firms must also comply with the Equality Act 2010 as employers and service providers.
+LV: University · Degree level
 O: Apply Principle 6 and the duty not to discriminate unfairly
 O: Respond to harassment and workplace misconduct
 T: Reasonable adjustment | A change to remove disadvantage for a disabled person
@@ -661,6 +678,7 @@ Q: What is equality about in practice, according to the SRA approach? | Outcomes
 
 ## Complaints
 S: Clients who are unhappy with a firm's service have a right to complain, first to the firm and then to the Legal Ombudsman. Conduct issues are dealt with separately by the SRA.
+LV: University · Degree level
 O: Describe first-tier complaints handling and the Legal Ombudsman
 O: Distinguish service complaints from conduct issues
 T: Legal Ombudsman | The independent scheme resolving service complaints about lawyers
@@ -699,6 +717,7 @@ Q: How should firms learn from complaints? | Record them, look for patterns, and
 
 ## Professional negligence
 S: A solicitor who fails to exercise the reasonable care and skill of a competent solicitor and causes loss may be liable to the client in contract and tort, and sometimes to third parties. Firms must carry indemnity insurance to protect clients.
+LV: University · Degree level
 O: Identify the legal basis of a solicitor's liability in negligence
 O: Respond appropriately when a mistake happens
 T: Professional indemnity insurance | Insurance covering claims for professional negligence
@@ -739,6 +758,7 @@ Q: Why is concealing a mistake worse than the mistake itself? | Concealment is a
 
 ## Regulatory compliance
 S: Firms and individual solicitors must have systems to comply with regulatory requirements, cooperate with the SRA and report serious breaches. The Code for Firms puts duties on compliance officers and managers.
+LV: University · Degree level
 O: Describe the roles of COLPs and COFAs
 O: Apply reporting and whistleblowing duties
 T: COLP | Compliance officer for legal practice
@@ -778,6 +798,7 @@ Q: Which part of the Code for Solicitors deals with reporting? | Section 7, coop
 
 ## Duties to clients
 S: Solicitors owe clients duties under the SRA Principles and Code, in contract, in tort, and as fiduciaries. These duties shape every stage of a retainer, from taking instructions to ending it.
+LV: University · Degree level
 O: Describe solicitors' duties at each stage of the retainer
 O: Apply the rules on refusing and ending instructions
 T: Retainer | The contract between a solicitor and client
@@ -819,6 +840,7 @@ Q: When must a solicitor refuse instructions? | Where acting would breach the la
 
 ## Duties to third parties
 S: Solicitors owe duties not only to clients but also to third parties, including the other side, witnesses and others affected by their work. The core duty is not to take unfair advantage (Code para 1.2).
+LV: University · Degree level
 O: Identify duties owed to the other side and other third parties
 O: Apply the rules on unfair advantage and misleading statements
 T: Unfair advantage | Exploiting a third party's lack of legal knowledge or position
@@ -858,6 +880,7 @@ Q: What is the overall approach to third parties for a solicitor? | Advocate fir
 
 ## Duties to the public
 S: Solicitors serve the public interest: upholding the rule of law and the administration of justice, maintaining public trust in the profession, and protecting the public from harm. These duties shape what solicitors may do for clients and outside practice.
+LV: University · Degree level
 O: Explain duties to the rule of law and public trust
 O: Apply the SRA's position on non-disclosure agreements
 T: Public trust | Confidence in the profession and legal services
@@ -893,6 +916,7 @@ Q: Which Principle is engaged by abusing court process to silence critics? | Pri
 
 ## Professional boundaries
 S: Professional boundaries keep the relationship between solicitor and client, and between colleagues, appropriate. Crossing them can harm vulnerable people, create conflicts and damage public trust.
+LV: University · Degree level
 O: Identify boundary issues with clients and colleagues
 O: Protect vulnerable clients
 T: Professional boundary | The limit keeping a professional relationship appropriate
@@ -929,6 +953,7 @@ Q: Who is responsible for maintaining professional boundaries? | Always the prof
 
 ## Ethical decision-making
 S: Ethical decision-making is a structured way of working out the right course of action when duties, interests and pressures conflict. It is assessed throughout the SQE and is part of everyday practice.
+LV: University · Degree level
 O: Apply a structured framework to ethical dilemmas
 O: Recognise pressures that cause ethical failures and speak up
 T: Ethical dilemma | A situation where duties, interests or values conflict

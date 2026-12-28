@@ -4,6 +4,7 @@
 export default `
 ## Academic study and professional qualification
 S: Studying law and qualifying as a lawyer are different things. A law degree, a conversion course or a LawGradify pathway gives you legal knowledge; only the regulators' routes, with their exams, work experience and character checks, lead to the right to practise.
+LV: University · Degree level
 O: Distinguish academic study of law from professional qualification
 O: Explain protected titles and reserved legal activities
 T: Reserved legal activity | An activity only authorised persons may carry out, such as conducting litigation
@@ -31,6 +32,7 @@ M2#law-u18-01-q2@2: A friend who has finished an LLB offers to represent you in 
 
 ## Becoming a solicitor in England and Wales
 S: Since September 2021, the main route to qualifying as a solicitor is the Solicitors Qualifying Examination (SQE) route. Candidates must meet four requirements before the SRA will admit them to the roll.
+LV: University · Degree level
 O: State the four requirements of the SQE route
 O: Apply the transitional arrangements and apprenticeship route
 T: SQE route | The main route to qualifying as a solicitor since September 2021
@@ -59,6 +61,7 @@ M2#law-u18-02-q2@2: A history graduate wants to become a solicitor. Must they fi
 
 ## The Solicitors Qualifying Examination
 S: The SQE is a centralised assessment set by the SRA and delivered by its assessment provider. It tests whether candidates have the knowledge and skills of a competent newly qualified solicitor ("day one" competence).
+LV: University · Degree level
 O: Describe the two stages of the SQE and the standard assessed
 O: Apply the key SQE rules
 T: Day one solicitor | The standard of competence the SQE assesses
@@ -86,6 +89,7 @@ M2#law-u18-03-q2@2: A candidate plans to sit SQE2 before SQE1 to get the skills 
 
 ## SQE1: structure and approach
 S: SQE1 consists of two assessments, FLK1 and FLK2, each of 180 single-best-answer questions. They test the application of fundamental legal principles to realistic client scenarios.
+LV: University · Degree level
 O: Describe the structure and subjects of SQE1
 O: Apply the rules on passing both FLK assessments
 T: FLK | Functioning legal knowledge, assessed in FLK1 and FLK2
@@ -112,6 +116,7 @@ M2#law-u18-04-q2@2: A candidate passes FLK1 but fails FLK2. What is the outcome?
 
 ## SQE2: structure and approach
 S: SQE2 assesses practical legal skills through 16 stations: written assessments and oral assessments, set in five practice areas. Candidates are marked on both their skills and their application of law.
+LV: University · Degree level
 O: Describe the skills and practice contexts assessed in SQE2
 O: Apply the marking criteria, including professional conduct
 T: Station | A single SQE2 assessment task
@@ -142,6 +147,7 @@ M3#law-u18-05-q2@2: In an SQE2 interview, a candidate gives perfect legal advice
 
 ## Qualifying work experience
 S: Qualifying work experience (QWE) is two years' full-time (or equivalent) experience of providing legal services that gives the opportunity to develop the competences in the SRA's Statement of Solicitor Competence.
+LV: University · Degree level
 O: State the rules for qualifying work experience
 O: Apply them to combinations of placements
 T: QWE | Two years' full-time equivalent qualifying work experience
@@ -167,6 +173,7 @@ M3#law-u18-06-q2@2: A candidate has worked 18 months as a paralegal in one firm 
 
 ## Character and suitability
 S: Before admission, the SRA must be satisfied that a candidate is of suitable character to be a solicitor. The public must be able to trust solicitors with their affairs, their money and their confidences.
+LV: University · Degree level
 O: Identify what the SRA considers in character and suitability
 O: Advise candidates on disclosure
 T: Character and suitability | The SRA's assessment of whether a candidate can be trusted as a solicitor
@@ -192,6 +199,7 @@ M2#law-u18-07-q2@2: A candidate has a caution for shoplifting from age 17 and wo
 
 ## Becoming a barrister in England and Wales
 S: Barristers qualify through three components set by the Bar Standards Board: the academic component, the vocational component and pupillage (work-based learning). They must also join an Inn of Court and be called to the Bar.
+LV: University · Degree level
 O: Describe the three components of Bar training
 O: Explain the role of the Inns of Court and call to the Bar
 T: Call to the Bar | The ceremony by which an Inn admits a person as a barrister
@@ -217,6 +225,7 @@ M3#law-u18-08-q2@2: A person has completed the vocational component and been cal
 
 ## The academic component for the Bar
 S: The academic component gives the foundation of legal knowledge that every barrister needs. It is met by a qualifying law degree or by a non-law degree plus a conversion course.
+LV: University · Degree level
 O: Describe the foundations of legal knowledge in the academic component
 O: Identify routes that satisfy it
 T: Qualifying law degree | A degree covering the foundations of legal knowledge
@@ -241,6 +250,7 @@ M2#law-u18-09-q2@2: A student asks whether completing LawGradify's Bar pathway s
 
 ## The vocational component for the Bar
 S: The vocational component prepares students for practice at the Bar. It is delivered by BSB-authorised providers and includes centralised assessments set by the BSB.
+LV: University · Degree level
 O: Describe the content and assessment of the vocational component
 O: Identify practical requirements, such as joining an Inn
 T: Vocational component | The Bar course preparing students for practice
@@ -268,6 +278,7 @@ M2#law-u18-10-q2@2: Which skill involves interviewing and advising a client in a
 
 ## Pupillage
 S: Pupillage is the final, work-based stage of Bar training. A pupil works under the supervision of an experienced barrister (a pupil supervisor) and, after the first period, begins to take on their own cases.
+LV: University · Degree level
 O: Describe the structure of pupillage
 O: Explain how pupillage is obtained and what follows
 T: Pupillage | The work-based stage of Bar training under a pupil supervisor
@@ -293,6 +304,7 @@ M2#law-u18-11-q2@2: A barrister who has completed pupillage wants to practise. W
 
 ## Other legal careers
 S: Law offers many careers beyond solicitor and barrister, each with its own route and, often, its own regulator. Legal knowledge and skills are also valued in many non-legal roles.
+LV: University · Degree level
 O: Identify other regulated legal careers
 O: Describe other legal roles and uses of legal knowledge
 T: Chartered legal executive | A lawyer qualified through CILEx
@@ -321,6 +333,7 @@ M2#law-u18-12-q2@2: A student enjoys property work but doesn't want to qualify a
 
 ## Answering single-best-answer questions
 S: Single-best-answer (SBA) questions present a scenario and five options, all of which may look plausible. The task is to choose the best answer, not merely a correct statement. Good technique adds marks to good knowledge.
+LV: University · Degree level
 O: Apply a method to single-best-answer questions
 O: Handle ethics and timing in SBA assessments
 T: Distractor | A plausible wrong option in a multiple-choice question

@@ -3,6 +3,7 @@
 export default `
 ## Probability Theory
 S: Probability theory is the mathematics of uncertainty. It gives every possible outcome of an experiment a number between 0 and 1, and it provides the rules for combining those numbers, the basis for statistics, risk, insurance, physics and machine learning.
+LV: GCSE and A level · Application
 O: Describe experiments using sample spaces and events
 O: Calculate probabilities for equally likely outcomes and complements
 T: Sample space | The set of all possible outcomes of an experiment, often written Ω or S
@@ -80,6 +81,7 @@ M2#maths-u12-02-q4@2: After 5 heads in a row with a fair coin, what is the proba
 
 ## Independent Events
 S: Two events are independent when knowing that one has happened doesn't change the probability of the other. Independence lets us multiply probabilities, and wrongly assuming it is one of the most common errors in risk assessment.
+LV: GCSE and A level · Application
 O: Test whether events are independent
 O: Use the multiplication rule for independent events
 T: Independent events | Events with P(A ∩ B) = P(A)P(B), equivalently P(A ∣ B) = P(A)
@@ -116,6 +118,7 @@ M3#maths-u12-03-q3@2: Mutually exclusive events A and B each have positive proba
 
 ## Conditional Probability
 S: Conditional probability is the probability of an event given that another has happened. It's how probabilities update when information arrives, and confusing P(A ∣ B) with P(B ∣ A) causes serious errors in medicine and law.
+LV: GCSE and A level · Application
 O: Calculate conditional probabilities from definitions, tables and trees
 O: Use the multiplication rule for dependent events
 T: Conditional probability | P(A ∣ B) = P(A ∩ B)/P(B), defined when P(B) > 0
@@ -223,6 +226,7 @@ M3#maths-u12-06-q3@2: A rare condition (1 in 10,000) has a test with 99% sensiti
 
 ## Random Variables
 S: A random variable assigns a number to each outcome of an experiment: the number of heads, the waiting time, the profit. Turning outcomes into numbers lets us calculate averages, spreads and distributions.
+LV: A level · AS and A level
 O: Define a random variable and list its distribution
 O: Distinguish discrete and continuous random variables
 T: Random variable | A function X from the sample space to the real numbers
@@ -260,6 +264,7 @@ M2#maths-u12-07-q3@2: Why is a sample mean a random variable? | It depends on wh
 
 ## Discrete Random Variables
 S: A discrete random variable takes a countable set of values, each with a positive probability. Its distribution is a list or formula of probabilities, from which its mean, spread and other probabilities follow.
+LV: A level · AS and A level
 O: Find unknown constants in a discrete distribution
 O: Calculate probabilities and expectations from a distribution
 T: Probability distribution (discrete) | The list of values x with their probabilities P(X = x), adding to 1
@@ -471,6 +476,7 @@ M2#maths-u12-13-q3@2: How does inverse transform sampling produce an exponential
 
 ## Expected Value
 S: The expected value of a random variable is its long-run average: the probability-weighted mean of its values. It prices insurance and bets, guides decisions under uncertainty, and is the starting point for every summary of a distribution.
+LV: A level · AS and A level
 O: Calculate expected values of discrete and continuous random variables
 O: Use linearity of expectation to simplify problems
 T: Expected value | E(X) = Σ x P(X = x) (discrete) or ∫ x f(x) dx (continuous)
@@ -506,6 +512,7 @@ M2#maths-u12-14-q3@2: A letter-shuffling machine puts n letters in n envelopes a
 
 ## Variance
 S: Variance measures how far a random variable typically strays from its mean: the expected squared deviation. It quantifies risk, measurement error and uncertainty, and it adds neatly for independent variables.
+LV: A level · AS and A level
 O: Calculate variance using E(X^{2}) − [E(X)]^{2}
 O: Apply the rules for the variance of linear combinations
 T: Variance | Var(X) = E[(X − μ)^{2}] = E(X^{2}) − μ^{2}
@@ -541,6 +548,7 @@ M3#maths-u12-15-q3@2: What is the variance of the mean of 25 independent measure
 
 ## Standard Deviation
 S: The standard deviation is the square root of the variance, which puts spread back into the original units. It's the most common measure of spread, and it sets the scale for z-scores, error bars and statements like "within two standard deviations".
+LV: A level · AS and A level
 O: Calculate and interpret standard deviation
 O: Use Chebyshev's inequality and the normal 68–95–99.7 rule
 T: Standard deviation | σ = √Var(X)
@@ -754,6 +762,7 @@ M2#maths-u12-21-q3@2: What is E(X^{5}) for a Bernoulli(p) variable? | p | p^{5} 
 
 ## Binomial Distribution
 S: The binomial distribution counts successes in a fixed number of independent trials with the same probability of success. It models defective items, survey responses, correct guesses and much more.
+LV: A level · AS and A level
 O: State the conditions for a binomial model
 O: Calculate binomial probabilities, mean and variance
 T: Binomial distribution | X ~ B(n, p): P(X = r) = C(n, r) p^{r}(1 − p)^{n−r}, r = 0, 1, …, n
@@ -1034,6 +1043,7 @@ M2#maths-u12-29-q3@2: Which distribution describes the error from rounding to th
 
 ## Normal Distribution
 S: The normal (Gaussian) distribution is the bell-shaped curve defined by its mean and standard deviation. Thanks to the central limit theorem it describes heights, measurement errors and averages, and it's the basis of much of statistics.
+LV: A level · AS and A level
 O: Calculate normal probabilities and percentiles by standardising
 O: Combine independent normal variables
 T: Normal distribution | X ~ N(μ, σ^{2}): f(x) = (1/(σ√(2π))) exp(−(x − μ)^{2}/(2σ^{2}))
@@ -1073,6 +1083,7 @@ M2#maths-u12-30-q4@2: About what proportion of a normal distribution lies within
 
 ## Standard Normal Distribution
 S: The standard normal distribution Z ~ N(0, 1) is the normal with mean 0 and standard deviation 1. Every normal calculation reduces to it, and its tables and critical values are used throughout statistics.
+LV: A level · AS and A level
 O: Use Φ and its symmetry to find probabilities
 O: Recall and use common critical values
 T: Standard normal | Z ~ N(0, 1), with density φ(z) = e^{−z^{2}/2}/√(2π)

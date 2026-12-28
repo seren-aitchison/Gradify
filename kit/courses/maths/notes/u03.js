@@ -3,6 +3,7 @@
 export default `
 ## Basic Algebra
 S: Algebra uses letters to stand for numbers, so that we can describe patterns, rules and relationships that hold for many values at once. It turns "think of a number, double it and add three" into 2n + 3.
+LV: GCSE · Foundation and Higher
 O: Use letters to represent unknowns and variables
 O: Write and interpret simple algebraic expressions
 T: Variable | A letter standing for a number that can change, such as x in y = 2x + 1
@@ -36,6 +37,7 @@ NUM1#maths-u03-01-q3@1: Find the value of 2n + 3 when n = 8.5. | 20 | 0 |  | 2 �
 
 ## Elementary Algebra
 S: Elementary algebra is the toolkit of school algebra: the rules for manipulating expressions and equations, built on the properties of numbers. Every later technique, from factorising to calculus, rests on these rules.
+LV: GCSE · Foundation and Higher
 O: Apply the commutative, associative and distributive laws to expressions
 O: Distinguish expressions, equations, formulae and identities
 T: Identity | A statement true for every value of the variable, such as 2(x + 3) ≡ 2x + 6
@@ -70,6 +72,7 @@ M2#maths-u03-02-q2@2: Which law justifies 7 × 98 = 7 × 100 − 7 × 2? | The d
 
 ## Algebraic Expressions
 S: An algebraic expression is built from terms joined by + and −. Knowing the vocabulary (terms, coefficients, constants, like terms) and substituting values accurately are the foundations of algebraic fluency.
+LV: GCSE · Foundation and Higher
 O: Identify terms, coefficients and constants
 O: Substitute values, including negatives, into expressions
 T: Term | A part of an expression separated by + or −, such as 5x^{2}, −3x and 7 in 5x^{2} − 3x + 7
@@ -102,6 +105,7 @@ M2#maths-u03-03-q3@2: What is the value of −x^{2} + 2x when x = −4? | −24 
 
 ## Simplifying Expressions
 S: Simplifying an expression means writing it in an equivalent, shorter form by collecting like terms and using index laws. Simple expressions are easier to read, check and use.
+LV: GCSE · Foundation and Higher
 O: Collect like terms accurately
 O: Simplify products and quotients of algebraic terms
 T: Collecting like terms | Adding or subtracting the coefficients of like terms: 5x + 3x − x = 7x
@@ -134,6 +138,7 @@ M3#maths-u03-04-q3@2: Which expression is equivalent to 2x^{2} + 3x − x^{2} �
 
 ## Expanding Brackets
 S: Expanding brackets means multiplying out so that an expression is written as a sum of terms. It relies on the distributive law and is the reverse of factorising.
+LV: GCSE · Foundation and Higher
 O: Expand single, double and triple brackets
 O: Recognise and use the expansions of (a ± b)^{2} and (a + b)(a − b)
 T: Expand | Multiply out brackets to remove them
@@ -165,6 +170,7 @@ M3#maths-u03-05-q3@2: What is the coefficient of x in (2x − 5)^{2}? | −20 | 
 
 ## Factorisation
 S: Factorising writes an expression as a product of factors. It's the reverse of expanding and the key to solving quadratic equations, simplifying algebraic fractions and finding roots.
+LV: GCSE · Foundation and Higher
 O: Factorise by taking out common factors and factorising quadratics
 O: Recognise the difference of two squares and perfect squares
 T: Factorise | Write an expression as a product of its factors
@@ -200,6 +206,7 @@ M3#maths-u03-06-q3@2: Factorise 3x^{2} − 10x − 8. | (3x + 2)(x − 4) | (3x 
 
 ## Algebraic Manipulation
 S: Algebraic manipulation is rearranging, substituting and transforming expressions and formulae while keeping them equal. It's how a formula for one quantity is turned into a formula for another, and how proofs are built.
+LV: GCSE · Foundation and Higher
 O: Rearrange formulae to change the subject
 O: Use algebra to prove simple general results
 T: Subject of a formula | The variable on its own on one side, such as v in v = u + at
@@ -229,6 +236,7 @@ M2#maths-u03-07-q2@2: Which expression shows the product of two consecutive inte
 
 ## Algebraic Fractions
 S: Algebraic fractions have expressions on the top or bottom. They follow the same rules as numerical fractions: simplify by cancelling common factors, and add or subtract over a common denominator.
+LV: GCSE and A level · Application
 O: Simplify algebraic fractions by factorising
 O: Add, subtract, multiply and divide algebraic fractions
 T: Algebraic fraction | A fraction whose numerator or denominator is an algebraic expression, such as (x + 2)/(x^{2} − 4)
@@ -259,6 +267,7 @@ M2#maths-u03-08-q2@2: Write 3/(x − 2) − 1/x as a single fraction. | (2x + 2)
 
 ## Linear Equations
 S: A linear equation has the unknown only to the first power, like 3x + 5 = 20. Solving it means finding the value that makes it true, by doing the same thing to both sides until the unknown is alone.
+LV: GCSE · Foundation and Higher
 O: Solve linear equations, including with brackets, fractions and unknowns on both sides
 O: Form and solve linear equations from problems
 T: Linear equation | An equation in which the unknown appears only to the power 1
@@ -293,6 +302,7 @@ NUM1#maths-u03-09-q4@1: Solve 5x − 7 = 2x + 8. | 5 | 0 |  | 3x = 15, so x = 5.
 
 ## Simultaneous Equations
 S: Simultaneous equations are two or more equations that must be true at the same time. With two unknowns you need two equations, and the solution is where their graphs meet.
+LV: GCSE · Foundation and Higher
 O: Solve linear simultaneous equations by elimination and substitution
 O: Interpret solutions graphically and form equations from problems
 T: Elimination | Adding or subtracting equations to remove one unknown
@@ -327,6 +337,7 @@ NUM1#maths-u03-10-q3@1: Solve x + y = 7 and x − y = 3. What is x? | 5 | 0 |  |
 
 ## Quadratic Equations
 S: A quadratic equation has the unknown squared, like x^{2} − 5x + 6 = 0. It can have two, one or no real solutions, found by factorising, completing the square or the quadratic formula.
+LV: GCSE and A level · Application
 O: Solve quadratic equations by factorising
 O: Interpret the solutions as roots of a graph
 T: Quadratic equation | An equation of the form ax^{2} + bx + c = 0 with a ≠ 0
@@ -364,6 +375,7 @@ NUM1#maths-u03-11-q4@1: What is the larger root of x^{2} − x − 12 = 0? | 4 |
 
 ## Completing the Square
 S: Completing the square rewrites x^{2} + bx + c as (x + p)^{2} + q. It solves any quadratic, gives the turning point of a parabola, and is how the quadratic formula is derived.
+LV: GCSE and A level · Application
 O: Write a quadratic in completed-square form
 O: Use completed-square form to solve equations and find turning points
 T: Completed-square form | A quadratic written as a(x + p)^{2} + q
@@ -397,6 +409,7 @@ M2#maths-u03-12-q2@2: What is the minimum value of x^{2} + 6x + 14? | 5 | 14 | �
 
 ## The Quadratic Formula
 S: The quadratic formula gives the solutions of any quadratic equation directly from its coefficients. The discriminant inside it tells you how many real solutions there are before you calculate them.
+LV: GCSE and A level · Application
 O: Solve quadratic equations using the formula
 O: Use the discriminant to find the number of real roots
 T: Quadratic formula | x = (−b ± √(b^{2} − 4ac))/(2a) for ax^{2} + bx + c = 0
@@ -432,6 +445,7 @@ M3#maths-u03-13-q3@2: For which value of k does x^{2} + 4x + k = 0 have no real 
 
 ## Cubic Equations
 S: A cubic equation has the unknown cubed, like x^{3} − 6x^{2} + 11x − 6 = 0. Every cubic has at least one real root, and once one root is found, the rest come from a quadratic.
+LV: A level · AS and A level
 O: Solve cubic equations using the factor theorem
 O: Sketch cubic graphs from their roots
 T: Cubic | A polynomial of degree 3: ax^{3} + bx^{2} + cx + d with a ≠ 0
@@ -463,6 +477,7 @@ M2#maths-u03-14-q2@2: Which value is a root of x^{3} − 2x^{2} − 5x + 6? | x 
 
 ## Polynomial Equations
 S: Polynomial equations of any degree arise in modelling and science. Low-degree ones can be solved exactly; for higher degrees we factorise where possible and otherwise solve numerically or graphically.
+LV: A level · AS and A level
 O: Solve polynomial equations by factorising and substitution
 O: Recognise when numerical or graphical methods are needed
 T: Polynomial equation | An equation p(x) = 0 where p is a polynomial
@@ -495,6 +510,7 @@ M2#maths-u03-15-q3@2: What are the real solutions of x^{4} − 81 = 0? | x = 3 o
 
 ## Inequalities
 S: An inequality compares two quantities using <, >, ≤ or ≥. Solving one gives a range of values rather than a single answer, shown on a number line or in set or interval notation.
+LV: GCSE and A level · Application
 O: Solve linear and quadratic inequalities
 O: Represent solution sets on number lines and in set notation
 T: Inequality | A statement that one quantity is less than, greater than, or at most or at least another
@@ -527,6 +543,7 @@ M3#maths-u03-16-q3@2: How many integers satisfy −3 ≤ 2x + 1 < 8? | 6 | 5 | 7
 
 ## Simultaneous Inequalities
 S: Simultaneous inequalities are several conditions that must all hold at once. In two variables, each inequality is a region of the plane, and the solution set is where all the regions overlap: the basis of linear programming.
+LV: A level · AS and A level
 O: Solve simultaneous inequalities in one variable
 O: Represent and find regions defined by inequalities in two variables
 T: Feasible region | The set of points satisfying all the inequalities at once
@@ -558,6 +575,7 @@ M2#maths-u03-17-q2@2: Which point lies in the region y < 2x, y > 1? | (2, 3) | (
 
 ## Absolute Value Equations
 S: The absolute value (modulus) |x| is the distance of x from zero, so it's never negative. Equations and inequalities with absolute values usually split into two cases.
+LV: A level · AS and A level
 O: Solve equations and inequalities involving |x|
 O: Sketch graphs of y = |f(x)|
 T: Modulus | The absolute value |x|: x if x ≥ 0 and −x if x < 0
@@ -590,6 +608,7 @@ M2#maths-u03-18-q2@2: Which describes |x − 1| ≥ 4? | x ≤ −3 or x ≥ 5 |
 
 ## Rational Equations
 S: A rational equation contains algebraic fractions, like 2/x + 3/(x + 1) = 1. Clearing the denominators turns it into a polynomial equation, but any solution that makes a denominator zero must be rejected.
+LV: A level · AS and A level
 O: Solve equations involving algebraic fractions
 O: Identify and reject extraneous solutions
 T: Rational expression | A quotient of two polynomials
@@ -622,6 +641,7 @@ M3#maths-u03-19-q3@2: Solve 1/x + 1/(x + 1) = 5/6. | x = 2 or x = −3/5 | x = 2
 
 ## Surds
 S: A surd is a root that can't be simplified to a rational number, such as √2 or √12. Leaving answers in surd form keeps them exact, which matters in geometry, trigonometry and exact A level answers.
+LV: GCSE and A level · Application
 O: Simplify surds and calculate with them
 O: Rationalise denominators
 T: Surd | An irrational root, such as √3 or ∛5, left in root form to keep it exact
@@ -656,6 +676,7 @@ M3#maths-u03-20-q3@2: Expand (2 + √3)^{2}. | 7 + 4√3 | 7 | 4 + 3 | 7 + 2√3
 
 ## Logarithms
 S: A logarithm answers the question "what power?": log_{2} 8 = 3 because 2^{3} = 8. Logarithms turn multiplication into addition and powers into multiplication, which is why they solve exponential equations and compress huge ranges of values.
+LV: A level · AS and A level
 O: Convert between exponential and logarithmic forms
 O: Use the laws of logarithms
 T: Logarithm | log_{a} x is the power to which a must be raised to give x
@@ -694,6 +715,7 @@ NUM1#maths-u03-21-q4@1: Solve log₂ x = 5. | 32 | 0 |  | log₂ x = 5 means x =
 
 ## Exponential Equations
 S: In an exponential equation the unknown is in a power, like 3^{x} = 20. Taking logarithms brings the unknown down, and equations in disguise (like 4^{x} − 2^{x+1} = 8) become quadratics.
+LV: A level · AS and A level
 O: Solve exponential equations using logarithms
 O: Solve exponential equations that reduce to quadratics
 T: Exponential equation | An equation with the unknown in an exponent
@@ -727,6 +749,7 @@ M3#maths-u03-22-q3@2: Solve 9^{x} − 4 × 3^{x} + 3 = 0. | x = 0 or x = 1 | x =
 
 ## Logarithmic Equations
 S: Logarithmic equations have the unknown inside a logarithm. Combine the logs into one using the laws, convert to exponential form, and check that every solution keeps the arguments of the logs positive.
+LV: A level · AS and A level
 O: Solve equations involving logarithms
 O: Check solutions against the domain of the logarithm
 T: Argument | The input of a function: in log(x − 2), the argument is x − 2, which must be positive
@@ -762,6 +785,7 @@ M2#maths-u03-23-q3@2: Solve log x + log (x − 3) = log 10. | x = 5 | x = −2 o
 
 ## Polynomials
 S: A polynomial is a sum of terms each made of a number times a whole-number power of the variable, like 3x^{4} − 2x + 7. Polynomials are the simplest functions, and much of algebra is about understanding them.
+LV: A level · AS and A level
 O: Identify the degree, leading coefficient and constant term of a polynomial
 O: Describe the graph shapes of polynomials
 T: Polynomial | An expression a_{n}x^{n} + … + a_{1}x + a_{0} with whole-number powers
@@ -793,6 +817,7 @@ M2#maths-u03-24-q2@2: What is the end behaviour of y = −x^{4} + 3x? | Both end
 
 ## Polynomial Algebra
 S: Polynomial algebra is adding, subtracting and multiplying polynomials, and comparing their coefficients. Equating coefficients is a powerful tool for finding unknown constants.
+LV: A level · AS and A level
 O: Add, subtract and multiply polynomials
 O: Use equating coefficients to find unknowns in identities
 T: Equating coefficients | If two polynomials are identical, their coefficients of each power are equal
@@ -825,6 +850,7 @@ M3#maths-u03-25-q3@2: What is the degree of (x^{4} − 1)(x^{3} + x) − x^{7}? 
 
 ## Polynomial Division
 S: Polynomials can be divided like numbers, giving a quotient and a remainder. Division finds the other factors once one is known and is essential for solving cubics and simplifying rational expressions.
+LV: A level · AS and A level
 O: Divide a polynomial by a linear expression using long division or synthetic division
 O: Interpret the quotient and remainder
 T: Quotient | The result of the division (the polynomial part)
@@ -854,6 +880,7 @@ M2#maths-u03-26-q2@2: What is the quotient when x^{3} − 1 is divided by x − 
 
 ## Remainder Theorem
 S: The remainder theorem gives the remainder of dividing a polynomial by (x − a) without doing the division: it's simply f(a). It's a quick, powerful check.
+LV: A level · AS and A level
 O: Use the remainder theorem to find remainders
 O: Find unknown coefficients from given remainders
 T: Remainder theorem | The remainder when f(x) is divided by (x − a) is f(a)
@@ -888,6 +915,7 @@ M2#maths-u03-27-q3@2: x^{3} + kx + 2 leaves remainder 0 when divided by (x − 1
 
 ## Factor Theorem
 S: The factor theorem is the remainder theorem with remainder zero: (x − a) is a factor of f(x) exactly when f(a) = 0. It's how we find the first factor of a cubic or quartic.
+LV: A level · AS and A level
 O: Use the factor theorem to test and find factors
 O: Factorise cubics completely
 T: Factor theorem | (x − a) is a factor of f(x) if and only if f(a) = 0
@@ -920,6 +948,7 @@ M3#maths-u03-28-q3@2: Factorise x^{3} + x^{2} − 10x + 8 completely. | (x − 1
 
 ## Roots of Polynomials
 S: The roots of a polynomial are the values that make it zero. Their number, nature and position tell you a lot about the polynomial and its graph, and every polynomial's roots exist in the complex numbers.
+LV: A level · AS and A level
 O: Relate roots, factors and graphs of polynomials
 O: Describe repeated and complex roots
 T: Multiplicity | How many times a root is repeated: in (x − 2)^{3}, the root 2 has multiplicity 3
@@ -1018,6 +1047,7 @@ M2#maths-u03-31-q3@2: If a + b = 3 and ab = −2, what is a^{2} + b^{2}? | 13 | 
 
 ## Partial Fractions
 S: Partial fractions split a complicated algebraic fraction into a sum of simpler ones. This is the reverse of adding fractions, and it's essential for integrating rational functions and for binomial expansions at A level.
+LV: A level · AS and A level
 O: Decompose fractions with distinct linear and repeated linear factors
 O: Handle improper fractions by dividing first
 T: Partial fractions | Writing a rational expression as a sum of fractions with simpler denominators
@@ -1047,6 +1077,7 @@ M2#maths-u03-32-q2@2: If 4/((x − 1)(x + 1)) ≡ A/(x − 1) + B/(x + 1), what 
 
 ## Functions
 S: A function is a rule that takes each input and gives exactly one output. Functions are the central idea of modern mathematics: graphs, calculus and modelling are all about functions.
+LV: GCSE and A level · Application
 O: Use function notation and evaluate functions
 O: Distinguish functions from relations that aren't functions
 T: Function | A rule assigning exactly one output to each input in its domain, written f(x) or f: x ↦ …
@@ -1084,6 +1115,7 @@ M2#maths-u03-33-q4@2: Plotting y = x^{2} − 4, what is the range of the functio
 
 ## Domain and Range
 S: The domain of a function is the set of inputs it accepts; the range is the set of outputs it actually produces. Getting these right avoids dividing by zero, square-rooting negatives, and makes inverse functions possible.
+LV: A level · AS and A level
 O: Find the natural domain of a function
 O: Find the range of a function on a given domain
 T: Domain | The set of allowed inputs of a function
@@ -1116,6 +1148,7 @@ M2#maths-u03-34-q2@2: What is the range of f(x) = x^{2} − 2x for −1 ≤ x �
 
 ## Composite Functions
 S: A composite function applies one function and then another: fg(x) means "do g, then f". Composition builds complicated functions from simple ones and is the idea behind the chain rule.
+LV: GCSE and A level · Application
 O: Form and evaluate composite functions
 O: Find domains of composites and solve equations involving them
 T: Composite function | fg(x) = f(g(x)): apply g first, then f
@@ -1149,6 +1182,7 @@ M2#maths-u03-35-q3@2: f(x) = x^{2} and g(x) = x − 3. Solve gf(x) = fg(x). | x 
 
 ## Inverse Functions
 S: An inverse function undoes a function: if f takes 3 to 11, then f^{−1} takes 11 back to 3. Only one-to-one functions have inverses, and the graph of an inverse is the reflection of the original in the line y = x.
+LV: GCSE and A level · Application
 O: Find the inverse of a one-to-one function
 O: State the domain and range of an inverse and sketch it
 T: Inverse function | f^{−1}, where f^{−1}(f(x)) = x for every x in the domain of f
@@ -1183,6 +1217,7 @@ M2#maths-u03-36-q3@2: f(x) = e^{x} + 2. What is the domain of f^{−1}? | x > 2 
 
 ## Transformations of Functions
 S: Transformations move, stretch and reflect graphs. Knowing how f(x) + a, f(x + a), af(x) and f(ax) change a graph lets you sketch whole families of functions from one you know.
+LV: GCSE and A level · Application
 O: Describe the effect of translations, stretches and reflections on graphs
 O: Combine transformations and find equations of transformed graphs
 T: Translation | A shift of a graph without changing its shape, described by a vector
@@ -1219,6 +1254,7 @@ M2#maths-u03-37-q4@2: Compared with y = x^{2}, how is y = −2(x + 1)^{2} + 4 tr
 
 ## Piecewise Functions
 S: A piecewise function uses different rules on different parts of its domain, like a tax system with bands or a phone tariff. They model real situations and test careful reading of where each rule applies.
+LV: A level · AS and A level
 O: Evaluate and sketch piecewise functions
 O: Check continuity at the boundaries between pieces
 T: Piecewise function | A function defined by different formulae on different intervals
@@ -1250,6 +1286,7 @@ M2#maths-u03-38-q2@2: Is f(x) = 2x for x < 1 and x + 2 for x ≥ 1 continuous at
 
 ## Parametric Equations
 S: Parametric equations describe a curve using a third variable, the parameter, for both coordinates: x = t^{2}, y = 2t. They're natural for motion, where t is time, and describe curves that aren't functions, like circles.
+LV: A level · AS and A level
 O: Convert between parametric and Cartesian forms
 O: Sketch and interpret parametric curves
 T: Parameter | An extra variable, often t or θ, on which both x and y depend
@@ -1282,6 +1319,7 @@ M2#maths-u03-39-q3@2: Which curve is x = 4 cos t, y = 2 sin t? | An ellipse | A 
 
 ## Implicit Equations
 S: An implicit equation links x and y without making y the subject, like x^{2} + y^{2} = 25 or x^{3} + y^{3} = 6xy. Many important curves can only be written this way, and they're differentiated implicitly.
+LV: A level · AS and A level
 O: Interpret and sketch curves given implicitly
 O: Find points on implicit curves and test whether points lie on them
 T: Implicit equation | An equation in x and y where y isn't given explicitly as a function of x
@@ -1312,6 +1350,7 @@ M2#maths-u03-40-q2@2: On x^{2} + xy + y^{2} = 7, what are the y-values when x = 
 
 ## Recurrence Relations
 S: A recurrence relation defines each term of a sequence from earlier terms, like u_{n+1} = 2u_{n} + 3. Recurrences model populations, loans and algorithms, and some can be solved to give a formula for the nth term.
+LV: GCSE and A level · Application
 O: Generate terms from a recurrence relation
 O: Describe the long-term behaviour of a sequence and find limits
 T: Recurrence relation | A rule giving each term from previous ones, with starting values
@@ -1375,6 +1414,7 @@ M2#maths-u03-42-q2@2: Where does y = 2x meet y = x^{2} − 3? | (3, 6) and (−1
 
 ## Advanced Algebra
 S: Advanced algebra extends school methods with proof by induction, the binomial theorem for any power, series and complex roots. It's the algebra of A level Further Maths and the first year of a maths degree.
+LV: A level · AS and A level
 O: Use the binomial expansion for positive integer and other powers
 O: Prove algebraic results by induction
 T: Binomial expansion | (a + b)^{n} = Σ nCr a^{n−r}b^{r}

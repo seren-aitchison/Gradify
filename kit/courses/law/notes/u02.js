@@ -4,6 +4,7 @@
 export default `
 ## The UK constitution
 S: The UK constitution is uncodified: there is no single document setting out the rules of government. Instead, the constitution is found in statutes, case law, conventions, the royal prerogative and authoritative works, and it can be changed by ordinary legislation.
+LV: University · Degree level
 O: Describe the characteristics of the UK constitution
 O: Identify the sources of the UK constitution
 T: Uncodified constitution | A constitution not contained in a single document
@@ -37,6 +38,7 @@ M2#law-u02-01-q2@1: Why is the UK constitution described as flexible? | It can b
 
 ## Constitutional conventions
 S: Constitutional conventions are non-legal rules that regulate how constitutional actors behave. They are binding politically, not legally: courts recognise them but won't enforce them.
+LV: University · Degree level
 O: Define conventions and distinguish them from law
 O: Explain how courts treat conventions
 T: Convention | A non-legal rule regarded as binding by those it applies to
@@ -71,6 +73,7 @@ M2#law-u02-02-q2@2: A minister breaches the convention of collective responsibil
 
 ## Constitutional statutes
 S: Some statutes are recognised by the courts as "constitutional statutes" because they deal with the relationship between citizen and state or fundamental rights. Courts have said they are not impliedly repealed by later statutes and may need express words to amend them.
+LV: University · Degree level
 O: Identify examples of constitutional statutes
 O: Explain the effect of the constitutional statute doctrine
 T: Constitutional statute | A statute governing the citizen-state relationship or fundamental rights
@@ -99,6 +102,7 @@ M2#law-u02-03-q2@2: A new Act conflicts with an earlier constitutional statute b
 
 ## Parliamentary sovereignty
 S: Parliamentary sovereignty is the central principle of the UK constitution. This lesson looks at how the courts have handled challenges to it: EU membership, the manner and form debate, and recent judicial statements on its limits.
+LV: University · Degree level
 O: Analyse the effect of EU membership and Brexit on sovereignty
 O: Evaluate judicial statements on the limits of sovereignty
 T: Manner and form | The theory that Parliament can bind itself as to how future laws are made
@@ -128,6 +132,7 @@ M3#law-u02-04-q2@2: An Act states that decisions of a tribunal "shall not be cal
 
 ## The rule of law
 S: The rule of law requires that government acts under law and that law is accessible, applied equally and enforced by independent courts. This lesson focuses on how courts enforce it through the principle of legality and protection of access to justice.
+LV: University · Degree level
 O: Apply the principle of legality
 O: Analyse key cases where courts upheld the rule of law against the executive
 T: Principle of legality | Fundamental rights can't be overridden by general words in a statute
@@ -158,6 +163,7 @@ M2#law-u02-05-q2@2: A regulation imposes fees that make it impossible for low-in
 
 ## Separation of powers
 S: The separation of powers in the UK is partial, but courts use it to police the boundaries between executive, legislature and judiciary. This lesson looks at the leading cases where courts held the executive to account or refused to trespass on Parliament's role.
+LV: University · Degree level
 O: Analyse cases on the boundaries between the branches of state
 O: Evaluate the courts' role in protecting parliamentary accountability
 T: Parliamentary accountability | The government's answerability to Parliament
@@ -189,6 +195,7 @@ M3#law-u02-06-q2@2: A government advises a five-week prorogation to avoid parlia
 
 ## Executive power
 S: The executive is the government: the Crown, the Prime Minister, Cabinet, ministers and the civil service. Executive power comes from statute, the royal prerogative and, controversially, a "third source" of common law powers. Ministers act through civil servants.
+LV: University · Degree level
 O: Describe the structure of central government
 O: Identify the sources of executive power and the Carltona principle
 T: Carltona principle | Officials can exercise powers conferred on ministers, because the minister is accountable
@@ -222,6 +229,7 @@ M2#law-u02-07-q2@2: A statute gives a power to "the Secretary of State". A senio
 
 ## Royal prerogative
 S: The royal prerogative is the residue of discretionary power left in the Crown. Most prerogative powers are exercised by ministers. The courts decide whether a prerogative exists and its extent, and since GCHQ they can review how many prerogative powers are used.
+LV: University · Degree level
 O: Identify the main prerogative powers and their relationship with statute
 O: Apply the courts' approach to reviewing prerogative powers
 T: Royal prerogative | The residue of discretionary authority left in the hands of the Crown
@@ -254,6 +262,7 @@ M3#law-u02-08-q2@2: The government wants to withdraw from a treaty that statute 
 
 ## Parliament and legislative scrutiny
 S: Parliament holds the government to account and scrutinises legislation. Beyond the formal stages of bills, scrutiny happens through select committees, questions, debates and specialist committees on human rights and delegated legislation, protected by parliamentary privilege.
+LV: University · Degree level
 O: Describe the main mechanisms of parliamentary scrutiny
 O: Explain parliamentary privilege and its limits
 T: Select committee | A cross-party committee scrutinising a government department or issue
@@ -288,6 +297,7 @@ M2#law-u02-09-q2@2: A newspaper sues an MP for defamation over words spoken in a
 
 ## Devolution
 S: Devolution transferred power from Westminster to legislatures and executives in Scotland, Wales and Northern Ireland. Each devolution settlement defines what the devolved bodies can do, while Westminster remains sovereign.
+LV: University · Degree level
 O: Describe the devolution settlements for Scotland, Wales and Northern Ireland
 O: Explain how disputes about devolved competence are resolved
 T: Reserved powers model | A model where everything is devolved except listed reserved matters
@@ -320,6 +330,7 @@ M2#law-u02-10-q2@2: The Scottish Parliament passes an Act that relates to a matt
 
 ## The UK Supreme Court
 S: The Supreme Court is the final court of appeal for civil cases across the UK and for criminal cases from England, Wales and Northern Ireland. Created by the Constitutional Reform Act 2005, it began work in 2009, replacing the Appellate Committee of the House of Lords.
+LV: University · Degree level
 O: Describe the creation, composition and jurisdiction of the Supreme Court
 O: Explain the Supreme Court's constitutional role and limits
 T: Supreme Court | The UK's highest court for most appeals, established by the Constitutional Reform Act 2005
@@ -353,6 +364,7 @@ M2#law-u02-11-q2@2: A Scottish defendant convicted of a non-devolution criminal 
 
 ## Judicial independence
 S: Judicial independence is protected in the UK by statute, convention and institutional design. This lesson looks at the statutory guarantees, the reformed role of the Lord Chancellor, and recent pressures on the judiciary.
+LV: University · Degree level
 O: Identify the statutory protections of judicial independence
 O: Evaluate recent pressures on judicial independence
 T: Security of tenure | Senior judges hold office during good behaviour and can be removed only by address of both Houses
@@ -384,6 +396,7 @@ M2#law-u02-12-q2@2: After a controversial judgment, a newspaper calls the judges
 
 ## Human rights and constitutional protection
 S: Rights in the UK are protected by the common law, statute (especially the Human Rights Act 1998), and parliamentary scrutiny. Without an entrenched bill of rights, Parliament can in principle change these protections, which is why their constitutional status is debated.
+LV: University · Degree level
 O: Describe the sources of rights protection in the UK
 O: Evaluate the common law's role alongside the Human Rights Act
 T: Common law rights | Fundamental rights recognised and protected by the courts at common law
@@ -415,6 +428,7 @@ M2#law-u02-13-q2@1: A claimant relies only on the HRA, but the court says a comm
 
 ## The Human Rights Act 1998
 S: The Human Rights Act 1998 incorporates most ECHR rights into UK law. It preserves parliamentary sovereignty while requiring courts to interpret legislation compatibly where possible, making public authorities act compatibly, and allowing declarations of incompatibility.
+LV: University · Degree level
 O: Explain the scheme of ss 2, 3, 4 and 6 HRA 1998
 O: Evaluate how the HRA balances rights protection and sovereignty
 T: Section 3 | The duty to read legislation compatibly with Convention rights so far as possible
@@ -448,6 +462,7 @@ M2#law-u02-14-q2@1: A court can't interpret a provision compatibly with Article 
 
 ## The European Convention on Human Rights
 S: The European Convention on Human Rights is a treaty of the Council of Europe, signed in 1950. The European Court of Human Rights in Strasbourg decides applications against states, and its judgments bind the states concerned. The UK helped draft the Convention and remains a party.
+LV: University · Degree level
 O: Describe the Convention system and the role of the Strasbourg court
 O: Explain the margin of appreciation and the UK's relationship with Strasbourg
 T: Council of Europe | The international organisation (distinct from the EU) responsible for the ECHR
@@ -481,6 +496,7 @@ M2#law-u02-15-q2@2: On a sensitive moral issue with no European consensus, how i
 
 ## Judicial review
 S: Judicial review is the procedure by which the High Court supervises the lawfulness of decisions by public bodies. It concerns how a decision was made, not whether it was right. Strict procedural rules, including a short time limit and permission stage, apply.
+LV: University · Degree level
 O: Identify the decisions and bodies subject to judicial review
 O: Apply the procedure, including time limits and permission
 T: Amenability | Whether a body or decision is subject to judicial review
@@ -514,6 +530,7 @@ M3#law-u02-16-q2@2: A racing club's disciplinary committee, whose power comes on
 
 ## Grounds of judicial review
 S: The grounds of judicial review were classified by Lord Diplock in the GCHQ case as illegality, irrationality and procedural impropriety, with proportionality as a possible future ground. The grounds overlap and develop through case law.
+LV: University · Degree level
 O: Identify the main grounds of judicial review
 O: Classify a public law error under the correct ground
 T: Illegality | The decision-maker misunderstood or exceeded the law regulating its power
@@ -544,6 +561,7 @@ M2#law-u02-17-q2@2: A council refuses a licence because it wrongly believes the 
 
 ## Illegality
 S: Illegality covers decisions where the public body misunderstood or exceeded its legal powers. It includes errors of law, using powers for improper purposes, taking account of irrelevant considerations or ignoring relevant ones, fettering discretion and unlawful delegation.
+LV: University · Degree level
 O: Identify the main forms of illegality
 O: Apply the leading cases to a decision
 T: Improper purpose | Using a power for a purpose other than that for which it was given
@@ -574,6 +592,7 @@ M3#law-u02-18-q2@2: A council has a policy never to grant market licences to peo
 
 ## Irrationality
 S: Irrationality, or Wednesbury unreasonableness, allows the courts to quash decisions so unreasonable that no reasonable decision-maker could have made them. The standard is high, but the intensity of review varies with the subject matter and the rights at stake.
+LV: University · Degree level
 O: Apply the Wednesbury and GCHQ tests for irrationality
 O: Explain how the intensity of review varies
 T: Wednesbury unreasonableness | A decision so unreasonable that no reasonable authority could have come to it
@@ -603,6 +622,7 @@ M2#law-u02-19-q2@2: A health trust funds a cancer drug only in "exceptional circ
 
 ## Procedural impropriety
 S: Procedural impropriety covers failures to follow statutory procedures and the common law rules of natural justice: the rule against bias and the right to a fair hearing. Fair procedures, including proper consultation, are central to lawful decision-making.
+LV: University · Degree level
 O: Apply the rule against bias
 O: Apply the right to a fair hearing and the duty to consult fairly
 T: Natural justice | The common law rules requiring fair procedures: no bias and a fair hearing
@@ -635,6 +655,7 @@ M3#law-u02-20-q2@2: A council consults on closing a library after it has already
 
 ## Legitimate expectations
 S: A legitimate expectation arises when a public body's promise or established practice leads someone to expect a particular procedure or outcome. Courts protect procedural expectations readily, and substantive expectations where frustrating them would be an abuse of power.
+LV: University · Degree level
 O: Distinguish procedural and substantive legitimate expectations
 O: Apply the requirements and the test for frustrating an expectation
 T: Procedural legitimate expectation | An expectation of a particular procedure, such as consultation
@@ -667,6 +688,7 @@ M3#law-u02-21-q2@2: A minister publicly promised a public inquiry into a death, 
 
 ## Proportionality
 S: Proportionality asks whether a measure that interferes with rights is justified: whether its aim is important enough, whether it is rationally connected to that aim, whether a less intrusive measure would do, and whether the benefits outweigh the harm. It applies in human rights cases and is debated as a general ground.
+LV: University · Degree level
 O: Apply the four-stage proportionality test from Bank Mellat
 O: Compare proportionality with Wednesbury review
 T: Proportionality | A structured test of whether an interference with rights is justified
@@ -699,6 +721,7 @@ M2#law-u02-22-q2@2: A blanket ban affects all prisoners' correspondence, though 
 
 ## Standing
 S: To bring judicial review, a claimant must have a "sufficient interest" in the matter (Senior Courts Act 1981, s 31(3)). The courts take a generous approach, allowing pressure groups and public-spirited individuals to bring claims in appropriate cases. Human rights claims require a "victim".
+LV: University · Degree level
 O: Apply the sufficient interest test
 O: Distinguish standing in judicial review and under the Human Rights Act
 T: Sufficient interest | The standing test for judicial review
@@ -730,6 +753,7 @@ M2#law-u02-23-q2@2: A national charity challenges a government decision on overs
 
 ## Justiciability
 S: Some decisions are unsuitable for judicial resolution because they involve high policy, national security, foreign affairs or matters better decided by Parliament. The courts' approach has shifted from refusing to review whole areas to deciding case by case, often with deference.
+LV: University · Degree level
 O: Explain the concept of justiciability
 O: Apply recent case law on the limits of non-justiciability
 T: Non-justiciable | Unsuitable for decision by a court
@@ -759,6 +783,7 @@ M2#law-u02-24-q2@2: A British national detained abroad seeks review of the gover
 
 ## Remedies
 S: Judicial review remedies are discretionary. The main remedies are quashing, prohibiting and mandatory orders, declarations and injunctions; damages are available only in limited circumstances. Recent reforms allow quashing orders to be suspended or have prospective effect only.
+LV: University · Degree level
 O: Identify the remedies available in judicial review
 O: Apply the court's discretion, including recent reforms
 T: Quashing order | An order setting aside an unlawful decision
@@ -790,6 +815,7 @@ M2#law-u02-25-q2@2: A council failed to give an applicant a hearing, but the cou
 
 ## Administrative tribunals
 S: Tribunals decide disputes between individuals and the state across areas such as social security, immigration, tax and employment. Since the Tribunals, Courts and Enforcement Act 2007, they form a unified system with judicial independence. Ombudsmen and inquiries offer other routes to administrative justice.
+LV: University · Degree level
 O: Describe the place of tribunals in administrative justice
 O: Compare tribunals, ombudsmen and public inquiries
 T: Administrative justice | The system for resolving disputes between individuals and public bodies
@@ -820,6 +846,7 @@ M2#law-u02-26-q2@2: A citizen suffers delay and poor handling by a government de
 
 ## Public authorities
 S: Who counts as a public authority matters for judicial review and for duties under the Human Rights Act. Core public authorities are clearly public; hybrid bodies are bound only when performing functions of a public nature. The courts look at the nature of the function, not just the body.
+LV: University · Degree level
 O: Distinguish core and hybrid public authorities under s 6 HRA
 O: Apply the factors for deciding whether a function is public
 T: Core public authority | A body whose nature is governmental, bound in all its acts
@@ -851,6 +878,7 @@ M2#law-u02-27-q2@2: A housing association evicts a social housing tenant. Is it 
 
 ## Government accountability
 S: Government is accountable to Parliament, the courts, independent bodies and the public. Ministerial responsibility, select committees, freedom of information, audit bodies and the media all help hold the executive to account.
+LV: University · Degree level
 O: Explain collective and individual ministerial responsibility
 O: Identify other accountability mechanisms
 T: Collective responsibility | Ministers publicly support Cabinet decisions or resign
@@ -883,6 +911,7 @@ M2#law-u02-28-q2@2: A minister knowingly misleads the Commons about a policy. Wh
 
 ## Constitutional reform
 S: The UK constitution has changed significantly since 1997: devolution, the Human Rights Act, House of Lords reform, the Supreme Court, Brexit and changes to the timing of elections. Reform usually happens through ordinary legislation, reflecting the flexible constitution.
+LV: University · Degree level
 O: Identify the major constitutional reforms since 1997
 O: Evaluate the process of constitutional change in the UK
 T: Constitutional reform | Significant change to the structures or principles of government
@@ -917,6 +946,7 @@ M2#law-u02-29-q2@2: A government wants to abolish the House of Lords. What proce
 
 ## Contemporary constitutional challenges
 S: The UK constitution faces pressures from Brexit's legacy, tensions within the Union, clashes between government and the courts, debates over the ECHR, and questions about executive power. These issues test the flexibility and conventions on which the constitution relies.
+LV: University · Degree level
 O: Identify current pressures on the UK constitution
 O: Evaluate the constitutional significance of recent disputes
 T: Windsor Framework | The 2023 arrangement for post-Brexit trade involving Northern Ireland

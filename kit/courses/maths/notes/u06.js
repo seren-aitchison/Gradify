@@ -3,6 +3,7 @@
 export default `
 ## Basic Trigonometry
 S: Trigonometry studies the relationships between the angles and sides of triangles. It began with astronomy and surveying, and today it underpins navigation, engineering, physics, music and signal processing.
+LV: GCSE · Foundation and Higher
 O: Label the sides of a right-angled triangle relative to an angle
 O: Explain what trigonometry is used for
 T: Hypotenuse | The longest side of a right-angled triangle, opposite the right angle
@@ -35,6 +36,7 @@ M2#maths-u06-01-q2@2: For the other acute angle of the same triangle, what does 
 
 ## Trigonometric Ratios
 S: The trigonometric ratios sine, cosine and tangent compare pairs of sides in a right-angled triangle. Because similar triangles have equal ratios, each ratio depends only on the angle.
+LV: GCSE · Foundation and Higher
 O: Use sin, cos and tan to find missing sides and angles
 O: Recall exact values for 0°, 30°, 45°, 60° and 90°
 T: SOHCAHTOA | sin = opposite/hypotenuse, cos = adjacent/hypotenuse, tan = opposite/adjacent
@@ -72,6 +74,7 @@ NUM1#maths-u06-02-q4@1: In a right-angled triangle the side opposite 30° is 4 c
 
 ## Sine
 S: The sine of an angle starts as a ratio in a right-angled triangle and becomes a function defined for every angle, using the unit circle. Its smooth repeating graph describes waves, oscillations and anything periodic.
+LV: GCSE and A level · Application
 O: Define sine for any angle using the unit circle
 O: Use the symmetry of sine to find angles with the same sine
 T: Sine function | sin θ, the y-coordinate of the point at angle θ on the unit circle
@@ -107,6 +110,7 @@ M2#maths-u06-03-q2@2: Which angle between 0° and 360° has the same sine as 40�
 
 ## Cosine
 S: The cosine is the x-coordinate of the point at angle θ on the unit circle. It's the sine shifted by 90°, and it describes horizontal positions in circular motion and the phase of waves.
+LV: GCSE and A level · Application
 O: Define cosine for any angle using the unit circle
 O: Use the symmetry of cosine to solve equations
 T: Cosine function | cos θ, the x-coordinate of the point at angle θ on the unit circle
@@ -143,6 +147,7 @@ M3#maths-u06-04-q2@2: How many solutions does cos x = 0.3 have for 0° ≤ x < 7
 
 ## Tangent
 S: The tangent of an angle is sin θ/cos θ, the gradient of the line at angle θ to the horizontal. Unlike sine and cosine, it's unbounded, with asymptotes where cos θ = 0, and it repeats every 180°.
+LV: GCSE and A level · Application
 O: Define tangent as sin θ/cos θ and interpret it as a gradient
 O: Sketch tan θ and solve tangent equations
 T: Tangent function | tan θ = sin θ/cos θ, undefined where cos θ = 0
@@ -178,6 +183,7 @@ M2#maths-u06-05-q2@2: Solve tan x = −1 for 0° ≤ x < 360°. | 135° and 315�
 
 ## Radians and Degrees
 S: Radians measure angles by arc length: one radian is the angle subtended by an arc equal to the radius. They make calculus formulas simple, so they're the standard unit at A level and beyond.
+LV: A level · AS and A level
 O: Convert between radians and degrees
 O: Explain why radians are used in calculus
 T: Radian | The angle at the centre of a circle subtended by an arc equal in length to the radius
@@ -216,6 +222,7 @@ M2#maths-u06-06-q3@2: Why is d/dx sin x = cos x only true in radians? | In degre
 
 ## Unit Circle
 S: The unit circle (radius 1, centred at the origin) defines sine and cosine for every angle: the point at angle θ is (cos θ, sin θ). It explains signs, symmetries and identities at a glance.
+LV: A level · AS and A level
 O: Use the unit circle to define trigonometric functions for any angle
 O: Determine signs and exact values in each quadrant
 T: Unit circle | The circle x^{2} + y^{2} = 1
@@ -249,6 +256,7 @@ M3#maths-u06-07-q2@2: What is the exact value of cos 330°? | √3/2 | −√3/2
 
 ## Trigonometric Geometry
 S: Trigonometry solves geometric problems: heights, distances, angles of elevation and depression, and 3D problems such as the angle between a line and a plane. It's how surveyors and engineers measure what they can't reach.
+LV: GCSE · Foundation and Higher
 O: Solve problems with angles of elevation and depression
 O: Use trigonometry in three-dimensional problems
 T: Angle of elevation | The angle above the horizontal from an observer to an object
@@ -280,6 +288,7 @@ M2#maths-u06-08-q3@2: The angle of elevation from A to B is 25°. What is the an
 
 ## Sine Rule
 S: The sine rule relates the sides of any triangle to the sines of their opposite angles. It finds missing sides and angles when you know an angle and its opposite side, and it has an "ambiguous case" to watch.
+LV: GCSE · Foundation and Higher
 O: Use the sine rule to find sides and angles
 O: Recognise and solve the ambiguous case
 T: Sine rule | a/sin A = b/sin B = c/sin C (sides a, b, c opposite angles A, B, C)
@@ -315,6 +324,7 @@ M3#maths-u06-09-q3@2: For a = 5, b = 8, A = 30°, how many triangles are possibl
 
 ## Cosine Rule
 S: The cosine rule generalises Pythagoras' theorem to any triangle. It finds a side from two sides and the included angle, or an angle from three sides.
+LV: GCSE · Foundation and Higher
 O: Use the cosine rule to find sides and angles
 O: Choose between the sine and cosine rules
 T: Cosine rule | a^{2} = b^{2} + c^{2} − 2bc cos A
@@ -348,6 +358,7 @@ M2#maths-u06-10-q3@2: In a triangle, cos A is negative. What does that tell you?
 
 ## Area of a Triangle
 S: The area of any triangle can be found from two sides and the included angle: ½ab sin C. It extends ½ × base × height to triangles whose height you don't know.
+LV: GCSE · Foundation and Higher
 O: Use area = ½ab sin C
 O: Find sides or angles from a given area
 T: Included angle | The angle between the two sides used in the formula
@@ -415,6 +426,7 @@ M2#maths-u06-12-q2@2: Two places on the same meridian are at latitudes 10°N and
 
 ## Trigonometric Graphs
 S: The graphs of sine, cosine and tangent show their periodic behaviour. Transforming them, with amplitude, period, phase shift and vertical shift, models waves, tides and cycles.
+LV: GCSE and A level · Application
 O: Sketch the graphs of sin, cos and tan
 O: Describe transformations of trigonometric graphs
 T: Period | The length of one complete cycle: 360° for sin and cos, 180° for tan
@@ -456,6 +468,7 @@ NUM1#maths-u06-13-q4@1: What is the period of y = 3 sin(2x) + 1, in radians, to 
 
 ## Periodic Functions
 S: A periodic function repeats its values at regular intervals. Tides, seasons, heartbeats, sound and alternating current are all periodic, and trigonometric functions are the building blocks for modelling them.
+LV: A level · AS and A level
 O: Identify the period of a periodic function
 O: Describe real-world periodic phenomena with functions
 T: Periodic function | A function with f(x + T) = f(x) for all x, for some T > 0
@@ -491,6 +504,7 @@ M3#maths-u06-14-q3@2: What is the period of sin 2x + cos 3x? | 2π | π | 2π/3 
 
 ## Cosecant
 S: Cosecant is the reciprocal of sine: cosec θ = 1/sin θ. It appears in identities, calculus and some physics formulas, and its graph has asymptotes wherever sin θ = 0.
+LV: A level · AS and A level
 O: Evaluate cosec θ and sketch its graph
 O: Solve equations involving cosec θ
 T: Cosecant | cosec θ = 1/sin θ (also written csc θ)
@@ -526,6 +540,7 @@ M2#maths-u06-15-q2@2: Which value can cosec θ never take? | 0.5 | 1 | −1 | 2 
 
 ## Secant
 S: Secant is the reciprocal of cosine: sec θ = 1/cos θ. It's essential in calculus, where d/dx tan x = sec^{2} x, and in identities linking tan and sec.
+LV: A level · AS and A level
 O: Evaluate sec θ and sketch its graph
 O: Use the identity 1 + tan^{2} θ = sec^{2} θ
 T: Secant | sec θ = 1/cos θ
@@ -561,6 +576,7 @@ M3#maths-u06-16-q3@2: Solve sec x = 2 for 0 ≤ x < 2π. | x = π/3 or x = 5π/3
 
 ## Cotangent
 S: Cotangent is the reciprocal of tangent: cot θ = cos θ/sin θ. It's the gradient of the radius measured from the y-axis, and it completes the set of six trigonometric functions.
+LV: A level · AS and A level
 O: Evaluate cot θ and sketch its graph
 O: Use the identity 1 + cot^{2} θ = cosec^{2} θ
 T: Cotangent | cot θ = 1/tan θ = cos θ/sin θ
@@ -596,6 +612,7 @@ M2#maths-u06-17-q2@2: Which identity is correct? | 1 + cot^{2} θ = cosec^{2} θ
 
 ## Inverse Trigonometric Functions
 S: The inverse trigonometric functions arcsin, arccos and arctan give an angle from a ratio. Because sine and the others aren't one-to-one, their inverses use restricted ranges called principal values.
+LV: A level · AS and A level
 O: State the domains and ranges of arcsin, arccos and arctan
 O: Evaluate inverse trig functions and use them in calculus
 T: Principal value | The single value an inverse function returns, from its restricted range
@@ -630,6 +647,7 @@ M3#maths-u06-18-q2@2: What is arccos(cos(5π/3))? | π/3 | 5π/3 | −π/3 | 2π
 
 ## Sinusoidal Modelling
 S: Sinusoidal models y = A sin(B(t − C)) + D describe repeating real-world patterns: tides, daylight hours, temperatures, sound and populations. Fitting one means reading off amplitude, period, phase and midline from data.
+LV: A level · AS and A level
 O: Build a sinusoidal model from maximum, minimum and period
 O: Use a model to make predictions and interpret its parameters
 T: Midline | The horizontal centre line of the wave, y = D = (max + min)/2
@@ -662,6 +680,7 @@ M2#maths-u06-19-q3@2: Which function starts at its maximum when t = 0? | y = 3 c
 
 ## Harmonic Functions
 S: Harmonic motion is motion described by sines and cosines: springs, pendulums, vibrating strings and AC circuits. Combining waves of the same frequency always gives another wave of that frequency, written R sin(x + α).
+LV: A level · AS and A level
 O: Express a sin x + b cos x as R sin(x + α)
 O: Use the harmonic form to find maxima and solve equations
 T: Harmonic form | a sin x + b cos x = R sin(x + α), with R = √(a^{2} + b^{2}) and tan α = b/a
@@ -695,6 +714,7 @@ M2#maths-u06-20-q3@2: What is the period of x = 3 cos(4t + 1)? | π/2 | 4 | 2π 
 
 ## Trigonometric Identities
 S: Trigonometric identities are equations true for every angle. They simplify expressions, prove results and turn hard equations into solvable ones, and they're essential for integration.
+LV: A level · AS and A level
 O: Use the fundamental identities to simplify and prove
 O: Write clear identity proofs working from one side
 T: Identity | An equation true for all values of the variable, written with ≡
@@ -725,6 +745,7 @@ M2#maths-u06-21-q2@2: Simplify (1 − sin^{2} θ)/cos θ. | cos θ | sin θ | 1 
 
 ## Compound Angle Formulas
 S: The compound angle formulas give the sine, cosine and tangent of a sum or difference of angles. They derive exact values like sin 75° and underlie the double angle and harmonic forms.
+LV: A level · AS and A level
 O: State and use the addition formulas
 O: Find exact values of non-standard angles
 T: Compound angle | An angle written as a sum or difference, such as A + B
@@ -762,6 +783,7 @@ M3#maths-u06-22-q2@2: If tan A = 1/2 and tan B = 1/3, what is A + B (for acute A
 
 ## Double Angle Formulas
 S: The double angle formulas express sin 2A, cos 2A and tan 2A in terms of A. They come straight from the addition formulas, and they're vital for solving equations and integrating sin^{2} x and cos^{2} x.
+LV: A level · AS and A level
 O: State and derive the double angle formulas
 O: Use them to solve equations and rewrite powers
 T: Double angle formula | A formula for a trig function of 2A in terms of A
@@ -796,6 +818,7 @@ M2#maths-u06-23-q3@2: Which launch angle maximises a projectile's range on level
 
 ## Half Angle Formulas
 S: The half angle formulas give the trig functions of A/2 in terms of A. They follow from the double angle formulas and provide exact values such as sin 22.5°, plus the useful "t-substitution".
+LV: A level · AS and A level
 O: Derive and use the half angle formulas
 O: Use the t = tan(x/2) substitution
 T: Half angle formula | A formula for sin(A/2), cos(A/2) or tan(A/2) in terms of A
@@ -828,6 +851,7 @@ M2#maths-u06-24-q2@2: With t = tan(x/2), what is sin x? | 2t/(1 + t^{2}) | (1 �
 
 ## Trigonometric Equations
 S: Trigonometric equations usually have many solutions, because trig functions repeat. Solving them means finding every solution in a given interval, using identities, factorising and the symmetry of the graphs.
+LV: GCSE and A level · Application
 O: Solve trigonometric equations in a given interval
 O: Solve equations involving multiple angles and identities
 T: General solution | A formula for all solutions: for sin x = k, x = θ + 360°n or 180° − θ + 360°n
@@ -859,6 +883,7 @@ M3#maths-u06-25-q2@2: Solve sin x cos x = 0 for 0° ≤ x < 360°. How many solu
 
 ## Trigonometric Inequalities
 S: Trigonometric inequalities ask where a trig function is above or below a value. Solve the matching equation for the boundary points, then use the graph to choose the intervals.
+LV: A level · AS and A level
 O: Solve trigonometric inequalities using graphs
 O: Write solution sets as intervals
 T: Boundary points | The solutions of the corresponding equation, where the inequality switches

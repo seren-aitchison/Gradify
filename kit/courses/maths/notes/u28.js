@@ -244,6 +244,7 @@ M3#maths-u28-07-q3@2: To prove there's no largest even number by contradiction, 
 
 ## Mechanics
 S: Mechanics applies mathematics to motion and forces: how objects move, why they move and what holds them still. At A level it covers kinematics, Newton's laws and moments, and it's the foundation of physics and engineering.
+LV: A level · AS and A level
 O: Use the constant acceleration (suvat) equations
 O: Apply Newton's second law and take moments
 T: suvat equations | Equations linking displacement s, initial velocity u, final velocity v, acceleration a and time t under constant acceleration
@@ -278,6 +279,7 @@ M2#maths-u28-08-q3@2: A uniform 4 m plank rests on a pivot at its centre. A 60 N
 
 ## Statistics (A level)
 S: The statistics in A level Mathematics teaches sampling, data presentation, probability, the binomial and normal distributions and hypothesis testing, using a real large data set. It builds the statistical reasoning needed across the sciences.
+LV: A level · AS and A level
 O: Carry out binomial and normal calculations and hypothesis tests at A level
 O: Interpret data and critique sampling methods
 T: Binomial hypothesis test | A test of a proportion p using the binomial distribution, with a critical region
@@ -518,6 +520,7 @@ M2#maths-u28-15-q3@2: Which strategy helps with quantitative comparisons? | Doin
 
 ## Word Problems
 S: Word problems describe a situation in words and ask you to turn it into mathematics. The difficulty is rarely the calculation: it's reading carefully, choosing variables and building the right equation.
+LV: GCSE · Foundation and Higher
 O: Translate word problems into equations
 O: Use a structured method to solve and check word problems
 T: Variable | A letter standing for an unknown quantity, defined clearly at the start
@@ -553,6 +556,7 @@ M3#maths-u28-16-q3@2: Three pens and two pencils cost £4.10; one pen and two pe
 
 ## Graph Interpretation
 S: Graph interpretation means reading information from charts and graphs, describing trends and drawing conclusions, while spotting misleading presentations. Exams test it in maths, science and economics.
+LV: GCSE · Foundation and Higher
 O: Read values, gradients and areas from graphs and charts
 O: Describe and compare trends accurately
 T: Gradient as a rate | The slope of a graph gives a rate of change, with units of y per unit of x
@@ -586,6 +590,7 @@ M2#maths-u28-17-q3@2: A line graph's y-axis runs from 98 to 102. What should a r
 
 ## Percentages and Interest
 S: Percentage questions appear in every maths exam: percentage of an amount, increases and decreases, reverse percentages, and simple and compound interest. Multipliers make them quick and reliable.
+LV: GCSE · Foundation and Higher
 O: Use multipliers for percentage change and reverse percentages
 O: Calculate simple and compound interest
 T: Multiplier | The number you multiply by for a percentage change: 1.15 for +15%, 0.85 for −15%
@@ -620,6 +625,7 @@ M2#maths-u28-18-q3@2: £1,000 earns 5% simple interest for 3 years. What is the 
 
 ## Speed, Distance and Time
 S: Speed, distance and time problems link three quantities with one formula. They appear in exams as journeys, average speeds, unit conversions and travel graphs, and the common traps are units and averages.
+LV: GCSE · Foundation and Higher
 O: Use speed = distance/time with consistent units
 O: Calculate average speeds over journeys with several parts
 T: Average speed | Total distance ÷ total time
@@ -653,6 +659,7 @@ M3#maths-u28-19-q3@2: Two cars 300 km apart drive towards each other at 70 km/h 
 
 ## Probability Problems
 S: Exam probability problems test listing outcomes, tree diagrams, Venn diagrams, two-way tables and conditional probability. A clear diagram is usually the difference between a right and wrong answer.
+LV: GCSE · Foundation and Higher
 O: Choose an appropriate diagram for a probability problem
 O: Solve "at least" and conditional probability questions
 T: Sample space diagram | A grid listing all outcomes of two events, such as two dice
@@ -762,6 +769,7 @@ M2#maths-u28-22-q3@2: A question asks for the area of a circle of radius 5 "in t
 
 ## Mental Arithmetic
 S: Mental arithmetic is calculating in your head using number facts and flexible strategies. It speeds up exams, catches calculator errors and builds number sense for estimation and everyday life.
+LV: GCSE · Foundation and Higher
 O: Use partitioning, compensation and doubling strategies
 O: Calculate percentages and multiplication facts mentally
 T: Partitioning | Splitting numbers into parts that are easier to work with: 47 × 6 = 40 × 6 + 7 × 6
@@ -798,6 +806,7 @@ M2#maths-u28-23-q3@2: What is 16% of 25? | 4 | 0.4 | 40 | 1.6 | 16.25 | x% of y 
 
 ## Calculator Skills
 S: A calculator is a powerful tool only if you use it well: entering expressions correctly, using memory and special functions, and recognising when an answer is wrong. Calculator errors cost many exam marks.
+LV: GCSE · Foundation and Higher
 O: Enter complex expressions correctly using brackets
 O: Use statistical, equation and table functions where allowed
 T: Order of operations | The calculator follows BIDMAS/BODMAS, so brackets are needed for numerators, denominators and powers
@@ -832,6 +841,7 @@ M2#maths-u28-24-q3@2: How should 12/(3 + 1) be entered on a basic calculator? | 
 
 ## Estimation and Checking
 S: Estimation gives a quick approximate answer by rounding, and checking confirms an answer is right. Together they catch most errors, from misplaced decimal points to impossible results.
+LV: GCSE · Foundation and Higher
 O: Estimate calculations by rounding to 1 significant figure
 O: Check answers using inverse operations, substitution and sense
 T: Estimate | An approximate answer from rounded values, often to 1 significant figure

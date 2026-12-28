@@ -3,6 +3,7 @@
 export default `
 ## General Topology
 S: Topology studies the properties of shapes that survive stretching and bending without tearing or gluing. To a topologist a coffee mug and a doughnut are the same, because each has one hole, and this flexible view of space underlies analysis, geometry and physics.
+LV: University · Degree level
 O: Explain what topology studies and what counts as "the same shape"
 O: Recognise simple topological invariants such as holes and components
 T: Topological invariant | A property preserved by continuous deformations with continuous inverses, such as the number of components
@@ -37,6 +38,7 @@ M2#maths-u17-01-q3@2: Why isn't a sphere the same shape as a torus topologically
 
 ## Point-Set Topology
 S: Point-set topology gives the precise language of open and closed sets, closure, interior and boundary. These ideas define continuity and convergence in very general settings and are the foundations for the rest of topology.
+LV: University · Degree level
 O: Find interiors, closures and boundaries of subsets of ℝ
 O: Describe subspace, product and quotient topologies and the Hausdorff property
 T: Closure | The smallest closed set containing A: A together with its limit points
@@ -72,6 +74,7 @@ M3#maths-u17-02-q3@2: Why do sequences in a Hausdorff space have at most one lim
 
 ## Topological Spaces
 S: A topological space is a set with a chosen collection of "open" subsets satisfying three simple rules. This abstraction captures nearness without distance and covers everything from ℝⁿ to strange finite spaces.
+LV: University · Degree level
 O: Check the axioms of a topology
 O: Recognise standard examples of topological spaces
 T: Topology | A collection τ of subsets of X containing ∅ and X, closed under arbitrary unions and finite intersections
@@ -108,6 +111,7 @@ M2#maths-u17-03-q3@2: In the discrete topology, which subsets are closed? | Ever
 
 ## Metric Spaces
 S: A metric space measures distance between points with a function satisfying a few natural rules. Euclidean space, taxicab geometry and spaces of functions are all metric spaces, and their open balls define a topology.
+LV: University · Degree level
 O: Check the metric axioms and calculate distances in different metrics
 O: Define open balls, Cauchy sequences and completeness
 T: Metric | d(x, y) ≥ 0 with equality iff x = y, d(x, y) = d(y, x), and d(x, z) ≤ d(x, y) + d(y, z)
@@ -142,6 +146,7 @@ M2#maths-u17-04-q3@2: Why does d(x, y) = (x − y)^{2} fail to be a metric on �
 
 ## Continuity in Topology
 S: In topology, a function is continuous if the preimage of every open set is open. This one definition agrees with ε–δ continuity for real functions and makes sense in any topological space, so continuity becomes a purely topological idea.
+LV: University · Degree level
 O: Test continuity using preimages of open sets
 O: Use properties of continuous maps on compact and connected spaces
 T: Continuous map | f: X → Y with f^{−1}(U) open in X for every open U in Y
@@ -177,6 +182,7 @@ M2#maths-u17-05-q3@2: Which property of [0, 1] does every continuous real functi
 
 ## Homeomorphisms
 S: A homeomorphism is a continuous bijection with a continuous inverse: the topological notion of "the same shape". Topological invariants prove spaces are different, and clever maps show surprising sameness, such as an open interval being equivalent to the whole real line.
+LV: University · Degree level
 O: Construct homeomorphisms between spaces
 O: Use invariants to show spaces aren't homeomorphic
 T: Homeomorphism | A bijection f with f and f^{−1} both continuous
@@ -211,6 +217,7 @@ M3#maths-u17-06-q3@2: Why is t ↦ (cos t, sin t) from [0, 2π) to the circle no
 
 ## Compactness
 S: A space is compact if every open cover has a finite subcover. In ℝⁿ that means closed and bounded, and compactness is what makes continuous functions attain maximum and minimum values and many limits behave well.
+LV: University · Degree level
 O: Use the open cover definition and the Heine–Borel theorem
 O: Apply compactness to extreme values and sequences
 T: Compact | Every collection of open sets covering the space contains a finite subcollection that still covers it
@@ -245,6 +252,7 @@ M2#maths-u17-07-q3@2: Why does a continuous function on [a, b] attain a maximum?
 
 ## Connectedness
 S: A space is connected if it can't be split into two separate open pieces. Connectedness explains the intermediate value theorem, and its cousin path-connectedness (any two points joined by a path) is usually easier to check.
+LV: University · Degree level
 O: Decide whether sets are connected or path-connected
 O: Count connected components and use connectedness in proofs
 T: Connected space | A space that isn't the union of two disjoint non-empty open sets
@@ -281,6 +289,7 @@ M3#maths-u17-08-q3@2: Why is the topologist's sine curve connected but not path-
 
 ## Algebraic Topology
 S: Algebraic topology attaches algebraic objects, such as groups, to spaces so that topological questions become algebra. If two spaces have different groups they can't be homeomorphic, and these tools prove fixed-point and impossibility theorems.
+LV: University · Degree level
 O: Describe how algebraic invariants distinguish spaces
 O: State consequences such as the Brouwer fixed-point theorem
 T: Functorial invariant | An assignment of algebraic objects to spaces and homomorphisms to maps, respecting composition
@@ -315,6 +324,7 @@ M2#maths-u17-09-q3@2: Why can equal invariants fail to prove two spaces are the 
 
 ## Fundamental Groups
 S: The fundamental group records the loops in a space up to continuous deformation. A circle's loops are counted by how many times they wind round, a sphere's can all shrink to a point, and the group distinguishes spaces that look alike.
+LV: University · Degree level
 O: Compute fundamental groups of simple spaces
 O: Use winding numbers and simple connectivity
 T: Fundamental group | π₁(X, x₀), the group of loops at x₀ up to homotopy, with composition by joining loops
@@ -351,6 +361,7 @@ M2#maths-u17-10-q3@2: Why can't the figure-of-eight group be abelian? | Going ro
 
 ## Homotopy Theory
 S: Homotopy theory studies spaces and maps up to continuous deformation. Spaces that deform into one another are homotopy equivalent, and higher homotopy groups detect holes of every dimension, sometimes in astonishing ways.
+LV: University · Degree level
 O: Recognise homotopies, deformation retracts and contractible spaces
 O: Describe higher homotopy groups and examples
 T: Homotopy | A continuous family of maps H(x, t) deforming f = H(·, 0) into g = H(·, 1)
@@ -387,6 +398,7 @@ M3#maths-u17-11-q3@2: Why are a disc and a point homotopy equivalent but not hom
 
 ## Homology
 S: Homology counts holes of each dimension by algebra: H₀ counts components, H₁ loops, H₂ enclosed voids. It's computable, which makes it the workhorse of algebraic topology and topological data analysis.
+LV: University · Degree level
 O: State homology groups and Betti numbers of standard spaces
 O: Relate Betti numbers to the Euler characteristic
 T: Betti number | bₙ, the rank of the homology group Hₙ: the number of independent n-dimensional holes
@@ -422,6 +434,7 @@ M2#maths-u17-12-q3@2: In persistent homology, which features are usually treated
 
 ## Cohomology
 S: Cohomology is a dual version of homology that assigns values to holes rather than counting them, and it comes with a multiplication (the cup product). De Rham cohomology connects it to calculus: closed forms that aren't exact detect holes.
+LV: University · Degree level
 O: Explain cohomology as dual to homology and its ring structure
 O: Use de Rham cohomology to detect holes with differential forms
 T: de Rham cohomology | Closed forms (dω = 0) modulo exact forms (ω = dη)
@@ -457,6 +470,7 @@ M3#maths-u17-13-q3@2: Why does the cup product help where homology alone doesn't
 
 ## Differential Topology
 S: Differential topology studies smooth manifolds and smooth maps, with tools such as transversality and Morse theory. It revealed that a sphere can carry more than one smooth structure, one of the great surprises of the twentieth century.
+LV: University · Degree level
 O: Use Morse theory to relate critical points to topology
 O: Describe transversality, Sard's theorem and exotic spheres
 T: Morse function | A smooth function whose critical points are all non-degenerate
@@ -491,6 +505,7 @@ M2#maths-u17-14-q3@2: What does the Poincaré–Hopf theorem say about vector fi
 
 ## Geometric Topology
 S: Geometric topology studies low-dimensional manifolds and the ways spaces sit inside one another, including knots. It contains the classification of surfaces, Perelman's proof of the Poincaré conjecture and the rich theory of knot invariants.
+LV: University · Degree level
 O: Use the classification of surfaces and simple knot invariants
 O: Describe the Poincaré conjecture and geometrisation
 T: Knot | A closed loop embedded in 3-dimensional space, considered up to continuous deformation without cutting
@@ -525,6 +540,7 @@ M2#maths-u17-15-q3@2: What method did Perelman use to prove the Poincaré conjec
 
 ## Manifold Theory
 S: A manifold is a space that looks like ordinary Euclidean space near every point: the Earth's surface looks flat locally, though it's a sphere globally. Manifolds are the stage for geometry, physics and much of modern mathematics.
+LV: University · Degree level
 O: Define manifolds using charts and atlases
 O: Give examples and explain why some need several charts
 T: Manifold | A Hausdorff, second-countable space in which every point has a neighbourhood homeomorphic to an open subset of ℝⁿ
@@ -560,6 +576,7 @@ M3#maths-u17-16-q3@2: Why isn't a figure of eight a manifold? | Near the crossin
 
 ## Differential Forms
 S: Differential forms are the objects integrated over curves, surfaces and higher-dimensional regions. With the exterior derivative d they unify gradient, curl and divergence, and Stokes' theorem ∫_{M} dω = ∫_{∂M} ω contains all the classical integral theorems.
+LV: University · Degree level
 O: Compute exterior derivatives of simple forms
 O: Apply the general Stokes theorem
 T: Exterior derivative | d, taking k-forms to (k + 1)-forms, with d(dω) = 0
@@ -596,6 +613,7 @@ M2#maths-u17-17-q3@2: What does d^{2} = 0 correspond to in vector calculus? | cu
 
 ## Fibre Bundles
 S: A fibre bundle is a space that locally looks like a product of a base and a fibre, but may twist globally. The cylinder is a plain product, the Möbius band a twisted one, and bundles describe tangent spaces, gauge fields in physics and the Hopf fibration.
+LV: University · Degree level
 O: Recognise trivial and non-trivial bundles
 O: Describe tangent bundles, vector bundles and the Hopf fibration
 T: Fibre bundle | A map p: E → B where each point of B has a neighbourhood U with p^{−1}(U) ≅ U × F
@@ -631,6 +649,7 @@ M3#maths-u17-18-q3@2: Why does the hairy ball theorem show the tangent bundle of
 
 ## Complex Manifolds
 S: A complex manifold looks locally like ℂⁿ, with holomorphic changes of coordinates. The rigidity of holomorphic functions makes complex manifolds very different from real ones, and they're central to algebraic geometry and string theory.
+LV: University · Degree level
 O: Define complex manifolds and give examples
 O: Explain why complex structure constrains dimension and topology
 T: Complex manifold | A manifold with charts to open subsets of ℂⁿ and holomorphic transition maps
@@ -666,6 +685,7 @@ M2#maths-u17-19-q3@2: Which manifolds model the hidden dimensions in string theo
 
 ## Riemann Surfaces
 S: A Riemann surface is a one-dimensional complex manifold: a surface on which complex analysis works. Multivalued functions like √z become single-valued on them, and their genus links analysis, topology and algebraic curves.
+LV: University · Degree level
 O: Explain how Riemann surfaces resolve multivalued functions
 O: Compute the genus of simple algebraic curves
 T: Riemann surface | A connected complex manifold of complex dimension 1
@@ -700,6 +720,7 @@ M3#maths-u17-20-q3@2: Why does √z need two sheets? | Going once round the orig
 
 ## Scheme Theory
 S: Scheme theory, developed by Grothendieck in the 1960s, rebuilds algebraic geometry on commutative rings. Points become prime ideals, so the same language covers geometric shapes and number systems, which made it possible to prove results like Fermat's Last Theorem.
+LV: University · Degree level
 O: Describe the spectrum of a ring and its points
 O: Explain why schemes generalise varieties
 T: Spectrum of a ring | Spec R, the set of prime ideals of a commutative ring R, with the Zariski topology
@@ -734,6 +755,7 @@ M2#maths-u17-21-q3@2: What extra information does Spec k[x]/(x^{2}) carry compar
 
 ## Category Theory
 S: Category theory studies mathematical structures through the maps between them. Objects, arrows and their composition capture what's common to sets, groups, spaces and programs, and universal properties define constructions once for all of mathematics.
+LV: University · Degree level
 O: Define categories, functors and natural transformations
 O: Use universal properties such as products
 T: Category | Objects and morphisms (arrows) with associative composition and identity arrows

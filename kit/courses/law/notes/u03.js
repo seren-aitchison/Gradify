@@ -3,6 +3,7 @@
 export default `
 ## Introduction to contract law
 S: A contract is a legally binding agreement: an exchange of promises (or a promise for an act) that the law will enforce. Contract law decides when an agreement binds, what it means, when it can be escaped and what happens when it is broken.
+LV: University · Degree level
 O: Identify the elements of a binding contract
 O: Outline vitiating factors and remedies, and apply a structured approach to problems
 T: Contract | A legally binding agreement the law will enforce
@@ -31,6 +32,7 @@ M2#law-u03-01-q2@2: A client says, "I didn't really mean to agree, so there's no
 
 ## Agreement and offer
 S: An offer is an expression of willingness to contract on specified terms, made with the intention that it will become binding as soon as it is accepted. It must be distinguished from an invitation to treat, which only invites offers.
+LV: University · Degree level
 O: Distinguish offers from invitations to treat
 O: Apply the rules on when an offer ends
 T: Offer | An expression of willingness to contract on specified terms, intended to bind on acceptance
@@ -71,6 +73,7 @@ M2#law-u03-02-q4@1: Is a price-marked item on a shop shelf normally an offer? | 
 
 ## Acceptance
 S: Acceptance is an unqualified, final agreement to all the terms of the offer, communicated to the offeror. Its timing usually marks the moment the contract is formed.
+LV: University · Degree level
 O: State the requirements of a valid acceptance
 O: Resolve battle of the forms problems
 T: Acceptance | Unqualified agreement to all the terms of an offer
@@ -103,6 +106,7 @@ M2#law-u03-03-q4@1: What is the effect of a counter-offer? | It rejects the orig
 
 ## Communication of acceptance
 S: The general rule is that acceptance takes effect when it is communicated to the offeror. The postal rule is a major exception, and instantaneous communications have their own rules.
+LV: University · Degree level
 O: Apply the general rule and the postal rule
 O: Apply the rules to instantaneous and electronic communication
 T: Postal rule | Acceptance by post takes effect when posted
@@ -137,6 +141,7 @@ M2#law-u03-04-q4@1: Under the postal rule, when is acceptance complete? | When t
 
 ## Consideration
 S: Consideration is the price of a promise: something of value given or promised in return. A promise without consideration is not enforceable unless made by deed.
+LV: University · Degree level
 O: Define consideration and state its rules
 O: Apply the rules on part payment of debts and practical benefit
 T: Consideration | Something of value given or promised in return for a promise
@@ -168,6 +173,7 @@ M3#law-u03-05-q3@2: A debtor owes £1,000 due on 1 June. The creditor agrees to 
 
 ## Intention to create legal relations
 S: An agreement is only a contract if the parties intended it to be legally binding. Courts use two rebuttable presumptions depending on the context.
+LV: University · Degree level
 O: State the presumptions about intention
 O: Apply the rules on rebutting each presumption
 T: Domestic presumption | The presumption that family and social agreements aren't intended to be binding
@@ -199,6 +205,7 @@ M2#law-u03-06-q2@2: Three housemates enter a weekly competition in one name, sha
 
 ## Certainty and completeness
 S: Courts will only enforce an agreement whose terms are certain enough to know what each party must do. Vague or incomplete agreements may fail, though courts try to give effect to commercial bargains.
+LV: University · Degree level
 O: Explain when vague or incomplete agreements fail
 O: Apply the courts' techniques for saving agreements
 T: Agreement to agree | An agreement to make a future agreement, usually unenforceable
@@ -226,6 +233,7 @@ M2#law-u03-07-q2@2: A long-term supply contract says the price will be "as agree
 
 ## Contractual terms
 S: Contractual terms are the promises and obligations that make up the contract. They come from what the parties expressly agreed, from implication by law, fact, custom or statute, and from incorporation of written terms.
+LV: University · Degree level
 O: Identify the sources and classification of terms
 O: Distinguish terms from representations and apply the principles of interpretation
 T: Term | A promise or obligation forming part of the contract
@@ -257,6 +265,7 @@ M2#law-u03-08-q2@2: The parties dispute what a clause means. One wants to rely o
 
 ## Express terms
 S: Express terms are those the parties specifically agree, orally or in writing. The main questions are whether a term was incorporated into the contract and what it means.
+LV: University · Degree level
 O: Apply the rules on incorporation by signature, notice and course of dealing
 O: Explain the parol evidence rule
 T: Incorporation | Making a term part of the contract
@@ -287,6 +296,7 @@ M2#law-u03-09-q2@2: A business signs a supplier's terms without reading them; th
 
 ## Implied terms
 S: Implied terms are not expressly agreed but are read into the contract by statute, by the courts as a matter of law for certain types of contract, as a matter of fact to give effect to the parties' presumed intention, or by custom.
+LV: University · Degree level
 O: Identify terms implied by statute, in law and in fact
 O: Apply the test for implying a term in fact
 T: Implied term | A term read into a contract without express agreement
@@ -317,6 +327,7 @@ M2#law-u03-10-q2@2: A business buys a machine from another business that breaks 
 
 ## Conditions, warranties and innominate terms
 S: Terms are classified by importance, and the classification decides whether the innocent party can terminate the contract for breach or can only claim damages.
+LV: University · Degree level
 O: Distinguish conditions, warranties and innominate terms
 O: Apply the consequences of breach for each
 T: Condition | An essential term whose breach allows termination
@@ -348,6 +359,7 @@ M3#law-u03-11-q3@2: A contract calls a clause a "condition", but breach of it co
 
 ## Representations and terms
 S: Statements made before a contract may become terms (promises the maker guarantees) or remain representations (statements that induced the contract). The distinction decides the cause of action and the remedies.
+LV: University · Degree level
 O: Apply the factors courts use to decide whether a statement is a term
 O: Explain the consequences of the classification
 T: Representation | A pre-contract statement that induced the contract but isn't a term
@@ -377,6 +389,7 @@ M2#law-u03-12-q2@2: A seller says, "I think the house is about 100 years old, bu
 
 ## Misrepresentation
 S: A misrepresentation is a false statement of fact or law, made by one party to the other, which induces the other to enter into the contract. It makes the contract voidable and may give a right to damages.
+LV: University · Degree level
 O: State the elements of actionable misrepresentation
 O: Distinguish the types of misrepresentation and their remedies
 T: Misrepresentation | A false statement of fact or law that induces a contract
@@ -408,6 +421,7 @@ M3#law-u03-13-q3@2: A buyer could have checked the seller's false statement in d
 
 ## Fraudulent misrepresentation
 S: A fraudulent misrepresentation is a false statement made knowingly, without belief in its truth, or recklessly, careless whether it is true or false. It is the most serious type and attracts the widest remedies.
+LV: University · Degree level
 O: Apply the Derry v Peek test for fraud
 O: Identify the remedies for fraudulent misrepresentation
 T: Deceit | The tort of fraudulent misrepresentation
@@ -434,6 +448,7 @@ M2#law-u03-14-q2@2: Why might a claimant who could prove fraud still rely on Mis
 
 ## Negligent misrepresentation
 S: Negligent misrepresentation is a false statement made carelessly, without reasonable grounds for believing it true. It can be claimed at common law in negligence or, more commonly between contracting parties, under section 2(1) of the Misrepresentation Act 1967.
+LV: University · Degree level
 O: Apply section 2(1) of the Misrepresentation Act 1967
 O: Compare it with common law negligent misstatement
 T: Section 2(1) | The statutory claim for damages for negligent misrepresentation
@@ -464,6 +479,7 @@ M2#law-u03-15-q2@2: A buyer relies on a statement by the seller's surveyor, who 
 
 ## Innocent misrepresentation
 S: An innocent misrepresentation is a false statement made with reasonable grounds for believing it to be true. The main remedy is rescission; damages are available only in lieu of rescission at the court's discretion.
+LV: University · Degree level
 O: Identify remedies for innocent misrepresentation
 O: Apply the bars to rescission and controls on excluding liability
 T: Damages in lieu | Damages awarded instead of rescission under s 2(2)
@@ -492,6 +508,7 @@ M2#law-u03-16-q2@2: A buyer discovers a seller's innocent misrepresentation abou
 
 ## Duress
 S: Duress is illegitimate pressure that coerces a party into a contract. It makes the contract voidable. The law recognises duress to the person, duress to goods and, most importantly in commercial cases, economic duress.
+LV: University · Degree level
 O: Describe duress to the person, goods and economic duress
 O: Apply the test for illegitimate pressure
 T: Economic duress | Illegitimate commercial pressure that coerces a contract
@@ -521,6 +538,7 @@ M2#law-u03-17-q2@2: A shipbuilder demanded a 10% price rise under threat of not 
 
 ## Undue influence
 S: Undue influence is an equitable doctrine that sets aside transactions procured by the abuse of a relationship of trust and confidence. It often arises in guarantees and gifts within families.
+LV: University · Degree level
 O: Distinguish actual and presumed undue influence
 O: Apply the Etridge guidance on guarantees
 T: Undue influence | Abuse of a relationship of trust to procure a transaction
@@ -550,6 +568,7 @@ M2#law-u03-18-q2@2: An elderly client changes a will and gifts most of her estat
 
 ## Mistake
 S: The doctrine of mistake can make a contract void where a fundamental mistake prevents genuine agreement or makes the contract impossible to perform as both parties assumed. It is applied narrowly.
+LV: University · Degree level
 O: Distinguish common, mutual and unilateral mistake
 O: Apply the narrow rules on when mistake makes a contract void
 T: Common mistake | Both parties share the same fundamental mistake
@@ -583,6 +602,7 @@ M3#law-u03-19-q3@2: A seller offers hare skins at a price per pound, by mistake,
 
 ## Illegality
 S: Illegality covers contracts that involve a crime, a civil wrong or conduct contrary to public policy. The modern approach asks whether enforcing the claim would harm the integrity of the legal system, considering the policies at stake and proportionality.
+LV: University · Degree level
 O: Apply the Patel v Mirza approach to illegality
 O: Assess restraint of trade clauses
 T: Restraint of trade | A clause restricting a party's freedom to work or trade
@@ -612,6 +632,7 @@ M2#law-u03-20-q2@2: An employment contract bars a junior salesperson from workin
 
 ## Privity of contract
 S: Privity means only the parties to a contract can enforce it or be bound by it. A third party, even one the contract was meant to benefit, traditionally has no rights under it.
+LV: University · Degree level
 O: State the privity rule
 O: Identify exceptions and ways round it
 T: Privity | Only parties to a contract can enforce it or be bound by it
@@ -646,6 +667,7 @@ M2#law-u03-21-q2@2: A contract between A and B says, "B will pay C £5,000." C w
 
 ## Exclusion clauses
 S: An exclusion clause excludes or limits a party's liability for breach of contract, negligence or misrepresentation. Courts control them at common law through incorporation and interpretation, and statute controls them through UCTA 1977 and the Consumer Rights Act 2015.
+LV: University · Degree level
 O: Apply the three-step approach to exclusion clauses
 O: Apply the contra proferentem and negligence construction rules
 T: Exclusion clause | A clause excluding or limiting liability
@@ -674,6 +696,7 @@ M2#law-u03-22-q2@2: A limitation clause caps liability at £1,000. The defendant
 
 ## Unfair Contract Terms Act 1977
 S: UCTA 1977 controls exclusion and limitation clauses in business-to-business contracts (and non-consumer notices). Some exclusions are void outright; others are valid only if they satisfy the requirement of reasonableness.
+LV: University · Degree level
 O: Identify UCTA's key sections and scope
 O: Apply the reasonableness test
 T: Reasonableness test | The UCTA test of whether a term was fair and reasonable
@@ -707,6 +730,7 @@ M2#law-u03-23-q2@2: A seed supplier's standard terms limit liability to the pric
 
 ## Consumer Rights Act 2015
 S: The Consumer Rights Act 2015 is the main statute for contracts between traders and consumers. It sets statutory rights for goods, digital content and services, provides tiered remedies and controls unfair terms.
+LV: University · Degree level
 O: Describe statutory rights for goods, digital content and services
 O: Apply the fairness test for unfair terms
 T: Trader | A person acting for purposes relating to their business
@@ -742,6 +766,7 @@ M3#law-u03-24-q3@2: A gym's terms say members must pay a year's fees if they can
 
 ## Discharge by performance
 S: A contract is discharged by performance when both parties have performed their obligations exactly. The strict rule of exact performance has been softened by doctrines that prevent unfairness.
+LV: University · Degree level
 O: State the strict rule of exact performance
 O: Apply the exceptions, including substantial performance
 T: Entire obligation | An obligation that must be completely performed before payment is due
@@ -771,6 +796,7 @@ M2#law-u03-25-q2@2: A builder abandons a house half-built. The owner completes i
 
 ## Breach of contract
 S: A breach of contract occurs when a party, without lawful excuse, fails to perform an obligation, performs defectively or repudiates the contract. Every breach gives a right to damages; some also give a right to terminate.
+LV: University · Degree level
 O: Identify types of breach
 O: Explain the innocent party's election on repudiatory breach
 T: Repudiatory breach | A breach serious enough to allow the innocent party to terminate
@@ -797,6 +823,7 @@ M2#law-u03-26-q2@2: A supplier breaches a delivery term. The buyer keeps orderin
 
 ## Anticipatory breach
 S: Anticipatory breach occurs when, before performance is due, a party clearly indicates that it will not perform, or puts itself in a position where it cannot. The innocent party can terminate immediately and sue, or wait.
+LV: University · Degree level
 O: Identify anticipatory breach
 O: Apply the innocent party's options and their effect on damages
 T: Anticipatory breach | A clear indication before performance is due that a party won't perform
@@ -824,6 +851,7 @@ M2#law-u03-27-q2@2: In March, a venue tells a band their August booking is cance
 
 ## Frustration
 S: A contract is frustrated when, after it was made, an event without the fault of either party makes performance impossible, illegal or radically different from what was agreed. Frustration discharges the contract automatically for the future.
+LV: University · Degree level
 O: Identify categories of frustrating event and limits on the doctrine
 O: Apply the Law Reform (Frustrated Contracts) Act 1943
 T: Frustration | Discharge of a contract by a supervening event making performance impossible or radically different
@@ -858,6 +886,7 @@ M3#law-u03-28-q3@2: A shipowner has five ships and contracts to provide one to e
 
 ## Contractual remedies
 S: Remedies for breach of contract aim to put the innocent party in the position they would have been in had the contract been performed. Damages are the main remedy; equitable remedies, agreed sums and restitutionary remedies supplement them.
+LV: University · Degree level
 O: Identify the range of remedies for breach
 O: Choose the appropriate remedy for a situation
 T: Expectation interest | Putting the claimant where they'd be if the contract had been performed
@@ -886,6 +915,7 @@ M2#law-u03-29-q2@2: A parking charge of £85 for overstaying a free two-hour per
 
 ## Damages
 S: Contract damages compensate the innocent party for loss caused by the breach, usually by putting them in the position they would have been in if the contract had been performed (the expectation interest). Recovery is limited by causation, remoteness and mitigation.
+LV: University · Degree level
 O: Apply the measures of contract damages
 O: Apply remoteness, mitigation and other limits
 T: Remoteness | The limit on recoverable loss to what was within reasonable contemplation
@@ -918,6 +948,7 @@ M3#law-u03-30-q3@2: A pool is built 18 inches shallower than agreed at the deep 
 
 ## Specific performance
 S: Specific performance is an equitable order compelling a party to perform its contractual obligations. Because it is discretionary, courts grant it only where damages would be inadequate and it is fair to do so.
+LV: University · Degree level
 O: Explain when specific performance is available
 O: Apply the bars to specific performance
 T: Specific performance | An order compelling a party to perform the contract
@@ -946,6 +977,7 @@ M2#law-u03-31-q2@2: A buyer contracts to purchase a rare painting; the seller re
 
 ## Injunctions
 S: An injunction is an equitable order requiring a party to do something (mandatory) or refrain from doing something (prohibitory). In contract, prohibitory injunctions most often enforce negative promises.
+LV: University · Degree level
 O: Distinguish types of injunction
 O: Apply the rules on negative promises in personal service contracts
 T: Prohibitory injunction | An order to refrain from doing something
@@ -972,6 +1004,7 @@ M2#law-u03-32-q2@2: A pop group's manager seeks an injunction to stop the group 
 
 ## Restitution
 S: Restitution reverses unjust enrichment: where a defendant has been enriched at the claimant's expense in circumstances the law regards as unjust, the claimant may recover the value. In contract, it most often arises after failure of consideration or where work is done without a valid contract.
+LV: University · Degree level
 O: Apply the unjust enrichment framework
 O: Identify unjust factors, remedies and defences
 T: Unjust enrichment | Enrichment at the claimant's expense in circumstances the law regards as unjust
@@ -1002,6 +1035,7 @@ M2#law-u03-33-q2@2: A company makes steel nodes at another's request while contr
 
 ## Third-party rights
 S: The Contracts (Rights of Third Parties) Act 1999 lets a person who isn't a party to a contract enforce a term in their own right in certain circumstances, reforming the strict privity rule.
+LV: University · Degree level
 O: Apply section 1 of the Contracts (Rights of Third Parties) Act 1999
 O: Apply the rules on variation, defences and exclusions
 T: Third-party beneficiary | A person who isn't a party but may enforce a term under the 1999 Act
@@ -1031,6 +1065,7 @@ M2#law-u03-34-q2@2: A building contract states, "No person who is not a party to
 
 ## Consumer contracts
 S: Consumer contracts are subject to extra protection on top of the Consumer Rights Act 2015, especially for contracts made at a distance or off-premises, and against unfair commercial practices.
+LV: University · Degree level
 O: Apply pre-contract information and cancellation rules
 O: Identify protection against unfair commercial practices and in credit
 T: Cancellation period | The 14-day period to cancel distance and off-premises contracts
@@ -1057,6 +1092,7 @@ M2#law-u03-35-q2@2: A consumer orders a made-to-measure suit online, then change
 
 ## Digital and electronic contracts
 S: Contracts can be made electronically, by email, click-wrap, browse-wrap and even smart contracts. The ordinary rules of formation apply, with some statutory requirements on information, signatures and digital content.
+LV: University · Degree level
 O: Apply formation rules to online contracts
 O: Explain electronic signatures, smart contracts and digital content
 T: Click-wrap | Terms accepted by clicking a box or button

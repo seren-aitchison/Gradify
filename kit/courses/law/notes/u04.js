@@ -3,6 +3,7 @@
 export default `
 ## Introduction to tort
 S: A tort is a civil wrong, other than a breach of contract, for which the law gives a remedy, usually damages. Tort law protects people's bodies, property, reputation and some economic interests from wrongful interference.
+LV: University · Degree level
 O: Define a tort and distinguish it from contract and crime
 O: Identify the interests tort protects and its main aims
 T: Tort | A civil wrong, other than breach of contract, for which the law gives a remedy
@@ -46,6 +47,7 @@ Q: What order should you follow in any tort problem? | Identify the tort, then e
 
 ## Negligence
 S: Negligence is the breach of a legal duty to take care, causing damage that is not too remote. It is the main tort for accidents, professional failures and many other kinds of careless harm.
+LV: University · Degree level
 O: State the elements of negligence
 O: Apply the elements in a structured way to a problem
 T: Negligence | Breach of a legal duty of care causing damage that is not too remote
@@ -84,6 +86,7 @@ Q: What kinds of damage may be actionable in negligence? | Personal injury, prop
 
 ## Duty of care
 S: A duty of care is a legal obligation to take reasonable care not to cause certain kinds of harm to others. Whether a duty exists depends first on established categories and, in novel situations, on incremental development by analogy.
+LV: University · Degree level
 O: Explain how courts decide whether a duty exists
 O: Apply the incremental approach from Robinson and Caparo
 T: Duty of care | A legal obligation to take reasonable care not to cause certain harm
@@ -120,6 +123,7 @@ Q: What principles govern the negligence liability of public bodies? | Generally
 
 ## Neighbour principle
 S: Lord Atkin's neighbour principle in Donoghue v Stevenson [1932] AC 562 is the foundation of the modern law of negligence: you must take reasonable care to avoid acts or omissions you can reasonably foresee would be likely to injure your neighbour.
+LV: University · Degree level
 O: State Lord Atkin's neighbour principle
 O: Explain its significance for the modern law of negligence
 T: Neighbour principle | A duty to take care not to injure those closely and directly affected
@@ -157,6 +161,7 @@ Q: Which court decided Donoghue v Stevenson? | The House of Lords.
 
 ## Foreseeability
 S: Reasonable foreseeability is central to negligence. It asks whether a reasonable person in the defendant's position would have foreseen a risk of harm to someone in the claimant's position. It arises at the duty, breach and remoteness stages.
+LV: University · Degree level
 O: Explain the role of reasonable foreseeability in negligence
 O: Apply foreseeability to duty, breach and remoteness
 T: Reasonable foreseeability | Whether a reasonable person would have foreseen the risk
@@ -192,6 +197,7 @@ Q: Why was the claimant in Bourhill v Young owed no duty? | She was outside the 
 
 ## Breach of duty
 S: Breach of duty occurs when the defendant falls below the standard of care the law requires: that of the reasonable person in the defendant's position. It is judged objectively, considering the risk and the precautions available.
+LV: University · Degree level
 O: Apply the reasonable person standard
 O: Weigh the factors courts use to decide breach
 T: Reasonable person | The objective standard against which conduct is judged
@@ -231,6 +237,7 @@ Q: What balancing exercise lies at the heart of breach? | The risk weighed again
 
 ## Standard of care
 S: The standard of care varies with the defendant's role and the circumstances. Professionals are judged against the competent members of their profession; children against children of the same age; and the circumstances of an emergency are taken into account.
+LV: University · Degree level
 O: Apply the standard of care to professionals, learners and children
 O: Apply the Bolam and Bolitho tests
 T: Bolam test | Acting in accordance with a responsible body of professional opinion
@@ -271,6 +278,7 @@ Q: What should you identify first when assessing the standard of care? | The def
 
 ## Causation in fact
 S: Factual causation asks whether the defendant's breach actually caused the claimant's damage. The usual test is "but for": would the damage have happened but for the breach?
+LV: University · Degree level
 O: Apply the but-for test
 O: Apply exceptions for multiple causes and material contribution
 T: But-for test | Would the damage have occurred but for the breach?
@@ -311,6 +319,7 @@ Q: When should you move away from the but-for test? | Only when the evidence mak
 
 ## Legal causation
 S: Even if the breach factually caused the damage, the law may decide it was not the legal cause. Legal causation asks whether the breach was an operative cause, or whether the chain of causation was broken.
+LV: University · Degree level
 O: Explain legal causation
 O: Apply the rules on multiple and successive causes
 T: Legal causation | Whether the breach is a legally sufficient cause of the damage
@@ -348,6 +357,7 @@ Q: What are successive causes? | Separate events each contributing to the claima
 
 ## Remoteness of damage
 S: Even where breach caused damage, the defendant is liable only for damage of a kind that was reasonably foreseeable. Unforeseeable kinds of damage are too remote.
+LV: University · Degree level
 O: Apply the Wagon Mound test
 O: Apply the egg-shell skull rule
 T: Remoteness | The limit on liability to damage of a reasonably foreseeable kind
@@ -387,6 +397,7 @@ Q: Why was the defendant liable in Hughes v Lord Advocate despite the unexpected
 
 ## Novus actus interveniens
 S: A novus actus interveniens is a new intervening act that breaks the chain of causation between the defendant's breach and the claimant's damage, so the defendant isn't liable for the later loss.
+LV: University · Degree level
 O: Identify intervening acts that break the chain of causation
 O: Apply the rules to acts of the claimant, third parties and nature
 T: Novus actus interveniens | A new intervening act breaking the chain of causation
@@ -423,6 +434,7 @@ Q: What usually happens when a third party's act is deliberate, free and informe
 
 ## Psychiatric injury
 S: The law allows claims for a recognised psychiatric illness caused by negligence, but it restricts them, especially for "secondary victims" who witness harm to others, to limit the number of claims.
+LV: University · Degree level
 O: Distinguish primary and secondary victims
 O: Apply the Alcock control mechanisms and the Paul limits
 T: Primary victim | A claimant in the zone of physical danger
@@ -465,6 +477,7 @@ Q: Why does the law restrict psychiatric injury claims by secondary victims? | T
 
 ## Pure economic loss
 S: Pure economic loss is financial loss not consequent on physical injury to the claimant or damage to their property. English law is generally reluctant to allow recovery in negligence, except where there is an assumption of responsibility.
+LV: University · Degree level
 O: Distinguish pure and consequential economic loss
 O: Apply Hedley Byrne and assumption of responsibility
 T: Pure economic loss | Financial loss not consequent on physical damage to the claimant
@@ -504,6 +517,7 @@ Q: What is the general English approach to pure economic loss in negligence? | R
 
 ## Professional negligence
 S: Professional negligence is the failure of a professional (such as a solicitor, accountant, surveyor, architect or doctor) to exercise the skill and care of a reasonably competent member of their profession, causing loss.
+LV: University · Degree level
 O: Apply the standard of care to professionals
 O: Apply the scope of duty principle to advice cases
 T: Scope of duty | The principle limiting liability to losses within the purpose of the duty
@@ -543,6 +557,7 @@ Q: Does Bolam govern a doctor's advice on risk? | No. Montgomery applies to advi
 
 ## Occupiers' liability
 S: Occupiers owe duties to people on their premises under two statutes: the Occupiers' Liability Act 1957 for lawful visitors, and the Occupiers' Liability Act 1984 for others, mainly trespassers.
+LV: University · Degree level
 O: Apply the Occupiers' Liability Act 1957 to visitors
 O: Apply the Occupiers' Liability Act 1984 to non-visitors
 T: Occupier | A person with sufficient control over premises
@@ -585,6 +600,7 @@ Q: What is a visitor in occupiers' liability? | A person with express or implied
 
 ## Employers' liability
 S: Employers owe their employees a personal, non-delegable duty to take reasonable care for their safety. Breach can give rise to claims in negligence and, sometimes, for breach of statutory duty.
+LV: University · Degree level
 O: Describe the employer's non-delegable personal duty
 O: Apply the duty to safe colleagues, equipment, workplace and system
 T: Non-delegable duty | A duty the employer remains responsible for even if performance is delegated
@@ -624,6 +640,7 @@ Q: What can breach of the employer's duty give rise to? | Claims in negligence a
 
 ## Vicarious liability
 S: Vicarious liability makes one person (usually an employer) liable for a tort committed by another (usually an employee), without any fault of their own. It is justified by the employer's control, benefit and ability to insure.
+LV: University · Degree level
 O: Apply the two-stage test for vicarious liability
 O: Apply the close connection test
 T: Vicarious liability | Liability for another's tort without personal fault
@@ -664,6 +681,7 @@ Q: Which case found an employer vicariously liable for a petrol station attendan
 
 ## Product liability
 S: People injured by defective products can sue under the Consumer Protection Act 1987, Part 1, which imposes strict liability on producers, or in negligence under Donoghue v Stevenson.
+LV: University · Degree level
 O: Apply strict liability under the Consumer Protection Act 1987
 O: Identify defences, including the development risks defence
 T: Defect | Safety not such as persons generally are entitled to expect
@@ -699,6 +717,7 @@ Q: When can a supplier be liable under the CPA 1987? | When it fails to identify
 
 ## Defamation
 S: Defamation protects reputation. Libel is defamation in permanent form (writing, broadcasts, online posts); slander is in transient form (speech). The law in England and Wales is mainly in the Defamation Act 2013.
+LV: University · Degree level
 O: State the elements of defamation, including serious harm
 O: Apply the defences under the Defamation Act 2013
 T: Libel | Defamation in permanent form
@@ -743,6 +762,7 @@ Q: Which statute governs defamation in Scotland? | The Defamation and Malicious 
 
 ## Private nuisance
 S: Private nuisance is an unlawful interference with a person's use or enjoyment of land, or some right over or in connection with it. It protects the claimant's land, not the claimant personally.
+LV: University · Degree level
 O: State the elements of private nuisance
 O: Apply the factors and defences, including planning permission
 T: Private nuisance | Unlawful interference with use or enjoyment of land
@@ -789,6 +809,7 @@ Q: How long must a nuisance continue to be acquired by prescription? | 20 years,
 
 ## Public nuisance
 S: Public nuisance is an act or omission that endangers the life, health, property or comfort of the public, or obstructs the public in exercising rights common to all. It is both a crime and, for those suffering particular damage, a tort.
+LV: University · Degree level
 O: Define public nuisance
 O: Explain when individuals can claim for special damage
 T: Public nuisance | Conduct endangering or obstructing the public
@@ -826,6 +847,7 @@ Q: What happened in Attorney General v PYA Quarries? | Quarrying threw out stone
 
 ## Trespass to the person
 S: Trespass to the person protects bodily integrity and liberty. It has three forms: assault, battery and false imprisonment. All are actionable per se (without proof of damage), and all require a direct and intentional act.
+LV: University · Degree level
 O: Identify the three forms of trespass to the person
 O: Explain why they are actionable per se
 T: Trespass to the person | Assault, battery or false imprisonment
@@ -864,6 +886,7 @@ Q: How does Wales differ from England on parental discipline? | Wales abolished 
 
 ## Assault
 S: Assault, as a tort, is an act that causes the claimant reasonably to apprehend the immediate infliction of unlawful force on them. No contact is needed.
+LV: University · Degree level
 O: State the elements of the tort of assault
 O: Apply the rules on immediacy and words
 T: Assault | Causing reasonable apprehension of immediate unlawful force
@@ -904,6 +927,7 @@ Q: Why were the threats in Thomas v NUM not an assault? | The pickets couldn't c
 
 ## Battery
 S: Battery is the intentional and direct application of unlawful force to another person. Any touching can be a battery; no hostility or injury is required, though everyday contact is implicitly accepted.
+LV: University · Degree level
 O: State the elements of battery
 O: Apply consent and the limits of everyday touching
 T: Battery | Intentional, direct application of unlawful force
@@ -943,6 +967,7 @@ Q: Name the defences to battery. | Consent (express or implied), self-defence us
 
 ## False imprisonment
 S: False imprisonment is the unlawful, total restraint of another person's freedom of movement, for however short a time. The claimant need not know at the time that they are detained.
+LV: University · Degree level
 O: State the elements of false imprisonment
 O: Apply the rules on total restraint and lawful justification
 T: False imprisonment | Unlawful total restraint of freedom of movement
@@ -984,6 +1009,7 @@ Q: Why was there no false imprisonment in Bird v Jones? | The claimant was free 
 
 ## Trespass to land
 S: Trespass to land is the unjustified, direct and intentional interference with land in another's possession. It is actionable per se, protecting the right to exclusive possession.
+LV: University · Degree level
 O: State the elements of trespass to land
 O: Apply defences and remedies
 T: Trespass to land | Unjustified direct interference with land in another's possession
@@ -1026,6 +1052,7 @@ Q: What is trespass ab initio? | A rule making an entrant a trespasser from the 
 
 ## Defences
 S: Even where the elements of a tort are proved, the defendant may escape or reduce liability through a defence. Key general defences are consent, contributory negligence, illegality, necessity, statutory authority and limitation.
+LV: University · Degree level
 O: Identify the general defences in tort
 O: Apply consent, illegality and necessity
 T: Ex turpi causa | The illegality defence
@@ -1062,6 +1089,7 @@ Q: What does the limitation defence mean? | The claim was brought too late.
 
 ## Contributory negligence
 S: Contributory negligence is a partial defence: where the claimant's own failure to take reasonable care for their safety contributed to their damage, damages are reduced to the extent the court thinks just and equitable.
+LV: University · Degree level
 O: Explain contributory negligence as a partial defence
 O: Apply apportionment under the 1945 Act
 T: Contributory negligence | The claimant's failure to take reasonable care for their own safety
@@ -1102,6 +1130,7 @@ Q: Is contributory negligence a complete or partial defence? | Partial: it reduc
 
 ## Voluntary assumption of risk
 S: Volenti non fit injuria ("to a willing person, no injury is done") is a complete defence where the claimant, with full knowledge of the nature and extent of the risk, freely and voluntarily agreed to accept it.
+LV: University · Degree level
 O: State the requirements of volenti non fit injuria
 O: Apply the limits on volenti, including statutory restrictions
 T: Volenti non fit injuria | To a willing person no injury is done
@@ -1142,6 +1171,7 @@ Q: Can the agreement to accept a risk be implied? | Yes. Agreement for volenti m
 
 ## Remedies and damages
 S: The main remedy in tort is compensatory damages, aimed at putting the claimant, as far as money can, in the position they would have been in if the tort hadn't been committed. Injunctions and other remedies supplement damages.
+LV: University · Degree level
 O: Describe compensatory, aggravated, exemplary and nominal damages
 O: Explain injunctions and the assessment of personal injury damages
 T: Special damages | Quantifiable past losses

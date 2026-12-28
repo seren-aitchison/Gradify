@@ -3,6 +3,7 @@
 export default `
 ## Introduction to criminal liability
 S: Criminal liability arises when a person commits the conduct an offence prohibits (actus reus) with the state of mind it requires (mens rea), without a valid defence. The prosecution must prove each element beyond reasonable doubt.
+LV: University · Degree level
 O: Identify the elements of criminal liability
 O: Apply the burden and standard of proof in criminal cases
 O: Use a structured approach to criminal law problems
@@ -48,6 +49,7 @@ Q: What did the trial judge wrongly tell the jury in Woolmington v DPP? | That W
 
 ## Actus reus
 S: The actus reus is the external element of an offence: the conduct, circumstances and, for result crimes, the consequences. Conduct must normally be voluntary, and liability for failing to act arises only where there is a duty.
+LV: University · Degree level
 O: Identify the components of actus reus
 O: Explain the voluntariness requirement
 O: Apply the rules on liability for omissions
@@ -97,6 +99,7 @@ Q: What two conditions make an omission criminal? | The defendant was under a du
 
 ## Mens rea
 S: Mens rea is the mental element of an offence. The main forms are intention and recklessness, with knowledge, belief, dishonesty and negligence for particular offences. Mens rea is judged by what the defendant actually intended or foresaw.
+LV: University · Degree level
 O: Distinguish direct and oblique intention
 O: Apply the Woollin test for oblique intention
 O: Apply the subjective test of recklessness from R v G
@@ -144,6 +147,7 @@ Q: What form of mens rea does gross negligence manslaughter use? | Negligence: f
 
 ## Coincidence of actus reus and mens rea
 S: For most offences, the actus reus and mens rea must coincide in time. Courts have developed flexible approaches, such as the continuing act and single transaction principles, to deal with cases where they appear to be separated.
+LV: University · Degree level
 O: Explain the coincidence (contemporaneity) principle
 O: Apply the continuing act and single transaction approaches
 T: Contemporaneity | The requirement that actus reus and mens rea coincide
@@ -186,6 +190,7 @@ Q: What is a common mistake about victims believed dead? | Concluding there is n
 
 ## Causation
 S: For result crimes, the prosecution must prove that the defendant's conduct caused the prohibited result, both in fact and in law. An intervening act can break the chain of causation, but the defendant must take the victim as they find them.
+LV: University · Degree level
 O: Apply factual and legal causation tests
 O: Apply the rules on intervening acts, including medical treatment
 O: Apply the thin skull rule
@@ -229,6 +234,7 @@ Q: Why was D still liable in R v Smith despite poor treatment? | The stab wound 
 
 ## Strict liability
 S: Strict liability offences require no mens rea as to at least one element of the actus reus. They are common in regulatory areas such as food safety, pollution and road traffic, but the courts presume that Parliament intends mens rea unless the statute clearly says otherwise.
+LV: University · Degree level
 O: Identify strict liability offences
 O: Apply the presumption of mens rea and the factors that rebut it
 T: Strict liability | Liability without proof of mens rea as to at least one element
@@ -273,6 +279,7 @@ Q: How do some statutes soften strict liability? | By including due diligence de
 
 ## Attempts
 S: An attempt is an inchoate offence: the defendant tries to commit an offence but doesn't complete it. Under the Criminal Attempts Act 1981, the defendant must do an act that is more than merely preparatory, with intent to commit the full offence.
+LV: University · Degree level
 O: Apply the actus reus test of "more than merely preparatory"
 O: Apply the mens rea for attempts
 O: Apply the rules on impossibility
@@ -321,6 +328,7 @@ Q: Why was Gullefer not guilty of attempted theft? | His acts were merely prepar
 
 ## Secondary liability
 S: A person who aids, abets, counsels or procures an offence is liable to be tried and punished as a principal. Secondary liability requires an act of assistance or encouragement and intention to assist or encourage, with knowledge of the essential facts.
+LV: University · Degree level
 O: Identify the forms of participation in an offence
 O: Apply the actus reus and mens rea of secondary liability
 O: Apply the rules on withdrawal
@@ -365,6 +373,7 @@ Q: What earlier approach did R v Jogee correct? | Chan Wing-Siu, which based lia
 
 ## Joint enterprise
 S: "Joint enterprise" describes cases where two or more people set out to commit one crime and, in the course of it, one commits a further crime. After R v Jogee [2016] UKSC 8, the ordinary principles of secondary liability apply: foresight is evidence of intention, not a substitute for it.
+LV: University · Degree level
 O: Explain the change made by R v Jogee to joint enterprise liability
 O: Apply the Jogee test to a collateral crime
 O: Identify when manslaughter is the alternative verdict
@@ -406,6 +415,7 @@ Q: How did the Supreme Court describe the old foresight rule in Jogee? | As a wr
 
 ## Corporate criminal liability
 S: Companies can commit crimes. Liability may be direct (where a statute imposes it), vicarious (for some regulatory offences), through attributing a senior person's state of mind, or through specific statutory offences such as corporate manslaughter and failure to prevent bribery or fraud.
+LV: University · Degree level
 O: Describe the routes to corporate criminal liability
 O: Apply the identification doctrine and its statutory reform
 O: Describe corporate manslaughter and failure to prevent offences
@@ -448,6 +458,7 @@ Q: Can a junior employee's mens rea be attributed to a company at common law? | 
 
 ## Homicide
 S: Homicide is the killing of a human being by another. Unlawful homicides are divided into murder and manslaughter, with statutory offences such as causing death by dangerous driving. The common actus reus is the unlawful killing of a human being under the King's peace.
+LV: University · Degree level
 O: Describe the structure of homicide offences
 O: Apply the common actus reus of homicide
 T: Murder | Unlawful killing with malice aforethought
@@ -490,6 +501,7 @@ Q: What is the maximum sentence for manslaughter? | Life, giving the judge discr
 
 ## Murder
 S: Murder is the unlawful killing of a human being under the King's peace with malice aforethought. Malice aforethought means intention to kill or intention to cause grievous bodily harm; no premeditation is required.
+LV: University · Degree level
 O: State the definition of murder
 O: Apply the mens rea of murder, including intent to cause GBH
 O: Apply the Woollin direction in murder cases
@@ -534,6 +546,7 @@ Q: Why is the line between murder and manslaughter especially important? | Becau
 
 ## Voluntary manslaughter
 S: Voluntary manslaughter is a killing with the mens rea of murder that is reduced to manslaughter because a partial defence applies. The partial defences are diminished responsibility, loss of control and killing in pursuance of a suicide pact.
+LV: University · Degree level
 O: Identify the partial defences to murder
 O: Explain why partial defences exist and their effect on sentence
 T: Partial defence | A defence that reduces murder to manslaughter rather than securing an acquittal
@@ -573,6 +586,7 @@ Q: What maximum sentence is available after voluntary manslaughter? | Up to life
 
 ## Diminished responsibility
 S: Diminished responsibility is a partial defence to murder under s 2 of the Homicide Act 1957, as amended. It applies where an abnormality of mental functioning from a recognised medical condition substantially impaired the defendant's ability to understand, judge or control themselves, and explains the killing.
+LV: University · Degree level
 O: State the four elements of diminished responsibility
 O: Apply the meaning of "substantially impaired"
 O: Apply the rules on intoxication and diminished responsibility
@@ -619,6 +633,7 @@ Q: List the four elements of diminished responsibility. | An abnormality of ment
 
 ## Loss of control
 S: Loss of control is a partial defence to murder under ss 54–56 of the Coroners and Justice Act 2009, replacing the old defence of provocation. It applies where D lost self-control because of a qualifying trigger, and a person of D's sex and age with a normal degree of tolerance and self-restraint might have reacted in the same or a similar way.
+LV: University · Degree level
 O: State the three elements of loss of control
 O: Apply the qualifying triggers and their exclusions
 O: Apply the objective test, including the sexual infidelity rule
@@ -666,6 +681,7 @@ Q: What is a common mistake about loss of control? | Requiring the loss of self-
 
 ## Involuntary manslaughter
 S: Involuntary manslaughter is an unlawful killing where D lacked the mens rea for murder. The main forms are unlawful act (constructive) manslaughter and gross negligence manslaughter. Some argue that subjectively reckless manslaughter is a third form.
+LV: University · Degree level
 O: Distinguish the forms of involuntary manslaughter
 O: Choose the right form for a set of facts
 T: Constructive manslaughter | Another name for unlawful act manslaughter
@@ -706,6 +722,7 @@ Q: Which form of manslaughter suits a death caused by breach of duty, including 
 
 ## Gross negligence manslaughter
 S: Gross negligence manslaughter applies where D owes V a duty of care, breaches it, and the breach causes death in circumstances so bad that the jury considers it criminal. It is common in medical and workplace deaths.
+LV: University · Degree level
 O: State the elements of gross negligence manslaughter
 O: Apply the duty, risk of death and gross negligence requirements
 T: Duty of care | A duty to take care, based on ordinary negligence principles
@@ -750,6 +767,7 @@ Q: Did R v Misra and Srivastava find the gross negligence test too uncertain? | 
 
 ## Unlawful act manslaughter
 S: Unlawful act (constructive) manslaughter applies where D intentionally does an act that is unlawful and dangerous, and it causes death. D needs only the mens rea of the unlawful act, not any foresight of harm.
+LV: University · Degree level
 O: State the elements of unlawful act manslaughter
 O: Apply the objective dangerousness test
 O: Apply causation, including self-injection of drugs
@@ -795,6 +813,7 @@ Q: What mens rea does D need for unlawful act manslaughter? | Only the mens rea 
 
 ## Non-fatal offences
 S: The non-fatal offences against the person form a ladder of seriousness, from common assault and battery to wounding or causing GBH with intent. Most are in the Offences Against the Person Act 1861, a statute long criticised as outdated.
+LV: University · Degree level
 O: Identify the non-fatal offences and their seriousness
 O: Choose the appropriate charge for an injury
 T: Common assault | Assault or battery, charged under s 39 of the Criminal Justice Act 1988
@@ -835,6 +854,7 @@ Q: What is a common charging mistake with s 18? | Charging s 18 without evidence
 
 ## Assault and battery
 S: Assault and battery are the least serious offences against the person. Assault is causing V to apprehend immediate unlawful force; battery is the application of unlawful force. Both require intention or subjective recklessness.
+LV: University · Degree level
 O: State the actus reus and mens rea of assault and battery
 O: Apply the rules on words, silence and indirect force
 T: Assault | Intentionally or recklessly causing V to apprehend immediate unlawful force
@@ -879,6 +899,7 @@ Q: What common mistake is made about assault? | Assuming it requires physical co
 
 ## Actual bodily harm
 S: Assault occasioning actual bodily harm under s 47 of the Offences Against the Person Act 1861 requires an assault or battery that causes ABH. The mens rea is only that of the assault or battery: D needn't foresee any harm.
+LV: University · Degree level
 O: Define actual bodily harm, including psychiatric injury
 O: Apply the mens rea for s 47
 T: Actual bodily harm | Any hurt or injury calculated to interfere with health or comfort that is more than transient or trifling
@@ -920,6 +941,7 @@ Q: What two things must be proved for s 47? | An assault or battery, and that it
 
 ## Grievous bodily harm
 S: Sections 20 and 18 of the Offences Against the Person Act 1861 cover the most serious non-fatal injuries. Section 20 requires only foresight of some harm; s 18 requires a specific intention to cause GBH (or to resist arrest), which is why it carries life imprisonment.
+LV: University · Degree level
 O: Define GBH and wounding
 O: Distinguish the mens rea of s 20 and s 18
 O: Apply the rules on inflicting harm, including disease transmission
@@ -964,6 +986,7 @@ Q: What common mistake is made about s 20 mens rea? | Requiring foresight of ser
 
 ## Sexual offences
 S: The Sexual Offences Act 2003 sets out the main sexual offences, including rape, assault by penetration and sexual assault. Central to all of them is consent, defined as agreeing by choice with the freedom and capacity to make that choice.
+LV: University · Degree level
 O: State the elements of rape under the Sexual Offences Act 2003
 O: Apply the statutory definition of consent and the presumptions
 O: Apply case law on deception and conditional consent
@@ -1010,6 +1033,7 @@ Q: What common mistake is made about consent in sexual offences? | Treating the 
 
 ## Theft
 S: Theft is defined by s 1 of the Theft Act 1968: dishonestly appropriating property belonging to another with the intention of permanently depriving the other of it. Sections 2 to 6 explain each element.
+LV: University · Degree level
 O: State and apply the actus reus elements of theft (ss 3–5)
 O: Apply the mens rea elements: dishonesty and intention to permanently deprive
 T: Appropriation | Any assumption of the rights of an owner (s 3)
@@ -1050,6 +1074,7 @@ Q: Which section of the Theft Act 1968 explains intention to permanently deprive
 
 ## Robbery
 S: Robbery is theft with force. Under s 8 of the Theft Act 1968, a person is guilty if they steal and, immediately before or at the time of doing so, and in order to do so, use force on any person or put or seek to put any person in fear of being then and there subjected to force.
+LV: University · Degree level
 O: State the elements of robbery
 O: Apply the requirements of force, timing and purpose
 T: Robbery | Theft with force or the threat of force, used in order to steal
@@ -1090,6 +1115,7 @@ Q: How is robbery tried? | It is indictable only.
 
 ## Burglary
 S: Burglary under s 9 of the Theft Act 1968 involves entering a building or part of a building as a trespasser, either with intent to commit certain offences (s 9(1)(a)) or then committing or attempting certain offences (s 9(1)(b)).
+LV: University · Degree level
 O: Distinguish the two forms of burglary
 O: Apply the requirements of entry, building and trespass
 T: Trespasser | A person who enters without permission, or knowingly or recklessly exceeds it
@@ -1135,6 +1161,7 @@ Q: What is aggravated burglary? | Burglary while carrying a firearm, imitation f
 
 ## Fraud
 S: The Fraud Act 2006 created a general offence of fraud, committed in one of three ways: false representation, failing to disclose information, or abuse of position. The offence is conduct-based: no one needs to be deceived and no gain or loss needs to occur.
+LV: University · Degree level
 O: Identify the three ways of committing fraud under the Fraud Act 2006
 O: Apply the elements of fraud by false representation
 O: Apply the mens rea: dishonesty and intention to gain or cause loss
@@ -1183,6 +1210,7 @@ Q: What is the maximum sentence for fraud? | 10 years.
 
 ## Criminal damage
 S: The Criminal Damage Act 1971 makes it an offence to destroy or damage property belonging to another, intending to or being reckless as to that result, without lawful excuse. Aggravated criminal damage and arson are more serious forms.
+LV: University · Degree level
 O: State the elements of basic criminal damage
 O: Apply the meaning of "damage" and the lawful excuse defence
 O: Distinguish aggravated criminal damage and arson
@@ -1226,6 +1254,7 @@ Q: What is a common mistake about lawful excuse and drink? | Assuming s 5 is una
 
 ## Defences
 S: Criminal defences either deny an element of the offence or justify or excuse conduct that would otherwise be criminal. Some are complete defences leading to acquittal; others are partial and reduce the offence. Understanding which kind applies, and who must prove it, is essential.
+LV: University · Degree level
 O: Classify defences as justifications, excuses, denials of elements and partial defences
 O: Apply the burden of proof for each type of defence
 T: Justification | A defence that makes the conduct right in the circumstances, such as self-defence
@@ -1269,6 +1298,7 @@ Q: What is a common mistake about the burden for self-defence or duress? | Placi
 
 ## Self-defence
 S: Self-defence, defence of others and the prevention of crime allow the use of reasonable force. Whether force was reasonable is judged on the facts as D honestly believed them to be, under the common law and s 76 of the Criminal Justice and Immigration Act 2008.
+LV: University · Degree level
 O: Apply the two-stage test for self-defence
 O: Apply the rules on mistaken and intoxicated belief
 O: Apply the householder provisions
@@ -1314,6 +1344,7 @@ Q: What is a householder case? | Force used by a person in their dwelling agains
 
 ## Insanity
 S: Insanity is a defence based on the M'Naghten Rules (1843). D must prove that, at the time, they were labouring under such a defect of reason, from disease of the mind, as not to know the nature and quality of the act, or not to know it was wrong. It leads to a special verdict.
+LV: University · Degree level
 O: State the M'Naghten Rules
 O: Apply the internal and external cause distinction
 O: Describe the special verdict and disposals
@@ -1357,6 +1388,7 @@ Q: Why are the M'Naghten Rules criticised? | They date from 1843 and label condi
 
 ## Automatism
 S: Automatism is a defence where D's acts were involuntary because of an external factor that caused a complete loss of voluntary control. Non-insane automatism leads to a complete acquittal, but it is narrowly confined and unavailable where D was at fault in bringing it about.
+LV: University · Degree level
 O: State the requirements of non-insane automatism
 O: Apply the rules on self-induced automatism
 T: Non-insane automatism | Involuntary conduct caused by an external factor
@@ -1396,6 +1428,7 @@ Q: Is tiredness at the wheel automatism? | No. Reduced awareness isn't a total l
 
 ## Intoxication
 S: Intoxication is not a defence as such, but evidence of intoxication may show that D lacked the mens rea for an offence. The rules distinguish voluntary from involuntary intoxication, and specific intent from basic intent offences.
+LV: University · Degree level
 O: Apply the Majewski rules on voluntary intoxication
 O: Distinguish specific and basic intent offences
 O: Apply the rules on involuntary intoxication and intoxicated mistakes
@@ -1440,6 +1473,7 @@ Q: Can a drunken mistake support lawful excuse for criminal damage? | Yes (Jagga
 
 ## Duress
 S: Duress excuses D who committed an offence because of a threat of death or serious injury. It can arise from threats by a person (duress by threats) or from circumstances (duress of circumstances). It is not available for murder or attempted murder.
+LV: University · Degree level
 O: Apply the two-stage test for duress from R v Graham and R v Hasan
 O: Apply the limits on duress, including voluntary association
 O: Distinguish duress by threats and duress of circumstances
@@ -1483,6 +1517,7 @@ Q: Which cases set the test for duress? | R v Graham [1982] and R v Hasan [2005]
 
 ## Necessity
 S: Necessity covers situations where D commits an offence to avoid a greater evil. English law recognises it narrowly: largely through duress of circumstances and, exceptionally, as a free-standing defence in medical cases. It has never been a defence to murder in ordinary circumstances.
+LV: University · Degree level
 O: Explain the narrow scope of necessity in English law
 O: Apply the requirements from Re A (Conjoined Twins)
 T: Necessity | Committing an offence to avoid a greater harm
@@ -1524,6 +1559,7 @@ Q: What common mistake is made with Re A? | Relying on it as authority for a gen
 
 ## Consent
 S: Consent is a defence to assault and battery, and in limited, recognised situations to more serious harm. The general rule is that a person can't consent to actual bodily harm or worse unless the activity falls within a public interest exception.
+LV: University · Degree level
 O: State the general rule on consent to harm
 O: Apply the recognised exceptions
 O: Apply the rules on informed consent and deception
@@ -1569,6 +1605,7 @@ Q: What is implied consent? | Consent to everyday touching or contact within the
 
 ## Criminal attempts and inchoate offences
 S: Inchoate offences criminalise conduct before a substantive offence is completed. Besides attempts, the main inchoate offences are conspiracy and encouraging or assisting crime under the Serious Crime Act 2007. They allow the law to intervene early to prevent harm.
+LV: University · Degree level
 O: Describe the inchoate offences and their purpose
 O: Apply the elements of statutory conspiracy
 O: Apply the offences of encouraging or assisting crime

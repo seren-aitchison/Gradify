@@ -3,6 +3,7 @@
 export default `
 ## Arithmetic
 S: Arithmetic is calculating with numbers: adding, subtracting, multiplying and dividing. Fluent, accurate arithmetic, with written methods you trust and the habit of checking, underpins every other part of mathematics.
+LV: GCSE · Foundation and Higher
 O: Use written methods for the four operations accurately
 O: Check answers using inverse operations and estimation
 T: Inverse operation | An operation that undoes another: subtraction undoes addition, division undoes multiplication
@@ -46,6 +47,7 @@ Q: What is the common mistake about subtraction and order? | Treating subtractio
 
 ## Order of Operations
 S: When a calculation has several operations, the order you do them in changes the answer. A single agreed convention (brackets, then indices, then division and multiplication, then addition and subtraction) means everyone gets the same result.
+LV: GCSE · Foundation and Higher
 O: Apply the order of operations, including with brackets and powers
 O: Recognise and avoid common order-of-operations errors
 T: BIDMAS | Brackets, Indices, Division and Multiplication, Addition and Subtraction: the order for evaluating a calculation
@@ -167,6 +169,7 @@ Q: What is the common mistake about 0 and the natural numbers? | Assuming everyo
 
 ## Integers
 S: The integers extend the natural numbers to include zero and the negatives: …, −2, −1, 0, 1, 2, …. They let us subtract freely and describe temperatures, debts and directions.
+LV: GCSE · Foundation and Higher
 O: Calculate with negative numbers
 O: Order integers and use them in context
 T: Integers | The whole numbers, positive, negative and zero, written ℤ
@@ -211,6 +214,7 @@ Q: A temperature of −5 °C rises by 9 °C, then falls by 12 °C. What is it no
 
 ## Rational Numbers
 S: Rational numbers are numbers that can be written as a fraction of two integers, p/q with q not zero. They include all integers, fractions and terminating or recurring decimals, and they're closed under all four operations (except dividing by zero).
+LV: GCSE · Foundation and Higher
 O: Identify rational numbers in different forms
 O: Convert recurring decimals to fractions
 T: Rational number | A number that can be written as p/q, where p and q are integers and q ≠ 0, written ℚ
@@ -251,6 +255,7 @@ Q: What is the common mistake about 0.999…? | Thinking it is less than 1; by t
 
 ## Irrational Numbers
 S: An irrational number can't be written as a fraction of two integers. Its decimal goes on forever without repeating. Famous examples are √2, π and e, and there are, in a precise sense, far more irrationals than rationals.
+LV: GCSE · Foundation and Higher
 O: Identify irrational numbers
 O: Follow the proof that √2 is irrational
 T: Irrational number | A real number that can't be written as p/q with integers p and q
@@ -290,6 +295,7 @@ Q: What is the common mistake about 22/7 and π? | Thinking 22/7 equals π; it i
 
 ## Real Numbers
 S: The real numbers are all the rational and irrational numbers together: every point on the number line. They're the numbers of measurement and calculus.
+LV: GCSE · Foundation and Higher
 O: Classify numbers as natural, integer, rational, irrational or real
 O: Describe the real number line and intervals
 T: Real numbers | All rational and irrational numbers, written ℝ
@@ -332,6 +338,7 @@ Q: What is the common mistake when classifying numbers? | Forgetting that intege
 
 ## Factors and Multiples
 S: A factor of a number divides it exactly; a multiple is the result of multiplying it by a whole number. Factors and multiples are the language of divisibility, fractions and primes.
+LV: GCSE · Foundation and Higher
 O: List all the factors of a number systematically
 O: Identify multiples and common factors and multiples
 T: Factor | A whole number that divides another exactly: the factors of 12 are 1, 2, 3, 4, 6, 12
@@ -377,6 +384,7 @@ Q: What is the common mistake with factors and multiples? | Confusing them: 3 is
 
 ## Divisibility
 S: Divisibility tests tell you whether one number divides another without doing the division. They speed up factorising, simplifying fractions and spotting primes.
+LV: GCSE · Foundation and Higher
 O: Apply divisibility tests for 2, 3, 4, 5, 6, 8, 9 and 10
 O: Explain why the digit-sum test for 3 and 9 works
 T: Divisible | a is divisible by b if a ÷ b is a whole number, written b | a
@@ -418,6 +426,7 @@ Q: What is the common mistake with the divisibility test for 6? | Using only the
 
 ## Prime Numbers
 S: A prime number has exactly two factors: 1 and itself. Primes are the building blocks of the whole numbers, and their mysteries drive both number theory and modern cryptography.
+LV: GCSE · Foundation and Higher
 O: Identify prime numbers and explain why 1 isn't prime
 O: Use a sieve and trial division to find primes
 T: Prime number | A natural number greater than 1 whose only factors are 1 and itself
@@ -461,6 +470,7 @@ Q: Why are large primes important in everyday life? | They are the basis of RSA 
 
 ## Composite Numbers
 S: A composite number is a natural number greater than 1 that isn't prime: it has at least one factor other than 1 and itself. Every composite number breaks down into primes.
+LV: GCSE · Foundation and Higher
 O: Distinguish prime, composite and neither
 O: Find a factor pair that shows a number is composite
 T: Composite number | A natural number greater than 1 with more than two factors
@@ -504,6 +514,7 @@ Q: In the sieve, what does the prime that first crosses out a number tell you? |
 
 ## Prime Factorisation
 S: Every whole number greater than 1 can be written as a product of primes in exactly one way, apart from order. This "fundamental theorem of arithmetic" makes prime factorisation a powerful tool for HCFs, LCMs, roots and fractions.
+LV: GCSE · Foundation and Higher
 O: Write a number as a product of prime factors using index notation
 O: Use prime factorisation to test for squares and cubes
 T: Prime factorisation | Writing a number as a product of primes, such as 360 = 2^{3} × 3^{2} × 5
@@ -549,6 +560,7 @@ Q: What is the common mistake in writing a product of primes? | Leaving a compos
 
 ## Greatest Common Divisor (GCD)
 S: The greatest common divisor (GCD), called the highest common factor (HCF) at GCSE, is the largest number that divides two numbers exactly. It simplifies fractions and solves sharing and tiling problems.
+LV: GCSE · Foundation and Higher
 O: Find the HCF by listing, by prime factorisation and by Euclid's algorithm
 O: Use the HCF to solve problems
 T: Highest common factor (HCF) | The largest number that is a factor of two or more numbers; also called the greatest common divisor
@@ -591,6 +603,7 @@ Q: What is the common mistake in finding the HCF from prime factors? | Taking th
 
 ## Least Common Multiple (LCM)
 S: The least common multiple (LCM), called the lowest common multiple at GCSE, is the smallest number that is a multiple of two numbers. It finds common denominators and solves "when do they coincide again?" problems.
+LV: GCSE · Foundation and Higher
 O: Find the LCM by listing and by prime factorisation
 O: Use HCF × LCM = product for two numbers
 T: Lowest common multiple (LCM) | The smallest positive number that is a multiple of two or more numbers
@@ -636,6 +649,7 @@ Q: What is the common mistake in finding an LCM? | Multiplying the two numbers a
 
 ## Fractions
 S: A fraction represents part of a whole, or a division: 3/4 means 3 ÷ 4. Understanding equivalent fractions and simplifying is the key to calculating with them.
+LV: GCSE · Foundation and Higher
 O: Find equivalent fractions and simplify fractions
 O: Convert between improper fractions and mixed numbers, and compare fractions
 T: Equivalent fractions | Fractions with the same value, such as 2/3 = 8/12
@@ -682,6 +696,7 @@ Q: What is the common mistake in making equivalent fractions? | Adding to the to
 
 ## Decimals
 S: Decimals extend place value to the right of the units: tenths, hundredths, thousandths. They're how measurements and money are written, and calculators show results as decimals.
+LV: GCSE · Foundation and Higher
 O: Calculate with decimals using place value
 O: Convert between fractions and decimals
 T: Decimal place | A position after the decimal point: tenths, hundredths, thousandths
@@ -724,6 +739,7 @@ Q: What is the common mistake with 0.3 × 0.3? | Thinking it is 0.9; it is 0.09.
 
 ## Percentages
 S: A percentage is a fraction out of 100. Percentages compare proportions on a common scale and appear everywhere: discounts, interest, test scores and statistics.
+LV: GCSE · Foundation and Higher
 O: Convert between percentages, fractions and decimals
 O: Find a percentage of an amount and express one quantity as a percentage of another
 T: Percentage | A number of parts per hundred: 35% = 35/100 = 0.35
@@ -772,6 +788,7 @@ Q: What is 50% of 20%? | 10%: percentages of percentages multiply.
 
 ## Percentage Change and Reverse Percentages
 S: Percentage change measures an increase or decrease relative to the original amount. Reverse percentages work backwards from a changed amount to the original, a common exam question and a common source of everyday mistakes.
+LV: GCSE · Foundation and Higher
 O: Increase or decrease an amount by a percentage using multipliers
 O: Find the original amount before a percentage change
 T: Percentage change | (change ÷ original) × 100
@@ -818,6 +835,7 @@ Q: How do you model a car losing 15% of its value each year for n years? | Multi
 
 ## Exponents and Powers
 S: A power (exponent, index) tells you how many times to multiply a number by itself. The laws of indices make calculations with powers fast, and extend naturally to zero, negative and fractional powers.
+LV: GCSE · Foundation and Higher
 O: Apply the laws of indices
 O: Evaluate zero, negative and fractional powers
 T: Index (power, exponent) | The small raised number showing repeated multiplication: in 5^{3}, the index is 3
@@ -865,6 +883,7 @@ Q: What sign does a negative base give with even and odd powers? | Even powers g
 
 ## Roots and Radicals
 S: A root undoes a power: the square root of 49 is 7 because 7^{2} = 49. Roots that aren't whole numbers are left exactly as surds (School 3) or estimated as decimals.
+LV: GCSE · Foundation and Higher
 O: Find square and cube roots, and estimate roots between whole numbers
 O: Relate roots to fractional powers
 T: Square root | A number which, multiplied by itself, gives the original: √49 = 7
@@ -910,6 +929,7 @@ Q: How should exact answers involving roots be written? | Keeping the root sign,
 
 ## Scientific Notation
 S: Scientific notation (standard form) writes numbers as A × 10^{n}, with 1 ≤ A < 10. It makes very large and very small numbers readable and easy to compare and calculate with.
+LV: GCSE · Foundation and Higher
 O: Convert between ordinary numbers and standard form
 O: Calculate with numbers in standard form
 T: Standard form | A × 10^{n}, where 1 ≤ A < 10 and n is an integer
@@ -954,6 +974,7 @@ Q: What does 4.7E6 on a calculator mean, and how should you write it? | 4.7 × 1
 
 ## Rounding and Estimation
 S: Rounding simplifies numbers to a sensible accuracy; estimation uses rounded numbers to predict an answer. Together they catch calculator slips and give quick answers when exactness isn't needed.
+LV: GCSE · Foundation and Higher
 O: Round to a given number of decimal places or to the nearest unit, 10, 100 and so on
 O: Estimate calculations by rounding to one significant figure
 T: Rounding | Replacing a number with a simpler nearby value at a stated accuracy
@@ -996,6 +1017,7 @@ Q: What is the common mistake of rounding in stages? | Rounding 3.4467 to 3.447,
 
 ## Significant Figures
 S: Significant figures count the digits that carry meaning about a number's size and precision. They let you state answers to a sensible accuracy, especially for very large or very small numbers.
+LV: GCSE · Foundation and Higher
 O: Round numbers to a given number of significant figures
 O: Choose an appropriate accuracy for an answer
 T: Significant figure | A digit that contributes to a number's precision, starting from the first non-zero digit
@@ -1038,6 +1060,7 @@ Q: Why should you round only the final answer? | Rounding intermediate steps mak
 
 ## Sequences of Numbers
 S: A sequence is an ordered list of numbers following a rule. Spotting and describing the rule, whether term-to-term or position-to-term, is the foundation of algebra and of series in calculus.
+LV: GCSE · Foundation and Higher
 O: Continue sequences and describe term-to-term rules
 O: Find and use the nth term of an arithmetic sequence
 T: Arithmetic sequence | A sequence with a constant difference between terms, such as 5, 8, 11, 14, …
@@ -1083,6 +1106,7 @@ Q: What is the common mistake in writing the nth term of 5, 8, 11, …? | Writin
 
 ## Number Patterns
 S: Number patterns (square, triangular, cube and Fibonacci numbers, and patterns in tables) reveal structure in mathematics. Explaining why a pattern holds, not just noticing it, is the first step towards proof.
+LV: GCSE · Foundation and Higher
 O: Recognise square, cube, triangular and Fibonacci numbers
 O: Explain why a number pattern holds
 T: Triangular number | A number of dots that can form a triangle: 1, 3, 6, 10, …, with nth term n(n + 1)/2
@@ -1206,6 +1230,7 @@ Q: What does shifting a binary number right do? | Halves it, losing any remainde
 
 ## Ratios and Proportions
 S: A ratio compares the sizes of quantities; a proportion says two ratios are equal. Ratio reasoning scales recipes, maps and mixtures, and is one of the most used ideas in everyday and professional maths.
+LV: GCSE · Foundation and Higher
 O: Simplify ratios and share amounts in a given ratio
 O: Solve problems using direct proportion
 T: Ratio | A comparison of quantities, such as 3 : 2, showing how many of one for each of the other

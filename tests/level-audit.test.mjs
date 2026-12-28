@@ -15,3 +15,14 @@ test("levels: university, generic, Level 3 and untagged never match a GCSE or A 
 test("GCSE Physics and A level Physics have no level-matched proposal; the audit changes no mapping", async () => {
   for (const id of ["aqa-gcse-physics-8463", "aqa-a-level-physics-7408"]) { const r = await auditFor(specById(id)); assert.equal(r.matchedStatements, 0); assert.ok(r.strong > 100); }
 });
+
+test("Maths and Law lessons carry level tags: Law is all university-level, Maths mixes school and degree level", async () => {
+  const { readdirSync, readFileSync } = await import("node:fs");
+  const tags = (course) => readdirSync(new URL(`../kit/courses/${course}/notes/`, import.meta.url)).filter((f) => /^u\d+\.js$/.test(f))
+    .flatMap((f) => readFileSync(new URL(`../kit/courses/${course}/notes/${f}`, import.meta.url), "utf8").split(/\n## /).slice(1).map((b) => b.match(/^LV: (.*)$/m)?.[1] ?? null));
+  const law = tags("law"), maths = tags("maths");
+  assert.equal(law.length, 480); assert.ok(law.every((t) => /^University/.test(t || "")), "every Law lesson is tagged university-level");
+  const cats = new Set(maths.filter(Boolean).map(categoryOf));
+  for (const c of ["GCSE", "GCSE+A level", "A level", "university"]) assert.ok(cats.has(c), `Maths has ${c} lessons`);
+  assert.equal(categoryOf("University · Degree level"), "university");
+});

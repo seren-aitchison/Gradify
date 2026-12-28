@@ -216,6 +216,7 @@ Q: Why does a jump discontinuity prevent differentiability? | A jump means there
 
 ## Differential Calculus
 S: Differential calculus studies how quantities change. The derivative measures the instantaneous rate of change of a function, which is the gradient of its graph at a point.
+LV: A level · AS and A level
 O: Interpret the derivative as a gradient and a rate of change
 O: Estimate gradients using chords
 T: Derivative | The instantaneous rate of change of a function, dy/dx or f′(x)
@@ -260,6 +261,7 @@ Q: What mistake mixes up y and dy/dx? | Confusing a function's value with its ra
 
 ## Derivatives
 S: A derivative is defined as the limit of the gradient of a chord, and computed in practice with rules. Differentiating from first principles shows where the rules come from.
+LV: A level · AS and A level
 O: Differentiate simple functions from first principles
 O: State the derivatives of standard functions
 T: First principles | Finding f′(x) directly from the limit definition
@@ -309,6 +311,7 @@ Q: What mistake do people make with the power rule? | Differentiating x^{n} as x
 
 ## First Derivatives
 S: The first derivative f′(x) tells you the gradient of a curve everywhere: where it rises, falls and levels off. It finds tangents and normals, and stationary points where the gradient is zero.
+LV: A level · AS and A level
 O: Use the first derivative to find gradients, tangents and normals
 O: Determine where a function is increasing or decreasing
 T: Tangent | The straight line touching a curve at a point with the same gradient as the curve there
@@ -354,6 +357,7 @@ Q: What common mistake is made in the tangent equation? | Using the y-value inst
 
 ## Higher-Order Derivatives
 S: Differentiating a derivative gives the second derivative, and so on. The second derivative measures how the gradient changes: acceleration for motion, and concavity for graphs.
+LV: A level · AS and A level
 O: Find second and higher derivatives
 O: Interpret the second derivative physically and graphically
 T: Second derivative | f″(x) or d^{2}y/dx^{2}: the derivative of the derivative
@@ -395,6 +399,7 @@ Q: What mistake is made with the notation f″(x)? | Confusing f″(x) with (f�
 
 ## Chain Rule
 S: The chain rule differentiates composite functions, functions of functions like (3x + 1)^{5} or e^{sin x}. Multiply the derivative of the outer function by the derivative of the inner one.
+LV: A level · AS and A level
 O: Differentiate composite functions with the chain rule
 O: Recognise the inner and outer functions in an expression
 T: Chain rule | dy/dx = dy/du × du/dx, where y is a function of u and u a function of x
@@ -439,6 +444,7 @@ Q: Which techniques rely on the chain rule? | Implicit, parametric and logarithm
 
 ## Product Rule
 S: The product rule differentiates a product of two functions. The derivative of uv isn't u′v′: it's u′v + uv′.
+LV: A level · AS and A level
 O: Differentiate products using the product rule
 O: Combine the product rule with the chain rule
 T: Product rule | d/dx (uv) = u′v + uv′
@@ -485,6 +491,7 @@ Q: What is the most common product rule mistake? | Writing (uv)′ = u′v′.
 
 ## Quotient Rule
 S: The quotient rule differentiates one function divided by another. It's a combination of the product and chain rules, and it's needed for functions like tan x and rational functions.
+LV: A level · AS and A level
 O: Differentiate quotients using the quotient rule
 O: Derive the derivative of tan x
 T: Quotient rule | d/dx (u/v) = (u′v − uv′)/v^{2}
@@ -527,6 +534,7 @@ Q: What happens if you reverse the order in the quotient rule numerator? | The s
 
 ## Implicit Differentiation
 S: Implicit differentiation finds dy/dx when y isn't the subject, as on the circle x^{2} + y^{2} = 25. Differentiate every term with respect to x, using the chain rule on terms in y, then solve for dy/dx.
+LV: A level · AS and A level
 O: Differentiate implicit equations
 O: Find tangents to implicitly defined curves
 T: Implicit differentiation | Differentiating both sides of an equation in x and y with respect to x, treating y as a function of x
@@ -569,6 +577,7 @@ Q: What mistake is made when differentiating y^{2}? | Writing 2y without the dy/
 
 ## Logarithmic Differentiation
 S: Logarithmic differentiation takes the log of both sides before differentiating. It turns products, quotients and powers into sums, making messy derivatives manageable, and handles variable powers like x^{x}.
+LV: A level · AS and A level
 O: Use logarithmic differentiation for products, quotients and powers
 O: Differentiate functions with variable exponents
 T: Logarithmic differentiation | Taking ln of both sides, simplifying with log laws, then differentiating implicitly
@@ -614,6 +623,7 @@ Q: What is the mistake in differentiating x^{x} as x × x^{x−1}? | The power r
 
 ## Parametric Differentiation
 S: When a curve is given parametrically, x = f(t) and y = g(t), its gradient comes from the chain rule: dy/dx = (dy/dt)/(dx/dt). There's no need to find the Cartesian equation first.
+LV: A level · AS and A level
 O: Find gradients of parametric curves
 O: Find tangents, normals and stationary points of parametric curves
 T: Parametric derivative | dy/dx = (dy/dt) ÷ (dx/dt), provided dx/dt ≠ 0
@@ -658,6 +668,7 @@ Q: What is the common mistake with the parametric formula? | Dividing the wrong 
 
 ## Rates of Change
 S: Derivatives measure how fast one quantity changes with another. In science, economics and everyday life, "rate of change" problems ask how fast something is growing, shrinking or moving at an instant.
+LV: A level · AS and A level
 O: Interpret derivatives as rates of change in context
 O: Solve problems involving velocity, growth and marginal change
 T: Rate of change | The derivative of a quantity with respect to another, usually time
@@ -700,6 +711,7 @@ Q: What mistakes are made when giving a rate? | Leaving out units, or giving the
 
 ## Related Rates
 S: Related rates problems connect the rates of change of several linked quantities. If a balloon's radius grows at a known rate, how fast is its volume growing? The chain rule links them.
+LV: A level · AS and A level
 O: Use the chain rule to connect rates of change
 O: Solve related rates problems step by step
 T: Related rates | Rates of change of quantities that are connected by an equation
@@ -786,6 +798,7 @@ Q: Does L'Hôpital's rule work for limits at infinity and one-sided limits? | Ye
 
 ## Stationary Points
 S: Stationary points are where a curve's gradient is zero: maxima, minima and stationary points of inflection. Finding and classifying them is one of the most useful skills in calculus.
+LV: A level · AS and A level
 O: Find stationary points by solving f′(x) = 0
 O: Classify stationary points using the second derivative or the gradient either side
 T: Stationary point | A point where dy/dx = 0
@@ -826,6 +839,7 @@ Q: What kind of stationary point does y = x^{3} have at 0? | A stationary point 
 
 ## Critical Points
 S: Critical points are where a function's derivative is zero or doesn't exist. They're the only candidates for local maxima and minima, so finding them is the first step in any optimisation problem.
+LV: A level · AS and A level
 O: Identify critical points where f′ = 0 or f′ is undefined
 O: Use critical points to locate extrema
 T: Critical point | A point in the domain where f′(x) = 0 or f′(x) doesn't exist
@@ -866,6 +880,7 @@ Q: How do stationary points relate to critical points? | Stationary points, wher
 
 ## Local Maxima and Minima
 S: A local maximum is higher than all nearby points; a local minimum is lower. Local extrema are "peaks and valleys" of a graph, not necessarily the highest or lowest overall.
+LV: A level · AS and A level
 O: Distinguish local and global extrema
 O: Classify local extrema with the first and second derivative tests
 T: Local maximum | f(c) ≥ f(x) for all x near c
@@ -905,6 +920,7 @@ Q: What mistake is made about local maxima? | Assuming a local maximum is the la
 
 ## Global Optimisation
 S: Global optimisation finds the absolute largest or smallest value of a function, often under constraints. It answers practical questions: the cheapest design, the maximum profit, the shortest route.
+LV: A level · AS and A level
 O: Find absolute extrema on closed intervals
 O: Solve optimisation problems from contexts
 T: Global (absolute) maximum | The largest value of f over its whole domain
@@ -945,6 +961,7 @@ Q: What mistake is made with closed intervals? | Forgetting the endpoints, where
 
 ## Concavity and Convexity
 S: Concavity describes how a graph bends: concave up (convex), like a cup, or concave down (concave), like a cap. The second derivative measures it, and convexity is central to optimisation and economics.
+LV: A level · AS and A level
 O: Determine intervals of concavity using f″
 O: Explain the importance of convex functions in optimisation
 T: Convex (concave up) | A function whose graph lies below its chords; f″ ≥ 0 for twice-differentiable functions
@@ -987,6 +1004,7 @@ Q: What mistake confuses concavity with direction? | Thinking concave means decr
 
 ## Points of Inflection
 S: A point of inflection is where a curve changes concavity, from bending one way to bending the other. At such a point the second derivative changes sign, and the tangent crosses the curve.
+LV: A level · AS and A level
 O: Find points of inflection using the second derivative
 O: Distinguish stationary and non-stationary inflections
 T: Point of inflection | A point where the graph changes from convex to concave or vice versa
@@ -1029,6 +1047,7 @@ Q: What is the common mistake about f″ = 0? | Calling every point with f″ = 
 
 ## Curve Sketching
 S: Curve sketching uses calculus and algebra together to draw an accurate picture of a function: its intercepts, asymptotes, stationary points, inflections and end behaviour. A good sketch shows the key features, not exact plotting.
+LV: A level · AS and A level
 O: Combine intercepts, asymptotes and derivatives to sketch curves
 O: Label key features accurately
 T: Asymptote | A line a curve approaches but doesn't reach (vertical, horizontal or oblique)
@@ -1074,6 +1093,7 @@ Q: What mistakes are made in curve sketching? | Drawing a curve crossing a verti
 
 ## Integral Calculus
 S: Integral calculus is the mathematics of accumulation: adding up infinitely many small pieces to find areas, volumes, distances and totals. It's also the reverse of differentiation.
+LV: A level · AS and A level
 O: Describe integration as anti-differentiation and as accumulated area
 O: Distinguish definite and indefinite integrals
 T: Integral | Either an antiderivative (indefinite integral) or an accumulated total over an interval (definite integral)
@@ -1120,6 +1140,7 @@ Q: What mistake is made about areas below the axis? | Forgetting they count as n
 
 ## Indefinite Integrals
 S: An indefinite integral is the family of all antiderivatives of a function. Because constants differentiate to zero, every indefinite integral includes "+ c".
+LV: A level · AS and A level
 O: Integrate powers of x and standard functions
 O: Use a boundary condition to find the constant of integration
 T: Antiderivative | A function F with F′(x) = f(x)
@@ -1213,6 +1234,7 @@ Q: What common mistake is made with Riemann sums? | Forgetting to multiply the s
 
 ## Definite Integrals
 S: A definite integral ∫_{a}^{b} f(x) dx gives a number: the net signed area between the curve and the x-axis from a to b. It's evaluated by finding an antiderivative and subtracting its values at the limits.
+LV: A level · AS and A level
 O: Evaluate definite integrals
 O: Find areas under curves and between curves
 T: Limits of integration | The values a and b in ∫_{a}^{b}
@@ -1262,6 +1284,7 @@ Q: What is ∫_{−a}^{a} f for an even function? | 2∫_{0}^{a} f.
 
 ## Fundamental Theorem of Calculus
 S: The fundamental theorem of calculus links the two halves of calculus: differentiation and integration are inverse processes. It's why we can evaluate areas using antiderivatives instead of limits of sums.
+LV: A level · AS and A level
 O: State both parts of the fundamental theorem of calculus
 O: Differentiate integrals with variable limits
 T: Accumulation function | A(x) = ∫_{a}^{x} f(t) dt, the area from a to x
@@ -1305,6 +1328,7 @@ Q: What mistake is made when the upper limit is a function of x? | Forgetting th
 
 ## Integration by Substitution
 S: Integration by substitution reverses the chain rule. Replacing an awkward part of the integrand with a new variable u often turns a hard integral into a standard one.
+LV: A level · AS and A level
 O: Integrate using a substitution, including changing limits
 O: Recognise integrals of the form ∫ f′(x)/f(x) dx and ∫ f′(x)[f(x)]^{n} dx
 T: Substitution | Replacing x with a function of u (or u with a function of x) to simplify an integral
@@ -1347,6 +1371,7 @@ Q: What mistake is made when changing variable? | Forgetting to change the limit
 
 ## Integration by Parts
 S: Integration by parts reverses the product rule. It integrates products like x e^{x} or x sin x by trading one integral for a simpler one.
+LV: A level · AS and A level
 O: Integrate products using integration by parts
 O: Choose u and dv/dx well, including repeated and cyclic cases
 T: Integration by parts | ∫ u (dv/dx) dx = uv − ∫ v (du/dx) dx
@@ -1392,6 +1417,7 @@ Q: What is the bad choice of u for ∫ x e^{x} dx? | u = e^{x} and dv = x dx, wh
 
 ## Partial Fraction Integration
 S: Rational functions are integrated by splitting them into partial fractions (School 3), each of which integrates to a logarithm or a power. It's essential for integrals like ∫ 1/(x^{2} − 1) dx.
+LV: A level · AS and A level
 O: Integrate rational functions using partial fractions
 O: Handle repeated factors and improper fractions
 T: Partial fractions | A sum of simpler fractions equal to a rational function
@@ -1434,6 +1460,7 @@ Q: What mistake is made with 1/(x − 1)^{2}? | Integrating it to a log; it inte
 
 ## Trigonometric Integration
 S: Integrating trigonometric functions uses standard results, identities to rewrite powers and products, and substitutions. Double angle formulas are the key tool for squares of sin and cos.
+LV: A level · AS and A level
 O: Integrate standard trigonometric functions
 O: Use identities to integrate sin^{2} x, cos^{2} x and products
 T: Double angle identity | cos 2x = 1 − 2 sin^{2} x = 2 cos^{2} x − 1, used to lower powers
@@ -1523,6 +1550,7 @@ Q: How is convergence decided when the antiderivative is unknown? | By compariso
 
 ## Numerical Integration
 S: Many integrals can't be found exactly, and data often comes as a table rather than a formula. Numerical methods (the trapezium rule, Simpson's rule) estimate definite integrals with known accuracy.
+LV: A level · AS and A level
 O: Apply the trapezium rule and Simpson's rule
 O: Explain whether an estimate is an over- or underestimate and how to improve it
 T: Trapezium rule | ∫_{a}^{b} y dx ≈ (h/2)[y_{0} + 2(y_{1} + … + y_{n−1}) + y_{n}], with h = (b − a)/n
@@ -1652,6 +1680,7 @@ Q: What mistake is made with washers? | Squaring the difference of radii, (f −
 
 ## Sequences and Series
 S: A sequence is a list of numbers; a series is their sum. Arithmetic and geometric series have neat formulas, and sums of sequences lead naturally to infinite series and calculus.
+LV: A level · AS and A level
 O: Find sums of arithmetic and geometric series
 O: Use sigma notation
 T: Series | The sum of the terms of a sequence
@@ -1698,6 +1727,7 @@ Q: What mistake is made with Σ_{r=1}^{n} c? | Writing c instead of nc.
 
 ## Infinite Series
 S: An infinite series adds infinitely many terms. Some add up to a finite number, like ½ + ¼ + ⅛ + … = 1, and some grow without limit. Infinite series define functions like e^{x} and sin x.
+LV: A level · AS and A level
 O: Find the sum to infinity of a convergent geometric series
 O: Explain what it means for an infinite series to have a sum
 T: Sum to infinity | The limit of the partial sums S_{n} as n → ∞, if it exists
