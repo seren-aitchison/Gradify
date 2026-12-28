@@ -296,3 +296,10 @@ The History point list is coarse on purpose for now: six points, each standing f
 
 - **A level Economics (7136)** was checked against AQA's specification PDF (Version 1.3, the version the view names), read from the local, gitignored `data/curriculum/sources/aqa-a-level-economics.pdf`; none of it is committed. All 93 headings and section codes match (six titles differ only because the PDF wraps them across lines). Three summaries said things the PDF doesn't (4.1.1.1 ceteris paribus and model testing, 4.1.1.3 "rewards", 4.1.2.3 heuristics) and were reworded. `verified` stays null. All 29 AQA views have now had the check.
 - **Count correction.** The A level Chemistry summary fixes were eight points, not six: 3.1.12.1, 3.3.1.2, 3.3.4.2, 3.3.5.1, 3.3.5.3, 3.3.6.1, 3.3.6.2, 3.3.12.2. The earlier changelog merged 3.3.1.2 with 3.3.4.2 and omitted 3.3.5.1 (hydration of alkenes). Totals across the 27 web-checked views: 18 summaries, plus these 3 for Economics, so 21 summaries in all, and 30 or so headings.
+
+## All 29 AQA views marked verified (28 Dec 2026, owner decision)
+
+- The owner (Seren Aitchison) confirmed the 29 views after the wording pass and asked for `verified: { date: "2026-12-28", by: "Seren Aitchison", version }` on each; `version` is the view's own version string.
+- What this does and doesn't say: the views are still `wording: "paraphrased"`. The page note now reads "Wording is Gradify's; structure checked" instead of "Not yet checked against the original", and it still never says the wording is AQA's. It claims nothing about lesson coverage: that comes only from the mapping store.
+- The check that preceded it was AI-assisted and targeted (headings, section codes, distinctive terms), not a sentence-by-sentence reading; the owner's sign-off is the owner's.
+- GCSE Computer Science's 33 links were already recorded on this branch as provisional partial links on 27 Dec 2026 (the six borderline rows resolved against AQA's text), so nothing is outstanding there.

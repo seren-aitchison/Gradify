@@ -10,7 +10,7 @@
 // "Chemistry only" (not in Combined Science), which the heading of 4.10.4 states.
 // Which lessons teach a point comes only from the mapping store (kit/curriculum/maps/aqa-gcse-chemistry.json), through the generated
 // LINKS (scripts/curriculum/spec-view.mjs). A point with no lessons is reported as "not yet covered by Gradify".
-// Wording check (27 Dec 2026, AI-assisted, not a person's verification): section numbers and headings compared with AQA's published subject-content pages, and each summary's distinctive terms looked up in them; claims the pages don't make were reworded. Not a sentence-by-sentence reading. `verified` stays null.
+// Wording check (27 Dec 2026, AI-assisted, not a person's verification): section numbers and headings compared with AQA's published subject-content pages, and each summary's distinctive terms looked up in them; claims the pages don't make were reworded. Not a sentence-by-sentence reading. Verified 28 Dec 2026 by Seren Aitchison (owner).
 import { LINKS } from "./aqa-gcse-chemistry-8462.links.js";
 const P = (id, title, text, { sep = false } = {}) => {
   const L = LINKS[id] || { lessons: [], partial: [], evidence: null, state: "unchecked", statements: null };
@@ -26,7 +26,7 @@ export default {
   url: "https://www.aqa.org.uk/subjects/chemistry/gcse/chemistry-8462/specification",
   version: "Headings as known to Gradify (first teaching 2016)",
   wording: "paraphrased",
-  verified: null,
+  verified: { date: "2026-12-28", by: "Seren Aitchison", version: "Headings as known to Gradify (first teaching 2016)" },
   flags: {
     sep: { short: "Chemistry only", name: "In GCSE Chemistry, not Combined Science" },
   },

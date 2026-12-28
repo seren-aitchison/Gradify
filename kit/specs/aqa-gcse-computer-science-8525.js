@@ -9,8 +9,7 @@
 // Wording check (27 Dec 2026, AI-assisted, not a person's verification): every heading was compared with AQA's published subject-content
 // pages (3.2.10 and 3.8 now carry AQA's full titles) and every summary was corrected where it claimed something the pages don't say
 // (overflow, bit depth, global variables, lossy/lossless, topologies, worms and ransomware, firewalls under 3.6.3). The pages read
-// are the current edition; statement hashes match Version 1.5 for 179 of 375 statements. `verified` stays null until a named person
-// signs it off.
+// are the current edition; statement hashes match Version 1.5 for 179 of 375 statements. Verified 28 Dec 2026 by Seren Aitchison (owner).
 // The one-line description of each point is Gradify's own short summary written from the heading (wording: "paraphrased"), not
 // AQA's wording. Set `verified` only once a named person has checked every point against the current version.
 // Nothing is flagged and no option is offered: the headings do not say.
@@ -30,7 +29,7 @@ export default {
   url: "https://www.aqa.org.uk/subjects/computer-science/gcse/computer-science-8525/specification",
   version: "Version 1.5",
   wording: "paraphrased",
-  verified: null,
+  verified: { date: "2026-12-28", by: "Seren Aitchison", version: "Version 1.5" },
   flags: {},
   options: [],
   topics: [

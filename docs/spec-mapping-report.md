@@ -62,7 +62,7 @@ Course lessons: 957. Lessons with no requirement link to any specification: 391 
 | 4.2.2.3 | Blood | MAPPED | MEDIUM | 3/3 | u15-19 |
 | 4.2.2.4 | Coronary heart disease | MAPPED | MEDIUM | 4/4 | u15-20 |
 | 4.2.2.5 | Health issues | MAPPED | MEDIUM | 6/6 | u15-21 |
-| 4.2.2.6 | Lifestyle and non-communicable diseases | MAPPED | MEDIUM | 8/8 | u15-22 |
+| 4.2.2.6 | The effect of lifestyle on some non-communicable diseases | MAPPED | MEDIUM | 8/8 | u15-22 |
 | 4.2.2.7 | Cancer | MAPPED | MEDIUM | 4/4 | u15-23 |
 | 4.2.3.1 | Plant tissues | MAPPED | MEDIUM | 3/3 | u15-27 |
 | 4.2.3.2 | Plant organ system | MAPPED | MEDIUM | 11/11 | u15-28, u15-29, u15-27 |
@@ -77,7 +77,7 @@ Course lessons: 957. Lessons with no requirement link to any specification: 391 
 | 4.3.1.9 | Discovery and development of drugs | MAPPED | MEDIUM | 7/7 | u15-43 |
 | 4.3.2.1 | Producing monoclonal antibodies | MAPPED | MEDIUM | 3/3 | u15-44 |
 | 4.3.2.2 | Uses of monoclonal antibodies | MAPPED | MEDIUM | 3/3 | u15-44 |
-| 4.3.3.1 | Detecting and identifying plant diseases | MAPPED | MEDIUM | 4/4 | u15-45 |
+| 4.3.3.1 | Detection and identification of plant diseases | MAPPED | MEDIUM | 4/4 | u15-45 |
 | 4.3.3.2 | Plant defence responses | MAPPED | MEDIUM | 4/4 | u15-46 |
 | 4.4.1.1 | Photosynthetic reaction | MAPPED | MEDIUM | 2/2 | u15-31, u15-119 |
 | 4.4.1.2 | Rate of photosynthesis | MAPPED | MEDIUM | 7/7 | u15-32, u15-47 |
@@ -101,7 +101,7 @@ Course lessons: 957. Lessons with no requirement link to any specification: 391 
 | 4.5.4.2 | Use of plant hormones | MAPPED | MEDIUM | 5/5 | u15-88 |
 | 4.6.1.1 | Sexual and asexual reproduction | MAPPED | MEDIUM | 4/4 | u15-52 |
 | 4.6.1.2 | Meiosis | MAPPED | MEDIUM | 4/4 | u15-53 |
-| 4.6.1.3 | Sexual and asexual reproduction compared | MAPPED | MEDIUM | 4/4 | u15-52 |
+| 4.6.1.3 | Advantages and disadvantages of sexual and asexual reproduction | MAPPED | MEDIUM | 4/4 | u15-52 |
 | 4.6.1.4 | DNA and the genome | MAPPED | MEDIUM | 5/5 | u15-54, u15-118, u15-120 |
 | 4.6.1.5 | DNA structure | MAPPED | MEDIUM | 13/13 | u15-54, u15-55 |
 | 4.6.1.6 | Genetic inheritance | MAPPED | MEDIUM | 10/10 | u15-56 |
@@ -1248,7 +1248,7 @@ Unmapped points (batch these to a writer):
 - 3.3.5 Criticisms of families
 - 3.3.6 Divorce
 - 3.4.1 Roles and functions of education
-- 3.4.2 Education and the economy
+- 3.4.2 The relationship between education and capitalism
 - 3.4.3 Educational achievement
 - 3.4.4 Processes within schools
 - 3.5.1 The social construction of crime and deviance
@@ -1274,7 +1274,7 @@ Unmapped points (batch these to a writer):
 | 3.3.5 | Criticisms of families | UNMAPPED | n/a | 0/5 | proposed only: 4 statements |
 | 3.3.6 | Divorce | UNMAPPED | n/a | 0/6 | proposed only: 6 statements |
 | 3.4.1 | Roles and functions of education | UNMAPPED | n/a | 0/14 | proposed only: 13 statements |
-| 3.4.2 | Education and the economy | UNMAPPED | n/a | 0/2 | proposed only: 2 statements |
+| 3.4.2 | The relationship between education and capitalism | UNMAPPED | n/a | 0/2 | proposed only: 2 statements |
 | 3.4.3 | Educational achievement | UNMAPPED | n/a | 0/10 | proposed only: 7 statements |
 | 3.4.4 | Processes within schools | UNMAPPED | n/a | 0/10 | proposed only: 7 statements |
 | 3.5.1 | The social construction of crime and deviance | UNMAPPED | n/a | 0/7 | proposed only: 7 statements |
@@ -1645,8 +1645,8 @@ Unmapped points (batch these to a writer):
 - 3.14 Accounting for organisations with incomplete records
 - 3.15 Partnership accounts
 - 3.16 Accounting for limited companies
-- 3.17 Interpreting and communicating financial information
-- 3.18 Ethical considerations in accounting
+- 3.17 Interpretation, analysis and communication of accounting information
+- 3.18 The impact of ethical considerations
 
 | Point | Title | Status | Confidence | Statements taught | Lessons |
 |---|---|---|---|---|---|
@@ -1666,8 +1666,8 @@ Unmapped points (batch these to a writer):
 | 3.14 | Accounting for organisations with incomplete records | UNMAPPED | n/a | 0/9 | proposed only: 9 statements |
 | 3.15 | Partnership accounts | UNMAPPED | n/a | 0/17 | proposed only: 14 statements |
 | 3.16 | Accounting for limited companies | UNMAPPED | n/a | 0/19 | proposed only: 15 statements |
-| 3.17 | Interpreting and communicating financial information | UNMAPPED | n/a | 0/27 | proposed only: 22 statements |
-| 3.18 | Ethical considerations in accounting | UNMAPPED | n/a | 0/33 | proposed only: 23 statements |
+| 3.17 | Interpretation, analysis and communication of accounting information | UNMAPPED | n/a | 0/27 | proposed only: 22 statements |
+| 3.18 | The impact of ethical considerations | UNMAPPED | n/a | 0/33 | proposed only: 23 statements |
 
 ## AQA A level Art and Design (7201)
 
@@ -1891,7 +1891,7 @@ Unmapped points (batch these to a writer):
 - 3.1.2.1 Lever systems, examples of their use in activity and the mechanical advantage
 - 3.1.2.2 Planes and axes of movement
 - 3.1.3 Physical training
-- 3.1.3.1 Health, fitness and the role of exercise
+- 3.1.3.1 The relationship between health and fitness and the role that exercise plays in both
 - 3.1.3.2 The components of fitness
 - 3.1.3.3 The principles of training and their application to personal exercise/training
 - 3.1.3.4 How to optimise training and prevent injury
@@ -1926,7 +1926,7 @@ Unmapped points (batch these to a writer):
 | 3.1.2.1 | Lever systems, examples of their use in activity and the mechanical advantage | UNMAPPED | n/a | 0/18 | proposed only: 18 statements |
 | 3.1.2.2 | Planes and axes of movement | UNMAPPED | n/a | 0/7 | proposed only: 4 statements |
 | 3.1.3 | Physical training | UNMAPPED | n/a | 0/1 | proposed only: 1 statements |
-| 3.1.3.1 | Health, fitness and the role of exercise | UNMAPPED | n/a | 0/3 | proposed only: 1 statements |
+| 3.1.3.1 | The relationship between health and fitness and the role that exercise plays in both | UNMAPPED | n/a | 0/3 | proposed only: 1 statements |
 | 3.1.3.2 | The components of fitness | UNMAPPED | n/a | 0/46 | proposed only: 41 statements |
 | 3.1.3.3 | The principles of training and their application to personal exercise/training | UNMAPPED | n/a | 0/17 | proposed only: 12 statements |
 | 3.1.3.4 | How to optimise training and prevent injury | UNMAPPED | n/a | 0/28 | proposed only: 21 statements |
@@ -2013,7 +2013,7 @@ Unmapped points (batch these to a writer):
 - 3.2.4.4 Violence in sport
 - 3.2.4.5 Drugs in sport
 - 3.2.4.6 Sport and the law
-- 3.2.4.7 Commercialisation, the media and sponsorship
+- 3.2.4.7 Impact of commercialisation on physical activity and sport and the relationship between sport and the media
 - 3.2.4.8 The role of technology in physical activity and sport
 
 | Point | Title | Status | Confidence | Statements taught | Lessons |
@@ -2072,7 +2072,7 @@ Unmapped points (batch these to a writer):
 | 3.2.4.4 | Violence in sport | UNMAPPED | n/a | 0/1 | proposed only: 1 statements |
 | 3.2.4.5 | Drugs in sport | UNMAPPED | n/a | 0/8 | proposed only: 4 statements |
 | 3.2.4.6 | Sport and the law | UNMAPPED | n/a | 0/1 | proposed only: 1 statements |
-| 3.2.4.7 | Commercialisation, the media and sponsorship | UNMAPPED | n/a | 0/3 | proposed only: 3 statements |
+| 3.2.4.7 | Impact of commercialisation on physical activity and sport and the relationship between sport and the media | UNMAPPED | n/a | 0/3 | proposed only: 3 statements |
 | 3.2.4.8 | The role of technology in physical activity and sport | UNMAPPED | n/a | 0/8 | proposed only: 6 statements |
 
 ## AQA GCSE Spanish (8692)
@@ -2231,7 +2231,7 @@ Unmapped points (batch these to a writer):
 - 3.1.14 Design communication
 - 3.2 Designing and making principles
 - 3.2.2 Design theory
-- 3.2.3 Technology, culture and the work of designers
+- 3.2.3 How technology and cultural changes can impact on the work of designers
 - 3.2.3.4 Product life cycle
 - 3.2.4 Design processes
 - 3.2.5 Critical analysis and evaluation
@@ -2259,7 +2259,7 @@ Unmapped points (batch these to a writer):
 | 3.1.14 | Design communication | UNMAPPED | n/a | 0/7 | proposed only: 5 statements |
 | 3.2 | Designing and making principles | UNMAPPED | n/a | 0/13 | proposed only: 11 statements |
 | 3.2.2 | Design theory | UNMAPPED | n/a | 0/13 | proposed only: 4 statements |
-| 3.2.3 | Technology, culture and the work of designers | UNMAPPED | n/a | 0/20 | proposed only: 8 statements |
+| 3.2.3 | How technology and cultural changes can impact on the work of designers | UNMAPPED | n/a | 0/20 | proposed only: 8 statements |
 | 3.2.3.4 | Product life cycle | UNMAPPED | n/a | 0/2 |  |
 | 3.2.4 | Design processes | UNMAPPED | n/a | 0/13 | proposed only: 8 statements |
 | 3.2.5 | Critical analysis and evaluation | UNMAPPED | n/a | 0/5 | proposed only: 1 statements |
@@ -2317,7 +2317,7 @@ Unmapped points (batch these to a writer):
 - 3.2.4.2 The carbon cycle including human influences
 - 3.2.4.3 The nitrogen cycle including human influences
 - 3.2.4.4 The phosphorus cycle
-- 3.2.4.5 Skills development: nutrient cycles
+- 3.2.4.5 Skills development: biogeochemical cycles
 - 3.2.5.1 How human activities affect soil fertility
 - 3.2.5.2 Causes of soil degradation and erosion
 - 3.2.5.3 Soil management strategies to increase sustainability
@@ -2440,7 +2440,7 @@ Unmapped points (batch these to a writer):
 | 3.2.4.2 | The carbon cycle including human influences | UNMAPPED | n/a | 0/19 | proposed only: 16 statements |
 | 3.2.4.3 | The nitrogen cycle including human influences | UNMAPPED | n/a | 0/17 | proposed only: 12 statements |
 | 3.2.4.4 | The phosphorus cycle | UNMAPPED | n/a | 0/8 | proposed only: 6 statements |
-| 3.2.4.5 | Skills development: nutrient cycles | UNMAPPED | n/a | 0/4 | proposed only: 4 statements |
+| 3.2.4.5 | Skills development: biogeochemical cycles | UNMAPPED | n/a | 0/4 | proposed only: 4 statements |
 | 3.2.5.1 | How human activities affect soil fertility | UNMAPPED | n/a | 0/5 | proposed only: 4 statements |
 | 3.2.5.2 | Causes of soil degradation and erosion | UNMAPPED | n/a | 0/20 | proposed only: 7 statements |
 | 3.2.5.3 | Soil management strategies to increase sustainability | UNMAPPED | n/a | 0/9 | proposed only: 2 statements |

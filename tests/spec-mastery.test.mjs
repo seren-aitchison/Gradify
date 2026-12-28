@@ -248,14 +248,19 @@ test("Specification Mastery works offline: every module it loads is in the servi
   for (const f of ["kit/course/spec-view.js", "kit/learning/spec-mastery.js", "kit/specs/index.js", "kit/curriculum/coverage.js", ...SPECS.map((s) => `kit/specs/${s.id}.js`)]) assert.ok(sw.includes(`"${f}"`), `sw.js doesn't cache ${f}`);
 });
 
-test("the AQA mapping is labelled as a summary wherever it's shown", async () => {
+test("the AQA mapping is labelled as a summary wherever it's shown, verified or not", async () => {
   const { specPageHtml, topicPageHtml, pointPageHtml, specSummaryHtml } = await import("../kit/course/spec-view.js");
-  const spec = specById("aqa-gcse-biology-8461"), m = specMastery(spec, { now: NOW });
-  assert.equal(spec.verified, null);
-  for (const html of [specPageHtml(m), topicPageHtml(m, m.topics[0]), pointPageHtml(m, m.points[0]), specSummaryHtml(m)]) assert.match(html, /Summary, not official wording|Gradify's summary, not official wording/);
-  // classifications are flagged as unverified too
+  const spec = specById("aqa-gcse-biology-8461");
+  // verified by the owner: structure checked, wording still Gradify's, and never called AQA's
+  assert.equal(spec.verified.by, "Seren Aitchison"); assert.equal(spec.verified.date, "2026-12-28"); assert.equal(spec.wording, "paraphrased");
+  const m = specMastery(spec, { now: NOW });
+  for (const html of [specPageHtml(m), topicPageHtml(m, m.topics[0]), pointPageHtml(m, m.points[0]), specSummaryHtml(m)]) assert.match(html, /Summary, not official wording|Gradify's summary, not o/);
+  assert.match(specPageHtml(m), /Wording is Gradify's; structure checked/);
   assert.match(topicPageHtml(m, m.topics[0]), /Biology only/);
-  assert.match(topicPageHtml(m, m.topics[0]), /not yet verified/);
+  // an unverified copy keeps the stronger warnings
+  const u = specMastery({ ...spec, verified: null }, { now: NOW });
+  assert.match(specPageHtml(u), /Not yet checked against the original/);
+  assert.match(topicPageHtml(u, u.topics[0]), /not yet verified/);
 });
 
 test("overall totals count each lesson once, and an average of early estimates stays an early estimate", () => {

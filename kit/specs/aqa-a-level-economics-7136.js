@@ -10,7 +10,7 @@
 // point is reported as "not yet covered by Gradify" until lessons are written and mapped.
 // Nothing is flagged as A-level only and no AS option is offered: the headings do not say.
 // Which lessons teach a point comes only from the mapping store, through the generated LINKS (scripts/curriculum/spec-view.mjs).
-// Wording check (27 Dec 2026, AI-assisted, not a person's verification): section numbers and headings compared with AQA's specification PDF (Version 1.3, read locally from data/curriculum/sources, never committed), and each summary's distinctive terms looked up in it; claims the PDF doesn't make were reworded. Not a sentence-by-sentence reading. `verified` stays null.
+// Wording check (27 Dec 2026, AI-assisted, not a person's verification): section numbers and headings compared with AQA's specification PDF (Version 1.3, read locally from data/curriculum/sources, never committed), and each summary's distinctive terms looked up in it; claims the PDF doesn't make were reworded. Not a sentence-by-sentence reading. Verified 28 Dec 2026 by Seren Aitchison (owner).
 import { LINKS } from "./aqa-a-level-economics-7136.links.js";
 const P = (id, title, text) => {
   const L = LINKS[id] || { lessons: [], partial: [], evidence: null, state: "unchecked", statements: null };
@@ -26,7 +26,7 @@ export default {
   url: "https://www.aqa.org.uk/subjects/economics/as-and-a-level/economics-7136/specification",
   version: "Version 1.3, 29 June 2022",
   wording: "paraphrased",
-  verified: null,
+  verified: { date: "2026-12-28", by: "Seren Aitchison", version: "Version 1.3, 29 June 2022" },
   flags: {},
   options: [],
   topics: [

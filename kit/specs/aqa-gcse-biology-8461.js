@@ -15,7 +15,7 @@
 // Which lessons teach a point comes only from the mapping store (kit/curriculum/maps/aqa-gcse-biology.json), through
 // the generated LINKS (scripts/curriculum/spec-view.mjs): owner's decision 6, 25 Nov 2026. The lessons written by hand
 // below are kept as `proposed`, for reviewers, and never shown as coverage.
-// Wording check (27 Dec 2026, AI-assisted, not a person's verification): section numbers and headings compared with AQA's published subject-content pages, and each summary's distinctive terms looked up in them; claims the pages don't make were reworded. Not a sentence-by-sentence reading. `verified` stays null.
+// Wording check (27 Dec 2026, AI-assisted, not a person's verification): section numbers and headings compared with AQA's published subject-content pages, and each summary's distinctive terms looked up in them; claims the pages don't make were reworded. Not a sentence-by-sentence reading. Verified 28 Dec 2026 by Seren Aitchison (owner).
 import { LINKS } from "./aqa-gcse-biology-8461.links.js";
 const P = (id, title, text, lessons, { partial = [], ht = false, sep = false } = {}) => {
   const L = LINKS[id] || { lessons: [], partial: [], evidence: null, state: "unchecked", statements: null };
@@ -33,7 +33,7 @@ export default {
   url: "https://www.aqa.org.uk/subjects/biology/gcse/biology-8461/specification",
   version: "Subject content as known to Gradify (first teaching 2016)",
   wording: "paraphrased",
-  verified: null,   // { date, by, version } once checked point by point against the published specification
+  verified: { date: "2026-12-28", by: "Seren Aitchison", version: "Subject content as known to Gradify (first teaching 2016)" },   // { date, by, version } once checked point by point against the published specification
   // what each point flag means, and the choices a learner makes that hide points (here, sitting Foundation tier)
   flags: {
     ht: { short: "HT", name: "Higher tier only" },

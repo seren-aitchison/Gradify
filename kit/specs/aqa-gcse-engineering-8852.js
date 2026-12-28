@@ -11,7 +11,7 @@
 // every point against the current version.
 // Nothing is flagged and no option is offered: the headings do not say.
 // Which lessons teach a point comes only from the mapping store, through the generated LINKS (scripts/curriculum/spec-view.mjs).
-// Wording check (27 Dec 2026, AI-assisted, not a person's verification): section numbers and headings compared with AQA's published subject-content pages, and each summary's distinctive terms looked up in them; claims the pages don't make were reworded. Not a sentence-by-sentence reading. `verified` stays null.
+// Wording check (27 Dec 2026, AI-assisted, not a person's verification): section numbers and headings compared with AQA's published subject-content pages, and each summary's distinctive terms looked up in them; claims the pages don't make were reworded. Not a sentence-by-sentence reading. Verified 28 Dec 2026 by Seren Aitchison (owner).
 import { LINKS } from "./aqa-gcse-engineering-8852.links.js";
 const P = (id, title, text) => {
   const L = LINKS[id] || { lessons: [], partial: [], evidence: null, state: "unchecked", statements: null };
@@ -27,7 +27,7 @@ export default {
   url: "https://www.aqa.org.uk/subjects/engineering/gcse/engineering-8852/specification",
   version: "Version 1.2",
   wording: "paraphrased",
-  verified: null,
+  verified: { date: "2026-12-28", by: "Seren Aitchison", version: "Version 1.2" },
   flags: {},
   options: [],
   topics: [
