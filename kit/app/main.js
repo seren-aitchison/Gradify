@@ -1763,7 +1763,7 @@ async function renderToday() {
   const insightNow = !firstRun && compassTime() ? insightFor(X, reviews) : null;
   // on the phone shell the top of Today is the new one (kit/app/phone-today.js); everything below it is unchanged
   const PT = PHONE_SHELL_LIVE && matchMedia("(max-width: 700px)").matches
-    ? await Promise.all([import("./phone-today.js"), import("./phone-style.js")]).then(([t, st]) => { st.phStyle(); return t.phoneTodayHtml({ lv, into, need, due: s.due.length, topics: s.topics, byDay: s.byDay, next, blocks }); }).catch(() => "") : "";
+    ? await Promise.all([import("./phone-today.js"), import("./phone-style.js")]).then(([t, st]) => { st.phStyle(); return t.phoneTodayHtml({ lv, into, need, due: s.due.length, topics: s.topics, byDay: s.byDay, next, blocks, art: heroArt(firstRun ? "path" : mo.n ? "streak" : "cards") }); }).catch(() => "") : "";
   view.innerHTML = `<section class="today">
     ${PT || `<div class="today-head"><div><span class="kicker lo-kicker">${icon("home")}Command Centre · ${fmtDate(Date.now(), { weekday: "long", day: "numeric", month: "long" })}</span>
       <h1>${hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"}${profile.display_name ? `, ${esc(profile.display_name)}` : ""} <span class="wave" aria-hidden="true">👋</span></h1>

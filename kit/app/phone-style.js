@@ -5,9 +5,8 @@ const CSS = `
 .ph-dock a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 2px;border-radius:18px;font:600 11px var(--sans);color:var(--g-sub);text-decoration:none}
 .ph-dock a svg{width:22px;height:22px}
 .ph-dock a[aria-current="true"]{background:color-mix(in srgb,var(--g-btn) 14%,transparent);color:var(--g-btn)}
-.ph-g{flex:none;width:54px;height:54px;border-radius:18px;border:0;background:var(--g-ink);display:grid;place-items:center;cursor:pointer}
+.ph-g{flex:none;width:54px;height:54px;border-radius:18px;border:1.5px solid rgba(255,255,255,.22);background:#0b0b0b;display:grid;place-items:center;cursor:pointer}
 .ph-g svg{width:30px;height:30px}
-:root:not([data-theme="dark"]) .ph-g{background:#0d0d18}
 .ph-sheet{position:fixed;inset:0;z-index:500;display:grid;align-items:end}
 .ph-scrim{position:absolute;inset:0;background:rgba(10,10,20,.45)}
 .ph-stack{position:relative;margin:0 10px calc(10px + env(safe-area-inset-bottom));padding:14px;border-radius:26px;background:var(--g-tile);border:1px solid var(--g-edge);box-shadow:0 18px 50px rgba(0,0,0,.35);display:grid;gap:8px;max-height:80vh;overflow:auto}
@@ -62,7 +61,7 @@ const CSS = `
 .pt-date{display:flex;align-items:center;gap:14px}
 .pt-date .ph-ring{width:48px;height:48px;font-size:14px}
 .pt-date h1{margin:0;flex:1}.pt-date small{font:700 .55em var(--sans);letter-spacing:-.02em}
-.pt-cal{display:grid;place-items:center;width:46px;height:46px;border-radius:15px;border:1px solid var(--g-edge);background:var(--g-tile);color:var(--g-ink)}
+.pt-date .g-art{flex:none;width:124px;height:auto;margin:-14px -8px -16px 0}
 .pt-stats .ph-stat{text-align:center}.pt-stats .ph-stat b{display:block;font-size:22px}
 .pt-next{border-color:color-mix(in srgb,var(--g-btn) 35%,var(--g-edge));background:color-mix(in srgb,var(--g-btn) 7%,var(--g-tile))}
 .pt-next h2{margin:0;font:800 22px/1.2 var(--sans);letter-spacing:-.02em}.pt-next p{margin:0;color:var(--g-sub);font-size:15px}
