@@ -10,6 +10,7 @@
 // point is reported as "not yet covered by Gradify" until lessons are written and mapped.
 // Nothing is flagged as A-level only and no AS option is offered: the headings do not say.
 // Which lessons teach a point comes only from the mapping store, through the generated LINKS (scripts/curriculum/spec-view.mjs).
+// Wording check (27 Dec 2026, AI-assisted, not a person's verification): section numbers and headings compared with AQA's specification PDF (Version 1.3, read locally from data/curriculum/sources, never committed), and each summary's distinctive terms looked up in it; claims the PDF doesn't make were reworded. Not a sentence-by-sentence reading. `verified` stays null.
 import { LINKS } from "./aqa-a-level-economics-7136.links.js";
 const P = (id, title, text) => {
   const L = LINKS[id] || { lessons: [], partial: [], evidence: null, state: "unchecked", statements: null };
@@ -31,16 +32,16 @@ export default {
   topics: [
     { id: "4.1", title: "Individuals, firms, markets and market failure", groups: [
       { id: "4.1.1", title: "Economic methodology and the economic problem", points: [
-        P("4.1.1.1", "Economic methodology", "How economists build and test models, the difference between positive and normative statements, and the use of ceteris paribus."),
+        P("4.1.1.1", "Economic methodology", "Economics as a social science, how its methodology differs from other sciences, positive and normative statements, and how value judgements influence decisions and policy."),
         P("4.1.1.2", "The nature and purpose of economic activity", "Why economic activity exists: producing goods and services to satisfy wants, and the questions every economy must answer."),
-        P("4.1.1.3", "Economic resources", "The factors of production (land, labour, capital, enterprise) and the rewards each earns."),
+        P("4.1.1.3", "Economic resources", "The classification of economic resources into land, labour, capital and enterprise (the factors of production), and the environment as a scarce resource."),
         P("4.1.1.4", "Scarcity, choice and the allocation of resources", "Why scarcity forces choice, and how opportunity cost and different systems allocate resources."),
         P("4.1.1.5", "Production possibility diagrams", "Use production possibility diagrams to show scarcity, opportunity cost, growth and efficiency."),
       ] },
       { id: "4.1.2", title: "Individual economic decision making", points: [
         P("4.1.2.1", "Consumer behaviour", "How consumers are assumed to behave, including rational choice, utility and diminishing marginal utility."),
         P("4.1.2.2", "Imperfect information", "How asymmetric or incomplete information affects decisions and market outcomes."),
-        P("4.1.2.3", "Aspects of behavioural economic theory", "Where real behaviour departs from rational choice: bounded rationality, biases, heuristics and social norms."),
+        P("4.1.2.3", "Aspects of behavioural economic theory", "Where real behaviour departs from rational choice: bounded rationality and self-control, biases such as rules of thumb, anchoring, availability and social norms, and altruism and fairness."),
         P("4.1.2.4", "Behavioural economics and economic policy", "How behavioural insights such as nudges and choice architecture feed into policy."),
       ] },
       { id: "4.1.3", title: "Price determination in a competitive market", points: [
