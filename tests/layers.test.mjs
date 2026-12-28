@@ -1,7 +1,8 @@
 // The figures on the edges of the layer cards, and the spring they move on (kit/app/layers.js).
 import test from "node:test";
 import assert from "node:assert/strict";
-import { metricOf, springEasing, shorter, metal, contrast, featured } from "../kit/app/layers.js";
+import { existsSync } from "node:fs";
+import { metricOf, springEasing, shorter, metal, contrast, featured, PREVIEWS } from "../kit/app/layers.js";
 import { CARDS } from "../kit/cards/registry.js";
 
 const x = (o = {}) => ({ s: { due: [], cards: [] }, ev: [], learner: {}, ...o });
@@ -40,4 +41,8 @@ test("the pinned card comes out on top, else the last used, else the main one", 
   assert.equal(featured(ids, { last: "habits", primary: "learn" }), "habits");
   assert.equal(featured(ids, { pin: "fitness", primary: "wallet" }), "wallet");
   assert.equal(featured(ids), "learn");
+});
+
+test("every preview a welcome shows is a file that ships", () => {
+  for (const id of PREVIEWS) assert.ok(existsSync(new URL(`../kit/app/previews/${id}.webp`, import.meta.url)), id);
 });

@@ -30,6 +30,9 @@ const WELCOME = {
   compliance: ["Training your school or employer set", "What's due to be renewed"],
   wallet: ["Evidence of what you can do", "You choose what to share"],
 };
+// a picture of each screen with example entries (kit/app/previews/); there's none for what isn't open yet
+export const PREVIEWS = new Set(["learn", "qualifications", "habits", "fitness", "wellbeing", "life_admin", "wallet"]);
+const preview = (id, name) => (PREVIEWS.has(id) ? `<figure class="gl-shot"><img src="${new URL(`./previews/${id}.webp`, import.meta.url)}" alt="The ${esc(name)} screen, with example entries" width="390" height="535"><figcaption>Example</figcaption></figure>` : "");
 const read = (key, or) => { try { return JSON.parse(localStorage.getItem(`gradify.layers.${key}`)) ?? or; } catch { return or; } };
 const write = (key, v) => { try { localStorage.setItem(`gradify.layers.${key}`, JSON.stringify(v)); } catch { /* private window: it just isn't remembered */ } };
 /** The card that comes out at the top: the pinned one, else the last used, else the learner's main one. */
@@ -193,8 +196,9 @@ export async function openLayers(button, load) {
     w.className = "gl-welcome";
     w.style.cssText = paint(c.colour);
     w.setAttribute("aria-labelledby", "gl-welcome-h");
-    w.innerHTML = `<span class="gl-welcome-ic" aria-hidden="true">${icon(c.icon)}</span><h3 id="gl-welcome-h">Welcome to ${esc(c.name)}</h3>
+    w.innerHTML = `<div class="gl-welcome-h"><span class="gl-welcome-ic" aria-hidden="true">${icon(c.icon)}</span><h3 id="gl-welcome-h">Welcome to ${esc(c.name)}</h3></div>
       <ul>${(WELCOME[id] || [ABOUT[id]]).map((t) => `<li>${icon("check")}<span>${esc(t)}</span></li>`).join("")}</ul>
+      ${preview(id, c.name)}
       ${goButton(c) || `<p class="gl-note">${opens(c)}</p>`}<button type="button" class="gl-later" data-back>Back to cards</button>`;
     w.addEventListener("click", (e) => {
       const b = e.target.closest("button"); if (!b) return;

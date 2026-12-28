@@ -3257,12 +3257,17 @@ dialog.gl::backdrop { background: transparent; }
 .gl-error { margin: auto; text-align: center; }
 .gl-skel { flex: none; height: 56px; margin-top: -12px; border-radius: 14px; border: 1px solid var(--border-subtle); background: var(--bg-surface); }
 .gl-skel.is-front { height: 236px; }
-.gl-welcome { position: absolute; z-index: 3; inset: calc(12px + env(safe-area-inset-top, 0px)) 12px calc(78px + env(safe-area-inset-bottom, 0px)); max-width: 436px; margin-inline: auto; display: flex; flex-direction: column; gap: 14px; overflow-y: auto; padding: 28px 22px 16px; border-radius: 22px; box-shadow: 0 20px 50px color-mix(in srgb, black 32%, transparent); }
-.gl-welcome-ic svg { width: 56px; height: 56px; }
-.gl-welcome h3 { margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -.03em; }
-.gl-welcome ul { flex: 1; list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 14px; align-content: start; }
-.gl-welcome li { display: flex; gap: 10px; align-items: flex-start; font-size: 17px; font-weight: 700; line-height: 1.35; }
-.gl-welcome li svg { flex: none; width: 20px; height: 20px; margin-top: 2px; }
+.gl-welcome { position: absolute; z-index: 3; inset: calc(12px + env(safe-area-inset-top, 0px)) 12px calc(78px + env(safe-area-inset-bottom, 0px)); max-width: 436px; margin-inline: auto; display: flex; flex-direction: column; gap: 12px; overflow-y: auto; padding: 20px 18px 10px; border-radius: 22px; box-shadow: 0 20px 50px color-mix(in srgb, black 32%, transparent); }
+.gl-welcome-h { display: flex; align-items: center; gap: 10px; }
+.gl-welcome-ic svg { display: block; width: 30px; height: 30px; }
+.gl-welcome h3 { margin: 0; font-size: 24px; line-height: 1.15; letter-spacing: -.03em; }
+.gl-welcome ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.gl-welcome li { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; font-weight: 700; line-height: 1.35; }
+/* the screen itself, in a phone-like frame that takes whatever height is left */
+.gl-shot { flex: 1 0 180px; position: relative; margin: 0; min-height: 0; border: 5px solid rgb(18 18 22); border-radius: 20px; overflow: hidden; background: color-mix(in srgb, white 97%, black); }
+.gl-shot img { position: absolute; top: 0; left: 0; width: 100%; height: auto; }
+.gl-shot figcaption { position: absolute; right: 8px; bottom: 8px; padding: 3px 9px; border-radius: 999px; background: var(--invert-bg); color: var(--invert-fg); font-size: 11px; font-weight: 700; }
+.gl-welcome li svg { flex: none; width: 16px; height: 16px; margin-top: 2px; }
 .gl-welcome p { margin: 0; }
 .gl-welcome .gl-go { flex: none; }
 .gl-later { min-height: 44px; border: 0; background: none; color: inherit; font: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; }
