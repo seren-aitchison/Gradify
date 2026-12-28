@@ -350,7 +350,8 @@
    "lesson": "u02-01",
    "why": "Section is classifying languages and translators; the Python interpreter lesson is about running Python",
    "alternative": "u08-07 High-level and low-level languages; u08-08 Compilers, interpreters and assemblers",
-   "hub": "5 statements proposed"
+   "hub": "5 statements proposed",
+   "recorded": "u08-07"
   },
   "3.4.4.e": {
    "tag": "BETTER_LESSON_EXISTS",
@@ -380,7 +381,8 @@
    "lesson": "u02-01",
    "why": "Section is classifying languages and translators; the Python interpreter lesson is about running Python",
    "alternative": "u08-07 High-level and low-level languages; u08-08 Compilers, interpreters and assemblers",
-   "hub": "5 statements proposed"
+   "hub": "5 statements proposed",
+   "recorded": "u08-08"
   },
   "3.4.5.w": {
    "tag": "REJECT",

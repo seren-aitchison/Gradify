@@ -35,7 +35,7 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-340 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-12-09): **29 strong** (a lesson that very likely teaches it), **160 moderate** (a related lesson, which may teach all or part of it) and **151 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+338 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-12-09): **27 strong** (a lesson that very likely teaches it), **160 moderate** (a related lesson, which may teach all or part of it) and **151 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
@@ -44,7 +44,7 @@ Gradify's Biology course is a first-year university course (levels "Year 1 · Fo
 | 3.1 Fundamentals of algorithms | 25 | 2 | 0 | 16 | 7 |
 | 3.2 Programming | 98 | 10 | 0 | 60 | 28 |
 | 3.3 Fundamentals of data representation | 81 | 18 | 21 | 32 | 10 |
-| 3.4 Computer systems | 69 | 5 | 6 | 18 | 40 |
+| 3.4 Computer systems | 69 | 7 | 4 | 18 | 40 |
 | 3.5 Fundamentals of computer networks | 40 | 0 | 0 | 14 | 26 |
 | 3.6 Cyber security | 33 | 0 | 1 | 6 | 26 |
 | 3.7 Relational databases and structured query language | 18 | 0 | 1 | 7 | 10 |
@@ -215,8 +215,8 @@ A lesson proposed for many statements is either central to the specification or 
 | Lesson | Statements | Strong | Refs |
 |---|---|---|---|
 | u01-01 What is computer science? | 22 | 0 | 3.4.3.b, 3.4.3.c, 3.4.3.d, 3.4.3.e, 3.4.3.f, 3.4.3.j, 3.4.3.k, 3.5.d, 3.5.e, 3.5.v, 3.5.ae, 3.5.ai, 3.6.1.a, 3.6.2.2.b, 3.6.3.b, 3.8.a, 3.8.c, 3.8.d, 3.8.e, 3.8.h, 3.8.i, 3.8.j |
-| u02-01 Programs and the Python interpreter | 14 | 3 | 3.1.3.e, 3.1.3.f, 3.1.4.e, 3.2.2.g, 3.2.4.a, 3.2.9.a, 3.4.4.b, 3.4.4.c, 3.4.4.i, 3.4.4.k, 3.4.4.q, 3.4.4.s, 3.4.4.t, 3.4.4.w |
 | u06-09 Bitmap images | 14 | 12 | 3.3.6.a, 3.3.6.b, 3.3.6.c, 3.3.6.d, 3.3.6.e, 3.3.6.f, 3.3.6.g, 3.3.6.i, 3.3.6.k, 3.3.6.m, 3.3.6.n, 3.3.6.o, 3.3.6.q, 3.3.6.r |
+| u02-01 Programs and the Python interpreter | 12 | 1 | 3.1.3.e, 3.1.3.f, 3.1.4.e, 3.2.2.g, 3.2.4.a, 3.2.9.a, 3.4.4.c, 3.4.4.i, 3.4.4.k, 3.4.4.q, 3.4.4.t, 3.4.4.w |
 | u02-03 Data types and casting | 12 | 0 | 3.2.1.a, 3.2.1.b, 3.2.1.c, 3.2.1.d, 3.2.1.f, 3.2.8.a, 3.2.8.e, 3.2.8.i, 3.2.8.j, 3.2.8.k, 3.2.8.l, 3.3.1.e |
 | u06-07 Units of data | 11 | 3 | 3.3.1.a, 3.3.2.f, 3.3.3.a, 3.3.3.b, 3.3.3.c, 3.3.3.d, 3.3.3.g, 3.3.3.h, 3.3.3.l, 3.3.3.m, 3.3.3.o |
 | u01-02 Abstraction | 10 | 0 | 3.5.j, 3.5.v, 3.5.ad, 3.5.ae, 3.5.ag, 3.5.ah, 3.5.ai, 3.5.aj, 3.5.ak, 3.5.an |
@@ -485,7 +485,7 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.4.3.j | Software classification | content | 24 | Awaiting verification | moderate | u01-01 |
 | 3.4.3.k | Software classification | content | 24 | Awaiting verification | moderate | u01-01 |
 | 3.4.4.a | Classification of programming languages and translators | content | 24 | Awaiting verification | likely gap | none (nearest u04-18) |
-| 3.4.4.b | Classification of programming languages and translators | content | 24 | Awaiting verification | strong | u02-01 |
+| 3.4.4.b | Classification of programming languages and translators | content | 24 | Provisionally mapped in part — awaiting verification | strong | u08-07 |
 | 3.4.4.c | Classification of programming languages and translators | content | 24 | Awaiting verification | moderate | u02-01 |
 | 3.4.4.d | Classification of programming languages and translators | content | 24 | Awaiting verification | likely gap | none (nearest u04-11) |
 | 3.4.4.e | Classification of programming languages and translators | content | 24 | Provisionally mapped in part — awaiting verification | strong | u08-07 |
@@ -502,7 +502,7 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.4.4.p | Classification of programming languages and translators | content | 25 | Awaiting verification | likely gap | none (nearest u04-18) |
 | 3.4.4.q | Classification of programming languages and translators | content | 25 | Awaiting verification | strong | u02-01 |
 | 3.4.4.r | Classification of programming languages and translators | content | 25 | Awaiting verification | likely gap | none (nearest u04-18) |
-| 3.4.4.s | Classification of programming languages and translators | content | 25 | Awaiting verification | strong | u02-01 |
+| 3.4.4.s | Classification of programming languages and translators | content | 25 | Provisionally mapped in part — awaiting verification | strong | u08-08 |
 | 3.4.4.t | Classification of programming languages and translators | content | 25 | Awaiting verification | moderate | u02-01 |
 | 3.4.4.u | Classification of programming languages and translators | content | 25 | Awaiting verification | likely gap | none (nearest u02-12) |
 | 3.4.4.v | Classification of programming languages and translators | content | 25 | Awaiting verification | moderate | u03-17 |

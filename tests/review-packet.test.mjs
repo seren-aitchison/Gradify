@@ -36,14 +36,14 @@ test("GCSE Physics review queue: the 15 that meet the filter are tagged, none is
   for (const [, v] of Object.entries(queue.queue).filter(([, v]) => v.lesson === "u46-08")) assert.ok(v.hub);
 });
 
-test("GCSE Computer Science review queue: all 62 level-matched proposals are tagged, the 3-statement cap holds, and only the 35 owner-confirmed rows are decided links (partial, AI-checked, never verified)", async () => {
+test("GCSE Computer Science review queue: all 62 level-matched proposals are tagged, the 3-statement cap holds, and only the 37 owner-confirmed rows are decided links (partial, AI-checked, never verified)", async () => {
   const queue = JSON.parse(readFileSync(new URL("../docs/spec-review/aqa-gcse-computer-science-queue.json", import.meta.url), "utf8"));
   const store = JSON.parse(readFileSync(new URL("../kit/curriculum/maps/aqa-gcse-computer-science.json", import.meta.url), "utf8"));
   const p = await packetFor("aqa-gcse-computer-science");
   // the packet lists only undecided proposals; the queue also holds the rows since decided
   const open = p.rows.filter((r) => /^GCSE/.test(r.level || "")).map((r) => r.ref), decided = Object.keys(queue.queue).filter((r) => store.links[r].status === "ai-confirmed");
   assert.deepEqual(Object.keys(queue.queue).sort(), [...open, ...decided].sort());
-  assert.equal(decided.length, 35);
+  assert.equal(decided.length, 37);
   const perLesson = {};
   for (const [ref, v] of Object.entries(queue.queue)) {
     assert.ok(queue.tags[v.tag], ref);
