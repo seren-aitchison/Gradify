@@ -44,7 +44,7 @@ export const ALTER_EGOS = [
   { id: "anxious", name: "Anxious Alex", line: "Anxious Alex, one small thing today. Then you're done." },
   { id: "overwhelmed", name: "Overwhelmed Ollie", line: "Overwhelmed Ollie, the list is one item long today. Promise." },
 ];
-export const ALTER_SUB = "You don't have to be your best self today. Just be here.";
+export const ALTER_SUB = "No need to be your best today.";
 export const alterToday = (state = {}, now = Date.now()) => (state.alter?.day === key(now) ? ALTER_EGOS.find((a) => a.id === state.alter.id) || null : null);
 export const setAlter = (state = {}, id, now = Date.now()) => ({ ...state, alter: id ? { day: key(now), id } : null });
 

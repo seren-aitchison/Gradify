@@ -18,7 +18,7 @@ export function companion(s = {}) {
   if ((s.away || 0) >= 3) return { mood: "waking", line: "Just woken up, and glad of the company. No catching up needed." };
   if (overloaded(s)) {
     const why = s.longDay ? "Big day." : (s.lateNights || 0) >= 3 ? "A few late nights." : "A busy run of days.";
-    return { mood: "tired", line: `${why} The companion is tired. A lighter day is allowed, and a 10-minute reset might help.` };
+    return { mood: "tired", line: `${why} Try a 10-minute reset.` };
   }
   if (consistent(s)) return { mood: "calm", line: "Calm and steady. Whatever rhythm this is, it's working." };
   return { mood: "bright", line: "Here, no opinions today. Just company." };

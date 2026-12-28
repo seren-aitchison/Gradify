@@ -14,8 +14,8 @@ import { PLUS_ON_SALE, PLAN_PRICES, includes, money, planOf } from "./billing.js
 import { track } from "../core/analytics.js";
 
 export const PLUS_FEATURES = {
-  intelligence: { name: "Gradify Intelligence", line: "Smart Plan autopilot, readiness forecasts, cards ordered by what matters most, adaptive card suggestions and revision recommendations." },
-  calendar: { name: "Calendar sync and reminders", line: "Plan around your Google, Apple or Outlook calendar and your timetable, export your plan, and get reminders even when Gradify is closed." },
+  intelligence: { name: "Gradify Intelligence", line: "Autopilot plans, readiness forecasts and smarter revision." },
+  calendar: { name: "Calendar sync and reminders", line: "Calendar sync, timetable, export and reminders." },
   exams: { name: "Exam preparation", line: "Timed exams over each part of a course and the whole course, and the complete question bank." },
   sync: { name: "Study on every device", line: "Notes, flashcards, mind maps and progress, up to date on every device you use." },
 };
@@ -66,7 +66,7 @@ export function plusPanelHtml(feature, { pricing = "/pricing.html", compact = fa
     <span class="plus-badge">Pro</span>
     <h3>${esc(f.name)}</h3>
     <p class="sub">${esc(f.line)}</p>
-    <p class="sub">Part of Gradify Pro, ${pounds(PLAN_PRICES.plus.month)} a month: Gradify organises, optimises and manages your learning.</p>
+    <p class="sub">Part of Gradify Pro, ${pounds(PLAN_PRICES.plus.month)} a month.</p>
     <a class="btn btn-light lg btn-sm" href="${esc(pricing)}"><span>See Gradify Pro</span></a>
   </article>`;
 }

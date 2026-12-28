@@ -90,7 +90,7 @@ export const DRAWN = {
   wellbeing: {
     history(L) {
       const rows = [...(L.wellbeing?.weather || [])].sort((a, b) => b.day.localeCompare(a.day)).slice(0, 30);
-      return ["Your weather", rows.length ? `<ul class="adm-list">${rows.map((r) => `<li class="q-item"><div class="q-main"><strong>${esc(r.word)}</strong><span class="adm-meta">${fmt(r.day)}</span></div></li>`).join("")}</ul>` : none("The word you pick on Check in is kept here, and only you see it.")];
+      return ["Your weather", rows.length ? `<ul class="adm-list">${rows.map((r) => `<li class="q-item"><div class="q-main"><strong>${esc(r.word)}</strong><span class="adm-meta">${fmt(r.day)}</span></div></li>`).join("")}</ul>` : none("Your check-in words show here. Private.")];
     },
   },
   life_admin: {

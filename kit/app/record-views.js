@@ -36,10 +36,10 @@ export async function renderQualifications(view, c) {
       ${btn("Remove", `data-remove="${esc(q.id)}" aria-label="Remove ${esc(q.subject)}"`)}</li>`;
   };
   view.innerHTML = `<section class="sup" aria-labelledby="q-h">
-    ${head("badge", "Qualifications", "The record of what you've earned. You add these yourself, so they show as self-reported; where Gradify's marked answers back one, that shows too.")}
+    ${head("badge", "Qualifications", "Self-reported unless Gradify's marking backs it.")}
     <h1 id="q-h" class="sup-title">${quals.length ? (t.any ? `${t.achieved ? `${t.achieved} UCAS points achieved` : "No UCAS points achieved yet"}${t.predicted > t.achieved ? `, ${t.predicted} with predictions` : ""}.` : `${quals.length} on your record.`) : "Add what you've earned, or what you're working towards."}</h1>
     ${t.any ? `<p class="sup-sub" data-pg="main">UCAS Tariff points, from UCAS's tables. Universities often make offers in grades instead, so check each course's entry requirements.</p>` : ""}
-    ${quals.some((q) => levelOf(q)) ? `<p class="sup-sub" data-pg="main">Levels are from the official qualification frameworks. An EQF level helps compare across Europe; recognising a qualification is up to whoever receives it.</p>` : ""}
+    ${quals.some((q) => levelOf(q)) ? `<p class="sup-sub" data-pg="main">Official levels. Recognition is the receiver's call.</p>` : ""}
     ${ex.length ? `<div class="sup-note" data-pg="main">${ex.map((e) => esc(e.line)).join(". ")}.</div>` : ""}
     ${quals.length ? `<ul class="adm-list" data-pg="main">${sorted(quals).map(row).join("")}</ul>` : ""}
     <form class="panel glass sup-card q-form" data-qual data-pg="add">
@@ -79,8 +79,8 @@ export async function renderQualifications(view, c) {
 export async function renderBring(view, c) {
   view.innerHTML = `<section class="sup" aria-labelledby="br-h">
     <header class="sup-head"><a class="sup-back" href="#/qualifications" aria-label="Back to Qualifications">${icon("x")}</a><span class="kicker">${icon("award")}Bring in a credential</span></header>
-    <h1 id="br-h" class="sup-title">Keep a credential from another issuer with the rest of your record.</h1>
-    <p class="sup-sub">Paste it, or choose the file the issuer gave you: Open Badges 3.0, a Comprehensive Learner Record, a W3C Verifiable Credential (JSON or JWT), an SD-JWT, or an Open Badges 2.0 badge. It's checked here, in your browser, and isn't sent anywhere until you keep it.</p>
+    <h1 id="br-h" class="sup-title">Bring in a credential.</h1>
+    <p class="sup-sub">Paste or choose a file. Checked on-device.</p>
     <form class="panel glass sup-card" data-bring>
       <label>Credential<textarea class="input" name="raw" rows="6" spellcheck="false" autocomplete="off" placeholder="Paste the whole credential"></textarea></label>
       <div class="sup-row">${btn("Check it", 'type="submit"', true)}<label class="btn btn-ghost pp-btn">Choose a file<input type="file" accept=".json,.jwt,.txt,application/json,application/ld+json,text/plain" hidden></label></div>
@@ -132,7 +132,7 @@ export async function renderChapter(view, c) {
     ${ch.seasons.length ? `<div class="panel glass sup-card"><h2 class="sup-h">Seasons</h2>${list(ch.seasons.map((s) => s.line))}</div>` : ""}
     ${ch.insight ? `<p class="sup-note">${esc(ch.insight)}</p>` : ""}
     <form class="panel glass sup-card" data-card><h2 class="sup-h">${icon("share")}The Chapter Card</h2>
-      <p class="sup-sub">An image of what you did this year: no rankings, nothing to compare. You pick exactly what's on it.</p>
+      <p class="sup-sub">An image of your year. You choose.</p>
       <fieldset class="ch-picks"><legend class="sr-only">Show on the card</legend>${CARD_PICKS.map((p, i) => `<label class="sup-check"><input type="checkbox" name="p" value="${p.id}" ${i === 0 ? "checked" : ""}> ${esc(p.label)}</label>`).join("")}
         <label class="sup-check"><input type="checkbox" name="priv"> Hide numbers</label></fieldset>
       <div class="sup-row" role="group" aria-label="Shape">${btn("Story (9:16)", 'data-fmt="story"', true)}${btn("Post (4:5)", 'data-fmt="post"')}</div>
@@ -168,9 +168,9 @@ export function evidenceHtml(x, attempts = [], names = {}) {
   const a = assessedSummary(attempts, { names }), recent = x.ev.slice(0, 8);
   const what = (e) => (e.type === "pack_completed" ? `Study pack · ${e.metrics?.items || 0} cards${e.metrics?.checked ? " · checked" : ""}` : e.type === "drill_completed" ? `Flashcard reviews · ${e.metrics?.items || 0} answers` : e.type === "habit_done" ? "Habit" : e.type === "skill_verified" ? "Practical skill, checked by a Gradify reviewer" : "Record");
   return `<article class="panel glass w-evidence" aria-labelledby="w-ev"><h2 id="w-ev">How it was proven</h2>
-    <p class="sub">Every item says how it was proven. Only answers Gradify marked count as verified; anything you rated or made yourself is self-reported.</p>
+    <p class="sub">Only Gradify-marked answers count as verified.</p>
     ${a.all ? `<div class="w-assessed"><p class="w-big">${esc(a.all.line)}</p>${gradeChip("assessment")}${a.subjects.length > 1 ? `<ul class="ch-list">${a.subjects.slice(0, 6).map((s) => `<li>${esc(s.line)}</li>`).join("")}</ul>` : ""}</div>`
-      : `<p class="sub">Course questions you answer in Gradify's courses are marked as you go, and show here as ${gradeChip("assessment")}.</p>`}
+      : `<p class="sub">Course answers show as ${gradeChip("assessment")}.</p>`}
     ${recent.length ? `<ul class="w-ev-list">${recent.map((e) => `<li><span><b>${esc(e.title)}</b><span class="small muted">${esc(what(e))} · ${new Date(e.at).toLocaleDateString("en-GB", { day: "numeric", month: "short" })}</span></span>${gradeChip(gradeOf(e))}</li>`).join("")}</ul>` : ""}
     <div class="pp-actions"><a class="btn btn-ghost pp-btn" href="#/chapter">${icon("book")}<span>Your ${chapterYear()} Chapter</span></a><a class="btn btn-ghost pp-btn" href="#/qualifications">${icon("badge")}<span>Qualifications</span></a>${LOCAL_EXCHANGE ? `<a class="btn btn-ghost pp-btn" href="#/exchange">${icon("award")}<span>Show a practical skill</span></a>` : ""}</div>
   </article>`;
@@ -179,7 +179,7 @@ export function evidenceHtml(x, attempts = [], names = {}) {
 // ---------- in the wallet: signed credentials ----------
 export async function credentialsHtml(ctx) {
   const attempts = ctx.attempts || [], names = ctx.names || {}, a = assessedSummary(attempts, { names });
-  if (ctx.store.mode !== "cloud") return `<article class="panel glass w-cred" aria-labelledby="w-cred-h"><h2 id="w-cred-h">${icon("award")}Signed credentials</h2><p class="sub">Sign in to turn your marked answers into a signed credential anyone can check.</p></article>`;
+  if (ctx.store.mode !== "cloud") return `<article class="panel glass w-cred" aria-labelledby="w-cred-h"><h2 id="w-cred-h">${icon("award")}Signed credentials</h2><p class="sub">Sign in to make signed credentials.</p></article>`;
   const list = await ctx.store.db.from("credentials").select("id,subject,created_at,valid_until,revoked_at,credential").order("created_at", { ascending: false }).limit(20).then((r) => r.data || [], () => []);
   const live = list.filter((l) => !l.revoked_at);
   const options = [...(credentialReady(a.all) && a.subjects.length > 1 ? [{ v: "", label: `All my courses (${a.all.answers} answers)` }] : []), ...a.subjects.filter(credentialReady).map((s) => ({ v: s.subject, label: `${s.name} (${s.answers} answers)` }))];

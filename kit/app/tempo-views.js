@@ -20,13 +20,13 @@ let stop = () => {};
 export async function renderTempo(view) {
   stop(); const sets = readJson(KEY, []) || [];
   const s = summary(sets);
-  view.innerHTML = `${STYLE}<section class="sup tp" aria-labelledby="tp-h"><header class="sup-head"><a class="sup-back" href="#/fitness" aria-label="Back">${icon("x")}</a><span class="kicker">${icon("clock")}Tempo timer</span><h1 id="tp-h">Count a set</h1><p class="sub">Pick a tempo and the reps. Gradify calls each phase, so you can keep your eyes on the bar. Afterwards, rate how far you moved. That rating is yours: no camera or sensor is used.</p></header>
+  view.innerHTML = `${STYLE}<section class="sup tp" aria-labelledby="tp-h"><header class="sup-head"><a class="sup-back" href="#/fitness" aria-label="Back">${icon("x")}</a><span class="kicker">${icon("clock")}Tempo timer</span><h1 id="tp-h">Count a set</h1><p class="sub">Pick a tempo. No camera or sensor.</p></header>
     <div class="panel glass"><span class="tp-cap">Tempo</span><div class="tp-chips" role="group" aria-label="Tempo">${PRESETS.map((p, i) => `<button type="button" class="tp-chip" data-t="${p.tempo}" aria-pressed="${i === 0}">${esc(p.name)}<small>${p.tempo}</small></button>`).join("")}<button type="button" class="tp-chip" data-t="custom" aria-pressed="false">Your own</button></div>
       <label class="field" id="tp-own" hidden><span>Your tempo, four numbers in seconds (down, pause, up, pause)</span><input id="tp-tempo" value="3-1-1-0" inputmode="numeric" autocomplete="off"></label>
       <div class="tp-step"><button type="button" id="tp-minus" aria-label="Fewer reps">−</button><output id="tp-reps" aria-live="polite">8</output><button type="button" id="tp-plus" aria-label="More reps">+</button></div><p class="tp-cap">reps</p>
       <p id="tp-info" class="tp-cap" aria-live="polite" style="margin:10px 0"></p><p style="text-align:center">${btn("Start the set", 'id="tp-go"', true)}</p></div>
     <div id="tp-run" class="panel glass" hidden></div>
-    <div class="panel glass"><h3>This week</h3><p class="sub">${s.sets ? `${s.sets} set${s.sets === 1 ? "" : "s"}, ${s.avgTut} seconds under tension on average${s.fullShare == null ? "" : `, full range on ${s.fullShare}% of the sets you rated`}.` : "No sets counted yet this week."} Kept on this device only.</p></div></section>`;
+    <div class="panel glass"><h3>This week</h3><p class="sub">${s.sets ? `${s.sets} set${s.sets === 1 ? "" : "s"}, ${s.avgTut} seconds under tension on average${s.fullShare == null ? "" : `, full range on ${s.fullShare}% of the sets you rated`}.` : "No sets yet this week."} Stays on this device.</p></div></section>`;
   const $ = (q) => view.querySelector(q);
   let sel = PRESETS[0].tempo, nreps = 8;
   const tempo = () => parseTempo(sel === "custom" ? $("#tp-tempo").value : sel);

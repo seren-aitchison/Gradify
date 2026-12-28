@@ -44,18 +44,17 @@ export function chapter({ ev = [], reviews = [], attempts = [], seasons = [], by
   const stats = { days: days.size, packs: packs.length, checked, flashcards: R.length, marked: A.length, perWeek: Math.round((days.size / weeks) * 10) / 10 };
   if (!days.size) return { year, empty: true, stats, headline: `Your ${year} Chapter starts with the first thing you do.`, quiet: `My ${year}.`, bests: [], growth: [], seasons: [], insight: null };
 
-  // the headline: what happened, in one sentence
+  // the headline: what happened, in as few words as will say it
   const did = [];
-  if (packs.length) did.push(`made ${plural(packs.length, "study pack")}${checked ? ` (${n(checked)} checked)` : ""}`);
-  if (R.length) did.push(`reviewed ${plural(R.length, "flashcard")}`);
-  if (A.length) did.push(`answered ${plural(A.length, "marked course question")}`);
-  const often = stats.perWeek >= 1 ? `, about ${stats.perWeek >= 2 ? Math.round(stats.perWeek) : stats.perWeek} ${stats.perWeek === 1 ? "day" : "days"} a week` : "";
-  const headline = `In ${year} you ${did.length ? `${did.length > 1 ? `${did.slice(0, -1).join(", ")} and ${did.at(-1)}` : did[0]}, and ` : ""}studied on ${plural(days.size, "day")}${often}.`;
+  if (packs.length) did.push(plural(packs.length, "pack"));
+  if (R.length) did.push(plural(R.length, "card"));
+  if (A.length) did.push(plural(A.length, "answer"));
+  const headline = `${year}: ${[...did, plural(days.size, "study day")].join(", ")}.`;
 
   // Personal Bests: against nobody
   const bests = [];
   const run = momentumRun(days);
-  if (run && run.days >= 3) bests.push({ id: "momentum", label: "Momentum", value: `${run.days} days in a row`, line: `${run.days} days in a row, from ${fmt(run.from)} to ${fmt(run.to)}.` });
+  if (run && run.days >= 3) bests.push({ id: "momentum", label: "Momentum", value: `${run.days} days in a row`, line: `${run.days} days in a row, ${fmt(run.from)} to ${fmt(run.to)}.` });
   const perDay = {}; for (const r of R) perDay[key(ts(r))] = (perDay[key(ts(r))] || 0) + 1; for (const a of A) perDay[key(ts(a))] = (perDay[key(ts(a))] || 0) + 1;
   const big = Object.entries(perDay).sort((a, b) => b[1] - a[1])[0];
   if (big && big[1] >= 20) bests.push({ id: "day", label: "Biggest day", value: `${n(big[1])} answers`, line: `${n(big[1])} answers on ${fmt(big[0])}.` });

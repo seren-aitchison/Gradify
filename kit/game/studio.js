@@ -172,7 +172,7 @@ export function captionOf(setup = {}) {
   const pack = PACKS.find((p) => p.id === setup.pack), cur = CURATED.find((c) => c.accent === setup.accent);
   const n = Object.values(setup.cards || {}).reduce((a, c) => a + (c.slots?.length || 0), 0);
   const look = pack ? `the ${pack.name} pack` : cur ? `${cur.name}` : setup.accent ? `my own colour` : "the classic look";
-  return `My Gradify setup: ${look}${n ? `, ${n} widget ${n === 1 ? "slot" : "slots"}` : ""}. Remix it if you like it.`;
+  return `My Gradify setup: ${look}${n ? `, ${n} widget ${n === 1 ? "slot" : "slots"}` : ""}. Remix it.`;
 }
 
 /** A static image of a setup (an SVG string): swatches, a sample card with its pattern, and the caption. No names. */

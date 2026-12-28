@@ -200,12 +200,12 @@ export async function renderWallet(view, ctx) {
   view.innerHTML = `<section class="wallet">
     <span class="kicker lo-kicker">${icon("lock")}Your wallet · private</span>
     <h1>What your record shows</h1>
-    <p class="sub">Everything here is worked out from what you've done, and kept private. Nothing is shared unless you make a link.</p>
+    <p class="sub">Private unless you share a link.</p>
     <div class="wallet-grid" data-pg="main">
       <article class="panel glass w-profile" aria-labelledby="w-prof"><h2 id="w-prof">Living profile</h2>
         <p class="w-big">${prof ? esc(prof) : "This fills in on its own as you make packs and review them."}</p>${prof ? `<p>${gradeChip("self")} <span class="small muted">Flashcard recall you rated, and packs you made</span></p>` : ""}</article>
       <article class="panel glass" aria-labelledby="w-pog"><h2 id="w-pog">Proof of Growth</h2>
-        ${pog ? `<p class="w-big">${esc(pog.line)}</p>` : `<p class="sub">When your accuracy has clearly gone up against your own past, it shows here. It never shows a drop as a comparison.</p>`}
+        ${pog ? `<p class="w-big">${esc(pog.line)}</p>` : `<p class="sub">Your accuracy gains show here.</p>`}
         ${sparkSvg(growthSpark(reviews))}${pog ? `<p>${gradeChip("self")} <span class="small muted">From flashcard recall you rated</span></p>` : ""}</article>
       <article class="panel glass" aria-labelledby="w-last"><h2 id="w-last">Latest</h2>
         ${last ? `<p><b>${esc(last.title)}</b><br><span class="small muted">${last.type === "pack_completed" ? `Study pack · ${last.metrics.items} ${last.metrics.items === 1 ? "card" : "cards"}${last.metrics.checked ? " · checked" : ""}` : last.type === "skill_verified" ? "Practical skill, checked by a Gradify reviewer" : `Review session · ${last.metrics.items} answers · ${Math.round((last.metrics.accuracy || 0) * 100)}%`} · ${new Date(last.at).toLocaleDateString("en-GB", { day: "numeric", month: "short" })}</span></p><p>${gradeChip(gradeOf(last))}</p>` : `<p class="sub">Your first pack or review session appears here.</p>`}</article>
@@ -230,7 +230,7 @@ function seasonsHtml(x, cal) {
   const sn = x.sn, year = new Date().getFullYear();
   const now = sn.kind === "season" ? `<p class="w-big">${esc(sn.season.name)}: week ${sn.week} of ${sn.of}, ${sn.daysLeft} ${sn.daysLeft === 1 ? "day" : "days"} to go.</p><div class="pp-actions">${btn("End this season", `data-end-season="${esc(sn.season.id)}"`)}</div>`
     : sn.kind === "fallow" ? `<p class="w-big">Fallow after ${esc(sn.season.name)}. The daily loop is resting.</p><div class="pp-actions">${btn("I'm ready again", "data-ready")}</div>`
-    : `<p class="sub">A Season is a stretch you choose to focus on. Afterwards comes a Fallow: two weeks where the app asks nothing of you.</p>`;
+    : `<p class="sub">A focus stretch, then two weeks off.</p>`;
   return `<article class="panel glass w-seasons" id="seasons" aria-labelledby="w-sea"><h2 id="w-sea">Seasons</h2>
     ${now}
     ${sn.kind !== "season" ? `<form class="w-season-new" data-season-new>
@@ -243,7 +243,7 @@ function seasonsHtml(x, cal) {
 }
 
 function proofHtml(ctx, live) {
-  if (ctx.store.mode !== "cloud") return `<article class="panel glass w-proof" aria-labelledby="w-proof-h"><h2 id="w-proof-h">Share my progress</h2><p class="sub">Sign in to make a Proof page: a clean link and QR code showing only what you pick, that you can switch off any time.</p>${link("Sign in", "#/account")}</article>`;
+  if (ctx.store.mode !== "cloud") return `<article class="panel glass w-proof" aria-labelledby="w-proof-h"><h2 id="w-proof-h">Share my progress</h2><p class="sub">Sign in to share what you pick.</p>${link("Sign in", "#/account")}</article>`;
   return `<article class="panel glass w-proof" aria-labelledby="w-proof-h"><h2 id="w-proof-h">Share my progress</h2>
     <p class="sub">A Proof page is a clean link and QR code, no login needed. You pick what's on it, it expires, and you can switch it off. It shows what your Gradify record says, with how each part was proven. For something anyone can check cryptographically, make a signed credential above.</p>
     <form class="w-proof-new" data-proof-new>

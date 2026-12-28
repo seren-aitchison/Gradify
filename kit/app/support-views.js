@@ -118,24 +118,24 @@ export async function renderWellbeing(view, c) {
   const sig = { ...L, days14, quiet: Boolean(c.intel?.()?.notify?.quietDay === key(Date.now())), away }, comp = companion(sig);
   const levels = sound.levels || PRESETS[sound.preset || "focus"].mix;
   view.innerHTML = `<section class="sup" aria-labelledby="wb-h">
-    ${head("sun", "Wellbeing", "Small talk, not data entry. None of this is an assessment, and none of it leaves your account.")}
+    ${head("sun", "Wellbeing", "Not an assessment. Stays in your account.")}
     <div class="wb-companion" data-pg="main"><button type="button" class="wb-comp-btn" data-companion aria-expanded="false" aria-controls="wb-insight" aria-label="The companion: tap for one line about your rhythm">${companionSvg(comp.mood)}</button><div><p class="sup-note">${esc(comp.line)}</p><p class="sup-sub" id="wb-insight" role="status" aria-live="polite" hidden></p></div></div>
     <div class="panel glass sup-card" data-pg="main" aria-labelledby="wb-h"><h1 id="wb-h" class="sup-h">${esc(WEATHER_Q)}</h1>
       <div class="wb-words" role="group" aria-label="One word">${WEATHER.map((w) => `<button type="button" class="btn ${w === word ? "btn-primary" : "btn-ghost"} pp-btn" data-word="${w}" aria-pressed="${w === word}">${esc(w)}</button>`).join("")}</div>
       <p class="sup-reply" role="status" aria-live="polite"></p></div>
     <h1 class="sr-only" data-pg="alter">Alter ego</h1>
-    <div class="panel glass sup-card" data-pg="alter"><h2 class="sup-h">Alter Ego</h2><p class="sup-sub">${esc(ALTER_SUB)} It lasts until tonight, and only you see it.</p>
+    <div class="panel glass sup-card" data-pg="alter"><h2 class="sup-h">Alter Ego</h2><p class="sup-sub">${esc(ALTER_SUB)}</p>
       <div class="sup-row">${ALTER_EGOS.map((a) => btn(esc(a.name), `data-alter="${a.id}" aria-pressed="${alter?.id === a.id}"`, alter?.id === a.id)).join("")}${alter ? btn("Back to normal", 'data-alter=""') : ""}</div>
       ${alter ? `<p class="sup-note">${esc(alter.line)}</p>` : ""}</div>
     <h1 class="sr-only" data-pg="sounds">Sounds</h1>
     <div class="panel glass sup-card" data-pg="sounds"><h2 class="sup-h">${icon("sound")}Study Soundscape</h2>
       ${soundSupported() ? `<div class="sup-row" role="group" aria-label="Presets">${Object.entries(PRESETS).map(([id, p]) => btn(esc(p.label), `data-preset="${id}"`, sound.preset === id)).join("")}${btn(`${icon("stop")}<span>Stop</span>`, "data-sound-stop")}</div>
       <div class="wb-mixer">${LAYERS.map((l) => `<label class="wb-layer"><span>${esc(l.label)}</span><input type="range" min="0" max="100" step="5" value="${Math.round((levels[l.id] || 0) * 100)}" data-layer="${l.id}"></label>`).join("")}</div>
-      <label class="sup-check"><input type="checkbox" data-with-sessions ${sound.withSessions ? "checked" : ""}> Start it with my study sessions, and fade it out at the end</label>
-      <p class="sup-sub">Made on this device as you listen: nothing is streamed or downloaded.</p>` : `<p class="sup-sub">This browser can't play the soundscape.</p>`}</div>
+      <label class="sup-check"><input type="checkbox" data-with-sessions ${sound.withSessions ? "checked" : ""}> Play during study sessions</label>
+      <p class="sup-sub">Made on your device. Nothing streamed.</p>` : `<p class="sup-sub">This browser can't play the soundscape.</p>`}</div>
     <div class="panel glass sup-card" data-pg="main"><h2 class="sup-h">When it's a lot</h2><div class="sup-row">${link(`${icon("heart")}<span>Reset</span>`, "#/today?reset")}${link(`${icon("moon")}<span>Quiet Mode</span>`, "#/today?quiet")}${new Date().getHours() >= 21 ? link(`${icon("moon")}<span>Wind Down</span>`, "#/today?wind") : ""}</div>
       ${new Date().getHours() >= 21 ? "" : '<p class="sup-sub">Wind Down appears on Today from 9pm.</p>'}
-      <p class="sup-sub">If things feel bigger than study, talk to someone: in the UK, Samaritans answer any time on <a href="tel:116123">116 123</a>, and NHS 111 can advise.</p></div>
+      <p class="sup-sub">Struggling? Samaritans, any time: <a href="tel:116123">116 123</a>. NHS 111.</p></div>
   </section>`;
   const saveWb = (next, extra = {}) => c.saveLearner({ wellbeing: next, ...touch(x, "wellbeing"), ...extra });
   let cur = wb;
@@ -211,11 +211,11 @@ export async function renderFitness(view, c) {
   const weekAgo = key(Date.now() - 7 * DAY), resets = (x.learner.fitness?.done || []).filter((d) => d.slice(0, 10) >= weekAgo).length;
   const today = loadToday(answersOf(c.reviews));
   view.innerHTML = `<section class="sup" aria-labelledby="fit-h">
-    ${head("dumbbell", "Fitness", "Your body, for your study. Not a step counter, and never a target.")}
+    ${head("dumbbell", "Fitness", "Never a target.")}
     ${r ? `<div class="panel glass sup-card"><h1 id="fit-h" class="sup-h">${esc(r.title)}</h1><p>${esc(r.body)}</p>
       ${r.kind === "stop" || r.kind === "walk" ? `<div class="fit-timer" hidden><p class="fit-clock" aria-live="off">10:00</p><p class="sup-sub">Leave your phone if you can. This screen will wait.</p></div>` : ""}
       <div class="sup-row">${r.kind === "sleep" ? link(esc(r.cta), "#/today?wind", true) : r.href ? link(esc(r.cta), r.href, true) : btn(esc(r.cta), "data-walk", true)}${btn("Not now", "data-skip")}</div></div>`
-      : `<div class="panel glass sup-card"><h1 id="fit-h" class="sup-h">Nothing to recover from right now</h1><p class="sup-sub">This card speaks up when a study day runs past ${4} hours, your accuracy slips late in a session, a mock is close, or you've been away a while before an exam.</p></div>`}
+      : `<div class="panel glass sup-card"><h1 id="fit-h" class="sup-h">Nothing to recover from right now</h1><p class="sup-sub">Ideas appear after heavy study days.</p></div>`}
     <p class="sup-sub">Today: ${today.hours ? `${today.hours} hours of studying` : "no study yet"}.${resets ? ` ${resets} recovery ${resets === 1 ? "reset" : "resets"} this week.` : ""}</p>
   </section>`;
   const mark = async () => {
@@ -287,9 +287,9 @@ export async function renderAdmin(view, c) {
     <details class="sup-more" data-pg="events"${location.hash.startsWith("#/admin/events") ? " open" : ""}><summary>Something big coming up?</summary>
       <form class="adm-add" data-life><label class="sr-only" for="adm-life">What's happening</label><input id="adm-life" class="input" maxlength="80" placeholder="e.g. Moving house" autocomplete="off">
       <label class="sr-only" for="adm-life-day">When</label><input id="adm-life-day" class="input" type="date" value="${key(Date.now() + 30 * DAY)}">${btn("Make the list", 'type="submit"')}</form>
-      <p class="sup-sub">One of: ${Object.values(CHECKLISTS).map((l) => esc(l.label.toLowerCase())).join(", ")}. Each comes as dated tasks you can edit or delete.</p></details>
+      <p class="sup-sub">Each one makes a dated task list.</p></details>
     <div class="panel glass sup-card" data-pg="household" id="household"><h2 class="sup-h">${icon("home")}The household link</h2>
-      ${!signedIn ? `<p class="sup-sub">Sign in to share a link with the people you live with. Everything else here works on this device.</p>`
+      ${!signedIn ? `<p class="sup-sub">Sign in to share with your household.</p>`
         : `<p class="sup-sub">One link for the people you live with: the tasks you mark ${icon("share")} for this week and next, and who's handling what. They can claim one by name, without an account. Amounts only if you choose.</p>
         <label class="sup-check"><input type="checkbox" data-cost ${admin.showCost ? "checked" : ""}> Show amounts</label>
         <div class="sup-row">${btn(link_ ? "Refresh the link" : "Make the link", "data-publish", true)}${link_ ? btn("Copy link", "data-copy") + btn("Switch it off", "data-revoke") : ""}</div>

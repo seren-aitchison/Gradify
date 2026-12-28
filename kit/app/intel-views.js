@@ -247,7 +247,7 @@ export function renderKnowledgePage(view, m, { courses = [] } = {}) {
   view.innerHTML = `<section class="knowledge-page">
     <span class="kicker lo-kicker">${icon("brain")}My Knowledge</span>
     <h1>Everything you know, and how well</h1>
-    <p class="sub">Each concept moves through four stages, and only on evidence: <b>seen</b> (you've been tested), <b>understood</b> (right, and no misconceptions), <b>retained</b> (still right after time has passed), <b>applied</b> (used on a new problem).</p>
+    <p class="sub"><b>Seen</b>, <b>understood</b>, <b>retained</b>, <b>applied</b>: proven by testing.</p>
     <div class="k-funnel">${[["new", "Not started"], ...STAGES].map(([k, l], ix) => { const n = m.concepts.filter((c) => c.stage === k).length; return `<div class="k-step s${ix}"><b>${n}</b><span>${l}</span></div>`; }).join("")}</div>
     ${debtPanel(m)}
     ${!m.concepts.length ? `<article class="panel glass"><p class="sub">No concepts yet. <a href="#/new">Add notes</a> and answer a few cards.</p></article>` : [...groups.entries()].map(([g, list]) => `<article class="panel glass"><div class="panel-head"><h3>${esc(g)}</h3><span class="pill-dark">${list.length}</span></div>
@@ -268,7 +268,7 @@ export function renderRevisePage(view, m, arg) {
   view.innerHTML = `<section class="revise-page">
     <span class="kicker lo-kicker">${icon("checklist")}Revision Centre</span>
     <h1>Everything worth doing, best first</h1>
-    <p class="sub">Cards, lessons, deadlines and stretch questions from every Gradify site, ranked by how much each will move your learning.${total ? ` About ${total} min in all.` : " Finish a lesson or add some notes and your best next steps appear here."}</p>
+    <p class="sub">Ranked by what helps most.${total ? ` About ${total} min in all.` : " Finish a lesson or add some notes and your best next steps appear here."}</p>
     <div class="seg-chips">${kinds.map(([k, l]) => `<a class="chip" href="#/revise/${k}"${k === pick ? ' aria-current="page"' : ""}>${l} <small>${k === "all" ? m.prio.items.length : m.prio.items.filter((x) => of(x) === k).length}</small></a>`).join("")}</div>
     ${list.length ? `<ol class="r-list">${list.map((x, ix) => `<li><a href="${esc(x.href)}" data-haptic="tap"><span class="r-n">${ix + 1}</span><span class="r-main">${tag(x.tag)}<b>${esc(x.title)}</b><span>${esc(x.why)}</span></span><span class="r-min">${x.mins} min</span></a>${factorsHtml({ ...x, rank: ix })}</li>`).join("")}</ol>` : `<article class="panel glass"><p class="sub">Nothing here right now.</p></article>`}
     ${m.prio.stop.length ? `<article class="panel glass" data-pane="ease"><div class="panel-head"><h3>You can ease off these</h3><span class="pill-dark">${m.prio.stop.length}</span></div><p class="sub">Strong and lasting. Gradify brings each back before you'd forget, so time is better spent elsewhere.</p><div class="i-chips">${m.prio.stop.map((c) => `<span class="i-chip static">${esc(c.name)}</span>`).join("")}</div></article>` : ""}

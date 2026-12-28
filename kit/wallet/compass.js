@@ -35,7 +35,7 @@ export function compass(w, { memory = [], weather = null, insight = null, now = 
     const monthDays = w.month.days / 4;
     return { kind: "rhythm", line: `You studied ${w.days} days and rested ${7 - w.days}.${Math.abs(monthDays - w.days) <= 1 ? " That's the rhythm that's worked for you this month too." : " Rest days are part of the plan, not a gap in it."}` };
   }
-  if (w.packs) return { kind: "packs", line: `You made ${w.packs} new study ${w.packs === 1 ? "pack" : "packs"} this week. Next week is a good one for letting ${w.packs === 1 ? "it" : "them"} settle with short reviews.` };
+  if (w.packs) return { kind: "packs", line: `${w.packs} new study ${w.packs === 1 ? "pack" : "packs"}. Review ${w.packs === 1 ? "it" : "them"} next week.` };
   if (w.days >= 6) return { kind: "steady", line: `You showed up ${w.days} days this week. Make sure one of next week's days is properly off.` };
   if (!w.days) return { kind: "quiet", line: "A quiet week. Nothing is waiting for you: pick up whenever you like." };
   return { kind: "small", line: `${w.days === 1 ? "One day" : `${w.days} days`} of learning this week. Small weeks still count.` };
@@ -45,7 +45,7 @@ export function compass(w, { memory = [], weather = null, insight = null, now = 
 export function direction(w, { weeksActive = 0 } = {}) {
   if (!w) return null;
   if (weeksActive >= 3) return "You've been consistent for 3 weeks. Is this still the right goal, or has something shifted?";
-  if (w.accuracy != null && w.accuracy >= 0.85 && w.answers < w.before.answers * 0.7 && w.before.answers >= 30) return "Your accuracy is high, but your sessions are getting shorter. Are you losing interest, or just getting efficient?";
+  if (w.accuracy != null && w.accuracy >= 0.85 && w.answers < w.before.answers * 0.7 && w.before.answers >= 30) return "Shorter sessions, high accuracy. Bored, or faster?";
   if (w.days >= 6) return "You've been studying hard. Is there something else you've been neglecting?";
   return "What's one thing you'd like next week to be about?";
 }

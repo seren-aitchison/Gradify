@@ -41,7 +41,7 @@ export function prioritise({ concepts = [], preds, courseNext = [], deadlines = 
   const due = preds?.dueCards || 0;
   if (due) add({ id: "due", kind: "review", tag: "Due today", weight: "light", score: 62 + Math.min(18, due / 2),
     title: `Review ${due} due ${due === 1 ? "card" : "cards"}`, mins: Math.max(3, Math.ceil((due * SEC_PER_CARD) / 60)),
-    why: "These are the cards you're about to forget. Reviewing them now is what makes memory last.", because: "Scheduled by spaced repetition from your past answers.", href: "#/study" });
+    why: "You're about to forget these.", because: "Scheduled by spaced repetition from your past answers.", href: "#/study" });
 
   // course steps from every Gradify site (kit/learning/learner-data.js recommend)
   for (const x of courseNext) {

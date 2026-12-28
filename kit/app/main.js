@@ -847,12 +847,12 @@ async function renderNew(arg) {
   view.innerHTML = `<section class="new">
     ${needsSetup(profile) ? "" : `<span class="kicker">${esc(s.n)}</span>`}
     <h1>Bring your notes</h1>
-    <p class="sub"><b>Built with AI, checked against the evidence.</b> Add PDFs, slides, photos of your notes or a YouTube link, as many as you like, or paste them. Gradify turns them into flashcards, each matched to the line it came from, in about a minute.</p>
+    <p class="sub"><b>Add notes. Get flashcards in a minute.</b></p>
     ${needsSetup(profile) ? `<p class="try-sample"><button type="button" class="btn btn-ghost lg" data-sample-top><span>${icon("sparkles")} No notes to hand? Try it with sample notes</span></button></p>` : ""}
     <div class="engine-note ${ai ? "ai" : ""}">${ai ? `${icon("sparkles")}<span><b>Gradify AI</b> (Claude) will read your notes. Every flashcard is checked against them. <a href="/privacy.html#ai">How Gradify uses AI</a></span>` : `${icon("lock")}<span><b>Working on this device.</b> The quick extractor runs in your browser. It works best on notes written in full sentences or as “term: definition” lines. ${user ? "Gradify AI, for messy notes and scans, isn't switched on yet." : cloudConfigured() ? '<a href="#/account">Sign in</a> to keep your packs on every device.' : ""}</span>`}</div>
     <form id="upload" class="upload panel glass">
       ${needsSetup(profile) ? "" : `<p class="sub new-ctx">${icon("book")}<span>For <b>${esc(subjectOf(profile.site || s.n))}</b>${profile.level ? ` · ${esc((ONB_LEVELS.find(([v]) => v === profile.level) || [, ""])[1])}` : ""}: the questions are pitched to it. <a href="#/account">Change</a></span></p>`}
-      <label class="dropzone" id="drop"><input type="file" id="file" accept=".pdf,.pptx,.txt,.md,.jpg,.jpeg,.png,.webp,.mp3,.m4a,.wav,.mp4,.mov,.webm,audio/*,video/*,image/jpeg,image/png,image/webp,application/pdf,application/vnd.openxmlformats-officedocument.presentationml.presentation,text/plain" multiple><span class="dz-ico">${icon("upload")}</span><span><b><span class="dz-mouse">Drop files here or choose them</span><span class="dz-touch">Choose files or take a photo</span></b><em>PDFs, PowerPoints, text files and photos of notes · several at once</em></span></label>
+      <label class="dropzone" id="drop"><input type="file" id="file" accept=".pdf,.pptx,.txt,.md,.jpg,.jpeg,.png,.webp,.mp3,.m4a,.wav,.mp4,.mov,.webm,audio/*,video/*,image/jpeg,image/png,image/webp,application/pdf,application/vnd.openxmlformats-officedocument.presentationml.presentation,text/plain" multiple><span class="dz-ico">${icon("upload")}</span><span><b><span class="dz-mouse">Drop files here or choose them</span><span class="dz-touch">Choose files or take a photo</span></b><em>PDFs, slides, text or photos</em></span></label>
       <ul class="src-list" id="srcs" hidden aria-label="Sources added"></ul><p class="sub" id="srcs-sum" aria-live="polite"></p>
       <div id="rec" class="rec-host"></div><div id="rec-job" class="rec-host" hidden></div>
       <div class="yt-add"><label class="sr-only" for="yt-url">YouTube or Google Docs link</label><input id="yt-url" type="url" inputmode="url" placeholder="…or add a YouTube or Google Docs link" autocomplete="off"><button type="button" class="btn btn-ghost" id="yt-go"><span>Add link</span></button></div>
@@ -1353,7 +1353,7 @@ async function renderNotes(view = routeStage) {   // this screen's own view: sta
   const topics = topicProfiles(cards, reviews);
   const masteryOf = (docId) => { const ts = topics.filter((t) => t.documentId === docId), n = ts.reduce((a, t) => a + t.cards, 0); return n ? ts.reduce((a, t) => a + t.mastery * t.cards, 0) / n : 0; };
   view.innerHTML = `<section class="notes">
-    <div class="deck-head"><div><span class="kicker lo-kicker">${icon("layers")}Library</span><h1>Your library</h1><p class="sub">Your own notes and their flashcards, and the flashcards and questions you're revising in each Gradify course.</p></div><span class="row-actions"><a class="btn btn-ghost lg" href="#/import"><span>${icon("upload")} Import flashcards</span></a><a class="btn btn-primary lg" href="#/new"><span>+ Add notes</span></a></span></div>
+    <div class="deck-head"><div><span class="kicker lo-kicker">${icon("layers")}Library</span><h1>Your library</h1><p class="sub">Your notes and course flashcards.</p></div><span class="row-actions"><a class="btn btn-ghost lg" href="#/import"><span>${icon("upload")} Import flashcards</span></a><a class="btn btn-primary lg" href="#/new"><span>+ Add notes</span></a></span></div>
     ${jotStripHtml()}
     ${courseCards.length ? `<h2 class="lo-h">From your courses</h2><div class="lo-grid">${courseCards.map((c) => `<article class="panel glass course-card"><div class="cc-top"><span class="cc-site">${esc(c.site)}</span></div><h3>${esc(c.name)}</h3>
       <p class="sub">${c.cards} flashcard${c.cards === 1 ? "" : "s"}${c.dueCards ? ` · ${c.dueCards} due` : " · nothing due"}${c.revisit ? ` · ${c.revisit} question${c.revisit === 1 ? "" : "s"} to revisit` : ""}</p>
@@ -1782,7 +1782,7 @@ async function renderToday() {
     ? { t: "Add your first notes", d: "Upload a PDF or paste your notes. Gradify turns them into flashcards you can trust.", href: "#/new", cta: "Add notes" }
     : shaky ? { t: `${shaky.next.label}: ${esc(shaky.topic)}`, d: esc(shaky.next.why), href: studyHref(shaky.key), cta: `Start · ${shaky.next.mins} min` }
     : s.due.length
-      ? { t: `Review ${s.due.length} ${s.due.length === 1 ? "card" : "cards"}`, d: `About ${mins} ${mins === 1 ? "minute" : "minutes"}, across ${dueTopics} ${dueTopics === 1 ? "topic" : "topics"}. These are the cards you're about to forget: reviewing them now is what makes memory last.`, href: "#/study", cta: `Start · ${mins} min` }
+      ? { t: `Review ${s.due.length} ${s.due.length === 1 ? "card" : "cards"}`, d: `About ${mins} ${mins === 1 ? "minute" : "minutes"}, across ${dueTopics} ${dueTopics === 1 ? "topic" : "topics"}. You're about to forget these.`, href: "#/study", cta: `Start · ${mins} min` }
       : top ? { t: `${top.next.label}: ${esc(top.topic)}`, d: esc(top.next.why), href: stepHref(top), cta: top.next.kind === "deepen" ? "Open the deck" : `Start · ${top.next.mins} min` }
       : { t: "You're all caught up", d: "Every topic is mastered and nothing is due. Add the next lecture's notes while it's fresh.", href: "#/new", cta: "Add notes" };
   // Realistic workload: what today needs, against the time you said you have
@@ -2018,10 +2018,10 @@ async function renderGoals() {
   const active = [...by("active")].sort((a, b) => (b.pinned - a.pinned) || ((progress[a.id].daysLeft ?? 9999) - (progress[b.id].daysLeft ?? 9999)));
   const recent = by("done").sort((a, b) => String(b.done_at).localeCompare(String(a.done_at)));
   view.innerHTML = `<section class="lifeos-page goals-page">
-    <div class="deck-head"><div><span class="kicker lo-kicker">${icon("trophy")}My Goals</span><h1>Your goals</h1><p class="sub">Learning, career, skills, health and personal goals. Progress on courses, XP, study days and flashcards updates by itself from what you do on Gradify.</p></div><a class="btn btn-primary lg" href="#/goal/new"><span>+ New goal</span></a></div>
+    <div class="deck-head"><div><span class="kicker lo-kicker">${icon("trophy")}My Goals</span><h1>Your goals</h1><p class="sub">Gradify tracks progress for you.</p></div><a class="btn btn-primary lg" href="#/goal/new"><span>+ New goal</span></a></div>
     ${unavailable ? `<article class="panel glass"><h3>Goals aren't available right now</h3><p class="sub">${esc(unavailable)}</p></article>` : ""}
     ${active.length ? `<div class="lo-grid">${active.map((g) => goalCard(g, progress[g.id])).join("")}</div>`
-      : `<article class="panel glass lo-empty"><h3>No active goals</h3><p class="sub">Set a goal and link it to what Gradify already tracks, such as lessons in a course, XP each week or days you study, or count something yourself.</p><a class="btn btn-light lg btn-sm" href="#/goal/new"><span>Set a goal</span></a></article>`}
+      : `<article class="panel glass lo-empty"><h3>No active goals</h3><p class="sub">Track lessons, XP, days or your own.</p><a class="btn btn-light lg btn-sm" href="#/goal/new"><span>Set a goal</span></a></article>`}
     ${by("paused").length ? `<h2 class="lo-h">Paused</h2><div class="lo-grid">${by("paused").map((g) => goalCard(g, progress[g.id])).join("")}</div>` : ""}
     ${recent.length ? `<h2 class="lo-h">Completed</h2><div class="lo-grid">${recent.map((g) => goalCard(g, progress[g.id])).join("")}</div>` : ""}
     ${by("archived").length ? `<details class="gl-archived"><summary>Archived (${by("archived").length})</summary><div class="lo-grid">${by("archived").map((g) => goalCard(g, progress[g.id])).join("")}</div></details>` : ""}
@@ -2326,10 +2326,10 @@ async function renderProgress() {
   view.innerHTML = `<section class="progress">
     <span class="kicker lo-kicker">${icon("trend")}My Progress</span>
     <h1>Your progress</h1>
-    <p class="sub lo-intro">Your activity on every Gradify site, mastery of the topics in your own notes, and below it your level, quests and achievements.</p>
+    <p class="sub lo-intro">Activity, mastery, level and quests.</p>
     <p class="share-progress"><button type="button" class="btn btn-ghost btn-sm" id="share-progress">Share my progress (image)</button></p>
     <article class="panel glass"><div class="panel-head"><h3>Your year</h3><span class="pill-dark">${(() => { const n = Object.keys(s.byDay).length; return n ? `${n} active ${n === 1 ? "day" : "days"}` : "Starts with your first day"; })()}</span></div><div class="hm-scroll">${heatmap(s.byDay, 52)}</div></article>
-    <article class="panel glass tree-panel lo-tree" data-pane="year"><div class="panel-head"><div><h3>Your Gradify Tree</h3><p class="sub">It grows from what you actually do: a limb for every Gradify site you've studied on, filling out with your last 30 days there, on an island whose grass is your last 60 days.</p></div><span class="pill-dark">${s.acts.filter((a) => Date.now() - Date.parse(a.at) < 30 * DAY).length} activities in 30 days</span></div>
+    <article class="panel glass tree-panel lo-tree" data-pane="year"><div class="panel-head"><div><h3>Your Gradify Tree</h3><p class="sub">It grows as you study.</p></div><span class="pill-dark">${s.acts.filter((a) => Date.now() - Date.parse(a.at) < 30 * DAY).length} activities in 30 days</span></div>
       <div class="grow-body"><div class="tree-wrap" id="lo-tree-svg"></div><aside class="grow-side" id="lo-tree-side"></aside></div></article>
     <div class="prog-grid">
       <article class="panel glass"><div class="panel-head"><h3>Mastery by topic</h3><span class="pill-dark">most urgent first</span></div>
@@ -2443,7 +2443,7 @@ async function renderPlan(arg) {
   ].sort((a, b) => a.day.localeCompare(b.day)).slice(0, 8);
   const paced = (L?.courses || []).filter((c) => c.examDate && c.pace && !["done", "no-date"].includes(c.pace.status));
   view.innerHTML = `<section class="planner">
-    <div class="deck-head"><div><span class="kicker lo-kicker">${icon("calendar")}Smart Plan</span><h1>${ACCESS.has("intelligence") ? "Your plan, worked out for you" : "Your study plan"}</h1><p class="sub">${ACCESS.has("intelligence") ? `Gradify builds each day from what matters most (misconceptions, fading memory, deadlines, due cards and new material) and fits it into your free time, with breaks. <a href="#/intel">Change your hours and energy</a>.` : "Plan your study blocks for the week. With Gradify Pro, Gradify works out the plan for you."}</p></div>${ACCESS.has("intelligence") ? `<button type="button" class="btn btn-primary lg" id="autoplan"><span>Plan my week</span></button>` : ""}</div>
+    <div class="deck-head"><div><span class="kicker lo-kicker">${icon("calendar")}Smart Plan</span><h1>${ACCESS.has("intelligence") ? "Your plan, worked out for you" : "Your study plan"}</h1><p class="sub">${ACCESS.has("intelligence") ? `Gradify builds each day from what matters most (misconceptions, fading memory, deadlines, due cards and new material) and fits it into your free time, with breaks. <a href="#/intel">Change your hours and energy</a>.` : "Plan your week, or let Pro plan it."}</p></div>${ACCESS.has("intelligence") ? `<button type="button" class="btn btn-primary lg" id="autoplan"><span>Plan my week</span></button>` : ""}</div>
     ${ACCESS.has("intelligence") ? `${catchUpHtml(M) || rescheduleHtml(M)}
     ${tellHtml()}
     ${smartPlanHtml(M, arg)}` : ""}
@@ -2511,7 +2511,7 @@ async function renderPlan(arg) {
     mountCalendar(view.querySelector("#pcal"), {
       store, toast, complete, rerender, saveIntel, onDone: blockDone, intel: () => intelOf(learnerOf(profile)), items: () => M.prio.items, peak, minutes: M.dailyMinutes, subjects, smart: ACCESS.has("intelligence"), print: { profile, subjects, sites: SITES, extraDates: profile.exam_date ? [{ day: profile.exam_date, title: "Your exam" }] : [] },
       extraDates: [...(profile.exam_date ? [{ day: profile.exam_date, title: `Your exam${profile.site ? ` (${profile.site})` : ""}`, kind: "exam" }] : []), ...goalDates.map((g) => ({ day: g.target_date, title: g.title, kind: "goal" }))],
-    }).catch((e) => { console.warn("Calendar", e); view.querySelector("#pcal").innerHTML = `<p class="sub">The calendar couldn't load just now. Your plan is safe: try again in a moment.</p>`; });
+    }).catch((e) => { console.warn("Calendar", e); view.querySelector("#pcal").innerHTML = `<p class="sub">Calendar didn't load. Try again shortly.</p>`; });
   }
   wireSmartPlan(view, M, { store, toast, rerender }, arg);
   wireCalendar(view, M, { store, toast, saveIntel, rerender, complete, intel: () => intelOf(learnerOf(profile)) });
@@ -2556,7 +2556,7 @@ async function renderAccount() {
     <article class="panel glass acct-hero${user ? " is-in" : ""}">
       ${user ? `<div class="panel-head"><div><h3>${icon("shield")}<span>Signed in</span></h3><p class="sub">${esc(user.email)} · your notes and progress are saved to your Gradify account.</p></div><button type="button" class="btn btn-ghost lg btn-sm" id="signout"><span>Sign out</span></button></div>
         <form id="newpw" class="signin pw-form" novalidate><label for="newpw-pass">Set or change your password</label><span class="pw-wrap"><input id="newpw-pass" type="password" minlength="8" autocomplete="new-password" aria-describedby="newpw-hint"><button type="button" class="btn btn-ghost btn-sm" id="newpw-show" aria-controls="newpw-pass" aria-pressed="false">Show password</button></span><p class="sub" id="newpw-hint">At least 8 characters. This is also where you land after a password reset email.</p><p class="pw-err" role="alert"></p><button class="btn btn-primary lg btn-sm" type="submit"><span>Save password</span></button></form>`
-        : cloudConfigured() ? `<div class="acct-hero-head"><span class="acct-hero-ic">${icon("cloud")}</span><div><h3>Save your progress to a Gradify account</h3><p class="sub">Sign in to keep your notes on every device and to use Gradify AI. Anything on this device moves across.</p></div></div>
+        : cloudConfigured() ? `<div class="acct-hero-head"><span class="acct-hero-ic">${icon("cloud")}</span><div><h3>Save your progress to a Gradify account</h3><p class="sub">Sync devices and use Gradify AI.</p></div></div>
           <ul class="acct-perks"><li>${icon("check")}<span>Notes on every device</span></li><li>${icon("check")}<span>Gradify AI</span></li><li>${icon("check")}<span>Your progress kept safe</span></li></ul>
           <div class="acct-signin"><form id="signin" class="signin"><label class="sr-only" for="email">Email</label><input id="email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn btn-primary lg btn-sm" type="submit"><span>Email me a sign-in link</span></button></form>
           <button type="button" class="btn btn-ghost lg btn-sm" id="google">${GOOGLE_MARK}<span>Continue with Google</span></button>
@@ -2568,10 +2568,10 @@ async function renderAccount() {
     ${user ? `<article class="panel glass plan-panel acct-wide" id="plan-panel" aria-live="polite"><h3>${icon("award")}<span>Your plan</span></h3><p class="sub">Checking your plan…</p></article>` : ""}
     ${academicPanelHtml(learnerOf(profile), { site: SITE || profile.site })}
     <div class="acct-tiles">
-      <article class="panel glass acct-tile"><h3>${icon("trophy")}<span>Live quiz</span></h3><p class="sub">Run a quiz from a flashcard set. Everyone joins on their own phone with a code and sees the leaderboard. No accounts needed.</p><div class="acct-btns"><a class="btn btn-ghost pp-btn" href="#/live">${icon("people")}<span>Host or join</span></a><a class="btn btn-ghost pp-btn" href="#/room">${icon("clock")}<span>Study room</span></a></div></article>
-      <article class="panel glass acct-tile"><h3>${icon("people")}<span>Classes</span></h3><p class="sub">Make a class and set flashcards as a task. Students join with a code.</p><div class="acct-btns"><a class="btn btn-primary pp-btn" href="#/classes">${icon("people")}<span>Your classes</span></a><a class="btn btn-ghost pp-btn" href="#/class">${icon("book")}<span>My tasks</span></a></div></article>
-      <article class="panel glass acct-tile"><h3>${icon("sparkles")}<span>AI study tools</span></h3><p class="sub">Summarise a lecture, predict your exam, make a practice exam or podcast, and check your notes against your syllabus. A free voice quiz reads your flashcards aloud.</p><div class="acct-btns"><a class="btn btn-ghost pp-btn" href="#/ai">${icon("sparkles")}<span>Open</span></a><a class="btn btn-ghost pp-btn" href="#/explainback">${icon("mic")}<span>Explain it back</span></a></div></article>
-      <article class="panel glass acct-tile"><h3>${icon("palette")}<span>Studio</span></h3><p class="sub">Colours, app icon, notification sound and widgets for your cards, plus a setup to share or remix. All free.</p><div class="acct-btns"><a class="btn btn-ghost pp-btn" href="#/studio">${icon("palette")}<span>Studio</span></a></div></article>
+      <article class="panel glass acct-tile"><h3>${icon("trophy")}<span>Live quiz</span></h3><p class="sub">Friends join with a code.</p><div class="acct-btns"><a class="btn btn-ghost pp-btn" href="#/live">${icon("people")}<span>Host or join</span></a><a class="btn btn-ghost pp-btn" href="#/room">${icon("clock")}<span>Study room</span></a></div></article>
+      <article class="panel glass acct-tile"><h3>${icon("people")}<span>Classes</span></h3><p class="sub">Set flashcards for your class.</p><div class="acct-btns"><a class="btn btn-primary pp-btn" href="#/classes">${icon("people")}<span>Your classes</span></a><a class="btn btn-ghost pp-btn" href="#/class">${icon("book")}<span>My tasks</span></a></div></article>
+      <article class="panel glass acct-tile"><h3>${icon("sparkles")}<span>AI study tools</span></h3><p class="sub">Summaries, practice exams, podcasts and voice quizzes.</p><div class="acct-btns"><a class="btn btn-ghost pp-btn" href="#/ai">${icon("sparkles")}<span>Open</span></a><a class="btn btn-ghost pp-btn" href="#/explainback">${icon("mic")}<span>Explain it back</span></a></div></article>
+      <article class="panel glass acct-tile"><h3>${icon("palette")}<span>Studio</span></h3><p class="sub">Colours, icons, sounds, widgets. Free.</p><div class="acct-btns"><a class="btn btn-ghost pp-btn" href="#/studio">${icon("palette")}<span>Studio</span></a></div></article>
     </div>
     ${user && !/^JuniorGradify$/.test(SITE || profile.site || "") ? `<article class="panel glass acct-wide"><div class="panel-head"><div><h3>${icon("lock")}<span>Visibility and people</span></h3><p class="sub">Solo by default. Connect with people you choose by Gradify ID, give props, join a circle. No counts, no rankings, no directory.</p></div><a class="btn btn-ghost pp-btn" href="#/social">${icon("lock")}<span>Visibility</span></a></div></article>` : ""}
     <form class="panel glass setup-form" id="prefs">
@@ -2776,7 +2776,7 @@ async function renderAi(arg) {
   view.innerHTML = `<section class="ai-route">
     <span class="kicker lo-kicker">${icon("sparkles")}Gradify AI</span>
     <h1>An assistant that works from your own notes</h1>
-    <p class="sub">Gradify AI (Claude) only answers from your notes and Gradify's lessons, so you can check every answer against the source. <a href="/privacy.html#ai">How Gradify uses AI</a></p>
+    <p class="sub">Gradify AI (Claude) answers from your notes. <a href="/privacy.html#ai">How Gradify uses AI</a></p>
     ${askHtml(arg ? decodeURIComponent(arg) : "")}
     <article class="panel glass ai-allow">
       ${user ? (on.length ? `<div class="panel-head"><h3>This month</h3><a class="see" href="${PRICING}">Plans</a></div><ul class="plan-uses">${on.map((u) => `<li><span>${esc(AI_ALLOWANCES.find((a) => a.feature === u.feature)?.label || u.feature)}</span><b>${u.used} of ${u.allowance}</b></li>`).join("")}</ul>`

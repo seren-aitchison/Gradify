@@ -24,8 +24,8 @@ export async function renderMy(arg, more, ctx) {
 
   if (!a) {
     view.innerHTML = `<section class="my"><span class="kicker lo-kicker">${icon("cap")}MyGradify</span><h1>Your course, in one place</h1>
-      <p class="sub">Tell Gradify what and where you study, and your plan, tracker and revision follow your actual course.</p>
-      ${actionCard({ kicker: "Start here", title: "Add your course", why: "Seven quick steps, all skippable except the country. If your university or course isn't listed yet, just type it.", actions: [{ label: "Add your course", icon: "cap", href: "#/academic/1" }] })}</section>`;
+      <p class="sub">Plans and revision follow your course.</p>
+      ${actionCard({ kicker: "Start here", title: "Add your course", why: "Seven quick steps. Most are skippable.", actions: [{ label: "Add your course", icon: "cap", href: "#/academic/1" }] })}</section>`;
     return;
   }
   const c = completeness(a), units = a.units || [];

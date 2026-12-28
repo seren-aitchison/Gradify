@@ -128,7 +128,7 @@ test("The Chapter: a story of the learner's own year, Momentum not streaks, neve
   const ev = [{ at: D(2026, 5, 1), type: "pack_completed", metrics: { checked: true, items: 20 } }, { at: D(2025, 5, 1), type: "pack_completed", metrics: {} }];
   const seasons = [{ id: "s", name: "Exam prep", start: "2026-11-01", weeks: 4 }];
   const ch = chapter({ ev, reviews, attempts: at, seasons, byDay, names: { law: "Law" }, year: 2026, now });
-  assert.match(ch.headline, /^In 2026 you made 1 study pack \(1 checked\), reviewed [\d,]+ flashcards and answered 80 marked course questions, and studied on \d+ days(, about [\d.]+ days? a week)?\.$/);
+  assert.match(ch.headline, /^2026: 1 pack, [\d,]+ cards, 80 answers, \d+ study days\.$/);
   assert.ok(ch.bests.some((b) => b.id === "momentum" && b.label === "Momentum" && b.value === "12 days in a row"));
   assert.match(ch.growth[0].line, /^Law: 50% in March → 90% by October, on marked answers\.$/);
   assert.match(ch.seasons[0].line, /^Exam prep, 4 weeks: \d+ days studied, [\d,]+ answers\.$/);

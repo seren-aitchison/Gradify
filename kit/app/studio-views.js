@@ -54,10 +54,10 @@ export async function renderStudio(view, c, arg, more = []) {
     const theme = globalThis.gradifyTheme?.get?.() || "light", soft = globalThis.gradifyAccess?.get?.().soft === "on";
     const packs = packsNow(Date.now(), st.pack), code = encodeSetup(st), share = `${location.origin}${location.pathname}#/studio/remix/${code}`;
     view.innerHTML = `<section class="sup studio" aria-labelledby="st-h">
-      ${head("palette", "Studio", "Make it yours. Everything here is free, private to you, and one tap to undo.")}
+      ${head("palette", "Studio", "Free, private and easy to undo.")}
       <h1 id="st-h" class="sup-title">Studio</h1>
       ${st.prev ? `<div class="sup-row">${btn(`${icon("refresh")}<span>Undo the last change</span>`, "data-undo")}</div>` : ""}
-      <div class="panel glass sup-card"><h2 class="sup-h">Colour</h2><p class="sup-sub">Pick one colour; the rest of the palette is made from it, readable on light and dark pages.</p>
+      <div class="panel glass sup-card"><h2 class="sup-h">Colour</h2><p class="sup-sub">Pick one colour. The rest follows.</p>
         <div class="st-swatches" role="group" aria-label="Colours">${CURATED.map((k) => `<button type="button" class="st-sw" style="--sw:${k.accent}" data-accent="${k.accent}" aria-pressed="${st.accent === k.accent}" aria-label="${esc(k.name)}"></button>`).join("")}
           <label class="st-own"><span>Your own</span><input type="color" value="${esc(accent)}" data-own-accent></label></div>
         <div class="st-pal" aria-hidden="true">${pal.swatches.map((s) => `<i style="background:${s}"></i>`).join("")}</div>
@@ -65,17 +65,17 @@ export async function renderStudio(view, c, arg, more = []) {
       <div class="panel glass sup-card"><h2 class="sup-h">Light, dark and soft</h2>
         <div class="sup-row" role="group" aria-label="Appearance">${[["light", "Light"], ["dark", "Dark"], ["system", "Match my device"]].map(([v, l]) => btn(l, `data-theme-pick="${v}" aria-pressed="${theme === v}"`, theme === v)).join("")}</div>
         <label class="sup-check"><input type="checkbox" data-soft ${soft ? "checked" : ""}> Soft mode: quieter colours, no glow, no celebrations, gentler haptics</label></div>
-      ${packs.length ? `<div class="panel glass sup-card"><h2 class="sup-h">Seasonal packs</h2><p class="sup-sub">Free, and here for a few weeks. Pick one and it stays yours.</p>
+      ${packs.length ? `<div class="panel glass sup-card"><h2 class="sup-h">Seasonal packs</h2><p class="sup-sub">Free for a few weeks. Yours to keep.</p>
         <div class="sup-row">${packs.map((p) => btn(`<i class="st-dot" style="background:${p.accent}"></i><span>${esc(p.name)}</span>`, `data-pack="${p.id}" aria-pressed="${st.pack === p.id}"`, st.pack === p.id)).join("")}</div>
         ${st.pack ? `<p class="sup-note">${esc(PACKS.find((p) => p.id === st.pack)?.line || "")}</p>` : ""}</div>` : ""}
-      <div class="panel glass sup-card"><h2 class="sup-h">App icon</h2><p class="sup-sub">All of them, free. The tab icon changes at once; a Home Screen icon updates the next time you add Gradify to it.</p>
+      <div class="panel glass sup-card"><h2 class="sup-h">App icon</h2><p class="sup-sub">Free. Home Screen icons update when re-added.</p>
         <ul class="st-icons">${APP_ICONS.map((i) => `<li><button type="button" class="st-icon" data-icon="${i.id}" aria-pressed="${(ic?.id || "classic") === i.id}"><img alt="" width="56" height="56" src="${svgUrl(iconSvg(i.id, pal.light.solid, pal.swatches[4]))}"><span>${esc(i.name)}</span></button></li>`).join("")}</ul></div>
-      <div class="panel glass sup-card"><h2 class="sup-h">${icon("bell")}Notification sound</h2><p class="sup-sub">Played on this device when something pops up in Gradify. "None" keeps reminders silent.</p>
+      <div class="panel glass sup-card"><h2 class="sup-h">${icon("bell")}Notification sound</h2><p class="sup-sub">Plays on this device. "None" is silent.</p>
         <div class="sup-row" role="radiogroup" aria-label="Sound">${SOUNDS.map((s) => btn(esc(s.name), `role="radio" data-sound="${s.id}" aria-checked="${(st.sound || "none") === s.id}"`, (st.sound || "none") === s.id)).join("")}</div></div>
-      <div class="panel glass sup-card"><h2 class="sup-h">Your cards</h2><p class="sup-sub">A colour, a pattern, and up to ${MAX_SLOTS} small widgets under each card. Drag to reorder, or use the arrows.</p>
+      <div class="panel glass sup-card"><h2 class="sup-h">Your cards</h2><p class="sup-sub">Colour, pattern and up to ${MAX_SLOTS} widgets.</p>
         ${active.map((card) => cardEditor(card, st)).join("")}</div>
       <div class="panel glass sup-card" id="share"><h2 class="sup-h">${icon("share")}Share your setup</h2>
-        <p class="sup-sub">Only the look: colours, pattern, icon, sound and widget choices. Never your name, your wallet or anything you've written.</p>
+        <p class="sup-sub">Shares the look only. Nothing personal.</p>
         <img class="st-share-img" alt="${esc(captionOf(st))}" src="${svgUrl(setupImageSvg(st))}" width="240" height="240">
         <p class="sup-note">${esc(captionOf(st))}</p>
         <div class="sup-row">${btn("Copy link", `data-copy="${esc(share)}"`)}${btn("Copy code", `data-copy="${esc(code)}"`)}${btn("Save the image", "data-save-img")}</div>
