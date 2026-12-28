@@ -34,6 +34,14 @@ The ICO requires one for processing that's likely to be high risk. Gradify meets
 
 Retention is set out on the privacy page under "How long things are kept".
 
+### Gradify Learn and answer marking (added 28 December 2026; not switched on)
+
+| What | Data | Where | Lawful basis (proposed, to confirm) |
+|---|---|---|---|
+| Classes, families, schools | Pupils' nicknames, points, attendance, work incl. photos, video and voice; family messages; staff names. Pupils may be **under 13** | Supabase | The school is controller and Gradify its processor: see `schools-agreement.md` |
+| Wrong-code counter | Hash of the network address, kept about a day | Supabase | Legitimate interests (security) |
+| Answer marking by AI | The question, scheme and typed, drawn or photographed answer, for one request | Sent to Anthropic; not stored by Gradify | Contract |
+
 ## 2. Consultation
 
 - Learners and parents: not yet consulted. **Action:** ask a few users (and a parent of a 13 to 15 year old) to read
@@ -61,6 +69,9 @@ Retention is set out on the privacy page under "How long things are kept".
 | Notes sent to Anthropic contain other people's personal data (for example patients, for health students) | Possible | Significant | Medium |
 | A 13 to 15 year old doesn't understand what they agreed to (AI, analytics, community) | Probable | Minimal to significant | Medium |
 | Data kept longer than needed (no automatic deletion for most account data) | Possible | Minimal | Low |
+| Photos, voice or messages of young children exposed, or seen by the wrong family | Remote | Severe | Medium |
+| A teacher account is taken over and a whole class's records read | Possible | Severe | **High** |
+| A child discloses harm in their work or a message and nobody acts | Possible | Severe | **High** |
 | Account closure depends on an email being handled within a month | Possible | Minimal | Low |
 | The shared week (`leaderboard`) returned every matching learner's name and totals, so typing a school's name listed the learners there | Was possible | Significant | **Fixed** (see measures) |
 
@@ -72,6 +83,10 @@ Retention is set out on the privacy page under "How long things are kept".
 | Health data breach | Explicit consent; optional end-to-end encryption in Life; row-level security on every table | Reduced | In place |
 | Third-party data in AI requests | The warning on the privacy page; add the same warning next to the AI input boxes | Reduced | **Add the in-app warning before AI launches** |
 | Children's understanding | A short, plain summary for under-16s at sign-up, and high-privacy defaults (analytics off until accepted: in place; community profile anonymous by default: in place) | Reduced | **Write the summary** |
+| Wrong family sees a child's data | Database functions check every request; single-use family codes; tests in `tests/learn-db.test.mjs` | Reduced | Built; **migration not applied** |
+| Teacher account takeover | Turn on leaked-password protection in Supabase; offer two-step sign-in to staff | Reduced | **To do** |
+| Disclosure of harm | Help lines shown on the writer's device; **the school must name who reads pupils' work and messages, and how fast** | Partly reduced | **To agree with each school** |
+| Children's data requests | In-app download for pupils and parents | Reduced | Built |
 | Retention | Account closure from the app, not only by email | Reduced | **Build when possible** |
 | Leaderboard rows | `leaderboard` now returns only the caller's own row and one unnamed total (`20261231130000_leaderboard_totals_only.sql`) | Removed | **Built; apply the migration** |
 

@@ -87,11 +87,19 @@ test("the page shows the breakdown and escapes everything", () => {
   assert.match(html, /provisional/i); assert.ok(!html.includes("<img") && !html.includes("<b>hi"));
 });
 
-test("the page is off by default and sends nothing", async () => {
+test("with AI marking off, the learner marks it themselves and nothing is sent", async () => {
   assert.equal(PHOTO_MARK_LIVE, false, "ships off");
   const dom = new JSDOM("<main></main>"), view = dom.window.document.querySelector("main");
   await renderMark(view, { store: { mode: "cloud", session: () => { throw new Error("must not be called"); } } });
-  assert.match(view.textContent, /isn't switched on yet/); assert.equal(view.querySelector("form"), null);
+  assert.match(view.textContent, /isn't switched on yet/); assert.equal(view.querySelector("#pm-go"), null);
+  const $ = (s) => view.querySelector(s), click = (el) => el.dispatchEvent(new dom.window.Event("click"));
+  click($("#pm-self")); assert.match($("#pm-status").textContent, /question first/);
+  $("#pm-q").value = "Why?"; $("#pm-s").value = SCHEME; $("#pm-a").value = "<b>the shape changes</b>";
+  click($("#pm-self"));
+  assert.ok(!$("#pm-out").innerHTML.includes("<b>the shape"), "escaped");
+  view.querySelector('#pm-out input[value="2"]').checked = true;
+  $("#pm-out [data-self]").dispatchEvent(new dom.window.Event("submit", { cancelable: true }));
+  assert.match($("#pm-out").textContent, /2 out of 5/);
 });
 
 // the client: every failure becomes a message

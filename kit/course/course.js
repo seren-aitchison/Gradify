@@ -19,6 +19,7 @@ import { roadDefs, car } from "./road.js";
 import { parseNotes, lessonHtml, lessonText, lessonFrame, authorityCards, esc, inline, norm } from "./notes.js";
 import { renderQuestion, wireQuestions, normalize, answerText, TYPES as QTYPES } from "../assess/questions.js";
 import { makeAttempt, analyse } from "../assess/attempts.js";
+import { signpost } from "../learning/safety.js";
 import { evidenceFromAttempts, sixProfiles, revisionQueue, labPractice, SIX } from "../learning/mastery.js";
 import { explorationIds, evidenceClass } from "../learning/evidence-class.js";
 import { weaknessTargets, practiceSet } from "../learning/targets.js";
@@ -2494,6 +2495,8 @@ export function mountCourse(root, cfg) {
     });
   }
   async function askTutor(body) {
+    // a learner writing about themselves gets help lines on screen, whatever they asked
+    signpost(typeof body.question === "string" ? body.question : "", body.answer, ...(body.turns || []).filter((t) => t.role !== "client").map((t) => t.text));
     const lid = body.lesson?.id, k = `${body.mode}:${lid}`;
     if (lid && body.mode && !tutorLogged.has(k)) { tutorLogged.add(k); ledger(tutorEvent({ site: cfg.site, subject: cfg.slug, lesson: lid, mode: body.mode })); }
     const out = await callFunction(await store(), "course-tutor", { subject: cfg.slug, ...body }, { fallback: "The tutor isn't available right now. You can still self-assess with the rubric." });

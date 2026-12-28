@@ -46,10 +46,11 @@ export async function parent(root, [tab = "story", arg = ""], alive) {
     root.innerHTML = `<div class="ln-row ln-spread"><div class="ln-row">${avatarSvg(h.avatar, h.child, theme, 72)}<div><h1>${esc(h.child)}</h1><p class="ln-meta">${esc(h.class)}</p></div></div>
       <div class="ln-row">${kids.length > 1 ? `<label>Child <select data-change="child">${kids.map((k, i) => `<option value="${i}" ${i === state.at ? "selected" : ""}>${esc(k.child)}</option>`).join("")}</select></label>` : ""}${U.langPicker(lang)}</div></div>
       ${U.tabs(TABS.map(([id, l]) => [id, id === "messages" && h.unread ? `${l} (${h.unread})` : l]), tab, "parent")}${html}
-      <details class="ln-card"><summary>Another child, or leave this class</summary>${joinForm()}<p>${btn(`Stop following ${esc(h.child)}`, "leave")}</p></details>`;
+      <details class="ln-card"><summary>Another child, or leave this class</summary>${joinForm()}<p>${btn(`Download ${esc(h.child)}'s data`, "export")} ${btn(`Stop following ${esc(h.child)}`, "leave")}</p></details>`;
     wire(root, { acts, forms, changes });
     if (lang !== "en") U.translate(root, lang);
   };
+  acts.export = () => U.downloadData(token);
   acts.leave = async () => { if (await confirmDestructive({ title: `Stop following ${h.child}?`, body: "You'd need a new code from the teacher to come back.", confirm: "Leave" })) { if (ok(await P("leave"))) drop(); } };
 
   if (tab === "messages") {

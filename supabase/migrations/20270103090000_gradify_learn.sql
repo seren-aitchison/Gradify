@@ -451,13 +451,36 @@ begin
   return '{"ok":true}';
 end $$;
 
+-- wrong codes are counted per network address (stored only as a hash): 40 in ten minutes and that address waits
+create table public.learn_attempts (
+  who text not null,
+  at timestamptz not null default now()
+);
+create index learn_attempts_who on public.learn_attempts (who, at);
+alter table public.learn_attempts enable row level security;
+revoke all on table public.learn_attempts from anon, authenticated;
+create function public.learn_ip() returns text language sql stable as $$
+  select md5(coalesce(nullif(current_setting('request.headers', true), '')::jsonb ->> 'cf-connecting-ip',
+    split_part(nullif(current_setting('request.headers', true), '')::jsonb ->> 'x-forwarded-for', ',', 1), ''))
+$$;
+create function public.learn_slow() returns boolean language sql volatile security definer set search_path = public as $$
+  select count(*) >= 40 from learn_attempts where who = learn_ip() and at > now() - interval '10 minutes'
+$$;
+create function public.learn_bad_code() returns jsonb language plpgsql volatile security definer set search_path = public as $$
+begin
+  delete from learn_attempts where at < now() - interval '1 day';
+  insert into learn_attempts (who) values (learn_ip());
+  return learn_no('code');
+end $$;
+
 -- ---------- the student ----------
 create function public.learn_student(p_token text, p_action text, p jsonb default '{}'::jsonb) returns jsonb language plpgsql volatile security definer set search_path = public as $$
 declare s class_students; c classes; rid uuid := nullif(p ->> 'id', '')::uuid; k text := p ->> 'kind'; m uuid;
 begin
   if p_action = 'login' then   -- a personal code (typed, or in a QR) puts this child's class on a device
+    if learn_slow() then return learn_no('wait'); end if;
     select * into s from class_students where login_code = upper(btrim(p ->> 'code')) and login_expires > now();
-    if not found then return learn_no('code'); end if;
+    if not found then return learn_bad_code(); end if;
     return jsonb_build_object('ok', true, 'token', s.token);
   end if;
   if p_action = 'account' then   -- signed in (Google or email): the class this account was linked to
@@ -505,8 +528,9 @@ create function public.learn_parent(p_token text, p_action text, p jsonb default
 declare f class_parents; s class_students; c classes; i class_invites; rid uuid := nullif(p ->> 'id', '')::uuid; t text;
 begin
   if p_action = 'join' then
+    if learn_slow() then return learn_no('wait'); end if;
     select * into i from class_invites where code = upper(btrim(p ->> 'code')) and student_id is not null and expires_at > now() for update;
-    if not found then return learn_no('code'); end if;
+    if not found then return learn_bad_code(); end if;
     t := learn_text(p ->> 'name', 60);
     if t = '' then return learn_no('name'); end if;
     if (select count(*) from class_parents where student_id = i.student_id) >= 6 then return learn_no('limit'); end if;
@@ -608,6 +632,32 @@ begin
   return '{"ok":true}';
 end $$;
 
+-- ---------- a copy of one child's data, for the child or a parent (UK GDPR: access and portability) ----------
+create function public.learn_export(p_token text) returns jsonb language plpgsql stable security definer set search_path = public as $$
+declare s class_students; f class_parents; neg boolean;
+begin
+  select * into s from class_students where token = p_token;
+  if not found then
+    select * into f from class_parents where token = p_token;
+    if not found then return learn_no('missing'); end if;
+    select * into s from class_students where id = f.student_id;
+  end if;
+  select coalesce((settings ->> case when f.id is null then 'neg_student' else 'neg_parent' end)::boolean, false) into neg from classes where id = s.class_id;
+  return jsonb_build_object('ok', true, 'exported', now(), 'name', s.nick, 'avatar', s.avatar,
+    'points', (select coalesce(jsonb_agg(to_jsonb(x) - 'id' - 'student_id' - 'class_id' - 'by' order by x.at), '[]'::jsonb) from class_points x where x.student_id = s.id and (neg or x.value > 0)),
+    'rewards', (select coalesce(jsonb_agg(jsonb_build_object('label', label, 'cost', cost, 'at', at) order by at), '[]'::jsonb) from class_redemptions where student_id = s.id),
+    'attendance', (select coalesce(jsonb_agg(jsonb_build_object('day', day, 'status', status) order by day), '[]'::jsonb) from class_attendance where student_id = s.id),
+    'work', (select coalesce(jsonb_agg(jsonb_build_object('kind', w.kind, 'body', w.body, 'status', w.status, 'comment', w.comment, 'at', w.at, 'file', m.data) order by w.at), '[]'::jsonb)
+      from class_work w left join learn_media m on m.id = w.media_id where w.student_id = s.id and (f.id is null or w.status = 'approved')),
+    'messages', case when f.id is null then null else (select coalesce(jsonb_agg(jsonb_build_object('sender', sender, 'body', body, 'at', send_at) order by send_at), '[]'::jsonb) from learn_messages where student_id = s.id and send_at <= now()) end,
+    'your_home_goals', f.home);
+end $$;
+
+revoke all on function public.learn_ip() from public, anon, authenticated;
+revoke all on function public.learn_slow() from public, anon, authenticated;
+revoke all on function public.learn_bad_code() from public, anon, authenticated;
+revoke all on function public.learn_export(text) from public;
+grant execute on function public.learn_export(text) to anon, authenticated;
 revoke all on function public.learn_guard() from public, anon, authenticated;
 revoke all on function public.learn_text(text, integer) from public, anon, authenticated;
 revoke all on function public.learn_code(integer) from public, anon, authenticated;

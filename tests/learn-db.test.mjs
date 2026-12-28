@@ -102,5 +102,14 @@ test("a class, a child, a parent and a school", async () => {
 
   await d.sql("update public.learn_switch set open = false");
   await assert.rejects(parent(pt, "send", { body: "hello" }), /paused/);
+
+  // a copy of the child's own data; a made-up token gets nothing
+  const ex = await run("anon", "", `select public.learn_export('${tok}')`);
+  assert.equal(ex.ok, true); assert.equal(ex.name, "Sam"); assert.equal(ex.messages, null); assert.ok(ex.work.length);
+  assert.equal((await run("anon", "", `select public.learn_export('nope')`)).reason, "missing");
+  // guessing codes is slowed down
+  let last; for (let n = 0; n < 45; n++) last = await student("", "login", { code: "WRONGCOD" });
+  assert.equal(last.reason, "wait");
+  await assert.rejects(run("anon", "", `select * from public.learn_attempts`), /permission denied/);
   await d.close();
 });

@@ -75,7 +75,8 @@ WHAT IT SHOWS RIGHT NOW (computed by the lab itself, so these values are accurat
 ${cut(lab.state, CAP.lab)}
 When the learner asks about what they see in the lab, explain it using these values: say why the lab behaves this way, and connect it to the lesson notes. Don't describe things the state doesn't mention.`;
 }
-const rulesFor = (subject) => SITE_RULES[subject] || "This is study material, not professional advice.";
+const SAFEGUARD = " The learner may be a child. If what they write suggests they are at risk of harm, abuse or self-harm, or in distress, stop tutoring: say kindly that you're glad they said something, give Childline 0800 1111 (under 19), Samaritans 116 123 and 999 for immediate danger, and suggest telling an adult they trust.";
+const rulesFor = (subject) => (SITE_RULES[subject] || "This is study material, not professional advice.") + SAFEGUARD;
 
 export const FEEDBACK_SCHEMA = {
   type: "object", additionalProperties: false, required: ["criteria", "strengths", "improve", "summary"],

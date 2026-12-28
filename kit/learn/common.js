@@ -7,11 +7,17 @@ import { LANGS, langName, eventIcs, WORK_KINDS } from "./rules.js";
 
 export { esc, toast };
 
+/** a copy of one child's data, as a file (the token is the child's or a parent's) */
+export async function downloadData(token) {
+  const r = await anon("learn_export", { p_token: token });
+  if (ok(r)) saveFile("gradify-learn-data.json", JSON.stringify(r, null, 2), "application/json");
+}
+
 export const REASONS = {
   "signed out": "Sign in first.", "not yours": "You don't have access to that.", missing: "That's no longer here.", code: "That code isn't right, or it has expired.",
   name: "Add a name first.", limit: "You've reached the limit for this.", full: "That one is full.", points: "Not enough points yet.", closed: "This class has finished.",
   off: "Comments are switched off for this class.", empty: "Add something first.", "owner only": "Only the class owner can do that.", "leaders only": "Only a school leader can do that.",
-  teacher: "Choose an approved colleague.", offline: "You're offline, or the online service isn't set up.", unready: "Gradify Learn isn't switched on yet. The classroom toolkit still works.",
+  teacher: "Choose an approved colleague.", wait: "Too many wrong codes from this network. Wait ten minutes and try again.", offline: "You're offline, or the online service isn't set up.", unready: "Gradify Learn isn't switched on yet. The classroom toolkit still works.",
 };
 export const why = (r) => REASONS[r?.reason] || (/paused/.test(r?.error || "") ? r.error : /space for photos/.test(r?.error || "") ? r.error : "That didn't go through. Try again in a moment.");
 /** show why a call failed; returns whether it worked */

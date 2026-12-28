@@ -1,6 +1,7 @@
 // Gradify Learn, student view: your Gradling, points and goals, activities and your portfolio. No account needed:
 // the class code and a nickname, or a personal login code (typed or scanned).
 import * as U from "./common.js";
+import { signpost } from "../learning/safety.js";
 import { WORK_KINDS, summarize, donutSvg } from "./rules.js";
 import { avatarSvg, avatarOf, PARTS, PART_NAMES } from "./avatar.js";
 import { TOKEN_KEY, savedToken, saveToken } from "../data/classes.js";
@@ -64,6 +65,7 @@ export async function student(root, [tab = "me", arg = ""], alive) {
       },
       forms: { submit: async (f, form) => {
         try {
+          signpost(f.body);
           if (voice) { clip = await voice.stop(); voice = null; }
           const data = pad ? pad.data() : kind === "voice" ? clip : await U.fileData(form.querySelector('[type="file"]')?.files[0]);
           if (ok(await S("submit", { kind, body: f.body || "", media: data, id: target?.id || "" }), "Sent. Your family sees it once your teacher approves it.")) location.hash = "#/student/portfolio";
@@ -81,10 +83,11 @@ export async function student(root, [tab = "me", arg = ""], alive) {
         ${next ? `<p>Goal: ${esc(next.label)}</p><progress max="${next.cost}" value="${Math.max(0, h.balance)}"></progress> ${Math.max(0, h.balance)} of ${next.cost}` : h.rewards.length ? "<p>You can ask for any reward.</p>" : ""}</div></section>
       <section class="ln-card"><h2>Point history</h2>${h.points.length ? `<ul class="ln-list">${h.points.slice(0, 30).map((p) => `<li><span>${esc(p.icon)} ${esc(p.label)} <span class="ln-meta">${esc(U.when(p.at))}</span></span><b>${p.value > 0 ? "+" : ""}${p.value}</b></li>`).join("")}</ul>` : empty("No points yet.")}</section>
       <section class="ln-card"><h2>Change my Gradling</h2><div class="ln-row">${Object.entries(PART_NAMES).map(([k, v]) => btn(v, "part", `data-k="${k}"`)).join("")}</div></section>
-      <p class="ln-row">${btn("Keep my class on my Google or email account", "link")}${btn("Log out on this device", "out")}</p>`);
+      <p class="ln-row">${btn("Keep my class on my Google or email account", "link")}${btn("Download my data", "export")}${btn("Log out on this device", "out")}</p>`);
     wire(root, { acts: {
       part: async (d) => { a[d.k] = (a[d.k] + 1) % PARTS[d.k]; if (ok(await S("avatar", { avatar: a }))) { root.querySelector(".ln-hero .ln-av").outerHTML = avatarSvg(a, h.nick, theme, 96); } },
       link: async () => { const me = await U.account(); if (!me) { location.href = "/app.html#/account"; return; } ok(await me.rpc("learn_student", { p_token: savedToken(), p_action: "link", p: {} }), "Linked. Use your account to log in on another device."); },
+      export: () => U.downloadData(savedToken()),
       out: () => { saveToken(""); student(root, ["me"], alive); },
     } });
   }
