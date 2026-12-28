@@ -326,3 +326,13 @@ The History point list is coarse on purpose for now: six points, each standing f
 - **Swaps recorded to the better lesson:** GCSE N12 (u01-29), G9 (u05-11), G12 (u05-20), P4 (u12-01); A level OT1.4 (u03-34), B3 (u03-13), E5 and E8 (u06-21), F5 (u03-22), N2 (u12-30), O3 (u13-13). Each swap lesson's level tag was checked against the qualification.
 - **Left unmapped:** GCSE R6 (the ratios lesson doesn't state ratio-as-fraction), A level F1 (u03-22 teaches solving, not the a^x and e^x function and graph), A level H4 (u07-28 Riemann sums, untagged), the 4 needs-a-read rows (P2; D6, J5, N3), and the 2 rejected rows (E2, E9).
 - Views, coverage reports and the level audit were regenerated. The wording is Gradify's; links are provisional until a person verifies them.
+
+## The 9 held Maths rows reviewed (28 Dec 2026): none recorded, all stay unmapped
+
+Each statement's AQA text was read against every candidate lesson in the Maths units that carry a school level, plus a title search of the rest.
+- **GCSE R6** (ratio or fraction relating two quantities): only u01-19 fits, and its objectives (simplify, share, direct proportion) don't state it. A person who reads the lesson could record it.
+- **GCSE P2** (expected outcomes of repeated experiments): u12-01 doesn't teach it; u12-14 is university-level expected value. No lesson.
+- **A level F1** (the functions a^x and e^x and their graphs): no lesson teaches the function and graph; u03-22 only solves equations. No lesson.
+- **A level D6** (sequences in modelling), **J5** (vectors in context), **N3** (choosing a distribution), **E9** (trig in context), **E2** (small-angle approximations): no lesson in the library covers them at A level (the proposed lessons are overviews or the wrong topic). Gaps in the course, not mapping choices.
+- **A level H4** (integration as a limit of a sum): u07-28 Riemann sums matches the content, but it is untagged and likely above A level depth, so it stays out.
+Nothing in the store changed. These are lesson-writing gaps to pass to the external writer.
