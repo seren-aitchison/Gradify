@@ -26,6 +26,7 @@ import { slotsOf } from "../game/studio.js";
 import { companion } from "../game/companion.js";
 import { pinToday, lastWin } from "../game/delight.js";
 import { careerContext } from "./career-views.js";
+import { screenParam, keepOnly } from "../ui/card-screens.js";
 
 const ev_ = (n, p) => globalThis.gradifyConsent?.event(n, p);
 const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
@@ -218,6 +219,11 @@ export async function renderWallet(view, ctx) {
     ${creds}
     ${proofHtml(ctx, live)}
   </section>`;
+  { const sc = screenParam(), sec = view.firstElementChild;
+    if (sc === "evidence") keepOnly(sec, (el) => el.matches(".w-evidence, .lo-kicker, h1, .sub"));
+    else if (sc === "seasons") keepOnly(sec, (el) => el.matches(".w-seasons, .lo-kicker, h1, .sub"));
+    else if (sc === "sharing") keepOnly(sec, (el) => el.matches(".w-proof, .w-cred, .lo-kicker, h1, .sub"));
+    else keepOnly(sec, (el) => !el.matches(".w-evidence, .w-seasons, .w-proof, .w-cred")); }
   wireWallet(view, ctx, { wk, q, live }); wireCredentials(view, ctx); if (comp?.kind === "insight") wireInsight(view, ins, ctx);
   // a learner who signed in before the ledger existed: their history becomes evidence once (silently)
   if (ctx.store.mode === "cloud") { try { if (!localStorage.getItem("gradify.backfilled")) { await ctx.store.backfillEvidence?.(); localStorage.setItem("gradify.backfilled", "1"); } } catch { /* next time */ } }

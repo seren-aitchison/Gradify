@@ -16,6 +16,7 @@ import { loadToday, recovery, recoveryEvidence } from "../cards/fitness/index.js
 import { inferTask, newTask, complete, edit, addTasks, adminView, householdSnapshot, checklistFor, checklistTasks, CHECKLISTS, TYPES, HORIZON } from "../cards/life_admin/index.js";
 import { rhythmMap, adminSlot, clock } from "../intel/rhythm.js";
 import { toastLine } from "../ui/feedback.js";   // their status lines go to the one toast
+import { screenParam, keepOnly, weekGridHtml } from "../ui/card-screens.js";
 
 const ev_ = (n, p) => { try { globalThis.gradifyConsent?.event(n, p); } catch { /* analytics off */ } };
 const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
@@ -52,6 +53,9 @@ export async function renderHabits(view, c) {
       ${off.length ? `<p class="sup-sub">${off.length} turned off. They'll stay off.</p>` : ""}
     </details>
   </section>`;
+  { const sc = screenParam(), sec = view.firstElementChild;
+    if (sc === "week") { keepOnly(sec, ".sup-head"); sec.insertAdjacentHTML("beforeend", `<h1 class="sup-title">Your week</h1>${weekGridHtml(on, st.done, esc)}<p class="sup-sub">${wk.ticks ? `${wk.ticks} small ${wk.ticks === 1 ? "thing" : "things"} on ${wk.days} ${wk.days === 1 ? "day" : "days"}, ${wk.xp} XP.` : "Nothing ticked yet this week. No streak to break."}</p>`); }
+    if (sc === "list") { keepOnly(sec, ".sup-head, .sup-more"); sec.querySelector(".sup-more")?.setAttribute("open", ""); sec.insertAdjacentHTML("afterbegin", ""); } }
   const say = (t) => { const el = toastLine(); if (el) el.textContent = t || ""; };
   const live = () => c.x.learner.habits || st;
   const save = async (habits, extra = {}) => { c.x.learner = { ...c.x.learner, habits }; await c.saveLearner({ habits, ...touch(x, "habits"), ...extra }); };
@@ -135,6 +139,10 @@ export async function renderWellbeing(view, c) {
       ${new Date().getHours() >= 21 ? "" : '<p class="sup-sub">Wind Down appears on Today from 9pm.</p>'}
       <p class="sup-sub">If things feel bigger than study, talk to someone: in the UK, Samaritans answer any time on <a href="tel:116123">116 123</a>, and NHS 111 can advise.</p></div>
   </section>`;
+  { const sc = screenParam(), sec = view.firstElementChild, panels = [...sec.querySelectorAll(":scope > .panel")];
+    if (sc === "sounds") keepOnly(sec, (el) => el.matches(".sup-head") || el === panels[2]);
+    else if (sc === "alter") keepOnly(sec, (el) => el.matches(".sup-head") || el === panels[1]);
+    else keepOnly(sec, (el) => !panels.slice(1, 3).includes(el)); }
   const saveWb = (next, extra = {}) => c.saveLearner({ wellbeing: next, ...touch(x, "wellbeing"), ...extra });
   let cur = wb;
   view.firstElementChild.addEventListener("click", async (e) => {
@@ -294,6 +302,13 @@ export async function renderAdmin(view, c) {
         ${url ? `<div class="adm-qr">${qrSvg(url, { label: "QR code for the household link", size: 148 })}<p class="sup-sub">Stick it on the fridge. ${shared} ${shared === 1 ? "task is" : "tasks are"} shared.</p></div>` : ""}`}
     </div>
   </section>`;
+  { const sc = screenParam(), sec = view.firstElementChild;
+    if (sc === "household") keepOnly(sec, ".sup-head, #household");
+    else if (sc === "big") { keepOnly(sec, ".sup-head, .sup-more"); sec.querySelector(".sup-more")?.setAttribute("open", ""); }
+    else if (sc === "cal") {
+      const byDay = {}; for (const t of v.tasks) (byDay[t.when || "Someday"] ||= []).push(t);
+      keepOnly(sec, ".sup-head"); sec.insertAdjacentHTML("beforeend", `<h1 class="sup-title">Calendar</h1>${v.tasks.length ? Object.entries(byDay).map(([d, ts]) => `<div class="panel glass sup-card adm-day"><h2 class="sup-h">${esc(d)}</h2>${ts.map((t) => `<p class="adm-cal"><b>${esc(t.title)}</b><span class="adm-meta">${t.time != null ? `${hhmm(t.time)} · ` : ""}${t.mins} min</span></p>`).join("")}</div>`).join("") : `<p class="sup-sub">Nothing dated yet. Add a task in Tasks.</p>`}`);
+    } else keepOnly(sec, (el) => el.id !== "household" && !el.matches(".sup-more")); }
   const say = (t) => { const el = toastLine(); if (el) el.textContent = t || ""; };
   const save = async (next) => { admin = next; c.x.learner = { ...c.x.learner, admin }; await c.saveLearner({ admin, ...touch(x, "life_admin") }); };
   const history = () => (admin.cleared || []).filter((h) => !h.estimated);
