@@ -1,12 +1,14 @@
 // Supabase Edge Function: transcribe
-// POST { audio: base64 of a WAV of at most 2 minutes (16 kHz, mono), seconds: its length, language?: "en" } → { text }
+// POST { audio: base64 of a WAV of at most 2 minutes (16 kHz, mono, 16-bit), language?: "en" } → { text }
 // Turns a recording (a lecture, a video's sound, a voice note) into text so "Bring your notes" can use it as a source.
 // The browser cuts the recording into pieces and sends them one at a time (kit/notes/audio.js).
 // OFF until the owner sets TRANSCRIBE_ENABLED=1 and OPENAI_API_KEY (docs/AI.md): until then every request is refused before
-// anything is sent anywhere. Needs a Gradify sign-in. Counted per learner per day (public.transcribe_take: 30 minutes) and
+// anything is sent anywhere. Needs a paid plan and the learner's AI permission. Counted per learner per month (the plan's
+// minutes) and day (public.transcribe_take_for: 30 minutes) and
 // across everyone (100 hours); a failed piece is given back. The audio is sent to the speech-to-text provider for that
 // request only and is never stored by Gradify; the text isn't stored either.
 import { createClient } from "npm:@supabase/supabase-js@2.117.0";
+import { wavSeconds } from "../_shared/uploads.js";
 
 const ALLOWED = (Deno.env.get("GRADIFY_ALLOWED_ORIGINS") ?? "https://getgradify.com,http://localhost:8080").split(",");
 const cors = (req: Request) => {
@@ -25,17 +27,23 @@ Deno.serve(async (req) => {
   if (!user) return json(req, { error: "Please sign in to turn a recording into text.", reason: "signed_out" }, 401);
 
   let body: { audio?: string; seconds?: number; language?: string }; try { body = await req.json(); } catch { return json(req, { error: "Bad request." }, 400); }
-  const seconds = Math.ceil(Number(body?.seconds)), b64 = typeof body?.audio === "string" ? body.audio : "";
-  if (!b64 || !Number.isFinite(seconds)) return json(req, { error: "Bad request." }, 400);
+  const b64 = typeof body?.audio === "string" ? body.audio : "";
+  if (!b64) return json(req, { error: "Bad request." }, 400);
   let bytes: Uint8Array; try { bytes = Uint8Array.from(atob(b64), (c) => c.charCodeAt(0)); } catch { return json(req, { error: "Bad request." }, 400); }
   if (bytes.length > MAX_BYTES || bytes.length < 1000) return json(req, { error: "That piece of audio is the wrong size." }, 413);
-  if (String.fromCharCode(...bytes.subarray(0, 4)) !== "RIFF" || String.fromCharCode(...bytes.subarray(8, 12)) !== "WAVE") return json(req, { error: "Send the recording as WAV." }, 415);
+  // the length counted is measured from the audio itself, never what the browser says
+  const seconds = wavSeconds(bytes);
+  if (seconds === null) return json(req, { error: "Send the recording as 16 kHz mono WAV." }, 415);
   const file = new Blob([bytes], { type: "audio/wav" });
   const language = /^[a-z]{2}$/.test(String(body.language ?? "")) ? String(body.language) : "";
 
-  const { data: claim } = await db.rpc("transcribe_take", { p_seconds: seconds });
+  const admin = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
+  const { data: claim } = await admin.rpc("transcribe_take_for", { p_uid: user.id, p_seconds: seconds });
   if (!claim?.ok) {
-    const msg = claim?.reason === "daily" ? "You've used today's 30 minutes of recording-to-text. It resets tomorrow; meanwhile you can paste a transcript." : claim?.reason === "busy" ? "Recording-to-text is busy today. Try again tomorrow, or paste a transcript." : "That recording can't be sent.";
+    // the same paid plan and permission as the rest of Gradify AI (supabase/migrations/20270101090000_ai_paid_only.sql)
+    if (claim?.reason === "plan_required") return json(req, { error: "Turning recordings into text is part of Gradify Pro and Ultra. You can paste a transcript instead.", reason: "plan_required", upgrade: true }, 403);
+    if (claim?.reason === "consent_required") return json(req, { error: "Gradify AI needs your permission before your recording can be sent.", reason: "consent_required" }, 403);
+    const msg = claim?.reason === "fair_use" ? "This would go over this month's fair-use limit for Gradify AI. You can paste a transcript instead." : claim?.reason === "monthly" ? "You've used this month's recording-to-text minutes. They reset when your plan's month renews; meanwhile you can paste a transcript." : claim?.reason === "daily" ? "You've used today's 30 minutes of recording-to-text. It resets tomorrow; meanwhile you can paste a transcript." : claim?.reason === "busy" ? "Recording-to-text is busy today. Try again tomorrow, or paste a transcript." : "That recording can't be sent.";
     return json(req, { error: msg, reason: claim?.reason ?? "refused", left: claim?.left ?? 0 }, claim?.reason === "bad length" ? 400 : 429);
   }
   try {
@@ -48,7 +56,7 @@ Deno.serve(async (req) => {
     return json(req, { text: String(d?.text ?? "").trim(), left: claim.left });
   } catch (e) {
     console.error("transcribe", e);
-    await db.rpc("transcribe_give_back", { p_seconds: seconds });
+    await admin.rpc("transcribe_give_back_for", { p_uid: user.id, p_seconds: seconds });
     return json(req, { error: "Couldn't turn that piece into text. Please try again." }, 502);
   }
 });

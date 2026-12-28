@@ -1,7 +1,7 @@
-// "Make your free account": the sign-up screen that takes over the page once a signed-out visitor has spent 30 seconds
-// on Gradify (counted while a page is on screen, across pages, in this tab). It fills the window, and it closes only
-// one way: "Carry on without signing in" (or by signing up or in). Clicking outside it or pressing Escape does nothing.
-// Then it stays away for a week (KEY). Loaded from kit/core/theme-boot.js on every page; nothing loads until it's due.
+// "Make your free account". Once a signed-out visitor has spent 30 seconds on Gradify (counted while a page is on
+// screen, across pages, in this tab) a small dismissible bar offers an account. Its button opens the full screen, which
+// closes through "Carry on without signing in" (or by signing up or in). Closing either keeps it away for a week (KEY).
+// Loaded from kit/core/theme-boot.js on every page; nothing loads until it's due.
 //
 // Never shown: to anyone signed in (or coming back from a sign-in link), in an embed, to automated browsers and
 // crawlers (a page-covering screen counts against a page in search), on the legal and status pages, or on a page with
@@ -54,10 +54,31 @@ export function mountJoin() {
     if (document.visibilityState !== "visible") return;
     spent += 1000; write(sessionStorage, CLOCK, String(spent));
     if (spent < DUE_MS || busy() || signedInHere()) return;
-    clearInterval(tick); openJoin({ reason: "time" });
+    clearInterval(tick); showBanner();
   };
   tick = setInterval(step, 1000);
 }
+
+// What a visitor gets unasked: a small bar along the bottom that leaves the page usable. The full screen above it only
+// opens when they press the button. (A page-covering pop-up counts against a page in search.)
+function showBanner() {
+  if (document.querySelector(".gj-bar")) return;
+  if (!document.getElementById("join-bar-css")) { const st = document.createElement("style"); st.id = "join-bar-css"; st.textContent = BAR_CSS; document.head.append(st); }
+  const bar = document.createElement("aside");
+  bar.className = "gj-bar"; bar.setAttribute("aria-label", "Make a free account");
+  bar.innerHTML = `<p>Keep your progress on every device.</p><button type="button" class="gj-bar-go">Create free account</button><button type="button" class="gj-bar-no">Not now</button>`;
+  const shut = (how) => { write(localStorage, KEY, JSON.stringify({ at: Date.now(), how })); bar.remove(); };
+  bar.querySelector(".gj-bar-go").addEventListener("click", () => { shut("opened"); openJoin({ reason: "banner" }); });
+  bar.querySelector(".gj-bar-no").addEventListener("click", () => { ev("join_dismiss", { reason: "banner" }); shut("not-now"); });
+  document.body.append(bar);
+  ev("join_view", { reason: "banner" });
+}
+const BAR_CSS = `.gj-bar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:900;max-width:560px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 12px;border:1px solid rgba(128,128,128,.35);border-radius:12px;background:var(--gl-sheet,#fff);color:var(--fg);font-family:var(--sans);box-shadow:0 12px 32px -12px rgba(0,0,0,.35)}
+.gj-bar p{flex:1 1 180px;margin:0;font-size:14px;font-weight:600}
+.gj-bar button{min-height:44px;padding:0 14px;border-radius:12px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.gj-bar-go{border:0;background:#4641ff;color:#fff}
+.gj-bar-no{border:0;background:transparent;color:inherit}
+@media print{.gj-bar{display:none}}`;
 
 // ---------------------------------------------------------------------------------------------------------------------
 const LOGO = `<svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="gj-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4641ff"/><stop offset=".35" stop-color="#f055dd"/><stop offset=".7" stop-color="#ff5600"/><stop offset="1" stop-color="#ffc002"/></linearGradient></defs><rect x=".75" y=".75" width="30.5" height="30.5" rx="9" fill="#0b0b0b" stroke="rgba(255,255,255,.22)" stroke-width="1.5"/><path d="M22.9 10.9A8.6 8.6 0 1 0 24.6 16H16.4" fill="none" stroke="url(#gj-g)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;

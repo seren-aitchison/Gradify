@@ -1166,3 +1166,12 @@ html.has-wf .cx-player { bottom: calc(84px + env(safe-area-inset-bottom)); }
 :root:not(#gl) .gx-ex-site:hover { border-color: color-mix(in srgb, var(--k, #4641ff) 70%, transparent); }
 :root:not(#gl) .gx-ex-site li a:hover, :root:not(#gl) .gx-ex-site li a:focus-visible { border-color: color-mix(in srgb, var(--k, #4641ff) 55%, var(--line, #ddd)); }
 :root[data-theme="dark"]:not(#gl) .gx-ex-site { box-shadow: 0 2px 0 color-mix(in srgb, var(--k, #4641ff) 35%, transparent); }
+
+/* ---------- Gradify AI: consent terms and the answer's rate-or-report bar (kit/ui/ai-consent.js, ai-feedback.js) ---------- */
+.gx-terms { margin: 12px 0; } .gx-terms dt { font-weight: 700; margin-top: 10px; } .gx-terms dd { margin: 2px 0 0; color: var(--mute); }
+.gx-check { display: flex; align-items: center; gap: 10px; min-height: 44px; }
+.gx-aifb { position: fixed; right: 12px; bottom: calc(76px + env(safe-area-inset-bottom)); z-index: 550; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 6px; max-width: calc(100vw - 24px); padding: 8px 10px 8px 14px; border: 1px solid var(--line-strong); border-radius: var(--gx-radius); background: var(--bg); color: var(--fg); font: 500 13px var(--sans); box-shadow: 0 12px 32px -18px rgba(0, 0, 0, .5); }
+.gx-aifb button { min-width: 44px; min-height: 36px; padding: 4px 8px; border: 1px solid var(--line); border-radius: var(--gx-radius); background: none; color: inherit; font: inherit; cursor: pointer; }
+.gx-aifb button:hover { background: rgba(var(--ink-rgb), .07); }
+@media (pointer: coarse) { .gx-aifb button { min-height: 44px; } }
+@media print { .gx-aifb { display: none; } }

@@ -22,8 +22,8 @@ Two separate layers of spending control:
 | Anthropic Console | Auto-reload of prepaid credits | **Off** |
 | Anthropic Console | Organisation / workspace spend limit | a strict monthly cap, in a separate "Gradify production" workspace |
 | Gradify (`ai_settings`) | Budgets for everyone together | £50 a month, £5 a day (set now) |
-| Gradify (`ai_limits`) | Allowance per learner | Free 5 / 5 / 1 / 2, Pro 40 / 25 / 5 / 8 a month (set now) |
-| Gradify (`ai_plan_caps`) | Fair-use cap per learner | Free £1, Pro £5 a month (set now) |
+| Gradify (`ai_limits`) | Allowance per learner | Free none, Pro 25 / 15 / 3 / 5, Ultra 60 / 40 / 8 / 12 a month (migration `20270101090000`) |
+| Gradify (`ai_plan_caps`) | Fair-use cap per learner | Pro £3.50, Ultra £7.50 a month (migration `20270101090000`) |
 
 The Gradify caps are per learner (1,000 Pro learners each have their own £5), so the overall budget and the Anthropic
 workspace cap are what bound the total.
@@ -43,7 +43,7 @@ Six more modes, in one function (`supabase/functions/study-tools`), for the thin
 
 Free to the learner, with no Claude call and no allowance: the **voice quiz** (`#/ai/voice`, flashcards read aloud, answers heard and marked by key words) and lecture recording. They use the browser's own speech tools.
 
-**Allowance and model.** All six share one new allowance, `tools` (starting Free 2, Pro 20 a month; the migration `20261231120001_study_tools.sql` adds it, and `kit/data/billing.js` and `pricing.html` show it), on Sonnet 5.5 (`ai_feature_models`). Both are proposals like the others: change them row by row, and change `AI_ALLOWANCES` in the same go (a test compares them). A request is claimed, capped, rate-limited and settled exactly like a study pack; the plan's `pack_chars` caps how much material one request may carry.
+**Allowance and model.** All six share one new allowance, `tools` (now Pro 10, Ultra 30 a month; the migration `20261231120001_study_tools.sql` adds it, and `kit/data/billing.js` and `pricing.html` show it), on Sonnet 5.5 (`ai_feature_models`). Both are proposals like the others: change them row by row, and change `AI_ALLOWANCES` in the same go (a test compares them). A request is claimed, capped, rate-limited and settled exactly like a study pack; the plan's `pack_chars` caps how much material one request may carry.
 
 **Switching it on** (nothing is deployed or live until you do all of this; today every request is refused with `ai_off`, the app says so, and nothing else changes):
 
@@ -54,6 +54,29 @@ Free to the learner, with no Claude call and no allowance: the **voice quiz** (`
 
 Tests: `node --test tests/study-tools.test.mjs` (prompts, answer cleaning, marking, voice marking and the allowance in a real PostgreSQL; no Claude call is made).
 
+## Who gets Gradify AI (migration `20270101090000_ai_paid_only.sql`)
+
+Plan ids: `plus` is sold as Gradify Pro, `pro` as Gradify Ultra. Read this before changing anything by plan.
+
+- `ai_plan(user)` is the only answer: a paid-up subscription (active, trialing, or up to 3 days past due), else a
+  tester's `ai_testers.plan`, else `free`. The free reverse trial never counts. `free` is refused `plan_required`.
+- **To test without paying:** `update public.ai_testers set plan = 'pro' where user_id = '<id>';`. A tester with no plan
+  and no subscription is refused.
+- **Consent:** refused `consent_required` until the learner agrees to `ai_settings.consent_version`. To ask everyone
+  again, change the words in `kit/data/ai-access.js` and `privacy.html#ai`, and raise both version numbers together.
+- **Reports:** `select public.ai_admin_feedback();` as an owner (`ai_admins`), or the `ai_feedback` table. Set `status`
+  to `reviewed` or `closed`. Nothing emails you: look.
+- **A new feature** is rows: `ai_features`, `ai_modes`, `ai_limits` (and `FEATURE_OF` in `_shared/ai.js`, which a test
+  compares). A feature only Ultra has gets a `pro` limit and none for `plus`.
+- **A plan's own model:** `insert into public.ai_plan_models (feature, plan, model) values ('tutor', 'plus', '…');`
+- **Recording-to-text** needs the plan and consent too, and stops at `ai_plan_caps.audio_minutes` a month. Its cost is
+  OpenAI's, is worked out from `ai_settings.audio_pence_per_minute` (0.474, from $0.006), and counts towards the same
+  fair-use cap and budgets. The function measures each piece's length itself. **OpenAI marks `whisper-1` deprecated**:
+  a third-party report says it stops on 26 February 2027 (not confirmed). Check, and set `TRANSCRIBE_MODEL`.
+
+**Release order:** run the migration, then deploy the functions (`course-tutor`, `study-pack`, `study-tools`,
+`transcribe`, `billing-checkout`, `billing-webhook`), then merge the site.
+
 ## How a request is controlled
 
 Every request goes through one locked step in the database, `ai_claim_for`, before Claude is called:
@@ -62,7 +85,7 @@ Every request goes through one locked step in the database, `ai_claim_for`, befo
 2. **Spending caps.** This month's and today's spend for everyone, plus the request's worst-case cost, must fit the
    monthly and daily budgets (`budget`). In-flight requests count at their worst case, so a burst can't overshoot.
 3. **Rate limits.** Per learner a minute and an hour; overall a minute (`rate`, `busy`).
-4. **Allowance.** Free or Pro, per feature, per month (`allowance`). A tutor conversation counts once for all its
+4. **Allowance.** By plan, per feature, per month (`allowance`). A tutor conversation counts once for all its
    turns, up to the plan's turn limit (`conversation_long`).
 5. **Fair use.** What the learner's requests have cost this month, plus this request's worst-case cost, must fit
    under their plan's cap (`fair_use`). The cap holds as long as the estimate does: output is capped by `max_tokens`,
@@ -156,4 +179,4 @@ supabase secrets set TRANSCRIBE_ENABLED=1 OPENAI_API_KEY=sk-...
 supabase functions deploy transcribe
 ```
 
-`TRANSCRIBE_MODEL` (default `whisper-1`) and `TRANSCRIBE_URL` (default OpenAI's transcription endpoint; any compatible one works) are optional. Run migration `20261231140000_transcribe.sql`: it counts seconds, and limits each learner to 30 minutes a day and everyone together to 100 hours a day. Worst case cost is therefore bounded by those two numbers times your provider's per-minute price. Only the sound is sent, for that request; Gradify stores neither the audio nor the text. Until it is switched on, learners are told to paste a transcript instead. Needs a Gradify sign-in.
+`TRANSCRIBE_MODEL` (default `whisper-1`) and `TRANSCRIBE_URL` (default OpenAI's transcription endpoint; any compatible one works) are optional. Run migration `20261231140000_transcribe.sql`: it counts seconds, and limits each learner to 30 minutes a day and everyone together to 100 hours a day. Worst case cost is therefore bounded by those two numbers times your provider's per-minute price. Only the sound is sent, for that request; Gradify stores neither the audio nor the text. Until it is switched on, learners are told to paste a transcript instead. Needs a Gradify sign-in. Then run `20270101090000_ai_paid_only.sql`, which adds the plan, consent, minutes and cost limits, and **redeploy the function**: the older one stops working once that migration has run (learners can no longer count or give back their own seconds).

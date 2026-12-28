@@ -27,6 +27,9 @@ import { actionCard } from "../core/action-card.js";
 import { tile, ink } from "../core/colour.js";
 import { LocalStore, CloudStore, cloudConfigured, scopeToSite, authProviders } from "../data/store.js";
 import { describePlan, mySubscription, myAllowance, openPortal, startCheckout, restorePurchases, storeOf, planOf, AI_ALLOWANCES, PLAN_PRICES } from "../data/billing.js";
+import { aiAccess, withdrawConsent, deleteMyFeedback } from "../data/ai-access.js";
+import { askAiConsent } from "../ui/ai-consent.js";
+import { openAiReport } from "../ui/ai-feedback.js";
 import { retireOffer } from "../data/offer.js";
 import { learnerOf, saveLearner, syncMirror, needsSetup, applyPrefs, PRIOR } from "../data/profile.js";
 import { trackView } from "../core/analytics.js";
@@ -83,6 +86,7 @@ const { renderPrint } = lazyModule(() => import("./print-views.js"), ["renderPri
 const { renderLive } = lazyModule(() => import("./live-views.js"), ["renderLive"]);
 const { renderClasses, renderClassStudent } = lazyModule(() => import("./class-views.js"), ["renderClasses", "renderClassStudent"]);
 const { renderAiTools } = lazyModule(() => import("./ai-views.js"), ["renderAiTools"]);
+const { renderMark } = lazyModule(() => import("./photomark-views.js"), ["renderMark"]);
 const { renderStudio, renderVision, firstMinute } = lazyModule(() => import("./studio-views.js"), ["renderStudio", "renderVision", "firstMinute"]);
 const { renderCareer } = lazyModule(() => import("./career-views.js"), ["renderCareer"]);
 const { renderExchange } = lazyModule(() => import("./exchange-views.js"), ["renderExchange"]);
@@ -296,6 +300,8 @@ const routes = { invite: renderInvite, library: renderLibraryRoute, review: rend
   // the Studio, the small things and vision boards (kit/app/studio-views.js)
   // Gradify AI study tools (kit/app/ai-views.js): summariser, exam predictor, practice exam, podcast, notes assistant, gaps, voice quiz
   ai: (a) => renderSupport((v, c) => renderAiTools(v, c, a)),
+  // photo marking (kit/app/photomark-views.js): photograph a handwritten answer, marked against the mark scheme; behind PHOTO_MARK_LIVE
+  mark: () => renderSupport((v, c) => renderMark(v, c)),
   // live quiz game (kit/app/live-views.js, kit/live/): host from a flashcard set, players join with a code
   live: (a, more) => renderSupport((v, c) => renderLive(v, c, a, more)),
   // teacher classes (kit/app/class-views.js): a teacher sets flashcard sets as tasks; students join with a code and a nickname
@@ -2546,21 +2552,35 @@ async function renderBillingPlan() {
   const box = $("#plan-panel");
   if (!box) return;
   const pricing = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/pricing.html" : "https://getgradify.com/pricing.html";
-  let sub, uses = [];
-  try { [sub, uses] = await Promise.all([mySubscription(store), myAllowance(store).catch(() => [])]); }
+  let sub, uses = [], access = null;
+  try { [sub, uses, access] = await Promise.all([mySubscription(store), myAllowance(store).catch(() => []), aiAccess(store).catch(() => null)]); }
   catch { box.innerHTML = `<h3>Your plan</h3><p class="sub">Your plan couldn't be loaded just now. Your notes and progress aren't affected. <a href="${pricing}">See plans</a></p>`; return; }
   const p = describePlan(sub);
   const tone = { ok: "✓", warn: "!", info: "i" }[p.tone];
-  const on = uses.some((u) => u.enabled);
+  const on = access?.entitled !== false && uses.some((u) => u.enabled);
   // the exam-season line (kit/data/compare.js): the time to the learner's own exam, never a deadline for buying
   const examLine = examSeasonLine(profile.exam_date);
   const usage = uses.length && on
     ? `<ul class="plan-uses">${uses.map((u) => `<li><span>${esc(AI_ALLOWANCES.find((a) => a.feature === u.feature)?.label || u.feature)}</span><b>${u.used} of ${u.allowance}</b></li>`).join("")}</ul><p class="sub">Gradify AI used this month${uses[0]?.period_end ? `, resetting on ${new Date(uses[0].period_end).toLocaleDateString("en-GB", { day: "numeric", month: "long" })}` : ""}.</p>`
+    : access && !access.entitled ? `<p class="sub">Gradify AI is part of Gradify Pro and Ultra.</p>`
     : `<p class="sub">Gradify AI isn't switched on yet. Your allowance will show here when it is.</p>`;
+  // permission and reports (kit/data/ai-access.js). Reports stay open after leaving a paid plan.
+  const ai = access ? `<div class="ai-privacy"><p class="sub">${access.consented ? "You've allowed Gradify AI to use your material." : "Gradify AI won't use your material until you allow it."} <a href="/privacy.html#ai">How Gradify uses AI</a></p>
+    <div class="row-actions">${access.consented ? `<button type="button" class="btn btn-ghost lg btn-sm" id="ai-withdraw"><span>Withdraw AI permission</span></button>` : access.entitled ? `<button type="button" class="btn btn-ghost lg btn-sm" id="ai-allow"><span>Allow Gradify AI</span></button>` : ""}<button type="button" class="btn btn-ghost lg btn-sm" id="ai-report"><span>Report an AI answer</span></button><button type="button" class="btn btn-ghost lg btn-sm" id="ai-forget"><span>Delete my AI reports</span></button></div></div>` : "";
   box.innerHTML = `<div class="panel-head"><div><h3>Your plan: ${esc(p.title)}</h3><p class="sub plan-line ${p.tone}"><span aria-hidden="true">${tone}</span> ${esc(p.line)}</p></div>
       <div class="row-actions">${p.manage ? `<button type="button" class="btn btn-light lg btn-sm" id="manage-billing"><span>Manage billing</span></button>` : ""}<button type="button" class="btn btn-ghost lg btn-sm" id="restore-purchases" data-restore><span>Restore purchases</span></button><a class="btn btn-ghost lg btn-sm" href="${pricing}"><span>${p.plan === "free" ? "See Gradify Pro" : "See plans"}</span></a></div></div>
     ${p.plan === "free" && PLUS_ON_SALE && examLine ? `<p class="sub plan-exam">${icon("calendar")}${esc(examLine)}</p>` : ""}
-    ${usage}`;
+    ${usage}${ai}`;
+  $("#ai-withdraw")?.addEventListener("click", async () => {
+    try { await withdrawConsent(store); toast("Permission withdrawn. Gradify AI won't use your material."); renderBillingPlan(); }
+    catch { toast("That couldn't be saved. Please try again."); }
+  });
+  $("#ai-allow")?.addEventListener("click", async () => { if (await askAiConsent(store)) renderBillingPlan(); });
+  $("#ai-report")?.addEventListener("click", () => openAiReport(store));
+  $("#ai-forget")?.addEventListener("click", async () => {
+    if (!(await confirmDestructive({ title: "Delete your AI reports?", body: "Every rating and report you've sent about AI answers goes for good.", confirm: "Delete them" }))) return;
+    try { await deleteMyFeedback(store); toast("Deleted."); } catch { toast("They couldn't be deleted. Please try again."); }
+  });
   $("#restore-purchases")?.addEventListener("click", async (e) => {
     const b = e.currentTarget; b.disabled = true; b.querySelector("span").textContent = "Restoring…";
     try { await restorePurchases(store); }
@@ -2601,6 +2621,7 @@ async function renderAi(arg) {
   const M = await model({ autoMove: false });
   const user = store.mode === "cloud" ? await store.user() : null;
   const uses = user ? await myAllowance(store).catch(() => []) : [];
+  const access = user ? await aiAccess(store).catch(() => null) : null;
   const on = uses.filter((u) => u.enabled);
   const docs = await store.listDocuments().catch(() => []);
   const s = siteOf(profile.site);
@@ -2616,9 +2637,10 @@ async function renderAi(arg) {
     <p class="sub">Gradify AI (Claude) only answers from your notes and Gradify's lessons, so you can check every answer against the source. <a href="/privacy.html#ai">How Gradify uses AI</a></p>
     ${askHtml(arg ? decodeURIComponent(arg) : "")}
     <article class="panel glass ai-allow">
-      ${user ? (on.length ? `<div class="panel-head"><h3>This month</h3><a class="see" href="${PRICING}">Plans</a></div><ul class="plan-uses">${on.map((u) => `<li><span>${esc(AI_ALLOWANCES.find((a) => a.feature === u.feature)?.label || u.feature)}</span><b>${u.used} of ${u.allowance}</b></li>`).join("")}</ul>`
+      ${user && access && !access.entitled ? `<h3>Gradify AI is part of Gradify Pro and Ultra</h3><p class="sub">Everything you use on Free stays as it is, including making study packs on this device.</p><a class="btn btn-light lg btn-sm" href="${PRICING}"><span>See plans</span></a>`
+      : user ? (on.length ? `<div class="panel-head"><h3>This month</h3><a class="see" href="${PRICING}">Plans</a></div><ul class="plan-uses">${on.map((u) => `<li><span>${esc(AI_ALLOWANCES.find((a) => a.feature === u.feature)?.label || u.feature)}</span><b>${u.used} of ${u.allowance}</b></li>`).join("")}</ul>`
         : `<h3>Gradify AI isn't switched on yet</h3><p class="sub">Your allowance will show here when it is. Everything else in Gradify works now.</p>`)
-      : `<h3>Sign in to use Gradify AI</h3><p class="sub">It's free, with a monthly allowance. Your notes and cards on this device move into your account.</p><a class="btn btn-light lg btn-sm" href="#/account"><span>Sign in</span></a>`}
+      : `<h3>Sign in to use Gradify AI</h3><p class="sub">It's part of Gradify Pro and Ultra. Your notes and cards on this device move into your account.</p><a class="btn btn-light lg btn-sm" href="#/account"><span>Sign in</span></a>`}
     </article>
     <div class="ai-tools">${tools.map(([ic, t, d, href, cta]) => `<a class="panel glass ai-tool" href="${href}"><span class="ai-ico">${icon(ic)}</span><b>${t}</b><span class="sub">${d}</span><span class="see">${cta} →</span></a>`).join("")}</div>
     <p class="sub">Studying ${esc(s.n)}. Ask Gradify answers from your own evidence in this browser; when you use Gradify AI, the text it needs is sent to Anthropic's Claude API. <a href="/privacy.html#ai">How Gradify uses AI and what it sends</a>.</p>

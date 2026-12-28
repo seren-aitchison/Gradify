@@ -118,12 +118,15 @@ test("in the database: the new modes count against their own allowance, on Sonne
   const svc = (q) => d.sql(`set role service_role; ${q}; `).finally(() => d.sql("reset role;"));
   const claim = async (mode) => (await svc(`select * from public.ai_claim_for('${A}', '${mode}', 'web', null, 1000, 1000)`))[0];
   assert.equal((await claim("summarise")).reason, "ai_off", "off until the owner switches Gradify AI on");
+  await d.sql(`insert into public.ai_consents (user_id, version) values ('${A}', 1);
+    insert into public.subscriptions (user_id, status, plan, current_period_start, current_period_end) values ('${A}', 'active', 'plus', now() - interval '1 day', now() + interval '29 days');
+    update public.ai_limits set per_period = 2 where feature = 'tools' and plan = 'plus';`);
   await d.sql("update public.ai_settings set enabled = true, per_minute = 1000, per_hour = 1000, global_per_minute = 1000");
   const first = await claim("summarise");
   assert.ok(first.usage_id); assert.equal(first.model, "claude-sonnet-5-5"); assert.equal(first.allowance, 2);
   assert.ok((await claim("exam")).usage_id, "a second tool use");
   const third = await claim("podcast");
-  assert.equal(third.reason, "allowance", "Free gets 2 tool uses a month, shared by all six tools");
+  assert.equal(third.reason, "allowance", "two tool uses here, shared by all six tools");
   assert.ok((await claim("pack")).usage_id, "study packs have their own allowance");
   assert.ok((await claim("socratic")).usage_id, "so does the tutor");
   await d.close();

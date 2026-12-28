@@ -47,7 +47,7 @@ Deno.serve(async (req) => {
       throw error;
     },
     async releaseEvent(id: string) { await admin.from("billing_events").delete().eq("id", id); },
-    async storedFor(user: string) { return (await admin.from("subscriptions").select("stripe_subscription_id, status").eq("user_id", user).maybeSingle()).data; },
+    async storedFor(user: string) { return (await admin.from("subscriptions").select("stripe_subscription_id, status, plan, price_id").eq("user_id", user).maybeSingle()).data; },
     async userForCustomer(customer: string) { return (await admin.from("subscriptions").select("user_id").eq("stripe_customer_id", customer).maybeSingle()).data?.user_id ?? null; },
     async save(user: string, row: Record<string, unknown>) { const { error } = await admin.from("subscriptions").upsert({ user_id: user, ...row }); if (error) throw error; },
   }).catch((e) => ({ status: 500, body: "Try again.", reason: (e as Error).message }));

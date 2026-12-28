@@ -690,7 +690,7 @@ body.ds .ds-hero-sec .home-start { margin-top: 18px; display: flex; flex-wrap: w
    How it works is a row you swipe, one step a screen wide with the next peeking in, instead of three tall cards one
    under another; the gaps between sections come down. */
 @media (max-width: 640px) {
-  :root:not(#gl) body .how-steps { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin: 0 -20px; padding: 4px 20px 14px; scroll-padding-inline: 20px; }
+  :root:not(#gl) body .how-steps { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin: 0 -16px; padding: 4px 16px 14px; scroll-padding-inline: 16px; }
   :root:not(#gl) body .how-steps::-webkit-scrollbar { display: none; }
   :root:not(#gl) body .how-steps > .how-step { flex: 0 0 84%; scroll-snap-align: start; }
   :root:not(#gl) body .how { padding-top: 56px; }
