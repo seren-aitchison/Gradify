@@ -944,3 +944,5 @@ body.ds { font-family: var(--ds-font-text); }
 .cb-r { float: right; margin: 0 0 4px 12px; } .cb-r .g-art { height: 58px; }
 .cb-d { margin: 6px 0 -4px auto; width: max-content; } .cb-d .g-art { height: 52px; }
 p:has(> .cb-r) { display: flow-root; }
+.cb-u { margin: 0 0 4px; } .cb-u .g-art { height: 44px; width: auto; }
+.cb-i { float: right; margin: 0 0 4px 12px; } .cb-i .g-art { height: 38px; width: auto; } li:has(> .cb-i) { min-height: 42px; }

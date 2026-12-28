@@ -109,7 +109,7 @@
     .faq details p { color: var(--mute); line-height: 1.55; margin: 10px 0 0; }
     .foot { max-width: 980px; margin: 56px auto 32px; padding-top: 18px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 8px 22px; justify-content: space-between; color: var(--mute); font-size: 14px; }
     .foot a { color: inherit; }
-    @media (max-width: 1020px) { .plans, .plans.three { grid-template-columns: 1fr; max-width: 560px; } .plan.later { grid-template-columns: 1fr; } .plan.later > *, .plan.later > ul { grid-column: 1; grid-row: auto; } }
+    @media (max-width: 1020px) { .plans, .plans.three { grid-template-columns: minmax(0, 1fr); max-width: 560px; } .plan.later { grid-template-columns: minmax(0, 1fr); } .plan.later > *, .plan.later > ul { grid-column: 1; grid-row: auto; } }
     @media (max-width: 760px) { .faq { grid-template-columns: 1fr; } .plan { padding: 22px; } main { padding-top: 32px; } }
   </style>
 

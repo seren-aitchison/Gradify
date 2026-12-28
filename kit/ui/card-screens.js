@@ -46,5 +46,5 @@ const POOL = { habits: ["streak", "done"], life_admin: ["plan"], wellbeing: ["su
 export function decorateCard(host, route = "") {
   if (!host) return 0;
   const card = document.documentElement.classList.contains("card-route") ? document.documentElement.dataset.card : "";
-  return spots(host, { max: card ? 10 : 14, pool: POOL[card] || [] });
+  return spots(host, { max: card ? 12 : 18, pool: POOL[card] || [] });
 }

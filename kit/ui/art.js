@@ -11,6 +11,7 @@
 
 // colour: the page's accent (--art-a, the site's colour) leads, with the Gradify pink, orange, amber and teal
 // (--art-p, --art-o, --art-c, --art-t; kit/styles/base.css) as clear, saturated tints under firm ink lines.
+import more from "./art-more.js";
 const C = { i: "var(--art-a, #4641ff)", p: "var(--art-p, #ec3f8c)", o: "var(--art-o, #ff7a1a)", a: "var(--art-c, #f5b400)", t: "var(--art-t, #12b5a5)" };
 // a tint (flat fill), an ink line, a filled dot
 const tint = (c, o = 0.22) => `fill="${c}" fill-opacity="${Math.min(0.85, 0.3 + o * 1.2).toFixed(2)}"`;
@@ -174,6 +175,7 @@ const DRAW = {
   mail: `${ground}<rect x="22" y="28" width="76" height="52" rx="6" ${tint(C.a)}/><rect x="22" y="28" width="76" height="52" rx="6" ${ink}/><path d="M24 32l36 26 36-26" ${ink}/>
     <path d="M60 14c3-4 9-1 7 4-1 3-7 7-7 7s-6-4-7-7c-2-5 4-8 7-4z" ${tint(C.p)}/><path d="M60 14c3-4 9-1 7 4-1 3-7 7-7 7s-6-4-7-7c-2-5 4-8 7-4z" ${ink}/>`,
 };
+Object.assign(DRAW, more({ C, tint, ink, line, ground }));
 export const ART = Object.keys(DRAW);
 
 /** One illustration as inline SVG. `size` is its width in CSS pixels (height follows, 120 × 96). */

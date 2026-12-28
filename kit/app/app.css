@@ -2861,3 +2861,4 @@ html.card-route:not([data-theme="dark"]) .sup .panel::after, html.card-route:not
 .cb-hd > .cb-l { flex: none; } .cb-l { margin: 0; } .cb-l .g-art { height: 40px; width: auto; }
 .cb-empty { display: grid; justify-items: center; gap: 4px; text-align: center; } .cb-empty .g-art { height: 76px; width: auto; }
 p:has(> .cb-r) { display: flow-root; min-height: 54px; }
+.cb-i { float: right; margin: 0 0 4px 12px; } .cb-i .g-art { height: 38px; width: auto; }
