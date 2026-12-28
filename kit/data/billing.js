@@ -49,7 +49,7 @@ export const AI_ALLOWANCES = [
 ];
 /** Ultra-only features, kept off the pricing page until they launch (docs/EXPLAIN-IT-BACK.md). The server lists them in the
  *  learner's usage (my_ai_allowance); this gives them a name there. */
-export const ULTRA_ONLY = { explainback: "Explain it back" };
+export const ULTRA_ONLY = { explainback: "Explain it back", written: "Written answer coaching" };
 /** A feature's plain name for the usage lists. */
 export const featureLabel = (feature) => AI_ALLOWANCES.find((a) => a.feature === feature)?.label || ULTRA_ONLY[feature] || feature;
 /** Minutes of recording-to-text a month, and how much one tutor conversation or pack takes (public.ai_plan_caps). */

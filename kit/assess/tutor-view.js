@@ -11,3 +11,9 @@ export function feedbackHtml(fb) {
     <div class="co-fb-cols"><section><h4>Strengths</h4>${list(fb.strengths)}</section><section><h4>To improve</h4>${list(fb.improve)}</section></div>
     <p class="aq-note">AI feedback is provisional study feedback. It can be wrong, and a tutor or examiner may judge differently.</p></div>`;
 }
+
+/** Point-by-point coaching on a written answer (the tutor's "written" mode). Gradify's marking points, not a board's. */
+export function coachingHtml(r) {
+  const label = { met: "In your answer", partly: "Partly there", missed: "Not there yet" };
+  return `<ol class="aq-coach">${r.points.map((p) => `<li class="aq-coach-${p.verdict}"><p><b>${label[p.verdict]}:</b> ${esc(p.point)}</p>${p.evidence ? `<blockquote>${esc(p.evidence)}</blockquote>` : ""}<p>${esc(p.coaching)}</p></li>`).join("")}</ol>${r.nextStep ? `<p><b>Practise next:</b> ${esc(r.nextStep)}</p>` : ""}<p class="aq-prov">Coached against Gradify's own marking points, not an exam board's mark scheme. It can be wrong, and your own mark is the one recorded.</p>`;
+}

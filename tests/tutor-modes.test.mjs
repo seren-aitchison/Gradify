@@ -16,7 +16,7 @@ test("every mode has a daily limit, and the usage table accepts every mode", asy
   const d = await tempDb(), dir = new URL("../supabase/migrations/", import.meta.url);
   for (const f of (await readdir(dir)).filter((x) => x.endsWith(".sql")).sort()) await d.sql(await readFile(new URL(f, dir), "utf8"));
   const feature = Object.fromEntries((await d.sql("select mode, feature from public.ai_modes")).map((r) => [r.mode, r.feature]));
-  for (const m of Object.keys(DAILY)) assert.equal(feature[m], m === "explain" ? "explain" : "tutor", m);
+  for (const m of Object.keys(DAILY)) assert.equal(feature[m], ["explain", "written"].includes(m) ? m : "tutor", m);
   // and it matches the Edge Functions' copy of the list, mode for mode
   assert.deepEqual(feature, FEATURE_OF);
   await d.close();

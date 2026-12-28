@@ -303,7 +303,7 @@ test("the starting allowances and caps: Free has none", async () => {
   const x = await db({ plain: true });
   const lim = await x.owner("select feature, plan, per_period from public.ai_limits order by plan, feature");
   assert.deepEqual(lim.map((r) => `${r.plan} ${r.feature} ${r.per_period}`), ["free explain 0", "free pack 0", "free quiz 0", "free tools 0", "free tutor 0",
-    "plus explain 15", "plus pack 3", "plus quiz 5", "plus tools 10", "plus tutor 25", "pro explain 40", "pro explainback 20", "pro pack 8", "pro quiz 12", "pro tools 30", "pro tutor 60"]);
+    "plus explain 15", "plus pack 3", "plus quiz 5", "plus tools 10", "plus tutor 25", "pro explain 40", "pro explainback 20", "pro pack 8", "pro quiz 12", "pro tools 30", "pro tutor 60", "pro written 40"]);
   const caps = await x.owner("select plan, monthly_pence, conversation_turns, pack_chars, audio_minutes from public.ai_plan_caps order by plan");
   assert.deepEqual(caps.map((r) => [r.plan, Number(r.monthly_pence), r.conversation_turns, r.pack_chars, r.audio_minutes]), [["free", 0, 12, 40000, 0], ["plus", 350, 20, 80000, 120], ["pro", 750, 30, 120000, 300]]);
   await x.close();

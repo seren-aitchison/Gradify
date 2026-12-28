@@ -4362,3 +4362,9 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
 /* Active tab and active filter chip: the site colour as text is deepened (light) or lifted (dark) so every site clears 4.5:1 on its own tint */
 :root:not([data-theme="dark"]):not(#gl) :is(.co .co-tabs > a[aria-current], .co-tabs > a[aria-current], .cx-chips button[aria-pressed="true"]) { color: color-mix(in srgb, var(--g-accent) 68%, #0d0d18); }
 :root[data-theme="dark"]:not(#gl) :is(.co .co-tabs > a[aria-current], .co-tabs > a[aria-current], .cx-chips button[aria-pressed="true"]) { color: color-mix(in srgb, var(--g-accent) 55%, #fff); }
+
+/* point-by-point coaching on a written answer (kit/assess/tutor-view.js) */
+.aq-coach{display:grid;gap:.6rem;margin:.75rem 0;padding:0;list-style:none}
+.aq-coach li{border-left:3px solid var(--line,#d8d8e0);padding:.1rem 0 .1rem .75rem;overflow-wrap:anywhere}
+.aq-coach li.aq-coach-met{border-color:#13a37a}.aq-coach li.aq-coach-partly{border-color:#d99a00}.aq-coach li.aq-coach-missed{border-color:#e04848}
+.aq-coach p{margin:.25rem 0}.aq-coach blockquote{margin:.25rem 0;font-style:italic;opacity:.8}

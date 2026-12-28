@@ -43,7 +43,8 @@ import { hydrate as glassIcons } from "../core/glass-icons.js";
 import { haptic } from "../core/haptics.js";
 import { gradeTyped, VERDICT_TEXT } from "../learning/typed.js";
 import { tutorEvent } from "../intel/experiments.js";
-import { feedbackHtml, paras } from "../assess/tutor-view.js";
+import { feedbackHtml, coachingHtml, paras } from "../assess/tutor-view.js";
+import { WRITTEN_COACH_LIVE } from "../ai/written-flag.js";
 import { mountAssistant } from "./assistant.js";
 import { readLab, labState, labTry as nextLabTry, labLeave } from "./lab-state.js";
 import { SUPABASE_URL } from "../../gradify.config.js";
@@ -2455,6 +2456,26 @@ export function mountCourse(root, cfg) {
     requestAnimationFrame(() => requestAnimationFrame(() => { const b = d.querySelector(".cx-donelv .co-bar i"); if (b) b.style.width = `${Math.min(1, to) * 100}%`; }));
   }
 // ---------- the AI tutor (kit/assess/tutor.js → supabase/functions/course-tutor) and written practice ----------
+  // Ultra: point-by-point coaching on a written answer (the tutor's "written" mode). The server refuses anyone without
+  // Ultra and says so. It coaches only: the learner still ticks their own points and records their own mark.
+  function wireCoaching(sec, l) {
+    sec.querySelectorAll(".aq-type-exam").forEach((box) => {
+      const Q = pageQs.get(box.dataset.key)?.Q;
+      if (!Q || Q.points.length > 12) return;
+      box.querySelector(".aq-score")?.insertAdjacentHTML("afterend", `<div class="aq-ai"><button type="button" class="btn btn-light lg btn-sm" data-coach><span>${ic("ai")} Coach me point by point · Ultra</span></button><div class="aq-ai-out" data-coach-out aria-live="polite"></div></div>`);
+      const btn = box.querySelector("[data-coach]"), out = box.querySelector("[data-coach-out]"), text = box.querySelector(".aq-text");
+      btn?.addEventListener("click", async () => {
+        const answer = text.value.trim();
+        if (answer.length < 40) { out.innerHTML = `<p class="co-empty">Type a few sentences of your answer first. For a handwritten one, use photo marking.</p>`; return; }
+        btn.disabled = true; out.innerHTML = `<p class="co-empty">Gradify AI is reading your answer…</p>`;
+        try {
+          const brief = `A ${Q.marks}-mark exam-style question${Q.links.length ? "; full marks need the linking point" : ""}.`;
+          out.innerHTML = coachingHtml(await askTutor({ mode: "written", task: { title: l.title, brief, prompt: Q.q, rubric: Q.points, model: Q.model }, answer }));
+        } catch (err) { out.innerHTML = err.signin ? `<p class="co-empty">Coaching is part of Gradify Ultra. <a href="${cfg.app || "app.html"}#/account">Sign in</a>, or tick the points yourself.</p>` : `<p class="co-empty">${esc(err.message)}</p>`; }
+        btn.disabled = false;
+      });
+    });
+  }
   // One request to the course-tutor function (kit/data/functions.js turns every failure into a clear message)
   // teaching experiments (kit/intel/experiments.js): the first use of each tutor mode on a lesson, per page view
   const tutorLogged = new Set();
@@ -2467,6 +2488,7 @@ export function mountCourse(root, cfg) {
       if (e.target.closest(".aq-submit")) track("exam_scheme", cfg.site);
       else if (e.target.closest(".aq-self")) track("exam_marked", cfg.site);
     });
+    if (WRITTEN_COACH_LIVE) wireCoaching(sec, l);
     if (!EXAM_AI) return;
     sec.querySelectorAll(".aq-type-exam").forEach((box) => {
       const it = pageQs.get(box.dataset.key), Q = it?.Q;
