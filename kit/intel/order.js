@@ -22,6 +22,10 @@ const DAY = 864e5;
  *   edges: usable links (kit/intel/graph.js usable())
  * @returns {{ queue: object[], why: Map<string, string[]>, seconds: number, left: number }}
  */
+/** How long before an exam the countdown starts to weigh on the order. */
+export const RUN_UP = 42;
+const days = (n) => (n === 0 ? "today" : n === 1 ? "tomorrow" : `in ${n} days`);
+
 export function orderCards(cards, { concepts = [], edges = [], reviews = [], examDate = null, minutes = 20, newShare = null, now = Date.now() } = {}) {
   const byKey = new Map(concepts.map((c) => [c.key, c]));
   const under = new Map();
@@ -31,7 +35,10 @@ export function orderCards(cards, { concepts = [], edges = [], reviews = [], exa
   const ms = reviews.map((r) => r.ms).filter((x) => x > 1000 && x < 180000).sort((a, b) => a - b);
   const secs = ms.length >= 10 ? Math.round(ms[Math.floor(ms.length / 2)] / 1000) + 4 : SEC_PER_CARD;
   const sureWrong = new Set(reviews.filter((r) => r.rating === "again" && r.confidence === "sure" && now - Date.parse(r.reviewed_at) < 21 * DAY).map((r) => r.card_id));
-  const examIn = examDate ? (Date.parse(`${examDate}T00:00:00`) - now) / DAY : null;
+  // whole calendar days, so the morning of the exam still counts as the exam; the exam is taken to be at 9 that morning
+  const examAt = examDate ? Date.parse(`${examDate}T09:00:00`) : NaN;
+  const examIn = Number.isFinite(examAt) ? Math.round((Date.parse(`${examDate}T00:00:00`) - new Date(now).setHours(0, 0, 0, 0)) / DAY) : null;
+  const near = examIn != null && examIn >= 0 && examIn <= RUN_UP ? 1 - examIn / (RUN_UP + 1) : 0;
   const why = new Map();
   const scored = cards.filter((c) => !c.suspended).map((c) => {
     const k = keyOf(c), con = byKey.get(k), r = c.reps ? recallNow(c, now) : null, reasons = [];
@@ -45,13 +52,22 @@ export function orderCards(cards, { concepts = [], edges = [], reviews = [], exa
     if (d === 0 && n) reasons.push("a foundation, so it comes early");
     if (sureWrong.has(c.id)) { s += 1.5; reasons.push("you were sure but wrong last time"); }
     if (con?.certaintyLabel === "low" && c.reps) { s += 0.3; reasons.push("Gradify needs more evidence on this topic"); }
-    if (examIn != null && examIn >= 0 && examIn <= 21) s += 0.4;
+    // the countdown: what counts is what would be gone by the day itself, more so the closer it is. (The same boost for
+    // every card would change nothing about the order.)
+    if (near > 0 && r != null) {
+      const then = recallNow(c, examAt);
+      s += near * (1 - then) * 2;
+      if (then < 0.8) reasons.push(`likely to have faded by your exam, ${days(examIn)}`);
+    }
     why.set(c.id, reasons);
     return { c, s, k, d, isNew: !c.reps };
   });
   // foundations first among cards of similar worth: a prerequisite's card is lifted above its dependants' cards
   scored.sort((a, b) => b.s - a.s || a.d - b.d);
-  const budget = Math.max(60, minutes * 60), maxNew = newShare == null ? Math.max(1, Math.floor(budget / secs / 3)) : newShare <= 0 ? 0 : Math.max(1, Math.floor((budget / secs) * newShare));   // Adaptive Pace: a share of the session that may be new (kit/intel/pace.js)
+  const budget = Math.max(60, minutes * 60);
+  let maxNew = newShare == null ? Math.max(1, Math.floor(budget / secs / 3)) : newShare <= 0 ? 0 : Math.max(1, Math.floor((budget / secs) * newShare));   // Adaptive Pace: a share of the session that may be new (kit/intel/pace.js)
+  // in the last week, half as many new cards: time goes on holding what's already been learnt
+  if (examIn != null && examIn >= 0 && examIn <= 7 && maxNew > 0) maxNew = Math.max(1, Math.floor(maxNew / 2));
   const picked = [];
   let used = 0, fresh = 0;
   for (const x of scored) {
