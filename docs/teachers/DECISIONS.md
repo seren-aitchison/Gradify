@@ -319,3 +319,10 @@ The History point list is coarse on purpose for now: six points, each standing f
 - **No lesson stands for more than 3 statements.** Nothing was promoted: the mapping store, LINKS and coverage figures are unchanged. A person records the READY_PARTIAL rows with `decide`, as for Computer Science, and the BETTER_LESSON_EXISTS rows should be re-pointed first.
 - **One flagged gap:** A level H4 (integration as the limit of a sum) is best taught by "Riemann sums" (u07-28), which was left untagged because its level is unclear, so it can't count until it is tagged.
 - `review-packet.mjs` now finds a spec's course from the spec view when the catalogue doesn't name it.
+
+## Maths links recorded as provisional partial links (28 Dec 2026, owner decision)
+
+- **Recorded 47** with `decide()`, partial coverage, `by: "owner-confirmed 28 Dec 2026 (checked against AQA text)"`, never verified: GCSE Maths 8300 21 (17 ready + 4 swaps), A level Maths 7357 26 (19 ready + 7 swaps). No lesson stands for more than 3 statements. The queue files mark each with `recorded: <lesson>`.
+- **Swaps recorded to the better lesson:** GCSE N12 (u01-29), G9 (u05-11), G12 (u05-20), P4 (u12-01); A level OT1.4 (u03-34), B3 (u03-13), E5 and E8 (u06-21), F5 (u03-22), N2 (u12-30), O3 (u13-13). Each swap lesson's level tag was checked against the qualification.
+- **Left unmapped:** GCSE R6 (the ratios lesson doesn't state ratio-as-fraction), A level F1 (u03-22 teaches solving, not the a^x and e^x function and graph), A level H4 (u07-28 Riemann sums, untagged), the 4 needs-a-read rows (P2; D6, J5, N3), and the 2 rejected rows (E2, E9).
+- Views, coverage reports and the level audit were regenerated. The wording is Gradify's; links are provisional until a person verifies them.

@@ -13,38 +13,45 @@
   "3.1.1.N4": {
    "tag": "READY_PARTIAL",
    "lesson": "u01-13",
-   "why": "Prime factorisation is taught; highest common factor and lowest common multiple sit in u01-14 and u01-15."
+   "why": "Prime factorisation is taught; highest common factor and lowest common multiple sit in u01-14 and u01-15.",
+   "recorded": "u01-13"
   },
   "3.1.1.N7": {
    "tag": "READY_PARTIAL",
    "lesson": "u01-20",
-   "why": "Laws of indices with zero, negative and fractional powers; roots are taught separately."
+   "why": "Laws of indices with zero, negative and fractional powers; roots are taught separately.",
+   "recorded": "u01-20"
   },
   "3.1.2.N12": {
    "tag": "BETTER_LESSON_EXISTS",
    "lesson": "u01-18",
    "why": "Percentages as operators with a multiplier is the point of the percentage-change lesson.",
-   "alternative": "u01-29"
+   "alternative": "u01-29",
+   "recorded": "u01-29"
   },
   "3.2.2.A9": {
    "tag": "READY_PARTIAL",
    "lesson": "u05-27",
-   "why": "Objective 2 covers equations of straight lines; the lesson is tagged GCSE and A level."
+   "why": "Objective 2 covers equations of straight lines; the lesson is tagged GCSE and A level.",
+   "recorded": "u05-27"
   },
   "3.2.2.A13": {
    "tag": "READY_PARTIAL",
    "lesson": "u03-37",
-   "why": "Translations and reflections of graphs; the lesson also covers stretches (A level)."
+   "why": "Translations and reflections of graphs; the lesson also covers stretches (A level).",
+   "recorded": "u03-37"
   },
   "3.2.3.A17": {
    "tag": "READY_PARTIAL",
    "lesson": "u03-09",
-   "why": "Linear equations with brackets, fractions and unknowns on both sides; graph solutions are not in the objectives."
+   "why": "Linear equations with brackets, fractions and unknowns on both sides; graph solutions are not in the objectives.",
+   "recorded": "u03-09"
   },
   "3.2.3.A18": {
    "tag": "READY_PARTIAL",
    "lesson": "u03-11",
-   "why": "Factorising and the graph meaning of roots; completing the square and the formula are u03-12 and u03-13."
+   "why": "Factorising and the graph meaning of roots; completing the square and the formula are u03-12 and u03-13.",
+   "recorded": "u03-11"
   },
   "3.3.R6": {
    "tag": "BETTER_LESSON_EXISTS",
@@ -55,54 +62,64 @@
   "3.3.R7": {
    "tag": "READY_PARTIAL",
    "lesson": "u01-19",
-   "why": "Ratio and direct proportion."
+   "why": "Ratio and direct proportion.",
+   "recorded": "u01-19"
   },
   "3.3.R12": {
    "tag": "READY_PARTIAL",
    "lesson": "u05-07",
-   "why": "Scale factors for lengths, areas and volumes of similar shapes."
+   "why": "Scale factors for lengths, areas and volumes of similar shapes.",
+   "recorded": "u05-07"
   },
   "3.4.1.G2": {
    "tag": "READY_PARTIAL",
    "lesson": "u05-14",
-   "why": "Ruler-and-compass constructions; loci are u05-15."
+   "why": "Ruler-and-compass constructions; loci are u05-15.",
+   "recorded": "u05-14"
   },
   "3.4.1.G5": {
    "tag": "READY_PARTIAL",
    "lesson": "u05-07",
-   "why": "Congruence criteria SSS, SAS, ASA, RHS are taught."
+   "why": "Congruence criteria SSS, SAS, ASA, RHS are taught.",
+   "recorded": "u05-07"
   },
   "3.4.1.G9": {
    "tag": "BETTER_LESSON_EXISTS",
    "lesson": "u05-12",
    "why": "Circle definitions and the named parts are the circles lesson; chords and tangents is only part.",
-   "alternative": "u05-11"
+   "alternative": "u05-11",
+   "recorded": "u05-11"
   },
   "3.4.1.G12": {
    "tag": "BETTER_LESSON_EXISTS",
    "lesson": "u05-22",
    "why": "Properties of faces, edges and vertices of solids is not surface area.",
-   "alternative": "u05-20"
+   "alternative": "u05-20",
+   "recorded": "u05-20"
   },
   "3.4.1.G13": {
    "tag": "READY_PARTIAL",
    "lesson": "u05-20",
-   "why": "Nets, plans and elevations are objectives."
+   "why": "Nets, plans and elevations are objectives.",
+   "recorded": "u05-20"
   },
   "3.4.2.G18": {
    "tag": "READY_PARTIAL",
    "lesson": "u05-19",
-   "why": "Arc lengths and sector perimeters; sector areas are not in the objectives."
+   "why": "Arc lengths and sector perimeters; sector areas are not in the objectives.",
+   "recorded": "u05-19"
   },
   "3.4.2.G21": {
    "tag": "READY_PARTIAL",
    "lesson": "u06-02",
-   "why": "Exact values for 0, 30, 45, 60 and 90 degrees are an objective."
+   "why": "Exact values for 0, 30, 45, 60 and 90 degrees are an objective.",
+   "recorded": "u06-02"
   },
   "3.4.2.G23": {
    "tag": "READY_PARTIAL",
    "lesson": "u06-11",
-   "why": "Area = half ab sin C, taught directly."
+   "why": "Area = half ab sin C, taught directly.",
+   "recorded": "u06-11"
   },
   "3.5.P2": {
    "tag": "NEEDS_STATEMENT_CHECK",
@@ -113,22 +130,26 @@
    "tag": "BETTER_LESSON_EXISTS",
    "lesson": "u28-20",
    "why": "Probabilities of exhaustive outcomes summing to 1 (the complement) is an objective of the probability theory lesson.",
-   "alternative": "u12-01"
+   "alternative": "u12-01",
+   "recorded": "u12-01"
   },
   "3.5.P6": {
    "tag": "READY_PARTIAL",
    "lesson": "u28-20",
-   "why": "Choosing tables, grids, Venn and tree diagrams for a probability problem."
+   "why": "Choosing tables, grids, Venn and tree diagrams for a probability problem.",
+   "recorded": "u28-20"
   },
   "3.5.P7": {
    "tag": "READY_PARTIAL",
    "lesson": "u12-01",
-   "why": "Sample spaces and equally likely outcomes."
+   "why": "Sample spaces and equally likely outcomes.",
+   "recorded": "u12-01"
   },
   "3.5.P8": {
    "tag": "READY_PARTIAL",
    "lesson": "u12-04",
-   "why": "Conditional probability from trees, and the multiplication rule for dependent events; independent events are u12-03."
+   "why": "Conditional probability from trees, and the multiplication rule for dependent events; independent events are u12-03.",
+   "recorded": "u12-04"
   }
  }
 }

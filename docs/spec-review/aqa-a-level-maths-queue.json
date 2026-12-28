@@ -14,53 +14,63 @@
    "tag": "BETTER_LESSON_EXISTS",
    "lesson": "u03-23",
    "why": "Definition of a function, domain and range: the proposed logarithm lesson is the wrong topic.",
-   "alternative": "u03-34"
+   "alternative": "u03-34",
+   "recorded": "u03-34"
   },
   "3.3.B2": {
    "tag": "READY_PARTIAL",
    "lesson": "u03-20",
-   "why": "Surds, including rationalising denominators."
+   "why": "Surds, including rationalising denominators.",
+   "recorded": "u03-20"
   },
   "3.3.B3": {
    "tag": "BETTER_LESSON_EXISTS",
    "lesson": "u03-11",
    "why": "The discriminant is an objective of the quadratic formula lesson.",
-   "alternative": "u03-13"
+   "alternative": "u03-13",
+   "recorded": "u03-13"
   },
   "3.3.B5": {
    "tag": "READY_PARTIAL",
    "lesson": "u03-16",
-   "why": "Linear and quadratic inequalities."
+   "why": "Linear and quadratic inequalities.",
+   "recorded": "u03-16"
   },
   "3.3.B8": {
    "tag": "READY_PARTIAL",
    "lesson": "u03-36",
-   "why": "Inverse functions and their graphs; composite functions are u03-35."
+   "why": "Inverse functions and their graphs; composite functions are u03-35.",
+   "recorded": "u03-36"
   },
   "3.3.B10": {
    "tag": "READY_PARTIAL",
    "lesson": "u03-32",
-   "why": "Partial fractions with linear and repeated factors."
+   "why": "Partial fractions with linear and repeated factors.",
+   "recorded": "u03-32"
   },
   "3.4.C3": {
    "tag": "READY_PARTIAL",
    "lesson": "u03-39",
-   "why": "Parametric equations and conversion to Cartesian form."
+   "why": "Parametric equations and conversion to Cartesian form.",
+   "recorded": "u03-39"
   },
   "3.5.D3": {
    "tag": "READY_PARTIAL",
    "lesson": "u07-39",
-   "why": "Sigma notation is an objective."
+   "why": "Sigma notation is an objective.",
+   "recorded": "u07-39"
   },
   "3.5.D4": {
    "tag": "READY_PARTIAL",
    "lesson": "u07-39",
-   "why": "Arithmetic series sums."
+   "why": "Arithmetic series sums.",
+   "recorded": "u07-39"
   },
   "3.5.D5": {
    "tag": "READY_PARTIAL",
    "lesson": "u07-40",
-   "why": "Sum to infinity of a convergent geometric series; finite geometric series are u07-39."
+   "why": "Sum to infinity of a convergent geometric series; finite geometric series are u07-39.",
+   "recorded": "u07-40"
   },
   "3.5.D6": {
    "tag": "NEEDS_STATEMENT_CHECK",
@@ -75,19 +85,22 @@
   "3.6.E4": {
    "tag": "READY_PARTIAL",
    "lesson": "u06-18",
-   "why": "Inverse trig functions; secant, cosecant and cotangent are u06-16, u06-15 and u06-17."
+   "why": "Inverse trig functions; secant, cosecant and cotangent are u06-16, u06-15 and u06-17.",
+   "recorded": "u06-18"
   },
   "3.6.E5": {
    "tag": "BETTER_LESSON_EXISTS",
    "lesson": "u06-16",
    "why": "The Pythagorean and reciprocal identities are the trigonometric identities lesson.",
-   "alternative": "u06-21"
+   "alternative": "u06-21",
+   "recorded": "u06-21"
   },
   "3.6.E8": {
    "tag": "BETTER_LESSON_EXISTS",
    "lesson": "u06-25",
    "why": "Proofs with identities belong to the identities lesson, not equation solving.",
-   "alternative": "u06-21"
+   "alternative": "u06-21",
+   "recorded": "u06-21"
   },
   "3.6.E9": {
    "tag": "REJECT",
@@ -103,38 +116,45 @@
   "3.7.F4": {
    "tag": "READY_PARTIAL",
    "lesson": "u03-21",
-   "why": "Laws of logarithms are an objective."
+   "why": "Laws of logarithms are an objective.",
+   "recorded": "u03-21"
   },
   "3.7.F5": {
    "tag": "BETTER_LESSON_EXISTS",
    "lesson": "u03-21",
    "why": "Solving a^x = b is the exponential equations lesson.",
-   "alternative": "u03-22"
+   "alternative": "u03-22",
+   "recorded": "u03-22"
   },
   "3.8.G3": {
    "tag": "READY_PARTIAL",
    "lesson": "u07-08",
-   "why": "Gradients, tangents and normals; stationary points are u07-19."
+   "why": "Gradients, tangents and normals; stationary points are u07-19.",
+   "recorded": "u07-08"
   },
   "3.8.G4": {
    "tag": "READY_PARTIAL",
    "lesson": "u07-12",
-   "why": "Quotient rule only; the product rule is u07-11 and the chain rule u07-10."
+   "why": "Quotient rule only; the product rule is u07-11 and the chain rule u07-10.",
+   "recorded": "u07-12"
   },
   "3.8.G5": {
    "tag": "READY_PARTIAL",
    "lesson": "u07-13",
-   "why": "Implicit differentiation; parametric differentiation is u07-15."
+   "why": "Implicit differentiation; parametric differentiation is u07-15.",
+   "recorded": "u07-13"
   },
   "3.9.H1": {
    "tag": "READY_PARTIAL",
    "lesson": "u07-30",
-   "why": "Fundamental theorem of calculus."
+   "why": "Fundamental theorem of calculus.",
+   "recorded": "u07-30"
   },
   "3.9.H3": {
    "tag": "READY_PARTIAL",
    "lesson": "u07-29",
-   "why": "Definite integrals and areas under and between curves."
+   "why": "Definite integrals and areas under and between curves.",
+   "recorded": "u07-29"
   },
   "3.9.H4": {
    "tag": "BETTER_LESSON_EXISTS",
@@ -145,12 +165,14 @@
   "3.9.H6": {
    "tag": "READY_PARTIAL",
    "lesson": "u07-33",
-   "why": "Partial fraction integration."
+   "why": "Partial fraction integration.",
+   "recorded": "u07-33"
   },
   "3.11.J4": {
    "tag": "READY_PARTIAL",
    "lesson": "u05-29",
-   "why": "Vectors, magnitudes and geometric use; position vectors and distance between points are not named."
+   "why": "Vectors, magnitudes and geometric use; position vectors and distance between points are not named.",
+   "recorded": "u05-29"
   },
   "3.11.J5": {
    "tag": "NEEDS_STATEMENT_CHECK",
@@ -160,18 +182,21 @@
   "3.14.M1": {
    "tag": "READY_PARTIAL",
    "lesson": "u12-03",
-   "why": "Independent events; mutually exclusive events are not in the objectives."
+   "why": "Independent events; mutually exclusive events are not in the objectives.",
+   "recorded": "u12-03"
   },
   "3.15.N1": {
    "tag": "READY_PARTIAL",
    "lesson": "u12-08",
-   "why": "Discrete distributions and expectations; variance is u12-15."
+   "why": "Discrete distributions and expectations; variance is u12-15.",
+   "recorded": "u12-08"
   },
   "3.15.N2": {
    "tag": "BETTER_LESSON_EXISTS",
    "lesson": "u12-31",
    "why": "Using the normal distribution as a model is the normal distribution lesson.",
-   "alternative": "u12-30"
+   "alternative": "u12-30",
+   "recorded": "u12-30"
   },
   "3.15.N3": {
    "tag": "NEEDS_STATEMENT_CHECK",
@@ -182,7 +207,8 @@
    "tag": "BETTER_LESSON_EXISTS",
    "lesson": "u28-09",
    "why": "A hypothesis test for a normal mean is the hypothesis testing lesson.",
-   "alternative": "u13-13"
+   "alternative": "u13-13",
+   "recorded": "u13-13"
   }
  }
 }
