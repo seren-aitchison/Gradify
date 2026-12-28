@@ -12,7 +12,7 @@ import { specsFor } from "../../kit/specs/index.js";
 import { esc, related, toc, faq, fitDesc, SUBJECT_FIRST, flashcardQuiz, inSentence } from "./shell.mjs";
 import { TERM_EXTRAS } from "./term-extras.mjs";
 import { TERM_DEPTH } from "./term-depth.mjs";
-import { TERM_KEEP } from "./term-keep.mjs";
+import { TERM_KEEP, PLAN_KEEP } from "./term-keep.mjs";
 import { TERM_SERP } from "./term-serp.mjs";
 import { termQuestion, termHeading } from "./term-grammar.mjs";
 import { coverageOf, QUALIFICATIONS, STATUS } from "../../kit/curriculum/coverage.js";
@@ -385,7 +385,7 @@ function planPage(c, p) {
     return { ...u, count: lessons.length, live: parsed.has(u.n) };
   }).filter((u) => u.count);
   if (!units.length) return null;
-  const thin = units.length < 3;
+  const key = `${c.slug}-${p.id}`, thin = units.length < 3 || !(PLAN_KEEP.has(key) || examsFor(key).length);
   const total = units.reduce((s, u) => s + u.count, 0), perWeek = 20, weeks = Math.max(1, Math.ceil(total / perWeek));
   // weeks: units in order, about 20 lessons a week (4 a study day, 5 days a week)
   const plan = []; let wk = 1, load = 0;
