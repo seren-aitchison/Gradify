@@ -8,8 +8,8 @@ import { PHONE_SHELL_LIVE } from "../kit/app/phone-flag.js";
 import { TABS, tabOf, stackRows, stackHtml, CARD_ROUTE } from "../kit/app/phone-shell.js";
 import { CARDS } from "../kit/cards/registry.js";
 
-test("ships off, so nothing changes for learners until it's switched on", async () => {
-  assert.equal(PHONE_SHELL_LIVE, false);
+test("the shell is switched on, and only by this one flag", async () => {
+  assert.equal(PHONE_SHELL_LIVE, true);
   const main = await readFile(new URL("../kit/app/main.js", import.meta.url), "utf8");
   assert.match(main, /if \(PHONE_SHELL_LIVE\) import\("\.\/phone-shell\.js"\)/);
 });
