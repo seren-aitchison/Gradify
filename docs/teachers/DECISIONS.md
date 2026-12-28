@@ -336,3 +336,8 @@ Each statement's AQA text was read against every candidate lesson in the Maths u
 - **A level D6** (sequences in modelling), **J5** (vectors in context), **N3** (choosing a distribution), **E9** (trig in context), **E2** (small-angle approximations): no lesson in the library covers them at A level (the proposed lessons are overviews or the wrong topic). Gaps in the course, not mapping choices.
 - **A level H4** (integration as a limit of a sum): u07-28 Riemann sums matches the content, but it is untagged and likely above A level depth, so it stays out.
 Nothing in the store changed. These are lesson-writing gaps to pass to the external writer.
+
+## Maths closed out; Law queue (28 Dec 2026, owner decision)
+
+- GCSE R6 stays unmapped: u01-19's objectives don't state it, and the objective-match rule stays strict. The gaps (GCSE P2, R6; A level F1, D6, J5, N3, E2, E9, H4) are listed for the external writer in `docs/spec-review/maths-content-gaps-for-writer.md`. u07-28 stays out until level-checked.
+- A level Law 7162 has no queue to review: every proposed lesson is tagged University, so none is level-matched. It needs lessons written for A level. The level audit now lists level-matched proposals only for GCSE History (coarse, skipped by rule), GCSE Computer Science (the 29 not recorded) and the 14 unrecorded Maths rows.
