@@ -116,6 +116,8 @@ export function citeBlock(name, href, date) {
     </details>`;
 }
 
+// a sentence that already ended, joined to text that adds its own full stop ("the bus.."), keeps one; "..." is left alone
+const tidy = (html) => String(html).replace(/([a-z)’”])\.\.(?=<\/(?:p|li|b|span)>| [A-Z&])/g, "$1.");
 export function page({ path, title: rawTitle, description: rawDesc, crumbs = [], body, schema = [], updated = null, updatedLabel = "Last updated", ogType = "article", noindex = false, head = "", share = true, cta = true, cite = null, lang = "en-GB" }) {
   const title = fitTitle(rawTitle), description = fitDesc(rawDesc);
   const canonical = url(path);
@@ -179,7 +181,7 @@ export function page({ path, title: rawTitle, description: rawDesc, crumbs = [],
   <main id="main" class="seo">
     ${breadcrumbs}
     ${updated ? `<p class="updated">${esc(updatedLabel)} <time datetime="${updated}">${lang === "en-US" ? new Date(`${updated}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }) : longDate(updated)}</time></p>` : ""}
-    ${body}
+    ${tidy(body)}
     ${keyTermLinks(path, body)}
     ${cite ? citeBlock(cite, canonical, updated || "2026-11-23") : ""}
     ${share ? `<p class="share-row"><button type="button" class="share-btn" data-share>Share with your study group</button><span class="share-msg" role="status" aria-live="polite"></span></p>` : ""}
