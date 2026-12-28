@@ -37,7 +37,7 @@ export function levelOf(slug, lessonId, lessonTitle) {
 export async function packetFor(fw, { verdicts = null, courseSlug = null } = {}) {
   const index = loadIndex(fw), store = loadStore(fw), sec = Object.fromEntries(index.sections.map((s) => [s.ref, s.title]));
   const st = Object.fromEntries(index.statements.map((s) => [s.ref, s]));
-  const slug = courseSlug || (await import(new URL("kit/curriculum/catalogue.js", root))).SPEC_ROWS.find((r) => r[0].startsWith(fw))?.[7];
+  const slug = courseSlug || (await import(new URL("kit/curriculum/catalogue.js", root))).SPEC_ROWS.find((r) => r[0].startsWith(fw))?.[7] || (await import(new URL("kit/specs/index.js", root))).SPECS.find((v) => v.framework === fw)?.course;
   const course = (await import(new URL(`kit/courses/${slug}/course.js`, root))).default;
   const title = Object.fromEntries(course.units.flatMap((u) => u.lessons.map((l) => [l.id, l.title])));
   const rows = [], uses = {};

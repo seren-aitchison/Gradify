@@ -311,3 +311,11 @@ The History point list is coarse on purpose for now: six points, each standing f
 - **Law (all 480 tagged University · Degree level).** The lessons are written to LLB and SQE standard (case authorities with year and court, Land Law, Equity and Trusts, Probate, SQE2 skills), which is above A level Law 7162. That quarantines them from A level Law coverage: they can never count toward its coverage figures unless a person decides otherwise. A level Law needs lessons written for A level.
 - **Result (`docs/spec-level-audit.md`).** Level-matched strong proposals now exist for A level Maths 7357 (36 proposals across 38 lessons) and GCSE Maths 8300 (25 across 27), besides GCSE Computer Science (29) and GCSE History (coarse, skipped). A level Law joins Physics and Engineering as "all university-level".
 - **Nothing promoted.** These are review-queue candidates only. Promotion still needs a person with the statement text, the 3-statement cap per lesson, and `decide`. No link, LINKS file or coverage figure changed.
+
+## Maths review queues: GCSE 8300 and A level 7357 (28 Dec 2026)
+
+- **What.** Every level-matched strong proposal was reviewed (23 for GCSE Maths, 33 for A level Maths), the statement text read from AQA's published pages (kept local; by hash where it matches and by AQA's own code, N4, A17, G5, B5, F4 and so on, where it doesn't) against each proposed lesson's objectives. Files: `docs/spec-review/aqa-{gcse,a-level}-maths-{queue.json,packet.md}`.
+- **GCSE Maths:** 17 READY_PARTIAL, 5 BETTER_LESSON_EXISTS, 1 NEEDS_STATEMENT_CHECK. **A level Maths:** 19 READY_PARTIAL, 9 BETTER_LESSON_EXISTS, 3 NEEDS_STATEMENT_CHECK, 2 REJECT (small-angle approximations; trig in context).
+- **No lesson stands for more than 3 statements.** Nothing was promoted: the mapping store, LINKS and coverage figures are unchanged. A person records the READY_PARTIAL rows with `decide`, as for Computer Science, and the BETTER_LESSON_EXISTS rows should be re-pointed first.
+- **One flagged gap:** A level H4 (integration as the limit of a sum) is best taught by "Riemann sums" (u07-28), which was left untagged because its level is unclear, so it can't count until it is tagged.
+- `review-packet.mjs` now finds a spec's course from the spec view when the catalogue doesn't name it.

@@ -1,0 +1,188 @@
+{
+ "framework": "aqa-a-level-maths",
+ "note": "Level-matched strong proposals only (lessons tagged A level or GCSE and A level). Nothing here is a decided link. A statement's verdict compares AQA's wording, read locally, with the lesson's objectives. Cap: no lesson stands for more than 3 statements.",
+ "reviewedBy": "Claude (AI-assisted), statement text read from AQA's published pages (local only)",
+ "reviewedOn": "2026-12-28",
+ "tags": {
+  "READY_PARTIAL": "The statement and the lesson's objectives agree; a person with the AQA text can record it as a provisional partial link",
+  "BETTER_LESSON_EXISTS": "The proposed lesson fits poorly; a better level-matched lesson is named in `alternative`",
+  "NEEDS_STATEMENT_CHECK": "Plausible, but the lesson's objectives don't clearly cover what the statement asks; a person should read the lesson",
+  "REJECT": "No lesson in the library teaches this statement; leave it unmapped"
+ },
+ "queue": {
+  "3.1.1.OT1.4": {
+   "tag": "BETTER_LESSON_EXISTS",
+   "lesson": "u03-23",
+   "why": "Definition of a function, domain and range: the proposed logarithm lesson is the wrong topic.",
+   "alternative": "u03-34"
+  },
+  "3.3.B2": {
+   "tag": "READY_PARTIAL",
+   "lesson": "u03-20",
+   "why": "Surds, including rationalising denominators."
+  },
+  "3.3.B3": {
+   "tag": "BETTER_LESSON_EXISTS",
+   "lesson": "u03-11",
+   "why": "The discriminant is an objective of the quadratic formula lesson.",
+   "alternative": "u03-13"
+  },
+  "3.3.B5": {
+   "tag": "READY_PARTIAL",
+   "lesson": "u03-16",
+   "why": "Linear and quadratic inequalities."
+  },
+  "3.3.B8": {
+   "tag": "READY_PARTIAL",
+   "lesson": "u03-36",
+   "why": "Inverse functions and their graphs; composite functions are u03-35."
+  },
+  "3.3.B10": {
+   "tag": "READY_PARTIAL",
+   "lesson": "u03-32",
+   "why": "Partial fractions with linear and repeated factors."
+  },
+  "3.4.C3": {
+   "tag": "READY_PARTIAL",
+   "lesson": "u03-39",
+   "why": "Parametric equations and conversion to Cartesian form."
+  },
+  "3.5.D3": {
+   "tag": "READY_PARTIAL",
+   "lesson": "u07-39",
+   "why": "Sigma notation is an objective."
+  },
+  "3.5.D4": {
+   "tag": "READY_PARTIAL",
+   "lesson": "u07-39",
+   "why": "Arithmetic series sums."
+  },
+  "3.5.D5": {
+   "tag": "READY_PARTIAL",
+   "lesson": "u07-40",
+   "why": "Sum to infinity of a convergent geometric series; finite geometric series are u07-39."
+  },
+  "3.5.D6": {
+   "tag": "NEEDS_STATEMENT_CHECK",
+   "lesson": "u07-39",
+   "why": "Using sequences in modelling is not in the lesson's objectives."
+  },
+  "3.6.E2": {
+   "tag": "REJECT",
+   "lesson": "u06-05",
+   "why": "Small-angle approximations are not taught by the tangent lesson or any other tagged lesson."
+  },
+  "3.6.E4": {
+   "tag": "READY_PARTIAL",
+   "lesson": "u06-18",
+   "why": "Inverse trig functions; secant, cosecant and cotangent are u06-16, u06-15 and u06-17."
+  },
+  "3.6.E5": {
+   "tag": "BETTER_LESSON_EXISTS",
+   "lesson": "u06-16",
+   "why": "The Pythagorean and reciprocal identities are the trigonometric identities lesson.",
+   "alternative": "u06-21"
+  },
+  "3.6.E8": {
+   "tag": "BETTER_LESSON_EXISTS",
+   "lesson": "u06-25",
+   "why": "Proofs with identities belong to the identities lesson, not equation solving.",
+   "alternative": "u06-21"
+  },
+  "3.6.E9": {
+   "tag": "REJECT",
+   "lesson": "u06-25",
+   "why": "Applying trig in context (vectors, kinematics) is not what an equation-solving lesson teaches."
+  },
+  "3.7.F1": {
+   "tag": "BETTER_LESSON_EXISTS",
+   "lesson": "u03-23",
+   "why": "The exponential function a^x and e^x is not logarithmic equations.",
+   "alternative": "u03-22"
+  },
+  "3.7.F4": {
+   "tag": "READY_PARTIAL",
+   "lesson": "u03-21",
+   "why": "Laws of logarithms are an objective."
+  },
+  "3.7.F5": {
+   "tag": "BETTER_LESSON_EXISTS",
+   "lesson": "u03-21",
+   "why": "Solving a^x = b is the exponential equations lesson.",
+   "alternative": "u03-22"
+  },
+  "3.8.G3": {
+   "tag": "READY_PARTIAL",
+   "lesson": "u07-08",
+   "why": "Gradients, tangents and normals; stationary points are u07-19."
+  },
+  "3.8.G4": {
+   "tag": "READY_PARTIAL",
+   "lesson": "u07-12",
+   "why": "Quotient rule only; the product rule is u07-11 and the chain rule u07-10."
+  },
+  "3.8.G5": {
+   "tag": "READY_PARTIAL",
+   "lesson": "u07-13",
+   "why": "Implicit differentiation; parametric differentiation is u07-15."
+  },
+  "3.9.H1": {
+   "tag": "READY_PARTIAL",
+   "lesson": "u07-30",
+   "why": "Fundamental theorem of calculus."
+  },
+  "3.9.H3": {
+   "tag": "READY_PARTIAL",
+   "lesson": "u07-29",
+   "why": "Definite integrals and areas under and between curves."
+  },
+  "3.9.H4": {
+   "tag": "BETTER_LESSON_EXISTS",
+   "lesson": "u07-30",
+   "why": "Integration as the limit of a sum is Riemann sums (u07-28), which is untagged, so its level is unverified.",
+   "alternative": "u07-28"
+  },
+  "3.9.H6": {
+   "tag": "READY_PARTIAL",
+   "lesson": "u07-33",
+   "why": "Partial fraction integration."
+  },
+  "3.11.J4": {
+   "tag": "READY_PARTIAL",
+   "lesson": "u05-29",
+   "why": "Vectors, magnitudes and geometric use; position vectors and distance between points are not named."
+  },
+  "3.11.J5": {
+   "tag": "NEEDS_STATEMENT_CHECK",
+   "lesson": "u28-08",
+   "why": "Vectors for forces and kinematics are not in the mechanics overview's objectives."
+  },
+  "3.14.M1": {
+   "tag": "READY_PARTIAL",
+   "lesson": "u12-03",
+   "why": "Independent events; mutually exclusive events are not in the objectives."
+  },
+  "3.15.N1": {
+   "tag": "READY_PARTIAL",
+   "lesson": "u12-08",
+   "why": "Discrete distributions and expectations; variance is u12-15."
+  },
+  "3.15.N2": {
+   "tag": "BETTER_LESSON_EXISTS",
+   "lesson": "u12-31",
+   "why": "Using the normal distribution as a model is the normal distribution lesson.",
+   "alternative": "u12-30"
+  },
+  "3.15.N3": {
+   "tag": "NEEDS_STATEMENT_CHECK",
+   "lesson": "u28-09",
+   "why": "An overview lesson; choosing a distribution with reasoning is not in its objectives."
+  },
+  "3.16.O3": {
+   "tag": "BETTER_LESSON_EXISTS",
+   "lesson": "u28-09",
+   "why": "A hypothesis test for a normal mean is the hypothesis testing lesson.",
+   "alternative": "u13-13"
+  }
+ }
+}

@@ -56,3 +56,20 @@ test("GCSE Computer Science review queue: all 62 level-matched proposals are tag
   for (const [lesson, n] of Object.entries(perLesson)) assert.ok(n <= 3, `${lesson} stands for ${n} READY_PARTIAL statements`);
   for (const [, v] of Object.entries(queue.queue)) if (v.tag === "CAPPED_NEEDS_AUDIT") assert.ok(v.hub, "a capped statement names its hub");
 });
+
+for (const [fw, re] of [["aqa-gcse-maths", /^GCSE/], ["aqa-a-level-maths", /^(A level|GCSE and A level)/]]) {
+  test(`${fw} review queue: every level-matched proposal is tagged, the 3-statement cap holds, and nothing is a decided link`, async () => {
+    const queue = JSON.parse(readFileSync(new URL(`../docs/spec-review/${fw}-queue.json`, import.meta.url), "utf8"));
+    const store = JSON.parse(readFileSync(new URL(`../kit/curriculum/maps/${fw}.json`, import.meta.url), "utf8"));
+    const p = await packetFor(fw);
+    assert.deepEqual(Object.keys(queue.queue).sort(), p.rows.filter((r) => re.test(r.level || "")).map((r) => r.ref).sort());
+    const per = {};
+    for (const [ref, v] of Object.entries(queue.queue)) {
+      assert.ok(queue.tags[v.tag], ref);
+      assert.ok(!["ai-confirmed", "verified"].includes(store.links[ref].status), `${ref} must stay a proposal`);
+      if (v.tag === "BETTER_LESSON_EXISTS") assert.ok(v.alternative, `${ref} names its better lesson`);
+      if (v.tag === "READY_PARTIAL") per[v.lesson] = (per[v.lesson] || 0) + 1;
+    }
+    for (const [lesson, n] of Object.entries(per)) assert.ok(n <= 3, `${lesson} stands for ${n} READY_PARTIAL statements`);
+  });
+}
