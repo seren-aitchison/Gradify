@@ -286,3 +286,4 @@ html:root:not(#calm) .fp .btn.btn-ghost { background: rgba(var(--ink-rgb), .07);
 .fp-pill.on { background: color-mix(in srgb, var(--fp-coral) 22%, transparent); border-color: var(--fp-coral); }
 .fp-card[data-dd="stopwatch"] { --m: var(--dd-stopwatch); } .fp-card[data-dd="flame"] { --m: var(--dd-flame); } .fp-card[data-dd="trophy"] { --m: var(--dd-trophy); }
 .fp-badge svg { width: 22px; height: 22px; }
+.fp-body > .cb-gap { color: rgba(var(--ink-rgb), .55); }

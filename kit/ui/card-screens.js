@@ -1,3 +1,4 @@
+import { art } from "./art.js";
 // Screens inside a card (the card bar's buttons): the same page, showing only the part that screen is about.
 // A route's own renderer calls screenParam() and then keepOnly(); nothing here touches data.
 export const screenParam = () => new URLSearchParams(location.hash.split("?")[1] || "").get("s") || "";
@@ -11,4 +12,29 @@ export function weekGridHtml(rows, done, esc, now = Date.now()) {
   const k = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
   return `<div class="hab-week" role="table" aria-label="Habits this week"><div class="hw-row hw-head" role="row"><span></span>${days.map((d) => `<b role="columnheader">${"SMTWTFS"[d.getDay()]}</b>`).join("")}</div>
     ${rows.map((h) => `<div class="hw-row" role="row"><span class="hw-name" role="rowheader">${esc(h.label)}</span>${days.map((d) => `<i role="cell" class="${(done?.[k(d)] || []).includes(h.id) ? "on" : ""}" aria-label="${(done?.[k(d)] || []).includes(h.id) ? "Done" : "Not done"}"></i>`).join("")}</div>`).join("")}</div>`;
+}
+
+// Where a card screen is short, the empty stretch above the bar gets a quiet spot illustration (kit/ui/art.js) and a line.
+// [illustration, line] per screen, keyed by "route" or "route?s=screen"; anything else gets the default.
+const GAP = {
+  habits: ["done", "Small things, ticked at your own pace."], "habits?s=week": ["progress", "Your week fills in as you tick things off."], "habits?s=list": ["modules", "Your list, your rules."],
+  admin: ["plan", "One thing at a time. Done tasks disappear."], "admin?s=cal": ["plan", "Dated tasks gather here."], "admin?s=big": ["path", "Big events become a short, dated list."], "admin?s=household": ["library", "Share a list with the people you live with."],
+  wellbeing: ["brain", "No score. Just a check in."], "wellbeing?s=sounds": ["music", "Made on your device as you listen."], "wellbeing?s=alter": ["tutor", "Be as you are today."],
+  wallet: ["progress", "Everything here is worked out from what you've done."], "wallet?s=evidence": ["done", "Every item says how it was proven."], "wallet?s=seasons": ["path", "Focus for a stretch, then rest."], "wallet?s=sharing": ["upload", "Nothing is shared unless you make a link."],
+  qualifications: ["book", "Your record, kept in one place."], bring: ["upload", "Bring in a credential and it joins your record."], plan: ["plan", "Plan a little, then begin."], chapter: ["book", "Your year, one page at a time."],
+  learning: ["course", "Courses you start show up here."], study: ["cards", "Flashcards from your own notes."], revise: ["target", "The most useful things first."], progress: ["progress", "Your progress builds here."],
+  journal: ["feather", "Private. Never shared."], focus: ["target", "One thing in focus."], goals: ["path", "Goals that update themselves."], career: ["course", "The next move, when you are ready."],
+  fitness: ["sport", "Train, eat, recover."], training: ["sport", "Log a set and it all counts."], nutrition: ["ecology", "Food and water, no judgement."], coach: ["tutor", "Ask about your own training."], timer: ["sport", "Rest well between sets."], history: ["sport", "Your workouts collect here."],
+};
+export function fillCardGap(host, key, { reserve = 110, viewport = true } = {}) {
+  if (!host) return;
+  host.querySelector(":scope > .cb-gap")?.remove();
+  requestAnimationFrame(() => {
+    const last = [...host.children].filter((e) => e.offsetParent !== null && !e.classList.contains("cb-gap")).pop(); if (!last) return;
+    const bottom = last.getBoundingClientRect().bottom, room = viewport ? innerHeight - reserve : host.getBoundingClientRect().bottom - reserve;
+    const gap = room - bottom;
+    if (gap < 140) return;
+    const [name, line] = GAP[key] || GAP[key.split("?")[0]] || ["lesson", "Nothing more here for now."];
+    host.insertAdjacentHTML("beforeend", `<div class="cb-gap" style="min-height:${Math.floor(gap - 24)}px;--gh:${Math.floor(Math.min(gap - 70, 190))}px">${art(name)}<p>${line}</p></div>`);
+  });
 }

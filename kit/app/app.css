@@ -2844,3 +2844,6 @@ html.card-route .sup .panel:not([style*="--m"]) { --m: var(--dd-spark); }
 :root:not([data-theme="dark"]) .wb-layer input[type="range"]::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: var(--cc, #6c5ce7); border: 3px solid #fff; }
 html.card-route:not([data-theme="dark"]) .sup .panel::before, html.card-route:not([data-theme="dark"]) .wallet .panel::before { background: radial-gradient(120% 90% at 20% 0%, rgba(255,255,255,.35), transparent 55%), linear-gradient(145deg, color-mix(in srgb, var(--t2, var(--cc)) 78%, #fff), color-mix(in srgb, var(--t2, var(--cc)) 88%, #000)); }
 html.card-route:not([data-theme="dark"]) .sup .panel::after, html.card-route:not([data-theme="dark"]) .wallet .panel::after { filter: drop-shadow(0 1px 1px rgba(0,0,0,.45)) drop-shadow(0 0 .5px rgba(0,0,0,.4)); }
+/* the quiet illustration that fills an empty stretch on a card screen (kit/ui/card-screens.js fillCardGap) */
+.cb-gap { display: grid; place-content: center; justify-items: center; gap: 6px; padding: 10px 24px; text-align: center; color: var(--mute); }
+.cb-gap .g-art { height: var(--gh, 150px); width: auto; } .cb-gap p { margin: 0; font-size: 14px; max-width: 28ch; }
