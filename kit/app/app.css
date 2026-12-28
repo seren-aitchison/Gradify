@@ -3277,6 +3277,8 @@ body.has-sec main textarea { width: 100%; }
 @media (max-width: 359px) { .sec-title small { display: none; } }
 [data-tone="qualifications"] .q-form .adm-preview { grid-template-columns: minmax(0, 1fr); }
 [data-tone="qualifications"] .q-form :is(.adm-preview label, .input) { min-width: 0; max-width: 100%; }
+/* headings in a section are quiet: the toolbar already says where you are */
+:root:not(#gl):not(#q) body.has-sec main h1 { font-size: 21px; line-height: 1.3; letter-spacing: -.01em; background: none; color: var(--fg); -webkit-text-fill-color: currentColor; }
 .sec-bars { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .sec-bars li { display: grid; grid-template-columns: minmax(0, 7.5em) minmax(0, 1fr) auto; align-items: center; gap: 8px; font-size: 13px; }
 .sec-bars span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

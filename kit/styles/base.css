@@ -1457,9 +1457,9 @@ html[data-native] nav.crumbs, html[data-native] .hub-main > .updated, html[data-
    Headline colours are picked at random (kit/core/theme-boot.js): deep sets in light mode, bright ones in dark, so
    large text keeps its contrast. The gradients here are what shows before that runs. */
 :root { --rb-l: linear-gradient(90deg, #4641ff, #8c27ca, #d1154a, #a16207); --rb-d: linear-gradient(90deg, #8a87ff, #f573e0, #ff8a4c, #ffc002); }
-:root:not(#gl):not(#q) :is(.grad, .ds-spectrum, .hero h1 em, .td-head h1, .pm #pm-h, .st-head h1, .me-head h1, [data-tone] h1) { width: fit-content; max-width: 100%; background: var(--rb-l); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+:root:not(#gl):not(#q) :is(.grad, .ds-spectrum, .hero h1 em, .td-head h1, .pm #pm-h, .st-head h1, .me-head h1) { width: fit-content; max-width: 100%; background: var(--rb-l); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
 :root:not(#gl):not(#q) :is(span.grad, span.ds-spectrum, .hero h1 em) { width: auto; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
-:root[data-theme="dark"]:not(#gl):not(#q) :is(.grad, .ds-spectrum, .hero h1 em, .td-head h1, .pm #pm-h, .st-head h1, .me-head h1, [data-tone] h1) { background-image: var(--rb-d); }
+:root[data-theme="dark"]:not(#gl):not(#q) :is(.grad, .ds-spectrum, .hero h1 em, .td-head h1, .pm #pm-h, .st-head h1, .me-head h1) { background-image: var(--rb-d); }
 :root:not(#gl):not(#q) .td-head h1 span { -webkit-text-fill-color: transparent; }
 
 :root:not(#gl):not(#q) :is(.st-quick span, .st-art, .st-peek i, .pm .pm-ic, .me-av, .hub .hub-row > svg, .me-grid .me-mark) {
@@ -1475,4 +1475,4 @@ html[data-native] nav.crumbs, html[data-native] .hub-main > .updated, html[data-
 :root:not(#gl) :is(.st-quick a, .st-tile, .st-row, .pm-card, .hub-row, .me-badge, .st-peek i):nth-of-type(6n+4), :root:not(#gl) .me-grid > :nth-child(6n+4) { --k: var(--ga-teal); }
 :root:not(#gl) :is(.st-quick a, .st-tile, .st-row, .pm-card, .hub-row, .me-badge, .st-peek i):nth-of-type(6n+5), :root:not(#gl) .me-grid > :nth-child(6n+5) { --k: var(--ga-sky); }
 :root:not(#gl) :is(.st-quick a, .st-tile, .st-row, .pm-card, .hub-row, .me-badge, .st-peek i):nth-of-type(6n), :root:not(#gl) .me-grid > :nth-child(6n) { --k: var(--ga-violet); }
-@media (forced-colors: active) { :root:not(#gl):not(#q) :is(.grad, .ds-spectrum, .hero h1 em, .td-head h1, .td-head h1 span, .pm #pm-h, .st-head h1, .me-head h1, [data-tone] h1) { background: none; -webkit-text-fill-color: currentColor; } }
+@media (forced-colors: active) { :root:not(#gl):not(#q) :is(.grad, .ds-spectrum, .hero h1 em, .td-head h1, .td-head h1 span, .pm #pm-h, .st-head h1, .me-head h1) { background: none; -webkit-text-fill-color: currentColor; } }
