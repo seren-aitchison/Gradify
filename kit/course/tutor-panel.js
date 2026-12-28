@@ -43,6 +43,29 @@ export function contextHtml(o) {
     <p class="co-tctxn">Not your own notes, your other courses or your plan. Signed in, your account is used to count your AI allowance.</p></details>`;
 }
 
+const TRY_KEY = "gradify:tutor:try-first";
+const tryFirst = () => { try { return localStorage.getItem(TRY_KEY) === "1"; } catch { return false; } };
+const setTryFirst = (on) => { try { localStorage.setItem(TRY_KEY, on ? "1" : "0"); } catch { /* private window: it just isn't remembered */ } };
+
+/** Retrieval before reveal: ask for the learner's own answer while the tutor's is fetched. Nothing is marked, sent or
+ *  recorded. done → what they wrote, "" if they skipped, or null if the form was replaced first. */
+function attemptGate(out, question) {
+  out.innerHTML = `<form class="co-askans co-try"><p class="co-askq">${esc(question)}</p>
+    <label class="sr-only" for="co-try">What do you think the answer is?</label><textarea id="co-try" class="co-tin" rows="3" maxlength="1500" placeholder="Before you see the answer, what do you think? A rough try counts."></textarea>
+    <button class="btn btn-light btn-sm" disabled><span>Show the answer</span></button> <button type="button" class="btn btn-ghost btn-sm" data-skip><span>Skip</span></button><p class="aq-note" aria-live="polite"></p></form>`;
+  const form = out.querySelector(".co-try"), text = form.querySelector("textarea"), show = form.querySelector("button");
+  text.focus();
+  const done = new Promise((resolve) => {
+    const finish = (v) => { watch.disconnect(); form.querySelector("p.aq-note").textContent = "Fetching the answer…"; show.disabled = true; resolve(v); };
+    const watch = new MutationObserver(() => { if (!form.isConnected) { watch.disconnect(); resolve(null); } });
+    watch.observe(out, { childList: true });
+    text.addEventListener("input", () => { show.disabled = text.value.trim().length < 3; });
+    form.addEventListener("submit", (e) => { e.preventDefault(); if (text.value.trim().length >= 3) finish(text.value.trim()); });
+    form.querySelector("[data-skip]").addEventListener("click", () => finish(""));
+  });
+  return { done };
+}
+
 export function mountTutorPanel(el, o) {
   const modes = MODES.filter(([m]) => !o.modes || o.modes.includes(m));
   // conv: one id per conversation, so its turns share a single use of the learner's allowance (_shared/ai.js)
@@ -66,14 +89,19 @@ export function mountTutorPanel(el, o) {
     el.querySelectorAll("[data-m]").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.m === mode)));
     turns = []; conv = newConversation();
     if (mode === "explain") {
-      body.innerHTML = `<form class="co-askform"><label class="sr-only" for="co-askq">Your question about this lesson</label><input id="co-askq" type="text" maxlength="1000" autocomplete="off" placeholder="For example: why does this work?"><button class="btn btn-ghost lg btn-sm" type="submit"><span>Ask</span></button></form><div class="co-tout co-askout" aria-live="polite"></div>`;
+      body.innerHTML = `<form class="co-askform"><label class="sr-only" for="co-askq">Your question about this lesson</label><input id="co-askq" type="text" maxlength="1000" autocomplete="off" placeholder="For example: why does this work?"><button class="btn btn-ghost lg btn-sm" type="submit"><span>Ask</span></button></form><label class="co-tctxf"><input type="checkbox" data-try${tryFirst() ? " checked" : ""}> Let me try first, then show the answer</label><div class="co-tout co-askout" aria-live="polite"></div>`;
+      body.querySelector("[data-try]").addEventListener("change", (e) => setTryFirst(e.target.checked));
       body.querySelector("form").addEventListener("submit", async (e) => {
         e.preventDefault();
         const input = e.currentTarget.querySelector("input"), q = input.value.trim(), out = body.querySelector(".co-tout"); if (q.length < 5) return;
         out.innerHTML = busy("Thinking…");
+        // one request either way: with "try first" on, the answer is simply held until the learner has had a go
+        const gate = body.querySelector("[data-try]").checked ? attemptGate(out, q) : null;
         try {
           const r = await o.ask({ mode: "explain", lesson: o.lesson, question: q, lab: lab() });
-          out.innerHTML = `<div class="co-askans"><p class="co-askq">${esc(q)}</p>${paras(r.answer)}${r.fromLesson ? "" : `<p class="aq-note">This goes beyond what the lesson covers, so check it against your course materials.</p>`}</div>`;
+          const tried = gate ? await gate.done : "";
+          if (tried === null || !out.isConnected) return;   // they asked something else, or moved to another tab
+          out.innerHTML = `<div class="co-askans"><p class="co-askq">${esc(q)}</p>${tried ? `<div class="co-msg learner"><b>Your try</b>${paras(tried)}</div>` : ""}${paras(r.answer)}${r.fromLesson ? "" : `<p class="aq-note">This goes beyond what the lesson covers, so check it against your course materials.</p>`}</div>`;
           input.value = "";
         } catch (err) { fail(err, "Asking the tutor"); }
       });
