@@ -4,21 +4,22 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFile, readdir } from "node:fs/promises";
 import { buildRequest, checkReply, DAILY, FEEDBACK_MODES } from "../kit/assess/tutor.js";
+import { FEATURE_OF } from "../supabase/functions/_shared/ai.js";
+import { tempDb } from "../scripts/pg-rehearsal.mjs";
 
 const lesson = { id: "u01-01", title: "What is law?", text: "Law is a system of enforceable rules. Moral rules are not legally enforceable on their own." };
 const NEW = ["diagnose", "socratic", "challenge", "connect", "examiner", "director"];
 
 test("every mode has a daily limit, and the usage table accepts every mode", async () => {
   for (const m of NEW) assert.ok(DAILY[m] > 0, m);
-  // the latest migration that sets the usage table's allowed modes: each one replaces the whole list, so it must keep
-  // every mode, or applying the migrations in order would silently refuse one (two branches adding a mode each)
-  const dir = new URL("../supabase/migrations/", import.meta.url), files = (await readdir(dir)).filter((f) => f.endsWith(".sql")).sort();
-  const setting = []; for (const f of files) if ((await readFile(new URL(f, dir), "utf8")).includes("add constraint tutor_usage_mode_check")) setting.push(f);
-  const latest = setting.at(-1), sql = await readFile(new URL(latest, dir), "utf8");
-  const allowed = sql.match(/add constraint tutor_usage_mode_check\s+check \(mode in \(([^)]*)\)\)/)?.[1] || "";
-  const feature = sql.match(/when mode in \(([^)]*)\) then 'tutor'/)?.[1] || "";
-  for (const m of Object.keys(DAILY)) assert.match(allowed, new RegExp(`'${m}'`), `${m} missing from ${latest}'s allowed modes`);
-  for (const m of Object.keys(DAILY).filter((x) => !["explain"].includes(x))) assert.match(feature, new RegExp(`'${m}'`), `${m} isn't counted as tutor use in ${latest}`);
+  // the database's list of modes (public.ai_modes): the usage table refers to it, and it says which allowance each uses
+  const d = await tempDb(), dir = new URL("../supabase/migrations/", import.meta.url);
+  for (const f of (await readdir(dir)).filter((x) => x.endsWith(".sql")).sort()) await d.sql(await readFile(new URL(f, dir), "utf8"));
+  const feature = Object.fromEntries((await d.sql("select mode, feature from public.ai_modes")).map((r) => [r.mode, r.feature]));
+  for (const m of Object.keys(DAILY)) assert.equal(feature[m], m === "explain" ? "explain" : "tutor", m);
+  // and it matches the Edge Functions' copy of the list, mode for mode
+  assert.deepEqual(feature, FEATURE_OF);
+  await d.close();
 });
 
 test("lesson modes carry the notes and the subject's safety rules", () => {

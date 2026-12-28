@@ -10,7 +10,7 @@ import { esc } from "../kit/core/text.js";
 const CK = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>`;
 
 for (const el of document.querySelectorAll(".pro [data-price]")) el.textContent = pounds(PLAN_PRICES[el.dataset.price].month);
-// Ultra's list: its Gradify AI allowances, straight from billing.js ("40 AI tutor conversations a month")
+// Ultra's list: its Gradify AI allowances, straight from billing.js ("60 AI tutor conversations a month")
 $("#ultra-list")?.insertAdjacentHTML("beforeend", AI_ALLOWANCES.map((a) => `<li>${CK}<span>${esc(uses(a, a.pro))} a month</span></li>`).join(""));
 
 $("#compare-price").textContent = `No VAT is added: Gradify isn't VAT-registered. Gradify AI has a monthly fair-use limit.`;

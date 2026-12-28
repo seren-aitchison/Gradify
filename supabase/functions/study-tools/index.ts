@@ -14,7 +14,7 @@
 import Anthropic from "npm:@anthropic-ai/sdk@0.133.0";
 import { createClient } from "npm:@supabase/supabase-js@2.117.0";
 import { MODEL, MAX_OUTPUT, DEFAULT_CHARS, SYSTEM_PROMPT, SCHEMAS, userPrompt, clean, invalid } from "../_shared/tools.js";
-import { runAi, ledger, estimateTokens, fail } from "../_shared/ai.js";
+import { runAi, ledger, estimateTokens, fail, PLAN_LABEL } from "../_shared/ai.js";
 
 const ALLOWED = (Deno.env.get("GRADIFY_ALLOWED_ORIGINS") ?? "https://getgradify.com,http://localhost:8080").split(",");
 let client: Anthropic | null = null;
@@ -51,7 +51,7 @@ Deno.serve(async (req) => {
       const { data } = await db.from("ai_plan_caps").select("pack_chars").eq("plan", claim.plan).maybeSingle();
       const limit = data?.pack_chars ?? DEFAULT_CHARS;
       const sent = String(body.text ?? "").length + String(body.syllabus ?? "").length;
-      if (sent > limit) fail(413, `That's too much for one go (${Math.round(sent / 1000)}k characters; the ${claim.plan === "pro" ? "Ultra" : "Free"} limit is ${Math.round(limit / 1000)}k). Try one lecture or chapter at a time.`, "too_long");
+      if (sent > limit) fail(413, `That's too much for one go (${Math.round(sent / 1000)}k characters; the ${PLAN_LABEL[claim.plan as keyof typeof PLAN_LABEL] ?? "plan"} limit is ${Math.round(limit / 1000)}k). Try one lecture or chapter at a time.`, "too_long");
     };
     const out = await runAi(deps, {
       mode, site, check, estInput: estimateTokens(SYSTEM_PROMPT, prompt), maxOutput: MAX_OUTPUT[mode as keyof typeof MAX_OUTPUT], model: MODEL,

@@ -13,7 +13,7 @@ This says what is **eligible** to be indexed. It is not evidence that Google has
 | Indexable with structured data | 1197 |
 | Indexable and passing every error check | 1223 |
 | Errors | 0 |
-| Warnings | 1 |
+| Warnings | 2 |
 
 ## Pages by category
 
@@ -48,3 +48,4 @@ This says what is **eligible** to be indexed. It is not evidence that Google has
 ## Warnings (worth fixing, don't fail CI)
 
 - 1 × its content is drawn by JavaScript: no hN in the HTML a crawler reads first
+- 1 × description is N characters
