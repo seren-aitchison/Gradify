@@ -21,7 +21,7 @@ export const glButtonHtml = () => `<a class="cbar-gl" href="#/cards" aria-label=
 
 export function cardBarHtml(card, route, icon) {
   const spec = CARD_BARS[card]; if (!spec) return "";
-  return `<nav class="cbar" aria-label="${card.replace("_", " ")}">${spec[1].map(([r, label, ic]) => `<a class="cbar-tab ${r === route ? "on" : ""}" href="#/${r}" ${r === route ? 'aria-current="page"' : ""}>${icon(ic) || ""}<span>${label}</span></a>`).join("")}${glButtonHtml()}</nav>`;
+  return `<nav class="cbar" aria-label="${card.replace("_", " ")}"><div class="cbar-pill">${spec[1].map(([r, label, ic]) => `<a class="cbar-tab ${r === route ? "on" : ""}" href="#/${r}" ${r === route ? 'aria-current="page"' : ""}>${icon(ic) || ""}<span>${label}</span></a>`).join("")}</div>${glButtonHtml()}</nav>`;
 }
 
 /** Called by the router for every screen: draws the bar when the route belongs to a card, removes it otherwise. */
