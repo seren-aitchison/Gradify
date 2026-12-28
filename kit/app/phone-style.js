@@ -1,7 +1,7 @@
 // The phone shell's look (docs/PHONE-SHELL.md): the four-tab dock, the card stack, and the Path, Studio and Me screens.
 // App tokens only (--g-brand, --g-tile, --g-edge, --g-shadow, --g-btn, --g-ink, --g-sub), so light, dark and Studio colours follow.
 const CSS = `
-.ph-shell .tabbar.ph-dock{display:flex;align-items:center;gap:6px;padding:8px;border-radius:26px;background:var(--g-tile);border:1px solid var(--g-edge);box-shadow:var(--g-shadow);left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom))}
+.ph-shell .tabbar.ph-dock{display:flex;align-items:center;gap:6px;padding:8px;border-radius:26px;background:var(--g-tile);border:1px solid var(--g-edge);box-shadow:var(--g-shadow);left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom) + var(--ph-lift,0px))}
 .ph-dock a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 2px;border-radius:18px;font:600 11px var(--sans);color:var(--g-sub);text-decoration:none}
 .ph-dock a svg{width:22px;height:22px}
 .ph-dock a[aria-current="true"]{background:color-mix(in srgb,var(--g-btn) 14%,transparent);color:var(--g-btn)}

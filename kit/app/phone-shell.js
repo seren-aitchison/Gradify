@@ -37,6 +37,7 @@ export function mountPhoneDock({ getStates = () => [], haptic = () => {}, doc = 
   nav.innerHTML = TABS.map(([id, label, ic, r]) => `<a href="#/${r}" data-tab="${id}">${icon(ic)}<span>${esc(label)}</span></a>`).join("") + `<button type="button" class="ph-g" aria-haspopup="dialog" aria-label="Your Gradify: cards"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="ph-gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4641ff"/><stop offset=".5" stop-color="#f055dd"/><stop offset="1" stop-color="#ff5600"/></linearGradient></defs><path d="M24 11a9 9 0 1 0 1.5 7H16v-3h13a13 13 0 1 1-3.4-8z" fill="url(#ph-gg)"/></svg></button>`;
   const mark = () => { const t = tabOf(location.hash.replace(/^#\/?/, "")); if (t) nav.querySelectorAll("a[data-tab]").forEach((a) => a.setAttribute("aria-current", String(a.dataset.tab === t))); };
   mark(); addEventListener("hashchange", mark);
+  liftAboveBanner(doc);
   nav.addEventListener("click", (e) => {
     if (e.target.closest("a")) haptic("tap");
     if (e.target.closest(".ph-g")) { haptic("tap"); Promise.resolve(getStates()).catch(() => []).then((st) => openStack(st, doc)); }
@@ -44,12 +45,22 @@ export function mountPhoneDock({ getStates = () => [], haptic = () => {}, doc = 
   return { mark };
 }
 
+/** The cookie banner is fixed to the bottom of the screen and sits above everything, so while it shows the dock stands on it. */
+export function liftAboveBanner(doc = document) {
+  const root = doc.documentElement, set = () => { const b = doc.querySelector(".gc-banner"); root.style.setProperty("--ph-lift", b ? `${Math.ceil(b.getBoundingClientRect().height)}px` : "0px"); };
+  set();
+  const ro = typeof ResizeObserver === "function" ? new ResizeObserver(set) : null;
+  new MutationObserver(() => { set(); const b = doc.querySelector(".gc-banner"); if (ro && b) ro.observe(b); }).observe(doc.body, { childList: true });
+  const b = doc.querySelector(".gc-banner"); if (ro && b) ro.observe(b);
+  addEventListener("resize", set);
+}
+
 export function stackHtml(states) {
   const { live, add, later, laterCount } = stackRows(states);
   const row = (s, note) => `<a class="ph-row" href="${CARD_ROUTE[s.id] || "#/cards"}" style="--c:${esc(s.colour || "#6c5ce7")}"><span class="ph-tile">${icon(s.icon || "book")}</span><b>${esc(s.name)}</b><span class="ph-note">${esc(note)}</span></a>`;
   return `<div class="ph-stack-head"><b>Your Gradify</b><button type="button" class="ph-x" data-close aria-label="Close">${icon("x")}</button></div>
     ${laterCount ? `<p class="ph-later">${laterCount} for later</p>` : ""}
-    ${later.length ? "" : ""}${add.map((s) => row(s, "Add")).join("")}
+    ${add.map((s) => row(s, "Add")).join("")}
     <a class="ph-row" href="#/wallet" style="--c:#e0409f"><span class="ph-tile">${icon("badge")}</span><b>Wallet</b><span class="ph-note">Proofs</span></a>
     ${live.map((s) => `<a class="ph-row ph-main" href="${CARD_ROUTE[s.id] || "#/today"}" style="--c:${esc(s.colour || "#6c5ce7")}"><span class="ph-tile">${icon(s.icon || "book")}</span><b>${esc(s.name)}</b><span class="ph-note">Open</span></a>`).join("")}`;
 }
