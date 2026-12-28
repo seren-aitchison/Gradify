@@ -1,6 +1,6 @@
 # Phone shell: Today, Path, Studio, Me
 
-On a phone (screen 700px wide or less) the five section tabs become **four**, with a round **G** button that opens the "Your Gradify" card stack. It ships **built and off**: `PHONE_SHELL_LIVE` in `kit/app/phone-flag.js` is `false`, so nothing changes for anyone until it is switched on.
+On a phone (screen 700px wide or less) the five section tabs become **four**, with a round **G** button that opens the "Your Gradify" card stack. It is **on** (`PHONE_SHELL_LIVE` in `kit/app/phone-flag.js`, since 28 Dec 2026).
 
 | Tab | Opens | What it is |
 |---|---|---|
@@ -20,5 +20,5 @@ The new screens only read: they write no cards, no reviews and no progress. They
 - The card stack's "Add" rows open the card's own screen. They do not add the card from the sheet.
 - It was checked with a seeded sample and the local app, not with a signed-in learner's real data.
 
-## To turn on
-Set `PHONE_SHELL_LIVE = true` and deploy. To turn off, set it back.
+## To turn off
+To turn it off, set `PHONE_SHELL_LIVE = false` and deploy.
