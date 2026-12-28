@@ -31,6 +31,7 @@ import { trackView, track } from "../core/analytics.js";
 import { SITES } from "../core/site.js";
 import { applyHarmony } from "../core/harmony.js";
 import { callFunction } from "../data/functions.js";
+import { AI_LIVE } from "../data/billing.js";
 import { mergeProgress, cloudCopy, mergeAttempts, queueAttempt, outboxAttempts, confirmAttempts, carrySolved } from "./progress.js";
 import { access, plusPanelHtml, promptPlus } from "../data/plan.js";
 import { gate, lockedHtml } from "../data/limits.js";
@@ -1588,7 +1589,21 @@ export function mountCourse(root, cfg) {
     const cards = (N.cards || []).filter((_, i) => { const st = S.cards[`${l.id}#c${i}`]; return st && isDue(st); });
     return misses.length || cards.length ? blindWords({ misses, cards }) : null;
   };
-  const mapOpts = (l, N = null) => ({ id: `${cfg.slug}:${l.id}`, kicker: `${cfg.name || cfg.site} · ${l.title}`, site: cfg.site, store, labTitle: (x) => ixs.find((i) => i.id === x)?.title || x, blind: blindFor(l, N) });
+  const mapOpts = (l, N = null) => ({ id: `${cfg.slug}:${l.id}`, kicker: `${cfg.name || cfg.site} · ${l.title}`, site: cfg.site, store, labTitle: (x) => ixs.find((i) => i.id === x)?.title || x, blind: blindFor(l, N), askNode: AI_LIVE ? askAboutNode : null });
+  // from a lesson map's node to the tutor's Ask box, filled in; the learner presses Ask, so no tap spends an allowance
+  function askAboutNode(idea) {
+    const more = main.querySelector("#co-deeper"), tp = main.querySelector(".co-tutor");
+    if (!tp) return;
+    if (more) more.open = true;
+    tp.querySelector('[data-m="explain"]')?.click();
+    const input = tp.querySelector("#co-askq");
+    if (!input) return;
+    input.value = `Explain "${idea.replace(/\*\*/g, "").slice(0, 200)}" and how it fits into this lesson.`;
+    input.focus({ preventScroll: true });
+    // after the map has gone and the section has opened; twice, because sections above it size themselves as they appear
+    const show = () => input.scrollIntoView({ block: "center", behavior: "instant" });
+    requestAnimationFrame(() => { show(); setTimeout(show, 350); });
+  }
   // ---------- reading a lesson: the rail beside it ("On this page"), reading progress and the question count ----------
   let lessonRail = null, readStop = null;
   function railHtml(l, N, nQ, mins, ctx = {}) {
