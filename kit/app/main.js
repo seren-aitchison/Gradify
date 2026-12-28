@@ -86,6 +86,7 @@ const { renderPrint } = lazyModule(() => import("./print-views.js"), ["renderPri
 const { renderLive } = lazyModule(() => import("./live-views.js"), ["renderLive"]);
 const { renderClasses, renderClassStudent } = lazyModule(() => import("./class-views.js"), ["renderClasses", "renderClassStudent"]);
 const { renderAiTools } = lazyModule(() => import("./ai-views.js"), ["renderAiTools"]);
+const { renderPath, renderMake, renderMe } = lazyModule(() => import("./phone-views.js"), ["renderPath", "renderMake", "renderMe"]);
 const { renderMark } = lazyModule(() => import("./photomark-views.js"), ["renderMark"]);
 const { renderStudio, renderVision, firstMinute } = lazyModule(() => import("./studio-views.js"), ["renderStudio", "renderVision", "firstMinute"]);
 const { renderCareer } = lazyModule(() => import("./career-views.js"), ["renderCareer"]);
@@ -126,6 +127,7 @@ import { renderMy, MY_CHILD } from "./my-views.js";
 const $ = (s, el = document) => el.querySelector(s);
 import { esc } from "../core/text.js";
 import { mountAppNav, allScreens, appActions } from "./app-nav.js";
+import { PHONE_SHELL_LIVE } from "./phone-flag.js";
 import { mountQuickDock, startTimer } from "../ui/quick-dock.js";
 import { openModal } from "../ui/overlay.js";
 import { mountQuickKeys, setPageOps, deferredDelete, undoable, download, cardsCsv, fileName, mountMultiSelect, stopMultiSelect, saveMany, sendOrKeep, renameInPlace } from "../ui/quick-actions.js";
@@ -248,6 +250,8 @@ function markLocks() {
 // the sidebar (a rail of icons, folding sections, Pinned and Recent), the phone's drawer and tab bar, breadcrumbs and
 // ⌘K search: kit/app/app-nav.js
 const appNav = mountAppNav({ sections: SECTIONS, settings: SETTINGS, screenOf, sectionOf, icon, haptic, appName: SITE || "Gradify", afterPaint: () => markLocks(), advanced: ADVANCED, store: async () => store });
+// the phone shell (docs/PHONE-SHELL.md): four tabs and the Gradify card stack on a phone. Off until PHONE_SHELL_LIVE is true.
+if (PHONE_SHELL_LIVE) import("./phone-shell.js").then(async (m) => { (await import("./phone-style.js")).phStyle(); m.mountPhoneDock({ getStates: async () => (await spineData()).x.states, haptic }); }).catch((e) => console.warn("Phone shell", e?.message));
 // the floating quick tools: a timer that keeps running between screens, a quick note, capture and search
 mountQuickDock({ app: location.pathname, store: async () => store });
 // "From your phone" on Today: the workspace tab opens at the same point on the page it was at on the other device
@@ -300,6 +304,8 @@ const routes = { invite: renderInvite, library: renderLibraryRoute, review: rend
   // the Studio, the small things and vision boards (kit/app/studio-views.js)
   // Gradify AI study tools (kit/app/ai-views.js): summariser, exam predictor, practice exam, podcast, notes assistant, gaps, voice quiz
   ai: (a) => renderSupport((v, c) => renderAiTools(v, c, a)),
+  // the phone shell's screens (kit/app/phone-views.js): Path, Studio and Me, beside Today
+  path: () => renderSupport(renderPath), make: () => renderSupport(renderMake), me: () => renderSupport(renderMe),
   // photo marking (kit/app/photomark-views.js): photograph a handwritten answer, marked against the mark scheme; behind PHOTO_MARK_LIVE
   mark: () => renderSupport((v, c) => renderMark(v, c)),
   // live quiz game (kit/app/live-views.js, kit/live/): host from a flashcard set, players join with a code
@@ -1735,11 +1741,14 @@ async function renderToday() {
   const offerNow = firstRun ? null : todayOffer(X, M), sgNow = firstRun ? null : (() => { try { return todaySignals(X, M, { taken: Boolean(offerNow) }); } catch (e) { console.warn("Signals", e); return null; } })();
   const frame = firstRun ? null : framing(Date.now(), { examIn });
   const insightNow = !firstRun && compassTime() ? insightFor(X, reviews) : null;
+  // on the phone shell the top of Today is the new one (kit/app/phone-today.js); everything below it is unchanged
+  const PT = PHONE_SHELL_LIVE && matchMedia("(max-width: 700px)").matches
+    ? await Promise.all([import("./phone-today.js"), import("./phone-style.js")]).then(([t, st]) => { st.phStyle(); return t.phoneTodayHtml({ lv, into, need, due: s.due.length, topics: s.topics, byDay: s.byDay, next, blocks }); }).catch(() => "") : "";
   view.innerHTML = `<section class="today">
-    <div class="today-head"><div><span class="kicker lo-kicker">${icon("home")}Command Centre · ${fmtDate(Date.now(), { weekday: "long", day: "numeric", month: "long" })}</span>
+    ${PT || `<div class="today-head"><div><span class="kicker lo-kicker">${icon("home")}Command Centre · ${fmtDate(Date.now(), { weekday: "long", day: "numeric", month: "long" })}</span>
       <h1>${hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"}${profile.display_name ? `, ${esc(profile.display_name)}` : ""} <span class="wave" aria-hidden="true">👋</span></h1>
       <p class="sub lo-hello">${s.cards.length ? `${n0(s.cards.length)} flashcards across ${n0(s.docs.length)} study ${s.docs.length === 1 ? "pack" : "packs"}${mo.n ? `<span class="g-pts"> · ${mo.n} of the last ${mo.of} days</span>` : ""}.` : "Nice to have you here."}</p>${frame ? `<p class="small muted lo-frame">${esc(frame)}</p>` : ""}</div>
-      ${heroArt(firstRun ? "path" : mo.n ? "streak" : "cards", { cls: "today-art" })}</div>
+      ${heroArt(firstRun ? "path" : mo.n ? "streak" : "cards", { cls: "today-art" })}</div>`}
     <div class="ct-slot" data-pane="overview">${continueHtml(continueItems(contInputs(todayBlocks = ahead.filter((b) => b.day === today()))), { appPath: location.pathname })}</div>
     ${firstRun ? "" : dailyLoopHtml({ s, m: M, ahead, missedCards: missedLately(s.cards, reviews), accuracy: accuracyOf(reviews) })}
     ${!firstRun && compassTime() ? compassCardHtml(X, reviews, insightNow) : ""}
