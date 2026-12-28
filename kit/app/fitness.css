@@ -344,3 +344,4 @@ html.fp-logging .app-bar, html.fp-logging .fp-tabs { display: none !important; }
 .fp-aiitems li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; align-items: center; } .fp-aiitems label { display: flex; gap: 8px; align-items: center; min-width: 0; } .fp-aiitems small { grid-column: 1 / -1; color: rgba(var(--ink-rgb), .6); }
 .fp-aikcal { width: 76px; padding: 6px 8px; border-radius: 10px; border: 1px solid var(--fp-edge); background: var(--fp-card); color: var(--fg); font: inherit; text-align: right; }
 .fp-aitotal { margin: 8px 0 0; }
+.fp-photo { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 8px 0; } .fp-photobtn { cursor: pointer; } .fp-thumb { width: 56px; height: 56px; object-fit: cover; border-radius: 12px; vertical-align: middle; margin-right: 8px; }

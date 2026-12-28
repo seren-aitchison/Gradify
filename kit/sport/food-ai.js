@@ -5,8 +5,14 @@
 // The numbers are an ESTIMATE. The learner sees every item, can untick or edit it, and nothing reaches the log until they add it.
 
 export const MEALS = ["Breakfast", "Lunch", "Dinner", "Snack"];
-export const foodBody = (text) => ({ mode: "food", subject: "fitness", text: String(text ?? "").trim().slice(0, 600) });
-export const canAsk = (text) => String(text ?? "").trim().length >= 3;
+/** `photo` is the data URL from photoData() (a JPEG); only its base64 goes, never its name, place or camera. */
+export const foodBody = (text, photo) => {
+  const b = { mode: "food", subject: "fitness", text: String(text ?? "").trim().slice(0, 600) };
+  const m = /^data:image\/jpeg;base64,([A-Za-z0-9+/]+={0,2})$/.exec(String(photo ?? ""));
+  if (m) b.image = m[1];
+  return b;
+};
+export const canAsk = (text, photo) => Boolean(photo) || String(text ?? "").trim().length >= 3;
 const cap = (s) => (s ? s[0].toUpperCase() + s.slice(1) : "Snack");
 /** The meal a reply names, as the log spells it. */
 export const mealOf = (reply) => (MEALS.includes(cap(reply?.meal)) ? cap(reply.meal) : "Snack");

@@ -119,7 +119,7 @@ limit set, tested as an owner).
 `course-tutor` mode `food` turns a sentence the learner types ("salmon, rice and broccoli") into an estimated meal: items,
 grams, calories and macros, each marked when its portion was guessed. Only the sentence is sent. The reply is bounded and
 made consistent by `cleanFood()` (kit/assess/tutor.js) before it reaches the app, the learner can untick or change any item,
-and nothing is logged until they press Add. It has its own monthly allowance, `food` (free 3, Pro/Ultra 90), runs on
+and nothing is logged until they press Add. A photo can be sent instead of, or with, the sentence: it is redrawn in the browser (about 1000 px JPEG, location and camera data dropped), sent as one image, never stored, and every item from a photo is marked "guessed". An image is reserved at about 1,500 tokens (`estimateTokens`), not at the size of its base64, and counts as one `food` estimate. It has its own monthly allowance, `food` (free 3, Pro/Ultra 90), runs on
 Sonnet 5.5, and exists only after `20261231140000_food_estimates_and_workout_circles.sql` is applied and `course-tutor` is
 redeployed (`npm run sync` first). Like every mode it refuses with `ai_off` until Gradify AI is switched on.
 

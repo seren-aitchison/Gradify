@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { buildRequest, cleanFood, checkReply, DAILY } from "../kit/assess/tutor.js";
 import { foodBody, canAsk, mealOf, totalOf, toEntries, unavailable } from "../kit/sport/food-ai.js";
+import { estimateTokens } from "../supabase/functions/_shared/ai.js";
 import { circleBar, GOALS } from "../kit/social/rules.js";
 
 test("the food request carries only the typed sentence, trimmed and bounded", () => {
@@ -38,4 +39,20 @@ test("food-log rows: the kept items only, in the log's own shape", () => {
 test("a workout circle's bar counts workouts", () => {
   assert.ok(GOALS.workouts); const b = circleBar({ goal: "workouts", target: 12, total: 6, ends_at: new Date(Date.now() + 5 * 864e5).toISOString() });
   assert.equal(b.pct, 50); assert.match(b.line, /6 workouts of 12 together/);
+});
+
+test("a meal photo: JPEG base64 only, sent as an image block, never changes what the typed text allows", () => {
+  const b64 = "/9j/" + "A".repeat(400), url = `data:image/jpeg;base64,${b64}`;
+  assert.equal(foodBody("", url).image, b64); assert.equal(foodBody("an egg", "data:image/png;base64,AAAA").image, undefined, "only JPEG");
+  assert.equal(foodBody("an egg", "javascript:alert(1)").image, undefined); assert.equal(canAsk("", url), true); assert.equal(canAsk("", null), false);
+  const r = buildRequest({ ...foodBody("no sugar in the tea", url), name: "Alex" });
+  assert.equal(r.messages[0].content[0].type, "image"); assert.equal(r.messages[0].content[0].source.media_type, "image/jpeg");
+  assert.match(r.messages[0].content[1].text, /no sugar in the tea/); assert.match(r.system, /guess.*true for every item/); assert.ok(!JSON.stringify(r).includes("Alex"));
+  assert.equal(typeof buildRequest(foodBody("an egg")).messages[0].content, "string", "no photo, no image block");
+  assert.doesNotThrow(() => buildRequest({ mode: "food", image: b64 }), "a photo alone is enough");
+  for (const bad of ["not base64!!", "A".repeat(500000), "short"]) assert.throws(() => buildRequest({ mode: "food", text: "an egg", image: bad }), /photo couldn't be read/);
+});
+test("a photo is reserved at about 1,500 tokens, not at the size of its base64", () => {
+  const r = buildRequest(foodBody("", `data:image/jpeg;base64,${"A".repeat(380000)}`));
+  const est = estimateTokens(r.system, r.messages); assert.ok(est < 4000, String(est));
 });

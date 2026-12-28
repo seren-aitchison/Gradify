@@ -63,7 +63,9 @@ export function tokensOf(msg) {
 }
 
 /** A generous token estimate for reserving a request's worst-case cost (about 3 characters a token). */
-export const estimateTokens = (...parts) => Math.ceil(parts.reduce((n, p) => n + (typeof p === "string" ? p.length : JSON.stringify(p ?? "").length), 0) / 3);
+// a photo's base64 is not what it costs: an image of about 1000 px is roughly 1,500 tokens, so it is counted as that
+const imageAware = (k, v) => (k === "data" && typeof v === "string" && v.length > 5000 ? "x".repeat(4500) : v);
+export const estimateTokens = (...parts) => Math.ceil(parts.reduce((n, p) => n + (typeof p === "string" ? p.length : JSON.stringify(p ?? "", imageAware).length), 0) / 3);
 
 const hex = (buf) => [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
 export const sha256 = async (s) => hex(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)));
