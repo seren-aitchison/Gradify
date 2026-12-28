@@ -24,7 +24,7 @@ export const TABS = [["home", "Today"], ["training", "Training"], ["nutrition", 
 const PARENT = { coach: "home", timer: "training", history: "training" }, ROUTES = new Set([...TABS.map(([t]) => t), "coach", "timer", "history"]);
 const TITLES = { home: "Today", training: "Training", nutrition: "Nutrition", progress: "Progress", coach: "AI Coach", timer: "Timer", history: "History" };
 
-import { glButtonHtml } from "../../ui/card-bar.js";
+import { glButtonHtml, GMARK } from "../../ui/card-bar.js";
 const GLMARK = glButtonHtml().replace(/^<a[^>]*>|<\/a>$/g, "");
 let cleanup = null;
 const drawers = { timer: () => import("./timer.js").then((m) => m.drawTimer), history: () => import("./history.js").then((m) => m.drawHistory), home: () => import("./home.js").then((m) => m.drawHome), training: () => import("./training.js").then((m) => m.drawTraining), nutrition: () => import("./nutrition.js").then((m) => m.drawNutrition), progress: () => import("./progress.js").then((m) => m.drawProgress), coach: () => import("./coach.js").then((m) => m.drawCoach) };
@@ -36,7 +36,7 @@ export async function renderFitnessApp(view, c, tab) {
   document.documentElement.classList.add("fit-route");
   addEventListener("hashchange", () => { if (!location.hash.startsWith("#/fitness")) { document.documentElement.classList.remove("fit-route"); cleanup?.(); cleanup = null; } });
   view.innerHTML = `<section class="fp fp-tab-${tab}" aria-labelledby="fp-h">
-    <header class="fp-top"><a class="fp-back" href="#/cards" aria-label="Back to your cards"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></a><span class="fp-badge" aria-hidden="true">${svg("training")}</span><h1 id="fp-h">Fitness <small>${TITLES[tab]}</small></h1></header>
+    <header class="fp-top"><a class="fp-back" href="#/cards" aria-label="Back to your cards"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></a><span class="fp-badge" aria-hidden="true">${GMARK}</span><h1 id="fp-h">Fitness <small>${TITLES[tab]}</small></h1></header>
     <div class="fp-main"><div class="fp-body" tabindex="-1"><p class="fp-loading">Loading…</p></div></div>
     <nav class="fp-tabs" aria-label="Fitness"><div class="fp-tabpill">${TABS.map(([id, label]) => `<a class="fp-tab ${id === on ? "on" : ""}" href="#/fitness/${id === "home" ? "" : id}" ${id === on ? 'aria-current="page"' : ""}>${svg(id)}<span>${label}</span></a>`).join("")}</div><a class="fp-gl" href="#/cards" aria-label="Gradify: back to your cards">${GLMARK}</a></nav>
     ${tab === "progress" ? `<form class="fp-ask" data-ask role="search"><input name="q" type="text" placeholder="Ask your coach …" aria-label="Ask your coach" autocomplete="off" maxlength="400"><button type="button" class="fp-ic" data-mic aria-label="Speak your question" hidden>${svg("mic")}</button></form>` : ""}

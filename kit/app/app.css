@@ -2774,3 +2774,10 @@ html.card-route body { padding-bottom: calc(100px + env(safe-area-inset-bottom, 
 .cbar-gl { justify-self: end; display: grid; place-items: center; background: #0b0b0b; border: 1px solid rgba(255,255,255,.28); border-radius: 22px; width: 70px; height: 70px; box-shadow: 0 0 0 1px rgba(0,0,0,.4), 0 10px 26px -8px rgba(0,0,0,.6), 0 0 22px -6px rgba(140,110,255,.45);
 }
 .cbar-gl svg { width: 38px; height: 38px; }
+html.card-route .app-bar { display: none !important; }
+html.card-route body { padding-top: 64px; }
+.cbar-head { position: fixed; z-index: 131; inset: 0 0 auto 0; height: 62px; display: flex; align-items: center; gap: 10px; padding: 0 14px 0 8px; max-width: 560px; margin: 0 auto; background: linear-gradient(90deg, color-mix(in srgb, var(--cc) 24%, rgb(var(--surface-rgb))), rgb(var(--surface-rgb)) 85%); border-bottom: 2px solid var(--cc); }
+.cbar-head h1 { margin: 0; flex: 1; min-width: 0; font-size: 21px; font-weight: 700; letter-spacing: -.02em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .cbar-head h1 small { font-size: 15px; font-weight: 500; color: rgba(var(--ink-rgb), .6); letter-spacing: 0; }
+.cbar-back { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; color: var(--fg); } .cbar-back svg { width: 22px; height: 22px; }
+.cbar-badge { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; color: #fff; background: var(--cc); box-shadow: inset 0 1.5px 0 rgba(255,255,255,.45), 0 4px 10px -4px var(--cc); flex: none; } .cbar-badge svg { width: 24px; height: 24px; }
+html.card-route .sup-back { display: none; }
