@@ -54,7 +54,7 @@ export async function renderHabits(view, c) {
     </details>
   </section>`;
   { const sc = screenParam(), sec = view.firstElementChild;
-    if (sc === "week") { keepOnly(sec, ".sup-head"); sec.insertAdjacentHTML("beforeend", `<h1 class="sup-title">Your week</h1>${weekGridHtml(on, st.done, esc)}<p class="sup-sub">${wk.ticks ? `${wk.ticks} small ${wk.ticks === 1 ? "thing" : "things"} on ${wk.days} ${wk.days === 1 ? "day" : "days"}, ${wk.xp} XP.` : "Nothing ticked yet this week. No streak to break."}</p>`); }
+    if (sc === "week") { keepOnly(sec, ".sup-head"); sec.insertAdjacentHTML("beforeend", `<h1 class="sup-title">Your week</h1>${weekGridHtml(on, st.done, esc)}<p class="sup-sub">${wk.ticks ? `${wk.ticks} small ${wk.ticks === 1 ? "thing" : "things"} on ${wk.days} ${wk.days === 1 ? "day" : "days"}, ${wk.xp} XP.` : "Nothing ticked yet this week. That is fine."}</p>`); }
     if (sc === "list") { keepOnly(sec, ".sup-head, .sup-more"); sec.querySelector(".sup-more")?.setAttribute("open", ""); sec.insertAdjacentHTML("afterbegin", ""); } }
   const say = (t) => { const el = toastLine(); if (el) el.textContent = t || ""; };
   const live = () => c.x.learner.habits || st;
