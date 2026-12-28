@@ -220,9 +220,9 @@ export async function renderWallet(view, ctx) {
     ${proofHtml(ctx, live)}
   </section>`;
   { const sc = screenParam(), sec = view.firstElementChild;
-    if (sc === "evidence") keepOnly(sec, (el) => el.matches(".w-evidence, .lo-kicker, h1, .sub"));
-    else if (sc === "seasons") keepOnly(sec, (el) => el.matches(".w-seasons, .lo-kicker, h1, .sub"));
-    else if (sc === "sharing") keepOnly(sec, (el) => el.matches(".w-proof, .w-cred, .lo-kicker, h1, .sub"));
+    if (sc === "evidence") keepOnly(sec, (el) => el.matches(".w-evidence, .lo-kicker"));
+    else if (sc === "seasons") keepOnly(sec, (el) => el.matches(".w-seasons, .lo-kicker"));
+    else if (sc === "sharing") keepOnly(sec, (el) => el.matches(".w-proof, .w-cred, .lo-kicker"));
     else keepOnly(sec, (el) => !el.matches(".w-evidence, .w-seasons, .w-proof, .w-cred")); }
   wireWallet(view, ctx, { wk, q, live }); wireCredentials(view, ctx); if (comp?.kind === "insight") wireInsight(view, ins, ctx);
   // a learner who signed in before the ledger existed: their history becomes evidence once (silently)

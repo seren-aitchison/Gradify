@@ -11,7 +11,7 @@ export const CARD_BARS = {
   qualifications: [["qualifications", "bring"], [["qualifications", "Record", "badge"], ["bring", "Bring in", "upload"], ["plan", "Dates", "calendar"], ["chapter", "Chapter", "book"]]],
   habits: [["habits"], [["habits", "Today", "check"], ["habits?s=week", "Week", "calendar"], ["progress", "Progress", "trend"], ["habits?s=list", "My list", "checklist"]]],
   life_admin: [["admin"], [["admin", "Tasks", "checklist"], ["admin?s=cal", "Calendar", "calendar"], ["admin?s=big", "Big things", "home"], ["admin?s=household", "Household", "people"]]],
-  wellbeing: [["wellbeing"], [["wellbeing", "Check in", "sun"], ["wellbeing?s=sounds", "Sounds", "listen"], ["wellbeing?s=alter", "Alter ego", "sparkles"], ["journal", "Journal", "feather"]]],
+  wellbeing: [["wellbeing"], [["wellbeing", "Check in", "sun"], ["wellbeing?s=sounds", "Sounds", "sound"], ["wellbeing?s=alter", "Alter ego", "sparkles"], ["journal", "Journal", "feather"]]],
   career: [["career"], []],
 };
 // the card's name, icon and colour (the same as kit/cards/registry.js) for the header over every one of its screens

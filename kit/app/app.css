@@ -2791,3 +2791,6 @@ html.card-route .sup-back { display: none; }
 #household > h2 svg, #household .sup-h svg { width: 22px; height: 22px; vertical-align: -4px; margin-right: 8px; }
 #household svg { max-width: 28px; max-height: 28px; }
 .sup-h svg { width: 22px; height: 22px; vertical-align: -4px; margin-right: 8px; max-width: 28px; max-height: 28px; }
+.pp-btn svg, .btn svg { width: 18px; height: 18px; flex: none; }
+.wb-comp-btn svg.companion { width: 88px; height: auto; }
+.cbar::before { content: ""; position: absolute; z-index: -1; inset: -30px -12px 0; background: linear-gradient(transparent, rgb(var(--surface-rgb)) 70%); pointer-events: none; }
