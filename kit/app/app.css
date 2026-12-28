@@ -3086,10 +3086,6 @@ html.card-route body { padding-bottom: calc(100px + env(safe-area-inset-bottom, 
 }
 .cbar-gl svg { width: 38px; height: 38px; }
 .app-bar .brand.is-card { font-size: 17px !important; gap: 10px !important; }
-.cbar-head { position: fixed; z-index: 131; inset: 0 0 auto 0; height: 62px; display: flex; align-items: center; gap: 10px; padding: 0 14px 0 8px; max-width: 560px; margin: 0 auto; background: linear-gradient(90deg, color-mix(in srgb, var(--cc) 24%, rgb(var(--surface-rgb))), rgb(var(--surface-rgb)) 85%); border-bottom: 2px solid var(--cc); }
-.cbar-head h1 { margin: 0; flex: 1; min-width: 0; font-size: 21px; font-weight: 700; letter-spacing: -.02em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .cbar-head h1 small { font-size: 15px; font-weight: 500; color: rgba(var(--ink-rgb), .6); letter-spacing: 0; }
-.cbar-back { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; color: var(--fg); } .cbar-back svg { width: 22px; height: 22px; }
-.cbar-badge { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; color: #fff; background: var(--cc); box-shadow: inset 0 1.5px 0 rgba(255,255,255,.45), 0 4px 10px -4px var(--cc); flex: none; } .cbar-badge svg { width: 24px; height: 24px; }
 html.card-route .sup-back { display: none; }
 /* card screens: the Habits week grid, a Life Admin day, and the household icon at a sane size */
 .hab-week { display: grid; gap: 4px; margin: 10px 0; }
@@ -3189,3 +3185,6 @@ p:has(> .cb-r) { display: flow-root; min-height: 54px; }
 
 .app-bar .brand.is-card svg { width: 30px; height: 30px; flex: none; } .app-bar .brand-card { white-space: nowrap; }
 .app-bar:has(.brand.is-card) { flex-wrap: nowrap !important; } .app-bar .brand.is-card { min-width: 0; flex: 1 1 0; } .app-bar .brand-card { overflow: hidden; text-overflow: ellipsis; }
+
+/* the drawing beside a screen's title */
+.sup-head { display: flow-root; } .sup-head > .sup-art { float: right; margin: 0 0 6px 12px; } .sup-head > .sup-art .g-art { height: 72px; width: auto; }

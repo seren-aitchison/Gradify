@@ -1,19 +1,13 @@
 /* Gradify Learn (learn.html). Uses the kit's tokens, so light and dark follow. */
 body { background: var(--bg); }
-/* the card header and floating toolbar every Gradify card app wears (kit/app/app.css, "the card toolbar") */
-:root { --cc: #6c5ce7; }
-body { padding-bottom: calc(100px + env(safe-area-inset-bottom, 0px)); padding-top: calc(62px + env(safe-area-inset-top, 0px)); }
-.cbar-head { position: fixed; z-index: 131; inset: 0 0 auto 0; height: calc(62px + env(safe-area-inset-top, 0px)); padding: env(safe-area-inset-top, 0px) 14px 0 8px; display: flex; align-items: center; gap: 10px; background: linear-gradient(90deg, color-mix(in srgb, var(--cc) 24%, rgb(var(--surface-rgb))), rgb(var(--surface-rgb)) 85%); border-bottom: 2px solid var(--cc); }
-.cbar-title { margin: 0; font-size: 21px; font-weight: 700; letter-spacing: -.02em; } .cbar-title small { font-size: 15px; font-weight: 500; color: rgba(var(--ink-rgb), .6); letter-spacing: 0; }
-.cbar-back { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; color: var(--fg); text-decoration: none; font-size: 28px; }
-.cbar-badge { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; background: var(--cc); box-shadow: inset 0 1.5px 0 rgba(255,255,255,.45), 0 4px 10px -4px var(--cc); flex: none; } .cbar-badge svg { width: 24px; height: 24px; }
-.cbar { position: fixed; z-index: 130; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); display: grid; grid-template-columns: 1fr 70px; gap: 10px; align-items: center; max-width: 536px; margin: 0 auto; height: 70px; }
-.cbar::before { content: ""; position: absolute; z-index: -1; inset: -30px -12px 0; background: linear-gradient(transparent, rgb(var(--surface-rgb)) 70%); pointer-events: none; }
-.cbar-pill { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; height: 70px; padding: 6px; border-radius: 18px; background: rgba(var(--surface-rgb), .94); border: 1px solid var(--line-strong); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); box-shadow: 0 10px 26px -12px rgba(0,0,0,.45); }
-.cbar-tab { display: grid; justify-items: center; align-content: center; gap: 3px; font-size: 11.5px; font-weight: 500; color: rgba(var(--ink-rgb), .55); text-decoration: none; border-radius: 13px; }
-.cbar-tab svg { width: 23px; height: 23px; } .cbar-tab.on { color: var(--fg); font-weight: 650; background: rgba(var(--ink-rgb), .09); }
-.cbar-gl { justify-self: end; display: grid; place-items: center; background: #0b0b0b; border: 1px solid rgba(255,255,255,.28); border-radius: 16px; width: 70px; height: 70px; box-shadow: 0 10px 26px -8px rgba(0,0,0,.6), 0 0 22px -6px rgba(140,110,255,.45); }
-.cbar-gl svg { width: 38px; height: 38px; }
+/* The header and toolbar are the app's own (kit/app/app.css). */
+body { padding-bottom: calc(100px + env(safe-area-inset-bottom, 0px)); }
+.lo-menu { display: grid !important; }
+.gx-searchbtn.lo-searchbtn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; color: var(--fg); }
+.gx-searchbtn.lo-searchbtn svg { width: 18px; height: 18px; }
+.ln-menu { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.ln-menu a { display: block; padding: 12px 14px; border-radius: 12px; color: var(--fg); text-decoration: none; }
+.ln-menu a:hover, .ln-menu a:focus-visible { background: rgba(var(--ink-rgb), .07); }
 .ln-tabs { display: flex; gap: 8px; overflow-x: auto; max-width: 100%; padding-bottom: 2px; }
 .ln-tabs a { white-space: nowrap; padding: 10px 16px; border-radius: 99px; border: 1px solid var(--line); color: var(--mute); text-decoration: none; font-size: 14px; }
 .ln-tabs a[aria-current] { color: var(--fg); border-color: var(--line-strong); background: rgba(var(--ink-rgb), .09); font-weight: 650; }
@@ -53,9 +47,15 @@ body { padding-bottom: calc(100px + env(safe-area-inset-bottom, 0px)); padding-t
 .ln-score { position: absolute; top: 6px; right: 6px; min-width: 24px; padding: 2px 6px; border-radius: 99px; background: #16a34a; color: #fff; font-size: 13px; font-weight: 700; }
 .ln-av { vertical-align: middle; flex: none; }
 .ln-choose { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
-.ln-door { display: grid; gap: 8px; padding: 24px; border-radius: 18px; color: #fff; text-decoration: none; background: linear-gradient(150deg, var(--c), color-mix(in srgb, var(--c) 55%, #000)); min-height: 160px; align-content: end; }
-.ln-door > span:first-child { font-size: 34px; }
-.ln-door b { font-size: 22px; }
+.ln-door { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 14px; align-items: center; padding: 18px 16px 18px 20px; border-radius: 20px; color: var(--fg); text-decoration: none; border: 1px solid color-mix(in srgb, var(--c) 35%, var(--line)); background: linear-gradient(140deg, color-mix(in srgb, var(--c) 18%, var(--panel)), var(--panel) 75%); box-shadow: 0 10px 24px -18px var(--c); min-height: 124px; }
+.ln-door > .ln-art { grid-column: 2; grid-row: 1 / span 3; }
+.ln-door > .ln-art .g-art { width: 104px; height: auto; display: block; }
+.ln-door b { font-size: 20px; letter-spacing: -.01em; }
+.ln-door > span:not(.ln-art) { color: var(--mute); font-size: 14px; }
+.ln-door i { font-style: normal; font-weight: 650; font-size: 14px; color: color-mix(in srgb, var(--c) 70%, var(--fg)); }
+.ln-hero { display: flex; justify-content: center; } .ln-hero .g-art { height: 120px; width: auto; }
+.ln-card > .ln-hero { justify-content: flex-start; } .ln-card > .ln-hero .g-art { height: 92px; }
+.ln-empty .g-art { display: block; margin: 0 auto 6px; height: 72px; width: auto; }
 .ln-bars { display: flex; gap: 8px; align-items: flex-end; min-height: 120px; }
 .ln-bars div { flex: 1; display: grid; gap: 1px; font-size: 11px; color: var(--mute); text-align: center; }
 .ln-bars i { display: block; border-radius: 3px; }
@@ -81,5 +81,5 @@ body { padding-bottom: calc(100px + env(safe-area-inset-bottom, 0px)); padding-t
 @keyframes ln-hop { 50% { transform: translateY(-14px); } }
 @keyframes ln-tilt { 50% { transform: rotate(9deg); } }
 @media (prefers-reduced-motion: reduce) { .ln-scene span { animation: none; } .ln-noise span { transition: none; transform: none; } }
-@media print { .cbar-head, .cbar, .ln-tabs, .btn, form, details { display: none !important; } .ln-card { break-inside: avoid; } }
+@media print { .app-bar, .cbar, .ln-tabs, .btn, form, details { display: none !important; } .ln-card { break-inside: avoid; } }
 [data-kit] { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }

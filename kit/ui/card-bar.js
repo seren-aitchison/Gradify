@@ -17,11 +17,6 @@ export const CARD_BARS = {
 // the card's name, icon and colour (the same as kit/cards/registry.js) for the header over every one of its screens
 export const CARD_META = { learn: ["Learn", "book", "#6c5ce7"], wallet: ["Wallet", "star", "#ec4899"], qualifications: ["Qualifications", "badge", "#0ea5e9"], habits: ["Habits", "check", "#10b981"],
   life_admin: ["Life Admin", "checklist", "#4f6ef7"], wellbeing: ["Wellbeing", "sun", "#a78bfa"], career: ["Career", "briefcase", "#f59e0b"], fitness: ["Fitness", "dumbbell", "#f2701f"] };
-/** The header: back to the cards, the card's tile, its name and the screen's name. */
-export function cardHeadHtml(card, route, icon) {
-  const meta = CARD_META[card], screen = CARD_BARS[card]?.[1].find(([r]) => isOn(r, route, new URLSearchParams(location.hash.split("?")[1] || "").get("s") || ""))?.[1] || route.replace(/^./, (c) => c.toUpperCase());
-  return `<header class="cbar-head" style="--cc:${meta[2]}"><a class="cbar-back" href="#/cards" aria-label="Back to your cards">${icon("left") || "‹"}</a><span class="cbar-badge">${GMARK}</span><h1>${meta[0]} <small>${screen}</small></h1></header>`;
-}
 /** The card whose screens include this route, or null. The first card listing it wins, so a shared button lands where its card is. */
 export const cardOf = (route) => Object.entries(CARD_BARS).find(([, [routes]]) => routes.includes(route))?.[0] || null;
 

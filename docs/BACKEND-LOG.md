@@ -552,3 +552,213 @@ Every public table has row-level security, with policies limited to the row's ow
 | waitlist | on | no | 1 | ok |
 | workouts | on | yes | 4 | ok |
 | youtube_requests | on | no | 0 | ok |
+
+## 2026-12-28 20:03 UTC · Backup · ezlohntrnassgsbofcfc
+
+Backup written to /root/.gradify-backups/gradify-ezlohntrnassgsbofcfc-2026-12-28T20-00-25-031Z.json (sha256 a8bb048700a8b6d1…, readable only by you) and **verified**: re-read from disk with a matching hash, every table's saved rows equal its count, a fresh count of the live database matches, and it was **restored into a separate temporary PostgreSQL database** (built from the 74 recorded migrations) with every row and value identical (118 tables, 24284 rows). 118 public tables, 24284 rows, 20 accounts (counted, not copied). 74 migrations already recorded.
+
+Note: this is a logical snapshot through the API. Auth accounts and storage files aren't included; Supabase's own daily backups (and point-in-time recovery on paid plans) cover those.
+
+| table | rows |
+|---|---|
+| activity | 42 |
+| ai_admins | 0 |
+| ai_cache | 0 |
+| ai_consents | 0 |
+| ai_feature_models | 6 |
+| ai_features | 6 |
+| ai_feedback | 0 |
+| ai_limits | 16 |
+| ai_modes | 24 |
+| ai_plan_caps | 3 |
+| ai_plan_models | 0 |
+| ai_prices | 4 |
+| ai_settings | 1 |
+| ai_testers | 0 |
+| app_feedback | 0 |
+| assessment_attempts | 19 |
+| billing_events | 0 |
+| billing_settings | 1 |
+| body_checkins | 0 |
+| card_templates | 0 |
+| cards | 2239 |
+| chat_messages | 0 |
+| chat_reports | 0 |
+| circle_members | 0 |
+| circles | 0 |
+| class_attempts | 0 |
+| class_excused | 0 |
+| class_extensions | 0 |
+| class_feedback | 0 |
+| class_results | 0 |
+| class_students | 0 |
+| class_tasks | 0 |
+| classes | 0 |
+| community_profiles | 0 |
+| community_switch | 1 |
+| connect_tokens | 0 |
+| connections | 0 |
+| course_progress | 16 |
+| credentials | 0 |
+| device_tokens | 0 |
+| documents | 18 |
+| dot_briefs | 0 |
+| dot_club_legacy | 0 |
+| dot_club_members | 0 |
+| dot_clubs | 6 |
+| dot_duel_days | 0 |
+| dot_duels | 0 |
+| dot_kudos | 0 |
+| dot_live | 0 |
+| dot_live_cheers | 0 |
+| dot_partners | 0 |
+| dot_pings | 0 |
+| dot_post_reports | 0 |
+| dot_posts | 0 |
+| dot_sharing | 0 |
+| dot_shelf | 0 |
+| dot_shelf_reports | 0 |
+| dot_story | 0 |
+| employer_profiles | 0 |
+| employers | 0 |
+| exchange_members | 0 |
+| fitness_tests | 0 |
+| follows | 0 |
+| free_usage | 31 |
+| goals | 0 |
+| group_members | 0 |
+| help_requests | 0 |
+| household_links | 0 |
+| institution_admins | 0 |
+| institution_invites | 0 |
+| institution_members | 0 |
+| institutions | 0 |
+| kb_shares | 0 |
+| learner_state | 155 |
+| learning_events | 117 |
+| lesson_reports | 0 |
+| library_audit | 0 |
+| library_moderators | 0 |
+| library_published | 0 |
+| library_reports | 0 |
+| library_submissions | 0 |
+| life_space_items | 0 |
+| life_space_members | 0 |
+| life_spaces | 0 |
+| packs | 8 |
+| page_events | 21430 |
+| plan_blocks | 8 |
+| plan_trials | 0 |
+| profiles | 20 |
+| proof_links | 0 |
+| proof_posts | 0 |
+| proof_shares | 0 |
+| props | 0 |
+| push_subscriptions | 0 |
+| referral_codes | 0 |
+| referral_settings | 1 |
+| referrals | 0 |
+| research_consent | 0 |
+| revalidation_entries | 0 |
+| reviews | 95 |
+| shields | 0 |
+| skill_checks | 0 |
+| social_blocks | 0 |
+| social_profiles | 0 |
+| studio_remixes | 0 |
+| studio_setups | 0 |
+| study_devices | 8 |
+| study_groups | 0 |
+| subscriptions | 3 |
+| tool_images | 0 |
+| tool_items | 3 |
+| transcribe_usage | 0 |
+| tutor_usage | 3 |
+| visual_requests | 0 |
+| waitlist | 0 |
+| work_cards | 0 |
+| workouts | 0 |
+| youtube_requests | 0 |
+
+## 2026-12-28 20:11 UTC · Migrations · ezlohntrnassgsbofcfc
+
+All migrations applied and verified.
+
+| migration | result | objects checked | sha256 | detail |
+|---|---|---|---|---|
+| 20261028120000_gradify_core.sql | already applied |  | 669c6c071f0a |  |
+| 20261029120000_mastery_evidence.sql | already applied |  | 1fa8fc1287fa |  |
+| 20261031120000_sport_body_intelligence.sql | already applied |  | f57af713cf3d |  |
+| 20261101120000_assessment_attempts.sql | already applied |  | 9a4dc8f0f92c |  |
+| 20261105120000_course_progress.sql | already applied |  | 8e91fc50a9f0 |  |
+| 20261105130000_tutor_usage.sql | already applied |  | e28f425f9254 |  |
+| 20261105140000_revalidation.sql | already applied |  | ea912e3a20e6 |  |
+| 20261106120000_learner_profile.sql | already applied |  | 94038916a0d5 |  |
+| 20261106130000_tutor_modes.sql | already applied |  | 07067e243f59 |  |
+| 20261106140000_page_events.sql | already applied |  | 0a42ad23bb52 |  |
+| 20261107120000_game_rewards.sql | already applied |  | 40f556898d25 |  |
+| 20261110120000_billing_and_ai_allowances.sql | already applied |  | aeafef577d4e |  |
+| 20261110180000_monthly_ai_windows.sql | already applied |  | c565a2ddcac0 |  |
+| 20261111120000_ai_controls.sql | already applied |  | 5bbcecd24be9 |  |
+| 20261112120000_goals.sql | already applied |  | 9b5de1ebf0fa |  |
+| 20261113120000_client_privileges.sql | already applied |  | 8a84702c2393 |  |
+| 20261113130000_coach_mode.sql | already applied |  | 68073405add4 |  |
+| 20261113140000_learning_events.sql | already applied |  | 7afd6e9a52d6 |  |
+| 20261113150000_push_subscriptions.sql | already applied |  | b5aa6647b70b |  |
+| 20261117120000_plus_plan.sql | already applied |  | fd617582fc43 |  |
+| 20261118120000_tools_and_allowances.sql | already applied |  | e6003d51afa0 |  |
+| 20261119120000_community_and_more_tools.sql | already applied |  | 35f3576b3ac1 |  |
+| 20261119130000_fair_use_cap_includes_request.sql | already applied |  | bb7dba23cd45 |  |
+| 20261120120000_notes_knowledge_base.sql | already applied |  | 501159ed7c8d |  |
+| 20261123120000_page_events_action_events.sql | already applied |  | 9d47692a503c |  |
+| 20261123140000_page_events_vitals.sql | already applied |  | d762dd3017db |  |
+| 20261124150000_degree_mode.sql | already applied |  | a798d9286ef8 |  |
+| 20261124160000_chemistry_tutor_mode.sql | already applied |  | b919307ad02c |  |
+| 20261124170000_learning_outcomes_and_visuals.sql | already applied |  | 9caca8dbcdce |  |
+| 20261124180000_youtube_rate_limit.sql | already applied |  | a8192b2b8e37 |  |
+| 20261124190000_plus_funnel.sql | already applied |  | a122ab6e5b11 |  |
+| 20261125120000_lesson_reports.sql | already applied |  | 2f4126426b97 |  |
+| 20261126120000_learner_state.sql | already applied |  | 70078478471a |  |
+| 20261127120000_app_feedback.sql | already applied |  | 8afb42e51d67 |  |
+| 20261128120000_learner_state_tags.sql | already applied |  | 810e1652f921 |  |
+| 20261130120000_learner_state_life.sql | already applied |  | ea14d993585a |  |
+| 20261130130000_life_spaces.sql | already applied |  | 91fc27208b94 |  |
+| 20261202120000_public_library.sql | already applied |  | d3cc676a65b0 |  |
+| 20261203120000_referrals.sql | already applied |  | ee33d7e098aa |  |
+| 20261203150000_page_events_exam.sql | already applied |  | 0312fb3c9391 |  |
+| 20261206120000_dots_social.sql | already applied |  | 4effca15c4f4 |  |
+| 20261207120000_dots_social_more.sql | already applied |  | 8871040b469d |  |
+| 20261208120000_dots_together.sql | already applied |  | 23203a9ba9e6 |  |
+| 20261209120000_dots_rivals.sql | already applied |  | 829c8319a516 |  |
+| 20261210120000_dots_live_count.sql | already applied |  | db5c42b88716 |  |
+| 20261211120000_reverse_trial.sql | already applied |  | 5aeceb00fb15 |  |
+| 20261211120100_referral_pack_gate.sql | already applied |  | 6ee0d30151c0 |  |
+| 20261214120000_page_events_errors.sql | already applied |  | 1693b46a6aee |  |
+| 20261215120000_evidence_and_proof.sql | already applied |  | 0ab07e8fa4b5 |  |
+| 20261216120000_household.sql | already applied |  | 3a043168955e |  |
+| 20261217120000_credentials.sql | already applied |  | 2df71392b633 |  |
+| 20261218120100_local_exchange.sql | already applied |  | bb3abcacb26b |  |
+| 20261218120200_studio_remix.sql | already applied |  | c1927819ef4d |  |
+| 20261218130000_social_layer.sql | already applied |  | 2c50c7b9728b |  |
+| 20261221120000_institutions.sql | already applied |  | 156e594d1f3e |  |
+| 20261222120000_career_and_verifier_trust.sql | already applied |  | f47bc2faad2e |  |
+| 20261230120000_interview_mode.sql | already applied |  | 7eb172266910 |  |
+| 20261230130000_reverse_verification.sql | already applied |  | 9bf87eee860a |  |
+| 20261231120000_community_switch.sql | already applied |  | f5bfa5a9f86e |  |
+| 20261231120001_study_tools.sql | already applied |  | 75c757704168 |  |
+| 20261231130000_leaderboard_totals_only.sql | already applied |  | a0bba0ae7a26 |  |
+| 20261231130001_classes.sql | already applied |  | 08f90035b537 |  |
+| 20261231140000_transcribe.sql | already applied |  | 7d98de0e3f02 |  |
+| 20261231150000_class_missed.sql | already applied |  | fb5126b18d1e |  |
+| 20261231160000_name_rules.sql | already applied |  | ed1001314ec4 |  |
+| 20261231170000_class_teacher_tools.sql | already applied |  | 000393abd144 |  |
+| 20261231180000_class_groups_feedback.sql | already applied |  | 5330bce702d8 |  |
+| 20261231190000_class_targets_links.sql | already applied |  | 464d7426b157 |  |
+| 20261231200000_class_exams_trends.sql | already applied |  | 6820c822c996 |  |
+| 20261231210000_device_tokens.sql | already applied |  | 9f551bebdcec |  |
+| 20261231220000_delete_my_account.sql | already applied |  | b922a810970b |  |
+| 20261231230000_store_subscriptions.sql | already applied |  | 7afc1dffd8a6 |  |
+| 20270101090000_ai_paid_only.sql | already applied |  | 925b6759e903 |  |
+| 20270102090000_explain_back.sql | already applied |  | 6cb70b72094e |  |
+| 20270103090000_gradify_learn.sql | applied and verified | 114 | df81484422fc |  |
+| 20270104090000_progress_and_mocks.sql | applied and verified | 22 | 70c83ccb69fc |  |

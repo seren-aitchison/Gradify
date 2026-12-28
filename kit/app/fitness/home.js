@@ -1,6 +1,7 @@
 // Fitness › Home: today's brief. Everything on it comes from the learner's own logs and check-ins; with no data it says
 // so and shows how to start, rather than a made-up example. Sections: readiness, Ask (your logs, or Gradify AI), today's
 // workout, saved workouts in folders, calories left, muscles this week, and accordions for the detail.
+import { art } from "../../ui/art.js";
 import { esc } from "../../core/text.js";
 import { haptic } from "../../core/haptics.js";
 import { toast } from "../../ui/feedback.js";
@@ -43,7 +44,7 @@ export async function drawHome(root, ctx, { go }) {
         <div class="fp-stat"><b>${d.sleep_h ? `${d.sleep_h} h` : "–"}</b><span>Sleep</span></div>
         <div class="fp-stat"><b>${wk.done}/${wk.target}</b><span>Workouts</span></div>
         <div class="fp-stat"><b>${weeksRun}</b><span>Weeks in a row</span></div></div></section>
-      <nav class="fp-quick" aria-label="More in Fitness"><a href="#/fitness/coach">${svg("coach")}Coach</a><a href="#/fitness/timer">${svg("timer")}Timer</a><a href="#/fitness/history">${svg("history")}History</a></nav>
+      <nav class="fp-quick" aria-label="More in Fitness"><a href="#/fitness/coach">${art("tutor")}Coach</a><a href="#/fitness/timer">${art("stopwatch")}Timer</a><a href="#/fitness/history">${art("history")}History</a></nav>
       <section class="fp-card fp-askbox" data-dd="headphones" data-tone="violet"><span class="fp-kicker">Ask</span>
         <form class="fp-askrow" data-ask2><input name="q" type="text" placeholder="Ask about your training …" aria-label="Your question" autocomplete="off" maxlength="400"><button type="submit" class="btn btn-primary pp-btn" data-path="logs">Ask</button></form>
         <p class="fp-chips">${ASKS.map((q) => `<button type="button" class="gx-chip" data-q="${esc(q)}">${esc(q)}</button>`).join("")}</p>
@@ -52,7 +53,7 @@ export async function drawHome(root, ctx, { go }) {
           <p class="fp-sum" data-sum hidden>${esc(summary)}</p>
           <p class="fp-paths"><button type="button" class="btn btn-ghost pp-btn" data-path="ai"><span>Ask Gradify AI</span><small>General, not medical advice</small></button><button type="button" class="btn btn-ghost pp-btn" data-path="logs"><span>Ask my logs</span><small>Stays on this device</small></button></p>`)}</section>
       ${n === 0 ? `<section class="fp-card fp-empty" data-dd="arm"><h2>Log your first workout</h2><p>Your readiness, ranks and recommendations are all worked out from what you log. It takes a minute.</p><a class="btn btn-primary pp-btn" href="#/fitness/training">Start a workout</a></section>` : ""}
-      <section class="fp-card fp-today fp-todaycard" data-dd="kettlebell"><span class="fp-kicker">Today's workout ${tag("calculated")}</span>
+      <section class="fp-card fp-today fp-todaycard" data-dd="kettlebell" data-nospot><span class="fp-hero" aria-hidden="true">${art("target")}</span><span class="fp-kicker">Today's workout ${tag("calculated")}</span>
         ${!plan ? `<h2>No session to suggest</h2><p class="fp-note">Try a different equipment setting in Training.</p>` : plan.rest ? `<h2>${esc(plan.title)}</h2><p>${esc(plan.why[0])}</p>` : `<h2>${esc(plan.title)}</h2>
         <p class="fp-sub">${plan.minutes} minutes · ${plan.exercises.length} exercises · ${esc(KIT_NAMES[kit])}</p>
         <ol class="fp-ex">${plan.exercises.slice(0, 5).map((e) => `<li><span>${esc(e.name)}</span><b>${e.sets}×${e.reps}${e.kg ? ` · ${e.kg} kg` : ""}</b></li>`).join("")}</ol>
@@ -71,6 +72,9 @@ export async function drawHome(root, ctx, { go }) {
         ${acc("readiness", "How readiness is worked out", `<ul class="fp-why">${r.basis.map((b) => `<li>${esc(b)}</li>`).join("")}</ul><p class="fp-note">A starting estimate from your recent training load, plus anything you enter above. It isn't a medical measure, and it isn't WHOOP: no heart-rate or sleep data is read.</p>`)}
         ${acc("month", "Your numbers", `<ul class="fp-rl"><li><span>Workouts, all time</span><b>${tot.workouts}</b></li><li><span>Rank</span><b>${esc(rank)}</b></li><li><span>Strength, 30 days</span><b>${s30.change != null ? pct(s30.change) : "–"}</b></li><li><span>New records, 30 days</span><b>${records(w, Date.now(), 30).recent.length}</b></li></ul>`)}</div>`;
     wireAccordion(root, { scope: "fitness", key: "home" });
+    // a small drawing on each fold-away row, picked from its title
+    const ROW_ART = [[/saved/i, "bookmark"], [/calor/i, "bowl"], [/muscle/i, "dumbbell"], [/logs say/i, "bulb"], [/how are you/i, "sun"], [/readiness/i, "medicine"], [/numbers/i, "progress"]];
+    root.querySelectorAll(".fp-accs > details > summary").forEach((sm) => { const hit = ROW_ART.find(([re]) => re.test(sm.textContent)); if (hit) sm.insertAdjacentHTML("afterbegin", `<span class="fp-rowart" aria-hidden="true">${art(hit[1])}</span>`); });
     const startPlan = (p) => { sessionStorage.setItem("fp-start", JSON.stringify(p)); haptic("start"); go("training"); };
     root.querySelector("[data-startplan]")?.addEventListener("click", () => startPlan(plan));
     root.querySelector("[data-save]")?.addEventListener("click", () => saveWorkoutSheet(ctx, { name: plan.title, exercises: plan.exercises }, draw));

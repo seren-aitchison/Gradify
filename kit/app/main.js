@@ -520,8 +520,10 @@ async function route() {
   decorate(view);
   tabify(name);
   // small drawings dotted about every screen (kit/ui/spot.js), then the quiet illustration for any empty stretch above a card bar
-  if (!NO_SPOTS.has(name)) try { decorateCard(view.firstElementChild || view, name); } catch (e) { console.warn("spots", e); }
-  if (document.documentElement.classList.contains("card-route")) fillCardGap(view.firstElementChild || view, name + (new URLSearchParams(location.hash.split("?")[1] || "").get("s") ? "?s=" + new URLSearchParams(location.hash.split("?")[1]).get("s") : ""));
+  // the screen's own box, or the whole view where a screen writes its heading and panels side by side
+  const page = view.children.length === 1 ? view.firstElementChild : view;
+  if (!NO_SPOTS.has(name)) try { decorateCard(page, name); } catch (e) { console.warn("spots", e); }
+  if (document.documentElement.classList.contains("card-route")) fillCardGap(page, name + (new URLSearchParams(location.hash.split("?")[1] || "").get("s") ? "?s=" + new URLSearchParams(location.hash.split("?")[1]).get("s") : ""));
   appNav.arrived(name);
   sessionPill(name);
   // 3D glass icons from the learner's subject set (kit/core/glass-icons.js), matched to each card, pack and lesson

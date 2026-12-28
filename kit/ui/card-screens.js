@@ -1,5 +1,5 @@
 import { art } from "./art.js";
-import { spots } from "./spot.js";
+import { spots, artsFor } from "./spot.js";
 // Screens inside a card (the card bar's buttons): the same page, showing only the part that screen is about.
 // A route's own renderer calls screenParam() and then keepOnly(); nothing here touches data.
 export const screenParam = () => new URLSearchParams(location.hash.split("?")[1] || "").get("s") || "";
@@ -25,6 +25,7 @@ const GAP = {
   qualifications: ["book", "lesson", "Your record, kept in one place."], bring: ["upload", "mail", "Bring in a credential and it joins your record."], plan: ["plan", "book", "Plan a little, then begin."], chapter: ["book", "journal", "Your year, one page at a time."],
   learning: ["course", "cards", "Courses you start show up here."], study: ["cards", "target", "Flashcards from your own notes."], revise: ["target", "progress", "The most useful things first."], progress: ["progress", "search", "Your progress builds here."],
   journal: ["book", "lesson", "Private. Never shared."], focus: ["target", "progress", "One thing in focus."], goals: ["path", "plan", "Goals that update themselves."], career: ["course", "cards", "The next move, when you are ready."],
+  "ln-home": ["backpack", "teaching", "One class, three ways in."], "ln-student": ["backpack", "star", "Your points and work live here."], "ln-teacher": ["teaching", "people", "A class takes a minute to set up."], "ln-parent": ["house", "chat", "See how they're getting on."], "ln-revision": ["progress", "cards", "Every question you answer counts."],
   fitness: ["dumbbell", "sun", "Train, eat, recover."], training: ["dumbbell", "stopwatch", "Log a set and it all counts."], nutrition: ["bowl", "drop", "Food and water, no judgement."], coach: ["tutor", "brain", "Ask about your own training."], timer: ["stopwatch", "moon", "Rest well between sets."], history: ["sport", "search", "Your workouts collect here."],
 };
 export function fillCardGap(host, key, { reserve = 110, viewport = true } = {}) {
@@ -46,5 +47,8 @@ const POOL = { habits: ["streak", "done"], life_admin: ["plan"], wellbeing: ["su
 export function decorateCard(host, route = "") {
   if (!host) return 0;
   const card = document.documentElement.classList.contains("card-route") ? document.documentElement.dataset.card : "";
+  // a screen's title block is a <header>, which spots() leaves alone: it gets its own drawing, picked from its words
+  const head = host.querySelector(".sup-head");
+  if (head && !head.querySelector(".g-art")) head.insertAdjacentHTML("afterbegin", `<span class="cb-sp sup-art" aria-hidden="true">${art(artsFor(head.querySelector("h1")?.textContent)[0] || artsFor(head.textContent)[0] || "lesson")}</span>`);
   return spots(host, { max: card ? 12 : 18, pool: POOL[card] || [] });
 }
