@@ -3400,9 +3400,9 @@
    ]
   },
   "3.3.2.i": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-02",
      "coverage": "partial",
@@ -3413,6 +3413,16 @@
       "hexadecimal",
       "converting"
      ]
+    }
+   ],
+   "hash": "06e9e60536f05d04",
+   "by": "owner-confirmed 28 Dec 2026 (audited over the 3-statement cap, checked against AQA text)",
+   "on": "2026-12-28",
+   "lessons": [
+    {
+     "id": "u06-02",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -3468,9 +3478,9 @@
    ]
   },
   "3.3.3.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-07",
      "coverage": "partial",
@@ -3481,6 +3491,16 @@
       "unit",
       "bit"
      ]
+    }
+   ],
+   "hash": "b13bf13946d6293d",
+   "by": "owner-confirmed 28 Dec 2026 (audited over the 3-statement cap, checked against AQA text)",
+   "on": "2026-12-28",
+   "lessons": [
+    {
+     "id": "u06-07",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -3502,9 +3522,9 @@
    ]
   },
   "3.3.3.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-07",
      "coverage": "partial",
@@ -3516,6 +3536,16 @@
       "unit",
       "bit"
      ]
+    }
+   ],
+   "hash": "50f46aeef858b21d",
+   "by": "owner-confirmed 28 Dec 2026 (audited over the 3-statement cap, checked against AQA text)",
+   "on": "2026-12-28",
+   "lessons": [
+    {
+     "id": "u06-07",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -3967,9 +3997,9 @@
    ]
   },
   "3.3.5.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-08",
      "coverage": "partial",
@@ -3980,6 +4010,16 @@
       "cod",
       "character"
      ]
+    }
+   ],
+   "hash": "6f3fd28c0e338e19",
+   "by": "owner-confirmed 28 Dec 2026 (audited over the 3-statement cap, checked against AQA text)",
+   "on": "2026-12-28",
+   "lessons": [
+    {
+     "id": "u06-08",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -4196,9 +4236,9 @@
    ]
   },
   "3.3.6.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-09",
      "coverage": "partial",
@@ -4210,6 +4250,16 @@
       "imag",
       "size"
      ]
+    }
+   ],
+   "hash": "64b075b833e67aa2",
+   "by": "owner-confirmed 28 Dec 2026 (audited over the 3-statement cap, checked against AQA text)",
+   "on": "2026-12-28",
+   "lessons": [
+    {
+     "id": "u06-09",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -4233,9 +4283,9 @@
    ]
   },
   "3.3.6.g": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-09",
      "coverage": "partial",
@@ -4247,6 +4297,16 @@
       "colour",
       "imag"
      ]
+    }
+   ],
+   "hash": "a00ca51cdd3641e1",
+   "by": "owner-confirmed 28 Dec 2026 (audited over the 3-statement cap, checked against AQA text)",
+   "on": "2026-12-28",
+   "lessons": [
+    {
+     "id": "u06-09",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -4632,9 +4692,9 @@
    ]
   },
   "3.3.7.g": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-11",
      "coverage": "partial",
@@ -4646,6 +4706,16 @@
       "sound",
       "resolution"
      ]
+    }
+   ],
+   "hash": "15fec937650cffd4",
+   "by": "owner-confirmed 28 Dec 2026 (audited over the 3-statement cap, checked against AQA text)",
+   "on": "2026-12-28",
+   "lessons": [
+    {
+     "id": "u06-11",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -4668,9 +4738,9 @@
    ]
   },
   "3.3.7.i": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-11",
      "coverage": "partial",
@@ -4683,6 +4753,16 @@
       "sound",
       "resolution"
      ]
+    }
+   ],
+   "hash": "0fee5c67e3c00465",
+   "by": "owner-confirmed 28 Dec 2026 (audited over the 3-statement cap, checked against AQA text)",
+   "on": "2026-12-28",
+   "lessons": [
+    {
+     "id": "u06-11",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },

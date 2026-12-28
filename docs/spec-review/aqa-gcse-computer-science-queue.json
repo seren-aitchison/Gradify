@@ -97,7 +97,9 @@
    "tag": "CAPPED_NEEDS_AUDIT",
    "lesson": "u06-02",
    "why": "Right lesson, but Hexadecimal already stands for three statements: a person audits that it teaches these too, or another lesson is written",
-   "hub": "over the 3-statement cap"
+   "hub": "over the 3-statement cap",
+   "recorded": "u06-02",
+   "audited": true
   },
   "3.3.2.k": {
    "tag": "CAPPED_NEEDS_AUDIT",
@@ -109,13 +111,17 @@
    "tag": "CAPPED_NEEDS_AUDIT",
    "lesson": "u06-07",
    "why": "Right lesson, over the cap; 3.3.3.l (kibi and mebi) is low-share and may go past the lesson",
-   "hub": "over the 3-statement cap"
+   "hub": "over the 3-statement cap",
+   "recorded": "u06-07",
+   "audited": true
   },
   "3.3.3.d": {
    "tag": "CAPPED_NEEDS_AUDIT",
    "lesson": "u06-07",
    "why": "Right lesson, over the cap; 3.3.3.l (kibi and mebi) is low-share and may go past the lesson",
-   "hub": "over the 3-statement cap"
+   "hub": "over the 3-statement cap",
+   "recorded": "u06-07",
+   "audited": true
   },
   "3.3.3.e": {
    "tag": "READY_PARTIAL",
@@ -163,7 +169,9 @@
    "tag": "CAPPED_NEEDS_AUDIT",
    "lesson": "u06-08",
    "why": "Right lesson, over the cap",
-   "hub": "over the 3-statement cap"
+   "hub": "over the 3-statement cap",
+   "recorded": "u06-08",
+   "audited": true
   },
   "3.3.5.c": {
    "tag": "READY_PARTIAL",
@@ -209,7 +217,9 @@
    "lesson": "u06-09",
    "why": "Right topic, but Bitmap images can't stand for fifteen statements; a person audits which it teaches, or the section needs more lessons (for example compression)",
    "hub": "over the 3-statement cap: 12 of 15",
-   "alternative": "u06-12 Lossy and lossless compression for any statement on file size or compression"
+   "alternative": "u06-12 Lossy and lossless compression for any statement on file size or compression",
+   "recorded": "u06-09",
+   "audited": true
   },
   "3.3.6.f": {
    "tag": "CAPPED_NEEDS_AUDIT",
@@ -223,7 +233,9 @@
    "lesson": "u06-09",
    "why": "Right topic, but Bitmap images can't stand for fifteen statements; a person audits which it teaches, or the section needs more lessons (for example compression)",
    "hub": "over the 3-statement cap: 12 of 15",
-   "alternative": "u06-12 Lossy and lossless compression for any statement on file size or compression"
+   "alternative": "u06-12 Lossy and lossless compression for any statement on file size or compression",
+   "recorded": "u06-09",
+   "audited": true
   },
   "3.3.6.h": {
    "tag": "READY_PARTIAL",
@@ -307,13 +319,17 @@
    "tag": "CAPPED_NEEDS_AUDIT",
    "lesson": "u06-11",
    "why": "Right lesson, over the cap",
-   "hub": "over the 3-statement cap"
+   "hub": "over the 3-statement cap",
+   "recorded": "u06-11",
+   "audited": true
   },
   "3.3.7.i": {
    "tag": "CAPPED_NEEDS_AUDIT",
    "lesson": "u06-11",
    "why": "Right lesson, over the cap",
-   "hub": "over the 3-statement cap"
+   "hub": "over the 3-statement cap",
+   "recorded": "u06-11",
+   "audited": true
   },
   "3.4.2.b": {
    "tag": "READY_PARTIAL",

@@ -35,7 +35,7 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-338 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-12-09): **27 strong** (a lesson that very likely teaches it), **160 moderate** (a related lesson, which may teach all or part of it) and **151 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+330 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-12-09): **19 strong** (a lesson that very likely teaches it), **160 moderate** (a related lesson, which may teach all or part of it) and **151 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
@@ -43,7 +43,7 @@ Gradify's Biology course is a first-year university course (levels "Year 1 · Fo
 |---|---|---|---|---|---|
 | 3.1 Fundamentals of algorithms | 25 | 2 | 0 | 16 | 7 |
 | 3.2 Programming | 98 | 10 | 0 | 60 | 28 |
-| 3.3 Fundamentals of data representation | 81 | 18 | 21 | 32 | 10 |
+| 3.3 Fundamentals of data representation | 81 | 26 | 13 | 32 | 10 |
 | 3.4 Computer systems | 69 | 7 | 4 | 18 | 40 |
 | 3.5 Fundamentals of computer networks | 40 | 0 | 0 | 14 | 26 |
 | 3.6 Cyber security | 33 | 0 | 1 | 6 | 26 |
@@ -215,13 +215,13 @@ A lesson proposed for many statements is either central to the specification or 
 | Lesson | Statements | Strong | Refs |
 |---|---|---|---|
 | u01-01 What is computer science? | 22 | 0 | 3.4.3.b, 3.4.3.c, 3.4.3.d, 3.4.3.e, 3.4.3.f, 3.4.3.j, 3.4.3.k, 3.5.d, 3.5.e, 3.5.v, 3.5.ae, 3.5.ai, 3.6.1.a, 3.6.2.2.b, 3.6.3.b, 3.8.a, 3.8.c, 3.8.d, 3.8.e, 3.8.h, 3.8.i, 3.8.j |
-| u06-09 Bitmap images | 14 | 12 | 3.3.6.a, 3.3.6.b, 3.3.6.c, 3.3.6.d, 3.3.6.e, 3.3.6.f, 3.3.6.g, 3.3.6.i, 3.3.6.k, 3.3.6.m, 3.3.6.n, 3.3.6.o, 3.3.6.q, 3.3.6.r |
 | u02-01 Programs and the Python interpreter | 12 | 1 | 3.1.3.e, 3.1.3.f, 3.1.4.e, 3.2.2.g, 3.2.4.a, 3.2.9.a, 3.4.4.c, 3.4.4.i, 3.4.4.k, 3.4.4.q, 3.4.4.t, 3.4.4.w |
 | u02-03 Data types and casting | 12 | 0 | 3.2.1.a, 3.2.1.b, 3.2.1.c, 3.2.1.d, 3.2.1.f, 3.2.8.a, 3.2.8.e, 3.2.8.i, 3.2.8.j, 3.2.8.k, 3.2.8.l, 3.3.1.e |
-| u06-07 Units of data | 11 | 3 | 3.3.1.a, 3.3.2.f, 3.3.3.a, 3.3.3.b, 3.3.3.c, 3.3.3.d, 3.3.3.g, 3.3.3.h, 3.3.3.l, 3.3.3.m, 3.3.3.o |
+| u06-09 Bitmap images | 12 | 10 | 3.3.6.a, 3.3.6.b, 3.3.6.c, 3.3.6.d, 3.3.6.f, 3.3.6.i, 3.3.6.k, 3.3.6.m, 3.3.6.n, 3.3.6.o, 3.3.6.q, 3.3.6.r |
 | u01-02 Abstraction | 10 | 0 | 3.5.j, 3.5.v, 3.5.ad, 3.5.ae, 3.5.ag, 3.5.ah, 3.5.ai, 3.5.aj, 3.5.ak, 3.5.an |
-| u06-02 Hexadecimal | 10 | 2 | 3.3.1.a, 3.3.1.b, 3.3.1.e, 3.3.2.a, 3.3.2.b, 3.3.2.c, 3.3.2.f, 3.3.2.i, 3.3.2.j, 3.3.2.k |
 | u02-05 Arithmetic operators | 9 | 0 | 3.2.3.a, 3.2.3.b, 3.2.3.c, 3.2.3.d, 3.2.3.e, 3.2.3.f, 3.2.3.j, 3.2.4.a, 3.2.4.g |
+| u06-02 Hexadecimal | 9 | 1 | 3.3.1.a, 3.3.1.b, 3.3.1.e, 3.3.2.a, 3.3.2.b, 3.3.2.c, 3.3.2.f, 3.3.2.j, 3.3.2.k |
+| u06-07 Units of data | 9 | 1 | 3.3.1.a, 3.3.2.f, 3.3.3.a, 3.3.3.c, 3.3.3.g, 3.3.3.h, 3.3.3.l, 3.3.3.m, 3.3.3.o |
 | u03-14 Testing: normal, boundary and erroneous data | 8 | 0 | 3.2.11.f, 3.2.11.g, 3.2.11.h, 3.2.11.j, 3.2.11.k, 3.2.11.l, 3.6.2.i, 3.6.2.j |
 | u01-08 Flowcharts | 7 | 0 | 3.1.1.a, 3.1.1.f, 3.1.1.h, 3.1.1.i, 3.1.1.j, 3.2.4.c, 3.2.4.g |
 | u01-11 Logic gates and truth tables | 7 | 3 | 3.4.2.d, 3.4.2.g, 3.4.2.i, 3.4.2.j, 3.4.5.b, 3.4.5.v, 3.4.5.w |
@@ -229,16 +229,16 @@ A lesson proposed for many statements is either central to the specification or 
 | u02-02 Variables and assignment | 6 | 0 | 3.2.2.a, 3.2.2.c, 3.2.2.e, 3.2.2.f, 3.2.2.g, 3.2.2.i |
 | u02-13 Parameters, arguments and return values | 6 | 0 | 3.2.10.a, 3.2.10.b, 3.2.10.e, 3.2.10.g, 3.2.10.k, 3.2.10.l |
 | u04-09 Comparing algorithm complexity | 6 | 0 | 3.1.3.b, 3.1.3.d, 3.1.3.f, 3.1.4.b, 3.1.4.d, 3.1.4.f |
-| u06-08 Character sets: ASCII and Unicode | 6 | 1 | 3.3.5.a, 3.3.5.b, 3.3.5.e, 3.3.5.f, 3.3.5.h, 3.3.8.g |
-| u06-11 Sound | 6 | 2 | 3.3.7.b, 3.3.7.c, 3.3.7.d, 3.3.7.g, 3.3.7.h, 3.3.7.i |
 | u01-09 Trace tables | 5 | 0 | 3.1.1.a, 3.1.1.e, 3.1.1.f, 3.1.1.k, 3.2.11.n |
 | u01-10 Boolean logic | 5 | 0 | 3.2.4.a, 3.2.5.a, 3.2.5.b, 3.4.2.i, 3.4.2.j |
 | u02-12 Defining and calling functions | 5 | 1 | 3.2.2.l, 3.2.10.a, 3.2.10.b, 3.4.3.f, 3.6.2.1.g |
+| u06-08 Character sets: ASCII and Unicode | 5 | 0 | 3.3.5.a, 3.3.5.e, 3.3.5.f, 3.3.5.h, 3.3.8.g |
 | u06-14 Huffman coding | 5 | 1 | 3.3.8.a, 3.3.8.c, 3.3.8.e, 3.3.8.f, 3.3.8.g |
 | u03-10 CSV files | 4 | 0 | 3.7.1.b, 3.7.1.d, 3.7.1.f, 3.7.1.h |
 | u03-11 Input validation and defensive design | 4 | 0 | 3.2.11.a, 3.2.11.d, 3.2.11.e, 3.2.11.i |
 | u05-02 Arrays and records | 4 | 0 | 3.2.6.b, 3.2.6.d, 3.7.1.d, 3.7.1.f |
 | u06-01 Binary and denary | 4 | 0 | 3.3.1.a, 3.3.1.e, 3.3.8.g, 3.6.2.2.b |
+| u06-11 Sound | 4 | 0 | 3.3.7.b, 3.3.7.c, 3.3.7.d, 3.3.7.h |
 | u02-09 Indefinite iteration: while loops | 3 | 0 | 3.2.2.h, 3.2.2.q, 3.2.2.r |
 | u02-14 Scope: local and global variables | 3 | 0 | 3.2.10.h, 3.2.10.j, 3.2.10.k |
 | u05-01 Abstract data types | 3 | 1 | 3.7.1.c, 3.7.1.g, 3.7.1.h |
@@ -395,13 +395,13 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.3.2.f | Converting between number bases | content | 18 | Awaiting verification | moderate | u06-02, u06-07 |
 | 3.3.2.g | Converting between number bases | content | 18 | Provisionally mapped in part — awaiting verification | strong | u06-02 |
 | 3.3.2.h | Converting between number bases | content | 18 | Awaiting verification | likely gap | none (nearest u06-07) |
-| 3.3.2.i | Converting between number bases | content | 18 | Awaiting verification | strong | u06-02 |
+| 3.3.2.i | Converting between number bases | content | 18 | Provisionally mapped in part — awaiting verification | strong | u06-02 |
 | 3.3.2.j | Converting between number bases | content | 18 | Awaiting verification | moderate | u06-02 |
 | 3.3.2.k | Converting between number bases | content | 18 | Awaiting verification | strong | u06-02 |
 | 3.3.3.a | Units of information | content | 18 | Awaiting verification | moderate | u06-07 |
-| 3.3.3.b | Units of information | content | 18 | Awaiting verification | strong | u06-07 |
+| 3.3.3.b | Units of information | content | 18 | Provisionally mapped in part — awaiting verification | strong | u06-07 |
 | 3.3.3.c | Units of information | content | 18 | Awaiting verification | moderate | u06-07 |
-| 3.3.3.d | Units of information | content | 18 | Awaiting verification | strong | u06-07 |
+| 3.3.3.d | Units of information | content | 18 | Provisionally mapped in part — awaiting verification | strong | u06-07 |
 | 3.3.3.e | Units of information | content | 18 | Provisionally mapped in part — awaiting verification | strong | u06-07 |
 | 3.3.3.f | Units of information | content | 19 | Awaiting verification | likely gap | none (nearest u03-15) |
 | 3.3.3.g | Units of information | content | 19 | Awaiting verification | moderate | u06-07 |
@@ -420,7 +420,7 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.3.4.e | Binary arithmetic | content | 19 | Provisionally mapped in part — awaiting verification | strong | u06-04 |
 | 3.3.4.f | Binary arithmetic | content | 19 | Provisionally mapped in part — awaiting verification | strong | u06-04 |
 | 3.3.5.a | Character encoding | content | 19 | Awaiting verification | moderate | u06-08 |
-| 3.3.5.b | Character encoding | content | 19 | Awaiting verification | strong | u06-08 |
+| 3.3.5.b | Character encoding | content | 19 | Provisionally mapped in part — awaiting verification | strong | u06-08 |
 | 3.3.5.c | Character encoding | content | 19 | Provisionally mapped in part — awaiting verification | strong | u06-08 |
 | 3.3.5.d | Character encoding | content | 19 | Provisionally mapped in part — awaiting verification | strong | u06-08 |
 | 3.3.5.e | Character encoding | content | 20 | Awaiting verification | moderate | u06-08 |
@@ -431,9 +431,9 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.3.6.b | Representing images | content | 20 | Awaiting verification | moderate | u06-09 |
 | 3.3.6.c | Representing images | content | 20 | Awaiting verification | strong | u06-09 |
 | 3.3.6.d | Representing images | content | 20 | Awaiting verification | strong | u06-09 |
-| 3.3.6.e | Representing images | content | 20 | Awaiting verification | strong | u06-09 |
+| 3.3.6.e | Representing images | content | 20 | Provisionally mapped in part — awaiting verification | strong | u06-09 |
 | 3.3.6.f | Representing images | content | 20 | Awaiting verification | strong | u06-09 |
-| 3.3.6.g | Representing images | content | 20 | Awaiting verification | strong | u06-09 |
+| 3.3.6.g | Representing images | content | 20 | Provisionally mapped in part — awaiting verification | strong | u06-09 |
 | 3.3.6.h | Representing images | content | 20 | Provisionally mapped in part — awaiting verification | strong | u06-09 |
 | 3.3.6.i | Representing images | content | 20 | Awaiting verification | strong | u06-09 |
 | 3.3.6.j | Representing images | skill | 20 | Provisionally mapped in part — awaiting verification | strong | u06-09 |
@@ -451,9 +451,9 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.3.7.d | Representing sound | content | 21 | Awaiting verification | moderate | u06-11 |
 | 3.3.7.e | Representing sound | content | 21 | Provisionally mapped in part — awaiting verification | strong | u06-11 |
 | 3.3.7.f | Representing sound | content | 21 | Provisionally mapped in part — awaiting verification | strong | u06-11 |
-| 3.3.7.g | Representing sound | content | 21 | Awaiting verification | strong | u06-11 |
+| 3.3.7.g | Representing sound | content | 21 | Provisionally mapped in part — awaiting verification | strong | u06-11 |
 | 3.3.7.h | Representing sound | content | 21 | Awaiting verification | moderate | u06-11 |
-| 3.3.7.i | Representing sound | content | 21 | Awaiting verification | strong | u06-11 |
+| 3.3.7.i | Representing sound | content | 21 | Provisionally mapped in part — awaiting verification | strong | u06-11 |
 | 3.3.8.a | Data compression | content | 21 | Awaiting verification | moderate | u06-14 |
 | 3.3.8.b | Data compression | content | 21 | Awaiting verification | likely gap | none (nearest u06-12) |
 | 3.3.8.c | Data compression | content | 21 | Awaiting verification | moderate | u06-14, u06-12 |
