@@ -77,3 +77,18 @@ test("Today's phone top shows the date, three numbers, the next step and the sch
   assert.match(main, /PHONE_SHELL_LIVE && matchMedia\("\(max-width: 700px\)"\)\.matches/);
   assert.match(main, /\$\{PT \|\| `<div class="today-head">/, "the old top stays when the shell is off");
 });
+
+test("the dock stands on the cookie banner while it shows, and comes back down when it goes", async () => {
+  const { liftAboveBanner } = await import("../kit/app/phone-shell.js");
+  const dom = new JSDOM("<body></body>", { url: "https://getgradify.com/app.html" });
+  Object.assign(globalThis, { addEventListener: dom.window.addEventListener.bind(dom.window), MutationObserver: dom.window.MutationObserver });
+  const doc = dom.window.document, lift = () => doc.documentElement.style.getPropertyValue("--ph-lift");
+  liftAboveBanner(doc);
+  assert.equal(lift(), "0px");
+  const b = doc.createElement("section"); b.className = "gc-banner"; b.getBoundingClientRect = () => ({ height: 168.4 });
+  doc.body.appendChild(b); await new Promise((r) => setTimeout(r, 20));
+  assert.equal(lift(), "169px");
+  b.remove(); await new Promise((r) => setTimeout(r, 20));
+  assert.equal(lift(), "0px");
+  assert.match(await readFile(new URL("../kit/app/phone-style.js", import.meta.url), "utf8"), /bottom:calc\(10px \+ env\(safe-area-inset-bottom\) \+ var\(--ph-lift,0px\)\)/);
+});
