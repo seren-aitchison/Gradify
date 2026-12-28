@@ -11,5 +11,5 @@
 // The AI Interview Mirror has no flag of its own: it calls Gradify AI (mode "interview"), so it works only while the
 // owner has switched Gradify AI on (public.ai_settings.enabled) and the 20261230120000_interview_mode.sql migration and
 // the course-tutor function are deployed. Until then it says so and the rule-based practice still works.
-export const CAREER_LIVE = false;
+export const CAREER_LIVE = true;
 export const EMPLOYER_FLOW_LIVE = false;

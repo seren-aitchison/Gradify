@@ -25,7 +25,7 @@ export const CARDS = [
   { id: "habits", name: "Habits", icon: "check", colour: "#10b981", status: "available", trigger: { kind: "sessions", count: 5 }, requires: ["learn"],
     evidence: ["habit_done"], shareable: false, owner: "self", widgets: ["habit_grid"], module: () => import("./habits/index.js"),
     prompt: () => "Five sessions in. Want to track the small habits around them too?" },
-  // Career is built but off (kit/cards/career/flags.js CAREER_LIVE): it stays "coming soon" until the owner switches it on.
+  // Career is switched on (kit/cards/career/flags.js CAREER_LIVE); it is locked until a qualification is added.
   { id: "career", name: "Career", icon: "briefcase", colour: "#f59e0b", status: CAREER_LIVE ? "available" : "coming_soon", trigger: { kind: "record", signal: "qualifications" }, requires: ["learn"],
     evidence: ["qualification_added", "pack_completed", "drill_completed"], shareable: true, owner: "self", widgets: ["next_step"], module: () => import("./career/index.js"),
     prompt: careerPrompt },

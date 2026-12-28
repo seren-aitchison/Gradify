@@ -22,7 +22,7 @@ test("every manifest has what the minutes ask for", () => {
 test("cards are earned one at a time: Learn first, the second after 5 sessions, nothing pushed", () => {
   const first = cardStates({ sessions: 0 });
   assert.deepEqual(ids(first, "active"), ["learn"]);
-  assert.deepEqual(ids(first, "locked"), ["qualifications", "habits", "fitness", "wellbeing", "life_admin"]);
+  assert.deepEqual(ids(first, "locked"), ["qualifications", "habits", "career", "fitness", "wellbeing", "life_admin"]);
   assert.deepEqual(ids(first, "hidden"), ["compliance"], "an institution card nobody assigned isn't shown");
   const five = cardStates({ sessions: 5, course: "A-level Biology" });
   assert.deepEqual(ids(five, "available"), ["qualifications", "habits", "life_admin"], "load cards wait for load");
@@ -31,7 +31,7 @@ test("cards are earned one at a time: Learn first, the second after 5 sessions, 
   assert.match(five.find((c) => c.id === "qualifications").prompt, /^You're revising for A-level Biology\./);
   assert.deepEqual(ids(cardStates({ sessions: 5, added: ["habits"] }), "active"), ["learn", "habits"], "added, never auto-added");
   assert.deepEqual(ids(cardStates({ assigned: ["compliance"] }), "active"), ["learn", "compliance"]);
-  assert.deepEqual(ids(first, "coming_soon"), ["career"]);
+  assert.deepEqual(ids(first, "coming_soon"), []);
 });
 
 test("the selector's states: hidden, one card, a second earned (a dot, never a number), three or more", () => {

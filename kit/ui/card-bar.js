@@ -12,7 +12,7 @@ export const CARD_BARS = {
   habits: [["habits"], [["habits", "Today", "check"], ["habits?s=week", "Week", "calendar"], ["progress", "Progress", "trend"], ["habits?s=list", "My list", "checklist"]]],
   life_admin: [["admin"], [["admin", "Tasks", "checklist"], ["admin?s=cal", "Calendar", "calendar"], ["admin?s=big", "Big things", "home"], ["admin?s=household", "Household", "people"]]],
   wellbeing: [["wellbeing"], [["wellbeing", "Check in", "sun"], ["wellbeing?s=sounds", "Sounds", "sound"], ["wellbeing?s=alter", "Alter ego", "sparkles"], ["journal", "Journal", "feather"]]],
-  career: [["career"], []],
+  career: [["career"], [["career", "Next step", "flag"], ["career?s=practise", "Practise", "mic"], ["career?s=mirror", "Mirror", "sparkles"], ["qualifications", "Record", "badge"]]],
 };
 // the card's name, icon and colour (the same as kit/cards/registry.js) for the header over every one of its screens
 export const CARD_META = { learn: ["Learn", "book", "#6c5ce7"], wallet: ["Wallet", "star", "#ec4899"], qualifications: ["Qualifications", "badge", "#0ea5e9"], habits: ["Habits", "check", "#10b981"],

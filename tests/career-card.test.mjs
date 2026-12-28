@@ -79,11 +79,11 @@ test("the one next step: a deadline, then the record, then a first answer, then 
   assert.ok(!/streak|behind|missed|I noticed|lose/i.test(JSON.stringify([f, nextStep({ items: [] }), careerPrompt({ course: "A-level Biology" })])), "no guilt, no loss framing");
 });
 
-test("the registry: Career is earned by qualification data, and stays 'coming soon' until the owner switches it on", () => {
-  assert.equal(CAREER_LIVE, false); assert.equal(EMPLOYER_FLOW_LIVE, false);
+test("the registry: Career is earned by qualification data, and is on (CAREER_LIVE) and opens once a qualification is added", () => {
+  assert.equal(CAREER_LIVE, true); assert.equal(EMPLOYER_FLOW_LIVE, false);
   const career = CARDS.find((c) => c.id === "career");
-  assert.equal(career.status, "coming_soon"); assert.deepEqual(career.trigger, { kind: "record", signal: "qualifications" }); assert.deepEqual(career.requires, ["learn"]);
-  assert.equal(cardStates({ sessions: 9, record: { qualifications: true } }).find((c) => c.id === "career").status, "coming_soon", "off means off, even with qualifications");
+  assert.equal(career.status, "available"); assert.deepEqual(career.trigger, { kind: "record", signal: "qualifications" }); assert.deepEqual(career.requires, ["learn"]);
+  assert.equal(cardStates({ sessions: 9 }).find((c) => c.id === "career").status, "locked", "no qualification yet, so it stays locked");
   // with the flag on (a copy of the manifest): locked without a record, available with one, the contextual prompt offered
   const live = CARDS.map((c) => (c.id === "career" ? { ...c, status: "available" } : c));
   assert.equal(cardStates({ sessions: 9 }, live).find((c) => c.id === "career").status, "locked");
