@@ -42,12 +42,33 @@ function openLogger(root, ctx, start, onDone) {
       <label><span class="sr">RPE</span><select data-f="rpe" aria-label="RPE (effort out of 10)"><option value="">RPE</option>${[6, 7, 8, 9, 10].map((v) => `<option ${String(s.rpe) === String(v) ? "selected" : ""}>${v}</option>`).join("")}</select></label>
       <button type="button" class="fp-tick" data-done aria-pressed="${s.done}" aria-label="Mark set ${si + 1} done">✓</button></div>`).join("")}</div>
     <button type="button" class="fp-mini wide" data-addset="${xi}">+ Add set</button></article>`;
+  // Focus view: one set at a time, large, for use mid-set. It drives the same list underneath (ticking a set here ticks it there),
+  // so records, rest timers and saving all work as they do in the list.
+  const flat = () => S.ex.flatMap((x, xi) => x.sets.map((s, si) => ({ x, xi, s, si })));
+  const drawFocus = () => {
+    const f = el.querySelector(".fp-focus"); if (!f || !S.focus) return;
+    const all = flat(), i = all.findIndex((r) => !r.s.done), cur = all[i];
+    if (!cur) { f.innerHTML = `<p class="fp-note">Every set is ticked. Add an exercise from the list, or finish the workout.</p>`; return; }
+    const e = EXERCISES[cur.x.id], works = Object.entries(e.muscles).filter(([, w]) => w >= 0.5).map(([k]) => MUSCLES[k].name.toLowerCase()), next = all[i + 1];
+    f.innerHTML = `<div class="fp-fprog" role="img" aria-label="${all.filter((r) => r.s.done).length} of ${all.length} sets done">${all.map((r) => `<i class="${r.s.done ? "on" : ""}${r === cur ? " cur" : ""}"></i>`).join("")}</div>
+      <p class="fp-fkick">Move ${cur.xi + 1} of ${S.ex.length} · set ${cur.si + 1} of ${cur.x.sets.length}</p>
+      <h2>${esc(e.name)}</h2><small>${esc(equipmentOf(cur.x.id))}</small>
+      <div class="fp-fbig"><button type="button" class="fp-mini" data-fr="-1" aria-label="One fewer rep">−</button><b aria-live="polite">${Number(cur.s.reps) || 0}</b><button type="button" class="fp-mini" data-fr="1" aria-label="One more rep">+</button></div>
+      <p class="fp-fsub">reps</p>
+      <label class="fp-fkg"><span>${e.bodyweight ? "Added weight (kg)" : "Weight (kg)"}</span><input data-fkg type="number" inputmode="decimal" step="0.5" min="0" max="1000" value="${cur.s.kg}" placeholder="${e.bodyweight ? "BW" : "kg"}"></label>
+      <p class="fp-fworks">Works ${esc(works.join(", ") || "the whole body")}.</p>
+      ${next ? `<p class="fp-fnext"><b>Up next</b> ${esc(EXERCISES[next.x.id].name)} · ${Number(next.s.reps) || 0} reps</p>` : ""}
+      <div class="fp-fact"><button type="button" class="btn btn-ghost pp-btn" data-fskip>Skip</button><button type="button" class="btn btn-primary pp-btn" data-flog>Log set · ${Number(cur.s.reps) || 0} reps</button></div>`;
+  };
+  const curSet = () => flat().find((r) => !r.s.done);
+  const syncRow = (r, field) => { const inp = el.querySelector(`.fp-lex[data-xi="${r.xi}"] .fp-set[data-si="${r.si}"] [data-f="${field}"]`); if (inp) inp.value = r.s[field]; };
   const paint = () => {
-    el.innerHTML = `<header class="fp-lbar"><button type="button" class="fp-mini" data-cancel>✕</button><div><b data-clock>0:00</b><small>${S.name ? esc(S.name) : "Workout"}</small></div><button type="button" class="btn btn-primary pp-btn" data-finish>Finish</button></header>
-      <div class="fp-lbody">${S.ex.map(exCard).join("") || `<p class="fp-note">Add your first exercise.</p>`}<button type="button" class="btn btn-ghost pp-btn wide" data-add>+ Add exercise</button>
+    el.innerHTML = `<header class="fp-lbar"><button type="button" class="fp-mini" data-cancel>✕</button><div><b data-clock>0:00</b><small>${S.name ? esc(S.name) : "Workout"}</small></div><span class="fp-lend"><button type="button" class="fp-mini" data-focus aria-pressed="${Boolean(S.focus)}">${S.focus ? "List" : "Focus"}</button><button type="button" class="btn btn-primary pp-btn" data-finish>Finish</button></span></header>
+      <div class="fp-lbody" ${S.focus ? "hidden" : ""}>${S.ex.map(exCard).join("") || `<p class="fp-note">Add your first exercise.</p>`}<button type="button" class="btn btn-ghost pp-btn wide" data-add>+ Add exercise</button>
       <label class="fp-form"><span class="fp-note">Notes</span><textarea data-note rows="2" maxlength="500" placeholder="How did it feel?">${esc(S.note)}</textarea></label></div>
+      <div class="fp-focus" ${S.focus ? "" : "hidden"}></div>
       <div class="fp-rest" ${S.rest ? "" : "hidden"}><b data-rest>0:00</b><span>Rest</span><button type="button" class="fp-mini" data-rt="-15">−15s</button><button type="button" class="fp-mini" data-rt="15">+15s</button><button type="button" class="fp-mini" data-rt="0">Skip</button></div>`;
-    clock();
+    clock(); drawFocus();
   };
   const clock = () => {
     const c = el.querySelector("[data-clock]"); if (c) c.textContent = mmss((Date.now() - S.t0) / 1000);
@@ -55,6 +76,14 @@ function openLogger(root, ctx, start, onDone) {
     if (S.rest) { const left = Math.ceil((S.restEnd - Date.now()) / 1000); if (left <= 0) { S.rest = null; r.hidden = true; haptic("complete"); } else el.querySelector("[data-rest]").textContent = mmss(left); }
   };
   tick = setInterval(clock, 500);
+  el.addEventListener("click", (e) => {
+    const t = e.target; if (t.closest("[data-focus]")) { S.focus = !S.focus; return paint(); }
+    const r = curSet(); if (!S.focus || !r) return;
+    const fr = t.closest("[data-fr]"); if (fr) { r.s.reps = Math.min(200, Math.max(1, (Number(r.s.reps) || 0) + Number(fr.dataset.fr))); syncRow(r, "reps"); haptic("tap"); return drawFocus(); }
+    if (t.closest("[data-fskip]")) { r.x.sets.splice(r.si, 1); if (!r.x.sets.length) S.ex.splice(r.xi, 1); return paint(); }
+    if (t.closest("[data-flog]")) { el.querySelector(`.fp-lex[data-xi="${r.xi}"] .fp-set[data-si="${r.si}"] [data-done]`)?.click(); return drawFocus(); }
+  });
+  el.addEventListener("input", (e) => { if (!e.target.matches("[data-fkg]")) return; const r = curSet(); if (r) { r.s.kg = e.target.value; syncRow(r, "kg"); } });
   const pick = (title, after) => {
     const m = openModal({ title, size: "md", body: `<input class="fp-search" type="search" placeholder="Search exercises" aria-label="Search exercises" data-q><ul class="fp-lib" data-list></ul>`, actions: [{ label: "Close" }] });
     const list = m.box.querySelector("[data-list]"), q = m.box.querySelector("[data-q]");

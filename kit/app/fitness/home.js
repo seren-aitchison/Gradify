@@ -43,7 +43,7 @@ export async function drawHome(root, ctx, { go }) {
         <div class="fp-stat"><b>${d.sleep_h ? `${d.sleep_h} h` : "–"}</b><span>Sleep</span></div>
         <div class="fp-stat"><b>${wk.done}/${wk.target}</b><span>Workouts</span></div>
         <div class="fp-stat"><b>${weeksRun}</b><span>Weeks in a row</span></div></div></section>
-      <nav class="fp-quick" aria-label="More in Fitness"><a href="#/fitness/coach">${svg("coach")}Coach</a><a href="#/fitness/timer">${svg("timer")}Timer</a><a href="#/fitness/history">${svg("history")}History</a></nav>
+      <nav class="fp-quick" aria-label="More in Fitness"><a href="#/fitness/plan">${svg("progress")}Plan</a><a href="#/fitness/coach">${svg("coach")}Coach</a><a href="#/fitness/timer">${svg("timer")}Timer</a><a href="#/fitness/history">${svg("history")}History</a></nav>
       <section class="fp-card fp-askbox" data-dd="headphones" data-tone="violet"><span class="fp-kicker">Ask</span>
         <form class="fp-askrow" data-ask2><input name="q" type="text" placeholder="Ask about your training …" aria-label="Your question" autocomplete="off" maxlength="400"><button type="submit" class="btn btn-primary pp-btn" data-path="logs">Ask</button></form>
         <p class="fp-chips">${ASKS.map((q) => `<button type="button" class="gx-chip" data-q="${esc(q)}">${esc(q)}</button>`).join("")}</p>

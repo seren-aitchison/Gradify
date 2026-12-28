@@ -107,6 +107,13 @@ failures with their reasons.
 6. Switch on for everyone: `update public.ai_settings set enabled = true;` (and put Gradify Pro on sale, docs/BILLING.md).
    Off again at any time: `update public.ai_settings set enabled = false;` (takes effect on the next request).
 
+## Switching on for paid learners only
+
+`supabase/dashboard/ai-paid-plans-only.sql` is a ready-to-run script (not a migration; nothing runs it for you). It sets the free
+allowances to 0 and `ai_settings.enabled = true`, so only paid learners (Gradify Pro and Gradify Ultra, both plan `pro` here)
+can use Gradify AI. Run it only after the checklist above (migration applied, functions deployed, `ANTHROPIC_API_KEY` set, spend
+limit set, tested as an owner).
+
 ## Tests
 
 `tests/ai-controls.test.mjs` (the database rules, in a real temporary PostgreSQL: who may claim, testers, allowances
