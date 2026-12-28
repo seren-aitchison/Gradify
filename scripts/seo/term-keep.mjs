@@ -21,3 +21,7 @@ export const TERM_KEEP = new Set([
   "passive-voice", "imagery", "cooperative-binding", "isotope", "stereotype", "non-invasive-ventilation",
   "operationalisation", "summative-assessment", "financial-accounting", "neutral-axis",
 ]);
+
+// Study plans are mostly the same words around a different list of topics (about a fifth of each page was its own), so
+// search engines may index only those with their board's exam information, plus these five, which have had a click.
+export const PLAN_KEEP = new Set(["music-abrsm-1-5", "primary-sats", "dentistry-dcp", "japanese-grammar", "sociology-year1"]);
