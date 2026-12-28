@@ -2768,10 +2768,10 @@ ul.sup-list:not(.work-list) > li::before { content: "· "; color: var(--mute); }
 html.card-route .tabbar, html.card-route .qd, html.card-route .card-fab { display: none !important; }
 html.card-route body { padding-bottom: calc(100px + env(safe-area-inset-bottom, 0px)); }
 .cbar { position: fixed; z-index: 130; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); display: grid; grid-template-columns: 1fr 70px; gap: 10px; align-items: center; max-width: 536px; margin: 0 auto; height: 70px; }
-.cbar-pill { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; align-items: stretch; height: 70px; padding: 6px; border-radius: 26px; background: rgba(var(--surface-rgb), .94); border: 1px solid var(--line-strong); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); box-shadow: 0 10px 26px -12px rgba(0,0,0,.45); }
-.cbar-tab { display: grid; justify-items: center; align-content: center; gap: 3px; font-size: 11.5px; font-weight: 500; color: rgba(var(--ink-rgb), .5); text-decoration: none; border-radius: 20px; }
+.cbar-pill { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; align-items: stretch; height: 70px; padding: 6px; border-radius: 18px; background: rgba(var(--surface-rgb), .94); border: 1px solid var(--line-strong); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); box-shadow: 0 10px 26px -12px rgba(0,0,0,.45); }
+.cbar-tab { display: grid; justify-items: center; align-content: center; gap: 3px; font-size: 11.5px; font-weight: 500; color: rgba(var(--ink-rgb), .5); text-decoration: none; border-radius: 13px; }
 .cbar-tab svg { width: 23px; height: 23px; } .cbar-tab.on { color: var(--fg); font-weight: 650; background: rgba(var(--ink-rgb), .09); }
-.cbar-gl { justify-self: end; display: grid; place-items: center; background: #0b0b0b; border: 1px solid rgba(255,255,255,.28); border-radius: 22px; width: 70px; height: 70px; box-shadow: 0 0 0 1px rgba(0,0,0,.4), 0 10px 26px -8px rgba(0,0,0,.6), 0 0 22px -6px rgba(140,110,255,.45);
+.cbar-gl { justify-self: end; display: grid; place-items: center; background: #0b0b0b; border: 1px solid rgba(255,255,255,.28); border-radius: 16px; width: 70px; height: 70px; box-shadow: 0 0 0 1px rgba(0,0,0,.4), 0 10px 26px -8px rgba(0,0,0,.6), 0 0 22px -6px rgba(140,110,255,.45);
 }
 .cbar-gl svg { width: 38px; height: 38px; }
 html.card-route .app-bar { display: none !important; }
