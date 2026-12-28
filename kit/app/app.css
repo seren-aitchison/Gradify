@@ -2043,7 +2043,7 @@ html.onb .qd, html.onb .lo-crumbs, body:has(.onb-foot) .qd, body:has(.onb-foot) 
 /* ---------- Planner calendar (kit/app/calendar-view.js, docs/PLANNER.md) ----------
    Calm by design: no red for anything missed, colour only says whose a session is (yours green, Gradify's violet,
    your calendar grey, exams and deadlines amber), and an empty day looks restful, not unfinished. */
-.pc { --pc-mine: #1fae8c; --pc-gradify: #7a5cff; --pc-cal: rgba(var(--ink-rgb), .35); --pc-date: #e39a2b; display: grid; gap: 12px; margin-top: 14px; }
+.pc { --pc-mine: #1fae8c; --pc-gradify: #7a5cff; --pc-cal: rgba(var(--ink-rgb), .35); --pc-date: #e39a2b; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; margin-top: 14px; }
 .pc-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
 .pc-nav { display: flex; align-items: center; gap: 6px; flex: 1 1 260px; min-width: 0; }
 .pc-title { margin: 0 0 0 6px; font-size: 18px; font-weight: 700; letter-spacing: -.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -2862,3 +2862,6 @@ html.card-route:not([data-theme="dark"]) .sup .panel::after, html.card-route:not
 .cb-empty { display: grid; justify-items: center; gap: 4px; text-align: center; } .cb-empty .g-art { height: 76px; width: auto; }
 p:has(> .cb-r) { display: flow-root; min-height: 54px; }
 .cb-i { float: right; margin: 0 0 4px 12px; } .cb-i .g-art { height: 38px; width: auto; }
+
+/* a form's selects and inputs never stretch their grid column past the screen (found by the 320px overflow sweep) */
+.adm-preview label { min-width: 0; } .adm-preview :is(select, input, textarea) { width: 100%; min-width: 0; max-width: 100%; box-sizing: border-box; }
