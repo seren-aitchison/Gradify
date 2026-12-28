@@ -205,3 +205,10 @@ test("a rehearsal still catches changes to settings tables the migration doesn't
   assert.equal(r.ok, false);
   await c.close();
 });
+
+test("a snapshot keeps whole rows when a column has a short name such as t", async () => {
+  const d = await tempDb();
+  await d.sql("create table public.marks (t bigint, v text); insert into public.marks values (5, 'a');");
+  assert.deepEqual((await snapshot(d)).rows.marks, [{ t: 5, v: "a" }]);
+  await d.close();
+});

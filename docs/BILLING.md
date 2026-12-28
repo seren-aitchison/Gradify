@@ -6,7 +6,7 @@ Three plans (17 November 2026), GBP, VAT included:
 |---|---|---|
 | Free | £0 | Learn with Gradify: flashcards, mind maps, every course, basic revision, unit quizzes and practice, basic progress, manual planning, on one active study device |
 | Gradify Plus | £10 a month | Gradify organises, optimises and manages your learning: Gradify Intelligence, exam preparation, calendar sync and reminders, every device |
-| Gradify Pro | £15 a month | Everything in Plus, and Gradify AI. Coming soon: on sale once Gradify AI is switched on |
+| Gradify Ultra (`pro`) | £15 a month | Everything in Pro, with much more Gradify AI. Coming soon: on sale once Gradify AI is switched on |
 
 Stripe takes the payments; Supabase records each learner's plan (`subscriptions.plan`, `plan_of()`). The original Pro
 prices (£7.99 a month, £63.99 a year) are still in Stripe for anyone already on them; nobody is (0 subscriptions on
@@ -136,10 +136,18 @@ Do this once, before putting Pro on sale. It charges a real card £7.99; refund 
 
 ## Putting Gradify Pro on sale
 
-Only once Gradify AI is switched on (below), because Pro adds nothing else to Plus:
+Only once Gradify AI is switched on (below), because more of it is most of what Ultra adds:
 
 1. Supabase secret `GRADIFY_PRO_ON_SALE` = `on`.
 2. `PRO_ON_SALE = true` in `kit/data/billing.js` (a test reminds you of this rule; update it in the same commit).
+
+## Gradify AI and the plans
+
+Gradify AI is part of Gradify Pro (`plus`) and Gradify Ultra (`pro`), with different allowances; Free has none
+(`docs/AI.md`, "Who gets Gradify AI"). Entitlement follows the `subscriptions` row the Stripe and store webhooks
+write, so upgrades, downgrades and cancellations take effect on the next request. A Stripe price that no
+`STRIPE_PRICE_…` secret names is recorded as `plus`, so set `STRIPE_PRICE_MONTH` and `STRIPE_PRICE_YEAR` if anyone
+still pays an original price.
 
 ## Gradify AI: still off
 

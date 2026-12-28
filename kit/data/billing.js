@@ -7,8 +7,8 @@ import { callFunction } from "./functions.js";
 import { inApp } from "../core/origin.js";
 import * as iap from "../native/purchases.js";
 
-/** The plans, cheapest first. Free; Gradify Pro (Gradify organises and manages your learning); Gradify Ultra (Pro and
- *  Gradify AI). Prices in pence a month (GBP, VAT included). Must match the Stripe prices: scripts/check-stripe.mjs. */
+/** The plans, cheapest first. Free; Gradify Pro (Gradify organises and manages your learning, with Gradify AI);
+ *  Gradify Ultra (Pro, with much more Gradify AI). Prices in pence a month (GBP, VAT included). Must match the Stripe prices: scripts/check-stripe.mjs. */
 export const PLANS = ["free", "plus", "pro"];
 export const PLAN_PRICES = { plus: { month: 1000 }, pro: { month: 1500 } };
 export const PRO_PRICES = PLAN_PRICES.pro;
@@ -20,7 +20,7 @@ export const PLAN_NAME = { free: "Free", plus: "Gradify Pro", pro: "Gradify Ultr
  *  GRADIFY_PLUS_ON_SALE secret and billing_settings.plans_enforced (docs/BILLING.md). */
 export const PLUS_ON_SALE = true;
 
-/** Whether Gradify Ultra is on sale to everyone. Off until Gradify AI, what Ultra adds to Pro, is switched on:
+/** Whether Gradify Ultra is on sale to everyone. Off until Gradify AI, the larger part of what Ultra adds, is switched on:
  *  nobody should pay for an allowance they can't use. The billing-checkout function enforces the same rule
  *  (GRADIFY_PRO_ON_SALE), so this only decides what the page shows. */
 export const PRO_ON_SALE = false;
@@ -34,14 +34,21 @@ export const PLUS_YEAR_PENCE = null;
 /** The trial this learner would get: none once they've subscribed before (the server checks the same). */
 export const trialFor = (row) => (TRIAL_DAYS > 0 && !row?.stripe_subscription_id ? TRIAL_DAYS : 0);
 
-/** Gradify AI uses a month, by plan (monthly on yearly billing too: public.ai_period). Must match public.ai_limits (tests check the migration's seed). */
+/** Whether Gradify AI is switched on for learners, so pages can stop saying "when it launches". Only the words: the
+ *  server's switch (ai_settings.enabled, docs/AI.md) decides what runs. */
+export const AI_LIVE = false;
+
+/** Gradify AI uses a month on each paid plan ('plus' is Gradify Pro, 'pro' is Gradify Ultra); Free has none. Must match
+ *  public.ai_limits (tests check the migration's figures). Monthly on yearly billing too: public.ai_period. */
 export const AI_ALLOWANCES = [
-  { feature: "tutor", label: "AI tutor conversations", one: "AI tutor conversation", many: "AI tutor conversations", free: 5, pro: 40 },
-  { feature: "explain", label: "Explanations", one: "explanation", many: "explanations", free: 5, pro: 25 },
-  { feature: "pack", label: "Study packs from your notes", one: "study pack from your notes", many: "study packs from your notes", free: 1, pro: 5 },
-  { feature: "quiz", label: "AI-written quizzes", one: "AI-written quiz", many: "AI-written quizzes", free: 2, pro: 8 },
-  { feature: "tools", label: "AI study tools: summaries, practice exams, exam prediction, podcasts", one: "AI study tool use", many: "AI study tool uses", free: 2, pro: 20 },
+  { feature: "tutor", label: "AI tutor conversations", one: "AI tutor conversation", many: "AI tutor conversations", plus: 25, pro: 60 },
+  { feature: "explain", label: "Explanations", one: "explanation", many: "explanations", plus: 15, pro: 40 },
+  { feature: "pack", label: "Study packs from your notes", one: "study pack from your notes", many: "study packs from your notes", plus: 3, pro: 8 },
+  { feature: "quiz", label: "AI-written quizzes", one: "AI-written quiz", many: "AI-written quizzes", plus: 5, pro: 12 },
+  { feature: "tools", label: "AI study tools: summaries, practice exams, exam prediction, podcasts", one: "AI study tool use", many: "AI study tool uses", plus: 10, pro: 30 },
 ];
+/** Minutes of recording-to-text a month, and how much one tutor conversation or pack takes (public.ai_plan_caps). */
+export const AI_LIMITS = { plus: { audioMinutes: 120, turns: 20, packChars: 80_000 }, pro: { audioMinutes: 300, turns: 30, packChars: 120_000 } };
 /** "1 study pack from your notes", "20 study packs from your notes" */
 export const uses = (a, n) => `${n} ${n === 1 ? a.one : a.many}`;
 

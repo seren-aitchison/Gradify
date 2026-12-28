@@ -28,7 +28,7 @@ test("subscription rows come from old and new Stripe API shapes", () => {
   const base = { id: "sub_1", customer: "cus_1", status: "active", cancel_at_period_end: false, metadata: { gradify_user_id: "user-1" } };
   // newer API versions keep the period on the subscription item
   const r = subscriptionRow({ ...base, items: { data: [{ current_period_start: 1_800_000_000, current_period_end: 1_802_592_000, price: { id: "price_m", recurring: { interval: "month" } } }] } });
-  assert.deepEqual({ ...r, updated_at: undefined }, { plan: "pro", stripe_customer_id: "cus_1", stripe_subscription_id: "sub_1", status: "active", price_id: "price_m", billing_interval: "month",
+  assert.deepEqual({ ...r, updated_at: undefined }, { plan: "plus", stripe_customer_id: "cus_1", stripe_subscription_id: "sub_1", status: "active", price_id: "price_m", billing_interval: "month",
     current_period_start: new Date(1_800_000_000_000).toISOString(), current_period_end: new Date(1_802_592_000_000).toISOString(), cancel_at_period_end: false, updated_at: undefined });
   // older versions keep it on the subscription
   const o = subscriptionRow({ ...base, status: "past_due", current_period_end: 1_802_592_000, plan: { id: "price_y", recurring: { interval: "year" } } });
@@ -57,7 +57,7 @@ test("a subscription's plan comes from its price: Plus by its price, Pro by its 
   assert.equal(planForPrice("price_other", env), null);
   assert.equal(subscriptionRow(sub("price_plus"), env).plan, "plus");
   assert.equal(subscriptionRow(sub("price_old_m"), env).plan, "pro");
-  assert.equal(subscriptionRow(sub("price_plus")).plan, "pro", "without the price ids, everything is Pro, as before");
+  assert.equal(subscriptionRow(sub("price_plus")).plan, "plus", "a price no setting names gets the lower paid plan, never Ultra");
 });
 
 test("Plus and Pro go on sale separately", () => {

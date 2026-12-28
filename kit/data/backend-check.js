@@ -35,6 +35,7 @@ export const TABLES = {
   "20261106130000_tutor_modes": ["tutor_usage"],
   "20261106140000_page_events": ["page_events?select=day"],
   "20261106120000_learner_profile": ["profiles?select=learner"],
+  "20270101090000_ai_paid_only": ["ai_consents", "ai_feedback", "ai_features", "ai_modes"],
 };
 
 // what kind of key this is, without ever printing it

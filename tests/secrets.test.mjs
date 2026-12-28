@@ -45,10 +45,13 @@ test("the site config holds only the public project URL and anon key", async () 
 // learners must not be able to write: everything else they do (sign-in, saved packs) uses the learner's own token.
 const SERVICE_ROLE_ALLOWED = new Set(["supabase/functions/billing-webhook/index.ts", "supabase/functions/billing-checkout/index.ts",
   "supabase/functions/course-tutor/index.ts", "supabase/functions/study-pack/index.ts", "supabase/functions/study-tools/index.ts", "supabase/functions/photo-mark/index.ts", "supabase/functions/push-send/index.ts",
-  "supabase/functions/youtube-notes/index.ts", "supabase/functions/issue-credential/index.ts", "supabase/functions/skill-check/index.ts"]);
+  "supabase/functions/youtube-notes/index.ts", "supabase/functions/issue-credential/index.ts", "supabase/functions/skill-check/index.ts",
+  "supabase/functions/transcribe/index.ts"]);
 // issue-credential and skill-check sign and store credentials, which learners must never be able to write themselves
 // (the credentials table has no learner write policy); skill-check also reads the evidence queue for reviewers.
 // Both were approved by the owner on 9 Dec 2026.
+// transcribe (approved by the owner on 27 Dec 2026, on condition that the caller's sign-in is checked first): like the other AI functions, only the server may
+// count or give back a learner's usage; it measures the audio itself and takes the learner from their token.
 // photo-mark is an AI function like study-pack: it uses the service role only for the usage ledger. Approved by the owner
 // on 27 Dec 2026.
 
@@ -61,6 +64,7 @@ test("server functions act as the signed-in learner, never with the service role
   for (const f of SERVICE_ROLE_ALLOWED) {
     const src = await readFile(new URL(f, root), "utf8");
     // even these identify the learner from their own token, never from the request body
+    if (f.includes("transcribe")) { assert.ok(src.indexOf("auth.getUser()") > -1 && src.indexOf("auth.getUser()") < src.indexOf("SERVICE_ROLE"), `${f} must check the sign-in before using the service role`); assert.match(src, /if \(!user\) return/); assert.match(src, /p_uid: user\.id/); assert.doesNotMatch(src, /p_uid: body/); assert.deepEqual([...src.matchAll(/admin\.(\w+)\b/g)].map((m) => m[1]), ["rpc", "rpc"], `${f} uses the service role only to count`); assert.doesNotMatch(src, /admin\.from/); }
     if (f.includes("checkout")) assert.match(src, /auth\.getUser\(\)/, `${f} must identify the learner from their token`);
     // handleStripeEvent verifies the signature before anything else (tests/billing-lifecycle.test.mjs)
     if (f.includes("webhook")) assert.match(src, /handleStripeEvent|verifyStripeEvent/, `${f} must verify Stripe's signature before writing`);

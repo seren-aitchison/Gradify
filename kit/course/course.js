@@ -2481,7 +2481,7 @@ export function mountCourse(root, cfg) {
   }
   // until Gradify accounts are switched on (gradify.config.js), say so rather than offering a sign-in that can't work
   const signinLine = (what, or = "self-assess with the rubric") => SUPABASE_URL
-    ? `<p class="co-empty">${esc(what)} uses Gradify AI, which needs a free account. <a href="${cfg.app || "app.html"}#/account">Sign in</a>${or ? `, or ${esc(or)}` : ""}.</p>`
+    ? `<p class="co-empty">${esc(what)} uses Gradify AI, part of Gradify Pro and Ultra. <a href="${cfg.app || "app.html"}#/account">Sign in</a>${or ? `, or ${esc(or)}` : ""}.</p>`
     : `<p class="co-empty">${esc(what)} uses Gradify AI, which isn't switched on yet: it arrives with Gradify accounts.${or ? ` For now, ${esc(or)}.` : ""}</p>`;
   const TUTOR_NOTE = "Answers come from Gradify AI, using this lesson's notes. It's study help and it can be wrong: check anything important against the notes and your course materials.";
   // lessons the tutor may link to: this school first, then nearby schools, then the rest (titles only)

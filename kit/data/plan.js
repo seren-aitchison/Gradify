@@ -6,7 +6,7 @@
 //   Free   Learn with Gradify: flashcards, mind maps, basic revision and spaced repetition, standard quizzes and practice,
 //          basic progress, manual planning, on one active study device (data kept and readable on every device).
 //   Pro   Gradify organises, optimises and manages your learning: the features in PLUS_FEATURES, on every device.
-//   Ultra    Everything in Pro, and Gradify AI.
+//   Ultra    Everything in Pro, with much more Gradify AI (Pro includes it too: kit/data/billing.js).
 //
 // Until Pro goes on sale (PLUS_ON_SALE in kit/data/billing.js, with the server's switches), nothing is locked:
 // every learner keeps every feature they have today.
