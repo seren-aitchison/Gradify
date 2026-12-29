@@ -19,6 +19,7 @@ import { coverageOf, QUALIFICATIONS, STATUS } from "../../kit/curriculum/coverag
 import { starterKit, stagesBlock, coreRule } from "./links.mjs";
 import { notation } from "./coursepages.mjs";
 import { parseNotes, inline } from "../../kit/course/notes.js";
+import { subjectSpecs } from "./subject-specs.mjs";
 import { qualPhrase, qualTitle, audience, firstFit, titleCase } from "./serp.mjs";
 
 const root = new URL("../../", import.meta.url);
@@ -205,6 +206,7 @@ export function frontDoor(c) {
     [c.page, `The ${c.name} course`, `${plural(c.units.reduce((n, u) => n + u.lessons.length, 0), "lesson")} with flashcards and progress`],
     ...specs.map((sp) => [`/explore.html#/spec/${encodeURIComponent(sp.id)}`, `${sp.title} specification`, "every point, matched to its lessons"]),
     ["/exam-boards/", "Exam boards and qualifications", "how closely the course matches yours"],
+    ...(subjectSpecs(c.slug).length ? [["#specifications", "UK specifications", "every one in our directory, by level"]] : []),
     ...(c.hasQ ? [[`/questions/${c.slug}/`, "Practice questions", "with answers, by topic"]] : []),
     ...(c.hasTraps ? [[`/exam-traps/${c.slug}/`, "Exam traps", "The mistakes that cost marks"]] : []),
     ...clusters.map((x) => [`/revision/${x.slug}/`, x.h1.replace(/:.*$/, ""), "revision hub: calculators and questions"]),
@@ -212,6 +214,15 @@ export function frontDoor(c) {
     ["/library/", "Student library", "flashcard sets shared by students"],
   ];
   return `<nav class="front-door" aria-labelledby="everything-${c.slug}"><h2 id="everything-${c.slug}">Everything for ${esc(c.name)}</h2><ul class="cards">${items.map(([u, n, d]) => `<li><a href="${u}">${esc(n)}</a><span>${esc(d)}</span></li>`).join("")}</ul></nav>`;
+}
+
+// every specification the directory holds for the subject, or plainly that it holds none
+function specList(c) {
+  const groups = subjectSpecs(c.slug), n = groups.reduce((a, [, l]) => a + l.length, 0);
+  const head = `<h2 id="specifications">UK specifications for ${esc(c.name)}</h2>`;
+  if (!n) return `${head}<p>Our <a href="/exam-boards/">directory of UK specifications</a> holds none for ${esc(c.name)}.</p>`;
+  return `${head}<p>${plural(n, "specification")} from our <a href="/exam-boards/">directory of awarding bodies and regulators</a>${c.slug === "gcse" ? ", for the GCSE subjects this course touches" : ""}. Each links to its official page. Listing one doesn't mean the course is written to it.</p>
+    ${groups.map(([h, list]) => `<details><summary>${esc(h)} (${list.length})</summary><ul>${list.map((s) => `<li><b>${esc(s.board)}</b>: <a href="${esc(s.href)}" rel="noopener">${esc(s.name)}</a> <small>${esc(s.qual)}${s.code ? `, ${esc(s.code)}` : ""}</small></li>`).join("")}</ul></details>`).join("")}`;
 }
 
 function coursePage(c) {
@@ -227,6 +238,7 @@ function coursePage(c) {
     ${starterKit(familyOf(c.slug), c.name)}
     <h2>Topics</h2><ul class="cards">${c.units.map((u) => `<li><a href="/topics/${c.slug}/${u.id}/">${esc(u.title)}</a><span>${esc(c.unitWord)} ${u.n} · ${plural(u.lessons.length, "lesson")}</span></li>`).join("")}</ul>
     ${c.paths.length ? `<h2 id="study-plans">Study plans</h2><ul class="cards">${c.paths.map((p) => `<li><a href="/study-plan/${c.slug}-${p.id}/">${esc(p.name)}</a><span>${esc(p.sub || "")}</span></li>`).join("")}</ul>` : ""}
+    ${specList(c)}
     ${subjectExtras(c)}
     ${stagesBlock()}`,
   };
