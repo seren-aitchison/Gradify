@@ -338,9 +338,12 @@ export function complete(ctx, r, { extra = {}, what, onlyDone = false } = {}) {
 
 /** one click handler for the actions every Life list offers (data-life="done | schedule | archive | delete | …") */
 export function wireLife(root, ctx) {
-  // the app's #view outlives each screen, so one handler at a time: a second would run every action twice
-  if (root._lifeClick) root.removeEventListener("click", root._lifeClick);
-  root.addEventListener("click", root._lifeClick = async (e) => {
+  // the app's #view outlives each screen, so one handler at a time: a second would run every action twice. It's kept
+  // in a plain object, not as a function: a screen's view can be the router's stand-in (a Proxy, kit/app/main.js
+  // stageFor), which hands functions back bound, a new copy each read that removeEventListener wouldn't recognise
+  root._lifeClick?.abort();
+  const wired = new AbortController(); root._lifeClick = wired;
+  root.addEventListener("click", async (e) => {
     const b = e.target.closest("[data-life]"); if (!b) return;
     const id = b.closest("[data-id]")?.dataset.id || b.dataset.id, r = id ? ctx.repo.get(id) : null, act = b.dataset.life;
     if (act === "add") { e.preventDefault(); addDialog(ctx, { domain: b.dataset.domain, type: b.dataset.type }); return; }
@@ -361,7 +364,7 @@ export function wireLife(root, ctx) {
     else if (act === "contact") { ctx.repo.save({ ...r, extra: { ...r.extra, lastContact: new Date().toISOString() } }, { what: "in touch" }); haptic("success"); ctx.say(`Noted: in touch with ${r.title}.`); ctx.rerender(); }
     else if (act === "shop") { const s = ctx.repo.save({ type: "shopping", domain: "home", title: r.title, links: [{ to: r.id, rel: "about" }] }); haptic("tap"); ctx.say(`“${s.title}” is on the shopping list.`, { undo: () => { ctx.repo.remove(s.id); ctx.rerender(); } }); ctx.rerender(); }
     else if (act === "focus") location.hash = `#/focus/${r.id}`;
-  });
+  }, { signal: wired.signal });
 }
 
 /** add months and keep the day inside the target month; `day` is the day it should land on when the month has it */
