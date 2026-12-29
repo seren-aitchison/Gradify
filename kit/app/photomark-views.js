@@ -112,7 +112,7 @@ export async function renderMark(view, c) {
     try {
       const { result, usage } = await markPhoto(c.store, { question: a.question, scheme: a.scheme, images: a.images, answerText: a.answerText, site: c.site || undefined });
       show(resultHtml(result));
-      st.textContent = usage?.allowance ? `${usage.used} of ${usage.allowance} AI tutor uses this month.` : "";
+      st.textContent = usage?.allowance ? `${usage.used} of ${usage.allowance} marked answers this month.` : "";
     } catch (err) {
       st.innerHTML = `${esc(err.message)}${upgradeLink(err.cause)}`;
     } finally { go.disabled = false; }

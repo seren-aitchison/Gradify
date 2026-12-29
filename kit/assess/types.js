@@ -222,6 +222,7 @@ export const TYPES = {
           <fieldset><legend class="aq-tick">Tick each point your answer makes (1 mark each, up to ${Q.marks}). <span class="aq-pre" hidden>Points are ticked where your answer uses their key words: check each one.</span></legend>${Q.points.map((p, i) => `<label${links.includes(i) ? ' class="aq-link"' : ""}><input type="checkbox" data-pt="${i}"><span>${inline(p)}${links.includes(i) ? ` <em>Linking mark: needed for full marks</em>` : ""}</span></label>`).join("")}</fieldset>
           <div class="aq-tally"><span class="aq-dots" aria-hidden="true"></span><p class="aq-score" aria-live="polite">0 out of ${Q.marks} marks</p></div>
           <button type="button" class="btn btn-ghost lg btn-sm aq-self"><span>Record my mark</span></button>
+          <p class="aq-kept" hidden>Saved to <a href="/app.html#/mywork">My work</a>.</p>
           ${Q.why ? `<p class="aq-scheme-why"><b>Why these marks</b> ${inline(Q.why)}</p>` : ""}
           <details class="aq-more"><summary>Model answer</summary><p>${inline(Q.model)}</p></details>
           ${Q.lost.length ? `<details class="aq-more"><summary>How marks are lost</summary><ul>${Q.lost.map((x) => `<li>${inline(x)}</li>`).join("")}</ul></details>` : ""}
@@ -261,6 +262,18 @@ export const TYPES = {
         const b = box.querySelector(".aq-scheme > b"); b.setAttribute("tabindex", "-1"); b.focus();
       });
       box.querySelectorAll("[data-pt]").forEach((x) => x.addEventListener("change", paint));
+      // a drawn or photographed answer is kept in "My work" (kit/data/work.js) when it's checked, and its mark when recorded
+      const workId = `w${Date.now().toString(36)}${Math.random().toString(36).slice(2, 8)}`;
+      const keep = (got) => {
+        const urls = input.urls();
+        if (!urls.length) return;
+        box.querySelector(".aq-kept").hidden = false;
+        const at = location.pathname + location.hash, subject = location.pathname.split("/").filter(Boolean).slice(0, 2).join(" ").slice(0, 60);
+        import("../data/work.js").then(({ saveWork }) => Promise.all(urls.map((image, i) => saveWork({ id: `${workId}-${i}`, question: Q.q, subject, href: at.slice(0, 300), image, got, marks: Q.marks }))))
+          .catch(() => {});
+      };
+      show.addEventListener("click", () => keep(null));
+      box.querySelector(".aq-self").addEventListener("click", () => keep(examScore(Q, ticked())));
       // marked with Gradify AI (kit/course/course.js wireExam): the learner still records the mark, as AI-assisted
       box.querySelector(".aq-self").addEventListener("click", () => emit({ text: text.value, onPaper: paper.checked, points: ticked(), ...(box.dataset.ai ? { ai: true } : {}) }));
     },

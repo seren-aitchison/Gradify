@@ -1,0 +1,20 @@
+/* "My work": answers as framed pages on a warm wash, newest first (kit/app/work-gallery.js) */
+.wk { display: grid; gap: 18px; }
+.wk-head { padding: 26px 22px; border-radius: 20px; background: linear-gradient(135deg, rgba(70, 65, 255, .14), rgba(240, 85, 221, .12) 55%, rgba(255, 192, 2, .14)); }
+.wk-head h1 { margin: 2px 0 6px; font-size: clamp(32px, 8vw, 48px); letter-spacing: -.02em; }
+.wk-head p { margin: 0; max-width: 40ch; }
+.wk-kicker { font-size: 12.5px; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; }
+.wk-month { margin: 22px 0 10px; font-size: 18px; }
+.wk-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); }
+.wk-card { display: flex; flex-direction: column; gap: 8px; padding: 10px; border-radius: 18px; border: 1px solid rgba(var(--ink-rgb), .12); background: var(--bg); box-shadow: 0 8px 24px rgba(var(--sink-rgb), .08); }
+.wk-art { display: block; aspect-ratio: 4 / 3; padding: 0; border: 0; border-radius: 12px; overflow: hidden; background: rgba(var(--ink-rgb), .05); cursor: zoom-in; }
+.wk-art img { width: 100%; height: 100%; object-fit: contain; }
+.wk-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 13px; }
+.wk-mark { padding: 3px 10px; border-radius: 12px; font-weight: 750; color: var(--bg); background: var(--fg); }
+.wk-q { margin: 0; font-size: 14.5px; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.wk-actions { display: flex; justify-content: space-between; margin-top: auto; font-size: 14px; }
+.wk-actions button { border: 0; padding: 0; background: none; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; margin-left: auto; }
+.wk-empty { padding: 40px 20px; border-radius: 18px; border: 1px dashed rgba(var(--ink-rgb), .25); text-align: center; }
+.wk-full { width: min(920px, 94vw); border: 0; border-radius: 18px; padding: 16px; background: var(--bg); color: var(--fg); }
+.wk-full img { display: block; max-width: 100%; max-height: 70vh; margin: 0 auto 10px; }
+.wk-full::backdrop { background: rgba(0, 0, 0, .6); }

@@ -8,8 +8,8 @@
 // nowhere by Gradify (docs/PHOTO-MARKING.md).
 // Switched off by default: it answers { reason: "feature_off" } (503) until the secret GRADIFY_PHOTO_MARK is "on", so the
 // AI cost is the owner's to start. Once on, every request goes through the same controls as the other AI functions
-// (_shared/ai.js: the owner's AI switch, spending caps, rate limits, fair-use cap and the learner's allowance). It counts
-// as an AI tutor conversation, the allowance the existing "mark" mode already uses (public.ai_feature), so no migration.
+// (_shared/ai.js: the owner's AI switch, spending caps, rate limits, fair-use cap and the learner's allowance). It is its
+// own feature, "photomark", with an allowance on Gradify Ultra only (20270106090000): Free and Gradify Pro are refused.
 // The service role is used only for those ledger calls. The Claude API key stays here as a server secret.
 import Anthropic from "npm:@anthropic-ai/sdk@0.133.0";
 import { createClient } from "npm:@supabase/supabase-js@2.117.0";
@@ -60,7 +60,7 @@ Deno.serve(async (req) => {
 
   try {
     const out = await runAi(deps, {
-      mode: "mark", site, maxOutput: MAX_OUTPUT,
+      mode: "photomark", site, maxOutput: MAX_OUTPUT,
       // a handwritten page costs roughly 1,500 to 3,000 tokens to read; reserve generously
       estInput: estimateTokens(SYSTEM_PROMPT, prompt) + r.images.length * 3000,
       model: MODEL,

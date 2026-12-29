@@ -32,7 +32,7 @@ test("the page's allowances are exactly the server's (public.ai_limits)", async 
   // Ultra-only features are marked on the server, are Ultra's alone, and are named in ULTRA_ONLY (off the pricing page until they launch)
   const ultra = (await d.sql("select feature from public.ai_features where ultra_only order by feature")).map((r) => r.feature);
   assert.deepEqual(ultra, Object.keys(ULTRA_ONLY).sort(), "ULTRA_ONLY matches the server");
-  for (const f of ultra) assert.deepEqual(rows.filter((r) => r.feature === f).map((r) => `${r.plan} ${r.per_period}`), ["pro 20"], `${f}: Ultra only`);
+  for (const f of ultra) assert.deepEqual(rows.filter((r) => r.feature === f).map((r) => `${r.plan} ${r.per_period}`), [`pro ${{ explainback: 20, photomark: 60 }[f]}`], `${f}: Ultra only`);
   assert.equal(rows.filter((r) => !ultra.includes(r.feature)).length, AI_ALLOWANCES.length * 3);
   const caps = await d.sql("select plan, conversation_turns, pack_chars, audio_minutes from public.ai_plan_caps");
   for (const [plan, l] of Object.entries(AI_LIMITS)) assert.deepEqual(caps.filter((c) => c.plan === plan).map((c) => [c.conversation_turns, c.pack_chars, c.audio_minutes]), [[l.turns, l.packChars, l.audioMinutes]]);

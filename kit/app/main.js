@@ -97,6 +97,7 @@ const { renderStudio, renderVision, firstMinute } = lazyModule(() => import("./s
 const { renderCareer } = lazyModule(() => import("./career-views.js"), ["renderCareer"]);
 const { renderExchange } = lazyModule(() => import("./exchange-views.js"), ["renderExchange"]);
 const { renderCollections, tagDialog } = lazyModule(() => import("./collections-view.js"), ["renderCollections", "tagDialog"]);
+const { renderMyWork } = lazyModule(() => import("./work-gallery.js"), ["renderMyWork"]);
 const { renderHistory } = lazyModule(() => import("./history-view.js"), ["renderHistory"]);
 // the journey (and through it the year-in-dots view and Life OS, about 300 KB) loads when a screen first needs it,
 // not before the first screen draws: both calls already return promises
@@ -300,7 +301,7 @@ const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/
 
 // ---------- Router ----------
 const NO_SPOTS = new Set(["cards", "welcome", "start", "study", "swipe", "review", "print", "card", "id", "invite", "shared"]);   // screens that are a session or a card, not a page
-const routes = { invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a, more, view) => renderWelcome(a, welcomeDeps(view)), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute, cards: renderCardsRoute, wallet: renderWalletRoute,
+const routes = { mywork: (a, more, view) => renderMyWork(view), invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a, more, view) => renderWelcome(a, welcomeDeps(view)), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute, cards: renderCardsRoute, wallet: renderWalletRoute,
   // Gradify Learn (learn.html, docs/LEARN.md) is its own page: students and parents use it without an account
   classroom: (a, more, view) => location.replace("/learn.html"),
   habits: () => renderSupport(renderHabits), wellbeing: () => renderSupport(renderWellbeing), recovery: () => renderSupport(renderFitness), fitness: (a) => renderSupport((v, c) => import("./fitness/shell.js").then((m) => m.renderFitnessApp(v, c, a))), admin: () => renderSupport(renderAdmin),

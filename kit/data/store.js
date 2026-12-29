@@ -385,7 +385,7 @@ export class CloudStore {
     const out = {};
     for (const name of t) out[name] = await this.q(this.db.from(name).select("*"));
     // tables added by later migrations: included when the migration has been run
-    for (const name of ["assessment_attempts", "course_progress", "revalidation_entries", "goals", "learning_events"]) { try { out[name] = await this.q(this.db.from(name).select("*")); } catch { /* not set up yet */ } }
+    for (const name of ["assessment_attempts", "course_progress", "revalidation_entries", "goals", "learning_events", "answer_work"]) { try { out[name] = await this.q(this.db.from(name).select("*")); } catch { /* not set up yet */ } }
     return out;
   }
   async wipe() {
@@ -394,6 +394,7 @@ export class CloudStore {
     try { await this.q(this.db.from("course_progress").delete().not("subject", "is", null)); } catch { /* not set up yet */ }
     try { await this.q(this.db.from("revalidation_entries").delete().not("id", "is", null)); } catch { /* not set up yet */ }
     try { await this.q(this.db.from("goals").delete().not("id", "is", null)); } catch { /* not set up yet */ }
+    try { await this.q(this.db.from("answer_work").delete().not("id", "is", null)); } catch { /* not set up yet */ }
     try { await this.q(this.db.from("learning_events").delete().not("id", "is", null)); } catch { /* not set up yet */ }
   }
 

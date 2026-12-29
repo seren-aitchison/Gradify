@@ -65,7 +65,7 @@ test("Ultra learners get the Ultra allowance for their billing period", async ()
   const r = await claim(x, A, "pack");
   assert.equal(r.reason, "allowance"); assert.equal(r.plan, "pro"); assert.equal(r.allowance, 8);
   const mine = await x.as(A, "select * from public.my_ai_allowance()");
-  assert.deepEqual(mine.map((m) => [m.feature, m.allowance]).sort(), [["explain", 40], ["explainback", 20], ["food", 90], ["pack", 8], ["quiz", 12], ["tools", 30], ["tutor", 60]]);
+  assert.deepEqual(mine.map((m) => [m.feature, m.allowance]).sort(), [["explain", 40], ["explainback", 20], ["food", 90], ["pack", 8], ["photomark", 60], ["quiz", 12], ["tools", 30], ["tutor", 60]]);
   // a cancelled subscription whose period has ended has no Gradify AI
   await x.owner(`update public.subscriptions set status = 'canceled', current_period_end = now() - interval '10 days'`);
   assert.equal((await x.as(A, "select * from public.my_ai_allowance()")).find((m) => m.feature === "tutor").allowance, 0);

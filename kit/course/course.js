@@ -2491,7 +2491,7 @@ export function mountCourse(root, cfg) {
     sec.querySelectorAll(".aq-type-exam").forEach((box) => {
       const it = pageQs.get(box.dataset.key), Q = it?.Q;
       if (!Q || Q.points.length > 12) return;
-      box.querySelector(".aq-score")?.insertAdjacentHTML("afterend", `<div class="aq-ai"><button type="button" class="btn btn-light lg btn-sm" data-exam-ai><span>${ic("ai")} Mark it with Gradify AI</span></button><div class="aq-ai-out" aria-live="polite"></div></div>`);
+      box.querySelector(".aq-score")?.insertAdjacentHTML("afterend", `<div class="aq-ai"><button type="button" class="btn btn-light lg btn-sm" data-exam-ai><span>${ic("ai")} Mark it with Gradify AI${PHOTO_MARK_LIVE ? " · Ultra" : ""}</span></button><div class="aq-ai-out" aria-live="polite"></div></div>`);
       const btn = box.querySelector("[data-exam-ai]"), out = box.querySelector(".aq-ai-out"), text = box.querySelector(".aq-text");
       btn.addEventListener("click", async () => {
         const answer = text.value.trim(), images = box.aqImages?.() || [];
