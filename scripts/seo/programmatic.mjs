@@ -237,6 +237,7 @@ function extraPage({ slug, name }) {
     body: `<h1>${esc(name)}: UK specifications</h1><p class="answer">${plural(n, "specification")} from our <a href="/exam-boards/">directory of awarding bodies and regulators</a>, each linked to its official page. Gradify has no ${esc(name)} course: you can still turn your own notes into study material.</p>
     <p><a class="btn" href="/notes-to-flashcards/">Make flashcards from my notes</a></p>
     ${specGroups(groups)}
+    <h2>More subjects with specifications only</h2><ul class="link-list">${EXTRA_SUBJECTS.filter((x) => x.slug !== slug).map((x) => `<li><a href="/subjects/${x.slug}/">${esc(x.name)}</a></li>`).join("")}</ul>
     <p><a href="/subjects/">All subjects</a></p>`,
   };
 }
