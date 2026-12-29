@@ -214,6 +214,7 @@ export const TYPES = {
         <div data-pane="type"><label class="sr-only" for="${k}-ex">Your answer</label><textarea id="${k}-ex" class="aq-text" rows="5" placeholder="Write your answer as you would in the exam."></textarea></div>
         <div data-pane="draw" class="aq-draw" hidden><canvas width="900" height="520" role="img" aria-label="Drawing area: write or draw your answer with a finger, pen or mouse. Type instead if you can't draw."></canvas><button type="button" class="aq-clear">Clear</button></div>
         <div data-pane="photo" class="aq-photo" hidden><label>Photo of your handwritten answer<input type="file" class="aq-file" accept="image/*"></label><img class="aq-photo-view" alt="Your photo" hidden><p class="aq-photo-note" role="status"></p></div>
+        ${Q.steps?.length ? `<div class="aq-help"><ol class="aq-steps-list" aria-live="polite"></ol><button type="button" class="aq-step">Help me step by step</button></div>` : ""}
         <label class="aq-paper"><input type="checkbox" class="aq-onpaper"> I answered on paper</label>
         <button type="button" class="btn btn-ghost lg btn-sm aq-submit" disabled><span>Check answer</span></button>
         <div class="aq-model aq-scheme" hidden>
@@ -222,11 +223,12 @@ export const TYPES = {
           <fieldset><legend class="aq-tick">Tick each point your answer makes (1 mark each, up to ${Q.marks}). <span class="aq-pre" hidden>Points are ticked where your answer uses their key words: check each one.</span></legend>${Q.points.map((p, i) => `<label${links.includes(i) ? ' class="aq-link"' : ""}><input type="checkbox" data-pt="${i}"><span>${inline(p)}${links.includes(i) ? ` <em>Linking mark: needed for full marks</em>` : ""}</span></label>`).join("")}</fieldset>
           <div class="aq-tally"><span class="aq-dots" aria-hidden="true"></span><p class="aq-score" aria-live="polite">0 out of ${Q.marks} marks</p></div>
           <button type="button" class="btn btn-ghost lg btn-sm aq-self"><span>Record my mark</span></button>
+          <button type="button" class="btn btn-ghost lg btn-sm aq-retry"><span>Retry</span></button>
           <p class="aq-kept" hidden>Saved to <a href="/app.html#/mywork">My work</a>.</p>
           ${Q.why ? `<p class="aq-scheme-why"><b>Why these marks</b> ${inline(Q.why)}</p>` : ""}
           <details class="aq-more"><summary>Model answer</summary><p>${inline(Q.model)}</p></details>
           ${Q.lost.length ? `<details class="aq-more"><summary>How marks are lost</summary><ul>${Q.lost.map((x) => `<li>${inline(x)}</li>`).join("")}</ul></details>` : ""}
-          <p class="aq-prov">Written by Gradify${Q.checked ? ` · checked by ${esc(Q.checked)}` : " · not yet checked by a teacher"}</p>
+          <p class="aq-prov">Written by Gradify${Q.checked === "ai" ? " · AI-checked, not yet reviewed by a teacher" : Q.checked ? ` · checked by ${esc(Q.checked)}` : " · not yet checked by a teacher"}</p>
         </div>`;
     },
     wire(box, Q, emit) {
@@ -234,6 +236,8 @@ export const TYPES = {
       const ticked = () => [...box.querySelectorAll("[data-pt]:checked")].map((x) => Number(x.dataset.pt));
       const paint = () => { const n = examScore(Q, ticked()), capped = (Q.links || []).length && !ticked().some((i) => Q.links.includes(i)) && Math.min(Q.marks, ticked().length) >= Q.marks;
         box.querySelector(".aq-dots").innerHTML = Array.from({ length: Q.marks }, (_, i) => `<i class="${i < n ? "got" : ""}">${i < n ? "✓" : "×"}</i>`).join("");
+        box.querySelectorAll("[data-pt]").forEach((x) => { x.parentElement.classList.toggle("got", x.checked); x.parentElement.classList.toggle("miss", !x.checked); });
+        box.dataset.result = n >= Q.marks ? "full" : n ? "part" : "none";   // the answer is edged green, amber or red (course.css)
         box.querySelector(".aq-score").textContent = `${n} out of ${Q.marks} mark${Q.marks === 1 ? "" : "s"}${capped ? ": full marks need the linking point" : ""}`; };
       // nothing to mark until there's an answer: typed, drawn, photographed or on paper
       let input = null;
@@ -263,7 +267,8 @@ export const TYPES = {
       });
       box.querySelectorAll("[data-pt]").forEach((x) => x.addEventListener("change", paint));
       // a drawn or photographed answer is kept in "My work" (kit/data/work.js) when it's checked, and its mark when recorded
-      const workId = `w${Date.now().toString(36)}${Math.random().toString(36).slice(2, 8)}`;
+      const newId = () => `w${Date.now().toString(36)}${Math.random().toString(36).slice(2, 8)}`;
+      let workId = newId();
       const keep = (got) => {
         const urls = input.urls();
         if (!urls.length) return;
@@ -274,6 +279,19 @@ export const TYPES = {
       };
       show.addEventListener("click", () => keep(null));
       box.querySelector(".aq-self").addEventListener("click", () => keep(examScore(Q, ticked())));
+      // worked help, one step at a time, for a learner who is stuck
+      const step = box.querySelector(".aq-step");
+      step?.addEventListener("click", () => {
+        const list = box.querySelector(".aq-steps-list");
+        list.insertAdjacentHTML("beforeend", `<li>${inline(Q.steps[list.children.length])}</li>`);
+        if (list.children.length >= Q.steps.length) step.hidden = true; else step.textContent = "Next step";
+      });
+      box.querySelector(".aq-retry").addEventListener("click", () => {
+        text.value = ""; paper.checked = false; input.reset(); workId = newId();
+        box.querySelectorAll("[data-pt]").forEach((x) => { x.checked = false; x.parentElement.classList.remove("got", "miss"); });
+        delete box.dataset.result; delete box.dataset.ai;
+        box.querySelector(".aq-scheme").hidden = true; box.querySelector(".aq-kept").hidden = true; show.hidden = false; ready(); text.focus();
+      });
       // marked with Gradify AI (kit/course/course.js wireExam): the learner still records the mark, as AI-assisted
       box.querySelector(".aq-self").addEventListener("click", () => emit({ text: text.value, onPaper: paper.checked, points: ticked(), ...(box.dataset.ai ? { ai: true } : {}) }));
     },

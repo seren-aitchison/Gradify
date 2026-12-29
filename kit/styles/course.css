@@ -4381,3 +4381,16 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
 /* Active tab and active filter chip: the site colour as text is deepened (light) or lifted (dark) so every site clears 4.5:1 on its own tint */
 :root:not([data-theme="dark"]):not(#gl) :is(.co .co-tabs > a[aria-current], .co-tabs > a[aria-current], .cx-chips button[aria-pressed="true"]) { color: color-mix(in srgb, var(--g-accent) 68%, #0d0d18); }
 :root[data-theme="dark"]:not(#gl) :is(.co .co-tabs > a[aria-current], .co-tabs > a[aria-current], .cx-chips button[aria-pressed="true"]) { color: color-mix(in srgb, var(--g-accent) 55%, #fff); }
+
+/* exam answers: points marked green or red, the answer edged by how it did, worked help and Retry */
+.aq-type-exam .aq-scheme label.got { background: color-mix(in srgb, var(--aq-right) 14%, transparent); border-radius: 8px; box-shadow: inset 3px 0 0 var(--aq-right); }
+.aq-type-exam .aq-scheme label.miss { background: color-mix(in srgb, var(--aq-wrong) 9%, transparent); border-radius: 8px; box-shadow: inset 3px 0 0 var(--aq-wrong); }
+.aq.aq-type-exam { --aq-right: #17803d; --aq-wrong: #b42318; }
+.aq-type-exam[data-result="full"] .aq-yours { box-shadow: inset 0 0 0 2px var(--aq-right); border-radius: 10px; }
+.aq-type-exam[data-result="part"] .aq-yours { box-shadow: inset 0 0 0 2px #b25e09; border-radius: 10px; }
+.aq-type-exam[data-result="none"] .aq-yours { box-shadow: inset 0 0 0 2px var(--aq-wrong); border-radius: 10px; }
+.aq-help { margin: 4px 0 8px; }
+.aq-steps-list { margin: 0 0 8px; padding-left: 22px; display: grid; gap: 6px; }
+.aq-steps-list:empty { display: none; }
+.aq-step { border: 1px solid rgba(var(--ink-rgb), .2); border-radius: 12px; padding: 8px 14px; background: transparent; color: inherit; font: inherit; font-weight: 700; cursor: pointer; }
+.aq-retry { margin-top: 8px; }

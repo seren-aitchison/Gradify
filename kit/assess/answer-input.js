@@ -4,7 +4,7 @@
 
 /**
  * Wire the Type / Draw / Photo switch inside an exam question. `changed()` is called whenever the answer may have
- * appeared or gone. Returns { images() → [{ data, type }], urls() → [data URL], has() }.
+ * appeared or gone. Returns { images() → [{ data, type }], urls() → [data URL], reset(), has() }.
  */
 export function wireAnswerInput(box, changed = () => {}) {
   const tabs = [...box.querySelectorAll("[data-way]")], panes = [...box.querySelectorAll("[data-pane]")];
@@ -51,5 +51,6 @@ export function wireAnswerInput(box, changed = () => {}) {
     if (photo) out.push(photo);
     return out;
   };
-  return { images, urls: () => images().map((i) => `data:${i.type};base64,${i.data}`), has: () => drawn || Boolean(photo) };
+  const reset = () => { box.querySelector(".aq-clear")?.click(); photo = null; if (file) file.value = ""; if (preview) preview.hidden = true; if (note) note.textContent = ""; changed(); };
+  return { images, reset, urls: () => images().map((i) => `data:${i.type};base64,${i.data}`), has: () => drawn || Boolean(photo) };
 }
