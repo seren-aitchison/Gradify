@@ -17,7 +17,7 @@ A learner photographs a handwritten answer, gives Gradify AI the question and th
 ## The two switches (cost control)
 1. **Server:** secret `GRADIFY_PHOTO_MARK` = `on`. Anything else, or unset, and the function answers `503 { reason: "feature_off" }` before reading the request or claiming a use. Turn it off to stop spending without a release.
 2. **Client:** `PHOTO_MARK_LIVE` in `kit/ai/flags.js` (default `false`). Off: `#/mark` explains and sends nothing, and the AI tools hub doesn't link to it.
-Once both are on, the normal Gradify AI controls apply (`_shared/ai.js`): the owner's AI switch, spending caps, rate limits, the fair-use cap and the learner's allowance. Like every AI request it needs Gradify Pro or Ultra and the learner's consent. It reuses the existing `mark` mode, so **it counts as one AI tutor use and needs no migration**. If you want photo marking to have its own allowance, that needs a new feature row in `public.ai_feature` and `ai_feature_models`, which is a migration for the owner to approve.
+Once both are on, the normal Gradify AI controls apply (`_shared/ai.js`): the owner's AI switch, spending caps, rate limits, the fair-use cap and the learner's allowance. It is its own feature, `photomark`, on **Gradify Ultra only** (60 marked answers a month, `20270106090000_saved_work_and_photo_marking.sql`): Free and Gradify Pro are refused by the server. It also needs the learner's consent. Apply that migration before turning the flag on, or every request is refused as an unknown mode.
 
 ## To turn it on
 1. `supabase functions deploy photo-mark` (with `study-pack`, `push-send`, `issue-credential` in the same batch).

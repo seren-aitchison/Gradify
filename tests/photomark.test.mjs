@@ -131,12 +131,12 @@ test("the function is off until the owner's secret says on, and checked before a
   const off = fn.indexOf('reason: "feature_off" }, 503');
   assert.ok(off > 0 && off < fn.indexOf("req.json()") && fn.indexOf("req.json()") < fn.indexOf("runAi("), "flag, then the request check, then the ledger");
   assert.ok(fn.indexOf("auth.getUser()") < off, "signed-in first");
-  assert.match(fn, /mode: "mark"/); assert.doesNotMatch(fn, /\.from\(/, "saves nothing");
+  assert.match(fn, /mode: "photomark"/); assert.doesNotMatch(fn, /\.from\(/, "saves nothing");
   assert.equal([...fn.matchAll(/\badmin\b/g)].length, [...fn.matchAll(/const admin = createClient|ledger\(admin, user\.id\)/g)].length, "service role only for the ledger");
 });
-test("the function's shared copy is exact, and the ledger counts it as a tutor use", () => {
+test("the function's shared copy is exact, and the ledger counts it as its own, Ultra-only use", () => {
   assert.equal(readFileSync("supabase/functions/_shared/photomark.js", "utf8"), readFileSync("kit/learning/photomark.js", "utf8"));
-  assert.match(readFileSync("supabase/functions/_shared/ai.js", "utf8"), /mark: "tutor"/);
+  assert.match(readFileSync("supabase/functions/_shared/ai.js", "utf8"), /photomark: "photomark"/);
 });
 test("a refused claim stops before Claude is called, and a good one marks through the ledger", async () => {
   const calls = []; const deps = (claim) => ({ claim: async () => claim, settle: async (id, t) => { calls.push(["settle", t.outcome]); } });
