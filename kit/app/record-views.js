@@ -16,7 +16,7 @@ import { levelOf, FRAMEWORKS } from "../cards/qualifications/frameworks.js";
 import { toQual, proofLine, addBrought, REASONS } from "../wallet/bring.js";
 
 const ev_ = (n, p) => { try { globalThis.gradifyConsent?.event(n, p); } catch { /* analytics off */ } };
-const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
+const btn = (label, attrs = "", primary = false) => `<button ${/\btype=/.test(attrs ?? "") ? "" : 'type="button" '}class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
 const fmtDay = (d) => (d ? new Date(/^\d{4}-\d{2}-\d{2}$/.test(d) ? `${d}T12:00:00` : d).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) : "");
 export const gradeChip = (g) => `<span class="grade-chip grade-${GRADES[g] ? g : "self"}" title="${esc((GRADES[g] || GRADES.self).how)}">${g === "self" || !GRADES[g] ? "" : icon("check")}${esc(gradeLabel(g))}</span>`;
 export const verifyUrl = (id) => new URL(`/verify.html#c=${encodeURIComponent(id)}`, location.origin).href;

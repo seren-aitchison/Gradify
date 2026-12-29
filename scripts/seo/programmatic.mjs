@@ -11,16 +11,22 @@ import { readFileSync, existsSync } from "node:fs";
 import { specsFor } from "../../kit/specs/index.js";
 import { esc, related, toc, faq, fitDesc, SUBJECT_FIRST, flashcardQuiz, inSentence } from "./shell.mjs";
 import { TERM_EXTRAS } from "./term-extras.mjs";
+import { TERM_DEPTH } from "./term-depth.mjs";
+import { TERM_KEEP, PLAN_KEEP } from "./term-keep.mjs";
 import { TERM_SERP } from "./term-serp.mjs";
 import { termQuestion, termHeading } from "./term-grammar.mjs";
 import { coverageOf, QUALIFICATIONS, STATUS } from "../../kit/curriculum/coverage.js";
 import { starterKit, stagesBlock, coreRule } from "./links.mjs";
+import { notation } from "./coursepages.mjs";
 import { parseNotes, inline } from "../../kit/course/notes.js";
 import { qualPhrase, qualTitle, audience, firstFit, titleCase } from "./serp.mjs";
 
 const root = new URL("../../", import.meta.url);
 const json = async (p) => JSON.parse(await readFile(new URL(p, root), "utf8"));
-const plain = (s) => String(s ?? "").replace(/\*\*|`|\{|\}|\^|_(?=\{)/g, "").replace(/\*(\S[^*]*)\*/g, "$1").trim();
+// x^{2} and v_{0} as real superscripts and subscripts (as the course pages show them), then any stray markup dropped
+// the same without the superscripts: for keys and addresses, which stay as they were (vo2-max, not vo₂-max)
+const flat = (s) => String(s ?? "").replace(/\*\*|`|\{|\}|\^|_(?=\{)/g, "").replace(/\*(\S[^*]*)\*/g, "$1").trim();
+const plain = (s) => notation(String(s ?? "")).replace(/\*\*|`|\{|\}|\^|_(?=\{)/g, "").replace(/\*(\S[^*]*)\*/g, "$1").trim();
 const firstSentence = (s) => { const m = plain(s).match(/^.{20,220}?[.!?](\s|$)/); return m ? m[0].trim() : plain(s).slice(0, 200); };
 const plural = (n, w) => `${n.toLocaleString("en-GB")} ${w}${n === 1 ? "" : "s"}`;
 
@@ -139,7 +145,7 @@ function unitPage(c, u) {
       ...(mcq.length ? [{ "@type": "Quiz", name: `${u.title} quick quiz`, about: u.title, educationalLevel: c.name, hasPart: mcq.map((m) => ({ "@type": "Question", eduQuestionType: "Multiple choice", text: plain(m.q), acceptedAnswer: { "@type": "Answer", text: plain(m.right) } })) }] : [])],
     body: `<div data-topic>
     <h1>${esc(u.title)}: revision notes</h1>
-    <p class="answer">${esc(c.unitWord)} ${u.n} of ${esc(c.site)}'s free ${esc(c.name)} course: ${plural(u.lessons.length, "lesson")}${modules.length ? ` covering ${esc(modules.join("; "))}` : ""}, with ${cards ? plural(cards, "flashcard") : "flashcards"}, practice questions and five mind maps for every lesson.</p>
+    <p class="answer">${esc(c.unitWord)} ${u.n} of ${esc(c.site)}'s free ${esc(c.name)} course: ${plural(u.lessons.length, "lesson")}${modules.length ? ` covering ${esc(modules.join("; "))}` : ""}, with ${cards ? plural(cards, "review card") : "review cards"}, practice questions and five mind maps for every lesson.</p>
     ${eqs[0] ? coreRule(`${esc(plain(eqs[0][0]))}${eqs[0][1] ? ` (${esc(plain(eqs[0][1]))})` : ""}`, "Key formula") : keys[0] ? coreRule(inline(keys[0]), "Key idea") : ""}
     <p><a class="btn btn-primary lg" href="${c.page}#/learn/${u.id}"><span>Practise all ${cards || ""} cards free</span> <span aria-hidden="true">→</span></a></p>
     <div class="topic-bar no-print" aria-label="Study tools for this topic">
@@ -147,9 +153,9 @@ function unitPage(c, u) {
       <details class="more-tools"><summary class="mini">More</summary><div><button type="button" class="mini" data-focus>Focus mode</button><button type="button" class="mini" data-print="blurting">Print blurting sheet</button><button type="button" class="mini" data-print="cards">Print index cards</button><button type="button" class="mini" data-t="md">Copy as Markdown</button><button type="button" class="mini" data-t="slides">Copy as slide bullets</button><button type="button" class="mini" data-t="prompt">Copy a study prompt</button><button type="button" class="mini" data-t="embed">Embed this deck</button></div></details>
       <span class="topic-msg" role="status" aria-live="polite"></span>
     </div>
-    ${toc([["glance", "Key terms"], ["cards", "Flashcards"], ["quiz", "Quiz"], ["drill", "60-second drill"], ["map", "Mind map"], ["lessons", "Lessons"], ["check-in", "Check-in"]])}
+    ${toc([["glance", "Key terms"], ["cards", "Cards"], ["quiz", "Quiz"], ["drill", "60-second drill"], ["map", "Mind map"], ["lessons", "Lessons"], ["check-in", "Check-in"]])}
     ${glance.length ? `<section class="glance" id="glance"><h2>Key terms and formulas at a glance</h2><dl>${glance.slice(0, 12).map(([t, d]) => { const ge = c.terms?.get(termKey(t)); return `<div><dt>${ge?.indexed ? `<a href="/terms/${ge.slug}/">${esc(t)}</a>` : esc(t)}</dt>${d ? `<dd>${esc(d)}</dd>` : ""}<dd class="glance-copy no-print"><button type="button" class="mini" data-copy="${esc(d ? `${t}: ${d}` : t)}" aria-label="Copy ${esc(t)}">Copy</button></dd></div>`; }).join("")}</dl></section>` : ""}
-    ${sample.length ? `<section id="cards"><h2>Five sample flashcards</h2><p>Answer each from memory, then open it to check. Still foggy? Each card has the plain-English version.</p>${sample.map((s, k) => `<details class="flash" id="card-${k + 1}"><summary>${inline(s.q)}</summary><p>${inline(s.a)} <a href="${at(s.lesson)}">From “${esc(s.lesson.title)}” →</a></p>${s.lesson.lead ? `<p class="plain"><b>In plain English:</b> ${esc(firstSentence(s.lesson.lead))}${s.lesson.keys[0] ? ` <b>Key idea:</b> ${esc(plain(s.lesson.keys[0]))}` : ""}</p>` : ""}</details>`).join("")}</section>` : ""}
+    ${sample.length ? `<section id="cards"><h2>Five sample cards</h2><p>Answer each from memory, then open it to check. Still foggy? Each card has the plain-English version.</p>${sample.map((s, k) => `<details class="flash" id="card-${k + 1}"><summary>${inline(s.q)}</summary><p>${inline(s.a)} <a href="${at(s.lesson)}">From “${esc(s.lesson.title)}” →</a></p>${s.lesson.lead ? `<p class="plain"><b>In plain English:</b> ${esc(firstSentence(s.lesson.lead))}${s.lesson.keys[0] ? ` <b>Key idea:</b> ${esc(plain(s.lesson.keys[0]))}` : ""}</p>` : ""}</details>`).join("")}</section>` : ""}
     ${(() => { // exam-style questions from the unit's lessons, each with its mark scheme folded under it (one per lesson, up to three)
       const ex = u.lessons.flatMap((l) => l.exam.slice(0, 1).map((q) => ({ q, l }))).slice(0, 3);
       return ex.length ? `<section class="lesson-exam topic-exam" id="exam"><h2>Exam-style questions on ${esc(u.title)}</h2><p>Written in the style of exam questions, with a mark scheme for each. Answer first, then open the mark scheme and count your points.</p><ol class="qbank exambank">${ex.map(({ q, l }) => `<li><p class="ex-meta"><span class="ex-marks">${q.marks} mark${q.marks === 1 ? "" : "s"}</span>${q.command ? `<span class="ex-cmd"><b>${esc(q.command)}</b></span>` : ""}<span class="ex-from">From <a href="${c.page}#/lesson/${esc(l.id)}">${esc(l.title)}</a></span></p><b>${inline(q.q)}</b><details><summary>Show the mark scheme</summary><p class="ex-k">One mark for each point, up to ${q.marks}${q.links?.length ? "; full marks need the linking point" : ""}:</p><ul class="ex-points">${q.points.map((pt, i) => `<li>${inline(pt)}${q.links?.includes(i) ? ` <em class="ex-link">linking mark</em>` : ""}</li>`).join("")}</ul><p class="ex-k">Model answer</p><p>${inline(q.model)}</p><p class="ex-prov">Written by Gradify${q.checked ? ` · checked by ${esc(q.checked)}` : " · not yet checked by a teacher"}. Not from a past paper.</p></details></li>`).join("")}</ol></section>` : "";
@@ -280,7 +286,7 @@ function subjectsIndex(all) {
   const rank = ["verified", "mapped", "aligned", "gradify"];
   const label = (c) => { const sv = coverageOf(c.slug).serves, best = [...sv].sort((a, b) => rank.indexOf(a.status) - rank.indexOf(b.status))[0];
     return best.status === "gradify" ? "Gradify curriculum" : `${STATUS[best.status].name}: ${sv.filter((x) => x.status === best.status).map((x) => QUALIFICATIONS[x.q]?.name.replace(/ \(.*\)$/, "") || x.q).join(", ")}`; };
-  const row = (c) => `<li><a href="/topics/${c.slug}/">${esc(c.name)}</a><span>${plural(c.units.reduce((n, u) => n + u.lessons.length, 0), "lesson")} · <a href="${c.page}">course</a>${c.hasQ ? ` · <a href="/questions/${c.slug}/">questions</a>` : ""}${c.hasTraps ? ` · <a href="/exam-traps/${c.slug}/">exam traps</a>` : ""}${c.paths.length ? ` · ${plural(c.paths.length, "study plan")}` : ""} · ${esc(label(c))}</span></li>`;
+  const row = (c) => `<li><a href="/topics/${c.slug}/">${esc(c.name)}</a><span>${plural(c.units.reduce((n, u) => n + u.lessons.length, 0), "lesson")}${c.paths.length ? ` · ${plural(c.paths.length, "study plan")}` : ""}</span><p class="sj-links"><a href="${c.page}">course</a>${c.hasQ ? `<a href="/questions/${c.slug}/">questions</a>` : ""}${c.hasTraps ? `<a href="/exam-traps/${c.slug}/">exam traps</a>` : ""}</p><small class="sj-fit">${esc(label(c))}</small></li>`;
   const placed = new Set(SUBJECT_GROUPS().flatMap(([, l]) => l));
   const groups = [...SUBJECT_GROUPS().map(([h, l]) => [h, all.filter((c) => l.includes(c.slug))]), ["Study skills, school and careers", all.filter((c) => !placed.has(c.slug))]].filter(([, l]) => l.length);
   const lessons = all.reduce((n, c) => n + c.units.reduce((m, u) => m + u.lessons.length, 0), 0);
@@ -290,7 +296,7 @@ function subjectsIndex(all) {
     crumbs: [["Subjects", "subjects/"]],
     // Google's course list: an ItemList on a summary page, each item the URL of a course page that has its own Course data
     schema: [{ "@type": "ItemList", name: "Free Gradify courses", itemListElement: all.filter((c) => c.page).map((c, i) => ({ "@type": "ListItem", position: i + 1, url: `https://getgradify.com${c.page}` })) }],
-    body: `<h1>All subjects</h1><p class="answer">${all.length} free courses with ${lessons.toLocaleString("en-GB")} lessons. Each subject has revision notes by topic, flashcards, practice questions with answers, its common exam mistakes and week-by-week study plans. Each also says honestly how closely it matches a qualification.</p>
+    body: `<h1>All subjects</h1><p class="answer">${all.length} free courses with ${lessons.toLocaleString("en-GB")} lessons. Each subject has revision notes by topic, review cards, practice questions with answers, its common exam mistakes and week-by-week study plans. Each also says honestly how closely it matches a qualification.</p>
     <div data-study-picker><p><a href="/explore.html#/pathways">Find your exact specification by level, subject and exam board</a> · <a href="/exam-boards/">Browse by exam board</a></p></div>
     ${groups.map(([h, list]) => `<h2>${esc(h)}</h2><ul class="cards">${list.map(row).join("")}</ul>`).join("\n    ")}
     <p class="small">What the labels mean: <a href="/exam-boards/">exam boards and qualifications</a>. Verified means checked outcome by outcome against the official specification; no course is verified yet.</p>`,
@@ -379,7 +385,7 @@ function planPage(c, p) {
     return { ...u, count: lessons.length, live: parsed.has(u.n) };
   }).filter((u) => u.count);
   if (!units.length) return null;
-  const thin = units.length < 3;
+  const key = `${c.slug}-${p.id}`, thin = units.length < 3 || !(PLAN_KEEP.has(key) || examsFor(key).length);
   const total = units.reduce((s, u) => s + u.count, 0), perWeek = 20, weeks = Math.max(1, Math.ceil(total / perWeek));
   // weeks: units in order, about 20 lessons a week (4 a study day, 5 days a week)
   const plan = []; let wk = 1, load = 0;
@@ -413,7 +419,7 @@ function planPage(c, p) {
 }
 
 // ---------- key terms across every course: term pages (getgradify.com/terms/…) and "same topic elsewhere" links ----------
-export const termKey = (t) => plain(t).replace(/\([^)]*\)/g, "").replace(/\s+/g, " ").trim().toLowerCase();
+export const termKey = (t) => flat(t).replace(/\([^)]*\)/g, "").replace(/\s+/g, " ").trim().toLowerCase();
 export const termSlug = (k) => k.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9\s-]/g, "").trim().replace(/[\s-]+/g, "-").slice(0, 60).replace(/-$/, "");
 // study methods with their own /glossary/ page: the override above mustn't add a second page competing for the same search
 const GLOSSARY_TWIN = new Set(["dual-coding", "forgetting-curve", "metacognition", "retrieval-practice", "spaced-repetition", "spacing-effect", "active-recall", "interleaving", "feynman-technique", "leitner-system", "cornell-notes", "desirable-difficulties", "elaborative-interrogation", "pomodoro-technique", "fsrs"]);
@@ -431,9 +437,11 @@ export function termIndex(all) {
     const slug = termSlug(e.key); if (slug.length < 3 || taken.has(slug)) continue; taken.add(slug);
     const courses = [...new Set(e.uses.map((x) => x.c.slug))], defs = [...new Set(e.uses.map((x) => x.d))];
     const words = defs.join(" ").split(/\s+/).length;
-    out.set(e.key, { ...e, slug, courses, defs, // a term with hand-written depth (example, common mistake, exam use, FAQs: scripts/seo/term-extras.mjs) has
-    // plenty of its own content, so it clears the quality floor however few lessons use it
-    indexed: (Boolean(TERM_EXTRAS[slug]) && !GLOSSARY_TWIN.has(slug)) || (words >= 40 && (courses.length >= 2 || e.uses.length >= 4)) });
+    // a term with hand-written depth (term-extras.mjs, term-depth.mjs) has content of its own, so it clears the floor
+    // however few lessons use it
+    out.set(e.key, { ...e, slug, courses, defs,
+    // indexed only if chosen (term-keep.mjs) and past that floor
+    indexed: TERM_KEEP.has(slug) && ((Boolean(TERM_EXTRAS[slug] || TERM_DEPTH[slug]) && !GLOSSARY_TWIN.has(slug)) || (words >= 40 && (courses.length >= 2 || e.uses.length >= 4))) });
   }
   return out;
 }
@@ -461,11 +469,17 @@ export function termTitle(name) {
 // the definition as Google shows it, then what a dictionary can't offer: every term page links a free lesson with
 // flashcards and practice questions (termCta). The term keeps its own case ("Fourier series", "pKa") and the definition
 // carries on the sentence ("Fourier series, explained simply: a representation of …")
-export function termDesc(name, def, courseNames = []) {
+// `depth` (the page has a written example, common mistake and exam advice) adds them to the promise, since they're
+// what a dictionary result lacks; without it the wording is unchanged
+export function termDesc(name, def, courseNames = [], depth = false) {
   const n = courseNames.length, d0 = String(def).trim().replace(/\.+$/, ""), w = d0.split(" ")[0];
   const d = /^[A-Z][a-z]*$/.test(w) && (w.length === 1 || inSentence(w) !== w) ? d0[0].toLowerCase() + d0.slice(1) : d0;
   const they = termQuestion(name).verb === "Are", where = n > 1 ? `How ${they ? "they're" : "it's"} used in ${n} subjects` : n === 1 ? `How ${courseNames[0]} uses ${they ? "them" : "it"}` : "Examples";
   const fit = firstFit([
+    ...(depth ? [`${name}, explained simply: ${d}. An example, the common mistake and exam tips, plus free flashcards.`,
+      `${name}: ${d}. An example, the common mistake and exam tips, plus free flashcards.`,
+      `${name}: ${d}. An example, the common mistake and exam tips.`,
+      `${name}: ${d}. With an example and exam tips.`] : []),
     `${name}, explained simply: ${d}. ${where}, plus free flashcards and practice questions.`,
     `${name}: ${d}. ${where}, plus free flashcards and practice questions.`,
     `${name}: ${d}. ${where}, plus free flashcards.`,
@@ -480,7 +494,11 @@ export function termDesc(name, def, courseNames = []) {
 const TERM_TOOLS = { concentration: ["molarity-calculator", "Molarity calculator"], buffer: ["ph-calculator", "pH calculator"], "standard-deviation": ["standard-deviation-calculator", "Standard deviation calculator"],
   magnification: ["magnification-calculator", "Magnification calculator"], "specific-heat-capacity": ["specific-heat-capacity-calculator", "Specific heat capacity calculator"],
   "significant-figures": ["significant-figures-calculator", "Significant figures calculator"], "standard-form": ["significant-figures-calculator", "Significant figures and standard form calculator"],
-  velocity: ["speed-distance-time-calculator", "Speed, distance and time calculator"], "percentage-change": ["percentage-change-calculator", "Percentage change calculator"] };
+  velocity: ["speed-distance-time-calculator", "Speed, distance and time calculator"], "percentage-change": ["percentage-change-calculator", "Percentage change calculator"],
+  news2: ["news2-score-calculator", "NEWS2 score calculator"], acvpu: ["news2-score-calculator", "NEWS2 score calculator"] };
+// a step-by-step guide for a term whose searches want the method, not only the meaning
+const TERM_GUIDES = { abcde: ["nursegradify/abcde-assessment/", "The ABCDE assessment, step by step", "what to check at each letter, what to do, and how to escalate"] };
+const termGuide = (slug) => (TERM_GUIDES[slug] ? `<p class="term-tool"><b>Step by step:</b> <a href="/${TERM_GUIDES[slug][0]}" data-cta="term-guide">${esc(TERM_GUIDES[slug][1])}</a>: ${esc(TERM_GUIDES[slug][2])}.</p>` : "");
 // the revision hub(s) a term belongs to: the whole topic, with calculators and practice questions
 const termHubs = (slug) => clustersOfTerm(slug).map((c) => `<p class="term-tool"><b>Revise the whole topic:</b> <a href="/revision/${c.slug}/" data-cta="term-hub">${esc(c.h1)}</a>, with ${c.questions.length} practice questions and answers.</p>`).join("");
 const termTool = (slug) => (TERM_TOOLS[slug] ? `<p class="term-tool"><b>Work it out:</b> <a href="/tools/${TERM_TOOLS[slug][0]}/" data-cta="term-tool">${esc(TERM_TOOLS[slug][1])}</a>, free, with every step of the working.</p>` : "");
@@ -515,7 +533,8 @@ function nearTerms(e, terms) {
       }
     }
   }
-  return NEAR_LISTS.get(e.key) || [];
+  // a page outside the index still points readers (and crawlers) to the indexed terms taught with it
+  return NEAR_LISTS.get(e.key) || [...nearCandidates(e, terms)].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, NEAR).map(([k]) => k);
 }
 function termPage(e, terms) {
   const byCourse = new Map(); for (const x of e.uses) { if (!byCourse.has(x.c)) byCourse.set(x.c, []); byCourse.get(x.c).push(x); }
@@ -523,23 +542,34 @@ function termPage(e, terms) {
   const S = TERM_SERP[e.slug] || {}, first = (S.first && e.uses.find((x) => x.c.name === S.first)) || e.uses[0], name = e.name, lower = inSentence(name);
   const card = (x) => x.l.cards.find(([q]) => new RegExp(`\\b${name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i").test(plain(q)));
   const near = nearTerms(e, terms);
+  // the definition the page leads with: written for the page where the first lesson's wording doesn't suit it
+  const lead = (TERM_EXTRAS[e.slug] || TERM_DEPTH[e.slug])?.def || first.d;
   const courseNames = [...byCourse.keys()].map((c) => c.name);
-  // hand-written depth for the most-searched terms (scripts/seo/term-extras.mjs)
-  const X = TERM_EXTRAS[e.slug] || {}, F = X.faq?.length ? faq(X.faq, `${titleCase(name)}: common questions`) : null;
+  // subjects that define the term in the same words share one section, led by the subject the page leads with
+  const same = new Map();
+  for (const [c, xs] of [...byCourse].sort((a, b) => (b[0] === first.c) - (a[0] === first.c))) { const k = xs[0].d.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim(); if (!same.has(k)) same.set(k, []); same.get(k).push([c, xs]); }
+  const listed = (names) => (names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names.at(-1)}` : names[0]);
+  const sections = [...same.values()].slice(0, 6).map((group) => {
+    const cd = group.flatMap(([, xs]) => xs).map(card).find(Boolean), each = group.length > 1 ? 2 : 4;
+    const links = group.flatMap(([c, xs]) => [...new Map(xs.map((x) => [x.u.id, x])).values()].slice(0, each).map((x) => `<li><a href="/topics/${c.slug}/${x.u.id}/">${esc(x.u.title)}</a>: ${esc(x.l.title)}${group.length > 1 ? ` (${esc(c.name)})` : ""}</li>`)).slice(0, 8);
+    return `<h2>${esc(name)} in ${esc(listed(group.map(([c]) => c.name)))}</h2><p>${esc(group[0][1][0].d)}</p><ul>${links.join("")}</ul>${cd ? `<details class="flash"><summary>${inline(cd[0])}</summary><p>${inline(cd[1])}</p></details>` : ""}`;
+  });
+  // hand-written depth for the most-searched terms (scripts/seo/term-extras.mjs), then for the rest (term-depth.mjs)
+  const X = TERM_EXTRAS[e.slug] || TERM_DEPTH[e.slug] || {}, F = X.faq?.length ? faq(X.faq, `${titleCase(name)}: common questions`) : null;
   return {
     path: `terms/${e.slug}/index.html`, noindex: !e.indexed, cite: termHeading(name), updated: X.updated || "2026-11-23",
     // a title and description that earn the click, not just repeat the answer: the term in title case, what's
     // different about this page (its meaning in each subject), and what's on it (examples and how to remember it)
     title: S.title || X.title || termTitle(name),
-    description: S.desc || X.desc || termDesc(name, first.d, courseNames),
+    description: S.desc || X.desc || termDesc(name, lead, courseNames, Boolean(X.example && X.mistake && X.exam)),
     // breadcrumbs follow where the term is mainly taught (its subject and topic), so they lead deeper into that topic
     crumbs: first.u && unitIndexed(first.u) ? [["Subjects", "subjects/"], [first.c.name, `topics/${first.c.slug}/`], [first.u.title, `topics/${first.c.slug}/${first.u.id}/`], [name, `terms/${e.slug}/`]] : [["Key terms", "terms/"], [name, `terms/${e.slug}/`]],
-    schema: [{ "@type": "DefinedTerm", name, description: first.d, url: `https://getgradify.com/terms/${e.slug}/`, inDefinedTermSet: { "@type": "DefinedTermSet", name: "Gradify key terms", url: "https://getgradify.com/terms/" } }, ...(F ? [F.schema] : [])],
-    body: `<h1>${esc(termHeading(name))}</h1><p class="answer"><b>${esc(name)}</b>: ${esc(first.d)}</p>
-    ${termCta(lower, first)}${termTool(e.slug)}${termHubs(e.slug)}${X.lead ? `<p>${esc(X.lead)}</p>` : ""}
+    schema: [{ "@type": "DefinedTerm", name, description: lead, url: `https://getgradify.com/terms/${e.slug}/`, inDefinedTermSet: { "@type": "DefinedTermSet", name: "Gradify key terms", url: "https://getgradify.com/terms/" } }, ...(F ? [F.schema] : [])],
+    body: `<h1>${esc(termHeading(name))}</h1><p class="answer"><b>${esc(name)}</b>: ${esc(lead)}</p>
+    ${termCta(lower, first)}${termTool(e.slug)}${termGuide(e.slug)}${termHubs(e.slug)}${X.lead ? `<p>${esc(X.lead)}</p>` : ""}
     ${X.example ? `<h2>Example</h2><p>${esc(X.example)}</p>` : ""}${X.mistake ? `<h2>The common mistake</h2><p>${esc(X.mistake)}</p>` : ""}${X.exam ? `<h2>How to use it in an exam</h2><p>${esc(X.exam)}</p>` : ""}
-    <p>It comes up in ${e.uses.length} Gradify lessons${courseNames.length > 1 ? ` across ${courseNames.length} subjects (${esc(courseNames.join(", "))}), and the meaning shifts a little with the subject` : ""}.</p>
-    ${[...byCourse.entries()].slice(0, 6).map(([c, xs]) => { const cd = xs.map(card).find(Boolean); return `<h2>${esc(name)} in ${esc(c.name)}</h2><p>${esc(xs[0].d)}</p><ul>${[...new Map(xs.map((x) => [x.u.id, x])).values()].slice(0, 4).map((x) => `<li><a href="/topics/${c.slug}/${x.u.id}/">${esc(x.u.title)}</a>: ${esc(x.l.title)}</li>`).join("")}</ul>${cd ? `<details class="flash"><summary>${inline(cd[0])}</summary><p>${inline(cd[1])}</p></details>` : ""}`; }).join("")}
+    <p>It comes up in ${e.uses.length} Gradify lessons${courseNames.length > 1 ? ` across ${courseNames.length} subjects (${esc(courseNames.join(", "))})${same.size > 1 ? ", and the wording of the definition differs between them" : ""}` : ""}.</p>
+    ${sections.join("")}
     ${F ? F.html : ""}${termNext(first)}
     ${near.length ? `<h2>Related terms</h2><ul class="cards">${near.map((k) => `<li><a href="/terms/${terms.get(k).slug}/">${esc(terms.get(k).name)}</a></li>`).join("")}</ul>` : ""}
     <h2>How to remember it</h2><p>Write the definition from memory, then check it word for word: mark schemes reward the exact key terms. Turn it into a flashcard and review it after 1, 3 and 7 days (<a href="/glossary/spaced-repetition/">spaced repetition</a>), or <a href="/pdf-to-flashcards/">make cards from your own notes</a>.</p>`,
@@ -608,6 +638,8 @@ function trapsPage(c) {
     path: `exam-traps/${c.slug}/index.html`, title: firstFit([`Common ${c.name} Exam Mistakes and How to Avoid Them`, `Common ${c.name} Exam Mistakes and Traps · Gradify`, `Common ${c.name} Exam Mistakes`]), ogType: "website",
     description: [`The ${items.length} most common ${c.name} mistakes, topic by topic, from Gradify's course notes: what students get wrong and the right idea instead.`, `The ${items.length} most common ${c.name} mistakes, topic by topic: what students get wrong and the right idea instead.`, `The ${items.length} most common ${c.name} mistakes, topic by topic, and the right idea instead.`].find((d) => d.length <= 155) || `The ${items.length} most common ${c.name} mistakes, topic by topic.`,
     crumbs: [["Subjects", "subjects/"], [c.name, `topics/${c.slug}/`], ["Exam traps", `exam-traps/${c.slug}/`]],
+    // Education Q&A markup: a trap written as "the wrong idea" then "the right one" is a flashcard (docs/SEO.md); one that isn't is left out
+    schema: (() => { const q = flashcardQuiz(`${c.name} exam traps`, c.name, items.map((t) => { const s = splitPit(t.x); return s ? [`What's wrong with this: "${s.wrong}"`, s.right] : null; }).filter(Boolean)); return q ? [q] : []; })(),
     body: `<h1>${esc(c.name)}: common exam mistakes</h1><p class="answer">These are the mistakes our ${esc(c.name)} lessons warn about most, grouped by topic. Read each trap, then cover it and explain the right idea from memory.</p>
     ${c.paperTraps?.length ? `<p class="lead">By exam paper: ${c.paperTraps.map(([h, t]) => `<a href="/${h}">${esc(t)}</a>`).join(" · ")}</p>` : ""}
     ${courseCta(c, "traps")}

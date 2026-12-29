@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  misinformation: {
+    e: "During the COVID-19 pandemic, false claims that 5G masts spread the virus were widely shared, and some masts in the UK were set on fire. Many people who shared the claims believed them, which makes it misinformation rather than disinformation.",
+    m: "Using misinformation and disinformation interchangeably. Disinformation is false information spread deliberately to deceive; misinformation can be shared innocently.",
+    x: "Explain how misinformation spreads on social media, its effects on health behaviours such as vaccine uptake, and evaluate responses such as fact-checking and prebunking.",
+    q: [["What is prebunking?", "Warning people about misleading techniques in advance so they are better at spotting false claims."],
+      ["Why does misinformation spread quickly?", "It is often emotional and novel, and algorithms reward content that gets engagement."]],
+  },
+  mood: {
+    e: "The opening of A Christmas Carol creates a bleak, cold mood through fog and darkness. In Spanish, quiero que vengas uses the subjunctive mood because it expresses a wish, while sé que vienes uses the indicative for a fact.",
+    m: "Confusing mood with tone. Mood is the atmosphere the reader feels; tone is the writer's or narrator's attitude.",
+    x: "Analyse how setting, imagery and sound create mood; in Spanish, choose between indicative and subjunctive after triggers such as wishes, emotions and doubt.",
+    q: [["How is mood different from tone?", "Mood is the atmosphere felt by the reader; tone is the attitude of the writer or speaker."],
+      ["When is the Spanish subjunctive used?", "After expressions of wishes, emotion, doubt, and in some time clauses about the future."]],
+  },
+  "new-historicism": {
+    e: "A New Historicist reading of The Tempest might place it alongside accounts of English colonisation in Virginia, asking how Prospero's control of Caliban reflects ideas about power over colonised peoples.",
+    m: "Treating New Historicism as simply giving background. It reads literary and non-literary texts side by side to show how texts both reflect and shape power.",
+    x: "Apply a New Historicist lens to a text, using contemporary documents, and compare it with approaches such as Marxist or postcolonial criticism.",
+    q: [["Who is associated with New Historicism?", "Stephen Greenblatt, who coined the term in the early 1980s."],
+      ["How is it different from old historicism?", "It does not treat history as stable background but as texts shaped by power, like literature."]],
+  },
+  overreacher: {
+    e: "Marlowe's Doctor Faustus sells his soul to gain unlimited knowledge and power, and is dragged to hell at the end. Victor Frankenstein, who creates life, is often read as a later overreacher.",
+    m: "Reading the overreacher only as a warning against ambition. Many texts also admire his daring, creating tension between condemnation and sympathy.",
+    x: "Compare overreaching figures across texts, link them to context such as Renaissance humanism or Romanticism, and discuss how far they are punished or celebrated.",
+    q: [["Who coined the term overreacher?", "Harry Levin, in his 1952 study of Marlowe."],
+      ["Why are overreachers tragic?", "Their greatness and their downfall come from the same ambition."]],
+  },
+  pun: {
+    e: "In Romeo and Juliet, the dying Mercutio says ask for me tomorrow, and you shall find me a grave man, punning on grave as serious and as a burial place. The joke makes his death more painful.",
+    m: "Assuming puns are always comic. Shakespeare often uses them in serious moments to add irony, bitterness or double meaning.",
+    x: "Identify puns, explain both meanings, and analyse their effect on character, tone and theme.",
+    q: [["Why did Elizabethan writers use so many puns?", "Wordplay was prized as wit, and audiences enjoyed spotting double meanings."],
+      ["Can a pun be serious?", "Yes. It can add irony or show a character's state of mind, as with Mercutio."]],
+  },
+  recovery: {
+    e: "Virago Press reprinted forgotten novels by women writers in the 1970s and 1980s, bringing authors like Antonia White back into print. In sport, muscles repair and strengthen in the 48 hours after hard training, which is why rest days matter.",
+    m: "In sport, treating recovery as optional. Adaptations to training happen during recovery, and too little of it risks overtraining and injury.",
+    x: "In literature, discuss how recovery work changes the canon; in PE, explain recovery methods such as cool-downs, sleep, nutrition and active recovery.",
+    q: [["What is active recovery?", "Light exercise after training that helps remove waste products and reduce soreness."],
+      ["Why is recovery work important in literature?", "It challenges which voices are studied, widening the canon."]],
+  },
+  romance: {
+    e: "Sir Gawain and the Green Knight is a medieval romance of chivalric quest. Shakespeare's The Winter's Tale is a late romance: a lost daughter is found, a statue comes to life, and a family is restored after years of suffering.",
+    m: "Assuming romance means a love story. In literary terms it often means idealised adventure, quests and wonder, with love as only one element.",
+    x: "Identify features of medieval and Shakespearean romance, and compare romance with realism in the novel.",
+    q: [["What are Shakespeare's romances?", "Pericles, Cymbeline, The Winter's Tale and The Tempest."],
+      ["How did romance lead to the novel?", "Early novels defined themselves against romance, favouring realistic characters and everyday life."]],
+  },
+  "round-character": {
+    e: "Elizabeth Bennet in Pride and Prejudice is round: she misjudges Darcy, recognises her mistakes and changes. Mr Collins, always pompous and absurd, is flat.",
+    m: "Assuming flat characters are badly written. Flat characters can be memorable and serve a clear purpose, such as comedy or contrast.",
+    x: "Use Forster's terms to analyse how characters develop and why a writer might use flat characters alongside round ones.",
+    q: [["Who coined round and flat characters?", "E. M. Forster, in Aspects of the Novel (1927)."],
+      ["What is Forster's test for roundness?", "Whether the character can surprise the reader in a convincing way."]],
+  },
+  solenoid: {
+    e: "A solenoid with 2,000 turns per metre carrying 0.5 A has a field inside of B = μ₀nI ≈ 1.26 × 10⁻³ T. Adding an iron core makes a much stronger electromagnet, used in door locks, relays and MRI magnets.",
+    m: "Thinking the field is strongest at the ends. Inside a long solenoid the field is nearly uniform; at the ends it spreads out and weakens to about half.",
+    x: "Sketch the field pattern, use B = μ₀nI, explain how to increase the field strength, and describe uses of solenoids and electromagnets.",
+    q: [["How can a solenoid's field be increased?", "More turns per metre, a larger current or an iron core."],
+      ["What does the field outside look like?", "Like a bar magnet's, with north and south poles at the ends."]],
+  },
+  "spring-constant": {
+    e: "A spring that stretches 0.05 m with a 2 N load has k = 2 ÷ 0.05 = 40 N/m. A stiff car suspension spring might be 20,000 N/m. Two identical springs in series halve the spring constant; in parallel they double it.",
+    m: "Using length instead of extension. Hooke's law uses extension, the change in length from the original, not the total length.",
+    x: "Find k from a force–extension graph's gradient, use the limit of proportionality, calculate elastic potential energy as ½kx², and combine springs in series and parallel.",
+    q: [["What does a steeper force–extension graph mean?", "A larger spring constant, so the spring is stiffer."],
+      ["What is the elastic energy stored?", "½kx², the area under the force–extension graph."]],
+  },
+};

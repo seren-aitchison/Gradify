@@ -35,37 +35,54 @@ Request bodies are documented at the top of each function (`supabase/functions/c
 `supabase/functions/study-pack/index.ts`). Two additions matter to clients:
 
 - **`conversationId`** (a UUID) on `socratic`, `examiner` and `roleplay` turns. Make one per conversation and send it
-  with every turn: the turns then share one use of the learner's tutor allowance (up to 12 turns on Free, 30 on Pro,
+  with every turn: the turns then share one use of the learner's tutor allowance (up to 20 turns on Gradify Pro, 30 on Ultra,
   within a day). Without it every turn counts as a new conversation.
 - **Saved packs.** Reopen a deck from the learner's `packs` rows (row-level security returns only theirs); never ask
   `study-pack` again for the same deck. Sending exactly the same notes again returns a copy of the saved pack with
   `reused: true`, free.
 
+**Study tools.** `POST {SUPABASE_URL}/functions/v1/study-tools` with `{ mode: "summarise" | "predict" | "exam" | "podcast" | "rewrite" | "gaps", text, ...options }` (options are listed at the top of `supabase/functions/study-tools/index.ts`) returns `{ result, model, usage }`. The result shapes are `SCHEMAS` in `supabase/functions/_shared/tools.js`; `clean()` there guarantees bounded, typed results, so a client can render them without defending against malformed output. All six count against one `tools` allowance. Refusals are the same as above.
+
 Every successful reply carries the learner's position:
 
 ```json
-{ "...": "the mode's fields", "usage": { "feature": "tutor", "plan": "free", "used": 3, "allowance": 5, "resetsAt": "2026-12-01T00:00:00Z", "counted": true } }
+{ "...": "the mode's fields", "usage": { "requestId": 1234, "feature": "tutor", "plan": "plus", "used": 3, "allowance": 25, "resetsAt": "2026-12-01T00:00:00Z", "counted": true } }
 ```
 
 `cached: true` means the answer came from the response cache (no use was taken). A refusal has an HTTP status and:
 
 ```json
 { "error": "You've used your 5 free AI tutor conversations this month. They reset on 1 December. Gradify Pro has many more.",
-  "reason": "allowance", "feature": "tutor", "plan": "free", "used": 5, "allowance": 5, "resetsAt": "2026-12-01T00:00:00Z", "upgrade": true }
+  "reason": "allowance", "feature": "tutor", "plan": "plus", "used": 25, "allowance": 25, "resetsAt": "2026-12-01T00:00:00Z", "upgrade": true }
 ```
 
 | `reason` | Status | Meaning | What the app should do |
 |---|---|---|---|
 | `signed_out` | 401 | no or expired token | refresh the session once, then ask the learner to sign in |
 | `ai_off` | 503 | Gradify AI isn't switched on (or not for this learner yet) | hide or disable AI features |
-| `allowance` | 429 | this feature's monthly allowance is used | show `error`; if `upgrade`, offer Gradify Pro |
+| `plan_required` | 403 | not on a paid plan | show `error`; offer the plans (in the apps, through in-app purchase) |
+| `consent_required` | 403 | the learner hasn't agreed to the current AI terms | show them (words in `kit/data/ai-access.js`), call `grant_ai_consent(p_version, p_age_band)` with `'13-17'` or `'18+'` (ask, with nothing preselected; under 13s can't use Gradify AI), send the request again |
+| `not_in_plan` | 403 | this plan doesn't have the feature | show `error`; if `upgrade`, offer Ultra |
+| `allowance` | 429 | this feature's monthly allowance is used | show `error`; if `upgrade`, offer Gradify Ultra |
 | `conversation_long` | 429 | the conversation reached its turn limit | offer to start a new conversation |
-| `fair_use` | 429 | this request's worst-case cost doesn't fit what's left of the learner's monthly fair-use limit (they may be just under it) | show `error` (says a shorter request may fit, and when it resets). Here `resetsAt` is the 1st of next month (UTC), when the fair-use spend resets, not the learner's allowance period |
+| `fair_use` | 429 | this request's worst-case cost doesn't fit what's left of the learner's fair-use limit (they may be just under it) | show `error` (says a shorter request may fit, and when it resets). `resetsAt` is when the learner's allowances renew |
 | `rate` | 429 | too many requests in a minute or an hour | ask the learner to wait a minute |
 | `busy`, `budget` | 503 | Gradify AI is paused or overloaded for everyone | show `error`, try later |
 | (none) | 4xx/5xx | the request itself failed (too long, Claude unavailable) | show `error`; the use was given back |
 
+**Required in any native screen:** ask for consent before the first AI request, and let the learner report an answer
+(`submit_ai_feedback(p_usage, p_kind, p_reason, p_comment, p_excerpt)`, with `usage.requestId`; `p_kind` is `helpful`,
+`not_helpful` or `report`). `my_ai_access()` gives `{ plan, entitled, enabled, consented, consent_version }`.
+
 Show `error` as written: it is plain English for learners. To show allowances before a request, call the
 `my_ai_allowance` database function (`POST {SUPABASE_URL}/rest/v1/rpc/my_ai_allowance`, learner's token): one row per
-feature with `feature, plan, used, allowance, period_end, enabled`. Allowances are monthly on both plans; Free resets on
-the 1st of each month, Pro on the monthly anniversary of its billing period.
+feature with `feature, plan, used, allowance, period_end, enabled`. Allowances are monthly on both paid plans, on the monthly anniversary of the billing period,
+and so does the fair-use cap. Free has none.
+
+## POST /functions/v1/explain-back
+
+Explain it back (docs/EXPLAIN-IT-BACK.md). Ultra only. Body: `{ reference: { topic, points[], terms[], pitfalls[] }, said }` (text only). Reply: `{ result: { points[], misconceptions[], missingTerms[], covered, partly, of, feedback, nextStep, cards[], proposedOnly }, usage }`. Off by default: `503 { reason: "feature_off" }` until `GRADIFY_EXPLAIN_BACK` is `on`. Writes nothing. Refusals are the usual `{ error, reason, ... }`.
+
+## POST /functions/v1/photo-mark
+
+Photo marking (docs/PHOTO-MARKING.md). Body: `{ question, scheme, subject?, level?, images: [{ data, type }], answerText? }`, up to 3 JPEG/PNG/WebP photos. Reply: `{ result: { legible, awarded, outOf, points[], transcription, feedback, nextStep, concerns, provisional }, model, usage }`. Off by default: `503 { reason: "feature_off" }` until the server secret `GRADIFY_PHOTO_MARK` is `on`. Needs Gradify Pro or Ultra and the learner's consent, like every AI request. Counts as one AI tutor use. Refusals are the usual `{ error, reason, ... }`.

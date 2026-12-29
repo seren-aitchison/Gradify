@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  groupthink: {
+    e: "Irving Janis studied the Bay of Pigs invasion in 1961, where President Kennedy's advisers kept doubts to themselves to preserve unity, leading to a failed plan.",
+    m: "Treating any agreement as groupthink. It's when pressure for harmony suppresses critical thinking and dissent.",
+    x: "Name Janis's symptoms (illusion of invulnerability, self-censorship, mindguards) and remedies such as a devil's advocate and outside experts.",
+    q: [["Who coined groupthink?", "Irving Janis, in 1972, borrowing the word from William Whyte."],
+      ["How can groupthink be prevented?", "Encourage dissent, invite outside views and have leaders speak last."]],
+  },
+  "ideal-type": {
+    e: "Max Weber's ideal type of bureaucracy includes hierarchy, written rules, specialisation and impersonality. Real organisations are compared against it to see how far they match.",
+    m: "Thinking ideal means best. Ideal type means a pure model built from essential features, not something desirable.",
+    x: "Use ideal types to compare real organisations or societies, and evaluate them as research tools.",
+    q: [["Who developed the ideal type?", "Max Weber, the German sociologist."],
+      ["Does an ideal type exist in reality?", "No, it's an abstraction used for comparison."]],
+  },
+  innovation: {
+    e: "Dyson's bagless vacuum cleaner was a product innovation; Amazon's one-click ordering was a process innovation. In Merton's strain theory, an innovator is someone who accepts the goal of success but uses illegal means, like fraud.",
+    m: "Confusing innovation with invention. Invention is creating something new; innovation is bringing it successfully to market or use.",
+    x: "In business, evaluate the costs and risks of innovation against first-mover advantage. In sociology, place innovation in Merton's five adaptations.",
+    q: [["What are Merton's five adaptations?", "Conformity, innovation, ritualism, retreatism and rebellion."],
+      ["What is disruptive innovation?", "A new product that starts simple and cheap, then displaces established ones, as described by Clayton Christensen."]],
+  },
+  "interest-cover": {
+    e: "A company with operating profit of £6 million and interest of £1.5 million has interest cover of 4 times.",
+    m: "Using profit after interest. Interest cover uses operating profit before interest.",
+    x: "Calculate interest cover and judge risk: below about 2 times suggests a firm may struggle if profits fall or interest rises.",
+    q: [["What is good interest cover?", "There's no fixed rule, but higher is safer; many analysts look for 3 times or more."],
+      ["Why do lenders look at interest cover?", "It shows how easily a firm can pay interest from its profits."]],
+  },
+  "limited-liability-partnership": {
+    e: "Many law and accountancy firms are LLPs. If the firm fails, members usually lose only what they invested, not their homes.",
+    m: "Confusing an LLP with an ordinary partnership. In an ordinary partnership, partners have unlimited liability.",
+    x: "Compare LLPs, ordinary partnerships and limited companies on liability, tax, disclosure and how they are run, and explain why professional firms often choose LLPs.",
+    q: [["Are LLPs taxed like companies?", "No, members are taxed on their share of profits as individuals."],
+      ["Do LLPs have to publish accounts?", "Yes, LLPs must file annual accounts at Companies House, like companies."]],
+  },
+  "machine-learning": {
+    e: "A bank's system learns from past transactions to flag likely fraud. Chemists use machine learning to predict which molecules might bind a drug target.",
+    m: "Assuming machine learning understands data. It finds patterns, which may reflect biases in the training data.",
+    x: "Evaluate uses: speed and scale against bias, lack of transparency and the need for good data.",
+    q: [["What is training data?", "The examples a model learns patterns from."],
+      ["Why can machine learning be biased?", "If training data reflects past bias, the model can repeat it."]],
+  },
+  "margin-of-safety": {
+    e: "A café breaks even at 400 coffees a day and sells 550, so its margin of safety is 150 coffees, or about 27% of sales.",
+    m: "Calculating it from break-even instead of from actual sales. It's actual (or budgeted) sales minus break-even sales.",
+    x: "Calculate margin of safety in units, revenue or as a percentage, and use it to judge risk.",
+    q: [["What does a high margin of safety mean?", "Sales could fall a lot before the business makes a loss."],
+      ["What is margin of safety in investing?", "Buying a share well below its estimated value to allow for errors."]],
+  },
+  "media-richness": {
+    e: "A manager breaking news of redundancies should do it face to face, a rich medium, rather than by email, which is lean and lacks tone and immediate feedback.",
+    m: "Assuming richer is always better. Routine, simple messages are fine in lean media like email.",
+    x: "Match communication channels to message complexity using Daft and Lengel's media richness theory.",
+    q: [["Who developed media richness theory?", "Richard Daft and Robert Lengel, in 1984."],
+      ["What is the richest medium?", "Face-to-face conversation."]],
+  },
+  mediation: {
+    e: "Two businesses in a contract dispute use a mediator, who helps them agree a settlement themselves. In statistics, exercise may improve mood by improving sleep: sleep mediates the effect.",
+    m: "Confusing mediation with arbitration. A mediator helps parties agree; an arbitrator makes a binding decision.",
+    x: "In law and business, evaluate mediation: cheaper, quicker and private, but no binding outcome unless agreed.",
+    q: [["Is mediation legally binding?", "Only if the parties sign a settlement agreement."],
+      ["What is the difference between mediation and moderation in statistics?", "A mediator explains how an effect happens; a moderator changes the strength of an effect."]],
+  },
+  noise: {
+    e: "A noisy open-plan office makes it hard to hear instructions on a phone call. In finance, short-term price moves unrelated to company news are noise. In physics, random electrical fluctuations limit sensitive measurements.",
+    m: "Thinking noise is only sound. In communication models, anything that distorts the message counts, such as jargon or distractions.",
+    x: "Use Shannon and Weaver's model to identify noise in a case and suggest ways to reduce it.",
+    q: [["What is semantic noise?", "Misunderstanding caused by unclear language or jargon."],
+      ["What is noise trading?", "Trading based on rumours or emotions rather than information about value."]],
+  },
+};

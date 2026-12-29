@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  perma: {
+    e: "A school wellbeing programme based on PERMA includes gratitude journals (positive emotion), flow activities like music (engagement), buddy schemes (relationships), volunteering (meaning) and goal setting (accomplishment).",
+    m: "Treating PERMA as only about feeling happy. Only P is about positive emotion; the other elements cover engagement, connection, purpose and achievement.",
+    x: "Describe the five PERMA elements, apply them to schools or workplaces, and evaluate the model and its measurement.",
+    q: [["Who developed PERMA?", "Martin Seligman, in his 2011 book Flourish."],
+      ["What is PERMA-H?", "An extension adding Health as a sixth element."]],
+  },
+  "positive-psychology-intervention": {
+    e: "In the three good things exercise, people write down three things that went well each day and why, for a week. Seligman's 2005 study found increased happiness and reduced depressive symptoms for up to six months.",
+    m: "Assuming one intervention suits everyone. Effects depend on person–activity fit, motivation and culture.",
+    x: "Evaluate PPIs such as gratitude letters, three good things and using signature strengths, discussing effect sizes and the quality of evidence.",
+    q: [["How large are their effects?", "Meta-analyses suggest small to moderate effects on wellbeing and depression."],
+      ["What is person–activity fit?", "The idea that interventions work best when they suit a person's preferences and values."]],
+  },
+  "regulatory-flexibility": {
+    e: "After a bereavement, someone might suppress tears at work, reappraise the loss with friends, and allow grief to flow at home. Bonanno found people who adjust their strategies to the situation cope better over time.",
+    m: "Labelling strategies as simply good or bad. Suppression helps in some contexts; flexibility in choosing strategies matters more than any one strategy.",
+    x: "Explain regulatory flexibility (context sensitivity, repertoire and feedback), and link it to resilience research.",
+    q: [["What are the components of regulatory flexibility?", "Sensitivity to context, a range of strategies, and responsiveness to feedback."],
+      ["Who developed the idea?", "George Bonanno and colleagues."]],
+  },
+  "sam-pathway": {
+    e: "A sprinter in the blocks feels their heart pound and palms sweat within seconds. The hypothalamus activates the sympathetic nervous system, and the adrenal medulla releases adrenaline into the blood.",
+    m: "Confusing the SAM pathway with the HPA axis. SAM gives an immediate response via adrenaline; HPA is slower and releases cortisol.",
+    x: "Describe the SAM pathway and HPA axis, their effects on the body, and their role in acute and chronic stress.",
+    q: [["What does SAM stand for?", "Sympathomedullary pathway: sympathetic nervous system and adrenal medulla."],
+      ["What are the effects of adrenaline?", "Raised heart rate and blood pressure, dilated airways and more glucose released for energy."]],
+  },
+  savouring: {
+    e: "Instead of rushing a coffee with friends, a person consciously notices the taste, the laughter and the moment, and later tells someone about it. Bryant's research shows savouring lengthens and intensifies positive feelings.",
+    m: "Thinking savouring is just about the present. It includes looking forward to positive events and reminiscing about past ones.",
+    x: "Explain savouring and its three time orientations, and evaluate savouring interventions as a way to slow hedonic adaptation.",
+    q: [["What are the three types of savouring?", "Anticipating, savouring the moment and reminiscing."],
+      ["What dampens positive experiences?", "Distraction, worry and finding faults, the opposite of savouring."]],
+  },
+  "set-point-theory": {
+    e: "Twin studies suggest that around 30 to 50% of differences in happiness are linked to genes. After major life events, many people's happiness drifts back towards their personal baseline.",
+    m: "Concluding that happiness cannot change. Long-term studies show some events, such as disability or unemployment, can shift the set point, and interventions can raise wellbeing.",
+    x: "Evaluate set-point theory using twin studies and longitudinal panels, and discuss the implications for policy and interventions.",
+    q: [["What evidence challenges set-point theory?", "Long panel studies show lasting changes after events such as divorce, disability and unemployment."],
+      ["What is the happiness pie chart?", "Lyubomirsky's claim that 50% is genetic, 10% circumstances and 40% activities, now widely criticised."]],
+  },
+  "stress-inoculation-training": {
+    e: "Police recruits learn about how stress affects them, practise breathing and self-talk, then rehearse coping in increasingly realistic simulations, building resistance like a vaccine builds immunity.",
+    m: "Skipping the conceptualisation phase. Understanding one's stress responses comes first, so coping skills make sense and are used.",
+    x: "Describe Meichenbaum's three phases, and evaluate SIT for exam anxiety, sport and high-stress jobs.",
+    q: [["What are the three phases?", "Conceptualisation, skill acquisition and rehearsal, and application and follow-through."],
+      ["Why is it called inoculation?", "Exposure to manageable levels of stress builds resistance, like a vaccine."]],
+  },
+  "subjective-wellbeing": {
+    e: "The ONS asks people in the UK to rate from 0 to 10 how satisfied they are with their lives, how happy and how anxious they felt yesterday, and how worthwhile their activities are.",
+    m: "Assuming subjective wellbeing is a single measure. It combines life satisfaction (a judgement) with positive and negative feelings.",
+    x: "Describe Diener's components of subjective wellbeing, how it is measured, and the strengths and limits of self-report.",
+    q: [["What are the three components?", "Life satisfaction, positive affect and low negative affect."],
+      ["Why use subjective measures?", "Wellbeing is about how people experience their lives, which only they can report."]],
+  },
+  "transactional-model": {
+    e: "Two students face the same exam. One appraises it as a threat and doubts their revision; the other sees it as a challenge they can manage. Lazarus and Folkman's model predicts the first feels much more stress.",
+    m: "Treating stress as caused by events alone. In this model, stress depends on primary appraisal (is it a threat?) and secondary appraisal (can I cope?).",
+    x: "Explain primary and secondary appraisal, problem-focused and emotion-focused coping, and evaluate the model.",
+    q: [["What is problem-focused coping?", "Tackling the cause of stress, such as making a revision plan."],
+      ["What is emotion-focused coping?", "Managing the feelings, such as talking to a friend or relaxation."]],
+  },
+  "values-affirmation": {
+    e: "Before a science test, pupils spend 15 minutes writing about a value that matters to them, such as family or music. In Cohen's studies, this reduced the attainment gap for pupils facing stereotype threat.",
+    m: "Expecting values affirmation to work everywhere. Replications show smaller and more variable effects depending on context.",
+    x: "Explain self-affirmation theory, link values affirmation to stereotype threat, and evaluate the replication evidence.",
+    q: [["How does values affirmation work?", "It reminds people of their broader self-worth, reducing threat from a single setback."],
+      ["What is stereotype threat?", "Anxiety about confirming a negative stereotype that can lower performance."]],
+  },
+};

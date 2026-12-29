@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  axiom: {
+    e: "Euclid's fifth axiom, the parallel postulate, says that through a point not on a line there is exactly one parallel line. Dropping it gives non-Euclidean geometries, used in general relativity. In a group, associativity is one of the axioms.",
+    m: "Thinking axioms are self-evident truths. In modern maths they are starting assumptions; changing them gives different, equally valid systems.",
+    x: "Check whether a structure satisfies given axioms, such as the group or field axioms, and prove simple results directly from them.",
+    q: [["What are the group axioms?", "Closure, associativity, an identity element and an inverse for every element."],
+      ["Can axioms be proved?", "No. They are assumed; theorems are proved from them."]],
+  },
+  "base-rate": {
+    e: "A disease affects 1 in 1,000 people, and a test is 99% accurate. A positive result means only about a 9% chance of having the disease, because false positives from the 999 healthy people outnumber the true case.",
+    m: "Ignoring the base rate, known as base rate neglect. People focus on the test's accuracy and greatly overestimate the chance that a positive result is correct.",
+    x: "Use Bayes' theorem or a frequency tree to combine base rates with test accuracy, and explain base rate neglect as a cognitive bias.",
+    q: [["What is base rate neglect?", "Ignoring how common something is when judging probability from specific information."],
+      ["How can base rates be explained clearly?", "Using natural frequencies, such as out of 1,000 people, rather than percentages."]],
+  },
+  "bonferroni-correction": {
+    e: "A researcher runs 10 tests at α = 0.05. With no real effects, the chance of at least one false positive is about 40%. Using a Bonferroni-corrected α of 0.005 for each test keeps the overall false-positive risk at about 5%.",
+    m: "Running many tests and reporting only the significant ones without correction. This inflates the chance of false positives.",
+    x: "Apply the correction, explain the family-wise error rate, and discuss its downside: it is conservative and increases type II errors.",
+    q: [["Why is Bonferroni conservative?", "It makes each test strict, so real effects are more likely to be missed."],
+      ["What is an alternative?", "The Holm method or controlling the false discovery rate with Benjamini–Hochberg."]],
+  },
+  "catastrophic-cancellation": {
+    e: "Computing 1 − cos(x) for x = 10⁻⁸ in double precision gives 0, because cos(x) rounds to exactly 1. Rewriting it as 2sin²(x/2) gives the correct value of about 5 × 10⁻¹⁷.",
+    m: "Assuming the result is accurate because each number was stored accurately. Subtracting nearly equal numbers wipes out leading digits, leaving mostly rounding error.",
+    x: "Identify cancellation in formulas such as the quadratic formula, and rewrite expressions to avoid it, for example using the alternative form for the smaller root.",
+    q: [["How does it affect the quadratic formula?", "When b² is much larger than 4ac, −b + √(b² − 4ac) loses precision; use c/(ax₁) instead."],
+      ["Does more precision fix it?", "It delays the problem, but rewriting the expression is more reliable."]],
+  },
+  "central-difference": {
+    e: "To estimate the derivative of sin x at x = 1 with h = 0.01, the central difference [sin(1.01) − sin(0.99)]/0.02 gives 0.540293, very close to cos 1 = 0.540302. The forward difference is much less accurate.",
+    m: "Making h as small as possible. Too small an h causes rounding errors to dominate, so there is an optimal step size.",
+    x: "Derive the error of central differences using Taylor series, compare with forward differences, and use them in numerical solutions of differential equations.",
+    q: [["Why is the central difference more accurate?", "Its error is proportional to h² rather than h, because the first error terms cancel."],
+      ["What is the formula for the second derivative?", "[f(x + h) − 2f(x) + f(x − h)]/h²."]],
+  },
+  "cohens-d": {
+    e: "If a revision technique raises mean scores from 60 to 66, with a pooled standard deviation of 12, then d = 6/12 = 0.5, a medium effect. A result can be statistically significant but have a tiny d.",
+    m: "Treating Cohen's benchmarks (0.2 small, 0.5 medium, 0.8 large) as fixed rules. What counts as meaningful depends on context and the field.",
+    x: "Calculate and interpret Cohen's d, explain why effect sizes are reported alongside p-values, and use them in power analysis and meta-analysis.",
+    q: [["Why report effect sizes?", "They show how big an effect is, not just whether it is unlikely to be due to chance."],
+      ["What is a large effect?", "Conventionally d of 0.8 or more, though context matters."]],
+  },
+  degree: {
+    e: "The polynomial 3x⁴ − 2x + 7 has degree 4. In a graph, a vertex with three edges has degree 3. A right angle is 90 degrees; a full turn is 360.",
+    m: "In graph theory, counting a loop once. A loop adds 2 to a vertex's degree because both ends of the edge meet the vertex.",
+    x: "Use the handshaking lemma (sum of degrees equals twice the number of edges), find the degree of polynomials, and measure and estimate angles.",
+    q: [["What is the handshaking lemma?", "The sum of all vertex degrees equals twice the number of edges."],
+      ["Why are there 360 degrees in a circle?", "Probably from Babylonian astronomy and its base-60 number system."]],
+  },
+  divergence: {
+    e: "For the field F = (x, y, z), ∇·F = 3 everywhere, showing a uniform source. A magnetic field always has zero divergence, meaning there are no magnetic monopoles. In mixed-methods research, divergence means interviews contradict survey findings.",
+    m: "Treating divergence as a vector. It is a scalar field: a number at each point measuring net outflow.",
+    x: "Calculate divergence, interpret it as sources and sinks, use the divergence theorem, and link it to Gauss's law and Maxwell's equations.",
+    q: [["What is the divergence theorem?", "The flux out of a closed surface equals the integral of the divergence over the enclosed volume."],
+      ["What should a researcher do with divergent findings?", "Explore and explain them, as they can reveal new insights or limitations."]],
+  },
+  "equivalence-principle": {
+    e: "An astronaut on the International Space Station floats because they and the station fall together, not because gravity is absent. In actuarial maths, premiums for a life policy are set so that their expected present value equals that of the benefits.",
+    m: "Thinking astronauts in orbit are beyond gravity. Gravity at ISS height is about 90% of its value on Earth; they are in free fall.",
+    x: "Use the equivalence principle to explain weightlessness and gravitational redshift, and in actuarial maths calculate net premiums.",
+    q: [["What does the equivalence principle predict?", "That light bends and clocks run slower in gravitational fields."],
+      ["What is a net premium?", "The premium calculated using the equivalence principle, without expenses or profit."]],
+  },
+  "fermi-problem": {
+    e: "How many piano tuners are there in London? Estimate 9 million people, about 1 piano per 20 households of 2.5 people, each tuned yearly, and a tuner managing 1,000 tunings a year. That gives roughly 180 tuners.",
+    m: "Refusing to answer without exact data. Fermi problems rely on reasonable estimates; errors often partly cancel, giving an answer within a factor of ten.",
+    x: "Break an estimation question into factors, state assumptions, round sensibly, and give an order-of-magnitude answer with justification.",
+    q: [["Who is the Fermi problem named after?", "Enrico Fermi, who estimated the yield of the first atomic bomb from scattered paper."],
+      ["Why are they used in interviews?", "They test logical reasoning and comfort with uncertainty."]],
+  },
+};

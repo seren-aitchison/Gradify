@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  regeneration: {
+    e: "Salamanders can regrow whole limbs; flatworms can regrow from small fragments. In geography, London's Docklands were regenerated from derelict docks into offices and housing. In power stations, regeneration uses bled steam to preheat feedwater.",
+    m: "In geography, assuming regeneration benefits everyone. Original residents may be priced out by rising rents (gentrification).",
+    x: "In biology, link regeneration to stem cells. In geography, evaluate a named scheme's social, economic and environmental effects for different groups.",
+    q: [["Why can't humans regrow limbs?", "Adult human tissues have few cells able to dedifferentiate and rebuild complex structures, and scarring blocks regrowth."],
+      ["What is urban regeneration?", "Improving a run-down urban area through investment in buildings, jobs, transport and services."]],
+  },
+  remodelling: {
+    e: "Orthodontic braces apply steady pressure to a tooth: bone is resorbed on the side it's pushed towards and laid down on the other side, so the tooth moves. After a fracture heals, remodelling reshapes the bulky callus.",
+    m: "Thinking bone is fixed once grown. It's living tissue, constantly broken down by osteoclasts and rebuilt by osteoblasts.",
+    x: "Name the cells involved (osteoclasts and osteoblasts) and explain how load, hormones and age affect remodelling, linking to osteoporosis and to tooth movement.",
+    q: [["How long does it take to replace the skeleton?", "Roughly 10% of the adult skeleton is remodelled each year, so about a decade for the whole skeleton."],
+      ["Why does weight-bearing exercise strengthen bones?", "Mechanical load stimulates osteoblasts to lay down more bone."]],
+  },
+  "remote-sensing": {
+    e: "Satellites measure the extent of Arctic sea ice each September, showing a long-term decline. Ecologists use satellite images to track deforestation in the Amazon almost in real time.",
+    m: "Assuming remote sensing needs no ground checking. Results are calibrated and confirmed with measurements on the ground, called ground truthing.",
+    x: "Explain how remote sensing provides evidence for climate change or habitat loss, with its advantages (large areas, repeated over time) and limits (cloud cover, resolution).",
+    q: [["What is ground truthing?", "Checking satellite or aerial data against measurements made on the ground."],
+      ["What does remote sensing measure?", "Things such as surface temperature, vegetation cover, ice extent, sea level and atmospheric gases."]],
+  },
+  "reproductive-isolation": {
+    e: "Two populations of frogs in the same pond breed at different times of year, so they never interbreed. Horses and donkeys can mate, but their mules are sterile.",
+    m: "Thinking reproductive isolation only means geographical separation. Isolation can be behavioural, seasonal, mechanical or after mating, such as sterile hybrids.",
+    x: "Classify mechanisms as prezygotic (before fertilisation) or postzygotic (after), and explain why reproductive isolation is the step that completes speciation.",
+    q: [["What is a prezygotic barrier?", "Something that stops fertilisation, such as different courtship displays or breeding seasons."],
+      ["Why are mules sterile?", "Horses and donkeys have different chromosome numbers, so a mule's chromosomes can't pair properly in meiosis."]],
+  },
+  "respiratory-substrate": {
+    e: "Glucose is the usual respiratory substrate, but in a long fast the body uses fat, and in starvation protein. Lipids release more energy per gram because they contain more hydrogen.",
+    m: "Saying lipids release more energy because they're bigger molecules. It's because they have more hydrogen atoms, providing more protons for the electron transport chain.",
+    x: "Use respiratory quotients to identify the substrate: carbohydrate gives 1.0, lipid about 0.7 and protein about 0.9.",
+    q: [["What is a respiratory quotient?", "The volume of CO₂ produced divided by the volume of O₂ used."],
+      ["Which substrate gives most energy per gram?", "Lipids, at about 39 kJ per gram compared with about 17 for carbohydrate."]],
+  },
+  "restriction-enzyme": {
+    e: "EcoRI cuts DNA wherever it finds the sequence GAATTC, leaving sticky ends. Cutting a plasmid and a gene with the same enzyme gives matching sticky ends that pair up.",
+    m: "Thinking any restriction enzyme cuts any DNA in the same place. Each recognises its own specific sequence.",
+    x: "Explain why restriction enzymes give sticky ends and how they're used in genetic engineering and DNA profiling.",
+    q: [["Where do restriction enzymes come from?", "From bacteria, which use them to cut up the DNA of invading viruses."],
+      ["What is a palindromic sequence?", "A sequence that reads the same on both strands in the 5′ to 3′ direction, as restriction sites often do."]],
+  },
+  reuptake: {
+    e: "After serotonin is released into a synapse, transporters take it back into the presynaptic neurone. SSRI antidepressants such as fluoxetine block this, keeping more serotonin in the synapse.",
+    m: "Confusing reuptake with breakdown by enzymes. Some neurotransmitters are recycled by reuptake; others, like acetylcholine, are broken down by enzymes.",
+    x: "Explain how SSRIs work and evaluate the evidence for the serotonin hypothesis of depression, which is now thought to be too simple.",
+    q: [["What is an SSRI?", "A selective serotonin reuptake inhibitor, a type of antidepressant."],
+      ["How does cocaine affect reuptake?", "It blocks the reuptake of dopamine, so dopamine stays in the synapse longer."]],
+  },
+  "reverse-transcriptase": {
+    e: "HIV uses reverse transcriptase to make a DNA copy of its RNA genome, which is then inserted into the host cell's DNA. In the lab, reverse transcriptase makes cDNA from mRNA for genetic engineering.",
+    m: "Thinking reverse transcriptase is found in human cells normally. It mainly comes from retroviruses, although a related enzyme, telomerase, works in a similar way.",
+    x: "Explain its use in making cDNA (no introns) to insert into bacteria, and how antiretroviral drugs inhibit it.",
+    q: [["What is a retrovirus?", "An RNA virus that uses reverse transcriptase to insert a DNA copy of its genome into the host's DNA."],
+      ["Why use reverse transcriptase in genetic engineering?", "mRNA has no introns, so cDNA made from it can be expressed in bacteria."]],
+  },
+  "rheumatoid-arthritis": {
+    e: "A woman in her forties develops painful, swollen, stiff joints in both hands, worse in the morning. Blood tests show raised inflammatory markers and rheumatoid factor.",
+    m: "Confusing it with osteoarthritis. Rheumatoid arthritis is autoimmune, can affect any age and often involves both sides symmetrically.",
+    x: "Explain the autoimmune mechanism and treatments: disease-modifying drugs such as methotrexate and biologics, including monoclonal antibodies against TNF.",
+    q: [["Is rheumatoid arthritis genetic?", "Genes raise the risk, but smoking and other factors also contribute."],
+      ["What are biologic drugs?", "Medicines such as monoclonal antibodies that target specific parts of the immune response."]],
+  },
+  "rna-polymerase": {
+    e: "In transcription, RNA polymerase binds at a gene's promoter, moves along the template strand and joins free RNA nucleotides, using uracil instead of thymine.",
+    m: "Confusing RNA polymerase with DNA polymerase. RNA polymerase makes RNA and doesn't need a primer.",
+    x: "Describe transcription step by step, and explain how transcription factors control whether RNA polymerase can bind.",
+    q: [["Does RNA polymerase need a primer?", "No, it can start a new strand from scratch."],
+      ["Which strand does RNA polymerase read?", "The template (antisense) strand, making mRNA with the same sequence as the coding strand."]],
+  },
+};

@@ -19,3 +19,26 @@
 
 - `scripts/seo/keywords.mjs`: "pdf to flashcards" competition raised to high; six clusters now carry `sampled: "2026-11-24"`, so the opportunity database labels their competition "search sample", not "estimate".
 - Two actions for the owner: (1) LawGradify's SQE mapping against the January 2027 specification; (2) whether to map biology and chemistry to a GCSE/A level specification, which would unlock the largest school searches honestly.
+
+## Knowt (checked 16 December 2026, from its public homepage)
+
+- **Who it's for:** US students. Its homepage features AP (it says 700,000 of 1.3 million AP students used it in May 2025), SAT and ACT prep, a "4.0" promise and 9.3 million users.
+- **What it sells:** one app for everything: PDF/video/lecture summaries, flashcards with unlimited Learn mode, an exam predictor and study plan, voice tutor and podcasts, a Chrome extension, import from Quizlet, Kahoot and YouTube.
+- **Where it's weak for UK students:** no GCSE, A level or UK exam-board pages on its homepage. Its homepage doesn't mention source-checking of AI cards (not the same as saying it doesn't have it).
+- **Our response:** `/compare/gradify-vs-knowt/`, `/teachers.html`, and `campaign/uk-vs-knowt-scripts.md`.
+- **Honest gap:** Gradify's GCSE and A level courses are its own curriculum, not written to one board's specification. Until a subject is mapped board by board, don't claim "matched to your spec". Mapping biology, chemistry and maths first is the biggest thing that would widen the lead.
+- **Not verified:** Knowt's pricing (its /pricing URL returned 404), so no price comparison is made on the site.
+
+### Knowt gap list: where each item stands (17 December 2026)
+
+| Knowt has | Gradify now |
+|---|---|
+| YouTube / video summariser | Built before: Tools → YouTube to notes; now also a source on "Bring your notes". Uploaded video/audio files are **not** transcribed (needs a speech-to-text service). |
+| Photos and images as sources | Built: up to 5 photos on "Bring your notes", read by Gradify AI. |
+| Several files in one pack | Built: up to 12 sources. |
+| Google Drive | Built for link-shared Docs, Slides and Sheets (`drive-import`). No Drive sign-in or picker. |
+| AP/SAT-style practice rooms | Mock exam has a timer and grade-from-boundaries; boundaries are pasted from the board. Not board-mapped question banks: that needs specification mapping (see above). |
+| Teachers and schools | Live quiz results CSV and "revise the hardest" set; the Gradify Admin page (institutions, assignments) already existed. No class roster for flashcard sets yet. |
+| Public library of sets | Already built and moderated (`docs/LIBRARY.md`). The gap is how many sets there are, which is a content and growth job. |
+| Native iOS / Android apps | **Owner action**: needs an Apple Developer account and a Capacitor build (`docs/APP-STORE.md`). Nothing more to write until then. |
+| Social reach (TikTok etc.) | Marketing. The live quiz now makes a shareable result picture; scripts in `campaign/uk-vs-knowt-scripts.md`. |

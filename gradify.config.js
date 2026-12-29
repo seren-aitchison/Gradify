@@ -21,6 +21,11 @@ export const PUSH_PUBLIC_KEY = "";
 // the website as an app. Paste each listing's link once it's live, e.g. "https://apps.apple.com/app/gradify/id1234567890".
 // iPhone and iPad share one listing; the Mac app can share it too (one universal purchase) or have its own.
 // Leave them empty and Gradify says the app is coming to the App Store, and installs nothing.
+// In-app purchase (the iPhone and Android apps): RevenueCat's PUBLIC SDK keys, one per store (RevenueCat → Project → API keys, "Public app-specific
+// API key": they start with appl_ and goog_). They are meant to ship inside the app and are not secrets. Until both are set the apps keep
+// subscriptions switched off (kit/native/purchases.js available(), docs/BILLING.md "In-app purchase").
+export const REVENUECAT_IOS_KEY = "";
+export const REVENUECAT_ANDROID_KEY = "";
 export const APP_STORE = { ios: "", mac: "" };
 
 // Microsoft Clarity (free heatmaps and session replays) on the free tools, guides and topic pages (docs/SEO.md). Paste

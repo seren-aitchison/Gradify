@@ -75,6 +75,7 @@ function show(i, { sp, mv }) {
       { act: "opml", icon: "download", label: "OPML (outliners)", run: () => download(new Blob([mv.toOpml(m, lessonTitle)], { type: "text/x-opml" }), exportName("opml")) },
     ],
     onClose: close,
+    askTutor: o.askNode ? (label) => { close(); o.askNode(label); } : null,
   });
   open.o = { ...o, drill: false };
   open.overlay.dataset.links = String(m.links.length);   // for scripts/check-mindmaps.cjs

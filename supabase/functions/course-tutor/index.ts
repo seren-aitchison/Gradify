@@ -24,7 +24,7 @@ import Anthropic from "npm:@anthropic-ai/sdk@0.133.0";
 import { createClient } from "npm:@supabase/supabase-js@2.117.0";
 import { MODEL, FEEDBACK_MODES, buildRequest, checkReply } from "../_shared/tutor.js";
 import { canonicalLesson } from "../_shared/canon.js";
-import { runAi, ledger, estimateTokens, cacheable, cacheKey, normaliseQuestion, conversationOf, fail } from "../_shared/ai.js";
+import { runAi, ledger, estimateTokens, cacheable, cacheKey, normaliseQuestion, conversationOf, fail, outputCap } from "../_shared/ai.js";
 
 // modes that are grounded in a lesson's notes
 const LESSON_MODES = ["explain", "diagnose", "socratic", "examiner", "challenge", "connect"];
@@ -86,13 +86,13 @@ Deno.serve(async (req) => {
     site: String(body.subject ?? "").slice(0, 40) || null,
     conversationId: conversationOf(r.mode, body.conversationId),
     estInput: estimateTokens(r.system, r.messages),
-    maxOutput: r.maxTokens,
+    maxOutput: outputCap(r.maxTokens),
     cacheKey: cacheable(r.mode, body) ? await cacheKey(MODEL, r) : null,
     model: MODEL,
     // the model for this feature comes from the claim (public.ai_feature_models): Opus for tutoring and explanations
     call: (model: string) => anthropic().beta.messages.stream({
       model,
-      max_tokens: r.maxTokens,
+      max_tokens: outputCap(r.maxTokens),
       betas: ["server-side-fallback-2026-07-01"],
       fallbacks: "default",
       output_config: { effort: r.effort, ...(r.schema ? { format: { type: "json_schema", schema: r.schema } } : {}) },

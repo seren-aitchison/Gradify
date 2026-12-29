@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "noethers-theorem": {
+    e: "Because the laws of physics are the same today as tomorrow (time symmetry), energy is conserved. Because they are the same everywhere (space symmetry), momentum is conserved; rotational symmetry gives conservation of angular momentum.",
+    m: "Thinking conservation laws are separate facts discovered by experiment. Noether showed each follows from a symmetry of the laws.",
+    x: "Link each conservation law to its symmetry, and apply the theorem in Lagrangian mechanics to identify conserved quantities from cyclic coordinates.",
+    q: [["Who was Emmy Noether?", "A German mathematician who proved the theorem in 1915 and made major contributions to abstract algebra."],
+      ["What symmetry gives charge conservation?", "A global phase (gauge) symmetry of the quantum field."]],
+  },
+  "percentage-point": {
+    e: "If interest rates rise from 4% to 5%, that is a rise of 1 percentage point but a 25% relative increase. A party's vote rising from 30% to 33% is 3 percentage points, or a 10% increase in its share.",
+    m: "Saying a rate rose by 1% when it rose from 4% to 5%. That is ambiguous: it was 1 percentage point, but a 25% relative rise.",
+    x: "Distinguish percentage points from percentage change in data on interest rates, polls and test results, and report changes clearly.",
+    q: [["Why does the difference matter?", "Reports can exaggerate or understate change depending on which measure is used."],
+      ["How do you calculate the relative change?", "Divide the change in percentage points by the original percentage and multiply by 100."]],
+  },
+  "proof-by-contradiction": {
+    e: "To prove √2 is irrational, assume √2 = a/b in lowest terms. Squaring gives a² = 2b², so a is even; then b must also be even, contradicting lowest terms. So √2 is irrational.",
+    m: "Assuming the wrong negation. To disprove there are finitely many primes, assume there are finitely many, not that there are none.",
+    x: "Write the negation of the statement correctly, follow logical steps to a contradiction, and state the conclusion clearly; classic examples are √2 and the infinitude of primes.",
+    q: [["How do you prove there are infinitely many primes?", "Assume finitely many, multiply them and add 1; the result has a prime factor not in the list."],
+      ["What counts as a contradiction?", "A statement that is both true and false, such as a number being both even and odd."]],
+  },
+  "proof-by-induction": {
+    e: "To prove 1 + 2 + ... + n = n(n + 1)/2: it holds for n = 1. Assume it holds for n = k; adding k + 1 gives k(k + 1)/2 + (k + 1) = (k + 1)(k + 2)/2, so it holds for k + 1. By induction, it holds for all n.",
+    m: "Omitting the concluding statement or the base case. Mark schemes require the base case, the assumption, the inductive step and a clear conclusion.",
+    x: "Prove results about sums, divisibility, matrices and recurrence relations by induction, writing each step clearly.",
+    q: [["Why is the base case necessary?", "Without it, the chain has no starting point, so a false statement could seem proved."],
+      ["What is strong induction?", "Assuming the statement for all values up to k, not just k, to prove it for k + 1."]],
+  },
+  "replication-crisis": {
+    e: "In 2015, the Open Science Collaboration repeated 100 psychology studies and found only about 36% produced significant results again. Famous findings such as ego depletion and power posing have been difficult to replicate.",
+    m: "Concluding that all psychology is unreliable. The crisis has led to reforms such as preregistration, larger samples and sharing data.",
+    x: "Explain causes such as small samples, p-hacking and publication bias, and evaluate reforms in research practice.",
+    q: [["What is preregistration?", "Publishing hypotheses and analysis plans before collecting data, to prevent selective reporting."],
+      ["What is p-hacking?", "Trying different analyses until a significant result appears."]],
+  },
+  "scale-factor": {
+    e: "A recipe for 4 adapted for 6 uses a scale factor of 6 ÷ 4 = 1.5. Enlarging a shape by scale factor 3 multiplies lengths by 3, areas by 9 and volumes by 27. In cosmology, the scale factor has doubled since light left a galaxy at redshift z = 1.",
+    m: "Applying the linear scale factor to areas or volumes. Areas scale by the square and volumes by the cube of the length scale factor.",
+    x: "Use scale factors in enlargements, similar shapes, maps and recipes, and in cosmology use 1 + z = a(now)/a(then).",
+    q: [["What does a scale factor between 0 and 1 do?", "It makes the shape smaller."],
+      ["What is a negative scale factor?", "An enlargement through the centre, so the image is inverted on the other side."]],
+  },
+  "time-zone": {
+    e: "When it is 12 noon in London (UTC+0 in winter), it is 7 am in New York (UTC−5) and 9 pm in Tokyo (UTC+9). A 7-hour flight leaving London at 10 am arrives in New York at 12 noon local time.",
+    m: "Forgetting daylight saving time. The UK switches to UTC+1 in summer, and other countries change on different dates.",
+    x: "Calculate times in different zones, combine journey times with time differences, and read timetables across zones.",
+    q: [["Why do time zones exist?", "So local clocks roughly match daylight; the Earth turns 15° per hour."],
+      ["What is UTC?", "Coordinated Universal Time, the standard reference for all time zones."]],
+  },
+  "turing-instability": {
+    e: "Turing predicted in 1952 that two chemicals, a slow-diffusing activator and a fast-diffusing inhibitor, could form stripes and spots from a uniform mixture. Similar mechanisms are thought to shape zebrafish stripes and fingers in developing limbs.",
+    m: "Thinking diffusion always smooths things out. In this case, different diffusion rates destabilise the uniform state and create patterns.",
+    x: "Linearise reaction–diffusion equations, find conditions for instability, and connect the theory to biological pattern formation.",
+    q: [["What paper introduced it?", "Alan Turing's The Chemical Basis of Morphogenesis (1952)."],
+      ["Why must the inhibitor diffuse faster?", "So it suppresses activation nearby while the activator boosts itself locally, giving patterns."]],
+  },
+  volume: {
+    e: "A cuboid 5 cm by 4 cm by 3 cm has volume 60 cm³. A 1-litre bottle holds 1,000 cm³. In music, turning up the volume increases loudness, measured in decibels.",
+    m: "Confusing volume with surface area, or using square units. Volume is measured in cubic units such as cm³ or m³.",
+    x: "Calculate volumes of prisms, cylinders, cones and spheres, convert between units such as cm³ and litres, and use volume in density problems.",
+    q: [["How many cm³ are in 1 m³?", "1,000,000, because 100 × 100 × 100."],
+      ["What is the volume of a cylinder?", "πr²h: the circular base area times the height."]],
+  },
+  "wave-equation": {
+    e: "A guitar string satisfies the wave equation with speed v = √(T/μ). Maxwell found that his equations give a wave equation for electromagnetic fields with speed 1/√(μ₀ε₀), matching the speed of light.",
+    m: "Assuming any wave-like solution works. Solutions must also satisfy boundary conditions, such as fixed ends on a string, which select the allowed frequencies.",
+    x: "Verify solutions such as y = A sin(kx − ωt), apply separation of variables with boundary conditions, and derive wave speeds from physical properties.",
+    q: [["What is d'Alembert's solution?", "y = f(x − vt) + g(x + vt), waves travelling in opposite directions."],
+      ["How did Maxwell predict light is electromagnetic?", "His equations gave a wave speed equal to the measured speed of light."]],
+  },
+};

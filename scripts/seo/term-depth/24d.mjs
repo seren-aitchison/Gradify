@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  predominant: {
+    e: "In the progression I–IV–V–I in C major, the F major chord (IV) is the predominant, preparing the G major dominant. A ii7 chord, such as Dm7, is another common predominant in jazz ii–V–I progressions.",
+    m: "Going straight from tonic to dominant every time. A predominant chord makes the approach to the cadence smoother and stronger.",
+    x: "Use predominant chords such as ii, IV and ii7 before cadences in harmony exercises, and identify them in score analysis.",
+    q: [["Which chords act as predominants?", "Mainly ii and IV, and their inversions and seventh chords."],
+      ["What is the cadential 6/4?", "A second-inversion tonic chord often placed between the predominant and the dominant."]],
+  },
+  pulse: {
+    e: "Children clap along to a steady pulse while singing a song, then march to it. In a band, the drummer keeps the pulse so everyone stays together, even when the rhythm gets complicated.",
+    m: "Confusing pulse with rhythm. The pulse is the steady beat; rhythm is the pattern of long and short sounds played over it.",
+    x: "Keep a steady pulse while performing, identify the pulse in listening tasks, and distinguish it from rhythm and tempo.",
+    q: [["How is pulse different from tempo?", "Pulse is the beat itself; tempo is how fast it is."],
+      ["How do children learn pulse?", "By clapping, marching or tapping along to music."]],
+  },
+  "transposing-instrument": {
+    e: "A B♭ trumpet player reads a written D, and a concert C sounds. Horns in F sound a fifth lower than written, and alto saxophones in E♭ sound a major sixth lower.",
+    m: "Transposing in the wrong direction. For a B♭ instrument, the written part must be a tone higher than the concert pitch you want to sound.",
+    x: "Transpose melodies for B♭, E♭ and F instruments, and read orchestral scores containing transposing parts.",
+    q: [["How far does a B♭ clarinet transpose?", "It sounds a major second lower than written."],
+      ["Is the piccolo a transposing instrument?", "Yes, it sounds an octave higher than written, to avoid ledger lines."]],
+  },
+  tritone: {
+    e: "The interval from F to B is a tritone, three whole tones. In a G7 chord, the tritone between B and F resolves inward to C and E, which is why the dominant seventh pulls so strongly to C major. The opening of Maria in West Side Story uses a tritone.",
+    m: "Forgetting that the tritone splits the octave exactly in half. An augmented fourth and a diminished fifth sound the same on a piano.",
+    x: "Identify tritones in scores and by ear, explain their role in the dominant seventh, and discuss their use for tension or menace.",
+    q: [["Why was it called the devil in music?", "Medieval theorists avoided it as unstable and dissonant."],
+      ["How does the tritone resolve?", "Usually inwards or outwards by step, as in V7 to I."]],
+  },
+  anonymisation: {
+    e: "Before publishing interviews with nurses, a researcher removes names, hospital details and rare job titles that could identify participants. Truly anonymised data falls outside GDPR because no one can be identified.",
+    m: "Confusing anonymisation with pseudonymisation. Replacing names with codes while keeping a key file is pseudonymisation, and the data is still personal data.",
+    x: "Explain how to anonymise data in research and practice, the difference from pseudonymisation, and risks such as re-identification from small details.",
+    q: [["Why is anonymisation hard in qualitative research?", "Rich details such as roles, events and quotes can identify people even without names."],
+      ["Does anonymised data fall under GDPR?", "No, if individuals truly cannot be identified."]],
+  },
+  "clinical-frailty-scale": {
+    e: "A 79-year-old who needs help with shopping and housework but manages personal care scores 5, mildly frail, based on their function two weeks before admission. This guides discussions about treatment and escalation.",
+    m: "Scoring frailty on how the patient is during an acute illness. The CFS should reflect their baseline before they became unwell.",
+    x: "Score the CFS, explain its use in planning care and escalation, and discuss its limits, such as in younger people or those with stable disabilities.",
+    q: [["What does a score of 9 mean?", "Terminally ill, with a life expectancy under six months."],
+      ["Should it be used for younger people?", "It was designed for people over 65 and is less valid in younger people or stable learning disabilities."]],
+  },
+  "clinical-supervision": {
+    e: "A nurse on a busy acute ward meets monthly with a senior colleague to reflect on a difficult death, explore how they handled it, and plan how to look after their own wellbeing. This is clinical supervision, separate from line management.",
+    m: "Treating clinical supervision as performance management. It is a confidential, supportive space for reflection and learning, not an appraisal.",
+    x: "Explain Proctor's model (normative, formative, restorative functions), its benefits for patient safety and staff wellbeing, and its role in revalidation.",
+    q: [["What are Proctor's three functions?", "Normative (standards), formative (learning) and restorative (support)."],
+      ["Is clinical supervision confidential?", "Largely, except where there are concerns about safety or professional standards."]],
+  },
+  "cold-chain": {
+    e: "A GP surgery's vaccine fridge is checked twice daily, recording current, minimum and maximum temperatures. If it went to 11 °C overnight, the vaccines would be quarantined and advice sought before use.",
+    m: "Storing vaccines in the fridge door or against the back wall. Temperatures vary there, risking freezing or overheating; vaccines should be stored in the main body.",
+    x: "Explain cold chain requirements, temperature monitoring, and the actions to take after a breach.",
+    q: [["What temperature range is required?", "Between 2 and 8 °C for most vaccines."],
+      ["What happens after a breach?", "Quarantine the vaccines, record the details and seek advice from the manufacturer or immunisation team."]],
+  },
+  "diagnostic-overshadowing": {
+    e: "A man with a learning disability becomes agitated and starts hitting his face. Staff assume it is his behaviour, but he has a severe dental abscess. In mental health, chest pain in a person with anxiety may be dismissed when it is a heart attack.",
+    m: "Assuming new symptoms are explained by an existing diagnosis. This contributes to avoidable deaths among people with learning disabilities, as shown by the LeDeR programme.",
+    x: "Explain diagnostic overshadowing with examples, its link to health inequalities, and strategies such as reasonable adjustments and listening to carers.",
+    q: [["Who is most affected?", "People with learning disabilities, autism, mental illness and dementia."],
+      ["How can it be prevented?", "Consider physical causes for changes in behaviour, listen to carers and make reasonable adjustments."]],
+  },
+  "dry-powder-inhaler": {
+    e: "A patient with asthma using a Turbohaler twists the base to load a dose, breathes out away from the device, then breathes in quickly and deeply through the mouthpiece. Unlike a pressurised inhaler, no spacer is used.",
+    m: "Breathing in slowly, as with a pressurised metered-dose inhaler. Dry powder inhalers need a fast, forceful breath to break up the powder.",
+    x: "Check and teach inhaler technique, choose between DPIs and pMDIs based on the patient's inspiratory flow, and discuss the lower carbon footprint of DPIs.",
+    q: [["Who struggles with a DPI?", "Young children, older people and those with severe breathlessness who cannot inhale forcefully."],
+      ["Why might DPIs be preferred?", "They are easier to coordinate and have a much lower carbon footprint than propellant inhalers."]],
+  },
+};

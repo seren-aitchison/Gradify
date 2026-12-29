@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "bank-rate": {
+    e: "When inflation rose sharply in 2022, the Bank of England's Monetary Policy Committee raised Bank Rate repeatedly. Mortgage and savings rates rose with it.",
+    m: "Thinking the government sets Bank Rate. The Bank of England's Monetary Policy Committee sets it independently, to meet the inflation target set by the government.",
+    x: "Explain the transmission mechanism: how changes in Bank Rate affect borrowing, saving, spending, exchange rates and inflation, with time lags.",
+    q: [["What is the UK inflation target?", "2% CPI inflation, set by the government."],
+      ["How often is Bank Rate decided?", "The MPC meets eight times a year to set it."]],
+  },
+  "batch-process": {
+    e: "A bakery makes 200 white loaves, cleans the equipment, then makes 100 wholemeal. In chemistry, many medicines are made in batches in reaction vessels.",
+    m: "Assuming batch production is always cheaper. Equipment is idle between batches, and switching costs time.",
+    x: "Compare batch with job, flow and continuous production, and evaluate which suits a given product based on volume and variety.",
+    q: [["What is continuous production?", "Production that runs non-stop, such as making ammonia in the Haber process."],
+      ["Why are pharmaceuticals made in batches?", "Demand is smaller and quality checks on each batch are easier."]],
+  },
+  centralisation: {
+    e: "A supermarket chain makes all pricing and stock decisions at head office. In history, Henry VII strengthened royal control by relying on loyal councillors and limiting nobles' power.",
+    m: "Assuming centralisation is always slower or worse. It gives consistency and control, though local managers may know their markets better.",
+    x: "Evaluate centralisation against decentralisation for a business case, considering speed, consistency, motivation and local knowledge.",
+    q: [["What is decentralisation?", "Passing decision-making authority to managers further down or in local branches."],
+      ["Why might a franchise be centralised?", "To keep the brand and products consistent across outlets."]],
+  },
+  "community-interest-company": {
+    e: "A café that trains young care leavers and reinvests profits in the training is set up as a CIC. An asset lock means its assets must be used for the community.",
+    m: "Thinking a CIC is a charity. It's a company that can pay limited dividends, while charities can't distribute profits.",
+    x: "Compare CICs with charities and ordinary companies on ownership, profit distribution and tax.",
+    q: [["What is an asset lock?", "A rule that a CIC's assets must be used for community benefit, not handed to private owners."],
+      ["Who regulates CICs?", "The Office of the Regulator of Community Interest Companies."]],
+  },
+  "competition-and-markets-authority": {
+    e: "The CMA investigates mergers that might reduce competition, such as large tech acquisitions, and can block them or require changes.",
+    m: "Confusing the CMA with Ofcom or the FCA. Sector regulators handle specific industries; the CMA works across the whole economy.",
+    x: "Explain how the CMA promotes competition (merger control, investigating cartels, consumer protection) and evaluate its effect on prices and innovation.",
+    q: [["When was the CMA created?", "In 2013, taking over from the Competition Commission and the Office of Fair Trading."],
+      ["What powers does the CMA have?", "It can block mergers, fine cartels and take action on unfair consumer practices."]],
+  },
+  "comply-or-explain": {
+    e: "A listed company combines the roles of chair and chief executive, which the UK Corporate Governance Code advises against. Its annual report must explain why.",
+    m: "Thinking comply or explain means breaking the code is illegal. Companies can depart from it if they explain their reasons.",
+    x: "Evaluate the approach: flexibility for companies against the risk of boilerplate explanations that investors ignore.",
+    q: [["Which companies follow the UK Corporate Governance Code?", "Companies with a premium listing on the London Stock Exchange, and others choose to."],
+      ["Who oversees the Code?", "The Financial Reporting Council."]],
+  },
+  "contingency-theory": {
+    e: "A task-focused leader may work best in a crisis, while a relationship-focused leader suits a stable creative team. Fiedler argued leaders should be matched to situations.",
+    m: "Thinking there's a single best leadership style. Contingency theory says effectiveness depends on the situation.",
+    x: "Apply Fiedler's model (leader-member relations, task structure, position power) to a case, and evaluate it.",
+    q: [["Who developed contingency theory of leadership?", "Fred Fiedler, in the 1960s."],
+      ["What is situational leadership?", "Hersey and Blanchard's model, where leaders adapt their style to followers' readiness."]],
+  },
+  contribution: {
+    e: "A product sells for £20 and costs £12 in variable costs, so each sale contributes £8 towards fixed costs and then profit. With fixed costs of £8,000, break-even is 1,000 units.",
+    m: "Confusing contribution with profit. Contribution must first cover fixed costs before any profit is made.",
+    x: "Use contribution per unit to calculate break-even (fixed costs ÷ contribution per unit) and margin of safety.",
+    q: [["What is the contribution margin ratio?", "Contribution divided by sales revenue, showing contribution per pound of sales."],
+      ["Why use contribution in decisions?", "It shows whether accepting an order adds to profit, since fixed costs don't change."]],
+  },
+  "dark-pattern": {
+    e: "A website pre-ticks a box adding travel insurance, or hides the cancel button on a subscription. These designs steer users into choices they didn't mean to make.",
+    m: "Confusing dark patterns with persuasive design. Persuasive design can help users; dark patterns work against their interests.",
+    x: "Name types (confirmshaming, roach motel, hidden costs) and discuss the ethics and growing regulation, such as under UK consumer law.",
+    q: [["Who coined dark patterns?", "UX designer Harry Brignull, in 2010."],
+      ["Are dark patterns illegal?", "Some are under consumer protection and data laws, such as pre-ticked consent boxes."]],
+  },
+  "economic-order-quantity": {
+    e: "A shop sells 2,000 units a year, each order costs £50 and holding a unit for a year costs £2. EOQ = √(2 × 2,000 × 50 ÷ 2) = 316 units.",
+    m: "Forgetting to use annual figures consistently. Demand and holding cost must be for the same period.",
+    x: "Calculate EOQ, explain the trade-off between ordering and holding costs, and list assumptions: steady demand, fixed costs and no bulk discounts.",
+    q: [["What does EOQ minimise?", "The total of ordering costs and holding costs."],
+      ["What are the limits of EOQ?", "It assumes constant demand and costs, which rarely hold in practice."]],
+  },
+};

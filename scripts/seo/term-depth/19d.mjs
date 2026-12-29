@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "cut-off": {
+    e: "Goods delivered to a customer on 30 December must be recorded as a sale in that year, even if the invoice goes out on 3 January. Auditors test cut-off by checking delivery notes either side of the year end. In electronics, an RC filter with R = 1 kΩ and C = 1 μF has a cut-off near 160 Hz.",
+    m: "Recording transactions by invoice or payment date instead of when the goods or services were provided. That shifts revenue or costs into the wrong period.",
+    x: "In auditing, design cut-off tests for sales and purchases; in physics, calculate fc = 1/(2πRC) and sketch the frequency response of a filter.",
+    q: [["Why does cut-off matter?", "Errors move profit between years, misstating both."],
+      ["What happens at the cut-off frequency?", "The output power has halved, so the voltage is about 71% of the input."]],
+  },
+  "distributable-profits": {
+    e: "A company has retained realised profits of 800,000 pounds and realised losses of 200,000 pounds, so it can pay dividends of up to 600,000 pounds. A revaluation gain on property is unrealised, so it cannot be distributed.",
+    m: "Assuming a company can pay dividends equal to this year's profit. The test uses accumulated realised profits less losses, so past losses must be made good first.",
+    x: "Apply section 830 of the Companies Act 2006, distinguish realised from unrealised profits, and explain the consequences of an unlawful dividend for directors and shareholders.",
+    q: [["What happens if a dividend is paid unlawfully?", "Shareholders who knew may have to repay it, and directors may be liable for breach of duty."],
+      ["Are revaluation gains distributable?", "No, they are unrealised until the asset is sold."]],
+  },
+  "dividend-yield": {
+    e: "A share priced at 4 pounds paying an annual dividend of 20p has a dividend yield of 5%. If the price falls to 2 pounds with the same dividend, the yield rises to 10%, which may signal the market expects a cut.",
+    m: "Choosing shares just because the yield is high. A very high yield often means the price has fallen because investors doubt the dividend can be sustained.",
+    x: "Calculate dividend yield, compare it with dividend cover and payout ratio, and evaluate shares for income investors.",
+    q: [["What is dividend cover?", "Earnings per share divided by dividend per share; higher cover means a safer dividend."],
+      ["Why does yield rise when prices fall?", "The same dividend is divided by a smaller share price."]],
+  },
+  fifo: {
+    e: "A shop buys 10 units at 5 pounds, then 10 at 6 pounds, and sells 12. Under FIFO, cost of sales is 10 × 5 + 2 × 6 = 62 pounds, and the 8 units left are valued at 6 pounds each, 48 pounds.",
+    m: "Thinking FIFO must match how goods physically move. It is a cost assumption; a business can use FIFO even if its stock is mixed together.",
+    x: "Value closing inventory and cost of sales using FIFO and AVCO, explain why FIFO gives higher profits when prices rise, and note that LIFO is not allowed under IFRS.",
+    q: [["Why does FIFO give higher profit in inflation?", "Older, cheaper costs go into cost of sales, leaving newer, dearer costs in inventory."],
+      ["Is LIFO allowed?", "Not under IFRS or UK GAAP."]],
+  },
+  "financial-intermediary": {
+    e: "A bank takes savers' deposits and lends them as mortgages to home buyers, so savers need not find borrowers themselves. Pension funds and insurance companies pool money from many people and invest it in shares and bonds.",
+    m: "Thinking intermediaries simply pass money through. They transform risk, maturity and size: short-term deposits become long-term loans, and risk is spread across many borrowers.",
+    x: "Explain the functions of financial intermediaries, including maturity transformation and risk pooling, and discuss the risks such as bank runs and the role of regulation.",
+    q: [["What is maturity transformation?", "Using short-term deposits to fund long-term loans."],
+      ["Why can this cause bank runs?", "If many depositors withdraw at once, the bank cannot quickly recall its long-term loans."]],
+  },
+  margin: {
+    e: "A product sold for 50 pounds that cost 30 pounds has a margin of 20 ÷ 50 = 40%. In machine learning, a support vector machine chooses the boundary with the widest margin to the nearest points of each class.",
+    m: "Confusing margin with mark-up. The same 20 pound profit is a 40% margin (on selling price) but a 67% mark-up (on cost).",
+    x: "Calculate gross and net margins, convert between margin and mark-up, and in machine learning explain why maximising the margin improves generalisation.",
+    q: [["How do margin and mark-up differ?", "Margin divides profit by selling price; mark-up divides profit by cost."],
+      ["What is a support vector?", "A training point lying on the edge of the margin, which defines the boundary."]],
+  },
+  "net-asset-value": {
+    e: "An investment trust holds shares worth 110 million pounds and has 10 million pounds of debt, so its NAV is 100 million pounds. With 50 million shares, NAV per share is 2 pounds. If the shares trade at 1.80 pounds, they are at a 10% discount.",
+    m: "Assuming an investment trust's share price equals its NAV. Its shares trade on the market and can sit at a premium or discount; open-ended funds are priced at NAV.",
+    x: "Calculate NAV and NAV per share, find premiums and discounts, and use net assets in company valuation.",
+    q: [["Why do investment trusts trade at discounts?", "Market sentiment, fees, gearing and the illiquidity of holdings can all push the price below NAV."],
+      ["Is NAV a good company valuation?", "It is a floor for asset-rich firms but ignores intangible value and future earnings."]],
+  },
+  "net-realisable-value": {
+    e: "A batch of dresses cost 2,000 pounds, but they are out of fashion and will sell for only 1,500 pounds after 100 pounds of alterations. Their NRV is 1,400 pounds, so inventory is written down to that, recognising a 600 pound loss.",
+    m: "Writing inventory up to NRV when it exceeds cost. IAS 2 requires the lower of cost and NRV, applied item by item, so gains are not recognised before sale.",
+    x: "Apply the lower of cost and NRV rule to items of inventory, calculate the write-down, and explain the prudence concept behind it.",
+    q: [["Why value at the lower of cost and NRV?", "To avoid overstating assets and profit when items will sell for less than they cost."],
+      ["Is it applied to total inventory?", "No, normally item by item or to groups of similar items."]],
+  },
+  perpetuity: {
+    e: "A property producing 10,000 pounds rent a year for ever, valued at a 5% discount rate, is worth 10,000 ÷ 0.05 = 200,000 pounds. With growth of 2% a year, the value becomes 10,000 ÷ (0.05 − 0.02), about 333,000 pounds.",
+    m: "Using the growing perpetuity formula when the growth rate is at or above the discount rate. The formula then fails, as the value would be infinite or negative.",
+    x: "Use PV = C/r and C/(r − g), apply them to valuation and terminal values in discounted cash flow models, and explain why a perpetuity has finite value.",
+    q: [["Why is a perpetuity's value finite?", "Distant payments are discounted heavily, so their present values become tiny."],
+      ["Where are perpetuities used?", "In valuing shares with the dividend growth model and terminal values in DCF models."]],
+  },
+  "potentially-exempt-transfer": {
+    e: "A grandmother gives 100,000 pounds to her grandson. If she lives for seven more years, the gift falls out of her estate for inheritance tax. If she dies after five years, it becomes chargeable, though taper relief may reduce the tax.",
+    m: "Thinking gifts to trusts are PETs. Most lifetime gifts into trusts are chargeable lifetime transfers, taxed immediately if over the nil-rate band.",
+    x: "Identify PETs, apply the seven-year rule and taper relief, use annual exemptions, and plan lifetime giving to reduce inheritance tax.",
+    q: [["What is taper relief?", "A reduction in tax on a failed PET when death occurs between three and seven years after the gift."],
+      ["Is a PET reported when made?", "No, it only needs reporting if the donor dies within seven years."]],
+  },
+};

@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "wanting-versus-liking": {
+    e: "Someone scrolls social media compulsively but reports not enjoying it much. Berridge's research shows dopamine drives wanting (craving and motivation), while liking (pleasure) depends on different brain systems.",
+    m: "Calling dopamine the pleasure chemical. It is more closely linked to wanting and motivation than to pleasure itself.",
+    x: "Explain the distinction using Berridge and Robinson's incentive-sensitisation theory and apply it to addiction.",
+    q: [["How does this explain addiction?", "Wanting can grow stronger with repeated use even as liking stays the same or falls."],
+      ["What brain systems underlie liking?", "Small hedonic hotspots using opioid and endocannabinoid signals."]],
+  },
+  weird: {
+    e: "Henrich and colleagues found that most psychology participants are undergraduates from Western countries, yet many findings, such as the Müller-Lyer illusion, vary widely across cultures.",
+    m: "Assuming findings from WEIRD samples are universal. Many results differ across populations, so generalisation must be tested.",
+    x: "Evaluate psychological research for cultural bias using the WEIRD critique, and suggest ways to improve generalisability.",
+    q: [["Who coined WEIRD?", "Joseph Henrich, Steven Heine and Ara Norenzayan, in 2010."],
+      ["Why does it matter?", "Psychology may build theories on a small, unusual slice of humanity."]],
+  },
+  "work-package": {
+    e: "A research grant to study school meals has work packages: WP1 a literature review, WP2 a national survey, WP3 case-study interviews, and WP4 analysis and dissemination, each with a lead, budget and deliverables.",
+    m: "Making work packages too vague or too big to manage. Each should have clear outputs, a responsible person and a timescale.",
+    x: "Break a project into work packages within a work breakdown structure, set deliverables and milestones, and show dependencies on a Gantt chart.",
+    q: [["What is a deliverable?", "A tangible output produced by a work package, such as a report or dataset."],
+      ["What is a work breakdown structure?", "A hierarchical breakdown of a project into smaller, manageable parts."]],
+  },
+  "cognitive-load-theory": {
+    e: "A teacher introducing equations shows a worked example step by step, removes decorative images from slides, and integrates labels into a diagram rather than putting them in a separate key, reducing unnecessary load on working memory.",
+    m: "Making all tasks easier to reduce load. The aim is to cut extraneous load while keeping the intrinsic load needed to learn.",
+    x: "Explain intrinsic, extraneous and germane load, and apply effects such as the worked example, split attention and redundancy effects to teaching.",
+    q: [["What is extraneous load?", "Load caused by poor instructional design rather than the content itself."],
+      ["What is the split-attention effect?", "Learning suffers when learners must mentally combine separate sources, such as a diagram and a distant key."]],
+  },
+  deduction: {
+    e: "From social learning theory, a researcher deduces: children who watch an aggressive model will behave more aggressively than those who watch a calm one. Bandura's Bobo doll study tested this prediction.",
+    m: "Assuming deduction proves a theory. A confirmed prediction supports a theory but cannot prove it; a failed one can falsify it.",
+    x: "Compare deductive and inductive reasoning in research, and use the hypothetico-deductive method to design studies.",
+    q: [["What is the hypothetico-deductive method?", "Deriving hypotheses from theory and testing them empirically."],
+      ["What did Popper say about falsification?", "Scientific theories should be testable and capable of being shown to be false."]],
+  },
+  "deductive-disclosure": {
+    e: "A study reports a quote from a head of science, aged 52, at a girls' school in a small town. Even without a name, colleagues could easily identify her. Combining details led to deductive disclosure.",
+    m: "Thinking removing names is enough for anonymity. Combinations of role, location, age and distinctive events can identify people.",
+    x: "Explain deductive disclosure risks, especially in qualitative research, and strategies such as changing non-essential details and aggregating data.",
+    q: [["How can it be prevented?", "Remove or alter identifying details, combine categories, and check reports with participants."],
+      ["Why is it a risk in small samples?", "Few people share each combination of characteristics, so they are easier to identify."]],
+  },
+  "defence-mechanism": {
+    e: "A student who fails an exam says the paper was unfair (rationalisation). Someone angry at their boss shouts at their partner (displacement). Freud argued these protect the ego from anxiety.",
+    m: "Treating defence mechanisms as conscious lies. In psychodynamic theory, they operate unconsciously.",
+    x: "Describe and give examples of repression, denial, displacement and others, and evaluate the psychodynamic approach.",
+    q: [["Who developed the list of defence mechanisms?", "Sigmund Freud, with Anna Freud expanding it."],
+      ["Can defence mechanisms be healthy?", "Some, such as humour and sublimation, are seen as mature."]],
+  },
+  "environment-of-evolutionary-adaptedness": {
+    e: "Evolutionary psychologists suggest our liking for sugary food made sense in the EEA, when calories were scarce, but now contributes to obesity. Fear of snakes may also reflect ancestral dangers.",
+    m: "Treating the EEA as one known place and time. It is a statistical composite of the ancestral pressures shaping a trait, and difficult to reconstruct.",
+    x: "Use the EEA to explain behaviours such as attachment and mate choice, and evaluate criticisms such as untestable just-so stories.",
+    q: [["Who introduced the term?", "John Bowlby, in his work on attachment."],
+      ["What is evolutionary mismatch?", "When traits adapted to the EEA cause problems in modern environments."]],
+  },
+  "expertise-reversal-effect": {
+    e: "Worked examples help beginners solve algebra, but experienced students learn more by solving problems themselves; for them, the worked steps become redundant and add load.",
+    m: "Using the same scaffolding for all learners. Support should fade as expertise grows.",
+    x: "Explain the effect using cognitive load theory, and plan faded worked examples and adaptive instruction.",
+    q: [["What is fading?", "Gradually removing steps from worked examples as learners gain expertise."],
+      ["Why does the effect happen?", "Experts already have schemas, so extra guidance becomes redundant and adds load."]],
+  },
+  "interviewer-effect": {
+    e: "Women asked about domestic violence may disclose more to a female interviewer than to a male one. An interviewer who nods at certain answers can also steer responses.",
+    m: "Assuming structured interviews remove the effect. Characteristics such as gender, age and ethnicity still influence answers.",
+    x: "Evaluate interviews as a research method, discussing validity, social desirability and how training and matching interviewers can reduce bias.",
+    q: [["How can interviewer effects be reduced?", "Training, standardised questions, and matching interviewers to participants where appropriate."],
+      ["What is social desirability bias?", "Giving answers that make one look good rather than true ones."]],
+  },
+};

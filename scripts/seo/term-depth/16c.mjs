@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "theoretical-yield": {
+    e: "Heating 10.0 g of calcium carbonate (0.100 mol) can give at most 0.100 mol of calcium oxide, 5.61 g. That is the theoretical yield; if you collect 4.80 g, the percentage yield is 85.6%.",
+    m: "Working out the theoretical yield from the reactant in excess. It must come from the limiting reactant, the one that runs out first.",
+    x: "Calculate moles of the limiting reactant, use the balanced equation's ratio to find moles of product, convert to mass, and then calculate percentage yield.",
+    q: [["Why is the actual yield usually lower?", "Reactions may be reversible, side reactions occur, and product is lost when it is separated and purified."],
+      ["Can percentage yield exceed 100%?", "Only through error, such as a product that is still wet or impure."]],
+  },
+  "thermal-decomposition": {
+    e: "Heating limestone, CaCO₃, in a kiln at about 900 °C breaks it into quicklime, CaO, and carbon dioxide. Copper carbonate turns from green to black copper oxide when heated, giving off carbon dioxide that turns limewater cloudy.",
+    m: "Calling it combustion because heat is involved. No oxygen is used: one substance breaks down into two or more simpler ones, and the reaction is endothermic.",
+    x: "Write equations for decomposition of metal carbonates, explain how to test the gas produced, and relate how easily group 2 carbonates decompose to cation size.",
+    q: [["Why is thermal decomposition endothermic?", "Energy must be taken in to break bonds in the compound."],
+      ["Which group 2 carbonates decompose most easily?", "Those near the top, because the small, highly charged cations polarise the carbonate ion more."]],
+  },
+  "thermal-expansion": {
+    e: "Railway tracks have small gaps so steel can expand on hot days without buckling. As the oceans warm, the water expands, which accounts for a large share of observed sea-level rise alongside melting ice.",
+    m: "Saying the particles themselves get bigger. The particles vibrate or move more and take up more space between them; the particles stay the same size.",
+    x: "Explain expansion in the particle model, give practical examples such as expansion gaps and bimetallic strips, and in geography link ocean warming to sea-level rise.",
+    q: [["Does water always expand when heated?", "Not between 0 °C and 4 °C, where it contracts; above 4 °C it expands."],
+      ["Why do bridges have expansion joints?", "To let the structure lengthen and shorten with temperature without cracking."]],
+  },
+  "thermal-runaway": {
+    e: "If a damaged lithium-ion cell short-circuits, it heats up, which triggers exothermic breakdown of the electrolyte and electrodes, which releases more heat. Above about 150 °C this chain can lead to fire, which is why phones and e-bike batteries have protection circuits.",
+    m: "Thinking thermal runaway is just a battery getting hot. The key is positive feedback: heat speeds up the reaction, which releases heat faster than it can escape.",
+    x: "Explain the feedback loop in an exothermic reaction whose rate increases with temperature, and describe controls such as cooling, slow addition of reagents and cell management systems.",
+    q: [["How do chemical plants prevent thermal runaway?", "Cooling jackets, adding reagents slowly, monitoring temperature and emergency venting."],
+      ["Why are lithium-ion batteries vulnerable?", "Their electrolytes are flammable and decompose exothermically if the cell overheats or is damaged."]],
+  },
+  triad: {
+    e: "Döbereiner noticed in 1829 that lithium, sodium and potassium formed a triad: sodium's atomic mass (23) is close to the mean of lithium's (7) and potassium's (39). In music, C, E and G make a C major triad.",
+    m: "Thinking triads gave a complete classification of elements. They worked only for a few groups and were a step toward Mendeleev's periodic table, not a full system.",
+    x: "In chemistry, describe Döbereiner's triads as early evidence of periodic patterns; in music, identify major, minor, diminished and augmented triads and their inversions.",
+    q: [["Why were triads important?", "They suggested elements could be grouped by properties linked to atomic mass."],
+      ["What are the notes in a triad?", "A root, a third above it and a fifth above the root."]],
+  },
+  viscosity: {
+    e: "Honey at room temperature has a viscosity around 10 Pa·s, water about 0.001 Pa·s. In crude oil, longer-chain fractions are more viscous because their molecules have stronger forces between them. Eye drops are made more viscous to stay on the eye longer.",
+    m: "Confusing viscosity with density. Oil is less dense than water but more viscous; viscosity is about resistance to flow, not mass per volume.",
+    x: "Relate viscosity to intermolecular forces and chain length for hydrocarbons, describe how heating reduces viscosity, and in physics use Stokes' law to measure it with a falling ball.",
+    q: [["Why are longer alkanes more viscous?", "Larger molecules have stronger intermolecular forces and tangle more, so they flow less easily."],
+      ["How does temperature affect viscosity?", "Liquids usually become less viscous as they warm."]],
+  },
+  voltage: {
+    e: "A AA battery gives 1.5 V, which means each coulomb of charge carries 1.5 J of energy around the circuit. UK mains is 230 V. Two cells in series give twice the voltage, so a bulb glows brighter.",
+    m: "Thinking voltage flows through a circuit. Current flows; voltage is the energy difference between two points, measured across a component with a voltmeter in parallel.",
+    x: "Use V = IR and V = E/Q, connect voltmeters in parallel, and explain how voltage is shared in series circuits but equal across parallel branches.",
+    q: [["How is voltage measured?", "With a voltmeter connected in parallel across the component."],
+      ["Why are cells in series brighter?", "Their voltages add, so more energy is given to each unit of charge."]],
+  },
+  wavelength: {
+    e: "Red light has a wavelength of about 700 nm and violet about 400 nm. Radio waves can be hundreds of metres long. In spectroscopy, chlorophyll absorbs most strongly around 430 nm and 660 nm.",
+    m: "Measuring wavelength from a peak to the next trough. That is half a wavelength; measure peak to peak or between any two points in phase.",
+    x: "Use v = fλ, convert between nanometres and metres, and relate wavelength to energy with E = hc/λ in spectroscopy and quantum physics.",
+    q: [["How are wavelength and frequency related?", "For a fixed wave speed, wavelength is inversely proportional to frequency: v = fλ."],
+      ["Which has more energy, short or long wavelength?", "Shorter wavelength, because photon energy is hc/λ."]],
+  },
+  wavenumber: {
+    e: "In an infrared spectrum, a broad O–H absorption in an alcohol appears around 3,200–3,550 cm⁻¹ and a C=O peak at about 1,700 cm⁻¹. A wavenumber of 1,700 cm⁻¹ means 1,700 waves fit into one centimetre.",
+    m: "Treating wavenumber as wavelength. Wavenumber is the reciprocal, so larger wavenumbers mean shorter wavelengths and higher energies.",
+    x: "Read IR spectra by matching absorptions to bonds using a data table, noting the fingerprint region below 1,500 cm⁻¹, and in physics use k = 2π/λ.",
+    q: [["Why do IR spectra use wavenumber?", "It is proportional to energy and frequency, so peaks are evenly comparable."],
+      ["What is the fingerprint region?", "The area below about 1,500 cm⁻¹, unique to each molecule and used to identify it."]],
+  },
+  work: {
+    e: "Lifting a 50 N box 2 m does 100 J of work. Pushing a trolley with 30 N at 60° to its motion over 10 m does 30 × 10 × cos 60° = 150 J. In chemistry, an expanding gas does work pushing back the atmosphere.",
+    m: "Counting a force that does not move the object. Holding a heavy bag still does no work in physics, even though it feels tiring, because there is no displacement.",
+    x: "Use W = Fs and W = Fs cos θ, link work done to energy transferred, and calculate power as work done per second.",
+    q: [["What is the unit of work?", "The joule, equal to one newton moving through one metre."],
+      ["Does carrying a bag horizontally do work against gravity?", "No, because the movement is perpendicular to the weight."]],
+  },
+};

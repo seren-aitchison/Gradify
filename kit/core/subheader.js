@@ -19,6 +19,12 @@ if (bar && !bar.dataset.wired) {
   }
   // search every Gradify site from the header; a course page has its own lesson search (and "/" for it), so it keeps that
   if (!document.getElementById("course") && !bar.querySelector(".gx-searchbtn")) mountGlobalNav({ site: site?.n || null, button: bar.querySelector(".sub-right") });
+  // "Other subjects": every subject in its colours, under More and in the phone menu (kit/ui/jump.js); the phone
+  // menu is built from the header a moment later (kit/core/subnav.js), so it's looked for a few times
+  import("../ui/jump.js").then((m) => {
+    m.mountSwitch(bar.querySelector(".sub-more-list"));
+    let n = 0; const phone = () => { if (!m.mountSwitch(document.getElementById("sub-menu")) && ++n < 12) setTimeout(phone, 250); }; phone();
+  }).catch(() => {});
   // "More" behaves like a menu: one open at a time, closed by Escape, a click elsewhere, or choosing an item
   const more = bar.querySelector(".sub-more");
   if (more) {

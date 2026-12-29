@@ -6,6 +6,8 @@ import { esc } from "./text.js";
 import { GROUPS } from "./sites.js";
 import { SITE as CONFIG_SITE } from "../../gradify.config.js";
 import { mountSubNav } from "./subnav.js";
+import { markNative } from "../native/bridge.js";
+markNative();   // inside the phone app: the same app look and behaviour on every bundled page, not only app.html
 
 export const SITES = GROUPS.flatMap((g) => g.items);
 // "MedGradify" → "medgradify", "TechGradify" → "techgradify"

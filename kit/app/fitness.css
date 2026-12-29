@@ -149,7 +149,7 @@ html.fp-logging .fp-ask, html.fp-logging .fp-tabs { display: none; }
 
 /* ---------- Home: folders, Ask Gradify, muscles this week; Training › Saved ---------- */
 .fp-split { display: flex; align-items: center; justify-content: space-between; gap: 12px; } .fp-split .pp-btn { flex: none; width: auto; min-height: 38px; padding: 0 14px; }
-.fp-askbox { display: grid; gap: 10px; }
+.fp-askbox { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); }
 .fp-askrow { display: flex; align-items: center; gap: 8px; height: 48px; padding: 0 6px 0 14px; border-radius: 999px; background: rgba(var(--ink-rgb), .06); border: 1px solid var(--fp-edge); } .fp-askrow:focus-within { border-color: color-mix(in srgb, var(--fp-coral) 75%, transparent); }
 .fp-askrow input { flex: 1; min-width: 0; height: 100%; border: 0; outline: 0; background: none; color: var(--fg); font: 500 15.5px/1 var(--sans, inherit); } .fp-askrow input::placeholder { color: rgba(var(--ink-rgb), .4); }
 .fp-askrow .btn { flex: none; width: auto; min-height: 36px; padding: 0 14px; border-radius: 999px; }
@@ -345,3 +345,10 @@ html.fp-logging .app-bar, html.fp-logging .fp-tabs { display: none !important; }
 .fp-aikcal { width: 76px; padding: 6px 8px; border-radius: 10px; border: 1px solid var(--fp-edge); background: var(--fp-card); color: var(--fg); font: inherit; text-align: right; }
 .fp-aitotal { margin: 8px 0 0; }
 .fp-photo { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 8px 0; } .fp-photobtn { cursor: pointer; } .fp-thumb { width: 56px; height: 56px; object-fit: cover; border-radius: 12px; vertical-align: middle; margin-right: 8px; }
+/* Today: stats that fit their card, one field (not a box inside a pill), an orange button edge, and drawings */
+.fp .fp-briefgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .fp .fp-briefgrid .fp-stat span { white-space: normal; line-height: 1.25; }
+.fp .fp-askrow input { border: 0 !important; background: none !important; box-shadow: none !important; padding: 0 !important; min-height: 0 !important; }
+.fp .btn-primary { box-shadow: 0 3px 0 color-mix(in srgb, var(--fp-coral) 65%, #000) !important; }
+.fp-quick .g-art { height: 40px; width: auto; }
+.fp-hero { display: block; justify-self: end; margin: -4px 30px -12px 0; pointer-events: none; } .fp-hero .g-art { height: 64px; width: auto; display: block; }
+.fp .fp-acc > summary { display: flex; align-items: center; gap: 10px; } .fp-rowart { display: inline-flex; flex: none; } .fp-rowart .g-art { height: 30px; width: auto; }

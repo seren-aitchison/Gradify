@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  pcr: {
+    e: "Forensic scientists copy a tiny amount of DNA from a hair root by PCR. Each cycle heats to about 95 °C to separate strands, cools to about 55 °C so primers bind, then warms to 72 °C for Taq polymerase to build new strands.",
+    m: "Forgetting why Taq polymerase is used. It comes from a bacterium living in hot springs, so it isn't denatured at 95 °C.",
+    x: "Describe a PCR cycle with temperatures and what happens at each, and calculate copies: the DNA doubles each cycle, so 30 cycles give about 2³⁰ copies.",
+    q: [["What are primers in PCR?", "Short single strands of DNA complementary to the ends of the target sequence, where copying starts."],
+      ["What is PCR used for?", "DNA profiling, diagnosing infections such as COVID-19, genetic testing and research."]],
+  },
+  "pelvic-inflammatory-disease": {
+    e: "Untreated chlamydia can spread from the cervix to the uterus and fallopian tubes. The scarring it leaves can block the tubes, causing infertility or ectopic pregnancy.",
+    m: "Assuming PID always causes obvious symptoms. It can be mild or silent, which is why sexually transmitted infections are screened for.",
+    x: "Link PID to sexually transmitted infections, explain how scarring of the oviducts causes infertility, and describe prevention through condoms and screening.",
+    q: [["What causes pelvic inflammatory disease?", "Most often sexually transmitted infections such as chlamydia and gonorrhoea, spreading upwards from the cervix."],
+      ["How is PID treated?", "With antibiotics, ideally started early to reduce the risk of scarring."]],
+  },
+  penicillin: {
+    e: "Alexander Fleming noticed in 1928 that mould on a culture plate killed the bacteria around it. Florey and Chain later purified penicillin, and it was mass-produced during the Second World War.",
+    m: "Saying penicillin works on viruses or on human cells. It targets the cell wall of bacteria, which viruses and human cells lack.",
+    x: "Explain its mechanism: it stops cross-links forming in the peptidoglycan wall, so growing bacteria burst by osmotic lysis. Link to resistance through beta-lactamase enzymes.",
+    q: [["Who discovered penicillin?", "Alexander Fleming in 1928; Howard Florey and Ernst Chain developed it into a medicine, and all three shared the 1945 Nobel Prize."],
+      ["Why doesn't penicillin work on non-growing bacteria?", "It blocks wall-building, which matters most when bacteria are growing and dividing."]],
+  },
+  "peptide-bond": {
+    e: "Glycine and alanine join in a condensation reaction: the carboxyl group of one reacts with the amino group of the other, forming a peptide bond and releasing water.",
+    m: "Drawing the bond between the wrong atoms. It links the carbon of the carboxyl group to the nitrogen of the amino group.",
+    x: "Draw a dipeptide, circle the peptide bond and show the water released; for hydrolysis, show water added to break it.",
+    q: [["What breaks peptide bonds?", "Hydrolysis, catalysed in the gut by protease enzymes."],
+      ["How many peptide bonds are in a chain of 100 amino acids?", "99, one fewer than the number of amino acids."]],
+  },
+  percentile: {
+    e: "A baby on the 25th percentile for weight weighs more than 25% of babies of the same age and sex. A graduate scoring at the 80th percentile on a test did better than 80% of the comparison group.",
+    m: "Confusing percentile with percentage score. Being on the 80th percentile doesn't mean getting 80% of the questions right.",
+    x: "Read percentiles from growth charts and explain why a change across percentile lines matters more than a single reading.",
+    q: [["What is the median percentile?", "The 50th: half the group is below it and half above."],
+      ["Are percentiles the same as centiles?", "Yes, the two words are used interchangeably."]],
+  },
+  "peripheral-nervous-system": {
+    e: "When you touch something hot, sensory neurones of the peripheral nervous system carry impulses to the spinal cord, and motor neurones carry impulses back to the arm muscles.",
+    m: "Including the spinal cord in the peripheral nervous system. The spinal cord is part of the central nervous system.",
+    x: "Divide the PNS into somatic and autonomic, then autonomic into sympathetic and parasympathetic, giving an effect of each.",
+    q: [["What is the autonomic nervous system?", "The part of the PNS that controls involuntary functions such as heart rate and digestion."],
+      ["What does the sympathetic nervous system do?", "It prepares the body for action: faster heart rate, wider airways and less digestion."]],
+  },
+  "personality-disorder": {
+    e: "A person with emotionally unstable (borderline) personality disorder may have intense, rapidly changing emotions, fear of abandonment and unstable relationships, beginning in adolescence or early adulthood.",
+    m: "Using personality disorder as an insult. It's a recognised mental health condition, and many people improve with treatment.",
+    x: "Describe the features of an enduring, inflexible pattern, and discuss treatments such as dialectical behaviour therapy and mentalisation-based therapy.",
+    q: [["Can personality disorders be treated?", "Yes, talking therapies such as DBT help many people, and symptoms often lessen over time."],
+      ["What is the most common personality disorder diagnosed in services?", "Emotionally unstable, also called borderline, personality disorder."]],
+  },
+  phagocyte: {
+    e: "Neutrophils arrive first at a cut and engulf bacteria. Macrophages engulf pathogens and then present their antigens to T cells, linking innate and adaptive immunity.",
+    m: "Thinking phagocytes are specific to one pathogen. They engulf any pathogen they recognise as foreign, so they are part of the non-specific response.",
+    x: "Name the two main phagocytes, neutrophils and macrophages, and describe the steps of phagocytosis, then how macrophages act as antigen-presenting cells.",
+    q: [["What is an antigen-presenting cell?", "A cell, such as a macrophage, that displays a pathogen's antigens on its surface to activate T cells."],
+      ["Where do macrophages come from?", "They develop from monocytes, white blood cells that leave the blood and enter tissues."]],
+  },
+  phagocytosis: {
+    e: "A neutrophil binds a bacterium, wraps its membrane around it to form a phagosome, fuses lysosomes with it, and their enzymes digest the bacterium.",
+    m: "Missing a step or putting them in the wrong order. Recognition, engulfing, phagosome, lysosome fusion, digestion, then absorbing or presenting the products.",
+    x: "Describe phagocytosis step by step using the right terms, and explain how opsonins and chemotaxis help phagocytes find and grip pathogens.",
+    q: [["What is a phagosome?", "The vesicle formed around an engulfed particle."],
+      ["What is chemotaxis?", "Movement of a cell towards a chemical signal, such as phagocytes towards chemicals from damaged tissue."]],
+  },
+  phenotype: {
+    e: "A pea plant's purple flowers are its phenotype; its genotype could be PP or Pp. Height in humans is a phenotype shaped by many genes and by diet.",
+    m: "Saying phenotype is decided by genes alone. The environment also affects many phenotypes, such as height and weight.",
+    x: "Work out phenotype ratios from crosses, and explain variation as the result of genotype and environment interacting.",
+    q: [["Can two organisms with different genotypes have the same phenotype?", "Yes: PP and Pp pea plants both have purple flowers."],
+      ["How does the environment affect phenotype?", "Through factors such as diet, temperature and light, which change how genes are expressed."]],
+  },
+};

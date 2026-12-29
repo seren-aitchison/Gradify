@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  penetrance: {
+    e: "Women with a harmful BRCA1 variant have roughly a 60 to 70% lifetime risk of breast cancer, so the variant has incomplete penetrance: some carriers never develop the disease. Huntington's disease variants with 40 or more repeats have near-complete penetrance.",
+    m: "Confusing penetrance with expressivity. Penetrance is whether the trait appears at all; expressivity is how severe it is in those who show it.",
+    x: "Explain how incomplete penetrance makes pedigrees look as if a generation has been skipped, and discuss what it means for genetic counselling and testing relatives.",
+    q: [["What is incomplete penetrance?", "When some people with the disease genotype do not show the condition."],
+      ["How does penetrance affect genetic counselling?", "A positive test gives a risk, not a certainty, which shapes screening and decisions."]],
+  },
+  "positive-predictive-value": {
+    e: "A test with 90% sensitivity and 95% specificity is used where 1% of people have a disease. Out of 1,000 people, it finds 9 true positives and about 50 false positives, so the PPV is only about 15%.",
+    m: "Assuming PPV is a fixed property of the test. Unlike sensitivity and specificity, PPV depends on prevalence: the same test gives a much lower PPV in a low-risk population.",
+    x: "Build a 2 by 2 table, calculate PPV as true positives divided by all positives, and explain why screening tests for rare conditions produce many false positives.",
+    q: [["Why does prevalence affect PPV?", "When a disease is rare, even a small false-positive rate produces more false positives than true positives."],
+      ["What is negative predictive value?", "The proportion of people with a negative test who truly do not have the condition."]],
+  },
+  "premature-closure": {
+    e: "A patient with chest pain and a recent cough is diagnosed with a chest infection, and nobody considers a pulmonary embolism, even though they had surgery last week. The first plausible diagnosis was accepted without checking the evidence that did not fit.",
+    m: "Thinking premature closure only affects inexperienced clinicians. It is one of the most common causes of diagnostic error at every level, especially under time pressure.",
+    x: "Describe cognitive biases in diagnosis, including anchoring and premature closure, and suggest debiasing strategies such as asking what else it could be and using diagnostic time-outs.",
+    q: [["How can premature closure be avoided?", "Ask what else this could be, check findings that do not fit, and review the diagnosis if the patient does not improve."],
+      ["How is it related to anchoring?", "Anchoring fixes on early information; premature closure stops the search before the diagnosis is confirmed."]],
+  },
+  prescription: {
+    e: "A dentist writes a prescription for a dental therapist to place fissure sealants on a child's molars. In land law, a neighbour who has openly crossed a field to reach their garage for over 20 years may gain a right of way by prescription.",
+    m: "In land law, forgetting that use must be as of right: without force, secrecy or permission. Use with the owner's permission cannot create a prescriptive easement.",
+    x: "In dentistry, explain how prescriptions allow team working within each member's scope of practice; in land law, apply the requirements for prescription under common law and the Prescription Act 1832.",
+    q: [["What does as of right mean?", "Use without force, without secrecy and without the owner's permission."],
+      ["How long is needed for prescription?", "Generally 20 years of continuous use as of right."]],
+  },
+  "recall-interval": {
+    e: "Under NICE guidance, an adult with healthy teeth and gums and low risk might be recalled every 24 months, while a child with recent decay might be seen every 3 months. The interval for adults ranges from 3 to 24 months.",
+    m: "Assuming everyone should see a dentist every 6 months. NICE recommends setting the interval by each person's risk of oral disease, reviewed at every visit.",
+    x: "Use risk factors such as caries history, diet, fluoride exposure and gum health to set and justify a recall interval within NICE's ranges for adults and children.",
+    q: [["What is the longest recall interval for children?", "12 months, because children's teeth can decay faster."],
+      ["Why are recall intervals risk-based?", "To focus care on those who need it and avoid unnecessary visits for low-risk patients."]],
+  },
+  "reciprocal-change": {
+    e: "In an inferior myocardial infarction, leads II, III and aVF show ST elevation, while leads I and aVL show ST depression. That depression is the reciprocal change, and it strengthens the diagnosis of an acute STEMI.",
+    m: "Treating ST depression as a separate ischaemic area when it mirrors elevation elsewhere. Look for elevation in the leads opposite before concluding there is widespread ischaemia.",
+    x: "Identify reciprocal changes on ECGs, use them to distinguish STEMI from pericarditis (which usually has none), and localise the infarct to a coronary artery.",
+    q: [["Why do reciprocal changes occur?", "Leads facing the opposite side of the heart see the same electrical change from the other direction."],
+      ["How do they help diagnosis?", "They make STEMI more likely and pericarditis or normal variants less likely."]],
+  },
+  "safety-netting": {
+    e: "A GP diagnoses a viral illness in a child and adds: if she becomes drowsy, develops a rash that does not fade under a glass, or stops drinking, call 111 or come straight to A and E. Written leaflets help parents remember.",
+    m: "Giving vague advice such as come back if things get worse. Good safety-netting names specific warning signs, says where to go and how quickly, and checks the patient understands.",
+    x: "Demonstrate safety-netting in a consultation or OSCE, adapting it to the patient, and record it in the notes.",
+    q: [["What should safety-netting include?", "Specific red flags, how soon to act, where to seek help and when to return if not improving."],
+      ["Why document safety-netting?", "It shows advice was given and supports continuity of care and medico-legal protection."]],
+  },
+  sectioning: {
+    e: "A lower molar with curved roots may be sectioned with a drill so each root can be removed separately with less force. In mental health, a person at serious risk may be sectioned under section 2 of the Mental Health Act for up to 28 days of assessment.",
+    m: "Thinking sectioning means being arrested or punished. It is a legal process for detaining someone in hospital for assessment or treatment of a mental disorder.",
+    x: "In sociology or health, discuss sectioning statistics, including the over-representation of Black people, and the safeguards in the Mental Health Act; in dentistry, explain when sectioning aids extraction.",
+    q: [["What is the difference between section 2 and section 3?", "Section 2 is for assessment for up to 28 days; section 3 is for treatment for up to six months, renewable."],
+      ["Why are Black people more often sectioned?", "Explanations include structural racism, differences in access to early care, and diagnostic bias."]],
+  },
+  "shifting-dullness": {
+    e: "Percussing from the umbilicus to the flank, the note turns dull. With the finger left there, the patient rolls onto the opposite side; after 30 seconds the same spot sounds resonant, because the fluid has moved, confirming ascites.",
+    m: "Rushing the test. Fluid needs time to move, so wait around 30 seconds after the patient turns before percussing again.",
+    x: "Demonstrate shifting dullness in an abdominal examination and list causes of ascites, such as liver cirrhosis, heart failure, cancer and low albumin.",
+    q: [["How much fluid must be present?", "About 1.5 litres or more before shifting dullness becomes reliable; ultrasound detects smaller amounts."],
+      ["What is a fluid thrill?", "A wave felt across the abdomen when the flank is tapped, a sign of large-volume ascites."]],
+  },
+  "silhouette-sign": {
+    e: "On a chest X-ray, the right heart border disappears when the right middle lobe is consolidated, because the solid lung and the heart have the same density. Loss of the left hemidiaphragm suggests left lower lobe disease.",
+    m: "Assuming loss of a heart border means heart disease. It shows that adjacent lung has become dense, which localises lung pathology.",
+    x: "Use the silhouette sign to localise consolidation or collapse to a lobe on a chest X-ray, and present findings systematically.",
+    q: [["Which lobe hides the right heart border?", "The right middle lobe, which lies against the right atrium."],
+      ["Which lobe hides the left heart border?", "The lingula of the left upper lobe."]],
+  },
+};

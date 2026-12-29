@@ -154,7 +154,7 @@ test("the allowlist refuses dynamic SQL, DO blocks, indirect calls and data chan
   ];
   for (const sql of refused) assert.ok(destructive(sql).length > 0, `should be refused: ${sql}`);
   assert.deepEqual(destructive("comment on table public.cards is 'a; drop table x';"), [], "a semicolon inside a string isn't a statement break");
-  assert.deepEqual(destructive("insert into public.ai_limits (feature, plan, per_period) values ('food', 'free', 3), ('food', 'pro', 90);"), [], "a new keyed row in an owner settings table is fine");
+  assert.deepEqual(destructive("insert into public.ai_limits (feature, plan, per_period) values ('food', 'plus', 90), ('food', 'pro', 90) on conflict (feature, plan) do nothing;"), [], "a new keyed row in an owner settings table is fine");
 });
 
 test("the production backup command writes, re-reads, re-counts and restore-rehearses before calling a backup verified", async () => {
@@ -208,4 +208,11 @@ test("a rehearsal still catches changes to settings tables the migration doesn't
   const r = await rehearseMigration(snap, list, { sql: "update public.cards set back = 'x';" }, ["ai_limits"]);
   assert.equal(r.ok, false);
   await c.close();
+});
+
+test("a snapshot keeps whole rows when a column has a short name such as t", async () => {
+  const d = await tempDb();
+  await d.sql("create table public.marks (t bigint, v text); insert into public.marks values (5, 'a');");
+  assert.deepEqual((await snapshot(d)).rows.marks, [{ t: 5, v: "a" }]);
+  await d.close();
 });

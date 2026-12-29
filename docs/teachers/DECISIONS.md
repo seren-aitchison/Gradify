@@ -1,0 +1,52 @@
+# Decisions only you can make (school sign-in, rosters, parents, data protection)
+
+These are the audit items I did not build, because each one commits you legally, commercially or to a vendor. For each: what it is, the options, **my recommendation**, and what I can build the moment you decide. None of this is legal advice: have a UK education-data solicitor review anything contractual.
+
+## 1. Who is the data controller for student data?
+Today Gradify holds almost nothing about a class student: a nickname, scores and a teacher's comment, no email, no account. That is deliberately the safest position and it is a selling point.
+- **Option A, keep nickname-only for classes (recommended for now).** The school is the controller for what a teacher chooses to type; Gradify is a processor of nicknames and scores. Short DPA, small risk.
+- **Option B, real student accounts through the school.** Names, emails, years. Then Gradify processes much more personal data of children; you need a full DPA, a DPIA, retention rules, a data-protection officer contact, and for under-13s the school must be the one consenting.
+- **Recommendation:** ship A to schools now; build B only when a school (or MAT) will pay for it.
+- **Needs from you:** confirm A; then I draft the data map and retention behaviour (auto-delete finished classes after N months) and a privacy-notice section for schools. A solicitor signs off the DPA.
+
+## 2. Single sign-on (Google Workspace / Microsoft Entra)
+- Needed only for Option B. Supabase supports Google and Microsoft (Azure) providers; schools usually require **their domain only** (restrict by `hd` / tenant id).
+- **Recommendation:** teachers sign in with Google or Microsoft first (low risk: they are adults); students stay on nickname joins.
+- **Needs from you:** create OAuth apps in Google Cloud and Azure, and enable both providers in Supabase (secrets I can't hold); Google/Microsoft verification can take weeks for sensitive scopes, so start now.
+- **I build:** the sign-in buttons, domain allow-list, and a "school" account type.
+
+## 3. Roster sync (Google Classroom, Microsoft, MIS: SIMS, Arbor, Bromcom, Wonde)
+- Google Classroom API and Microsoft Graph need the OAuth apps above plus review. UK MIS data usually goes through **Wonde** (paid, school approves each app).
+- **Recommendation:** CSV roster import first (teacher pastes names; classes are created with join codes per student), then Google Classroom, then Wonde when a school asks.
+- **Needs from you:** a decision on CSV-only vs paying for Wonde; Google Cloud project for Classroom API.
+- **I build:** CSV import (names → nicknames, optional groups) without any decision from you. Say the word.
+
+## 4. Parent / guardian emails
+- Needs consent and a lawful basis; emailing children's progress to parents is processing of children's data. Schools prefer to send it themselves.
+- **Recommendation:** give teachers a **printable/shareable weekly summary per student** (no email sent by Gradify); revisit direct email after Option B exists.
+- **I build:** a per-student summary page with print/PDF and a copy-link. No decision needed apart from "yes".
+
+## 5. File attachments on tasks
+- Needs Supabase Storage with a private bucket, size limits and virus scanning, and means Gradify stores teacher documents (possibly with pupil data).
+- **Recommendation:** keep link tasks (done) and let teachers link Google Drive / OneDrive files. Add uploads only if asked.
+- **Needs from you:** whether you accept storing documents; a storage budget.
+
+## 6. Question bank with exam-board tags
+- Tags on tasks and average-by-tag analytics are built. A *bank* of reusable questions is a content product: who writes them, who checks them against the spec, copyright on past-paper questions (exam boards own theirs).
+- **Recommendation:** teachers' own questions only, tagged with spec codes they type. Do not copy board questions. Gradify's own course content (which you own) can be tagged by spec point; that is the defensible bank.
+- **I build next (no decision needed):** tag a course's lesson questions with spec points from `kit/specs/` so a teacher can set "10 questions on 4.1.1".
+
+## 7. Pricing and the sales claims
+- The audit's competitor columns are from memory. Before any pricing page or comparison says "better than X", re-check the real products (the site's network allow-list blocked me; see below).
+- **Recommendation:** a free tier for individual teachers (what exists today); a per-school licence for SSO, roster sync, admin console and reporting. Do not sell anything that needs Option B until the DPA exists.
+
+## 8. Safeguarding
+- Names are filtered. Free text from teachers is not. Students can't write free text anywhere in classes today, which keeps this small.
+- **Recommendation:** keep it that way. If you add student messages, add a report button, moderation queue and a named safeguarding contact first.
+
+## Summary: what I need from you to unblock
+1. "Yes, classes stay nickname-only for now" (Option A).
+2. Google Cloud + Azure OAuth apps, if you want teacher SSO.
+3. Decide CSV-only roster import vs Wonde.
+4. Whether to build the per-student summary for parents (print/PDF).
+5. A solicitor for the DPA.

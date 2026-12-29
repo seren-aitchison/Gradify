@@ -24,14 +24,19 @@ function fakes(claimRow = { usage_id: 7, plan: "free", used: 1, allowance: 5, pe
 }
 
 test("every refusal reason gives a clear message, the right status and what the app needs for an upgrade prompt", () => {
-  const base = { plan: "free", used: 5, allowance: 5, period_end: "2026-12-01T00:00:00Z" };
+  const base = { plan: "plus", used: 5, allowance: 5, period_end: "2026-12-01T00:00:00Z" };
   const r = refusal({ ...base, reason: "allowance" }, "socratic");
   assert.equal(r.status, 429); assert.equal(r.body.reason, "allowance"); assert.equal(r.body.upgrade, true); assert.equal(r.body.feature, "tutor");
-  assert.equal(r.body.error, "You've used your 5 free AI tutor conversations this month. They reset on 1 December. Gradify Ultra has many more.");
+  assert.equal(r.body.error, "You've used this month's 5 AI tutor conversations. Your allowance resets on 1 December. Gradify Ultra has more.");
   const p = refusal({ ...base, plan: "pro", used: 20, allowance: 20, reason: "allowance" }, "pack");
   assert.equal(p.body.upgrade, false);
   assert.equal(p.body.error, "You've used this month's 20 study packs. Your allowance resets on 1 December.");
-  assert.match(refusal({ ...base, plan: "free", allowance: 1, reason: "allowance" }, "pack").body.error, /your 1 free study pack this month/);
+  assert.match(refusal({ ...base, allowance: 1, reason: "allowance" }, "pack").body.error, /this month's 1 study pack\./);
+  const gate = refusal({ ...base, plan: "free", reason: "plan_required" }, "socratic");
+  assert.equal(gate.status, 403); assert.equal(gate.body.upgrade, true); assert.match(gate.body.error, /Gradify Pro and Ultra/);
+  const ask = refusal({ ...base, reason: "consent_required" }, "socratic");
+  assert.equal(ask.status, 403); assert.equal(ask.body.reason, "consent_required");
+  assert.equal(refusal({ ...base, reason: "not_in_plan" }, "socratic").body.error, "That isn't part of Gradify Pro.");
   const expect = { signed_out: 401, unknown_mode: 400, ai_off: 503, budget: 503, busy: 503, rate: 429, fair_use: 429, conversation_long: 429, other: 503 };
   for (const [reason, status] of Object.entries(expect)) {
     const x = refusal({ ...base, reason }, "explain");
@@ -40,17 +45,11 @@ test("every refusal reason gives a clear message, the right status and what the 
   }
 });
 
-test("a fair-use refusal gives the calendar-month reset, not the learner's allowance period", () => {
-  // a Pro learner whose period runs to 15 December; the fair-use spend resets on 1 December (UTC)
+test("a fair-use refusal resets with the learner's own period, like their allowances", () => {
   const claim = { reason: "fair_use", plan: "pro", used: 3, allowance: 25, period_end: "2026-12-15T09:30:00Z" };
-  const r = refusal(claim, "explain", Date.UTC(2026, 10, 20, 12));
-  assert.equal(r.body.resetsAt, "2026-12-01T00:00:00.000Z");
-  assert.match(r.body.error, /resets on 1 December\./);
-  // the last moment of a month still resets on the 1st of the next; December rolls into January
-  assert.equal(refusal(claim, "explain", Date.UTC(2026, 10, 30, 23, 59, 59)).body.resetsAt, "2026-12-01T00:00:00.000Z");
-  assert.equal(refusal(claim, "explain", Date.UTC(2026, 11, 5)).body.resetsAt, "2027-01-01T00:00:00.000Z");
-  // an allowance refusal keeps the learner's own period
-  assert.equal(refusal({ ...claim, reason: "allowance" }, "explain", Date.UTC(2026, 10, 20)).body.resetsAt, "2026-12-15T09:30:00Z");
+  const r = refusal(claim, "explain");
+  assert.equal(r.body.resetsAt, "2026-12-15T09:30:00Z");
+  assert.match(r.body.error, /resets on 15 December\./);
 });
 
 test("a successful request settles with the real model and tokens, and returns the learner's usage", async () => {
@@ -58,7 +57,7 @@ test("a successful request settles with the real model and tokens, and returns t
   const out = await runAi(f.deps, f.job());
   assert.equal(out.status, 200);
   assert.equal(out.body.answer, "Because…");
-  assert.deepEqual(out.body.usage, { feature: "explain", plan: "free", used: 1, allowance: 5, resetsAt: "2026-12-01T00:00:00Z", counted: true });
+  assert.deepEqual(out.body.usage, { requestId: 7, feature: "explain", plan: "free", used: 1, allowance: 5, resetsAt: "2026-12-01T00:00:00Z", counted: true });
   assert.deepEqual(f.log.settles, [{ id: 7, model: "claude-opus-5-5", input: 9000, output: 700, cacheRead: 0, cacheWrite: 8000, outcome: "ok", error: null }]);
   assert.deepEqual(f.log.claims[0], { mode: "explain", site: "maths", conversationId: null, estInput: 100, maxOutput: 1500 });
 });
@@ -128,7 +127,7 @@ test("conversation ids, token accounting and estimates", () => {
   assert.equal(conversationOf("roleplay", "not-a-uuid"), null);
   assert.deepEqual(tokensOf(msg()), { model: "claude-opus-5-5", input: 9000, output: 700, cacheRead: 0, cacheWrite: 8000 });
   assert.ok(estimateTokens("x".repeat(3000)) >= 1000);
-  for (const [mode, f] of Object.entries(FEATURE_OF)) assert.ok(["tutor", "explain", "pack", "quiz", "food"].includes(f), mode);
+  for (const [mode, f] of Object.entries(FEATURE_OF)) assert.ok(["tutor", "explain", "pack", "quiz", "tools", "explainback", "food"].includes(f), mode);
 });
 
 // ---------- against the real ledger ----------
@@ -140,7 +139,10 @@ async function realLedger() {
   await d.sql(`grant usage on schema public to anon, authenticated, service_role;
     grant all on all tables in schema public to anon, authenticated, service_role;
     insert into auth.users (id, email) values ('${U}', 'a@x') on conflict do nothing;
-    update public.ai_settings set enabled = true, per_minute = 1000, per_hour = 1000, global_per_minute = 1000;`);
+    update public.ai_settings set enabled = true, per_minute = 1000, per_hour = 1000, global_per_minute = 1000;
+    insert into public.ai_consents (user_id, version) values ('${U}', 1);
+    insert into public.subscriptions (user_id, status, plan, current_period_start, current_period_end) values ('${U}', 'active', 'plus', now() - interval '1 day', now() + interval '29 days');
+    update public.ai_limits set per_period = 1 where feature = 'pack' and plan = 'plus';`);
   const lit = (v) => (v === null || v === undefined ? "null" : typeof v === "number" ? String(v) : `'${String(v).replace(/'/g, "''")}'`);
   const toSql = (v) => (v !== null && typeof v === "object" ? `'${JSON.stringify(v).replace(/'/g, "''")}'::jsonb` : lit(v));
   // a stand-in for supabase-js's admin.rpc(name, args), with named arguments, as the service role
@@ -155,11 +157,13 @@ async function realLedger() {
   return { d, deps: ledger(admin, U) };
 }
 
-test("against the real ledger: Free allowance used up, a failure refunded, the cost recorded", async () => {
+test("against the real ledger: an allowance used up, a failure refunded, the cost recorded", async () => {
   const { d, deps } = await realLedger();
   const job = (o = {}) => ({ mode: "pack", site: "web", estInput: 10000, maxOutput: 32000, call: async () => msg({ usage: { input_tokens: 12000, output_tokens: 18000 } }), parse: () => ({ ok: true }), ...o });
   const first = await runAi(deps, job());
-  assert.equal(first.status, 200); assert.deepEqual({ ...first.body.usage, resetsAt: undefined }, { feature: "pack", plan: "free", used: 1, allowance: 1, resetsAt: undefined, counted: true });
+  assert.equal(first.status, 200); const { requestId, ...use } = first.body.usage;
+  assert.ok(requestId > 0, "the id a report is filed against");
+  assert.deepEqual({ ...use, resetsAt: undefined }, { feature: "pack", plan: "plus", used: 1, allowance: 1, resetsAt: undefined, counted: true });
   const second = await runAi(deps, job());
   assert.equal(second.status, 429); assert.equal(second.body.reason, "allowance"); assert.equal(second.body.upgrade, true);
   // quizzes: a failed call is refunded, so both uses remain

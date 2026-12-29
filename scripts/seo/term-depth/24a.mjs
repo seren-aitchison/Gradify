@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "welchs-t-test": {
+    e: "Comparing reaction times between a group of 15 gamers with little spread and 40 non-gamers with wide spread, a researcher uses Welch's t-test because the variances and sample sizes differ. It adjusts the degrees of freedom to keep the error rate accurate.",
+    m: "Using Student's t-test by default and testing variances first. Many statisticians now recommend Welch's test as the default, because it performs well even when variances are equal.",
+    x: "Choose between Student's and Welch's t-tests, interpret the output, including adjusted degrees of freedom, and report results in APA style.",
+    q: [["Why does Welch's test have non-whole degrees of freedom?", "It uses the Welch–Satterthwaite formula to adjust for unequal variances."],
+      ["Is Welch's test less powerful?", "Only slightly when variances are equal, and it is much more reliable when they are not."]],
+  },
+  "4at": {
+    e: "An 84-year-old on a surgical ward is drowsy, cannot name the month or count backwards through the months, and their family says they were fine last week. The 4AT score is above 4, suggesting possible delirium, so the team looks for causes such as infection or medication.",
+    m: "Assuming confusion in an older patient is dementia. Delirium is acute and fluctuating, and needs urgent assessment for a treatable cause.",
+    x: "Score the four items of the 4AT (alertness, AMT4, attention with months backwards, and acute change), interpret the result, and outline the response to suspected delirium.",
+    q: [["What does a score of 4 or more suggest?", "Possible delirium, with or without cognitive impairment, needing further assessment."],
+      ["Does it need special training?", "No. It takes under two minutes and can be used by any healthcare professional."]],
+  },
+  abcde: {
+    e: "A patient collapses on a ward. The nurse checks the airway is clear, counts breathing and oxygen saturation, measures pulse and blood pressure, checks consciousness and glucose, then exposes the patient to look for bleeding or rashes, treating each problem before moving on.",
+    m: "Moving on before fixing a problem. ABCDE is ordered by what kills fastest, so a blocked airway must be managed before assessing breathing.",
+    x: "Demonstrate an ABCDE assessment in simulations and OSCEs, with interventions at each stage, regular reassessment, and escalation using SBAR.",
+    q: [["Why is ABCDE in that order?", "Problems with airway kill fastest, followed by breathing, then circulation."],
+      ["When should you reassess?", "After every intervention and whenever the patient changes."]],
+  },
+  "adrenal-crisis": {
+    e: "A person with Addison's disease develops vomiting with a stomach bug, cannot keep their steroid tablets down, and becomes dizzy, confused and hypotensive. Paramedics give 100 mg of hydrocortisone by injection immediately, before transfer to hospital.",
+    m: "Waiting for blood test results before giving hydrocortisone. Adrenal crisis is life-threatening, and treatment should start straight away if it is suspected.",
+    x: "Recognise the signs of adrenal crisis, explain sick day rules for steroid users, and describe emergency treatment with hydrocortisone and fluids.",
+    q: [["What are sick day rules?", "Doubling the usual steroid dose during illness with fever, and using an emergency injection if vomiting."],
+      ["Who is at risk?", "People with Addison's disease, hypopituitarism, or long-term steroid use."]],
+  },
+  affect: {
+    e: "During a mental state examination, a patient describes feeling fine, but speaks in a flat voice with little facial expression. The clinician records the mood as reported euthymic but the affect as blunted.",
+    m: "Confusing mood with affect. Mood is the person's reported, sustained emotional state; affect is the emotion the clinician observes in the moment.",
+    x: "Describe affect in a mental state examination using terms such as reactive, blunted, flat, labile or incongruent, and distinguish it from mood.",
+    q: [["What is incongruent affect?", "Expressed emotion that does not match the content, such as laughing when describing something sad."],
+      ["Where does affect sit in the MSE?", "Under mood and affect, after appearance, behaviour and speech."]],
+  },
+  agranulocytosis: {
+    e: "A patient taking carbimazole for an overactive thyroid develops a sore throat and fever. Their neutrophil count is very low, so the drug is stopped immediately and they are treated for possible infection.",
+    m: "Treating a sore throat in a patient on clozapine or carbimazole as a minor illness without checking a full blood count. It can be the first sign of agranulocytosis.",
+    x: "Name drugs that cause agranulocytosis, describe the monitoring required, such as clozapine blood tests, and explain the advice to give patients.",
+    q: [["What should patients on carbimazole be told?", "To report sore throat, mouth ulcers, fever or other signs of infection immediately."],
+      ["Why is clozapine monitored?", "Because of the risk of agranulocytosis, regular blood tests are required, weekly at first."]],
+  },
+  "ambulatory-blood-pressure-monitoring": {
+    e: "A patient's clinic reading is 152/94, but they are anxious in the surgery. A 24-hour ambulatory monitor shows a daytime average of 128/80, so they have white coat hypertension, not true hypertension.",
+    m: "Diagnosing hypertension from a single clinic reading. NICE recommends ABPM (or home monitoring) to confirm the diagnosis.",
+    x: "Explain how ABPM confirms hypertension, interpret daytime averages against NICE thresholds, and recognise white coat and masked hypertension.",
+    q: [["What ABPM average confirms stage 1 hypertension?", "A daytime average of 135/85 or more."],
+      ["What is masked hypertension?", "Normal clinic readings but raised readings at home or on ABPM."]],
+  },
+  "cardiac-rehabilitation": {
+    e: "After a heart attack, a 58-year-old joins a cardiac rehab programme: supervised exercise twice a week for eight weeks, sessions on diet and medication, and support for anxiety. Attending reduces their risk of death from heart disease.",
+    m: "Thinking rest is safest after a heart attack. Structured exercise is safe and improves recovery, fitness and survival.",
+    x: "Explain the phases of cardiac rehabilitation, its benefits, and the barriers to uptake, particularly among women, older people and ethnic minority groups.",
+    q: [["What are the benefits of cardiac rehab?", "Lower risk of cardiac death and readmission, better fitness, and improved quality of life and mood."],
+      ["Why do some people not attend?", "Transport, work commitments, lack of referral, and beliefs that exercise is risky."]],
+  },
+  "continuous-glucose-monitoring": {
+    e: "A teenager with type 1 diabetes wears a sensor on their arm that sends glucose readings to their phone every few minutes. An alarm warns them when levels are falling, so they can eat before having a hypo.",
+    m: "Assuming CGM readings equal blood glucose. They measure interstitial fluid, which lags about 5 to 15 minutes behind blood, especially when levels change quickly.",
+    x: "Explain how CGM works, its benefits for diabetes control (time in range, fewer hypos), and when a fingerprick test is still needed.",
+    q: [["What is time in range?", "The percentage of time glucose stays between 3.9 and 10 mmol/L, ideally over 70%."],
+      ["When should a fingerprick check be used?", "When symptoms do not match the reading or levels are changing rapidly."]],
+  },
+  "controlled-drug": {
+    e: "Morphine is a Schedule 2 controlled drug. In hospital, it is stored in a locked cupboard, and two nurses check and sign the controlled drug register each time it is given.",
+    m: "Treating all controlled drugs the same. Schedules 1 to 5 have different rules on storage, prescribing and record-keeping.",
+    x: "Explain the schedules under the Misuse of Drugs Regulations 2001, prescription requirements, safe storage and record-keeping, and the lessons of the Shipman Inquiry.",
+    q: [["What must a Schedule 2 prescription include?", "The total quantity in words and figures, the form, strength and dose."],
+      ["How long is a CD prescription valid?", "28 days for Schedules 2, 3 and 4."]],
+  },
+};

@@ -43,5 +43,5 @@ test("the card: wired in, Sunday and Monday morning, hideable for the week, from
   assert.match(dv, /\["review", reviewHtml\(\)\]/); assert.match(dv, /data-wrevx/); assert.match(dv, /data-wrgo/); assert.match(dv, /add\("Week in review"/);
   assert.match(dv, /filter\(\(x\) => !x\.tracker\.sensitive\)/);
   const css = fs.readFileSync(new URL("../kit/styles/game.css", import.meta.url), "utf8");
-  assert.match(css, /\.dt-wract \.dt-btn \{ border-radius: 12px; min-height: 40px/); assert.match(css, /\.dt-wrpill \{[^}]*border-radius: 999px/);
+  assert.match(css, /\.dt-wract \.dt-btn \{ border-radius: 12px; min-height: 40px/); assert.match(css, /\.dt-wrpill \{[^}]*border-radius: 12px/);
 });

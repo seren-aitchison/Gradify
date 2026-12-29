@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "nucleophilic-substitution": {
+    e: "Warm bromoethane with aqueous sodium hydroxide and the OH⁻ ion replaces the bromine, giving ethanol and bromide ions. The δ+ carbon attached to bromine is attacked by the nucleophile.",
+    m: "Drawing the curly arrow from the carbon to the nucleophile. Arrows start at the electron pair on the nucleophile and go to the δ+ carbon; a second arrow shows the C–Br bond breaking.",
+    x: "Draw the mechanism with both curly arrows, and explain reactivity of haloalkanes by bond enthalpy: C–I breaks most easily, so iodoalkanes react fastest.",
+    q: [["What are examples of nucleophiles?", "OH⁻, CN⁻, NH₃ and water, all with a lone pair to donate."],
+      ["What is the difference between SN1 and SN2?", "SN2 happens in one step, typical of primary haloalkanes; SN1 goes through a carbocation, typical of tertiary ones."]],
+  },
+  "open-system": {
+    e: "Marble chips reacting with acid in an open flask lose mass as carbon dioxide escapes. In sociology, the class system is open because people can move between classes through education or work.",
+    m: "Thinking mass isn't conserved in open systems. It is; a gas has simply escaped and isn't being weighed.",
+    x: "In chemistry, explain apparent mass changes in open systems. In sociology, compare open class systems with closed caste systems and evaluate how open the UK really is.",
+    q: [["What is a closed system in chemistry?", "One where no matter can enter or leave, though energy can."],
+      ["What is social mobility?", "Movement of people between social classes, up or down."]],
+  },
+  ore: {
+    e: "Haematite (iron oxide) is an iron ore; bauxite is an aluminium ore. Whether a rock counts as an ore depends on metal prices and extraction costs.",
+    m: "Thinking any rock containing a metal is an ore. It has to contain enough to be worth extracting.",
+    x: "Explain how metals are extracted from ores (reduction with carbon or electrolysis) depending on their reactivity, and evaluate the environmental costs of mining.",
+    q: [["Why is aluminium extracted by electrolysis?", "It's more reactive than carbon, so carbon can't reduce aluminium oxide."],
+      ["What is phytomining?", "Growing plants on low-grade ore to absorb metal compounds, then burning them to collect the metal."]],
+  },
+  osseointegration: {
+    e: "After a titanium dental implant is placed, bone grows tightly against its surface over three to six months, anchoring it so a crown can be attached.",
+    m: "Loading an implant too early. It needs time for bone to grow onto the surface, or it may fail.",
+    x: "Explain why titanium's oxide layer is biocompatible and supports bone growth, and factors such as smoking and diabetes that reduce success.",
+    q: [["Who discovered osseointegration?", "Per-Ingvar Brånemark, a Swedish researcher, in the 1950s and 1960s."],
+      ["Why does smoking affect dental implants?", "It reduces blood supply and healing, so bone bonds less well."]],
+  },
+  "particulate-matter": {
+    e: "Diesel exhaust, wood burners and brake dust release PM2.5 particles, small enough to reach the lungs and bloodstream. Air pollution contributes to thousands of deaths in the UK each year.",
+    m: "Thinking particulates only cause breathing problems. They're also linked to heart disease, stroke and other illnesses.",
+    x: "Explain sources of particulates (incomplete combustion, wear) and their health effects, and evaluate policies such as low emission zones.",
+    q: [["What does PM2.5 mean?", "Particles 2.5 micrometres across or smaller."],
+      ["What is the difference between PM10 and PM2.5?", "PM10 includes larger particles up to 10 micrometres; PM2.5 penetrates deeper into the lungs."]],
+  },
+  "partition-function": {
+    e: "For a system with two energy levels 0 and ε, the partition function is Z = 1 + e^(−ε/kT). At low temperature Z ≈ 1 (almost all in the ground state); at high temperature Z ≈ 2.",
+    m: "Treating the partition function as a probability. It's a normalising sum; probabilities are each Boltzmann factor divided by Z.",
+    x: "Calculate Z for simple systems and derive average energy and free energy (F = −kT ln Z).",
+    q: [["What does the partition function tell you?", "Roughly how many states are accessible at a given temperature, and all thermodynamic properties can be derived from it."],
+      ["What is a Boltzmann factor?", "e^(−E/kT), the relative weight of a state with energy E."]],
+  },
+  "parts-per-million": {
+    e: "Carbon dioxide in the atmosphere passed 420 ppm in the 2020s, up from about 280 ppm before the Industrial Revolution. Fluoride is added to some water supplies at about 1 ppm.",
+    m: "Confusing ppm with percentage. 1% is 10,000 ppm, so 420 ppm of carbon dioxide is only 0.042% of the air.",
+    x: "Convert between ppm, percentage and mg per litre, and use ppm in pollution and pharmacy calculations.",
+    q: [["How do you convert ppm to percentage?", "Divide by 10,000, so 50,000 ppm is 5%."],
+      ["Why is ppm useful?", "It gives convenient numbers for very low concentrations."]],
+  },
+  peroxide: {
+    e: "Hydrogen peroxide, H₂O₂, decomposes into water and oxygen, catalysed by manganese(IV) oxide or catalase. Oxygen is −1 in peroxides, not the usual −2.",
+    m: "Giving oxygen an oxidation number of −2 in a peroxide. In the O–O group each oxygen is −1, which matters when balancing redox equations.",
+    x: "Assign oxidation numbers in peroxides, and explain decomposition of H₂O₂ in rate experiments.",
+    q: [["Why is hydrogen peroxide used as bleach?", "It's a strong oxidising agent."],
+      ["What enzyme breaks down hydrogen peroxide in cells?", "Catalase, which is why liver bubbles when hydrogen peroxide is added."]],
+  },
+  "physical-change": {
+    e: "Melting ice, dissolving sugar and boiling water are physical changes. Burning wood, which forms new substances, is a chemical change.",
+    m: "Calling dissolving a chemical change. No new substance forms; the solute can be recovered by evaporation.",
+    x: "Classify changes as physical or chemical, giving evidence such as new substances, gas formed or energy change.",
+    q: [["Is dissolving reversible?", "Yes, evaporating the solvent gets the solute back."],
+      ["What are signs of a chemical change?", "A gas, colour change, precipitate or temperature change from new substances forming."]],
+  },
+  piezoelectric: {
+    e: "Squeezing a quartz crystal produces a voltage; applying a voltage makes it vibrate at a precise frequency, which keeps time in quartz watches. Gas lighters use piezoelectric sparks.",
+    m: "Thinking piezoelectric materials make continuous electricity from pressure. They give a voltage only when the stress changes.",
+    x: "Explain applications such as ultrasound transducers, sensors and lighters, linking structure to the effect.",
+    q: [["How do ultrasound probes use piezoelectricity?", "A voltage makes a crystal vibrate to emit ultrasound; returning echoes make it produce voltages."],
+      ["Which materials are piezoelectric?", "Quartz, some ceramics like lead zirconate titanate, and bone."]],
+  },
+};

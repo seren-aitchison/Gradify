@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  acvpu: {
+    e: "An older patient with a urine infection is awake and talking but suddenly unsure where they are, while their family says this is new. On ACVPU they score C for new confusion, which in NEWS2 carries 3 points on its own and should prompt urgent review.",
+    m: "Scoring a patient as Alert when they are awake but newly confused. New confusion is its own category, and missing it can hide early sepsis or delirium.",
+    x: "Assess consciousness with ACVPU as part of a full set of observations, calculate the NEWS2 score, and escalate according to local policy.",
+    q: [["How is ACVPU different from AVPU?", "It adds C for new confusion, which is an important early sign of deterioration."],
+      ["When should GCS be used instead?", "When a more detailed neurological assessment is needed, such as after a head injury."]],
+  },
+  "air-bronchogram": {
+    e: "On a chest X-ray of lobar pneumonia, the alveoli fill with fluid and turn white, so the air-filled bronchi running through them show up as dark branching lines.",
+    m: "Expecting to see bronchi on a normal chest film. Normally the surrounding lung is also full of air, so the airways blend in; a visible air bronchogram means the surrounding lung is abnormal.",
+    x: "Describe the radiological signs of consolidation, including air bronchograms and the silhouette sign, and list causes such as infection, haemorrhage and some tumours.",
+    q: [["What does an air bronchogram show?", "That the airway is open but the surrounding alveoli are filled, as in consolidation."],
+      ["Does an air bronchogram rule out a tumour?", "No. It favours consolidation, but some lung cancers can show it, so follow-up imaging matters."]],
+  },
+  "anion-gap": {
+    e: "In diabetic ketoacidosis, Na⁺ 138, Cl⁻ 100 and HCO₃⁻ 10 give an anion gap of 28 mmol/L, well above the normal range of roughly 8 to 16, because ketone anions are unmeasured.",
+    m: "Calculating the gap and stopping there. A raised gap identifies acids such as ketones, lactate, toxins or uraemia, but a normal-gap acidosis points instead to bicarbonate loss or chloride gain.",
+    x: "Calculate the anion gap from blood results, classify a metabolic acidosis as high or normal gap, and list causes using a mnemonic, remembering that low albumin lowers the gap.",
+    q: [["What causes a high anion gap acidosis?", "Ketoacidosis, lactic acidosis, renal failure and poisons such as methanol, ethylene glycol and salicylates."],
+      ["Why does low albumin matter?", "Albumin is an unmeasured anion, so low albumin lowers the gap and can mask a raised one."]],
+  },
+  anticipation: {
+    e: "In Huntington's disease the CAG repeat can lengthen when passed on, especially through the father, so a child may develop symptoms earlier than the parent. In music, a note of the next chord played just before the chord change is an anticipation.",
+    m: "Calling earlier diagnosis in later generations anticipation. Families may simply be more alert to symptoms, so true anticipation needs a biological mechanism such as repeat expansion.",
+    x: "In genetics, name trinucleotide repeat disorders showing anticipation, such as myotonic dystrophy and fragile X; in music, identify anticipations among non-chord notes.",
+    q: [["Which conditions show anticipation?", "Huntington's disease, myotonic dystrophy and fragile X syndrome are classic examples."],
+      ["How is an anticipation different from a suspension?", "An anticipation sounds a note early; a suspension holds a note over from the previous chord."]],
+  },
+  "apex-beat": {
+    e: "In a healthy adult the apex beat is felt in the 5th left intercostal space in the mid-clavicular line. In heart failure with a dilated ventricle it may be displaced to the anterior axillary line.",
+    m: "Counting ribs from the wrong landmark. Find the sternal angle, which marks the 2nd rib, and count down from there to find the intercostal space.",
+    x: "Locate and describe the apex beat in a cardiovascular examination, including its position and character, such as heaving or thrusting, and explain what displacement suggests.",
+    q: [["What does a displaced apex beat suggest?", "Usually left ventricular dilatation, but also mediastinal shift or chest wall deformity."],
+      ["Why might the apex beat not be felt?", "Obesity, emphysema, pericardial effusion or dextrocardia can all make it impalpable."]],
+  },
+  asterixis: {
+    e: "A patient with liver cirrhosis holds their arms out with wrists extended for 30 seconds, and the hands repeatedly flap downward and back. Combined with confusion, this suggests hepatic encephalopathy.",
+    m: "Thinking asterixis is specific to liver failure. It also occurs with CO₂ retention, kidney failure and some drugs, so interpret it alongside the rest of the examination.",
+    x: "Demonstrate how to elicit asterixis in examinations of the hands, abdomen and respiratory system, and list its main causes.",
+    q: [["How do you test for asterixis?", "Ask the patient to hold their arms out with wrists cocked back and fingers spread, and watch for at least 15 seconds."],
+      ["What causes the flap?", "Brief losses of muscle tone, a negative myoclonus, from disturbed brain metabolism."]],
+  },
+  attenuation: {
+    e: "Lead aprons attenuate X-rays, protecting staff and patients. Bone attenuates X-rays more than soft tissue, which is why bones look white on a radiograph. In psychology, Treisman found that unattended messages are weakened, not blocked.",
+    m: "Assuming a shield blocks all radiation. Attenuation is exponential, I = I₀e^(−μx), so each extra thickness reduces intensity by a fraction but never to exactly zero.",
+    x: "Use the attenuation equation and half-value thickness, explain image contrast in X-rays and ultrasound, and evaluate Treisman's attenuation model against Broadbent's filter model.",
+    q: [["What is half-value thickness?", "The thickness of material that halves the beam intensity."],
+      ["What evidence supports Treisman's model?", "People sometimes notice their own name or meaningful words in an unattended message."]],
+  },
+  bifurcation: {
+    e: "A lower molar usually has two roots that divide from the root trunk at the bifurcation; gum disease that reaches it is harder to clean. In maths, the logistic map x → rx(1 − x) bifurcates at r = 3, where one stable value splits into two.",
+    m: "Treating a bifurcation as just a gradual change. It is a sudden qualitative change, such as an equilibrium appearing, vanishing or splitting, as a parameter passes a critical value.",
+    x: "In dentistry, assess furcation involvement in periodontitis; in maths and physics, sketch bifurcation diagrams and classify saddle-node and pitchfork bifurcations.",
+    q: [["Why is furcation involvement important?", "It makes plaque control and treatment harder and worsens the outlook for the tooth."],
+      ["What is a saddle-node bifurcation?", "Two equilibria, one stable and one unstable, meet and annihilate as a parameter changes."]],
+  },
+  "bronchial-breathing": {
+    e: "Listening over a patch of pneumonia, you hear loud, harsh breath sounds with a gap between in and out breaths, similar to the sound over the trachea. Solid lung conducts sound from the large airways better than air-filled lung.",
+    m: "Calling any loud breath sounds bronchial. The features are a harsh tubular quality, expiration as long as or longer than inspiration, and a gap between them.",
+    x: "Describe the findings of consolidation on examination: dullness to percussion, bronchial breathing, increased vocal resonance and crackles, and compare them with pleural effusion.",
+    q: [["How does consolidation differ from effusion on examination?", "Both are dull, but consolidation has bronchial breathing and increased vocal resonance; effusion has reduced breath sounds and resonance."],
+      ["Where is bronchial breathing heard normally?", "Over the trachea and large airways."]],
+  },
+  clubbing: {
+    e: "Viewed from the side, a clubbed finger has lost the normal angle at the nail bed and the fingertip looks bulbous. Holding two fingernails back to back, the diamond-shaped gap between them disappears, a positive Schamroth sign.",
+    m: "Assuming clubbing always means lung cancer. It has many causes, including bronchiectasis, cystic fibrosis, lung fibrosis, cyanotic heart disease, endocarditis, inflammatory bowel disease and cirrhosis.",
+    x: "Examine for clubbing at the start of respiratory, cardiovascular and abdominal examinations, and group its causes by system.",
+    q: [["What is Schamroth's sign?", "Loss of the diamond-shaped window between two opposed fingernails, indicating clubbing."],
+      ["Is COPD a cause of clubbing?", "Not by itself; clubbing in COPD should prompt a search for another cause such as lung cancer."]],
+  },
+};

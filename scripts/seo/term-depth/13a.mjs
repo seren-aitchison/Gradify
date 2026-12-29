@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  substitute: {
+    e: "For a cinema, streaming services are a substitute: they meet the same need for entertainment. In economics, tea and coffee are substitutes, so if coffee prices rise, demand for tea tends to rise.",
+    m: "Confusing substitutes with competitors in the same industry. In Porter's five forces, substitutes come from different industries meeting the same need.",
+    x: "Assess the threat of substitutes in Porter's five forces, and in economics use positive cross-price elasticity to identify substitutes.",
+    q: [["What is cross-price elasticity?", "How demand for one good responds to a price change in another; positive for substitutes, negative for complements."],
+      ["How can firms reduce the threat of substitutes?", "By differentiating, building brand loyalty and adding switching costs."]],
+  },
+  synergy: {
+    e: "When Disney bought Pixar, it combined Pixar's animation with Disney's distribution and merchandise, creating more value than the two separately.",
+    m: "Assuming synergies always appear after mergers. They're often overestimated, and culture clashes can destroy value.",
+    x: "Explain cost and revenue synergies and evaluate them as a reason for mergers and acquisitions.",
+    q: [["What is a cost synergy?", "Savings from combining, such as closing duplicate offices or bulk buying."],
+      ["Why do mergers fail to deliver synergy?", "Integration problems, culture clashes and overpaying for the target."]],
+  },
+  tariff: {
+    e: "If the UK puts a 20% tariff on imported steel, a £1,000 shipment costs £1,200, making UK-made steel more competitive but raising costs for car makers who use steel.",
+    m: "Thinking foreign exporters pay the tariff. The importer pays it, and the cost is often passed on to consumers.",
+    x: "Draw a tariff diagram showing effects on price, domestic production, imports, government revenue and deadweight loss.",
+    q: [["Why do governments impose tariffs?", "To protect domestic industries, raise revenue or respond to unfair trade."],
+      ["What is a trade war?", "Countries retaliating with rising tariffs on each other's goods."]],
+  },
+  "third-sector": {
+    e: "Oxfam, local food banks, housing associations and co-operatives are part of the third sector, which in the UK includes hundreds of thousands of organisations.",
+    m: "Thinking third sector organisations don't trade. Many sell goods and services, then reinvest surpluses in their purpose.",
+    x: "Compare third, public and private sectors, and evaluate the third sector's role in delivering public services.",
+    q: [["Why is it called the third sector?", "It sits alongside the public and private sectors."],
+      ["Do third sector organisations employ people?", "Yes, many do, alongside large numbers of volunteers."]],
+  },
+  "transformational-leadership": {
+    e: "A new head teacher shares a clear vision of an inclusive school, coaches staff individually and encourages new ideas. Staff commit beyond their contracts.",
+    m: "Treating transformational and transactional leadership as opposites you choose between. Effective leaders often use both.",
+    x: "Name Bass's four I's (idealised influence, inspirational motivation, intellectual stimulation, individualised consideration) and evaluate its effectiveness.",
+    q: [["Who developed transformational leadership theory?", "James MacGregor Burns, later developed by Bernard Bass."],
+      ["What is transactional leadership?", "Leadership through rewards and penalties for meeting targets."]],
+  },
+  values: {
+    e: "Patagonia's values put environmental protection first, shaping decisions such as donating profits to climate causes. In sociology, individualism is a dominant value in many Western societies.",
+    m: "Confusing values with norms. Values are general beliefs about what's good; norms are specific rules of behaviour.",
+    x: "In business, explain how values shape culture and decisions. In sociology, use values in functionalist explanations of social order.",
+    q: [["What is the difference between values and norms?", "Values are broad ideals; norms are specific expected behaviours."],
+      ["Why do companies publish values?", "To guide decisions and attract staff and customers who share them."]],
+  },
+  "action-plan": {
+    e: "A student who got feedback on weak referencing writes: 'By Friday, read the library guide on Harvard; for my next essay, check every citation against the reference list.'",
+    m: "Writing vague intentions like 'improve my writing'. Actions need to be specific, with dates.",
+    x: "Turn reflections and feedback into SMART actions, and review progress against them.",
+    q: [["What should an action plan include?", "Specific steps, deadlines, resources needed and how you'll know you've succeeded."],
+      ["How is an action plan used in reflection?", "It's the final stage of reflective models like Gibbs, turning learning into change."]],
+  },
+  augmentation: {
+    e: "AI tools draft routine emails so lawyers spend more time on advice; this augments rather than replaces them. In music, Bach doubles a fugue subject's note lengths, so it sounds slower and grander.",
+    m: "In careers, assuming all technology replaces jobs. Much of it changes tasks within jobs.",
+    x: "In music, identify augmentation in a score and explain its effect. In careers, discuss how augmentation changes skills needed.",
+    q: [["What is diminution in music?", "Shortening note values, the opposite of augmentation."],
+      ["Which jobs are most augmented by AI?", "Roles with routine writing or analysis, where AI handles drafts and humans judge."]],
+  },
+  "auto-enrolment": {
+    e: "A 25-year-old earning £20,000 starts a job and is automatically put into a workplace pension. Minimum total contributions are 8% of qualifying earnings, with at least 3% from the employer.",
+    m: "Thinking staying in is compulsory. Workers can opt out, though they'd lose employer contributions.",
+    x: "Explain auto-enrolment as a nudge using default settings, and evaluate its success in raising pension saving.",
+    q: [["When did auto-enrolment start in the UK?", "In 2012, phased in from the largest employers."],
+      ["Who is eligible?", "Workers aged 22 to State Pension age earning over £10,000 a year."]],
+  },
+  "big-five": {
+    e: "A person high in conscientiousness is organised and reliable; one high in neuroticism worries a lot. Conscientiousness predicts job performance across many roles.",
+    m: "Thinking each trait is either present or absent. Each is a scale, and everyone sits somewhere on it.",
+    x: "Name the five traits (OCEAN), and evaluate using them in recruitment: reliable research base but risk of faking on questionnaires.",
+    q: [["What does OCEAN stand for?", "Openness, conscientiousness, extraversion, agreeableness and neuroticism."],
+      ["Are Big Five traits stable?", "Fairly stable in adulthood, though they shift slightly with age."]],
+  },
+};

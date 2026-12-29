@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  field: {
+    e: "A student record might have the fields StudentID, Surname, DateOfBirth and Score, each holding one item of data with its own data type. In maths, the rational numbers and the real numbers are fields; the integers are not, because 2 has no integer inverse.",
+    m: "Mixing up field and record. A record is a whole row about one item; a field is one column within it, such as Surname.",
+    x: "Choose suitable field names and data types for a database table, identify a primary key field, and in pure maths check the field axioms, especially multiplicative inverses.",
+    q: [["Why are the integers not a field?", "Most integers have no integer multiplicative inverse; for example, 1/2 is not an integer."],
+      ["What is a key field?", "A field whose value uniquely identifies each record, such as a student ID."]],
+  },
+  inheritance: {
+    e: "In code, class Dog extends Animal lets Dog reuse Animal's name attribute and eat() method while adding bark(). In science, children inherit eye colour genes from their parents; in sociology, inherited wealth helps explain why advantage persists across generations.",
+    m: "Using inheritance just to share code when the relationship is not an is-a one. A Car is not a kind of Engine, so it should contain an Engine (composition) rather than inherit from it.",
+    x: "Draw class diagrams showing superclasses and subclasses, explain overriding and polymorphism, and in sociology use inheritance to discuss social mobility and wealth inequality.",
+    q: [["What is method overriding?", "A subclass providing its own version of a method it inherited, replacing the superclass behaviour."],
+      ["How does inheritance affect inequality?", "Passing on wealth lets advantages accumulate within families across generations."]],
+  },
+  intersection: {
+    e: "If A = {2, 4, 6, 8} and B = {3, 6, 9}, then A ∩ B = {6}. In SQL, INTERSECT returns rows found in both queries. In sociology, a Black working-class woman may experience disadvantages that are not just the sum of race, class and gender separately.",
+    m: "Confusing intersection with union. Intersection (∩) is only the items in both sets; union (∪) is everything in either set.",
+    x: "Shade intersections on Venn diagrams, use them in probability with P(A ∩ B), and in sociology apply Crenshaw's idea of intersectionality to evaluate single-factor explanations.",
+    q: [["What does P(A ∩ B) mean?", "The probability that both A and B happen."],
+      ["Who coined intersectionality?", "Kimberlé Crenshaw, in 1989, writing about Black women's experiences of discrimination."]],
+  },
+  scope: {
+    e: "A variable declared inside a function has local scope: it disappears when the function ends, and another function can use the same name without clashing. In a project, a scope statement might say a new website includes ten pages but not an online shop.",
+    m: "Using global variables everywhere to avoid thinking about scope. It makes bugs hard to trace, because any part of the program could change the value.",
+    x: "Explain local and global scope with examples, say why local variables are good practice, and in project or research work define what is in and out of scope and why.",
+    q: [["What is scope creep?", "Gradual, uncontrolled growth in what a project must deliver, often without extra time or budget."],
+      ["Why prefer local variables?", "They avoid name clashes, save memory and make functions self-contained and easier to test."]],
+  },
+  script: {
+    e: "A Python script backup.py might copy files to a folder each night. In psychology, the restaurant script tells us to wait to be seated, order, eat, pay and leave, so we know what to expect. Teachers may use a short script for a key explanation to keep it clear.",
+    m: "Assuming scripts are always accurate. In psychology, schemas and scripts can distort memory: people may recall details that fit the script but did not happen.",
+    x: "In computing, distinguish scripting languages from compiled programs; in psychology, use scripts to explain reconstructive memory, citing studies such as Bower, Black and Turner.",
+    q: [["How do scripts affect eyewitness memory?", "Witnesses may fill gaps with script-typical details, which can make testimony inaccurate."],
+      ["What is a scripting language?", "A language such as Python or JavaScript usually run by an interpreter to automate tasks."]],
+  },
+  sequence: {
+    e: "A recipe is a sequence: steps done in order, where adding eggs before cracking them would fail. In code, sequence is one of the three basic constructs, with selection and iteration. In music, a melody repeated a step higher is a sequence.",
+    m: "Thinking the order of instructions does not matter if all of them are there. Swapping two lines can change the output, such as printing a total before it is calculated.",
+    x: "Identify sequence, selection and iteration in an algorithm, trace a program step by step, and in music spot sequences in a score and describe their effect.",
+    q: [["What are the three basic programming constructs?", "Sequence, selection and iteration."],
+      ["How do young children learn sequence?", "By ordering pictures of a story or giving step-by-step instructions to a floor robot."]],
+  },
+  set: {
+    e: "In Python, set([3, 1, 3, 2]) gives {1, 2, 3}: duplicates vanish and order is not kept. In maths, {red, blue} is the same set as {blue, red}. In the gym, 3 sets of 10 reps means ten lifts, a rest, and repeat three times.",
+    m: "Expecting a set to keep order or duplicates, or to index it like a list. Use a list when order or repeated values matter.",
+    x: "Use set notation for union, intersection and complement, and in PE plan training using sets and repetitions matched to strength or endurance goals.",
+    q: [["Why use a set in code?", "To remove duplicates quickly or to test membership efficiently."],
+      ["How many sets build strength?", "Typically several sets of low repetitions at a heavy load, with long rests."]],
+  },
+  "success-criterion": {
+    e: "For a booking system, a success criterion might be: a user can book a slot in under 60 seconds. WCAG success criterion 1.4.3 requires text contrast of at least 4.5:1 at level AA.",
+    m: "Writing criteria that cannot be measured, such as the system should be easy to use. A good criterion is testable, so someone can say clearly whether it was met.",
+    x: "Write measurable success criteria in a project analysis, test each one at the end, and evaluate the solution against them with evidence.",
+    q: [["What makes a good success criterion?", "It is specific and measurable, so testing shows clearly whether it has been met."],
+      ["What are the WCAG levels?", "A, AA and AAA, with AA the usual legal and practical target."]],
+  },
+  "weighted-graph": {
+    e: "A map of towns where each road is labelled with its distance in km is a weighted graph. Dijkstra's algorithm uses the weights to find the shortest route, and Kruskal's or Prim's algorithm finds the cheapest network of cables connecting every town.",
+    m: "Assuming the route with fewest edges is the shortest. In a weighted graph, three short roads can add up to less than one long direct road.",
+    x: "Represent weighted graphs as adjacency matrices or lists, apply Dijkstra's, Prim's and Kruskal's algorithms, and show your working in the format the mark scheme expects.",
+    q: [["Can weights be negative?", "Yes, but Dijkstra's algorithm then fails; Bellman–Ford handles negative weights."],
+      ["What do weights represent?", "Any cost of travelling an edge, such as distance, time or money."]],
+  },
+  "aa-gradient": {
+    e: "A patient with pneumonia on room air might have PaO₂ of 8 kPa and a calculated alveolar PAO₂ of about 13 kPa, giving an A–a gradient of 5 kPa, which is raised. A patient hypoventilating after an opioid overdose has low PaO₂ but a normal gradient.",
+    m: "Assuming any low oxygen level means lung disease. Hypoventilation or low inspired oxygen can lower PaO₂ with a normal A–a gradient; a raised gradient points to a gas-exchange problem.",
+    x: "Calculate PAO₂ using the alveolar gas equation, find the gradient, and use it to separate hypoxaemia caused by hypoventilation from V/Q mismatch, shunt or diffusion problems.",
+    q: [["What is a normal A–a gradient?", "Under about 2 kPa in young adults on room air, rising with age."],
+      ["Which causes give a raised gradient?", "V/Q mismatch, shunt and diffusion impairment, as in pneumonia, pulmonary embolism or fibrosis."]],
+  },
+};

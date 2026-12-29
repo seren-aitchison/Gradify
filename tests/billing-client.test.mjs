@@ -5,7 +5,8 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readdir, readFile } from "node:fs/promises";
 import { tempDb } from "../scripts/pg-rehearsal.mjs";
-import { PRO_PRICES, PLAN_PRICES, PRO_ON_SALE, PLUS_ON_SALE, AI_ALLOWANCES, money, annualSaving, planOf, describePlan, includes } from "../kit/data/billing.js";
+import { PRO_PRICES, PLAN_PRICES, PRO_ON_SALE, PLUS_ON_SALE, AI_ALLOWANCES, ULTRA_ONLY, AI_LIMITS, money, annualSaving, planOf, describePlan, includes } from "../kit/data/billing.js";
+import { CONSENT_VERSION } from "../kit/data/ai-access.js";
 import { safeBack, returnUrl, mayBuy } from "../supabase/functions/_shared/billing.js";
 
 const U = "00000000-0000-4000-8000-00000000000a";
@@ -25,10 +26,18 @@ test("the page's allowances are exactly the server's (public.ai_limits)", async 
   for (const m of await migrations()) await d.sql(m);
   const rows = await d.sql("select feature, plan, per_period from public.ai_limits");
   for (const a of AI_ALLOWANCES) {
-    assert.equal(rows.find((r) => r.feature === a.feature && r.plan === "free").per_period, a.free, `${a.feature} free`);
-    assert.equal(rows.find((r) => r.feature === a.feature && r.plan === "pro").per_period, a.pro, `${a.feature} pro`);
+    for (const plan of ["plus", "pro"]) assert.equal(rows.find((r) => r.feature === a.feature && r.plan === plan).per_period, a[plan], `${a.feature} ${plan}`);
+    assert.equal(rows.find((r) => r.feature === a.feature && r.plan === "free").per_period, 0, `${a.feature}: Free has none`);
   }
-  assert.equal(rows.length, AI_ALLOWANCES.length * 2);
+  // Ultra-only features are marked on the server, are Ultra's alone, and are named in ULTRA_ONLY (off the pricing page until they launch)
+  const ultra = (await d.sql("select feature from public.ai_features where ultra_only order by feature")).map((r) => r.feature);
+  assert.deepEqual(ultra, Object.keys(ULTRA_ONLY).sort(), "ULTRA_ONLY matches the server");
+  for (const f of ultra) assert.deepEqual(rows.filter((r) => r.feature === f).map((r) => `${r.plan} ${r.per_period}`), ["pro 20"], `${f}: Ultra only`);
+  assert.equal(rows.filter((r) => !ultra.includes(r.feature)).length, AI_ALLOWANCES.length * 3);
+  const caps = await d.sql("select plan, conversation_turns, pack_chars, audio_minutes from public.ai_plan_caps");
+  for (const [plan, l] of Object.entries(AI_LIMITS)) assert.deepEqual(caps.filter((c) => c.plan === plan).map((c) => [c.conversation_turns, c.pack_chars, c.audio_minutes]), [[l.turns, l.packChars, l.audioMinutes]]);
+  const [{ v }] = await d.sql("select consent_version as v from public.ai_settings");
+  assert.equal(v, CONSENT_VERSION, "the wording shown is the version the server requires");
   await d.close();
 });
 

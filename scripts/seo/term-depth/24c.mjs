@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "safety-plan": {
+    e: "A young person and their mental health nurse write a plan together listing warning signs (not sleeping, withdrawing), things that help (music, walking the dog), people to contact, how to make their room safer, and crisis numbers such as Samaritans on 116 123.",
+    m: "Writing the plan for the person or using a generic template. Safety plans work best when they are personal, written with the person in their own words, and kept somewhere easy to find.",
+    x: "Describe the components of a safety plan, explain why collaborative planning matters, and contrast it with no-suicide contracts, which are not recommended.",
+    q: [["What are the main parts of a safety plan?", "Warning signs, coping strategies, people and places for distraction, people to ask for help, professional contacts and making the environment safer."],
+      ["Should it be reviewed?", "Yes, regularly and after any crisis, so it stays relevant."]],
+  },
+  stridor: {
+    e: "A toddler with croup has a barking cough and a harsh, high-pitched noise on breathing in. A single dose of oral dexamethasone reduces the swelling. In an adult, new stridor could mean a foreign body, tumour or anaphylaxis.",
+    m: "Confusing stridor with wheeze. Stridor is mainly inspiratory and comes from the upper airway; wheeze is usually expiratory and from smaller lower airways.",
+    x: "Recognise stridor as a sign of upper airway obstruction, list causes in children and adults, and explain why examining the throat of a child with suspected epiglottitis should be avoided.",
+    q: [["Why not examine the throat in epiglottitis?", "It could trigger complete airway obstruction."],
+      ["How is croup treated?", "With a single dose of oral dexamethasone, and nebulised adrenaline if severe."]],
+  },
+  "treatment-resistant-schizophrenia": {
+    e: "A man's hallucinations persist after adequate trials of risperidone and olanzapine, each taken at a full dose for six weeks. He starts clozapine, with regular blood monitoring, and his symptoms improve significantly.",
+    m: "Labelling schizophrenia treatment-resistant without checking adherence and adequate dose and duration. Many apparent non-responders are not taking the medicine as prescribed.",
+    x: "Define treatment resistance, explain why clozapine is used and its monitoring requirements, and discuss psychological interventions alongside medication.",
+    q: [["Why is clozapine reserved for resistant cases?", "It is the most effective option but has serious risks, such as agranulocytosis and myocarditis."],
+      ["What monitoring does clozapine need?", "Regular blood counts, weekly at first, plus checks for constipation, weight and blood glucose."]],
+  },
+  chorale: {
+    e: "Bach harmonised hundreds of Lutheran chorales in four parts (soprano, alto, tenor, bass), such as Wachet auf. A-level students study them to learn voice-leading and cadences.",
+    m: "Writing parallel fifths or octaves between voices in chorale harmonisation. Bach's style avoids them, and examiners penalise them.",
+    x: "Harmonise chorale melodies with appropriate chords and cadences, keep voices within range, and avoid errors such as parallels and spacing problems.",
+    q: [["What are the four voices?", "Soprano, alto, tenor and bass."],
+      ["What is a pause in a chorale?", "A fermata marking the end of a phrase, usually with a cadence."]],
+  },
+  "concert-pitch": {
+    e: "When a clarinettist in B♭ plays a written C, the note that sounds is B♭: concert pitch. A conductor's score in concert pitch shows the actual sounding notes for every instrument.",
+    m: "Giving transposing players parts written in concert pitch. A B♭ clarinet needs its part written a tone higher than the sounding pitch.",
+    x: "Transpose parts for instruments such as clarinet in B♭, horn in F and alto saxophone in E♭, and read scores written at concert pitch.",
+    q: [["What concert pitch is A?", "Usually A = 440 Hz, the standard tuning note."],
+      ["Why do some instruments transpose?", "So players can use the same fingerings across instruments of different sizes."]],
+  },
+  "contrary-motion": {
+    e: "In a chorale, the soprano rises from C to D while the bass falls from C to B. Contrary motion keeps the voices independent and helps avoid parallel fifths and octaves.",
+    m: "Confusing contrary motion with oblique motion. In oblique motion one voice stays on the same note while the other moves.",
+    x: "Identify similar, parallel, contrary and oblique motion in a score, and use contrary motion in harmony exercises to keep voices independent.",
+    q: [["Why is contrary motion useful?", "It keeps parts independent and helps avoid forbidden parallel intervals."],
+      ["What is similar motion?", "Two voices moving in the same direction by different intervals."]],
+  },
+  doubling: {
+    e: "In a C major chord in four parts, the root C is usually doubled, so the four voices sing C, E, G and C. In an orchestral score, violins and flutes doubling a melody at the octave makes it stand out.",
+    m: "Doubling the leading note or the third in a major chord in four-part harmony. Doubling the leading note leads to parallel octaves when it resolves.",
+    x: "Choose correct doublings in four-part harmony, and in score analysis comment on orchestral doubling and its effect on texture and timbre.",
+    q: [["Which note is usually doubled?", "The root, especially in root-position major and minor chords."],
+      ["Why avoid doubling the leading note?", "Both voices would want to rise to the tonic, creating parallel octaves."]],
+  },
+  "figured-bass": {
+    e: "A bass note G with a 6 beneath it means play a first-inversion chord: B and E above G, an E minor chord in first inversion. Baroque harpsichordists improvised accompaniments from these figures.",
+    m: "Reading figures as note names. They show intervals above the bass, so 6 means a sixth above the bass, not the note number six.",
+    x: "Realise simple figured bass, recognise common figures such as 6, 6/4 and 7, and explain the role of basso continuo in Baroque music.",
+    q: [["What does 6/4 mean?", "A second-inversion chord, often in a cadential 6/4 before the dominant."],
+      ["What is basso continuo?", "A Baroque accompaniment of a bass instrument and a chordal instrument improvising from the figures."]],
+  },
+  "leading-note": {
+    e: "In C major, B is the leading note; its pull up a semitone to C gives the perfect cadence its strong sense of arrival. In A minor, G is raised to G♯ to create a leading note.",
+    m: "Forgetting to raise the seventh in the minor key. Without the raised seventh there is no leading note, and the dominant chord is minor.",
+    x: "Identify and resolve the leading note in harmony and melody, and explain the use of the harmonic minor scale.",
+    q: [["Why is it called the leading note?", "It leads strongly upwards to the tonic."],
+      ["What is the subtonic?", "The seventh degree a whole tone below the tonic, as in the natural minor."]],
+  },
+  metre: {
+    e: "A waltz is in triple metre, 3/4, with a strong first beat. Marches are often in duple metre, 2/4. Since 1983, the metre in physics has been defined using the speed of light.",
+    m: "Confusing metre with tempo. Metre is the pattern of strong and weak beats; tempo is how fast they go.",
+    x: "Identify simple and compound metres by ear and on scores, and in physics explain how SI units are defined by fixed constants.",
+    q: [["What is compound metre?", "Beats that divide into three, as in 6/8, which has two dotted crotchet beats."],
+      ["How is the metre defined?", "The distance light travels in a vacuum in 1/299,792,458 of a second."]],
+  },
+};

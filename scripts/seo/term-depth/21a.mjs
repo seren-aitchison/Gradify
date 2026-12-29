@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "stage-direction": {
+    e: "In An Inspector Calls, Priestley's opening stage direction says the lighting should be pink and intimate until the Inspector arrives, and then brighter and harder. The change in lighting signals that the Birlings' comfortable world is about to be exposed.",
+    m: "Skipping stage directions when reading a play. They often carry key meaning about character, tone and the playwright's intentions, and are worth quoting in essays.",
+    x: "Analyse how stage directions shape the audience's response, and in primary writing use them in brackets and the present tense when scripting a scene.",
+    q: [["Should I quote stage directions in essays?", "Yes. They show the playwright's intentions directly and can be analysed like dialogue."],
+      ["How are stage directions written?", "Usually in italics or brackets, in the present tense, separate from the dialogue."]],
+  },
+  symbol: {
+    e: "In The Great Gatsby, the green light at the end of Daisy's dock symbolises Gatsby's hopes and the American Dream. In Python's SymPy library, x, y = symbols('x y') creates symbols that can be used to solve equations exactly.",
+    m: "Claiming everything in a text is a symbol, or giving one fixed meaning. Symbols gain meaning through repetition and context, and can shift as the text develops.",
+    x: "Track how a symbol is introduced, developed and changed across a text, linking it to themes and context.",
+    q: [["How is a symbol different from a metaphor?", "A metaphor compares two things directly; a symbol is a real object in the story that also suggests a wider meaning."],
+      ["How do you spot a symbol?", "Look for objects or images that are repeated, emphasised or linked to key moments."]],
+  },
+  "testing-effect": {
+    e: "In Roediger and Karpicke's 2006 study, students who read a passage once and then took recall tests remembered more a week later than students who reread it several times, even though the rereaders felt more confident.",
+    m: "Thinking tests only measure learning. Retrieval practice itself strengthens memory, so low-stakes quizzes are a learning tool, not just assessment.",
+    x: "Explain the testing effect with research evidence and apply it to revision, using flashcards, past questions and self-quizzing, especially when spaced.",
+    q: [["Does the test need to be graded?", "No. Low-stakes quizzes and self-testing work well."],
+      ["Why does retrieval help memory?", "Recalling information strengthens the routes to it and shows what you do not yet know."]],
+  },
+  "theatre-of-the-absurd": {
+    e: "In Beckett's Waiting for Godot, two tramps wait by a tree for someone who never arrives, filling time with repetitive, circular dialogue. The play ends as it began, suggesting life lacks clear meaning or progress.",
+    m: "Calling absurd drama nonsensical or random. Its illogical forms are deliberate, reflecting existential ideas about a world without inherent meaning.",
+    x: "Link the features of absurd drama, such as circular structure, repetition and the breakdown of language, to post-war context and existentialist philosophy.",
+    q: [["Who coined the term?", "Martin Esslin, in his 1961 book The Theatre of the Absurd."],
+      ["Which writers are associated with it?", "Samuel Beckett, Eugène Ionesco, Jean Genet and early Harold Pinter."]],
+  },
+  "wider-determinants-of-health": {
+    e: "In England, men in the most deprived areas live about ten years less than those in the least deprived. Damp housing, low income, insecure work and poor education all contribute, beyond anything a doctor can treat.",
+    m: "Explaining health inequalities only by individual lifestyle choices. Choices are shaped by circumstances such as income, housing and stress.",
+    x: "Use the Dahlgren and Whitehead rainbow model, the Marmot Review and data on life expectancy to explain and evaluate approaches to reducing health inequalities.",
+    q: [["What is the Dahlgren and Whitehead model?", "A rainbow diagram showing layers of influence on health, from individual factors to wider social conditions."],
+      ["What did the Marmot Review recommend?", "Action across the social gradient, including early years, education, work, income and places."]],
+  },
+  "active-sleep": {
+    e: "A newborn may spend about half of their sleep in active sleep: twitching, smiling, fluttering eyelids and irregular breathing. It is thought to support rapid brain development and becomes REM sleep as the child grows.",
+    m: "Waking a baby who seems restless during active sleep. The movements and noises are normal, and the baby is still asleep.",
+    x: "Compare infant active and quiet sleep with adult REM and non-REM sleep, and explain how sleep architecture changes across childhood.",
+    q: [["How much sleep is active sleep in newborns?", "Around half, falling to about a quarter in adults' REM sleep."],
+      ["Why is it important?", "It is linked to brain maturation, learning and memory development."]],
+  },
+  "active-travel": {
+    e: "A pupil who walks 15 minutes to school and back gets 30 minutes of activity without visiting a gym. Cities such as Utrecht, where most short journeys are cycled, have high activity levels and cleaner air.",
+    m: "Treating active travel only as a personal choice. Safe routes, cycle lanes, school streets and distances shape whether people can travel actively.",
+    x: "Explain the health and environmental benefits of active travel and evaluate policies such as low-traffic neighbourhoods, cycle infrastructure and school streets.",
+    q: [["What counts as wheeling?", "Using a wheelchair, mobility scooter or similar for everyday journeys."],
+      ["What are the wider benefits?", "Less congestion and air pollution, lower carbon emissions and stronger local communities."]],
+  },
+  "advanced-sleep-phase": {
+    e: "A 75-year-old falls asleep in front of the television at 8 pm and wakes wide awake at 4 am. Their body clock has shifted earlier, a common change with age.",
+    m: "Assuming early waking always means insomnia or depression. If total sleep is normal and the timing is simply earlier, it may be an advanced sleep phase.",
+    x: "Compare advanced and delayed sleep phases, link them to life stage, and describe treatments such as evening bright light exposure.",
+    q: [["How is it treated?", "Bright light in the evening can push the body clock later."],
+      ["Is it the opposite of teenage sleep?", "Yes. Teenagers often have a delayed sleep phase, sleeping and waking later."]],
+  },
+  agility: {
+    e: "A netball centre dodging defenders, or a rugby winger sidestepping a tackle, uses agility. The Illinois agility run tests it by timing a weaving course around cones.",
+    m: "Thinking agility is only speed. It combines speed, balance, coordination and the ability to react to cues, such as a defender's movement.",
+    x: "Describe and evaluate fitness tests such as the Illinois agility run, and explain how agility training, such as ladder and cone drills, applies to specific sports.",
+    q: [["How is agility tested?", "Commonly with the Illinois agility run, timed in seconds."],
+      ["Is agility skill-related fitness?", "Yes, along with balance, coordination, power, reaction time and speed."]],
+  },
+  "allostatic-load": {
+    e: "A carer who has looked after a sick parent for years, with poor sleep and money worries, may show raised blood pressure, high cortisol and more abdominal fat. These cumulative effects of repeated stress make up allostatic load.",
+    m: "Treating stress as only harmful. Short-term stress responses are adaptive; problems arise when they are frequent, prolonged or do not switch off.",
+    x: "Explain allostasis and allostatic load, link chronic stress to health inequalities, and describe biomarkers used to measure it.",
+    q: [["Who developed the idea?", "Bruce McEwen and Eliot Stellar, in 1993."],
+      ["How is allostatic load measured?", "By combining biomarkers such as blood pressure, cortisol, cholesterol and waist-to-hip ratio."]],
+  },
+};

@@ -1,32 +1,20 @@
--- Two additions for Fitness (the Gradify AI food estimate and workout circles). Run after 20261231130000_leaderboard_totals_only.sql.
+-- Two additions for Fitness. Run after 20270104090000_progress_and_mocks.sql.
 --
--- 1. Meals logged from a sentence: Gradify AI estimates a meal's calories and macros from what the learner typed
---    (course-tutor mode "food"). It counts against its own monthly allowance, "food", on Sonnet like packs and quizzes.
---    Like every Gradify AI mode it only runs while the owner has switched Gradify AI on (ai_settings.enabled).
+-- 1. Meals logged from a sentence or a photo: Gradify AI estimates a meal's calories and macros (course-tutor mode "food").
+--    A feature is a row (20270101090000_ai_paid_only.sql): it has its own monthly allowance on both paid plans, 90 on Gradify
+--    Pro ('plus') and on Gradify Ultra ('pro'), and none on Free (a row of 0), like every Gradify AI feature. Sonnet, like packs and quizzes.
 -- 2. Workout circles: a circle's shared bar can count the workouts its members log together (activity kind "workout",
 --    which Fitness writes for every saved workout). Only the total and your own part are ever shown, as for every circle.
+-- Written for the owner to review; nothing here runs until it is applied.
 
-alter table public.tutor_usage drop constraint tutor_usage_mode_check;
-alter table public.tutor_usage add constraint tutor_usage_mode_check
-  check (mode in ('mark', 'roleplay', 'debrief', 'explain', 'diagnose', 'socratic', 'challenge', 'connect', 'examiner', 'director', 'coach', 'degree', 'chemistry', 'interview', 'food', 'pack', 'questions', 'card'));
-
-create or replace function public.ai_feature(mode text) returns text
-language sql immutable as $$
-  select case
-    when mode in ('mark', 'roleplay', 'debrief', 'diagnose', 'socratic', 'challenge', 'connect', 'examiner', 'director', 'coach', 'degree', 'chemistry', 'interview') then 'tutor'
-    when mode in ('explain', 'card') then 'explain'
-    when mode = 'pack' then 'pack'
-    when mode = 'questions' then 'quiz'
-    when mode = 'food' then 'food'
-  end;
-$$;
-
-alter table public.ai_limits drop constraint ai_limits_feature_check;
-alter table public.ai_limits add constraint ai_limits_feature_check check (feature in ('tutor', 'explain', 'pack', 'quiz', 'food'));
-alter table public.ai_feature_models drop constraint ai_feature_models_feature_check;
-alter table public.ai_feature_models add constraint ai_feature_models_feature_check check (feature in ('tutor', 'explain', 'pack', 'quiz', 'food'));
-insert into public.ai_limits (feature, plan, per_period) values ('food', 'free', 3), ('food', 'pro', 90);
-insert into public.ai_feature_models (feature, model) values ('food', 'claude-sonnet-5-5');
+insert into public.ai_features (feature, label) values ('food', 'Meals logged from a sentence or photo')
+  on conflict (feature) do nothing;
+insert into public.ai_modes (mode, feature) values ('food', 'food')
+  on conflict (mode) do nothing;
+insert into public.ai_limits (feature, plan, per_period) values ('food', 'free', 0), ('food', 'plus', 90), ('food', 'pro', 90)
+  on conflict (feature, plan) do nothing;
+insert into public.ai_feature_models (feature, model) values ('food', 'claude-sonnet-5-5')
+  on conflict (feature) do nothing;
 
 alter table public.circles drop constraint circles_goal_check;
 alter table public.circles add constraint circles_goal_check check (goal in ('study_days', 'sessions', 'packs', 'workouts'));

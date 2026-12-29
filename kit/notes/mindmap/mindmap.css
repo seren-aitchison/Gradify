@@ -35,8 +35,8 @@
 .smap-kicker .ico { width: 13px; height: 13px; }
 .smap-sync { width: 6px; height: 6px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 8px var(--ok); }
 .smap-sync[hidden] { display: none; }
-.smap-seg { display: inline-flex; padding: 3px; gap: 2px; border-radius: 999px; border: 1px solid var(--hair); }
-.smap-seg button, .smap-tool { display: inline-flex; align-items: center; gap: 7px; height: 34px; padding: 0 14px; border: 0; border-radius: 999px; background: none; font-size: 13px; font-weight: 600; color: var(--ink-2); transition: background .2s, color .2s; }
+.smap-seg { display: inline-flex; padding: 3px; gap: 2px; border-radius: 12px; border: 1px solid var(--hair); }
+.smap-seg button, .smap-tool { display: inline-flex; align-items: center; gap: 7px; height: 34px; padding: 0 14px; border: 0; border-radius: 12px; background: none; font-size: 13px; font-weight: 600; color: var(--ink-2); transition: background .2s, color .2s; }
 .smap-seg button:hover, .smap-tool:hover { color: var(--ink); background: var(--hair); }
 .smap-seg button[aria-checked="true"], .smap-tool[aria-pressed="true"] { color: var(--inv-ink); background: var(--inv); }
 .smap-tool { border: 1px solid var(--hair); height: 36px; }
@@ -44,7 +44,7 @@
 .smap-ai[aria-pressed="true"] { background: linear-gradient(var(--inv), var(--inv)) padding-box, linear-gradient(110deg, #7b86ff, #f055dd, #5ef0ff) border-box; border: 1px solid transparent; }
 .smap-tool.icon-only { width: 36px; padding: 0; justify-content: center; }
 .smap-tools { display: inline-flex; gap: 6px; flex-wrap: wrap; }
-.smap-search { display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 8px 0 12px; border-radius: 999px; border: 1px solid var(--hair); color: var(--ink-3); transition: border-color .2s; }
+.smap-search { display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 8px 0 12px; border-radius: 12px; border: 1px solid var(--hair); color: var(--ink-3); transition: border-color .2s; }
 .smap-search:focus-within { border-color: var(--accent); }
 .smap-search:focus-within kbd { display: none; }
 .smap-search input { width: 130px; border: 0; background: none; outline: none; font: 500 13.5px var(--sans); color: var(--ink); }
@@ -149,7 +149,7 @@
   border-color: color-mix(in srgb, var(--c) 75%, transparent); box-shadow: inset 0 1px 0 var(--hi), 0 0 0 .5px color-mix(in srgb, var(--c) 40%, transparent), 0 0 22px -8px color-mix(in srgb, var(--c) 80%, transparent), var(--shadow); }
 .sm-topic .sm-label { font-size: 16px; font-weight: 700; letter-spacing: -.02em; }
 .sm-acr { align-self: flex-start; margin-top: 2px; font: 700 10px var(--mono); letter-spacing: .16em; padding: 2px 7px; border-radius: 6px; color: var(--c); border: 1px solid color-mix(in srgb, var(--c) 45%, transparent); }
-.sm-fold { position: absolute; right: -9px; top: -9px; display: grid; place-items: center; min-width: 22px; height: 22px; padding: 0 5px; border-radius: 999px; font: 700 10.5px var(--mono); color: var(--inv-ink); background: var(--inv); border: 2px solid var(--bg); }
+.sm-fold { position: absolute; right: -9px; top: -9px; display: grid; place-items: center; min-width: 22px; height: 22px; padding: 0 5px; border-radius: 12px; font: 700 10.5px var(--mono); color: var(--inv-ink); background: var(--inv); border: 2px solid var(--bg); }
 .sm-fold .ico { width: 12px; height: 12px; }
 
 .sm-term { width: 256px; padding: 13px 15px; align-items: flex-start; }
@@ -158,7 +158,7 @@
 .sm-def { font-size: 12.5px; line-height: 1.5; color: var(--ink-2); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; transition: filter .3s, opacity .3s; }
 .sm-def.veiled { filter: blur(5px); opacity: .5; }
 .sm-term.learnt .sm-dot { background: var(--ok); box-shadow: 0 0 10px var(--ok); }
-.sm-tick, .sm-due { position: absolute; right: -8px; top: -8px; display: grid; place-items: center; height: 20px; border-radius: 999px; border: 2px solid var(--bg); }
+.sm-tick, .sm-due { position: absolute; right: -8px; top: -8px; display: grid; place-items: center; height: 20px; border-radius: 12px; border: 2px solid var(--bg); }
 .sm-tick { width: 20px; color: #03241a; background: var(--ok); }
 .sm-tick .ico { width: 11px; height: 11px; stroke-width: 3; }
 .sm-due { padding: 0 7px; font: 700 9px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: #2a1800; background: var(--warn); }
@@ -180,25 +180,25 @@
 .smap-node.link-from { border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 30%, transparent), var(--shadow); }
 
 /* ---------- overlays ---------- */
-.smap-zoom { position: absolute; right: 14px; bottom: 14px; z-index: 2; display: flex; align-items: center; gap: 1px; padding: 4px; border-radius: 999px; }
+.smap-zoom { position: absolute; right: 14px; bottom: 14px; z-index: 2; display: flex; align-items: center; gap: 1px; padding: 4px; border-radius: 12px; }
 .smap-zoom button { display: grid; place-items: center; width: 32px; height: 32px; border: 0; border-radius: 50%; background: none; color: var(--ink-2); }
 .smap-zoom button:hover { background: var(--hair); color: var(--ink); }
 .smap-zoom button:disabled { opacity: .3; cursor: default; background: none; }
 .smap-zoom .sep { width: 1px; height: 16px; margin: 0 3px; background: var(--hair); }
 .smap-pct { min-width: 42px; text-align: center; font: 600 11.5px var(--mono); color: var(--ink-2); }
 .smap-mini { position: absolute; right: 14px; bottom: 60px; z-index: 2; width: 176px; height: 116px; border-radius: 12px; cursor: pointer; touch-action: none; }
-.smap-legend { position: absolute; left: 14px; bottom: 14px; z-index: 2; display: flex; gap: 14px; padding: 9px 14px; border-radius: 999px; font-size: 11.5px; font-weight: 600; color: var(--ink-2); pointer-events: none; }
+.smap-legend { position: absolute; left: 14px; bottom: 14px; z-index: 2; display: flex; gap: 14px; padding: 9px 14px; border-radius: 12px; font-size: 11.5px; font-weight: 600; color: var(--ink-2); pointer-events: none; }
 .smap-legend span { display: inline-flex; align-items: center; gap: 7px; }
 .smap-legend i { width: 18px; height: 0; border-top: 2.5px solid var(--accent); border-radius: 2px; }
 .smap-legend .lg-arm { border-top-color: #7b86ff; }
 .smap-legend .lg-build { border-top: 1.5px dashed var(--accent); }
 .smap-legend .lg-mix { border-top: 2px dotted var(--warn); }
 .smap-legend .lg-dot { width: 8px; height: 8px; border: 0; border-radius: 50%; background: var(--c); }
-.smap-hint { position: absolute; left: 50%; top: 12px; translate: -50% 0; margin: 0; padding: 6px 14px; border-radius: 999px; font-size: 12px; color: var(--ink-2); background: var(--glass); border: 1px solid var(--hair); pointer-events: none; white-space: nowrap; animation: smap-hint 7s 1.2s both; }
+.smap-hint { position: absolute; left: 50%; top: 12px; translate: -50% 0; margin: 0; padding: 6px 14px; border-radius: 12px; font-size: 12px; color: var(--ink-2); background: var(--glass); border: 1px solid var(--hair); pointer-events: none; white-space: nowrap; animation: smap-hint 7s 1.2s both; }
 @keyframes smap-hint { 0%, 100% { opacity: 0; } 10%, 80% { opacity: 1; } }
-.smap-snack { position: absolute; left: 50%; bottom: 66px; translate: -50% 0; z-index: 3; display: flex; align-items: center; gap: 12px; max-width: calc(100% - 32px); padding: 6px 6px 6px 16px; border-radius: 999px; font-size: 13px; font-weight: 600; background: var(--inv); color: var(--inv-ink); border-color: transparent; animation: smap-in .25s ease-out; }
+.smap-snack { position: absolute; left: 50%; bottom: 66px; translate: -50% 0; z-index: 3; display: flex; align-items: center; gap: 12px; max-width: calc(100% - 32px); padding: 6px 6px 6px 16px; border-radius: 12px; font-size: 13px; font-weight: 600; background: var(--inv); color: var(--inv-ink); border-color: transparent; animation: smap-in .25s ease-out; }
 .smap-snack:not(:has(button)) { padding-right: 16px; }
-.smap-snack button { flex: none; height: 28px; padding: 0 12px; border-radius: 999px; border: 0; font-weight: 700; color: var(--inv); background: var(--inv-ink); }
+.smap-snack button { flex: none; height: 28px; padding: 0 12px; border-radius: 12px; border: 0; font-weight: 700; color: var(--inv); background: var(--inv-ink); }
 .smap-snack[hidden], .smap-keys[hidden] { display: none; }
 .smap-keys { position: absolute; left: 50%; top: 50%; translate: -50% -50%; z-index: 4; width: min(440px, calc(100% - 32px)); max-height: calc(100% - 40px); overflow: auto; padding: 18px; border-radius: 12px; background: var(--glass-2); animation: smap-in .2s ease-out; }
 .smap-keys header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
@@ -265,7 +265,7 @@
 .smp-practise kbd { margin-left: auto; color: inherit; border-color: currentColor; opacity: .5; }
 .smp-quick { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--ink-3); }
 .smp-quick span { margin-right: auto; }
-.smp-quick button, .smp-sugg button { height: 28px; padding: 0 11px; border-radius: 999px; border: 1px solid var(--hair); background: none; font-size: 12px; font-weight: 600; color: var(--ink-2); transition: border-color .2s, color .2s; }
+.smp-quick button, .smp-sugg button { height: 28px; padding: 0 11px; border-radius: 12px; border: 1px solid var(--hair); background: none; font-size: 12px; font-weight: 600; color: var(--ink-2); transition: border-color .2s, color .2s; }
 .smp-quick button:hover, .smp-sugg button:hover { color: var(--ink); border-color: var(--hair-2); }
 /* insights: rows, not cards */
 .smp-list { display: flex; flex-direction: column; margin: 0 -8px; padding: 0; list-style: none; }
@@ -293,15 +293,15 @@
 .smp-order li::before { content: counter(o); }
 .smp-order li.done .smp-chip { opacity: .45; text-decoration: line-through; }
 .smp-chips { display: flex; flex-wrap: wrap; gap: 6px; }
-.smp-chip { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 11px 0 9px; border-radius: 999px; font-size: 12px; font-weight: 600; border: 1px solid var(--hair); background: none; transition: border-color .15s; }
+.smp-chip { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 11px 0 9px; border-radius: 12px; font-size: 12px; font-weight: 600; border: 1px solid var(--hair); background: none; transition: border-color .15s; }
 .smp-chip::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--c); }
 .smp-chip:hover { border-color: var(--c); }
 .smp-chipwrap { display: inline-flex; }
-.smp-chipwrap .smp-chip { border-radius: 999px 0 0 999px; }
+.smp-chipwrap .smp-chip { border-radius: 12px 0 0 999px; }
 .smp-unlink { display: grid; place-items: center; width: 24px; height: 28px; margin-left: -1px; border-radius: 0 999px 999px 0; border: 1px solid var(--hair); background: none; color: var(--ink-3); }
 .smp-unlink .ico { width: 11px; height: 11px; }
 .smp-unlink:hover { color: var(--bad); }
-.smp-addlink { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 11px; border-radius: 999px; font-size: 12px; font-weight: 600; color: var(--ink-3); border: 1px dashed var(--hair-2); background: none; }
+.smp-addlink { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 11px; border-radius: 12px; font-size: 12px; font-weight: 600; color: var(--ink-3); border: 1px dashed var(--hair-2); background: none; }
 .smp-addlink .ico { width: 12px; height: 12px; }
 .smp-addlink:hover { color: var(--ink); }
 .smp-reveal { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 16px; border-radius: 12px; border: 1px dashed var(--hair-2); background: none; font-size: 13.5px; font-weight: 600; }
@@ -348,7 +348,7 @@
 .smp-done .val { stroke: var(--ok); stroke-linecap: round; }
 .smp-done b { font-size: 30px; letter-spacing: -.04em; }
 /* ask the map */
-.smp-ask { display: flex; align-items: center; gap: 8px; height: 44px; padding: 0 5px 0 13px; border-radius: 999px; border: 1px solid var(--hair-2); background: var(--glass-2); transition: border-color .2s, box-shadow .2s; }
+.smp-ask { display: flex; align-items: center; gap: 8px; height: 44px; padding: 0 5px 0 13px; border-radius: 12px; border: 1px solid var(--hair-2); background: var(--glass-2); transition: border-color .2s, box-shadow .2s; }
 .smp-ask:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 20%, transparent); }
 .smp-ask-ico { display: grid; color: var(--accent); }
 .smp-ask input { flex: 1; min-width: 0; border: 0; background: none; outline: none; font: 500 13.5px var(--sans); color: var(--ink); }
@@ -363,10 +363,10 @@
 .smp-part-h { align-self: flex-start; padding: 0; border: 0; background: none; font-size: 12px; font-weight: 700; color: var(--ink); text-align: left; }
 button.smp-part-h { color: var(--accent); }
 button.smp-part-h:hover { text-decoration: underline; }
-.smp-answer-x { position: absolute; right: 10px; top: 10px; height: 24px; padding: 0 9px; border-radius: 999px; font-size: 11px; font-weight: 600; color: var(--ink-3); border: 1px solid var(--hair); background: none; }
+.smp-answer-x { position: absolute; right: 10px; top: 10px; height: 24px; padding: 0 9px; border-radius: 12px; font-size: 11px; font-weight: 600; color: var(--ink-3); border: 1px solid var(--hair); background: none; }
 .smp-answer.k-none, .smp-answer.k-memory { border-color: var(--hair); }
 .smp-acts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 12px; border-top: 1px solid var(--hair); }
-.smp-btn { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 13px; border-radius: 999px; font-size: 12.5px; font-weight: 600; border: 1px solid var(--hair); background: none; transition: border-color .15s, background .15s; }
+.smp-btn { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 13px; border-radius: 12px; font-size: 12.5px; font-weight: 600; border: 1px solid var(--hair); background: none; transition: border-color .15s, background .15s; }
 .smp-btn:hover { border-color: var(--hair-2); background: var(--hair); }
 .smp-btn .ico { width: 14px; height: 14px; }
 .smp-btn.primary { color: var(--inv-ink); background: var(--inv); border-color: var(--inv); }
@@ -431,6 +431,6 @@ html.mm-open { overflow: hidden; }
 .smap { --blind: #f5b14c; --blind: light-dark(#b45f0c, #f5b14c); }
 .smap-node.blind { border-color: color-mix(in srgb, var(--blind) 60%, transparent); background: color-mix(in srgb, var(--blind) 12%, var(--glass)); box-shadow: inset 0 1px 0 var(--hi), 0 0 0 2px color-mix(in srgb, var(--blind) 18%, transparent), var(--shadow); }
 .smap-tool.smap-drill { border-radius: 12px; border-color: color-mix(in srgb, var(--blind) 45%, var(--hair)); }
-.smap-tool.smap-drill em { font-style: normal; min-width: 18px; padding: 0 6px; border-radius: 999px; font-size: 11.5px; line-height: 18px; text-align: center; color: var(--blind); background: color-mix(in srgb, var(--blind) 16%, transparent); }
+.smap-tool.smap-drill em { font-style: normal; min-width: 18px; padding: 0 6px; border-radius: 12px; font-size: 11.5px; line-height: 18px; text-align: center; color: var(--blind); background: color-mix(in srgb, var(--blind) 16%, transparent); }
 .smap .smap-tool.smap-drill { width: auto; padding: 0 10px; }
 @media (pointer: coarse) { .smap .smap-tool.smap-drill { height: 40px; min-width: 40px; } }

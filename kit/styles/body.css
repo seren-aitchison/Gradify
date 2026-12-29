@@ -5,7 +5,7 @@
 .bi-canvas:active { cursor: grabbing; }
 .bi-loading { position: absolute; inset: 0; display: grid; place-items: center; color: var(--mute); font: 500 14px var(--sans); text-align: center; padding: 24px; }
 .bi-modes { position: absolute; top: 12px; left: 12px; right: 60px; display: flex; flex-wrap: wrap; gap: 6px; }
-.bi-modes button, .bi-views button, .bi-ctl button { font: 600 12.5px var(--sans); color: var(--mute); background: rgba(var(--sink-rgb), .55); border: 1px solid var(--line-strong); border-radius: 999px; padding: 7px 13px; cursor: pointer; backdrop-filter: blur(10px); }
+.bi-modes button, .bi-views button, .bi-ctl button { font: 600 12.5px var(--sans); color: var(--mute); background: rgba(var(--sink-rgb), .55); border: 1px solid var(--line-strong); border-radius: 12px; padding: 7px 13px; cursor: pointer; backdrop-filter: blur(10px); }
 .bi-modes button[aria-selected="true"] { color: var(--invert-fg); background: var(--invert-bg); border-color: var(--invert-bg); }
 .bi-ctl { position: absolute; top: 12px; right: 12px; display: flex; flex-direction: column; gap: 6px; }
 .bi-ctl button { width: 40px; height: 40px; padding: 0; font-size: 20px; line-height: 1; border-radius: 12px; color: var(--fg); }
@@ -14,7 +14,7 @@
 .bi-modes button:hover, .bi-views button:hover, .bi-ctl button:hover { color: var(--fg); border-color: rgba(var(--ink-rgb), .5); }
 .bi-legend { position: absolute; left: 12px; bottom: 40px; width: min(360px, calc(100% - 24px)); padding: 10px 12px; border-radius: 12px; background: rgba(var(--sink-rgb), .6); border: 1px solid var(--line); backdrop-filter: blur(10px); }
 .bi-legend-label { margin: 0 0 6px; font: 500 11.5px/1.35 var(--sans); color: #e6e6e6; }
-.bi-ramp { height: 8px; border-radius: 999px; }
+.bi-ramp { height: 8px; border-radius: 12px; }
 .bi-ticks { display: flex; justify-content: space-between; margin-top: 5px; font: 500 10.5px var(--sans); color: var(--mute); gap: 4px; }
 .bi-ticks .nd { margin-left: 8px; display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
 .bi-ticks .nd i { width: 9px; height: 9px; border-radius: 50%; background: #5f5a60; display: inline-block; }
@@ -58,7 +58,7 @@
 .bi-list small.up { color: #4fd1a5; } .bi-list small.down { color: #ff7a5c; color: light-dark(#b82200, #ff7a5c); }
 .bi-list.sm li { font-size: 12.5px; padding: 4px 0; }
 .bi-chips { display: flex; flex-wrap: wrap; gap: 6px; }
-.bi-chips .chip { cursor: pointer; font: 500 12.5px var(--sans); color: #e6e6e6; padding: 6px 11px; border-radius: 999px; border: 1px solid var(--line-strong); background: rgba(var(--ink-rgb), .04); }
+.bi-chips .chip { cursor: pointer; font: 500 12.5px var(--sans); color: #e6e6e6; padding: 6px 11px; border-radius: 12px; border: 1px solid var(--line-strong); background: rgba(var(--ink-rgb), .04); }
 .bi-chips .chip:hover { border-color: rgba(var(--ink-rgb), .5); color: var(--fg); }
 .bi-chips .chip.on { background: var(--invert-bg); color: var(--invert-fg); }
 .linkish { background: none; border: 0; padding: 0; color: var(--fg); text-decoration: underline; text-underline-offset: 3px; font: inherit; cursor: pointer; }
@@ -117,7 +117,7 @@
 }
 
 /* ---------- provenance tags, charts, comparisons, suggestions, selection pin ---------- */
-.bi-tag { display: inline-block; margin-left: 4px; padding: 1px 6px; border-radius: 999px; font: 600 9.5px/1.5 var(--sans); font-style: normal; letter-spacing: .03em; text-transform: uppercase; vertical-align: 1px; border: 1px solid currentColor; opacity: .85; }
+.bi-tag { display: inline-block; margin-left: 4px; padding: 1px 6px; border-radius: 12px; font: 600 9.5px/1.5 var(--sans); font-style: normal; letter-spacing: .03em; text-transform: uppercase; vertical-align: 1px; border: 1px solid currentColor; opacity: .85; }
 .t-logged { color: #c9c9c9; } .t-calculated { color: #7fb8ff; color: light-dark(#0052b8, #7fb8ff); } .t-estimated { color: #f2c94c; color: light-dark(#b48903, #f2c94c); } .t-measured { color: #4fd1a5; }
 .bi-stats small.up { color: #4fd1a5; } .bi-stats small.down { color: #ff9b7a; color: light-dark(#b82e00, #ff9b7a); }
 .bi-svg { width: 100%; height: auto; display: block; border-radius: 12px; background: var(--inset); border: 1px solid var(--line); padding: 6px 4px 2px; box-sizing: border-box; }
@@ -126,8 +126,8 @@
 .bi-svg .ax { fill: #8a8a8a; font: 500 8.5px var(--sans); text-anchor: end; }
 .bi-svg .bar { fill: #3d8fa8; } .bi-svg .bar.now { fill: #f2852a; }
 .bi-lr { display: grid; grid-template-columns: auto 1fr auto; gap: 6px 10px; align-items: center; margin-top: 10px; font: 500 12px var(--sans); color: var(--mute); }
-.bi-lr div, .bi-contrib div { height: 6px; border-radius: 999px; background: rgba(var(--ink-rgb), .07); overflow: hidden; }
-.bi-lr i, .bi-contrib i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #1fa3a3, #f2d23a); }
+.bi-lr div, .bi-contrib div { height: 6px; border-radius: 12px; background: rgba(var(--ink-rgb), .07); overflow: hidden; }
+.bi-lr i, .bi-contrib i { display: block; height: 100%; border-radius: 12px; background: linear-gradient(90deg, #1fa3a3, #f2d23a); }
 .bi-lr b { color: var(--fg); font-weight: 600; min-width: 28px; text-align: right; }
 .bi-contrib { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
 .bi-contrib li { display: grid; grid-template-columns: minmax(0, 1.2fr) 1fr 36px; gap: 10px; align-items: center; font: 400 13px var(--sans); }
@@ -137,7 +137,7 @@
 .bi-rec.k-recovery { border-left-color: #f2c94c; } .bi-rec.k-strength { border-left-color: #f2852a; } .bi-rec.k-balance { border-left-color: #bf5af2; } .bi-rec.k-fitness { border-left-color: #4fd1a5; }
 .bi-rec b { font: 600 13.5px/1.35 var(--sans); }
 .bi-rec p { margin: 4px 0 0 !important; font-size: 12.5px !important; color: var(--mute) !important; }
-.bi-show { flex: none; margin-left: auto; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--line-strong); background: none; color: var(--fg); font: 600 11.5px var(--sans); cursor: pointer; }
+.bi-show { flex: none; margin-left: auto; padding: 5px 10px; border-radius: 12px; border: 1px solid var(--line-strong); background: none; color: var(--fg); font: 600 11.5px var(--sans); cursor: pointer; }
 .bi-pin { position: absolute; top: 0; left: 0; pointer-events: none; transform-origin: 0 0; margin: -38px 0 0 -2px; padding: 5px 10px; border-radius: 12px; background: var(--invert-bg); color: var(--invert-fg); font: 650 12.5px var(--sans); white-space: nowrap; box-shadow: 0 6px 24px rgba(0, 0, 0, .5); }
 .bi-pin::after { content: ""; position: absolute; left: 8px; bottom: -5px; width: 10px; height: 10px; background: var(--invert-bg); transform: rotate(45deg); }
 .bi-pin:empty { display: none; }

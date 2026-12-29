@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  nocturia: {
+    e: "A 70-year-old man wakes three times a night to pass urine, leaving him tired during the day. Causes could include an enlarged prostate, drinking tea late in the evening, heart failure or diabetes.",
+    m: "Accepting nocturia as a normal part of ageing. It disrupts sleep, raises the risk of falls at night, and can signal treatable conditions.",
+    x: "Explain how nocturia fragments sleep, list common causes, and suggest simple measures such as reducing evening fluids, caffeine and alcohol.",
+    q: [["How many times is nocturia?", "Waking at least once a night to pass urine, though two or more times is usually bothersome."],
+      ["Why is nocturia a falls risk?", "People get up in the dark when drowsy, often in a hurry."]],
+  },
+  "occupational-phenomenon": {
+    e: "In ICD-11, the WHO describes burnout as an occupational phenomenon resulting from chronic workplace stress that has not been managed, with exhaustion, mental distance from the job and reduced effectiveness.",
+    m: "Calling burnout a medical diagnosis or applying it to stress outside work. The WHO limits it to the workplace and does not classify it as a disease.",
+    x: "Explain the WHO definition of burnout, its three dimensions, and organisational and individual approaches to prevention.",
+    q: [["What are the three dimensions of burnout?", "Exhaustion, mental distance or cynicism about the job, and reduced professional effectiveness."],
+      ["Why not call it a disease?", "The WHO treats it as a factor influencing health that is tied to work conditions, not an illness in itself."]],
+  },
+  parasomnia: {
+    e: "A child sits up screaming an hour after falling asleep, seems terrified but cannot be comforted, and remembers nothing next morning. This night terror is a parasomnia arising from deep non-REM sleep, like sleepwalking.",
+    m: "Trying to wake someone during a night terror or sleepwalking episode. It is usually better to guide them gently back to bed and keep them safe.",
+    x: "Classify parasomnias into non-REM types (sleepwalking, night terrors) and REM types (nightmares, REM sleep behaviour disorder), and describe causes and management.",
+    q: [["What makes parasomnias more likely?", "Sleep deprivation, stress, illness and irregular sleep schedules."],
+      ["How do nightmares differ from night terrors?", "Nightmares occur in REM sleep and are remembered; night terrors arise from deep sleep and are not."]],
+  },
+  "partner-notification": {
+    e: "A patient diagnosed with chlamydia at a sexual health clinic gives the health adviser the contact details of two recent partners. The clinic contacts them anonymously, advising testing and treatment without naming the patient.",
+    m: "Treating partners only if they have symptoms. Many STIs, such as chlamydia, cause no symptoms, so partners should be tested and often treated regardless.",
+    x: "Explain the role of partner notification in controlling STI spread, the options (patient-led, provider-led and anonymous), and the importance of confidentiality.",
+    q: [["Will partners be told who gave their name?", "No. Clinics can notify partners anonymously."],
+      ["Why is partner notification important?", "It breaks chains of infection and prevents reinfection of the original patient."]],
+  },
+  polysomnography: {
+    e: "A man who snores loudly and stops breathing at night spends a night in a sleep lab wired to EEG, eye and muscle sensors, a pulse oximeter and breathing belts. The recording shows 35 breathing pauses an hour, confirming severe obstructive sleep apnoea.",
+    m: "Treating a single night's polysomnography as perfect. The first-night effect, sleeping poorly in an unfamiliar lab, can distort results.",
+    x: "Describe what polysomnography records, how sleep stages are identified from EEG patterns, and evaluate it against methods such as sleep diaries and actigraphy.",
+    q: [["What does EEG show in deep sleep?", "Slow, high-amplitude delta waves."],
+      ["What is the first-night effect?", "Poorer sleep on the first night in a lab, which can skew results."]],
+  },
+  "postpartum-psychosis": {
+    e: "A woman two weeks after giving birth becomes suddenly confused, cannot sleep, and believes her baby is in danger from strangers. Her partner calls for urgent help; she is admitted to a mother and baby unit and recovers fully with treatment.",
+    m: "Mistaking postpartum psychosis for the baby blues or postnatal depression. It comes on rapidly, often within two weeks, and is a psychiatric emergency.",
+    x: "Distinguish baby blues, postnatal depression and postpartum psychosis by onset, severity and symptoms, and describe risk factors such as bipolar disorder.",
+    q: [["How common is postpartum psychosis?", "About 1 to 2 in every 1,000 births."],
+      ["What is a mother and baby unit?", "A specialist psychiatric ward where mothers are treated with their babies."]],
+  },
+  prep: {
+    e: "A man whose partner has HIV takes PrEP tablets daily. Taken as prescribed, PrEP reduces the risk of getting HIV through sex by about 99%. It is free from NHS sexual health clinics in the UK.",
+    m: "Confusing PrEP with PEP. PrEP is taken before possible exposure as ongoing prevention; PEP is an emergency course started within 72 hours after exposure.",
+    x: "Explain how PrEP works, who it is for, and its role alongside condoms and testing in HIV prevention.",
+    q: [["Does PrEP protect against other STIs?", "No. It only prevents HIV, so condoms are still needed for other infections."],
+      ["How is PrEP taken?", "Daily, or for some people on-demand around the time of sex, as advised by a clinic."]],
+  },
+  "rem-sleep-behaviour-disorder": {
+    e: "A 65-year-old man punches and shouts in his sleep, acting out dreams of being chased, and has injured his wife. Normally the body is paralysed during REM sleep; in this disorder that paralysis fails.",
+    m: "Treating it as harmless sleep talking. RBD can cause injury, and it is often an early sign of Parkinson's disease or dementia with Lewy bodies.",
+    x: "Describe REM atonia and its loss in RBD, the link with neurodegenerative disease, and safety measures alongside treatment.",
+    q: [["Why is RBD linked to Parkinson's?", "The brainstem areas controlling REM atonia are affected early in these diseases."],
+      ["How is it diagnosed?", "Polysomnography showing muscle activity during REM sleep."]],
+  },
+  reversibility: {
+    e: "A runner who stops training for six weeks after an injury finds their aerobic fitness has dropped noticeably. Adaptations like increased stroke volume start reversing within a few weeks of inactivity.",
+    m: "Thinking fitness gained is kept. Training adaptations fade without continued training, though they return faster when training restarts.",
+    x: "Explain reversibility as a principle of training, how quickly different adaptations are lost, and how to maintain fitness during injury or off-season.",
+    q: [["How quickly is aerobic fitness lost?", "Noticeable losses can begin within two to three weeks of stopping training."],
+      ["How can it be reduced?", "By keeping some training going, at reduced volume but maintained intensity, or cross-training."]],
+  },
+  "sleep-duration": {
+    e: "Adults are advised to get 7 to 9 hours of sleep a night, and teenagers 8 to 10. A study of Year 11 students found those sleeping under 7 hours had lower average grades and more low mood.",
+    m: "Focusing only on duration. Sleep quality and regular timing matter too; 8 hours of broken sleep at irregular times is less restorative.",
+    x: "State recommended sleep durations by age, explain health effects of short sleep, and discuss how sleep is measured.",
+    q: [["How much sleep do teenagers need?", "About 8 to 10 hours a night."],
+      ["What are the risks of short sleep?", "Poorer memory and mood, weakened immunity, weight gain and higher risk of accidents."]],
+  },
+};

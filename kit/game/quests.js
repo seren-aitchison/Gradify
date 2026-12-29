@@ -39,7 +39,7 @@ export const DAILY = {
   questions: (x) => ({ title: `Answer ${x.gentle ? 5 : 10} practice questions`, of: x.gentle ? 5 : 10, n: x.attemptsToday.length, xp: x.gentle ? 25 : 50, why: "Retrieval practice is what makes learning stick." }),
   weak: (x) => x.weak.length ? { title: `Improve a weak topic: ${x.weak[0].title}`, of: 1, n: x.attemptsToday.some((a) => a.lesson === x.weak[0].lesson && a.course === x.weak[0].course && a.score >= 0.7) ? 1 : 0, xp: 40, why: x.weak[0].why, lesson: x.weak[0] } : null,
   lab: (x) => x.hasLabs ? { title: "Complete an interactive challenge", of: 1, n: Math.min(1, count(x.today, "practice")), xp: 30, why: "Change something and see what happens." } : null,
-  review: (x) => ({ title: "Review 10 flashcards", of: 10, n: count(x.today, "review"), xp: 20, why: "Spaced review keeps what you know from fading." }),
+  review: (x) => ({ title: "Review 10 cards", of: 10, n: count(x.today, "review"), xp: 20, why: "Spaced review keeps what you know from fading." }),
   goal: (x) => ({ title: `Reach your daily goal of ${x.H.goal} XP`, of: x.H.goal, n: Math.min(x.H.goal, x.H.todayXp), xp: 20, why: "Small, steady days add up." }),
 };
 export const WEEKLY = {
@@ -88,7 +88,7 @@ export function topicQuest(x, courses, at = null) {
   const remember = Math.min(TOPIC_STEPS[1].of, 2 * lessons.length);
   const steps = [
     { ...TOPIC_STEPS[0], title: `Understand: ${allDone ? "revisit" : "finish"} a lesson in ${topic}`, of: 1, n: Math.min(1, finished + (allDone && today.length ? 1 : 0)), why: "Read it, try the interactive, answer as you go." },
-    { ...TOPIC_STEPS[1], of: remember, title: `Remember: recall ${remember} of its flashcards correctly`, n: Math.min(remember, cards), why: "Recall without looking: that's what makes it stay." },
+    { ...TOPIC_STEPS[1], of: remember, title: `Remember: recall ${remember} of its cards correctly`, n: Math.min(remember, cards), why: "Recall without looking: that's what makes it stay." },
     { ...TOPIC_STEPS[2], title: `Apply: ${Math.round(TOPIC_STEPS[2].mean * 100)}% or more across ${TOPIC_STEPS[2].of} of its questions`, n: qs.length >= TOPIC_STEPS[2].of && mean >= TOPIC_STEPS[2].mean ? TOPIC_STEPS[2].of : Math.min(TOPIC_STEPS[2].of - 1, qs.length), why: qs.length ? `${qs.length} answered today, ${Math.round(mean * 100)}% right.` : "Questions you haven't seen, answered from memory." },
   ];
   return { topic, course: c.slug, unit: u.id, lesson: l.id, lessons: [...ids], steps, xp: steps.reduce((t, q) => t + q.xp, 0) };

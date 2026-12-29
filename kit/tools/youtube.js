@@ -46,7 +46,7 @@ export function answerFrom(chapters, q, n = 2) {
 // the sentence of a passage that shares most words with the question
 const bestSentence = (text, q) => { const qw = new Set(wordsOf(q)); return (text.match(/[^.!?]+[.!?]?/g) || [text]).map((s) => [wordsOf(s).filter((w) => qw.has(w)).length, s.trim()]).sort((a, b) => b[0] - a[0])[0][1]; };
 
-async function fetchCaptions(url) {
+export async function fetchCaptions(url) {
   if (!SUPABASE_URL) throw new Error("Reading YouTube needs Gradify's server, which isn't set up on this copy. Paste the transcript instead.");
   const r = await fetch(`${SUPABASE_URL}/functions/v1/youtube-notes`, { method: "POST", headers: { "Content-Type": "application/json", apikey: SUPABASE_ANON_KEY }, body: JSON.stringify({ url }) });
   const d = await r.json().catch(() => ({}));

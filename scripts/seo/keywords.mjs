@@ -34,6 +34,7 @@ export const CLUSTERS = [
   { cluster: "good flashcards", queries: ["how to make good flashcards", "flashcard tips"], dest: "guides/how-to-make-good-flashcards/", intent: "learn", demand: "medium", competition: "medium", fit: "strong", stage: 2 },
   { cluster: "revise in two weeks", queries: ["how to revise in 2 weeks", "last minute revision plan"], dest: "guides/how-to-revise-in-two-weeks/", intent: "learn", demand: "medium", competition: "high", fit: "strong", stage: 2 },
   { cluster: "quizlet alternatives", queries: ["quizlet alternative free", "apps like quizlet"], dest: "compare/quizlet-alternatives/", intent: "compare", demand: "high", competition: "high", fit: "strong", stage: 2 },
+  { cluster: "gradify vs knowt", queries: ["knowt vs", "knowt alternative uk", "knowt gcse"], dest: "compare/gradify-vs-knowt/", intent: "compare", demand: "medium", competition: "medium", fit: "strong", stage: 2 },
   { cluster: "gradify vs anki", queries: ["anki vs", "anki alternative easier"], dest: "compare/gradify-vs-anki/", intent: "compare", demand: "medium", competition: "medium", fit: "strong", stage: 2 },
   // subjects: courses and site homes (qualification words only where coverage.js backs them)
   { cluster: "biology revision", queries: ["biology revision online", "free biology lessons", "biology flashcards"], dest: "scigradify/biology/", intent: "learn", demand: "high", competition: "high", fit: "partial", stage: 4 },

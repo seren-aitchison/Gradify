@@ -84,7 +84,7 @@ function dissertation() {
   ];
   const f = faq(qs);
   return {
-    path: "postgradify/dissertation/index.html", title: "How to Write a Dissertation: Structure, Chapters and Word Counts", updated: U,
+    path: "postgradify/dissertation/index.html", title: "How to Write a Dissertation: Structure, Outline and Proposal", updated: U,
     description: "How to write a dissertation: the structure chapter by chapter with word counts, the proposal, methodology and acknowledgements, and a plan to submission.",
     crumbs: [["PostGradify", "postgradify/"], ["How to write a dissertation", "postgradify/dissertation/"]],
     body: `<h1>How to write a dissertation</h1>
@@ -131,8 +131,8 @@ function litReview() {
   ];
   const f = faq(qs);
   return {
-    path: "postgradify/literature-review/index.html", title: "How to Write a Literature Review: Format, Template and Example", updated: U,
-    description: "How to write a literature review: search, read and group sources by theme, then synthesise. A format to follow, a template and a worked example paragraph with real studies.",
+    path: "postgradify/literature-review/index.html", title: "How to Write a Literature Review: Example, Format, Template", updated: U,
+    description: "How to write a literature review: search, group sources by theme and synthesise, with a format to follow, a template and a worked example paragraph.",
     crumbs: [["PostGradify", "postgradify/"], ["How to write a literature review", "postgradify/literature-review/"]],
     body: `<h1>How to write a literature review</h1>
     <p class="answer">Search for the key research on your question, read it with a table of what each study found, and group the studies by theme. Then write about each theme, comparing studies rather than summarising them one at a time, and finish with the gap your own research fills.</p>
@@ -281,9 +281,113 @@ function nmcCode() {
     </tbody></table></div>
     ${f.html}
     ${sources(NMC_SOURCES)}
-    ${related("Nursing revision", [["nursegradify/", "NurseGradify", "free nursing notes and practice"], ["tools/drug-calculation-practice/", "Drug calculation practice", "tablets, liquids, IV and drip rates"], ["harvard-referencing/", "Harvard referencing", "including the NMC Code"], ["postgradify/literature-review/", "Literature reviews", "for dissertations"]])}`,
+    ${related("Nursing revision", [["nursegradify/", "NurseGradify", "free nursing notes and practice"], ["tools/drug-calculation-practice/", "Drug calculation practice", "tablets, liquids, IV and drip rates"], ["harvard-referencing/", "Harvard referencing", "including the NMC Code"], ["nursegradify/care-plan/", "Nursing care plans", "with a template and an example"]])}`,
     schema: [article("The NMC Code explained", "The four themes of the NMC Code and the requirements for NMC revalidation."), f.schema],
   };
 }
 
-export function ws3Pages() { return [harvard(), dissertation(), litReview(), sqe(), nmcCode()]; }
+const CARE_PLAN_SOURCES = [
+  ["https://www.nmc.org.uk/standards/standards-for-nurses/standards-of-proficiency-for-registered-nurses/", "NMC: Future nurse: standards of proficiency for registered nurses (platforms 3 and 4: assessing needs and planning care; providing and evaluating care)"],
+  ["https://www.nmc.org.uk/standards/code/", "NMC: The Code, standard 10 on keeping clear and accurate records"],
+];
+function nursingCarePlan() {
+  const qs = [
+    ["What are the five parts of a nursing care plan?", "Assessment (the information you gather), the nursing diagnosis or problem, the goal, the nursing interventions with a rationale for each, and the evaluation. In the UK the process is often taught as APIE (assess, plan, implement, evaluate); ADPIE adds diagnosis as its own step."],
+    ["How do you write a nursing care plan goal?", "Make it SMART and about the patient: specific, measurable, achievable, realistic and timed. 'Mr Khan will maintain SpO₂ of 94% or above on air within 48 hours' is a goal; 'improve breathing' isn't, because nobody can tell when it's met."],
+    ["What is the difference between a nursing diagnosis and a medical diagnosis?", "A medical diagnosis names the disease, such as pneumonia. A nursing diagnosis names the person's response to it that nursing can act on, such as impaired gas exchange or risk of falls. One medical diagnosis usually produces several nursing problems."],
+    ["What is the Roper-Logan-Tierney model?", "A UK nursing model that assesses a person across 12 activities of living, from breathing and eating and drinking to sleeping and dying, and how dependent or independent they are in each. Care is planned for the activities where they need help."],
+    ["Do nursing students write care plans on placement?", "Yes, under supervision: the NMC's proficiency standards expect nurses to assess needs, plan, deliver and evaluate person-centred care, and placements assess it. Follow the care plan format your trust uses, and involve the patient in setting the goals."],
+  ];
+  const f = faq(qs);
+  const AL = ["Maintaining a safe environment", "Communicating", "Breathing", "Eating and drinking", "Eliminating", "Personal cleansing and dressing", "Controlling body temperature", "Mobilising", "Working and playing", "Expressing sexuality", "Sleeping", "Dying"];
+  return {
+    path: "nursegradify/care-plan/index.html", title: "Nursing Care Plan: Template, Example and How to Write One", updated: "2026-12-18",
+    description: "How to write a nursing care plan: the five parts, SMART goals, interventions with rationales and evaluation, with a template and a worked example.",
+    crumbs: [["NurseGradify", "nursegradify/"], ["Nursing care plans", "nursegradify/care-plan/"]],
+    body: `<h1>How to write a nursing care plan</h1>
+    <p class="answer">A nursing care plan records what a person needs and how nursing will meet it. It has five parts: the assessment, the nursing problem (or nursing diagnosis), a goal, the interventions with a rationale for each, and the evaluation. Write the goal so it can be measured, give every intervention a reason, and plan it with the patient, not for them.</p>
+    <h2>The five parts of a care plan</h2>
+    <div class="scroll"><table><thead><tr><th scope="col">Part</th><th scope="col">What goes in it</th><th scope="col">Common mistake</th></tr></thead><tbody>
+      <tr><td>Assessment</td><td>What the patient tells you and what you observe or measure: history, observations, NEWS2, pain score, a nursing model such as the activities of living.</td><td>Copying the medical notes instead of assessing the person.</td></tr>
+      <tr><td>Nursing problem or diagnosis</td><td>The need nursing can act on, with its cause and the evidence: "Impaired gas exchange related to pneumonia, shown by SpO₂ 91% and breathlessness."</td><td>Writing the medical diagnosis ("pneumonia") as the problem.</td></tr>
+      <tr><td>Goal</td><td>A SMART outcome in the patient's terms, agreed with them where possible, with a date to review it.</td><td>Vague goals ("improve mobility") that can't be evaluated.</td></tr>
+      <tr><td>Interventions and rationale</td><td>What will be done, how often and by whom, each with a reason from evidence or guidance.</td><td>Interventions with no rationale, or ones that don't address the problem.</td></tr>
+      <tr><td>Evaluation</td><td>Whether the goal was met by the review date, the evidence, and what changes next.</td><td>Writing "ongoing" without saying what was measured.</td></tr>
+    </tbody></table></div>
+    <h2>A worked example</h2>
+    <p>Mr Khan, 72, is admitted with community-acquired pneumonia. He is breathless when he walks to the bathroom.</p>
+    <div class="scroll"><table><tbody>
+      <tr><th scope="row">Assessment</th><td>Respiration rate 22, SpO₂ 91% on air, temperature 38.4 °C, pulse 104, blood pressure 128/76, alert: a NEWS2 score of 7. Productive cough. He says he's frightened of getting out of breath.</td></tr>
+      <tr><th scope="row">Problem</th><td>Impaired gas exchange related to pneumonia, shown by low oxygen saturation and breathlessness on exertion.</td></tr>
+      <tr><th scope="row">Goal</th><td>Mr Khan will keep SpO₂ within his prescribed target range and be able to walk to the bathroom without stopping to rest, within 72 hours.</td></tr>
+      <tr><th scope="row">Interventions</th><td>Give oxygen as prescribed to the target saturation, because both too little and too much oxygen can harm. Record observations and NEWS2 at the frequency the score requires and escalate a rising score, because deterioration shows in the observations first. Sit him upright, because it helps the lungs expand. Encourage fluids and record a fluid balance chart, because fever and fast breathing increase fluid loss. Give antibiotics as prescribed and on time.</td></tr>
+      <tr><th scope="row">Evaluation (72 hours)</th><td>SpO₂ 95% on air, NEWS2 1, walks to the bathroom without resting. Goal met: oxygen stopped as prescribed; continue observations at the frequency NEWS2 sets.</td></tr>
+    </tbody></table></div>
+    <p class="small">A teaching example, not clinical guidance: follow the patient's prescription and your trust's policies.</p>
+    <h2>A care plan template</h2>
+    <p>Copy this layout for a placement or assignment care plan; your trust's own documentation comes first in practice.</p>
+    <div class="scroll"><table><thead><tr><th scope="col">Date</th><th scope="col">Problem (and evidence)</th><th scope="col">Goal (SMART, with a review date)</th><th scope="col">Interventions</th><th scope="col">Rationale</th><th scope="col">Evaluation</th><th scope="col">Signature</th></tr></thead><tbody>
+      <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    </tbody></table></div>
+    <h2>The nursing process: APIE and ADPIE</h2>
+    <p>Care plans follow the nursing process, a cycle rather than a list. UK courses often teach <b>APIE</b>: assess, plan, implement, evaluate. US courses usually teach <b>ADPIE</b>, which adds diagnosis as a separate step and uses standard nursing diagnosis labels. The evaluation feeds straight back into a new assessment.</p>
+    <h2>Assessing with the activities of living</h2>
+    <p>The Roper–Logan–Tierney model, widely taught in the UK, assesses a person across 12 activities of living and how independent they are in each:</p>
+    <ol>${AL.map((x) => `<li>${x}</li>`).join("")}</ol>
+    <p>Each activity where the person needs help can become a problem in the care plan. The ABCDE approach and NEWS2 suit acutely unwell patients, where breathing and circulation come first.</p>
+    ${f.html}
+    ${sources(CARE_PLAN_SOURCES)}
+    ${related("Nursing revision", [["tools/news2-score-calculator/", "NEWS2 score calculator", "score observations, with the escalation response"], ["terms/sbar/", "SBAR", "handing over and escalating"], ["nursegradify/abcde-assessment/", "The ABCDE assessment", "step by step, for placement and OSCEs"], ["terms/person-centred-care/", "Person-centred care", "planning care with the patient"], ["nursegradify/nmc-code/", "The NMC Code", "the four themes"], ["nursegradify/", "NurseGradify", "free nursing notes and practice"]])}`,
+    schema: [article("How to write a nursing care plan", "The five parts of a nursing care plan, with a worked example, a template, the nursing process and the activities of living.", { dateModified: "2026-12-18" }), f.schema],
+  };
+}
+
+const ABCDE_SOURCES = [
+  ["https://www.resus.org.uk/library/abcde-approach", "Resuscitation Council UK: The ABCDE approach"],
+  ["https://www.rcp.ac.uk/improving-care/resources/national-early-warning-score-news-2/", "Royal College of Physicians: National Early Warning Score (NEWS) 2"],
+];
+function abcdeAssessment() {
+  const qs = [
+    ["What does ABCDE stand for?", "Airway, Breathing, Circulation, Disability and Exposure. Disability means neurological function: conscious level, pupils and blood glucose."],
+    ["Why is the ABCDE assessment done in that order?", "Problems that kill fastest come first: a blocked airway kills in minutes, then breathing problems, then circulatory failure. Treat each problem you find before moving to the next letter."],
+    ["How often should you reassess with ABCDE?", "Start again from A after every intervention, whenever the patient changes, and until they're stable or help has taken over. A patient who doesn't improve needs escalating."],
+    ["What is the difference between ABCDE and NEWS2?", "ABCDE is the method for assessing and treating an acutely unwell patient. NEWS2 scores one set of observations to show how unwell they are and how urgently to escalate. Use both: the observations you take in B, C and D feed the NEWS2 score."],
+    ["How do you pass an ABCDE OSCE station?", "Introduce yourself, call for help early, say what you're looking, listening and feeling for at each letter, treat what you find before moving on, reassess out loud, and finish with an SBAR handover."],
+  ];
+  const f = faq(qs);
+  const STEPS = [
+    ["A: Airway", "Is the airway open? A patient who talks in full sentences has a patent airway.", "Signs of obstruction: noisy breathing (stridor, gurgling, snoring), see-saw chest and abdominal movement, use of accessory muscles. Silence with breathing effort can mean complete obstruction.", "Call for help immediately. Open the airway with a head tilt and chin lift or a jaw thrust, suction secretions, and use airway adjuncts if trained. Give oxygen as your local policy sets out for a critically ill patient."],
+    ["B: Breathing", "Is the patient breathing well enough to oxygenate?", "Respiration rate, SpO₂, depth and pattern of breathing, symmetry of chest movement, accessory muscle use, cyanosis, the ability to speak in sentences; listen to the chest for wheeze or crackles if trained.", "Sit the patient up, give oxygen to the target saturation (94–98% for most patients, 88–92% if at risk of hypercapnic respiratory failure), and give prescribed treatment such as nebulisers. Escalate a rising respiratory rate early."],
+    ["C: Circulation", "Is blood reaching the organs?", "Pulse rate and rhythm, blood pressure, capillary refill time (normally 2 seconds or less), skin colour and temperature, urine output, and signs of bleeding or fluid loss.", "Lie the patient flat with legs raised if hypotensive and there's no contraindication, help with IV access and bloods, give a fluid challenge as prescribed or by protocol, stop bleeding with pressure, and record a fluid balance chart."],
+    ["D: Disability", "Is the brain getting what it needs?", "Conscious level with ACVPU (or the Glasgow Coma Scale), pupil size and reaction, blood glucose, pain, and medicines that could cause drowsiness, such as opioids or sedatives.", "Treat a blood glucose below 4 mmol/L following your hypoglycaemia policy, protect the airway of a patient who is not alert, and report new confusion: it scores 3 on NEWS2 on its own."],
+    ["E: Exposure", "What haven't you seen yet?", "Expose the patient fully, with dignity and keeping them warm: temperature, rashes, bleeding, swelling, wounds, drains, catheters, pressure areas, and calf swelling or tenderness.", "Treat what you find, keep the patient warm, and check charts and notes for anything that explains the picture, such as missed medicines or a fluid balance that doesn't add up."],
+  ];
+  return {
+    path: "nursegradify/abcde-assessment/index.html", title: "ABCDE Assessment: Step-by-Step Guide for Nurses and OSCEs", updated: "2026-12-19",
+    description: "The ABCDE assessment step by step: what to look, listen and feel for at each letter, what to do about it, when to reassess and how to escalate.",
+    crumbs: [["NurseGradify", "nursegradify/"], ["The ABCDE assessment", "nursegradify/abcde-assessment/"]],
+    body: `<h1>The ABCDE assessment, step by step</h1>
+    <p class="answer">The ABCDE assessment is a systematic way to assess and treat an acutely unwell patient: Airway, Breathing, Circulation, Disability and Exposure. Work through the letters in order, treat each problem as you find it before moving on, call for help early, and reassess from A after every intervention.</p>
+    <h2>Before you start</h2>
+    <ul>
+      <li>Check the area is safe, and use the personal protective equipment the situation needs.</li>
+      <li>Speak to the patient: "Hello, can you tell me how you're feeling?" A normal reply means the airway is open and the brain is perfused for now.</li>
+      <li>Call for help early: don't wait until the end of the assessment if the patient looks unwell.</li>
+    </ul>
+    ${STEPS.map(([h, q, look, act]) => `<h2>${h}</h2><p><b>The question:</b> ${esc(q)}</p><p><b>Look, listen and feel for:</b> ${esc(look)}</p><p><b>What to do:</b> ${esc(act)}</p>`).join("\n    ")}
+    <h2>After E: reassess, score and escalate</h2>
+    <ul>
+      <li><b>Reassess</b> from A after every intervention, and whenever the patient changes.</li>
+      <li><b>Score the observations</b> with <a href="/tools/news2-score-calculator/">NEWS2</a>: the total sets how often to monitor and how urgently to escalate.</li>
+      <li><b>Escalate with SBAR</b>: situation, background, assessment, recommendation. Say what you found at each letter and what you've done.</li>
+      <li><b>Document</b> what you found, what you did, the response and who you told.</li>
+    </ul>
+    <p class="small">For learning and practice. In clinical practice, follow your organisation's policies and act within your competence; Resuscitation Council UK publishes the full ABCDE approach.</p>
+    ${f.html}
+    ${sources(ABCDE_SOURCES)}
+    ${related("Nursing revision", [["tools/news2-score-calculator/", "NEWS2 score calculator", "score observations, with the escalation response"], ["terms/sbar/", "SBAR", "handing over and escalating"], ["terms/acvpu/", "ACVPU", "assessing conscious level"], ["nursegradify/care-plan/", "Nursing care plans", "with a template and an example"], ["terms/abcde/", "ABCDE: the definition", "with flashcards"], ["nursegradify/", "NurseGradify", "free nursing notes and practice"]])}`,
+    schema: [article("The ABCDE assessment, step by step", "How to assess an acutely unwell patient with the ABCDE approach: what to check at each letter, what to do, and how to reassess and escalate.", { dateModified: "2026-12-19" }), f.schema],
+  };
+}
+
+export function ws3Pages() { return [harvard(), dissertation(), litReview(), sqe(), nmcCode(), nursingCarePlan(), abcdeAssessment()]; }

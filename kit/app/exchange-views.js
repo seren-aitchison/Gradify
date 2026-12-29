@@ -11,7 +11,7 @@ import { LOCAL_EXCHANGE } from "../../gradify.config.js";
 import { KINDS, CATEGORIES, LEVELS, CRITERIA, EVIDENCE_KINDS, STATUS_LINES, GATE_COPY, exchangeGate, newListing, addListing, removeListing, newSubmission } from "../exchange/skills.js";
 
 const ev_ = (n, p) => { try { globalThis.gradifyConsent?.event(n, p); } catch { /* analytics off */ } };
-const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
+const btn = (label, attrs = "", primary = false) => `<button ${/\btype=/.test(attrs ?? "") ? "" : 'type="button" '}class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
 const opts = (list, sel) => list.map(([k, v]) => `<option value="${k}"${k === sel ? " selected" : ""}>${esc(v)}</option>`).join("");
 export const exchangeOn = (learner = {}, site = null) => exchangeGate({ flag: LOCAL_EXCHANGE, site, learner }).open;
 

@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "atomic-radius": {
+    e: "Across Period 3 from sodium to argon, atomic radius decreases. Down Group 1 from lithium to caesium, it increases as more shells are added.",
+    m: "Thinking more electrons always means a bigger atom. Across a period, extra protons pull the same number of shells in more tightly.",
+    x: "Explain trends using nuclear charge, number of shells and shielding, and link radius to ionisation energy and reactivity.",
+    q: [["Why does atomic radius decrease across a period?", "Nuclear charge rises while shielding stays similar, so electrons are pulled closer."],
+      ["Why does atomic radius increase down a group?", "Each element has an extra shell of electrons further from the nucleus."]],
+  },
+  "avogadro-constant": {
+    e: "12 g of carbon-12 contains 6.02 × 10²³ atoms. A mole of water (18 g) contains 6.02 × 10²³ molecules but three times as many atoms.",
+    m: "Forgetting to count atoms within molecules. One mole of H₂O has 6.02 × 10²³ molecules but 1.81 × 10²⁴ atoms.",
+    x: "Use number of particles = moles × Avogadro constant, and work between mass, moles and particles.",
+    q: [["Why is the Avogadro constant so large?", "Atoms are tiny, so a huge number is needed to make a weighable amount."],
+      ["Is the Avogadro constant exact?", "Since 2019, it's defined as exactly 6.02214076 × 10²³ mol⁻¹."]],
+  },
+  "balanced-equation": {
+    e: "Unbalanced: H₂ + O₂ → H₂O. Balanced: 2H₂ + O₂ → 2H₂O, with four hydrogen and two oxygen atoms on each side.",
+    m: "Changing subscripts to balance. You can only change the big numbers in front; changing subscripts changes the substances.",
+    x: "Balance equations, add state symbols, and use mole ratios from balanced equations in calculations.",
+    q: [["Why must equations be balanced?", "Atoms can't be created or destroyed, so mass is conserved."],
+      ["What is an ionic equation?", "One showing only the ions that react, leaving out spectator ions."]],
+  },
+  "band-gap": {
+    e: "Silicon's band gap is about 1.1 eV, so light with enough energy frees electrons to conduct, which is how solar cells work. Diamond's large gap makes it an insulator.",
+    m: "Thinking metals have a band gap. In metals the bands overlap, so electrons conduct freely.",
+    x: "Explain conductors, semiconductors and insulators using band gaps, and why semiconductor conductivity rises with temperature.",
+    q: [["How does doping change conductivity?", "Adding atoms with extra or fewer electrons creates states that let charge move more easily."],
+      ["How is band gap linked to LED colour?", "A larger gap gives higher-energy photons, so bluer light."]],
+  },
+  biocompatibility: {
+    e: "Titanium hip implants and dental implants bond with bone without being rejected. Nickel in some alloys can cause allergic reactions, so it's avoided for some patients.",
+    m: "Thinking biocompatible means inert. It means the right host response for the use; some materials should bond or dissolve.",
+    x: "Evaluate materials for medical uses using biocompatibility, strength, corrosion resistance and cost.",
+    q: [["Why is titanium used for implants?", "It's strong, light, corrosion-resistant and bonds with bone (osseointegration)."],
+      ["How is biocompatibility tested?", "Through laboratory cell tests, animal studies and clinical trials, following ISO 10993 standards."]],
+  },
+  bond: {
+    e: "In ethene, the C=C double bond is one σ bond plus one π bond. The π bond's electron density lies above and below the plane, which is why electrophiles attack it.",
+    m: "Thinking a π bond can exist alone between two atoms. It always comes with a σ bond.",
+    x: "Explain why π bonds stop rotation (so alkenes have E/Z isomers) and why they're weaker and more reactive than σ bonds.",
+    q: [["Why can't a C=C bond rotate?", "Rotation would break the sideways overlap of the π bond."],
+      ["How many π bonds are in a triple bond?", "Two π bonds, at right angles to each other, plus one σ bond."]],
+  },
+  "braggs-law": {
+    e: "X-rays of wavelength 0.154 nm reflect strongly from a crystal at 22°. Using nλ = 2d sin θ with n = 1, the plane spacing d is about 0.21 nm.",
+    m: "Using the angle to the surface wrongly. θ is the angle between the beam and the planes, not the normal.",
+    x: "Rearrange Bragg's law to find spacing or wavelength, and explain how X-ray diffraction determines crystal structures.",
+    q: [["Who discovered Bragg's law?", "William Henry and William Lawrence Bragg, father and son, in 1913; they shared the 1915 Nobel Prize."],
+      ["What does n mean?", "The order of the reflection, a whole number."]],
+  },
+  brittle: {
+    e: "A ceramic mug shatters when dropped. Ionic solids are brittle because a small shift brings like charges next to each other, and they repel.",
+    m: "Confusing brittle with weak. Brittle materials can be strong in compression but break suddenly without bending.",
+    x: "Explain brittleness in ionic compounds and ceramics, and compare with malleable metals, where layers of atoms slide.",
+    q: [["Why are metals not brittle?", "Layers of ions can slide over each other while staying bonded by delocalised electrons."],
+      ["Is glass brittle?", "Yes, it cracks without deforming."]],
+  },
+  carbocation: {
+    e: "When HBr adds to propene, the more stable secondary carbocation forms, so the major product is 2-bromopropane (Markovnikov's rule).",
+    m: "Thinking primary carbocations are most stable. Tertiary are most stable because alkyl groups push electron density towards the positive carbon.",
+    x: "Explain the major product in electrophilic addition using carbocation stability, and draw intermediates in mechanisms.",
+    q: [["What is Markovnikov's rule?", "In adding HX to an unsymmetrical alkene, H goes to the carbon with more hydrogens."],
+      ["Where do carbocations appear?", "As intermediates in electrophilic addition and SN1 reactions."]],
+  },
+  "carbon-capture-and-storage": {
+    e: "Norway's Sleipner project has injected about a million tonnes of CO₂ a year into a rock layer under the North Sea since 1996.",
+    m: "Treating CCS as a reason not to cut emissions. It's expensive and limited in scale, so it supports rather than replaces reductions.",
+    x: "Evaluate CCS: reduces emissions from industry, but costs, energy use and leakage risks.",
+    q: [["Where is CO₂ stored?", "In depleted oil and gas fields or deep saline aquifers."],
+      ["What is direct air capture?", "Removing CO₂ directly from the air, rather than from a chimney."]],
+  },
+};

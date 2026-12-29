@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "fixed-point": {
+    e: "For g(x) = cos x, iterating from x₀ = 1 converges to about 0.739, where cos x = x: a fixed point. In the logistic equation dx/dt = x(1 − x), x = 0 and x = 1 are fixed points; x = 1 is stable.",
+    m: "Assuming fixed-point iteration always converges. It converges only if |g′(x)| is less than 1 near the fixed point; otherwise it diverges or oscillates.",
+    x: "Rearrange equations into x = g(x), iterate, test convergence using g′(x), and classify fixed points of differential equations as stable or unstable.",
+    q: [["How do you check stability?", "For iteration, |g′(x*)| below 1; for ODEs, f′(x*) negative means stable."],
+      ["What is a cobweb diagram?", "A graph showing iteration steps between y = g(x) and y = x."]],
+  },
+  flow: {
+    e: "In a network of pipes from a reservoir to a town, each pipe has a capacity, and the maximum flow equals the capacity of the smallest cut (max-flow min-cut theorem). In psychology, a climber fully absorbed in a hard route, losing track of time, is in flow.",
+    m: "In networks, ignoring conservation at intermediate vertices. Flow in must equal flow out at every vertex except the source and sink.",
+    x: "Find maximum flows with the labelling or augmenting path method and verify using a minimum cut; in psychology, explain Csikszentmihalyi's flow model linking challenge and skill.",
+    q: [["What is the max-flow min-cut theorem?", "The maximum flow through a network equals the capacity of its minimum cut."],
+      ["When does flow occur?", "When a task's challenge matches a person's skill, with clear goals and feedback."]],
+  },
+  "fourier-transform": {
+    e: "A recording of a guitar chord can be Fourier transformed into its frequency spectrum, showing peaks at each string's fundamental and harmonics. MRI scanners use Fourier transforms to turn signals into images.",
+    m: "Confusing the Fourier transform with Fourier series. Series represent periodic functions as sums of harmonics; the transform handles non-periodic functions with a continuous spectrum.",
+    x: "Compute transforms of standard functions, use properties such as linearity and shifting, and interpret spectra in physics and signal processing.",
+    q: [["What is the transform of a Gaussian?", "Another Gaussian; a narrower pulse in time gives a wider spectrum."],
+      ["What is the FFT?", "The fast Fourier transform, an efficient algorithm for discrete data."]],
+  },
+  "gausss-law": {
+    e: "For a point charge Q, a sphere of radius r around it has flux E × 4πr² = Q/ε₀, giving E = Q/(4πε₀r²), Coulomb's law. For a long charged wire, a cylinder gives a field falling off as 1/r.",
+    m: "Using Gauss's law to find fields without symmetry. It is always true, but only gives the field easily when symmetry makes E constant over a chosen surface.",
+    x: "Choose Gaussian surfaces for spherical, cylindrical and planar symmetry, find fields, and relate the law to divergence and Maxwell's equations.",
+    q: [["What is the field inside a charged conducting shell?", "Zero, because no charge is enclosed."],
+      ["What is Gauss's law for gravity?", "The flux of g through a closed surface equals −4πG times the enclosed mass."]],
+  },
+  "hilbert-space": {
+    e: "A spin-½ particle's state lives in a two-dimensional complex Hilbert space, as a combination of spin up and spin down. The wavefunction of a particle in a box lives in an infinite-dimensional space of square-integrable functions.",
+    m: "Thinking quantum states are real-valued vectors. They are complex, and only their normalised squared magnitudes give probabilities.",
+    x: "Use inner products, orthonormal bases and Hermitian operators, expand states in eigenbases, and calculate probabilities and expectation values.",
+    q: [["Why must Hilbert spaces be complete?", "So limits of sequences of states stay in the space, which calculus and expansions need."],
+      ["What do observables correspond to?", "Hermitian operators, whose real eigenvalues are possible measurement results."]],
+  },
+  imrad: {
+    e: "A psychology report on memory starts with an Introduction reviewing research and stating hypotheses, then Methods describing participants and procedure, Results reporting statistics, and a Discussion interpreting findings and limitations.",
+    m: "Interpreting results in the Results section. Results should report findings; interpretation belongs in the Discussion.",
+    x: "Structure lab reports and dissertations using IMRaD, with an abstract summarising each part, and know what belongs in each section.",
+    q: [["Where does the abstract go?", "Before the introduction, summarising the whole report in about 150 to 250 words."],
+      ["Where do limitations go?", "In the Discussion, alongside suggestions for future research."]],
+  },
+  interaction: {
+    e: "A study finds caffeine improves test scores for people who slept little, but not for those who slept well. The effect of caffeine depends on sleep: an interaction. On a graph, non-parallel lines show it.",
+    m: "Interpreting main effects alone when there is a significant interaction. The main effect may be misleading because the effect differs across levels.",
+    x: "Identify interactions in factorial designs, interpret interaction graphs, and explain them in ANOVA results.",
+    q: [["How does an interaction graph look?", "Lines that are not parallel, sometimes crossing."],
+      ["What is a main effect?", "The overall effect of one factor, averaged over the levels of others."]],
+  },
+  "inverse-operation": {
+    e: "To check 47 + 38 = 85, a pupil calculates 85 − 38 = 47. To solve 3x + 5 = 20, subtract 5 then divide by 3, undoing the operations in reverse order.",
+    m: "Applying inverse operations in the wrong order. When solving equations, undo the last operation applied to x first.",
+    x: "Use inverse operations to check calculations and solve equations, and find missing numbers in function machines.",
+    q: [["What is the inverse of squaring?", "Taking the square root, remembering both positive and negative roots."],
+      ["How do function machines use inverses?", "Working backwards through the machine with inverse operations finds the input."]],
+  },
+  "lyapunov-exponent": {
+    e: "The Lorenz weather model has a largest Lyapunov exponent of about 0.9, so tiny measurement errors grow by a factor of e roughly every 1.1 time units. That is why detailed weather forecasts lose accuracy after about two weeks.",
+    m: "Thinking a positive exponent means the system is random. Chaotic systems are deterministic; their sensitivity to initial conditions makes long-term prediction impractical.",
+    x: "Estimate Lyapunov exponents from maps or data, interpret their sign, and link them to predictability horizons.",
+    q: [["What does a negative exponent mean?", "Nearby trajectories converge, so the system is stable."],
+      ["How is it calculated for a map?", "The long-run average of ln|f′(x)| along a trajectory."]],
+  },
+  multicollinearity: {
+    e: "Predicting house prices from both floor area in square metres and number of rooms, which are strongly correlated, makes each coefficient unstable. Adding one more house to the data can flip a coefficient's sign.",
+    m: "Thinking multicollinearity makes the model useless. Predictions may still be accurate; it is individual coefficients and their significance that become unreliable.",
+    x: "Detect multicollinearity using correlation matrices and variance inflation factors, and address it by removing or combining predictors.",
+    q: [["What is a variance inflation factor?", "A measure of how much a coefficient's variance is inflated by correlation with other predictors; above about 5 to 10 is a concern."],
+      ["How can it be fixed?", "Drop or combine correlated predictors, collect more data, or use methods like ridge regression."]],
+  },
+};

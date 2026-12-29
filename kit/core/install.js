@@ -19,7 +19,7 @@ export function platform() {
   if (/Android/.test(ua)) return "android";
   return "desktop";
 }
-export const standalone = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+export const standalone = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true || /^(capacitor|ionic):$/.test(location.protocol) || Boolean(globalThis.Capacitor?.isNativePlatform?.());   // an installed web app, or inside the phone app
 const read = () => { try { return JSON.parse(localStorage.getItem(KEY) || "{}"); } catch { return {}; } };
 const write = (v) => { try { localStorage.setItem(KEY, JSON.stringify({ ...read(), ...v })); } catch { /* storage blocked */ } };
 export function shouldOffer(now = Date.now()) {

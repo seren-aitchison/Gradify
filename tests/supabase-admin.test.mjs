@@ -181,6 +181,19 @@ test("the migration checker allows seed rows only in new tables, and function pe
   assert.equal(destructive("drop policy \"p\" on public.profiles;").length, 1, "dropping a policy stays refused");
 });
 
+test("a new row in an owner settings table is allowed only when it can't overwrite one", async () => {
+  const { configUpdates } = await import("../scripts/supabase-admin.mjs");
+  assert.deepEqual(configUpdates("insert into public.ai_limits (feature, plan, per_period) values ('tools', 'free', 2) on conflict (feature, plan) do nothing;\ninsert into public.ai_feature_models (feature, model) values ('tools', 'm') on conflict (feature) do nothing;").sort(), ["ai_feature_models", "ai_limits"], "counted as intended changes to the settings tables");
+  assert.deepEqual(configUpdates("insert into public.ai_limits (feature, plan, per_period) values ('tools', 'free', 2);"), [], "a plain insert isn't");
+  assert.deepEqual(destructive("insert into public.ai_limits (feature, plan, per_period) values ('tools', 'free', 2) on conflict (feature, plan) do nothing;"), []);
+  for (const bad of [
+    "insert into public.ai_limits (feature, plan, per_period) values ('tools', 'free', 2);",                                          // could fail or duplicate
+    "insert into public.ai_limits (feature, plan, per_period) values ('tutor', 'pro', 1) on conflict (feature, plan) do update set per_period = 1;",  // overwrites
+    "insert into public.profiles (user_id) values ('x') on conflict (user_id) do nothing;",                                           // learner data
+    "insert into public.ai_limits (feature, plan, per_period) select feature, plan, 0 from public.ai_limits on conflict (feature, plan) do nothing;",
+  ]) assert.ok(destructive(bad).length, bad);
+});
+
 test("owner settings may be changed one keyed row at a time; learner tables and broad updates are still refused", async () => {
   const { configUpdates } = await import("../scripts/supabase-admin.mjs");
   const ok = "update public.ai_limits set per_period = 40 where feature = 'tutor' and plan = 'pro';\nupdate public.ai_plan_caps set monthly_pence = 500, conversation_turns = 30 where plan = 'pro';\nupdate public.ai_settings set gbp_per_usd = 0.79 where id = true;";

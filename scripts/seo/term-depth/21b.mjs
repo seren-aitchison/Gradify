@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  arfid: {
+    e: "A 10-year-old eats only a few beige foods, such as plain pasta and crackers, after choking once, and is losing weight. They are not worried about their body shape, so the pattern fits ARFID rather than anorexia.",
+    m: "Dismissing ARFID as picky eating. It causes weight loss, nutritional deficiency or serious disruption to daily life, and needs specialist assessment.",
+    x: "Distinguish ARFID from anorexia and ordinary fussy eating, describe its main presentations (sensory sensitivity, fear of consequences, low interest in food), and outline treatment approaches.",
+    q: [["How is ARFID different from anorexia?", "It is not driven by fear of weight gain or body image concerns."],
+      ["How is it treated?", "Often with specialist CBT, gradual food exposure and dietetic support."]],
+  },
+  cataplexy: {
+    e: "A teenager with narcolepsy laughs at a joke and their knees suddenly buckle and their face goes slack for a few seconds, though they stay fully conscious. This is cataplexy, caused by loss of orexin in the brain.",
+    m: "Mistaking cataplexy for fainting or a seizure. The person remains awake and aware, and attacks are triggered by strong emotion, usually laughter.",
+    x: "Describe the symptoms of narcolepsy type 1, including cataplexy, sleep paralysis and hallucinations, and explain the role of orexin (hypocretin).",
+    q: [["What triggers cataplexy?", "Strong emotions, most often laughter, but also surprise or anger."],
+      ["Is the person conscious?", "Yes, they remain aware throughout the episode."]],
+  },
+  "cbt-i": {
+    e: "A student lying awake for hours is told to get up after 20 minutes awake, keep a fixed wake time, use the bed only for sleep and temporarily reduce time in bed. After six weeks, they fall asleep faster and sleep more soundly.",
+    m: "Reaching for sleeping tablets first. NICE recommends CBT-I as first-line for chronic insomnia, because its benefits last after treatment ends.",
+    x: "Describe the components of CBT-I, such as stimulus control, sleep restriction and cognitive restructuring, and compare it with medication.",
+    q: [["What is sleep restriction?", "Limiting time in bed to actual sleep time to build sleep pressure, then gradually extending it."],
+      ["Is CBT-I available digitally?", "Yes. Apps such as Sleepio are recommended by NICE for some adults."]],
+  },
+  "circadian-misalignment": {
+    e: "A nurse working nights sleeps during the day when their body clock is signalling wakefulness, and eats at 3 am when digestion is slow. Long-term, shift work is linked to higher risks of obesity, type 2 diabetes and heart disease.",
+    m: "Assuming people fully adapt to night shifts. Most night workers' body clocks never fully shift, especially as they revert to daytime living on days off.",
+    x: "Explain how light and timing cues set the circadian clock, the health effects of misalignment from shift work and jet lag, and strategies to reduce it.",
+    q: [["What is social jet lag?", "The mismatch between sleep timing on workdays and free days."],
+      ["How can shift workers reduce misalignment?", "Forward-rotating shifts, controlled light exposure and consistent sleep periods."]],
+  },
+  "early-intervention-in-psychosis": {
+    e: "A 19-year-old who starts hearing voices is referred to an Early Intervention in Psychosis team, who begin treatment within two weeks, offering medication, CBT for psychosis, family support and help returning to college.",
+    m: "Waiting to see whether symptoms settle. Long periods of untreated psychosis are linked to worse outcomes, so prompt referral matters.",
+    x: "Describe the NHS access standard for EIP and the components of care, and explain why early treatment improves outcomes.",
+    q: [["What is the EIP access standard?", "Treatment should start within two weeks of referral."],
+      ["What treatments do EIP services offer?", "Antipsychotic medication, CBT for psychosis, family intervention and support with education and work."]],
+  },
+  "energy-continuum": {
+    e: "A 100 m sprint relies mostly on the ATP-PC system, a 400 m race on anaerobic glycolysis, and a marathon on the aerobic system. A football match uses all three as players switch between jogging and sprinting.",
+    m: "Thinking only one energy system works at a time. All three operate together; intensity and duration determine which one dominates.",
+    x: "Place sports on the energy continuum, explain the dominant system, and link it to training methods and recovery.",
+    q: [["Which system dominates in a 10-second sprint?", "The ATP-PC (phosphocreatine) system."],
+      ["Why does a marathon use aerobic energy?", "Low intensity over a long time allows oxygen to meet energy demand."]],
+  },
+  "exercise-referral-scheme": {
+    e: "A GP refers a patient with type 2 diabetes and high blood pressure to a 12-week scheme at the local leisure centre, where an instructor plans supervised sessions at a reduced price.",
+    m: "Assuming referral leads to lasting change. Many people drop out after the scheme ends, so follow-up and support for long-term activity are key.",
+    x: "Explain how exercise referral schemes work, who benefits, and evaluate their effectiveness and cost using evidence such as NICE guidance.",
+    q: [["Who can be referred?", "Usually adults with health conditions, such as heart disease, diabetes or mental health problems, that exercise can help."],
+      ["What does NICE say?", "Schemes should be offered to people with existing health conditions, not just those who are inactive."]],
+  },
+  fast: {
+    e: "A man's face drops on one side, he cannot lift both arms and his speech is slurred. His partner remembers FAST and calls 999 at once, so he gets a scan and clot-busting treatment within the critical time window.",
+    m: "Waiting to see if symptoms go away. Even if they resolve quickly, it may be a transient ischaemic attack, a warning of stroke, and needs urgent assessment.",
+    x: "Recall the FAST acronym, explain why rapid treatment matters (time is brain), and describe the difference between ischaemic and haemorrhagic stroke.",
+    q: [["What does FAST stand for?", "Face, Arms, Speech, Time to call 999."],
+      ["Does FAST catch every stroke?", "No. Some strokes cause sudden loss of vision, balance or coordination, so BE FAST adds Balance and Eyes."]],
+  },
+  fitt: {
+    e: "A beginner runner starts with three 20-minute easy runs a week. Using FITT, they progress by adding a fourth run (frequency), a faster section (intensity), or ten extra minutes (time), while sticking to running (type).",
+    m: "Increasing all four FITT variables at once. Changing too much too quickly raises the risk of injury and overtraining.",
+    x: "Use FITT to design and adapt a training programme, linking it to principles such as progressive overload and specificity.",
+    q: [["What does FITT stand for?", "Frequency, Intensity, Time and Type."],
+      ["How does FITT link to progressive overload?", "Gradually increasing frequency, intensity or time provides the overload needed for improvement."]],
+  },
+  "food-insecurity": {
+    e: "A family skips meals in the last week of the month when money runs out, and parents eat less so children can eat. Food banks in the UK handed out about 3 million parcels in 2023 to 2024.",
+    m: "Equating food insecurity with hunger alone. It includes worrying about food running out and eating cheaper, less healthy food, which affects health.",
+    x: "Explain causes and health effects of food insecurity, link it to poverty and wider determinants, and evaluate responses such as free school meals.",
+    q: [["How does food insecurity affect health?", "It is linked to poor diet, obesity, deficiencies and mental health problems."],
+      ["What policies can reduce it?", "Adequate incomes, free school meals, Healthy Start vouchers and affordable local food."]],
+  },
+};

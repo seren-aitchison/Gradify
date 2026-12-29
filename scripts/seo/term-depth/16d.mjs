@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  abstraction: {
+    e: "The London Underground map is a classic abstraction: it ignores real distances and street layout and keeps only stations, lines and connections. In programming, a function called sortList() hides how the sorting works.",
+    m: "Confusing abstraction with decomposition. Abstraction removes unnecessary detail; decomposition breaks a problem into smaller parts. Both are part of computational thinking but are different skills.",
+    x: "Explain how abstraction is used in a given scenario, say which details are removed and why, and in geography describe the effects of over-abstracting water from rivers and aquifers.",
+    q: [["Why is abstraction useful in computing?", "It lets programmers focus on what matters and reuse solutions without handling every detail."],
+      ["What does abstraction mean in geography?", "Taking water from rivers, lakes or underground stores for farming, industry or homes."]],
+  },
+  agile: {
+    e: "A team building an app works in two-week sprints. Each sprint ends with a working feature shown to users, whose feedback shapes the next sprint, rather than waiting a year to deliver everything at once as in the waterfall model.",
+    m: "Thinking agile means no planning or documentation. Agile plans continuously in short cycles and keeps documentation that is useful, rather than fixing everything at the start.",
+    x: "Compare agile with waterfall, and say which suits a project with changing requirements, explaining terms such as sprint, iteration, user story and stand-up.",
+    q: [["When is agile a good choice?", "When requirements are uncertain or likely to change and users can give regular feedback."],
+      ["What is a sprint?", "A short, fixed period, often one to four weeks, in which a team builds and reviews a set of features."]],
+  },
+  array: {
+    e: "scores = [72, 85, 91, 64] stores four integers; scores[0] is 72 in a zero-indexed language. In primary maths, 3 rows of 4 counters is an array that shows 3 × 4 = 12.",
+    m: "Forgetting that most programming languages start indexing at 0, so the last element of a 4-item array is at index 3, not 4. Accessing index 4 causes an out-of-bounds error.",
+    x: "Write code to traverse, search and update arrays, use 2D arrays for grids, and explain why arrays are fixed-size and store elements of one data type.",
+    q: [["What is the difference between an array and a list?", "An array has a fixed size and one data type; many languages' lists can grow and hold mixed types."],
+      ["How do arrays help with multiplication?", "Rows and columns show multiplication as repeated groups and that 3 × 4 equals 4 × 3."]],
+  },
+  assignment: {
+    e: "In total = total + price, the right side is evaluated first and the result is stored in total. In law, a novelist may assign the copyright in a book to a publisher, and a tenant may assign a lease to a new tenant.",
+    m: "Reading = in code as mathematical equality. x = x + 1 is impossible as an equation but means: take x's value, add one, store it back in x. Comparison uses == in many languages.",
+    x: "Trace assignments in a trace table, distinguish assignment from comparison, and in law explain the difference between assigning a right and licensing it.",
+    q: [["What is the difference between assignment and licensing?", "Assignment transfers ownership; a licence only gives permission to use while the owner keeps the right."],
+      ["Why does x = x + 1 make sense in code?", "It updates the variable: the old value plus one becomes the new value."]],
+  },
+  backpropagation: {
+    e: "When a neural network misclassifies a cat as a dog, backpropagation uses the chain rule to work out how much each weight contributed to the error. Gradient descent then nudges every weight to reduce it, and repeating this over many images trains the network.",
+    m: "Thinking backpropagation is the whole learning algorithm. It only computes gradients; an optimiser such as gradient descent uses those gradients to update the weights.",
+    x: "Explain forward and backward passes, apply the chain rule to a small network, and describe problems such as vanishing gradients in deep networks.",
+    q: [["What maths does backpropagation rely on?", "The chain rule from calculus, applied layer by layer."],
+      ["What is the vanishing gradient problem?", "Gradients shrink as they pass back through many layers, so early layers learn very slowly."]],
+  },
+  bandwidth: {
+    e: "A home broadband line rated 100 Mbps can carry up to 100 million bits per second. Streaming 4K video uses about 25 Mbps, so four streams at once would use the full bandwidth. In physics, a sharp resonance has a narrow bandwidth and a high Q factor.",
+    m: "Confusing bandwidth with speed or latency. Bandwidth is capacity per second; latency is the delay before data arrives. A high-bandwidth satellite link can still have high latency.",
+    x: "Calculate transfer time as file size divided by bandwidth, converting bytes to bits, and in physics relate bandwidth to the Q factor of an oscillator.",
+    q: [["How long does a 50 MB file take at 10 Mbps?", "50 MB is 400 megabits, so about 40 seconds."],
+      ["Is bandwidth the same as latency?", "No. Bandwidth is how much data per second; latency is how long data takes to arrive."]],
+  },
+  bit: {
+    e: "A light switch holds one bit: on or off, 1 or 0. Eight bits give 256 combinations, enough to store a number from 0 to 255. In information theory, a fair coin toss carries exactly one bit of information.",
+    m: "Mixing up bits and bytes, especially in speeds and file sizes. Internet speeds are in bits per second (Mb), file sizes in bytes (MB), so divide by 8 to compare.",
+    x: "Calculate how many values n bits can represent (2ⁿ), convert between units of data, and use bits in image and sound file-size calculations.",
+    q: [["How many values can 4 bits represent?", "2⁴ = 16 values, from 0 to 15."],
+      ["What is the difference between b and B?", "A lowercase b means bits; uppercase B means bytes, which are 8 bits."]],
+  },
+  byte: {
+    e: "The letter A in ASCII is stored as one byte: 01000001, which is 41 in hexadecimal. A plain-text page of 2,000 characters takes about 2 kB. One byte can store 256 different values, from 0 to 255.",
+    m: "Assuming 1 kilobyte is always 1,024 bytes. In SI units, 1 kB is 1,000 bytes; 1,024 bytes is a kibibyte (KiB). Exam boards say which convention they use.",
+    x: "Convert between bits, bytes, kilobytes, megabytes and gigabytes, represent a byte as two hex digits, and calculate file sizes for images, sound and text.",
+    q: [["Why do two hex digits make a byte?", "Each hex digit represents 4 bits, so two digits cover 8 bits."],
+      ["How many bytes is a 1 MB file?", "1,000,000 bytes in SI units, or 1,048,576 bytes in binary units."]],
+  },
+  durability: {
+    e: "When a bank confirms a transfer, durability means the record survives even if the server loses power a second later, because the transaction is written to a log on disk before it is confirmed. In history, the durability of the Treaty of Versailles was short: it lasted barely twenty years.",
+    m: "Thinking data held in memory is durable once saved by the program. Durability needs the change to be stored on non-volatile storage, often in a log, before the commit is confirmed.",
+    x: "In computing, explain the four ACID properties of transactions with examples; in history, judge how long a consequence or settlement lasted as part of assessing significance.",
+    q: [["What do the ACID letters stand for?", "Atomicity, Consistency, Isolation and Durability."],
+      ["How do databases ensure durability?", "They write changes to a transaction log on disk before confirming the commit."]],
+  },
+  "feasibility-study": {
+    e: "Before building a new school system, a council commissions a feasibility study to check cost, technology, legal issues such as data protection, and timescales. In ecology, a feasibility study before reintroducing beavers checks habitat, local support and disease risk.",
+    m: "Treating a feasibility study as the start of building the project. It is an assessment to decide whether to proceed at all, and it can recommend stopping.",
+    x: "List the areas a feasibility study covers, often remembered as TELOS (technical, economic, legal, operational, scheduling), and in research explain how pilot studies test whether a full study can be done.",
+    q: [["What does TELOS stand for?", "Technical, Economic, Legal, Operational and Scheduling feasibility."],
+      ["How does a feasibility study differ from a pilot study?", "A feasibility study asks whether a study can be done; a pilot is a small trial run of the procedures."]],
+  },
+};

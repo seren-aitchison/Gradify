@@ -8,6 +8,7 @@
 //   #/lifesecurity       end-to-end encryption, the device lock, sessions, two-step sign-in, devices, backups
 // And what other Life screens share: voice capture, the "private records are locked" banner, Article 9 consent,
 // the notices fed to the notification centre, the calendar export, and each record type's own tools.
+import "../native/speech.js";   // the phone app's speech recogniser, in place before window.SpeechRecognition is read below
 import { esc } from "../core/text.js";
 import { icon } from "../core/icons.js";
 import { haptic } from "../core/haptics.js";

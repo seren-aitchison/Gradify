@@ -7,7 +7,7 @@
 export const KINDS = {
   uni: {
     stepsTitle: "From lecture to exam, in three steps",
-    steps: [["Bring your lectures", "Drop in a PDF of your lecture or paste your notes. Gradify turns them into flashcards and checks every one against what you wrote."],
+    steps: [["Bring your lectures", "Drop in a PDF of your lecture or paste your notes. Gradify turns them into practice and checks every piece against what you wrote."],
       ["Ten minutes a day", "Cards come back just before you'd forget them, and Gradify asks you to explain and apply, not just recall."],
       ["Walk in ready", "See each topic's mastery, what's fading and what to do next, right up to exam day."]],
     topicsTitle: "Everything on your course",
@@ -20,7 +20,7 @@ export const KINDS = {
     progressTitle: "Know what you know",
     progressSub: "Not hours logged: evidence from your own answers.",
     dayTitle: "A day with {site}",
-    day: [["08:15", "On the bus", "12 cards due. Done before your stop."], ["13:00", "After the lecture", "Drop in the slides. Flashcards are ready by lunch."], ["18:30", "Your plan", "A 25-minute block on the topic that's fading."], ["22:00", "Done for today", "Your Gradify Tree grows another branch."]],
+    day: [["08:15", "On the bus", "12 cards due. Done before your stop."], ["13:00", "After the lecture", "Drop in the slides. Practice is ready by lunch."], ["18:30", "Your plan", "A 25-minute block on the topic that's fading."], ["22:00", "Done for today", "Your Gradify Tree grows another branch."]],
     faq: [["Is it free?", "Yes, free to start. Make study packs from your notes and revise them for free."],
       ["Does it work with my course?", "It works from your own notes, so it fits any module, any university and any lecturer's style."],
       ["Will it help with {exams}?", "Gradify keeps every topic you've studied strong until exam day, and shows you which ones aren't ready yet."],
@@ -147,7 +147,7 @@ export const KINDS = {
 
 // Per site: which audience it's for, what exams to mention, and six topics [name, one line].
 export const SITES_CONTENT = {
-  UnderGradify: { kind: "uni", exams: "end-of-module exams and finals", topics: [["Lecture notes", "Every module, turned into checked flashcards.", "app.html#/new"], ["Coursework", "Plan essays and reports backwards from the deadline.", "course/#/learn/u05"], ["Exam prep", "Mastery by topic, so you revise what's weak.", "course/#/learn/u10"], ["Reading", "Turn papers and chapters into ideas you can recall.", "course/#/learn/u04"], ["Statistics", "Methods and tests explained and applied.", "course/#/learn/u08"], ["Degree progress", "Every year and module in one place.", "app.html#/progress"]] },
+  UnderGradify: { kind: "uni", exams: "end-of-module exams and finals", topics: [["Lecture notes", "Every module, turned into checked practice.", "app.html#/new"], ["Coursework", "Plan essays and reports backwards from the deadline.", "course/#/learn/u05"], ["Exam prep", "Mastery by topic, so you revise what's weak.", "course/#/learn/u10"], ["Reading", "Turn papers and chapters into ideas you can recall.", "course/#/learn/u04"], ["Statistics", "Methods and tests explained and applied.", "course/#/learn/u08"], ["Degree progress", "Every year and module in one place.", "app.html#/progress"]] },
   PostGradify: { kind: "uni", exams: "vivas, comprehensive exams and specialist papers", topics: [["Literature reviews", "Papers into ideas you can recall and compare.", "course/#/learn/u02"], ["Research methods", "Designs, sampling and analysis you can explain.", "course/#/learn/u04"], ["Dissertation planning", "Chapters planned backwards from submission.", "course/#/learn/u10"], ["Statistics", "From regression to multilevel models.", "course/#/learn/u05"], ["Teaching", "Prepare seminars from your own reading.", "course/#/lesson/u12-11"], ["Your viva", "Defend every choice in your thesis.", "course/#/learn/u12"]] },
   ProGradify: { kind: "pro", exams: "professional certifications and CPD", topics: [["Certifications", "PMP, PRINCE2, CIPD and more.", null], ["Leadership", "Managing people, feedback and decisions.", "course/#/learn/u03"], ["Communication", "Writing, presenting and negotiating.", "course/#/learn/u01"], ["Data skills", "Spreadsheets, analysis and reporting.", "course/#/learn/u07"], ["Industry knowledge", "Regulation and practice in your field.", null], ["CPD", "Every hour of learning, recorded.", "app.html#/progress"]] },
   EduGradify: { kind: "teacher", exams: "", topics: [["Retrieval quizzes", "Starters and exit tickets from your slides.", "app.html#/new"], ["Knowledge organisers", "One-page cheat sheets for any topic.", "app.html#/tools/convert"], ["Mind maps", "A unit's big ideas, connected.", "app.html#/tools"], ["Hinge questions", "Explain-why questions that reveal misconceptions.", "course/#/learn/u04"], ["Audio quizzes", "Revision students can listen to.", "app.html#/tools/audio"], ["Your CPD", "Pedagogy and subject knowledge, tracked.", "app.html#/progress"]] },

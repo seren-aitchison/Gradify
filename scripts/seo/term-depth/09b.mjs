@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "proton-pump-inhibitor": {
+    e: "Omeprazole and lansoprazole are proton pump inhibitors. They're prescribed for acid reflux, stomach ulcers, and with antibiotics to clear Helicobacter pylori.",
+    m: "Treating PPIs as harmless to take forever. Long-term use is linked to low magnesium, fractures and gut infections, so they should be reviewed.",
+    x: "Explain the mechanism: they block the H⁺/K⁺ ATPase in parietal cells, the final step in acid secretion. Compare with antacids, which only neutralise acid already made.",
+    q: [["When should PPIs be taken?", "Usually 30 to 60 minutes before a meal, when the proton pumps are activated."],
+      ["What is the difference between a PPI and an antacid?", "A PPI reduces acid production; an antacid neutralises acid already in the stomach."]],
+  },
+  protozoa: {
+    e: "Giardia, caught from contaminated water, causes diarrhoea. Toxoplasma can be caught from cat faeces and undercooked meat, and is a risk in pregnancy.",
+    m: "Calling protozoa bacteria. They're eukaryotic, with a nucleus and organelles, and need different treatments.",
+    x: "Name protozoan diseases with how they spread, and link prevention to hygiene, clean water and controlling vectors.",
+    q: [["Why are pregnant women told to avoid cat litter?", "Toxoplasma in cat faeces can infect the fetus."],
+      ["Are protozoa the same as protists?", "Protozoa is an older term for animal-like protists."]],
+  },
+  psychosis: {
+    e: "A student becomes convinced they are being followed and hears voices commenting on them. This is an episode of psychosis, and early help from an early intervention team improves outcomes.",
+    m: "Linking psychosis to violence. People experiencing psychosis are more likely to be victims than perpetrators.",
+    x: "Name the positive symptoms (hallucinations, delusions) and explain causes including schizophrenia, bipolar disorder, drugs and severe stress.",
+    q: [["Can cannabis cause psychosis?", "Heavy use, especially of strong cannabis, increases the risk."],
+      ["Is psychosis treatable?", "Yes, with antipsychotic medicines, talking therapies and support."]],
+  },
+  puberty: {
+    e: "In girls, rising oestrogen causes breast development and the start of periods; in boys, testosterone causes a deeper voice, facial hair and sperm production.",
+    m: "Thinking puberty happens at a fixed age. It usually starts between 8 and 13 in girls and between 9 and 14 in boys.",
+    x: "Explain the hormones involved (FSH, LH, oestrogen, testosterone) and link puberty to brain development and adolescent behaviour in psychology.",
+    q: [["What triggers puberty?", "The hypothalamus releasing GnRH, which makes the pituitary release FSH and LH."],
+      ["What are secondary sexual characteristics?", "Features developing at puberty that aren't directly part of reproduction, such as body hair and voice change."]],
+  },
+  "reaction-time": {
+    e: "In the ruler drop test, a partner drops a ruler and you catch it; the distance it fell gives your reaction time. Sprinters react to the gun in about 0.15 seconds.",
+    m: "Confusing reaction time with response time. Response time is reaction time plus movement time.",
+    x: "Describe the ruler drop practical, control variables such as hand used and distraction, and explain how caffeine or practice may change reaction times.",
+    q: [["What counts as a false start in sprinting?", "World Athletics rules count a reaction under 0.1 seconds as a false start."],
+      ["Does age affect reaction time?", "Yes, it is usually fastest in early adulthood and slows with age."]],
+  },
+  "reagent-strip": {
+    e: "A nurse dips a reagent strip into a urine sample. A colour change on the glucose pad may suggest diabetes; on the leucocyte and nitrite pads, a urine infection.",
+    m: "Reading the strip at the wrong time. Each pad must be read after the time stated, or results are inaccurate.",
+    x: "Explain what each pad detects and why a positive result needs confirming by further tests.",
+    q: [["What can urine dipsticks detect?", "Glucose, protein, blood, ketones, nitrites, leucocytes and pH."],
+      ["Why is glucose in urine a concern?", "It can be a sign of diabetes, as blood glucose is too high for the kidneys to reabsorb it all."]],
+  },
+  "realised-niche": {
+    e: "Connell's barnacle study showed Chthamalus could live lower on the shore, but Semibalanus outcompeted it there, so its realised niche was higher than its fundamental niche.",
+    m: "Confusing realised and fundamental niches. The fundamental niche is what's possible; the realised niche is what's actually used.",
+    x: "Use Connell's barnacles as evidence of competition shaping niches, and explain the competitive exclusion principle.",
+    q: [["What is the fundamental niche?", "The full range of conditions and resources a species could use without competitors."],
+      ["Why is the realised niche smaller?", "Competition, predation and other interactions restrict it."]],
+  },
+  "recombinant-dna": {
+    e: "The human insulin gene is cut out with a restriction enzyme and inserted into a bacterial plasmid with ligase. The recombinant plasmid goes into bacteria, which then make human insulin.",
+    m: "Thinking the gene works in bacteria without help. A promoter and often cDNA (no introns) are needed.",
+    x: "Describe the steps to make recombinant DNA and evaluate genetic engineering: benefits like insulin, risks and ethical issues.",
+    q: [["What is a vector in genetic engineering?", "Something used to carry DNA into a cell, such as a plasmid or virus."],
+      ["Why use cDNA instead of the gene?", "Bacteria can't remove introns, so cDNA made from mRNA is used."]],
+  },
+  "reference-nutrient-intake": {
+    e: "The RNI for vitamin C for adults in the UK is 40 mg a day, enough for about 97.5% of people. Most will need less than that.",
+    m: "Thinking the RNI is what everyone needs. It's set high to cover nearly everyone, so most people need less.",
+    x: "Compare RNI with estimated average requirement and lower reference intake, and explain why a person can be below the RNI and still be fine.",
+    q: [["What is the EAR?", "Estimated average requirement: the amount enough for about half the population."],
+      ["What is the LRNI?", "Lower reference nutrient intake: enough for only about 2.5% of people."]],
+  },
+  referral: {
+    e: "A GP refers a patient with a suspicious lump to a cancer clinic under an urgent pathway. A teacher worried about a child's safety refers to the designated safeguarding lead, who may refer to children's social care.",
+    m: "In safeguarding, investigating yourself instead of referring. Staff should record and pass concerns on promptly, not question the child in detail.",
+    x: "In health, explain referral pathways and waiting time standards. In teaching, describe the steps under Keeping Children Safe in Education.",
+    q: [["What is a two-week-wait referral?", "An urgent NHS referral for suspected cancer, now part of a faster diagnosis standard."],
+      ["Who should a teacher tell about a safeguarding concern?", "The designated safeguarding lead, straight away."]],
+  },
+};

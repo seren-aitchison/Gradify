@@ -28,6 +28,10 @@ tools/ guides/ compare/ glossary/ templates/ topics/ study-plan/ …
 manifest.webmanifest + sw.js   installable, and opens offline
 ```
 
+## Browser extension
+
+`extension/` is a Chrome extension (Manifest V3) that sends a selection or a page's text to Gradify's notes screen. It isn't published; see [extension/README.md](extension/README.md) for how to load it and what publishing needs.
+
 ## Run it locally
 
 ES modules don't load from `file://`, so serve the folder:

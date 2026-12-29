@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "quality-factor": {
+    e: "A quartz crystal in a watch has a Q of about 10,000 or more, so it rings at a very precise frequency. A car's suspension is designed with a low Q, so bumps die away quickly instead of bouncing.",
+    m: "Thinking a high Q is always better. High Q gives sharp, precise resonance but slow response and large amplitudes; many systems need low Q for stability.",
+    x: "Calculate Q from damping or bandwidth, interpret resonance curves, and choose suitable Q values for applications such as radio tuners and suspension.",
+    q: [["How does Q relate to bandwidth?", "Q equals the resonant frequency divided by the bandwidth, so a high Q means a narrow peak."],
+      ["What does Q mean for energy?", "It is about 2π times the energy stored divided by the energy lost per cycle."]],
+  },
+  "quantum-dots": {
+    e: "Cadmium selenide nanocrystals 2 nm across glow blue, while 6 nm ones glow red, because confinement raises the energy gap as size shrinks. QLED televisions use quantum dots for pure, bright colours.",
+    m: "Thinking colour comes from the material alone. For quantum dots, size controls the energy gap and so the emitted colour.",
+    x: "Use the particle-in-a-box model to explain size-dependent energy levels, and describe applications in displays, solar cells and biological imaging.",
+    q: [["Why are quantum dots called artificial atoms?", "Their electrons occupy discrete energy levels, like those in atoms."],
+      ["Who won the 2023 Nobel Prize for quantum dots?", "Moungi Bawendi, Louis Brus and Alexei Ekimov."]],
+  },
+  "quantum-efficiency": {
+    e: "A camera sensor with a quantum efficiency of 80% at 550 nm produces 80 electrons for every 100 green photons. Photomultiplier tubes in particle detectors typically have about 25 to 35%.",
+    m: "Confusing quantum efficiency with responsivity. Quantum efficiency counts electrons per photon; responsivity gives current per watt, which also depends on wavelength.",
+    x: "Calculate photocurrents using quantum efficiency, compare detectors, and explain why efficiency varies with wavelength.",
+    q: [["Why does quantum efficiency vary with wavelength?", "Absorption depth and surface losses change with photon energy."],
+      ["What limits solar cell efficiency?", "Photons below the band gap are not absorbed, and excess energy above it is lost as heat."]],
+  },
+  "radiation-pressure": {
+    e: "Sunlight at Earth delivers about 1,360 W/m², giving radiation pressure of about 4.5 μPa on an absorber, twice that on a mirror. Solar sails such as IKAROS used it to propel a spacecraft.",
+    m: "Forgetting the factor of 2 for reflection. A reflected photon reverses its momentum, transferring twice as much as an absorbed one.",
+    x: "Calculate radiation pressure and force, explain solar sails and comet tails, and link it to photon momentum, p = E/c.",
+    q: [["Why do comet tails point away from the Sun?", "Radiation pressure and the solar wind push dust and gas away from the Sun."],
+      ["What is the momentum of a photon?", "p = h/λ, which equals the photon energy divided by c."]],
+  },
+  redshift: {
+    e: "A galaxy's hydrogen line, emitted at 656 nm, is observed at 722 nm, giving z = 0.1, so it is receding at roughly 30,000 km/s. The most distant galaxies seen by JWST have redshifts above 10.",
+    m: "Treating cosmological redshift as an ordinary Doppler shift at large z. It reflects the stretching of space while light travels, so v ≈ zc works only for small z.",
+    x: "Calculate z from wavelengths, use Hubble's law v = H₀d for nearby galaxies, and link redshift to the expansion of the universe.",
+    q: [["What is the cosmic microwave background's redshift?", "About 1,100, since it was released when the universe was about 1,100 times smaller."],
+      ["What is blueshift?", "A decrease in wavelength, seen in objects moving towards us, such as the Andromeda galaxy."]],
+  },
+  "refractive-index": {
+    e: "Light travels at about 200,000 km/s in glass with n = 1.5. Diamond's high index of 2.42 gives a critical angle of about 24°, so light reflects internally many times, making it sparkle.",
+    m: "Thinking refractive index is always constant. It varies with wavelength, which causes dispersion and the colours in a prism or rainbow.",
+    x: "Use n = c/v and Snell's law, calculate critical angles, and explain total internal reflection in optical fibres.",
+    q: [["What is the critical angle?", "The angle of incidence where the refracted ray travels along the boundary, sin C = 1/n."],
+      ["Why do optical fibres work?", "Light hits the core boundary above the critical angle and is totally internally reflected."]],
+  },
+  resonances: {
+    e: "Pluto orbits the Sun twice for every three orbits of Neptune, a 3:2 resonance that prevents close encounters. Gaps in Saturn's rings and the asteroid belt's Kirkwood gaps mark unstable resonances with moons and Jupiter.",
+    m: "Assuming resonances always destabilise orbits. Some, like Pluto's, protect bodies; others clear regions by repeated tugs.",
+    x: "Explain orbital resonances, give examples such as Jupiter's moons Io, Europa and Ganymede (1:2:4), and in nuclear physics describe resonances in reaction cross-sections.",
+    q: [["What are the Kirkwood gaps?", "Gaps in the asteroid belt at orbital resonances with Jupiter."],
+      ["Why don't Pluto and Neptune collide?", "Their 3:2 resonance keeps them apart when Pluto is closest to the Sun."]],
+  },
+  "scale-height": {
+    e: "Earth's atmosphere has a scale height of about 8 km, so pressure at the top of Everest (8.8 km) is roughly a third of sea level. Mars has a scale height of about 11 km because of its weaker gravity.",
+    m: "Thinking the atmosphere ends at the scale height. Pressure falls by a factor of e each scale height, but the atmosphere thins gradually without a sharp edge.",
+    x: "Derive the barometric formula, calculate scale heights for planets, and explain the effects of temperature and molecular mass.",
+    q: [["What affects scale height?", "Temperature, gravity and the mass of the gas molecules."],
+      ["Why is the pressure at Everest's summit so low?", "It is more than one scale height above sea level."]],
+  },
+  "skin-depth": {
+    e: "At 50 Hz, the skin depth in copper is about 9 mm, so thick power cables are made of strands. At 1 GHz it is only about 2 μm, so a thin copper layer shields electronics from microwaves.",
+    m: "Assuming AC flows evenly through a conductor. At high frequencies current concentrates near the surface, raising effective resistance.",
+    x: "Calculate skin depth, explain its use in shielding and induction heating, and why high-frequency conductors are hollow or stranded.",
+    q: [["Why does skin depth decrease with frequency?", "Faster-changing fields induce stronger opposing eddy currents."],
+      ["What is Litz wire?", "Wire made of many fine insulated strands to reduce skin effect losses."]],
+  },
+  "spontaneous-symmetry-breaking": {
+    e: "Above its Curie temperature, iron's magnetic moments point randomly, matching the rotational symmetry of the laws. Below it, they line up in one direction, breaking the symmetry. The Higgs field breaks the electroweak symmetry, giving W and Z bosons mass.",
+    m: "Thinking the laws of physics themselves change. The laws stay symmetric; only the lowest-energy state picks a direction.",
+    x: "Explain spontaneous symmetry breaking with examples (magnets, superconductors, the Higgs mechanism), and link it to Goldstone bosons.",
+    q: [["What is a Goldstone boson?", "A massless particle that appears when a continuous symmetry is spontaneously broken."],
+      ["How does the Higgs field give mass?", "Particles interacting with its non-zero value gain mass."]],
+  },
+};

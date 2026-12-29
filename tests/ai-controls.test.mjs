@@ -10,7 +10,9 @@ import { tempDb } from "../scripts/pg-rehearsal.mjs";
 const A = "00000000-0000-4000-8000-00000000000a", B = "00000000-0000-4000-8000-00000000000b";
 const OPEN = "update public.ai_settings set enabled = true, per_minute = 1000, per_hour = 1000, global_per_minute = 1000";
 
-async function db() {
+// These tests are about the controls, so both learners are on Gradify Pro ('plus') and have allowed Gradify AI, with
+// small allowances. Who gets AI at all is tests/ai-entitlement.test.mjs.
+async function db({ plain = false } = {}) {
   const d = await tempDb();
   const dir = new URL("../supabase/migrations/", import.meta.url);
   for (const f of (await readdir(dir)).filter((x) => x.endsWith(".sql")).sort()) await d.sql(await readFile(new URL(f, dir), "utf8"));
@@ -26,10 +28,15 @@ async function db() {
   const settle = async (uid, id, { model = "claude-opus-5-5", input = 1000, output = 500, cr = 0, cw = 0, outcome = "ok" } = {}) =>
     Number((await svc(`select public.ai_settle_for(${id}, '${uid}', '${model}', ${input}, ${output}, ${cr}, ${cw}, '${outcome}') as c`))[0].c);
   const allowance = async (uid, f) => (await as(uid, "select * from public.my_ai_allowance()")).find((r) => r.feature === f);
+  if (!plain) await d.sql(`insert into public.ai_consents (user_id, version) values ('${A}', 1), ('${B}', 1);
+    insert into public.subscriptions (user_id, stripe_customer_id, stripe_subscription_id, status, plan, billing_interval, current_period_start, current_period_end)
+    select u, 'cus_' || right(u::text, 1), 'sub_' || right(u::text, 1), 'active', 'plus', 'month', date_trunc('month', now()), date_trunc('month', now()) + interval '1 month' from unnest(array['${A}', '${B}']::uuid[]) u;
+    update public.ai_limits set per_period = case feature when 'tutor' then 5 when 'explain' then 5 when 'pack' then 1 else 2 end where plan = 'plus';
+    update public.ai_plan_caps set monthly_pence = 100, conversation_turns = 12 where plan = 'plus';`);
   const pro = (uid, start = "now() - interval '5 days'", end = "now() + interval '25 days'", status = "active") =>
-    owner(`insert into public.subscriptions (user_id, stripe_customer_id, stripe_subscription_id, status, billing_interval, current_period_start, current_period_end)
-      values ('${uid}', 'cus_${uid.slice(-1)}', 'sub_${uid.slice(-1)}', '${status}', 'month', ${start}, ${end})
-      on conflict (user_id) do update set status = excluded.status, current_period_start = excluded.current_period_start, current_period_end = excluded.current_period_end`);
+    owner(`insert into public.subscriptions (user_id, stripe_customer_id, stripe_subscription_id, status, plan, billing_interval, current_period_start, current_period_end)
+      values ('${uid}', 'cus_${uid.slice(-1)}', 'sub_${uid.slice(-1)}', '${status}', 'pro', 'month', ${start}, ${end})
+      on conflict (user_id) do update set status = excluded.status, plan = excluded.plan, current_period_start = excluded.current_period_start, current_period_end = excluded.current_period_end`);
   return { as, svc, owner, claim, settle, allowance, pro, close: d.close };
 }
 
@@ -78,7 +85,7 @@ test("an exhausted allowance is refused with what the learner needs to know; usa
   await x.owner(OPEN);
   for (let i = 0; i < 5; i++) { const r = await x.claim(A, "socratic", { site: i % 2 ? "ios" : "web" }); await x.settle(A, r.usage_id); }
   const r = await x.claim(A, "socratic", { site: "ios" });
-  assert.equal(r.reason, "allowance"); assert.equal(r.plan, "free"); assert.equal(r.used, 5); assert.equal(r.allowance, 5);
+  assert.equal(r.reason, "allowance"); assert.equal(r.plan, "plus"); assert.equal(r.used, 5); assert.equal(r.allowance, 5);
   assert.ok(new Date(r.period_end) > new Date());
   const a = await x.allowance(A, "tutor");
   assert.equal(a.used, 5); assert.equal(a.allowance, 5);
@@ -109,44 +116,47 @@ test("failed requests give the use back but their cost still counts; stale reser
   await x.close();
 });
 
-test("allowances reset: Free at the start of each calendar month, Pro when its billing period renews", async () => {
+test("allowances reset when the billing period renews", async () => {
   const x = await db();
   await x.owner(OPEN);
-  // last month's uses don't count for Free
+  // uses before the current period don't count
   await x.owner(`insert into public.tutor_usage (user_id, mode, status, created_at) select '${A}', 'socratic', 'ok', date_trunc('month', now()) - interval '1 day' from generate_series(1, 5)`);
   assert.equal((await x.allowance(A, "tutor")).used, 0);
   assert.ok((await x.claim(A)).usage_id);
-  // Pro: uses before the current period started don't count; uses inside it do
+  // Ultra: uses before the current period started don't count; uses inside it do
   await x.pro(B, "now() - interval '2 days'", "now() + interval '28 days'");
   await x.owner(`insert into public.tutor_usage (user_id, mode, status, created_at) select '${B}', 'pack', 'ok', now() - interval '3 days' from generate_series(1, 20);
     insert into public.tutor_usage (user_id, mode, status, created_at) select '${B}', 'pack', 'ok', now() - interval '1 day' from generate_series(1, 3)`);
   assert.equal((await x.allowance(B, "pack")).used, 3);
-  assert.equal((await x.allowance(B, "pack")).allowance, 5);
+  assert.equal((await x.allowance(B, "pack")).allowance, 8);
   // the period renews (Stripe moves it on): back to zero
   await x.owner("update public.subscriptions set current_period_start = now() - interval '1 minute', current_period_end = now() + interval '30 days'");
   assert.equal((await x.allowance(B, "pack")).used, 0);
   await x.close();
 });
 
-test("subscription changes: upgrading gives the Pro allowance at once, downgrading falls back to Free's", async () => {
+test("subscription changes: upgrading gives Ultra's allowance at once, downgrading gives Pro's, cancelling ends it", async () => {
   const x = await db();
   await x.owner(OPEN);
   for (let i = 0; i < 5; i++) await x.settle(A, (await x.claim(A)).usage_id);
   assert.equal((await x.claim(A)).reason, "allowance");
-  // upgrade: the Pro period starts now, so earlier Free uses don't count against it
+  // upgrade: the Ultra period starts now, so earlier uses don't count against it
   await x.owner(`update public.tutor_usage set created_at = now() - interval '1 minute'`);
   await x.pro(A, "now() - interval '1 second'", "now() + interval '30 days'");
   let a = await x.allowance(A, "tutor");
-  assert.equal(a.plan, "pro"); assert.equal(a.allowance, 40); assert.equal(a.used, 0);
+  assert.equal(a.plan, "pro"); assert.equal(a.allowance, 60); assert.equal(a.used, 0);
   for (let i = 0; i < 10; i++) await x.settle(A, (await x.claim(A)).usage_id);
-  // a payment fails: still Pro during the grace period
+  // a payment fails: still Ultra during the grace period
   await x.owner("update public.subscriptions set status = 'past_due'");
   assert.equal((await x.allowance(A, "tutor")).plan, "pro");
-  // cancelled and expired: Free again, and this calendar month's 15 uses exceed Free's 5
-  await x.owner("update public.subscriptions set status = 'canceled', current_period_end = now() - interval '1 day'");
+  // downgrade to Gradify Pro: its allowance, and this period's uses already count
+  await x.owner("update public.subscriptions set status = 'active', plan = 'plus'");
   a = await x.allowance(A, "tutor");
-  assert.equal(a.plan, "free"); assert.equal(a.allowance, 5); assert.equal(a.used, 15);
+  assert.equal(a.plan, "plus"); assert.equal(a.allowance, 5); assert.equal(a.used, 10);
   assert.equal((await x.claim(A)).reason, "allowance");
+  // cancelled and expired: no Gradify AI
+  await x.owner("update public.subscriptions set status = 'canceled', current_period_end = now() - interval '10 days'");
+  assert.equal((await x.claim(A)).reason, "plan_required");
   await x.close();
 });
 
@@ -163,7 +173,7 @@ test("a tutor conversation uses one allowance however many turns it has, up to t
     await x.settle(A, r.usage_id);
   }
   assert.equal((await x.allowance(A, "tutor")).used, 1);
-  assert.equal((await x.claim(A, "socratic", { conv: c1 })).reason, "conversation_long", "Free conversations end at 12 turns");
+  assert.equal((await x.claim(A, "socratic", { conv: c1 })).reason, "conversation_long", "conversations end at the plan's turn limit");
   // the same id in another mode is a new conversation
   assert.equal((await x.claim(A, "examiner", { conv: c1 })).counted, true);
   // a conversation whose first turn failed hasn't used anything, so its next turn is the counted one
@@ -193,7 +203,7 @@ test("rate limits per learner and across everyone", async () => {
 
 test("spending caps: each learner's monthly fair-use cap, the daily budget and the monthly budget", async () => {
   const x = await db();
-  await x.owner(`${OPEN}; update public.ai_plan_caps set monthly_pence = 10 where plan = 'free'`);
+  await x.owner(`${OPEN}; update public.ai_plan_caps set monthly_pence = 10 where plan = 'plus'`);
   const r = await x.claim(A, "pack");
   await x.settle(A, r.usage_id, { input: 50000, output: 20000 });   // about 47p at Opus prices
   assert.equal((await x.claim(A, "explain")).reason, "fair_use");
@@ -271,8 +281,9 @@ test("the owner-only overview can't be called by learners or the service role", 
 
 test("each feature names its model: Opus for tutoring and explanations, Sonnet for packs and quizzes; the owner can switch", async () => {
   const x = await db();
+  await x.owner("update public.ai_limits set per_period = 25 where plan = 'plus'");
   await x.owner(OPEN);
-  const want = { socratic: "claude-opus-5-5", mark: "claude-opus-5-5", explain: "claude-opus-5-5", card: "claude-opus-5-5", pack: "claude-sonnet-5-5", questions: "claude-sonnet-5-5", food: "claude-sonnet-5-5" };
+  const want = { socratic: "claude-opus-5-5", mark: "claude-opus-5-5", explain: "claude-opus-5-5", card: "claude-opus-5-5", pack: "claude-sonnet-5-5", questions: "claude-sonnet-5-5", summarise: "claude-sonnet-5-5", exam: "claude-sonnet-5-5", food: "claude-sonnet-5-5" };
   for (const [mode, model] of Object.entries(want)) assert.equal((await x.claim(A, mode)).model, model, mode);
   // the reservation is priced at the feature's model
   const est = async (uid, mode) => Number((await x.owner(`select est_pence from public.tutor_usage where user_id = '${uid}' and mode = '${mode}' order by id desc limit 1`))[0].est_pence);
@@ -282,11 +293,19 @@ test("each feature names its model: Opus for tutoring and explanations, Sonnet f
   assert.equal((await x.claim(B, "questions")).model, "claude-opus-5-5");
   // learners can't see or change the choice
   assert.equal((await x.as(A, "select * from public.ai_feature_models")).length, 0);
-  // the starting allowances
+  // a plan can be given its own model for a feature
+  await x.owner("insert into public.ai_plan_models (feature, plan, model) values ('explain', 'plus', 'claude-sonnet-5-5')");
+  assert.equal((await x.claim(A, "explain")).model, "claude-sonnet-5-5");
+  await x.close();
+});
+
+test("the starting allowances and caps: Free has none", async () => {
+  const x = await db({ plain: true });
   const lim = await x.owner("select feature, plan, per_period from public.ai_limits order by plan, feature");
-  assert.deepEqual(lim.map((r) => `${r.plan} ${r.feature} ${r.per_period}`), ["free explain 5", "free food 3", "free pack 1", "free quiz 2", "free tutor 5", "pro explain 25", "pro food 90", "pro pack 5", "pro quiz 8", "pro tutor 40"]);
-  const caps = await x.owner("select plan, monthly_pence from public.ai_plan_caps order by plan");
-  assert.deepEqual(caps.map((r) => [r.plan, Number(r.monthly_pence)]), [["free", 100], ["pro", 500]]);
+  assert.deepEqual(lim.map((r) => `${r.plan} ${r.feature} ${r.per_period}`), ["free explain 0", "free food 0", "free pack 0", "free quiz 0", "free tools 0", "free tutor 0",
+    "plus explain 15", "plus food 90", "plus pack 3", "plus quiz 5", "plus tools 10", "plus tutor 25", "pro explain 40", "pro explainback 20", "pro food 90", "pro pack 8", "pro quiz 12", "pro tools 30", "pro tutor 60"]);
+  const caps = await x.owner("select plan, monthly_pence, conversation_turns, pack_chars, audio_minutes from public.ai_plan_caps order by plan");
+  assert.deepEqual(caps.map((r) => [r.plan, Number(r.monthly_pence), r.conversation_turns, r.pack_chars, r.audio_minutes]), [["free", 0, 12, 40000, 0], ["plus", 350, 20, 80000, 120], ["pro", 750, 30, 120000, 300]]);
   await x.close();
 });
 
@@ -298,7 +317,7 @@ test("fair-use cap: a request whose worst case would pass the cap is refused bef
   const x = await db();
   const est = await capCost(x, "claude-opus-5-5", 1000, 1000);   // what one claim below reserves
   // a cap that leaves room for exactly two such requests and part of a third
-  await x.owner(`${OPEN}; update public.ai_plan_caps set monthly_pence = ${est * 2.5} where plan = 'free'`);
+  await x.owner(`${OPEN}; update public.ai_plan_caps set monthly_pence = ${est * 2.5} where plan = 'plus'`);
   const r1 = await x.claim(A, "explain"); await x.settle(A, r1.usage_id, { input: 1000, output: 1000 });
   const r2 = await x.claim(A, "explain"); await x.settle(A, r2.usage_id, { input: 1000, output: 1000 });
   assert.ok((await spent(x, A)) < est * 2.5, "still under the cap");
@@ -312,16 +331,16 @@ test("fair-use cap: a request whose worst case would pass the cap is refused bef
 
 test("fair-use cap: a request that exactly fills the cap is allowed; one a fraction over is refused", async () => {
   const x = await db();
-  await x.owner(`${OPEN}; update public.ai_plan_caps set monthly_pence = 1000000 where plan = 'free'`);
+  await x.owner(`${OPEN}; update public.ai_plan_caps set monthly_pence = 1000000 where plan = 'plus'`);
   const r1 = await x.claim(A, "explain"); await x.settle(A, r1.usage_id, { input: 1000, output: 1000 });
   // what the next claim reserves: its worst case at the feature's own model
   const [{ m }] = await x.owner("select coalesce((select model from public.ai_feature_models where feature = 'explain'), 'claude-opus-5-5') as m");
   const next = await capCost(x, m, 500, 500), before = await spent(x, A);
   // a cap a fraction short of spend + this request: refused
-  await x.owner(`update public.ai_plan_caps set monthly_pence = ${before + next - 0.0001} where plan = 'free'`);
+  await x.owner(`update public.ai_plan_caps set monthly_pence = ${before + next - 0.0001} where plan = 'plus'`);
   assert.equal((await x.claim(A, "explain", { input: 500, output: 500 })).reason, "fair_use");
   // exactly spend + this request: allowed, and spend lands on the cap (a >= check would refuse it)
-  await x.owner(`update public.ai_plan_caps set monthly_pence = ${before + next} where plan = 'free'`);
+  await x.owner(`update public.ai_plan_caps set monthly_pence = ${before + next} where plan = 'plus'`);
   assert.ok((await x.claim(A, "explain", { input: 500, output: 500 })).usage_id, "a request that exactly fills the cap");
   assert.equal(await spent(x, A), before + next, "spend equals the cap");
   await x.close();
@@ -330,7 +349,7 @@ test("fair-use cap: a request that exactly fills the cap is allowed; one a fract
 test("fair-use cap: in-flight requests count at their worst case, so two at once can't share the last room", async () => {
   const x = await db();
   const est = await capCost(x, "claude-opus-5-5", 1000, 1000);
-  await x.owner(`${OPEN}; update public.ai_plan_caps set monthly_pence = ${est * 1.5} where plan = 'free'`);
+  await x.owner(`${OPEN}; update public.ai_plan_caps set monthly_pence = ${est * 1.5} where plan = 'plus'`);
   // the first request is claimed and still running: its reservation holds the room
   const first = await x.claim(A, "explain");
   assert.ok(first.usage_id);
@@ -347,7 +366,7 @@ test("fair-use cap: in-flight requests count at their worst case, so two at once
 test("fair-use cap: a request that costs more than its estimate is recorded in full, and the next one is refused", async () => {
   const x = await db();
   const est = await capCost(x, "claude-opus-5-5", 1000, 1000);
-  await x.owner(`${OPEN}; update public.ai_plan_caps set monthly_pence = ${est * 1.5} where plan = 'free'`);
+  await x.owner(`${OPEN}; update public.ai_plan_caps set monthly_pence = ${est * 1.5} where plan = 'plus'`);
   const r = await x.claim(A, "explain");
   // the estimate under-counted the input tenfold (it is worked out from characters)
   const real = await x.settle(A, r.usage_id, { input: 10000, output: 1000 });
@@ -361,7 +380,7 @@ test("fair-use cap: a request that costs more than its estimate is recorded in f
 test("fair-use cap: failed requests give the use back but their cost still counts towards the cap", async () => {
   const x = await db();
   const est = await capCost(x, "claude-opus-5-5", 1000, 1000);
-  await x.owner(`${OPEN}; update public.ai_plan_caps set monthly_pence = ${est * 1.5} where plan = 'free'`);
+  await x.owner(`${OPEN}; update public.ai_plan_caps set monthly_pence = ${est * 1.5} where plan = 'plus'`);
   const r = await x.claim(A, "explain");
   const cost = await x.settle(A, r.usage_id, { input: 1000, output: 900, outcome: "failed" });
   assert.equal((await x.allowance(A, "explain")).used, 0, "the use is given back");

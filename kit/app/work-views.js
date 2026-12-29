@@ -15,7 +15,7 @@ import { confirmDestructive } from "../ui/overlay.js";
 import { toastLine } from "../ui/feedback.js";   // their status lines go to the one toast
 
 const ev_ = (n, p = {}) => { try { globalThis.gradifyConsent?.event(n, p); } catch { /* analytics off */ } };
-const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
+const btn = (label, attrs = "", primary = false) => `<button ${/\btype=/.test(attrs ?? "") ? "" : 'type="button" '}class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
 const head = (title, sub) => `<header class="sup-head"><a class="sup-back" href="#/cards" aria-label="Back to your cards">${icon("x")}</a><span class="kicker">${icon("shield")}${esc(title)}</span>${sub ? `<p class="sup-sub">${esc(sub)}</p>` : ""}</header>`;
 const junior = (c) => /^JuniorGradify$/.test(currentSite() || "") || /^JuniorGradify$/.test(c.x.profile?.site || "");
 const seesList = () => `<ul class="sup-list">${SEES.map((s) => `<li>${esc(s)}</li>`).join("")}</ul><p class="sup-sub">${esc(NEVER_SEES)}</p>`;

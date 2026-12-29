@@ -98,6 +98,23 @@ export function drawRibbon(size, { light = true, seed = 1, tone = light ? "iris"
   return cv;
 }
 
+// a colour's opacity, whatever form the browser gives it in: rgb(), rgba(), or color(srgb … / a) from color-mix()
+export function alphaOf(c) {
+  if (!c || c === "transparent") return 0;
+  const slash = c.match(/\/\s*([\d.]+)(%?)\s*\)$/);
+  if (slash) return slash[2] ? Number(slash[1]) / 100 : Number(slash[1]);
+  const m = c.match(/^rgba\(([^)]+)\)/);
+  return m ? Number(m[1].split(/[ ,]+/).filter(Boolean)[3] ?? 1) : 1;
+}
+
+// a gradient background that is solid all the way: every colour in it at least 85% opaque, no "transparent"
+export function solidImage(img) {
+  if (!img || img === "none" || /url\(|transparent/.test(img)) return false;
+  const cols = img.match(/(rgba?|color|oklab|oklch|lab|lch|hsla?)\([^()]*\)/g);
+  if (!cols) return false;
+  return cols.every((c) => alphaOf(c) >= 0.85);
+}
+
 // a box: something opaque enough that text inside it reads whatever is behind it
 function boxedBy(el, memo) {
   const chain = [];
@@ -108,9 +125,10 @@ function boxedBy(el, memo) {
     const cs = getComputedStyle(e);
     if (cs.position === "fixed" || cs.position === "sticky") { res = true; break; }   // bars and docks: boxed, and they move
     if (e.hasAttribute("data-lg") || e.classList.contains("glass")) { res = true; break; }
-    const bg = cs.backgroundColor, m = bg.match(/rgba?\(([^)]+)\)/);
-    const alpha = m ? (m[1].split(/[ ,/]+/).filter(Boolean)[3] ?? 1) : 1;
-    if ((bg !== "transparent" && Number(alpha) >= 0.6) || (cs.backgroundImage !== "none" && !/^url\(/.test(cs.backgroundImage) && parseFloat(cs.borderRadius) > 0)) { res = true; break; }
+    const bg = cs.backgroundColor, alpha = alphaOf(bg);
+    // a background counts only if it's close to solid: a see-through card (a tinted gradient, a 50% wash) lets the
+    // ribbon show through its words, which is exactly what this rule is for (owner, 16 Dec 2026)
+    if ((bg !== "transparent" && Number(alpha) >= 0.85) || (parseFloat(cs.borderRadius) > 0 && solidImage(cs.backgroundImage))) { res = true; break; }
     e = e.parentElement;
   }
   for (const c of chain) memo.set(c, res);

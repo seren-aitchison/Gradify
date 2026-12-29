@@ -103,13 +103,13 @@
 /* typed recall */
 .fc-type { width: min(100%, 28em); }
 .fc-type input {
-  width: 100%; padding: 13px 18px; border-radius: 999px; font: inherit; font-size: 16px; text-align: center; color: var(--fg);
+  width: 100%; padding: 13px 18px; border-radius: 12px; font: inherit; font-size: 16px; text-align: center; color: var(--fg);
   border: 1px solid light-dark(rgba(22, 22, 48, .12), rgba(255, 255, 255, .14)); background: light-dark(rgba(255, 255, 255, .6), rgba(0, 0, 0, .25));
   box-shadow: inset 0 1px 2px var(--lg-lo); transition: border-color .2s, box-shadow .2s;
 }
 .fc-type input:focus { outline: none; border-color: transparent; box-shadow: inset 0 1px 2px var(--lg-lo), 0 0 0 2px #f055dd, 0 0 0 5px rgba(240, 85, 221, .25); }
-.fc-typed { display: inline-flex; align-items: center; gap: 10px; padding: 7px 14px 7px 8px; border-radius: 999px; font-size: 14px; color: var(--mute); background: rgba(var(--v), .14); box-shadow: inset 0 0 0 1px rgba(var(--v), .45); max-width: 100%; }
-.fc-typed b { padding: 3px 10px; border-radius: 999px; color: var(--fg); background: rgb(var(--v)); font-size: 13px; }
+.fc-typed { display: inline-flex; align-items: center; gap: 10px; padding: 7px 14px 7px 8px; border-radius: 12px; font-size: 14px; color: var(--mute); background: rgba(var(--v), .14); box-shadow: inset 0 0 0 1px rgba(var(--v), .45); max-width: 100%; }
+.fc-typed b { padding: 3px 10px; border-radius: 12px; color: var(--fg); background: rgb(var(--v)); font-size: 13px; }
 .fc-typed span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .v-right { --v: 22, 163, 112; } .v-close { --v: 214, 136, 0; } .v-partial { --v: 214, 136, 0; } .v-wrong { --v: 220, 64, 64; }
 

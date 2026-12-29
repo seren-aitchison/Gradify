@@ -16,7 +16,8 @@ const root = new URL("../../", import.meta.url);
 const START = "<!-- course-overview: written by scripts/build-seo.mjs (scripts/seo/coursepages.mjs); edit it there -->", END = "<!-- /course-overview -->";
 // x^{2} and v_{0} (the notes' notation) as real superscripts and subscripts where Unicode has them, else ^(…) and _(…),
 // so "3^{x} = 20" never reads as "3x = 20"
-const SUP = { 0: "⁰", 1: "¹", 2: "²", 3: "³", 4: "⁴", 5: "⁵", 6: "⁶", 7: "⁷", 8: "⁸", 9: "⁹", "+": "⁺", "-": "⁻", "−": "⁻", "=": "⁼", "(": "⁽", ")": "⁾", n: "ⁿ", i: "ⁱ", x: "ˣ", y: "ʸ" };
+const SUP = { 0: "⁰", 1: "¹", 2: "²", 3: "³", 4: "⁴", 5: "⁵", 6: "⁶", 7: "⁷", 8: "⁸", 9: "⁹", "+": "⁺", "-": "⁻", "−": "⁻", "=": "⁼", "(": "⁽", ")": "⁾", n: "ⁿ", i: "ⁱ", x: "ˣ", y: "ʸ",
+  a: "ᵃ", b: "ᵇ", c: "ᶜ", d: "ᵈ", e: "ᵉ", f: "ᶠ", g: "ᵍ", h: "ʰ", k: "ᵏ", l: "ˡ", m: "ᵐ", o: "ᵒ", p: "ᵖ", r: "ʳ", s: "ˢ", t: "ᵗ", u: "ᵘ", v: "ᵛ", w: "ʷ", z: "ᶻ" };
 const SUB = { 0: "₀", 1: "₁", 2: "₂", 3: "₃", 4: "₄", 5: "₅", 6: "₆", 7: "₇", 8: "₈", 9: "₉", "+": "₊", "-": "₋", "−": "₋", "=": "₌", "(": "₍", ")": "₎", a: "ₐ", e: "ₑ", o: "ₒ", x: "ₓ", h: "ₕ", k: "ₖ", l: "ₗ", m: "ₘ", n: "ₙ", p: "ₚ", s: "ₛ", t: "ₜ", i: "ᵢ", r: "ᵣ" };
 const script = (t, map, mark) => ([...t].every((c) => map[c]) ? [...t].map((c) => map[c]).join("") : [...t].length === 1 ? `${mark}${t}` : `${mark}(${t})`);
 // subscripts first, so a superscript that contains one (e^{−E/k_{B}T}) is whole when it's converted. Other braces
@@ -60,10 +61,10 @@ export function overviewHtml(api, { leads = new Map(), lessonHref = (l) => `#/le
   const units = api.units, lessons = units.reduce((s, u) => s + u.lessons.length, 0), written = units.filter((u) => u.written).length;
   const cov = COVERAGE[api.slug]?.serves?.filter((x) => x.q) || [];
   const levels = (api.levels || []).filter(Boolean), paths = (api.paths || []).filter((p) => p.name), exams = (api.exams || []).length;
-  const intro = `${esc(api.site)}'s free ${esc(api.name)} course runs from <b>${esc(units[0].title)}</b> to <b>${esc(units.at(-1).title)}</b>: ${n(lessons, "lesson")} in ${n(units.length, u1)}, each with notes, flashcards and check questions${levels.length ? ` at three levels (${levels.map(esc).join(", ")})` : ""}.${site?.who ? ` It's written for ${esc(site.who.charAt(0).toLowerCase() + site.who.slice(1))}.` : ""}`;
+  const intro = `${esc(api.site)}'s free ${esc(api.name)} course runs from <b>${esc(units[0].title)}</b> to <b>${esc(units.at(-1).title)}</b>: ${n(lessons, "lesson")} in ${n(units.length, u1)}, each with notes, review cards and check questions${levels.length ? ` at three levels (${levels.map(esc).join(", ")})` : ""}.${site?.who ? ` It's written for ${esc(site.who.charAt(0).toLowerCase() + site.who.slice(1))}.` : ""}`;
   return `${START}
     <section class="course-overview" id="course-syllabus" aria-labelledby="co-ov-h">
-      <h1 id="co-ov-h" data-static-h1>Free ${esc(api.name)} course: revision notes, flashcards and questions</h1>
+      <h1 id="co-ov-h" data-static-h1>Free ${esc(api.name)} course: lessons, notes and practice questions</h1>
       <p class="co-ov-lead">${intro}</p>
       ${api.notice ? `<p class="co-ov-notice">${plain(api.notice)}</p>` : ""}
       <h2>Course overview</h2>
@@ -75,7 +76,7 @@ export function overviewHtml(api, { leads = new Map(), lessonHref = (l) => `#/le
       </ul>
       <h2>${esc(U)}s and lessons</h2>
       ${units.map((u) => { const t = topicFor(u); return `<details class="co-ov-unit"${u.n === 1 ? " open" : ""}><summary><h3>${esc(U)} ${u.n}: ${esc(u.title)}</h3> <span>${n(u.lessons.length, "lesson")}${u.written ? "" : " · planned"}</span></summary>
-        ${t ? `<p><a href="${t}">${esc(u.title)}: key terms, sample flashcards and a quick quiz</a></p>` : ""}
+        ${t ? `<p><a href="${t}">${esc(u.title)}: key terms, review cards and a quick quiz</a></p>` : ""}
         <ol>${u.lessons.map((l) => { const lead = leads.get(l.id); return `<li><a href="${lessonHref(l)}">${esc(l.title)}</a>${lead ? `: ${esc(first(lead))}` : ""}</li>`; }).join("")}</ol></details>`; }).join("\n      ")}
       ${plans.length ? `<h2>Study plans</h2><ul class="co-ov-plans">${plans.map(([h, name]) => `<li><a href="${h}">${esc(unesc(name))}</a></li>`).join("")}</ul>` : ""}
       <p class="co-ov-more">More for ${esc(api.name)}: ${topicsHub ? `<a href="${topicsHub}">all ${esc(api.name)} topics</a> · ` : ""}<a href="/tools/">free study tools</a> · <a href="/guides/">study guides</a></p>

@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "selection-bias": {
+    e: "A study of a new heart drug recruits only patients from a specialist clinic, who are sicker than average, so the results may not apply to patients seen by GPs. Doctors choosing which patients get a treatment can also create bias.",
+    m: "Thinking a bigger sample fixes selection bias. If the way people are chosen is skewed, a larger sample is just as skewed.",
+    x: "Name the source of bias in a study design and suggest a fix: random sampling for representativeness, random allocation to groups, and comparing baseline characteristics.",
+    q: [["How does randomisation reduce selection bias?", "It gives every participant the same chance of being in each group, so differences between groups are due to chance."],
+      ["What is volunteer bias?", "A type of selection bias where people who volunteer differ from those who don't, for example being healthier or more motivated."]],
+  },
+  "selective-breeding": {
+    e: "Farmers bred wild mustard over centuries into cabbage, broccoli, cauliflower and kale. Robert Bakewell's 18th-century breeding of Leicester sheep for meat was part of the Agricultural Revolution.",
+    m: "Thinking selective breeding creates new alleles. It only selects from variation already present; new alleles still come from mutation.",
+    x: "Describe the steps (choose parents with the trait, breed, select the best offspring, repeat over generations) and evaluate the loss of genetic diversity and health problems in some breeds.",
+    q: [["What is the difference between selective breeding and genetic engineering?", "Selective breeding chooses which organisms reproduce; genetic engineering changes the DNA directly."],
+      ["Why can selective breeding cause health problems?", "Breeding close relatives raises the chance of harmful recessive alleles being inherited together."]],
+  },
+  "selective-toxicity": {
+    e: "Penicillin targets the peptidoglycan cell wall, which bacteria have and human cells don't. Some antibiotics target bacterial 70S ribosomes, which differ from human 80S ribosomes.",
+    m: "Thinking antibiotics have no effect on human cells at all. Selectivity is never perfect, which is why side effects such as gut upset or allergies occur.",
+    x: "Explain selective toxicity by comparing prokaryotic and eukaryotic cell structures, and explain why antibiotics don't work on viruses.",
+    q: [["Why don't antibiotics work on viruses?", "Viruses have no cell wall, ribosomes or metabolism of their own for antibiotics to target."],
+      ["Why are antifungal and antiviral drugs harder to make?", "Fungi are eukaryotes like us, and viruses use our own cells, so there are fewer unique targets."]],
+  },
+  sensitisation: {
+    e: "A child stung by a wasp produces IgE antibodies that coat mast cells; this first exposure is sensitisation. A second sting can trigger a strong allergic reaction. In psychology, a loud bang makes you jump more at the next small noise.",
+    m: "Expecting a reaction on first exposure to an allergen. The first exposure sensitises; symptoms come on later exposures.",
+    x: "In biology, describe the two stages of an allergic response. In psychology, contrast sensitisation with habituation as forms of non-associative learning.",
+    q: [["What is the difference between sensitisation and habituation?", "Habituation is a reduced response to a repeated harmless stimulus; sensitisation is an increased response after a strong or harmful one."],
+      ["Which cells are involved in allergic sensitisation?", "B cells make IgE, which binds to mast cells ready to release histamine."]],
+  },
+  septum: {
+    e: "In the heart, the septum keeps oxygenated blood in the left side separate from deoxygenated blood in the right. A hole in the septum is a congenital heart defect. In fungi, septa divide hyphae into compartments.",
+    m: "Forgetting why the septum matters. Without it, oxygenated and deoxygenated blood would mix, reducing the oxygen delivered to tissues.",
+    x: "Label the septum on a heart diagram and explain how it allows the double circulation to deliver blood at different pressures to the lungs and body.",
+    q: [["What is a hole in the heart?", "An opening in the septum, such as an atrial or ventricular septal defect, letting blood pass between sides."],
+      ["Does the septum conduct electrical signals?", "Yes, the bundle of His runs down the septum carrying impulses to the ventricles."]],
+  },
+  sewage: {
+    e: "At a sewage works, screening removes large objects, sedimentation separates sludge, and aerobic bacteria digest organic matter before clean effluent is released to rivers. Sludge can be digested anaerobically to make biogas.",
+    m: "Thinking untreated sewage only harms through disease. It also causes eutrophication-like oxygen loss as bacteria decompose the organic matter.",
+    x: "Describe the stages of sewage treatment and explain the effect of untreated sewage on rivers, using biochemical oxygen demand and indicator species.",
+    q: [["Why is sewage treated with aerobic bacteria?", "They break down organic matter quickly into carbon dioxide and water."],
+      ["Why are sewage overflows controversial in the UK?", "Combined sewers can release untreated sewage into rivers and the sea after heavy rain."]],
+  },
+  "sickle-cell-anaemia": {
+    e: "A child inherits the sickle allele from both parents. When oxygen is low, their red blood cells become sickle-shaped, block small vessels and cause painful crises. Carriers rarely have symptoms and are more resistant to malaria.",
+    m: "Saying carriers have the disease. Heterozygous carriers have sickle cell trait and are usually healthy.",
+    x: "Explain the base substitution, the change from glutamic acid to valine, and how heterozygote advantage keeps the allele common where malaria is widespread.",
+    q: [["Why is sickle cell common in parts of Africa?", "Carriers are protected against severe malaria, so the allele is favoured by natural selection there."],
+      ["Can sickle cell anaemia be cured?", "A bone marrow transplant can cure it, and gene therapies are now approved."]],
+  },
+  sink: {
+    e: "In summer, the roots and developing fruits of a plant are sinks, receiving sucrose made in the leaves. In spring, a potato tuber acts as a source, supplying sugar to new shoots.",
+    m: "Thinking sources and sinks are fixed. The same organ can switch, like a tuber that is a sink in summer and a source in spring.",
+    x: "Use the mass flow hypothesis to explain translocation in the phloem from source to sink, and how ringing experiments support it.",
+    q: [["What is a source in plants?", "Where sugars are made or released, such as leaves or storage organs."],
+      ["How does sucrose move from source to sink?", "By mass flow in the phloem, driven by pressure differences."]],
+  },
+  snp: {
+    e: "At one position on a chromosome, most people have C but some have T. This SNP might change one amino acid, or have no effect. Genetic testing companies read hundreds of thousands of SNPs.",
+    m: "Thinking every SNP causes disease. Most have no known effect; a few are linked to disease risk or drug responses.",
+    x: "Explain how SNPs are used in genome-wide association studies, ancestry testing and personalised medicine.",
+    q: [["How many SNPs are there?", "Each person has millions of SNPs compared with the reference genome."],
+      ["What is pharmacogenomics?", "Using a person's genetic variants, such as SNPs, to choose medicines and doses."]],
+  },
+  solvent: {
+    e: "Water is the solvent in salt water, dissolving sodium chloride. In chromatography, the solvent carries substances up the paper. Ethanol is used as a solvent in the emulsion test.",
+    m: "Confusing solvent and solute. The solute dissolves; the solvent does the dissolving.",
+    x: "Explain why water is a good solvent in living things (it is polar), and in practicals note solvent hazards such as flammability.",
+    q: [["Why is water a good solvent?", "It's polar, so it attracts and surrounds ions and other polar molecules."],
+      ["What is a non-polar solvent?", "A solvent like hexane that dissolves non-polar substances such as fats."]],
+  },
+};

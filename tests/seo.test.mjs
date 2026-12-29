@@ -54,7 +54,7 @@ test("topic pages come from the real course notes, with sample flashcards", () =
   const p = files.get("topics/chemistry/u01/index.html");
   assert.ok(p, "chemistry unit 1 has a topic page");
   assert.match(p, /Matter and its classification/);
-  assert.match(p, /Five sample flashcards/);
+  assert.match(p, /Five sample cards/);
   // a pilot lesson: the topic page links to its own page, which links into the lesson in the course app
   assert.match(p, /href="\/lessons\/chemistry\/u01-02\/"/);
   assert.match(files.get("lessons/chemistry/u01-02/index.html"), /href="\/scigradify\/chemistry\/#\/lesson\/u01-02"/);

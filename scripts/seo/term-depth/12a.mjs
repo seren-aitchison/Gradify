@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "equity-theory": {
+    e: "A nurse learns a colleague doing the same job earns £3,000 more. Feeling under-rewarded, she may cut her effort, ask for a pay rise or leave, to restore fairness.",
+    m: "Thinking equity theory is about equal pay. It's about the ratio of what people put in to what they get out, compared with others.",
+    x: "Apply Adams's theory to a workplace case, name the ways people restore equity, and evaluate it: perceptions of fairness differ between people.",
+    q: [["Who developed equity theory?", "John Stacey Adams, in 1963."],
+      ["What happens if someone feels over-rewarded?", "They may feel guilty and work harder, though people tolerate this more easily than being under-rewarded."]],
+  },
+  "flexible-working": {
+    e: "An employee asks to work compressed hours, four longer days a week. Since April 2024, UK employees can request flexible working from their first day, and employers must consider it reasonably.",
+    m: "Thinking employers must agree to every request. They can refuse for one of the business reasons set out in law, but must handle requests reasonably.",
+    x: "Evaluate flexible working for employers (retention, wider recruitment) and employees (balance), and the challenges of communication and fairness.",
+    q: [["What types of flexible working are there?", "Part-time, job sharing, flexitime, compressed hours, annualised hours and remote or hybrid working."],
+      ["How quickly must an employer respond?", "Within two months, under current UK rules."]],
+  },
+  float: {
+    e: "In a building project, painting can start any time in a 5-day window without delaying completion; it has 5 days' float. In Python, 3.14 is a float. In retail, the float is the cash in the till at the start of the day.",
+    m: "In project management, thinking critical activities have float. Activities on the critical path have zero float.",
+    x: "Calculate total float from a network diagram (latest finish − earliest start − duration) and identify the critical path.",
+    q: [["What is the critical path?", "The sequence of activities with zero float, which determines the shortest project time."],
+      ["Why can floats be imprecise in programming?", "Many decimals can't be stored exactly in binary, so small rounding errors occur."]],
+  },
+  "foreign-direct-investment": {
+    e: "Nissan built a car factory in Sunderland in the 1980s, creating thousands of jobs. Chinese firms investing in African ports and railways is also FDI.",
+    m: "Confusing FDI with buying shares. FDI involves a lasting interest and control, such as building or buying a factory; portfolio investment is buying shares without control.",
+    x: "Evaluate FDI for the host country (jobs, technology, tax) against drawbacks (profits sent abroad, footloose firms, environmental harm).",
+    q: [["What attracts FDI?", "Large markets, skilled or cheap labour, political stability, low taxes and good infrastructure."],
+      ["What is a transnational corporation?", "A company operating in more than one country, the main source of FDI."]],
+  },
+  franchise: {
+    e: "A franchisee pays McDonald's a fee and royalties to run a restaurant under its brand and system. In history, the 1918 Representation of the People Act extended the franchise to women over 30 who met a property qualification.",
+    m: "Thinking franchisees have freedom to change the product. They must follow the franchisor's system closely.",
+    x: "In business, evaluate franchising for both parties. In history, explain how the franchise was extended through the Reform Acts and why.",
+    q: [["What are franchise royalties?", "Ongoing payments, often a percentage of sales, from franchisee to franchisor."],
+      ["When did women get the vote on equal terms with men in the UK?", "In 1928, through the Equal Franchise Act."]],
+  },
+  "gantt-chart": {
+    e: "A dissertation plan shows literature review in weeks 1 to 6, data collection in weeks 5 to 12 and writing-up from week 10, with bars showing overlaps.",
+    m: "Thinking a Gantt chart shows dependencies clearly. Basic charts show timing; a network diagram shows which tasks depend on others more clearly.",
+    x: "Use a Gantt chart to plan a project, then evaluate it: easy to read, but less useful for complex dependencies.",
+    q: [["Who invented the Gantt chart?", "Henry Gantt popularised it around 1910."],
+      ["What is a milestone on a Gantt chart?", "A key point in the project, often shown as a diamond."]],
+  },
+  gatekeeper: {
+    e: "A researcher studying young offenders needs permission from prison governors, who act as gatekeepers. In business buying decisions, a PA who filters sales calls is a gatekeeper.",
+    m: "Assuming gatekeepers are neutral. They may only allow access to certain participants, which can bias a sample.",
+    x: "In research, discuss how gatekeepers affect access, sampling and ethics. In marketing, identify the gatekeeper in the decision-making unit.",
+    q: [["Why do gatekeepers matter in research?", "They control who the researcher can reach, which can shape the data."],
+      ["What is a decision-making unit?", "Everyone involved in a buying decision: users, influencers, deciders, buyers and gatekeepers."]],
+  },
+  glocalisation: {
+    e: "McDonald's sells the McAloo Tikki burger in India and doesn't serve beef there. Netflix makes local-language series for different countries.",
+    m: "Treating glocalisation as the same as globalisation. It's adapting global products or ideas to local cultures.",
+    x: "Use examples to show how firms balance standardisation (cheaper) with adaptation (more appealing to local customers).",
+    q: [["Who popularised glocalisation?", "The sociologist Roland Robertson, in the 1990s."],
+      ["Why do firms glocalise?", "To appeal to local tastes, laws and cultures while keeping a global brand."]],
+  },
+  "goal-displacement": {
+    e: "A hospital focuses on hitting waiting-time targets by reclassifying patients rather than improving care. The target has replaced the goal of good care.",
+    m: "Thinking goal displacement only happens through laziness. It's often a rational response to how performance is measured.",
+    x: "Link goal displacement to Merton's critique of bureaucracy and to target-setting in public services.",
+    q: [["What is Goodhart's law?", "When a measure becomes a target, it ceases to be a good measure."],
+      ["How can goal displacement be avoided?", "Use several measures, focus on outcomes and review targets regularly."]],
+  },
+  grievance: {
+    e: "An employee feels unfairly treated over shift allocation, raises it informally, then puts it in writing. The employer holds a meeting, decides and offers a right of appeal.",
+    m: "Skipping the formal process. Following the Acas Code of Practice matters; tribunals can adjust awards if it's ignored.",
+    x: "Outline the grievance process under the Acas Code and evaluate its role in resolving conflict before tribunal.",
+    q: [["What is the Acas Code of Practice?", "Guidance on handling disciplinary and grievance issues fairly, which tribunals take into account."],
+      ["Can an employee be accompanied at a grievance meeting?", "Yes, by a colleague or trade union representative."]],
+  },
+};

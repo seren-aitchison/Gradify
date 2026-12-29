@@ -11,6 +11,7 @@
 //
 // mountMindMap(el, { pack | tree, learnt, questions, esc, onLearn, onPractised, toast,
 //                    title, kicker, barExtra, onHead, menuItems, onClose, storeKey }) → { refresh, destroy, scene }
+//   askTutor(label): when given, a tapped node offers "Ask the tutor about this".
 //   pack: a Notes Studio analysis; tree: a lesson's mind map (kit/maps/build.js). barExtra/onHead add controls to the bar
 //   (the lesson viewer's map switcher), menuItems add to the ⋯ menu ({ act, icon, label, run }), onClose adds ×.
 import { icon } from "../../core/icons.js";
@@ -58,7 +59,7 @@ const SHORTCUTS = [["Drag", "Pan the map, or move a node and its arm"], ["Ctrl/�
   ["/", "Find a term"], ["+  −  0", "Zoom in, out, fit"], ["E  C", "Expand or collapse every arm"], ["Space · 1 · 2", "Reveal, knew it, not yet (while practising)"], ["?", "These shortcuts"], ["Esc", "Close, clear or stop"]];
 
 export function mountMindMap(el, { pack = null, tree = null, learnt = new Set(), questions = [], esc = (s) => String(s), onLearn = () => {}, onPractised = () => {}, toast = () => {},
-  title = null, kicker = "Spidermap", barExtra = "", onHead = null, menuItems = [], onClose = null, storeKey = null, weak = null, drill = false }) {
+  title = null, kicker = "Spidermap", barExtra = "", onHead = null, menuItems = [], onClose = null, storeKey = null, weak = null, drill = false, askTutor = null }) {
   loadMindMapCss();
   const key = DEFAULTS.storageKey + (storeKey || mapKey(pack));
   const build = (edits) => (tree ? buildTreeMap(tree, { learnt, edits }) : buildMap(pack, { learnt, edits }));
@@ -519,6 +520,8 @@ export function mountMindMap(el, { pack = null, tree = null, learnt = new Set(),
       const used = intel.links.filter((l) => l.kind === "formula" && l.to === n.id).map((l) => l.from);
       body = `<p class="smp-eq"><code>${esc(n.label)}</code></p>${used.length ? `<h5>Made from</h5><div class="smp-chips">${used.map((x) => chip(x)).join("")}</div>` : ""}${userLinks(n)}`;
     } else if (n.type === "note") body = `<p class="smp-sub">Your own note. Double-click it on the map, or use Rename, to change it.</p>${userLinks(n)}`;
+    // a paid tutor question about this idea (the lesson viewer passes askTutor): it only fills the question in
+    if (askTutor && !n.custom && !n.gap && !veiled(n)) acts.push(`<button type="button" class="smp-btn" data-act="ask-tutor">${ico("sparkle")}Ask the tutor about this</button>`);
     acts.push(`<button type="button" class="smp-btn" data-act="add">${ico("plus")}Add a note</button>`, `<button type="button" class="smp-btn" data-act="rename">${ico("edit")}Rename</button>`);
     if (n.type !== "root") acts.push(`<button type="button" class="smp-btn danger" data-act="remove">${ico("trash")}${n.custom ? "Delete" : "Hide"}</button>`);
     return `${top}<div class="smp-body">${body}</div><div class="smp-acts">${acts.join("")}</div>`;
@@ -974,6 +977,7 @@ export function mountMindMap(el, { pack = null, tree = null, learnt = new Set(),
       case "deselect": S.selected = null; S.linking = null; renderPanel(); highlight(); break;
       case "reveal": if (n) { S.revealed.add(n.id); renderNodes(); renderPanel(); } break;
       case "learn": if (n?.fact) toggleLearn(n); break;
+      case "ask-tutor": if (n && askTutor) askTutor(n.fact?.term || n.label); break;
       case "fold": if (n) toggleFold(n.id); break;
       case "zoomto": if (n) fit([n.id, ...descendants(map, n.id)]); break;
       case "add": addNote(n ? n.id : "root"); break;

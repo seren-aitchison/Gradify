@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  condition: {
+    e: "Temperature is a condition for a lizard: it affects activity but is not used up, unlike food, which is a resource. In contract law, the requirement in Poussard v Spiers that an opera singer attend opening night was treated as a condition, so missing it allowed termination.",
+    m: "In ecology, calling light a condition in every case. For plants, light is consumed in photosynthesis and is a resource; temperature and pH are conditions.",
+    x: "In ecology, separate conditions from resources when describing niches; in contract law, classify terms as conditions, warranties or innominate terms and state the remedies for breach.",
+    q: [["What is the remedy for breach of a condition?", "The innocent party may terminate the contract and claim damages."],
+      ["How is a warranty different?", "Breach of a warranty only allows damages, not termination."]],
+  },
+  "doubling-time": {
+    e: "A bacterial population growing at 0.35 per hour doubles every ln 2 ÷ 0.35 ≈ 2 hours. Money at 7% compound interest doubles in about 10 years, close to the rule of 72's estimate of 72 ÷ 7.",
+    m: "Applying doubling time to linear growth. It is constant only for exponential growth; for linear growth each doubling takes longer.",
+    x: "Use td = ln 2/r, the rule of 70 or 72 for quick estimates, and relate doubling time to exponential growth models in populations and finance.",
+    q: [["What is the rule of 72?", "Divide 72 by the percentage growth rate to estimate the doubling time."],
+      ["Do real populations keep doubling?", "Not for long; limited resources slow growth, giving logistic rather than exponential growth."]],
+  },
+  "expected-frequency": {
+    e: "If 100 pea plants come from a cross expected to give a 3:1 ratio, the expected frequencies are 75 and 25. A chi-squared test compares these with observed counts, such as 70 and 30.",
+    m: "Using percentages instead of counts in a chi-squared test. Expected frequencies must be counts, and each should usually be at least 5.",
+    x: "Calculate expected frequencies from a ratio or from row and column totals (row total × column total ÷ grand total), and use them in a chi-squared test.",
+    q: [["How are expected frequencies found in a contingency table?", "Multiply the row total by the column total and divide by the grand total."],
+      ["Why must expected values be at least 5?", "Below that, the chi-squared approximation becomes unreliable."]],
+  },
+  "fundamental-niche": {
+    e: "In Connell's study, one barnacle species could live across the whole rocky shore when its competitor was removed: that was its fundamental niche. With the competitor present, it was confined to the upper shore, its realised niche.",
+    m: "Treating fundamental and realised niche as the same. The realised niche is usually smaller, because competitors, predators and parasites restrict where a species actually lives.",
+    x: "Use Connell's barnacles or similar examples to explain how competition shrinks the fundamental niche to the realised niche, and relate this to competitive exclusion.",
+    q: [["What is the realised niche?", "The part of the fundamental niche a species actually uses in the presence of other species."],
+      ["What is competitive exclusion?", "Two species with identical niches cannot coexist indefinitely; one outcompetes the other."]],
+  },
+  "manipulative-experiment": {
+    e: "To test whether limpets control seaweed, ecologists remove limpets from some rock patches and leave others untouched as controls. If seaweed spreads only where limpets were removed, grazing is shown to matter.",
+    m: "Assuming a correlation from field surveys proves cause. A manipulative experiment changes one factor deliberately, with controls, so cause and effect can be tested.",
+    x: "Design a manipulative field or lab experiment with replicates and controls, and weigh its strengths against observational studies, including ethics and realism.",
+    q: [["What is a natural experiment?", "A study using a change that happened without the researcher, such as a storm removing a predator."],
+      ["Why use replicates?", "To show the result is consistent and not caused by one unusual plot or sample."]],
+  },
+  "non-parametric-test": {
+    e: "A psychologist compares stress ratings from 1 to 10 between two groups. Because ratings are ordinal and may not be normal, they use a Mann–Whitney U test, which compares ranks, instead of an independent t-test.",
+    m: "Thinking non-parametric tests are always worse. They are slightly less powerful when data are normal, but more reliable when data are skewed, ordinal or from small samples.",
+    x: "Choose between parametric and non-parametric tests using the level of measurement, design and distribution, and name the right test, such as Wilcoxon, Mann–Whitney or Spearman.",
+    q: [["When should a non-parametric test be used?", "When data are ordinal, clearly skewed, or the sample is too small to check normality."],
+      ["What is the non-parametric version of a paired t-test?", "The Wilcoxon signed-rank test."]],
+  },
+  "photic-zone": {
+    e: "In clear ocean water, the photic zone reaches about 200 m deep; in a murky lake it may be only a few metres. Almost all phytoplankton live in it, so it supports most marine food webs.",
+    m: "Thinking nothing lives below the photic zone. Deep-sea animals survive on falling organic matter, and hydrothermal vent communities depend on chemosynthesis.",
+    x: "Explain how light limits primary production with depth, link the photic zone to nutrient availability and upwelling, and describe the effects of turbidity.",
+    q: [["What limits the depth of the photic zone?", "Water clarity: suspended sediment and plankton absorb and scatter light."],
+      ["Why are some photic zones unproductive?", "Nutrients sink below the surface, so without upwelling they can limit growth."]],
+  },
+  resistance: {
+    e: "A 6 V supply driving 0.5 A through a lamp means its resistance is 12 Ω. In ecology, an old-growth forest may barely change in a drought, showing high resistance, whereas a grassland may change quickly but recover fast, showing resilience.",
+    m: "In ecology, confusing resistance with resilience. Resistance is how little the system changes during a disturbance; resilience is how quickly it recovers afterwards.",
+    x: "Use R = V/I, series and parallel rules and I–V graphs; in ecology compare the resistance and resilience of ecosystems after disturbance.",
+    q: [["What affects the resistance of a wire?", "Its length, cross-sectional area, material and temperature."],
+      ["Which ecosystems are resistant?", "Those with high biodiversity and large biomass stores, such as mature forests."]],
+  },
+  "speciesarea-relationship": {
+    e: "Surveys of Caribbean islands show that an island ten times larger has roughly twice as many species. Fitted to S = cA^z, typical z values for islands are about 0.2 to 0.35.",
+    m: "Assuming that halving a habitat halves its species. Because the curve flattens, halving area loses fewer than half the species at first, but losses continue over time as populations shrink.",
+    x: "Use the species–area relationship to predict species loss from habitat destruction, plot it on log–log axes, and link it to island biogeography and reserve design.",
+    q: [["Why do larger areas hold more species?", "They contain more habitats, support larger populations and reduce extinction risk."],
+      ["Why plot on log–log axes?", "A power law becomes a straight line, with gradient equal to z."]],
+  },
+  "sustainable-development-goals": {
+    e: "SDG 6 aims for clean water and sanitation for all, SDG 7 for affordable clean energy, and SDG 13 for climate action. Engineering projects such as solar mini-grids in rural Kenya are often framed by the goals they support.",
+    m: "Treating each goal in isolation. The goals interact: expanding farmland for food security (SDG 2) may harm life on land (SDG 15), so trade-offs must be managed.",
+    x: "Evaluate a project or policy against relevant SDGs, discuss synergies and trade-offs, and assess progress using indicators and data.",
+    q: [["How many SDGs are there?", "Seventeen goals with 169 targets, to be met by 2030."],
+      ["What came before the SDGs?", "The Millennium Development Goals, which ran from 2000 to 2015."]],
+  },
+};

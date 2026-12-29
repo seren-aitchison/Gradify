@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "right-to-buy": {
+    e: "Under the Housing Act 1980, council tenants could buy their homes at discounts of up to 50%. About 2 million homes were sold in England by the 2020s, but few were replaced, contributing to long social housing waiting lists.",
+    m: "Seeing Right to Buy only as a housing policy. It was also ideological: Thatcher wanted a property-owning democracy and to reduce the role of the state.",
+    x: "Evaluate the social and political effects of Right to Buy, including home ownership, the shrinking social housing stock, and changes in class and voting.",
+    q: [["Why was Right to Buy popular?", "Tenants could own a home at a large discount, building wealth for their families."],
+      ["What criticisms are made?", "Council housing was not replaced, and many homes ended up as private rentals at higher rents."]],
+  },
+  "success-criteria": {
+    e: "For a history source question, success criteria might be: identify the provenance, use your own knowledge, and reach a judgement on usefulness. Pupils check their draft against each criterion before handing it in.",
+    m: "Writing success criteria as tasks, such as complete the worksheet. They should describe the qualities of good work, so pupils can use them to judge and improve.",
+    x: "Write clear, specific success criteria linked to learning intentions, and use them for self- and peer-assessment and feedback.",
+    q: [["How are success criteria different from learning intentions?", "Learning intentions say what pupils will learn; success criteria say how they will know they have learned it."],
+      ["Should pupils help write them?", "Often yes. Co-constructing criteria from model answers deepens understanding."]],
+  },
+  tenure: {
+    e: "Under feudalism, a knight held land from a lord by military tenure, owing 40 days' service a year. In modern Britain, the share of households renting privately has roughly doubled since 2000, a major change in housing tenure.",
+    m: "Treating tenure as just ownership. Tenure covers all the ways a home or land is held, such as owner-occupation, private renting, social renting and leasehold.",
+    x: "In history, explain feudal tenure and obligations; in sociology, analyse how housing tenure links to wealth, security and inequality.",
+    q: [["What were the main types of feudal tenure?", "Military tenure (knight service), religious tenure and peasant tenure such as villeinage."],
+      ["Why does housing tenure matter?", "It affects security, wealth building and the ability to put down roots in an area."]],
+  },
+  "thematic-structure": {
+    e: "Instead of writing a chronological narrative of 1918 to 1939, an essay on the causes of the Second World War takes a paragraph each on the Treaty of Versailles, appeasement, the Depression and Hitler's aims, comparing their importance.",
+    m: "Organising by source or by date, which tends to produce description. A thematic structure makes it easier to compare and weigh factors.",
+    x: "Plan essays and literature reviews by themes or factors, with topic sentences linking each to the question, and compare factors explicitly.",
+    q: [["When is chronology useful?", "In questions about change over time or turning points, often combined with themes."],
+      ["How does it help literature reviews?", "It groups studies by debate or finding, so you can compare them rather than summarising one after another."]],
+  },
+  trigger: {
+    e: "The assassination of Archduke Franz Ferdinand in June 1914 was the trigger for the First World War, but long-term causes such as alliances and militarism made war likely. At CERN's Large Hadron Collider, the trigger system keeps only about 1,000 of 40 million collisions each second.",
+    m: "Treating the trigger as the most important cause. A trigger sets events in motion, but deeper causes explain why it led to a much larger outcome.",
+    x: "Distinguish long-term causes, short-term causes and triggers, and judge their relative importance; in physics, explain why triggers are needed to manage data.",
+    q: [["What is the difference between a trigger and a cause?", "A trigger is the immediate event; causes are the conditions that made the outcome possible."],
+      ["Why do particle detectors need triggers?", "They produce far too much data to store, so they select only interesting collisions."]],
+  },
+  consolidation: {
+    e: "A worker with four small pension pots from old jobs combines them into one, making it easier to track and cutting duplicate fees. On a chest X-ray, a patch of white lung with air bronchograms suggests consolidation from pneumonia.",
+    m: "Transferring a pension without checking for valuable benefits, such as a defined benefit promise or guaranteed annuity rate, that could be lost on transfer.",
+    x: "In finance, weigh the pros and cons of pension consolidation; in medicine and nursing, describe the clinical and X-ray signs of consolidation.",
+    q: [["What are the signs of consolidation on examination?", "Dullness to percussion, bronchial breathing, increased vocal resonance and crackles."],
+      ["Should all pension pots be combined?", "Not always. Some have guarantees or benefits that are lost on transfer, so check first."]],
+  },
+  "exchange-rate": {
+    e: "If 1 pound buys 1.16 euros, then 500 pounds buys 580 euros. A UK firm importing goods priced in dollars pays more when the pound falls. In noise regulation, a 3 dB exchange rate halves the safe exposure time for each 3 dB increase.",
+    m: "Converting in the wrong direction. Multiply by the rate to go from pounds to euros, and divide by it to go from euros to pounds.",
+    x: "Convert currencies, explain how exchange rate changes affect exporters, importers and inflation, and calculate safe noise exposure times.",
+    q: [["What happens to UK exports when the pound falls?", "They become cheaper for foreign buyers, which can boost demand."],
+      ["What makes exchange rates change?", "Interest rates, inflation, trade flows, speculation and confidence in the economy."]],
+  },
+  factor: {
+    e: "The factors of 12 are 1, 2, 3, 4, 6 and 12. In investing, the value factor describes the tendency of cheap shares with low price-to-book ratios to outperform over long periods.",
+    m: "Confusing factors with multiples. Factors divide into a number; multiples are what you get by multiplying it, so 24 is a multiple of 12, not a factor.",
+    x: "Find factors, common factors and highest common factors, use prime factorisation, and in investing describe factor models such as Fama–French.",
+    q: [["What is a prime factor?", "A factor that is a prime number, such as 2 and 3 for 12."],
+      ["What are common investing factors?", "Value, size, momentum, quality and low volatility."]],
+  },
+  "ongoing-charges-figure": {
+    e: "A fund with an OCF of 0.20% costs 20 pounds a year for every 10,000 pounds invested; an active fund at 0.90% costs 90 pounds. Over 30 years, that difference can reduce the final pot by tens of thousands of pounds.",
+    m: "Assuming the OCF is the full cost. It excludes transaction costs and platform fees, so check the total cost of investing.",
+    x: "Compare funds using the OCF, explain how charges compound over time, and weigh costs against expected performance.",
+    q: [["Does the OCF include trading costs?", "No. Transaction costs are reported separately."],
+      ["Why do small fees matter?", "They are taken every year, so their effect compounds over long periods."]],
+  },
+  distractor: {
+    e: "In a Spanish listening exam, a speaker says: iba a ir al cine, pero al final fui a la playa. The cinema is a distractor; the correct answer is the beach. In multiple-choice tests, distractors reflect common misconceptions.",
+    m: "Choosing the first matching word you hear. Distractors are often mentioned first, then rejected or corrected with words like pero or sin embargo.",
+    x: "Listen for whole meaning, negatives and changes of mind, and in teaching design distractors that reveal specific misconceptions.",
+    q: [["How can I spot a distractor?", "Watch for words that signal contrast, such as but, however, and negatives."],
+      ["Why do teachers use distractors?", "They show which misconceptions pupils hold, giving useful diagnostic information."]],
+  },
+};

@@ -1,0 +1,9 @@
+{
+  "appId": "com.getgradify.app",
+  "appName": "Gradify",
+  "webDir": "app-www",
+  "backgroundColor": "#000000",
+  "ios": { "contentInset": "always", "scrollEnabled": true, "limitsNavigationsToAppBoundDomains": false },
+  "android": { "allowMixedContent": false },
+  "server": { "androidScheme": "https", "iosScheme": "capacitor", "allowNavigation": ["getgradify.com", "*.supabase.co"] }
+}

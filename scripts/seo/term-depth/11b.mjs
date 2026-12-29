@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  vertebrate: {
+    e: "Fish, amphibians, reptiles, birds and mammals are the five main vertebrate groups. A frog, a robin and a human all have backbones; a snail and a spider don't.",
+    m: "Thinking vertebrates are most animals. About 95% of animal species are invertebrates.",
+    x: "Classify animals into vertebrate groups using features such as skin covering, how they breathe and how they reproduce.",
+    q: [["What are the five vertebrate groups?", "Fish, amphibians, reptiles, birds and mammals."],
+      ["What is an invertebrate?", "An animal without a backbone, such as an insect, worm or jellyfish."]],
+  },
+  vesicle: {
+    e: "Proteins made on the rough ER are packaged into vesicles, sent to the Golgi apparatus, then out to the cell membrane. At synapses, vesicles release neurotransmitter by exocytosis. On the skin, chickenpox causes fluid-filled vesicles.",
+    m: "Forgetting that vesicles fuse with membranes. They move material by budding off one membrane and fusing with another.",
+    x: "Trace the route of a secreted protein (rough ER, vesicle, Golgi, vesicle, exocytosis) and describe synaptic transmission.",
+    q: [["What is exocytosis?", "Release of materials from a cell when vesicles fuse with the cell membrane."],
+      ["What triggers vesicle release at a synapse?", "Calcium ions entering the presynaptic knob."]],
+  },
+  "virtual-screening": {
+    e: "Chemists dock millions of virtual molecules into a computer model of a protease's active site and pick the hundred that fit best to test in the lab.",
+    m: "Thinking virtual hits are drugs. They are candidates that still need testing for activity, safety and absorption.",
+    x: "Explain how virtual screening speeds up drug discovery and its limits: models of proteins and binding are approximations.",
+    q: [["What is molecular docking?", "Using a computer to predict how a molecule fits into a protein's binding site."],
+      ["What happens after virtual screening?", "The best candidates are made or bought and tested in laboratory assays."]],
+  },
+  virulence: {
+    e: "Some strains of E. coli are harmless in the gut; O157:H7 produces a toxin that can cause severe kidney damage. It's far more virulent.",
+    m: "Confusing virulence with infectiousness. A pathogen can spread easily but cause mild disease, or be rare but very harmful.",
+    x: "Explain factors that increase virulence, such as toxins, capsules and ways of evading the immune system.",
+    q: [["What is a virulence factor?", "A feature that helps a pathogen cause disease, such as a toxin or capsule."],
+      ["Do pathogens always become less virulent over time?", "Not necessarily; it depends on how virulence affects transmission."]],
+  },
+  virus: {
+    e: "A flu virus attaches to cells in the airways, injects its RNA, and uses the cell's machinery to make hundreds of new viruses, which burst out and infect more cells.",
+    m: "Treating viral infections with antibiotics. Antibiotics target bacterial structures, so they don't work on viruses and their misuse drives resistance.",
+    x: "Describe virus structure and replication, and explain why viruses are not considered living by many biologists.",
+    q: [["Are viruses alive?", "They're usually considered non-living because they can't reproduce or carry out metabolism without a host cell."],
+      ["How are viral infections treated?", "With rest, vaccines for prevention and antiviral drugs for some infections."]],
+  },
+  "visking-tubing": {
+    e: "Starch and amylase are put inside Visking tubing in warm water. After a while, sugar is found in the water but starch isn't, modelling digestion and absorption.",
+    m: "Thinking Visking tubing is a living membrane. It's an artificial model with fixed pore size and no active transport.",
+    x: "Use it to model osmosis and diffusion, and evaluate it as a model of the gut: no villi, no blood flow, no active transport.",
+    q: [["What is Visking tubing made of?", "Regenerated cellulose, the same material as dialysis tubing."],
+      ["Why does water move into tubing containing sugar solution?", "By osmosis, from higher water potential outside to lower inside."]],
+  },
+  "visual-acuity": {
+    e: "On a Snellen chart, 6/6 vision means you read at 6 metres what a typical person reads at 6 metres; 6/12 means you need to be at 6 metres to read what others read at 12.",
+    m: "Linking high acuity to rods. Cones give high acuity because each connects to its own neurone.",
+    x: "Explain why acuity is highest at the fovea and why rods give low acuity but high sensitivity.",
+    q: [["What does 20/20 vision mean?", "The US equivalent of 6/6, measured in feet."],
+      ["Why can't you see fine detail at night?", "In dim light only rods work, and many rods share one neurone."]],
+  },
+  "vital-capacity": {
+    e: "A trained rower may have a vital capacity of 6 litres or more, while an average adult has about 4 to 5 litres.",
+    m: "Thinking training greatly increases vital capacity. It may increase slightly, but it depends mainly on body size, age and sex.",
+    x: "Read vital capacity from a spirometer trace, and distinguish it from tidal volume and residual volume.",
+    q: [["What is residual volume?", "The air left in the lungs after the deepest possible breath out, about 1.2 litres."],
+      ["How is vital capacity measured?", "With a spirometer, breathing out as hard as possible after a full breath in."]],
+  },
+  vmax: {
+    e: "As substrate concentration rises, an enzyme's rate increases until every active site is busy. Adding more substrate then makes no difference; this plateau is Vmax.",
+    m: "Thinking competitive inhibitors lower Vmax. With enough substrate, competitive inhibition is overcome and Vmax is unchanged; non-competitive inhibitors lower Vmax.",
+    x: "Sketch rate against substrate concentration with and without inhibitors, and explain the shapes in terms of active sites.",
+    q: [["What limits the rate at Vmax?", "Enzyme concentration, since all active sites are occupied."],
+      ["What is Km?", "The substrate concentration at half Vmax, which shows the enzyme's affinity for its substrate."]],
+  },
+  "water-potential": {
+    e: "A potato cell has a water potential of −400 kPa. Placed in pure water (0 kPa), it takes in water by osmosis and becomes turgid; in −800 kPa sugar solution, it loses water.",
+    m: "Saying water moves to a higher water potential. Water moves from higher (less negative) to lower (more negative) water potential.",
+    x: "Use water potential to predict the direction of osmosis, and find the water potential of tissue from mass change data where the change is zero.",
+    q: [["Why is pure water's water potential zero?", "It's the reference point; adding solutes makes the value negative."],
+      ["What unit is water potential measured in?", "Kilopascals (kPa), the same units as pressure."]],
+  },
+};

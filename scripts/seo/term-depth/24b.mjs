@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "creatinine-clearance": {
+    e: "An 80-year-old woman weighing 50 kg with serum creatinine of 110 μmol/L has a Cockcroft–Gault creatinine clearance of about 30 mL/min. For apixaban, rivaroxaban and many antibiotics, doses are adjusted using this figure rather than eGFR.",
+    m: "Using eGFR when the drug's licence uses creatinine clearance. In older, lighter patients, eGFR can overestimate kidney function and lead to overdosing.",
+    x: "Calculate creatinine clearance with the Cockcroft–Gault equation, know when to use actual or ideal body weight, and apply it to renal dose adjustment.",
+    q: [["Why does weight matter?", "Muscle mass affects creatinine production, so the equation uses weight to estimate it."],
+      ["What is the Cockcroft–Gault equation?", "CrCl = (140 − age) × weight × constant ÷ serum creatinine, with a lower constant for women."]],
+  },
+  "directly-observed-therapy": {
+    e: "A man with TB who is homeless and has missed doses meets a TB nurse three times a week, who watches him swallow each dose. Video-observed therapy lets others record themselves taking tablets on a phone.",
+    m: "Seeing DOT as a punishment or lack of trust. It is a supportive measure for people at risk of missing doses, reducing relapse and drug resistance.",
+    x: "Explain why adherence matters in TB treatment, who should be offered DOT, and how video-observed therapy and enhanced case management support it.",
+    q: [["Why is adherence so important in TB?", "Missed doses can lead to treatment failure and multidrug-resistant TB."],
+      ["How long does TB treatment last?", "Usually six months for drug-sensitive TB."]],
+  },
+  emdr: {
+    e: "A woman with PTSD after a car crash recalls the moment of impact while following the therapist's finger moving side to side. Over sessions, the memory becomes less vivid and distressing, and she can think about it calmly.",
+    m: "Thinking the eye movements are the whole treatment. EMDR is a structured therapy with assessment, preparation and processing; the role of eye movements is still debated.",
+    x: "Describe the phases of EMDR, its NICE recommendation for PTSD, and evaluate the evidence and debate about how it works.",
+    q: [["Is EMDR recommended by NICE?", "Yes, for adults with PTSD from a single event, alongside trauma-focused CBT."],
+      ["How does EMDR work?", "It may reduce memory vividness by taxing working memory while recalling, though this is debated."]],
+  },
+  emollient: {
+    e: "A child with eczema uses a greasy emollient several times a day, applied in downward strokes, and a soap substitute in the bath. Their skin becomes less dry and flares need fewer steroid creams.",
+    m: "Using emollients only during flares. They work best applied generously and regularly, even when skin looks clear.",
+    x: "Explain how emollients restore the skin barrier, the amounts needed (up to 500 g a week for an adult with widespread eczema), and fire risks with paraffin-based products.",
+    q: [["Why are paraffin-based emollients a fire risk?", "They soak into clothing and bedding, which can then catch fire easily."],
+      ["How should emollients be applied?", "Smoothed in gently in the direction of hair growth, generously and often."]],
+  },
+  "fabricated-or-induced-illness": {
+    e: "A mother repeatedly takes her son to different hospitals reporting seizures that no one ever witnesses, and asks for more tests. Staff notice his symptoms stop when she is not present, and raise a safeguarding concern.",
+    m: "Assuming FII always involves a carer deliberately harming a child. More often it involves exaggeration or false reports, which still cause harm through unnecessary tests and treatment.",
+    x: "Recognise warning signs of FII, follow safeguarding procedures, and explain the role of multi-agency working and record-keeping.",
+    q: [["What are warning signs?", "Symptoms only seen by the carer, unexplained test results, and frequent changes of doctor or hospital."],
+      ["What should a professional do?", "Record concerns carefully and follow local safeguarding procedures, without confronting the carer."]],
+  },
+  "lithium-toxicity": {
+    e: "A woman on lithium for bipolar disorder gets gastroenteritis and becomes dehydrated. She develops a coarse tremor, unsteadiness and confusion; her lithium level is 2.1 mmol/L, well above the usual range of 0.4 to 1.0.",
+    m: "Starting NSAIDs or diuretics without checking lithium levels. These drugs reduce lithium excretion and can tip patients into toxicity.",
+    x: "Describe symptoms of lithium toxicity, its causes (dehydration, interacting drugs, kidney problems), monitoring requirements and emergency management.",
+    q: [["How often are lithium levels checked?", "Every three months once stable, taken 12 hours after the last dose."],
+      ["What advice should patients get?", "Drink enough fluids, avoid NSAIDs, and seek help if they become unwell with vomiting or diarrhoea."]],
+  },
+  melaena: {
+    e: "A man taking ibuprofen for back pain passes black, sticky, foul-smelling stools and feels faint. A bleeding duodenal ulcer is found; the blood has been digested on its way through the gut.",
+    m: "Confusing melaena with black stools from iron tablets or bismuth. Melaena is tarry, sticky and has a strong, distinctive smell.",
+    x: "Explain causes of upper GI bleeding, assess severity using the Glasgow–Blatchford score, and describe initial management with ABCDE and endoscopy.",
+    q: [["Why is melaena black?", "Haemoglobin is broken down by gut enzymes and bacteria into black compounds."],
+      ["What are common causes?", "Peptic ulcers, oesophageal varices and gastritis, often linked to NSAIDs or alcohol."]],
+  },
+  "metastatic-spinal-cord-compression": {
+    e: "A man with prostate cancer develops worsening back pain, then leg weakness and difficulty passing urine. An MRI shows a tumour pressing on his spinal cord, and he starts high-dose steroids and radiotherapy within 24 hours.",
+    m: "Waiting for weakness or bladder problems before acting. Treatment works best before neurological signs appear, so new spinal pain in a person with cancer needs urgent assessment.",
+    x: "Recognise red flags such as thoracic back pain and band-like pain, explain urgency (MRI within 24 hours), and describe treatment with dexamethasone, radiotherapy or surgery.",
+    q: [["Which cancers commonly cause it?", "Breast, prostate, lung, myeloma and kidney cancers."],
+      ["Why is speed important?", "Function at diagnosis predicts outcome; people who can walk at treatment usually keep walking."]],
+  },
+  "neutropenic-sepsis": {
+    e: "Ten days after chemotherapy, a woman develops a temperature of 38.3 °C and feels shivery. Her neutrophil count is 0.3. She receives intravenous broad-spectrum antibiotics within an hour of arriving at hospital.",
+    m: "Waiting for a blood count before starting antibiotics. In patients after chemotherapy, antibiotics should be given within one hour of arrival.",
+    x: "Define neutropenic sepsis, explain why typical signs may be absent, and describe immediate management with the door-to-needle target.",
+    q: [["What neutrophil count defines it?", "0.5 × 10⁹/L or less, with fever or signs of sepsis."],
+      ["Why might signs be subtle?", "Without neutrophils, the body produces less inflammation, so fever may be the only sign."]],
+  },
+  "pre-renal-aki": {
+    e: "An older man with diarrhoea for three days becomes dehydrated, his urine output falls, and his creatinine rises sharply. With fluids and stopping his ACE inhibitor and diuretic temporarily, his kidney function recovers in days.",
+    m: "Continuing nephrotoxic or blood pressure drugs during dehydrating illness. Drugs such as ACE inhibitors, diuretics, NSAIDs and metformin may need pausing.",
+    x: "Classify AKI as pre-renal, renal and post-renal, explain the mechanism and treatment of pre-renal AKI, and apply sick day guidance.",
+    q: [["What causes pre-renal AKI?", "Dehydration, bleeding, sepsis, heart failure and drugs reducing kidney blood flow."],
+      ["What are sick day rules?", "Temporarily stopping certain drugs, such as ACE inhibitors and metformin, during dehydrating illness."]],
+  },
+};

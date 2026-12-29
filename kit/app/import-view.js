@@ -10,6 +10,7 @@ import { esc } from "../core/text.js";
 import { notify } from "../ui/inbox.js";
 import { icon } from "../core/icons.js";
 import { sniff, parseRows, guessMapping, toCards, duplicates, batches, fingerprint } from "../data/importer.js";
+import { quizRows } from "../data/quizexport.js";
 import { combobox, autosave } from "../ui/forms.js";
 import { segmentedHtml, wireSegmented } from "../ui/disclosure.js";
 
@@ -26,14 +27,15 @@ export async function renderImport(view, opts) {
   let text = "", name = "", f = null, rows = [], m = null, job = read(JOB, null);
   view.innerHTML = `<section class="imp">
     <span class="kicker lo-kicker">${icon("upload")}Library</span>
-    <div class="deck-head"><div><h1>Import flashcards</h1><p class="sub">From a spreadsheet (CSV), Anki or Quizlet, or a list of “question - answer” lines. You'll see exactly what comes in before anything is added.</p></div></div>
+    <div class="deck-head"><div><h1>Import flashcards</h1><p class="sub">From a spreadsheet (CSV or Excel), Anki, Quizlet, a Kahoot, Quizizz or Blooket quiz, or a list of “question - answer” lines. You'll see exactly what comes in before anything is added.</p></div></div>
     <ol class="imp-steps" aria-label="Import steps"><li class="here" data-s="1"><i>1</i>Choose</li><li data-s="2"><i>2</i>Check</li><li data-s="3"><i>3</i>Import</li></ol>
     <div id="imp-resume"></div>
     <div class="panel glass imp-src" id="imp-src" hidden></div>
     <form class="panel glass imp-in" id="imp-in">
-      <label class="dropzone" id="imp-drop"><input type="file" id="imp-file" accept=".csv,.tsv,.txt,.json,text/csv,text/plain,application/json" data-no-draft><span class="dz-ico">${icon("upload")}</span><span><b><span class="dz-mouse">Drop a file here or choose one</span><span class="dz-touch">Choose a file</span></b><em>CSV, TSV, Anki or Quizlet .txt export, JSON</em></span></label>
+      <label class="dropzone" id="imp-drop"><input type="file" id="imp-file" accept=".csv,.tsv,.txt,.json,.xlsx,text/csv,text/plain,application/json,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" data-no-draft><span class="dz-ico">${icon("upload")}</span><span><b><span class="dz-mouse">Drop a file here or choose one</span><span class="dz-touch">Choose a file</span></b><em>CSV, TSV, Anki or Quizlet .txt export, JSON</em></span></label>
       <label class="sr-only" for="imp-text">Or paste</label>
       <textarea id="imp-text" name="text" rows="6" placeholder="…or paste: one card per line, e.g.\nmitosis - cell division making two identical cells"></textarea>
+      <div class="yt-add"><label class="sr-only" for="imp-link">Google Sheet link</label><input id="imp-link" type="url" inputmode="url" placeholder="…or a Google Sheet link (shared as “Anyone with the link”)" autocomplete="off"><button type="button" class="btn btn-ghost" id="imp-link-go"><span>Get the sheet</span></button></div><p class="sub" id="imp-link-msg" aria-live="polite"></p>
     </form>
     <div id="imp-preview" aria-live="polite"></div>
   </section>`;
@@ -63,9 +65,24 @@ export async function renderImport(view, opts) {
   async function take(file) {
     if (!file) return;
     if (file.size > 10e6) { preview.innerHTML = `<p class="gx-fmsg">That file is over 10 MB. Split it into smaller files and import them one at a time.</p>`; return; }
-    name = file.name; text = await file.text(); $("#imp-text").value = text; analyse();
+    name = file.name;
+    // an Excel workbook (Kahoot's export, a teacher's sheet): read in the browser and handed on as tab-separated text, like any other file
+    if (/\.xlsx$/i.test(name)) {
+      try { const { xlsxRows, rowsToTsv } = await import("../data/xlsx.js"); text = rowsToTsv(await xlsxRows(new Uint8Array(await file.arrayBuffer()))); }
+      catch (e) { preview.innerHTML = `<p class="gx-fmsg">${esc(e.message)}</p>`; return; }
+    } else text = await file.text();
+    $("#imp-text").value = text; analyse();
   }
   $("#imp-file").addEventListener("change", (e) => take(e.target.files[0]));
+  // a Google Sheet shared with "anyone with the link": read by the drive-import function and handled like any pasted lines
+  $("#imp-link-go").addEventListener("click", async () => {
+    const url = $("#imp-link").value.trim(), msg = $("#imp-link-msg"); if (!url) return;
+    msg.textContent = "Reading the sheet…";
+    try {
+      const { callFunction } = await import("../data/functions.js"), d = await callFunction(store, "drive-import", { url }, { fallback: "Couldn't read that Google file." });
+      name = `${d.title}.csv`; text = d.text; $("#imp-text").value = text; msg.textContent = ""; analyse();
+    } catch (err) { msg.textContent = err.message || "Couldn't read that sheet."; }
+  });
   const zone = $("#imp-drop");
   zone.addEventListener("dragover", (e) => { e.preventDefault(); zone.classList.add("over"); });
   zone.addEventListener("dragleave", () => zone.classList.remove("over"));
@@ -75,7 +92,12 @@ export async function renderImport(view, opts) {
 
   function analyse() {
     if (!text.trim()) { preview.innerHTML = ""; stepTo(1); return; }
-    f = sniff(text, name); rows = parseRows(text, f); m = guessMapping(rows);
+    f = sniff(text, name); rows = parseRows(text, f);
+    // a quiz game's export (Kahoot, Quizizz, Blooket): the question and its correct answer become a card
+    const quiz = quizRows(rows);
+    if (quiz) { rows = quiz.rows; f = { ...f, format: "quiz", label: quiz.label }; }
+    m = guessMapping(rows);
+    if (quiz) m.notes = [`Each question and its correct answer become a card; the wrong options are left out.`, ...quiz.skipped.slice(0, 5)];
     showSource(); stepTo(2); paint();
   }
   // where the cards go, kept outside the preview so correcting a column doesn't reset it
@@ -206,5 +228,7 @@ export async function renderImport(view, opts) {
   }
   // a draft of pasted text from before: restored by autosave's bar; analyse it straight away
   if ($("#imp-text").value) { text = $("#imp-text").value; name ||= "Pasted cards"; analyse(); }
+  // cards pasted into Add notes and sent here (kit/app/main.js: "Import it as flashcards instead")
+  import("../data/handoff.js").then(async ({ takeHandoff }) => { const h = await takeHandoff(); if (h?.from === "cards" && h.text) { text = h.text; name = h.title || "Pasted cards"; $("#imp-text").value = text; analyse(); } }).catch(() => {});
   $("#imp-in").addEventListener("change", () => { if ($("#imp-text").value !== text) { text = $("#imp-text").value; analyse(); } });
 }

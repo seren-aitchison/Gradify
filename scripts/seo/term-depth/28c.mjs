@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  streaming: {
+    e: "A comprehensive school puts pupils into a top, middle or bottom band for all lessons based on a Year 7 test. Ball's study of Beachside found lower bands were labelled and developed anti-school subcultures.",
+    m: "Confusing streaming with setting. Streaming groups pupils by general ability across all subjects; setting groups them separately for each subject.",
+    x: "Evaluate streaming using interactionist research on labelling and the self-fulfilling prophecy, and discuss its effects on class and ethnic inequality.",
+    q: [["What did Ball find when Beachside stopped banding?", "Teacher labelling continued, showing that differentiation persists in other forms."],
+      ["How does streaming affect working-class pupils?", "They are more likely to be placed in lower streams, which can lower expectations."]],
+  },
+  "surplus-value": {
+    e: "A worker produces goods worth 200 pounds a day but is paid 100 pounds. Marx called the 100 pound difference surplus value, which the employer takes as profit. He saw this as the basis of exploitation in capitalism.",
+    m: "Treating surplus value as the same as profit in an accounting sense. Marx used it to explain where profit comes from, through unpaid labour.",
+    x: "Explain Marx's theory of exploitation, link surplus value to class conflict, and evaluate Marxist views of work and inequality.",
+    q: [["Why did Marx call it exploitation?", "Workers create more value than they receive, and the capitalist keeps the rest."],
+      ["How is it linked to class conflict?", "Capitalists and workers have opposing interests over wages and profit."]],
+  },
+  "value-freedom": {
+    e: "A sociologist studying poverty tries to collect and report data without letting their political views shape the findings. Weber argued values may guide which topics are chosen, but should not distort the research.",
+    m: "Assuming all sociologists aim for value freedom. Feminists and critical sociologists argue research should be committed to social change.",
+    x: "Evaluate whether sociology can and should be value free, referring to Weber, Gouldner and Becker's question whose side are we on.",
+    q: [["What did Becker argue?", "Sociologists should take the side of the underdog."],
+      ["What did Gouldner criticise?", "He argued that value freedom can mean selling out to whoever funds the research."]],
+  },
+  soler: {
+    e: "Suelo cenar a las nueve means I usually have dinner at nine. In the imperfect, solía jugar al fútbol means I used to play football. It is a stem-changing verb: o changes to ue.",
+    m: "Following soler with a noun or conjugated verb. It must be followed by an infinitive.",
+    x: "Use soler in the present and imperfect to describe habits, adding variety to speaking and writing about routines and the past.",
+    q: [["How do you say I used to go?", "Solía ir, using the imperfect of soler plus the infinitive."],
+      ["Which tenses does soler use?", "Mainly the present and imperfect, as it expresses habitual actions."]],
+  },
+  supercompensation: {
+    e: "After a hard training session, a runner's fitness drops temporarily. With enough rest and nutrition, it recovers above its previous level. Training again at this peak leads to steady gains.",
+    m: "Training hard again before recovery is complete. Repeated sessions on incomplete recovery lead to overtraining rather than supercompensation.",
+    x: "Explain the supercompensation cycle, its implications for training frequency, tapering and periodisation.",
+    q: [["What happens if the next session is too late?", "Fitness returns towards baseline, losing the gain."],
+      ["What is tapering?", "Reducing training before competition to allow full supercompensation."]],
+  },
+  "completion-problem": {
+    e: "A maths teacher gives a worked solution to an equation with the last two steps blank. Students finish it, which keeps them focused on the key steps, before solving full problems alone.",
+    m: "Jumping from worked examples straight to full problems. Completion problems bridge the gap, reducing load while requiring active thinking.",
+    x: "Use completion problems as part of fading worked examples, linking to cognitive load theory and the expertise reversal effect.",
+    q: [["Why do completion problems work?", "They keep learners active while reducing the load of solving whole problems."],
+      ["How are they used in fading?", "Steps are removed gradually until students solve problems independently."]],
+  },
+  "proxy-for-learning": {
+    e: "A lesson where pupils are busy, behave well and fill their books may look successful, but if they cannot answer questions on the content a week later, little learning has happened. Coe lists such proxies.",
+    m: "Judging lessons by engagement or completed work. These are easy to see but may not show whether pupils have learned.",
+    x: "Use Coe's list of poor proxies to evaluate lesson observations, and suggest better evidence, such as retrieval quizzes and later assessment.",
+    q: [["What are examples of poor proxies?", "Pupils being busy, engaged, calm, or producing lots of work."],
+      ["What is better evidence of learning?", "Pupils remembering and applying knowledge later, in new contexts."]],
+  },
+  "self-regulated-learning": {
+    e: "A student plans their revision, chooses retrieval practice, checks their understanding with past papers, and adjusts their plan when a topic remains weak. Zimmerman's model calls these phases forethought, performance and self-reflection.",
+    m: "Assuming students will self-regulate naturally. Teachers need to model and teach planning, monitoring and evaluation explicitly.",
+    x: "Explain Zimmerman's cyclical model, link self-regulation to metacognition, and suggest classroom strategies to develop it.",
+    q: [["What are Zimmerman's three phases?", "Forethought, performance and self-reflection."],
+      ["How does it link to metacognition?", "Self-regulation uses metacognitive knowledge to plan, monitor and evaluate learning."]],
+  },
+  boas: {
+    e: "A pug snores loudly, overheats on walks and collapses after exercise. Its short skull leaves too much soft tissue in a narrow airway. Surgery to widen the nostrils and shorten the soft palate can help.",
+    m: "Accepting snoring and noisy breathing as normal for the breed. They are signs of airway obstruction affecting welfare.",
+    x: "Describe the anatomy and signs of BOAS, grading and surgical treatment, and discuss welfare and breeding ethics.",
+    q: [["Which breeds are most affected?", "Pugs, French bulldogs and English bulldogs."],
+      ["How can BOAS be reduced?", "Breeding for longer muzzles and wider nostrils, using schemes such as respiratory function grading."]],
+  },
+  "herd-health-plan": {
+    e: "A dairy farmer and vet agree a plan covering vaccinations, mastitis control, lameness checks, worm control and biosecurity, reviewed each year. Many milk buyers and farm assurance schemes require one.",
+    m: "Writing the plan once and filing it. It should be a working document, reviewed with data such as disease records.",
+    x: "Explain the components of a herd health plan, its role in preventive medicine and responsible antimicrobial use, and how it is reviewed.",
+    q: [["Who should be involved?", "The farmer, the vet and other advisers, such as a nutritionist."],
+      ["Why are they required by assurance schemes?", "They show proactive welfare and disease management."]],
+  },
+};

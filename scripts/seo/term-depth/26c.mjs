@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "static-friction": {
+    e: "A 10 kg box on a floor with μs = 0.5 needs more than 49 N of push before it starts to slide. Below that, static friction matches the push exactly. A sprinter's spikes rely on static friction to push off without slipping.",
+    m: "Always using F = μsN for static friction. That is only the maximum; until sliding starts, friction is just large enough to prevent motion.",
+    x: "Solve problems with limiting friction on horizontal surfaces and slopes, and explain why rolling without slipping involves static friction doing no work.",
+    q: [["Is static friction larger than kinetic friction?", "Usually yes; it takes more force to start sliding than to keep sliding."],
+      ["Does static friction do work when a wheel rolls?", "No, because the contact point does not slide."]],
+  },
+  "synchrotron-radiation": {
+    e: "At the Diamond Light Source in Oxfordshire, electrons travelling near light speed are bent by magnets and emit intense X-rays, used to study protein structures, batteries and ancient artefacts.",
+    m: "Thinking synchrotron radiation is mostly a problem. It limits electron accelerators like the LHC's predecessor, but dedicated light sources produce it on purpose.",
+    x: "Explain why radiated power rises steeply with γ, why protons lose much less energy than electrons, and applications of synchrotron light.",
+    q: [["Why does the LHC use protons rather than electrons?", "Protons are much heavier, so they lose far less energy to synchrotron radiation."],
+      ["What makes synchrotron light useful?", "It is very bright, tunable and highly collimated."]],
+  },
+  trajectory: {
+    e: "A basketball's trajectory is a parabola without air resistance. In psychology, studies of children after early adversity track trajectories of wellbeing over years, finding many show resilience.",
+    m: "In mechanics, drawing velocity arrows that are not tangent to the path. Velocity always points along the trajectory.",
+    x: "Find the equation of a projectile's path, and in developmental and health psychology interpret trajectory studies and their methods.",
+    q: [["What shape is a projectile's path?", "A parabola, if air resistance is ignored."],
+      ["What is a resilient trajectory?", "Stable, healthy functioning after an adverse event."]],
+  },
+  truncation: {
+    e: "Searching a database for nurs* finds nurse, nurses, nursing and nursery. In numerical methods, Euler's method has a truncation error proportional to the step size h, so halving h roughly halves the error.",
+    m: "Using truncation carelessly, so that comput* returns computer, computation and computational. Check that the variants retrieved are relevant.",
+    x: "Use truncation and wildcards in literature searches, and in numerical methods compare truncation errors between methods of different order.",
+    q: [["Which symbol is used for truncation?", "Usually an asterisk, though some databases use a dollar sign or question mark."],
+      ["How is truncation error different from rounding error?", "Truncation error comes from the method's approximation; rounding error from finite precision."]],
+  },
+  universality: {
+    e: "The liquid–gas critical point of carbon dioxide and the Curie point of a uniaxial magnet share the same critical exponents, even though the systems are very different. They are in the same universality class.",
+    m: "Thinking every material's critical behaviour is unique. Near critical points, behaviour depends only on dimensions and symmetry, not on microscopic details.",
+    x: "Explain universality classes, critical exponents and the role of the renormalisation group.",
+    q: [["What determines a universality class?", "Mainly the dimension of space and the symmetry of the order parameter."],
+      ["What does universality mean in psychology?", "That a feature, such as basic emotions, is found across all cultures."]],
+  },
+  "abc-model": {
+    e: "A student fails a test (activating event), believes I am stupid and will never pass (belief), and gives up revising (consequence). Ellis's therapy challenges the belief to change the consequence.",
+    m: "Assuming events directly cause feelings. In Ellis's model, beliefs about events produce emotional and behavioural consequences.",
+    x: "Apply Ellis's ABC model in CBT and REBT, and in social psychology describe the affective, behavioural and cognitive components of attitudes.",
+    q: [["What are D and E in Ellis's model?", "Disputing irrational beliefs and the effective new belief that results."],
+      ["What is an irrational belief?", "A rigid, absolute belief, such as I must succeed at everything."]],
+  },
+  "autonomy-supportive-teaching": {
+    e: "A PE teacher explains why a drill helps, gives pupils a choice of practice routines, and acknowledges that some find it hard. Pupils show more motivation and effort than when simply told what to do.",
+    m: "Confusing autonomy support with leaving pupils to it. Structure and clear expectations remain; the difference is offering choice and rationale.",
+    x: "Link autonomy support to self-determination theory, and give practical strategies in teaching, coaching and workplace leadership.",
+    q: [["What does self-determination theory say?", "Motivation thrives when needs for autonomy, competence and relatedness are met."],
+      ["What is controlling teaching?", "Using pressure, commands and rewards to make pupils comply."]],
+  },
+  autotelic: {
+    e: "A teenager spends hours practising skateboard tricks with no audience or prize, just because doing it is satisfying. Csikszentmihalyi called such activities autotelic, and people who often seek them autotelic personalities.",
+    m: "Confusing autotelic with easy. Autotelic activities are often challenging; the reward is in doing them, not their outcome.",
+    x: "Link autotelic experience to intrinsic motivation and flow, and discuss how teachers and coaches can encourage it.",
+    q: [["What does autotelic mean literally?", "From Greek: auto (self) and telos (goal), an activity that is its own goal."],
+      ["How is it linked to flow?", "Flow experiences are typically autotelic, enjoyed for their own sake."]],
+  },
+  "cannonbard-theory": {
+    e: "You see a snake and, at the same moment, feel fear and your heart races. Cannon and Bard argued the thalamus sends signals to the cortex and the body at once, so neither causes the other.",
+    m: "Mixing it up with James–Lange theory, which says bodily arousal comes first and the emotion follows.",
+    x: "Compare James–Lange, Cannon–Bard and Schachter–Singer theories of emotion, and evaluate the evidence for each.",
+    q: [["What did Cannon criticise in James–Lange theory?", "Bodily changes are too slow and too similar across emotions to explain feelings."],
+      ["What does Schachter–Singer theory add?", "A cognitive label: emotion depends on arousal plus how we interpret it."]],
+  },
+  "character-strengths": {
+    e: "A pupil whose top strengths are curiosity and kindness uses them in a science project helping elderly neighbours. Peterson and Seligman's VIA classification lists 24 strengths under six virtues.",
+    m: "Treating strengths as fixed traits. Positive psychology sees them as capacities that can be developed and used in new ways.",
+    x: "Describe the VIA classification, evaluate strengths-based interventions in schools and workplaces, and discuss cultural critiques.",
+    q: [["What are the six VIA virtues?", "Wisdom, courage, humanity, justice, temperance and transcendence."],
+      ["Do strengths interventions work?", "Using signature strengths in new ways can improve wellbeing, though effects are often modest."]],
+  },
+};

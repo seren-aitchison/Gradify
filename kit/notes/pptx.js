@@ -22,7 +22,7 @@ export function zipEntries(bytes) {
   return out;
 }
 
-async function entryText(bytes, e) {
+export async function entryText(bytes, e) {
   const h = e.offset, start = h + 30 + u16(bytes, h + 26) + u16(bytes, h + 28), raw = bytes.subarray(start, start + e.size);
   if (e.method === 0) return new TextDecoder().decode(raw);
   if (e.method !== 8) throw new Error("This .pptx uses a compression Gradify can't read. Save it as PDF and try again.");

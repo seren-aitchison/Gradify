@@ -15,7 +15,7 @@ import { board } from "../cards/habits/starter.js";
 import { adminView } from "../cards/life_admin/index.js";
 
 const ev = (n, p) => globalThis.gradifyConsent?.event(n, p);
-const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
+const btn = (label, attrs = "", primary = false) => `<button ${/\btype=/.test(attrs ?? "") ? "" : 'type="button" '}class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
 const link = (label, href, primary = false, attrs = "") => `<a class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" href="${esc(href)}" ${attrs}>${label}</a>`;
 const why = (text) => (text ? `<details class="io-why"><summary>Why?</summary><p class="small muted">${esc(text)}</p></details>` : "");
 const ICON = { drift: "layers", whisper: "checklist", angle: "sparkles", interview: "award", load: "layers", debt: "moon", hard: "moon", loop: "heart", late: "moon", bill: "checklist", unblock: "play", pace: "route", pace_up: "route", wrong: "pencil", weekday: "check" };

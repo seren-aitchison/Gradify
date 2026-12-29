@@ -20,11 +20,14 @@ const reply = { model: "claude-opus-5-5", stop_reason: "end_turn", content: [{ t
 // the real ledger (every migration, or every one but the chemistry migration) in a temporary PostgreSQL
 async function realLedger({ withChemistry }) {
   const d = await tempDb(), dir = new URL("../supabase/migrations/", import.meta.url);
-  for (const f of (await readdir(dir)).filter((x) => x.endsWith(".sql") && (withChemistry || (x !== CHEM_MIGRATION && x !== "20261230120000_interview_mode.sql" && x !== "20261231140000_food_estimates_and_workout_circles.sql" && x !== "20261222120000_career_and_verifier_trust.sql"))).sort()) await d.sql(await readFile(new URL(f, dir), "utf8"));
+  for (const f of (await readdir(dir)).filter((x) => x.endsWith(".sql") && (withChemistry || (x !== CHEM_MIGRATION && x !== "20261230120000_interview_mode.sql" && x !== "20261222120000_career_and_verifier_trust.sql" && x !== "20261231120001_study_tools.sql" && x !== "20270101090000_ai_paid_only.sql" && x !== "20270105090000_food_estimates_and_workout_circles.sql" && x !== "20270102090000_explain_back.sql"))).sort()) await d.sql(await readFile(new URL(f, dir), "utf8"));
   await d.sql(`grant usage on schema public to anon, authenticated, service_role;
     grant all on all tables in schema public to anon, authenticated, service_role;
     insert into auth.users (id, email) values ('${U}', 'c@x') on conflict do nothing;
     update public.ai_settings set enabled = true, per_minute = 1000, per_hour = 1000, global_per_minute = 1000;`);
+  // a Gradify Pro learner who has allowed Gradify AI (the whole chain only: the earlier schema has no consent)
+  if (withChemistry) await d.sql(`insert into public.ai_consents (user_id, version) values ('${U}', 1);
+    insert into public.subscriptions (user_id, status, plan, current_period_start, current_period_end) values ('${U}', 'active', 'plus', now() - interval '1 day', now() + interval '29 days');`);
   const lit = (v) => (v === null || v === undefined ? "null" : typeof v === "number" ? String(v) : `'${String(v).replace(/'/g, "''")}'`);
   const toSql = (v) => (v !== null && typeof v === "object" ? `'${JSON.stringify(v).replace(/'/g, "''")}'::jsonb` : lit(v));
   const admin = { rpc: async (name, args) => {
