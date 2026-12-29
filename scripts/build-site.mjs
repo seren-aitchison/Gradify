@@ -118,10 +118,11 @@ export async function build(out, { root = REPO, files = tracked(root) } = {}) {
     if (f.endsWith(".html")) await writeFile(join(out, f), withCsp(await readFile(join(out, f), "utf8"), f, { evalFree: !evalOf(await readFile(join(root, f), "utf8"), f) }));
     if (f !== "sw.js") digests.push([f, createHash("sha256").update(await readFile(join(out, f))).digest("hex")]);
   }
-  for (const [f, hash] of await bundlePages(out, { root, publish, evalOf })) digests.push([f, hash]);
+  const bundles = await bundlePages(out, { root, publish, evalOf });
+  for (const [f, hash] of bundles) digests.push([f, hash]);
   // universal links: only with a real Apple Team ID (scripts/aasa.mjs); never a placeholder
   const link = aasa(); if (link) { await mkdir(join(out, ".well-known"), { recursive: true }); await writeFile(join(out, ".well-known", "apple-app-site-association"), link); digests.push([".well-known/apple-app-site-association", createHash("sha256").update(link).digest("hex")]); }
-  await stampServiceWorker(out, deployVersion(digests));
+  await stampServiceWorker(out, deployVersion(digests), bundles.offline);
   return publish;
 }
 
@@ -154,7 +155,7 @@ export async function bundlePages(out, { root = REPO, publish, evalOf = evalTrac
   if (!Object.keys(entries).length) return [];
   const kitRoot = join(root, "kit") + sep;
   // course pages and app pages are bundled apart: in one build their few shared modules split each page into ~50 chunks
-  const outputs = {};
+  const outputs = {}, appOutputs = new Set();
   for (const group of new Set(Object.values(entries).map((e) => e.group))) {
     const result = await esbuild({
       entryPoints: Object.fromEntries(Object.entries(entries).filter(([, e]) => e.group === group).map(([n, e]) => [n, e.entry])),
@@ -183,6 +184,7 @@ export async function bundlePages(out, { root = REPO, publish, evalOf = evalTrac
       }],
     });
     Object.assign(outputs, result.metafile.outputs);
+    if (group === "app") for (const f of Object.keys(result.metafile.outputs)) if (!f.endsWith(".map")) appOutputs.add(f);
   }
   // each map names its sources relative to where this build ran; the site serves them at their repository path
   for (const file of Object.keys(outputs).filter((f) => f.endsWith(".map"))) {
@@ -194,9 +196,11 @@ export async function bundlePages(out, { root = REPO, publish, evalOf = evalTrac
     await writeFile(at, JSON.stringify(map));
   }
   const made = [];
+  made.offline = [];   // the app pages' bundled files: the service worker must keep these, not only the sources
   for (const [file, o] of Object.entries(outputs)) {
     const rel = relative(out, resolve(root, file)).split(sep).join("/");
     made.push([rel, createHash("sha256").update(await readFile(join(out, rel))).digest("hex")]);
+    if (appOutputs.has(file)) made.offline.push(rel);
     // a page's own entry (a unit's notes or a lab loaded later is an entry too, of its own chunk)
     const name = o.entryPoint?.startsWith("page:") && o.entryPoint.replace(/^page:/, "").replace(/\.js$/, "");
     if (!entries[name]) continue;
@@ -303,12 +307,13 @@ export const deployVersion = (digests) =>
 // The service worker serves each deploy from its own cache (sw.js): its cache name carries a hash of everything
 // published, so a deploy that changes anything installs a new worker with a fresh, consistent cache, and one that
 // changes nothing keeps the old one.
-export async function stampServiceWorker(out, version) {
+export async function stampServiceWorker(out, version, offline = []) {
   const file = join(out, "sw.js");
   const text = await readFile(file, "utf8").catch(() => null); if (text === null) return;
   const stamped = text.replace(/const CACHE = "(gradify-v\d+)";/, `const CACHE = "$1-${version}";`);
   if (stamped === text) throw new Error("sw.js: no CACHE name to stamp with the deploy version");
-  await writeFile(file, stamped);
+  if (offline.length && !stamped.includes("const SHELL = [")) throw new Error("sw.js: no SHELL list to add the bundled app files to");
+  await writeFile(file, stamped.replace("const SHELL = [", () => `const SHELL = [${offline.map((f) => `${JSON.stringify(f)},`).join("")}`));
 }
 
 async function walk(dir, base = dir) {

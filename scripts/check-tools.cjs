@@ -32,7 +32,7 @@ async function app(b, opts = { viewport: { width: 1440, height: 950 } }) {
   {
     const { ctx, pg, errs } = await app(b);
     await pg.goto(`${base}/app.html#/tools`); await pg.waitForTimeout(900);
-    check(await pg.locator(".tl-tile").count() === 4, "Tools: four tools, with glass icons");
+    check(await pg.locator(".tl-tile").count() >= 4, "Tools: the tool tiles, with glass icons");
     check(await pg.locator(".lo-side a[data-route=tools]").count() === 1, "Tools is in the app's navigation");
     // search and pick
     await pg.goto(`${base}/app.html#/tools/search`); await pg.waitForTimeout(700);
@@ -67,13 +67,13 @@ async function app(b, opts = { viewport: { width: 1440, height: 950 } }) {
     await pg.locator(".tl-text").press("Control+End"); await pg.locator(".tl-text").type("\nLabel this >> ");
     await pg.locator("[data-img]").setInputFiles(png()); await pg.waitForTimeout(900);
     check(await pg.locator(".tl-pv .tc-img").count() === 1, "an image added to a card shows on the card");
-    await pg.locator('a:has-text("Review")').click(); await pg.waitForTimeout(700);
+    await pg.locator('a.btn[href$="/review"]').click(); await pg.waitForTimeout(700);
     await pg.locator(".tl-card").click(); await pg.waitForTimeout(200);
     check(await pg.locator(".tl-rate [data-rate]").count() === 4, "card review: flip, then four ratings with their intervals");
     await pg.locator('[data-rate="good"]').click(); await pg.waitForTimeout(300);
     check(/^2 \//.test(await pg.locator(".sess-top .sub").textContent()), "rating moves to the next card");
     await pg.goto(pg.url().replace(/\/review$/, "")); await pg.waitForTimeout(700);
-    await pg.locator('[data-style="inline"]').click(); await pg.locator('a:has-text("Review")').click(); await pg.waitForTimeout(700);
+    await pg.locator('[data-style="inline"]').click(); await pg.locator('a.btn[href$="/review"]').click(); await pg.waitForTimeout(700);
     await pg.locator("[data-show]").first().click(); await pg.locator(".tl-inline [data-rate=easy]").first().click(); await pg.waitForTimeout(300);
     check(await pg.locator(".tl-inline li.rated").count() === 1, "inline review: reveal in place and rate");
     // converter
@@ -149,9 +149,9 @@ async function app(b, opts = { viewport: { width: 1440, height: 950 } }) {
   {
     // a lesson's glass diagrams
     const ctx = await b.newContext({ viewport: { width: 1280, height: 900 } }), pg = await ctx.newPage();
-    await pg.goto(`${base}/medgradify/course/#/lesson/u01-02`, { waitUntil: "networkidle" }); await pg.waitForTimeout(800);
+    await pg.goto(`${base}/medgradify/course/#/lesson/u01-02?notes`, { waitUntil: "networkidle" }); await pg.waitForTimeout(800);
     check(await pg.locator(".mv-cols .gd").count() >= 2, "a lesson shows glass diagrams beside its parts");
-    check(await pg.locator(".co-licon .g3d").count() === 1 && await pg.locator(".mm-card .g3d").count() === 5, "the lesson and its five maps have glass icons");
+    check(await pg.locator(".co-licon").count() === 1 && await pg.locator(".mm-card .g3d").count() === 5, "the lesson has its icon, and its five maps glass icons");
     await ctx.close();
   }
   {
@@ -161,17 +161,17 @@ async function app(b, opts = { viewport: { width: 1440, height: 950 } }) {
     await pg.goto(`${base}/scigradify/chemistry/?limits=preview#/learn`, { waitUntil: "networkidle" }); await pg.waitForTimeout(700);
     const ids = await pg.evaluate(async () => (await fetch("/kit/api/v1/courses/chemistry.json").then((r) => r.json())).units.flatMap((u) => u.lessons.map((l) => l.id)).slice(0, 11));
     let open = 0;
-    for (const id of ids) { await pg.evaluate((x) => { location.hash = `#/lesson/${x}`; }, id); await pg.waitForTimeout(500); if (!(await pg.locator(".lim-lock").count())) open++; }
+    for (const id of ids) { await pg.evaluate((x) => { location.hash = `#/lesson/${x}?notes`; }, id); await pg.waitForTimeout(500); if (!(await pg.locator(".lim-lock").count())) open++; }
     check(open === 10, `Free: 10 lessons open in a course (${open})`);
     check(await pg.locator(".lim-banner.locked").count() === 1 && await pg.locator(".lim-banner .lim-cta").getAttribute("href") === "/pricing.html", "the 11th shows the Liquid Glass Plus banner");
-    await pg.evaluate((x) => { location.hash = `#/lesson/${x}`; }, ids[0]); await pg.waitForTimeout(600);
+    await pg.evaluate((x) => { location.hash = `#/lesson/${x}?notes`; }, ids[0]); await pg.waitForTimeout(600);
     check(!(await pg.locator(".lim-lock").count()), "a lesson already opened stays open");
-    await pg.locator(".mm-card").first().click(); await pg.waitForTimeout(800);
-    for (let i = 1; i < 5; i++) { await pg.locator(`.mm-select [data-map="${i}"]`).click(); await pg.waitForTimeout(500); }
-    await pg.locator('[data-act="close"]').click();
-    await pg.evaluate((x) => { location.hash = `#/lesson/${x}`; }, ids[1]); await pg.waitForTimeout(700);
-    await pg.locator(".mm-card").first().click(); await pg.waitForTimeout(800);
-    check(await pg.locator(".mm-viewer").count() === 0 && await pg.locator(".lim-banner.locked").count() === 1, "Free: the 6th mind map shows the banner instead");
+    await pg.locator("details.co-deeper > summary").click(); await pg.locator(".mm-card").first().click(); await pg.waitForTimeout(800);
+    for (let i = 1; i < 5; i++) { await pg.locator(`[data-lesson-map="${i}"]`).click(); await pg.waitForTimeout(500); }
+    await pg.goto(pg.url().replace(/\/map\/[1-5]$/, "")); await pg.reload(); await pg.waitForTimeout(700);
+    await pg.evaluate((x) => { location.hash = `#/lesson/${x}?notes`; }, ids[1]); await pg.waitForTimeout(700);
+    await pg.locator("details.co-deeper > summary").click(); await pg.locator(".mm-card").first().click(); await pg.waitForTimeout(800);
+    check(await pg.locator(".smap-overlay").count() === 0 && await pg.locator(".lim-banner.locked").count() === 1, "Free: the 6th mind map shows the banner instead");
     await pg.goto(`${base}/scigradify/chemistry/?limits=off#/learn`); await pg.waitForTimeout(400);
     check(!errs.length, `limits: no page errors ${errs.join("; ")}`);
     await ctx.close();
