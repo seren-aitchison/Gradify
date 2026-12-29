@@ -46,6 +46,7 @@ export const AI_ALLOWANCES = [
   { feature: "pack", label: "Study packs from your notes", one: "study pack from your notes", many: "study packs from your notes", plus: 3, pro: 8 },
   { feature: "quiz", label: "AI-written quizzes", one: "AI-written quiz", many: "AI-written quizzes", plus: 5, pro: 12 },
   { feature: "tools", label: "AI study tools: summaries, practice exams, exam prediction, podcasts", one: "AI study tool use", many: "AI study tool uses", plus: 10, pro: 30 },
+  { feature: "food", label: "Meals logged from a sentence or photo", one: "meal logged from a sentence or photo", many: "meals logged from a sentence or photo", plus: 90, pro: 90 },
 ];
 /** Ultra-only features, kept off the pricing page until they launch (docs/EXPLAIN-IT-BACK.md). The server lists them in the
  *  learner's usage (my_ai_allowance); this gives them a name there. */

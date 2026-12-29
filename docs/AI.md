@@ -156,6 +156,15 @@ failures with their reasons.
 6. Switch on for everyone: `update public.ai_settings set enabled = true;` (and put Gradify Pro on sale, docs/BILLING.md).
    Off again at any time: `update public.ai_settings set enabled = false;` (takes effect on the next request).
 
+## Meals logged from a sentence (Fitness > Food)
+
+`course-tutor` mode `food` turns a sentence the learner types ("salmon, rice and broccoli") into an estimated meal: items,
+grams, calories and macros, each marked when its portion was guessed. Only the sentence is sent. The reply is bounded and
+made consistent by `cleanFood()` (kit/assess/tutor.js) before it reaches the app, the learner can untick or change any item,
+and nothing is logged until they press Add. A photo can be sent instead of, or with, the sentence: it is redrawn in the browser (about 1000 px JPEG, location and camera data dropped), sent as one image, never stored, and every item from a photo is marked "guessed". An image is reserved at about 1,500 tokens (`estimateTokens`), not at the size of its base64, and counts as one `food` estimate. It has its own monthly allowance, `food` (Gradify Pro and Ultra 90, none on Free like every AI feature), runs on
+Sonnet 5.5, and exists only after `20270105090000_food_estimates_and_workout_circles.sql` is applied and `course-tutor` is
+redeployed (`npm run sync` first). It is a registry row (ai_features, ai_modes, ai_limits), so no constraint changes. Like every mode it needs a paid plan and consent.
+
 ## Tests
 
 `tests/ai-controls.test.mjs` (the database rules, in a real temporary PostgreSQL: who may claim, testers, allowances

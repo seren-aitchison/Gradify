@@ -8,6 +8,7 @@ import { toast } from "../../ui/feedback.js";
 import { wireAccordion } from "../../ui/disclosure.js";
 import { weightTrend } from "../../sport/stats.js";
 import { ACTIVITY, DIET_GOALS, targets, dayTotals, remaining, recentFoods, suggestFromHistory, waterTotal, waterTarget, ageOf } from "../../sport/nutrition.js";
+import { foodBody, canAsk, mealOf, totalOf, toEntries, unavailable } from "../../sport/food-ai.js";
 import { today, tag, acc, bar, columns, kg1 } from "./ui.js";
 
 const MEALS = ["Breakfast", "Lunch", "Dinner", "Snack"];
@@ -48,6 +49,12 @@ export async function drawNutrition(root, ctx) {
         <div class="fp-macros">${[["Protein", eaten.p, T.protein, "p"], ["Carbs", eaten.c, T.carbs, "c"], ["Fat", eaten.f, T.fat, "f"]].map(([n, v, t, k]) => `<div class="m-${k}"><small>${n}</small><b>${v}<u> / ${t} g</u></b>${bar(t ? Math.min(1, v / t) : 0)}</div>`).join("")}</div>
         <p class="fp-note">${tag("estimated")} ${esc(T.note)} <button type="button" class="fp-linkbtn" data-profile>Change my details</button></p></section>`
         : `<section class="fp-card fp-empty" data-dd="scale" data-tone="gold"><h2>Set your targets</h2><p>Tell Gradify your height, age, activity and goal and it works out calories and protein for you. Takes a minute.</p><button type="button" class="btn btn-primary pp-btn" data-profile>Add my details</button></section>`}
+      <section class="fp-card fp-aifood" data-dd="headphones" data-tone="violet"><span class="fp-kicker">Describe a meal ${tag("estimated")}</span>
+        <form class="fp-form" data-ai><label class="sr-only" for="ai-t">What did you eat?</label><textarea id="ai-t" name="text" rows="2" maxlength="600" placeholder="e.g. Salmon, a cup of rice and some broccoli"></textarea>
+          <div class="fp-photo"><label class="btn btn-ghost pp-btn fp-photobtn">Take or choose a photo<input type="file" accept="image/*" capture="environment" data-ai-photo hidden></label><span data-ai-thumb></span></div>
+          <button class="btn btn-primary pp-btn" type="submit">Estimate with Gradify AI</button></form>
+        <div data-aiout aria-live="polite"></div>
+        <p class="fp-note">Only what you type and the photo you choose (redrawn smaller, with its location and camera details removed, and never saved) are sent to Gradify AI. It's an estimate: check it, change anything that's off, then add it. Needs Gradify Pro or Ultra.</p></section>
       <section class="fp-card" data-dd="protein"><span class="fp-kicker">Add food</span><form class="fp-form" data-food>
         <div class="fp-two"><label>Meal<select name="meal">${MEALS.map((m, i) => `<option ${m === (new Date().getHours() < 11 ? "Breakfast" : new Date().getHours() < 15 ? "Lunch" : new Date().getHours() < 21 ? "Dinner" : "Snack") ? "selected" : ""}>${m}</option>`).join("")}</select></label><label>Name<input name="name" required maxlength="80" placeholder="e.g. Chicken and rice"></label></div>
         <div class="fp-four"><label>kcal<input name="kcal" type="number" inputmode="numeric" min="0" max="5000" required></label><label>Protein g<input name="p" type="number" inputmode="decimal" min="0" max="500"></label><label>Carbs g<input name="c" type="number" inputmode="decimal" min="0" max="800"></label><label>Fat g<input name="f" type="number" inputmode="decimal" min="0" max="500"></label></div>
@@ -62,6 +69,48 @@ export async function drawNutrition(root, ctx) {
     wireAccordion(root, { scope: "fitness", key: "nutrition" });
   }
   draw();
+  // Gradify AI: a sentence in, an estimated meal out, nothing added until the learner says so
+  let ai = null, photo = null;
+  const paintThumb = () => { const t = root.querySelector("[data-ai-thumb]"); if (t) t.innerHTML = photo ? `<img class="fp-thumb" src="${photo}" alt="Your meal photo"><button type="button" class="btn btn-ghost" data-ai-unphoto>Remove</button>` : ""; };
+  const paintAi = () => {
+    const out = root.querySelector("[data-aiout]"); if (!out) return;
+    if (!ai) { out.innerHTML = ""; return; }
+    if (ai.error) { out.innerHTML = `<p class="fp-note" role="alert">${esc(ai.error)}</p>`; return; }
+    if (!ai.items.length) { out.innerHTML = `<p class="fp-note">${esc(ai.note || "Gradify AI couldn't find any food in that.")}</p>`; return; }
+    const keep = ai.items.filter((x) => x.on), T = totalOf(keep);
+    out.innerHTML = `<ul class="fp-rl fp-aiitems">${ai.items.map((x, i) => `<li><label><input type="checkbox" data-ai-on="${i}" ${x.on ? "checked" : ""}><span>${esc(x.name)}${x.grams ? ` <small>${Math.round(x.grams)} g</small>` : ""}${x.guess ? ` <i class="fp-tag" title="Gradify AI guessed this portion or how it was cooked">guessed</i>` : ""}</span></label>
+        <b><input class="fp-aikcal" data-ai-kcal="${i}" type="number" inputmode="numeric" min="0" max="5000" value="${x.kcal}" aria-label="Calories for ${esc(x.name)}"> kcal</b><small>P ${x.p} · C ${x.c} · F ${x.f} g</small></li>`).join("")}</ul>
+      <p class="fp-aitotal"><b>${T.kcal} kcal</b> · P ${T.p} · C ${T.c} · F ${T.f} g ${tag("estimated")}</p>${ai.note ? `<p class="fp-note">${esc(ai.note)}</p>` : ""}
+      <div class="fp-two"><label>Meal<select data-ai-meal>${MEALS.map((m) => `<option ${m === ai.meal ? "selected" : ""}>${m}</option>`).join("")}</select></label><button type="button" class="btn btn-primary pp-btn" data-ai-add ${keep.length ? "" : "disabled"}>Add to ${day === today() ? "today" : "this day"}</button></div>`;
+  };
+  root.addEventListener("submit", async (e) => {
+    if (!e.target.matches("[data-ai]")) return; e.preventDefault();
+    const text = new FormData(e.target).get("text"), btn = e.target.querySelector("button[type=submit]"); if (!canAsk(text, photo)) return toast("Say what you ate, or add a photo.");
+    btn.disabled = true; btn.textContent = "Estimating…"; ai = { items: [], error: null };
+    try {
+      const { callFunction } = await import("../../data/functions.js");
+      const r = await callFunction(ctx.c.store, "course-tutor", foodBody(text, photo), { fallback: "Gradify AI couldn't estimate that just now." });
+      ai = { items: (r.items || []).map((x) => ({ ...x, guess: x.guess || Boolean(photo), on: true })), note: r.note || "", meal: mealOf(r), error: null };
+    } catch (err) { ai = { items: [], error: unavailable(err) }; }
+    btn.disabled = false; btn.textContent = "Estimate with Gradify AI"; paintAi();
+  });
+  root.addEventListener("change", async (e) => {
+    if (e.target.matches("[data-ai-photo]")) {
+      const f = e.target.files?.[0]; e.target.value = ""; if (!f) return;
+      try { const { photoData } = await import("../social-views.js"); photo = await photoData(f, { max: 1024, limit: 380000 }); if (!photo) toast("That photo is too big to send. Try another one."); } catch { photo = null; toast("That photo couldn't be read. Try another one."); }
+      paintThumb(); return;
+    }
+    if (!ai) return; const t = e.target;
+    if (t.matches("[data-ai-on]")) { ai.items[Number(t.dataset.aiOn)].on = t.checked; paintAi(); }
+    else if (t.matches("[data-ai-kcal]")) { const x = ai.items[Number(t.dataset.aiKcal)]; x.kcal = Math.max(0, Math.min(5000, Number(t.value) || 0)); x.guess = true; paintAi(); }
+    else if (t.matches("[data-ai-meal]")) ai.meal = t.value;
+  });
+  root.addEventListener("click", (e) => {
+    if (e.target.closest("[data-ai-unphoto]")) { photo = null; paintThumb(); return; }
+    if (!e.target.closest("[data-ai-add]") || !ai) return;
+    const rows = toEntries(ai.items.filter((x) => x.on), { date: day, meal: ai.meal, uid }); if (!rows.length) return;
+    ctx.food.log.push(...rows); ctx.saveFood(); haptic("saved"); toast(`Added ${rows.length} ${rows.length === 1 ? "food" : "foods"}.`); ai = null; photo = null; draw();
+  });
   const add = (e) => { ctx.food.log.push({ id: uid(), date: day, meal: "Snack", ...e }); ctx.saveFood(); haptic("tap"); draw(); };
   root.addEventListener("click", async (e) => {
     const t = e.target;

@@ -21,14 +21,14 @@ const I = {
 export const svg = (n, cls = "") => `<svg class="fp-i ${cls}" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n]}</svg>`;
 export const TABS = [["home", "Today"], ["training", "Training"], ["nutrition", "Food"], ["progress", "Progress"]];
 // Coach, Timer and History are not on the bar: they open from Today and sit under the tab they belong to
-const PARENT = { coach: "home", timer: "training", history: "training" }, ROUTES = new Set([...TABS.map(([t]) => t), "coach", "timer", "history"]);
-const TITLES = { home: "Today", training: "Training", nutrition: "Nutrition", progress: "Progress", coach: "AI Coach", timer: "Timer", history: "History" };
+const PARENT = { coach: "home", plan: "home", timer: "training", history: "training" }, ROUTES = new Set([...TABS.map(([t]) => t), "coach", "plan", "timer", "history"]);
+const TITLES = { home: "Today", training: "Training", nutrition: "Nutrition", progress: "Progress", plan: "Your plan", coach: "AI Coach", timer: "Timer", history: "History" };
 
 import { glButtonHtml, GMARK } from "../../ui/card-bar.js";
 import { fillCardGap, decorateCard } from "../../ui/card-screens.js";
 const GLMARK = glButtonHtml().replace(/^<a[^>]*>|<\/a>$/g, "");
 let cleanup = null;
-const drawers = { timer: () => import("./timer.js").then((m) => m.drawTimer), history: () => import("./history.js").then((m) => m.drawHistory), home: () => import("./home.js").then((m) => m.drawHome), training: () => import("./training.js").then((m) => m.drawTraining), nutrition: () => import("./nutrition.js").then((m) => m.drawNutrition), progress: () => import("./progress.js").then((m) => m.drawProgress), coach: () => import("./coach.js").then((m) => m.drawCoach) };
+const drawers = { plan: () => import("./plan.js").then((m) => m.drawPlan), timer: () => import("./timer.js").then((m) => m.drawTimer), history: () => import("./history.js").then((m) => m.drawHistory), home: () => import("./home.js").then((m) => m.drawHome), training: () => import("./training.js").then((m) => m.drawTraining), nutrition: () => import("./nutrition.js").then((m) => m.drawNutrition), progress: () => import("./progress.js").then((m) => m.drawProgress), coach: () => import("./coach.js").then((m) => m.drawCoach) };
 
 export async function renderFitnessApp(view, c, tab) {
   cleanup?.(); cleanup = null;
