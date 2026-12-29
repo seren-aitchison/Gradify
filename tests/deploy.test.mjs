@@ -49,6 +49,10 @@ test("the built site passes every check, and holds no documentation, scripts, mi
     assert.ok(existsSync(join(out, page, "..", scripts[0][1])), `${page}'s bundle is published`);
   }
   const chunks = await readdir(join(out, BUNDLE_DIR));
+  // the app opens offline: every bundled file the app page loads is in the service worker's offline list
+  const worker = readFileSync(join(out, "sw.js"), "utf8"), app = readFileSync(join(out, "app.html"), "utf8");
+  for (const [, f] of app.matchAll(/(?:src|href)="(kit\/bundle\/[^"]+\.js)"/g)) assert.ok(worker.includes(`"${f}"`), `${f} is kept for offline use`);
+  assert.match(app, /src="kit\/bundle\//, "the app page loads its bundle");
   const code = chunks.map((c) => readFileSync(join(out, BUNDLE_DIR, c), "utf8")).join("\n");
   // a module that finds files relative to itself (store.js → ../vendor/supabase/) still resolves from its original place
   assert.ok(code.includes('"../data/store.js",import.meta.url'), "import.meta.url is rewritten to each module's original address");

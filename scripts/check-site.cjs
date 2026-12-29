@@ -80,7 +80,8 @@ function serve(dir) {
   const { devices } = require("playwright");
   const phone = await browser.newContext({ ...devices["iPhone 13"], serviceWorkers: "block" });
   const withHeader = publish.filter((f) => f.endsWith(".html") && fs.readFileSync(path.join(__dirname, "..", f), "utf8").includes('class="sub-links"'));
-  const courses = publish.filter((f) => /\/(course|biology|chemistry|physics)\/index\.html$/.test(f));
+  // (the past paper, exam trap, question and topic pages for a science share the folder name but have no course search)
+  const courses = publish.filter((f) => /\/(course|biology|chemistry|physics)\/index\.html$/.test(f) && !/^(a-level|ap|exam-traps|gcse|questions|topics)\//.test(f));
   results.phone = {};
   const phoneQueue = [...new Set([...withHeader, ...courses])];
   async function phoneWorker() {
