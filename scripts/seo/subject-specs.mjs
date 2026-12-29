@@ -15,9 +15,10 @@ const MOVE = {
 };
 // names the workbook cut short or left with scraps of a page heading
 const NAMES = {
+  "aqa-a-level-english-7707": "English Language and Literature",
   "aqa-a-level-english-7712": "English Literature A", "aqa-a-level-english-7717": "English Literature B",
 };
-const tidy = (r) => NAMES[r[0]] || r[3].replace(/^AND A A LEVEL /, "").replace(/^For (\w)(.*)$/, (_, a, rest) => `${a.toUpperCase()}${rest} (subject content)`);
+const tidy = (r) => NAMES[r[0]] || r[3].replace(/&amp;/g, "&").replace(/\s*-\s*$/, "").replace(/^AND A A LEVEL /, "").replace(/^For (\w)(.*)$/, (_, a, rest) => `${a.toUpperCase()}${rest} (subject content)`);
 
 function coursesOf(r) {
   const [id, board, qual, name, , , tab, course] = r;
@@ -45,11 +46,44 @@ const inCore = (r) => (r[2] === "gcse" || r[2] === "igcse") && (GCSE_CORE.has(r[
 
 const GROUPS = [["gcse", "GCSE"], ["a-level", "AS and A level"], ["scotland", "Scottish qualifications"], ["international", "International (IGCSE, O Level, International A level, IB)"], ["vocational", "Vocational, technical and other qualifications"], ["university", "University subject benchmarks"], ["professional", "Professional standards and exams"], ["school", "National curricula"]];
 
-/** The specifications for a course, grouped by level: [[heading, [{ board, name, qual, code, href }]]]. */
-export function subjectSpecs(course) {
-  const rows = SPEC_ROWS.filter((r) => (course === "gcse" ? inCore(r) : coursesOf(r).includes(course)));
-  return GROUPS.map(([level, heading]) => [heading, rows.filter((r) => QUAL[r[2]].level === level)
+// English Language and Literature is one A level in both subjects, so it is listed on both pages
+const BOTH = new Set(["aqa-a-level-english-7707"]);
+const grouped = (rows) => GROUPS.map(([level, heading]) => [heading, rows.filter((r) => QUAL[r[2]].level === level)
     .map((r) => ({ id: r[0], board: BOARD[r[1]], name: tidy(r), qual: QUAL[r[2]].name, code: r[4], href: r[8] }))
     .sort((a, b) => a.board.localeCompare(b.board) || a.name.localeCompare(b.name) || a.code.localeCompare(b.code))])
     .filter(([, list]) => list.length);
+
+/** The specifications for a course, grouped by level: [[heading, [{ board, name, qual, code, href }]]]. */
+export function subjectSpecs(course) {
+  return grouped(SPEC_ROWS.filter((r) => (course === "gcse" ? inCore(r) : coursesOf(r).includes(course) || (course === "literature" && BOTH.has(r[0])))));
+}
+
+// Subjects the directory has and Gradify has no course for: each gets a page of specifications (subjects/<slug>/).
+export const EXTRA_SUBJECTS = [
+  ["classics", "Classics and Ancient Languages"], ["construction", "Construction and the Built Environment"],
+  ["drama", "Drama, Dance and Performing Arts"], ["economics", "Economics"], ["english-language", "English Language"],
+  ["geography", "Geography"], ["media", "Media, Film and Creative Media"], ["languages", "Modern Languages"],
+  ["politics", "Politics and Citizenship"], ["public-services", "Public Services, Policing and Forensics"],
+  ["religious-studies", "Religious Studies and Philosophy"], ["science", "Applied and General Science"], ["other", "Other Subjects"],
+].map(([slug, name]) => ({ slug, name }));
+
+const TAB = {
+  "Classics and Ancient Languages": "classics", "Construction and the Built Environment": "construction",
+  "Drama, Dance and Performing Arts": "drama", Economics: "economics", "English Language": "english-language",
+  Geography: "geography", "Media, Film and Creative Media": "media", "Modern Languages (other)": "languages",
+  "Politics and Citizenship": "politics", "Public Services, Policing and Forensics": "public-services",
+  "Religious Studies and Philosophy": "religious-studies", "Science (applied and general)": "science",
+};
+// the extra subject for a row no course has: its tab's, else (WJEC's GCSEs filed under Teaching) its name's
+function extraOf(r) {
+  if (coursesOf(r).length) return null;
+  const name = r[3];
+  if (/^(Dance|Drama)\b/.test(name)) return "drama";
+  if (/^(French|German)\b/.test(name)) return "languages";
+  if (/^Geography\b/.test(name)) return "geography";
+  if (/^Religious Studies\b/.test(name)) return "religious-studies";
+  return TAB[r[6]] || "other";
+}
+export function extraSpecs(slug) {
+  return grouped(SPEC_ROWS.filter((r) => extraOf(r) === slug));
 }

@@ -19,7 +19,7 @@ import { coverageOf, QUALIFICATIONS, STATUS } from "../../kit/curriculum/coverag
 import { starterKit, stagesBlock, coreRule } from "./links.mjs";
 import { notation } from "./coursepages.mjs";
 import { parseNotes, inline } from "../../kit/course/notes.js";
-import { subjectSpecs } from "./subject-specs.mjs";
+import { subjectSpecs, extraSpecs, EXTRA_SUBJECTS } from "./subject-specs.mjs";
 import { qualPhrase, qualTitle, audience, firstFit, titleCase } from "./serp.mjs";
 
 const root = new URL("../../", import.meta.url);
@@ -222,7 +222,23 @@ function specList(c) {
   const head = `<h2 id="specifications">UK specifications for ${esc(c.name)}</h2>`;
   if (!n) return `${head}<p>Our <a href="/exam-boards/">directory of UK specifications</a> holds none for ${esc(c.name)}.</p>`;
   return `${head}<p>${plural(n, "specification")} from our <a href="/exam-boards/">directory of awarding bodies and regulators</a>${c.slug === "gcse" ? ", for the GCSE subjects this course touches" : ""}. Each links to its official page. Listing one doesn't mean the course is written to it.</p>
-    ${groups.map(([h, list]) => `<details><summary>${esc(h)} (${list.length})</summary><ul>${list.map((s) => `<li><b>${esc(s.board)}</b>: <a href="${esc(s.href)}" rel="noopener">${esc(s.name)}</a> <small>${esc(s.qual)}${s.code ? `, ${esc(s.code)}` : ""}</small></li>`).join("")}</ul></details>`).join("")}`;
+    ${specGroups(groups)}`;
+}
+const specGroups = (groups) => groups.map(([h, list]) => `<details><summary>${esc(h)} (${list.length})</summary><ul>${list.map((s) => `<li><b>${esc(s.board)}</b>: <a href="${esc(s.href)}" rel="noopener">${esc(s.name)}</a> <small>${esc(s.qual)}${s.code ? `, ${esc(s.code)}` : ""}</small></li>`).join("")}</ul></details>`).join("");
+const count = (groups) => groups.reduce((a, [, l]) => a + l.length, 0);
+
+// a subject with no course: its specifications, and the tools that make study material from a learner's own notes
+function extraPage({ slug, name }) {
+  const groups = extraSpecs(slug), n = count(groups);
+  return {
+    path: `subjects/${slug}/index.html`, title: firstFit([`${name}: UK Specifications and Exam Boards`, `${name}: UK Specifications`, name]), updated: "2026-12-29",
+    description: fitDesc(`${name}: ${plural(n, "UK specification")} by level and awarding body, each linked to its official page.`),
+    crumbs: [["Subjects", "subjects/"], [name, `subjects/${slug}/`]],
+    body: `<h1>${esc(name)}: UK specifications</h1><p class="answer">${plural(n, "specification")} from our <a href="/exam-boards/">directory of awarding bodies and regulators</a>, each linked to its official page. Gradify has no ${esc(name)} course: you can still turn your own notes into study material.</p>
+    <p><a class="btn" href="/notes-to-flashcards/">Make flashcards from my notes</a></p>
+    ${specGroups(groups)}
+    <p><a href="/subjects/">All subjects</a></p>`,
+  };
 }
 
 function coursePage(c) {
@@ -303,7 +319,7 @@ function subjectsIndex(all) {
   const groups = [...SUBJECT_GROUPS().map(([h, l]) => [h, all.filter((c) => l.includes(c.slug))]), ["Study skills, school and careers", all.filter((c) => !placed.has(c.slug))]].filter(([, l]) => l.length);
   const lessons = all.reduce((n, c) => n + c.units.reduce((m, u) => m + u.lessons.length, 0), 0);
   return {
-    path: "subjects/index.html", title: "All Subjects: Free Revision Notes, Courses and Questions", ogType: "website", updated: "2026-12-01",
+    path: "subjects/index.html", title: "All Subjects: Free Revision Notes, Courses and Questions", ogType: "website", updated: "2026-12-29",
     description: fitDesc(`Every subject on Gradify: ${all.length} free courses and ${lessons.toLocaleString("en-GB")} lessons, with revision notes, practice questions, exam traps and study plans.`),
     crumbs: [["Subjects", "subjects/"]],
     // Google's course list: an ItemList on a summary page, each item the URL of a course page that has its own Course data
@@ -311,6 +327,7 @@ function subjectsIndex(all) {
     body: `<h1>All subjects</h1><p class="answer">${all.length} free courses with ${lessons.toLocaleString("en-GB")} lessons. Each subject has revision notes by topic, review cards, practice questions with answers, its common exam mistakes and week-by-week study plans. Each also says honestly how closely it matches a qualification.</p>
     <div data-study-picker><p><a href="/explore.html#/pathways">Find your exact specification by level, subject and exam board</a> · <a href="/exam-boards/">Browse by exam board</a></p></div>
     ${groups.map(([h, list]) => `<h2>${esc(h)}</h2><ul class="cards">${list.map(row).join("")}</ul>`).join("\n    ")}
+    <h2>More subjects: specifications only</h2><p>No Gradify course yet. Each page lists the subject's specifications by level and awarding body.</p><ul class="link-list">${EXTRA_SUBJECTS.map((x) => `<li><a href="/subjects/${x.slug}/">${esc(x.name)}</a></li>`).join("")}</ul>
     <p class="small">What the labels mean: <a href="/exam-boards/">exam boards and qualifications</a>. Verified means checked outcome by outcome against the official specification; no course is verified yet.</p>`,
   };
 }
@@ -728,6 +745,7 @@ export async function programmaticPages() {
   pages.push(termsHub(terms));
   pages.push(researchPage(all, terms));
   pages.push(subjectsIndex(all));
+  pages.push(...EXTRA_SUBJECTS.map(extraPage));
   pages.push(...(await paperTrapPages(all)));
   for (const c of all) {
     if (c.hasQ) pages.push(questionsPage(c));
