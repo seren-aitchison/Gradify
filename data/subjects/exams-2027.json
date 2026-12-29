@@ -15,6 +15,10 @@
    "OCR": [
     "https://www.ocr.org.uk/administration/key-dates-and-timetables/",
     "June 2027 final exam timetable: GCSE; AS and A Level"
+   ],
+   "WJEC Eduqas": [
+    "https://www.eduqas.co.uk/home/administration/key-dates-and-timetables/",
+    "WJEC and Eduqas Summer 2027 final examination timetables: GCSE; AS and A level"
    ]
   }
  },
@@ -1022,6 +1026,246 @@
      "2027-06-08",
      "pm",
      "2h"
+    ]
+   ]
+  },
+  "WJEC Eduqas": {
+   "C300": [
+    [
+     "Component 1",
+     "2027-05-14",
+     "am",
+     "2h 15m"
+    ],
+    [
+     "Component 2",
+     "2027-05-27",
+     "am",
+     "2h 15m"
+    ]
+   ],
+   "C500": [
+    [
+     "Component 1",
+     "2027-05-10",
+     "am",
+     "1h 45m"
+    ],
+    [
+     "Component 2",
+     "2027-05-19",
+     "pm",
+     "2h"
+    ]
+   ],
+   "C720": [
+    [
+     "Component 1",
+     "2027-05-12",
+     "am",
+     "2h"
+    ],
+    [
+     "Component 2",
+     "2027-05-19",
+     "am",
+     "2h 30m"
+    ]
+   ],
+   "C100": [
+    [
+     "Component 1 (study options A to H)",
+     "2027-05-20",
+     "am",
+     "2h"
+    ],
+    [
+     "Component 2 (study options A to H)",
+     "2027-05-28",
+     "am",
+     "2h"
+    ]
+   ],
+   "C200": [
+    [
+     "Component 1",
+     "2027-05-11",
+     "pm",
+     "1h 45m"
+    ],
+    [
+     "Component 2",
+     "2027-05-18",
+     "pm",
+     "1h 45m"
+    ]
+   ],
+   "C510": [
+    [
+     "Component 1",
+     "2027-05-12",
+     "pm",
+     "2h"
+    ],
+    [
+     "Component 2",
+     "2027-05-21",
+     "pm",
+     "1h 30m"
+    ]
+   ],
+   "A400": [
+    [
+     "Component 1",
+     "2027-06-07",
+     "pm",
+     "2h"
+    ],
+    [
+     "Component 2",
+     "2027-06-14",
+     "pm",
+     "2h"
+    ],
+    [
+     "Component 3",
+     "2027-06-18",
+     "am",
+     "2h"
+    ]
+   ],
+   "A410": [
+    [
+     "Component 1",
+     "2027-05-28",
+     "am",
+     "2h 30m"
+    ],
+    [
+     "Component 2",
+     "2027-06-10",
+     "am",
+     "2h 30m"
+    ],
+    [
+     "Component 3",
+     "2027-06-17",
+     "am",
+     "1h 15m"
+    ]
+   ],
+   "A420": [
+    [
+     "Component 1",
+     "2027-05-21",
+     "am",
+     "2h 15m"
+    ],
+    [
+     "Component 2",
+     "2027-05-27",
+     "pm",
+     "2h"
+    ],
+    [
+     "Component 3",
+     "2027-06-08",
+     "am",
+     "2h 15m"
+    ]
+   ],
+   "A500": [
+    [
+     "Component 1",
+     "2027-06-07",
+     "pm",
+     "2h 45m"
+    ],
+    [
+     "Component 2",
+     "2027-06-15",
+     "am",
+     "2h 45m"
+    ]
+   ],
+   "A720": [
+    [
+     "Component 1",
+     "2027-05-13",
+     "am",
+     "2h"
+    ],
+    [
+     "Component 2",
+     "2027-05-20",
+     "am",
+     "2h"
+    ],
+    [
+     "Component 3",
+     "2027-05-28",
+     "am",
+     "2h"
+    ]
+   ],
+   "A290": [
+    [
+     "Component 1",
+     "2027-05-18",
+     "am",
+     "2h 15m"
+    ],
+    [
+     "Component 2",
+     "2027-05-25",
+     "am",
+     "2h 15m"
+    ],
+    [
+     "Component 3",
+     "2027-06-09",
+     "am",
+     "2h 15m"
+    ]
+   ],
+   "A200": [
+    [
+     "Component 1",
+     "2027-05-14",
+     "pm",
+     "2h 30m"
+    ],
+    [
+     "Component 2",
+     "2027-05-21",
+     "am",
+     "1h 45m"
+    ],
+    [
+     "Component 3",
+     "2027-06-10",
+     "am",
+     "2h 30m"
+    ]
+   ],
+   "A510": [
+    [
+     "Component 1",
+     "2027-05-13",
+     "pm",
+     "2h 15m"
+    ],
+    [
+     "Component 2",
+     "2027-05-19",
+     "am",
+     "2h 15m"
+    ],
+    [
+     "Component 3",
+     "2027-06-08",
+     "pm",
+     "2h 15m"
     ]
    ]
   }

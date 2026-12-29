@@ -9,6 +9,7 @@ import { SHEETS } from "./ws6.mjs";
 import { actionCard } from "../../kit/core/action-card.js";
 
 const CHECKED = "2026-12-07";
+const EDUQAS_CHECKED = "2026-12-28"; // the Eduqas specification pages and timetables were added and checked later
 // the Gradify course a hub's topics come from (its most-used course), from the live catalogue: the hub offers it as the
 // way to revise, said plainly to be Gradify's own curriculum rather than any board's
 const CATALOGUE = JSON.parse(readFileSync(new URL("../../kit/api/v1/catalogue.json", import.meta.url), "utf8")).courses;
@@ -23,8 +24,10 @@ const PAST = {
   AQA: "https://www.aqa.org.uk/past-papers-and-mark-schemes-finder",
   "Pearson Edexcel": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
   OCR: "https://www.ocr.org.uk/qualifications/past-paper-finder/",
+  "WJEC Eduqas": "https://www.eduqas.co.uk/home/past-papers-and-mark-schemes/",
 };
 const A = (s) => `https://www.aqa.org.uk/subjects/${s}`, P = (s) => `https://qualifications.pearson.com/en/qualifications/${s}.html`, O = (s) => `https://www.ocr.org.uk/qualifications/${s}/`;
+const E = (name, code, s) => b("WJEC Eduqas", name, code, `https://www.eduqas.co.uk/qualifications/${s}/`);
 // [board, specification name, code (as in the timetable), url, note]
 const b = (board, name, code, href, note = "") => ({ board, name, code, href, note });
 
@@ -47,53 +50,53 @@ const SUBJECTS = {
     gcse: { units: [["biology", "u15"], ["biology", "u02"], ["biology", "u04"], ["biology", "u06"], ["biology", "u07"], ["biology", "u10"], ["biology", "u11"], ["gcse", "u04"]],
       boards: [b("AQA", "GCSE Biology", "8461", A("biology/gcse/biology-8461")), b("Pearson Edexcel", "GCSE Biology", "1BI0", P("edexcel-gcses/sciences-2016"), "Edexcel lists its GCSE sciences on one page."), b("OCR", "Gateway Science Biology A", "J247", O("gcse/gateway-science-suite-biology-a-j247-from-2016"))] },
     alevel: { units: [["biology", "u02"], ["biology", "u03"], ["biology", "u04"], ["biology", "u05"], ["biology", "u06"], ["biology", "u07"], ["biology", "u08"], ["biology", "u10"], ["biology", "u11"], ["biology", "u12"], ["biology", "u14"]],
-      boards: [b("AQA", "A-level Biology", "7402", A("biology/a-level/biology-7402")), b("Pearson Edexcel", "A level Biology A (Salters-Nuffield)", "9BN0", P("edexcel-a-levels/biology-a-2015")), b("Pearson Edexcel", "A level Biology B", "9BI0", P("edexcel-a-levels/biology-b-2015")), b("OCR", "A Level Biology A", "H420", O("as-and-a-level/biology-a-h020-h420-from-2015"))] } },
+      boards: [b("AQA", "A-level Biology", "7402", A("biology/a-level/biology-7402")), b("Pearson Edexcel", "A level Biology A (Salters-Nuffield)", "9BN0", P("edexcel-a-levels/biology-a-2015")), b("Pearson Edexcel", "A level Biology B", "9BI0", P("edexcel-a-levels/biology-b-2015")), b("OCR", "A Level Biology A", "H420", O("as-and-a-level/biology-a-h020-h420-from-2015")), E("A level Biology", "A400", "biology-asa-level")] } },
   chemistry: { name: "Chemistry", topic: "chemistry",
     gcse: { units: [["chemistry", "u01"], ["chemistry", "u02"], ["chemistry", "u03"], ["chemistry", "u04"], ["chemistry", "u09"], ["chemistry", "u12"], ["chemistry", "u17"], ["gcse", "u05"]],
       boards: [b("AQA", "GCSE Chemistry", "8462", A("chemistry/gcse/chemistry-8462")), b("Pearson Edexcel", "GCSE Chemistry", "1CH0", P("edexcel-gcses/sciences-2016"), "Edexcel lists its GCSE sciences on one page."), b("OCR", "Gateway Science Chemistry A", "J248", O("gcse/gateway-science-suite-chemistry-a-j248-from-2016"))] },
     alevel: { units: [["chemistry", "u02"], ["chemistry", "u03"], ["chemistry", "u04"], ["chemistry", "u06"], ["chemistry", "u07"], ["chemistry", "u08"], ["chemistry", "u09"], ["chemistry", "u10"], ["chemistry", "u11"], ["chemistry", "u13"], ["chemistry", "u14"], ["chemistry", "u15"]],
-      boards: [b("AQA", "A-level Chemistry", "7405", A("chemistry/a-level/chemistry-7405")), b("Pearson Edexcel", "A level Chemistry", "9CH0", P("edexcel-a-levels/chemistry-2015")), b("OCR", "A Level Chemistry A", "H432", O("as-and-a-level/chemistry-a-h032-h432-from-2015"))] } },
+      boards: [b("AQA", "A-level Chemistry", "7405", A("chemistry/a-level/chemistry-7405")), b("Pearson Edexcel", "A level Chemistry", "9CH0", P("edexcel-a-levels/chemistry-2015")), b("OCR", "A Level Chemistry A", "H432", O("as-and-a-level/chemistry-a-h032-h432-from-2015")), E("A level Chemistry", "A410", "chemistry-asa-level")] } },
   physics: { name: "Physics", topic: "physics",
     gcse: { units: [["physics", "u01"], ["physics", "u04"], ["physics", "u10"], ["physics", "u15"], ["physics", "u16"], ["physics", "u17"], ["physics", "u23"], ["gcse", "u06"]],
       boards: [b("AQA", "GCSE Physics", "8463", A("physics/gcse/physics-8463")), b("Pearson Edexcel", "GCSE Physics", "1PH0", P("edexcel-gcses/sciences-2016"), "Edexcel lists its GCSE sciences on one page."), b("OCR", "Gateway Science Physics A", "J249", O("gcse/gateway-science-suite-physics-a-j249-from-2016"))] },
     alevel: { units: [["physics", "u03"], ["physics", "u04"], ["physics", "u06"], ["physics", "u07"], ["physics", "u10"], ["physics", "u12"], ["physics", "u15"], ["physics", "u16"], ["physics", "u17"], ["physics", "u21"], ["physics", "u23"], ["physics", "u24"], ["physics", "u30"]],
-      boards: [b("AQA", "A-level Physics", "7408", A("physics/a-level/physics-7408")), b("Pearson Edexcel", "A level Physics", "9PH0", P("edexcel-a-levels/physics-2015")), b("OCR", "A Level Physics A", "H556", O("as-and-a-level/physics-a-h156-h556-from-2015"))] } },
+      boards: [b("AQA", "A-level Physics", "7408", A("physics/a-level/physics-7408")), b("Pearson Edexcel", "A level Physics", "9PH0", P("edexcel-a-levels/physics-2015")), b("OCR", "A Level Physics A", "H556", O("as-and-a-level/physics-a-h156-h556-from-2015")), E("A level Physics", "A420", "physics-asa-level")] } },
   maths: { name: "Maths", topic: "maths",
     gcse: { units: [["maths", "u28"], ["maths", "u01"], ["maths", "u03"], ["maths", "u05"], ["maths", "u06"], ["maths", "u12"], ["maths", "u13"], ["maths", "u29"]],
-      boards: [b("AQA", "GCSE Mathematics", "8300", A("mathematics/gcse/mathematics-8300")), b("Pearson Edexcel", "GCSE Mathematics", "1MA1", P("edexcel-gcses/mathematics-2015")), b("OCR", "GCSE Mathematics", "J560", O("gcse/mathematics-j560-from-2015"))] },
+      boards: [b("AQA", "GCSE Mathematics", "8300", A("mathematics/gcse/mathematics-8300")), b("Pearson Edexcel", "GCSE Mathematics", "1MA1", P("edexcel-gcses/mathematics-2015")), b("OCR", "GCSE Mathematics", "J560", O("gcse/mathematics-j560-from-2015")), E("GCSE Mathematics", "C300", "mathematics-gcse")] },
     alevel: { units: [["maths", "u03"], ["maths", "u06"], ["maths", "u07"], ["maths", "u10"], ["maths", "u12"], ["maths", "u13"], ["maths", "u28"]],
       boards: [b("AQA", "A-level Mathematics", "7357", A("mathematics/a-level/mathematics-7357")), b("Pearson Edexcel", "A level Mathematics", "9MA0", P("edexcel-a-levels/mathematics-2017")), b("OCR", "A Level Mathematics A", "H240", O("as-and-a-level/mathematics-a-h230-h240-from-2017"))] } },
   "computer-science": { name: "Computer Science", topic: "computing", tools: "computing",
     gcse: { units: [["computing", "u01"], ["computing", "u02"], ["computing", "u04"], ["computing", "u05"], ["computing", "u06"]],
-      boards: [b("AQA", "GCSE Computer Science", "8525", A("computer-science/gcse/computer-science-8525")), b("Pearson Edexcel", "GCSE Computer Science", "1CP2", P("edexcel-gcses/computer-science-2020")), b("OCR", "GCSE Computer Science", "J277", O("gcse/computer-science-j277-from-2020"))] },
+      boards: [b("AQA", "GCSE Computer Science", "8525", A("computer-science/gcse/computer-science-8525")), b("Pearson Edexcel", "GCSE Computer Science", "1CP2", P("edexcel-gcses/computer-science-2020")), b("OCR", "GCSE Computer Science", "J277", O("gcse/computer-science-j277-from-2020")), E("GCSE Computer Science", "C500", "computer-science-gcse")] },
     alevel: { units: [["computing", "u01"], ["computing", "u02"], ["computing", "u03"], ["computing", "u04"], ["computing", "u05"], ["computing", "u06"]],
-      boards: [b("AQA", "A-level Computer Science", "7517", A("computer-science/a-level/computer-science-7517")), b("OCR", "A Level Computer Science", "H446", O("as-and-a-level/computer-science-h046-h446-from-2015"))], noEdexcel: "Pearson Edexcel no longer offers A level Computer Science." } },
+      boards: [b("AQA", "A-level Computer Science", "7517", A("computer-science/a-level/computer-science-7517")), b("OCR", "A Level Computer Science", "H446", O("as-and-a-level/computer-science-h046-h446-from-2015")), E("A level Computer Science", "A500", "computer-science-asa-level")], noEdexcel: "Pearson Edexcel no longer offers A level Computer Science." } },
   "english-literature": { name: "English Literature", topic: "literature", tools: "literature",
     gcse: { units: [["literature", "u01"], ["literature", "u02"], ["literature", "u03"], ["literature", "u08"], ["literature", "u09"], ["literature", "u10"], ["gcse", "u02"], ["gcse", "u03"]],
-      boards: [b("AQA", "GCSE English Literature", "8702", A("english/gcse/english-8702")), b("Pearson Edexcel", "GCSE English Literature", "1ET0", P("edexcel-gcses/english-literature-2015")), b("OCR", "GCSE English Literature", "J352", O("gcse/english-literature-j352-from-2015"))] },
+      boards: [b("AQA", "GCSE English Literature", "8702", A("english/gcse/english-8702")), b("Pearson Edexcel", "GCSE English Literature", "1ET0", P("edexcel-gcses/english-literature-2015")), b("OCR", "GCSE English Literature", "J352", O("gcse/english-literature-j352-from-2015")), E("GCSE English Literature", "C720", "english-literature-gcse")] },
     alevel: { units: [["literature", "u02"], ["literature", "u03"], ["literature", "u04"], ["literature", "u05"], ["literature", "u06"], ["literature", "u07"], ["literature", "u10"]],
-      boards: [b("AQA", "A-level English Literature A", "7712", A("english/a-level/english-7712")), b("AQA", "A-level English Literature B", "7717", A("english/a-level/english-7717")), b("Pearson Edexcel", "A level English Literature", "9ET0", P("edexcel-a-levels/english-literature-2015")), b("OCR", "A Level English Literature", "H472", O("as-and-a-level/english-literature-h072-h472-from-2015"))] } },
+      boards: [b("AQA", "A-level English Literature A", "7712", A("english/a-level/english-7712")), b("AQA", "A-level English Literature B", "7717", A("english/a-level/english-7717")), b("Pearson Edexcel", "A level English Literature", "9ET0", P("edexcel-a-levels/english-literature-2015")), b("OCR", "A Level English Literature", "H472", O("as-and-a-level/english-literature-h072-h472-from-2015")), E("A level English Literature", "A720", "english-literature-asa-level")] } },
   history: { name: "History", topic: "history",
     gcse: { units: [["history", "u01"], ["history", "u02"], ["history", "u03"], ["history", "u07"], ["history", "u08"], ["history", "u09"], ["history", "u10"], ["history", "u11"], ["history", "u13"], ["history", "u18"]],
-      boards: [b("AQA", "GCSE History", "8145", A("history/gcse/history-8145")), b("Pearson Edexcel", "GCSE History", "1HI0", P("edexcel-gcses/history-2016")), b("OCR", "GCSE History A (Explaining the Modern World)", "J410", O("gcse/history-a-explaining-the-modern-world-j410-from-2016")), b("OCR", "GCSE History B (Schools History Project)", "J411", O("gcse/history-b-schools-history-project-j411-from-2016"))] },
+      boards: [b("AQA", "GCSE History", "8145", A("history/gcse/history-8145")), b("Pearson Edexcel", "GCSE History", "1HI0", P("edexcel-gcses/history-2016")), b("OCR", "GCSE History A (Explaining the Modern World)", "J410", O("gcse/history-a-explaining-the-modern-world-j410-from-2016")), b("OCR", "GCSE History B (Schools History Project)", "J411", O("gcse/history-b-schools-history-project-j411-from-2016")), E("GCSE History", "C100", "history-gcse")] },
     alevel: { units: [["history", "u01"], ["history", "u03"], ["history", "u04"], ["history", "u05"], ["history", "u06"], ["history", "u08"], ["history", "u09"], ["history", "u11"], ["history", "u12"], ["history", "u13"], ["history", "u17"]],
       boards: [b("AQA", "A-level History", "7042", A("history/a-level/history-7042")), b("Pearson Edexcel", "A level History", "9HI0", P("edexcel-a-levels/history-2015")), b("OCR", "A Level History A", "H505", O("as-and-a-level/history-a-h105-h505-from-2015"))] } },
   psychology: { name: "Psychology", topic: "psychology",
     gcse: { units: [["psychology", "u01"], ["psychology", "u02"], ["psychology", "u03"], ["psychology", "u05"], ["psychology", "u06"], ["psychology", "u08"], ["psychology", "u10"]],
       boards: [b("AQA", "GCSE Psychology", "8182", A("psychology/gcse/psychology-8182")), b("Pearson Edexcel", "GCSE Psychology", "1PS0", P("edexcel-gcses/psychology-2017")), b("OCR", "GCSE Psychology", "J203", O("gcse/psychology-j203-from-2017"))] },
     alevel: { units: [["psychology", "u01"], ["psychology", "u02"], ["psychology", "u03"], ["psychology", "u05"], ["psychology", "u06"], ["psychology", "u08"], ["psychology", "u10"], ["psychology", "u11"], ["psychology", "u14"]],
-      boards: [b("AQA", "A-level Psychology", "7182", A("psychology/a-level/psychology-7182")), b("Pearson Edexcel", "A level Psychology", "9PS0", P("edexcel-a-levels/psychology-2015")), b("OCR", "A Level Psychology", "H567", O("as-and-a-level/psychology-h167-h567-from-2015"), "OCR has a new A Level Psychology (H569) for first teaching from 2027; H567 is the one examined in 2027.")] } },
+      boards: [b("AQA", "A-level Psychology", "7182", A("psychology/a-level/psychology-7182")), b("Pearson Edexcel", "A level Psychology", "9PS0", P("edexcel-a-levels/psychology-2015")), b("OCR", "A Level Psychology", "H567", O("as-and-a-level/psychology-h167-h567-from-2015"), "OCR has a new A Level Psychology (H569) for first teaching from 2027; H567 is the one examined in 2027."), E("A level Psychology", "A290", "psychology-asa-level")] } },
   sociology: { name: "Sociology", topic: "sociology",
     gcse: { units: [["sociology", "u01"], ["sociology", "u05"], ["sociology", "u08"], ["sociology", "u09"], ["sociology", "u10"], ["sociology", "u17"]],
-      boards: [b("AQA", "GCSE Sociology", "8192", A("sociology/gcse/sociology-8192"))], noEdexcel: "AQA is the board most schools use for GCSE Sociology; Pearson Edexcel and OCR don't offer it." },
+      boards: [b("AQA", "GCSE Sociology", "8192", A("sociology/gcse/sociology-8192")), E("GCSE Sociology", "C200", "sociology-gcse")], noEdexcel: "AQA is the board most schools use for GCSE Sociology; Pearson Edexcel and OCR don't offer it." },
     alevel: { units: [["sociology", "u02"], ["sociology", "u03"], ["sociology", "u04"], ["sociology", "u05"], ["sociology", "u09"], ["sociology", "u10"], ["sociology", "u12"], ["sociology", "u14"], ["sociology", "u17"]],
-      boards: [b("AQA", "A-level Sociology", "7192", A("sociology/a-level/sociology-7192")), b("OCR", "A Level Sociology", "H580", O("as-and-a-level/sociology-h180-h580-from-2015"), "OCR has a new A Level Sociology (H583) for first teaching from 2027; H580 is the one examined in 2027.")], noEdexcel: "Pearson Edexcel doesn't offer A level Sociology." } },
+      boards: [b("AQA", "A-level Sociology", "7192", A("sociology/a-level/sociology-7192")), b("OCR", "A Level Sociology", "H580", O("as-and-a-level/sociology-h180-h580-from-2015"), "OCR has a new A Level Sociology (H583) for first teaching from 2027; H580 is the one examined in 2027."), E("A level Sociology", "A200", "sociology-asa-level")], noEdexcel: "Pearson Edexcel doesn't offer A level Sociology." } },
   business: { name: "Business", topic: "business",
     gcse: { units: [["business", "u01"], ["business", "u04"], ["business", "u05"], ["business", "u06"], ["business", "u07"], ["business", "u09"]],
-      boards: [b("AQA", "GCSE Business", "8132", A("business/gcse/business-8132")), b("Pearson Edexcel", "GCSE Business", "1BS0", P("edexcel-gcses/business-2017")), b("OCR", "GCSE Business", "J204", O("gcse/business-j204-from-2017"))] },
+      boards: [b("AQA", "GCSE Business", "8132", A("business/gcse/business-8132")), b("Pearson Edexcel", "GCSE Business", "1BS0", P("edexcel-gcses/business-2017")), b("OCR", "GCSE Business", "J204", O("gcse/business-j204-from-2017")), E("GCSE Business", "C510", "business-gcse")] },
     alevel: { units: [["business", "u01"], ["business", "u02"], ["business", "u03"], ["business", "u04"], ["business", "u05"], ["business", "u06"], ["business", "u07"], ["business", "u08"]],
       boards: [b("AQA", "A-level Business", "7132", A("business/a-level/business-7132"), "2027 is the last exam for AQA 7132. Students who started in September 2026 take the new AQA A-level Business (7138), first examined in 2028."),
-        b("Pearson Edexcel", "A level Business", "9BS0", P("edexcel-a-levels/business-2015")), b("OCR", "A Level Business", "H431", O("as-and-a-level/business-h031-h431-from-2015"), "OCR has a new A Level Business (H436) for first teaching from 2026; H431 is the one examined in 2027.")] } },
+        b("Pearson Edexcel", "A level Business", "9BS0", P("edexcel-a-levels/business-2015")), b("OCR", "A Level Business", "H431", O("as-and-a-level/business-h031-h431-from-2015"), "OCR has a new A Level Business (H436) for first teaching from 2026; H431 is the one examined in 2027."), E("A level Business", "A510", "business-asa-level")] } },
 };
 const NEW_SPEC = { "AQA 7132": ["AQA A-level Business 7138 (first exams 2028)", A("business/a-level/business-7138")], "OCR H431": ["OCR A Level Business H436 (teaching from 2026)", O("as-and-a-level/business-h436-from-2026")], "OCR H567": ["OCR A Level Psychology H569 (teaching from 2027)", O("as-and-a-level/psychology-h569-from-2027")], "OCR H580": ["OCR A Level Sociology H583 (teaching from 2027)", O("as-and-a-level/sociology-h183-h583-from-2027")] };
 
@@ -101,7 +104,7 @@ const LEVEL = { gcse: { name: "GCSE", dir: "gcse", grades: "9 to 1", key: "gcse"
 const day = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });
 const unitTitle = (slug, u) => { try { return readFileSync(new URL(`../../topics/${slug}/${u}/index.html`, import.meta.url), "utf8").match(/<h1[^>]*>([^<]*)/)[1].replace(/: revision notes$/, ""); } catch { return null; } };
 const examsOf = (bd) => EXAMS[bd.board]?.[bd.code] || [];
-const article = (headline, description) => ({ "@type": "Article", headline, dateModified: CHECKED, author: ORG, publisher: ORG, description });
+const article = (headline, description, dateModified) => ({ "@type": "Article", headline, dateModified, author: ORG, publisher: ORG, description });
 
 function hub(slug, s, lv) {
   const L = LEVEL[lv], d = s[L.key], name = `${L.name} ${s.name}`, path = `${L.dir}/${slug}/index.html`;
@@ -118,6 +121,7 @@ function hub(slug, s, lv) {
   const other = lv === "gcse" ? `/a-level/${slug}/` : `/gcse/${slug}/`, otherName = `${lv === "gcse" ? "A level" : "GCSE"} ${s.name}`;
   const newSpecs = d.boards.map((bd) => NEW_SPEC[`${bd.board} ${bd.code}`]).filter(Boolean);
   const boardsList = [...new Set(d.boards.map((x) => x.board))];
+  const eduqas = boardsList.includes("WJEC Eduqas"), updated = eduqas ? EDUQAS_CHECKED : CHECKED;
   const qs = [
     [`When are the ${name} exams in 2027?`, `From ${longDate(first)} to ${longDate(last)}, depending on your board. ${d.boards.map((bd) => `${bd.board} ${bd.code}: ${examsOf(bd).map((r) => day(r[1])).join(", ")}`).join("; ")}. These are from each board's final June 2027 timetable; your school's exam timetable is the one to follow.`],
     [`Where can I find ${name} past papers?`, `On your exam board's website, free: ${boardsList.map((x) => `<a href="${PAST[x]}" rel="noopener">${esc(x)}</a>`).join(", ")}. Choose ${esc(L.name)}, ${esc(s.name)} and your specification code. The newest papers are often only available to teachers for a while after the exam.`],
@@ -131,7 +135,7 @@ function hub(slug, s, lv) {
   const codes = d.boards.map((bd) => `${bd.board.replace("Pearson ", "")} ${bd.code}`);
   const codeList = codes.length > 1 ? `${codes.slice(0, -1).join(", ")} and ${codes[codes.length - 1]}` : codes[0];
   return {
-    path, title, updated: CHECKED,
+    path, title, updated,
     ...(course ? { cta: { title: `Start revising ${name} today`, why: `Gradify's free ${course.name} course teaches each topic one step at a time, with flashcards and exam-style questions, and plans your revision around your exam date.`,
       actions: [{ label: "Start the course", icon: "book", href: course.page, attrs: 'data-cta="hub-course"' }, { label: "Make a revision timetable", icon: "calendar", href: "/tools/revision-timetable-generator/", soft: true }] } } : {}),
     description: [`${name} past papers and mark schemes for ${codeList}: the specifications, every 2027 exam date and paper length, and free revision.`, `${name} past papers and mark schemes for ${codeList}, with every 2027 exam date.`, `${name} past papers, mark schemes and 2027 exam dates for ${codeList}.`].find((t) => t.length <= 155) || `${name} past papers, mark schemes and 2027 exam dates by exam board.`,
@@ -159,8 +163,8 @@ function hub(slug, s, lv) {
     ${f.html}
     ${slug === "english-literature" ? `<p>Set texts and poems: <a href="/set-texts/">key quotes from each set text</a> · <a href="/poems/">anthology poems explained</a></p>` : ""}
     <p>Also: <a href="${other}">${esc(otherName)}</a> · <a href="/${L.dir}/">every ${esc(L.name)} subject</a> · <a href="/tools/grade-boundaries/">grade boundaries</a></p>
-    <h2>Sources</h2><ul class="small">${boardsList.map((x) => `<li><a href="${EXAM_META.sources[x][0]}" rel="noopener">${esc(x)}: ${esc(EXAM_META.sources[x][1])}</a></li>`).join("")}<li>Specification pages linked above, each checked on ${esc(longDate(CHECKED))}.</li></ul>`,
-    schema: [article(title, `${name} specifications, past papers and 2027 exam dates by board.`), f.schema],
+    <h2>Sources</h2><ul class="small">${boardsList.map((x) => `<li><a href="${EXAM_META.sources[x][0]}" rel="noopener">${esc(x)}: ${esc(EXAM_META.sources[x][1])}</a></li>`).join("")}<li>Specification pages linked above, each checked on ${esc(longDate(CHECKED))}${eduqas ? ` (WJEC Eduqas: ${esc(longDate(EDUQAS_CHECKED))})` : ""}.</li></ul>`,
+    schema: [article(title, `${name} specifications, past papers and 2027 exam dates by board.`, updated), f.schema],
   };
 }
 
@@ -172,15 +176,15 @@ function index(lv) {
   }).join("");
   const title = `${L.name} Subjects: Specs, Past Papers and 2027 Exam Dates`;
   return {
-    path: `${L.dir}/index.html`, title, updated: CHECKED,
+    path: `${L.dir}/index.html`, title, updated: EDUQAS_CHECKED,
     description: `Every ${L.name} subject Gradify covers, with each exam board's specification, past papers and final 2027 exam dates, plus free revision notes and flashcards.`,
     crumbs: [[L.name, `${L.dir}/`]],
     body: `<h1>${esc(L.name)} subjects</h1>
-    <p class="answer">Pick your subject for its specifications and past papers by exam board, the date and length of every 2027 paper, and free revision. Dates are from the boards' final June 2027 timetables, checked ${esc(longDate(CHECKED))}.</p>
+    <p class="answer">Pick your subject for its specifications and past papers by exam board, the date and length of every 2027 paper, and free revision. Dates are from the boards' final June 2027 timetables, checked ${esc(longDate(CHECKED))} (WJEC Eduqas ${esc(longDate(EDUQAS_CHECKED))}).</p>
     <ul class="link-list">${rows}</ul>
     <p>Also: <a href="/${lv === "gcse" ? "a-level" : "gcse"}/">${lv === "gcse" ? "A level" : "GCSE"} subjects</a> · <a href="/exam-boards/">exam boards explained</a> · <a href="/gcse/grade-boundaries/">grade boundaries</a> · <a href="/${lv}/results-day/">${lv === "gcse" ? "GCSE" : "A level"} results day 2027</a>${lv === "a-level" ? ` · <a href="/a-level/clearing/">Clearing 2027</a>` : ""}</p>
     <p>Turn your own class notes into flashcards: <a href="/pdf-to-flashcards/">PDF to flashcards</a> · <a href="/notes-to-flashcards/">notes to flashcards</a> · <a href="/study-guide-maker/">study guide maker</a></p>`,
-    schema: [{ "@type": "CollectionPage", name: title, dateModified: CHECKED, publisher: ORG }],
+    schema: [{ "@type": "CollectionPage", name: title, dateModified: EDUQAS_CHECKED, publisher: ORG }],
   };
 }
 
