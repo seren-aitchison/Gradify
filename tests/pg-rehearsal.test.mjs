@@ -148,9 +148,13 @@ test("the allowlist refuses dynamic SQL, DO blocks, indirect calls and data chan
     "create table public.copy as select * from public.cards;",
     "create function public.f() returns void language sql as $$ select 1 $$; select public.f();",
     "comment on table public.cards is 'harmless; drop table public.cards';  drop table public.cards;",
+    "insert into public.ai_limits (feature, plan, per_period) select feature, plan, 0 from public.cards;",
+    "insert into public.ai_limits (feature, plan, per_period) values ('food', 'pro', public.big());",
+    "insert into public.profiles (id, name) values ('a', 'b');",
   ];
   for (const sql of refused) assert.ok(destructive(sql).length > 0, `should be refused: ${sql}`);
   assert.deepEqual(destructive("comment on table public.cards is 'a; drop table x';"), [], "a semicolon inside a string isn't a statement break");
+  assert.deepEqual(destructive("insert into public.ai_limits (feature, plan, per_period) values ('food', 'plus', 90), ('food', 'pro', 90) on conflict (feature, plan) do nothing;"), [], "a new keyed row in an owner settings table is fine");
 });
 
 test("the production backup command writes, re-reads, re-counts and restore-rehearses before calling a backup verified", async () => {

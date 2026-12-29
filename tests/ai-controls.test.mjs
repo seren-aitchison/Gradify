@@ -283,7 +283,7 @@ test("each feature names its model: Opus for tutoring and explanations, Sonnet f
   const x = await db();
   await x.owner("update public.ai_limits set per_period = 25 where plan = 'plus'");
   await x.owner(OPEN);
-  const want = { socratic: "claude-opus-5-5", mark: "claude-opus-5-5", explain: "claude-opus-5-5", card: "claude-opus-5-5", pack: "claude-sonnet-5-5", questions: "claude-sonnet-5-5", summarise: "claude-sonnet-5-5", exam: "claude-sonnet-5-5" };
+  const want = { socratic: "claude-opus-5-5", mark: "claude-opus-5-5", explain: "claude-opus-5-5", card: "claude-opus-5-5", pack: "claude-sonnet-5-5", questions: "claude-sonnet-5-5", summarise: "claude-sonnet-5-5", exam: "claude-sonnet-5-5", food: "claude-sonnet-5-5" };
   for (const [mode, model] of Object.entries(want)) assert.equal((await x.claim(A, mode)).model, model, mode);
   // the reservation is priced at the feature's model
   const est = async (uid, mode) => Number((await x.owner(`select est_pence from public.tutor_usage where user_id = '${uid}' and mode = '${mode}' order by id desc limit 1`))[0].est_pence);
@@ -302,8 +302,8 @@ test("each feature names its model: Opus for tutoring and explanations, Sonnet f
 test("the starting allowances and caps: Free has none", async () => {
   const x = await db({ plain: true });
   const lim = await x.owner("select feature, plan, per_period from public.ai_limits order by plan, feature");
-  assert.deepEqual(lim.map((r) => `${r.plan} ${r.feature} ${r.per_period}`), ["free explain 0", "free pack 0", "free quiz 0", "free tools 0", "free tutor 0",
-    "plus explain 15", "plus pack 3", "plus quiz 5", "plus tools 10", "plus tutor 25", "pro explain 40", "pro explainback 20", "pro pack 8", "pro quiz 12", "pro tools 30", "pro tutor 60"]);
+  assert.deepEqual(lim.map((r) => `${r.plan} ${r.feature} ${r.per_period}`), ["free explain 0", "free food 0", "free pack 0", "free quiz 0", "free tools 0", "free tutor 0",
+    "plus explain 15", "plus food 90", "plus pack 3", "plus quiz 5", "plus tools 10", "plus tutor 25", "pro explain 40", "pro explainback 20", "pro food 90", "pro pack 8", "pro quiz 12", "pro tools 30", "pro tutor 60"]);
   const caps = await x.owner("select plan, monthly_pence, conversation_turns, pack_chars, audio_minutes from public.ai_plan_caps order by plan");
   assert.deepEqual(caps.map((r) => [r.plan, Number(r.monthly_pence), r.conversation_turns, r.pack_chars, r.audio_minutes]), [["free", 0, 12, 40000, 0], ["plus", 350, 20, 80000, 120], ["pro", 750, 30, 120000, 300]]);
   await x.close();

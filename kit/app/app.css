@@ -3184,7 +3184,7 @@ p:has(> .cb-r) { display: flow-root; min-height: 54px; }
 .scard-top { padding-right: 70px; }
 
 .app-bar .brand.is-card svg { width: 30px; height: 30px; flex: none; } .app-bar .brand-card { white-space: nowrap; }
-.app-bar:has(.brand.is-card) { flex-wrap: nowrap !important; } .app-bar .brand.is-card { min-width: 0; flex: 1 1 0; } .app-bar .brand-card { overflow: hidden; text-overflow: ellipsis; }
+.app-bar:has(.brand.is-card):not(.tabs-due) { flex-wrap: nowrap !important; } .app-bar .brand.is-card { min-width: 0; flex: 1 1 0; } .app-bar .brand-card { overflow: hidden; text-overflow: ellipsis; }
 
 /* the drawing beside a screen's title */
 .sup-head { display: flow-root; } .sup-head > .sup-art { float: right; margin: 0 0 6px 12px; } .sup-head > .sup-art .g-art { height: 72px; width: auto; }

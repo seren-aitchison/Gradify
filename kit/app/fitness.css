@@ -276,7 +276,7 @@ html:root:not(#calm) .fp .btn.btn-ghost { background: rgba(var(--ink-rgb), .07);
 .fp-gl { justify-self: end; display: grid; place-items: center; background: #0b0b0b; border: 1px solid rgba(255,255,255,.28); border-radius: 16px; width: 70px; height: 70px; box-shadow: 0 0 0 1px rgba(0,0,0,.4), 0 10px 26px -8px rgba(0,0,0,.6), 0 0 22px -6px rgba(140,110,255,.45); }
 .fp-gl svg { width: 38px; height: 38px; }
 .fp-tab.on { background: color-mix(in srgb, var(--fp-coral) 14%, transparent); }
-.fp-quick { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.fp-quick { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
 .fp-quick a { display: grid; justify-items: center; gap: 5px; padding: 12px 4px; border-radius: 12px; background: var(--fp-card); border: 1px solid var(--fp-edge); color: var(--fg); text-decoration: none; font: 600 13px/1 var(--sans, inherit); }
 .fp-quick .fp-i { color: var(--fp-coral); }
 .fp-ask { left: 14px; right: 14px; bottom: 94px; }
@@ -312,6 +312,39 @@ html:root:not(#calm) .fp .btn.btn-ghost { background: rgba(var(--ink-rgb), .07);
 .fp-top { display: none; }
 html.fit-route .fp { padding-top: 6px; }
 
+/* Plan: goal date, food and the first week */
+.fp-plangoal h2 { margin: 6px 0 4px; font-size: 30px; letter-spacing: -.02em; }
+.fp-rates { flex-wrap: wrap; }
+.fp-planfood .fp-nbig b { font-size: 44px; }
+.fp-week { list-style: none; margin: 10px 0; padding: 0; display: grid; gap: 6px; }
+.fp-week li { display: grid; grid-template-columns: 56px minmax(0, 1fr); align-items: center; gap: 10px; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--fp-edge); color: rgba(var(--ink-rgb), .55); }
+.fp-week li small { font: 600 12px var(--mono, monospace); text-transform: uppercase; letter-spacing: .06em; }
+.fp-week li.on { color: var(--fg); background: color-mix(in srgb, var(--fp-coral) 12%, transparent); border-color: color-mix(in srgb, var(--fp-coral) 45%, transparent); }
+.fp-week li.on b { font-weight: 650; }
+/* the focused workout: one set at a time */
+.fp-lend { display: inline-flex; align-items: center; gap: 8px; }
+.fp-focus { flex: 1; overflow: auto; display: grid; align-content: start; justify-items: center; gap: 6px; padding: 18px 18px 120px; text-align: center; }
+.fp-focus[hidden] { display: none; }
+.fp-fprog { display: flex; gap: 4px; width: 100%; } .fp-fprog i { flex: 1; height: 4px; border-radius: 4px; background: rgba(var(--ink-rgb), .14); } .fp-fprog i.on { background: var(--fp-coral); } .fp-fprog i.cur { background: color-mix(in srgb, var(--fp-coral) 45%, transparent); }
+.fp-fkick { margin: 14px 0 0; font: 600 12px var(--mono, monospace); letter-spacing: .08em; text-transform: uppercase; color: var(--fp-coral); }
+.fp-focus h2 { margin: 0; font-size: 26px; letter-spacing: -.02em; } .fp-focus small { color: rgba(var(--ink-rgb), .6); }
+.fp-fbig { display: flex; align-items: center; justify-content: center; gap: 22px; margin-top: 14px; } .fp-fbig b { font-size: 96px; line-height: 1; min-width: 1.2em; font-weight: 700; letter-spacing: -.04em; }
+.fp-fbig .fp-mini { width: 52px; height: 52px; border-radius: 50%; font-size: 24px; }
+.fp-fsub { margin: 0; color: rgba(var(--ink-rgb), .6); }
+.fp-fkg { display: grid; gap: 4px; justify-items: center; font-size: 13px; color: rgba(var(--ink-rgb), .6); } .fp-fkg input { width: 130px; text-align: center; font-size: 22px; padding: 8px; border-radius: 12px; border: 1px solid var(--fp-edge); background: var(--fp-card); color: var(--fg); }
+.fp-fworks { margin: 6px 0 0; font-size: 14px; } .fp-fnext { margin: 0; font-size: 13px; color: rgba(var(--ink-rgb), .6); } .fp-fnext b { font: 600 11px var(--mono, monospace); letter-spacing: .08em; text-transform: uppercase; margin-right: 6px; }
+.fp-fact { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; width: 100%; margin-top: 12px; } .fp-fact .btn { min-height: 52px; }
+.fp-rates label span { white-space: nowrap; }
+.fp-pace { display: flex; flex-wrap: wrap; gap: 8px; border: 0; padding: 0; margin: 10px 0 0; } .fp-pace legend { font-size: 12.5px; font-weight: 600; padding: 0; margin-bottom: 8px; float: left; width: 100%; }
+.fp-pace label { position: relative; } .fp-pace input { position: absolute; opacity: 0; inset: 0; }
+.fp-pace span { display: block; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--fp-edge); background: var(--fp-card); font-weight: 600; font-variant-numeric: tabular-nums; }
+.fp-pace input:checked + span { background: var(--fp-coral); border-color: transparent; color: var(--fg); } .fp-pace input:focus-visible + span { outline: 2px solid var(--fp-coral); outline-offset: 2px; }
+html.fp-logging .app-bar, html.fp-logging .fp-tabs { display: none !important; }
+.fp-aifood textarea { width: 100%; min-height: 64px; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--fp-edge); background: var(--fp-card); color: var(--fg); font: inherit; resize: vertical; }
+.fp-aiitems li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; align-items: center; } .fp-aiitems label { display: flex; gap: 8px; align-items: center; min-width: 0; } .fp-aiitems small { grid-column: 1 / -1; color: rgba(var(--ink-rgb), .6); }
+.fp-aikcal { width: 76px; padding: 6px 8px; border-radius: 10px; border: 1px solid var(--fp-edge); background: var(--fp-card); color: var(--fg); font: inherit; text-align: right; }
+.fp-aitotal { margin: 8px 0 0; }
+.fp-photo { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 8px 0; } .fp-photobtn { cursor: pointer; } .fp-thumb { width: 56px; height: 56px; object-fit: cover; border-radius: 12px; vertical-align: middle; margin-right: 8px; }
 /* Today: stats that fit their card, one field (not a box inside a pill), an orange button edge, and drawings */
 .fp .fp-briefgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .fp .fp-briefgrid .fp-stat span { white-space: normal; line-height: 1.25; }
 .fp .fp-askrow input { border: 0 !important; background: none !important; box-shadow: none !important; padding: 0 !important; min-height: 0 !important; }

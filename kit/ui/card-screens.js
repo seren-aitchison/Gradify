@@ -30,6 +30,7 @@ const GAP = {
 };
 export function fillCardGap(host, key, { reserve = 110, viewport = true } = {}) {
   if (!host) return;
+  if (/flex|grid/.test(getComputedStyle(host).display)) host = host.closest("#view") || host; // never squeeze a row of the screen's own
   host.querySelector(":scope > .cb-gap")?.remove();
   requestAnimationFrame(() => {
     const last = [...host.children].filter((e) => e.offsetParent !== null && !e.classList.contains("cb-gap")).pop(); if (!last) return;
