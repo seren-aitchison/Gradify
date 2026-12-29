@@ -35,6 +35,7 @@ import { trackView, track } from "../core/analytics.js";
 import { SITES } from "../core/site.js";
 import { applyHarmony } from "../core/harmony.js";
 import { callFunction } from "../data/functions.js";
+import { PHOTO_MARK_LIVE } from "../ai/flags.js";
 import { AI_LIVE } from "../data/billing.js";
 import { mergeProgress, cloudCopy, mergeAttempts, queueAttempt, outboxAttempts, confirmAttempts, carrySolved } from "./progress.js";
 import { access, plusPanelHtml, promptPlus } from "../data/plan.js";
@@ -2486,14 +2487,28 @@ export function mountCourse(root, cfg) {
       if (e.target.closest(".aq-submit")) track("exam_scheme", cfg.site);
       else if (e.target.closest(".aq-self")) track("exam_marked", cfg.site);
     });
-    if (!EXAM_AI) return;
+    if (!EXAM_AI && !PHOTO_MARK_LIVE) return;
     sec.querySelectorAll(".aq-type-exam").forEach((box) => {
       const it = pageQs.get(box.dataset.key), Q = it?.Q;
       if (!Q || Q.points.length > 12) return;
       box.querySelector(".aq-score")?.insertAdjacentHTML("afterend", `<div class="aq-ai"><button type="button" class="btn btn-light lg btn-sm" data-exam-ai><span>${ic("ai")} Mark it with Gradify AI</span></button><div class="aq-ai-out" aria-live="polite"></div></div>`);
       const btn = box.querySelector("[data-exam-ai]"), out = box.querySelector(".aq-ai-out"), text = box.querySelector(".aq-text");
       btn.addEventListener("click", async () => {
-        const answer = text.value.trim();
+        const answer = text.value.trim(), images = box.aqImages?.() || [];
+        // typed, drawn and photographed answers go to the photo-marking service (kit/ai/photomark.js) once it's switched on
+        if (PHOTO_MARK_LIVE && (images.length || answer)) {
+          btn.disabled = true; out.innerHTML = `<p class="co-empty">Gradify AI is reading and marking your answer…</p>`; track("exam_ai", cfg.site);
+          try {
+            const { markPhoto } = await import("../ai/photomark.js");
+            const { result } = await markPhoto(await store(), { question: Q.q, scheme: Q.points.map((point) => ({ point, marks: 1 })), subject: cfg.slug, images, answerText: answer, site: cfg.site });
+            if (result.legible) Q.points.forEach((_, i) => { const x = box.querySelector(`[data-pt="${i}"]`); if (x) { x.checked = result.points[i]?.verdict === "met"; x.dispatchEvent(new Event("change")); } });
+            box.dataset.ai = "1";
+            out.innerHTML = `<p class="co-empty">${esc(result.legible ? result.feedback : "That picture couldn't be read. Try a clearer one, or tick the points yourself.")}</p>`;
+          } catch (err) { out.innerHTML = `<p class="co-empty">${esc(err.message)}</p>`; }
+          btn.disabled = false;
+          return;
+        }
+        if (!EXAM_AI) { out.innerHTML = `<p class="co-empty">Write, draw or photograph an answer first, or tick the points yourself.</p>`; return; }
         // the tutor needs a written answer of a few sentences (an answer on paper is self-marked)
         if (answer.length < 40) { out.innerHTML = `<p class="co-empty">Write a fuller answer here first (a few sentences), or tick the points yourself.</p>`; return; }
         btn.disabled = true; out.innerHTML = `<p class="co-empty">Gradify AI is marking your answer…</p>`; track("exam_ai", cfg.site);

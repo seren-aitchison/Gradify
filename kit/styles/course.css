@@ -3761,6 +3761,25 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
 :root .co.co-reading .co-read .co-exam { margin-top: 24px !important; }
 :root .co.co-reading .co-read .co-exam .co-qn[data-n]::before { content: none !important; }
 :root .co.co-reading .co-read .co-examintro { margin: 0 0 12px; font-size: 15px; color: rgba(var(--ink-rgb), .78); }
+/* the answer sheet: a white question card, command word and marks on top, then type, draw or photograph */
+.aq.aq-type-exam { padding: 20px 18px; border-radius: 16px; background: var(--bg); border: 1px solid rgba(var(--ink-rgb), .14); }
+.aq.aq-type-exam > .aq-exam-meta { padding-right: 46px; }   /* clear of the question's menu button */
+.aq-exam-meta .aq-marks { margin-left: auto; }
+.aq-ways { display: inline-flex; align-self: flex-start; gap: 4px; margin: 4px 0 10px; padding: 4px; border-radius: 12px; background: rgba(var(--ink-rgb), .06); }
+.aq-ways button { min-height: 36px; padding: 0 16px; border: 0; border-radius: 9px; background: none; color: inherit; font: inherit; font-size: 14px; font-weight: 650; cursor: pointer; }
+.aq-ways button[aria-pressed="true"] { background: var(--bg); box-shadow: 0 1px 3px rgba(0, 0, 0, .18); }
+.aq.aq-type-exam .aq-text { min-height: 176px; padding: 4px 12px; font-size: 16px; line-height: 32px; resize: vertical; background: repeating-linear-gradient(var(--bg) 0 31px, rgba(var(--ink-rgb), .1) 31px 32px) local; }
+.aq-draw canvas { display: block; width: 100%; height: auto; border: 1px solid rgba(var(--ink-rgb), .2); border-radius: 12px; touch-action: none; cursor: crosshair; }
+.aq-clear { margin-top: 6px; min-height: 32px; padding: 0 12px; border: 1px solid rgba(var(--ink-rgb), .2); border-radius: 9px; background: none; color: inherit; font: inherit; font-size: 13.5px; cursor: pointer; }
+.aq-photo label { display: grid; gap: 8px; padding: 18px; border: 1px dashed rgba(var(--ink-rgb), .3); border-radius: 12px; font-size: 14.5px; font-weight: 650; }
+.aq-photo img, .aq-yours-img img { display: block; max-width: 100%; max-height: 360px; margin-top: 8px; border-radius: 12px; }
+.aq-photo-note:empty { display: none; }
+.aq.aq-type-exam .aq-submit { align-self: stretch; justify-content: center; }
+.aq-tally { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.aq-dots { display: inline-flex; flex-wrap: wrap; gap: 4px; }
+.aq-dots i { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; font-style: normal; font-size: 13px; font-weight: 800; color: #fff; background: #b81600; }
+.aq-dots i.got { background: #157a3c; }
+.aq-dots:not(:has(.got)) i { background: rgba(var(--ink-rgb), .45); color: var(--bg); }   /* nothing ticked yet: not a wall of red */
 /* focus moves to the mark scheme's heading when it opens (for screen readers); no ring on a heading nobody tabbed to */
 .aq-scheme > b:focus:not(:focus-visible), .aq-scheme > b[tabindex="-1"]:focus { outline: none; }
 /* one exam question card on both pages: marks and command word above the question */

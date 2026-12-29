@@ -14,6 +14,7 @@
 // To add a type: add a handler here and a tag in model.js. Nothing else changes.
 import { esc, inline } from "../core/text.js";
 import { option, splitParts, splitList } from "./model.js";
+import { wireAnswerInput } from "./answer-input.js";
 
 const seeded = (seed) => { let s = [...String(seed)].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7); return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296); };
 // a typed number: commas and spaces ignored; "3.2e-4", "3.2 × 10^-4", "3.2x10-4" and a unicode minus accepted
@@ -207,15 +208,19 @@ export const TYPES = {
     },
     render(Q, ctx) {
       const k = esc(ctx.key), cmd = Q.command ? COMMANDS[Q.command.toLowerCase()] : "", links = Q.links || [];
-      return `<p class="aq-exam-meta"><span class="aq-marks">${Q.marks} mark${Q.marks === 1 ? "" : "s"}</span>${cmd ? `<span class="aq-cmd"><b>${esc(Q.command)}</b> ${esc(cmd)}</span>` : ""}</p>
-        <label class="sr-only" for="${k}-ex">Your answer</label><textarea id="${k}-ex" class="aq-text" rows="5" placeholder="Write your answer as you would in the exam."></textarea>
+      const way = (id, label, on) => `<button type="button" data-way="${id}" aria-pressed="${on}">${label}</button>`;
+      return `<p class="aq-exam-meta">${cmd ? `<span class="aq-cmd"><b>${esc(Q.command)}</b> ${esc(cmd)}</span>` : ""}<span class="aq-marks">${Q.marks} mark${Q.marks === 1 ? "" : "s"}</span></p>
+        <div class="aq-ways" role="group" aria-label="How to answer">${way("type", "Type", true)}${way("draw", "Draw", false)}${way("photo", "Photo", false)}</div>
+        <div data-pane="type"><label class="sr-only" for="${k}-ex">Your answer</label><textarea id="${k}-ex" class="aq-text" rows="5" placeholder="Write your answer as you would in the exam."></textarea></div>
+        <div data-pane="draw" class="aq-draw" hidden><canvas width="900" height="520" role="img" aria-label="Drawing area: write or draw your answer with a finger, pen or mouse. Type instead if you can't draw."></canvas><button type="button" class="aq-clear">Clear</button></div>
+        <div data-pane="photo" class="aq-photo" hidden><label>Photo of your handwritten answer<input type="file" class="aq-file" accept="image/*"></label><img class="aq-photo-view" alt="Your photo" hidden><p class="aq-photo-note" role="status"></p></div>
         <label class="aq-paper"><input type="checkbox" class="aq-onpaper"> I answered on paper</label>
-        <button type="button" class="btn btn-ghost lg btn-sm aq-submit" disabled><span>Show the mark scheme</span></button>
+        <button type="button" class="btn btn-ghost lg btn-sm aq-submit" disabled><span>Check answer</span></button>
         <div class="aq-model aq-scheme" hidden>
           <b>Mark scheme</b>
-          <div class="aq-yours" hidden><span>Your answer</span><p></p></div>
+          <div class="aq-yours" hidden><span>Your answer</span><p></p><div class="aq-yours-img"></div></div>
           <fieldset><legend class="aq-tick">Tick each point your answer makes (1 mark each, up to ${Q.marks}). <span class="aq-pre" hidden>Points are ticked where your answer uses their key words: check each one.</span></legend>${Q.points.map((p, i) => `<label${links.includes(i) ? ' class="aq-link"' : ""}><input type="checkbox" data-pt="${i}"><span>${inline(p)}${links.includes(i) ? ` <em>Linking mark: needed for full marks</em>` : ""}</span></label>`).join("")}</fieldset>
-          <p class="aq-score" aria-live="polite">0 out of ${Q.marks} marks</p>
+          <div class="aq-tally"><span class="aq-dots" aria-hidden="true"></span><p class="aq-score" aria-live="polite">0 out of ${Q.marks} marks</p></div>
           <button type="button" class="btn btn-ghost lg btn-sm aq-self"><span>Record my mark</span></button>
           ${Q.why ? `<p class="aq-scheme-why"><b>Why these marks</b> ${inline(Q.why)}</p>` : ""}
           <details class="aq-more"><summary>Model answer</summary><p>${inline(Q.model)}</p></details>
@@ -227,18 +232,27 @@ export const TYPES = {
       const text = box.querySelector(".aq-text"), paper = box.querySelector(".aq-onpaper"), show = box.querySelector(".aq-submit");
       const ticked = () => [...box.querySelectorAll("[data-pt]:checked")].map((x) => Number(x.dataset.pt));
       const paint = () => { const n = examScore(Q, ticked()), capped = (Q.links || []).length && !ticked().some((i) => Q.links.includes(i)) && Math.min(Q.marks, ticked().length) >= Q.marks;
+        box.querySelector(".aq-dots").innerHTML = Array.from({ length: Q.marks }, (_, i) => `<i class="${i < n ? "got" : ""}">${i < n ? "✓" : "×"}</i>`).join("");
         box.querySelector(".aq-score").textContent = `${n} out of ${Q.marks} mark${Q.marks === 1 ? "" : "s"}${capped ? ": full marks need the linking point" : ""}`; };
-      // nothing to mark until there's an answer, written here or on paper
-      const ready = () => { show.disabled = !(text.value.trim() || paper.checked); };
+      // nothing to mark until there's an answer: typed, drawn, photographed or on paper
+      let input = null;
+      const ready = () => { show.disabled = !(text.value.trim() || paper.checked || input?.has()); };
       // an answer changed after the scheme is open: "Your answer" beside the points follows it
-      const yours = () => { const said = text.value.trim(), y = box.querySelector(".aq-yours"); if (box.querySelector(".aq-scheme").hidden) return; y.hidden = !said; y.querySelector("p").textContent = said; };
+      const yours = () => {
+        const said = text.value.trim(), urls = input?.urls() || [], y = box.querySelector(".aq-yours");
+        if (box.querySelector(".aq-scheme").hidden) return;
+        y.hidden = !said && !urls.length; y.querySelector("p").textContent = said;
+        y.querySelector(".aq-yours-img").innerHTML = urls.map((u) => `<img src="${u}" alt="Your answer as a picture">`).join("");
+      };
+      input = wireAnswerInput(box, () => { ready(); yours(); });
+      box.aqImages = input.images;
       text.addEventListener("input", () => { ready(); yours(); }); paper.addEventListener("change", ready);
       show.addEventListener("click", () => {
         box.querySelector(".aq-scheme").hidden = false; show.hidden = true;
         // mark against evidence: the answer beside the points, and a point pre-ticked only where the answer uses its key words
         const said = text.value.trim();
+        yours();
         if (said) {
-          box.querySelector(".aq-yours").hidden = false; box.querySelector(".aq-yours p").textContent = said;
           let any = false;
           box.querySelectorAll("[data-pt]").forEach((x) => { if (usesKeyWords(said, Q.points[Number(x.dataset.pt)])) { x.checked = true; any = true; } });
           box.querySelector(".aq-pre").hidden = !any;
