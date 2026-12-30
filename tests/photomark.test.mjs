@@ -87,11 +87,11 @@ test("the page shows the breakdown and escapes everything", () => {
   assert.match(html, /provisional/i); assert.ok(!html.includes("<img") && !html.includes("<b>hi"));
 });
 
-test("with AI marking off, the learner marks it themselves and nothing is sent", async () => {
-  assert.equal(PHOTO_MARK_LIVE, false, "ships off");
+test("marking it yourself sends nothing, with AI marking also offered", async () => {
+  assert.equal(PHOTO_MARK_LIVE, true, "on since 29 Dec 2026: the server refuses it until the Anthropic key is set");
   const dom = new JSDOM("<main></main>"), view = dom.window.document.querySelector("main");
   await renderMark(view, { store: { mode: "cloud", session: () => { throw new Error("must not be called"); } } });
-  assert.match(view.textContent, /isn't switched on yet/); assert.equal(view.querySelector("#pm-go"), null);
+  assert.ok(view.querySelector("#pm-go"));
   const $ = (s) => view.querySelector(s), click = (el) => el.dispatchEvent(new dom.window.Event("click"));
   click($("#pm-self")); assert.match($("#pm-status").textContent, /question first/);
   $("#pm-q").value = "Why?"; $("#pm-s").value = SCHEME; $("#pm-a").value = "<b>the shape changes</b>";
@@ -147,4 +147,14 @@ test("a refused claim stops before Claude is called, and a good one marks throug
   const ok = await runAi(deps(claim), { mode: "mark", call: async () => ({ model: "m", stop_reason: "end_turn", usage: { input_tokens: 10, output_tokens: 5 }, content: [{ type: "text", text: JSON.stringify(RAW) }] }),
     parse: (msg) => ({ result: normalise(JSON.parse(msg.content[0].text), REQ) }) });
   assert.equal(ok.status, 200); assert.equal(ok.body.result.awarded, 3); assert.equal(ok.body.usage.feature, "tutor"); assert.deepEqual(calls.at(-1), ["settle", "ok"]);
+});
+
+test("with no Anthropic key, a claim is refused as AI off and the database is never asked", async () => {
+  const { ledger } = await import("../supabase/functions/_shared/ai.js");
+  let asked = 0;
+  globalThis.Deno = { env: { get: () => undefined } };
+  try {
+    assert.deepEqual(await ledger({ rpc: async () => { asked++; return { data: [] }; } }, "u").claim({ mode: "photomark" }), { reason: "ai_off" });
+  } finally { delete globalThis.Deno; }
+  assert.equal(asked, 0);
 });

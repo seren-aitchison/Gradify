@@ -94,13 +94,13 @@ test("runAi: the existing gates refuse first, and a good reply is normalised", a
   assert.equal(out.status, 200); assert.equal(out.body.usage.feature, "explainback"); assert.equal(out.body.result.covered, 0); assert.equal(settled.length, 1);
 });
 
-test("ships off: the page sends nothing and the lesson button is hidden", async () => {
-  assert.equal(EXPLAIN_BACK_LIVE, false);
+test("switched on: opening the page sends nothing until Check is pressed", async () => {
+  assert.equal(EXPLAIN_BACK_LIVE, true);
   const dom = new JSDOM("<main></main>", { url: "https://getgradify.com/app.html" }); globalThis.document = dom.window.document; globalThis.sessionStorage = dom.window.sessionStorage;
   const { renderExplain } = await import("../kit/app/explainback-views.js");
   const view = document.querySelector("main"); let sent = 0;
   await renderExplain(view, { store: { mode: "cloud", session: async () => { sent++; return null; } } });
-  assert.match(view.textContent, /isn't switched on yet/); assert.equal(sent, 0);
+  assert.ok(view.querySelector("#eb-go")); assert.equal(sent, 0);
   assert.match(await readFile(new URL("../kit/course/course.js", import.meta.url), "utf8"), /\$\{EXPLAIN_BACK_LIVE && C\.summary\.length \? `<a class="ls-tool" data-explainback/);
 });
 

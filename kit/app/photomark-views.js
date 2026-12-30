@@ -57,7 +57,7 @@ export async function renderMark(view, c) {
       <div class="fx-field" data-pane="type"><label for="pm-a">Type your answer</label><textarea id="pm-a" rows="7" maxlength="${LIMITS.answer}"></textarea></div>
       <div class="fx-field" data-pane="write" hidden><span class="fx-label">Write with your finger, pen or mouse</span><canvas id="pm-pad" width="900" height="1100" aria-label="Handwriting area" style="width:100%;touch-action:none;background:#fff;border-radius:14px;border:1px solid var(--g-edge)"></canvas><button type="button" class="btn btn-ghost btn-sm" data-wipe>Clear</button></div>
       <div class="fx-field" data-pane="scan" hidden><label class="fx-tool" for="pm-f"><span class="fx-ico">${icon("upload")}</span><span>Take or choose a photo<small id="pm-files" aria-live="polite">Up to ${LIMITS.images} photos</small></span><input id="pm-f" type="file" accept="image/*" capture="environment" multiple></label></div>
-      ${ai ? `<p class="fx-note">With AI marking, your answer is sent to Gradify AI for this one marking and not kept. It counts as one AI tutor use.</p>
+      ${ai ? `<p class="fx-note">With AI marking, your answer is sent to Gradify AI for this one marking and not kept. It is part of Gradify Ultra and counts as one marked answer.</p>
       <button type="submit" class="btn btn-primary fx-cta" id="pm-go">Mark it with Gradify AI</button>` : ""}
       <button type="button" class="btn ${ai ? "btn-ghost" : "btn-primary fx-cta"}" id="pm-self">Mark it myself</button>
     </form>

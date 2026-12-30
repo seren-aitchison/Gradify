@@ -131,7 +131,9 @@ export async function runAi(deps, job) {
 export function ledger(admin, userId) {
   const one = async (p) => { const { data, error } = await p; if (error) throw error; return data; };
   return {
-    claim: async (j) => (await one(admin.rpc("ai_claim_for", { p_uid: userId, p_mode: j.mode, p_site: j.site, p_conversation: j.conversationId, p_est_input: Math.min(j.estInput, 2_000_000_000), p_max_output: j.maxOutput })))?.[0] ?? null,
+    // with no Anthropic key set, AI is simply off: refused before anything is claimed, so no learner sees a failure or loses a
+    // use. Adding the key is then the one step that starts it.
+    claim: async (j) => (globalThis.Deno && !globalThis.Deno.env.get("ANTHROPIC_API_KEY") ? { reason: "ai_off" } : (await one(admin.rpc("ai_claim_for", { p_uid: userId, p_mode: j.mode, p_site: j.site, p_conversation: j.conversationId, p_est_input: Math.min(j.estInput, 2_000_000_000), p_max_output: j.maxOutput })))?.[0] ?? null),
     settle: (id, t) => one(admin.rpc("ai_settle_for", { p_id: id, p_uid: userId, p_model: t.model, p_input: t.input, p_output: t.output, p_cache_read: t.cacheRead, p_cache_write: t.cacheWrite, p_outcome: t.outcome, p_error: t.error })),
     cacheGet: (key) => one(admin.rpc("ai_cache_get", { p_key: key })),
     cachePut: (key, mode, reply, model) => one(admin.rpc("ai_cache_put", { p_key: key, p_mode: mode, p_reply: reply, p_model: model })),
