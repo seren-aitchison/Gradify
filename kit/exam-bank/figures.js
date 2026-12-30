@@ -4,7 +4,7 @@
 //   bar   | y label | name=value, name=value       series | 12 V | 4 Ω, 6 Ω        parallel | 12 V | 4 Ω, 6 Ω
 //   triangle | base | height | slope               forces | right=600 N, left=200 N     chain | a > b > c
 //   venn  | A | B | A only | both | B only | outside                                 cell | plant (labelled A to D)
-const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+import { esc } from "../core/text.js";
 const COLOURS = ["#4641ff", "#e52153", "#0b7a69"];
 const t = (x, y, s, more = "") => `<text x="${x}" y="${y}" font-size="13" fill="currentColor" text-anchor="middle" ${more}>${esc(s)}</text>`;
 const l = (x1, y1, x2, y2, more = "") => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="currentColor" stroke-width="1.6" ${more}/>`;
@@ -13,11 +13,11 @@ const list = (s) => s.split(",").map((x) => x.trim());
 const nice = (max) => { const p = 10 ** Math.floor(Math.log10(max || 1)); return [1, 2, 4, 5, 6, 8, 10].map((m) => m * p).find((v) => v >= max); };
 
 // axes with four gridlines; returns the drawing and the two scales
-function axes(xMax, yMax, xLabel, yLabel, numbered = true) {
-  const X = (v) => 52 + (v / xMax) * 270, Y = (v) => 180 - (v / yMax) * 160;
+function axes(xMax, yMax, xLabel, yLabel, numbered = true, xMin = 0) {
+  const X = (v) => 52 + ((v - xMin) / (xMax - xMin)) * 270, Y = (v) => 180 - (v / yMax) * 160;
   let out = l(52, 20, 52, 180) + l(52, 180, 322, 180);
   for (let i = 0; i <= 4; i++) {
-    const y = (yMax / 4) * i, x = (xMax / 4) * i;
+    const y = (yMax / 4) * i, x = xMin + ((xMax - xMin) / 4) * i;
     out += `${l(52, Y(y), 322, Y(y), 'opacity=".14"')}${t(30, Y(y) + 4, +y.toFixed(3))}${numbered ? `${l(X(x), 20, X(x), 180, 'opacity=".14"')}${t(X(x), 196, +x.toFixed(3))}` : ""}`;
   }
   return { X, Y, out: `${out}${t(187, 214, xLabel)}<text font-size="13" fill="currentColor" text-anchor="middle" transform="translate(10 100) rotate(-90)">${esc(yLabel)}</text>` };
@@ -30,14 +30,15 @@ const KINDS = {
   },
   line(xLabel, yLabel, data) {
     const series = data.split(" ; ").map((s) => { const [name, pts] = s.split(": "); return { name, pts: pts.trim().split(" ").map((p) => p.split(",").map(Number)) }; });
-    const all = series.flatMap((s) => s.pts), a = axes(nice(Math.max(...all.map((p) => p[0]))), nice(Math.max(...all.map((p) => p[1]))), xLabel, yLabel);
+    const all = series.flatMap((s) => s.pts), xs = all.map((p) => p[0]), lo = Math.min(...xs), hi = Math.max(...xs), far = lo > hi / 2; // years: the axis starts at the first one
+    const a = axes(far ? hi : nice(hi), nice(Math.max(...all.map((p) => p[1]))), xLabel, yLabel, true, far ? lo : 0);
     const body = series.map((s, i) => `<polyline fill="none" stroke="${COLOURS[i]}" stroke-width="2.5"${i ? ' stroke-dasharray="7 4"' : ""} points="${s.pts.map(([x, y]) => `${a.X(x)},${a.Y(y)}`).join(" ")}"/>${s.pts.map(([x, y]) => `<circle cx="${a.X(x)}" cy="${a.Y(y)}" r="3" fill="${COLOURS[i]}"/>`).join("")}`).join("");
     const key = series.length > 1 ? series.map((s, i) => `<span><i style="background:${COLOURS[i]}"></i>${esc(s.name)}</span>`).join("") : "";
-    return `${svg(330, 222, `Line graph of ${yLabel} against ${xLabel}. ${series.map((s) => `${s.name}: ${s.pts.map(([x, y]) => `${x}, ${y}`).join("; ")}`).join(". ")}`, a.out + body)}${key ? `<p class="xg-key">${key}</p>` : ""}`;
+    return `${svg(340, 222, `Line graph of ${yLabel} against ${xLabel}. ${series.map((s) => `${s.name}: ${s.pts.map(([x, y]) => `${x}, ${y}`).join("; ")}`).join(". ")}`, a.out + body)}${key ? `<p class="xg-key">${key}</p>` : ""}`;
   },
   bar(yLabel, data) {
     const bars = list(data).map((b) => { const [n, v] = b.split("="); return [n, Number(v)]; }), a = axes(bars.length, nice(Math.max(...bars.map((b) => b[1]))), "", yLabel, false), w = 270 / bars.length;
-    return svg(330, 222, `Bar chart of ${yLabel}: ${bars.map(([n, v]) => `${n} ${v}`).join(", ")}`, a.out + bars.map(([n, v], i) => `<rect x="${52 + i * w + w * 0.18}" y="${a.Y(v)}" width="${w * 0.64}" height="${180 - a.Y(v)}" rx="3" fill="${COLOURS[0]}"/>${t(52 + i * w + w / 2, 196, n)}`).join(""));
+    return svg(340, 222, `Bar chart of ${yLabel}: ${bars.map(([n, v]) => `${n} ${v}`).join(", ")}`, a.out + bars.map(([n, v], i) => `<rect x="${52 + i * w + w * 0.18}" y="${a.Y(v)}" width="${w * 0.64}" height="${180 - a.Y(v)}" rx="3" fill="${COLOURS[0]}"/>${t(52 + i * w + w / 2, 196, n)}`).join(""));
   },
   series(volts, data) {
     const rs = list(data), step = 240 / rs.length;

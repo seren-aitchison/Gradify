@@ -5,16 +5,22 @@ export default `
 3 | Explain the difference between trade discount and cash discount. | Trade discount reduces the invoice price and is not recorded; cash discount rewards prompt payment and is recorded. | trade discount is given at the point of sale ; it is not entered in the ledger accounts ; cash discount rewards early payment and is recorded | Which appears in the books?
 3 | Give three errors that a trial balance will not reveal. | Omission, commission, principle. | error of omission ; error of commission or original entry ; error of principle, reversal or compensating | Both sides still agree.
 4 | Describe how a bank reconciliation is prepared. | Update cash book for bank items, then adjust statement balance for unpresented cheques and outstanding lodgements. | enter bank charges and direct items in the cash book ; start with the bank statement balance ; deduct unpresented cheques ; add outstanding lodgements to reach the cash book balance | Cash book first.
+fig: table | Account, Debit (£), Credit (£) / Bank, 500, / Capital, , 800 / Equipment, 300,
+2 | Total both columns and state what the result tells you. | 800 and 800; books balance arithmetically. | both total £800 ; arithmetic agrees but some errors may remain | Add each column. | = 500+300 ~ 800
 ## 2 Concepts and types of organisation
 2 | Explain the accruals concept. | Income and expenses are recorded in the period they relate to, not when cash moves. | recorded in the period earned or incurred ; regardless of when paid | Timing.
 3 | Explain the prudence concept with an example. | Do not overstate assets or profit, e.g. inventory at lower of cost and net realisable value. | profits not anticipated ; losses provided for ; example such as inventory valuation or irrecoverable debts | Caution.
 3 | Give one advantage and two disadvantages of a partnership. | More capital; unlimited liability and shared profit or disputes. | advantage such as more capital or skills ; unlimited liability ; shared profits or disagreements | Compare with sole trader.
 2 | State what the business entity concept requires. | Business records are kept separate from the owner's. | business treated as separate from its owner ; owner's private transactions excluded unless drawings or capital | Two different people.
+fig: table | Item, £ / Rent paid in year, 6000 / Still owing at year end, 500
+2 | State the rent expense for the year and the concept used. | £6500, accruals. | £6500 ; accruals concept | Add what is owed. | = 6000+500 ~ 6500
 ## 3 Financial statements
 3 | Opening inventory £4000, purchases £30 000, closing inventory £5000. Calculate cost of sales. | £29 000 | opening plus purchases ; less closing inventory ; £29 000 | Order matters. | = 4000+30000-5000 ~ 29000
 3 | A machine costs £12 000, residual value £2000, life 5 years. Calculate annual straight-line depreciation. | £2000 | cost less residual = £10 000 ; divide by 5 ; £2000 | Depreciable amount. | = (12000-2000)/5 ~ 2000
 4 | A van costing £20 000 is depreciated at 25% reducing balance. Calculate its carrying amount after two years. | £11 250 | year 1 charge £5000 ; carrying amount £15 000 ; year 2 charge £3750 ; £11 250 | Apply to the new balance. | = 20000*0.75*0.75 ~ 11250
 3 | Rent paid is £9000, of which £1500 is for next year. State the expense and how the rest is shown. | £7500; £1500 prepayment as a current asset. | expense £7500 ; £1500 is a prepayment ; shown as a current asset | Match to the year. | = 9000-1500 ~ 7500
+fig: table | Item, £ / Gross profit, 40000 / Wages, 15000 / Rent, 8000 / Discount received, 1000
+3 | Calculate profit for the year. | £18 000 | add discount received ; deduct expenses 23 000 ; £18 000 | Income adds. | = 40000+1000-15000-8000 ~ 18000
 ## 4 Analysis of performance
 3 | Current assets £30 000 include inventory £12 000; current liabilities £15 000. Calculate the liquid capital ratio. | 1.2 : 1 | liquid assets £18 000 ; divide by £15 000 ; 1.2 : 1 | Exclude inventory. | = (30000-12000)/15000 ~ 1.2
 3 | Profit before interest £24 000, capital employed £160 000. Calculate ROCE. | 15% | 24 000 ÷ 160 000 ; × 100 ; 15% | Return over capital. | = 24000/160000*100 ~ 15
@@ -27,6 +33,8 @@ fig: table | Item, £ / Revenue, 200000 / Cost of sales, 120000 / Expenses, 5000
 3 | Standard price £5 per kg; 1000 kg bought for £5300. Calculate the material price variance. | £300 adverse | standard cost £5000 ; difference £300 ; adverse | Compare actual with standard. | = 5300-5*1000 ~ 300
 3 | Explain one benefit and one drawback of budgeting. | Aids planning and control; can be rigid or demotivating. | plans and coordinates activity ; allows variances to be checked ; drawback such as inflexibility or demotivation | Both sides.
 3 | Explain how activity based costing differs from absorption costing. | Overheads charged by cost drivers for activities rather than one rate. | overheads grouped into activity cost pools ; charged using cost drivers ; absorption uses a single volume-based rate | How overheads are shared.
+fig: table | Item, Budget (£), Actual (£) / Sales, 50000, 46000 / Materials, 20000, 18500
+3 | Calculate both variances and label them. | £4000 adverse, £1500 favourable | sales variance £4000 adverse ; materials £1500 favourable ; correct labels | Effect on profit. | = 50000-46000 ~ 4000 & 20000-18500 ~ 1500
 ## 6 Investment, companies and ethics
 3 | An investment of £50 000 returns £20 000 a year. Calculate the payback period. | 2.5 years | cumulative returns ; 50 000 ÷ 20 000 ; 2.5 years | Even cash flows. | = 50000/20000 ~ 2.5
 3 | Explain why net present value is preferred to payback. | It includes all cash flows and the time value of money. | discounts future cash flows ; considers the whole life ; shows whether value is added | Time value.

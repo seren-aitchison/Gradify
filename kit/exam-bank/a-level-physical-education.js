@@ -19,19 +19,27 @@ fig: forces | up=900 N, down=700 N
 3 | Explain positive and negative transfer. | Previous skill helps or hinders a new one. | positive transfer aids learning ; negative transfer hinders ; example of each or one | Tennis and badminton.
 3 | Explain Schmidt's schema theory. | Generalised programmes adapted using schemas built by varied practice. | recall and recognition schemas ; built from experience ; varied practice improves adaptation | Variety.
 2 | State the difference between massed and distributed practice. | Without breaks versus with rest intervals. | massed has little rest ; distributed has breaks | Spacing.
+fig: line | Practice sessions | Performance score | Learner: 1,10 3,30 5,50 7,52 9,70
+3 | Identify the plateau and give two ways a coach might overcome it. | Sessions 5 to 7; new goals, rest or variety. | plateau between sessions 5 and 7 ; one strategy ; a second strategy | Where is it flat?
 ## 4 Psychology
 3 | Explain the catastrophe theory of arousal. | High cognitive anxiety with rising somatic arousal gives sudden drop. | performance rises with somatic arousal ; with high cognitive anxiety there is a sharp drop ; recovery needs arousal to fall well back | Not a gentle curve.
 3 | Explain self-efficacy and two sources of it. | Situation-specific confidence; Bandura's sources. | belief in success at a task ; performance accomplishments ; another source such as modelling or persuasion | Bandura.
 3 | Explain Weiner's attribution model. | Stability and locus of causality. | causes grouped by stability and locus ; example of internal and external ; effect on motivation | Grid.
 3 | Explain Tuckman's stages of group development. | Forming, storming, norming, performing. | forming and storming ; norming ; performing | Four.
+fig: line | Arousal | Performance | Golfer: 0,2 2,7 4,9 6,7 8,3
+2 | Name the theory shown and the best arousal level. | Inverted U; 4. | inverted U theory ; arousal of 4 | The peak.
 ## 5 Sport and society
 3 | Describe features of mob football before the industrial revolution. | Few rules, violent, occasional. | few simple rules ; large numbers and violence ; played on holy days, local | Pre-industrial.
 3 | Explain how the industrial revolution changed sport. | Urbanisation, less space and time, then codification. | people moved to towns ; long working hours then half days ; rules codified and facilities built | Time, space, rules.
 3 | Explain the golden triangle. | Sport, media and sponsorship depend on each other. | sport supplies content ; media gives coverage and money ; sponsors pay for exposure | Three corners.
 3 | Explain one benefit and one problem of hosting a global event. | Investment and profile; cost and underused venues. | economic or social benefit ; legacy of facilities ; cost or unused venues | Both.
+fig: table | Era, Time, Rules / Pre-industrial, holy days, few local / Industrial, half days, ?
+2 | State the missing entry and one body that produced it. | Codified national rules; governing bodies such as the FA. | written codified rules ; a governing body or public school | 19th century.
 ## 6 Training and technology
 3 | Explain periodisation. | Dividing the year into cycles to peak and avoid overtraining. | macrocycle, mesocycles, microcycles ; varies load and recovery ; peaks for competition | Cycles.
 3 | Explain altitude training. | Lower oxygen pressure raises red cells; acclimatisation costs. | lower partial pressure of oxygen ; body makes more red blood cells and haemoglobin ; drawback such as reduced training intensity | Thin air.
 3 | Explain how GPS data can help a coach. | Tracks distance and speed to manage load. | measures distance, speed and accelerations ; informs training load ; helps prevent injury | Data.
 3 | Explain one ethical concern with sports technology. | Unfair access or technological doping. | costly technology not available to all ; may outweigh skill ; example and rule response | Fairness.
+fig: bar | Training load (hours) | Wk1=8, Wk2=10, Wk3=12, Wk4=6
+3 | Explain the purpose of week 4 and calculate its drop from week 3. | Recovery and adaptation; 50%. | unloading week for recovery ; allows adaptation and avoids overtraining ; 50% drop | Compare bars. | = (12-6)/12*100 ~ 50
 `;

@@ -7,6 +7,9 @@ import { readFileSync, existsSync } from "node:fs";
 import { faq, esc, ORG, longDate } from "./shell.mjs";
 import { SHEETS } from "./ws6.mjs";
 import { actionCard } from "../../kit/core/action-card.js";
+import { BANKS } from "../../kit/exam-bank/index.js";
+import { parseBank } from "../../kit/exam-bank/parse.js";
+import { figureHtml } from "../../kit/exam-bank/figures.js";
 
 const CHECKED = "2026-12-07";
 // the Gradify course a hub's topics come from (its most-used course), from the live catalogue: the hub offers it as the
@@ -103,6 +106,18 @@ const unitTitle = (slug, u) => { try { return readFileSync(new URL(`../../topics
 const examsOf = (bd) => EXAMS[bd.board]?.[bd.code] || [];
 const article = (headline, description) => ({ "@type": "Article", headline, dateModified: CHECKED, author: ORG, publisher: ORG, description });
 
+// Gradify's own exam questions for a subject page: one sample with its diagram or table, and the three practice papers.
+const PAPERS = new Map(await Promise.all(BANKS.map(async (bk) => [bk.id, parseBank((await bk.load()).default)])));
+function papersSection(slug, lv, name) {
+  const id = `${lv}-${slug === "mathematics" ? "maths" : slug}`, topics = PAPERS.get(id);
+  if (!topics) return "";
+  const topic = topics.find((t) => t.questions.some((q) => q.figure)), q = topic.questions.find((x) => x.figure);
+  return `<h2 id="practice">${esc(name)} practice papers with mark schemes</h2>
+    <p>Three timed practice papers, written by Gradify in the style of an exam and marked against a mark scheme. They are AI-checked, not yet reviewed by a teacher, and are not an exam board's papers.</p>
+    <div class="sample-q"><p class="small">Sample question: ${esc(topic.title)}, ${q.marks} ${q.marks === 1 ? "mark" : "marks"}</p><p><b>${esc(q.q)}</b></p>${figureHtml(q.figure)}<details><summary>Show the mark scheme</summary><ul>${q.points.map((x) => `<li>${esc(x)}</li>`).join("")}</ul><p>Model answer: ${esc(q.model)}</p></details></div>
+    <p>${["a", "b", "c"].map((x) => `<a class="btn${x === "a" ? "" : " btn-ghost"}" href="/app.html#/papers/${id}/${x}">Paper ${x.toUpperCase()}</a>`).join(" ")}</p>`;
+}
+
 function hub(slug, s, lv) {
   const L = LEVEL[lv], d = s[L.key], name = `${L.name} ${s.name}`, path = `${L.dir}/${slug}/index.html`;
   const all = d.boards.flatMap((bd) => examsOf(bd).map((r) => r[1])).sort();
@@ -147,6 +162,7 @@ function hub(slug, s, lv) {
     <p>From each board's final June 2027 timetable. Foundation and Higher tier papers, and optional papers, are sat at the same time, so each appears once. am papers start at 9:00, pm at 1:30, unless your school says otherwise.</p>
     <div class="table-wrap" tabindex="0" role="region" aria-label="${esc(name)} 2027 exam dates"><table><thead><tr><th scope="col">Board</th><th scope="col">Paper</th><th scope="col">Date</th><th scope="col">Length</th></tr></thead><tbody>${examRows}</tbody></table></div>
     <p><a class="btn" href="/tools/${L.countdown}/">Count down to your exams</a> <a class="btn btn-ghost" href="/tools/revision-timetable-generator/">Make a revision timetable</a></p>
+    ${papersSection(slug, lv, name)}
     <h2 id="revise">How do I revise ${esc(name)}?</h2>
     <p>Test yourself rather than re-reading: answer past paper questions and mark them with the mark scheme, and learn key terms with flashcards spaced over weeks.${lv === "gcse" && existsSync(new URL(`../../how-to-revise/gcse-${slug}/index.html`, import.meta.url)) ? ` A six-week plan: <a href="/how-to-revise/gcse-${slug}/">how to revise for ${esc(name)}</a>.` : ""}</p>
     <p>Free notes, key terms and flashcards for each topic. Gradify's ${esc(s.name.toLowerCase())} course is its own curriculum, not written to any one board's specification, so use your specification to check what you need and skip what you don't.</p>

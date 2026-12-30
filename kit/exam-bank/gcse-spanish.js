@@ -5,6 +5,8 @@ export default `
 2 | Translate into Spanish: My father is very funny. | Mi padre es muy divertido. | mi padre es ; muy divertido (or gracioso) | ser for character.
 3 | Translate into Spanish: I like going out with my friends at the weekend. | Me gusta salir con mis amigos el fin de semana. | me gusta salir ; con mis amigos ; el fin de semana | gustar + infinitive.
 3 | Answer in Spanish: ¿Cómo es tu mejor amigo? | Mi mejor amigo es alto y muy simpático. Siempre me ayuda. | uses es for description ; at least two adjectives that agree ; adds a developed detail | Describe and extend.
+fig: table | Persona, Carácter / Luis, simpático / Marta, ?
+2 | Marta is hard-working. Write the sentence in Spanish with the correct agreement. | Marta es trabajadora. | Marta es ; trabajadora | Feminine ending.
 ## 2 Healthy living and lifestyle
 2 | Translate into English: Suelo desayunar a las siete. | I usually have breakfast at seven. | I usually have breakfast ; at seven | soler.
 3 | Translate into Spanish: Yesterday I ate a lot of vegetables. | Ayer comí muchas verduras. | ayer comí (preterite) ; muchas ; verduras | Preterite of comer.
@@ -24,14 +26,20 @@ fig: table | Día, 9:00, 11:00 / lunes, matemáticas, inglés / martes, historia
 3 | Translate into Spanish: I have been playing the guitar for two years. | Toco la guitarra desde hace dos años. | toco la guitarra ; desde hace ; dos años | Present tense.
 2 | Translate into Spanish: We are going to go to a concert. | Vamos a ir a un concierto. | vamos a ir ; a un concierto | Near future.
 3 | Give an opinion in Spanish on social media with a reason and a contrast. | Las redes sociales son útiles; sin embargo, pueden ser peligrosas porque se pierde tiempo. | opinion ; reason with porque ; contrast such as pero or sin embargo | Two sides.
+fig: table | Actividad, Días / natación, lunes y jueves / cine, sábado
+2 | Answer in Spanish: ¿Cuándo practica natación? | Los lunes y los jueves. | los lunes ; y los jueves | los + day.
 ## 5 Where people live and the environment
 2 | Translate into English: En mi barrio hay mucho que hacer. | In my neighbourhood there is a lot to do. | in my neighbourhood ; there is a lot to do | hay.
 3 | Translate into Spanish: We should recycle and use less plastic. | Deberíamos reciclar y usar menos plástico. | deberíamos reciclar ; usar ; menos plástico | Infinitives after deber.
 2 | Translate into Spanish: If it is sunny, I will go to the park. | Si hace sol, iré al parque. | si hace sol ; iré al parque | si + present, future.
 3 | Answer in Spanish: Describe tu ciudad ideal. | Mi ciudad ideal tendría muchos parques y no habría contaminación. | conditional verb ; a positive feature ; a negative removed or second feature | tendría, habría.
+fig: bar | Personas | reciclar=18, andar=12, ducharse=9
+2 | Answer in Spanish: ¿Qué acción es la más común y cuántas personas la hacen? | Reciclar: dieciocho personas. | reciclar ; dieciocho personas | Numbers in words.
 ## 6 Grammar
 2 | Choose and explain: ser or estar in "Madrid ___ en España". | está: estar gives location. | está ; location uses estar | Where?
 2 | Give the preterite "I" forms of hacer and ir. | hice; fui | hice ; fui | Irregular.
 3 | Conjugate hablar in the present for yo, tú and nosotros. | hablo, hablas, hablamos | hablo ; hablas ; hablamos | -ar endings.
 2 | Make "the big white house" in Spanish. | la casa blanca grande | adjectives after the noun ; blanca agrees with casa | Agreement.
+fig: table | Pronoun, hablar, comer / yo, hablo, como / tú, hablas, ? / él, ?, come
+2 | Complete the missing present tense forms. | comes, habla | comes ; habla | Endings.
 `;

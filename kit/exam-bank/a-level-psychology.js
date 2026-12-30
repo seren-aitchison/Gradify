@@ -12,21 +12,29 @@ fig: bar | Participants obeying to 450 V (%) | Baseline=65, Office=48, Touch=30,
 3 | Explain retroactive and proactive interference. | New disrupts old; old disrupts new. | proactive: old affects new ; retroactive: new affects old ; worse when similar | Direction.
 3 | Explain how leading questions affect eyewitness testimony. | Loftus and Palmer: verb changed speed estimates. | wording suggests an answer ; Loftus and Palmer smashed versus hit ; higher speed estimates and false glass recall | Verbs.
 3 | State three parts of the cognitive interview. | Report everything, reinstate context, reverse order, change perspective. | report everything ; reinstate the context ; change order or perspective | Four to choose.
+fig: table | Condition, Recall (of 10) / Similar interference, 4 / Different material, 7
+2 | Explain the difference using interference theory. | Similar material interferes more. | recall lower with similar material ; because similar memories compete | What makes traces confuse?
 ## 3 Attachment
 3 | Describe Ainsworth's three attachment types. | Secure, insecure-avoidant, insecure-resistant. | secure: distress then comforted ; avoidant: little distress ; resistant: high distress and hard to soothe | Strange Situation.
 4 | Explain Bowlby's monotropic theory. | Innate, one primary bond, critical period, internal working model. | attachment is innate and adaptive ; one special attachment ; sensitive or critical period ; internal working model guides later relationships | Four ideas.
 3 | Describe Harlow's findings. | Monkeys preferred the cloth mother: contact comfort. | infants separated and given two surrogates ; preferred soft cloth to food-giving wire ; contact comfort matters more than food | Comfort.
 3 | Explain the effects of institutionalisation found in Rutter's Romanian study. | Later adoption linked to lasting delay and disinhibited attachment. | adopted after six months showed more problems ; disinhibited attachment ; early adoption allowed recovery | Age at adoption.
+fig: table | Type, Infants (%) / Secure, 66 / Avoidant, 22 / Resistant, 12
+2 | State the most common type and calculate the insecure total. | Secure; 34%. | secure ; 34% | Add two rows. | = 22+12 ~ 34
 ## 4 Approaches and biopsychology
 3 | Explain classical and operant conditioning. | Association versus consequences. | classical: neutral stimulus paired to produce a response ; operant: behaviour shaped by reinforcement or punishment ; example | Pavlov, Skinner.
 4 | Describe the fight or flight response. | Hypothalamus, sympathetic system, adrenal medulla, adrenaline effects. | hypothalamus activates sympathetic system ; adrenal medulla releases adrenaline ; heart and breathing rate rise ; parasympathetic returns to rest | Sequence.
 3 | Explain localisation of function with an example. | Broca's area for speech production. | specific areas do specific jobs ; Broca's area produces speech ; damage gives a particular deficit | Damage shows it.
 3 | Explain plasticity. | Brain changes structure with experience or damage. | brain forms and prunes connections ; with learning ; can recover function after injury | Taxi drivers.
+fig: chain | Stressor > Hypothalamus > Sympathetic nervous system > Adrenal medulla > Adrenaline
+2 | State two effects of the final hormone. | Faster heart and breathing. | increased heart rate ; another such as dilated pupils or slower digestion | Fight or flight.
 ## 5 Psychopathology
 3 | Give one behavioural, one emotional and one cognitive characteristic of a phobia. | Avoidance, anxiety, irrational beliefs. | behavioural: avoidance or panic ; emotional: anxiety or fear ; cognitive: irrational thinking | Three kinds.
 3 | Describe Beck's negative triad. | Negative views of self, world and future. | negative view of self ; of the world ; of the future | Triad.
 4 | Explain systematic desensitisation. | Relaxation, hierarchy, gradual exposure, counter-conditioning. | learn relaxation ; make an anxiety hierarchy ; move up while relaxed ; counter-conditioning replaces fear | Steps.
 3 | Explain how SSRIs treat OCD. | Block serotonin reuptake, increasing levels in the synapse. | block reabsorption of serotonin ; more remains in the synapse ; stimulates the next neurone, reducing symptoms | Synapse.
+fig: line | Week | Anxiety rating | Therapy: 0,9 2,8 4,6 6,4 8,2
+3 | Describe the change and explain why a control group is needed. | Fell from 9 to 2; to show therapy caused it. | anxiety fell by 7 points ; change could happen over time anyway ; control group allows comparison | Cause.
 ## 6 Research methods
 3 | State what p ≤ 0.05 means and name a type I error. | 5% or less likely by chance; rejecting a true null. | probability of results by chance is 5% or less ; null hypothesis rejected ; type I error is rejecting a true null | False positive.
 3 | Explain which test suits a difference with related design and ordinal data. | Wilcoxon signed ranks. | test of difference ; related design and ordinal data ; Wilcoxon | Table of tests.

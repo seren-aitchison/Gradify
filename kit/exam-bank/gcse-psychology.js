@@ -12,11 +12,15 @@ fig: line | Position in list | Recall (%) | Recall: 1,72 3,60 5,38 8,34 11,40 13
 3 | Name three monocular depth cues. | Relative size, occlusion, linear perspective. | relative size ; occlusion ; linear perspective or height in plane | One eye.
 3 | Explain how the Ponzo illusion misleads us. | Converging lines suggest depth so the upper bar seems further and larger. | converging lines read as depth ; size constancy applied ; upper line looks longer | Railway tracks.
 3 | Describe how expectation can affect perception. | A perceptual set makes us see what we expect, e.g. Bruner and Minturn. | readiness to see in a certain way ; context sets expectation ; example such as 13 read as B | Perceptual set.
+fig: table | Depth cue, Example / Occlusion, one car hides another / Relative size, ?
+2 | Give an example for relative size and say which looks further. | Two people of different image size; the smaller. | suitable example ; smaller image appears further | Same real size.
 ## 3 Development
 3 | Describe two of Piaget's stages. | Sensorimotor and pre-operational. | first stage named with age ; its feature ; second stage and feature | Four stages.
 3 | Explain conservation and how it was tested. | Quantity stays the same despite shape; liquid in glasses. | understanding quantity is unchanged by appearance ; pour liquid into a taller glass ; younger children say there is more | Tall glass.
 3 | Explain Dweck's fixed and growth mindsets. | Ability fixed versus improvable by effort. | fixed: ability cannot change ; growth: effort and strategy improve it ; effect on response to failure | Praise.
 3 | Describe the development of the brain stem, cerebellum and cortex roles. | Automatic functions, coordination, thinking. | brain stem controls automatic functions ; cerebellum coordinates movement ; cortex handles thinking | Old to new.
+fig: table | Age (years), Conserves volume (%) / 4, 10 / 6, 45 / 8, 85
+3 | Describe the trend and link it to Piaget. | Rises with age; concrete operational stage. | percentage rises with age ; by about 7 children conserve ; concrete operational stage | Stages.
 ## 4 Research methods
 2 | Identify the independent and dependent variables when testing the effect of noise on recall. | Noise; recall score. | independent: noise level ; dependent: words recalled | What is changed, what measured?
 2 | Write a directional hypothesis for that study. | Participants in silence recall more words than those in noise. | states both conditions ; predicts which scores higher on a measured variable | One side wins.
@@ -29,9 +33,13 @@ fig: table | Condition, Words recalled (mean) / Silence, 14 / Noise, 9
 3 | Explain one factor that affects obedience. | Proximity of authority: less obedience when the authority is distant. | factor named ; direction of effect ; reason or evidence | Milgram variations.
 3 | Explain the bystander effect. | Less help when more people are present because responsibility spreads. | others present reduce helping ; diffusion of responsibility ; Darley and Latané | Crowd.
 2 | State what deindividuation is. | Loss of self-awareness in a group. | losing individual identity in a crowd ; more likely to act against norms | Anonymity.
+fig: bar | Helped (%) | Alone=85, 1 other=62, 4 others=31
+3 | Describe the pattern and name the explanation. | Less help with more bystanders; diffusion of responsibility. | helping falls as group size rises ; from 85% to 31% ; diffusion of responsibility | Figures.
 ## 6 Language, thought and the brain
 3 | Explain the Sapir–Whorf hypothesis. | Language shapes thought. | language affects how we think ; speakers of different languages may perceive differently ; example such as colour or time words | Words first.
 2 | Name the two divisions of the autonomic nervous system and one effect of one. | Sympathetic and parasympathetic. | sympathetic and parasympathetic ; one effect such as raised heart rate | Arouse and calm.
 4 | Describe synaptic transmission. | Impulse releases neurotransmitter which crosses and binds receptors. | impulse reaches the end of a neurone ; vesicles release neurotransmitter ; it diffuses across the gap ; binds to receptors on the next neurone | Electrical, chemical, electrical.
 3 | State the role of the frontal, occipital and temporal lobes. | Thinking and movement; vision; hearing. | frontal: planning and movement ; occipital: vision ; temporal: hearing and language | Front, back, side.
+fig: chain | Impulse arrives > Vesicles release neurotransmitter > Diffusion across synapse > Receptors bind > New impulse
+2 | Explain why the signal travels only one way. | Vesicles on one side, receptors on the other. | neurotransmitter released only by the sending neurone ; receptors only on the receiving neurone | Two sides.
 `;

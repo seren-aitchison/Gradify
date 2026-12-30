@@ -5,6 +5,8 @@ export default `
 3 | Explain how scale affects a viewer's experience of a work. | Large works surround and overwhelm; small ones invite closeness. | large scale immerses or dominates ; small scale feels intimate ; relates to viewer's body and setting | Stand in front of it.
 4 | Analyse how composition can create movement. | Diagonals, repetition, rhythm and implied lines. | diagonals or curves ; repetition and rhythm ; implied gaze or motion lines ; effect on the viewer's eye | Trace the eye.
 2 | Define chiaroscuro. | Strong contrast of light and dark to model form. | strong light and dark contrast ; used to create volume or drama | Caravaggio.
+fig: table | Work, Palette, Contrast / A, blues and greys, low / B, red and green, high
+3 | Compare the likely mood of the two works. | A calm or melancholy; B energetic or tense. | cool muted A feels calm or sad ; complementary B feels vivid or tense ; link to contrast | Use both columns.
 ## 2 Context
 4 | Explain how the historical context of a chosen movement shaped its work. | For example Dada responding to the First World War with anti-art. | movement identified ; event or idea of its time ; how the work shows it ; specific example | Context must explain a feature.
 3 | Explain the impact of photography on painting. | Freed painting from recording and influenced cropping. | painting no longer needed to record likeness ; artists explored perception and expression ; borrowed cropping or motion | 19th century.
@@ -24,9 +26,13 @@ fig: chain | Observation > Experiment with media > Review against intention > Re
 4 | Describe a structure for analysing a single artwork. | Description, formal analysis, context, interpretation. | describe what is there ; analyse formal elements and technique ; place in context ; offer an interpretation | Order.
 3 | Explain how a gallery setting can change meaning. | The white cube frames objects as art. | setting signals value ; affects how viewers look ; compare with street or original site | Readymades.
 3 | Explain the difference between intention and interpretation. | What the artist meant versus what viewers find. | intention is the artist's aim ; interpretation is the viewer's reading ; they may differ and both inform | Who decides?
+fig: chain | First look > Formal analysis > Context > Interpretation > Evaluation
+3 | Explain why interpretation comes after analysis and context. | It should rest on evidence. | interpretation needs visual evidence ; and contextual evidence ; otherwise it is opinion only | What supports a reading?
 ## 5 Personal investigation
 3 | Explain what makes a strong investigation question or theme. | Focused, personal and open to visual exploration. | focused enough to research ; personally engaging ; allows varied visual development | Narrow it.
 3 | Explain the role of the written element. | Connected prose of analysis linked to practice. | clear continuous writing ; analyses relevant artists ; connects to your own work | 1000 to 3000 words.
 2 | State two kinds of source to cite. | Books and exhibitions visited. | first source ; second source | Acknowledge.
 3 | Explain why reviewing work in progress helps. | Keeps intentions clear and guides next steps. | compare with intentions ; identify strengths and weaknesses ; plan changes | Loop.
+fig: table | Stage, Weeks / Research, 4 / Experiments, 6 / Final piece, 5 / Written element, 3
+2 | Calculate the total weeks and the fraction spent experimenting. | 18 weeks, one third | 18 weeks ; 6/18 = 1/3 | Add first. | = 4+6+5+3 ~ 18
 `;

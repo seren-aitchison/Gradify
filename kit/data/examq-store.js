@@ -48,3 +48,8 @@ export async function savePicks(store, subjects) {
   write(key(owner || "device", "plan"), subjects);
   if (owner) { try { await store.saveCourseProgress("examq-plan", "Gradify", { subjects }); } catch { /* kept on this device */ } }
 }
+
+/** A practice paper part-way through (answers, flags, end time) or finished, kept on this device. */
+const sittingKey = async (store, id) => key((await ownerOf(store)) || "device", `paper-${id}`);
+export async function loadSitting(store, id) { return read(await sittingKey(store, id)); }
+export async function saveSitting(store, id, sitting) { write(await sittingKey(store, id), sitting); }

@@ -5,11 +5,15 @@ export default `
 3 | State three functions of the skeleton. | Support, protection, movement, blood cell production, mineral storage. | first function ; second function ; third function | Five to choose from.
 3 | Calculate cardiac output for 60 beats per minute and stroke volume 80 ml, in litres per minute. | 4.8 l/min | heart rate × stroke volume ; 4800 ml ; 4.8 litres per minute | Then convert. | = 60*80/1000 ~ 4.8
 3 | Explain how gas exchange happens at the alveoli. | Oxygen diffuses into blood and carbon dioxide out, down gradients. | diffusion from high to low concentration ; oxygen into the blood ; carbon dioxide into the alveoli | Two gases.
+fig: table | Measure, Rest, Exercise / Heart rate (bpm), 70, 150 / Stroke volume (ml), 70, 120
+3 | Calculate cardiac output at rest and in exercise in litres per minute. | 4.9 and 18 | 4.9 l/min ; 18 l/min ; rate × volume | Multiply. | = 70*70/1000 ~ 4.9 & 150*120/1000 ~ 18
 ## 2 Movement analysis
 2 | Name the lever system used when standing on tiptoe and its advantage. | Second class; large mechanical advantage. | second class lever ; moves a large load with less effort | Load in the middle.
 2 | Name the movement that decreases the angle at a joint and its opposite. | Flexion; extension. | flexion ; extension | Bend and straighten.
 3 | Name the three planes of movement. | Sagittal, frontal, transverse. | sagittal ; frontal ; transverse | Three slices.
 2 | State the axis used in a somersault. | Transverse axis. | transverse axis ; through the hips from side to side | Forward roll.
+fig: forces | up=300 N, down=200 N
+2 | The arm's effort is shown against a weight. State the movement and the type of contraction. | Upwards; concentric. | weight moves up ; concentric contraction | Muscle shortens.
 ## 3 Physical training
 2 | State two components of fitness needed by a sprinter. | Speed and power. | speed ; power or reaction time | 100 m.
 4 | Describe four principles of training. | Specificity, progressive overload, reversibility, tedium. | specificity explained ; progressive overload explained ; reversibility explained ; tedium or variance explained | SPORT.
@@ -22,11 +26,15 @@ fig: line | Time (min) | Heart rate (bpm) | Runner: 0,60 2,100 6,150 12,150 16,9
 2 | State the difference between an open and closed skill with an example. | Open is affected by the environment; closed is not. | open skill changes with surroundings, e.g. a pass ; closed skill is stable, e.g. a free throw | Who else affects it?
 3 | Describe the inverted-U theory. | Performance rises with arousal to a peak then falls. | performance improves as arousal rises ; best at a moderate level ; too much arousal reduces performance | Draw it.
 2 | Name two types of feedback. | Intrinsic and extrinsic. | first type ; second type | From inside or outside.
+fig: line | Arousal | Performance | Archer: 0,3 3,8 5,9 7,6 9,3
+2 | Name the theory and explain why performance falls at high arousal. | Inverted U; over-arousal reduces control. | inverted U ; tension or poor concentration | Right side of the curve.
 ## 5 Socio-cultural influences
 2 | Give one reason participation may differ between groups. | Cost or access. | factor named ; how it limits participation | Money, time, role models.
 3 | Explain one effect of commercialisation on sport. | Sponsorship brings money but sponsors can influence schedules. | sponsorship or media money ; benefit such as better facilities ; drawback such as control over timing | Both.
 3 | Explain why some performers use drugs and one consequence. | To gain advantage for fame or money; bans and health damage. | pressure or reward ; unfair advantage sought ; consequence such as ban or harm | Why and what happens.
 2 | State the difference between sportsmanship and gamesmanship. | Fair play versus bending rules for advantage. | sportsmanship is fair and respectful ; gamesmanship bends rules to gain advantage | Spirit of the rules.
+fig: bar | Participation (%) | Male=63, Female=56
+2 | State the gap and one reason for it. | 7 points; fewer role models. | 7 percentage points ; a suitable reason | Subtract. | = 63-56 ~ 7
 ## 6 Health and wellbeing
 2 | State one physical and one mental benefit of exercise. | Lower heart disease risk; less stress. | physical benefit ; mental benefit | Body and mind.
 3 | Explain the effect of a sedentary lifestyle. | Weight gain, higher disease risk, lower fitness. | energy in exceeds energy out ; risk of obesity ; higher risk of heart disease or diabetes | Over time.

@@ -19,14 +19,20 @@ fig: bar | Unit cost (£) | 1k=12, 10k=2, 100k=1
 3 | Explain the difference between a design brief and a specification. | Brief states the problem; specification gives measurable criteria. | brief outlines the problem and client ; specification lists requirements ; which can be measured and tested | General to exact.
 3 | Give three ways CAD helps designers. | Easy edits, simulation, links to CAM. | quick to modify ; simulate stress or appearance ; files drive CNC or 3D printing | Screen to machine.
 4 | Explain how ergonomics shaped the design of a hand tool. | Grip size from anthropometrics, texture, angle, weight. | grip sized from hand data ; textured soft material ; angle keeps wrist neutral ; weight and balance reduce fatigue | Hand and comfort.
+fig: chain | Research > Specification > Prototype > Test with users > Refine
+3 | Explain why the arrow should loop back from testing. | Design is iterative; feedback changes the prototype or specification. | testing reveals problems ; feedback used to refine ; repeat until the specification is met | Iteration.
 ## 4 Design history and influences
 3 | Describe the Bauhaus approach. | Form follows function with simple geometry for industry. | function leads form ; simple geometric shapes ; designed for mass production | 1919–1933.
 3 | Name a feature of Memphis design and contrast it with modernism. | Bright colour and pattern, playful, unlike restraint. | bold colour or pattern ; playful shapes ; rejects modernist restraint | 1980s.
 2 | State what inclusive design aims to do. | Be usable by as many people as possible. | usable by a wide range of abilities and ages ; without special adaptation | For everyone.
 3 | Explain how Dieter Rams's principles favour sustainability. | Long lasting, honest, as little design as possible. | durable and timeless ; not wasteful of materials ; unobtrusive and useful | Less but better.
+fig: table | Movement, Period, Feature / Arts and Crafts, 1880s, handcraft / Bauhaus, 1920s, function / Memphis, 1980s, ?
+2 | State the missing feature and which movement rejected mass production most. | Bright playful pattern; Arts and Crafts. | colourful playful decoration ; Arts and Crafts | Which valued the hand?
 ## 5 Sustainability and business
 3 | Explain a circular economy. | Keep materials in use through repair, reuse, recycling. | products designed to be repaired or reused ; materials recovered ; less waste and fewer virgin resources | Loop not line.
 3 | Explain what a patent protects. | A new invention for a set number of years. | protects how an invention works ; must be new and inventive ; lasts up to 20 years | Versus registered design.
 3 | Describe the stages of a life cycle assessment. | Extraction, manufacture, distribution, use, disposal. | raw material and processing ; manufacture and transport ; use and end of life | Cradle to grave.
 3 | Explain one benefit and one risk of globalised manufacturing. | Lower cost; ethical and transport concerns. | lower labour or material cost ; risk such as poor conditions or supply disruption ; environmental effect of transport | Both.
+fig: bar | Carbon (kg CO₂) | Make=30, Transport=5, Use=60, Disposal=5
+3 | Calculate the share from use and suggest a design change. | 60%; improve energy efficiency. | total 100 kg ; 60% ; a change that cuts energy in use | Tackle the biggest. | = 60/100*100 ~ 60
 `;

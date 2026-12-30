@@ -32,10 +32,11 @@ for (const bank of BANKS) {
   });
 }
 
-test("every subject has questions with a diagram or data table, and each one draws with a text alternative", async () => {
+test("every topic has a question with a diagram or data table, and each one draws with a text alternative", async () => {
   for (const bank of BANKS) {
-    const figs = parseBank((await bank.load()).default).flatMap((t) => t.questions).filter((q) => q.figure);
-    assert.ok(figs.length >= 2, `${bank.id}: ${figs.length} figures`);
+    const topics = parseBank((await bank.load()).default);
+    for (const t of topics) assert.ok(t.questions.some((q) => q.figure), `${bank.id}: no figure in ${t.title}`);
+    const figs = topics.flatMap((t) => t.questions).filter((q) => q.figure);
     for (const q of figs) {
       const html = figureHtml(q.figure);
       assert.ok(/<table>|aria-label="/.test(html) && !/NaN|undefined/.test(html), `${bank.id}: ${q.figure}`);

@@ -65,7 +65,7 @@ export async function renderSubjects(view, id, tab, store) {
   const list = `<ul class="sj-topics">${rows}</ul>${s.lessons ? `<p class="sj-none"><a href="${s.lessons}">Open the ${esc(s.name)} lessons</a></p>` : ""}`;
   view.innerHTML = `${css()}<section class="sj"><header class="sj-head" style="${tint(s)}">${art(s)}<a href="#/subjects">All subjects</a></header>
     <h1>AQA ${esc(s.level)} ${esc(s.name)}</h1>${tabs}
-    ${tab === "papers" ? papers : tab === "practice" ? list : `${papers}${chart}<h2>Topics</h2>${list}`}</section>`;
+    ${tab === "papers" ? `${papers}<h2>Practice papers</h2><ul class="sj-mocks">${["a", "b", "c"].map((x) => `<li><a href="#/papers/${bank.id}/${x}">Paper ${x.toUpperCase()}<span>Timed, with mark scheme</span></a></li>`).join("")}</ul>` : tab === "practice" ? list : `${papers}${chart}<h2>Topics</h2>${list}`}</section>`;
 }
 
 /** Today: a row of the subjects the learner is sitting (their exam plan's), or a way to all of them. */

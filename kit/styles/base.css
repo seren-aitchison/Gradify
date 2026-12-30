@@ -1265,3 +1265,12 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 p:has(> .cb-r) { display: flow-root; }
 .cb-u { margin: 0 0 4px; } .cb-u .g-art { height: 44px; width: auto; }
 .cb-i { float: right; margin: 0 0 4px 12px; } .cb-i .g-art { height: 38px; width: auto; } li:has(> .cb-i) { min-height: 42px; }
+/* a sample exam question on a subject page (scripts/seo/ws5.mjs), with its diagram or data table */
+.sample-q { border: 1px solid rgba(127, 127, 127, .3); border-radius: 16px; padding: 4px 18px; margin: 14px 0; }
+.sample-q .xg { margin: 12px 0; max-width: 420px; overflow-x: auto; }
+.sample-q .xg svg { display: block; width: 100%; height: auto; }
+.sample-q .xg table { border-collapse: collapse; width: 100%; font-size: .9em; }
+.sample-q .xg :is(th, td) { border: 1px solid rgba(127, 127, 127, .35); padding: 7px 10px; text-align: center; }
+.sample-q .xg-key { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.sample-q .xg-key i { display: inline-block; width: 14px; height: 4px; margin-right: 6px; vertical-align: middle; }
+.sample-q summary { cursor: pointer; font-weight: 600; padding: 10px 0; }

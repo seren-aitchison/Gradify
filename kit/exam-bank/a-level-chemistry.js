@@ -12,6 +12,8 @@ fig: table | Isotope, Abundance (%) / 24, 78.99 / 25, 10.00 / 26, 11.01
 3 | Explain why water has a higher boiling point than hydrogen sulfide. | Hydrogen bonding between water molecules. | water has hydrogen bonds ; hydrogen sulfide has only weaker dipole and van der Waals forces ; more energy needed to overcome hydrogen bonds | Name the forces.
 3 | 100 g of water warms by 12.0 K when 0.010 mol of fuel burns. Calculate the enthalpy of combustion in kJ/mol. (c = 4.18) | −502 kJ/mol | q = 100 × 4.18 × 12.0 = 5016 J ; divide by 0.010 mol ; −502 kJ/mol | Sign matters. | = -100*4.18*12/0.01/1000 ~ -501.6
 2 | State Hess's law. | Enthalpy change is independent of route. | enthalpy change of a reaction ; is independent of the route taken | Start and end states.
+fig: table | Bond, Enthalpy (kJ/mol) / H–H, 436 / Cl–Cl, 242 / H–Cl, 431
+3 | Calculate ΔH for H₂ + Cl₂ → 2HCl. | −184 kJ/mol | bonds broken 678 ; bonds made 862 ; −184 kJ/mol | Broken minus made. | = 436+242-2*431 ~ -184
 ## 3 Kinetics, equilibria and redox
 3 | Explain the effect of increasing pressure on the yield of ammonia in N2 + 3H2 ⇌ 2NH3. | Yield rises: fewer gas moles on the right. | equilibrium shifts to the right ; to oppose the increase in pressure ; because there are fewer moles of gas on the product side | Count gas moles.
 3 | For H2 + I2 ⇌ 2HI at equilibrium [H2] = 0.20, [I2] = 0.20, [HI] = 1.4 mol/dm³. Calculate Kc. | 49 | Kc = [HI]² ÷ ([H2][I2]) ; 1.96 ÷ 0.040 ; 49 | Square the HI. | = 1.4*1.4/(0.2*0.2) ~ 49
@@ -24,14 +26,20 @@ fig: line | Time (s) | Concentration of A (mol/dm³) | A: 0,0.8 50,0.4 100,0.2 1
 4 | Calculate the pH of 0.10 mol/dm³ ethanoic acid, Ka = 1.74 × 10⁻⁵. | 2.88 | [H+]² = Ka × [HA] ; [H+] = 1.32 × 10⁻³ ; pH = −log10[H+] ; 2.88 | Assume little dissociation. | = -log10(sqrt(1.74e-5*0.1)) ~ 2.88
 3 | ΔH = +178 kJ/mol and ΔS = +161 J/K/mol. Calculate the minimum temperature for feasibility. | 1106 K | feasible when ΔG = 0 so T = ΔH ÷ ΔS ; convert ΔH to J ; 1106 K | Match the units. | = 178000/161 ~ 1106
 3 | A cell has half-cells Zn²⁺/Zn (−0.76 V) and Cu²⁺/Cu (+0.34 V). Calculate the EMF and name what is oxidised. | 1.10 V; zinc | EMF = 0.34 − (−0.76) ; 1.10 V ; zinc is oxidised | More negative is oxidised. | = 0.34-(-0.76) ~ 1.10
+fig: line | Volume of NaOH (cm³) | pH | Titration: 0,3 10,4.5 20,5.5 24,6.5 25,9 26,11 35,12
+3 | Identify the end point volume, the type of acid and a suitable indicator. | 25 cm³; weak; phenolphthalein. | 25 cm³ ; weak acid as the equivalence pH is above 7 ; phenolphthalein | Where is the jump?
 ## 5 Inorganic chemistry
 3 | Explain the trend in atomic radius across Period 3. | Decreases: more protons, same shielding, stronger attraction. | radius decreases ; nuclear charge increases ; similar shielding so outer electrons pulled closer | Charge and shielding.
 2 | Describe how to test for sulfate ions. | Add acidified barium chloride: white precipitate. | add hydrochloric acid and barium chloride ; white precipitate | Acid removes carbonate.
 3 | Explain why transition metal complexes are coloured. | d orbitals split; electrons absorb visible light to jump; transmitted light seen. | d orbitals split in energy by ligands ; electrons absorb visible light and are excited ; the remaining wavelengths are seen | Which light is absorbed?
 3 | State what happens when excess ammonia is added to aqueous copper(II) ions. | Blue precipitate then deep blue solution of [Cu(NH3)4(H2O)2]²⁺. | pale blue precipitate first ; dissolves in excess to a deep blue solution ; [Cu(NH3)4(H2O)2]²⁺ formed | Two stages.
+fig: table | Half-equation, E (V) / Fe³⁺ + e⁻ → Fe²⁺, +0.77 / I₂ + 2e⁻ → 2I⁻, +0.54
+3 | Predict whether Fe³⁺ oxidises iodide and give the EMF. | Yes, +0.23 V | Fe³⁺ is the stronger oxidising agent ; EMF +0.23 V ; so reaction is feasible | Positive minus less positive. | = 0.77-0.54 ~ 0.23
 ## 6 Organic chemistry and analysis
 4 | Outline the mechanism of electrophilic addition of HBr to ethene. | Pi bond attacks Hδ+, H–Br breaks, carbocation, bromide attacks. | curly arrow from the double bond to hydrogen ; H–Br bond breaks to give Br⁻ ; carbocation intermediate ; lone pair on Br⁻ attacks the carbocation | Arrows start at electron pairs.
 3 | Describe how to tell an aldehyde from a ketone. | Tollens' gives silver mirror with aldehyde only. | add Tollens' reagent and warm ; aldehyde gives a silver mirror ; ketone gives no change | Which can be oxidised?
 3 | Explain why benzene is more stable than the hypothetical cyclohexatriene. | Delocalised pi electrons; hydrogenation enthalpy less exothermic than expected. | p orbitals overlap to form a delocalised ring ; hydrogenation is less exothermic than three C=C would give ; so benzene is lower in energy | Use the hydrogenation data.
 3 | A compound's proton NMR shows a triplet and a quartet. Explain what this suggests. | An ethyl group: CH3 next to CH2 and vice versa. | triplet means two neighbouring protons ; quartet means three neighbouring protons ; an ethyl group | n + 1 rule.
+fig: table | Signal (ppm), Splitting, Integration / 1.2, triplet, 3 / 3.6, quartet, 2 / 2.5, singlet, 1
+3 | Identify the compound with formula C₂H₆O and justify. | Ethanol | ethanol ; triplet and quartet show CH₃CH₂ ; singlet of 1H is the OH | Match each signal.
 `;

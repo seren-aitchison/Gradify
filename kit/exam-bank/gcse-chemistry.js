@@ -5,11 +5,15 @@ export default `
 3 | Chlorine is 75% chlorine-35 and 25% chlorine-37. Calculate its relative atomic mass. | 35.5 | multiply each mass by its abundance ; add and divide by 100 ; 35.5 | It is a weighted mean. | = (75*35+25*37)/100 ~ 35.5
 3 | Explain why the reactivity of Group 1 metals increases down the group. | Outer electron is further from the nucleus, more shielded, lost more easily. | outer electron further from the nucleus ; more shielding and weaker attraction ; electron lost more easily | What happens to the outer electron?
 2 | Describe what an isotope is. | Atoms of the same element with different numbers of neutrons. | same number of protons ; different number of neutrons | Compare protons and neutrons.
+fig: table | Particle, Protons, Neutrons, Electrons / X, 17, 18, 18
+3 | State the mass number and charge of particle X and name the element. | 35, −1, chlorine | mass number 35 ; charge −1 ; chlorine | Count protons and electrons. | = 17+18 ~ 35
 ## 2 Bonding and structure
 4 | Explain why sodium chloride has a high melting point but only conducts when molten or dissolved. | Giant ionic lattice with strong electrostatic forces; ions free to move only when melted or dissolved. | giant ionic lattice ; strong electrostatic forces need much energy to break ; ions fixed in the solid ; ions free to move when molten or in solution | What carries charge?
 3 | Explain why diamond is very hard. | Each carbon has four strong covalent bonds in a giant structure. | giant covalent structure ; each carbon bonded to four others ; strong covalent bonds need much energy to break | Count the bonds per atom.
 3 | Explain why graphite conducts electricity. | Each carbon bonds to three others, leaving delocalised electrons. | each carbon forms three covalent bonds ; one electron per atom is delocalised ; delocalised electrons move and carry charge | Where is the fourth electron?
 2 | Explain why metals can be bent and shaped. | Atoms in layers that slide over each other. | atoms arranged in layers ; layers slide over each other | Think about the arrangement.
+fig: table | Substance, Melting point (°C), Conducts solid, Conducts molten / P, 801, no, yes / Q, -78, no, no
+2 | Give the type of bonding or structure for P and Q. | P ionic; Q simple molecular. | P is ionic ; Q is simple molecular | When do ions move?
 ## 3 Quantitative chemistry
 2 | Calculate the relative formula mass of CaCO3. (Ca 40, C 12, O 16) | 100 | 40 + 12 + 3 × 16 ; 100 | Three oxygens. | = 40+12+48 ~ 100
 3 | Calculate the number of moles in 11 g of carbon dioxide. (Mr 44) | 0.25 mol | moles = mass ÷ Mr ; 11 ÷ 44 ; 0.25 | Use n = m ÷ M. | = 11/44 ~ 0.25
@@ -22,6 +26,8 @@ fig: table | Titration, Volume of acid (cm³) / Rough, 25.80 / 1, 24.90 / 2, 25.
 4 | Describe how to make pure dry crystals of copper sulfate from copper oxide and sulfuric acid. | Warm acid, add excess copper oxide, filter, evaporate and leave to crystallise, dry. | add copper oxide to warm acid until in excess ; filter off the excess ; heat filtrate to evaporate some water ; leave to crystallise and pat dry | Why add too much solid?
 3 | Explain what happens at the negative electrode when molten lead bromide is electrolysed. | Lead ions gain two electrons to form lead: reduction. | lead ions move to the negative electrode ; each gains two electrons ; lead metal forms (reduction) | Opposite charges attract.
 3 | Explain why a reaction is exothermic in terms of bonds. | Energy released making bonds is more than energy needed to break them. | energy is needed to break bonds ; energy is released making bonds ; more is released than taken in | Compare the two.
+fig: chain | Reactivity: potassium > sodium > magnesium > zinc > copper
+2 | Predict whether zinc will displace copper from copper sulfate and explain. | Yes: zinc is more reactive. | yes ; zinc is more reactive than copper | Order in the list.
 ## 5 Rates and organic chemistry
 3 | Explain why increasing temperature increases the rate of reaction. | Particles move faster, collide more often, more collisions have the activation energy. | particles move faster ; collide more often ; more collisions exceed the activation energy | Frequency and energy.
 2 | State what a catalyst does and why it is not used up. | Speeds up the reaction by a lower-activation-energy route. | provides a route with lower activation energy ; is unchanged at the end | What is left afterwards?
@@ -34,4 +40,6 @@ fig: line | Time (s) | Gas volume (cm³) | Acid A: 0,0 20,30 40,48 60,56 80,60 1
 3 | A spot moves 3.0 cm and the solvent front 8.0 cm. Calculate the Rf value. | 0.375 | Rf = distance by substance ÷ distance by solvent ; 3.0 ÷ 8.0 ; 0.375 | It is always less than 1. | = 3/8 ~ 0.375
 3 | Explain how the amount of carbon dioxide in the early atmosphere fell. | Photosynthesis, dissolving in oceans, locked in rocks and fossil fuels. | algae and plants used it in photosynthesis ; it dissolved in the oceans ; locked in sedimentary rocks and fossil fuels | Where did the carbon go?
 4 | Describe how potable water is made from fresh water in the UK. | Choose a suitable source, filter through filter beds, sterilise with chlorine, ozone or UV. | choose an appropriate source ; pass through filter beds ; to remove solids ; sterilise with chlorine, ozone or ultraviolet | Remove solids, then microbes.
+fig: bar | Share of dry air (%) | Nitrogen=78, Oxygen=21, Other=1
+2 | State the most common gas and name one gas in the other 1%. | Nitrogen; argon. | nitrogen ; argon or carbon dioxide | Read the chart.
 `;

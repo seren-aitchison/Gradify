@@ -35,7 +35,7 @@
 .xp-more summary { font-weight: 700; font-size: 14px; cursor: pointer; margin-bottom: 8px; }
 .xp-more .xp-picks { margin-bottom: 10px; }
 /* one question at a time, the whole screen: the app's bars step aside */
-:root.xq-full body :is(.app-bar, .tabbar, .subnav, .lo-pin, .qd, .card-fab, .sess-pill, .gx-ra) { display: none !important; }
+:root.xq-full body :is(.app-bar, .tabbar, .subnav, .lo-pin, .qd, .card-fab, .sess-pill, .gx-ra, .cbar, .lo-crumbs, .sec-screens) { display: none !important; }
 :root.xq-full body .xq-focus { padding-bottom: 96px; }
 .xf-top { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 10px; padding: 10px 4px; background: var(--bg); border-bottom: 1px solid rgba(var(--ink-rgb), .1); }
 .xf-top b { flex: 1; text-align: center; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -55,7 +55,7 @@
 .xq-focus .aq-steps-list li { padding: 12px 14px; border-radius: 4px 16px 16px 16px; background: color-mix(in srgb, #4641ff 7%, var(--bg)); }
 .xq-focus .aq-tally { padding: 12px; border-radius: 14px; background: rgba(255, 138, 0, .09); }
 /* diagrams and data tables (kit/exam-bank/figures.js) */
-.xg { margin: 4px 0 12px; max-width: 420px; }
+.xg { margin: 4px 0 12px; max-width: 420px; overflow-x: auto; }
 .xg svg { display: block; width: 100%; height: auto; font-family: var(--sans); }
 .xg table { border-collapse: collapse; width: 100%; font-size: 14px; }
 .xg th, .xg td { border: 1px solid rgba(var(--ink-rgb), .2); padding: 7px 10px; text-align: center; }
