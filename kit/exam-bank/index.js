@@ -33,5 +33,16 @@ const LOAD = {
   "a-level-psychology": () => import("./a-level-psychology.js"),
   "a-level-sociology": () => import("./a-level-sociology.js"),
   "a-level-spanish": () => import("./a-level-spanish.js"),
+  "gcse-english-language": () => import("./gcse-english-language.js"),
+  "gcse-french": () => import("./gcse-french.js"),
+  "gcse-geography": () => import("./gcse-geography.js"),
+  "gcse-german": () => import("./gcse-german.js"),
+  "gcse-religious-studies": () => import("./gcse-religious-studies.js"),
+  "a-level-business": () => import("./a-level-business.js"),
+  "a-level-economics": () => import("./a-level-economics.js"),
+  "a-level-english-literature": () => import("./a-level-english-literature.js"),
+  "a-level-geography": () => import("./a-level-geography.js"),
+  "a-level-history": () => import("./a-level-history.js"),
+  "a-level-music": () => import("./a-level-music.js"),
 };
 export const BANKS = SUBJECTS.map((s) => ({ id: s.bank, level: s.level === "GCSE" ? "GCSE" : "A-level", subject: s.name === "Mathematics" ? "Maths" : s.name, spec: `AQA ${s.code}`, papers: s.papers, load: LOAD[s.bank] }));
