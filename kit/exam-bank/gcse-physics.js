@@ -161,6 +161,10 @@ why: Each released neutron can split another nucleus. A reactor keeps on average
 2 | Describe nuclear fusion and why energy is released. | Light nuclei join; some mass becomes energy. | two light nuclei join to form a heavier one ; some mass is converted into energy | What powers the Sun?
 spec: 4.4.4.2
 why: In fusion the product has slightly less mass than the parts, and the difference appears as radiation energy.
+fig: table | Radiation, Stopped by, Range in air / A, paper, a few cm / B, a few mm aluminium, about 1 m / C, thick lead, very long
+3 | Identify radiations A, B and C. | A alpha, B beta, C gamma | A is alpha ; B is beta ; C is gamma | Most ionising is least penetrating.
+spec: 4.4.2.1
+why: Alpha is a helium nucleus, heavily ionising so it loses energy quickly. Beta is a fast electron. Gamma is an electromagnetic wave that ionises weakly and goes a long way.
 ## 4.5 Forces
 3 | A resultant force of 600 N acts on a 150 kg motorbike. Calculate its acceleration and give the unit. | 4.0 m/s² | a = F ÷ m ; 4.0 ; m/s² | Use F = ma. | = 600/150 ~ 4
 spec: 4.5.6.2.2
@@ -244,6 +248,9 @@ why: Momentum is mass times velocity and has a direction.
 3 | A 70 kg passenger stops from 15 m/s in 0.5 s. Calculate the force and explain how an airbag helps. | 2100 N; increases the time. | change in momentum 1050 kg m/s ; 2100 N ; longer time gives smaller force | Force is rate of change of momentum. | = 70*15/0.5 ~ 2100
 spec: 4.5.7.3
 why: The momentum change is fixed by the crash, so spreading it over more time lowers the force.
+2 | A force of 600 N acts on an area of 0.015 m². Calculate the pressure. | 40 000 Pa | p = F ÷ A ; 40 000 Pa | Force spread over area. | = 600/0.015 ~ 40000
+spec: 4.5.5.1.1
+why: Pressure is the force at right angles to each square metre. Fluids push at right angles to every surface they touch.
 ## 4.6 Waves
 2 | A wave has a frequency of 250 Hz and a wavelength of 1.32 m. Calculate its speed. | 330 m/s | v = fλ ; 330 m/s | Multiply frequency by wavelength. | = 250*1.32 ~ 330
 spec: 4.6.1.2
