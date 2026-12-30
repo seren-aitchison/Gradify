@@ -3728,9 +3728,9 @@
    ]
   },
   "3.3.3.l": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-07",
      "coverage": "partial",
@@ -3742,6 +3742,16 @@
       "mebi",
       "unit"
      ]
+    }
+   ],
+   "hash": "8d0019964b3f82bd",
+   "by": "owner-confirmed 28 Dec 2026 (audited over the 3-statement cap; text located by position)",
+   "on": "2026-12-28",
+   "lessons": [
+    {
+     "id": "u06-07",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -4164,9 +4174,9 @@
    ]
   },
   "3.3.6.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-09",
      "coverage": "partial",
@@ -4177,6 +4187,16 @@
       "pixel",
       "imag"
      ]
+    }
+   ],
+   "hash": "a943f237752baaab",
+   "by": "owner-confirmed 28 Dec 2026 (audited over the 3-statement cap; text located by position)",
+   "on": "2026-12-28",
+   "lessons": [
+    {
+     "id": "u06-09",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -4198,9 +4218,9 @@
    ]
   },
   "3.3.6.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-09",
      "coverage": "partial",
@@ -4212,12 +4232,22 @@
       "imag"
      ]
     }
+   ],
+   "hash": "4da2c3f9019b1c7a",
+   "by": "owner-confirmed 28 Dec 2026 (audited over the 3-statement cap; text located by position)",
+   "on": "2026-12-28",
+   "lessons": [
+    {
+     "id": "u06-09",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.3.6.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-09",
      "coverage": "partial",
@@ -4232,6 +4262,16 @@
       "imag",
       "size"
      ]
+    }
+   ],
+   "hash": "e7187b1df6e55cc8",
+   "by": "owner-confirmed 28 Dec 2026 (audited over the 3-statement cap; text located by position)",
+   "on": "2026-12-28",
+   "lessons": [
+    {
+     "id": "u06-09",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -4264,9 +4304,9 @@
    ]
   },
   "3.3.6.f": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-09",
      "coverage": "partial",
@@ -4279,6 +4319,16 @@
       "height",
       "imag"
      ]
+    }
+   ],
+   "hash": "bd0e12b1b16a424b",
+   "by": "owner-confirmed 28 Dec 2026 (audited over the 3-statement cap; text located by position)",
+   "on": "2026-12-28",
+   "lessons": [
+    {
+     "id": "u06-09",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -4340,9 +4390,9 @@
    ]
   },
   "3.3.6.i": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-09",
      "coverage": "partial",
@@ -4353,6 +4403,16 @@
       "pixel",
       "imag"
      ]
+    }
+   ],
+   "hash": "60792d6353640551",
+   "by": "owner-confirmed 28 Dec 2026 (audited over the 3-statement cap; text located by position)",
+   "on": "2026-12-28",
+   "lessons": [
+    {
+     "id": "u06-09",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -4384,9 +4444,9 @@
    ]
   },
   "3.3.6.k": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-09",
      "coverage": "partial",
@@ -4397,6 +4457,16 @@
       "pixel",
       "imag"
      ]
+    }
+   ],
+   "hash": "858573b41a82789a",
+   "by": "owner-confirmed 28 Dec 2026 (audited over the 3-statement cap; text located by position)",
+   "on": "2026-12-28",
+   "lessons": [
+    {
+     "id": "u06-09",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -4432,9 +4502,9 @@
    ]
   },
   "3.3.6.m": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-09",
      "coverage": "partial",
@@ -4448,12 +4518,22 @@
       "imag"
      ]
     }
+   ],
+   "hash": "5827cfd381d332d8",
+   "by": "owner-confirmed 28 Dec 2026 (audited over the 3-statement cap; text located by position)",
+   "on": "2026-12-28",
+   "lessons": [
+    {
+     "id": "u06-09",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.3.6.n": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-09",
      "coverage": "partial",
@@ -4466,12 +4546,22 @@
       "size"
      ]
     }
+   ],
+   "hash": "1a9a18fa24cda613",
+   "by": "owner-confirmed 28 Dec 2026 (audited over the 3-statement cap; text located by position)",
+   "on": "2026-12-28",
+   "lessons": [
+    {
+     "id": "u06-09",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.3.6.o": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-09",
      "coverage": "partial",
@@ -4483,6 +4573,16 @@
       "colour",
       "imag"
      ]
+    }
+   ],
+   "hash": "ea671e5bb82183e6",
+   "by": "owner-confirmed 28 Dec 2026 (audited over the 3-statement cap; text located by position)",
+   "on": "2026-12-28",
+   "lessons": [
+    {
+     "id": "u06-09",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
