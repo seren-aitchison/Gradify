@@ -1278,3 +1278,6 @@ p:has(> .cb-r) { display: flow-root; }
 /* the milestones' glass as a motif (scripts/build-glass.mjs): smoked tiles in the light theme, frosted in the dark */
 :root { --glass-mark: url("/assets/glass/mark.svg"); --glass-calendar: url("/assets/glass/calendar.svg"); --glass-paper: url("/assets/glass/paper.svg"); --glass-cards: url("/assets/glass/cards.svg"); --glass-tool: url("/assets/glass/tool.svg"); --glass-plain: url("/assets/glass/plain.svg"); }
 :root[data-theme="dark"] { --glass-mark: url("/assets/glass/mark-light.svg"); --glass-calendar: url("/assets/glass/calendar-light.svg"); --glass-paper: url("/assets/glass/paper-light.svg"); --glass-cards: url("/assets/glass/cards-light.svg"); --glass-tool: url("/assets/glass/tool-light.svg"); --glass-plain: url("/assets/glass/plain-light.svg"); }
+
+/* no cartoon drawings: the glass tiles and the subject figures are Gradify's motifs (the app already hides these) */
+:root body :is(.cb-sp, .g-art) { display: none !important; }
