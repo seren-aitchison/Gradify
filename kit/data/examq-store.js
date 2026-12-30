@@ -27,8 +27,14 @@ export async function saveMark(store, bankId, questionId, got) {
   const owner = await ownerOf(store), k = key(owner || "device", bankId), marks = read(k) || {};
   marks[questionId] = Math.max(got, marks[questionId] || 0);
   write(k, marks);
+  // when each question was answered, for the week's activity (this device only)
+  const lk = key(owner || "device", "log");
+  write(lk, [...(read(lk) || []), { t: Date.now(), bank: bankId, q: questionId }].slice(-400));
   if (owner) await loadMarks(store, bankId);
 }
+
+/** [{ t, bank, q }] answered on this device by whoever is signed in. */
+export async function loadLog(store) { return read(key((await ownerOf(store)) || "device", "log")) || []; }
 
 /** The banks the learner is sitting: [] until they choose. */
 export async function loadPicks(store) {

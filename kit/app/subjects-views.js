@@ -4,13 +4,10 @@ import { SUBJECTS } from "../exam-bank/subjects.js";
 import { BANKS } from "../exam-bank/index.js";
 import { parseBank } from "../exam-bank/parse.js";
 import { topicScore } from "../exam-bank/plan.js";
-import { loadMarks } from "../data/examq-store.js";
+import { loadMarks, loadLog } from "../data/examq-store.js";
 import { esc } from "../core/text.js";
 
 const css = () => `<link rel="stylesheet" href="${new URL("subjects.css", import.meta.url).pathname}">`;
-// each subject takes one pair from Gradify's spectrum, the same everywhere it appears; all dark enough for white text
-const HUES = [["#4641ff", "#8c27ca"], ["#8c27ca", "#c92fae"], ["#c92fae", "#e52153"], ["#e52153", "#d94a00"], ["#2a5bd7", "#4641ff"], ["#0b7a69", "#2a5bd7"], ["#6a2fe0", "#e52153"]];
-const hue = (s) => { const [a, b] = HUES[[...s.name].reduce((n, c) => n + c.charCodeAt(0), 0) % HUES.length]; return `linear-gradient(135deg, ${a}, ${b})`; };
 // Gradify's own mark for a subject: three arches in the spectrum's light colours
 const art = (s) => `<svg viewBox="0 0 200 90" aria-hidden="true" preserveAspectRatio="xMaxYMax slice">${["#ffc002", "#f055dd", "#40d4b1"].map((c, i) => `<circle cx="${150 - i * 34}" cy="${92 + (s.name.length % 3) * 6}" r="${58 - i * 12}" fill="none" stroke="${c}" stroke-width="11"/>`).join("")}</svg>`;
 const local = (d) => new Date(`${d}T12:00:00`);
@@ -27,7 +24,16 @@ export function activity(times, now = Date.now()) {
   return { week, streak };
 }
 
-export const subjectTile = (s) => `<a class="sj-tile" style="--hue:${hue(s)}" href="#/subject/${s.id}">${art(s)}<span>${esc(s.level)}</span><b>${esc(s.name)}</b></a>`;
+/** This week's practice in one subject, newest first: each topic once, with its marks so far. */
+function thisWeek(bank, topics, marks, log, now = Date.now()) {
+  const seen = new Map();
+  for (const x of [...log].reverse()) { const t = topics.find((y) => y.questions.some((q) => q.id === x.q)); if (t && now - x.t < 7 * 86_400_000 && !seen.has(t.ref)) seen.set(t.ref, [t, x.t]); }
+  if (!seen.size) return "";
+  const ago = (at) => { const m = Math.round((now - at) / 60_000); return m < 60 ? `${Math.max(1, m)}m ago` : m < 1440 ? `${Math.round(m / 60)}h ago` : `${Math.round(m / 1440)}d ago`; };
+  return `<h2>This week</h2><ul class="sj-week">${[...seen.values()].map(([t, at]) => { const x = topicScore(t, marks), pct = Math.round((x.have / x.of) * 100); return `<li><a href="#/examq/${bank.id}/${esc(t.ref)}"><time>${new Date(at).toLocaleDateString("en-GB", { weekday: "short" })}<b>${new Date(at).getDate()}</b></time><span><b>${esc(t.title)}</b>${pct >= 80 && x.tried === t.questions.length ? "Mastered" : "Practised"} · ${ago(at)}</span><em class="${pct >= 75 ? "good" : "mid"}">${pct}%</em></a></li>`; }).join("")}</ul>`;
+}
+
+export const subjectTile = (s) => `<a class="sj-tile" href="#/subject/${s.id}">${art(s)}<span>${esc(s.level)}</span><b>${esc(s.name)}</b></a>`;
 
 export async function renderSubjects(view, id, tab, store) {
   const s = SUBJECTS.find((x) => x.id === id);
@@ -46,13 +52,14 @@ export async function renderSubjects(view, id, tab, store) {
   let chart = "";
   if (tab === "home") {
     const reviews = await store.listReviews(400).catch(() => []);
-    const { week, streak } = activity(reviews.map((r) => r.reviewed_at || r.created_at || r.at).filter(Boolean));
+    const log = await loadLog(store), here = log.filter((x) => x.bank === bank.id);
+    const { week, streak } = activity([...reviews.map((r) => r.reviewed_at || r.created_at || r.at).filter(Boolean), ...log.map((x) => x.t)]);
     const top = Math.max(5, ...week.map((d) => d.n));
-    chart = `<h2>Activity</h2><div class="sj-card"><p class="sj-streak"><b>${streak}</b><span>${streak === 1 ? "day" : "days"} in a row</span></p><ol class="sj-bars">${week.map((d) => `<li aria-label="${d.n} flashcards"><i style="height:${Math.round((d.n / top) * 100)}%"></i><span>${d.letter}</span></li>`).join("")}</ol><p class="sj-none">Flashcards reviewed in the last 7 days.</p></div>`;
+    chart = `<h2>Activity</h2><div class="sj-card"><p class="sj-streak"><b>${streak}</b><span>${streak === 1 ? "day" : "days"} in a row</span></p><ol class="sj-bars">${week.map((d) => `<li aria-label="${d.n} answered"><i style="height:${Math.round((d.n / top) * 100)}%"></i><span>${d.letter}</span></li>`).join("")}</ol><p class="sj-none">Questions and flashcards answered in the last 7 days.</p></div>${thisWeek(bank, topics, marks, here)}`;
   }
   const tabs = `<nav class="sj-tabs" aria-label="${esc(s.name)}">${[["home", "Home"], ["practice", "Practice"], ["papers", "Papers"]].map(([k, t]) => `<a href="#/subject/${s.id}${k === "home" ? "" : `/${k}`}"${k === tab ? ` aria-current="page"` : ""}>${t}</a>`).join("")}</nav>`;
   const list = `<ul class="sj-topics">${rows}</ul>${s.lessons ? `<p class="sj-none"><a href="${s.lessons}">Open the ${esc(s.name)} lessons</a></p>` : ""}`;
-  view.innerHTML = `${css()}<section class="sj"><header class="sj-head" style="--hue:${hue(s)}">${art(s)}<a href="#/subjects">All subjects</a></header>
+  view.innerHTML = `${css()}<section class="sj"><header class="sj-head">${art(s)}<a href="#/subjects">All subjects</a></header>
     <h1>AQA ${esc(s.level)} ${esc(s.name)}</h1>${tabs}
     ${tab === "papers" ? papers : tab === "practice" ? list : `${papers}${chart}<h2>Topics</h2>${list}`}</section>`;
 }

@@ -303,7 +303,7 @@ mountQuickKeys({ app: location.pathname, store: async () => store });
 const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/pricing.html" : "https://getgradify.com/pricing.html";
 
 // ---------- Router ----------
-const NO_SPOTS = new Set(["cards", "welcome", "start", "study", "swipe", "review", "print", "card", "id", "invite", "shared"]);   // screens that are a session or a card, not a page
+const NO_SPOTS = new Set(["examq", "subjects", "subject", "cards", "welcome", "start", "study", "swipe", "review", "print", "card", "id", "invite", "shared"]);   // screens that are a session or a card, not a page
 const routes = { subjects: (a, more, view) => renderSubjects(view, a, more[0], store),
     subject: (a, more, view) => renderSubjects(view, a, more[0], store),
     examq: (a, more, view) => renderExamQ(view, a, more[0], store), mywork: (a, more, view) => renderMyWork(view), invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a, more, view) => renderWelcome(a, welcomeDeps(view)), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute, cards: renderCardsRoute, wallet: renderWalletRoute,
@@ -510,6 +510,7 @@ async function route() {
     early.disconnect(); tabify(name);
   });
   early.observe(view, { childList: true });
+  document.documentElement.classList.remove("xq-full");   // exam practice takes the whole screen (kit/app/examq-views.js)
   try {
     if (name !== "welcome" && name !== "start") await loadViews();
     await (routes[name] || renderToday)(arg, more, routeStage);

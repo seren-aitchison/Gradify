@@ -34,3 +34,23 @@
 .xp a span { font-size: 13px; }
 .xp-more summary { font-weight: 700; font-size: 14px; cursor: pointer; margin-bottom: 8px; }
 .xp-more .xp-picks { margin-bottom: 10px; }
+/* one question at a time, the whole screen: the app's bars step aside */
+:root.xq-full body :is(.app-bar, .tabbar, .subnav, .lo-pin, .qd, .card-fab, .sess-pill, .gx-ra) { display: none !important; }
+:root.xq-full body .xq-focus { padding-bottom: 96px; }
+.xf-top { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 10px; padding: 10px 4px; background: var(--bg); border-bottom: 1px solid rgba(var(--ink-rgb), .1); }
+.xf-top b { flex: 1; text-align: center; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.xf-ring { width: 18px; height: 18px; border-radius: 50%; background: conic-gradient(#8c27ca var(--p, 0), rgba(var(--ink-rgb), .12) 0); mask: radial-gradient(circle, transparent 45%, #000 47%); }
+.xf-count { font-size: 13px; font-weight: 700; color: var(--mute); }
+.xf-x { display: grid; place-items: center; width: 40px; height: 40px; font-size: 26px; line-height: 1; color: inherit; text-decoration: none; }
+.xf-foot { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; display: flex; gap: 10px; justify-content: center; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); background: var(--bg); border-top: 1px solid rgba(var(--ink-rgb), .1); }
+.xf-btn { flex: 1; max-width: 340px; display: grid; place-items: center; min-height: 48px; border-radius: 12px; border: 1px solid rgba(var(--ink-rgb), .18); background: var(--bg); color: var(--fg); font: 700 15px var(--sans); text-decoration: none; cursor: pointer; }
+.xf-btn.main { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.xf-btn:disabled { opacity: .4; }
+.xf-btn[hidden], .xq-q[hidden] { display: none; }
+/* answers are written on ruled lines, and checked with Gradify's blue */
+.xq-focus .aq-text { line-height: 32px; padding: 8px 14px; border-radius: 16px; background: linear-gradient(rgba(var(--ink-rgb), .09) 1px, transparent 1px) 0 7px / 100% 32px local, rgba(var(--ink-rgb), .02); font-size: 17px; }
+:root body .xq-focus .aq-submit { width: 100%; justify-content: center; min-height: 50px; background: #4641ff; color: #fff; border-color: #4641ff; }
+:root body .xq-focus .aq-submit:disabled { opacity: .35; }
+.xq-focus .aq-steps-list { list-style: none; padding: 0; margin: 0 0 8px; display: grid; gap: 8px; }
+.xq-focus .aq-steps-list li { padding: 12px 14px; border-radius: 4px 16px 16px 16px; background: color-mix(in srgb, #4641ff 7%, var(--bg)); }
+.xq-focus .aq-tally { padding: 12px; border-radius: 14px; background: rgba(255, 138, 0, .09); }
