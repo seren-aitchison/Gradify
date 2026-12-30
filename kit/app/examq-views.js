@@ -3,6 +3,7 @@
 // best mark on each question is kept (kit/data/examq-store.js) and drawn as progress towards the written papers.
 import { BANKS } from "../exam-bank/index.js";
 import { parseBank } from "../exam-bank/parse.js";
+import { figureHtml } from "../exam-bank/figures.js";
 import { renderQuestion, wireQuestions } from "../assess/questions.js";
 import { SUBJECTS } from "../exam-bank/subjects.js";
 import { loadMarks, saveMark } from "../data/examq-store.js";
@@ -51,6 +52,8 @@ export async function renderExamQ(view, bankId, topicRef, store) {
   view.querySelectorAll("[data-go]").forEach((btn) => btn.addEventListener("click", () => { at = Math.min(n - 1, Math.max(0, at + Number(btn.dataset.go))); show(); scrollTo(0, 0); }));
   show();
   const byId = Object.fromEntries(topic.questions.map((q) => [q.id, q]));
+  // the question's diagram or table, between the question and the answer
+  view.querySelectorAll(".aq-type-exam").forEach((box) => box.querySelector(".aq-ways").insertAdjacentHTML("beforebegin", figureHtml(byId[box.dataset.key].figure)));
   wireQuestions(view.querySelector(".xq"), (k) => byId[k], (Q, res) => saveMark(store, bank.id, Q.id, Math.round(res.score * Q.marks)));
   if (PHOTO_MARK_LIVE) view.querySelectorAll(".aq-type-exam").forEach((box) => addAiMark(box, byId[box.dataset.key], bank));
 }

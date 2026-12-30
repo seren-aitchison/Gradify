@@ -20,6 +20,8 @@ export default `
 3 | Profit before interest £24 000, capital employed £160 000. Calculate ROCE. | 15% | 24 000 ÷ 160 000 ; × 100 ; 15% | Return over capital. | = 24000/160000*100 ~ 15
 3 | Trade receivables £8000, credit sales £73 000. Calculate receivable days. | 40 days | 8000 ÷ 73 000 ; × 365 ; 40 days | Days in a year. | = 8000/73000*365 ~ 40
 4 | Evaluate the usefulness of ratio analysis. | Allows comparison over time and between firms but uses historic data and ignores non-financial factors. | compares years or firms ; highlights strengths and weaknesses ; based on past figures and policies differ ; ignores non-financial factors, so judge with other information | Both sides.
+fig: table | Item, £ / Revenue, 200000 / Cost of sales, 120000 / Expenses, 50000
+3 | Calculate the gross profit margin and the profit margin for the year. | 40% and 15% | gross profit £80 000 ; gross margin 40% ; profit margin 15% | Gross first. | = 80000/200000*100 ~ 40 & 30000/200000*100 ~ 15
 ## 5 Costing and budgeting
 3 | Price £40, variable cost £24, fixed costs £48 000. Calculate break-even units. | 3000 | contribution £16 ; 48 000 ÷ 16 ; 3000 units | Contribution per unit. | = 48000/(40-24) ~ 3000
 3 | Standard price £5 per kg; 1000 kg bought for £5300. Calculate the material price variance. | £300 adverse | standard cost £5000 ; difference £300 ; adverse | Compare actual with standard. | = 5300-5*1000 ~ 300
@@ -30,4 +32,6 @@ export default `
 3 | Explain why net present value is preferred to payback. | It includes all cash flows and the time value of money. | discounts future cash flows ; considers the whole life ; shows whether value is added | Time value.
 2 | Explain the difference between ordinary shares and debentures. | Shares are ownership with dividends; debentures are loans with fixed interest. | shares give ownership and variable dividends ; debentures are debt with fixed interest repaid before shareholders | Owner or lender.
 3 | Explain one ethical issue an accountant may face and what they should do. | Pressure to overstate profit; refuse and report, keeping integrity. | issue identified ; principle such as integrity or objectivity ; suitable action such as refusing and reporting | Which principle?
+fig: table | Year, Cash flow (£) / 0, -40000 / 1, 15000 / 2, 15000 / 3, 20000
+3 | Calculate the payback period in years and months. | 2 years 6 months | £30 000 recovered after 2 years ; £10 000 of £20 000 needed in year 3 ; 2 years 6 months | Cumulative total. | = 2+10000/20000 ~ 2.5
 `;

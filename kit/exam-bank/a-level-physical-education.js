@@ -5,11 +5,15 @@ export default `
 3 | A performer has tidal volume 2.5 dm³ and takes 40 breaths a minute. Calculate minute ventilation. | 100 dm³/min | VE = TV × f ; 2.5 × 40 ; 100 dm³ per minute | Volume times rate. | = 2.5*40 ~ 100
 4 | Describe how the ATP–PC system resynthesises ATP. | Creatine kinase breaks phosphocreatine, anaerobic, about 8 to 10 seconds. | ATP levels fall and creatine kinase is activated ; phosphocreatine is broken down ; energy released joins ADP and phosphate ; anaerobic and lasts up to about 10 seconds | Sprint.
 3 | Explain EPOC. | Extra oxygen after exercise to restore stores and remove lactate. | oxygen above resting level after exercise ; resaturates myoglobin and restores ATP and PC ; removes lactate and supports raised temperature | Recovery.
+fig: line | Workload | Stroke volume (cm³) | Stroke volume: 1,80 2,110 3,120 4,120
+3 | Explain the shape of the stroke volume curve. | Rises with venous return then plateaus as filling time falls. | rises with exercise because venous return increases ; Starling's law gives stronger contraction ; plateaus as diastole shortens at high heart rate | Why does it stop rising?
 ## 2 Biomechanics
 3 | State Newton's three laws as they apply to a sprint start. | Stays at rest until force; acceleration proportional to force; equal and opposite reaction. | inertia: force needed to start ; acceleration proportional to force ; push on blocks gives equal opposite reaction | One each.
 3 | Calculate the momentum of a 75 kg player running at 8 m/s. | 600 kg m/s | p = mv ; 75 × 8 ; 600 kg m/s | Mass times velocity. | = 75*8 ~ 600
 3 | Explain how a skater spins faster by pulling in their arms. | Moment of inertia falls, angular momentum conserved, angular velocity rises. | arms in reduces moment of inertia ; angular momentum stays constant ; angular velocity increases | Conservation.
 3 | Name the three factors that affect the distance of a projectile. | Release speed, angle, height. | speed of release ; angle of release ; height of release | Release.
+fig: forces | up=900 N, down=700 N
+3 | State the net force on the jumper at take-off, its direction and the effect. | 200 N upwards; accelerates upwards. | 200 N ; upwards ; accelerates upwards | Subtract. | = 900-700 ~ 200
 ## 3 Skill acquisition
 3 | Describe Fitts and Posner's stages. | Cognitive, associative, autonomous. | cognitive: understanding, many errors ; associative: practice and refining ; autonomous: fluent and automatic | Three.
 3 | Explain positive and negative transfer. | Previous skill helps or hinders a new one. | positive transfer aids learning ; negative transfer hinders ; example of each or one | Tennis and badminton.

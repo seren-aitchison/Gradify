@@ -25,9 +25,13 @@ export default `
 3 | Explain one benefit of market research before launching a product. | Finds what customers want, reducing risk of failure. | finds customer needs ; product designed to meet them ; less risk of wasted money | Why ask first?
 3 | Explain price skimming and when it suits a business. | High initial price for a new or unique product, lowered later. | high price at launch ; for an innovative or branded product ; lowered later to attract more buyers | Opposite of penetration.
 4 | Analyse how a product life cycle could affect promotion. | Heavy promotion at launch, less in maturity, extension strategies at decline. | stages named ; high spend to build awareness at launch ; reminder promotion in maturity ; extension strategy when sales fall | Stage by stage.
+fig: bar | Sales (£000) | 2024=40, 2025=50, 2026=45
+3 | Calculate the percentage change in sales from 2024 to 2025 and describe what happened in 2026. | 25% rise, then a fall of £5000. | change is £10 000 ; 25% increase ; sales fell by £5000 in 2026 | Change over original. | = (50-40)/40*100 ~ 25
 ## 6 Finance
 3 | Revenue is £48 000, total costs £36 000. Calculate the net profit margin. | 25% | profit = £12 000 ; 12 000 ÷ 48 000 × 100 ; 25% | Profit first. | = (48000-36000)/48000*100 ~ 25
 3 | Fixed costs £6000, price £25, variable cost £10. Calculate break-even output. | 400 units | contribution = £15 ; 6000 ÷ 15 ; 400 units | Contribution per unit. | = 6000/(25-10) ~ 400
 3 | An investment of £20 000 returns £3000 average annual profit. Calculate the average rate of return. | 15% | 3000 ÷ 20 000 ; × 100 ; 15% | Profit over cost. | = 3000/20000*100 ~ 15
 3 | Explain why a profitable business might still have cash-flow problems. | Customers pay late while bills are due now. | profit counts sales not yet paid for ; cash leaves before it arrives ; business cannot pay bills | Timing.
+fig: line | Units sold | £ | Revenue: 0,0 200,2000 400,4000 600,6000 ; Total costs: 0,1500 200,2500 400,3500 600,4500
+3 | Use the break-even chart to state break-even output, the fixed costs and the profit at 600 units. | 300 units, £1500, £1500 | break-even at 300 units ; fixed costs £1500 ; profit £1500 at 600 units | Where do the lines cross? | = 6000-4500 ~ 1500
 `;

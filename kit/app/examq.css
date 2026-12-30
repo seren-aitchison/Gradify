@@ -54,3 +54,11 @@
 .xq-focus .aq-steps-list { list-style: none; padding: 0; margin: 0 0 8px; display: grid; gap: 8px; }
 .xq-focus .aq-steps-list li { padding: 12px 14px; border-radius: 4px 16px 16px 16px; background: color-mix(in srgb, #4641ff 7%, var(--bg)); }
 .xq-focus .aq-tally { padding: 12px; border-radius: 14px; background: rgba(255, 138, 0, .09); }
+/* diagrams and data tables (kit/exam-bank/figures.js) */
+.xg { margin: 4px 0 12px; max-width: 420px; }
+.xg svg { display: block; width: 100%; height: auto; font-family: var(--sans); }
+.xg table { border-collapse: collapse; width: 100%; font-size: 14px; }
+.xg th, .xg td { border: 1px solid rgba(var(--ink-rgb), .2); padding: 7px 10px; text-align: center; }
+.xg th { background: rgba(var(--ink-rgb), .05); }
+.xg-key { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 6px 0 0; font-size: 13px; }
+.xg-key i { display: inline-block; width: 14px; height: 4px; margin-right: 6px; vertical-align: middle; }

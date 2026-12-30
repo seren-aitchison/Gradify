@@ -5,6 +5,8 @@ export default `
 3 | Explain the literal rule and one problem with it. | Words given ordinary meaning; may cause absurdity. | plain dictionary meaning ; example such as Whiteley v Chappell ; can produce absurd results | Rule, case, flaw.
 4 | Describe the legislative process for a public bill. | Readings, committee, report, both Houses, Royal Assent. | first and second reading ; committee and report stages ; third reading and other House ; Royal Assent | Order.
 2 | Name two types of judge or decision maker in criminal trials. | Magistrates and jury. | first ; second | Who decides guilt?
+fig: chain | Supreme Court > Court of Appeal > High Court > County Court
+2 | State which courts the Court of Appeal binds and which binds it. | Binds High Court and County Court; bound by the Supreme Court. | binds lower courts ; bound by the Supreme Court | Down and up.
 ## 2 Criminal law
 3 | Explain actus reus and mens rea. | Guilty act and guilty mind, usually coinciding. | actus reus is the conduct, omission or state ; mens rea is the mental element ; they must generally coincide | Two elements.
 4 | Explain the two tests for factual and legal causation. | But for test; operating and substantial cause. | factual: but for the defendant's act ; example R v White ; legal: more than minimal or operating and substantial cause ; intervening acts may break the chain | Two stages.
@@ -20,6 +22,8 @@ export default `
 3 | Explain the difference between an offer and an invitation to treat. | Offer can be accepted; invitation invites offers, e.g. shop display. | offer shows willingness to be bound ; invitation to treat only invites offers ; example Fisher v Bell | Display of goods.
 3 | Explain the postal rule. | Acceptance complete on posting. | acceptance takes effect when posted ; Adams v Lindsell ; can be excluded by the offeror | When?
 3 | Explain the difference between a condition and a warranty. | Condition is vital: breach allows ending the contract; warranty only damages. | condition goes to the root ; breach allows repudiation and damages ; warranty breach gives damages only | Remedies.
+fig: chain | Offer: sell for £500 > Reply: will you take £450? > Reply: I accept £500
+3 | Explain whether a contract is formed at the final step. | A request or counter offer matters: Hyde v Wrench versus Stevenson v McLean. | a counter offer would destroy the original offer ; a mere request for information would not ; conclude with reasons | Which was the second message?
 ## 5 Human rights
 3 | Explain the difference between absolute and qualified rights. | Absolute cannot be restricted; qualified may be if lawful and necessary. | absolute such as Article 3 ; qualified such as Article 8 ; restrictions must be prescribed by law and proportionate | Examples.
 3 | Explain the effect of section 3 of the Human Rights Act 1998. | Courts read legislation compatibly so far as possible. | interpret compatibly ; so far as it is possible ; Ghaidan v Godin-Mendoza | Interpretation.

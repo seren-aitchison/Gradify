@@ -41,18 +41,24 @@ export default `
 3 | Solve the inequality x² − x − 6 < 0. | −2 < x < 3 | (x − 3)(x + 2) ; Critical values 3 and −2 ; −2 < x < 3 | Solve the equation first. ; Sketch the curve and read where it is below the axis.
 4 | Solve the simultaneous equations y = x + 3 and x² + y² = 29. | x = 2, y = 5 or x = −5, y = −2 | x² + (x + 3)² = 29 ; x² + 3x − 10 = 0 ; x = 2 and x = −5 ; y = 5 and y = −2 paired correctly | Substitute the line into the circle. ; Expand, simplify and factorise. | = 2*2+5*5 ~ 29 & 25+4 ~ 29
 3 | Use the iteration xₙ₊₁ = ∛(20 − 5xₙ) with x₀ = 2 to find x₁ and x₂, to 3 decimal places, and say what they approximate. | x₁ = 2.154, x₂ = 2.098; they approach a root of x³ + 5x − 20 = 0 | x₁ = 2.154 ; x₂ = 2.098 ; A solution of x³ + 5x − 20 = 0 | Put x₀ into the formula. ; Feed the answer back in. | = cbrt(10) ~ 2.154 & cbrt(20-5*cbrt(10)) ~ 2.098
+fig: triangle | 8 cm | 6 cm | x
+3 | Work out the length x. | 10 cm | x² = 8² + 6² ; x² = 100 ; 10 cm | Pythagoras. | = sqrt(64+36) ~ 10
 ## 3.2.4 Sequences
 2 | Find the nth term of the sequence 7, 11, 15, 19, … | 4n + 3 | 4n ; 4n + 3 | The common difference gives the number in front of n. ; Compare 4n with the terms. | = 4*4+3 ~ 19
 3 | Find the nth term of the sequence 4, 9, 18, 31, 48, … | 2n² − n + 3 | Second difference 4, so 2n² ; Subtracts 2n² to get 2, 1, 0, −1, −2 ; 2n² − n + 3 | Find the second differences. ; Halve it for the n² coefficient, then find what is left over. | = 2*25-5+3 ~ 48
 2 | A sequence has term-to-term rule uₙ₊₁ = 3uₙ − 4 and u₁ = 5. Work out u₃. | 29 | u₂ = 11 ; u₃ = 29 | Apply the rule once, then again. | = 3*(3*5-4)-4 ~ 29
 3 | Is 150 a term of the sequence with nth term 7n − 4? Show how you decide. | 7n − 4 = 150 gives n = 22, a whole number, so yes: it is the 22nd term | 7n − 4 = 150 ; n = 22 ; Yes, because n is a whole number | Set the nth term equal to 150. ; A term only exists for a whole number n. | = 7*22-4 ~ 150
 2 | A geometric sequence starts 5, 5√2, 10, … Write down the next two terms. | 10√2 and 20 | 10√2 ; 20 | Each term is multiplied by the same number. | = 10*sqrt(2)*sqrt(2) ~ 20
+fig: venn | Tea | Coffee | 12 | 8 | 6 | 4
+3 | Work out the probability that a person picked at random likes coffee but not tea. | 6/30 = 0.2 | total is 30 ; coffee only is 6 ; probability 0.2 | Add every region. | = 6/30 ~ 0.2
 ## 3.3 Ratio, proportion and rates of change
 3 | Share £360 in the ratio 2 : 3 : 7. | £60, £90 and £210 | 360 ÷ 12 = 30 ; Two of the three shares correct ; £60, £90 and £210 | Add the parts of the ratio. ; Find one part. | = 30*2+30*3+30*7 ~ 360
 3 | y is directly proportional to the square of x. When x = 4, y = 48. Work out y when x = 7. | 147 | y = kx² ; k = 3 ; y = 147 | Write the relationship with a constant. ; Use the given pair to find it. | = 3*49 ~ 147
 2 | 6 workers take 10 days to do a job. Working at the same rate, how long would 4 workers take? | 15 days | 60 worker-days ; 15 days | Fewer workers need longer. ; Find the total work. | = 6*10/4 ~ 15
 3 | Two similar jugs have heights 10 cm and 15 cm. The smaller holds 240 ml. Work out how much the larger holds. | 810 ml | Length scale factor 1.5 ; Volume scale factor 1.5³ = 3.375 ; 810 ml | Find the length scale factor. ; Cube it for volumes. | = 240*pow(1.5,3) ~ 810
 3 | A car worth £18 000 loses 15% of its value each year. After how many whole years is it first worth less than £10 000? | 4 years | Uses 18000 × 0.85ⁿ ; £11 054 after 3 years ; 4 years (£9396) | The multiplier is 0.85. ; Try successive years. | = 18000*pow(0.85,3) ~ 11054 & 18000*pow(0.85,4) ~ 9396
+fig: table | Score, Frequency / 1, 4 / 2, 6 / 3, 7 / 4, 3
+3 | Work out the mean score. | 2.45 | total of score × frequency is 49 ; divide by 20 ; 2.45 | Multiply each row. | = (4+12+21+12)/20 ~ 2.45
 ## 3.4.1 Properties and constructions
 2 | Work out the size of each interior angle of a regular decagon. | 144° | Exterior angle 36°, or sum (10 − 2) × 180 = 1440 ; 144° | Exterior angles add to 360°. | = 180-360/10 ~ 144
 2 | A regular polygon has interior angles of 156°. How many sides does it have? | 15 | Exterior angle 24° ; 15 sides | Find the exterior angle. ; Divide 360 by it. | = 360/(180-156) ~ 15

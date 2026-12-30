@@ -10,6 +10,8 @@ export default `
 3 | Explain why vitamin C helps iron absorption and give a source. | It converts plant iron to an absorbable form; oranges. | helps absorb non-haem iron ; turns it into a form the body can take up ; example source | Pair them.
 3 | Explain one effect of too little calcium. | Weak bones and teeth, rickets or osteoporosis. | bones and teeth do not mineralise ; low peak bone mass ; higher risk of osteoporosis | Bones.
 3 | A portion has 10 g fat at 9 kcal per gram in a 360 kcal meal. Calculate the percentage of energy from fat. | 25% | 90 kcal from fat ; 90 ÷ 360 × 100 ; 25% | Energy first. | = 10*9/360*100 ~ 25
+fig: table | Per 100 g, Cereal A, Cereal B / Sugar (g), 30, 5 / Fibre (g), 3, 9 / Salt (g), 0.9, 0.2
+3 | Which cereal is the healthier choice? Give two reasons from the table and a judgement. | B: less sugar and salt, more fibre. | cereal B ; less sugar or salt ; more fibre aiding digestion | Compare each row.
 ## 3 Food science
 3 | Explain what happens when an egg white is whisked. | Proteins unfold and form a network around air. | protein is denatured by agitation ; unfolded proteins link ; trap air to form a foam | Mechanical change.
 2 | State what gelatinisation is. | Starch granules absorb liquid, swell and burst to thicken. | starch granules swell on heating in liquid ; and release starch, thickening | Sauces.
@@ -20,6 +22,8 @@ export default `
 3 | State three conditions bacteria need to multiply. | Warmth, moisture, food, time. | warmth ; moisture ; food or time | Four to choose from.
 3 | Explain how to avoid cross-contamination with raw meat. | Separate boards, wash hands, store at the bottom of the fridge. | separate boards and knives ; wash hands and surfaces ; store raw meat covered at the bottom | Path of the bacteria.
 2 | Name a food poisoning bacterium and a likely source. | Salmonella; raw eggs or poultry. | named bacterium ; matching source | Think of poultry.
+fig: bar | Temperature (°C) | Freezer=-18, Fridge=4, Room=20, Cooked=75
+2 | State which temperature shown allows bacteria to multiply fastest and why the freezer is safe. | Room temperature; freezing stops bacteria multiplying. | room temperature ; bacteria are dormant when frozen | Danger zone is 5 to 63.
 ## 5 Food choice
 2 | Give two factors that affect food choice. | Cost and religion. | first factor ; second factor | Money, culture, health.
 3 | Explain how a label helps someone with a food allergy. | Allergens are highlighted in the ingredients list. | ingredients are listed ; the main allergens are emphasised ; person can avoid them | What is in bold?

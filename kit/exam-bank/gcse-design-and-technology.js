@@ -5,11 +5,15 @@ export default `
 3 | Explain why aluminium suits a bicycle frame. | Low density, strong enough, resists corrosion. | low density so lightweight ; good strength when alloyed ; resists corrosion | Properties then use.
 3 | Explain the difference between thermoforming and thermosetting polymers. | Thermoforming can be reheated and reshaped; thermosetting cannot because of cross links. | thermoforming softens when reheated ; thermosetting does not ; because of cross links between chains | Heat it twice.
 2 | State one advantage of plywood over solid timber. | Equal strength in both directions; large sheets. | layers at right angles give strength both ways ; resists warping or comes in large sheets | Grain.
+fig: table | Material, Density (g/cm³), Cost per kg (£) / Steel, 7.8, 1 / Aluminium, 2.7, 3 / CFRP, 1.6, 20
+3 | Choose a material for a racing bicycle frame using the table and justify it. | CFRP (or aluminium) for low density despite cost. | material chosen ; density used to justify ; cost weighed against performance | Weight matters here.
 ## 2 Technology and systems
 2 | Give one input and one output component. | Switch or sensor; LED or motor. | an input such as a sensor ; an output such as an LED | In and out.
 3 | A lever has effort 50 N and load 200 N. Calculate the mechanical advantage. | 4 | load ÷ effort ; 200 ÷ 50 ; 4 | How many times the force is multiplied. | = 200/50 ~ 4
 3 | A driver gear has 10 teeth and the driven gear 40. The driver turns at 200 rpm. Calculate the driven speed. | 50 rpm | gear ratio 4:1 ; 200 ÷ 4 ; 50 rpm | Bigger gear turns slower. | = 200*10/40 ~ 50
 2 | State what a microcontroller does in a product. | Runs a program that processes inputs and controls outputs. | processes input signals ; controls outputs according to a program | A tiny computer.
+fig: forces | down=300 N, up=300 N
+2 | State the resultant force on the shelf bracket shown and what that means for it. | Zero, so it stays still. | resultant is zero ; forces are balanced so it does not move | Compare sizes and directions. | = 300-300 ~ 0
 ## 3 Energy and new technologies
 2 | Name two renewable energy sources. | Wind and solar. | one renewable source ; a second renewable source | Will not run out.
 3 | Explain one effect of automation on workers. | Fewer repetitive jobs, new skilled jobs needing training. | machines replace repetitive tasks ; some jobs lost ; new skilled roles need retraining | Both sides.

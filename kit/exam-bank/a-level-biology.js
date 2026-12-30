@@ -5,6 +5,8 @@ export default `
 4 | Describe how the structure of a protein gives it a specific shape. | Primary sequence; hydrogen bonds form alpha helices and beta sheets; tertiary folding held by ionic, hydrogen and disulfide bonds. | primary structure is the amino acid sequence ; secondary structure held by hydrogen bonds ; tertiary folding of the chain ; held by ionic, hydrogen and disulfide bonds | Work up the levels.
 3 | Explain the effect of a competitive inhibitor on an enzyme-controlled reaction. | Similar shape to substrate, occupies active site, effect reduced by more substrate. | similar shape to the substrate ; binds to the active site preventing enzyme–substrate complexes ; increasing substrate concentration reduces the effect | Where does it bind?
 2 | Name the bond joining two nucleotides and the reaction that forms it. | Phosphodiester bond; condensation. | phosphodiester bond ; condensation reaction | Water is removed.
+fig: line | Substrate concentration | Rate | No inhibitor: 0,0 1,30 2,45 4,58 8,66 ; With inhibitor: 0,0 1,14 2,25 4,42 8,58
+3 | Explain what the graph shows about the type of inhibitor. | Competitive: its effect falls as substrate increases and rates converge. | inhibitor lowers the rate ; the effect lessens at high substrate concentration ; so it is competitive, competing for the active site | Compare the two ends.
 ## 2 Cells
 3 | Calculate the actual length in micrometres of a mitochondrion measuring 45 mm on an image magnified 15 000 times. | 3 µm | actual = image ÷ magnification ; 45 mm = 45 000 µm ; 3 µm | Convert first. | = 45000/15000 ~ 3
 4 | Describe how organelles are separated by cell fractionation. | Homogenise in cold isotonic buffered solution, filter, centrifuge at increasing speeds. | homogenise in a cold, isotonic, buffered solution ; filter to remove debris ; centrifuge at low speed to pellet nuclei ; spin supernatant faster to pellet mitochondria | Explain the order of pellets.
@@ -20,6 +22,8 @@ export default `
 3 | Explain how meiosis produces genetic variation. | Crossing over and independent segregation. | crossing over between homologous chromosomes ; independent segregation of homologous chromosomes ; produces new combinations of alleles | Two mechanisms and their effect.
 2 | Explain why a base substitution may not change a protein. | The genetic code is degenerate. | code is degenerate ; the new triplet may code for the same amino acid | More than one triplet per amino acid.
 3 | Calculate the index of diversity for species counts 5, 3 and 2, using d = N(N−1) ÷ Σn(n−1). | 3.2 | N(N−1) = 90 ; Σn(n−1) = 20 + 6 + 2 = 28 ; 3.21 | N is the total. | = 90/28 ~ 3.214
+fig: table | Species, Number (n) / B. rhodani, 25 / E. venosus, 12 / E. danica, 4 / R. semicolorata, 41
+3 | Calculate Σn(n−1) for the table and then the index of diversity d = N(N−1) ÷ Σn(n−1). | Σn(n−1) = 2384, d = 2.79 | Σn(n−1) = 2384 ; N(N−1) = 6642 ; d = 2.79 | Add the four n first. | = 82*81/2384 ~ 2.786
 ## 5 Energy transfers
 4 | Describe the light-dependent reaction. | Light excites electrons in chlorophyll, electron transport makes ATP, photolysis, NADP reduced. | chlorophyll absorbs light and loses electrons ; electron transfer chain pumps protons and makes ATP ; photolysis of water replaces electrons and releases oxygen ; NADP is reduced | Where do the electrons go?
 3 | State where glycolysis occurs and give its net products per glucose. | Cytoplasm: 2 pyruvate, net 2 ATP, 2 reduced NAD. | in the cytoplasm ; two pyruvate ; net two ATP and two reduced NAD | Net, not total.

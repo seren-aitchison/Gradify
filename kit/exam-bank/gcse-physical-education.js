@@ -15,6 +15,8 @@ export default `
 4 | Describe four principles of training. | Specificity, progressive overload, reversibility, tedium. | specificity explained ; progressive overload explained ; reversibility explained ; tedium or variance explained | SPORT.
 3 | A 16-year-old estimates maximum heart rate. Calculate it and the lower aerobic target of 60%. | 204; about 122 bpm | 220 − 16 = 204 ; 60% of 204 ; about 122 | 220 minus age. | = 0.6*(220-16) ~ 122.4
 3 | Explain the purpose of a warm-up. | Raises temperature and heart rate, reducing injury risk. | raises muscle temperature ; increases heart rate and oxygen delivery ; reduces injury risk and prepares mentally | Body and mind.
+fig: line | Time (min) | Heart rate (bpm) | Runner: 0,60 2,100 6,150 12,150 16,90
+3 | Use the graph to describe the heart rate during and after exercise and explain the fall. | Rises to 150, stays, then falls as oxygen demand drops. | rises from 60 to 150 bpm ; plateaus during steady work ; falls after as demand for oxygen reduces | Three phases.
 ## 4 Sports psychology
 3 | Explain what SMART targets are. | Specific, measurable, achievable, realistic, time-bound. | specific and measurable ; achievable or accepted and realistic ; time-bound | Spell it.
 2 | State the difference between an open and closed skill with an example. | Open is affected by the environment; closed is not. | open skill changes with surroundings, e.g. a pass ; closed skill is stable, e.g. a free throw | Who else affects it?
@@ -30,4 +32,6 @@ export default `
 3 | Explain the effect of a sedentary lifestyle. | Weight gain, higher disease risk, lower fitness. | energy in exceeds energy out ; risk of obesity ; higher risk of heart disease or diabetes | Over time.
 3 | Name three macronutrients and the role of one. | Carbohydrate, protein, fat. | carbohydrate, protein and fat ; role of one stated ; linked to sport | Energy and repair.
 2 | Explain why hydration matters in exercise. | Dehydration thickens blood and overheats the body. | maintains temperature control ; dehydration reduces performance | Sweat.
+fig: bar | Activity (minutes a week) | Mon=30, Wed=45, Fri=60
+2 | Calculate the weekly total and state whether it meets 150 minutes. | 135; no. | total 135 minutes ; does not meet 150 | Add the bars. | = 30+45+60 ~ 135
 `;

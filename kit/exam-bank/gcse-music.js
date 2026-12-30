@@ -5,11 +5,15 @@ export default `
 3 | Name the textures: one melody alone, melody with accompaniment, and several independent lines. | Monophonic, homophonic, polyphonic. | monophonic ; homophonic ; polyphonic | Mono, homo, poly.
 2 | State the difference between major and minor tonality as usually heard. | Major sounds bright; minor darker, with a lowered third. | minor has a flattened third ; major often sounds brighter, minor sadder | Third of the scale.
 3 | Explain the difference between 3/4 and 6/8 time. | 3/4 has three crotchet beats; 6/8 has two dotted crotchet beats. | 3/4 is simple triple ; 6/8 is compound duple ; difference in where the accents fall | Count the pulse.
+fig: table | Section, Dynamic, Texture / A, p, solo / B, f, full band / A, p, solo
+3 | Name the structure shown and describe the contrast in section B. | Ternary; louder and thicker. | ternary (ABA) ; dynamics change to loud ; texture becomes fuller | Letters give the form.
 ## 2 Notation
 2 | State how many crotchet beats a minim and a semibreve last. | 2 and 4 | minim two ; semibreve four | Note values.
 3 | Name the notes on the lines of the treble clef from the bottom. | E, G, B, D, F | starts on E ; G B D ; ends on F | Every good boy.
 2 | State what a sharp and a flat do. | Raise or lower by a semitone. | sharp raises by a semitone ; flat lowers by a semitone | Half step.
 3 | State the notes of a C major triad, G major triad and A minor triad. | CEG, GBD, ACE | C E G ; G B D ; A C E | Root, third, fifth.
+fig: table | Note, Beats / Semibreve, 4 / Minim, 2 / Crotchet, 1 / Quaver, 0.5
+2 | A bar of 4/4 holds one minim and two quavers. State how many crotchet beats remain. | 1 | minim and quavers make 3 beats ; 1 beat remains | Add them. | = 4-2-0.5-0.5 ~ 1
 ## 3 Western classical tradition
 2 | State two features of Baroque music. | Basso continuo and ornamentation. | first feature ; second feature | c.1600–1750.
 3 | Describe sonata form. | Exposition, development, recapitulation. | exposition presents themes ; development changes them ; recapitulation returns them in the home key | Three parts.

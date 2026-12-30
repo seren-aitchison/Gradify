@@ -8,6 +8,10 @@ import { loadMarks, loadLog } from "../data/examq-store.js";
 import { esc } from "../core/text.js";
 
 const css = () => `<link rel="stylesheet" href="${new URL("subjects.css", import.meta.url).pathname}">`;
+// each subject's Gradify site colour (kit/core/sites.js), shown as a pastel; tests/subjects.test.mjs checks they match
+export const SITE_COLOUR = { art: "f055dd", biology: "6aa84f", chemistry: "6aa84f", physics: "6aa84f", ecology: "6aa84f", maths: "69bbff", law: "9f2f17", business: "674ea6", finance: "783f04",
+  engineering: "ff5600", literature: "8c27ca", health: "0e98e5", history: "b0703a", music: "a4834a", sport: "0c26b8", psychology: "bbabbe", sociology: "a44a99", computing: "666666", design: "e52153", spanish: "dd7d6b" };
+const tint = (s) => `--site:#${SITE_COLOUR[s.course] || "4641ff"}`;
 // Gradify's own mark for a subject: three arches in the spectrum's light colours
 const art = (s) => `<svg viewBox="0 0 200 90" aria-hidden="true" preserveAspectRatio="xMaxYMax slice">${["#ffc002", "#f055dd", "#40d4b1"].map((c, i) => `<circle cx="${150 - i * 34}" cy="${92 + (s.name.length % 3) * 6}" r="${58 - i * 12}" fill="none" stroke="${c}" stroke-width="11"/>`).join("")}</svg>`;
 const local = (d) => new Date(`${d}T12:00:00`);
@@ -33,7 +37,7 @@ function thisWeek(bank, topics, marks, log, now = Date.now()) {
   return `<h2>This week</h2><ul class="sj-week">${[...seen.values()].map(([t, at]) => { const x = topicScore(t, marks), pct = Math.round((x.have / x.of) * 100); return `<li><a href="#/examq/${bank.id}/${esc(t.ref)}"><time>${new Date(at).toLocaleDateString("en-GB", { weekday: "short" })}<b>${new Date(at).getDate()}</b></time><span><b>${esc(t.title)}</b>${pct >= 80 && x.tried === t.questions.length ? "Mastered" : "Practised"} · ${ago(at)}</span><em class="${pct >= 75 ? "good" : "mid"}">${pct}%</em></a></li>`; }).join("")}</ul>`;
 }
 
-export const subjectTile = (s) => `<a class="sj-tile" href="#/subject/${s.id}">${art(s)}<span>${esc(s.level)}</span><b>${esc(s.name)}</b></a>`;
+export const subjectTile = (s) => `<a class="sj-tile" style="${tint(s)}" href="#/subject/${s.id}">${art(s)}<span>${esc(s.level)}</span><b>${esc(s.name)}</b></a>`;
 
 export async function renderSubjects(view, id, tab, store) {
   const s = SUBJECTS.find((x) => x.id === id);
@@ -59,7 +63,7 @@ export async function renderSubjects(view, id, tab, store) {
   }
   const tabs = `<nav class="sj-tabs" aria-label="${esc(s.name)}">${[["home", "Home"], ["practice", "Practice"], ["papers", "Papers"]].map(([k, t]) => `<a href="#/subject/${s.id}${k === "home" ? "" : `/${k}`}"${k === tab ? ` aria-current="page"` : ""}>${t}</a>`).join("")}</nav>`;
   const list = `<ul class="sj-topics">${rows}</ul>${s.lessons ? `<p class="sj-none"><a href="${s.lessons}">Open the ${esc(s.name)} lessons</a></p>` : ""}`;
-  view.innerHTML = `${css()}<section class="sj"><header class="sj-head">${art(s)}<a href="#/subjects">All subjects</a></header>
+  view.innerHTML = `${css()}<section class="sj"><header class="sj-head" style="${tint(s)}">${art(s)}<a href="#/subjects">All subjects</a></header>
     <h1>AQA ${esc(s.level)} ${esc(s.name)}</h1>${tabs}
     ${tab === "papers" ? papers : tab === "practice" ? list : `${papers}${chart}<h2>Topics</h2>${list}`}</section>`;
 }

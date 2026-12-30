@@ -10,6 +10,8 @@ export default `
 3 | Explain how an artist can lead the eye to a focal point. | Leading lines, contrast and placement. | leading lines ; contrast of tone or colour ; size or placement | Three devices.
 3 | Explain the difference between symmetrical and asymmetrical balance and their effect. | Mirrored feels formal and calm; uneven feels dynamic. | symmetrical mirrors both sides ; gives a calm formal effect ; asymmetrical feels more dynamic | Mood of each.
 2 | State what negative space is. | The space around and between subjects. | area around or between the subjects ; helps define their shape | Not the object.
+fig: venn | Warm | Cool | red | purple | blue | grey
+2 | Explain why purple sits in the overlap and name one other colour that could. | It mixes warm red and cool blue; some greens. | purple mixes a warm and a cool colour ; another such as yellow-green | Think how it is mixed.
 ## 3 Media and techniques
 3 | Describe how to make a monoprint. | Ink a surface, lay paper, draw on the back, peel. | roll ink onto a smooth plate ; lay paper over and draw on the back ; peel off to reveal a single print | One print only.
 3 | Compare watercolour and acrylic paint. | Watercolour translucent, slow layering; acrylic opaque, quick drying. | watercolour is translucent ; acrylic can be opaque and thick ; acrylic dries quickly and is permanent | Opacity and drying.
@@ -25,6 +27,8 @@ export default `
 3 | Describe how primary sources differ from secondary sources and give one benefit of primary. | Primary is first-hand observation; allows choosing viewpoint and detail. | primary is seen or made first hand ; secondary is made by others ; benefit such as more detail and control | Who collected it?
 2 | State what a mood board is for. | Gathering images to set a direction. | collects visual references ; helps set a theme or style | Early stage.
 4 | Explain how annotation can strengthen a portfolio. | Records decisions, links to artists, evaluates and plans next steps. | explains choices ; links to artists or sources ; evaluates what worked ; says what to do next | Beyond describing.
+fig: table | Study, Media, Time (hours) / Observation, Pencil, 3 / Colour test, Acrylic, 2 / Maquette, Card, 4
+2 | Calculate the total time and state which study explores three dimensions. | 9 hours; the maquette. | 9 hours ; maquette | A maquette is a small model. | = 3+2+4 ~ 9
 ## 6 Specialisms
 2 | State one difference between relief and freestanding sculpture. | Relief is attached to a background; freestanding seen all round. | relief projects from a background ; freestanding is viewed from all sides | Where can you stand?
 2 | In photography, state what a wide aperture does to depth of field. | Gives a shallow depth of field. | shallow depth of field ; background blurs | Portraits.

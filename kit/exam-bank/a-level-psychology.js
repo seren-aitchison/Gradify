@@ -5,6 +5,8 @@ export default `
 4 | Describe Milgram's baseline study and one finding. | Teacher gave shocks to a learner on an experimenter's orders; 65% to 450 V. | participants were teachers giving fake shocks ; experimenter gave prods ; all went to 300 V ; 65% went to 450 V | Procedure then numbers.
 4 | Evaluate Zimbardo's prison study. | Control but demand characteristics and ethics. | a strength such as controlled roles ; participants may have played stereotypes ; ethical problems with harm and withdrawal ; only some guards behaved brutally | Both sides.
 3 | Explain how consistency, commitment and flexibility help a minority. | They draw attention and make others reconsider. | consistency over time and between members ; commitment shown by sacrifice ; flexibility shows reasonableness | Moscovici.
+fig: bar | Participants obeying to 450 V (%) | Baseline=65, Office=48, Touch=30, Phone=21
+3 | Describe what the chart shows about situational factors in Milgram's variations. | Obedience falls with a less prestigious setting and more proximity or remote authority. | baseline highest at 65% ; lower in a run-down office or with touch proximity ; lowest when orders come by phone | Quote figures.
 ## 2 Memory
 3 | Describe the working memory model. | Central executive, phonological loop, visuo-spatial sketchpad, episodic buffer. | central executive directs attention ; phonological loop and visuo-spatial sketchpad ; episodic buffer integrates | Components.
 3 | Explain retroactive and proactive interference. | New disrupts old; old disrupts new. | proactive: old affects new ; retroactive: new affects old ; worse when similar | Direction.
@@ -30,4 +32,6 @@ export default `
 3 | Explain which test suits a difference with related design and ordinal data. | Wilcoxon signed ranks. | test of difference ; related design and ordinal data ; Wilcoxon | Table of tests.
 3 | Calculate the range and mode of 4, 7, 7, 9, 13. | 9 and 7 | 13 − 4 ; range 9 ; mode 7 | Spread and most common. | = 13-4 ~ 9
 4 | Design a matched pairs study of caffeine and reaction time. | Match on a relevant variable, one gets caffeine, measure, control. | match pairs on a variable such as baseline reaction time ; one of each pair takes caffeine, the other placebo ; measure reaction time in ms ; control sleep or recent caffeine | Match, manipulate, measure, control.
+fig: table | Participant, Without music (s), With music (s) / 1, 40, 46 / 2, 35, 39 / 3, 50, 49 / 4, 42, 48
+3 | State the design, the number of positive differences (with minus without) and a suitable test. | Repeated measures; 3; sign test or Wilcoxon. | repeated measures ; three positive differences ; Wilcoxon or sign test | Subtract each row.
 `;

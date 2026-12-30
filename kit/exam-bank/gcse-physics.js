@@ -18,6 +18,8 @@ export default `
 2 | State what each of the live, neutral and earth wires does, giving their colours, for two of the three. | Live (brown) carries the alternating potential difference; neutral (blue) completes the circuit; earth (green and yellow) is a safety wire that carries current only if there is a fault | One wire's colour and job correct ; A second wire's colour and job correct | Which wire is only used in a fault?
 3 | Explain why the National Grid transmits electricity at a very high potential difference. | For the same power the current is smaller, so less energy is dissipated as heat in the cables, making transmission more efficient | A higher potential difference gives a smaller current for the same power ; Less heating of the cables ; So less energy is wasted | Use P = VI. ; What depends on current in a cable?
 3 | A step-up transformer has 200 turns on the primary and 4000 on the secondary. The primary potential difference is 11 000 V. Calculate the secondary potential difference. | 220 000 V | Vp/Vs = np/ns ; Vs = 11 000 × 4000 ÷ 200 ; 220 000 V | The ratio of potential differences matches the ratio of turns. | = 11000*4000/200 ~ 220000
+fig: parallel | 6 V | 12 Ω, 6 Ω
+3 | Calculate the current in each branch and the total current. | 0.5 A, 1 A, 1.5 A | 0.5 A through 12 Ω ; 1 A through 6 Ω ; total 1.5 A | Each branch gets the full voltage. | = 6/12+6/6 ~ 1.5
 ## 4.3 Particle model of matter
 3 | A stone has a mass of 135 g. It raises the water in a measuring cylinder from 40 cm³ to 90 cm³. Calculate its density in g/cm³. | 2.7 g/cm³ | Volume 50 cm³ ; 135 ÷ 50 ; 2.7 g/cm³ | The rise in level is the volume. | = 135/(90-40) ~ 2.7
 3 | Calculate the energy needed to melt 0.25 kg of ice at 0 °C. Specific latent heat of fusion = 334 000 J/kg. | 83 500 J | E = mL ; 0.25 × 334 000 ; 83 500 J | No temperature change while melting. | = 0.25*334000 ~ 83500
@@ -42,6 +44,10 @@ export default `
 3 | A 900 kg car moving at 12 m/s hits a stationary 600 kg car and they stick together. Calculate their speed immediately afterwards. | 7.2 m/s | Momentum before = 900 × 12 = 10 800 kg m/s ; Divides by 1500 kg ; 7.2 m/s | Momentum is conserved. ; The masses move together. | = 900*12/1500 ~ 7.2
 2 | A door is pushed with 25 N at 0.80 m from the hinge, at right angles. Calculate the moment. | 20 N m | M = Fd ; 20 N m | Moment is force × perpendicular distance. | = 25*0.8 ~ 20
 3 | Calculate the pressure due to water at a depth of 12 m. Density of water = 1000 kg/m³, g = 9.8 N/kg. | 117 600 Pa | p = hρg ; 12 × 1000 × 9.8 ; 117 600 Pa (about 1.2 × 10⁵ Pa) | Use depth, density and g. | = 12*1000*9.8 ~ 117600
+fig: forces | right=900 N, left=300 N
+3 | A car of mass 1200 kg has the forces shown. Calculate its acceleration. | 0.5 m/s² | resultant 600 N ; a = F ÷ m ; 0.5 m/s² | Subtract first. | = (900-300)/1200 ~ 0.5
+fig: line | Time (s) | Velocity (m/s) | Car: 0,0 4,12 10,12
+4 | Use the velocity–time graph to find the acceleration in the first 4 s and the total distance. | 3 m/s², 96 m | gradient 12 ÷ 4 ; 3 m/s² ; area of triangle 24 m and rectangle 72 m ; 96 m | Area under the graph. | = 12/4 ~ 3 & 0.5*4*12+6*12 ~ 96
 ## 4.6 Waves
 2 | A wave has a frequency of 250 Hz and a wavelength of 1.32 m. Calculate its speed. | 330 m/s | v = fλ ; 330 m/s | Multiply frequency by wavelength. | = 250*1.32 ~ 330
 2 | Describe the difference between transverse and longitudinal waves. | Transverse: oscillations at right angles to the direction of energy transfer. Longitudinal: oscillations parallel to it | Transverse oscillations are perpendicular to the direction of travel ; Longitudinal oscillations are parallel to it | Compare the direction of vibration with the direction of travel.

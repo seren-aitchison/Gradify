@@ -5,6 +5,8 @@ export default `
 3 | Describe how a binary search finds an item. | Check the middle item of a sorted list, discard the half that cannot hold it, repeat. | list must be sorted ; compare with the middle item ; discard half and repeat until found or empty | What must be true of the list?
 4 | Compare bubble sort with merge sort. | Bubble sort swaps adjacent items over repeated passes and is slow but uses little memory; merge sort splits and merges and is much faster on large lists but uses more memory. | bubble sort compares and swaps adjacent items ; merge sort splits then merges in order ; merge sort is faster for large lists ; bubble sort uses less memory | Method first, then efficiency.
 2 | A linear search looks for a value in 500 items. State the maximum number of comparisons. | 500 | 500 ; the item is last or missing | Worst case.
+fig: chain | Input a and b > Is a greater than b? > If yes, output a; if no, output b
+2 | State what this algorithm outputs when a = 7 and b = 12, and what it is used for. | 12; it finds the larger number. | outputs 12 ; finds the larger of two numbers | Follow each step.
 ## 2 Programming
 2 | Explain the difference between a variable and a constant. | A variable can change while the program runs; a constant cannot. | variable value can change during execution ; constant value stays the same | Which can be reassigned?
 3 | Work out 17 DIV 5, 17 MOD 5 and 2 to the power 4. | 3, 2 and 16 | 17 DIV 5 = 3 ; 17 MOD 5 = 2 ; 2 to the power 4 = 16 | DIV is whole division; MOD is the remainder.
@@ -20,6 +22,8 @@ export default `
 3 | State three factors that affect CPU performance. | Clock speed, number of cores, cache size. | clock speed ; number of cores ; cache size | Think of the processor's specification.
 2 | Explain the difference between RAM and ROM. | RAM is volatile working memory; ROM is non-volatile and holds start-up instructions. | RAM is volatile and holds running programs ; ROM is non-volatile and holds boot instructions | What is kept when off?
 3 | Complete the logic: state the output of A AND (NOT B) when A = 1 and B = 0, and explain. | 1 | NOT B = 1 ; 1 AND 1 ; output 1 | Do the NOT first.
+fig: table | A, B, Output / 0, 0, 0 / 0, 1, 1 / 1, 0, 1 / 1, 1, 1
+2 | Name the logic gate shown by the truth table and give its rule. | OR: output 1 if either input is 1. | OR gate ; output is 1 when at least one input is 1 | Look at the row of zeros.
 ## 5 Networks and cyber security
 2 | State one benefit and one risk of a wireless network. | Devices can move; signal can be intercepted. | benefit such as mobility or no cables ; risk such as interception or weaker signal | Think of radio waves.
 3 | Explain why network protocols are arranged in layers. | Each layer can be changed independently and developers can specialise; aids interoperability. | each layer has its own job ; one layer can change without affecting others ; easier to develop and troubleshoot | Think of TCP/IP.

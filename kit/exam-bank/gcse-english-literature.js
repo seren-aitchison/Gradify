@@ -5,6 +5,8 @@ export default `
 4 | Explain how Lady Macbeth changes during the play. | From commanding and ruthless to guilt-ridden sleepwalking. | early strength, e.g. "unsex me here" ; control over Macbeth ; later guilt, "out, damned spot" ; comment on why Shakespeare shows the change | Start and end.
 3 | Explain the importance of the witches. | They plant ideas that act on Macbeth's desires and raise questions of fate. | their prophecies start the action ; leave room for free choice ; Jacobean fear of witchcraft | Fate or choice?
 2 | Name the dramatic technique when the audience knows what a character does not, and give an example. | Dramatic irony: Duncan praising the castle. | dramatic irony ; suitable example | Who knows more?
+fig: chain | Prophecy > Duncan's murder > Banquo's murder > Macduff's family killed > Macbeth's death
+3 | Explain how this sequence shows Macbeth's changing character. | From hesitation to ruthless, unprompted killing. | hesitates before killing Duncan ; plans Banquo's murder himself ; kills innocents without doubt, showing tyranny | Who pushes him each time?
 ## 2 A Christmas Carol
 4 | Explain how Dickens presents Scrooge at the start. | Cold, miserly and solitary, through imagery and speech. | imagery of cold ; simile "solitary as an oyster" ; harsh views on the poor ; purpose: a figure who can be redeemed | Language, then purpose.
 4 | Explain what Dickens suggests through Ignorance and Want. | Society's neglect of children will bring doom, especially ignorance. | personification of social problems ; children described as wretched ; warning about ignorance ; link to Victorian poverty | What do they stand for?
@@ -30,4 +32,6 @@ export default `
 3 | Explain what makes a quotation analysis strong. | Short embedded quotation, word-level comment, effect linked to theme. | short embedded quotation ; close comment on a word or method ; link to idea or writer's purpose | Zoom in.
 2 | Name the two kinds of rhythm: a regular ten-syllable line and unrhymed version of it. | Iambic pentameter; blank verse. | iambic pentameter ; blank verse | Shakespeare's usual line.
 3 | Explain what context means in an essay and how to use it. | Ideas of the time, used only where it explains the text. | social or historical background ; linked to a specific point ; not a bolted-on fact | Relevance.
+fig: table | Poem, Speaker, Tone / A, a soldier, bitter / B, a parent, tender
+3 | Using the planning grid, write how you would compare the two tones in one paragraph. | A linked point, evidence from each, and the difference in effect. | linking sentence comparing bitter and tender ; evidence planned from both poems ; effect on the reader explained | Join them with whereas.
 `;

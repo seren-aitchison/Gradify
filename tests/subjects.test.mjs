@@ -3,6 +3,8 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { SUBJECTS } from "../kit/exam-bank/subjects.js";
+import { SITE_COLOUR } from "../kit/app/subjects-views.js";
+import { SITES_BY_COURSE } from "./fixtures/site-colours.mjs";
 import { BANKS } from "../kit/exam-bank/index.js";
 import { TRACKS } from "../kit/tracks/index.js";
 
@@ -15,4 +17,8 @@ test("every track has a subject with its own question bank, and paper dates matc
     assert.deepEqual(s.papers.map((p) => p[1]).sort(), dates[s.code].map((p) => p[1]).sort(), s.id);
     assert.ok(BANKS.find((b) => b.id === s.bank)?.load, s.id);
   }
+});
+
+test("each subject's tile is its own site's colour", () => {
+  for (const s of SUBJECTS) assert.equal(SITE_COLOUR[s.course], SITES_BY_COURSE(s.course), s.id);
 });

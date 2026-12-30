@@ -10,11 +10,15 @@ export default `
 3 | Translate into Spanish: Yesterday I ate a lot of vegetables. | Ayer comí muchas verduras. | ayer comí (preterite) ; muchas ; verduras | Preterite of comer.
 2 | Translate into Spanish: You should drink more water. | Deberías beber más agua. | deberías beber ; más agua | Conditional of deber.
 3 | Answer in Spanish: ¿Qué haces para estar en forma? | Juego al fútbol dos veces a la semana porque es divertido. | a relevant present tense verb ; a frequency expression ; an opinion or reason | Say how often and why.
+fig: bar | Alumnos | fútbol=12, natación=8, baile=5
+2 | Answer in Spanish: ¿Cuál es el deporte más popular y cuántos alumnos lo practican? | El fútbol es el más popular: doce alumnos. | el fútbol es el más popular ; doce alumnos | más + adjective.
 ## 3 Education and work
 2 | Translate into English: Cuando termine el colegio, quiero trabajar en un hospital. | When I finish school, I want to work in a hospital. | when I finish school ; I want to work in a hospital | cuando + subjunctive means future.
 3 | Translate into Spanish: My favourite subject is history because it is interesting. | Mi asignatura favorita es la historia porque es interesante. | mi asignatura favorita es la historia ; porque ; es interesante | Article with subjects.
 2 | Translate into Spanish: I would like to be a teacher. | Me gustaría ser profesor. | me gustaría ser ; profesor without an article | No un.
 3 | Answer in Spanish: ¿Qué hiciste en el colegio ayer? | Ayer estudié inglés y después jugué al baloncesto. | preterite verb ; second past action ; sequencing word | Past tense.
+fig: table | Día, 9:00, 11:00 / lunes, matemáticas, inglés / martes, historia, ciencias
+3 | Answer in Spanish: ¿Qué estudia el martes a las nueve y qué el lunes a las once? | El martes estudia historia y el lunes a las once estudia inglés. | historia on Tuesday ; inglés on Monday ; a full sentence with estudia | Read across and down.
 ## 4 Free time and media
 2 | Translate into English: Acabo de ver una película estupenda. | I have just watched a great film. | I have just watched ; a great film | acabar de.
 3 | Translate into Spanish: I have been playing the guitar for two years. | Toco la guitarra desde hace dos años. | toco la guitarra ; desde hace ; dos años | Present tense.

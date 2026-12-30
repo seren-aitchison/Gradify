@@ -5,6 +5,8 @@ export default `
 3 | Translate into Spanish: More and more young people live with their parents. | Cada vez más jóvenes viven con sus padres. | cada vez más jóvenes ; viven ; con sus padres | cada vez más.
 3 | Translate into Spanish: It is important that the government invests in education. | Es importante que el gobierno invierta en educación. | es importante que ; el gobierno invierta (subjunctive) ; en educación | Subjunctive of invertir.
 4 | Answer in Spanish: ¿Cómo ha cambiado la familia en España? | Ahora hay más familias monoparentales y reconstituidas, la gente se casa más tarde y hay menos hijos. | a change in family types ; a change in marriage ; a change in birth rate ; accurate past or present tenses | Give developed changes.
+fig: line | Año | Hogares de una persona (%) | España: 2001,20 2011,23 2021,27
+3 | Describe the trend in Spanish and suggest one reason. | El porcentaje ha subido del veinte al veintisiete por ciento, quizás por el envejecimiento. | ha aumentado with figures ; from 20 to 27 per cent ; a reason such as ageing | Use ha subido.
 ## 2 Technology and youth
 3 | Translate into English: Si no usáramos tanto el móvil, dormiríamos mejor. | If we did not use our phones so much, we would sleep better. | if we did not use ; phones so much ; we would sleep better | Imperfect subjunctive + conditional.
 3 | Translate into Spanish: Social networks have changed the way we communicate. | Las redes sociales han cambiado la forma en que nos comunicamos. | las redes sociales han cambiado ; la forma en que ; nos comunicamos | Perfect tense.
@@ -20,6 +22,8 @@ export default `
 3 | Translate into Spanish: We must fight against racism. | Tenemos que luchar contra el racismo. | tenemos que or debemos ; luchar contra ; el racismo | contra.
 3 | State three facts about the Spanish Transition. | Followed Franco's death in 1975; 1978 constitution; Juan Carlos I. | began after Franco's death in 1975 ; King Juan Carlos I supported democracy ; constitution approved in 1978 | 1975 to 1982.
 3 | Translate into Spanish: Before the law was passed, many people protested. | Antes de que se aprobara la ley, mucha gente protestó. | antes de que ; se aprobara la ley ; mucha gente protestó | Imperfect subjunctive.
+fig: table | Año, Hecho / 1975, muerte de Franco / 1978, Constitución / 1981, golpe fallido
+3 | Explain in Spanish why 1981 matters for democracy. | El golpe fracasó y el rey defendió la Constitución, lo que consolidó la democracia. | the coup failed ; the king supported the constitution ; democracy was strengthened | El golpe fracasó.
 ## 5 Grammar
 3 | Explain the difference between por and para with an example of each. | para: purpose or destination; por: cause, through, exchange. | para for purpose or recipient ; por for cause, duration or exchange ; correct examples | Purpose or cause.
 3 | Give the preterite, imperfect and future yo forms of tener. | tuve, tenía, tendré | tuve ; tenía ; tendré | Irregular.

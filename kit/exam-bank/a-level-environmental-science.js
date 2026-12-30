@@ -5,6 +5,8 @@ export default `
 3 | Using mark-release-recapture, 50 are marked, 40 caught later with 8 marked. Estimate the population. | 250 | N = M × C ÷ R ; 50 × 40 ÷ 8 ; 250 | Lincoln index. | = 50*40/8 ~ 250
 3 | Explain how captive breeding supports conservation and one limitation. | Increases numbers for release; loss of wild behaviour or diversity. | breeds animals in safety ; releases to the wild ; limitation such as small gene pool or habitat still missing | Where will they go?
 2 | Define ecological niche. | A species' role and requirements in its habitat. | the role of a species ; including the conditions and resources it needs | Job not address.
+fig: chain | Grass (20000 kJ) > Rabbit (2000 kJ) > Fox (200 kJ)
+3 | Calculate the efficiency of energy transfer from grass to rabbit and give one reason energy is lost. | 10%; respiration, or parts not eaten or digested. | 2000 ÷ 20 000 ; 10% ; a valid reason such as respiration | Output over input. | = 2000/20000*100 ~ 10
 ## 2 The physical environment
 3 | Explain how greenhouse gases warm the atmosphere. | Absorb infrared from the surface and re-emit it. | short wave sunlight passes through ; surface emits infrared ; gases absorb and re-radiate it | Wavelengths.
 3 | Explain the importance of stratospheric ozone. | Absorbs UV, protecting living things. | ozone absorbs ultraviolet ; reduces DNA damage and skin cancer ; protects photosynthesisers | UV.
@@ -15,6 +17,8 @@ export default `
 3 | Explain why wind power is intermittent and one solution. | Wind varies; storage or interconnection. | output depends on wind speed ; storage such as pumped hydro ; or a grid linking wide areas | Supply and demand.
 3 | Explain one advantage and one problem of nuclear fission. | Low carbon; radioactive waste. | little carbon dioxide in operation ; large reliable output ; long-lived radioactive waste | Both.
 3 | If wind speed doubles, state how the power available to a turbine changes and why. | Eight times, power ∝ v³. | power proportional to the cube of speed ; 2³ ; eight times | Cube. | = pow(2,3) ~ 8
+fig: bar | Share of output (%) | Gas=35, Wind=30, Nuclear=15, Solar=5, Other=15
+3 | Use the chart to calculate the low-carbon share and suggest one limit of relying on wind and solar. | 50%; output is intermittent. | wind, nuclear and solar add to 50 ; 50% ; intermittency needing storage or backup | Which are low carbon? | = 30+15+5 ~ 50
 ## 4 Pollution
 4 | Explain eutrophication. | Nutrients cause algal blooms, shading, decay, oxygen loss. | nitrates and phosphates enter water ; algae grow and block light ; plants die and are decomposed ; decomposers use oxygen so animals die | Chain.
 3 | Explain biomagnification with an example. | Persistent fat-soluble chemical concentrates up food chains, e.g. DDT. | chemical is persistent ; stored in fat ; concentration increases at each trophic level | DDT and birds of prey.

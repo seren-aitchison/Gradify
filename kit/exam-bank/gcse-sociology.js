@@ -10,11 +10,15 @@ export default `
 3 | Explain Parsons' two functions of the family. | Primary socialisation and stabilising adult personalities. | primary socialisation of children ; stabilisation of adult personalities ; through emotional support | Two only.
 4 | Explain two reasons divorce rates rose after 1969. | Easier law and changing role of women. | Divorce Reform Act 1969 ; effect of the law ; women's financial independence ; less stigma | Law and attitudes.
 3 | Explain what the symmetrical family means. | Roles shared more equally, per Young and Willmott. | couples share tasks and leisure ; Young and Willmott ; feminists dispute how equal it is | 1970s study.
+fig: bar | Divorces (thousands) | 1961=25, 1971=74, 1981=146, 1991=159
+3 | Use the chart to describe the trend and give a reason for the rise after 1969. | Sharp rise; easier divorce law. | divorces rose from about 25 000 to 159 000 ; Divorce Reform Act 1969 ; irretrievable breakdown became grounds | Numbers, then law.
 ## 3 Education
 3 | Explain the hidden curriculum. | Unofficial lessons such as punctuality. | lessons not on the timetable ; taught through rules and routines ; example such as obedience | Not in the syllabus.
 3 | Explain one in-school factor affecting achievement. | Labelling can create a self-fulfilling prophecy. | factor named ; how it affects the pupil ; effect on results | Teachers, streams, subcultures.
 4 | Explain how material deprivation can affect achievement. | Poor resources, housing, diet and need to work. | lack of money ; fewer books, devices or tutors ; poor housing or diet affects study ; lower results | Home conditions.
 2 | Name two types of school in England. | Academy and independent. | first type ; second type | Funding.
+fig: table | Group, 5 good GCSEs (%) / Free school meals, 40 / Others, 68
+3 | State the gap and suggest two reasons for it. | 28 points; material and cultural factors. | gap of 28 percentage points ; material deprivation ; a second reason such as cultural capital or labelling | Subtract first. | = 68-40 ~ 28
 ## 4 Crime and deviance
 2 | Explain the difference between crime and deviance. | Crime breaks the law; deviance breaks norms. | crime breaks the law ; deviance breaks social norms | All crimes?
 3 | Describe Merton's strain theory. | Goals of success without legitimate means lead to deviance. | society sets success goals ; some lack legitimate means ; respond by innovating or other adaptations | Goals and means.

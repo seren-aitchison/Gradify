@@ -10,11 +10,15 @@ export default `
 3 | Explain the impact of photography on painting. | Freed painting from recording and influenced cropping. | painting no longer needed to record likeness ; artists explored perception and expression ; borrowed cropping or motion | 19th century.
 3 | Compare Modernist and Postmodern attitudes. | Originality and progress versus appropriation and irony. | Modernism seeks new forms and originality ; Postmodernism borrows and mixes ; questions a single truth | Two attitudes.
 2 | State what appropriation means in art. | Reusing existing images in new work. | taking existing images or objects ; recontextualising them | Duchamp onwards.
+fig: table | Movement, Approximate start / Impressionism, 1870s / Cubism, 1907 / Pop Art, 1950s
+3 | Put the movements in order and give one change in society that influenced the latest. | Impressionism, Cubism, Pop Art; post-war mass consumerism. | correct order ; post-war consumer culture ; linked to Pop Art imagery | Read the dates.
 ## 3 Process and media
 3 | Explain how printmaking changes the idea of an original. | Editions of several originals made from one plate. | multiple impressions from one matrix ; each pulled print is an original ; editions are numbered | One plate.
 3 | Describe the difference between additive and subtractive sculpture. | Building up versus carving away. | additive builds material ; subtractive removes it ; effect on process or form | Clay and stone.
 3 | Explain how experimentation should inform a final outcome. | Test, record, select and refine. | try media and techniques ; evaluate results ; choose and refine for intention | Evidence.
 2 | Name two archival considerations for a finished piece. | Lightfast pigments and acid-free supports. | first consideration ; second consideration | Longevity.
+fig: chain | Observation > Experiment with media > Review against intention > Refine > Final outcome
+3 | Explain why the review stage matters and what should happen if the work misses the intention. | It checks direction; return to experiment or change approach. | compares work with intentions ; identifies what to change ; loops back to experiment or refine | A process can loop.
 ## 4 Critical analysis
 6 | Evaluate the claim that skill matters more than idea in art. | Argue both sides with examples and judge. | case for technical skill ; example of skill-led work ; case for concept ; example of conceptual work ; counter-argument weighed ; supported judgement | Two examples then decide.
 4 | Describe a structure for analysing a single artwork. | Description, formal analysis, context, interpretation. | describe what is there ; analyse formal elements and technique ; place in context ; offer an interpretation | Order.

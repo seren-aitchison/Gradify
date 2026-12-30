@@ -10,6 +10,8 @@ export default `
 4 | Describe how Dijkstra's algorithm finds shortest paths. | Set start to 0, others infinity; repeatedly take nearest unvisited node and relax neighbours. | start distance 0 and others infinity ; choose the unvisited node with smallest distance ; update neighbours if a shorter route is found ; mark visited and repeat | Initialise, choose, update.
 3 | Give the order of visiting in pre-order, in-order and post-order traversal in terms of root, left and right. | root-left-right; left-root-right; left-right-root | pre-order root, left, right ; in-order left, root, right ; post-order left, right, root | When is the root visited?
 3 | Explain what makes a problem intractable and how it may still be tackled. | No polynomial-time solution; use heuristics for an approximate answer. | solvable but not in polynomial time ; takes impractically long for large inputs ; heuristics give good approximate answers | Time growth.
+fig: table | Edge, Weight / A to B, 4 / A to C, 2 / C to B, 1 / B to D, 5 / C to D, 8
+3 | Find the shortest distance from A to D and give the route. | 8, via A, C, B, D | shortest route A, C, B, D ; B is reached in 3 ; total 8 | Is going to B through C shorter? | = 2+1+5 ~ 8
 ## 3 Theory of computation
 3 | Describe the difference between a Mealy machine and a finite state automaton with accepting states. | A Mealy machine produces outputs on transitions; an acceptor only accepts or rejects. | Mealy machine has outputs ; outputs depend on state and input ; acceptor just ends in an accepting state or not | Is there output?
 2 | Write a regular expression for strings of one or more a followed by optional b. | a+b? | a+ ; b? | + is one or more, ? is zero or one.
@@ -30,4 +32,6 @@ export default `
 3 | Give three features of big data. | Volume, velocity, variety. | volume too large for one server ; velocity of streaming data ; variety of structured and unstructured forms | Three Vs.
 3 | State the result of map (λx → x*2) [1,2,3], then filter even on [1,2,3,4], then fold (+) 0 [1,2,3]. | [2,4,6]; [2,4]; 6 | [2,4,6] ; [2,4] ; 6 | Apply to each, keep some, combine all.
 2 | Explain why immutability helps distributed processing. | Data cannot change so tasks can run in parallel without conflicts. | data is never modified ; so it can be processed in parallel safely | Shared data.
+fig: table | StudentID, Course, Tutor / S1, Maths, Khan / S2, Maths, Khan / S1, Art, Lee
+3 | Explain why this table is not fully normalised when each course has one tutor. | Tutor depends only on Course, part of the key, so it is repeated. | key is StudentID with Course ; Tutor depends on Course alone, a partial dependency ; data is repeated and can become inconsistent | What determines Tutor?
 `;

@@ -15,11 +15,15 @@ export default `
 3 | Calculate the total resistance of 10 Ω and 15 Ω in series and give the current from 5 V. | 25 Ω, 0.2 A | add resistances ; 25 Ω ; 0.2 A | Series adds. | = 5/(10+15) ~ 0.2
 2 | State what a transducer does. | Converts one form of energy or signal to another. | converts energy from one form ; to another, such as a physical change to an electrical signal | A microphone.
 3 | Explain the difference between open loop and closed loop control. | Closed loop uses feedback to correct the output. | open loop has no feedback ; closed loop measures the output ; and adjusts to match the target | A thermostat.
+fig: series | 12 V | 4 Ω, 8 Ω
+3 | Calculate the total resistance, the current and the voltage across the 8 Ω resistor. | 12 Ω, 1 A, 8 V | total 12 Ω ; current 1 A ; 8 V across the 8 Ω resistor | V = IR. | = 12/(4+8) ~ 1 & 12/12*8 ~ 8
 ## 4 Testing and investigation
 2 | Give one destructive and one non-destructive test. | Tensile test; X-ray inspection. | destructive such as tensile or impact testing ; non-destructive such as X-ray, ultrasound or visual | Does the part survive?
 3 | A wire 2000 mm long stretches 4 mm. Calculate the strain. | 0.002 | strain = extension ÷ original length ; 4 ÷ 2000 ; 0.002 | No units. | = 4/2000 ~ 0.002
 3 | Explain why prototypes are tested before production. | Finds faults early and checks against the specification. | check it meets the specification ; find faults early ; avoid costly changes later | Cost of late change.
 2 | State what a vernier caliper measures and its advantage over a rule. | Internal, external and depth sizes; finer resolution. | measures widths, diameters or depths ; to a much finer resolution | Precision.
+fig: line | Extension (mm) | Force (kN) | Metal P: 0,0 1,15 2,30 ; Metal Q: 0,0 1,5 2,10
+2 | State which metal is stiffer and how the graph shows it. | P: more force for the same extension. | metal P ; steeper gradient, more force for the same extension | Compare at 1 mm.
 ## 5 Modern technologies and impact
 2 | Name two uses of robots in manufacturing. | Welding and paint spraying. | one use ; a second use | Dangerous or repetitive work.
 3 | Explain one environmental impact of extracting metals. | Habitat loss, energy use, waste. | mining damages habitats ; processing uses much energy ; producing carbon dioxide or waste | Cradle of the product.

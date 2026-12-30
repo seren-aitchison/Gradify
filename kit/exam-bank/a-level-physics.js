@@ -13,6 +13,8 @@ export default `
 3 | State the quark composition of a proton and a neutron, and what changes in beta-minus decay. | Proton uud, neutron udd; a down quark becomes an up quark, emitting an electron and an antineutrino | uud and udd ; A down quark changes to an up quark ; Electron and electron antineutrino emitted | Compare the two compositions.
 3 | An electron and a positron annihilate at rest. Find the minimum energy of each photon produced, in MeV, and explain why two are needed. Electron rest energy = 0.511 MeV. | 0.511 MeV each; two photons travelling in opposite directions conserve momentum | 0.511 MeV ; Momentum must be conserved ; Two photons moving in opposite directions have zero total momentum | What is the total momentum before?
 2 | Calculate the de Broglie wavelength of an electron moving at 2.0 × 10⁶ m/s. m = 9.11 × 10⁻³¹ kg. | 3.6 × 10⁻¹⁰ m | λ = h/mv ; 3.6 × 10⁻¹⁰ m | Momentum first. | = 6.63e-34/(9.11e-31*2e6) ~ 3.64e-10
+fig: line | Current (A) | Terminal p.d. (V) | Cell: 0,1.5 0.5,1.2 1,0.9 1.5,0.6
+3 | Use the graph to find the emf and the internal resistance of the cell. | 1.5 V, 0.6 Ω | emf is the intercept, 1.5 V ; internal resistance is minus the gradient ; 0.6 Ω | V = ε − Ir. | = (1.5-0.6)/1.5 ~ 0.6
 ## 3.3 Waves
 3 | A string of length 0.65 m and mass per unit length 3.0 × 10⁻³ kg/m is under 70 N tension. Find its fundamental frequency. | 118 Hz | f = (1/2L)√(T/μ) ; Wave speed 153 m/s ; 118 Hz | The fundamental has wavelength 2L. | = 1/(2*0.65)*sqrt(70/0.003) ~ 117.5
 3 | In a double slit experiment λ = 590 nm, slit separation 0.30 mm and screen distance 1.8 m. Find the fringe spacing. | 3.5 mm | w = λD/s ; Consistent units ; 3.5 mm | Use metres throughout. | = 590e-9*1.8/0.3e-3 ~ 3.54e-3
@@ -27,6 +29,8 @@ export default `
 3 | A stone is dropped from 25 m. Ignoring air resistance, find its speed on impact. g = 9.81 m/s². | 22 m/s | mgh = ½mv² ; v = √(2gh) ; 22 m/s | Energy is conserved. | = sqrt(2*9.81*25) ~ 22.15
 3 | A spring of stiffness 250 N/m is compressed 0.080 m and launches a 0.020 kg ball. Find its speed, ignoring losses. | 8.9 m/s | ½kx² = ½mv² ; 0.80 J ; 8.9 m/s | Elastic energy becomes kinetic. | = sqrt(250*0.08*0.08/0.02) ~ 8.94
 2 | Distinguish between elastic and inelastic collisions. | Momentum is conserved in both; kinetic energy is conserved only in elastic collisions | Momentum conserved in both ; Kinetic energy conserved only if elastic | What is always conserved?
+fig: series | 9.0 V | 200 Ω, 100 Ω
+3 | Calculate the current and the potential difference across the 100 Ω resistor. | 0.030 A, 3.0 V | total resistance 300 Ω ; current 0.030 A ; 3.0 V | Potential divider. | = 9/300 ~ 0.03 & 9*100/300 ~ 3
 ## 3.5 Electricity
 3 | A cell of emf 1.50 V and internal resistance 0.60 Ω drives a 2.4 Ω resistor. Find the current and terminal pd. | 0.50 A and 1.20 V | I = ε/(R + r) ; 0.50 A ; 1.20 V | Both resistances limit the current. | = 1.5/3 ~ 0.5 & 0.5*2.4 ~ 1.2
 3 | Calculate the resistance of 3.0 m of wire of diameter 0.40 mm and resistivity 4.9 × 10⁻⁷ Ω m. | 12 Ω | A = πd²/4 = 1.26 × 10⁻⁷ m² ; R = ρl/A ; 12 Ω | Use the radius in metres. | = 4.9e-7*3/(PI*pow(0.2e-3,2)) ~ 11.7

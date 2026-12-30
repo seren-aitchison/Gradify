@@ -5,6 +5,8 @@ export default `
 3 | Calculate the volume in dm³ of 0.20 mol of gas at 298 K and 100 kPa. (R = 8.31) | 4.95 dm³ | V = nRT ÷ p ; p = 100 000 Pa ; 4.95 dm³ | Use SI units. | = 0.2*8.31*298/100000*1000 ~ 4.95
 3 | 25.0 cm³ of NaOH needs 20.0 cm³ of 0.100 mol/dm³ HCl. Calculate the NaOH concentration. | 0.080 mol/dm³ | moles HCl = 0.00200 ; ratio 1:1 ; 0.0800 mol/dm³ | Moles of the known first. | = 0.1*20/25 ~ 0.08
 2 | Explain why the first ionisation energy of aluminium is lower than that of magnesium. | The electron removed is in 3p, higher in energy than 3s. | outer electron of Al is in 3p ; 3p is higher in energy so easier to remove | Write the configurations.
+fig: table | Isotope, Abundance (%) / 24, 78.99 / 25, 10.00 / 26, 11.01
+2 | Calculate the relative atomic mass of magnesium from this mass spectrum data, to 2 decimal places. | 24.32 | multiply each mass by its abundance and add ; 24.32 | Divide by 100. | = (24*78.99+25*10+26*11.01)/100 ~ 24.32
 ## 2 Bonding and energetics
 3 | State and explain the shape and bond angle of ammonia. | Pyramidal, 107°: three bond pairs and one lone pair. | pyramidal (trigonal pyramidal) ; 107 degrees ; lone pair repels more than bond pairs | Count electron pairs.
 3 | Explain why water has a higher boiling point than hydrogen sulfide. | Hydrogen bonding between water molecules. | water has hydrogen bonds ; hydrogen sulfide has only weaker dipole and van der Waals forces ; more energy needed to overcome hydrogen bonds | Name the forces.
@@ -15,6 +17,8 @@ export default `
 3 | For H2 + I2 ⇌ 2HI at equilibrium [H2] = 0.20, [I2] = 0.20, [HI] = 1.4 mol/dm³. Calculate Kc. | 49 | Kc = [HI]² ÷ ([H2][I2]) ; 1.96 ÷ 0.040 ; 49 | Square the HI. | = 1.4*1.4/(0.2*0.2) ~ 49
 2 | Give the oxidation state of manganese in MnO4⁻ and of sulfur in SO2. | +7 and +4 | manganese +7 ; sulfur +4 | Oxygen is −2.
 3 | A reaction is second order in A. State how the rate changes if [A] is tripled and why. | Nine times faster, rate ∝ [A]². | rate is proportional to the square of [A] ; 3² ; nine times | Use the order as a power. | = 3*3 ~ 9
+fig: line | Time (s) | Concentration of A (mol/dm³) | A: 0,0.8 50,0.4 100,0.2 150,0.1
+3 | Use the graph to find two half-lives and deduce the order with respect to A. | Half-life constant at 50 s so first order. | first half-life 50 s ; second half-life also 50 s ; constant half-life means first order | Halve 0.8, then 0.4.
 ## 4 Physical chemistry
 3 | Calculate the pH of 0.050 mol/dm³ HCl. | 1.30 | HCl is fully dissociated so [H+] = 0.050 ; pH = −log10[H+] ; 1.30 | Use two decimal places. | = -log10(0.05) ~ 1.30
 4 | Calculate the pH of 0.10 mol/dm³ ethanoic acid, Ka = 1.74 × 10⁻⁵. | 2.88 | [H+]² = Ka × [HA] ; [H+] = 1.32 × 10⁻³ ; pH = −log10[H+] ; 2.88 | Assume little dissociation. | = -log10(sqrt(1.74e-5*0.1)) ~ 2.88

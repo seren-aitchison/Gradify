@@ -10,6 +10,8 @@ export default `
 4 | Explain why 1923 was a year of crisis for the Weimar Republic. | Ruhr occupation, hyperinflation, Munich Putsch. | French occupation of the Ruhr ; hyperinflation destroyed savings ; Munich Putsch ; government appeared weak | Several events.
 4 | Explain how Hitler became Chancellor in January 1933. | Depression raised Nazi support and elites made a deal. | Depression and unemployment ; Nazi propaganda and SA ; largest party in 1932 ; von Papen persuaded Hindenburg | Votes and deals.
 3 | Describe how the Nazis controlled young people. | Youth groups and a changed school curriculum. | Hitler Youth and League of German Maidens ; curriculum pushed Nazi ideas ; prepared boys for war and girls for motherhood | School and youth.
+fig: bar | Unemployed (millions) | 1928=1.4, 1930=3.1, 1932=5.6, 1933=4.8
+3 | Use the chart and your knowledge to explain why support for the Nazis rose between 1928 and 1932. | Unemployment quadrupled in the Depression and voters turned to extremes. | unemployment rose from about 1.4 to 5.6 million ; Depression after 1929 ; Nazis promised work and order | Numbers then knowledge.
 ## 3 Conflict and tension 1918–1939
 3 | State what the three main leaders wanted at Paris in 1919. | Wilson fair peace, Clemenceau punishment, Lloyd George balance. | Wilson wanted a lasting peace and self-determination ; Clemenceau wanted Germany weakened ; Lloyd George wanted compromise | One each.
 4 | Explain why the League of Nations failed over Abyssinia. | Weak sanctions, self-interest of Britain and France, no army. | sanctions excluded oil ; Suez Canal left open ; Hoare–Laval plan ; no army and members put their own interests first | What did it not do?
@@ -20,6 +22,8 @@ export default `
 4 | Explain why the Berlin Wall was built in 1961. | Refugees leaving East Germany damaged the East. | many skilled people fled west ; weakened East German economy ; embarrassing for communism ; Khrushchev approved closing the border | Why were people leaving?
 4 | Explain the causes of the Cuban Missile Crisis. | Castro's revolution, Bay of Pigs, Soviet missiles. | Cuba allied with the USSR ; failed Bay of Pigs invasion ; Soviet missiles placed on Cuba ; US photographs revealed them | Sequence.
 2 | Name the alliance formed by the USSR in 1955 and the Western one of 1949. | Warsaw Pact; NATO. | Warsaw Pact ; NATO | Two sides.
+fig: chain | Berlin Blockade 1948 > NATO 1949 > Berlin Wall 1961 > Cuban Crisis 1962
+3 | Choose two events shown and explain how one increased tension before the next. | For example the blockade led the West to form NATO. | first event explained ; link to the next ; effect on East–West tension | Cause and consequence.
 ## 5 Health and the people
 3 | Describe medieval ideas about the causes of disease. | Four humours, God, bad air. | imbalance of the four humours ; punishment from God ; miasma or bad air | Three ideas.
 4 | Explain why Jenner's work was important. | Vaccination against smallpox with evidence, leading later to eradication. | used cowpox to protect against smallpox ; tested in 1796 ; faced opposition ; led to compulsory vaccination and eventual eradication | Then and later.

@@ -5,6 +5,8 @@ export default `
 3 | A cell is 0.05 mm long. Its image is 20 mm long. Calculate the magnification. | ×400 | magnification = image size ÷ real size ; 20 ÷ 0.05 ; 400 | Keep both lengths in the same unit. | = 20/0.05 ~ 400
 3 | Explain how root hair cells are adapted to take in mineral ions. | Large surface area, many mitochondria for energy, ions taken in by active transport. | long hair gives a large surface area ; many mitochondria release energy ; active transport moves ions against the concentration gradient | Where are the ions more concentrated? ; What does the process need?
 4 | Describe the stages of the cell cycle that lead to two identical daughter cells. | DNA replicates, organelles increase, one set of chromosomes pulled to each end, cytoplasm divides. | DNA replicates ; number of subcellular structures increases ; chromosomes pulled to opposite ends and nucleus divides ; cytoplasm and membrane divide to form two cells | Start before the nucleus divides.
+fig: cell | plant
+3 | Name the parts labelled A, C and D in the diagram. | A cell wall, C permanent vacuole, D chloroplast | A is the cell wall ; C is the permanent vacuole ; D is a chloroplast | A is outside the membrane. ; D carries out photosynthesis.
 ## 2 Organisation
 2 | Name the enzyme that breaks down starch and the product it makes. | Amylase makes sugars (maltose). | amylase ; sugars or maltose | It is in saliva.
 3 | Explain why an enzyme stops working at high temperature. | Bonds break, active site changes shape, substrate no longer fits. | enzyme is denatured ; active site changes shape ; substrate no longer fits | Think about the active site.
@@ -20,6 +22,8 @@ export default `
 3 | Explain why the rate of photosynthesis levels off as light intensity rises. | Another factor such as carbon dioxide or temperature becomes limiting. | rate first rises as light is limiting ; then another factor limits ; for example carbon dioxide concentration or temperature | What else does the plant need?
 3 | Compare aerobic and anaerobic respiration in muscles. | Aerobic uses oxygen, makes carbon dioxide and water, releases much more energy; anaerobic makes lactic acid. | aerobic uses oxygen and anaerobic does not ; anaerobic makes lactic acid ; aerobic releases more energy | Compare reactants, products and energy.
 2 | A lamp is moved from 20 cm to 40 cm from pondweed. State how the light intensity changes. | It falls to one quarter. | inverse square law ; one quarter | Intensity is proportional to 1 ÷ distance². | = (20*20)/(40*40) ~ 0.25
+fig: line | Light intensity (units) | Rate (bubbles per minute) | Rate: 0,0 2,12 4,22 6,28 8,30 10,30
+3 | Use the graph to describe and explain how light intensity affects the rate of photosynthesis. | Rate rises then levels off at 30 from about 8 units, because something else is limiting. | rate increases as light intensity increases ; levels off at about 30 bubbles per minute from 8 units ; another factor such as carbon dioxide or temperature is limiting | Describe first, with numbers.
 ## 5 Homeostasis and response
 2 | Define homeostasis. | Regulation of internal conditions to keep them at an optimum. | regulating internal conditions ; to keep optimum for enzymes and cells | Think of temperature and glucose.
 4 | Describe the path of a reflex arc. | Receptor, sensory neurone, relay neurone in spinal cord, motor neurone, effector. | receptor detects stimulus ; sensory neurone to the spinal cord ; relay neurone across a synapse ; motor neurone to the effector | Start at the stimulus.

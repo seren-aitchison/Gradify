@@ -15,6 +15,8 @@ export default `
 4 | Explain two reasons for falling birth rates. | Women's position and cost of children. | women's education and work ; effect on timing ; children cost more and are dependent longer ; lower infant mortality or contraception | Develop both.
 3 | Explain the dual burden. | Paid work plus most housework. | women do paid work ; still do most domestic labour ; feminists argue equality is limited | Triple shift adds emotion.
 3 | Explain the life course approach. | Flexible choices about relationships over time. | focuses on individuals' choices and meanings ; families change over a life ; rejects a fixed life cycle | Interactionist.
+fig: bar | Births per woman | 1960=2.7, 1980=1.9, 2000=1.6, 2020=1.6
+3 | Describe the trend and explain one consequence for family structure. | Fall then level; smaller families. | falls from 2.7 to about 1.6 ; levels after 2000 ; smaller or beanpole families, or later parenthood | Trend then effect.
 ## 4 Crime and deviance
 4 | Explain left and right realism. | Right: rational choice and control; left: relative deprivation, marginalisation, subculture. | right realism stresses choice and weak control ; zero tolerance or prevention ; left realism stresses relative deprivation ; marginalisation and subculture | Two sets.
 3 | Explain what is meant by green crime. | Harm to the environment, legal or not. | crimes against the environment ; traditional versus green criminology ; example such as dumping | Harm.
@@ -30,4 +32,6 @@ export default `
 3 | Explain modernisation theory. | Developing societies follow stages towards Western models. | traditional values block development ; stages of growth, Rostow ; aid and Western values help | Rostow.
 3 | Explain dependency theory. | Rich core exploits periphery. | colonialism created unequal relations ; core extracts resources ; periphery kept underdeveloped, Frank | Frank.
 3 | Explain one limitation of measuring development by GDP. | Ignores distribution and wellbeing. | average hides inequality ; ignores health and education ; misses unpaid work or environment | HDI.
+fig: table | Country, GDP per person ($), Life expectancy / P, 2000, 72 / Q, 9000, 63
+3 | Use the table to evaluate GDP as a measure of development. | Higher GDP does not guarantee better health. | Q has higher GDP ; but lower life expectancy ; so GDP alone misses wellbeing and distribution | Compare both columns.
 `;

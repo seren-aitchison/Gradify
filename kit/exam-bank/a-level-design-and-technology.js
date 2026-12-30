@@ -5,11 +5,15 @@ export default `
 4 | Explain how heat treatment changes a medium carbon steel. | Hardening by heating and quenching then tempering to restore toughness. | heat above the critical temperature ; quench to harden ; reheat gently to temper ; reduces brittleness and increases toughness | Two stages.
 3 | A tensile specimen of area 50 mm² breaks at 20 000 N. Calculate its tensile strength in MPa. | 400 MPa | stress = force ÷ area ; 20 000 ÷ 50 ; 400 MPa | N/mm² equals MPa. | = 20000/50 ~ 400
 3 | Explain why polymers are given additives. | Stabilisers, plasticisers, fillers change properties. | UV stabilisers slow degradation ; plasticisers add flexibility ; fillers lower cost or add strength | Name and effect.
+fig: line | Extension (mm) | Force (kN) | Specimen: 0,0 1,10 2,20 3,26 4,29 6,30
+3 | Use the graph to identify the elastic region and explain what happens beyond it. | Linear up to about 2 mm and 20 kN; beyond that permanent deformation. | straight line up to about 2 mm ; elastic: returns to shape there ; beyond it deforms permanently | Where does it stop being straight?
 ## 2 Manufacturing
 3 | Explain why injection moulding suits high-volume parts. | High mould cost but fast, repeatable, little finishing. | expensive mould spread over many parts ; short cycle time ; accurate with little waste or finishing | Cost per unit.
 4 | A mould costs £12 000 and each part £0.40. Calculate unit cost at 10 000 and 100 000 parts. | £1.60 and £0.52 | 12 000 ÷ 10 000 = 1.20 ; £1.60 per part ; 12 000 ÷ 100 000 = 0.12 ; £0.52 per part | Spread fixed cost. | = 12000/10000+0.4 ~ 1.6 & 12000/100000+0.4 ~ 0.52
 3 | Explain the advantage of just-in-time production. | Less stock and waste; depends on reliable suppliers. | materials arrive when needed ; reduces storage cost ; risk if supply fails | Both.
 3 | Explain quality control using a go/no-go gauge. | Quick check that a size is within tolerance. | gauge made to the upper and lower limits ; go end fits and no-go does not ; quick without measuring | Limits.
+fig: bar | Unit cost (£) | 1k=12, 10k=2, 100k=1
+3 | Explain why unit cost falls as volume rises in injection moulding. | Fixed tooling cost is spread over more parts. | tooling is a large fixed cost ; spread over more units ; so each part costs less, approaching material and running cost | Fixed versus variable.
 ## 3 Design methods
 3 | Explain user-centred design. | Users involved throughout to meet real needs. | research users' needs ; test prototypes with them ; refine from feedback | Who is it for?
 3 | Explain the difference between a design brief and a specification. | Brief states the problem; specification gives measurable criteria. | brief outlines the problem and client ; specification lists requirements ; which can be measured and tested | General to exact.

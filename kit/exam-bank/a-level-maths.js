@@ -13,6 +13,8 @@ export default `
 3 | g(x) = 3x − 4 and h(x) = x² + 1. Solve gh(x) = 26. | x = ±3 | gh(x) = 3(x² + 1) − 4 ; 3x² − 1 = 26 ; x = ±3 | gh means apply h first. | = 3*(9+1)-4 ~ 26
 3 | Solve |2x − 5| = x + 1. | x = 6 or x = 4/3 | 2x − 5 = x + 1 gives x = 6 ; 2x − 5 = −(x + 1) ; x = 4/3 | Consider both signs of the expression in the modulus. | = abs(2*6-5) ~ 7 & abs(8/3-5) ~ 7/3
 3 | f(x) = (2x + 1)/(x − 3), x ≠ 3. Find f⁻¹(x) and state its domain. | f⁻¹(x) = (3x + 1)/(x − 2), x ≠ 2 | y(x − 3) = 2x + 1 ; f⁻¹(x) = (3x + 1)/(x − 2) ; x ≠ 2 | Set y = f(x) and make x the subject. ; The domain of the inverse is the range of f.
+fig: triangle | 12 | 5 | 13
+3 | The angle θ is between the base and the sloping side. State sin θ, cos θ and tan θ. | 5/13, 12/13, 5/12 | sin θ = 5/13 ; cos θ = 12/13 ; tan θ = 5/12 | Opposite is the height.
 ## C Coordinate geometry
 4 | Find the centre and radius of the circle x² + y² − 6x + 4y − 12 = 0. | Centre (3, −2), radius 5 | (x − 3)² ; (y + 2)² ; Centre (3, −2) ; Radius 5 | Complete the square in x and in y. | = sqrt(9+4+12) ~ 5
 3 | A curve has parametric equations x = 3 cos t, y = 2 sin t. Find a Cartesian equation. | x²/9 + y²/4 = 1 | cos t = x/3 and sin t = y/2 ; Uses cos²t + sin²t = 1 ; x²/9 + y²/4 = 1 | Use a trigonometric identity to remove t.
@@ -32,6 +34,8 @@ export default `
 4 | Express 3 sin x + 4 cos x in the form R sin(x + α) and state its maximum value. | 5 sin(x + 53.1°), maximum 5 | R = 5 ; tan α = 4/3 ; α = 53.1° ; Maximum 5 | Expand R sin(x + α) and compare coefficients. | = atan(4/3)*180/PI ~ 53.13
 3 | Prove that (1 − cos 2θ)/sin 2θ ≡ tan θ. | (2 sin²θ)/(2 sin θ cos θ) = tan θ | cos 2θ = 1 − 2 sin²θ ; sin 2θ = 2 sin θ cos θ ; Cancels to tan θ | Use double angle formulae. ; Choose the form of cos 2θ that removes the 1.
 2 | Use small angle approximations to approximate (sin 3x)/(x cos x) when x is small. | 3 | sin 3x ≈ 3x and cos x ≈ 1 ; 3 | Replace sin with its angle. | = sin(0.003)/(0.001*cos(0.001)) ~ 3
+fig: line | x | y | Curve: 0,0 1,1 2,4 3,9
+3 | Use the trapezium rule with the three strips shown to estimate the area under y = x² from 0 to 3. | 9.5 | strip width 1 ; half of (0 + 9 + 2 × (1 + 4)) ; 9.5 | Ends once, middles twice. | = 0.5*(0+9+2*(1+4)) ~ 9.5
 ## F Exponentials and logarithms
 3 | Solve 3^(2x − 1) = 20, giving x to 3 significant figures. | x = 1.86 | (2x − 1) log 3 = log 20 ; 2x − 1 = 2.727 ; x = 1.86 | Take logs of both sides. | = (log(20)/log(3)+1)/2 ~ 1.8634
 3 | Solve log₂(x) + log₂(x − 2) = 3. | x = 4 | log₂(x(x − 2)) = 3 ; x² − 2x − 8 = 0 ; x = 4 only (x = −2 rejected) | Combine the logs. ; Check the solutions are in the domain. | = log2(4)+log2(2) ~ 3

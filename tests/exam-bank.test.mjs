@@ -4,6 +4,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { BANKS } from "../kit/exam-bank/index.js";
 import { parseBank } from "../kit/exam-bank/parse.js";
+import { figureHtml } from "../kit/exam-bank/figures.js";
 
 const M = Object.fromEntries(["sqrt", "cbrt", "abs", "sin", "cos", "tan", "asin", "acos", "atan", "log", "log10", "log2", "exp", "pow", "PI", "E", "round"].map((k) => [k, Math[k]]));
 const run = (e) => Function(...Object.keys(M), `"use strict"; return (${e});`)(...Object.values(M));
@@ -30,3 +31,14 @@ for (const bank of BANKS) {
     }
   });
 }
+
+test("every subject has questions with a diagram or data table, and each one draws with a text alternative", async () => {
+  for (const bank of BANKS) {
+    const figs = parseBank((await bank.load()).default).flatMap((t) => t.questions).filter((q) => q.figure);
+    assert.ok(figs.length >= 2, `${bank.id}: ${figs.length} figures`);
+    for (const q of figs) {
+      const html = figureHtml(q.figure);
+      assert.ok(/<table>|aria-label="/.test(html) && !/NaN|undefined/.test(html), `${bank.id}: ${q.figure}`);
+    }
+  }
+});
