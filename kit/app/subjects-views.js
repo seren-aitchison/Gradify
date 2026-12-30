@@ -8,11 +8,11 @@ import { loadMarks } from "../data/examq-store.js";
 import { esc } from "../core/text.js";
 
 const css = () => `<link rel="stylesheet" href="${new URL("subjects.css", import.meta.url).pathname}">`;
-// one flat colour a subject, the same everywhere it appears
-const HUES = ["#d3f78e", "#a9efc0", "#8fd0fa", "#d9c6f8", "#f0c6d9", "#edb081", "#ffd96b"];
-const hue = (s) => HUES[[...s.name].reduce((a, c) => a + c.charCodeAt(0), 0) % HUES.length];
-// Gradify's own mark for a subject: stacked arcs, turned by the subject's name
-const art = (s) => `<svg viewBox="0 0 200 90" aria-hidden="true" preserveAspectRatio="xMaxYMax slice">${[0, 1, 2].map((i) => `<circle cx="${150 - i * 34}" cy="${92 + (s.name.length % 3) * 6}" r="${58 - i * 12}" fill="none" stroke="#14141a" stroke-opacity="${0.75 - i * 0.22}" stroke-width="13"/>`).join("")}</svg>`;
+// each subject takes one pair from Gradify's spectrum, the same everywhere it appears; all dark enough for white text
+const HUES = [["#4641ff", "#8c27ca"], ["#8c27ca", "#c92fae"], ["#c92fae", "#e52153"], ["#e52153", "#d94a00"], ["#2a5bd7", "#4641ff"], ["#0b7a69", "#2a5bd7"], ["#6a2fe0", "#e52153"]];
+const hue = (s) => { const [a, b] = HUES[[...s.name].reduce((n, c) => n + c.charCodeAt(0), 0) % HUES.length]; return `linear-gradient(135deg, ${a}, ${b})`; };
+// Gradify's own mark for a subject: three arches in the spectrum's light colours
+const art = (s) => `<svg viewBox="0 0 200 90" aria-hidden="true" preserveAspectRatio="xMaxYMax slice">${["#ffc002", "#f055dd", "#40d4b1"].map((c, i) => `<circle cx="${150 - i * 34}" cy="${92 + (s.name.length % 3) * 6}" r="${58 - i * 12}" fill="none" stroke="${c}" stroke-width="11"/>`).join("")}</svg>`;
 const local = (d) => new Date(`${d}T12:00:00`);
 const dayKey = (t) => new Date(t).toLocaleDateString("en-CA");
 
