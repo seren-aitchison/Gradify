@@ -33,7 +33,7 @@ for (const bank of BANKS) {
   });
 }
 
-const CHECKED = ["gcse-biology", "gcse-chemistry", "gcse-physics"];
+const CHECKED = ["gcse-biology", "gcse-chemistry", "gcse-physics", "gcse-maths"];
 
 test("every topic has a question with a diagram or data table, and each one draws with a text alternative", async () => {
   for (const bank of BANKS) {
