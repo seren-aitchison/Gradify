@@ -8,6 +8,7 @@ import { faq, esc, ORG, longDate } from "./shell.mjs";
 import { SHEETS } from "./ws6.mjs";
 import { actionCard } from "../../kit/core/action-card.js";
 import { BANKS } from "../../kit/exam-bank/index.js";
+import { SUBJECTS as EXAM_SUBJECTS } from "../../kit/exam-bank/subjects.js";
 import { parseBank } from "../../kit/exam-bank/parse.js";
 import { figureHtml } from "../../kit/exam-bank/figures.js";
 
@@ -112,8 +113,10 @@ function papersSection(slug, lv, name) {
   const id = `${lv}-${slug === "mathematics" ? "maths" : slug}`, topics = PAPERS.get(id);
   if (!topics) return "";
   const topic = topics.find((t) => t.questions.some((q) => q.figure)), q = topic.questions.find((x) => x.figure);
+  const also = EXAM_SUBJECTS.find((x) => x.bank === id)?.also;
+  const boards = also ? `\n    <p>The GCSE maths content is set nationally: ${also.map((x) => `${x.board} ${x.code}`).join(" and ")} list the same content references as AQA 8300, so these questions practise the same maths. The papers are not laid out like any board's own, and they are not split into Foundation and Higher tiers.</p>` : "";
   return `<h2 id="practice">${esc(name)} practice papers with mark schemes</h2>
-    <p>Three timed practice papers, written by Gradify in the style of an exam and marked against a mark scheme. They are AI-checked, not yet reviewed by a teacher, and are not an exam board's papers.</p>
+    <p>Three timed practice papers, written by Gradify in the style of an exam and marked against a mark scheme. They are AI-checked, not yet reviewed by a teacher, and are not an exam board's papers.</p>${boards}
     <div class="sample-q"><p class="small">Sample question: ${esc(topic.title)}, ${q.marks} ${q.marks === 1 ? "mark" : "marks"}</p><p><b>${esc(q.q)}</b></p>${figureHtml(q.figure)}<details><summary>Show the mark scheme</summary><ul>${q.points.map((x) => `<li>${esc(x)}</li>`).join("")}</ul><p>Model answer: ${esc(q.model)}</p></details></div>
     <p>${["a", "b", "c"].map((x) => `<a class="btn${x === "a" ? "" : " btn-ghost"}" href="/app.html#/papers/${id}/${x}">Paper ${x.toUpperCase()}</a>`).join(" ")}</p>`;
 }

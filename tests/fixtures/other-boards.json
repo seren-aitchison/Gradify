@@ -1,0 +1,7 @@
+{
+ "about": "Boards other than AQA whose specification was compared with a Gradify bank, from the board's own specification and final June 2027 timetable, read on 2026-12-30.",
+ "gcse-maths": [
+  { "board": "Edexcel", "code": "1MA1", "references": 97, "dates": ["2027-05-14", "2027-05-27", "2027-06-14"], "spec": "https://qualifications.pearson.com/content/dam/pdf/GCSE/mathematics/2015/specification-and-sample-assesment/gcse-maths-2015-specification.pdf", "timetable": "https://qualifications.pearson.com/content/dam/pdf/Support/Examination-timetables-for-UK-Edexcel-GCSE/gcse-summer-2027final.pdf" },
+  { "board": "OCR", "code": "J560", "references": 97, "dates": ["2027-05-14", "2027-05-27", "2027-06-14"], "spec": "https://www.ocr.org.uk/Images/168982-specification-gcse-mathematics.pdf", "timetable": "https://www.ocr.org.uk/Images/758618-june-2027-final-exam-timetable-gcse-and-cambridge-nationals.pdf" }
+ ]
+}

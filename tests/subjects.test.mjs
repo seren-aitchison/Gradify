@@ -22,3 +22,16 @@ test("every track has a subject with its own question bank, and paper dates matc
 test("each subject's tile is its own site's colour", () => {
   for (const s of SUBJECTS) assert.equal(SITE_COLOUR[s.course], SITES_BY_COURSE(s.course), s.id);
 });
+
+test("another board is only named where its specification was checked against the bank", () => {
+  const checked = JSON.parse(readFileSync(new URL("./fixtures/other-boards.json", import.meta.url)));
+  const refs = JSON.parse(readFileSync(new URL("./fixtures/aqa-gcse-spec.json", import.meta.url)));
+  for (const s of SUBJECTS.filter((x) => x.also)) {
+    const boards = checked[s.bank] || [];
+    assert.deepEqual(s.also.map((x) => `${x.board} ${x.code}`), boards.map((x) => `${x.board} ${x.code}`), s.id);
+    for (const b of boards) {
+      assert.equal(b.references, refs[s.bank].length, `${s.id}: ${b.board}`);
+      assert.deepEqual(b.dates, s.papers.map((p) => p[1]), `${s.id}: ${b.board} sits on other days`);
+    }
+  }
+});

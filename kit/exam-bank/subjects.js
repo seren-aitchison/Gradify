@@ -1,5 +1,6 @@
 // Every GCSE and A level subject Gradify holds: its question bank, lessons and AQA's June 2027 written paper dates, read from
 // AQA's final timetables (tests/fixtures/aqa-2027-timetable.json). Art and Design has no timetabled paper.
+// `also`: other boards whose specification was checked to carry the same content as the bank (tests/fixtures/other-boards.json)
 export const SUBJECTS = [
   {"id":"gcse-art-and-design","level":"GCSE","name":"Art and Design","code":"8201","course":"art","papers":[],"lessons":"/artgradify/course/","bank":"gcse-art-and-design"},
   {"id":"gcse-biology","level":"GCSE","name":"Biology","code":"8461","course":"biology","papers":[["Paper 1","2027-05-11"],["Paper 2","2027-06-10"]],"lessons":"/scigradify/biology/","bank":"gcse-biology"},
@@ -15,7 +16,7 @@ export const SUBJECTS = [
   {"id":"gcse-geography","level":"GCSE","name":"Geography","code":"8035","course":"geography","papers":[["Paper 1","2027-05-18"],["Paper 2","2027-05-26"],["Paper 3","2027-06-10"]],"bank":"gcse-geography"},
   {"id":"gcse-german","level":"GCSE","name":"German","code":"8662","course":"german","papers":[["Listening and reading","2027-05-10"],["Writing","2027-05-18"]],"bank":"gcse-german"},
   {"id":"gcse-history","level":"GCSE","name":"History","code":"8145","course":"history","papers":[["Paper 1","2027-05-20"],["Paper 2","2027-05-28"]],"lessons":"/historygradify/course/","bank":"gcse-history"},
-  {"id":"gcse-mathematics","level":"GCSE","name":"Mathematics","code":"8300","course":"maths","papers":[["Paper 1 (non-calculator)","2027-05-14"],["Paper 2","2027-05-27"],["Paper 3","2027-06-14"]],"lessons":"/mathgradify/course/","bank":"gcse-maths"},
+  {"id":"gcse-mathematics","level":"GCSE","name":"Mathematics","code":"8300","also":[{"board":"Edexcel","code":"1MA1"},{"board":"OCR","code":"J560"}],"course":"maths","papers":[["Paper 1 (non-calculator)","2027-05-14"],["Paper 2","2027-05-27"],["Paper 3","2027-06-14"]],"lessons":"/mathgradify/course/","bank":"gcse-maths"},
   {"id":"gcse-music","level":"GCSE","name":"Music","code":"8271","course":"music","papers":[["Understanding music","2027-05-27"]],"lessons":"/musicgradify/course/","bank":"gcse-music"},
   {"id":"gcse-physical-education","level":"GCSE","name":"Physical Education","code":"8582","course":"sport","papers":[["Paper 1","2027-05-13"],["Paper 2","2027-05-20"]],"lessons":"/sportgradify/course/","bank":"gcse-physical-education"},
   {"id":"gcse-physics","level":"GCSE","name":"Physics","code":"8463","course":"physics","papers":[["Paper 1","2027-05-25"],["Paper 2","2027-06-18"]],"lessons":"/scigradify/physics/","bank":"gcse-physics"},
