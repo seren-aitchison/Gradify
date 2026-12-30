@@ -28,3 +28,13 @@ Found while mapping sections 3.4.5, 3.5, 3.6 and 3.8. Each was searched for acro
 | 3.6.2.1.c | The term **blagging** (invented scenario to get a victim to divulge information) | The idea is taught as "pretexting" in u12-02 but the word blagging is absent | Add the term to u12-02 (a one-line edit) |
 
 Each gap comes with AQA's exact statement in the specification; a short question set in AQA's style (describe, give an example, explain when used) would match how it is asked. Once a lesson teaches a point, the matching statement can be mapped.
+
+### Added 30 Dec 2026: 3.6.3 Methods to detect and prevent cyber security threats
+
+AQA lists five measures students must be able to explain. Two are taught (password systems in u12-04; patching, close to automatic updates, in u12-01). Three are not:
+
+| Code | Gap (paraphrase) | Suggested home |
+|---|---|---|
+| 3.6.3.a | Biometric measures, particularly on mobile devices | u12-04 Defences: add biometrics to the authentication objective |
+| 3.6.3.c | CAPTCHA (or similar) | u12-04 or u12-03 (it appears only as a wrong answer in a question about SQL injection) |
+| 3.6.3.d | Using email confirmations to confirm a user's identity | u12-04 |

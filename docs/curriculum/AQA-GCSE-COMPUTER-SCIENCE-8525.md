@@ -35,7 +35,7 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-251 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-12-09): **9 strong** (a lesson that very likely teaches it), **121 moderate** (a related lesson, which may teach all or part of it) and **121 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+249 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-12-09): **9 strong** (a lesson that very likely teaches it), **120 moderate** (a related lesson, which may teach all or part of it) and **120 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
@@ -46,11 +46,11 @@ Gradify's Biology course is a first-year university course (levels "Year 1 · Fo
 | 3.3 Fundamentals of data representation | 81 | 41 | 4 | 26 | 10 |
 | 3.4 Computer systems | 69 | 20 | 3 | 14 | 32 |
 | 3.5 Fundamentals of computer networks | 40 | 20 | 0 | 4 | 16 |
-| 3.6 Cyber security | 33 | 7 | 1 | 5 | 20 |
+| 3.6 Cyber security | 33 | 9 | 1 | 4 | 19 |
 | 3.7 Relational databases and structured query language | 18 | 9 | 1 | 4 | 4 |
 | 3.8 Ethical, legal and environmental impacts of digital | 11 | 1 | 0 | 6 | 4 |
 
-### Likely gaps (121)
+### Likely gaps (120)
 
 Statements no lesson matched well enough. Each needs a reviewer to confirm it's a gap (then it becomes the content backlog) or name the lesson that teaches it.
 
@@ -168,7 +168,6 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 3.6.3.a | Methods to detect and prevent cyber security threats | content | 30 | u06-16 Error detection: parity and check digits |
 | 3.6.3.c | Methods to detect and prevent cyber security threats | content | 30 | u06-16 Error detection: parity and check digits |
 | 3.6.3.d | Methods to detect and prevent cyber security threats | content | 30 | u01-12 Simplifying Boolean expressions |
-| 3.6.3.e | Methods to detect and prevent cyber security threats | content | 30 | u01-03 Decomposition |
 | 3.7.a | Relational databases and structured query language | content | 31 | u01-07 Pseudocode |
 | 3.7.1.a | Relational databases | content | 31 | – |
 | 3.7.1.e | Relational databases | content | 31 | – |
@@ -184,7 +183,7 @@ A lesson proposed for many statements is either central to the specification or 
 
 | Lesson | Statements | Strong | Refs |
 |---|---|---|---|
-| u01-01 What is computer science? | 15 | 0 | 3.4.3.b, 3.4.3.c, 3.4.3.d, 3.4.3.f, 3.5.e, 3.5.v, 3.6.1.a, 3.6.2.2.b, 3.6.3.b, 3.8.a, 3.8.c, 3.8.d, 3.8.e, 3.8.i, 3.8.j |
+| u01-01 What is computer science? | 14 | 0 | 3.4.3.b, 3.4.3.c, 3.4.3.d, 3.4.3.f, 3.5.e, 3.5.v, 3.6.1.a, 3.6.2.2.b, 3.8.a, 3.8.c, 3.8.d, 3.8.e, 3.8.i, 3.8.j |
 | u02-01 Programs and the Python interpreter | 12 | 1 | 3.1.3.e, 3.1.3.f, 3.1.4.e, 3.2.2.g, 3.2.4.a, 3.2.9.a, 3.4.4.c, 3.4.4.i, 3.4.4.k, 3.4.4.q, 3.4.4.t, 3.4.4.w |
 | u02-03 Data types and casting | 8 | 0 | 3.2.1.a, 3.2.1.b, 3.2.1.c, 3.2.1.d, 3.2.1.f, 3.2.8.a, 3.2.8.l, 3.3.1.e |
 | u06-02 Hexadecimal | 8 | 1 | 3.3.1.a, 3.3.1.b, 3.3.1.e, 3.3.2.a, 3.3.2.c, 3.3.2.f, 3.3.2.j, 3.3.2.k |
@@ -569,10 +568,10 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.6.2.2.c | Malicious code (malware) | content | 30 | Awaiting verification | likely gap | none (nearest u03-17) |
 | 3.6.2.2.d | Malicious code (malware) | content | 30 | Awaiting verification | likely gap | none (nearest u03-17) |
 | 3.6.3.a | Methods to detect and prevent cyber security threats | content | 30 | Awaiting verification | likely gap | none (nearest u06-16) |
-| 3.6.3.b | Methods to detect and prevent cyber security threats | content | 30 | Awaiting verification | moderate | u01-01 |
+| 3.6.3.b | Methods to detect and prevent cyber security threats | content | 30 | Provisionally mapped in part — awaiting verification | moderate | u12-04 |
 | 3.6.3.c | Methods to detect and prevent cyber security threats | content | 30 | Awaiting verification | likely gap | none (nearest u06-16) |
 | 3.6.3.d | Methods to detect and prevent cyber security threats | content | 30 | Awaiting verification | likely gap | none (nearest u01-12) |
-| 3.6.3.e | Methods to detect and prevent cyber security threats | content | 30 | Awaiting verification | likely gap | none (nearest u01-03) |
+| 3.6.3.e | Methods to detect and prevent cyber security threats | content | 30 | Provisionally mapped in part — awaiting verification | none | u12-01 |
 | 3.7.a | Relational databases and structured query language | content | 31 | Awaiting verification | likely gap | none (nearest u01-07) |
 | 3.7.1.a | Relational databases | content | 31 | Awaiting verification | likely gap | none (nearest –) |
 | 3.7.1.b | Relational databases | content | 31 | Provisionally mapped in part — awaiting verification | moderate | u10-02 |
