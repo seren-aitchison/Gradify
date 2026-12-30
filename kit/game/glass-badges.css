@@ -1,4 +1,4 @@
-/* the milestones panel (kit/game/glass-badges.js): black in both themes, so the glass has something to shine on */
+/* the milestones panel (kit/game/glass-badges.js): black in the light theme, white in the dark one (below) */
 .gb { display: grid; gap: 22px; padding: 20px 18px; border-radius: 26px; background: #08080a; color: #f4f4f6; border: 1px solid #222228; box-shadow: 0 26px 44px -30px rgba(0, 0, 0, .7); }
 .gb header { display: flex; align-items: center; gap: 12px; }
 .gb header div { flex: 1; min-width: 0; }
@@ -35,3 +35,20 @@
 .gb-weeks li i { display: block; height: 20px; border-radius: 3px; background: rgba(255, 255, 255, var(--o)); }
 .gb-weeks li.now i { outline: 1px dashed #b9b9c2; outline-offset: 1px; }
 .gb-weeks small { position: absolute; top: 24px; left: 0; font-size: 10.5px; color: #6f6f78; white-space: nowrap; }
+
+/* in the dark theme the panel is the light one: white, with clear frosted tiles for what is still locked */
+:root[data-theme="dark"] .gb { background: #f4f4f7; color: #14141a; border-color: #d9dae1; --off-r1: #ffffff; --off-r2: #d5d7df; --off-r3: #b9bcc7; --off-w1: #eef0f4; --off-w2: #dcdee6; --off-d1: #6b6f7d; --off-d2: #9a9eab; --off-shade: .08; --off-base: .12; }
+:root[data-theme="dark"] body .gb { --edge-fill: #f4f4f7; }
+:root[data-theme="dark"] body .gb header h3 { color: #14141a; -webkit-text-fill-color: #14141a; }
+:root[data-theme="dark"] .gb :is(header p, li span, li.off b, fieldset span, .gb-none, .gb-weeks span, .gb-weeks small) { color: #565a68; }
+:root[data-theme="dark"] .gb :is(li b) { color: #14141a; }
+:root[data-theme="dark"] .gb .gb-ic { background: #fff; border-color: #dcdde4; }
+:root[data-theme="dark"] .gb .gb-ic i { border-color: #2b2e42; }
+:root[data-theme="dark"] .gb fieldset { background: #e8e9ee; border-color: #d9dae1; }
+:root[data-theme="dark"] .gb fieldset input:checked + span { background: #fff; color: #14141a; }
+:root[data-theme="dark"] .gb fieldset input:focus-visible + span { outline-color: #14141a; }
+:root[data-theme="dark"] .gb .gb-sq.is-off text { fill: #3d4150; }
+:root[data-theme="dark"] .gb .gb-prog > i { background: #d9dae1; }
+:root[data-theme="dark"] .gb .gb-prog i i { background: #14141a; }
+:root[data-theme="dark"] .gb .gb-weeks { border-top-color: #dcdde4; }
+:root[data-theme="dark"] .gb .gb-weeks li i { background: rgba(20, 20, 30, var(--o)); }

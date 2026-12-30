@@ -13,7 +13,8 @@ const GLASS = {
   green: { rim: ["#52ffa0", "#58d957", "#f0ea3c"], well: ["#05341d", "#2b3404"], dot: ["#66ffab", "#f3f552"] },
   lime: { rim: ["#f6ff45", "#a3df3c", "#2fd07c"], well: ["#323a04", "#063a22"], dot: ["#f4ff5a", "#57f08c"] },
   pink: { rim: ["#c85cff", "#e8509c", "#ff9d3c"], well: ["#2b0c4c", "#52160c"], dot: ["#e879ff", "#ffb24a"] },
-  off: { rim: ["#57575e", "#2c2c32", "#1b1b20"], well: ["#141417", "#0b0b0d"], dot: ["#a9a9b2", "#62626a"] },
+  // a locked tile takes its colours from the panel, which turns light in the dark theme
+  off: { rim: ["var(--off-r1, #57575e)", "var(--off-r2, #2c2c32)", "var(--off-r3, #1b1b20)"], well: ["var(--off-w1, #141417)", "var(--off-w2, #0b0b0d)"], dot: ["var(--off-d1, #a9a9b2)", "var(--off-d2, #62626a)"] },
 };
 // a point on the squircle of radius r about (60, 60), a fraction t of the way round
 const at = (t, r) => { const a = t * Math.PI * 2, c = Math.cos(a), s = Math.sin(a), k = r / (c ** 4 + s ** 4) ** 0.25; return [60 + k * c, 60 + k * s]; };
@@ -42,12 +43,12 @@ let uid = 0;
 export function glassSquare(need, tone = "amber", kind = "count", label = short(need), icon = "") {
   const g = GLASS[tone] || GLASS.amber, id = `gb${++uid}`, off = tone === "off", shine = off ? 0.45 : 1;
   const line = (d, w, o, extra = "") => `<path d="${d}" fill="none" stroke="#fff" stroke-width="${w}" stroke-linecap="round" opacity="${(o * shine).toFixed(2)}"${extra}/>`;
-  return `<svg class="gb-sq" viewBox="0 0 120 124" aria-hidden="true" style="--glow:${off ? "transparent" : g.rim[1]}">
-    <defs><linearGradient id="${id}r" x1="0" y1="0" x2="1" y2="1"><stop offset=".05" stop-color="${g.rim[0]}"/><stop offset=".5" stop-color="${g.rim[1]}"/><stop offset=".95" stop-color="${g.rim[2]}"/></linearGradient>
-      <linearGradient id="${id}w" x1="0" y1="0" x2="0" y2="1"><stop offset=".15" stop-color="${g.well[0]}"/><stop offset=".85" stop-color="${g.well[1]}"/></linearGradient>
-      <linearGradient id="${id}d" gradientUnits="userSpaceOnUse" x1="0" y1="24" x2="0" y2="96"><stop offset="0" stop-color="${g.dot[0]}"/><stop offset="1" stop-color="${g.dot[1]}"/></linearGradient>
-      <radialGradient id="${id}v" cx=".5" cy=".5" r=".55"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></radialGradient>
-      <linearGradient id="${id}s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="${(0.45 * shine).toFixed(2)}"/><stop offset=".25" stop-color="#fff" stop-opacity="0"/><stop offset=".75" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".4"/></linearGradient>
+  return `<svg class="gb-sq${off ? " is-off" : ""}" viewBox="0 0 120 124" aria-hidden="true" style="--glow:${off ? "transparent" : g.rim[1]}">
+    <defs><linearGradient id="${id}r" x1="0" y1="0" x2="1" y2="1"><stop offset=".05" style="stop-color:${g.rim[0]}"/><stop offset=".5" style="stop-color:${g.rim[1]}"/><stop offset=".95" style="stop-color:${g.rim[2]}"/></linearGradient>
+      <linearGradient id="${id}w" x1="0" y1="0" x2="0" y2="1"><stop offset=".15" style="stop-color:${g.well[0]}"/><stop offset=".85" style="stop-color:${g.well[1]}"/></linearGradient>
+      <linearGradient id="${id}d" gradientUnits="userSpaceOnUse" x1="0" y1="24" x2="0" y2="96"><stop offset="0" style="stop-color:${g.dot[0]}"/><stop offset="1" style="stop-color:${g.dot[1]}"/></linearGradient>
+      <radialGradient id="${id}v" cx=".5" cy=".5" r=".55"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" style="stop-color:#000;stop-opacity:${off ? "var(--off-shade, .5)" : ".5"}"/></radialGradient>
+      <linearGradient id="${id}s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="${(0.45 * shine).toFixed(2)}"/><stop offset=".25" stop-color="#fff" stop-opacity="0"/><stop offset=".75" stop-color="#000" stop-opacity="0"/><stop offset="1" style="stop-color:#000;stop-opacity:${off ? "var(--off-base, .4)" : ".4"}"/></linearGradient>
       <filter id="${id}b" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.4"/></filter></defs>
     <g>
     <path d="${OUTER}" fill="url(#${id}r)"/><path d="${OUTER}" fill="url(#${id}s)"/>
