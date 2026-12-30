@@ -98,6 +98,7 @@ const { renderCareer } = lazyModule(() => import("./career-views.js"), ["renderC
 const { renderExchange } = lazyModule(() => import("./exchange-views.js"), ["renderExchange"]);
 const { renderCollections, tagDialog } = lazyModule(() => import("./collections-view.js"), ["renderCollections", "tagDialog"]);
 const { renderExamQ } = lazyModule(() => import("./examq-views.js"), ["renderExamQ"]);
+const { mountExamPlan, mountExamToday } = lazyModule(() => import("./examplan-views.js"), ["mountExamPlan", "mountExamToday"]);
 const { renderMyWork } = lazyModule(() => import("./work-gallery.js"), ["renderMyWork"]);
 const { renderHistory } = lazyModule(() => import("./history-view.js"), ["renderHistory"]);
 // the journey (and through it the year-in-dots view and Life OS, about 300 KB) loads when a screen first needs it,
@@ -302,7 +303,7 @@ const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/
 
 // ---------- Router ----------
 const NO_SPOTS = new Set(["cards", "welcome", "start", "study", "swipe", "review", "print", "card", "id", "invite", "shared"]);   // screens that are a session or a card, not a page
-const routes = { examq: (a, more, view) => renderExamQ(view, a, more[0]), mywork: (a, more, view) => renderMyWork(view), invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a, more, view) => renderWelcome(a, welcomeDeps(view)), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute, cards: renderCardsRoute, wallet: renderWalletRoute,
+const routes = { examq: (a, more, view) => renderExamQ(view, a, more[0], store), mywork: (a, more, view) => renderMyWork(view), invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a, more, view) => renderWelcome(a, welcomeDeps(view)), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute, cards: renderCardsRoute, wallet: renderWalletRoute,
   // Gradify Learn (learn.html, docs/LEARN.md) is its own page: students and parents use it without an account
   classroom: (a, more, view) => location.replace("/learn.html"),
   habits: () => renderSupport(renderHabits), wellbeing: () => renderSupport(renderWellbeing), recovery: () => renderSupport(renderFitness), fitness: (a) => renderSupport((v, c) => import("./fitness/shell.js").then((m) => m.renderFitnessApp(v, c, a))), admin: () => renderSupport(renderAdmin),
@@ -1774,6 +1775,7 @@ async function renderToday() {
       <p class="sub lo-hello">${s.cards.length ? `${n0(s.cards.length)} flashcards across ${n0(s.docs.length)} study ${s.docs.length === 1 ? "pack" : "packs"}${mo.n ? `<span class="g-pts"> · ${mo.n} of the last ${mo.of} days</span>` : ""}.` : "Nice to have you here."}</p>${frame ? `<p class="small muted lo-frame">${esc(frame)}</p>` : ""}</div>
       ${heroArt(firstRun ? "path" : mo.n ? "streak" : "cards", { cls: "today-art" })}</div>`}
     <div class="ct-slot" data-pane="overview">${continueHtml(continueItems(contInputs(todayBlocks = ahead.filter((b) => b.day === today()))), { appPath: location.pathname })}</div>
+    <div id="exam-today" data-pane="overview"></div>
     ${firstRun ? "" : dailyLoopHtml({ s, m: M, ahead, missedCards: missedLately(s.cards, reviews), accuracy: accuracyOf(reviews) })}
     ${!firstRun && compassTime() ? compassCardHtml(X, reviews, insightNow) : ""}
     ${firstRun ? "" : recoveryCardHtml(recoveryNow(X, reviews))}
@@ -1796,6 +1798,7 @@ async function renderToday() {
     ${boardHtml(boardD, boardIds)}
     ${ACCESS.has("intelligence") ? "" : plusPanelHtml("intelligence", { pricing: PRICING, compact: true })}
   </section>`;
+  { const slot = view.querySelector("#exam-today"); if (slot) Promise.resolve(mountExamToday(slot, store)).catch((e) => console.warn("Exam plan", e)); }
   contextAskInto(view.querySelector("#ctx-ask"), asked).catch(() => {}); draftsInto(view.querySelector("#drafts-slot")).catch(() => {});
   pathsPanel?.stop(); pathsPanel = pathwaysPanel(view.querySelector("#paths-slot"), { here: lastLessonCtx(), store: async () => store });
   wireDailyLoop(view, apctx()); haptic("home");
@@ -2329,6 +2332,7 @@ async function renderPlan(arg) {
     ${tellHtml()}
     ${smartPlanHtml(M, arg)}` : ""}
     ${ACCESS.has("calendar") || M.intel.calendars_retired?.seen === false || M.blocks.some((b) => ["external", "away", "allday", "ext-exam", "ext-deadline"].includes(b.cal)) ? calendarPanelHtml(M) : ""}
+    <div id="exam-plan"></div>
     <div class="cal-top">
       <article class="panel glass"><div class="panel-head"><h3>Coming up</h3></div>
         ${upcoming.length ? `<ul class="upcoming">${upcoming.map((u) => { const n = Math.ceil((new Date(u.day) - new Date(today())) / DAY); return `<li class="${u.kind}"><time><b>${new Date(u.day).getDate()}</b>${fmtDate(u.day, { month: "short" })}</time><span><b>${esc(u.title)}</b><em>${u.kind === "exam" ? "Exam" : u.kind === "goal" ? "Goal" : "Deadline"} · ${n === 0 ? "today" : n === 1 ? "tomorrow" : `in ${n} days`}</em></span></li>`; }).join("")}</ul>`
@@ -2351,6 +2355,7 @@ async function renderPlan(arg) {
     ${ACCESS.has("intelligence") ? "" : plusPanelHtml("intelligence", { pricing: PRICING, compact: true })}
     ${ACCESS.has("calendar") ? "" : plusPanelHtml("calendar", { pricing: PRICING, compact: true })}
   </section>`;
+  Promise.resolve(mountExamPlan(view.querySelector("#exam-plan"), store)).catch((e) => console.warn("Exam plan", e));
   // Add a block: starts at the next quarter hour for as long as the learner usually studies, named after what they're
   // studying; quick times and lengths; drafts kept; a block made often can be saved as a template (kit/ui/forms.js)
   {

@@ -18,3 +18,17 @@
 .xq-num span { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 7px; border: 2px solid var(--fg); font-variant-numeric: tabular-nums; }
 .xq-note { font-size: 13px; }
 .xq .aq-q small { display: none; }
+/* the exam plan on Plan and Today (kit/app/examplan-views.js) */
+.xp { display: grid; gap: 12px; }
+.xp h3 { margin: 0; }
+.xp-picks { display: flex; flex-wrap: wrap; gap: 8px; }
+.xp-picks [aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+.xp-papers { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.xp-papers li { display: grid; padding: 12px; border-radius: 14px; background: linear-gradient(135deg, rgba(70, 65, 255, .13), rgba(255, 192, 2, .13)); }
+.xp-papers b { font-size: 30px; line-height: 1; }
+.xp-papers span { font-size: 13px; }
+.xp-week { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.xp-week li { display: grid; grid-template-columns: 84px 1fr; gap: 10px; align-items: center; }
+.xp-week time { font-size: 13px; font-weight: 700; }
+.xp a { display: grid; padding: 10px 12px; border-radius: 12px; border: 1px solid rgba(var(--ink-rgb), .12); color: inherit; text-decoration: none; }
+.xp a span { font-size: 13px; }
