@@ -1250,3 +1250,11 @@ main.seo .cal li:first-child { grid-column-start: var(--first); }
 main.seo .cal li.on { background: var(--fg); box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px #f055dd; }
 main.seo .cal li.on b { color: var(--bg); }
 @media print { main.seo :is(.jump, .practise) { display: none; } }
+
+main.seo .jump a, main.seo .practise a { border-radius: 12px !important; }
+
+/* three facts at a glance */
+main.seo ul.facts { display: grid; grid-template-columns: repeat(3, 1fr); margin: 14px 0; padding: 12px 0; list-style: none; border-radius: 16px; background: var(--panel); border: 1px solid var(--line); text-align: center; }
+main.seo ul.facts li { margin: 0; font-size: 12px; color: var(--mute); }
+main.seo ul.facts li + li { border-left: 1px solid var(--line); }
+main.seo ul.facts b { display: block; font-size: 20px; color: var(--fg); }

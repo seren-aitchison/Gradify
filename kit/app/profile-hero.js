@@ -9,6 +9,7 @@ import { loadLog, loadMarks, loadPicks } from "../data/examq-store.js";
 import { SITE_COLOUR, activity, art, withProgress, milestones } from "./subjects-views.js";
 import { glassSquare, glassCss } from "../game/glass-badges.js";
 import { distance } from "./distance.js";
+import { examTimeline } from "./study-widgets.js";
 import { esc } from "../core/text.js";
 
 const css = () => `<link rel="stylesheet" href="${new URL("profile-hero.css", import.meta.url).pathname}">`;
@@ -41,5 +42,5 @@ export async function profileHero(store, name) {
     ${level}
     <div class="ph-head"><h2>★ ${chosen.length ? "Your subjects" : "Suggested subjects"}</h2><a href="#/subjects">Edit</a></div>
     <ul class="ph-shelf">${favs.map((s) => `<li><a class="cv" href="#/subject/${s.id}" style="${tint(s)}"><small>${esc(s.level)}</small><b>${esc(s.name)}</b>${art(s)}${diagram(s.course)}<span><i><i style="width:${Math.round((s.done / s.of) * 100)}%"></i></i>${s.done} of ${s.of} topics</span></a></li>`).join("")}</ul>
-    ${recent}</div>`;
+    ${examTimeline(favs)}${recent}</div>`;
 }

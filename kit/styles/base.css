@@ -1281,3 +1281,6 @@ p:has(> .cb-r) { display: flow-root; }
 
 /* no cartoon drawings: the glass tiles and the subject figures are Gradify's motifs (the app already hides these) */
 :root body :is(.cb-sp, .g-art) { display: none !important; }
+
+/* buttons and chips share one corner */
+:root body :is(.btn, .btn.btn, .chip.chip, .share-btn) { border-radius: 12px !important; }

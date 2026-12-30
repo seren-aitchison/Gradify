@@ -31,7 +31,7 @@
 .ph .ph-shelf { display: flex; gap: 10px; overflow-x: auto; padding: 12px; border-radius: 22px; border: 1px solid rgba(var(--ink-rgb), .09); background: rgba(var(--ink-rgb), .03); scrollbar-width: none; }
 .ph-shelf li { flex: none; }
 /* a subject's cover: a book with a spine, its name, the arches and how far you've got */
-.ph-shelf .cv { position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 3px; width: 126px; height: 172px; padding: 12px 11px 11px 19px; border-radius: 6px 14px 14px 6px; color: #14141a; text-decoration: none; background: linear-gradient(165deg, color-mix(in srgb, var(--site) 58%, #fff), color-mix(in srgb, var(--site) 26%, #fff)); box-shadow: 0 14px 18px -13px color-mix(in srgb, var(--site) 80%, #000); transition: transform .25s cubic-bezier(.2, 1.4, .4, 1); }
+.ph-shelf .cv { position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 3px; width: 126px; height: 188px; padding: 12px 11px 11px 19px; border-radius: 6px 14px 14px 6px; color: #14141a; text-decoration: none; background: linear-gradient(165deg, color-mix(in srgb, var(--site) 58%, #fff), color-mix(in srgb, var(--site) 26%, #fff)); box-shadow: 0 14px 18px -13px color-mix(in srgb, var(--site) 80%, #000); transition: transform .25s cubic-bezier(.2, 1.4, .4, 1); }
 .ph-shelf .cv::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 9px; background: color-mix(in srgb, var(--site) 80%, #fff); box-shadow: inset -2px 0 2px rgba(0, 0, 0, .14), 1px 0 0 rgba(255, 255, 255, .7); }
 .ph-shelf .cv:hover { transform: translateY(-5px) rotate(-1.5deg); }
 .ph-shelf .cv small { font-size: 10px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; opacity: .6; }
@@ -48,9 +48,9 @@
 .ph-track { position: relative; height: 8px; margin: 10px 14px 4px; border-radius: 8px; background: linear-gradient(90deg, #6a4bff, #2bc8ff, #4be07a); }
 .ph-track i { position: absolute; top: 50%; translate: -50% -50%; min-width: 34px; padding: 4px 5px; border-radius: 999px; background: rgba(255, 255, 255, .9); color: #14141a; text-align: center; font-style: normal; font-size: 11px; font-weight: 700; }
 /* the subject's sticker on its cover */
-.ph-shelf .cv .mo-figure { position: absolute; left: 17px; right: auto; bottom: 44px; width: 101px; height: 62px; box-sizing: border-box; padding: 4px; border-radius: 8px; background: #fff; box-shadow: 0 0 0 1px rgba(22, 22, 48, .1), 0 8px 14px -8px rgba(22, 22, 48, .5); }
+.ph-shelf .cv .mo-figure { position: absolute; left: 17px; right: auto; bottom: 44px; width: 101px; height: 70px; box-sizing: border-box; padding: 10px; border-radius: 10px; background: #fff; box-shadow: 0 0 0 1px rgba(22, 22, 48, .1), 0 8px 14px -8px rgba(22, 22, 48, .5); }
 .ph-shelf .cv svg:not(.mo-figure) { opacity: .75; }
-.ph-box > i .mo-figure { position: absolute; inset: auto; left: 10px; top: 34px; width: 58px; height: 44px; box-sizing: border-box; padding: 2px; border-radius: 6px; background: #fff; box-shadow: 0 2px 6px rgba(0, 0, 0, .2); }
+.ph-box > i .mo-figure { position: absolute; inset: auto; left: 10px; top: 34px; width: 58px; height: 46px; box-sizing: border-box; padding: 5px; border-radius: 7px; background: #fff; box-shadow: 0 2px 6px rgba(0, 0, 0, .2); }
 
 /* the covers are as quiet as the folders: one solid tint each */
 .ph-shelf .cv { background: color-mix(in srgb, var(--site) 26%, #f4f4f6) !important; }
@@ -68,3 +68,16 @@
 .ph-tiles .gb-sq { width: 40px; height: 42px; }
 .ph-tiles .gb-sq text { font-size: 30px; font-weight: 700; fill: #fff; }
 .ph-tiles em { font-style: normal; font-size: 20px; color: var(--mute); margin-left: 4px; }
+
+/* the next milestone's bar is cut into ticks */
+.ph-level > i { height: 16px; -webkit-mask: repeating-linear-gradient(90deg, #000 0 5px, transparent 5px 8px); mask: repeating-linear-gradient(90deg, #000 0 5px, transparent 5px 8px); }
+/* your exam timeline */
+.xt { padding: 16px; border-radius: 20px; border: 1px solid rgba(var(--ink-rgb), .1); background: var(--bg); }
+.xt ol { list-style: none; margin: 0; padding: 0; }
+.xt li { position: relative; padding: 0 0 18px 30px; }
+.xt li:last-child { padding-bottom: 0; }
+.xt li::before { content: ""; position: absolute; left: 3px; top: 3px; width: 10px; height: 10px; border-radius: 4px; background: var(--fg); transform: rotate(45deg); }
+.xt li:not(:last-child)::after { content: ""; position: absolute; left: 7px; top: 19px; bottom: 2px; width: 2px; background: rgba(var(--ink-rgb), .15); }
+.xt a { display: grid; color: var(--fg); text-decoration: none; }
+.xt b { font-size: 14px; }
+.xt small { font-size: 12px; color: var(--mute); }

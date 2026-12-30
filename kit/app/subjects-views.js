@@ -3,7 +3,7 @@
 import { lined, diagram } from "./subject-motifs.js";
 import { distance } from "./distance.js";
 import { examCalendar } from "./exam-calendar.js";
-import { todayTasks, resumeBar, readiness } from "./study-widgets.js";
+import { todayTasks, resumeBar, readiness, nextPaper, todayCard, quickActions } from "./study-widgets.js";
 import { SUBJECTS } from "../exam-bank/subjects.js";
 import { BANKS } from "../exam-bank/index.js";
 import { parseBank } from "../exam-bank/parse.js";
@@ -64,7 +64,8 @@ export async function renderSubjects(view, id, tab, store) {
   const s = SUBJECTS.find((x) => x.id === id);
   if (!s) {
     const all = await withProgress(SUBJECTS, store);
-    view.innerHTML = `${css()}<section class="sj"><header class="sj-title dist-host">${distance("folders")}<div><h1>Subjects</h1><p>Every GCSE and A level subject, with your progress on each.</p></div></header>${["GCSE", "A level"].map((l) => `<h2>${l}</h2><div class="sj-grid">${all.filter((x) => x.level === l).map(subjectTile).join("")}</div>`).join("")}${await resumeBar(store)}</section>`;
+    view.innerHTML = `${css()}<section class="sj"><header class="sj-title dist-host">${distance("folders")}<div><h1>Subjects</h1><p>Your progress in every subject.</p></div></header><div class="sf" role="search"><input type="search" aria-label="Find a subject" placeholder="Find a subject"><div>${["All", "GCSE", "A level"].map((l, i) => `<button type="button" data-level="${l}" aria-pressed="${!i}">${l}</button>`).join("")}</div></div>${["GCSE", "A level"].map((l) => `<h2>${l}</h2><div class="sj-grid">${all.filter((x) => x.level === l).map(subjectTile).join("")}</div>`).join("")}${await resumeBar(store)}</section>`;
+    subjectFilter(view);
     return;
   }
   tab = ["practice", "papers"].includes(tab) ? tab : "home";
@@ -81,7 +82,7 @@ export async function renderSubjects(view, id, tab, store) {
     const log = await loadLog(store), here = log.filter((x) => x.bank === bank.id);
     const { week, streak } = activity([...reviews.map((r) => r.reviewed_at || r.created_at || r.at).filter(Boolean), ...log.map((x) => x.t)]);
     const top = Math.max(5, ...week.map((d) => d.n));
-    chart = `${readiness(topics, marks)}<h2>Activity</h2><div class="sj-card"><p class="sj-streak"><b>${streak}</b><span>${streak === 1 ? "day" : "days"} in a row</span></p><ol class="sj-bars">${week.map((d) => `<li aria-label="${d.n} answered"><i style="height:${Math.round((d.n / top) * 100)}%"></i><span>${d.letter}</span></li>`).join("")}</ol><p class="sj-none">Questions and flashcards answered in the last 7 days.</p></div>${thisWeek(bank, topics, marks, here)}${milestonePanel(milestones(here.length, streak))}`;
+    chart = `${quickActions(s)}${readiness(topics, marks)}<h2>Activity</h2><div class="sj-card"><p class="sj-streak"><b>${streak}</b><span>${streak === 1 ? "day" : "days"} in a row</span></p><ol class="sj-bars">${week.map((d) => `<li aria-label="${d.n} answered"><i style="height:${Math.round((d.n / top) * 100)}%"></i><span>${d.letter}</span></li>`).join("")}</ol><p class="sj-none">Answers in the last 7 days.</p></div>${thisWeek(bank, topics, marks, here)}${milestonePanel(milestones(here.length, streak))}`;
   }
   const tabs = `<nav class="sj-tabs" aria-label="${esc(s.name)}">${[["home", "Home"], ["practice", "Practice", topics.length], ["papers", "Papers", s.papers.length]].map(([k, t, n]) => `<a href="#/subject/${s.id}${k === "home" ? "" : `/${k}`}"${k === tab ? ` aria-current="page"` : ""}>${t}${n ? ` <small>${n}</small>` : ""}</a>`).join("")}</nav>`;
   const list = `<ul class="sj-topics">${rows}</ul>${s.lessons ? `<p class="sj-none"><a href="${s.lessons}">Open the ${esc(s.name)} lessons</a></p>` : ""}`;
@@ -90,11 +91,29 @@ export async function renderSubjects(view, id, tab, store) {
     ${tab === "papers" ? `${s.papers.length ? examCalendar(s.papers) : ""}${papers}<h2>Practice papers</h2><ul class="sj-mocks">${["a", "b", "c"].map((x) => `<li><a href="#/papers/${bank.id}/${x}">Paper ${x.toUpperCase()}<span>Timed, with mark scheme</span></a></li>`).join("")}</ul>` : tab === "practice" ? list : `${papers}${chart}<h2>Topics</h2>${list}`}${await resumeBar(store)}</section>`;
 }
 
+// shows only the subjects whose level and name match
+function subjectFilter(view) {
+  const box = view.querySelector(".sf");
+  if (!box) return;
+  let level = "All";
+  const show = () => {
+    const q = box.querySelector("input").value.trim().toLowerCase();
+    view.querySelectorAll(".sj-grid").forEach((grid) => {
+      const wrong = level !== "All" && grid.previousElementSibling.textContent !== level;
+      let any = false;
+      grid.querySelectorAll(".sj-tile").forEach((t) => { t.hidden = wrong || !t.querySelector(".sj-name b").textContent.toLowerCase().includes(q); any ||= !t.hidden; });
+      grid.hidden = grid.previousElementSibling.hidden = !any;
+    });
+  };
+  box.addEventListener("input", show);
+  box.addEventListener("click", (e) => { const b = e.target.closest("[data-level]"); if (!b) return; level = b.dataset.level; box.querySelectorAll("[data-level]").forEach((x) => x.setAttribute("aria-pressed", String(x === b))); show(); });
+}
+
 /** Today: a row of the subjects the learner is sitting (their exam plan's), or a way to all of them. */
 export async function todaySubjectsHtml(picks, store) {
   const mine = SUBJECTS.filter((s) => picks.includes(s.bank));
   const shown = await withProgress(mine.length ? mine : SUBJECTS.filter((s) => s.name === "Mathematics" || s.name === "Biology"), store);
-  return `${css()}<section class="sj sj-today dist-host">${distance("arches")}${await widgetsHtml(shown, store)}${await todayTasks(shown, store)}<div class="sj-row-head"><h2>Your subjects</h2><a href="#/subjects">All subjects</a></div><div class="sj-grid">${shown.map(subjectTile).join("")}</div></section>`;
+  return `${css()}<section class="sj sj-today dist-host">${distance("arches")}${await widgetsHtml(shown, store)}${await todayCard(shown, store)}${await todayTasks(shown, store)}<div class="sj-row-head"><h2>Your subjects</h2><a href="#/subjects">All subjects</a></div><div class="sj-grid">${shown.map(subjectTile).join("")}</div></section>`;
 }
 // Today's widgets: where you were, four round shortcuts, and the next paper as a date card
 async function widgetsHtml(shown, store) {
@@ -102,10 +121,8 @@ async function widgetsHtml(shown, store) {
   const bank = BANKS.find((b) => b.id === (last?.bank || shown[0].bank)), s = SUBJECTS.find((x) => x.bank === bank.id);
   const topics = parseBank((await bank.load()).default), marks = await loadMarks(store, bank.id);
   const topic = topics.find((t) => t.questions.some((q) => q.id === last?.q)) || topics[0], x = topicScore(topic, marks), pct = Math.round((x.tried / topic.questions.length) * 100);
-  const today = dayKey(Date.now());
-  const next = shown.flatMap((y) => y.papers.map(([name, date]) => ({ name: `${y.name} ${name}`, date, id: y.id }))).filter((p) => p.date >= today).sort((a, b) => a.date.localeCompare(b.date))[0];
   const tiles = [["#/papers", "Exam papers", "blue", "M7 3h7l4 4v14H7zM14 3v4h4M10 12h5M10 16h5"], ["#/cards", "Flashcards", "violet", "M4 8h12v12H4zM8 4h12v12"], ["#/subjects", "Subjects", "teal", "M4 6h6l2 2h8v11H4z"], ["#/progress", "Milestones", "amber", "M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6-4.5-4.1 6-.7z"]];
   return `<a class="wg wg-continue" style="${tint(s)}" href="#/examq/${bank.id}/${esc(topic.ref)}"><i class="wg-thumb" aria-hidden="true"><i></i></i><span><b>${last ? "Continue practising" : "Start practising"}</b><small>${esc(s.name)} · ${esc(topic.title)}</small><span class="wg-bar"><i><i style="width:${pct}%"></i></i>${pct}% done</span></span><em aria-hidden="true">›</em></a>
     ${glassCss()}<nav class="wg-tiles" aria-label="Shortcuts">${tiles.map(([href, label, tone, d]) => `<a href="${href}">${glassSquare(1, tone, "count", "", d)}<span>${label}</span></a>`).join("")}</nav>
-    ${next ? `<a class="wg wg-date" href="#/subject/${next.id}/papers"><time datetime="${next.date}"><small>${local(next.date).toLocaleDateString("en-GB", { month: "short" })}</small>${local(next.date).getDate()}</time><span><b>${esc(next.name)}</b><small>${local(next.date).toLocaleDateString("en-GB", { weekday: "long", year: "numeric", month: "long" })} · ${Math.round((local(next.date) - local(today)) / 86_400_000)} days away</small></span><em aria-hidden="true">›</em></a>` : ""}`;
+    ${nextPaper(shown)}`;
 }
