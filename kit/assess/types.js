@@ -214,7 +214,7 @@ export const TYPES = {
         <div data-pane="type"><label class="sr-only" for="${k}-ex">Your answer</label><textarea id="${k}-ex" class="aq-text" rows="5" placeholder="Write your answer as you would in the exam."></textarea></div>
         <div data-pane="draw" class="aq-draw" hidden><canvas width="900" height="520" role="img" aria-label="Drawing area: write or draw your answer with a finger, pen or mouse. Type instead if you can't draw."></canvas><button type="button" class="aq-clear">Clear</button></div>
         <div data-pane="photo" class="aq-photo" hidden><label>Photo of your handwritten answer<input type="file" class="aq-file" accept="image/*"></label><img class="aq-photo-view" alt="Your photo" hidden><p class="aq-photo-note" role="status"></p></div>
-        ${Q.steps?.length ? `<div class="aq-help"><ol class="aq-steps-list" aria-live="polite"></ol><button type="button" class="aq-step">Help me step by step</button></div>` : ""}
+        ${Q.steps?.length ? `<div class="aq-help"><ol class="aq-steps-list" aria-live="polite"></ol><button type="button" class="aq-step">Hint</button></div>` : ""}
         <label class="aq-paper"><input type="checkbox" class="aq-onpaper"> I answered on paper</label>
         <button type="button" class="btn btn-ghost lg btn-sm aq-submit" disabled><span>Check answer</span></button>
         <div class="aq-model aq-scheme" hidden>
@@ -284,7 +284,7 @@ export const TYPES = {
       step?.addEventListener("click", () => {
         const list = box.querySelector(".aq-steps-list");
         list.insertAdjacentHTML("beforeend", `<li>${inline(Q.steps[list.children.length])}</li>`);
-        if (list.children.length >= Q.steps.length) step.hidden = true; else step.textContent = "Next step";
+        if (list.children.length >= Q.steps.length) step.hidden = true; else step.textContent = "Another hint";
       });
       box.querySelector(".aq-retry").addEventListener("click", () => {
         text.value = ""; paper.checked = false; input.reset(); workId = newId();

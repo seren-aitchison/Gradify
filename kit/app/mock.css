@@ -65,3 +65,20 @@
 }
 :root.xq-full .xm { padding-bottom: 110px; }
 .xm .xf-foot[hidden] { display: none; }
+/* hints in a sitting, and why each answer is the answer afterwards */
+.xm-hint { margin: 0 0 12px; }
+.xm-hint ol { margin: 0 0 8px; padding: 0; list-style: none; }
+.xm-hint li { padding: 10px 14px; margin-bottom: 6px; border-radius: 14px 14px 14px 4px; background: color-mix(in srgb, #4641ff 9%, var(--bg)); font-size: 14px; line-height: 1.5; }
+.xm-hint button { border: 1px solid rgba(var(--ink-rgb), .2); border-radius: 99px; padding: 8px 16px; background: var(--bg); color: var(--fg); font: 600 13px var(--sans); }
+.xm-why { border: 1px solid rgba(var(--ink-rgb), .12); border-radius: 14px; padding: 0 14px; margin-bottom: 10px; text-align: left; }
+.xm-why summary { display: flex; justify-content: space-between; gap: 10px; padding: 14px 0; cursor: pointer; list-style: none; }
+.xm-why summary span { color: #a3153a; font-size: 14px; font-weight: 600; }
+.xm-why summary span.full { color: #0b7a69; }
+.xm .xm-why .xm-text { font-size: 15px; margin-top: 0; }
+.xm-got { list-style: none; padding: 0; margin: 0; }
+.xm-got li { padding: 5px 0 5px 24px; position: relative; font-size: 14px; }
+.xm-got li::before { position: absolute; left: 0; font-weight: 700; }
+.xm-got .yes::before { content: "✓"; color: #0b7a69; }
+.xm-got .no::before { content: "✗"; color: #a3153a; }
+.xm-reason { padding: 12px 14px; border-radius: 12px; background: color-mix(in srgb, #4641ff 7%, var(--bg)); font-size: 14px; line-height: 1.65; }
+.xm-reason b { display: block; margin-bottom: 2px; }

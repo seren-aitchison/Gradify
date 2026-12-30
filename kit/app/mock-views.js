@@ -66,6 +66,7 @@ export async function renderMock(view, bankId, letter, store) {
     function show() {
       const i = sitting.at, { q } = paper[i], answered = paper.filter((x) => sitting.answers[x.q.id]?.trim()).length;
       body.innerHTML = `<article>${number(i)}<span class="xm-marks">${marksOf(q.marks)}</span><p class="xm-text">${esc(q.q)}</p>${figureHtml(q.figure)}
+        <div class="xm-hint"><ol aria-live="polite">${q.steps.slice(0, sitting.hints?.[q.id] || 0).map((s) => `<li>${esc(s)}</li>`).join("")}</ol>${(sitting.hints?.[q.id] || 0) < q.steps.length ? `<button type="button" data-do="hint">${sitting.hints?.[q.id] ? "Another hint" : "Hint"}</button>` : ""}</div>
         <label><span class="sr-only">Your answer to question ${i + 1}</span><textarea class="xm-answer" rows="${Math.min(12, q.marks * 2 + 2)}">${esc(sitting.answers[q.id] || "")}</textarea></label></article>`;
       body.querySelector("textarea").addEventListener("input", (e) => { sitting.answers[q.id] = e.target.value; save(); });
       mapBtn.textContent = `Question ${i + 1} of ${paper.length}`;
@@ -85,10 +86,11 @@ export async function renderMock(view, bankId, letter, store) {
       else if (b.dataset.do === "back") sitting.at--;
       else if (b.dataset.do === "next" && sitting.at < paper.length - 1) sitting.at++;
       else if (b.dataset.do === "next") { show(); return toggleMap(true); }
+      else if (b.dataset.do === "hint") { const q = paper[sitting.at].q.id; sitting.hints = { ...sitting.hints, [q]: (sitting.hints?.[q] || 0) + 1 }; }
       else if (b.dataset.do === "flag") { const q = paper[sitting.at].q.id; sitting.flags = sitting.flags.includes(q) ? sitting.flags.filter((x) => x !== q) : [...sitting.flags, q]; }
       else if (b.dataset.do === "finish") { sitting.phase = "marking"; sitting.at = 0; sitting.points = {}; sitting.used = Math.round((Date.now() - (sitting.ends - minutes * 60_000)) / 60_000); save(); return mark(); }
       else return;
-      save(); show(); scrollTo(0, 0);
+      save(); show(); if (b.dataset.do !== "hint") scrollTo(0, 0);
     });
     const timer = setInterval(tick, 1000);
     show(); tick();
@@ -136,6 +138,13 @@ export async function renderMock(view, bankId, letter, store) {
     const el = root(`<p class="xq-back"><a href="#/papers">All papers</a></p>
       <div class="xm-result"><div class="xm-dial" style="--p:${pct}%"><b>${pct}%</b></div><h1>${have} of ${total} marks</h1><p>${esc(title(bank, letter))}${sitting.used ? ` · ${sitting.used} min of ${minutes}` : ""}</p></div>
       <h2>By topic, weakest first</h2><ul class="xm-topics">${topics.map((t) => `<li><a href="#/examq/${bank.id}/${esc(t.ref)}"><span><b>${esc(t.title)}</b><em>${t.have}/${t.of}</em></span><span class="xq-bar" role="img" aria-label="${t.have} of ${t.of} marks"><i style="--p:${Math.round((t.have / t.of) * 100)}%"></i></span></a></li>`).join("")}</ul>
+      <h2>Why each answer is the answer</h2>
+      ${paper.map(({ q }, i) => { const ticked = sitting.points?.[q.id] || [], n = got(sitting, q), used = sitting.hints?.[q.id]; return `<details class="xm-why" ${n < q.marks ? "open" : ""}><summary><b>Question ${i + 1}</b><span class="${n >= q.marks ? "full" : ""}">${n}/${marksOf(q.marks)}${used ? " · hint used" : ""}</span></summary>
+        <p class="xm-text">${esc(q.q)}</p>${figureHtml(q.figure)}
+        <h3>Your answer</h3><p class="xm-yours">${esc(sitting.answers[q.id]?.trim() || "Nothing typed.")}</p>
+        <h3>The marks</h3><ul class="xm-got">${q.points.map((x, k) => `<li class="${ticked[k] ? "yes" : "no"}"><span class="sr-only">${ticked[k] ? "Got: " : "Missed: "}</span>${esc(x)}</li>`).join("")}</ul>
+        <p class="xm-model"><b>Answer</b> ${esc(q.model)}</p>
+        ${q.why ? `<p class="xm-reason"><b>Why</b> ${esc(q.why)}</p>` : `<p class="xm-reason"><b>How to get there</b> ${esc(q.steps.join(" "))}</p>`}</details>`; }).join("")}
       <div class="xm-actions"><a class="xf-btn main" href="#/examq/${bank.id}/${esc(topics[0].ref)}">Practise ${esc(topics[0].title)}</a><button type="button" class="xf-btn" data-do="review">Review the marking</button><button type="button" class="xf-btn" data-do="begin">Sit it again</button></div>`);
     el.querySelector('[data-do="review"]').addEventListener("click", () => { sitting.phase = "marking"; sitting.at = 0; save(); mark(); });
     el.querySelector('[data-do="begin"]').addEventListener("click", begin);
