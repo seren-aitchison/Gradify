@@ -47,11 +47,12 @@ test("every topic has a question with a diagram or data table, and each one draw
   }
 });
 
-test("GCSE Maths and sciences explain every answer, and every question has a hint", async () => {
+test("every question has a hint and an explanation of its answer", async () => {
   for (const bank of BANKS) {
-    const qs = parseBank((await bank.load()).default).flatMap((t) => t.questions);
-    for (const q of qs) assert.ok(q.steps.length, `${bank.id}: no hint for ${q.q}`);
-    if (/^gcse-(maths|biology|chemistry|physics)$/.test(bank.id)) for (const q of qs) assert.ok(q.why.length > 40, `${bank.id}: no explanation for ${q.q}`);
+    for (const q of parseBank((await bank.load()).default).flatMap((t) => t.questions)) {
+      assert.ok(q.steps.length, `${bank.id}: no hint for ${q.q}`);
+      assert.ok(q.why?.length > 40, `${bank.id}: no explanation for ${q.q}`);
+    }
   }
 });
 
