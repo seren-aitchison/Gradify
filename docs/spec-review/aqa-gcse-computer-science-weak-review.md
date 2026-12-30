@@ -23,7 +23,7 @@ Review of the 160 statements whose only proposals are weak-confidence, read agai
 | 3.3.7.b, c, h | sample, sampling rate, file-size formula | u06-11 Sound | objectives cover sampling and the size calculation |
 
 ## Not recommended
-- Networking, security, operating systems, databases, and ethics statements (3.4.3, 3.5, 3.6, 3.7, 3.8): no GCSE lesson in the library teaches them; they need new lessons.
+- Networking, security, operating systems, architecture, databases and ethics statements (3.4.3, 3.4.5, 3.5, 3.6, 3.7, 3.8): the weak proposals point at the wrong lessons (Abstraction, What is computer science?). **Correction (30 Dec 2026): the library does have GCSE-tagged lessons for these** (units u07 architecture, u08 operating systems and software, u09 networks, u10 databases, u12 security, copyright, environment), which the matcher never proposed. They need proper mapping, not new lessons. See DECISIONS.md.
 - 3.2.10.g and 3.2.10.j (local variables): only the A level scope lesson covers them.
 - 3.3.8 compression rows: the proposed lesson is A level (Huffman); GCSE run-length encoding fits 3.3.8.h only if its text is confirmed.
 - Pure fragments ("boundary.", "interpret them…", "own code to carry out statements)") would inflate coverage if recorded one by one.
