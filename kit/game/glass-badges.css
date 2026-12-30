@@ -1,0 +1,37 @@
+/* the milestones panel (kit/game/glass-badges.js): black in both themes, so the glass has something to shine on */
+.gb { display: grid; gap: 22px; padding: 20px 18px; border-radius: 26px; background: #08080a; color: #f4f4f6; border: 1px solid #222228; box-shadow: 0 26px 44px -30px rgba(0, 0, 0, .7); }
+.gb header { display: flex; align-items: center; gap: 12px; }
+.gb header div { flex: 1; min-width: 0; }
+.gb header h3, .gb header p { margin: 0; font-size: 16px; background: none; }
+:root body .gb header h3 { color: #f4f4f6; -webkit-text-fill-color: #f4f4f6; text-transform: uppercase; letter-spacing: .08em; font-size: 14px; }
+.gb header p { font-size: 13px; color: #93939c; }
+.gb-ic { display: grid; grid-template-columns: repeat(2, 7px); gap: 3px; place-content: center; width: 40px; height: 40px; border-radius: 12px; background: #17171b; border: 1px solid #2a2a31; }
+.gb-ic i { width: 7px; height: 7px; border: 1.5px solid #e8e8ee; border-radius: 1px; transform: rotate(45deg); }
+.gb fieldset { display: flex; margin: 0; padding: 3px; border: 1px solid #25252b; border-radius: 11px; background: #111114; }
+.gb fieldset span { display: block; padding: 5px 10px; border-radius: 8px; font-size: 13px; color: #93939c; cursor: pointer; }
+.gb fieldset input { position: absolute; opacity: 0; pointer-events: none; }
+.gb fieldset input:checked + span { background: #27272e; color: #fff; }
+.gb fieldset input:focus-visible + span { outline: 2px solid #fff; }
+.gb ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 20px 8px; margin: 0; padding: 0; list-style: none; }
+.gb:has(input[value="earned"]:checked) li:not(.got) { display: none; }
+.gb li { display: grid; justify-items: center; align-content: start; gap: 3px; text-align: center; }
+.gb-sq { width: min(100%, 100px); height: auto; overflow: visible; filter: drop-shadow(0 8px 14px color-mix(in srgb, var(--glow) 45%, transparent)); transition: transform .3s cubic-bezier(.2, 1.4, .4, 1); }
+.gb li:hover .gb-sq { transform: rotate(3deg) scale(1.06); }
+.gb-sq text { fill: #fff; font: 500 19px var(--font, system-ui, sans-serif); letter-spacing: -.02em; }
+.gb li.off .gb-sq text { fill: #a5a5ad; }
+.gb li b { margin-top: 6px; font-size: 13px; font-weight: 500; line-height: 1.25; }
+.gb li span { font-size: 12px; color: #8b8b94; }
+.gb li.off b { color: #9a9aa3; }
+.gb .gb-prog { display: flex; align-items: center; gap: 6px; }
+.gb-prog > i { width: 38px; height: 4px; border-radius: 4px; background: #2a2a31; overflow: hidden; }
+.gb-prog i i { display: block; height: 100%; background: #fff; }
+.gb .gb-none { display: none; margin: 0; font-size: 13px; color: #93939c; text-align: center; }
+.gb:has(input[value="earned"]:checked) .gb-none { display: block; }
+.gb-weeks { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding-top: 16px; border-top: 1px solid #202026; }
+.gb-weeks > div { display: grid; font-size: 14px; }
+.gb-weeks span { color: #8b8b94; font-size: 12.5px; }
+.gb-weeks ol { display: grid; grid-template-columns: repeat(14, 11px); gap: 4px; margin: 0; padding: 0 0 14px; list-style: none; }
+.gb-weeks li { position: relative; }
+.gb-weeks li i { display: block; height: 20px; border-radius: 3px; background: rgba(255, 255, 255, var(--o)); }
+.gb-weeks li.now i { outline: 1px dashed #b9b9c2; outline-offset: 1px; }
+.gb-weeks small { position: absolute; top: 24px; left: 0; font-size: 10.5px; color: #6f6f78; white-space: nowrap; }

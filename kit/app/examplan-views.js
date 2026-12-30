@@ -58,5 +58,5 @@ export async function mountExamPlan(box, store) {
 export async function mountExamToday(box, store) {
   const picks = await loadPicks(store);
   const { plan } = picks.length ? await build(store, picks, 1) : { plan: [] };
-  box.innerHTML = `${css()}${plan[0] ? `<article class="panel glass xp xp-today"><span class="kicker">Today's exam practice</span>${session(plan[0])}</article>` : ""}${todaySubjectsHtml(picks)}`;
+  box.innerHTML = `${css()}${plan[0] ? `<article class="panel glass xp xp-today"><span class="kicker">Today's exam practice</span>${session(plan[0])}</article>` : ""}${await todaySubjectsHtml(picks, store)}`;
 }

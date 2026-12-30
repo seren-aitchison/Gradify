@@ -3188,3 +3188,11 @@ p:has(> .cb-r) { display: flow-root; min-height: 54px; }
 
 /* the drawing beside a screen's title */
 .sup-head { display: flow-root; } .sup-head > .sup-art { float: right; margin: 0 0 6px 12px; } .sup-head > .sup-art .g-art { height: 72px; width: auto; }
+
+/* the tab bar floats, and the open tab is a raised white pill */
+:root body .tabbar { border-radius: 999px; padding: 6px; box-shadow: 0 16px 34px -18px rgba(22, 22, 48, .45); }
+:root body .tabbar a { border-radius: 999px; }
+:root body .tabbar a[aria-current="true"] { background: var(--bg) !important; box-shadow: 0 6px 14px -6px rgba(22, 22, 48, .35), 0 0 0 1px rgba(var(--ink-rgb), .08) !important; }
+:root body .cbar-pill { border-radius: 999px; }
+:root body .cbar-tab { border-radius: 999px; }
+:root body .cbar-tab.on { background: var(--bg); box-shadow: 0 6px 14px -6px rgba(22, 22, 48, .35), 0 0 0 1px rgba(var(--ink-rgb), .08); }

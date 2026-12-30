@@ -1,6 +1,7 @@
 // The Journey page (journey.html): the learner's whole Gradify progress in one place, and what to do next.
 // Reads each course's own progress from this device (kit/course/course.js keeps it under "gradify.course.<slug>"),
 // computes everything with the game engine, and keeps only its own reward ledger ("gradify.game").
+import { milestonePanel, weekStrip } from "./glass-badges.js";
 import { toast as uiToast } from "../ui/feedback.js";
 import { notify } from "../ui/inbox.js";
 import { gameState, claim, dayKey, weekStart, DAY, unsynced, rewardKind, outsideCourses } from "./engine.js";
@@ -142,7 +143,7 @@ export async function mountJourney(root, { embedded = false, store = null, dotsE
           <section class="gj-card"><h2>Recent rewards</h2>${s.recent.length ? `<ul class="gj-recent">${s.recent.map((e) => `<li><b>+${e.xp}</b> ${esc(label(e))}<time>${new Date(e.t).toLocaleDateString("en-GB", { day: "numeric", month: "short" })}</time></li>`).join("")}</ul>` : `<p class="gj-sub">Nothing yet.</p>`}</section>
         </div>
       </div>
-      <section class="gj-card gj-collection" aria-label="Achievement collection"><h2>Collection</h2>${groups(A)}</section>`;
+      <section class="gj-collection" id="milestones" aria-label="Achievement collection">${milestonePanel(A.map((a) => ({ name: a.name, d: a.d, n: a.n, of: a.of, done: a.done, run: /days|weeks/i.test(a.d) && a.of > 1 })), { title: "Milestones" })}${weekStrip(H.calendar.keys())}</section>`;
     // the habits board: learning habits from the same events, each linked to where it's done (kit/game/habits-view.js)
     mountHabits(root.querySelector("#habits"), { events: s.events, goal: H.goal, actFor: (id) => {
       const c = recent(); if (!c) return { label: "Pick a course", href: "/explore.html" };
@@ -166,10 +167,6 @@ export async function mountJourney(root, { embedded = false, store = null, dotsE
       ${q.paid ? `<span class="gj-xp done">${ic("check")} +${q.xp}</span>` : q.done ? `<button class="gj-claim" data-claim="${esc(q.key)}">Claim +${q.xp} XP</button>` : `<span class="gj-qgo"><span class="gj-xp">${q.n} / ${q.of} · +${q.xp} XP</span><a class="gj-go" href="${esc(questLink(q)[0])}" tabindex="-1" aria-hidden="true">${esc(questLink(q)[1])} →</a></span>`}</li>`).join("")}</ul></section>`;
   }
   const badge = (a) => `<span class="gj-badge ${a.tier} ${a.done ? "on" : ""}">${ic(a.icon)}</span>`;
-  function groups(A) {
-    const by = new Map(); for (const a of A) (by.get(a.group) || by.set(a.group, []).get(a.group)).push(a);
-    return [...by].map(([g, list]) => `<h3>${esc(g)}</h3><ul class="gj-achs">${list.map((a) => `<li class="${a.done ? "on" : ""}" title="${esc(a.d)}">${badge(a)}<b>${esc(a.name)}</b><span class="gj-sub">${esc(a.d)}</span>${a.done ? `<span class="gj-sub">Unlocked${a.xp ? ` · +${a.xp} XP` : ""}</span>` : `<div class="gj-bar"><i style="width:${(100 * a.n) / a.of}%"></i></div><span class="gj-sub">${a.of === 1 ? "Not yet: one to go" : a.n ? `${fmt(a.n)} of ${fmt(a.of)}` : `Not started · ${fmt(a.of)} to go`}</span>`}</li>`).join("")}</ul>`).join("");
-  }
   function calendar(cal, rest) {
     const today = new Date(); today.setHours(0, 0, 0, 0);
     const start = weekStart(today.getTime() - 11 * 7 * DAY), cells = [];

@@ -1,6 +1,8 @@
 // #/papers: the paper portal. #/papers lists three timed practice papers for every subject, then the exam boards' own
 // past papers. #/papers/<bank>/<a|b|c> is one paper: a cover sheet, the sitting (countdown, question map, flags), then
 // marking against the scheme and the result by topic. The marks feed the exam plan like any other practice.
+import { distance } from "./distance.js";
+import { glassSquare, glassCss } from "../game/glass-badges.js";
 import { BANKS } from "../exam-bank/index.js";
 import { parseBank } from "../exam-bank/parse.js";
 import { figureHtml } from "../exam-bank/figures.js";
@@ -136,7 +138,7 @@ export async function renderMock(view, bankId, letter, store) {
       return { ref, title: qs[0].topic, of, have: qs.reduce((a, x) => a + got(sitting, x.q), 0) };
     }).sort((a, b) => a.have / a.of - b.have / b.of);
     const el = root(`<p class="xq-back"><a href="#/papers">All papers</a></p>
-      <div class="xm-result"><div class="xm-dial" style="--p:${pct}%"><b>${pct}%</b></div><h1>${have} of ${total} marks</h1><p>${esc(title(bank, letter))}${sitting.used ? ` · ${sitting.used} min of ${minutes}` : ""}</p></div>
+      <div class="xm-result dist-host">${distance("glass")}${glassCss()}<div class="xm-score" role="img" aria-label="${pct}%">${glassSquare(100, pct >= 70 ? "green" : pct >= 40 ? "amber" : "pink", "count", `${pct}%`)}</div><h1>${have} of ${total} marks</h1><p>${esc(title(bank, letter))}${sitting.used ? ` · ${sitting.used} min of ${minutes}` : ""}</p></div>
       <h2>By topic, weakest first</h2><ul class="xm-topics">${topics.map((t) => `<li><a href="#/examq/${bank.id}/${esc(t.ref)}"><span><b>${esc(t.title)}</b><em>${t.have}/${t.of}</em></span><span class="xq-bar" role="img" aria-label="${t.have} of ${t.of} marks"><i style="--p:${Math.round((t.have / t.of) * 100)}%"></i></span></a></li>`).join("")}</ul>
       <h2>Why each answer is the answer</h2>
       ${paper.map(({ q }, i) => { const ticked = sitting.points?.[q.id] || [], n = got(sitting, q), used = sitting.hints?.[q.id]; return `<details class="xm-why" ${n < q.marks ? "open" : ""}><summary><b>Question ${i + 1}</b><span class="${n >= q.marks ? "full" : ""}">${n}/${marksOf(q.marks)}${used ? " · hint used" : ""}</span></summary>
@@ -163,8 +165,9 @@ async function portal(view, store) {
     return `${Object.values(s.points || {}).flat().filter(Boolean).length} marks`;
   };
   const card = async (b) => `<li class="xm-subject" style="${tint(b.id)}"><h3>${esc(b.subject)}</h3><p>${(await Promise.all(LETTERS.map(async (x) => { const s = await state(`${b.id}-${x}`); return `<a href="#/papers/${b.id}/${x}" class="${s === "Start" ? "" : "on"}"><b>Paper ${x.toUpperCase()}</b><span>${s}</span></a>`; }))).join("")}</p></li>`;
-  const groups = await Promise.all(["GCSE", "A-level"].map(async (l) => `<h2>${l === "GCSE" ? "GCSE" : "A level"}</h2><ul class="xm-grid">${(await Promise.all(BANKS.filter((b) => b.level === l).map(card))).join("")}</ul>`));
-  view.innerHTML = `${css()}<section class="xq xm"><h1>Exam papers</h1><p>Timed practice papers with mark schemes for every GCSE and A level subject. Written by Gradify and AI-checked.</p>
+  const groups = await Promise.all(["GCSE", "A-level"].map(async (l) => `<h2 data-level="${l === "GCSE" ? "GCSE" : "A level"}">${l === "GCSE" ? "GCSE" : "A level"}</h2><ul class="xm-grid">${(await Promise.all(BANKS.filter((b) => b.level === l).map(card))).join("")}</ul>`));
+  view.innerHTML = `${css()}<section class="xq xm"><header class="xm-hero dist-host">${distance("papers")}<p aria-hidden="true">${["666666", "8c27ca", "69bbff", "6aa84f", "ffc002"].map((c, i) => `<i style="--c:#${c};--i:${i}"></i>`).join("")}<i class="top"></i></p><h1>Exam papers</h1><span>Timed practice papers with mark schemes for every GCSE and A level subject. Written by Gradify and AI-checked.</span><nav aria-label="Level"><a href="#/papers" data-to="GCSE">GCSE</a><a href="#/papers" data-to="A level">A level</a></nav></header>
     ${groups.join("")}
     <h2>Past papers from the exam boards</h2><p>These open the board's own website.</p><ul class="xm-boards">${BOARDS.map(([name, what, url]) => `<li><a href="${esc(url)}" target="_blank" rel="noopener noreferrer"><b>${esc(name)}</b><span>${esc(what)}</span></a></li>`).join("")}</ul></section>`;
+  view.querySelectorAll("[data-to]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); view.querySelector(`h2[data-level="${a.dataset.to}"]`)?.scrollIntoView({ behavior: "smooth" }); }));
 }

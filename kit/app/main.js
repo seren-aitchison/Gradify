@@ -1,5 +1,6 @@
 // Gradify app: bring your notes, get a checked study pack, revise it, and watch your progress.
 // Every screen reads and writes the same store, so they always agree.
+import { profileHero } from "./profile-hero.js";
 import { examSeasonLine } from "../data/compare.js";
 import { passwordFormHtml, wirePasswordForm } from "./password-form.js";
 import { heroArt } from "../ui/art.js";
@@ -2441,8 +2442,10 @@ async function renderAccount() {
   const consentNow = await consent(store).catch(() => null);
   const user = store.mode === "cloud" ? await store.user() : null;
   const s = siteOf(profile.site);
+  const hero = await profileHero(store, profile.display_name).catch((e) => { console.warn("Profile", e); return ""; });
   view.innerHTML = `<section class="account">
     <h1>Account</h1>
+    <div data-pane="account">${hero}</div>
     <article class="panel glass">
       ${user ? `<div class="panel-head"><div><h3>Signed in</h3><p class="sub">${esc(user.email)} · your notes and progress are saved to your Gradify account.</p></div><button type="button" class="btn btn-ghost lg btn-sm" id="signout"><span>Sign out</span></button></div>
         <form id="newpw" class="signin pw-form" novalidate><label for="newpw-pass">Set or change your password</label><span class="pw-wrap"><input id="newpw-pass" type="password" minlength="8" autocomplete="new-password" aria-describedby="newpw-hint"><button type="button" class="btn btn-ghost btn-sm" id="newpw-show" aria-controls="newpw-pass" aria-pressed="false">Show password</button></span><p class="sub" id="newpw-hint">At least 8 characters. This is also where you land after a password reset email.</p><p class="pw-err" role="alert"></p><button class="btn btn-primary lg btn-sm" type="submit"><span>Save password</span></button></form>`

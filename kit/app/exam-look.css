@@ -52,3 +52,18 @@
 :root:not(#gl) body main .panel.panel { border: 1px solid rgba(var(--ink-rgb), .11) !important; box-shadow: none !important; }
 :root:not(#gl) body main :is(.panel, .wd, .pt-next, .g-action).panel.panel.panel.panel { border-color: rgba(var(--ink-rgb), .11) !important; }
 :root:not(#gl) body main :is(.ph-sec.pt-next, .ph-sec.pt-next.ph-sec) { background: var(--bg) !important; border: 1px solid rgba(var(--ink-rgb), .11) !important; box-shadow: none !important; }
+
+/* Gradify's pink, yellow and blue edges, back on the cards, with a 3px ledge underneath */
+:root { --pyb: linear-gradient(120deg, #f055dd, #ffc002 50%, #69bbff); }
+:root:not(#gl) body :is(main .panel.panel.panel.panel.panel, main :is(.ph-sec.pt-next, .ph-sec.pt-next.ph-sec), main .ph-sec, main .ph-stat, .wg, .sj-card, .sj-papers li, .sj-week, .sj-head, .ph-hero.ph-hero, .ph-shelf.ph-shelf, .xm-hero, .xq-q, .gb) {
+  border: 2px solid transparent !important; background: linear-gradient(var(--edge-fill, var(--bg)), var(--edge-fill, var(--bg))) padding-box, var(--pyb) border-box !important; box-shadow: 0 3px 0 rgba(240, 85, 221, .16), 0 12px 24px -18px rgba(105, 187, 255, .8) !important; }
+:root body .gb { --edge-fill: #08080a; }
+:root body .sj-head { --edge-fill: color-mix(in srgb, var(--site) 34%, var(--bg)); }
+/* the bar and the open screen tab get the three colours too */
+:root:not(#gl) body .wrap.lo-shell > .bar.app-bar { border: 0 !important; border-bottom: 2px solid transparent !important; background: linear-gradient(var(--bg), var(--bg)) padding-box, var(--pyb) border-box !important; }
+:root body :is(.sj-tabs, .app-nav, .subnav, .sec-screens) :is([aria-current="page"], [aria-current="true"]) { background-image: var(--pyb) !important; background-size: 60% 3px !important; background-position: 50% calc(100% - 4px) !important; background-repeat: no-repeat !important; }
+/* capitals for the labels and section headings, as before */
+:root body :is(.sj h2, .sj-name em, .ph-head h2, .ph-shelf small, .ph-recent small, .wg b, .wg-tiles span, .ph-sec h2, .pt-badge, .kicker, .xm > h2, .xm-hero a, .sj-tabs a, .gb li b) { text-transform: uppercase; letter-spacing: .07em !important; }
+:root body :is(.sj h2, .ph-head h2, .xm > h2) { font-size: 14px; }
+:root body :is(.wg b, .ph-sec h2) { font-size: 14px; }
+:root body :is(.wg-tiles span, .sj-tabs a, .gb li b) { font-size: 11px; letter-spacing: .04em !important; }

@@ -1,11 +1,14 @@
 // #/subjects: every GCSE and A level subject. #/subject/<id>[/practice|/papers]: its home, with a colour banner, the
 // papers as date cards, the week's activity and each topic's marks; practice by topic; the written papers.
+import { sticker, diagram } from "./subject-motifs.js";
+import { distance } from "./distance.js";
 import { SUBJECTS } from "../exam-bank/subjects.js";
 import { BANKS } from "../exam-bank/index.js";
 import { parseBank } from "../exam-bank/parse.js";
 import { topicScore } from "../exam-bank/plan.js";
 import { loadMarks, loadLog } from "../data/examq-store.js";
 import { esc } from "../core/text.js";
+import { milestonePanel, glassSquare, glassCss } from "../game/glass-badges.js";
 
 const css = () => `<link rel="stylesheet" href="${new URL("subjects.css", import.meta.url).pathname}">`;
 // each subject's Gradify site colour (kit/core/sites.js), shown as a pastel; tests/subjects.test.mjs checks they match
@@ -13,7 +16,7 @@ export const SITE_COLOUR = { art: "f055dd", biology: "6aa84f", chemistry: "6aa84
   engineering: "ff5600", literature: "8c27ca", health: "0e98e5", history: "b0703a", music: "a4834a", sport: "0c26b8", psychology: "bbabbe", sociology: "a44a99", computing: "666666", design: "e52153", spanish: "dd7d6b" };
 const tint = (s) => `--site:#${SITE_COLOUR[s.course] || "4641ff"}`;
 // Gradify's own mark for a subject: three arches in the spectrum's light colours
-const art = (s) => `<svg viewBox="0 0 200 90" aria-hidden="true" preserveAspectRatio="xMaxYMax slice">${["#ffc002", "#f055dd", "#40d4b1"].map((c, i) => `<circle cx="${150 - i * 34}" cy="${92 + (s.name.length % 3) * 6}" r="${58 - i * 12}" fill="none" stroke="${c}" stroke-width="11"/>`).join("")}</svg>`;
+export const art = (s) => `<svg viewBox="0 0 200 90" aria-hidden="true" preserveAspectRatio="xMaxYMax slice">${["#ffc002", "#f055dd", "#40d4b1"].map((c, i) => `<circle cx="${150 - i * 34}" cy="${92 + (s.name.length % 3) * 6}" r="${58 - i * 12}" fill="none" stroke="${c}" stroke-width="11"/>`).join("")}</svg>`;
 const local = (d) => new Date(`${d}T12:00:00`);
 const dayKey = (t) => new Date(t).toLocaleDateString("en-CA");
 
@@ -37,12 +40,28 @@ function thisWeek(bank, topics, marks, log, now = Date.now()) {
   return `<h2>This week</h2><ul class="sj-week">${[...seen.values()].map(([t, at]) => { const x = topicScore(t, marks), pct = Math.round((x.have / x.of) * 100); return `<li><a href="#/examq/${bank.id}/${esc(t.ref)}"><time>${new Date(at).toLocaleDateString("en-GB", { weekday: "short" })}<b>${new Date(at).getDate()}</b></time><span><b>${esc(t.title)}</b>${pct >= 80 && x.tried === t.questions.length ? "Mastered" : "Practised"} · ${ago(at)}</span><em class="${pct >= 75 ? "good" : "mid"}">${pct}%</em></a></li>`; }).join("")}</ul>`;
 }
 
-export const subjectTile = (s) => `<a class="sj-tile" style="${tint(s)}" href="#/subject/${s.id}">${art(s)}<span>${esc(s.level)}</span><b>${esc(s.name)}</b></a>`;
+// a folder on a glass shelf, like the lesson folders: a coloured back with a tab, paper inside, a frosted front
+export const subjectTile = (s) => `<a class="sj-tile" style="${tint(s)}" href="#/subject/${s.id}"><i class="sj-back" aria-hidden="true"></i><i class="sj-sheet one" aria-hidden="true">${diagram(s.course)}</i><i class="sj-sheet two" aria-hidden="true">${sticker(s.course)}</i><span class="sj-front"><span class="sj-name"><em>${esc(s.level)}</em><b>${esc(s.name)}</b></span><span class="sj-meta"><small>${s.done == null ? "Open" : `${s.done} of ${s.of} done`}</small><i aria-hidden="true">›</i></span></span></a>`;
+/** Each subject with how many of its topics have been tried. */
+export async function withProgress(subjects, store) {
+  return Promise.all(subjects.map(async (s) => {
+    const bank = BANKS.find((b) => b.id === s.bank);
+    const topics = parseBank((await bank.load()).default), marks = await loadMarks(store, bank.id);
+    return { ...s, of: topics.length, done: topics.filter((t) => topicScore(t, marks).tried).length };
+  }));
+}
+
+/** The milestones for the work done in one subject. */
+export function milestones(answered, days) {
+  return [["First answer", answered, 1], ["10 answered", answered, 10], ["50 answered", answered, 50], ["100 answered", answered, 100], ["3 days in a row", days, 3, true], ["7 days in a row", days, 7, true]]
+    .map(([name, have, of, run]) => ({ name, of, n: Math.min(have, of), done: have >= of, run: !!run }));
+}
 
 export async function renderSubjects(view, id, tab, store) {
   const s = SUBJECTS.find((x) => x.id === id);
   if (!s) {
-    view.innerHTML = `${css()}<section class="sj"><h1>Subjects</h1>${["GCSE", "A level"].map((l) => `<h2>${l}</h2><div class="sj-grid">${SUBJECTS.filter((x) => x.level === l).map(subjectTile).join("")}</div>`).join("")}</section>`;
+    const all = await withProgress(SUBJECTS, store);
+    view.innerHTML = `${css()}<section class="sj"><header class="sj-title dist-host">${distance("folders")}<div><h1>Subjects</h1><p>Every GCSE and A level subject, with your progress on each.</p></div></header>${["GCSE", "A level"].map((l) => `<h2>${l}</h2><div class="sj-grid">${all.filter((x) => x.level === l).map(subjectTile).join("")}</div>`).join("")}</section>`;
     return;
   }
   tab = ["practice", "papers"].includes(tab) ? tab : "home";
@@ -59,17 +78,31 @@ export async function renderSubjects(view, id, tab, store) {
     const log = await loadLog(store), here = log.filter((x) => x.bank === bank.id);
     const { week, streak } = activity([...reviews.map((r) => r.reviewed_at || r.created_at || r.at).filter(Boolean), ...log.map((x) => x.t)]);
     const top = Math.max(5, ...week.map((d) => d.n));
-    chart = `<h2>Activity</h2><div class="sj-card"><p class="sj-streak"><b>${streak}</b><span>${streak === 1 ? "day" : "days"} in a row</span></p><ol class="sj-bars">${week.map((d) => `<li aria-label="${d.n} answered"><i style="height:${Math.round((d.n / top) * 100)}%"></i><span>${d.letter}</span></li>`).join("")}</ol><p class="sj-none">Questions and flashcards answered in the last 7 days.</p></div>${thisWeek(bank, topics, marks, here)}`;
+    chart = `<h2>Activity</h2><div class="sj-card"><p class="sj-streak"><b>${streak}</b><span>${streak === 1 ? "day" : "days"} in a row</span></p><ol class="sj-bars">${week.map((d) => `<li aria-label="${d.n} answered"><i style="height:${Math.round((d.n / top) * 100)}%"></i><span>${d.letter}</span></li>`).join("")}</ol><p class="sj-none">Questions and flashcards answered in the last 7 days.</p></div>${thisWeek(bank, topics, marks, here)}${milestonePanel(milestones(here.length, streak))}`;
   }
   const tabs = `<nav class="sj-tabs" aria-label="${esc(s.name)}">${[["home", "Home"], ["practice", "Practice"], ["papers", "Papers"]].map(([k, t]) => `<a href="#/subject/${s.id}${k === "home" ? "" : `/${k}`}"${k === tab ? ` aria-current="page"` : ""}>${t}</a>`).join("")}</nav>`;
   const list = `<ul class="sj-topics">${rows}</ul>${s.lessons ? `<p class="sj-none"><a href="${s.lessons}">Open the ${esc(s.name)} lessons</a></p>` : ""}`;
-  view.innerHTML = `${css()}<section class="sj"><header class="sj-head" style="${tint(s)}">${art(s)}<a href="#/subjects">All subjects</a></header>
+  view.innerHTML = `${css()}<section class="sj" style="${tint(s)}"><header class="sj-head">${art(s)}<a href="#/subjects">All subjects</a></header>
     <h1>AQA ${esc(s.level)} ${esc(s.name)}</h1>${tabs}
     ${tab === "papers" ? `${papers}<h2>Practice papers</h2><ul class="sj-mocks">${["a", "b", "c"].map((x) => `<li><a href="#/papers/${bank.id}/${x}">Paper ${x.toUpperCase()}<span>Timed, with mark scheme</span></a></li>`).join("")}</ul>` : tab === "practice" ? list : `${papers}${chart}<h2>Topics</h2>${list}`}</section>`;
 }
 
 /** Today: a row of the subjects the learner is sitting (their exam plan's), or a way to all of them. */
-export function todaySubjectsHtml(picks) {
+export async function todaySubjectsHtml(picks, store) {
   const mine = SUBJECTS.filter((s) => picks.includes(s.bank));
-  return `${css()}<section class="sj sj-today"><div class="sj-row-head"><h2>Your subjects</h2><a href="#/subjects">All subjects</a></div><div class="sj-grid">${(mine.length ? mine : SUBJECTS.filter((s) => s.name === "Mathematics" || s.name === "Biology")).map(subjectTile).join("")}</div></section>`;
+  const shown = await withProgress(mine.length ? mine : SUBJECTS.filter((s) => s.name === "Mathematics" || s.name === "Biology"), store);
+  return `${css()}<section class="sj sj-today dist-host">${distance("arches")}${await widgetsHtml(shown, store)}<div class="sj-row-head"><h2>Your subjects</h2><a href="#/subjects">All subjects</a></div><div class="sj-grid">${shown.map(subjectTile).join("")}</div></section>`;
+}
+// Today's widgets: where you were, four round shortcuts, and the next paper as a date card
+async function widgetsHtml(shown, store) {
+  const log = await loadLog(store), last = log.at(-1);
+  const bank = BANKS.find((b) => b.id === (last?.bank || shown[0].bank)), s = SUBJECTS.find((x) => x.bank === bank.id);
+  const topics = parseBank((await bank.load()).default), marks = await loadMarks(store, bank.id);
+  const topic = topics.find((t) => t.questions.some((q) => q.id === last?.q)) || topics[0], x = topicScore(topic, marks), pct = Math.round((x.tried / topic.questions.length) * 100);
+  const today = dayKey(Date.now());
+  const next = shown.flatMap((y) => y.papers.map(([name, date]) => ({ name: `${y.name} ${name}`, date, id: y.id }))).filter((p) => p.date >= today).sort((a, b) => a.date.localeCompare(b.date))[0];
+  const tiles = [["#/papers", "Exam papers", "blue", "M7 3h7l4 4v14H7zM14 3v4h4M10 12h5M10 16h5"], ["#/cards", "Flashcards", "violet", "M4 8h12v12H4zM8 4h12v12"], ["#/subjects", "Subjects", "teal", "M4 6h6l2 2h8v11H4z"], ["#/progress", "Milestones", "amber", "M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6-4.5-4.1 6-.7z"]];
+  return `<a class="wg wg-continue" style="${tint(s)}" href="#/examq/${bank.id}/${esc(topic.ref)}"><i class="wg-thumb" aria-hidden="true"><i></i></i><span><b>${last ? "Continue practising" : "Start practising"}</b><small>${esc(s.name)} · ${esc(topic.title)}</small><span class="wg-bar"><i><i style="width:${pct}%"></i></i>${pct}% done</span></span><em aria-hidden="true">›</em></a>
+    ${glassCss()}<nav class="wg-tiles" aria-label="Shortcuts">${tiles.map(([href, label, tone, d]) => `<a href="${href}">${glassSquare(1, tone, "count", "", d)}<span>${label}</span></a>`).join("")}</nav>
+    ${next ? `<a class="wg wg-date" href="#/subject/${next.id}/papers"><time datetime="${next.date}"><small>${local(next.date).toLocaleDateString("en-GB", { month: "short" })}</small>${local(next.date).getDate()}</time><span><b>${esc(next.name)}</b><small>${local(next.date).toLocaleDateString("en-GB", { weekday: "long", year: "numeric", month: "long" })} · ${Math.round((local(next.date) - local(today)) / 86_400_000)} days away</small></span><em aria-hidden="true">›</em></a>` : ""}`;
 }

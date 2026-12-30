@@ -1,0 +1,53 @@
+/* the Account page's profile (kit/app/profile-hero.js) */
+.ph { display: grid; gap: 14px; margin-bottom: 14px; }
+.ph p, .ph ul { margin: 0; padding: 0; list-style: none; }
+.ph .ph-hero { display: grid; justify-items: center; gap: 9px; padding: 26px 16px 22px; border-radius: 26px; border: 1px solid rgba(var(--ink-rgb), .09); text-align: center; }
+.ph .ph-kicker { font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--mute); }
+.ph-box { position: relative; width: 176px; height: 158px; margin: 34px 0 26px; }
+/* the three subject covers standing up out of the box */
+.ph-box > i { position: absolute; left: 50%; top: -30px; width: 78px; height: 106px; margin-left: -39px; border-radius: 9px; overflow: hidden; font-style: normal; background: linear-gradient(165deg, color-mix(in srgb, var(--site) 55%, #fff), color-mix(in srgb, var(--site) 28%, #fff)); transform: translateX(var(--x)) rotate(var(--r)); transform-origin: 50% 100%; box-shadow: 0 10px 16px -8px rgba(0, 0, 0, .45); animation: ph-float 5s ease-in-out infinite; }
+.ph-box > i:nth-child(2) { top: -46px; z-index: 1; animation-delay: -1.6s; }
+.ph-box > i:nth-child(3) { animation-delay: -3.2s; }
+.ph-box > i svg { position: absolute; inset: 30px 0 auto; width: 100%; height: 46px; }
+.ph-box > i b { position: absolute; left: 7px; right: 7px; top: 7px; font-size: 10px; line-height: 1.15; text-align: left; color: #14141a; overflow-wrap: anywhere; }
+@keyframes ph-float { 50% { translate: 0 -5px; } }
+@media (prefers-reduced-motion: reduce) { .ph-box > i { animation: none; } }
+.ph-box > span { position: absolute; z-index: 2; inset: 58px 6px 0; border-radius: 16px; border: 1px solid rgba(255, 255, 255, .75); background: linear-gradient(180deg, color-mix(in srgb, var(--site) 45%, rgba(255, 255, 255, .55)), color-mix(in srgb, var(--site) 85%, rgba(255, 255, 255, .2))); -webkit-backdrop-filter: blur(9px) saturate(160%); backdrop-filter: blur(9px) saturate(160%); box-shadow: inset 0 3px 4px rgba(255, 255, 255, .65), 0 26px 34px -18px var(--site); }
+.ph-box > span::before { content: ""; position: absolute; left: 34%; right: 34%; top: 14px; height: 9px; border-radius: 9px; background: rgba(0, 0, 0, .2); }
+.ph-box > em { position: absolute; z-index: 3; left: 50%; bottom: -22px; translate: -50% 0; display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; border: 3px solid transparent; background: linear-gradient(#101018, #101018) padding-box, linear-gradient(120deg, #f055dd, #ffc002, #69bbff) border-box; color: #fff; font-style: normal; font-weight: 700; font-size: 18px; }
+.ph .ph-name { font-size: 34px; font-weight: 800; letter-spacing: -.035em; line-height: 1.05; }
+.ph .ph-line { font-size: 14px; color: var(--mute); max-width: 34ch; }
+.ph .ph-stats3 { display: grid; grid-template-columns: repeat(3, 84px); justify-content: center; gap: 10px; margin: 10px 0 6px; }
+.ph-stats3 li { display: grid; justify-items: center; gap: 6px; }
+.ph-stats3 .gb-sq { width: 76px; height: auto; overflow: visible; filter: drop-shadow(0 8px 10px color-mix(in srgb, var(--glow) 45%, transparent)); }
+.ph-stats3 .gb-sq text { font-size: 28px; font-weight: 700; }
+.ph-stats3 span { font-size: 10.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.ph .ph-acts { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.ph-acts a { padding: 11px 22px; border-radius: 999px; border: 1px solid rgba(var(--ink-rgb), .16); background: var(--bg); color: var(--fg); font-size: 14px; font-weight: 600; text-decoration: none; }
+.ph-acts a.ph-main { background: var(--fg); border-color: var(--fg); color: var(--bg); }
+.ph-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.ph .ph-head h2 { margin: 0; font-size: 17px; }
+.ph-head a { padding: 6px 14px; border-radius: 999px; background: rgba(var(--ink-rgb), .06); color: var(--fg); font-size: 13px; font-weight: 600; text-decoration: none; }
+.ph .ph-shelf { display: flex; gap: 10px; overflow-x: auto; padding: 12px; border-radius: 22px; border: 1px solid rgba(var(--ink-rgb), .09); background: rgba(var(--ink-rgb), .03); scrollbar-width: none; }
+.ph-shelf li { flex: none; }
+/* a subject's cover: a book with a spine, its name, the arches and how far you've got */
+.ph-shelf .cv { position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 3px; width: 126px; height: 172px; padding: 12px 11px 11px 19px; border-radius: 6px 14px 14px 6px; color: #14141a; text-decoration: none; background: linear-gradient(165deg, color-mix(in srgb, var(--site) 58%, #fff), color-mix(in srgb, var(--site) 26%, #fff)); box-shadow: 0 14px 18px -13px color-mix(in srgb, var(--site) 80%, #000); transition: transform .25s cubic-bezier(.2, 1.4, .4, 1); }
+.ph-shelf .cv::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 9px; background: color-mix(in srgb, var(--site) 80%, #fff); box-shadow: inset -2px 0 2px rgba(0, 0, 0, .14), 1px 0 0 rgba(255, 255, 255, .7); }
+.ph-shelf .cv:hover { transform: translateY(-5px) rotate(-1.5deg); }
+.ph-shelf .cv small { font-size: 10px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; opacity: .6; }
+.ph-shelf .cv b { position: relative; z-index: 1; font-size: 15px; line-height: 1.15; letter-spacing: -.01em; }
+.ph-shelf .cv svg { position: absolute; left: 9px; right: 0; bottom: 36px; width: calc(100% - 9px); height: 72px; }
+.ph-shelf .cv > span { position: absolute; left: 19px; right: 11px; bottom: 10px; display: grid; gap: 5px; font-size: 10.5px; font-weight: 600; }
+.ph-shelf .cv span i { height: 5px; border-radius: 5px; background: rgba(255, 255, 255, .8); overflow: hidden; }
+.ph-shelf .cv span i i { display: block; background: #14141a; }
+.ph-recent { display: flex; align-items: center; gap: 14px; padding: 14px; border-radius: 24px; color: #fff; text-decoration: none; background: linear-gradient(135deg, color-mix(in srgb, var(--site) 85%, #000), color-mix(in srgb, var(--site) 55%, #4a1040)); }
+.ph-recent > i { flex: none; width: 62px; height: 76px; border-radius: 12px; background: #fff repeating-linear-gradient(transparent 0 10px, #cfcfda 10px 12px); box-shadow: 0 8px 14px -8px #000; }
+.ph-recent > span { flex: 1; min-width: 0; display: grid; gap: 4px; }
+.ph-recent small { font-size: 12px; opacity: .8; }
+.ph-recent b { font-size: 18px; line-height: 1.2; }
+.ph-track { position: relative; height: 8px; margin: 10px 14px 4px; border-radius: 8px; background: linear-gradient(90deg, #6a4bff, #2bc8ff, #4be07a); }
+.ph-track i { position: absolute; top: 50%; translate: -50% -50%; min-width: 34px; padding: 4px 5px; border-radius: 999px; background: rgba(255, 255, 255, .9); color: #14141a; text-align: center; font-style: normal; font-size: 11px; font-weight: 700; }
+/* the subject's sticker on its cover */
+.ph-shelf .cv .mo-sticker { position: absolute; left: 30px; bottom: 50px; width: 66px; height: 66px; rotate: -6deg; filter: drop-shadow(1.5px 0 0 #fff) drop-shadow(-1.5px 0 0 #fff) drop-shadow(0 1.5px 0 #fff) drop-shadow(0 -1.5px 0 #fff) drop-shadow(0 5px 5px rgba(0, 0, 0, .28)); }
+.ph-shelf .cv svg:not(.mo-sticker) { opacity: .75; }
+.ph-box > i .mo-sticker { position: absolute; inset: auto; left: 20px; top: 34px; width: 38px; height: 38px; filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .25)); }

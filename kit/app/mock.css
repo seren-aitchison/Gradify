@@ -82,3 +82,16 @@
 .xm-got .no::before { content: "✗"; color: #a3153a; }
 .xm-reason { padding: 12px 14px; border-radius: 12px; background: color-mix(in srgb, #4641ff 7%, var(--bg)); font-size: 14px; line-height: 1.65; }
 .xm-reason b { display: block; margin-bottom: 2px; }
+/* the portal's heading box: a stack of papers in the site colours, and the two levels */
+.xm-hero { display: grid; justify-items: center; gap: 12px; text-align: center; padding: 24px 20px 20px; border-radius: 22px; border: 1px solid rgba(var(--ink-rgb), .11); background: linear-gradient(180deg, color-mix(in srgb, #4641ff 9%, var(--bg)), var(--bg) 75%); }
+.xm-hero p { position: relative; width: 142px; height: 152px; margin: 0; }
+.xm-hero p i { position: absolute; left: calc(var(--i) * 8px); top: calc(var(--i) * 8px); width: 92px; height: 108px; border-radius: 9px; background: color-mix(in srgb, var(--c) 55%, #fff); transform: rotate(14deg); box-shadow: -3px 5px 12px -8px rgba(22, 22, 48, .5); }
+.xm-hero p i.top { --i: 5; background: #fff linear-gradient(#15151a, #15151a) 13px 19px / 42px 8px no-repeat; }
+.xm-hero p i.top::after { content: ""; position: absolute; inset: 40px 13px 13px; background: repeating-linear-gradient(#d4d4dc 0 3px, transparent 3px 12px); }
+.xm .xm-hero h1 { margin: 2px 0 0; }
+.xm-hero > span:not(.dist) { max-width: 34ch; font-size: 14px; color: var(--mute); }
+.xm-hero nav { display: flex; gap: 8px; }
+.xm-hero a { padding: 10px 20px; border-radius: 999px; border: 1px solid rgba(var(--ink-rgb), .14); background: var(--bg); color: var(--fg); font-weight: 600; font-size: 14px; text-decoration: none; }
+.xm-score { width: 180px; margin: 0 auto; }
+.xm-score .gb-sq { width: 100%; height: auto; transform: none; }
+.xm-score .gb-sq text { font-size: 17px; font-weight: 700; }
