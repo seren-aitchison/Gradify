@@ -51,7 +51,7 @@ export async function renderSubjects(view, id, tab, store) {
     const reviews = await store.listReviews(400).catch(() => []);
     const { week, streak } = activity(reviews.map((r) => r.reviewed_at || r.created_at || r.at).filter(Boolean));
     const top = Math.max(5, ...week.map((d) => d.n));
-    chart = `<h2>Activity</h2><div class="sj-card"><p class="sj-streak"><b>${streak}</b><span>day streak</span></p><ol class="sj-bars">${week.map((d) => `<li aria-label="${d.n} flashcards"><i style="height:${Math.round((d.n / top) * 100)}%"></i><span>${d.letter}</span></li>`).join("")}</ol><p class="sj-none">Flashcards reviewed in the last 7 days.</p></div>`;
+    chart = `<h2>Activity</h2><div class="sj-card"><p class="sj-streak"><b>${streak}</b><span>${streak === 1 ? "day" : "days"} in a row</span></p><ol class="sj-bars">${week.map((d) => `<li aria-label="${d.n} flashcards"><i style="height:${Math.round((d.n / top) * 100)}%"></i><span>${d.letter}</span></li>`).join("")}</ol><p class="sj-none">Flashcards reviewed in the last 7 days.</p></div>`;
   }
   const tabs = `<nav class="sj-tabs" aria-label="${esc(s.name)}">${[["home", "Home"], ["practice", "Practice"], ["papers", "Papers"]].map(([k, t]) => `<a href="#/subject/${s.id}${k === "home" ? "" : `/${k}`}"${k === tab ? ` aria-current="page"` : ""}>${t}</a>`).join("")}</nav>`;
   const list = rows ? `<ul class="sj-topics">${rows}</ul>` : `<p class="sj-none">Topics for this subject are coming.${s.lessons ? ` <a href="${s.lessons}">Open the lessons</a>.` : ""}</p>`;
