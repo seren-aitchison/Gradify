@@ -1,5 +1,6 @@
 // The exam-practice question banks: every question is well formed (one marking point a mark), every numerical check
 // reproduces its answer.
+import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { BANKS } from "../kit/exam-bank/index.js";
@@ -32,6 +33,8 @@ for (const bank of BANKS) {
   });
 }
 
+const CHECKED = ["gcse-biology", "gcse-chemistry"];
+
 test("every topic has a question with a diagram or data table, and each one draws with a text alternative", async () => {
   for (const bank of BANKS) {
     const topics = parseBank((await bank.load()).default);
@@ -49,5 +52,16 @@ test("GCSE Maths and sciences explain every answer, and every question has a hin
     const qs = parseBank((await bank.load()).default).flatMap((t) => t.questions);
     for (const q of qs) assert.ok(q.steps.length, `${bank.id}: no hint for ${q.q}`);
     if (/^gcse-(maths|biology|chemistry|physics)$/.test(bank.id)) for (const q of qs) assert.ok(q.why.length > 40, `${bank.id}: no explanation for ${q.q}`);
+  }
+});
+
+test("the specification check: every AQA content section of these GCSEs has at least one question", async () => {
+  const spec = JSON.parse(readFileSync(new URL("./fixtures/aqa-gcse-spec.json", import.meta.url), "utf8"));
+  for (const id of CHECKED) {
+    const qs = parseBank((await BANKS.find((b) => b.id === id).load()).default).flatMap((t) => t.questions);
+    const have = new Set(qs.flatMap((q) => q.spec || []));
+    assert.deepEqual(spec[id].filter((r) => !have.has(r)), [], `${id}: sections with no question`);
+    assert.deepEqual([...have].filter((r) => !spec[id].includes(r)), [], `${id}: references that aren't in the specification`);
+    for (const q of qs) assert.ok(q.spec?.length && q.why && q.points.length === q.marks, `${id}: ${q.q}`);
   }
 });

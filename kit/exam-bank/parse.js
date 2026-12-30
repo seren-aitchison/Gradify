@@ -16,6 +16,7 @@ export function parseBank(text) {
     if (!line) continue;
     if (line.startsWith("## ")) { const [ref, ...t] = line.slice(3).split(" "); topics.push({ ref, title: t.join(" "), questions: [] }); continue; }
     if (line.startsWith("fig: ")) { figure = line.slice(5); continue; }
+    if (line.startsWith("spec: ")) { topics.at(-1).questions.at(-1).spec = line.slice(6).split(" "); continue; } // the specification references it covers
     if (line.startsWith("why: ")) { topics.at(-1).questions.at(-1).why = line.slice(5); continue; } // explains the question above
     const [marks, q, model, points, steps, check = ""] = line.split(" | ").map((x) => x.trim());
     const word = q.split(/\s+/)[0].replace(/[^A-Za-z]/g, "");
