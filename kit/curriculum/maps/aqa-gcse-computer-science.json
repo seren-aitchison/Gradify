@@ -5662,9 +5662,9 @@
    ]
   },
   "3.4.3.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u01-01",
      "coverage": "partial",
@@ -5676,6 +5676,16 @@
       "system",
       "run"
      ]
+    }
+   ],
+   "hash": "3df4d2d0efb0a06e",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u08-01",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -5707,10 +5717,9 @@
    ]
   },
   "3.4.3.g": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u01-10",
@@ -5732,13 +5741,22 @@
       "processor"
      ]
     }
+   ],
+   "hash": "45957c07a5556ab5",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u08-01",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.4.3.h": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u04-07",
@@ -5760,12 +5778,22 @@
       "memory"
      ]
     }
+   ],
+   "hash": "c064fbca9d9de8dd",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u08-01",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.4.3.i": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u02-04",
      "coverage": "partial",
@@ -5788,12 +5816,22 @@
       "input"
      ]
     }
+   ],
+   "hash": "c26a6a4bbf490979",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u08-01",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.4.3.j": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u01-01",
      "coverage": "partial",
@@ -5804,12 +5842,22 @@
       "application"
      ]
     }
+   ],
+   "hash": "fd54e5a82e36d787",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u08-01",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.4.3.k": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u01-01",
      "coverage": "partial",
@@ -5819,6 +5867,16 @@
      "matched": [
       "security"
      ]
+    }
+   ],
+   "hash": "5e15fdcc43987879",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u08-01",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -6469,10 +6527,9 @@
    ]
   },
   "3.4.5.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u06-07",
@@ -6494,13 +6551,22 @@
       "unit"
      ]
     }
+   ],
+   "hash": "10cb3cad75b52686",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u07-01",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.4.5.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u01-01",
@@ -6523,15 +6589,21 @@
      ]
     }
    ],
-   "notInGradify": [
-    "clock"
+   "hash": "d8198efa3604d164",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u07-04",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.4.5.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u01-01",
@@ -6554,15 +6626,21 @@
      ]
     }
    ],
-   "notInGradify": [
-    "register"
+   "hash": "87780fa5de684e87",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.4.5.f": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u01-01",
@@ -6585,8 +6663,15 @@
      ]
     }
    ],
-   "notInGradify": [
-    "bus"
+   "hash": "f74a68cc610a1cc3",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.4.5.g": {
@@ -6941,10 +7026,9 @@
    ]
   },
   "3.4.5.r": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u01-01",
@@ -6967,9 +7051,15 @@
      ]
     }
    ],
-   "notInGradify": [
-    "volatile",
-    "non-volatile"
+   "hash": "9d9cdcbb68362c73",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u07-06",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.4.5.s": {
@@ -7141,10 +7231,9 @@
    ]
   },
   "3.4.5.y": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u06-12",
@@ -7167,16 +7256,21 @@
      ]
     }
    ],
-   "notInGradify": [
-    "embedded",
-    "non-embedded"
+   "hash": "ce7619f42ff815ac",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u07-12",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.5.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u05-10",
@@ -7200,17 +7294,21 @@
      ]
     }
    ],
-   "notInGradify": [
-    "pan",
-    "bluetooth",
-    "considered"
+   "hash": "9339f88a8dff0fa4",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.5.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u05-10",
@@ -7236,9 +7334,15 @@
      ]
     }
    ],
-   "notInGradify": [
-    "lan",
-    "relatively"
+   "hash": "ea72df35539299ee",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u09-01",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.5.c": {
@@ -7276,9 +7380,9 @@
    ]
   },
   "3.5.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u01-01",
      "coverage": "partial",
@@ -7289,6 +7393,16 @@
       "area",
       "computer"
      ]
+    }
+   ],
+   "hash": "b7d92178f60c015c",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u09-01",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -7321,10 +7435,9 @@
    ]
   },
   "3.5.f": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u04-10",
@@ -7348,9 +7461,15 @@
      ]
     }
    ],
-   "notInGradify": [
-    "lan",
-    "owned"
+   "hash": "7aa564b2a6e1cd41",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u09-01",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.5.g": {
@@ -7446,9 +7565,9 @@
    ]
   },
   "3.5.j": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u01-02",
      "coverage": "partial",
@@ -7459,13 +7578,22 @@
       "typ"
      ]
     }
+   ],
+   "hash": "920f0c6827a01fbf",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.5.k": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u05-10",
@@ -7489,8 +7617,15 @@
      ]
     }
    ],
-   "notInGradify": [
-    "protocol"
+   "hash": "658c174355f88505",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u09-06",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.5.l": {
@@ -7529,10 +7664,9 @@
    ]
   },
   "3.5.m": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u06-12",
@@ -7556,9 +7690,15 @@
      ]
     }
    ],
-   "notInGradify": [
-    "tcp",
-    "protocol"
+   "hash": "e9309c532b527570",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u09-07",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.5.n": {
@@ -7594,10 +7734,9 @@
    ]
   },
   "3.5.o": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u05-10",
@@ -7621,16 +7760,21 @@
      ]
     }
    ],
-   "notInGradify": [
-    "internet",
-    "protocol"
+   "hash": "1601a25368a2113c",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u09-07",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.5.p": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u06-12",
@@ -7653,17 +7797,21 @@
      ]
     }
    ],
-   "notInGradify": [
-    "http",
-    "hypertext",
-    "protocol"
+   "hash": "b4dec3b03e9769d6",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u09-10",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.5.q": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u06-15",
@@ -7686,10 +7834,15 @@
      ]
     }
    ],
-   "notInGradify": [
-    "http",
-    "hypertext",
-    "protocol"
+   "hash": "7f26df59729d8844",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u09-10",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.5.r": {
@@ -7859,10 +8012,9 @@
    ]
   },
   "3.5.w": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u03-11",
@@ -7885,12 +8037,22 @@
       "computer"
      ]
     }
+   ],
+   "hash": "b9d90628453938c5",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u12-04",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.5.x": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-15",
      "coverage": "partial",
@@ -7900,6 +8062,16 @@
      "matched": [
       "encryption"
      ]
+    }
+   ],
+   "hash": "bf86075ceab2af34",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u12-04",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -7933,10 +8105,9 @@
    ]
   },
   "3.5.z": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u05-10",
@@ -7960,8 +8131,15 @@
      ]
     }
    ],
-   "notInGradify": [
-    "firewall"
+   "hash": "a3863c5d7ce546d2",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u12-04",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.5.aa": {
@@ -8073,9 +8251,9 @@
    ]
   },
   "3.5.ad": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u01-02",
      "coverage": "partial",
@@ -8087,12 +8265,22 @@
       "function"
      ]
     }
+   ],
+   "hash": "a2adbf507c18192c",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u09-07",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.5.ae": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u01-02",
      "coverage": "partial",
@@ -8114,6 +8302,16 @@
       "application",
       "computer"
      ]
+    }
+   ],
+   "hash": "f0e069a96d88c1c2",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u09-07",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -8150,9 +8348,9 @@
    ]
   },
   "3.5.ag": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u01-02",
      "coverage": "partial",
@@ -8162,13 +8360,23 @@
      "matched": [
       "layer"
      ]
+    }
+   ],
+   "hash": "c37e01c0a292ce20",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u09-07",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
   "3.5.ah": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u01-02",
      "coverage": "partial",
@@ -8179,12 +8387,22 @@
       "layer"
      ]
     }
+   ],
+   "hash": "80a7a3c2a55e3c20",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u09-07",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.5.ai": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u01-02",
      "coverage": "partial",
@@ -8218,12 +8436,22 @@
       "computer"
      ]
     }
+   ],
+   "hash": "b096b6a69eef65eb",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u09-07",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.5.aj": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u01-02",
      "coverage": "partial",
@@ -8233,6 +8461,16 @@
      "matched": [
       "layer"
      ]
+    }
+   ],
+   "hash": "f17d20c850ecc87f",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u09-07",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -8333,9 +8571,9 @@
    ]
   },
   "3.5.an": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u01-02",
      "coverage": "partial",
@@ -8346,6 +8584,16 @@
       "layer",
       "hardware"
      ]
+    }
+   ],
+   "hash": "d7b7c7b6fe021d45",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u09-07",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -8407,10 +8655,9 @@
    ]
   },
   "3.6.2.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u05-10",
@@ -8433,15 +8680,21 @@
      ]
     }
    ],
-   "notInGradify": [
-    "engineering"
+   "hash": "2bbde8b8589e55ba",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u12-02",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.6.2.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u02-10",
@@ -8464,9 +8717,15 @@
      ]
     }
    ],
-   "notInGradify": [
-    "maliciou",
-    "malware"
+   "hash": "0120abf3859323e9",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u12-01",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.6.2.d": {
@@ -8501,10 +8760,9 @@
    ]
   },
   "3.6.2.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u02-13",
@@ -8527,9 +8785,15 @@
      ]
     }
    ],
-   "notInGradify": [
-    "weak",
-    "password"
+   "hash": "d0de53cbc391ec12",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u12-04",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.6.2.f": {
@@ -8629,9 +8893,9 @@
    ]
   },
   "3.6.2.j": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u03-14",
      "coverage": "partial",
@@ -8641,6 +8905,16 @@
      "matched": [
       "testing"
      ]
+    }
+   ],
+   "hash": "b47bbf0aff32e87b",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u12-05",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -8719,10 +8993,9 @@
    ]
   },
   "3.6.2.1.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u05-10",
@@ -8735,10 +9008,15 @@
      ]
     }
    ],
-   "notInGradify": [
-    "engineering",
-    "art",
-    "manipulating"
+   "hash": "cca0e8f86a13fbcc",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u12-02",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.6.2.1.b": {
@@ -8763,10 +9041,9 @@
    ]
   },
   "3.6.2.1.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u05-03",
@@ -8789,8 +9066,15 @@
      ]
     }
    ],
-   "notInGradify": [
-    "blagging"
+   "hash": "b6bbf5b834e97812",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u12-02",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.6.2.1.d": {
@@ -9005,10 +9289,9 @@
    ]
   },
   "3.6.2.2.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u01-03",
@@ -9031,13 +9314,15 @@
      ]
     }
    ],
-   "notInGradify": [
-    "malware",
-    "umbrella",
-    "refer",
-    "variety",
-    "hostile",
-    "intrusive"
+   "hash": "4629bd290b984d7c",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u12-01",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.6.2.2.b": {
@@ -9328,9 +9613,9 @@
    ]
   },
   "3.7.1.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u03-10",
      "coverage": "partial",
@@ -9340,6 +9625,16 @@
      "matched": [
       "table"
      ]
+    }
+   ],
+   "hash": "0d4fc4a78d3706ed",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u10-02",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -9360,9 +9655,9 @@
    ]
   },
   "3.7.1.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u03-10",
      "coverage": "partial",
@@ -9383,6 +9678,16 @@
       "record"
      ]
     }
+   ],
+   "hash": "70ce871f8a3d3fb4",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u10-02",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.7.1.e": {
@@ -9396,9 +9701,9 @@
    ]
   },
   "3.7.1.f": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u03-10",
      "coverage": "partial",
@@ -9418,6 +9723,16 @@
      "matched": [
       "field"
      ]
+    }
+   ],
+   "hash": "c0d2856b74d0df05",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u10-02",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
@@ -9496,10 +9811,9 @@
    ]
   },
   "3.7.1.j": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u05-12",
@@ -9522,15 +9836,21 @@
      ]
     }
    ],
-   "notInGradify": [
-    "primary"
+   "hash": "30173d8b12241d2e",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u10-03",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.7.1.k": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u05-12",
@@ -9553,8 +9873,15 @@
      ]
     }
    ],
-   "notInGradify": [
-    "foreign"
+   "hash": "91bae1e1de28016a",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u10-03",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.7.2.a": {
@@ -9593,10 +9920,9 @@
    ]
   },
   "3.7.2.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u01-07",
@@ -9620,15 +9946,21 @@
      ]
     }
    ],
-   "notInGradify": [
-    "select"
+   "hash": "6e4261695ad1aa36",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u10-06",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.7.2.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u01-07",
@@ -9650,14 +9982,23 @@
      "matched": [
       "query"
      ]
+    }
+   ],
+   "hash": "f4383c668fc0fd38",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u10-06",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
   "3.7.2.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u01-07",
@@ -9680,13 +10021,22 @@
       "query"
      ]
     }
+   ],
+   "hash": "b6af395c5020f3f1",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u10-07",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.7.2.f": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u01-07",
@@ -9710,9 +10060,15 @@
      ]
     }
    ],
-   "notInGradify": [
-    "asc",
-    "desc"
+   "hash": "b932fb883b2f2a11",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u10-07",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.8.a": {
@@ -9880,9 +10236,9 @@
    ]
   },
   "3.8.h": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u01-01",
      "coverage": "partial",
@@ -9894,6 +10250,16 @@
       "system",
       "computer"
      ]
+    }
+   ],
+   "hash": "f0c9b25c8d3a8a08",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, checked against AQA's published PDF)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u12-10",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },

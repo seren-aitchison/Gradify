@@ -35,7 +35,7 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-300 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-12-09): **9 strong** (a lesson that very likely teaches it), **140 moderate** (a related lesson, which may teach all or part of it) and **151 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+251 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-12-09): **9 strong** (a lesson that very likely teaches it), **121 moderate** (a related lesson, which may teach all or part of it) and **121 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
@@ -44,13 +44,13 @@ Gradify's Biology course is a first-year university course (levels "Year 1 · Fo
 | 3.1 Fundamentals of algorithms | 25 | 2 | 0 | 16 | 7 |
 | 3.2 Programming | 98 | 24 | 0 | 46 | 28 |
 | 3.3 Fundamentals of data representation | 81 | 41 | 4 | 26 | 10 |
-| 3.4 Computer systems | 69 | 8 | 3 | 18 | 40 |
-| 3.5 Fundamentals of computer networks | 40 | 0 | 0 | 14 | 26 |
-| 3.6 Cyber security | 33 | 0 | 1 | 6 | 26 |
-| 3.7 Relational databases and structured query language | 18 | 0 | 1 | 7 | 10 |
-| 3.8 Ethical, legal and environmental impacts of digital | 11 | 0 | 0 | 7 | 4 |
+| 3.4 Computer systems | 69 | 20 | 3 | 14 | 32 |
+| 3.5 Fundamentals of computer networks | 40 | 20 | 0 | 4 | 16 |
+| 3.6 Cyber security | 33 | 7 | 1 | 5 | 20 |
+| 3.7 Relational databases and structured query language | 18 | 9 | 1 | 4 | 4 |
+| 3.8 Ethical, legal and environmental impacts of digital | 11 | 1 | 0 | 6 | 4 |
 
-### Likely gaps (151)
+### Likely gaps (121)
 
 Statements no lesson matched well enough. Each needs a reviewer to confirm it's a gap (then it becomes the content backlog) or name the lesson that teaches it.
 
@@ -105,8 +105,6 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 3.4.2.f | Boolean logic | skill | 23 | u01-07 Pseudocode |
 | 3.4.2.h | Boolean logic | content | 23 | u03-13 Types of error: syntax, runtime and logic |
 | 3.4.3.a | Software classification | content | 23 | u01-03 Decomposition |
-| 3.4.3.g | Software classification | content | 24 | u01-10 Boolean logic |
-| 3.4.3.h | Software classification | content | 24 | u04-07 Measuring efficiency |
 | 3.4.4.a | Classification of programming languages and translators | content | 24 | u04-18 Dynamic programming |
 | 3.4.4.d | Classification of programming languages and translators | content | 24 | u04-11 Recursion |
 | 3.4.4.f | Classification of programming languages and translators | skill | 24 | u04-18 Dynamic programming |
@@ -120,10 +118,6 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 3.4.4.r | Classification of programming languages and translators | content | 25 | u04-18 Dynamic programming |
 | 3.4.4.u | Classification of programming languages and translators | content | 25 | u02-12 Defining and calling functions |
 | 3.4.5.a | Systems architecture | content | 25 | u01-11 Logic gates and truth tables |
-| 3.4.5.c | Systems architecture | content | 25 | u06-07 Units of data |
-| 3.4.5.d | Systems architecture | content | 25 | u01-01 What is computer science? |
-| 3.4.5.e | Systems architecture | content | 25 | u01-01 What is computer science? |
-| 3.4.5.f | Systems architecture | content | 25 | u01-01 What is computer science? |
 | 3.4.5.g | Systems architecture | content | 25 | u03-07 Choosing a Python data structure |
 | 3.4.5.h | Systems architecture | content | 25 | u01-13 Thinking concurrently |
 | 3.4.5.i | Systems architecture | content | 25 | u01-10 Boolean logic |
@@ -135,32 +129,20 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 3.4.5.o | Systems architecture | content | 26 | u01-01 What is computer science? |
 | 3.4.5.p | Systems architecture | content | 26 | u01-01 What is computer science? |
 | 3.4.5.q | Systems architecture | skill | 26 | u01-01 What is computer science? |
-| 3.4.5.r | Systems architecture | content | 26 | u01-01 What is computer science? |
 | 3.4.5.s | Systems architecture | content | 26 | u04-10 Time and space trade-offs |
 | 3.4.5.t | Systems architecture | content | 26 | u03-12 Exception handling with try and except |
 | 3.4.5.u | Systems architecture | content | 26 | u01-01 What is computer science? |
 | 3.4.5.x | Systems architecture | content | 26 | u06-12 Lossy and lossless compression |
-| 3.4.5.y | Systems architecture | content | 26 | u06-12 Lossy and lossless compression |
-| 3.5.a | Fundamentals of computer networks | content | 27 | u05-10 Graphs |
-| 3.5.b | Fundamentals of computer networks | content | 27 | u05-10 Graphs |
 | 3.5.c | Fundamentals of computer networks | content | 27 | u05-10 Graphs |
-| 3.5.f | Fundamentals of computer networks | content | 27 | u04-10 Time and space trade-offs |
 | 3.5.g | Fundamentals of computer networks | content | 27 | u05-10 Graphs |
 | 3.5.h | Fundamentals of computer networks | content | 27 | u01-01 What is computer science? |
-| 3.5.k | Fundamentals of computer networks | content | 27 | u05-10 Graphs |
 | 3.5.l | Fundamentals of computer networks | content | 27 | u05-10 Graphs |
-| 3.5.m | Fundamentals of computer networks | content | 27 | u06-12 Lossy and lossless compression |
 | 3.5.n | Fundamentals of computer networks | content | 27 | u05-10 Graphs |
-| 3.5.o | Fundamentals of computer networks | content | 27 | u05-10 Graphs |
-| 3.5.p | Fundamentals of computer networks | content | 27 | u06-12 Lossy and lossless compression |
-| 3.5.q | Fundamentals of computer networks | content | 27 | u06-15 Ciphers: Caesar and Vernam |
 | 3.5.r | Fundamentals of computer networks | content | 27 | u05-10 Graphs |
 | 3.5.s | Fundamentals of computer networks | content | 27 | u06-12 Lossy and lossless compression |
 | 3.5.t | Fundamentals of computer networks | content | 27 | u06-15 Ciphers: Caesar and Vernam |
 | 3.5.u | Fundamentals of computer networks | skill | 28 | u05-10 Graphs |
-| 3.5.w | Fundamentals of computer networks | content | 28 | u03-11 Input validation and defensive design |
 | 3.5.y | Fundamentals of computer networks | content | 28 | u05-10 Graphs |
-| 3.5.z | Fundamentals of computer networks | content | 28 | u05-10 Graphs |
 | 3.5.aa | Fundamentals of computer networks | content | 28 | u06-12 Lossy and lossless compression |
 | 3.5.ab | Fundamentals of computer networks | content | 28 | u05-10 Graphs |
 | 3.5.ac | Fundamentals of computer networks | content | 28 | u05-10 Graphs |
@@ -168,17 +150,12 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 3.5.al | Fundamentals of computer networks | content | 28 | u01-02 Abstraction |
 | 3.5.am | Fundamentals of computer networks | content | 28 | u01-02 Abstraction |
 | 3.6.2.a | Cyber security threats | content | 29 | u03-14 Testing: normal, boundary and erroneous data |
-| 3.6.2.b | Cyber security threats | content | 29 | u05-10 Graphs |
-| 3.6.2.c | Cyber security threats | content | 29 | u02-10 Nested selection and iteration |
 | 3.6.2.d | Cyber security threats | content | 29 | u01-01 What is computer science? |
-| 3.6.2.e | Cyber security threats | content | 29 | u02-13 Parameters, arguments and return values |
 | 3.6.2.f | Cyber security threats | content | 29 | u06-04 Binary shifts |
 | 3.6.2.g | Cyber security threats | content | 29 | u01-01 What is computer science? |
 | 3.6.2.k | Cyber security threats | content | 29 | u01-03 Decomposition |
 | 3.6.2.l | Cyber security threats | content | 29 | u01-03 Decomposition |
-| 3.6.2.1.a | Social engineering | content | 30 | u05-10 Graphs |
 | 3.6.2.1.b | Social engineering | content | 30 | u05-10 Graphs |
-| 3.6.2.1.c | Social engineering | content | 30 | u05-03 Stacks |
 | 3.6.2.1.d | Social engineering | content | 30 | u05-15 Comparing data structures |
 | 3.6.2.1.e | Social engineering | content | 30 | u05-10 Graphs |
 | 3.6.2.1.f | Social engineering | content | 30 | u05-10 Graphs |
@@ -186,7 +163,6 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 3.6.2.1.i | Social engineering | content | 30 | u06-12 Lossy and lossless compression |
 | 3.6.2.1.j | Social engineering | content | 30 | u05-10 Graphs |
 | 3.6.2.1.k | Social engineering | content | 30 | u01-14 The limits of computation |
-| 3.6.2.2.a | Malicious code (malware) | content | 30 | u01-03 Decomposition |
 | 3.6.2.2.c | Malicious code (malware) | content | 30 | u03-17 Code quality and maintainability |
 | 3.6.2.2.d | Malicious code (malware) | content | 30 | u03-17 Code quality and maintainability |
 | 3.6.3.a | Methods to detect and prevent cyber security threats | content | 30 | u06-16 Error detection: parity and check digits |
@@ -197,62 +173,55 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 3.7.1.a | Relational databases | content | 31 | – |
 | 3.7.1.e | Relational databases | content | 31 | – |
 | 3.7.1.i | Relational databases | content | 31 | u01-02 Abstraction |
-| 3.7.1.j | Relational databases | content | 31 | u05-12 Hash tables |
-| 3.7.1.k | Relational databases | content | 31 | u05-12 Hash tables |
-| 3.7.2.c | Structured query language (SQL) | content | 31 | u01-07 Pseudocode |
-| 3.7.2.d | Structured query language (SQL) | content | 31 | u01-07 Pseudocode |
-| 3.7.2.e | Structured query language (SQL) | content | 31 | u01-07 Pseudocode |
-| 3.7.2.f | Structured query language (SQL) | content | 31 | u01-07 Pseudocode |
 | 3.8.b | Ethical, legal and environmental impacts of digital | content | 33 | u03-01 Lists |
 | 3.8.f | Ethical, legal and environmental impacts of digital | content | 33 | u01-01 What is computer science? |
 | 3.8.g | Ethical, legal and environmental impacts of digital | content | 33 | u06-12 Lossy and lossless compression |
 | 3.8.k | Ethical, legal and environmental impacts of digital | content | 33 | u01-01 What is computer science? |
 
-### Lessons proposed for several statements (37)
+### Lessons proposed for several statements (36)
 
 A lesson proposed for many statements is either central to the specification or matched for its broad vocabulary; reviewing it once against all its statements is quicker than one statement at a time.
 
 | Lesson | Statements | Strong | Refs |
 |---|---|---|---|
-| u01-01 What is computer science? | 22 | 0 | 3.4.3.b, 3.4.3.c, 3.4.3.d, 3.4.3.e, 3.4.3.f, 3.4.3.j, 3.4.3.k, 3.5.d, 3.5.e, 3.5.v, 3.5.ae, 3.5.ai, 3.6.1.a, 3.6.2.2.b, 3.6.3.b, 3.8.a, 3.8.c, 3.8.d, 3.8.e, 3.8.h, 3.8.i, 3.8.j |
+| u01-01 What is computer science? | 15 | 0 | 3.4.3.b, 3.4.3.c, 3.4.3.d, 3.4.3.f, 3.5.e, 3.5.v, 3.6.1.a, 3.6.2.2.b, 3.6.3.b, 3.8.a, 3.8.c, 3.8.d, 3.8.e, 3.8.i, 3.8.j |
 | u02-01 Programs and the Python interpreter | 12 | 1 | 3.1.3.e, 3.1.3.f, 3.1.4.e, 3.2.2.g, 3.2.4.a, 3.2.9.a, 3.4.4.c, 3.4.4.i, 3.4.4.k, 3.4.4.q, 3.4.4.t, 3.4.4.w |
-| u01-02 Abstraction | 10 | 0 | 3.5.j, 3.5.v, 3.5.ad, 3.5.ae, 3.5.ag, 3.5.ah, 3.5.ai, 3.5.aj, 3.5.ak, 3.5.an |
 | u02-03 Data types and casting | 8 | 0 | 3.2.1.a, 3.2.1.b, 3.2.1.c, 3.2.1.d, 3.2.1.f, 3.2.8.a, 3.2.8.l, 3.3.1.e |
 | u06-02 Hexadecimal | 8 | 1 | 3.3.1.a, 3.3.1.b, 3.3.1.e, 3.3.2.a, 3.3.2.c, 3.3.2.f, 3.3.2.j, 3.3.2.k |
 | u01-08 Flowcharts | 7 | 0 | 3.1.1.a, 3.1.1.f, 3.1.1.h, 3.1.1.i, 3.1.1.j, 3.2.4.c, 3.2.4.g |
-| u03-14 Testing: normal, boundary and erroneous data | 7 | 0 | 3.2.11.g, 3.2.11.h, 3.2.11.j, 3.2.11.k, 3.2.11.l, 3.6.2.i, 3.6.2.j |
 | u06-07 Units of data | 7 | 1 | 3.3.1.a, 3.3.2.f, 3.3.3.a, 3.3.3.c, 3.3.3.g, 3.3.3.h, 3.3.3.l |
 | u01-11 Logic gates and truth tables | 6 | 2 | 3.4.2.g, 3.4.2.i, 3.4.2.j, 3.4.5.b, 3.4.5.v, 3.4.5.w |
 | u02-05 Arithmetic operators | 6 | 0 | 3.2.3.a, 3.2.3.c, 3.2.3.f, 3.2.3.j, 3.2.4.a, 3.2.4.g |
 | u02-13 Parameters, arguments and return values | 6 | 0 | 3.2.10.a, 3.2.10.b, 3.2.10.e, 3.2.10.g, 3.2.10.k, 3.2.10.l |
+| u03-14 Testing: normal, boundary and erroneous data | 6 | 0 | 3.2.11.g, 3.2.11.h, 3.2.11.j, 3.2.11.k, 3.2.11.l, 3.6.2.i |
 | u04-09 Comparing algorithm complexity | 6 | 0 | 3.1.3.b, 3.1.3.d, 3.1.3.f, 3.1.4.b, 3.1.4.d, 3.1.4.f |
 | u01-09 Trace tables | 5 | 0 | 3.1.1.a, 3.1.1.e, 3.1.1.f, 3.1.1.k, 3.2.11.n |
 | u01-10 Boolean logic | 5 | 0 | 3.2.4.a, 3.2.5.a, 3.2.5.b, 3.4.2.i, 3.4.2.j |
 | u06-08 Character sets: ASCII and Unicode | 5 | 0 | 3.3.5.a, 3.3.5.e, 3.3.5.f, 3.3.5.h, 3.3.8.g |
 | u06-14 Huffman coding | 5 | 1 | 3.3.8.a, 3.3.8.c, 3.3.8.e, 3.3.8.f, 3.3.8.g |
 | u02-12 Defining and calling functions | 4 | 1 | 3.2.10.a, 3.2.10.b, 3.4.3.f, 3.6.2.1.g |
-| u03-10 CSV files | 4 | 0 | 3.7.1.b, 3.7.1.d, 3.7.1.f, 3.7.1.h |
 | u03-11 Input validation and defensive design | 4 | 0 | 3.2.11.a, 3.2.11.d, 3.2.11.e, 3.2.11.i |
-| u05-02 Arrays and records | 4 | 0 | 3.2.6.b, 3.2.6.d, 3.7.1.d, 3.7.1.f |
 | u06-01 Binary and denary | 4 | 0 | 3.3.1.a, 3.3.1.e, 3.3.8.g, 3.6.2.2.b |
 | u02-02 Variables and assignment | 3 | 0 | 3.2.2.a, 3.2.2.g, 3.2.2.i |
 | u02-14 Scope: local and global variables | 3 | 0 | 3.2.10.h, 3.2.10.j, 3.2.10.k |
 | u05-01 Abstract data types | 3 | 1 | 3.7.1.c, 3.7.1.g, 3.7.1.h |
-| u05-10 Graphs | 3 | 0 | 3.5.e, 3.5.i, 3.5.ai |
 | u06-09 Bitmap images | 3 | 1 | 3.3.6.b, 3.3.6.q, 3.3.6.r |
+| u01-02 Abstraction | 2 | 0 | 3.5.v, 3.5.ak |
 | u01-07 Pseudocode | 2 | 0 | 3.2.2.i, 3.7.2.a |
 | u02-09 Indefinite iteration: while loops | 2 | 0 | 3.2.2.q, 3.2.2.r |
 | u02-10 Nested selection and iteration | 2 | 0 | 3.2.2.r, 3.2.5.b |
 | u02-11 Strings: indexing, slicing and methods | 2 | 0 | 3.2.8.a, 3.2.8.l |
 | u03-13 Types of error: syntax, runtime and logic | 2 | 0 | 3.2.11.m, 3.2.11.n |
 | u04-12 Recursive and iterative solutions | 2 | 0 | 3.2.2.b, 3.2.2.o |
+| u05-02 Arrays and records | 2 | 0 | 3.2.6.b, 3.2.6.d |
+| u05-10 Graphs | 2 | 0 | 3.5.e, 3.5.i |
 | u05-14 Static and dynamic data structures | 2 | 0 | 3.2.6.a, 3.2.6.b |
 | u05-15 Comparing data structures | 2 | 0 | 3.2.6.b, 3.7.2.b |
 | u06-03 Binary arithmetic and overflow | 2 | 0 | 3.3.4.a, 3.3.4.b |
 | u06-12 Lossy and lossless compression | 2 | 0 | 3.3.8.c, 3.5.v |
 | u06-13 Run-length encoding | 2 | 0 | 3.3.8.h, 3.3.8.i |
 
-129 of 179 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+112 of 179 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -476,13 +445,13 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.4.3.b | Software classification | content | 23 | Awaiting verification | moderate | u01-01 |
 | 3.4.3.c | Software classification | content | 23 | Awaiting verification | moderate | u01-01 |
 | 3.4.3.d | Software classification | content | 23 | Awaiting verification | moderate | u01-01 |
-| 3.4.3.e | Software classification | content | 23 | Awaiting verification | moderate | u01-01 |
+| 3.4.3.e | Software classification | content | 23 | Provisionally mapped in part — awaiting verification | moderate | u08-01 |
 | 3.4.3.f | Software classification | content | 23 | Awaiting verification | moderate | u01-01, u02-12 |
-| 3.4.3.g | Software classification | content | 24 | Awaiting verification | likely gap | none (nearest u01-10) |
-| 3.4.3.h | Software classification | content | 24 | Awaiting verification | likely gap | none (nearest u04-07) |
-| 3.4.3.i | Software classification | content | 24 | Awaiting verification | moderate | u02-04, u01-06 |
-| 3.4.3.j | Software classification | content | 24 | Awaiting verification | moderate | u01-01 |
-| 3.4.3.k | Software classification | content | 24 | Awaiting verification | moderate | u01-01 |
+| 3.4.3.g | Software classification | content | 24 | Provisionally mapped in part — awaiting verification | none | u08-01 |
+| 3.4.3.h | Software classification | content | 24 | Provisionally mapped in part — awaiting verification | none | u08-01 |
+| 3.4.3.i | Software classification | content | 24 | Provisionally mapped in part — awaiting verification | moderate | u08-01 |
+| 3.4.3.j | Software classification | content | 24 | Provisionally mapped in part — awaiting verification | moderate | u08-01 |
+| 3.4.3.k | Software classification | content | 24 | Provisionally mapped in part — awaiting verification | moderate | u08-01 |
 | 3.4.4.a | Classification of programming languages and translators | content | 24 | Awaiting verification | likely gap | none (nearest u04-18) |
 | 3.4.4.b | Classification of programming languages and translators | content | 24 | Provisionally mapped in part — awaiting verification | strong | u08-07 |
 | 3.4.4.c | Classification of programming languages and translators | content | 24 | Awaiting verification | moderate | u02-01 |
@@ -508,10 +477,10 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.4.4.w | Classification of programming languages and translators | content | 25 | Awaiting verification | moderate | u02-01 |
 | 3.4.5.a | Systems architecture | content | 25 | Awaiting verification | likely gap | none (nearest u01-11) |
 | 3.4.5.b | Systems architecture | content | 25 | Awaiting verification | moderate | u01-11 |
-| 3.4.5.c | Systems architecture | content | 25 | Awaiting verification | likely gap | none (nearest u06-07) |
-| 3.4.5.d | Systems architecture | content | 25 | Awaiting verification | likely gap | none (nearest u01-01) |
-| 3.4.5.e | Systems architecture | content | 25 | Awaiting verification | likely gap | none (nearest u01-01) |
-| 3.4.5.f | Systems architecture | content | 25 | Awaiting verification | likely gap | none (nearest u01-01) |
+| 3.4.5.c | Systems architecture | content | 25 | Provisionally mapped in part — awaiting verification | none | u07-01 |
+| 3.4.5.d | Systems architecture | content | 25 | Provisionally mapped in part — awaiting verification | none | u07-04 |
+| 3.4.5.e | Systems architecture | content | 25 | Provisionally mapped in part — awaiting verification | none | u07-03 |
+| 3.4.5.f | Systems architecture | content | 25 | Provisionally mapped in part — awaiting verification | none | u07-03 |
 | 3.4.5.g | Systems architecture | content | 25 | Awaiting verification | likely gap | none (nearest u03-07) |
 | 3.4.5.h | Systems architecture | content | 25 | Awaiting verification | likely gap | none (nearest u01-13) |
 | 3.4.5.i | Systems architecture | content | 25 | Awaiting verification | likely gap | none (nearest u01-10) |
@@ -523,70 +492,70 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.4.5.o | Systems architecture | content | 26 | Awaiting verification | likely gap | none (nearest u01-01) |
 | 3.4.5.p | Systems architecture | content | 26 | Awaiting verification | likely gap | none (nearest u01-01) |
 | 3.4.5.q | Systems architecture | skill | 26 | Awaiting verification | likely gap | none (nearest u01-01) |
-| 3.4.5.r | Systems architecture | content | 26 | Awaiting verification | likely gap | none (nearest u01-01) |
+| 3.4.5.r | Systems architecture | content | 26 | Provisionally mapped in part — awaiting verification | none | u07-06 |
 | 3.4.5.s | Systems architecture | content | 26 | Awaiting verification | likely gap | none (nearest u04-10) |
 | 3.4.5.t | Systems architecture | content | 26 | Awaiting verification | likely gap | none (nearest u03-12) |
 | 3.4.5.u | Systems architecture | content | 26 | Awaiting verification | likely gap | none (nearest u01-01) |
 | 3.4.5.v | Systems architecture | content | 26 | Awaiting verification | moderate | u01-11 |
 | 3.4.5.w | Systems architecture | content | 26 | Awaiting verification | strong | u01-11 |
 | 3.4.5.x | Systems architecture | content | 26 | Awaiting verification | likely gap | none (nearest u06-12) |
-| 3.4.5.y | Systems architecture | content | 26 | Awaiting verification | likely gap | none (nearest u06-12) |
-| 3.5.a | Fundamentals of computer networks | content | 27 | Awaiting verification | likely gap | none (nearest u05-10) |
-| 3.5.b | Fundamentals of computer networks | content | 27 | Awaiting verification | likely gap | none (nearest u05-10) |
+| 3.4.5.y | Systems architecture | content | 26 | Provisionally mapped in part — awaiting verification | none | u07-12 |
+| 3.5.a | Fundamentals of computer networks | content | 27 | Provisionally mapped in part — awaiting verification | none | u09-04 |
+| 3.5.b | Fundamentals of computer networks | content | 27 | Provisionally mapped in part — awaiting verification | none | u09-01 |
 | 3.5.c | Fundamentals of computer networks | content | 27 | Awaiting verification | likely gap | none (nearest u05-10) |
-| 3.5.d | Fundamentals of computer networks | content | 27 | Awaiting verification | moderate | u01-01 |
+| 3.5.d | Fundamentals of computer networks | content | 27 | Provisionally mapped in part — awaiting verification | moderate | u09-01 |
 | 3.5.e | Fundamentals of computer networks | content | 27 | Awaiting verification | moderate | u05-10, u01-01 |
-| 3.5.f | Fundamentals of computer networks | content | 27 | Awaiting verification | likely gap | none (nearest u04-10) |
+| 3.5.f | Fundamentals of computer networks | content | 27 | Provisionally mapped in part — awaiting verification | none | u09-01 |
 | 3.5.g | Fundamentals of computer networks | content | 27 | Awaiting verification | likely gap | none (nearest u05-10) |
 | 3.5.h | Fundamentals of computer networks | content | 27 | Awaiting verification | likely gap | none (nearest u01-01) |
 | 3.5.i | Fundamentals of computer networks | content | 27 | Awaiting verification | moderate | u05-10 |
-| 3.5.j | Fundamentals of computer networks | content | 27 | Awaiting verification | moderate | u01-02 |
-| 3.5.k | Fundamentals of computer networks | content | 27 | Awaiting verification | likely gap | none (nearest u05-10) |
+| 3.5.j | Fundamentals of computer networks | content | 27 | Provisionally mapped in part — awaiting verification | moderate | u09-04 |
+| 3.5.k | Fundamentals of computer networks | content | 27 | Provisionally mapped in part — awaiting verification | none | u09-06 |
 | 3.5.l | Fundamentals of computer networks | content | 27 | Awaiting verification | likely gap | none (nearest u05-10) |
-| 3.5.m | Fundamentals of computer networks | content | 27 | Awaiting verification | likely gap | none (nearest u06-12) |
+| 3.5.m | Fundamentals of computer networks | content | 27 | Provisionally mapped in part — awaiting verification | none | u09-07 |
 | 3.5.n | Fundamentals of computer networks | content | 27 | Awaiting verification | likely gap | none (nearest u05-10) |
-| 3.5.o | Fundamentals of computer networks | content | 27 | Awaiting verification | likely gap | none (nearest u05-10) |
-| 3.5.p | Fundamentals of computer networks | content | 27 | Awaiting verification | likely gap | none (nearest u06-12) |
-| 3.5.q | Fundamentals of computer networks | content | 27 | Awaiting verification | likely gap | none (nearest u06-15) |
+| 3.5.o | Fundamentals of computer networks | content | 27 | Provisionally mapped in part — awaiting verification | none | u09-07 |
+| 3.5.p | Fundamentals of computer networks | content | 27 | Provisionally mapped in part — awaiting verification | none | u09-10 |
+| 3.5.q | Fundamentals of computer networks | content | 27 | Provisionally mapped in part — awaiting verification | none | u09-10 |
 | 3.5.r | Fundamentals of computer networks | content | 27 | Awaiting verification | likely gap | none (nearest u05-10) |
 | 3.5.s | Fundamentals of computer networks | content | 27 | Awaiting verification | likely gap | none (nearest u06-12) |
 | 3.5.t | Fundamentals of computer networks | content | 27 | Awaiting verification | likely gap | none (nearest u06-15) |
 | 3.5.u | Fundamentals of computer networks | skill | 28 | Awaiting verification | likely gap | none (nearest u05-10) |
 | 3.5.v | Fundamentals of computer networks | content | 28 | Awaiting verification | moderate | u01-01, u01-02, u06-12 |
-| 3.5.w | Fundamentals of computer networks | content | 28 | Awaiting verification | likely gap | none (nearest u03-11) |
-| 3.5.x | Fundamentals of computer networks | content | 28 | Awaiting verification | moderate | u06-15 |
+| 3.5.w | Fundamentals of computer networks | content | 28 | Provisionally mapped in part — awaiting verification | none | u12-04 |
+| 3.5.x | Fundamentals of computer networks | content | 28 | Provisionally mapped in part — awaiting verification | moderate | u12-04 |
 | 3.5.y | Fundamentals of computer networks | content | 28 | Awaiting verification | likely gap | none (nearest u05-10) |
-| 3.5.z | Fundamentals of computer networks | content | 28 | Awaiting verification | likely gap | none (nearest u05-10) |
+| 3.5.z | Fundamentals of computer networks | content | 28 | Provisionally mapped in part — awaiting verification | none | u12-04 |
 | 3.5.aa | Fundamentals of computer networks | content | 28 | Awaiting verification | likely gap | none (nearest u06-12) |
 | 3.5.ab | Fundamentals of computer networks | content | 28 | Awaiting verification | likely gap | none (nearest u05-10) |
 | 3.5.ac | Fundamentals of computer networks | content | 28 | Awaiting verification | likely gap | none (nearest u05-10) |
-| 3.5.ad | Fundamentals of computer networks | skill | 28 | Awaiting verification | moderate | u01-02 |
-| 3.5.ae | Fundamentals of computer networks | content | 28 | Awaiting verification | moderate | u01-02, u01-01 |
+| 3.5.ad | Fundamentals of computer networks | skill | 28 | Provisionally mapped in part — awaiting verification | moderate | u09-07 |
+| 3.5.ae | Fundamentals of computer networks | content | 28 | Provisionally mapped in part — awaiting verification | moderate | u09-07 |
 | 3.5.af | Fundamentals of computer networks | content | 28 | Awaiting verification | likely gap | none (nearest u05-10) |
-| 3.5.ag | Fundamentals of computer networks | content | 28 | Awaiting verification | moderate | u01-02 |
-| 3.5.ah | Fundamentals of computer networks | content | 28 | Awaiting verification | moderate | u01-02 |
-| 3.5.ai | Fundamentals of computer networks | content | 28 | Awaiting verification | moderate | u01-02, u05-10, u01-01 |
-| 3.5.aj | Fundamentals of computer networks | content | 28 | Awaiting verification | moderate | u01-02 |
+| 3.5.ag | Fundamentals of computer networks | content | 28 | Provisionally mapped in part — awaiting verification | moderate | u09-07 |
+| 3.5.ah | Fundamentals of computer networks | content | 28 | Provisionally mapped in part — awaiting verification | moderate | u09-07 |
+| 3.5.ai | Fundamentals of computer networks | content | 28 | Provisionally mapped in part — awaiting verification | moderate | u09-07 |
+| 3.5.aj | Fundamentals of computer networks | content | 28 | Provisionally mapped in part — awaiting verification | moderate | u09-07 |
 | 3.5.ak | Fundamentals of computer networks | content | 28 | Awaiting verification | moderate | u01-02 |
 | 3.5.al | Fundamentals of computer networks | content | 28 | Awaiting verification | likely gap | none (nearest u01-02) |
 | 3.5.am | Fundamentals of computer networks | content | 28 | Awaiting verification | likely gap | none (nearest u01-02) |
-| 3.5.an | Fundamentals of computer networks | content | 28 | Awaiting verification | moderate | u01-02 |
+| 3.5.an | Fundamentals of computer networks | content | 28 | Provisionally mapped in part — awaiting verification | moderate | u09-07 |
 | 3.6.1.a | Fundamentals of cyber security | content | 29 | Awaiting verification | moderate | u01-01 |
 | 3.6.2.a | Cyber security threats | content | 29 | Awaiting verification | likely gap | none (nearest u03-14) |
-| 3.6.2.b | Cyber security threats | content | 29 | Awaiting verification | likely gap | none (nearest u05-10) |
-| 3.6.2.c | Cyber security threats | content | 29 | Awaiting verification | likely gap | none (nearest u02-10) |
+| 3.6.2.b | Cyber security threats | content | 29 | Provisionally mapped in part — awaiting verification | none | u12-02 |
+| 3.6.2.c | Cyber security threats | content | 29 | Provisionally mapped in part — awaiting verification | none | u12-01 |
 | 3.6.2.d | Cyber security threats | content | 29 | Awaiting verification | likely gap | none (nearest u01-01) |
-| 3.6.2.e | Cyber security threats | content | 29 | Awaiting verification | likely gap | none (nearest u02-13) |
+| 3.6.2.e | Cyber security threats | content | 29 | Provisionally mapped in part — awaiting verification | none | u12-04 |
 | 3.6.2.f | Cyber security threats | content | 29 | Awaiting verification | likely gap | none (nearest u06-04) |
 | 3.6.2.g | Cyber security threats | content | 29 | Awaiting verification | likely gap | none (nearest u01-01) |
 | 3.6.2.h | Cyber security threats | content | 29 | Awaiting verification | moderate | u01-03 |
 | 3.6.2.i | Cyber security threats | content | 29 | Awaiting verification | moderate | u03-14 |
-| 3.6.2.j | Cyber security threats | content | 29 | Awaiting verification | moderate | u03-14 |
+| 3.6.2.j | Cyber security threats | content | 29 | Provisionally mapped in part — awaiting verification | moderate | u12-05 |
 | 3.6.2.k | Cyber security threats | content | 29 | Awaiting verification | likely gap | none (nearest u01-03) |
 | 3.6.2.l | Cyber security threats | content | 29 | Awaiting verification | likely gap | none (nearest u01-03) |
-| 3.6.2.1.a | Social engineering | content | 30 | Awaiting verification | likely gap | none (nearest u05-10) |
+| 3.6.2.1.a | Social engineering | content | 30 | Provisionally mapped in part — awaiting verification | none | u12-02 |
 | 3.6.2.1.b | Social engineering | content | 30 | Awaiting verification | likely gap | none (nearest u05-10) |
-| 3.6.2.1.c | Social engineering | content | 30 | Awaiting verification | likely gap | none (nearest u05-03) |
+| 3.6.2.1.c | Social engineering | content | 30 | Provisionally mapped in part — awaiting verification | none | u12-02 |
 | 3.6.2.1.d | Social engineering | content | 30 | Awaiting verification | likely gap | none (nearest u05-15) |
 | 3.6.2.1.e | Social engineering | content | 30 | Awaiting verification | likely gap | none (nearest u05-10) |
 | 3.6.2.1.f | Social engineering | content | 30 | Awaiting verification | likely gap | none (nearest u05-10) |
@@ -595,7 +564,7 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.6.2.1.i | Social engineering | content | 30 | Awaiting verification | likely gap | none (nearest u06-12) |
 | 3.6.2.1.j | Social engineering | content | 30 | Awaiting verification | likely gap | none (nearest u05-10) |
 | 3.6.2.1.k | Social engineering | content | 30 | Awaiting verification | likely gap | none (nearest u01-14) |
-| 3.6.2.2.a | Malicious code (malware) | content | 30 | Awaiting verification | likely gap | none (nearest u01-03) |
+| 3.6.2.2.a | Malicious code (malware) | content | 30 | Provisionally mapped in part — awaiting verification | none | u12-01 |
 | 3.6.2.2.b | Malicious code (malware) | content | 30 | Awaiting verification | moderate | u01-01, u06-01 |
 | 3.6.2.2.c | Malicious code (malware) | content | 30 | Awaiting verification | likely gap | none (nearest u03-17) |
 | 3.6.2.2.d | Malicious code (malware) | content | 30 | Awaiting verification | likely gap | none (nearest u03-17) |
@@ -606,22 +575,22 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.6.3.e | Methods to detect and prevent cyber security threats | content | 30 | Awaiting verification | likely gap | none (nearest u01-03) |
 | 3.7.a | Relational databases and structured query language | content | 31 | Awaiting verification | likely gap | none (nearest u01-07) |
 | 3.7.1.a | Relational databases | content | 31 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.1.b | Relational databases | content | 31 | Awaiting verification | moderate | u03-10 |
+| 3.7.1.b | Relational databases | content | 31 | Provisionally mapped in part — awaiting verification | moderate | u10-02 |
 | 3.7.1.c | Relational databases | content | 31 | Awaiting verification | moderate | u05-01 |
-| 3.7.1.d | Relational databases | content | 31 | Awaiting verification | moderate | u03-10, u05-02 |
+| 3.7.1.d | Relational databases | content | 31 | Provisionally mapped in part — awaiting verification | moderate | u10-02 |
 | 3.7.1.e | Relational databases | content | 31 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.1.f | Relational databases | content | 31 | Awaiting verification | moderate | u03-10, u05-02 |
+| 3.7.1.f | Relational databases | content | 31 | Provisionally mapped in part — awaiting verification | moderate | u10-02 |
 | 3.7.1.g | Relational databases | content | 31 | Awaiting verification | strong | u05-01 |
 | 3.7.1.h | Relational databases | content | 31 | Awaiting verification | moderate | u05-01, u03-10 |
 | 3.7.1.i | Relational databases | content | 31 | Awaiting verification | likely gap | none (nearest u01-02) |
-| 3.7.1.j | Relational databases | content | 31 | Awaiting verification | likely gap | none (nearest u05-12) |
-| 3.7.1.k | Relational databases | content | 31 | Awaiting verification | likely gap | none (nearest u05-12) |
+| 3.7.1.j | Relational databases | content | 31 | Provisionally mapped in part — awaiting verification | none | u10-03 |
+| 3.7.1.k | Relational databases | content | 31 | Provisionally mapped in part — awaiting verification | none | u10-03 |
 | 3.7.2.a | Structured query language (SQL) | content | 31 | Awaiting verification | moderate | u01-07 |
 | 3.7.2.b | Structured query language (SQL) | content | 31 | Awaiting verification | moderate | u05-15 |
-| 3.7.2.c | Structured query language (SQL) | content | 31 | Awaiting verification | likely gap | none (nearest u01-07) |
-| 3.7.2.d | Structured query language (SQL) | content | 31 | Awaiting verification | likely gap | none (nearest u01-07) |
-| 3.7.2.e | Structured query language (SQL) | content | 31 | Awaiting verification | likely gap | none (nearest u01-07) |
-| 3.7.2.f | Structured query language (SQL) | content | 31 | Awaiting verification | likely gap | none (nearest u01-07) |
+| 3.7.2.c | Structured query language (SQL) | content | 31 | Provisionally mapped in part — awaiting verification | none | u10-06 |
+| 3.7.2.d | Structured query language (SQL) | content | 31 | Provisionally mapped in part — awaiting verification | none | u10-06 |
+| 3.7.2.e | Structured query language (SQL) | content | 31 | Provisionally mapped in part — awaiting verification | none | u10-07 |
+| 3.7.2.f | Structured query language (SQL) | content | 31 | Provisionally mapped in part — awaiting verification | none | u10-07 |
 | 3.8.a | Ethical, legal and environmental impacts of digital | content | 33 | Awaiting verification | moderate | u01-01 |
 | 3.8.b | Ethical, legal and environmental impacts of digital | content | 33 | Awaiting verification | likely gap | none (nearest u03-01) |
 | 3.8.c | Ethical, legal and environmental impacts of digital | content | 33 | Awaiting verification | moderate | u01-01 |
@@ -629,7 +598,7 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.8.e | Ethical, legal and environmental impacts of digital | content | 33 | Awaiting verification | moderate | u01-01 |
 | 3.8.f | Ethical, legal and environmental impacts of digital | content | 33 | Awaiting verification | likely gap | none (nearest u01-01) |
 | 3.8.g | Ethical, legal and environmental impacts of digital | content | 33 | Awaiting verification | likely gap | none (nearest u06-12) |
-| 3.8.h | Ethical, legal and environmental impacts of digital | content | 33 | Awaiting verification | moderate | u01-01 |
+| 3.8.h | Ethical, legal and environmental impacts of digital | content | 33 | Provisionally mapped in part — awaiting verification | moderate | u12-10 |
 | 3.8.i | Ethical, legal and environmental impacts of digital | content | 33 | Awaiting verification | moderate | u01-01 |
 | 3.8.j | Ethical, legal and environmental impacts of digital | content | 33 | Awaiting verification | moderate | u01-01 |
 | 3.8.k | Ethical, legal and environmental impacts of digital | content | 33 | Awaiting verification | likely gap | none (nearest u01-01) |
