@@ -1274,3 +1274,7 @@ p:has(> .cb-r) { display: flow-root; }
 .sample-q .xg-key { display: flex; flex-wrap: wrap; gap: 6px 16px; }
 .sample-q .xg-key i { display: inline-block; width: 14px; height: 4px; margin-right: 6px; vertical-align: middle; }
 .sample-q summary { cursor: pointer; font-weight: 600; padding: 10px 0; }
+
+/* the milestones' glass as a motif (scripts/build-glass.mjs): smoked tiles in the light theme, frosted in the dark */
+:root { --glass-mark: url("/assets/glass/mark.svg"); --glass-calendar: url("/assets/glass/calendar.svg"); --glass-paper: url("/assets/glass/paper.svg"); --glass-cards: url("/assets/glass/cards.svg"); --glass-tool: url("/assets/glass/tool.svg"); --glass-plain: url("/assets/glass/plain.svg"); }
+:root[data-theme="dark"] { --glass-mark: url("/assets/glass/mark-light.svg"); --glass-calendar: url("/assets/glass/calendar-light.svg"); --glass-paper: url("/assets/glass/paper-light.svg"); --glass-cards: url("/assets/glass/cards-light.svg"); --glass-tool: url("/assets/glass/tool-light.svg"); --glass-plain: url("/assets/glass/plain-light.svg"); }

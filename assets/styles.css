@@ -724,4 +724,8 @@ body.ds .ds-hero-sec .home-start { margin-top: 18px; display: flex; flex-wrap: w
 :root:not(#gl) body.ds :is(.how-step, .plan.plan, .home-study, .home-who, .continue-strip:not([hidden])) { border: 2px solid transparent !important; border-radius: 18px !important; background: linear-gradient(var(--bg), var(--bg)) padding-box, linear-gradient(120deg, #f055dd, #ffc002 50%, #69bbff) border-box !important; box-shadow: 0 3px 0 rgba(240, 85, 221, .16), 0 12px 24px -18px rgba(105, 187, 255, .8) !important; }
 body.ds .hero-v2 { position: relative; isolation: isolate; }
 body.ds .hero-v2::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 260px; z-index: -1; pointer-events: none; background: url("distance.svg") center top / cover no-repeat; }
-body.ds .hero-v2 :is(h1, .ds-eyebrow, .ds-lead) { text-shadow: 0 0 10px var(--bg), 0 0 4px var(--bg); }
+body.ds .hero-v2 :is(.ds-eyebrow, .ds-lead) { text-shadow: 0 0 10px var(--bg), 0 0 4px var(--bg); }
+
+/* the three steps are numbered on glass, like the milestones */
+:root:not(#gl) body.ds .how-step .how-n { width: 58px !important; height: 60px !important; border-radius: 0 !important; box-shadow: none !important; background: var(--glass-plain) center / contain no-repeat !important; color: #fff !important; font-size: 19px; font-weight: 600; }
+:root[data-theme="dark"]:not(#gl) body.ds .how-step .how-n { color: #14141a !important; }

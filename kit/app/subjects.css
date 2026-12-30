@@ -103,3 +103,22 @@
 .sj-sheet.two { right: 4% !important; width: 60% !important; padding: 4px !important; }
 .sj-sheet.one svg { height: 100% !important; width: 100%; }
 .sj-sheet.two svg { height: 62px !important; width: 100%; }
+
+/* the milestones' glass across the subject pages: beside headings, under dates and topic numbers */
+.sj h2 { display: flex; align-items: center; gap: 10px; }
+.sj h2::before { content: ""; width: 30px; height: 31px; flex: none; background: var(--glass-mark) center / contain no-repeat; }
+.sj-papers time, .sj-week time b { box-sizing: border-box; width: 52px; height: 54px; min-width: 52px; border-radius: 0; place-content: center; background: var(--glass-plain) center / contain no-repeat; color: #fff; }
+.sj-papers time { font-size: 17px; }
+.sj-papers time small { color: #ff9aa8; font-size: 8.5px; letter-spacing: .08em; }
+.sj-week a { grid-template-columns: 52px 1fr auto; }
+.sj-week time b { display: grid; }
+:root[data-theme="dark"] :is(.sj-papers time, .sj-week time b) { color: #14141a; }
+:root[data-theme="dark"] .sj-papers time small { color: #b3261e; }
+.sj-topics { counter-reset: topic; }
+.sj-topics li { counter-increment: topic; display: grid; grid-template-columns: auto 1fr; align-items: center; padding-left: 12px; }
+.sj-topics li::before { content: counter(topic); display: grid; place-items: center; width: 44px; height: 46px; background: var(--glass-plain) center / contain no-repeat; color: #fff; font-size: 13.5px; font-weight: 700; }
+:root[data-theme="dark"] .sj-topics li::before { color: #14141a; }
+.sj-mocks a { align-items: center; justify-content: flex-start; }
+.sj-mocks a::before { content: ""; flex: none; width: 40px; height: 41px; background: var(--glass-paper) center / contain no-repeat; }
+.sj-mocks a { white-space: nowrap; }
+.sj-mocks a span { margin-left: auto; white-space: normal; text-align: right; }

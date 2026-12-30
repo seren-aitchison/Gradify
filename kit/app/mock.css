@@ -95,3 +95,7 @@
 .xm-score { width: 180px; margin: 0 auto; }
 .xm-score .gb-sq { width: 100%; height: auto; transform: none; }
 .xm-score .gb-sq text { font-size: 17px; font-weight: 700; }
+
+/* the milestones' glass beside the level headings and each subject's name */
+.xm > h2 { display: flex; align-items: center; gap: 10px; }
+.xm > h2::before { content: ""; flex: none; width: 30px; height: 31px; background: var(--glass-paper) center / contain no-repeat; }
