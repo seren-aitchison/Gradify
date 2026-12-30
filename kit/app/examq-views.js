@@ -33,7 +33,7 @@ export async function renderExamQ(view, bankId, topicRef, store) {
   }
   const topic = topics[ti], next = topics[ti + 1];
   view.innerHTML = `${css()}<section class="xq"><p class="xq-back"><a href="#/examq/${bank.id}">${esc(bank.level)} ${esc(bank.subject)}</a></p><h1>${esc(topic.title)}</h1>
-    ${topic.questions.map((q, i) => `<article class="xq-q"><h2 class="xq-num"><span>${ti + 1}</span><span>${i + 1}</span><em class="sr-only">Question ${i + 1}</em></h2>${renderQuestion(q, q.id)}</article>`).join("")}
+    ${topic.questions.map((q, i) => `<article class="xq-q"><h2 class="xq-num"><span>${Math.floor((ti + 1) / 10)}</span><span>${(ti + 1) % 10}</span><b>.</b><span>${i + 1}</span><em class="sr-only">Question ${i + 1}</em></h2>${renderQuestion(q, q.id)}</article>`).join("")}
     <p class="xq-next">${next ? `<a class="btn btn-light lg btn-sm" href="#/examq/${bank.id}/${esc(next.ref)}"><span>Next: ${esc(next.title)}</span></a>` : `<a href="#/examq/${bank.id}">Back to ${esc(bank.subject)}</a>`}</p></section>`;
   const byId = Object.fromEntries(topic.questions.map((q) => [q.id, q]));
   wireQuestions(view.querySelector(".xq"), (k) => byId[k], (Q, res) => saveMark(store, bank.id, Q.id, Math.round(res.score * Q.marks)));

@@ -4,6 +4,7 @@ import { BANKS } from "../exam-bank/index.js";
 import { parseBank } from "../exam-bank/parse.js";
 import { examPlan, nextPaper } from "../exam-bank/plan.js";
 import { loadMarks, loadPicks, savePicks } from "../data/examq-store.js";
+import { todaySubjectsHtml } from "./subjects-views.js";
 import { esc } from "../core/text.js";
 
 const css = () => `<link rel="stylesheet" href="${new URL("examq.css", import.meta.url).pathname}">`;
@@ -54,7 +55,6 @@ export async function mountExamPlan(box, store) {
 /** Today: the one exam session for today, once subjects are chosen. */
 export async function mountExamToday(box, store) {
   const picks = await loadPicks(store);
-  if (!picks.length) return;
-  const { plan } = await build(store, picks, 1);
-  if (plan[0]) box.innerHTML = `${css()}<article class="panel glass xp xp-today"><span class="kicker">Today's exam practice</span>${session(plan[0])}</article>`;
+  const { plan } = picks.length ? await build(store, picks, 1) : { plan: [] };
+  box.innerHTML = `${css()}${plan[0] ? `<article class="panel glass xp xp-today"><span class="kicker">Today's exam practice</span>${session(plan[0])}</article>` : ""}${todaySubjectsHtml(picks)}`;
 }

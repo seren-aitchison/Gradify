@@ -99,6 +99,7 @@ const { renderExchange } = lazyModule(() => import("./exchange-views.js"), ["ren
 const { renderCollections, tagDialog } = lazyModule(() => import("./collections-view.js"), ["renderCollections", "tagDialog"]);
 const { renderExamQ } = lazyModule(() => import("./examq-views.js"), ["renderExamQ"]);
 const { mountExamPlan, mountExamToday } = lazyModule(() => import("./examplan-views.js"), ["mountExamPlan", "mountExamToday"]);
+const { renderSubjects } = lazyModule(() => import("./subjects-views.js"), ["renderSubjects"]);
 const { renderMyWork } = lazyModule(() => import("./work-gallery.js"), ["renderMyWork"]);
 const { renderHistory } = lazyModule(() => import("./history-view.js"), ["renderHistory"]);
 // the journey (and through it the year-in-dots view and Life OS, about 300 KB) loads when a screen first needs it,
@@ -303,7 +304,9 @@ const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/
 
 // ---------- Router ----------
 const NO_SPOTS = new Set(["cards", "welcome", "start", "study", "swipe", "review", "print", "card", "id", "invite", "shared"]);   // screens that are a session or a card, not a page
-const routes = { examq: (a, more, view) => renderExamQ(view, a, more[0], store), mywork: (a, more, view) => renderMyWork(view), invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a, more, view) => renderWelcome(a, welcomeDeps(view)), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute, cards: renderCardsRoute, wallet: renderWalletRoute,
+const routes = { subjects: (a, more, view) => renderSubjects(view, a, more[0], store),
+    subject: (a, more, view) => renderSubjects(view, a, more[0], store),
+    examq: (a, more, view) => renderExamQ(view, a, more[0], store), mywork: (a, more, view) => renderMyWork(view), invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a, more, view) => renderWelcome(a, welcomeDeps(view)), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute, cards: renderCardsRoute, wallet: renderWalletRoute,
   // Gradify Learn (learn.html, docs/LEARN.md) is its own page: students and parents use it without an account
   classroom: (a, more, view) => location.replace("/learn.html"),
   habits: () => renderSupport(renderHabits), wellbeing: () => renderSupport(renderWellbeing), recovery: () => renderSupport(renderFitness), fitness: (a) => renderSupport((v, c) => import("./fitness/shell.js").then((m) => m.renderFitnessApp(v, c, a))), admin: () => renderSupport(renderAdmin),
@@ -1798,7 +1801,7 @@ async function renderToday() {
     ${boardHtml(boardD, boardIds)}
     ${ACCESS.has("intelligence") ? "" : plusPanelHtml("intelligence", { pricing: PRICING, compact: true })}
   </section>`;
-  { const slot = view.querySelector("#exam-today"); if (slot) Promise.resolve(mountExamToday(slot, store)).catch((e) => console.warn("Exam plan", e)); }
+  { const slot = view.querySelector("#exam-today"); if (slot && (profile.site || "Gradify") === "Gradify") Promise.resolve(mountExamToday(slot, store)).catch((e) => console.warn("Exam plan", e)); }
   contextAskInto(view.querySelector("#ctx-ask"), asked).catch(() => {}); draftsInto(view.querySelector("#drafts-slot")).catch(() => {});
   pathsPanel?.stop(); pathsPanel = pathwaysPanel(view.querySelector("#paths-slot"), { here: lastLessonCtx(), store: async () => store });
   wireDailyLoop(view, apctx()); haptic("home");

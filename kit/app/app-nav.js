@@ -116,6 +116,7 @@ export function appActions({ resume = null } = {}) {
     { type: "action", t: "Plan a study session", k: "Tell Gradify how long you've got", href: "#/session", words: "focus pomodoro" },
     { type: "action", t: "Make a mind map", k: "From a topic or your notes", href: "#/tools/map/new", words: "diagram" },
     { type: "action", t: "Ask Gradify", k: "A question about anything you study", href: "#/ai", words: "ai tutor help explain" },
+    { type: "action", t: "Subjects", k: "Every GCSE and A-level subject: papers, topics and progress", href: "#/subjects", words: "subjects courses gcse a-level papers topics" },
     { type: "action", t: "Exam practice", k: "GCSE and A-level Maths and Physics questions with mark schemes", href: "#/examq", words: "exam questions mark scheme maths physics gcse a-level" },
     { type: "action", t: "My work", k: "Your drawn and photographed exam answers", href: "#/mywork", words: "drawings photos handwriting answers portfolio gallery" },
     { type: "action", t: "Activity history", k: "Everything you've viewed, studied, created and edited", href: "#/history", words: "recent recently viewed edited created studied log" },

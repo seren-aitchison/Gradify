@@ -1,0 +1,48 @@
+/* The app's plainer, more grown-up look: flat white sheets, near-black type, solid buttons, no glass, no drawings.
+   Linked after the shared stylesheets in app.html; colours stay the theme's tokens, so dark mode still works.
+   `:root body` outranks the shared glass rules without !important. */
+
+/* drawings, pins and the floating button come off the screens */
+:root body :is(.cb-sp, .g-art, .lo-pin, .lo-cr-pin, .card-fab) { display: none; }
+:root body .brand svg { display: inline-block; }
+
+:root body.app-body { background: var(--bg); letter-spacing: -.006em; }
+:root body :is(h1, h2, h3) { letter-spacing: -.025em; }
+/* headings in ink, not a gradient */
+:root body :is(h1, h2, h3, .pt-date b, .pt-date span, .grad, .lo-kicker) { background-image: none; color: var(--fg); -webkit-text-fill-color: currentColor; }
+
+/* cards: one hairline, no blur, no coloured rim or shadow */
+:root body :is(.panel, .panel.glass, .glass) { background: var(--bg); border: 1px solid rgba(var(--ink-rgb), .11); box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+:root body :is(.panel, .panel.glass)::before, :root body :is(.panel, .panel.glass)::after { display: none; }
+:root body .panel { border-radius: 18px; }
+
+/* bars: full width, flat */
+:root body .wrap.lo-shell > .bar.app-bar { border-width: 0 0 1px; border-radius: 0; background: var(--bg); box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+:root body .tabbar, :root body .tabbar.ph-dock { background: var(--bg); border: 1px solid rgba(var(--ink-rgb), .12); box-shadow: 0 6px 24px rgba(0, 0, 0, .08); -webkit-backdrop-filter: none; backdrop-filter: none; }
+
+/* buttons: ink for the main one, a hairline for the rest */
+:root body .btn:is(.btn-light, .btn-primary) { background: var(--fg); color: var(--bg); border-color: var(--fg); box-shadow: none; -webkit-text-fill-color: currentColor; }
+:root body .btn:is(.btn-light, .btn-primary) :is(span, svg) { color: inherit; -webkit-text-fill-color: currentColor; }
+:root body .btn-ghost { background: var(--bg); color: var(--fg); border: 1px solid rgba(var(--ink-rgb), .18); box-shadow: none; }
+:root body .btn { border-radius: 12px; }
+
+/* exam practice reads like the paper: a white sheet on squared paper */
+:root body .app-body .xq, :root body .xq { background-image: linear-gradient(rgba(var(--ink-rgb), .045) 1px, transparent 1px), linear-gradient(90deg, rgba(var(--ink-rgb), .045) 1px, transparent 1px); background-size: 24px 24px; padding: 4px; }
+:root body .xq-q { background: var(--bg); border: 1px solid rgba(var(--ink-rgb), .1); border-radius: 6px; padding: 16px; }
+:root body .xq-progress, :root body .xp-papers li { background: rgba(var(--ink-rgb), .045); }
+:root body .xq-bar i { background: var(--fg); }
+:root body .xq-num span { border-radius: 2px; border-width: 1.5px; }
+:root body .xq-list a { background: var(--bg); }
+:root body .xq .aq.aq-type-exam { border: 0; padding: 0; }
+:root body .aq-exam-meta .aq-marks { background: none; color: var(--fg); padding: 0; font-size: 15px; }
+:root body .tabbar a[aria-current="true"], :root body .tabbar a[aria-current="page"] { color: var(--fg); background: rgba(var(--ink-rgb), .08); }
+:root body .xq-num b { align-self: end; }
+/* the last gradients and bright fills on Today */
+:root body :is(a.btn.btn-primary, a.btn.btn-light, a.g-act, a.start-card.primary) { background: var(--fg); color: var(--bg); border-color: var(--fg); box-shadow: none; }
+:root body :is(a.g-act, a.start-card.primary) :is(span, b, small, svg) { color: inherit; }
+:root body :is(.g-sq, .start-icon)::after, :root body .app-nav button::after { display: none; }
+:root body .view .g-action { border: 1px solid rgba(var(--ink-rgb), .11); background: var(--bg); box-shadow: none; }
+:root body :is(.wd, article.cp-hero, .board-s .wd) { background-image: none; box-shadow: none; }
+:root body article.cp-hero { background: var(--fg); color: var(--bg); }
+:root body .cp-hero-shape { display: none; }
+:root body .plus-badge { background: var(--fg); color: var(--bg); }
