@@ -1216,10 +1216,11 @@ main.seo ul.folders { list-style: none; margin: 22px 0 34px; padding: 0; display
 main.seo .folders .fd-front b { color: #14141a; font-size: 15.5px; line-height: 1.25; }
 .folders .fd-front small { color: #45454f; font-size: 11.5px; line-height: 1.4; }
 
-/* finished like the milestone tiles: deeper colour, a lit top edge and a sheen; the figure is the larger paper */
-.fd-front { background: linear-gradient(115deg, rgba(255, 255, 255, .55) 0 30%, transparent 46%), linear-gradient(170deg, color-mix(in srgb, var(--site) 12%, rgba(255, 255, 255, .93)), color-mix(in srgb, var(--site) 44%, rgba(255, 255, 255, .84))) !important; border-color: rgba(255, 255, 255, .95) !important; box-shadow: inset 0 1px 0 #fff, inset 0 -2px 6px color-mix(in srgb, var(--site) 30%, transparent), 0 0 0 1px color-mix(in srgb, var(--site) 34%, transparent), 0 16px 26px -14px color-mix(in srgb, var(--site) 80%, rgba(22, 22, 48, .5)) !important; }
+/* quiet and solid: one muted shade of the site's colour for the folder, a near-white tint of it in front; the figure is the larger paper */
+.fd-back { background: color-mix(in srgb, var(--site) 58%, #8b8f9c) !important; }
+.fd-back::before, .fd-back::after { background: color-mix(in srgb, var(--site) 58%, #8b8f9c) !important; }
+.fd-front { background: color-mix(in srgb, var(--site) 17%, #f7f7f8) !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; border: 1px solid color-mix(in srgb, var(--site) 36%, #d9dae0) !important; box-shadow: 0 10px 18px -14px rgba(22, 22, 48, .55) !important; }
 .fd-sheet.one { left: 5% !important; width: 48% !important; padding: 0 !important; overflow: hidden; }
 .fd-sheet.two { right: 4% !important; width: 60% !important; padding: 4px !important; }
 .fd-sheet.one svg { height: 100% !important; width: 100%; }
 .fd-sheet.two svg { height: 62px !important; width: 100%; }
-main.seo :is(h1, .crumbs, .updated) { text-shadow: 0 0 10px var(--bg), 0 0 4px var(--bg); }
