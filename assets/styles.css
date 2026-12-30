@@ -726,6 +726,3 @@ body.ds .hero-v2 { position: relative; isolation: isolate; }
 body.ds .hero-v2::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 260px; z-index: -1; pointer-events: none; background: url("distance.svg") center top / cover no-repeat; }
 body.ds .hero-v2 :is(.ds-eyebrow, .ds-lead) { text-shadow: 0 0 10px var(--bg), 0 0 4px var(--bg); }
 
-/* the three steps are numbered on glass, like the milestones */
-:root:not(#gl) body.ds .how-step .how-n { width: 58px !important; height: 60px !important; border-radius: 0 !important; box-shadow: none !important; background: var(--glass-plain) center / contain no-repeat !important; color: #fff !important; font-size: 19px; font-weight: 600; }
-:root[data-theme="dark"]:not(#gl) body.ds .how-step .how-n { color: #14141a !important; }

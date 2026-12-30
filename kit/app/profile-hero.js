@@ -6,7 +6,7 @@ import { BANKS } from "../exam-bank/index.js";
 import { parseBank } from "../exam-bank/parse.js";
 import { topicScore } from "../exam-bank/plan.js";
 import { loadLog, loadMarks, loadPicks } from "../data/examq-store.js";
-import { SITE_COLOUR, activity, art, withProgress } from "./subjects-views.js";
+import { SITE_COLOUR, activity, art, withProgress, milestones } from "./subjects-views.js";
 import { glassSquare, glassCss } from "../game/glass-badges.js";
 import { distance } from "./distance.js";
 import { esc } from "../core/text.js";
@@ -29,6 +29,8 @@ export async function profileHero(store, name) {
   }
   const { streak } = activity(log.map((x) => x.t));
   const stat = (n, label, tone) => `<li>${glassSquare(1, n ? tone : "off", "count", String(n), "")}<span>${label}</span></li>`;
+  const all = milestones(log.length, streak), next = all.find((m) => !m.done), got = all.filter((m) => m.done).length;
+  const level = next ? `<a class="ph-level" href="#/progress"><span><b>Next: ${next.name}</b><small>${got} of ${all.length} earned</small></span><i role="img" aria-label="${next.n} of ${next.of}"><i style="width:${Math.round((next.n / next.of) * 100)}%"></i></i><span class="ph-tiles">${all.slice(0, 4).map((m) => glassSquare(m.of, m.done ? "blue" : "off", m.run ? "run" : "count")).join("")}<em aria-hidden="true">›</em></span></a>` : "";
   return `${css()}${glassCss()}<div class="ph">
     <div class="ph-hero dist-host">${distance("folders", 24)}
       <p class="ph-kicker">Gradify · your space</p>
@@ -36,6 +38,7 @@ export async function profileHero(store, name) {
       <p class="ph-name">${esc(name || "Your profile")}</p><p class="ph-line">${chosen.length ? esc(chosen.map((s) => s.name).join(" · ")) : "Pick your subjects to fill your box"}</p>
       <ul class="ph-stats3">${stat(log.length, log.length === 1 ? "Answer" : "Answers", "blue")}${stat(streak, streak === 1 ? "Day in a row" : "Days in a row", "amber")}${stat(chosen.length, chosen.length === 1 ? "Subject" : "Subjects", "teal")}</ul>
       <p class="ph-acts"><a class="ph-main" href="#/progress">★ Milestones</a><a href="#/subjects">${chosen.length ? "Subjects" : "Fill your box"}</a></p></div>
+    ${level}
     <div class="ph-head"><h2>★ ${chosen.length ? "Your subjects" : "Suggested subjects"}</h2><a href="#/subjects">Edit</a></div>
     <ul class="ph-shelf">${favs.map((s) => `<li><a class="cv" href="#/subject/${s.id}" style="${tint(s)}"><small>${esc(s.level)}</small><b>${esc(s.name)}</b>${art(s)}${diagram(s.course)}<span><i><i style="width:${Math.round((s.done / s.of) * 100)}%"></i></i>${s.done} of ${s.of} topics</span></a></li>`).join("")}</ul>
     ${recent}</div>`;

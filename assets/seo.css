@@ -1233,3 +1233,20 @@ main.seo .folders .fd-front b { color: #14141a; font-size: 15.5px; line-height: 
 :root:not(#gl) body main.seo h2#tools::before { background-image: var(--glass-tool) !important; }
 :root:not(#gl) body main.seo h2[id*="paper"]::before { background-image: var(--glass-paper) !important; }
 @media print { :root:not(#gl) body main.seo h2::before { display: none !important; } }
+
+/* subject pages: chips to jump by, the exam days on a month, and a button held at the foot of the screen */
+main.seo .jump { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 18px 0 4px; padding: 2px 0; }
+main.seo .jump a { flex: none; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--line-strong); font-size: 13.5px; font-weight: 600; color: var(--fg); text-decoration: none; }
+main.seo .jump a:hover { background: var(--fg); color: var(--bg); }
+main.seo .practise { position: sticky; bottom: 14px; z-index: 6; margin: 28px 0; text-align: center; }
+main.seo .practise a { display: block; max-width: 420px; margin: 0 auto; padding: 14px 20px; border-radius: 999px; border: 2px solid transparent; background: linear-gradient(#16161d, #16161d) padding-box, linear-gradient(120deg, #f055dd, #ffc002 50%, #69bbff) border-box; color: #fff; font-weight: 700; text-decoration: none; box-shadow: 0 14px 30px -14px rgba(0, 0, 0, .6); }
+:root[data-theme="dark"] main.seo .practise a { background: linear-gradient(#f4f4f7, #f4f4f7) padding-box, linear-gradient(120deg, #f055dd, #ffc002 50%, #69bbff) border-box; color: #14141a; }
+main.seo .cal { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; margin: 12px 0; }
+main.seo .cal section { padding: 14px; border-radius: 20px; border: 1px solid var(--line); background: var(--panel); }
+main.seo .cal h4 { margin: 0 0 8px; font-size: 14px; }
+main.seo .cal :is(p, ol) { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; margin: 0 0 4px; padding: 0; list-style: none; text-align: center; font-size: 12px; }
+main.seo .cal li { display: grid; place-items: center; height: 30px; margin: 0; border-radius: 50%; color: var(--mute); }
+main.seo .cal li:first-child { grid-column-start: var(--first); }
+main.seo .cal li.on { background: var(--fg); box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px #f055dd; }
+main.seo .cal li.on b { color: var(--bg); }
+@media print { main.seo :is(.jump, .practise) { display: none; } }

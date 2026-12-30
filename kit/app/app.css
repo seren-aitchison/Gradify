@@ -3196,3 +3196,7 @@ p:has(> .cb-r) { display: flow-root; min-height: 54px; }
 :root body .cbar-pill { border-radius: 999px; }
 :root body .cbar-tab { border-radius: 999px; }
 :root body .cbar-tab.on { background: var(--bg); box-shadow: 0 6px 14px -6px rgba(22, 22, 48, .35), 0 0 0 1px rgba(var(--ink-rgb), .08); }
+
+/* the tab you are on is a solid pill */
+:root body .tabbar a[aria-current="true"] { background: var(--fg) !important; color: var(--bg) !important; box-shadow: none !important; }
+:root body .tabbar a[aria-current="true"] svg { color: var(--bg) !important; }

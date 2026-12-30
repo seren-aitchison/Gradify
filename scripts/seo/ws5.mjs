@@ -4,6 +4,8 @@
 // qualification, and every exam date is from the board's final June 2027 timetable (data/subjects/exams-2027.json).
 // Gradify's courses are its own curriculum (kit/curriculum/coverage.js): the hubs say so, and never claim a board.
 import { lined, diagram } from "../../kit/app/subject-motifs.js";
+import { examCalendar } from "../../kit/app/exam-calendar.js";
+import { SUBJECTS as APP_SUBJECTS } from "../../kit/exam-bank/subjects.js";
 import { readFileSync, existsSync } from "node:fs";
 import { faq, esc, ORG, longDate } from "./shell.mjs";
 import { SHEETS } from "./ws6.mjs";
@@ -157,6 +159,7 @@ function hub(slug, s, lv) {
     crumbs: [[L.name, `${L.dir}/`], [s.name, `${L.dir}/${slug}/`]],
     body: `<h1>${esc(h1)}</h1>
     <p class="answer">${esc(name)} is set by ${boardsList.length > 1 ? `${boardsList.length} exam boards in England (${esc(boardsList.join(", "))})` : esc(boardsList[0])}, each with its own specification. In 2027 the written exams run from <b>${esc(longDate(first))}</b> to <b>${esc(longDate(last))}</b>. Below: each board's specification and past papers, every 2027 paper with its date and length, and free ${esc(s.name.toLowerCase())} revision on Gradify.</p>
+    <nav class="jump" aria-label="On this page"><a href="#boards">Past papers</a><a href="#dates">Exam dates</a><a href="#revise">Revise</a>${tools.length ? `<a href="#tools">Tools</a>` : ""}</nav>
     <h2 id="boards">Where are the ${esc(name)} past papers and mark schemes?</h2>
     <p>Free on each exam board's website: choose your specification code (${esc(codeList)}) in the board's past paper finder, which lists each paper with its mark scheme. Your specification code is printed on the front of any past paper or mock your school gave you.</p>
     <div class="table-wrap" tabindex="0" role="region" aria-label="${esc(name)} specifications by exam board"><table><thead><tr><th scope="col">Board</th><th scope="col">Specification</th><th scope="col">Exams</th><th scope="col">Past papers</th></tr></thead><tbody>${boardRows}</tbody></table></div>
@@ -164,6 +167,7 @@ function hub(slug, s, lv) {
     ${newSpecs.length ? `<p class="small">New specifications: ${newSpecs.map(([t, u]) => `<a href="${u}" rel="noopener">${esc(t)}</a>`).join("; ")}.</p>` : ""}
     <h2 id="dates">When are the ${esc(name)} exams in 2027?</h2>
     <p>From each board's final June 2027 timetable. Foundation and Higher tier papers, and optional papers, are sat at the same time, so each appears once. am papers start at 9:00, pm at 1:30, unless your school says otherwise.</p>
+    ${examCalendar(d.boards.flatMap((bd) => examsOf(bd).map((r) => [`${bd.board.replace("Pearson ", "")} ${r[0]}`, r[1]])))}
     <div class="table-wrap" tabindex="0" role="region" aria-label="${esc(name)} 2027 exam dates"><table><thead><tr><th scope="col">Board</th><th scope="col">Paper</th><th scope="col">Date</th><th scope="col">Length</th></tr></thead><tbody>${examRows}</tbody></table></div>
     <p><a class="btn" href="/tools/${L.countdown}/">Count down to your exams</a> <a class="btn btn-ghost" href="/tools/revision-timetable-generator/">Make a revision timetable</a></p>
     ${papersSection(slug, lv, name)}
@@ -179,10 +183,13 @@ function hub(slug, s, lv) {
     ${f.html}
     ${slug === "english-literature" ? `<p>Set texts and poems: <a href="/set-texts/">key quotes from each set text</a> · <a href="/poems/">anthology poems explained</a></p>` : ""}
     <p>Also: <a href="${other}">${esc(otherName)}</a> · <a href="/${L.dir}/">every ${esc(L.name)} subject</a> · <a href="/tools/grade-boundaries/">grade boundaries</a></p>
+    ${APP_SUBJECTS.some((x) => x.id === appId(lv, slug)) ? `<p class="practise"><a href="/app.html#/subject/${appId(lv, slug)}">Practise ${esc(name)}</a></p>` : ""}
     <h2>Sources</h2><ul class="small">${boardsList.map((x) => `<li><a href="${EXAM_META.sources[x][0]}" rel="noopener">${esc(x)}: ${esc(EXAM_META.sources[x][1])}</a></li>`).join("")}<li>Specification pages linked above, each checked on ${esc(longDate(CHECKED))}.</li></ul>`,
     schema: [article(title, `${name} specifications, past papers and 2027 exam dates by board.`), f.schema],
   };
 }
+
+const appId = (lv, slug) => `${lv}-${slug === "maths" ? "mathematics" : slug}`;
 
 // each subject's clip art and its site's colour, for the folders on the two index pages
 const FOLDER = { biology: ["biology", "6aa84f"], chemistry: ["chemistry", "6aa84f"], physics: ["physics", "6aa84f"], maths: ["maths", "69bbff"], "english-literature": ["literature", "8c27ca"],

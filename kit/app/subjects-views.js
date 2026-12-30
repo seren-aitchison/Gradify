@@ -2,6 +2,8 @@
 // papers as date cards, the week's activity and each topic's marks; practice by topic; the written papers.
 import { lined, diagram } from "./subject-motifs.js";
 import { distance } from "./distance.js";
+import { examCalendar } from "./exam-calendar.js";
+import { todayTasks, resumeBar, readiness } from "./study-widgets.js";
 import { SUBJECTS } from "../exam-bank/subjects.js";
 import { BANKS } from "../exam-bank/index.js";
 import { parseBank } from "../exam-bank/parse.js";
@@ -62,7 +64,7 @@ export async function renderSubjects(view, id, tab, store) {
   const s = SUBJECTS.find((x) => x.id === id);
   if (!s) {
     const all = await withProgress(SUBJECTS, store);
-    view.innerHTML = `${css()}<section class="sj"><header class="sj-title dist-host">${distance("folders")}<div><h1>Subjects</h1><p>Every GCSE and A level subject, with your progress on each.</p></div></header>${["GCSE", "A level"].map((l) => `<h2>${l}</h2><div class="sj-grid">${all.filter((x) => x.level === l).map(subjectTile).join("")}</div>`).join("")}</section>`;
+    view.innerHTML = `${css()}<section class="sj"><header class="sj-title dist-host">${distance("folders")}<div><h1>Subjects</h1><p>Every GCSE and A level subject, with your progress on each.</p></div></header>${["GCSE", "A level"].map((l) => `<h2>${l}</h2><div class="sj-grid">${all.filter((x) => x.level === l).map(subjectTile).join("")}</div>`).join("")}${await resumeBar(store)}</section>`;
     return;
   }
   tab = ["practice", "papers"].includes(tab) ? tab : "home";
@@ -79,20 +81,20 @@ export async function renderSubjects(view, id, tab, store) {
     const log = await loadLog(store), here = log.filter((x) => x.bank === bank.id);
     const { week, streak } = activity([...reviews.map((r) => r.reviewed_at || r.created_at || r.at).filter(Boolean), ...log.map((x) => x.t)]);
     const top = Math.max(5, ...week.map((d) => d.n));
-    chart = `<h2>Activity</h2><div class="sj-card"><p class="sj-streak"><b>${streak}</b><span>${streak === 1 ? "day" : "days"} in a row</span></p><ol class="sj-bars">${week.map((d) => `<li aria-label="${d.n} answered"><i style="height:${Math.round((d.n / top) * 100)}%"></i><span>${d.letter}</span></li>`).join("")}</ol><p class="sj-none">Questions and flashcards answered in the last 7 days.</p></div>${thisWeek(bank, topics, marks, here)}${milestonePanel(milestones(here.length, streak))}`;
+    chart = `${readiness(topics, marks)}<h2>Activity</h2><div class="sj-card"><p class="sj-streak"><b>${streak}</b><span>${streak === 1 ? "day" : "days"} in a row</span></p><ol class="sj-bars">${week.map((d) => `<li aria-label="${d.n} answered"><i style="height:${Math.round((d.n / top) * 100)}%"></i><span>${d.letter}</span></li>`).join("")}</ol><p class="sj-none">Questions and flashcards answered in the last 7 days.</p></div>${thisWeek(bank, topics, marks, here)}${milestonePanel(milestones(here.length, streak))}`;
   }
-  const tabs = `<nav class="sj-tabs" aria-label="${esc(s.name)}">${[["home", "Home"], ["practice", "Practice"], ["papers", "Papers"]].map(([k, t]) => `<a href="#/subject/${s.id}${k === "home" ? "" : `/${k}`}"${k === tab ? ` aria-current="page"` : ""}>${t}</a>`).join("")}</nav>`;
+  const tabs = `<nav class="sj-tabs" aria-label="${esc(s.name)}">${[["home", "Home"], ["practice", "Practice", topics.length], ["papers", "Papers", s.papers.length]].map(([k, t, n]) => `<a href="#/subject/${s.id}${k === "home" ? "" : `/${k}`}"${k === tab ? ` aria-current="page"` : ""}>${t}${n ? ` <small>${n}</small>` : ""}</a>`).join("")}</nav>`;
   const list = `<ul class="sj-topics">${rows}</ul>${s.lessons ? `<p class="sj-none"><a href="${s.lessons}">Open the ${esc(s.name)} lessons</a></p>` : ""}`;
   view.innerHTML = `${css()}<section class="sj" style="${tint(s)}"><header class="sj-head">${art(s)}<a href="#/subjects">All subjects</a></header>
     <h1>AQA ${esc(s.level)} ${esc(s.name)}</h1>${tabs}
-    ${tab === "papers" ? `${papers}<h2>Practice papers</h2><ul class="sj-mocks">${["a", "b", "c"].map((x) => `<li><a href="#/papers/${bank.id}/${x}">Paper ${x.toUpperCase()}<span>Timed, with mark scheme</span></a></li>`).join("")}</ul>` : tab === "practice" ? list : `${papers}${chart}<h2>Topics</h2>${list}`}</section>`;
+    ${tab === "papers" ? `${s.papers.length ? examCalendar(s.papers) : ""}${papers}<h2>Practice papers</h2><ul class="sj-mocks">${["a", "b", "c"].map((x) => `<li><a href="#/papers/${bank.id}/${x}">Paper ${x.toUpperCase()}<span>Timed, with mark scheme</span></a></li>`).join("")}</ul>` : tab === "practice" ? list : `${papers}${chart}<h2>Topics</h2>${list}`}${await resumeBar(store)}</section>`;
 }
 
 /** Today: a row of the subjects the learner is sitting (their exam plan's), or a way to all of them. */
 export async function todaySubjectsHtml(picks, store) {
   const mine = SUBJECTS.filter((s) => picks.includes(s.bank));
   const shown = await withProgress(mine.length ? mine : SUBJECTS.filter((s) => s.name === "Mathematics" || s.name === "Biology"), store);
-  return `${css()}<section class="sj sj-today dist-host">${distance("arches")}${await widgetsHtml(shown, store)}<div class="sj-row-head"><h2>Your subjects</h2><a href="#/subjects">All subjects</a></div><div class="sj-grid">${shown.map(subjectTile).join("")}</div></section>`;
+  return `${css()}<section class="sj sj-today dist-host">${distance("arches")}${await widgetsHtml(shown, store)}${await todayTasks(shown, store)}<div class="sj-row-head"><h2>Your subjects</h2><a href="#/subjects">All subjects</a></div><div class="sj-grid">${shown.map(subjectTile).join("")}</div></section>`;
 }
 // Today's widgets: where you were, four round shortcuts, and the next paper as a date card
 async function widgetsHtml(shown, store) {

@@ -211,7 +211,7 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
     side.querySelectorAll("a[data-route]").forEach((a) => a.setAttribute("aria-current", a.dataset.route === screen ? "page" : "false"));
     side.querySelectorAll("a[data-place]").forEach((a) => a.classList.toggle("on", a.dataset.place === at));
     document.querySelectorAll(".sec-screens a").forEach((a) => a.setAttribute("aria-current", a.dataset.route === screen ? "page" : "false"));
-    document.querySelectorAll(".tabbar a").forEach((a) => a.setAttribute("aria-current", String(a.dataset.section === section)));
+    document.querySelectorAll(".tabbar a[data-section]").forEach((a) => a.setAttribute("aria-current", String(a.dataset.section === section)));
     side.querySelectorAll(".lo-sec[data-section]").forEach((g) => {
       const mine = g.dataset.section === section;
       g.classList.toggle("open", mine);
