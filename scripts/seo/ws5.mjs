@@ -3,6 +3,7 @@
 // Facts come from the exam boards' own pages, checked on CHECKED: every specification link resolved to the named
 // qualification, and every exam date is from the board's final June 2027 timetable (data/subjects/exams-2027.json).
 // Gradify's courses are its own curriculum (kit/curriculum/coverage.js): the hubs say so, and never claim a board.
+import { sticker, diagram } from "../../kit/app/subject-motifs.js";
 import { readFileSync, existsSync } from "node:fs";
 import { faq, esc, ORG, longDate } from "./shell.mjs";
 import { SHEETS } from "./ws6.mjs";
@@ -183,11 +184,16 @@ function hub(slug, s, lv) {
   };
 }
 
+// each subject's clip art and its site's colour, for the folders on the two index pages
+const FOLDER = { biology: ["biology", "6aa84f"], chemistry: ["chemistry", "6aa84f"], physics: ["physics", "6aa84f"], maths: ["maths", "69bbff"], "english-literature": ["literature", "8c27ca"],
+  history: ["history", "b0703a"], business: ["business", "674ea6"], "computer-science": ["computing", "666666"], psychology: ["psychology", "bbabbe"], sociology: ["sociology", "a44a99"] };
+
 function index(lv) {
   const L = LEVEL[lv];
   const rows = Object.entries(SUBJECTS).map(([slug, s]) => {
     const d = s[L.key], dates = d.boards.flatMap((bd) => examsOf(bd).map((r) => r[1])).sort();
-    return `<li><a href="/${L.dir}/${slug}/">${esc(L.name)} ${esc(s.name)}</a><span>${esc(d.boards.map((x) => `${x.board.replace("Pearson ", "")} ${x.code}`).join(", "))} · exams ${esc(day(dates[0]))} to ${esc(day(dates[dates.length - 1]))}</span></li>`;
+    const [course, colour] = FOLDER[slug] || ["literature", "4641ff"];
+    return `<li style="--site:#${colour}"><a href="/${L.dir}/${slug}/"><i class="fd-back"></i><i class="fd-sheet one">${diagram(course)}</i><i class="fd-sheet two">${sticker(course)}</i><span class="fd-front"><b>${esc(L.name)} ${esc(s.name)}</b><small>${esc(d.boards.map((x) => `${x.board.replace("Pearson ", "")} ${x.code}`).join(", "))} · exams ${esc(day(dates[0]))} to ${esc(day(dates[dates.length - 1]))}</small></span></a></li>`;
   }).join("");
   const title = `${L.name} Subjects: Specs, Past Papers and 2027 Exam Dates`;
   return {
@@ -196,7 +202,7 @@ function index(lv) {
     crumbs: [[L.name, `${L.dir}/`]],
     body: `<h1>${esc(L.name)} subjects</h1>
     <p class="answer">Pick your subject for its specifications and past papers by exam board, the date and length of every 2027 paper, and free revision. Dates are from the boards' final June 2027 timetables, checked ${esc(longDate(CHECKED))}.</p>
-    <ul class="link-list">${rows}</ul>
+    <ul class="folders">${rows}</ul>
     <p>Also: <a href="/${lv === "gcse" ? "a-level" : "gcse"}/">${lv === "gcse" ? "A level" : "GCSE"} subjects</a> · <a href="/exam-boards/">exam boards explained</a> · <a href="/gcse/grade-boundaries/">grade boundaries</a> · <a href="/${lv}/results-day/">${lv === "gcse" ? "GCSE" : "A level"} results day 2027</a>${lv === "a-level" ? ` · <a href="/a-level/clearing/">Clearing 2027</a>` : ""}</p>
     <p>Turn your own class notes into flashcards: <a href="/pdf-to-flashcards/">PDF to flashcards</a> · <a href="/notes-to-flashcards/">notes to flashcards</a> · <a href="/study-guide-maker/">study guide maker</a></p>`,
     schema: [{ "@type": "CollectionPage", name: title, dateModified: CHECKED, publisher: ORG }],

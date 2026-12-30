@@ -719,3 +719,8 @@ body.ds .ds-hero-sec .home-start { margin-top: 18px; display: flex; flex-wrap: w
 :root body.ds:not(#gl) .closing .home-more { color: rgba(255, 250, 246, .92); }
 :root body.ds:not(#gl) .closing .home-more a { color: rgba(255, 250, 246, .98); text-decoration-color: rgba(255, 250, 246, .55); text-underline-offset: 3px; font-weight: 600; }
 :root body.ds:not(#gl) .closing .home-more a:hover { text-decoration-color: currentColor; }
+
+/* the homepage's cards take the app's three-colour edge, and the faded shapes sit behind the top of the page */
+:root:not(#gl) body.ds :is(.how-step, .plan.plan, .home-study, .home-who, .continue-strip:not([hidden])) { border: 2px solid transparent !important; border-radius: 18px !important; background: linear-gradient(var(--bg), var(--bg)) padding-box, linear-gradient(120deg, #f055dd, #ffc002 50%, #69bbff) border-box !important; box-shadow: 0 3px 0 rgba(240, 85, 221, .16), 0 12px 24px -18px rgba(105, 187, 255, .8) !important; }
+body.ds .hero-v2 { position: relative; isolation: isolate; }
+body.ds .hero-v2::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 260px; z-index: -1; pointer-events: none; background: url("distance.svg") center top / cover no-repeat; }

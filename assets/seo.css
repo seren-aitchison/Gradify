@@ -1194,3 +1194,24 @@ main.seo .tool .rows button.icon { border: 1px solid rgba(22,22,48,.12); backgro
 main.seo .tool .rows button.icon:hover { color: #c42a8c; border-color: color-mix(in srgb, #c42a8c 40%, var(--line, #ddd)); }
 :root[data-theme="dark"] main.seo .tool .rows button.icon { border-color: rgba(255,255,255,.14); background: transparent; }
 @media (max-width: 560px) { main.seo .tool .rows > .row + .row { padding-top: 12px; border-top: 1px solid rgba(22,22,48,.07); } :root[data-theme="dark"] main.seo .tool .rows > .row + .row { border-top-color: rgba(255,255,255,.08); } }
+
+/* Gradify's edges, folders and faded shapes, as in the app */
+main.seo { position: relative; isolation: isolate; }
+main.seo::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 230px; z-index: -1; pointer-events: none; background: url("/assets/distance.svg") center top / cover no-repeat; }
+main.seo :is(.answer, .note, .card, .optin, .link-list > li, .cards > li, .flash) { border: 2px solid transparent; border-radius: 18px; background: linear-gradient(var(--bg), var(--bg)) padding-box, linear-gradient(120deg, #f055dd, #ffc002 50%, #69bbff) border-box; box-shadow: 0 3px 0 rgba(240, 85, 221, .16), 0 12px 24px -18px rgba(105, 187, 255, .8); }
+main.seo .answer { padding: 14px 16px; }
+main.seo ul.folders { list-style: none; margin: 22px 0 34px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 28px 14px; }
+.folders li { min-width: 0; }
+.folders a { position: relative; display: block; height: 232px; color: #14141a; text-decoration: none; --b: color-mix(in srgb, var(--site) 45%, #7fd8e8); }
+.folders i { position: absolute; display: block; font-style: normal; }
+.folders .fd-back { inset: 42px 0 0; border-radius: 12px; background: linear-gradient(120deg, color-mix(in srgb, var(--site) 72%, #fff), color-mix(in srgb, var(--b) 75%, #fff)); }
+.folders .fd-back::before { content: ""; position: absolute; right: 0; top: -16px; width: 48%; height: 32px; border-radius: 12px 12px 0 0; background: color-mix(in srgb, var(--b) 75%, #fff); }
+.folders .fd-sheet { height: 90px; box-sizing: border-box; padding: 6px; border-radius: 9px; background: #fff; box-shadow: 0 -2px 10px rgba(0, 0, 0, .18); transition: transform .35s cubic-bezier(.2, .9, .3, 1.3); }
+.folders .fd-sheet svg { display: block; width: 100%; height: 54px; }
+.folders .one { left: 6%; top: 18px; width: 56%; transform: rotate(-7deg); }
+.folders .two { right: 6%; top: 4px; width: 46%; transform: rotate(8deg); }
+.folders a:hover .one { transform: translate(-3px, -9px) rotate(-10deg); }
+.folders a:hover .two { transform: translate(3px, -11px) rotate(12deg); }
+.folders .fd-front { position: absolute; inset: 76px 0 0; display: flex; flex-direction: column; justify-content: space-between; gap: 8px; padding: 12px; border-radius: 12px; border: 1px solid #fff; background: linear-gradient(170deg, rgba(255, 255, 255, .95), color-mix(in srgb, var(--site) 26%, rgba(255, 255, 255, .82))); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); box-shadow: 0 16px 26px -16px color-mix(in srgb, var(--site) 70%, rgba(22, 22, 48, .4)); }
+main.seo .folders .fd-front b { color: #14141a; font-size: 15.5px; line-height: 1.25; }
+.folders .fd-front small { color: #45454f; font-size: 11.5px; line-height: 1.4; }
