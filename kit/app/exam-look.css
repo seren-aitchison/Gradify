@@ -46,3 +46,9 @@
 :root body article.cp-hero { background: var(--fg); color: var(--bg); }
 :root body .cp-hero-shape { display: none; }
 :root body .plus-badge { background: var(--fg); color: var(--bg); }
+/* the accent is ink: buttons, selected chips and icon tiles follow (these are the tokens kit/styles draws them from) */
+:root body.app-body { --calm-solid: var(--fg); --calm-on-solid: var(--bg); --g-accent: var(--fg); --accent: var(--fg); --gl-ledge: transparent; --pk: var(--fg); }
+/* the shared rainbow rims are !important, so this has to be too */
+:root:not(#gl) body main .panel.panel { border: 1px solid rgba(var(--ink-rgb), .11) !important; box-shadow: none !important; }
+:root:not(#gl) body main :is(.panel, .wd, .pt-next, .g-action).panel.panel.panel.panel { border-color: rgba(var(--ink-rgb), .11) !important; }
+:root:not(#gl) body main :is(.ph-sec.pt-next, .ph-sec.pt-next.ph-sec) { background: var(--bg) !important; border: 1px solid rgba(var(--ink-rgb), .11) !important; box-shadow: none !important; }

@@ -1,0 +1,33 @@
+// AQA A-level Accounting 7127: original questions by Gradify (format: parse.js). Not from the board's papers.
+export default `
+## 1 Double entry and records
+2 | State the double entry for buying equipment £900 by bank transfer. | Debit equipment £900; credit bank £900. | debit equipment ; credit bank | Assets move.
+3 | Explain the difference between trade discount and cash discount. | Trade discount reduces the invoice price and is not recorded; cash discount rewards prompt payment and is recorded. | trade discount is given at the point of sale ; it is not entered in the ledger accounts ; cash discount rewards early payment and is recorded | Which appears in the books?
+3 | Give three errors that a trial balance will not reveal. | Omission, commission, principle. | error of omission ; error of commission or original entry ; error of principle, reversal or compensating | Both sides still agree.
+4 | Describe how a bank reconciliation is prepared. | Update cash book for bank items, then adjust statement balance for unpresented cheques and outstanding lodgements. | enter bank charges and direct items in the cash book ; start with the bank statement balance ; deduct unpresented cheques ; add outstanding lodgements to reach the cash book balance | Cash book first.
+## 2 Concepts and types of organisation
+2 | Explain the accruals concept. | Income and expenses are recorded in the period they relate to, not when cash moves. | recorded in the period earned or incurred ; regardless of when paid | Timing.
+3 | Explain the prudence concept with an example. | Do not overstate assets or profit, e.g. inventory at lower of cost and net realisable value. | profits not anticipated ; losses provided for ; example such as inventory valuation or irrecoverable debts | Caution.
+3 | Give one advantage and two disadvantages of a partnership. | More capital; unlimited liability and shared profit or disputes. | advantage such as more capital or skills ; unlimited liability ; shared profits or disagreements | Compare with sole trader.
+2 | State what the business entity concept requires. | Business records are kept separate from the owner's. | business treated as separate from its owner ; owner's private transactions excluded unless drawings or capital | Two different people.
+## 3 Financial statements
+3 | Opening inventory £4000, purchases £30 000, closing inventory £5000. Calculate cost of sales. | £29 000 | opening plus purchases ; less closing inventory ; £29 000 | Order matters. | = 4000+30000-5000 ~ 29000
+3 | A machine costs £12 000, residual value £2000, life 5 years. Calculate annual straight-line depreciation. | £2000 | cost less residual = £10 000 ; divide by 5 ; £2000 | Depreciable amount. | = (12000-2000)/5 ~ 2000
+4 | A van costing £20 000 is depreciated at 25% reducing balance. Calculate its carrying amount after two years. | £11 250 | year 1 charge £5000 ; carrying amount £15 000 ; year 2 charge £3750 ; £11 250 | Apply to the new balance. | = 20000*0.75*0.75 ~ 11250
+3 | Rent paid is £9000, of which £1500 is for next year. State the expense and how the rest is shown. | £7500; £1500 prepayment as a current asset. | expense £7500 ; £1500 is a prepayment ; shown as a current asset | Match to the year. | = 9000-1500 ~ 7500
+## 4 Analysis of performance
+3 | Current assets £30 000 include inventory £12 000; current liabilities £15 000. Calculate the liquid capital ratio. | 1.2 : 1 | liquid assets £18 000 ; divide by £15 000 ; 1.2 : 1 | Exclude inventory. | = (30000-12000)/15000 ~ 1.2
+3 | Profit before interest £24 000, capital employed £160 000. Calculate ROCE. | 15% | 24 000 ÷ 160 000 ; × 100 ; 15% | Return over capital. | = 24000/160000*100 ~ 15
+3 | Trade receivables £8000, credit sales £73 000. Calculate receivable days. | 40 days | 8000 ÷ 73 000 ; × 365 ; 40 days | Days in a year. | = 8000/73000*365 ~ 40
+4 | Evaluate the usefulness of ratio analysis. | Allows comparison over time and between firms but uses historic data and ignores non-financial factors. | compares years or firms ; highlights strengths and weaknesses ; based on past figures and policies differ ; ignores non-financial factors, so judge with other information | Both sides.
+## 5 Costing and budgeting
+3 | Price £40, variable cost £24, fixed costs £48 000. Calculate break-even units. | 3000 | contribution £16 ; 48 000 ÷ 16 ; 3000 units | Contribution per unit. | = 48000/(40-24) ~ 3000
+3 | Standard price £5 per kg; 1000 kg bought for £5300. Calculate the material price variance. | £300 adverse | standard cost £5000 ; difference £300 ; adverse | Compare actual with standard. | = 5300-5*1000 ~ 300
+3 | Explain one benefit and one drawback of budgeting. | Aids planning and control; can be rigid or demotivating. | plans and coordinates activity ; allows variances to be checked ; drawback such as inflexibility or demotivation | Both sides.
+3 | Explain how activity based costing differs from absorption costing. | Overheads charged by cost drivers for activities rather than one rate. | overheads grouped into activity cost pools ; charged using cost drivers ; absorption uses a single volume-based rate | How overheads are shared.
+## 6 Investment, companies and ethics
+3 | An investment of £50 000 returns £20 000 a year. Calculate the payback period. | 2.5 years | cumulative returns ; 50 000 ÷ 20 000 ; 2.5 years | Even cash flows. | = 50000/20000 ~ 2.5
+3 | Explain why net present value is preferred to payback. | It includes all cash flows and the time value of money. | discounts future cash flows ; considers the whole life ; shows whether value is added | Time value.
+2 | Explain the difference between ordinary shares and debentures. | Shares are ownership with dividends; debentures are loans with fixed interest. | shares give ownership and variable dividends ; debentures are debt with fixed interest repaid before shareholders | Owner or lender.
+3 | Explain one ethical issue an accountant may face and what they should do. | Pressure to overstate profit; refuse and report, keeping integrity. | issue identified ; principle such as integrity or objectivity ; suitable action such as refusing and reporting | Which principle?
+`;

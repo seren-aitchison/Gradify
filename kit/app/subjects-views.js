@@ -37,15 +37,12 @@ export async function renderSubjects(view, id, tab, store) {
   }
   tab = ["practice", "papers"].includes(tab) ? tab : "home";
   const bank = BANKS.find((b) => b.id === s.bank);
-  const topics = bank ? parseBank((await bank.load()).default) : [];
-  const marks = bank ? await loadMarks(store, bank.id) : {};
-  const rows = bank
-    ? topics.map((t) => { const x = topicScore(t, marks), pct = x.of ? Math.round((x.have / x.of) * 100) : 0; return `<li><a href="#/examq/${bank.id}/${esc(t.ref)}"><b>${esc(t.title)}</b><span>${x.tried ? `${x.tried} of ${t.questions.length} tried` : `${t.questions.length} questions`}</span><em class="${!x.tried ? "" : pct >= 75 ? "good" : "mid"}">${x.tried ? `${pct}%` : "Start"}</em></a></li>`; }).join("")
-    : s.topics.map((t) => `<li>${s.lessons ? `<a href="${s.lessons}"><b>${esc(t)}</b><span>Lessons</span><em>Open</em></a>` : `<div><b>${esc(t)}</b><span>Lessons coming</span></div>`}</li>`).join("");
+  const topics = parseBank((await bank.load()).default), marks = await loadMarks(store, bank.id);
+  const rows = topics.map((t) => { const x = topicScore(t, marks), pct = x.of ? Math.round((x.have / x.of) * 100) : 0; return `<li><a href="#/examq/${bank.id}/${esc(t.ref)}"><b>${esc(t.title)}</b><span>${x.tried ? `${x.tried} of ${t.questions.length} tried` : `${t.questions.length} questions`}</span><em class="${!x.tried ? "" : pct >= 75 ? "good" : "mid"}">${x.tried ? `${pct}%` : "Start"}</em></a></li>`; }).join("");
   const today = dayKey(Date.now());
   const papers = s.papers.length
     ? `<ul class="sj-papers">${s.papers.map(([name, date]) => `<li><time datetime="${date}"><small>${local(date).toLocaleDateString("en-GB", { month: "short" })}</small>${local(date).getDate()}</time><span><b>${esc(s.name)} ${esc(name)}</b>${date >= today ? `${Math.round((local(date) - local(today)) / 86_400_000)} days away` : "Sat"}</span></li>`).join("")}</ul>`
-    : `<p class="sj-none">Gradify doesn't hold paper dates for this subject yet. Check your exam board's timetable.</p>`;
+    : `<p class="sj-none">No timetabled written paper: this subject is marked on your portfolio and an externally set assignment.</p>`;
   let chart = "";
   if (tab === "home") {
     const reviews = await store.listReviews(400).catch(() => []);
@@ -54,7 +51,7 @@ export async function renderSubjects(view, id, tab, store) {
     chart = `<h2>Activity</h2><div class="sj-card"><p class="sj-streak"><b>${streak}</b><span>${streak === 1 ? "day" : "days"} in a row</span></p><ol class="sj-bars">${week.map((d) => `<li aria-label="${d.n} flashcards"><i style="height:${Math.round((d.n / top) * 100)}%"></i><span>${d.letter}</span></li>`).join("")}</ol><p class="sj-none">Flashcards reviewed in the last 7 days.</p></div>`;
   }
   const tabs = `<nav class="sj-tabs" aria-label="${esc(s.name)}">${[["home", "Home"], ["practice", "Practice"], ["papers", "Papers"]].map(([k, t]) => `<a href="#/subject/${s.id}${k === "home" ? "" : `/${k}`}"${k === tab ? ` aria-current="page"` : ""}>${t}</a>`).join("")}</nav>`;
-  const list = rows ? `<ul class="sj-topics">${rows}</ul>` : `<p class="sj-none">Topics for this subject are coming.${s.lessons ? ` <a href="${s.lessons}">Open the lessons</a>.` : ""}</p>`;
+  const list = `<ul class="sj-topics">${rows}</ul>${s.lessons ? `<p class="sj-none"><a href="${s.lessons}">Open the ${esc(s.name)} lessons</a></p>` : ""}`;
   view.innerHTML = `${css()}<section class="sj"><header class="sj-head" style="--hue:${hue(s)}">${art(s)}<a href="#/subjects">All subjects</a></header>
     <h1>AQA ${esc(s.level)} ${esc(s.name)}</h1>${tabs}
     ${tab === "papers" ? papers : tab === "practice" ? list : `${papers}${chart}<h2>Topics</h2>${list}`}</section>`;
@@ -63,5 +60,5 @@ export async function renderSubjects(view, id, tab, store) {
 /** Today: a row of the subjects the learner is sitting (their exam plan's), or a way to all of them. */
 export function todaySubjectsHtml(picks) {
   const mine = SUBJECTS.filter((s) => picks.includes(s.bank));
-  return `${css()}<section class="sj sj-today"><div class="sj-row-head"><h2>Your subjects</h2><a href="#/subjects">All subjects</a></div><div class="sj-grid">${(mine.length ? mine : SUBJECTS.filter((s) => s.bank)).map(subjectTile).join("")}</div></section>`;
+  return `${css()}<section class="sj sj-today"><div class="sj-row-head"><h2>Your subjects</h2><a href="#/subjects">All subjects</a></div><div class="sj-grid">${(mine.length ? mine : SUBJECTS.filter((s) => s.name === "Mathematics" || s.name === "Biology")).map(subjectTile).join("")}</div></section>`;
 }

@@ -10,6 +10,7 @@ import { esc } from "../core/text.js";
 const css = () => `<link rel="stylesheet" href="${new URL("examq.css", import.meta.url).pathname}">`;
 const localDay = () => new Date().toLocaleDateString("en-CA");
 const nice = (d) => new Date(`${d}T12:00:00`).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" });
+const chip = (b, on) => `<button type="button" class="chip" data-bank="${b.id}" aria-pressed="${on}">${esc(b.level)} ${esc(b.subject)}</button>`;
 const START = 17 * 60;   // 5pm: after school; the learner moves it in the calendar
 
 async function build(store, picks, days) {
@@ -25,7 +26,8 @@ export async function mountExamPlan(box, store) {
     const { banks, plan } = picks.length ? await build(store, picks, 7) : { banks: [], plan: [] };
     const papers = banks.map((b) => [b, nextPaper(b, localDay())]);
     box.innerHTML = `${css()}<article class="panel glass xp"><div class="panel-head"><h3>Your exam plan</h3></div>
-      <div class="xp-picks" role="group" aria-label="Subjects you're sitting">${BANKS.map((b) => `<button type="button" class="chip" data-bank="${b.id}" aria-pressed="${picks.includes(b.id)}">${esc(b.level)} ${esc(b.subject)}</button>`).join("")}</div>
+      <div class="xp-picks" role="group" aria-label="Subjects you're sitting">${BANKS.filter((b) => picks.includes(b.id)).map((b) => chip(b, true)).join("")}</div>
+      <details class="xp-more"${picks.length ? "" : " open"}><summary>${picks.length ? "Add a subject" : "All subjects"}</summary>${["GCSE", "A-level"].map((l) => `<div class="xp-picks" role="group" aria-label="${l} subjects">${BANKS.filter((b) => b.level === l && !picks.includes(b.id)).map((b) => chip(b, false)).join("")}</div>`).join("")}</details>
       ${!picks.length ? `<p class="sub">Choose what you're sitting and Gradify plans 25 minutes of exam practice a day, starting with where you have most marks to win.</p>` : `
       <ul class="xp-papers">${papers.map(([b, p]) => `<li><b>${p ? p.days : "–"}</b><span>${p ? `days to ${esc(b.level)} ${esc(b.subject)} ${esc(p.name)}` : `No paper dates held for ${esc(b.level)} ${esc(b.subject)}`}</span></li>`).join("")}</ul>
       <ol class="xp-week">${plan.map((s, i) => `<li><time>${i === 0 ? "Today" : esc(nice(s.date))}</time>${session(s)}</li>`).join("")}</ol>

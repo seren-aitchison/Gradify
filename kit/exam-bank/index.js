@@ -1,8 +1,37 @@
-// Which question banks there are, and each one's written papers (dates and names as in data/exams/aqa-2027.json,
-// checked by tests/exam-bank.test.mjs).
-export const BANKS = [
-  { id: "gcse-maths", level: "GCSE", subject: "Maths", spec: "AQA 8300", papers: [["Paper 1 (non-calculator)", "2027-05-14"], ["Paper 2", "2027-05-27"], ["Paper 3", "2027-06-14"]], load: () => import("./gcse-maths.js") },
-  { id: "gcse-physics", level: "GCSE", subject: "Physics", spec: "AQA 8463", papers: [], load: () => import("./gcse-physics.js") },
-  { id: "a-level-maths", level: "A-level", subject: "Maths", spec: "AQA 7357", papers: [["Paper 1", "2027-05-26"], ["Paper 2", "2027-06-09"], ["Paper 3", "2027-06-16"]], load: () => import("./a-level-maths.js") },
-  { id: "a-level-physics", level: "A-level", subject: "Physics", spec: "AQA 7408", papers: [["Paper 1", "2027-05-21"], ["Paper 2", "2027-05-27"], ["Paper 3", "2027-06-08"]], load: () => import("./a-level-physics.js") },
-];
+// The question banks, one a subject (kit/exam-bank/<id>.js, format: parse.js), with each one's written papers.
+import { SUBJECTS } from "./subjects.js";
+
+const LOAD = {
+  "gcse-art-and-design": () => import("./gcse-art-and-design.js"),
+  "gcse-biology": () => import("./gcse-biology.js"),
+  "gcse-business": () => import("./gcse-business.js"),
+  "gcse-chemistry": () => import("./gcse-chemistry.js"),
+  "gcse-computer-science": () => import("./gcse-computer-science.js"),
+  "gcse-design-and-technology": () => import("./gcse-design-and-technology.js"),
+  "gcse-engineering": () => import("./gcse-engineering.js"),
+  "gcse-english-literature": () => import("./gcse-english-literature.js"),
+  "gcse-food-preparation-and-nutrition": () => import("./gcse-food-preparation-and-nutrition.js"),
+  "gcse-history": () => import("./gcse-history.js"),
+  "gcse-maths": () => import("./gcse-maths.js"),
+  "gcse-music": () => import("./gcse-music.js"),
+  "gcse-physical-education": () => import("./gcse-physical-education.js"),
+  "gcse-physics": () => import("./gcse-physics.js"),
+  "gcse-psychology": () => import("./gcse-psychology.js"),
+  "gcse-sociology": () => import("./gcse-sociology.js"),
+  "gcse-spanish": () => import("./gcse-spanish.js"),
+  "a-level-accounting": () => import("./a-level-accounting.js"),
+  "a-level-art-and-design": () => import("./a-level-art-and-design.js"),
+  "a-level-biology": () => import("./a-level-biology.js"),
+  "a-level-chemistry": () => import("./a-level-chemistry.js"),
+  "a-level-computer-science": () => import("./a-level-computer-science.js"),
+  "a-level-design-and-technology": () => import("./a-level-design-and-technology.js"),
+  "a-level-environmental-science": () => import("./a-level-environmental-science.js"),
+  "a-level-law": () => import("./a-level-law.js"),
+  "a-level-maths": () => import("./a-level-maths.js"),
+  "a-level-physical-education": () => import("./a-level-physical-education.js"),
+  "a-level-physics": () => import("./a-level-physics.js"),
+  "a-level-psychology": () => import("./a-level-psychology.js"),
+  "a-level-sociology": () => import("./a-level-sociology.js"),
+  "a-level-spanish": () => import("./a-level-spanish.js"),
+};
+export const BANKS = SUBJECTS.map((s) => ({ id: s.bank, level: s.level === "GCSE" ? "GCSE" : "A-level", subject: s.name === "Mathematics" ? "Maths" : s.name, spec: `AQA ${s.code}`, papers: s.papers, load: LOAD[s.bank] }));

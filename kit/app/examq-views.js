@@ -18,7 +18,7 @@ const topicsOf = async (bank) => parseBank((await bank.load()).default);
 export async function renderExamQ(view, bankId, topicRef, store) {
   const bank = BANKS.find((b) => b.id === bankId);
   if (!bank) {
-    view.innerHTML = `${css()}<section class="xq"><h1>Exam practice</h1><p>Original exam-style questions with mark schemes.</p><ul class="xq-list">${BANKS.map((b) => `<li><a href="#/examq/${b.id}"><b>${esc(b.level)} ${esc(b.subject)}</b><span>${esc(b.spec)}</span></a></li>`).join("")}</ul></section>`;
+    view.innerHTML = `${css()}<section class="xq"><h1>Exam practice</h1><p>Original exam-style questions with mark schemes.</p>${["GCSE", "A-level"].map((l) => `<h2>${l}</h2><ul class="xq-list">${BANKS.filter((b) => b.level === l).map((b) => `<li><a href="#/examq/${b.id}"><b>${esc(b.subject)}</b><span>${esc(b.spec)}</span></a></li>`).join("")}</ul>`).join("")}</section>`;
     return;
   }
   const topics = await topicsOf(bank), got = await loadMarks(store, bank.id), ti = topics.findIndex((t) => t.ref === topicRef);

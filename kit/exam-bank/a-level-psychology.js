@@ -1,0 +1,33 @@
+// AQA A level Psychology 7182: original questions by Gradify (format: parse.js). Not from the board's papers.
+export default `
+## 1 Social influence
+3 | Explain three types of conformity. | Compliance, identification, internalisation. | compliance: public only ; identification: to belong to a group ; internalisation: private and public change | Depth of change.
+4 | Describe Milgram's baseline study and one finding. | Teacher gave shocks to a learner on an experimenter's orders; 65% to 450 V. | participants were teachers giving fake shocks ; experimenter gave prods ; all went to 300 V ; 65% went to 450 V | Procedure then numbers.
+4 | Evaluate Zimbardo's prison study. | Control but demand characteristics and ethics. | a strength such as controlled roles ; participants may have played stereotypes ; ethical problems with harm and withdrawal ; only some guards behaved brutally | Both sides.
+3 | Explain how consistency, commitment and flexibility help a minority. | They draw attention and make others reconsider. | consistency over time and between members ; commitment shown by sacrifice ; flexibility shows reasonableness | Moscovici.
+## 2 Memory
+3 | Describe the working memory model. | Central executive, phonological loop, visuo-spatial sketchpad, episodic buffer. | central executive directs attention ; phonological loop and visuo-spatial sketchpad ; episodic buffer integrates | Components.
+3 | Explain retroactive and proactive interference. | New disrupts old; old disrupts new. | proactive: old affects new ; retroactive: new affects old ; worse when similar | Direction.
+3 | Explain how leading questions affect eyewitness testimony. | Loftus and Palmer: verb changed speed estimates. | wording suggests an answer ; Loftus and Palmer smashed versus hit ; higher speed estimates and false glass recall | Verbs.
+3 | State three parts of the cognitive interview. | Report everything, reinstate context, reverse order, change perspective. | report everything ; reinstate the context ; change order or perspective | Four to choose.
+## 3 Attachment
+3 | Describe Ainsworth's three attachment types. | Secure, insecure-avoidant, insecure-resistant. | secure: distress then comforted ; avoidant: little distress ; resistant: high distress and hard to soothe | Strange Situation.
+4 | Explain Bowlby's monotropic theory. | Innate, one primary bond, critical period, internal working model. | attachment is innate and adaptive ; one special attachment ; sensitive or critical period ; internal working model guides later relationships | Four ideas.
+3 | Describe Harlow's findings. | Monkeys preferred the cloth mother: contact comfort. | infants separated and given two surrogates ; preferred soft cloth to food-giving wire ; contact comfort matters more than food | Comfort.
+3 | Explain the effects of institutionalisation found in Rutter's Romanian study. | Later adoption linked to lasting delay and disinhibited attachment. | adopted after six months showed more problems ; disinhibited attachment ; early adoption allowed recovery | Age at adoption.
+## 4 Approaches and biopsychology
+3 | Explain classical and operant conditioning. | Association versus consequences. | classical: neutral stimulus paired to produce a response ; operant: behaviour shaped by reinforcement or punishment ; example | Pavlov, Skinner.
+4 | Describe the fight or flight response. | Hypothalamus, sympathetic system, adrenal medulla, adrenaline effects. | hypothalamus activates sympathetic system ; adrenal medulla releases adrenaline ; heart and breathing rate rise ; parasympathetic returns to rest | Sequence.
+3 | Explain localisation of function with an example. | Broca's area for speech production. | specific areas do specific jobs ; Broca's area produces speech ; damage gives a particular deficit | Damage shows it.
+3 | Explain plasticity. | Brain changes structure with experience or damage. | brain forms and prunes connections ; with learning ; can recover function after injury | Taxi drivers.
+## 5 Psychopathology
+3 | Give one behavioural, one emotional and one cognitive characteristic of a phobia. | Avoidance, anxiety, irrational beliefs. | behavioural: avoidance or panic ; emotional: anxiety or fear ; cognitive: irrational thinking | Three kinds.
+3 | Describe Beck's negative triad. | Negative views of self, world and future. | negative view of self ; of the world ; of the future | Triad.
+4 | Explain systematic desensitisation. | Relaxation, hierarchy, gradual exposure, counter-conditioning. | learn relaxation ; make an anxiety hierarchy ; move up while relaxed ; counter-conditioning replaces fear | Steps.
+3 | Explain how SSRIs treat OCD. | Block serotonin reuptake, increasing levels in the synapse. | block reabsorption of serotonin ; more remains in the synapse ; stimulates the next neurone, reducing symptoms | Synapse.
+## 6 Research methods
+3 | State what p ≤ 0.05 means and name a type I error. | 5% or less likely by chance; rejecting a true null. | probability of results by chance is 5% or less ; null hypothesis rejected ; type I error is rejecting a true null | False positive.
+3 | Explain which test suits a difference with related design and ordinal data. | Wilcoxon signed ranks. | test of difference ; related design and ordinal data ; Wilcoxon | Table of tests.
+3 | Calculate the range and mode of 4, 7, 7, 9, 13. | 9 and 7 | 13 − 4 ; range 9 ; mode 7 | Spread and most common. | = 13-4 ~ 9
+4 | Design a matched pairs study of caffeine and reaction time. | Match on a relevant variable, one gets caffeine, measure, control. | match pairs on a variable such as baseline reaction time ; one of each pair takes caffeine, the other placebo ; measure reaction time in ms ; control sleep or recent caffeine | Match, manipulate, measure, control.
+`;

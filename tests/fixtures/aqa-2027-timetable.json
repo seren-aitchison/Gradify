@@ -1,0 +1,313 @@
+{
+ "about": "AQA June 2027 written paper dates by qualification code, read from AQA's final GCSE and A-level timetables on 2026-12-30.",
+ "dates": {
+  "7127": [
+   [
+    "Paper 1",
+    "2027-05-17"
+   ],
+   [
+    "Paper 2",
+    "2027-05-24"
+   ]
+  ],
+  "7162": [
+   [
+    "Paper 1",
+    "2027-05-20"
+   ],
+   [
+    "Paper 2",
+    "2027-05-27"
+   ],
+   [
+    "Paper 3",
+    "2027-06-10"
+   ]
+  ],
+  "7182": [
+   [
+    "Introductory topics in Psychology",
+    "2027-05-18"
+   ],
+   [
+    "Psychology in context",
+    "2027-05-25"
+   ],
+   [
+    "Issues and options in Psychology",
+    "2027-06-09"
+   ]
+  ],
+  "7192": [
+   [
+    "Education with theory and methods",
+    "2027-05-14"
+   ],
+   [
+    "Topics in Sociology",
+    "2027-05-21"
+   ],
+   [
+    "Crime and deviance with theory and methods",
+    "2027-06-10"
+   ]
+  ],
+  "7201": [],
+  "7357": [
+   [
+    "Paper 1",
+    "2027-05-26"
+   ],
+   [
+    "Paper 2",
+    "2027-06-09"
+   ],
+   [
+    "Paper 3",
+    "2027-06-16"
+   ]
+  ],
+  "7402": [
+   [
+    "Paper 1",
+    "2027-06-07"
+   ],
+   [
+    "Paper 2",
+    "2027-06-14"
+   ],
+   [
+    "Paper 3",
+    "2027-06-18"
+   ]
+  ],
+  "7405": [
+   [
+    "Inorganic and Physical Chemistry",
+    "2027-05-28"
+   ],
+   [
+    "Organic and Physical Chemistry",
+    "2027-06-10"
+   ],
+   [
+    "Paper 3",
+    "2027-06-17"
+   ]
+  ],
+  "7408": [
+   [
+    "Paper 1",
+    "2027-05-21"
+   ],
+   [
+    "Paper 2",
+    "2027-05-27"
+   ],
+   [
+    "Paper 3",
+    "2027-06-08"
+   ]
+  ],
+  "7447": [
+   [
+    "Paper 1",
+    "2027-05-14"
+   ],
+   [
+    "Paper 2",
+    "2027-05-21"
+   ]
+  ],
+  "7517": [
+   [
+    "Paper 1",
+    "2027-06-07"
+   ],
+   [
+    "Paper 2",
+    "2027-06-15"
+   ]
+  ],
+  "7552": [
+   [
+    "Paper 1",
+    "2027-05-24"
+   ],
+   [
+    "Paper 2",
+    "2027-06-11"
+   ]
+  ],
+  "7582": [
+   [
+    "Factors affecting participation in physical activity and sport",
+    "2027-05-20"
+   ],
+   [
+    "Factors affecting optimal performance in physical activity and sport",
+    "2027-05-27"
+   ]
+  ],
+  "7692": [
+   [
+    "Listening, reading and writing",
+    "2027-05-27"
+   ],
+   [
+    "Writing",
+    "2027-06-08"
+   ]
+  ],
+  "8132": [
+   [
+    "Paper 1",
+    "2027-05-12"
+   ],
+   [
+    "Paper 2",
+    "2027-05-21"
+   ]
+  ],
+  "8145": [
+   [
+    "Paper 1",
+    "2027-05-20"
+   ],
+   [
+    "Paper 2",
+    "2027-05-28"
+   ]
+  ],
+  "8182": [
+   [
+    "Cognition and behaviour",
+    "2027-05-10"
+   ],
+   [
+    "Social context and behaviour",
+    "2027-05-17"
+   ]
+  ],
+  "8192": [
+   [
+    "The Sociology of Families and Education",
+    "2027-05-11"
+   ],
+   [
+    "The Sociology of Crime and Deviance and Social Stratification",
+    "2027-05-18"
+   ]
+  ],
+  "8201": [],
+  "8271": [
+   [
+    "Understanding music",
+    "2027-05-27"
+   ]
+  ],
+  "8300": [
+   [
+    "Written (non-calculator)",
+    "2027-05-14"
+   ],
+   [
+    "Written (calculator)",
+    "2027-05-27"
+   ],
+   [
+    "Written (calculator)",
+    "2027-06-14"
+   ]
+  ],
+  "8461": [
+   [
+    "Paper 1",
+    "2027-05-11"
+   ],
+   [
+    "Paper 2",
+    "2027-06-10"
+   ]
+  ],
+  "8462": [
+   [
+    "Paper 1",
+    "2027-05-17"
+   ],
+   [
+    "Paper 2",
+    "2027-06-15"
+   ]
+  ],
+  "8463": [
+   [
+    "Paper 1",
+    "2027-05-25"
+   ],
+   [
+    "Paper 2",
+    "2027-06-18"
+   ]
+  ],
+  "8525": [
+   [
+    "Computational thinking and programming skills (C#)",
+    "2027-05-10"
+   ],
+   [
+    "Computing concepts",
+    "2027-05-19"
+   ]
+  ],
+  "8552": [
+   [
+    "Written",
+    "2027-06-15"
+   ]
+  ],
+  "8582": [
+   [
+    "The human body and movement in physcial activity and sport",
+    "2027-05-13"
+   ],
+   [
+    "Socio-cultural influences and well-being in physical activity and sport",
+    "2027-05-20"
+   ]
+  ],
+  "8585": [
+   [
+    "Paper 1",
+    "2027-05-24"
+   ]
+  ],
+  "8692": [
+   [
+    "Listening",
+    "2027-06-09"
+   ],
+   [
+    "Writing",
+    "2027-06-16"
+   ]
+  ],
+  "8702": [
+   [
+    "Shakespeare and the 19th century novel",
+    "2027-05-12"
+   ],
+   [
+    "Modern texts and poetry",
+    "2027-05-19"
+   ]
+  ],
+  "8852": [
+   [
+    "Written",
+    "2027-06-11"
+   ]
+  ]
+ }
+}
