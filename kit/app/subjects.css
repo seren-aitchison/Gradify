@@ -8,9 +8,9 @@
 .sj-tile { position: relative; display: block; height: 196px; margin: 0 7px; color: #14141a; text-decoration: none; --b: color-mix(in srgb, var(--site) 45%, #7fd8e8); }
 .sj-tile::after { content: ""; position: absolute; left: -7px; right: -7px; bottom: -16px; height: 24px; background: linear-gradient(#fff 0 9px, color-mix(in srgb, var(--site) 8%, #f6f6fa) 9px); border-block: 1px solid rgba(22, 22, 48, .08); box-shadow: 0 16px 22px -14px color-mix(in srgb, var(--site) 55%, transparent); z-index: -1; }
 .sj-grid { isolation: isolate; }
-.sj-back { position: absolute; inset: 42px 0 0; border-radius: 12px; background: linear-gradient(120deg, color-mix(in srgb, var(--site) 72%, #fff), color-mix(in srgb, var(--b) 75%, #fff)); }
-.sj-back::before { content: ""; position: absolute; right: 0; top: -16px; width: 48%; height: 32px; border-radius: 12px 12px 0 0; background: color-mix(in srgb, var(--b) 75%, #fff); }
-.sj-back::after { content: ""; position: absolute; right: calc(48% - 1px); top: -15px; width: 22px; height: 15px; background: color-mix(in srgb, var(--b) 75%, #fff); -webkit-clip-path: polygon(100% 0, 100% 100%, 0 100%); clip-path: polygon(100% 0, 100% 100%, 0 100%); }
+.sj-back { position: absolute; inset: 42px 0 0; border-radius: 12px; background: linear-gradient(120deg, color-mix(in srgb, var(--site) 88%, #fff), color-mix(in srgb, var(--b) 90%, #fff)); }
+.sj-back::before { content: ""; position: absolute; right: 0; top: -16px; width: 48%; height: 32px; border-radius: 12px 12px 0 0; background: color-mix(in srgb, var(--b) 90%, #fff); }
+.sj-back::after { content: ""; position: absolute; right: calc(48% - 1px); top: -15px; width: 22px; height: 15px; background: color-mix(in srgb, var(--b) 90%, #fff); -webkit-clip-path: polygon(100% 0, 100% 100%, 0 100%); clip-path: polygon(100% 0, 100% 100%, 0 100%); }
 .sj-sheet { position: absolute; top: 14px; height: 86px; width: 56%; padding: 6px; box-sizing: border-box; border-radius: 9px; background: #fff; box-shadow: 0 -2px 10px rgba(0, 0, 0, .18); transition: transform .35s cubic-bezier(.2, .9, .3, 1.3); display: grid; align-content: start; justify-items: center; }
 .sj-sheet svg { width: 100%; height: 54px; }
 .sj-sheet.one { left: 6%; top: 18px; transform: rotate(-7deg); }
@@ -94,3 +94,10 @@
 .sj .sj-title h1 { margin: 0; font-size: clamp(32px, 9vw, 44px); }
 .sj .sj-title p { max-width: 30ch; font-size: 14.5px; line-height: 1.45; color: var(--fg); }
 :root[data-theme="dark"] .sj-tile::after { background: linear-gradient(rgba(255, 255, 255, .2) 0 2px, color-mix(in srgb, var(--site) 30%, #101014) 2px 9px, #141418 9px); border-color: rgba(255, 255, 255, .08); }
+
+/* finished like the milestone tiles: deeper colour, a lit top edge and a sheen; the figure is the larger paper */
+.sj-front { background: linear-gradient(115deg, rgba(255, 255, 255, .55) 0 30%, transparent 46%), linear-gradient(170deg, color-mix(in srgb, var(--site) 12%, rgba(255, 255, 255, .93)), color-mix(in srgb, var(--site) 44%, rgba(255, 255, 255, .84))) !important; border-color: rgba(255, 255, 255, .95) !important; box-shadow: inset 0 1px 0 #fff, inset 0 -2px 6px color-mix(in srgb, var(--site) 30%, transparent), 0 0 0 1px color-mix(in srgb, var(--site) 34%, transparent), 0 16px 26px -14px color-mix(in srgb, var(--site) 80%, rgba(22, 22, 48, .5)) !important; }
+.sj-sheet.one { left: 5% !important; width: 48% !important; padding: 0 !important; overflow: hidden; }
+.sj-sheet.two { right: 4% !important; width: 60% !important; padding: 4px !important; }
+.sj-sheet.one svg { height: 100% !important; width: 100%; }
+.sj-sheet.two svg { height: 62px !important; width: 100%; }

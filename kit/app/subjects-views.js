@@ -1,6 +1,6 @@
 // #/subjects: every GCSE and A level subject. #/subject/<id>[/practice|/papers]: its home, with a colour banner, the
 // papers as date cards, the week's activity and each topic's marks; practice by topic; the written papers.
-import { sticker, diagram } from "./subject-motifs.js";
+import { lined, diagram } from "./subject-motifs.js";
 import { distance } from "./distance.js";
 import { SUBJECTS } from "../exam-bank/subjects.js";
 import { BANKS } from "../exam-bank/index.js";
@@ -42,7 +42,7 @@ function thisWeek(bank, topics, marks, log, now = Date.now()) {
 }
 
 // a folder on a glass shelf, like the lesson folders: a coloured back with a tab, paper inside, a frosted front
-export const subjectTile = (s) => `<a class="sj-tile" style="${tint(s)}" href="#/subject/${s.id}"><i class="sj-back" aria-hidden="true"></i><i class="sj-sheet one" aria-hidden="true">${diagram(s.course)}</i><i class="sj-sheet two" aria-hidden="true">${sticker(s.course)}</i><span class="sj-front"><span class="sj-name"><em>${esc(s.level)}</em><b>${esc(s.name)}</b></span><span class="sj-meta"><small>${s.done == null ? "Open" : `${s.done} of ${s.of} done`}</small><i aria-hidden="true">›</i></span></span></a>`;
+export const subjectTile = (s) => `<a class="sj-tile" style="${tint(s)}" href="#/subject/${s.id}"><i class="sj-back" aria-hidden="true"></i><i class="sj-sheet one" aria-hidden="true">${lined()}</i><i class="sj-sheet two" aria-hidden="true">${diagram(s.course)}</i><span class="sj-front"><span class="sj-name"><em>${esc(s.level)}</em><b>${esc(s.name)}</b></span><span class="sj-meta"><small>${s.done == null ? "Open" : `${s.done} of ${s.of} done`}</small><i aria-hidden="true">›</i></span></span></a>`;
 /** Each subject with how many of its topics have been tried. */
 export async function withProgress(subjects, store) {
   return Promise.all(subjects.map(async (s) => {

@@ -1,6 +1,6 @@
 // The top of the Account page: your open box of subjects, your name, three glass tiles, your subjects as covers and
 // the latest topic.
-import { sticker } from "./subject-motifs.js";
+import { diagram } from "./subject-motifs.js";
 import { SUBJECTS } from "../exam-bank/subjects.js";
 import { BANKS } from "../exam-bank/index.js";
 import { parseBank } from "../exam-bank/parse.js";
@@ -32,11 +32,11 @@ export async function profileHero(store, name) {
   return `${css()}${glassCss()}<div class="ph">
     <div class="ph-hero dist-host">${distance("folders", 24)}
       <p class="ph-kicker">Gradify · your space</p>
-      <div class="ph-box" style="${tint(favs[0])}" aria-hidden="true">${favs.slice(0, 3).map((s, i) => `<i style="${tint(s)};--r:${[-14, 0, 14][i]}deg;--x:${[-46, 0, 46][i]}px">${art(s)}${sticker(s.course)}<b>${esc(s.name)}</b></i>`).join("")}<span></span><em>${esc((name || "G").slice(0, 1).toUpperCase())}</em></div>
+      <div class="ph-box" style="${tint(favs[0])}" aria-hidden="true">${favs.slice(0, 3).map((s, i) => `<i style="${tint(s)};--r:${[-14, 0, 14][i]}deg;--x:${[-46, 0, 46][i]}px">${art(s)}${diagram(s.course)}<b>${esc(s.name)}</b></i>`).join("")}<span></span><em>${esc((name || "G").slice(0, 1).toUpperCase())}</em></div>
       <p class="ph-name">${esc(name || "Your profile")}</p><p class="ph-line">${chosen.length ? esc(chosen.map((s) => s.name).join(" · ")) : "Pick your subjects to fill your box"}</p>
       <ul class="ph-stats3">${stat(log.length, log.length === 1 ? "Answer" : "Answers", "blue")}${stat(streak, streak === 1 ? "Day in a row" : "Days in a row", "amber")}${stat(chosen.length, chosen.length === 1 ? "Subject" : "Subjects", "teal")}</ul>
       <p class="ph-acts"><a class="ph-main" href="#/progress">★ Milestones</a><a href="#/subjects">${chosen.length ? "Subjects" : "Fill your box"}</a></p></div>
     <div class="ph-head"><h2>★ ${chosen.length ? "Your subjects" : "Suggested subjects"}</h2><a href="#/subjects">Edit</a></div>
-    <ul class="ph-shelf">${favs.map((s) => `<li><a class="cv" href="#/subject/${s.id}" style="${tint(s)}"><small>${esc(s.level)}</small><b>${esc(s.name)}</b>${art(s)}${sticker(s.course)}<span><i><i style="width:${Math.round((s.done / s.of) * 100)}%"></i></i>${s.done} of ${s.of} topics</span></a></li>`).join("")}</ul>
+    <ul class="ph-shelf">${favs.map((s) => `<li><a class="cv" href="#/subject/${s.id}" style="${tint(s)}"><small>${esc(s.level)}</small><b>${esc(s.name)}</b>${art(s)}${diagram(s.course)}<span><i><i style="width:${Math.round((s.done / s.of) * 100)}%"></i></i>${s.done} of ${s.of} topics</span></a></li>`).join("")}</ul>
     ${recent}</div>`;
 }

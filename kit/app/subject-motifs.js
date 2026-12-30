@@ -1,62 +1,48 @@
-// Gradify's own clip art for each subject: a sticker for the book covers, and a diagram for the papers in its folder.
-const Y = "#ffc002", P = "#f055dd", B = "#69bbff", G = "#40d4b1", R = "#ff6b5e", W = "#fff";
-const c = (x, y, r, f) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`;
-const p = (d, f = "none") => `<path d="${d}" fill="${f}"/>`;
-const r = (x, y, w, h, f, rx = 2) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${f}"/>`;
-const t = (x, y, s, size = 13) => `<text x="${x}" y="${y}" font-size="${size}" font-weight="700" text-anchor="middle" fill="#1c1c28" stroke="none" font-family="system-ui,sans-serif">${s}</text>`;
-const axes = p("M8 6V42H58");
+// Gradify's own figures for each subject, drawn like the lesson diagrams (kit/core/glass-diagrams.js): hairline
+// strokes, pale fills of a colour with a crisp edge of it, and small labels. A folder holds a ruled page and the
+// figure; a book cover carries the figure on a plate. All drawn on 80 x 60.
+const INK = "#2b2e42", V = "#6366f1", P = "#db2777", O = "#ea580c", T = "#0d9488", A = "#b45309", R = "#e11d48", B = "#2563eb";
+const fill = (col, o = .16) => `fill="${col}" fill-opacity="${o}" stroke="${col}"`;
+const path = (d, col = INK, extra = "") => `<path d="${d}" stroke="${col}" ${extra}/>`;
+const area = (d, col, o) => `<path d="${d}" ${fill(col, o)}/>`;
+const dot = (x, y, col = INK, r = 1.4) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${col}" stroke="none"/>`;
+const ring = (x, y, r, col, o) => `<circle cx="${x}" cy="${y}" r="${r}" ${fill(col, o)}/>`;
+const oval = (x, y, rx, ry, col, o, turn = 0) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" ${fill(col, o)} transform="rotate(${turn} ${x} ${y})"/>`;
+const box = (x, y, w, h, col, o, rx = 2.5) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" ${fill(col, o)}/>`;
+const say = (x, y, s, size = 5.5, anchor = "middle", col = INK) => `<text x="${x}" y="${y}" font-size="${size}" font-weight="600" text-anchor="${anchor}" fill="${col}" stroke="none" font-family="Inter,system-ui,sans-serif">${s}</text>`;
+const axes = (x = "", y = "") => path("M10 6V50H74", INK) + path("M8 9l2-3 2 3M71 48l3 2-3 2") + say(73, 58, x, 5, "end") + say(13, 9, y, 5, "start");
+const faint = (d) => path(d, INK, 'stroke-opacity=".22" stroke-dasharray="2 2"');
 
-// [sticker (64 x 64), diagram (64 x 48)]
-const ART = {
-  art: [p("M32 8C17 8 7 18 7 31s11 24 25 22c6-1 2-9 8-10s17 1 17-12C57 17 47 8 32 8Z", W) + c(20, 25, 5, R) + c(32, 18, 5, Y) + c(45, 23, 5, B) + c(20, 40, 5, G),
-    c(22, 20, 13, `${Y}" fill-opacity=".8`) + c(38, 20, 13, `${P}" fill-opacity=".6`) + c(30, 32, 13, `${B}" fill-opacity=".6`)],
-  biology: [p("M50 9C24 9 11 24 12 44c20 4 40-8 38-35Z", G) + p("M9 55C18 40 29 30 44 17M24 38l-1-13M31 31l13 1"),
-    p("M10 8h40c8 0 10 30 0 32H12C2 38 2 10 10 8Z", "#e4f9d8") + c(25, 24, 8, P) + c(25, 24, 2.5, "#1c1c28") + c(43, 16, 4, G) + c(45, 31, 5, Y)],
-  chemistry: [p("M24 8h16M27 8v16L12 50c-2 4 0 6 4 6h32c4 0 6-2 4-6L37 24V8", W) + p("M19 39h26l7 12c1 2 0 3-2 3H14c-2 0-3-1-2-3Z", P) + c(28, 46, 2.5, W) + c(37, 43, 1.8, W),
-    p("M20 8l12 7v14l-12 7-12-7V15Z", "#eef4ff") + p("M32 22h12") + c(50, 22, 7, R) + t(50, 26, "O", 10) + t(20, 26, "C", 11)],
-  physics: [c(32, 32, 6, Y) + p("M32 8c8 0 11 11 11 24s-3 24-11 24-11-11-11-24S24 8 32 8Z") + p("M11 20c4-7 15-4 27 2s19 15 15 22-15 4-27-2S7 27 11 20Z") + p("M53 20c4 7-3 16-15 22S15 51 11 44s3-16 15-22 23-9 27-2Z"),
-    axes + p("M8 24c6-18 12-18 18 0s12 18 18 0 9-14 12-6")],
-  ecology: [c(32, 32, 24, B) + p("M16 16c8 2 14 6 10 12s-12 3-15 10M42 52c-4-8 3-10 10-11M40 10c-3 7 4 12 12 10", G),
-    p("M6 42h52L48 31H16Z", G) + p("M16 31h32L40 20H24Z", Y) + p("M24 20h16L32 8Z", R)],
-  maths: [r(9, 9, 46, 46, W, 8) + p("M19 22h12M25 16v12M37 22h11M20 38l10 10M30 38 20 48M37 40h11M37 47h11"),
-    axes + p("M12 40C24 40 30 8 36 8s12 24 20 26") + c(36, 8, 3, P)],
-  law: [p("M32 9v43M18 54h28M11 17h42") + p("M11 17 4 34h14Zm42 0-7 17h14Z", W) + p("M4 34c1 8 13 8 14 0ZM46 34c1 8 13 8 14 0Z", Y),
-    r(10, 6, 44, 36, W) + p("M18 15h28M18 22h28M18 29h16") + c(45, 33, 6, R)],
-  business: [r(8, 20, 48, 34, Y, 6) + p("M22 20v-6c0-3 2-4 4-4h12c2 0 4 1 4 4v6M8 34h48") + r(27, 30, 10, 8, W),
-    axes + r(14, 28, 8, 14, B) + r(28, 20, 8, 22, P) + r(42, 10, 8, 32, G)],
-  finance: [c(25, 38, 17, Y) + c(42, 24, 15, "#ffd75a") + t(42, 30, "£", 18),
-    r(8, 6, 48, 36, W) + p("M8 16h48M32 16v26M14 24h12M14 31h12M38 24h12M38 31h12") + t(32, 14, "Dr  Cr", 8)],
-  engineering: [p("m27 7-2 7-6 3-7-3-6 9 5 5v7l-5 5 6 9 7-3 6 3 2 7h10l2-7 6-3 7 3 6-9-5-5v-7l5-5-6-9-7 3-6-3-2-7Z", "#c9ccd6") + c(32, 32, 9, R),
-    p("M8 40h48M14 40l18-30 18 30M23 25h18", "none") + c(32, 10, 3, Y) + c(14, 40, 3, B) + c(50, 40, 3, B)],
-  literature: [p("M32 17C24 10 13 10 7 13v39c6-3 17-3 25 3 8-6 19-6 25-3V13c-6-3-17-3-25 4Z", W) + p("M32 17v38M14 23h11M14 31h11M39 23h11M39 31h11") + p("M44 9v18l5-4 5 4V11", R),
-    t(14, 24, "“", 24) + p("M24 14h30M24 22h30M12 30h42M12 38h26")],
-  health: [p("M32 20c-6-6-23-5-22 13 1 15 11 25 22 20 11 5 21-5 22-20 1-18-16-19-22-13Z", R) + p("M32 20c0-7 3-11 8-12") + p("M31 14c-7 1-11-2-12-7 7-1 11 2 12 7Z", G),
-    c(32, 24, 19, W) + p("M32 24V5a19 19 0 0 1 17 27Z", G) + p("M32 24l17 8a19 19 0 0 1-26 10Z", Y) + p("M32 24 23 42A19 19 0 0 1 14 18Z", R)],
-  history: [p("M8 22 32 8l24 14Z", Y) + r(12, 24, 8, 24, W) + r(28, 24, 8, 24, W) + r(44, 24, 8, 24, W) + r(7, 48, 50, 8, "#e8d3b4"),
-    p("M6 24h52") + c(14, 24, 4, R) + c(32, 24, 4, Y) + c(50, 24, 4, B) + t(14, 40, "1066", 8) + t(32, 16, "1789", 8) + t(50, 40, "1945", 8)],
-  music: [p("M24 46V14l28-6v32") + p("M24 22l28-6") + `<ellipse cx="17" cy="47" rx="8" ry="6" fill="${P}"/><ellipse cx="45" cy="41" rx="8" ry="6" fill="${B}"/>`,
-    p("M6 12h52M6 19h52M6 26h52M6 33h52M6 40h52") + c(18, 33, 4, "#1c1c28") + p("M22 33V12") + c(34, 26, 4, "#1c1c28") + p("M38 26V7") + c(49, 19, 4, "#1c1c28")],
-  sport: [c(32, 32, 24, W) + p("m32 21 10 7-4 12H26l-4-12Z", "#1c1c28") + p("M32 21V8M42 28l13-5M38 40l8 11M26 40l-8 11M22 28 9 23"),
-    r(6, 6, 52, 36, "#dff6e4") + p("M32 6v36") + c(32, 24, 8, "none") + p("M6 16h9v16H6M58 16h-9v16h9")],
-  psychology: [p("M22 56V45C12 40 8 30 11 21 15 9 29 5 41 10s14 16 13 23l5 8-6 2v7c0 3-3 4-6 4h-4v2Z", W) + p("M24 22c0-6 8-8 11-4 6-2 10 5 6 9 3 5-3 10-8 7-4 4-12 1-10-5-4-2-3-7 1-7Z", P),
-    axes + p("M10 40c10 0 12-32 22-32s12 32 24 32") + p("M32 8v34")],
-  sociology: [c(20, 20, 8, P) + c(44, 20, 8, B) + c(32, 34, 9, Y) + p("M6 46c0-14 24-16 22-2M58 46c0-14-24-16-22-2M17 58c0-18 30-18 30 0Z", W),
-    p("M32 12 14 36M32 12l18 24M14 36h36") + c(32, 12, 7, Y) + c(14, 36, 7, P) + c(50, 36, 7, B)],
-  computing: [r(8, 10, 48, 34, "#3a3a4a", 5) + p("M2 52h60l-4-7H6Z", "#c9ccd6") + `<path d="m24 20-8 7 8 7M40 20l8 7-8 7M35 18l-6 18" fill="none" stroke="${G}"/>`,
-    r(20, 3, 24, 11, G, 6) + p("M32 14v6M32 20l12 8-12 8-12-8Z", "#fff6d6") + p("M32 36v4") + r(22, 39, 20, 8, B)],
-  design: [p("M10 44 40 14l10 10-30 30H10Z", Y) + p("m40 14 5-5c2-2 4-2 6 0l4 4c2 2 2 4 0 6l-5 5Z", P) + p("M10 54l3-10 7 7Z", "#1c1c28"),
-    p("M14 16h24v24H14ZM24 8h24v24H24ZM14 16 24 8M38 16l10-8M38 40l10-8M14 40l10-8")],
-  french: [p("M29 52 32 6h0l3 46M24 52c3-10 3-22 6-34M40 52c-3-10-3-22-6-34M24 40h16M27 26h10", "none") + p("M16 56c6-12 26-12 32 0Z", B) + c(32, 7, 3, R),
-    r(5, 8, 24, 18, W) + t(17, 21, "je", 10) + r(35, 8, 24, 18, "#dbe8ff") + t(47, 21, "suis", 10) + p("M10 36h44M10 43h30")],
-  german: [p("M8 56V30l8-10 8 10v26M24 56V22l8-14 8 14v34M40 56V30l8-10 8 10v26Z", W) + r(29, 40, 6, 16, Y) + c(32, 28, 4, R),
-    r(5, 8, 24, 18, W) + t(17, 21, "ich", 10) + r(35, 8, 24, 18, "#ffe0dc") + t(47, 21, "bin", 10) + p("M10 36h44M10 43h30")],
-  geography: [p("M6 14l16-6 20 6 16-6v42l-16 6-20-6-16 6Z", "#eaf6d8") + p("M22 8v42M42 14v42") + p("M46 20c-7 0-7 9 0 17 7-8 7-17 0-17Z", R) + c(46, 26, 2.5, W),
-    p("M4 40c10-4 14-24 26-24s14 18 30 22", "none") + p("M14 40c6-4 9-15 16-15s10 11 20 14") + p("M24 39c2-3 4-6 7-6s5 4 9 6") + p("M4 44h56")],
-  economics: [r(8, 44, 10, 12, B) + r(27, 34, 10, 22, Y) + r(46, 22, 10, 34, G) + p("M8 34 24 20l10 8L54 8M42 8h12v12"),
-    axes + p("M14 10c8 14 22 24 40 28") + p("M14 38c18-4 32-14 40-28") + c(33, 26, 3, P)],
-  spanish: [p("M8 10h34c3 0 5 2 5 5v18c0 3-2 5-5 5H24l-10 9v-9H8c-3 0-5-2-5-5V15c0-3 2-5 5-5Z", Y) + t(25, 30, "¡Hola!", 11) + p("M51 24h5c3 0 5 2 5 5v14c0 3-2 5-5 5h-4v8l-9-8H32c-3 0-5-2-5-5v-1h19c3 0 5-2 5-5Z", R),
-    r(5, 8, 24, 18, W) + t(17, 21, "yo", 10) + r(35, 8, 24, 18, "#ffe9b0") + t(47, 21, "soy", 10) + p("M10 36h44M10 43h30")],
+const FIGURE = {
+  art: oval(30, 22, 15, 15, A, .18) + oval(50, 22, 15, 15, P, .18) + oval(40, 38, 15, 15, B, .18) + say(22, 19, "Y") + say(58, 19, "M") + say(40, 47, "C") + dot(40, 27),
+  biology: oval(40, 30, 33, 24, T, .1) + oval(40, 30, 31, 22, T, 0) + ring(32, 28, 10, V, .2) + dot(33, 29, V, 3) + oval(56, 20, 7, 3.5, O, .2, 28) + path("M51 19l2 2 2-3 2 4 2-2 2 2", O) + oval(52, 41, 7, 3.5, O, .2, -20) + dot(18, 34, P, 1.8) + dot(24, 43, P) + dot(42, 47, P) + path("M22 21 13 9", INK) + say(12, 7, "nucleus", 5),
+  chemistry: ring(34, 30, 9, "#64748b", .12) + ring(34, 30, 18, "#64748b", 0) + ring(34, 30, 26, "#64748b", 0) + say(34, 32.5, "Na", 7) + dot(34, 21, B) + dot(34, 39, B) + [[34, 12], [52, 30], [34, 48], [16, 30], [46.7, 17.3], [46.7, 42.7], [21.3, 42.7], [21.3, 17.3]].map(([x, y]) => dot(x, y, B)).join("") + dot(60, 30, P, 2) + say(70, 32, "2,8,1", 5),
+  physics: axes("t", "v") + area("M10 50 30 22H52L66 50Z", V, .14) + path("M10 50 30 22H52L66 50", V, 'stroke-width="1.6"') + faint("M30 22V50M52 22V50M10 22H30") + dot(30, 22, V) + dot(52, 22, V),
+  ecology: area("M8 54h64l-6-12H14Z", T, .2) + area("M18 42h44l-6-12H24Z", A, .2) + area("M28 30h24l-6-12H34Z", O, .2) + area("M37 18h6l-3-10Z", R, .25) + say(40, 50.5, "producers", 5) + say(40, 38.5, "primary", 5),
+  maths: axes("x", "y") + path("M16 10C26 52 52 52 66 10", V, 'stroke-width="1.6"') + faint("M41 41V50M10 41H41") + dot(41, 41.3, P, 2) + path("M22 50 66 24", O) + say(58, 46, "y = x² − 4x", 5),
+  law: box(27, 4, 26, 11, V, .14) + say(40, 11.5, "Supreme Court", 3.8) + box(18, 24, 44, 11, P, .14) + say(40, 31.5, "Court of Appeal", 4.6) + box(8, 44, 28, 11, O, .14) + say(22, 51.5, "High Court", 4.4) + box(44, 44, 28, 11, T, .14) + say(58, 51.5, "Crown", 4.4) + path("M40 24v-9M22 44v-9M58 44v-9M37 19l3-4 3 4"),
+  business: axes("output", "£") + path("M10 36H70", "#64748b") + path("M10 36 70 10", R, 'stroke-width="1.5"') + path("M10 50 70 4", T, 'stroke-width="1.5"') + faint("M40 23V50") + dot(40, 27, INK, 2) + say(66, 33, "fixed", 4.6) + say(42, 19, "break-even", 4.6, "end"),
+  finance: box(6, 8, 68, 44, "#64748b", .05) + path("M6 18H74M40 18V52", INK) + say(23, 15, "Debit", 5.5) + say(57, 15, "Credit", 5.5) + [26, 34, 42].map((y) => path(`M11 ${y}h16M32 ${y}h4M45 ${y}h16M66 ${y}h4`, "#64748b")).join("") + box(28, 46, 10, 4, T, .3, 1) + box(62, 46, 10, 4, T, .3, 1),
+  engineering: path("M8 24H72") + area("M10 24l-5 10h10Z", V, .2) + area("M70 24l-5 10h10Z", V, .2) + path("M40 6v16M37 18l3 5 3-5", R, 'stroke-width="1.5"') + say(48, 12, "F", 6.5) + path("M10 52V39M7 43l3-5 3 5M70 52V39M67 43l3-5 3 5", T) + faint("M10 24Q40 40 70 24") + box(8, 20, 64, 4, "#64748b", .25, 1),
+  literature: say(8, 14, "“", 16, "start", V) + [13, 22, 31, 40, 49].map((y, i) => path(`M20 ${y}h${[48, 52, 40, 50, 30][i]}`, "#64748b")).join("") + box(31, 18.5, 26, 7, A, .3, 1) + path("M30 43h24", P, 'stroke-width="1.5"') + path("M60 22c10 0 10 18-2 18M61 36l-4 4 5 3", P),
+  health: axes() + path("M10 30h14l3-6 4 6h3l3 8 4-28 4 34 3-14h5l5-6 5 6h13", R, 'stroke-width="1.5"') + say(27, 20, "P", 5) + say(41, 8, "R", 5) + say(62, 20, "T", 5),
+  history: path("M6 32H74", INK) + [[14, "1066", -1], [32, "1215", 1], [50, "1649", -1], [66, "1918", 1]].map(([x, y, up], i) => path(`M${x} 32v${up * 10}`) + ring(x, 32, 3, [V, P, O, T][i], .5) + box(x - 9, up < 0 ? 12 : 42, 18, 10, [V, P, O, T][i], .14) + say(x, up < 0 ? 19 : 49, y, 5)).join(""),
+  music: [14, 22, 30, 38, 46].map((y) => path(`M6 ${y}H74`, "#64748b", 'stroke-width=".7"')).join("") + [[24, 38], [38, 30], [52, 26], [64, 34]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="4.4" ry="3.3" fill="${INK}" transform="rotate(-20 ${x} ${y})"/>` + path(`M${x + 3.8} ${y - 1}v-20`)).join("") + path("M42 9l14-4", INK, 'stroke-width="2.4"') + path("M13 46c-7-2-5-13 2-12s5 10-3 8c-8-4 6-18 5-28s-7-4-4 8l5 28c1 6-6 6-7 2", INK),
+  sport: box(6, 8, 68, 44, T, .1, 1.5) + path("M40 8v44", T) + ring(40, 30, 9, T, 0) + box(6, 19, 11, 22, T, 0, 0) + box(63, 19, 11, 22, T, 0, 0) + dot(24, 18, V, 2.4) + dot(31, 40, V, 2.4) + dot(53, 26, R, 2.4) + path("M24 18q12 4 7 22M31 40q14 0 22-14M49 26l4 0-1 4", INK, 'stroke-dasharray="2.5 2"'),
+  psychology: axes("IQ") + area("M10 50C28 50 28 10 41 10s13 40 31 40Z", V, .14) + faint("M41 10V50M30 30V50M52 30V50") + say(41, 57, "100", 4.6) + say(30, 57, "85", 4.6) + say(52, 57, "115", 4.6),
+  sociology: path("M40 12 18 32M40 12 62 32M18 32 29 51M62 32 51 51M18 32H62M29 51H51", "#64748b") + [[40, 12, V, 7], [18, 32, P, 6], [62, 32, O, 6], [29, 51, T, 5], [51, 51, A, 5]].map(([x, y, col, r]) => ring(x, y, r, col, .25) + dot(x, y, col, 1.8)).join(""),
+  computing: box(28, 3, 24, 10, T, .16, 5) + say(40, 10, "start", 4.8) + area("M40 18l20 11-20 11-20-11Z", A, .16) + say(40, 31, "x > 0?", 4.8) + box(4, 45, 26, 11, V, .14) + say(17, 52.5, "output x", 4.6) + box(50, 45, 26, 11, P, .14) + say(63, 52.5, "x = −x", 4.6) + path("M40 13v5M20 29h-3v16M60 29h3v16M14 41l3 4 3-4M60 41l3 4 3-4"),
+  design: box(16, 14, 34, 34, B, .1, 0) + area("M16 14l14-8h34l-14 8Z", B, .18) + area("M50 14l14-8v34l-14 8Z", B, .26) + faint("M30 6v34H64M30 40 16 48") + path("M16 55h34M16 52v6M50 52v6", INK) + say(33, 60, "40 mm", 4.6),
+  spanish: box(6, 6, 30, 48, A, .08) + box(44, 6, 30, 48, R, .08) + say(21, 15, "yo", 5.5) + say(59, 15, "hablar", 5.5) + ["yo|hablo", "tú|hablas", "él|habla", "ellos|hablan"].map((pair, i) => { const [a, b] = pair.split("|"); return say(21, 26 + i * 8, a, 5) + say(59, 26 + i * 8, b, 5); }).join("") + path("M10 19h22M48 19h22", "#64748b"),
+  french: box(4, 6, 34, 48, B, .08) + box(42, 6, 34, 48, R, .08) + say(21, 15, "être", 6) + say(59, 15, "avoir", 6) + [["je suis", "j’ai"], ["tu es", "tu as"], ["il est", "il a"], ["ils sont", "ils ont"]].map(([a, b], i) => say(21, 26 + i * 8, a, 5) + say(59, 26 + i * 8, b, 5)).join("") + path("M8 19h26M46 19h26", "#64748b"),
+  german: [["Nom.", "der", "die", "das"], ["Akk.", "den", "die", "das"], ["Dat.", "dem", "der", "dem"]].map((row, i) => row.map((s, j) => box(4 + j * 18, 16 + i * 13, 18, 13, j ? [V, P, O][j - 1] : "#64748b", .12, 0) + say(13 + j * 18, 24.5 + i * 13, s, j ? 6 : 4.8)).join("")).join("") + say(31, 11, "m.", 5) + say(49, 11, "f.", 5) + say(67, 11, "n.", 5),
+  geography: oval(42, 31, 32, 22, T, .1) + oval(44, 30, 23, 15, T, .12, -8) + oval(47, 29, 14, 9, A, .18, -8) + oval(50, 28, 6, 4, O, .3) + say(50, 30, "90", 4.2) + say(62, 22, "70", 4.2) + say(22, 45, "50", 4.2) + path("M6 12c14 8 10 22 22 26s14 14 28 18", B, 'stroke-width="1.6"'),
+  economics: axes("Q", "P") + path("M16 12 66 46", R, 'stroke-width="1.6"') + path("M16 46 66 12", T, 'stroke-width="1.6"') + faint("M41 29V50M10 29H41") + dot(41, 29, INK, 2.2) + say(70, 46, "D", 6) + say(70, 14, "S", 6),
 };
-const draw = (inner, box, cls) => `<svg class="${cls}" viewBox="${box}" aria-hidden="true" fill="none" stroke="#1c1c28" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${inner}</svg>`;
-export const sticker = (course) => draw((ART[course] || ART.literature)[0], "0 0 64 64", "mo-sticker");
-export const diagram = (course) => draw((ART[course] || ART.literature)[1], "0 0 64 48", "mo-diagram");
+
+const svg = (inner, cls) => `<svg class="${cls}" viewBox="0 0 80 60" fill="none" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${inner}</svg>`;
+/** A subject's figure. */
+export const diagram = (course) => svg(FIGURE[course] || FIGURE.literature, "mo-figure");
+/** A ruled page with its margin, a heading and a few lines written on. */
+export const lined = () => svg([14, 22, 30, 38, 46, 54].map((y) => path(`M0 ${y}H80`, "#93b4dc", 'stroke-width=".8"')).join("") + path("M14 0V60", "#f0849c", 'stroke-width=".9"') +
+  path("M19 11h30", INK, 'stroke-width="2.2"') + path("M19 19.5h44M19 27.5h52M19 35.5h36M19 43.5h48", "#9398ab", 'stroke-width="1.3" stroke-dasharray="7 2.5 11 2.5 5 2.5"'), "mo-page");

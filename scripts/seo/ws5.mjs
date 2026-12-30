@@ -3,7 +3,7 @@
 // Facts come from the exam boards' own pages, checked on CHECKED: every specification link resolved to the named
 // qualification, and every exam date is from the board's final June 2027 timetable (data/subjects/exams-2027.json).
 // Gradify's courses are its own curriculum (kit/curriculum/coverage.js): the hubs say so, and never claim a board.
-import { sticker, diagram } from "../../kit/app/subject-motifs.js";
+import { lined, diagram } from "../../kit/app/subject-motifs.js";
 import { readFileSync, existsSync } from "node:fs";
 import { faq, esc, ORG, longDate } from "./shell.mjs";
 import { SHEETS } from "./ws6.mjs";
@@ -193,7 +193,7 @@ function index(lv) {
   const rows = Object.entries(SUBJECTS).map(([slug, s]) => {
     const d = s[L.key], dates = d.boards.flatMap((bd) => examsOf(bd).map((r) => r[1])).sort();
     const [course, colour] = FOLDER[slug] || ["literature", "4641ff"];
-    return `<li style="--site:#${colour}"><a href="/${L.dir}/${slug}/"><i class="fd-back"></i><i class="fd-sheet one">${diagram(course)}</i><i class="fd-sheet two">${sticker(course)}</i><span class="fd-front"><b>${esc(L.name)} ${esc(s.name)}</b><small>${esc(d.boards.map((x) => `${x.board.replace("Pearson ", "")} ${x.code}`).join(", "))} · exams ${esc(day(dates[0]))} to ${esc(day(dates[dates.length - 1]))}</small></span></a></li>`;
+    return `<li style="--site:#${colour}"><a href="/${L.dir}/${slug}/"><i class="fd-back"></i><i class="fd-sheet one">${lined()}</i><i class="fd-sheet two">${diagram(course)}</i><span class="fd-front"><b>${esc(L.name)} ${esc(s.name)}</b><small>${esc(d.boards.map((x) => `${x.board.replace("Pearson ", "")} ${x.code}`).join(", "))} · exams ${esc(day(dates[0]))} to ${esc(day(dates[dates.length - 1]))}</small></span></a></li>`;
   }).join("");
   const title = `${L.name} Subjects: Specs, Past Papers and 2027 Exam Dates`;
   return {
