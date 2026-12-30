@@ -432,5 +432,30 @@
    "why": "Defining and calling functions for social engineering; matched on 'action' and 'perform'",
    "alternative": "u12-02 Social engineering and phishing"
   }
+ },
+ "weakReview": {
+  "note": "Weak-confidence proposals reviewed on 30 Dec 2026 against AQA's published PDF text. Recorded only where the fragment is a self-contained point the lesson teaches; most weak proposals are fragments or the wrong topic and stay proposals. See aqa-gcse-computer-science-weak-review.md.",
+  "recorded": {
+   "3.2.2.c": "u02-02",
+   "3.2.2.e": "u02-02",
+   "3.2.2.f": "u02-02",
+   "3.2.2.h": "u02-08",
+   "3.2.2.l": "u02-12",
+   "3.2.3.b": "u02-05",
+   "3.2.3.d": "u02-05",
+   "3.2.3.e": "u02-05",
+   "3.2.8.e": "u02-03",
+   "3.2.8.i": "u02-03",
+   "3.2.8.f": "u02-11",
+   "3.2.8.j": "u06-08",
+   "3.2.8.k": "u06-08",
+   "3.2.11.f": "u03-14",
+   "3.3.2.b": "u06-01",
+   "3.3.3.m": "u06-07",
+   "3.3.3.o": "u06-07",
+   "3.3.7.b": "u06-11",
+   "3.3.7.c": "u06-11",
+   "3.3.7.h": "u06-11"
+  }
  }
 }

@@ -365,3 +365,7 @@ AQA's specification PDF (the source the index was built from, `source` in `kit/c
 - **Newly recorded:** 3.4.2.d (truth tables for simple circuits, u01-11). 3.4.2.g (construct circuit diagrams) stays open: u01-11 doesn't teach drawing circuit diagrams.
 - Net recorded Computer Science links: 55.
 - This recovers the text for most of the other open statements too, so reviewing the rest of the Computer Science specification can now be done against the real wording.
+
+## Computer Science weak proposals reviewed (30 Dec 2026, owner decision)
+
+Of 160 statements with weak-only proposals, 20 were recorded as audited provisional partial links ("audited weak proposal, checked against AQA's published PDF"): 3.2.2.c, e, f, h, l; 3.2.3.b, d, e; 3.2.8.e, f, i, j, k; 3.2.11.f; 3.3.2.b; 3.3.3.m, o; 3.3.7.b, c, h. 3.2.8.j and k and 3.3.2.b point at a better lesson than proposed (u06-08, u06-01). The rest stay proposals: fragments, the wrong topic, or no GCSE lesson (networking, security, operating systems, databases and ethics need new lessons). Details: `docs/spec-review/aqa-gcse-computer-science-weak-review.md`. Recorded Computer Science links: 75.

@@ -1,6 +1,6 @@
 # GCSE Computer Science: weak proposals reviewed (30 Dec 2026)
 
-Review of the 160 statements whose only proposals are weak-confidence, read against AQA's published PDF text (local only; paraphrased here). **Nothing is recorded.** The 20 rows below are the ones I'd recommend recording as audited provisional partial links if you confirm them.
+Review of the 160 statements whose only proposals are weak-confidence, read against AQA's published PDF text (local only; paraphrased here). The 20 rows below were confirmed by the owner on 30 Dec 2026 and recorded as audited provisional partial links.
 
 **Overall finding:** most weak proposals are not worth recording. Many statements are fragments of wrapped lines ("subtraction", "boundary.", "applications"), and many proposed lessons are the wrong topic (networking layers against "Abstraction", operating systems against "What is computer science?", A level lessons against GCSE points). 142 of the 160 point at GCSE-level lessons; 18 at A level lessons, which can't be used.
 
