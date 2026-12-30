@@ -35,61 +35,46 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-249 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-12-09): **9 strong** (a lesson that very likely teaches it), **120 moderate** (a related lesson, which may teach all or part of it) and **120 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+206 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-12-09): **9 strong** (a lesson that very likely teaches it), **95 moderate** (a related lesson, which may teach all or part of it) and **102 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
 | Topic | Statements | Reviewed | Strong | Moderate | Likely gap |
 |---|---|---|---|---|---|
-| 3.1 Fundamentals of algorithms | 25 | 2 | 0 | 16 | 7 |
-| 3.2 Programming | 98 | 24 | 0 | 46 | 28 |
-| 3.3 Fundamentals of data representation | 81 | 41 | 4 | 26 | 10 |
-| 3.4 Computer systems | 69 | 20 | 3 | 14 | 32 |
+| 3.1 Fundamentals of algorithms | 25 | 14 | 0 | 8 | 3 |
+| 3.2 Programming | 98 | 44 | 0 | 37 | 17 |
+| 3.3 Fundamentals of data representation | 81 | 49 | 4 | 19 | 9 |
+| 3.4 Computer systems | 69 | 23 | 3 | 13 | 30 |
 | 3.5 Fundamentals of computer networks | 40 | 20 | 0 | 4 | 16 |
 | 3.6 Cyber security | 33 | 9 | 1 | 4 | 19 |
 | 3.7 Relational databases and structured query language | 18 | 9 | 1 | 4 | 4 |
 | 3.8 Ethical, legal and environmental impacts of digital | 11 | 1 | 0 | 6 | 4 |
 
-### Likely gaps (120)
+### Likely gaps (102)
 
 Statements no lesson matched well enough. Each needs a reviewer to confirm it's a gap (then it becomes the content backlog) or name the lesson that teaches it.
 
 | Ref | Section | Kind | PDF page | Nearest lesson (weak) |
 |---|---|---|---|---|
-| 3.1.1.c | Representing algorithms | content | 10 | u01-03 Decomposition |
 | 3.1.1.g | Representing algorithms | content | 10 | u04-12 Recursive and iterative solutions |
 | 3.1.2.b | Efficiency of algorithms | content | 10 | u01-01 What is computer science? |
-| 3.1.3.a | Searching algorithms | content | 11 | u04-09 Comparing algorithm complexity |
-| 3.1.3.c | Searching algorithms | content | 11 | u04-09 Comparing algorithm complexity |
 | 3.1.4.a | Sorting algorithms | content | 11 | u04-09 Comparing algorithm complexity |
-| 3.1.4.c | Sorting algorithms | content | 11 | u04-09 Comparing algorithm complexity |
 | 3.2.a | Programming | content | 11 | u01-09 Trace tables |
 | 3.2.b | Programming | content | 11 | u03-13 Types of error: syntax, runtime and logic |
 | 3.2.c | Programming | content | 11 | u03-13 Types of error: syntax, runtime and logic |
 | 3.2.d | Programming | content | 11 | u04-18 Dynamic programming |
 | 3.2.1.e | Data types | content | 12 | u06-08 Character sets: ASCII and Unicode |
 | 3.2.2.d | Programming concepts | content | 12 | u04-18 Dynamic programming |
-| 3.2.2.j | Programming concepts | content | 12 | u02-10 Nested selection and iteration |
 | 3.2.2.k | Programming concepts | content | 12 | u02-06 Comparison and logical operators |
 | 3.2.2.n | Programming concepts | content | 13 | u02-09 Indefinite iteration: while loops |
 | 3.2.2.p | Programming concepts | content | 13 | u01-07 Pseudocode |
 | 3.2.2.s | Programming concepts | content | 13 | u02-10 Nested selection and iteration |
 | 3.2.3.h | Arithmetic operations in a programming language | content | 14 | u02-01 Programs and the Python interpreter |
-| 3.2.4.b | Relational operations in a programming language | content | 14 | u02-01 Programs and the Python interpreter |
-| 3.2.4.d | Relational operations in a programming language | content | 14 | u02-01 Programs and the Python interpreter |
 | 3.2.4.e | Relational operations in a programming language | content | 14 | u02-01 Programs and the Python interpreter |
-| 3.2.4.f | Relational operations in a programming language | content | 14 | u04-15 A* search |
-| 3.2.4.h | Relational operations in a programming language | content | 14 | u02-01 Programs and the Python interpreter |
-| 3.2.4.i | Relational operations in a programming language | content | 14 | u04-15 A* search |
-| 3.2.4.j | Relational operations in a programming language | content | 14 | u02-01 Programs and the Python interpreter |
 | 3.2.6.c | Data structures | content | 15 | u05-14 Static and dynamic data structures |
 | 3.2.6.e | Data structures | content | 15 | u05-02 Arrays and records |
-| 3.2.8.b | String handling operations in a programming language | content | 15 | u03-11 Input validation and defensive design |
-| 3.2.8.d | String handling operations in a programming language | content | 15 | u02-08 Definite iteration: for loops |
-| 3.2.8.h | String handling operations in a programming language | content | 15 | u02-01 Programs and the Python interpreter |
 | 3.2.10.c | Structured programming and subroutines (procedures and | skill | 16 | u03-17 Code quality and maintainability |
 | 3.2.10.i | Structured programming and subroutines (procedures and | content | 16 | u01-08 Flowcharts |
-| 3.2.10.m | Structured programming and subroutines (procedures and | content | 16 | u04-18 Dynamic programming |
 | 3.2.11.c | Robust and secure programming | content | 17 | u04-02 Binary search |
 | 3.3.1.d | Number bases | content | 18 | – |
 | 3.3.2.e | Converting between number bases | content | 18 | u06-02 Hexadecimal |
@@ -99,13 +84,11 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 3.3.3.n | Units of information | content | 19 | u03-15 Unit testing and test plans |
 | 3.3.4.c | Binary arithmetic | content | 19 | u03-15 Unit testing and test plans |
 | 3.3.6.l | Representing images | skill | 20 | u06-09 Bitmap images |
-| 3.3.8.b | Data compression | content | 21 | u06-12 Lossy and lossless compression |
 | 3.3.8.d | Data compression | content | 21 | u06-12 Lossy and lossless compression |
 | 3.4.2.a | Boolean logic | content | 22 | u01-10 Boolean logic |
 | 3.4.2.f | Boolean logic | skill | 23 | u01-07 Pseudocode |
 | 3.4.2.h | Boolean logic | content | 23 | u03-13 Types of error: syntax, runtime and logic |
 | 3.4.3.a | Software classification | content | 23 | u01-03 Decomposition |
-| 3.4.4.a | Classification of programming languages and translators | content | 24 | u04-18 Dynamic programming |
 | 3.4.4.d | Classification of programming languages and translators | content | 24 | u04-11 Recursion |
 | 3.4.4.f | Classification of programming languages and translators | skill | 24 | u04-18 Dynamic programming |
 | 3.4.4.g | Classification of programming languages and translators | content | 24 | u01-10 Boolean logic |
@@ -113,7 +96,6 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 3.4.4.j | Classification of programming languages and translators | content | 24 | u02-01 Programs and the Python interpreter |
 | 3.4.4.l | Classification of programming languages and translators | content | 25 | u04-18 Dynamic programming |
 | 3.4.4.m | Classification of programming languages and translators | content | 25 | u01-07 Pseudocode |
-| 3.4.4.o | Classification of programming languages and translators | content | 25 | u01-14 The limits of computation |
 | 3.4.4.p | Classification of programming languages and translators | content | 25 | u04-18 Dynamic programming |
 | 3.4.4.r | Classification of programming languages and translators | content | 25 | u04-18 Dynamic programming |
 | 3.4.4.u | Classification of programming languages and translators | content | 25 | u02-12 Defining and calling functions |
@@ -177,50 +159,41 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 3.8.g | Ethical, legal and environmental impacts of digital | content | 33 | u06-12 Lossy and lossless compression |
 | 3.8.k | Ethical, legal and environmental impacts of digital | content | 33 | u01-01 What is computer science? |
 
-### Lessons proposed for several statements (36)
+### Lessons proposed for several statements (27)
 
 A lesson proposed for many statements is either central to the specification or matched for its broad vocabulary; reviewing it once against all its statements is quicker than one statement at a time.
 
 | Lesson | Statements | Strong | Refs |
 |---|---|---|---|
 | u01-01 What is computer science? | 14 | 0 | 3.4.3.b, 3.4.3.c, 3.4.3.d, 3.4.3.f, 3.5.e, 3.5.v, 3.6.1.a, 3.6.2.2.b, 3.8.a, 3.8.c, 3.8.d, 3.8.e, 3.8.i, 3.8.j |
-| u02-01 Programs and the Python interpreter | 12 | 1 | 3.1.3.e, 3.1.3.f, 3.1.4.e, 3.2.2.g, 3.2.4.a, 3.2.9.a, 3.4.4.c, 3.4.4.i, 3.4.4.k, 3.4.4.q, 3.4.4.t, 3.4.4.w |
-| u02-03 Data types and casting | 8 | 0 | 3.2.1.a, 3.2.1.b, 3.2.1.c, 3.2.1.d, 3.2.1.f, 3.2.8.a, 3.2.8.l, 3.3.1.e |
-| u06-02 Hexadecimal | 8 | 1 | 3.3.1.a, 3.3.1.b, 3.3.1.e, 3.3.2.a, 3.3.2.c, 3.3.2.f, 3.3.2.j, 3.3.2.k |
 | u01-08 Flowcharts | 7 | 0 | 3.1.1.a, 3.1.1.f, 3.1.1.h, 3.1.1.i, 3.1.1.j, 3.2.4.c, 3.2.4.g |
+| u02-01 Programs and the Python interpreter | 7 | 1 | 3.2.2.g, 3.2.4.a, 3.4.4.c, 3.4.4.k, 3.4.4.q, 3.4.4.t, 3.4.4.w |
 | u06-07 Units of data | 7 | 1 | 3.3.1.a, 3.3.2.f, 3.3.3.a, 3.3.3.c, 3.3.3.g, 3.3.3.h, 3.3.3.l |
 | u01-11 Logic gates and truth tables | 6 | 2 | 3.4.2.g, 3.4.2.i, 3.4.2.j, 3.4.5.b, 3.4.5.v, 3.4.5.w |
-| u02-05 Arithmetic operators | 6 | 0 | 3.2.3.a, 3.2.3.c, 3.2.3.f, 3.2.3.j, 3.2.4.a, 3.2.4.g |
-| u02-13 Parameters, arguments and return values | 6 | 0 | 3.2.10.a, 3.2.10.b, 3.2.10.e, 3.2.10.g, 3.2.10.k, 3.2.10.l |
+| u02-03 Data types and casting | 6 | 0 | 3.2.1.b, 3.2.1.c, 3.2.1.d, 3.2.1.f, 3.2.8.a, 3.2.8.l |
 | u03-14 Testing: normal, boundary and erroneous data | 6 | 0 | 3.2.11.g, 3.2.11.h, 3.2.11.j, 3.2.11.k, 3.2.11.l, 3.6.2.i |
-| u04-09 Comparing algorithm complexity | 6 | 0 | 3.1.3.b, 3.1.3.d, 3.1.3.f, 3.1.4.b, 3.1.4.d, 3.1.4.f |
-| u01-09 Trace tables | 5 | 0 | 3.1.1.a, 3.1.1.e, 3.1.1.f, 3.1.1.k, 3.2.11.n |
-| u01-10 Boolean logic | 5 | 0 | 3.2.4.a, 3.2.5.a, 3.2.5.b, 3.4.2.i, 3.4.2.j |
-| u06-08 Character sets: ASCII and Unicode | 5 | 0 | 3.3.5.a, 3.3.5.e, 3.3.5.f, 3.3.5.h, 3.3.8.g |
-| u06-14 Huffman coding | 5 | 1 | 3.3.8.a, 3.3.8.c, 3.3.8.e, 3.3.8.f, 3.3.8.g |
-| u02-12 Defining and calling functions | 4 | 1 | 3.2.10.a, 3.2.10.b, 3.4.3.f, 3.6.2.1.g |
+| u06-02 Hexadecimal | 6 | 1 | 3.3.1.a, 3.3.1.b, 3.3.2.a, 3.3.2.f, 3.3.2.j, 3.3.2.k |
+| u02-05 Arithmetic operators | 5 | 0 | 3.2.3.c, 3.2.3.f, 3.2.3.j, 3.2.4.a, 3.2.4.g |
+| u01-09 Trace tables | 4 | 0 | 3.1.1.a, 3.1.1.e, 3.1.1.f, 3.2.11.n |
+| u02-13 Parameters, arguments and return values | 4 | 0 | 3.2.10.a, 3.2.10.e, 3.2.10.g, 3.2.10.k |
 | u03-11 Input validation and defensive design | 4 | 0 | 3.2.11.a, 3.2.11.d, 3.2.11.e, 3.2.11.i |
-| u06-01 Binary and denary | 4 | 0 | 3.3.1.a, 3.3.1.e, 3.3.8.g, 3.6.2.2.b |
+| u06-08 Character sets: ASCII and Unicode | 4 | 0 | 3.3.5.e, 3.3.5.f, 3.3.5.h, 3.3.8.g |
+| u01-10 Boolean logic | 3 | 0 | 3.2.4.a, 3.4.2.i, 3.4.2.j |
 | u02-02 Variables and assignment | 3 | 0 | 3.2.2.a, 3.2.2.g, 3.2.2.i |
+| u02-12 Defining and calling functions | 3 | 1 | 3.2.10.a, 3.4.3.f, 3.6.2.1.g |
 | u02-14 Scope: local and global variables | 3 | 0 | 3.2.10.h, 3.2.10.j, 3.2.10.k |
 | u05-01 Abstract data types | 3 | 1 | 3.7.1.c, 3.7.1.g, 3.7.1.h |
+| u06-01 Binary and denary | 3 | 0 | 3.3.1.a, 3.3.8.g, 3.6.2.2.b |
 | u06-09 Bitmap images | 3 | 1 | 3.3.6.b, 3.3.6.q, 3.3.6.r |
+| u06-14 Huffman coding | 3 | 1 | 3.3.8.e, 3.3.8.f, 3.3.8.g |
 | u01-02 Abstraction | 2 | 0 | 3.5.v, 3.5.ak |
 | u01-07 Pseudocode | 2 | 0 | 3.2.2.i, 3.7.2.a |
-| u02-09 Indefinite iteration: while loops | 2 | 0 | 3.2.2.q, 3.2.2.r |
-| u02-10 Nested selection and iteration | 2 | 0 | 3.2.2.r, 3.2.5.b |
 | u02-11 Strings: indexing, slicing and methods | 2 | 0 | 3.2.8.a, 3.2.8.l |
 | u03-13 Types of error: syntax, runtime and logic | 2 | 0 | 3.2.11.m, 3.2.11.n |
 | u04-12 Recursive and iterative solutions | 2 | 0 | 3.2.2.b, 3.2.2.o |
-| u05-02 Arrays and records | 2 | 0 | 3.2.6.b, 3.2.6.d |
 | u05-10 Graphs | 2 | 0 | 3.5.e, 3.5.i |
-| u05-14 Static and dynamic data structures | 2 | 0 | 3.2.6.a, 3.2.6.b |
-| u05-15 Comparing data structures | 2 | 0 | 3.2.6.b, 3.7.2.b |
-| u06-03 Binary arithmetic and overflow | 2 | 0 | 3.3.4.a, 3.3.4.b |
-| u06-12 Lossy and lossless compression | 2 | 0 | 3.3.8.c, 3.5.v |
-| u06-13 Run-length encoding | 2 | 0 | 3.3.8.h, 3.3.8.i |
 
-112 of 179 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+104 of 179 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -228,7 +201,7 @@ A lesson proposed for many statements is either central to the specification or 
 |---|---|---|---|---|---|---|
 | 3.1.1.a | Representing algorithms | content | 10 | Awaiting verification | moderate | u01-09, u01-08 |
 | 3.1.1.b | Representing algorithms | content | 10 | Provisionally mapped in part — awaiting verification | strong | u01-03 |
-| 3.1.1.c | Representing algorithms | content | 10 | Awaiting verification | likely gap | none (nearest u01-03) |
+| 3.1.1.c | Representing algorithms | content | 10 | Provisionally mapped in part — awaiting verification | none | u01-03 |
 | 3.1.1.d | Representing algorithms | content | 10 | Provisionally mapped in part — awaiting verification | strong | u01-02 |
 | 3.1.1.e | Representing algorithms | content | 10 | Awaiting verification | moderate | u01-09 |
 | 3.1.1.f | Representing algorithms | content | 10 | Awaiting verification | moderate | u01-08, u01-09 |
@@ -236,26 +209,26 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.1.1.h | Representing algorithms | content | 10 | Awaiting verification | moderate | u01-08 |
 | 3.1.1.i | Representing algorithms | skill | 10 | Awaiting verification | moderate | u01-08 |
 | 3.1.1.j | Representing algorithms | content | 10 | Awaiting verification | moderate | u01-08 |
-| 3.1.1.k | Representing algorithms | skill | 10 | Awaiting verification | moderate | u01-09 |
+| 3.1.1.k | Representing algorithms | skill | 10 | Provisionally mapped in part — awaiting verification | moderate | u01-09 |
 | 3.1.2.a | Efficiency of algorithms | content | 10 | Awaiting verification | moderate | u01-04 |
 | 3.1.2.b | Efficiency of algorithms | content | 10 | Awaiting verification | likely gap | none (nearest u01-01) |
-| 3.1.3.a | Searching algorithms | content | 11 | Awaiting verification | likely gap | none (nearest u04-09) |
-| 3.1.3.b | Searching algorithms | content | 11 | Awaiting verification | moderate | u04-09 |
-| 3.1.3.c | Searching algorithms | content | 11 | Awaiting verification | likely gap | none (nearest u04-09) |
-| 3.1.3.d | Searching algorithms | content | 11 | Awaiting verification | moderate | u04-09 |
-| 3.1.3.e | Searching algorithms | content | 11 | Awaiting verification | moderate | u02-01 |
-| 3.1.3.f | Searching algorithms | content | 11 | Awaiting verification | moderate | u04-09, u02-01 |
+| 3.1.3.a | Searching algorithms | content | 11 | Provisionally mapped in part — awaiting verification | none | u04-01 |
+| 3.1.3.b | Searching algorithms | content | 11 | Provisionally mapped in part — awaiting verification | moderate | u04-01 |
+| 3.1.3.c | Searching algorithms | content | 11 | Provisionally mapped in part — awaiting verification | none | u04-02 |
+| 3.1.3.d | Searching algorithms | content | 11 | Provisionally mapped in part — awaiting verification | moderate | u04-02 |
+| 3.1.3.e | Searching algorithms | content | 11 | Provisionally mapped in part — awaiting verification | moderate | u04-02 |
+| 3.1.3.f | Searching algorithms | content | 11 | Provisionally mapped in part — awaiting verification | moderate | u04-02 |
 | 3.1.4.a | Sorting algorithms | content | 11 | Awaiting verification | likely gap | none (nearest u04-09) |
 | 3.1.4.b | Sorting algorithms | content | 11 | Awaiting verification | moderate | u04-09 |
-| 3.1.4.c | Sorting algorithms | content | 11 | Awaiting verification | likely gap | none (nearest u04-09) |
-| 3.1.4.d | Sorting algorithms | content | 11 | Awaiting verification | moderate | u04-09 |
-| 3.1.4.e | Sorting algorithms | content | 11 | Awaiting verification | moderate | u02-01 |
-| 3.1.4.f | Sorting algorithms | content | 11 | Awaiting verification | moderate | u04-09 |
+| 3.1.4.c | Sorting algorithms | content | 11 | Provisionally mapped in part — awaiting verification | none | u04-03 |
+| 3.1.4.d | Sorting algorithms | content | 11 | Provisionally mapped in part — awaiting verification | moderate | u04-05 |
+| 3.1.4.e | Sorting algorithms | content | 11 | Provisionally mapped in part — awaiting verification | moderate | u04-05 |
+| 3.1.4.f | Sorting algorithms | content | 11 | Provisionally mapped in part — awaiting verification | moderate | u04-05 |
 | 3.2.a | Programming | content | 11 | Awaiting verification | likely gap | none (nearest u01-09) |
 | 3.2.b | Programming | content | 11 | Awaiting verification | likely gap | none (nearest u03-13) |
 | 3.2.c | Programming | content | 11 | Awaiting verification | likely gap | none (nearest u03-13) |
 | 3.2.d | Programming | content | 11 | Awaiting verification | likely gap | none (nearest u04-18) |
-| 3.2.1.a | Data types | content | 12 | Awaiting verification | moderate | u02-03 |
+| 3.2.1.a | Data types | content | 12 | Provisionally mapped in part — awaiting verification | moderate | u02-03 |
 | 3.2.1.b | Data types | content | 12 | Awaiting verification | moderate | u02-03 |
 | 3.2.1.c | Data types | content | 12 | Awaiting verification | moderate | u02-03 |
 | 3.2.1.d | Data types | content | 12 | Awaiting verification | moderate | u02-03 |
@@ -270,7 +243,7 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.2.2.g | Programming concepts | skill | 12 | Awaiting verification | moderate | u02-02, u02-01 |
 | 3.2.2.h | Programming concepts | content | 12 | Provisionally mapped in part — awaiting verification | moderate | u02-08 |
 | 3.2.2.i | Programming concepts | content | 12 | Awaiting verification | moderate | u01-07, u02-02 |
-| 3.2.2.j | Programming concepts | content | 12 | Awaiting verification | likely gap | none (nearest u02-10) |
+| 3.2.2.j | Programming concepts | content | 12 | Provisionally mapped in part — awaiting verification | none | u02-07 |
 | 3.2.2.k | Programming concepts | content | 12 | Awaiting verification | likely gap | none (nearest u02-06) |
 | 3.2.2.l | Programming concepts | content | 12 | Provisionally mapped in part — awaiting verification | moderate | u02-12 |
 | 3.2.2.m | Programming concepts | content | 12 | Provisionally mapped in part — awaiting verification | strong | u02-02 |
@@ -278,11 +251,11 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.2.2.o | Programming concepts | content | 13 | Awaiting verification | moderate | u04-12 |
 | 3.2.2.p | Programming concepts | content | 13 | Awaiting verification | likely gap | none (nearest u01-07) |
 | 3.2.2.q | Programming concepts | content | 13 | Awaiting verification | moderate | u02-09 |
-| 3.2.2.r | Programming concepts | content | 13 | Awaiting verification | moderate | u02-10, u02-09 |
+| 3.2.2.r | Programming concepts | content | 13 | Provisionally mapped in part — awaiting verification | moderate | u02-10 |
 | 3.2.2.s | Programming concepts | content | 13 | Awaiting verification | likely gap | none (nearest u02-10) |
 | 3.2.2.t | Programming concepts | content | 13 | Provisionally mapped in part — awaiting verification | strong | u02-02 |
 | 3.2.2.u | Programming concepts | content | 13 | Provisionally mapped in part — awaiting verification | strong | u02-02 |
-| 3.2.3.a | Arithmetic operations in a programming language | content | 14 | Awaiting verification | moderate | u02-05 |
+| 3.2.3.a | Arithmetic operations in a programming language | content | 14 | Provisionally mapped in part — awaiting verification | moderate | u02-05 |
 | 3.2.3.b | Arithmetic operations in a programming language | content | 14 | Provisionally mapped in part — awaiting verification | moderate | u02-05 |
 | 3.2.3.c | Arithmetic operations in a programming language | content | 14 | Awaiting verification | moderate | u02-05 |
 | 3.2.3.d | Arithmetic operations in a programming language | content | 14 | Provisionally mapped in part — awaiting verification | moderate | u02-05 |
@@ -293,37 +266,37 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.2.3.i | Arithmetic operations in a programming language | content | 14 | Provisionally mapped in part — awaiting verification | strong | u02-05 |
 | 3.2.3.j | Arithmetic operations in a programming language | content | 14 | Awaiting verification | moderate | u02-05 |
 | 3.2.4.a | Relational operations in a programming language | skill | 14 | Awaiting verification | moderate | u02-01, u02-05, u01-10 |
-| 3.2.4.b | Relational operations in a programming language | content | 14 | Awaiting verification | likely gap | none (nearest u02-01) |
+| 3.2.4.b | Relational operations in a programming language | content | 14 | Provisionally mapped in part — awaiting verification | none | u02-06 |
 | 3.2.4.c | Relational operations in a programming language | content | 14 | Awaiting verification | moderate | u01-08 |
-| 3.2.4.d | Relational operations in a programming language | content | 14 | Awaiting verification | likely gap | none (nearest u02-01) |
+| 3.2.4.d | Relational operations in a programming language | content | 14 | Provisionally mapped in part — awaiting verification | none | u02-06 |
 | 3.2.4.e | Relational operations in a programming language | content | 14 | Awaiting verification | likely gap | none (nearest u02-01) |
-| 3.2.4.f | Relational operations in a programming language | content | 14 | Awaiting verification | likely gap | none (nearest u04-15) |
+| 3.2.4.f | Relational operations in a programming language | content | 14 | Provisionally mapped in part — awaiting verification | none | u02-06 |
 | 3.2.4.g | Relational operations in a programming language | content | 14 | Awaiting verification | moderate | u01-08, u02-05 |
-| 3.2.4.h | Relational operations in a programming language | content | 14 | Awaiting verification | likely gap | none (nearest u02-01) |
-| 3.2.4.i | Relational operations in a programming language | content | 14 | Awaiting verification | likely gap | none (nearest u04-15) |
-| 3.2.4.j | Relational operations in a programming language | content | 14 | Awaiting verification | likely gap | none (nearest u02-01) |
-| 3.2.5.a | Boolean operations in a programming language | skill | 14 | Awaiting verification | moderate | u01-10 |
-| 3.2.5.b | Boolean operations in a programming language | content | 14 | Awaiting verification | moderate | u01-10, u02-10, u02-07 |
+| 3.2.4.h | Relational operations in a programming language | content | 14 | Provisionally mapped in part — awaiting verification | none | u02-06 |
+| 3.2.4.i | Relational operations in a programming language | content | 14 | Provisionally mapped in part — awaiting verification | none | u02-06 |
+| 3.2.4.j | Relational operations in a programming language | content | 14 | Provisionally mapped in part — awaiting verification | none | u02-06 |
+| 3.2.5.a | Boolean operations in a programming language | skill | 14 | Provisionally mapped in part — awaiting verification | moderate | u02-06 |
+| 3.2.5.b | Boolean operations in a programming language | content | 14 | Provisionally mapped in part — awaiting verification | moderate | u02-06 |
 | 3.2.6.a | Data structures | content | 14 | Awaiting verification | moderate | u05-14 |
-| 3.2.6.b | Data structures | content | 15 | Awaiting verification | moderate | u05-14, u05-02, u05-15 |
+| 3.2.6.b | Data structures | content | 15 | Provisionally mapped in part — awaiting verification | moderate | u03-03 |
 | 3.2.6.c | Data structures | content | 15 | Awaiting verification | likely gap | none (nearest u05-14) |
 | 3.2.6.d | Data structures | content | 15 | Awaiting verification | moderate | u05-02 |
 | 3.2.6.e | Data structures | content | 15 | Awaiting verification | likely gap | none (nearest u05-02) |
 | 3.2.8.a | String handling operations in a programming language | content | 15 | Awaiting verification | moderate | u02-11, u02-03 |
-| 3.2.8.b | String handling operations in a programming language | content | 15 | Awaiting verification | likely gap | none (nearest u03-11) |
+| 3.2.8.b | String handling operations in a programming language | content | 15 | Provisionally mapped in part — awaiting verification | none | u02-11 |
 | 3.2.8.c | String handling operations in a programming language | content | 15 | Provisionally mapped in part — awaiting verification | strong | u02-03 |
-| 3.2.8.d | String handling operations in a programming language | content | 15 | Awaiting verification | likely gap | none (nearest u02-08) |
+| 3.2.8.d | String handling operations in a programming language | content | 15 | Provisionally mapped in part — awaiting verification | none | u02-11 |
 | 3.2.8.e | String handling operations in a programming language | content | 15 | Provisionally mapped in part — awaiting verification | moderate | u02-03 |
 | 3.2.8.f | String handling operations in a programming language | content | 15 | Provisionally mapped in part — awaiting verification | moderate | u02-11 |
 | 3.2.8.g | String handling operations in a programming language | content | 15 | Provisionally mapped in part — awaiting verification | strong | u02-03 |
-| 3.2.8.h | String handling operations in a programming language | content | 15 | Awaiting verification | likely gap | none (nearest u02-01) |
+| 3.2.8.h | String handling operations in a programming language | content | 15 | Provisionally mapped in part — awaiting verification | none | u02-11 |
 | 3.2.8.i | String handling operations in a programming language | content | 15 | Provisionally mapped in part — awaiting verification | moderate | u02-03 |
 | 3.2.8.j | String handling operations in a programming language | content | 15 | Provisionally mapped in part — awaiting verification | moderate | u06-08 |
 | 3.2.8.k | String handling operations in a programming language | content | 15 | Provisionally mapped in part — awaiting verification | moderate | u06-08 |
 | 3.2.8.l | String handling operations in a programming language | content | 15 | Awaiting verification | moderate | u02-11, u02-03 |
-| 3.2.9.a | Random number generation in a programming language | content | 15 | Awaiting verification | moderate | u02-01 |
+| 3.2.9.a | Random number generation in a programming language | content | 15 | Provisionally mapped in part — awaiting verification | moderate | u02-15 |
 | 3.2.10.a | Structured programming and subroutines (procedures and | content | 16 | Awaiting verification | moderate | u02-13, u02-12 |
-| 3.2.10.b | Structured programming and subroutines (procedures and | content | 16 | Awaiting verification | moderate | u02-12, u02-13 |
+| 3.2.10.b | Structured programming and subroutines (procedures and | content | 16 | Provisionally mapped in part — awaiting verification | moderate | u02-12 |
 | 3.2.10.c | Structured programming and subroutines (procedures and | skill | 16 | Awaiting verification | likely gap | none (nearest u03-17) |
 | 3.2.10.d | Structured programming and subroutines (procedures and | content | 16 | Provisionally mapped in part — awaiting verification | strong | u02-13 |
 | 3.2.10.e | Structured programming and subroutines (procedures and | content | 16 | Awaiting verification | moderate | u02-13 |
@@ -333,8 +306,8 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.2.10.i | Structured programming and subroutines (procedures and | content | 16 | Awaiting verification | likely gap | none (nearest u01-08) |
 | 3.2.10.j | Structured programming and subroutines (procedures and | content | 16 | Awaiting verification | moderate | u02-14 |
 | 3.2.10.k | Structured programming and subroutines (procedures and | content | 16 | Awaiting verification | moderate | u02-13, u02-14 |
-| 3.2.10.l | Structured programming and subroutines (procedures and | content | 16 | Awaiting verification | moderate | u02-13 |
-| 3.2.10.m | Structured programming and subroutines (procedures and | content | 16 | Awaiting verification | likely gap | none (nearest u04-18) |
+| 3.2.10.l | Structured programming and subroutines (procedures and | content | 16 | Provisionally mapped in part — awaiting verification | moderate | u02-13 |
+| 3.2.10.m | Structured programming and subroutines (procedures and | content | 16 | Provisionally mapped in part — awaiting verification | none | u02-12 |
 | 3.2.11.a | Robust and secure programming | skill | 17 | Awaiting verification | moderate | u03-11 |
 | 3.2.11.b | Robust and secure programming | content | 17 | Provisionally mapped in part — awaiting verification | strong | u03-11 |
 | 3.2.11.c | Robust and secure programming | content | 17 | Awaiting verification | likely gap | none (nearest u04-02) |
@@ -353,10 +326,10 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.3.1.b | Number bases | content | 18 | Awaiting verification | moderate | u06-02 |
 | 3.3.1.c | Number bases | content | 18 | Provisionally mapped in part — awaiting verification | strong | u06-02 |
 | 3.3.1.d | Number bases | content | 18 | Awaiting verification | likely gap | none (nearest –) |
-| 3.3.1.e | Number bases | content | 18 | Awaiting verification | moderate | u06-01, u02-03, u06-02 |
+| 3.3.1.e | Number bases | content | 18 | Provisionally mapped in part — awaiting verification | moderate | u06-01 |
 | 3.3.2.a | Converting between number bases | skill | 18 | Awaiting verification | moderate | u06-02 |
 | 3.3.2.b | Converting between number bases | content | 18 | Provisionally mapped in part — awaiting verification | moderate | u06-01 |
-| 3.3.2.c | Converting between number bases | skill | 18 | Awaiting verification | moderate | u06-02 |
+| 3.3.2.c | Converting between number bases | skill | 18 | Provisionally mapped in part — awaiting verification | moderate | u06-02 |
 | 3.3.2.d | Converting between number bases | content | 18 | Provisionally mapped in part — awaiting verification | strong | u06-02 |
 | 3.3.2.e | Converting between number bases | content | 18 | Awaiting verification | likely gap | none (nearest u06-02) |
 | 3.3.2.f | Converting between number bases | content | 18 | Awaiting verification | moderate | u06-02, u06-07 |
@@ -380,13 +353,13 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.3.3.m | Units of information | content | 19 | Provisionally mapped in part — awaiting verification | moderate | u06-07 |
 | 3.3.3.n | Units of information | content | 19 | Awaiting verification | likely gap | none (nearest u03-15) |
 | 3.3.3.o | Units of information | content | 19 | Provisionally mapped in part — awaiting verification | moderate | u06-07 |
-| 3.3.4.a | Binary arithmetic | content | 19 | Awaiting verification | moderate | u06-03 |
+| 3.3.4.a | Binary arithmetic | content | 19 | Provisionally mapped in part — awaiting verification | moderate | u06-03 |
 | 3.3.4.b | Binary arithmetic | content | 19 | Awaiting verification | moderate | u06-03 |
 | 3.3.4.c | Binary arithmetic | content | 19 | Awaiting verification | likely gap | none (nearest u03-15) |
 | 3.3.4.d | Binary arithmetic | content | 19 | Provisionally mapped in part — awaiting verification | strong | u06-04 |
 | 3.3.4.e | Binary arithmetic | content | 19 | Provisionally mapped in part — awaiting verification | strong | u06-04 |
 | 3.3.4.f | Binary arithmetic | content | 19 | Provisionally mapped in part — awaiting verification | strong | u06-04 |
-| 3.3.5.a | Character encoding | content | 19 | Awaiting verification | moderate | u06-08 |
+| 3.3.5.a | Character encoding | content | 19 | Provisionally mapped in part — awaiting verification | moderate | u06-08 |
 | 3.3.5.b | Character encoding | content | 19 | Provisionally mapped in part — awaiting verification | strong | u06-08 |
 | 3.3.5.c | Character encoding | content | 19 | Provisionally mapped in part — awaiting verification | strong | u06-08 |
 | 3.3.5.d | Character encoding | content | 19 | Provisionally mapped in part — awaiting verification | strong | u06-08 |
@@ -421,14 +394,14 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.3.7.g | Representing sound | content | 21 | Provisionally mapped in part — awaiting verification | strong | u06-11 |
 | 3.3.7.h | Representing sound | content | 21 | Provisionally mapped in part — awaiting verification | moderate | u06-11 |
 | 3.3.7.i | Representing sound | content | 21 | Provisionally mapped in part — awaiting verification | strong | u06-11 |
-| 3.3.8.a | Data compression | content | 21 | Awaiting verification | moderate | u06-14 |
-| 3.3.8.b | Data compression | content | 21 | Awaiting verification | likely gap | none (nearest u06-12) |
-| 3.3.8.c | Data compression | content | 21 | Awaiting verification | moderate | u06-14, u06-12 |
+| 3.3.8.a | Data compression | content | 21 | Provisionally mapped in part — awaiting verification | moderate | u06-12 |
+| 3.3.8.b | Data compression | content | 21 | Provisionally mapped in part — awaiting verification | none | u06-12 |
+| 3.3.8.c | Data compression | content | 21 | Provisionally mapped in part — awaiting verification | moderate | u06-12 |
 | 3.3.8.d | Data compression | content | 21 | Awaiting verification | likely gap | none (nearest u06-12) |
 | 3.3.8.e | Data compression | content | 21 | Awaiting verification | strong | u06-14 |
 | 3.3.8.f | Data compression | content | 22 | Awaiting verification | moderate | u06-14 |
 | 3.3.8.g | Data compression | content | 22 | Awaiting verification | moderate | u06-14, u06-08, u06-01 |
-| 3.3.8.h | Data compression | content | 22 | Awaiting verification | moderate | u06-13 |
+| 3.3.8.h | Data compression | content | 22 | Provisionally mapped in part — awaiting verification | moderate | u06-13 |
 | 3.3.8.i | Data compression | content | 22 | Awaiting verification | moderate | u06-13 |
 | 3.4.2.a | Boolean logic | content | 22 | Awaiting verification | likely gap | none (nearest u01-10) |
 | 3.4.2.b | Boolean logic | content | 22 | Provisionally mapped in part — awaiting verification | strong | u01-11 |
@@ -451,7 +424,7 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.4.3.i | Software classification | content | 24 | Provisionally mapped in part — awaiting verification | moderate | u08-01 |
 | 3.4.3.j | Software classification | content | 24 | Provisionally mapped in part — awaiting verification | moderate | u08-01 |
 | 3.4.3.k | Software classification | content | 24 | Provisionally mapped in part — awaiting verification | moderate | u08-01 |
-| 3.4.4.a | Classification of programming languages and translators | content | 24 | Awaiting verification | likely gap | none (nearest u04-18) |
+| 3.4.4.a | Classification of programming languages and translators | content | 24 | Provisionally mapped in part — awaiting verification | none | u08-07 |
 | 3.4.4.b | Classification of programming languages and translators | content | 24 | Provisionally mapped in part — awaiting verification | strong | u08-07 |
 | 3.4.4.c | Classification of programming languages and translators | content | 24 | Awaiting verification | moderate | u02-01 |
 | 3.4.4.d | Classification of programming languages and translators | content | 24 | Awaiting verification | likely gap | none (nearest u04-11) |
@@ -459,13 +432,13 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.4.4.f | Classification of programming languages and translators | skill | 24 | Awaiting verification | likely gap | none (nearest u04-18) |
 | 3.4.4.g | Classification of programming languages and translators | content | 24 | Awaiting verification | likely gap | none (nearest u01-10) |
 | 3.4.4.h | Classification of programming languages and translators | content | 24 | Awaiting verification | likely gap | none (nearest u01-14) |
-| 3.4.4.i | Classification of programming languages and translators | content | 24 | Awaiting verification | moderate | u02-01 |
+| 3.4.4.i | Classification of programming languages and translators | content | 24 | Provisionally mapped in part — awaiting verification | moderate | u07-09 |
 | 3.4.4.j | Classification of programming languages and translators | content | 24 | Awaiting verification | likely gap | none (nearest u02-01) |
 | 3.4.4.k | Classification of programming languages and translators | content | 24 | Awaiting verification | moderate | u02-01 |
 | 3.4.4.l | Classification of programming languages and translators | content | 25 | Awaiting verification | likely gap | none (nearest u04-18) |
 | 3.4.4.m | Classification of programming languages and translators | content | 25 | Awaiting verification | likely gap | none (nearest u01-07) |
 | 3.4.4.n | Classification of programming languages and translators | content | 25 | Provisionally mapped in part — awaiting verification | strong | u08-08 |
-| 3.4.4.o | Classification of programming languages and translators | content | 25 | Awaiting verification | likely gap | none (nearest u01-14) |
+| 3.4.4.o | Classification of programming languages and translators | content | 25 | Provisionally mapped in part — awaiting verification | none | u08-08 |
 | 3.4.4.p | Classification of programming languages and translators | content | 25 | Awaiting verification | likely gap | none (nearest u04-18) |
 | 3.4.4.q | Classification of programming languages and translators | content | 25 | Awaiting verification | strong | u02-01 |
 | 3.4.4.r | Classification of programming languages and translators | content | 25 | Awaiting verification | likely gap | none (nearest u04-18) |

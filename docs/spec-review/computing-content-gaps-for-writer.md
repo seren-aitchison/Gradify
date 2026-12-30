@@ -38,3 +38,15 @@ AQA lists five measures students must be able to explain. Two are taught (passwo
 | 3.6.3.a | Biometric measures, particularly on mobile devices | u12-04 Defences: add biometrics to the authentication objective |
 | 3.6.3.c | CAPTCHA (or similar) | u12-04 or u12-03 (it appears only as a wrong answer in a question about SQL injection) |
 | 3.6.3.d | Using email confirmations to confirm a user's identity | u12-04 |
+
+### Added 30 Dec 2026: algorithms, programming, data representation and logic
+
+| Code | Gap (paraphrase) | Status in the library | Suggested home |
+|---|---|---|---|
+| 3.1.2.a, b | Compare efficiency of algorithms (time only at GCSE) | The efficiency lessons (u04-07 to u04-10) are tagged A level | A GCSE-pitched "comparing algorithm efficiency by time" objective in u04-01 or u04-03, or a GCSE tag after rescoping |
+| 3.3.8.d, e, f | Huffman coding: build the code from a tree and calculate bits | Only u06-14, tagged A level | A GCSE-level worked example added to u06-12, or rescoping u06-14 |
+| 3.3.8.g | Calculate bits to store uncompressed data in ASCII | Not taught as a calculation | Objective in u06-08 or u06-12 with worked examples |
+| 3.2.6.d, e | Define a record (RECORD ... ENDRECORD) | Only u05-02, tagged A level | A GCSE objective on records in u03-04 or u03-05 (tuples or dictionaries) in AQA's pseudocode |
+| 3.2.10.g, j | Local variables and why to use them | Only u02-14 (scope), tagged A level | Rescope u02-14 to GCSE, or a local-variables objective in u02-13 |
+| 3.2.11.e | A simple authentication routine with username and password | Not taught | Objective in u03-11 Input validation |
+| 3.4.2.f, g, h, i | Draw logic circuit diagrams (up to 3 inputs) and write Boolean expressions with . + ⊕ and overbar notation | u01-11 teaches truth tables only | Objectives in u01-11 on circuit symbols, diagrams and AQA's expression notation |
