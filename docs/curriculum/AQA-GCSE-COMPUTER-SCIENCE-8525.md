@@ -35,14 +35,14 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-206 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-12-09): **9 strong** (a lesson that very likely teaches it), **95 moderate** (a related lesson, which may teach all or part of it) and **102 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+202 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-12-09): **9 strong** (a lesson that very likely teaches it), **92 moderate** (a related lesson, which may teach all or part of it) and **101 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
 | Topic | Statements | Reviewed | Strong | Moderate | Likely gap |
 |---|---|---|---|---|---|
 | 3.1 Fundamentals of algorithms | 25 | 14 | 0 | 8 | 3 |
-| 3.2 Programming | 98 | 44 | 0 | 37 | 17 |
+| 3.2 Programming | 98 | 48 | 0 | 34 | 16 |
 | 3.3 Fundamentals of data representation | 81 | 49 | 4 | 19 | 9 |
 | 3.4 Computer systems | 69 | 23 | 3 | 13 | 30 |
 | 3.5 Fundamentals of computer networks | 40 | 20 | 0 | 4 | 16 |
@@ -50,7 +50,7 @@ Gradify's Biology course is a first-year university course (levels "Year 1 · Fo
 | 3.7 Relational databases and structured query language | 18 | 9 | 1 | 4 | 4 |
 | 3.8 Ethical, legal and environmental impacts of digital | 11 | 1 | 0 | 6 | 4 |
 
-### Likely gaps (102)
+### Likely gaps (101)
 
 Statements no lesson matched well enough. Each needs a reviewer to confirm it's a gap (then it becomes the content backlog) or name the lesson that teaches it.
 
@@ -63,7 +63,6 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 3.2.b | Programming | content | 11 | u03-13 Types of error: syntax, runtime and logic |
 | 3.2.c | Programming | content | 11 | u03-13 Types of error: syntax, runtime and logic |
 | 3.2.d | Programming | content | 11 | u04-18 Dynamic programming |
-| 3.2.1.e | Data types | content | 12 | u06-08 Character sets: ASCII and Unicode |
 | 3.2.2.d | Programming concepts | content | 12 | u04-18 Dynamic programming |
 | 3.2.2.k | Programming concepts | content | 12 | u02-06 Comparison and logical operators |
 | 3.2.2.n | Programming concepts | content | 13 | u02-09 Indefinite iteration: while loops |
@@ -170,7 +169,6 @@ A lesson proposed for many statements is either central to the specification or 
 | u02-01 Programs and the Python interpreter | 7 | 1 | 3.2.2.g, 3.2.4.a, 3.4.4.c, 3.4.4.k, 3.4.4.q, 3.4.4.t, 3.4.4.w |
 | u06-07 Units of data | 7 | 1 | 3.3.1.a, 3.3.2.f, 3.3.3.a, 3.3.3.c, 3.3.3.g, 3.3.3.h, 3.3.3.l |
 | u01-11 Logic gates and truth tables | 6 | 2 | 3.4.2.g, 3.4.2.i, 3.4.2.j, 3.4.5.b, 3.4.5.v, 3.4.5.w |
-| u02-03 Data types and casting | 6 | 0 | 3.2.1.b, 3.2.1.c, 3.2.1.d, 3.2.1.f, 3.2.8.a, 3.2.8.l |
 | u03-14 Testing: normal, boundary and erroneous data | 6 | 0 | 3.2.11.g, 3.2.11.h, 3.2.11.j, 3.2.11.k, 3.2.11.l, 3.6.2.i |
 | u06-02 Hexadecimal | 6 | 1 | 3.3.1.a, 3.3.1.b, 3.3.2.a, 3.3.2.f, 3.3.2.j, 3.3.2.k |
 | u02-05 Arithmetic operators | 5 | 0 | 3.2.3.c, 3.2.3.f, 3.2.3.j, 3.2.4.a, 3.2.4.g |
@@ -180,6 +178,7 @@ A lesson proposed for many statements is either central to the specification or 
 | u06-08 Character sets: ASCII and Unicode | 4 | 0 | 3.3.5.e, 3.3.5.f, 3.3.5.h, 3.3.8.g |
 | u01-10 Boolean logic | 3 | 0 | 3.2.4.a, 3.4.2.i, 3.4.2.j |
 | u02-02 Variables and assignment | 3 | 0 | 3.2.2.a, 3.2.2.g, 3.2.2.i |
+| u02-03 Data types and casting | 3 | 0 | 3.2.1.f, 3.2.8.a, 3.2.8.l |
 | u02-12 Defining and calling functions | 3 | 1 | 3.2.10.a, 3.4.3.f, 3.6.2.1.g |
 | u02-14 Scope: local and global variables | 3 | 0 | 3.2.10.h, 3.2.10.j, 3.2.10.k |
 | u05-01 Abstract data types | 3 | 1 | 3.7.1.c, 3.7.1.g, 3.7.1.h |
@@ -229,10 +228,10 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.2.c | Programming | content | 11 | Awaiting verification | likely gap | none (nearest u03-13) |
 | 3.2.d | Programming | content | 11 | Awaiting verification | likely gap | none (nearest u04-18) |
 | 3.2.1.a | Data types | content | 12 | Provisionally mapped in part — awaiting verification | moderate | u02-03 |
-| 3.2.1.b | Data types | content | 12 | Awaiting verification | moderate | u02-03 |
-| 3.2.1.c | Data types | content | 12 | Awaiting verification | moderate | u02-03 |
-| 3.2.1.d | Data types | content | 12 | Awaiting verification | moderate | u02-03 |
-| 3.2.1.e | Data types | content | 12 | Awaiting verification | likely gap | none (nearest u06-08) |
+| 3.2.1.b | Data types | content | 12 | Provisionally mapped in part — awaiting verification | moderate | u02-03 |
+| 3.2.1.c | Data types | content | 12 | Provisionally mapped in part — awaiting verification | moderate | u02-03 |
+| 3.2.1.d | Data types | content | 12 | Provisionally mapped in part — awaiting verification | moderate | u02-03 |
+| 3.2.1.e | Data types | content | 12 | Provisionally mapped in part — awaiting verification | none | u02-03 |
 | 3.2.1.f | Data types | content | 12 | Awaiting verification | moderate | u02-03 |
 | 3.2.2.a | Programming concepts | content | 12 | Awaiting verification | moderate | u02-02 |
 | 3.2.2.b | Programming concepts | content | 12 | Awaiting verification | moderate | u04-12 |

@@ -890,9 +890,9 @@
    ]
   },
   "3.2.1.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u02-03",
      "coverage": "partial",
@@ -905,12 +905,22 @@
       "data"
      ]
     }
+   ],
+   "hash": "0ee3d75ec4483ba4",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, text located by position)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.2.1.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u02-03",
      "coverage": "partial",
@@ -923,12 +933,22 @@
       "data"
      ]
     }
+   ],
+   "hash": "6335d0f5d3fe7660",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, text located by position)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.2.1.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u02-03",
      "coverage": "partial",
@@ -941,13 +961,22 @@
       "data"
      ]
     }
+   ],
+   "hash": "ea62c869f25cd636",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, text located by position)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "objectives": []
+    }
    ]
   },
   "3.2.1.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u06-08",
@@ -969,6 +998,16 @@
       "character",
       "data"
      ]
+    }
+   ],
+   "hash": "4bcef3de76eaf574",
+   "by": "owner-confirmed 30 Dec 2026 (audited mapping, text located by position)",
+   "on": "2026-12-30",
+   "lessons": [
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "objectives": []
     }
    ]
   },
