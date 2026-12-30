@@ -43,8 +43,8 @@ Gradify's Biology course is a first-year university course (levels "Year 1 · Fo
 |---|---|---|---|---|---|
 | 3.1 Fundamentals of algorithms | 25 | 2 | 0 | 16 | 7 |
 | 3.2 Programming | 98 | 10 | 0 | 60 | 28 |
-| 3.3 Fundamentals of data representation | 81 | 36 | 3 | 32 | 10 |
-| 3.4 Computer systems | 69 | 7 | 4 | 18 | 40 |
+| 3.3 Fundamentals of data representation | 81 | 35 | 4 | 32 | 10 |
+| 3.4 Computer systems | 69 | 8 | 3 | 18 | 40 |
 | 3.5 Fundamentals of computer networks | 40 | 0 | 0 | 14 | 26 |
 | 3.6 Cyber security | 33 | 0 | 1 | 6 | 26 |
 | 3.7 Relational databases and structured query language | 18 | 0 | 1 | 7 | 10 |
@@ -220,11 +220,11 @@ A lesson proposed for many statements is either central to the specification or 
 | u01-02 Abstraction | 10 | 0 | 3.5.j, 3.5.v, 3.5.ad, 3.5.ae, 3.5.ag, 3.5.ah, 3.5.ai, 3.5.aj, 3.5.ak, 3.5.an |
 | u02-05 Arithmetic operators | 9 | 0 | 3.2.3.a, 3.2.3.b, 3.2.3.c, 3.2.3.d, 3.2.3.e, 3.2.3.f, 3.2.3.j, 3.2.4.a, 3.2.4.g |
 | u06-02 Hexadecimal | 9 | 1 | 3.3.1.a, 3.3.1.b, 3.3.1.e, 3.3.2.a, 3.3.2.b, 3.3.2.c, 3.3.2.f, 3.3.2.j, 3.3.2.k |
+| u06-07 Units of data | 9 | 1 | 3.3.1.a, 3.3.2.f, 3.3.3.a, 3.3.3.c, 3.3.3.g, 3.3.3.h, 3.3.3.l, 3.3.3.m, 3.3.3.o |
 | u03-14 Testing: normal, boundary and erroneous data | 8 | 0 | 3.2.11.f, 3.2.11.g, 3.2.11.h, 3.2.11.j, 3.2.11.k, 3.2.11.l, 3.6.2.i, 3.6.2.j |
-| u06-07 Units of data | 8 | 0 | 3.3.1.a, 3.3.2.f, 3.3.3.a, 3.3.3.c, 3.3.3.g, 3.3.3.h, 3.3.3.m, 3.3.3.o |
 | u01-08 Flowcharts | 7 | 0 | 3.1.1.a, 3.1.1.f, 3.1.1.h, 3.1.1.i, 3.1.1.j, 3.2.4.c, 3.2.4.g |
-| u01-11 Logic gates and truth tables | 7 | 3 | 3.4.2.d, 3.4.2.g, 3.4.2.i, 3.4.2.j, 3.4.5.b, 3.4.5.v, 3.4.5.w |
 | u02-11 Strings: indexing, slicing and methods | 7 | 0 | 3.2.8.a, 3.2.8.e, 3.2.8.f, 3.2.8.i, 3.2.8.j, 3.2.8.k, 3.2.8.l |
+| u01-11 Logic gates and truth tables | 6 | 2 | 3.4.2.g, 3.4.2.i, 3.4.2.j, 3.4.5.b, 3.4.5.v, 3.4.5.w |
 | u02-02 Variables and assignment | 6 | 0 | 3.2.2.a, 3.2.2.c, 3.2.2.e, 3.2.2.f, 3.2.2.g, 3.2.2.i |
 | u02-13 Parameters, arguments and return values | 6 | 0 | 3.2.10.a, 3.2.10.b, 3.2.10.e, 3.2.10.g, 3.2.10.k, 3.2.10.l |
 | u04-09 Comparing algorithm complexity | 6 | 0 | 3.1.3.b, 3.1.3.d, 3.1.3.f, 3.1.4.b, 3.1.4.d, 3.1.4.f |
@@ -409,7 +409,7 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.3.3.i | Units of information | content | 19 | Provisionally mapped in part — awaiting verification | strong | u06-07 |
 | 3.3.3.j | Units of information | content | 19 | Awaiting verification | likely gap | none (nearest u02-05) |
 | 3.3.3.k | Units of information | content | 19 | Provisionally mapped in part — awaiting verification | strong | u06-07 |
-| 3.3.3.l | Units of information | content | 19 | Provisionally mapped in part — awaiting verification | strong | u06-07 |
+| 3.3.3.l | Units of information | content | 19 | Awaiting verification | strong | u06-07 |
 | 3.3.3.m | Units of information | content | 19 | Awaiting verification | moderate | u06-07 |
 | 3.3.3.n | Units of information | content | 19 | Awaiting verification | likely gap | none (nearest u03-15) |
 | 3.3.3.o | Units of information | content | 19 | Awaiting verification | moderate | u06-07 |
@@ -466,7 +466,7 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.4.2.a | Boolean logic | content | 22 | Awaiting verification | likely gap | none (nearest u01-10) |
 | 3.4.2.b | Boolean logic | content | 22 | Provisionally mapped in part — awaiting verification | strong | u01-11 |
 | 3.4.2.c | Boolean logic | content | 22 | Provisionally mapped in part — awaiting verification | strong | u01-11 |
-| 3.4.2.d | Boolean logic | content | 22 | Awaiting verification | strong | u01-11 |
+| 3.4.2.d | Boolean logic | content | 22 | Provisionally mapped in part — awaiting verification | strong | u01-11 |
 | 3.4.2.e | Boolean logic | content | 22 | Provisionally mapped in part — awaiting verification | strong | u01-11 |
 | 3.4.2.f | Boolean logic | skill | 23 | Awaiting verification | likely gap | none (nearest u01-07) |
 | 3.4.2.g | Boolean logic | content | 23 | Awaiting verification | strong | u01-11 |

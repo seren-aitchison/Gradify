@@ -144,10 +144,8 @@
   "3.3.3.l": {
    "tag": "CAPPED_NEEDS_AUDIT",
    "lesson": "u06-07",
-   "why": "Right lesson, over the cap; 3.3.3.l (kibi and mebi) is low-share and may go past the lesson",
-   "hub": "over the 3-statement cap",
-   "recorded": "u06-07",
-   "audited": true
+   "why": "AQA's text is the note that kibi and mebi need not be known, so u06-07 doesn't cover it",
+   "hub": "over the 3-statement cap"
   },
   "3.3.4.d": {
    "tag": "READY_PARTIAL",
@@ -367,7 +365,9 @@
    "tag": "CAPPED_NEEDS_AUDIT",
    "lesson": "u01-11",
    "why": "Right lesson, over the cap",
-   "hub": "over the 3-statement cap"
+   "hub": "over the 3-statement cap",
+   "recorded": "u01-11",
+   "audited": true
   },
   "3.4.2.e": {
    "tag": "READY_PARTIAL",

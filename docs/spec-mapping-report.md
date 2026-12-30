@@ -55,13 +55,13 @@ Unmapped points (batch these to a writer):
 | 3.2.11 | Robust and secure programming | PARTIAL | HIGH | 1/14 | u03-11 |
 | 3.3.1 | Number bases | PARTIAL | HIGH | 1/5 | u06-02 |
 | 3.3.2 | Converting between number bases | PARTIAL | HIGH | 3/11 | u06-02 |
-| 3.3.3 | Units of information | PARTIAL | HIGH | 6/15 | u06-07 |
+| 3.3.3 | Units of information | PARTIAL | HIGH | 5/15 | u06-07 |
 | 3.3.4 | Binary arithmetic | PARTIAL | HIGH | 3/6 | u06-04 |
 | 3.3.5 | Character encoding | PARTIAL | HIGH | 4/8 | u06-08 |
 | 3.3.6 | Representing images | PARTIAL | HIGH | 14/18 | u06-09 |
 | 3.3.7 | Representing sound | PARTIAL | HIGH | 5/9 | u06-11 |
 | 3.3.8 | Data compression | UNMAPPED | n/a | 0/9 | proposed only: 7 statements |
-| 3.4.2 | Boolean logic | PARTIAL | HIGH | 3/10 | u01-11 |
+| 3.4.2 | Boolean logic | PARTIAL | HIGH | 4/10 | u01-11 |
 | 3.4.3 | Software classification | UNMAPPED | n/a | 0/11 | proposed only: 8 statements |
 | 3.4.4 | Classification of programming languages and translators | PARTIAL | HIGH | 4/23 | u08-07, u08-08 |
 | 3.4.5 | Systems architecture | UNMAPPED | n/a | 0/25 | proposed only: 3 statements |
