@@ -1,6 +1,6 @@
 # A level Maths 7357: remaining statements reviewed (30 Dec 2026)
 
-AQA's specification PDF (the source named in `kit/curriculum/specs/aqa-a-level-maths.json`) was read locally with `scripts/curriculum/aqa-refs.mjs`, which recovers the text of all 105 statements (the committed index is unchanged). The 79 statements not yet recorded were read against the A level and "GCSE and A level" Maths lessons. **Nothing is recorded.** The 29 rows below are the clear fits I'd recommend recording as audited provisional partial links if you confirm them. Wording is paraphrased; AQA's text stays local.
+AQA's specification PDF (the source named in `kit/curriculum/specs/aqa-a-level-maths.json`) was read locally with `scripts/curriculum/aqa-refs.mjs`, which recovers the text of all 105 statements (the committed index is unchanged). The 79 statements not yet recorded were read against the A level and "GCSE and A level" Maths lessons. The 29 rows below were confirmed by the owner on 30 Dec 2026 and recorded as audited provisional partial links. Wording is paraphrased; AQA's text stays local.
 
 | Statement | Paraphrase | Lesson | Why |
 |---|---|---|---|

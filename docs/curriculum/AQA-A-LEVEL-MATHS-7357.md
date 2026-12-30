@@ -35,7 +35,7 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-79 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-12-09): **23 strong** (a lesson that very likely teaches it), **52 moderate** (a related lesson, which may teach all or part of it) and **4 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+50 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-12-09): **16 strong** (a lesson that very likely teaches it), **32 moderate** (a related lesson, which may teach all or part of it) and **2 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
@@ -43,70 +43,55 @@ Gradify's Biology course is a first-year university course (levels "Year 1 · Fo
 |---|---|---|---|---|---|
 | 3.1 Overarching themes | 17 | 1 | 5 | 10 | 1 |
 | 3.2 A: Proof | 1 | 0 | 0 | 1 | 0 |
-| 3.3 B: Algebra and functions | 11 | 5 | 2 | 4 | 0 |
-| 3.4 C: Coordinate geometry in the (x, y) plane | 4 | 1 | 3 | 0 | 0 |
-| 3.5 D: Sequences and series | 6 | 3 | 1 | 2 | 0 |
-| 3.6 E: Trigonometry | 9 | 3 | 4 | 2 | 0 |
-| 3.7 F: Exponentials and logarithms | 7 | 2 | 1 | 4 | 0 |
-| 3.8 G: Differentiation | 6 | 3 | 0 | 3 | 0 |
-| 3.9 H: Integration | 8 | 3 | 1 | 3 | 1 |
-| 3.10 I: Numerical methods | 4 | 0 | 0 | 3 | 1 |
-| 3.11 J: Vectors | 5 | 1 | 3 | 1 | 0 |
-| 3.12 K: Statistical sampling | 1 | 0 | 0 | 1 | 0 |
-| 3.13 L: Data presentation and interpretation | 4 | 0 | 0 | 3 | 1 |
-| 3.14 M: Probability | 3 | 1 | 1 | 1 | 0 |
+| 3.3 B: Algebra and functions | 11 | 8 | 2 | 1 | 0 |
+| 3.4 C: Coordinate geometry in the (x, y) plane | 4 | 3 | 1 | 0 | 0 |
+| 3.5 D: Sequences and series | 6 | 5 | 1 | 0 | 0 |
+| 3.6 E: Trigonometry | 9 | 7 | 2 | 0 | 0 |
+| 3.7 F: Exponentials and logarithms | 7 | 3 | 1 | 3 | 0 |
+| 3.8 G: Differentiation | 6 | 5 | 0 | 1 | 0 |
+| 3.9 H: Integration | 8 | 5 | 1 | 2 | 0 |
+| 3.10 I: Numerical methods | 4 | 1 | 0 | 2 | 1 |
+| 3.11 J: Vectors | 5 | 4 | 1 | 0 | 0 |
+| 3.12 K: Statistical sampling | 1 | 1 | 0 | 0 | 0 |
+| 3.13 L: Data presentation and interpretation | 4 | 2 | 0 | 2 | 0 |
+| 3.14 M: Probability | 3 | 2 | 0 | 1 | 0 |
 | 3.15 N: Statistical distributions | 3 | 2 | 1 | 0 | 0 |
-| 3.16 O: Statistical hypothesis testing | 3 | 1 | 0 | 2 | 0 |
+| 3.16 O: Statistical hypothesis testing | 3 | 3 | 0 | 0 | 0 |
 | 3.17 P: Quantities and units in mechanics | 1 | 0 | 0 | 1 | 0 |
-| 3.18 Q: Kinematics | 5 | 0 | 1 | 4 | 0 |
-| 3.19 R: Forces and Newton’s laws | 6 | 0 | 0 | 6 | 0 |
-| 3.20 S: Moments | 1 | 0 | 0 | 1 | 0 |
+| 3.18 Q: Kinematics | 5 | 1 | 1 | 3 | 0 |
+| 3.19 R: Forces and Newton’s laws | 6 | 1 | 0 | 5 | 0 |
+| 3.20 S: Moments | 1 | 1 | 0 | 0 | 0 |
 | 3.21 Use of data in statistics | 0 | 0 | 0 | 0 | 0 |
 
-### Likely gaps (4)
+### Likely gaps (2)
 
 Statements no lesson matched well enough. Each needs a reviewer to confirm it's a gap (then it becomes the content backlog) or name the lesson that teaches it.
 
 | Ref | Section | Kind | PDF page | Nearest lesson (weak) |
 |---|---|---|---|---|
 | 3.1.2.OT2.2 | OT2: Mathematical problem solving | content | 11 | u02-05 Extended Euclidean Algorithm |
-| 3.9.H5 | H: Integration | content | 19 | u07-31 Integration by Substitution |
 | 3.10.I2 | I: Numerical methods | content | 20 | u03-41 Recurrence Relations |
-| 3.13.L2 | L: Data presentation and interpretation | content | 22 | u28-09 Statistics (A level) |
 
-### Lessons proposed for several statements (25)
+### Lessons proposed for several statements (12)
 
 A lesson proposed for many statements is either central to the specification or matched for its broad vocabulary; reviewing it once against all its statements is quicker than one statement at a time.
 
 | Lesson | Statements | Strong | Refs |
 |---|---|---|---|
-| u28-08 Mechanics | 15 | 1 | 3.6.E9, 3.11.J5, 3.17.P1, 3.18.Q1, 3.18.Q2, 3.18.Q3, 3.18.Q4, 3.18.Q5, 3.19.R1, 3.19.R2, 3.19.R3, 3.19.R4, 3.19.R5, 3.19.R6, 3.20.S1 |
+| u28-08 Mechanics | 12 | 1 | 3.6.E9, 3.11.J5, 3.17.P1, 3.18.Q1, 3.18.Q2, 3.18.Q4, 3.18.Q5, 3.19.R1, 3.19.R3, 3.19.R4, 3.19.R5, 3.19.R6 |
 | u20-02 Mathematical Modelling | 7 | 2 | 3.1.2.OT2.1, 3.1.2.OT2.6, 3.1.3.OT3.1, 3.1.3.OT3.2, 3.1.3.OT3.3, 3.1.3.OT3.4, 3.1.3.OT3.5 |
 | u12-10 Probability Distributions | 6 | 0 | 3.1.3.OT3.1, 3.1.3.OT3.2, 3.1.3.OT3.3, 3.1.3.OT3.4, 3.1.3.OT3.5, 3.14.M3 |
-| u06-05 Tangent | 5 | 3 | 3.3.B7, 3.6.E2, 3.6.E3, 3.6.E7, 3.8.G2 |
-| u28-09 Statistics (A level) | 5 | 1 | 3.13.L1, 3.13.L4, 3.15.N3, 3.16.O1, 3.16.O2 |
-| u03-23 Logarithmic Equations | 4 | 1 | 3.7.F1, 3.7.F2, 3.7.F3, 3.7.F6 |
-| u06-02 Trigonometric Ratios | 4 | 3 | 3.6.E2, 3.6.E3, 3.6.E7, 3.8.G2 |
 | u26-20 Mathematical Writing | 4 | 0 | 3.1.1.OT1.1, 3.1.1.OT1.2, 3.1.1.OT1.3, 3.1.1.OT1.5 |
-| u03-21 Logarithms | 3 | 0 | 3.7.F2, 3.7.F3, 3.7.F6 |
+| u03-23 Logarithmic Equations | 3 | 1 | 3.7.F1, 3.7.F2, 3.7.F6 |
 | u10-33 Numerical Solutions of ODEs | 3 | 1 | 3.1.2.OT2.3, 3.1.2.OT2.4, 3.1.2.OT2.5 |
-| u11-01 Vectors | 3 | 1 | 3.11.J1, 3.11.J2, 3.11.J3 |
 | u19-02 Numerical Methods | 3 | 0 | 3.1.2.OT2.4, 3.1.2.OT2.5, 3.10.I4 |
-| u20-29 Classical Mechanics | 3 | 0 | 3.19.R1, 3.19.R2, 3.19.R5 |
-| u05-12 Chords and Tangents | 2 | 1 | 3.4.C1, 3.4.C2 |
-| u05-30 3D Coordinate Geometry | 2 | 1 | 3.18.Q3, 3.18.Q4 |
-| u05-48 Algebraic Geometry | 2 | 0 | 3.3.B7, 3.4.C4 |
-| u06-13 Trigonometric Graphs | 2 | 1 | 3.3.B9, 3.6.E3 |
-| u06-25 Trigonometric Equations | 2 | 2 | 3.6.E7, 3.6.E9 |
-| u07-08 First Derivatives | 2 | 0 | 3.5.D2, 3.8.G1 |
-| u07-36 Numerical Integration | 2 | 0 | 3.10.I3, 3.10.I4 |
-| u07-39 Sequences and Series | 2 | 1 | 3.5.D2, 3.5.D6 |
+| u28-09 Statistics (A level) | 3 | 1 | 3.13.L1, 3.13.L4, 3.15.N3 |
+| u03-21 Logarithms | 2 | 0 | 3.7.F2, 3.7.F6 |
 | u10-01 Ordinary Differential Equations (ODEs) | 2 | 0 | 3.8.G6, 3.9.H7 |
-| u13-13 Hypothesis Testing | 2 | 0 | 3.16.O1, 3.16.O2 |
 | u19-24 Numerical Solutions of Differential Equations | 2 | 1 | 3.1.2.OT2.4, 3.1.2.OT2.5 |
-| u28-20 Probability Problems | 2 | 1 | 3.1.2.OT2.7, 3.14.M2 |
+| u20-29 Classical Mechanics | 2 | 0 | 3.19.R1, 3.19.R5 |
 
-974 of 1077 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+986 of 1077 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -135,85 +120,85 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.3.B3 | B: Algebra and functions | content | 13 | Provisionally mapped in part — awaiting verification | strong | u03-13 |
 | 3.3.B4 | B: Algebra and functions | content | 13 | Awaiting verification | strong | u03-10 |
 | 3.3.B5 | B: Algebra and functions | content | 13 | Provisionally mapped in part — awaiting verification | strong | u03-16 |
-| 3.3.B6 | B: Algebra and functions | content | 13 | Awaiting verification | moderate | u03-06, u03-04, u03-08 |
-| 3.3.B7 | B: Algebra and functions | content | 13 | Awaiting verification | moderate | u05-48, u06-05 |
+| 3.3.B6 | B: Algebra and functions | content | 13 | Provisionally mapped in part — awaiting verification | moderate | u03-25 |
+| 3.3.B7 | B: Algebra and functions | content | 13 | Provisionally mapped in part — awaiting verification | moderate | u07-25 |
 | 3.3.B8 | B: Algebra and functions | content | 14 | Provisionally mapped in part — awaiting verification | strong | u03-36 |
-| 3.3.B9 | B: Algebra and functions | content | 14 | Awaiting verification | moderate | u03-37, u07-25, u06-13 |
+| 3.3.B9 | B: Algebra and functions | content | 14 | Provisionally mapped in part — awaiting verification | moderate | u03-37 |
 | 3.3.B10 | B: Algebra and functions | content | 14 | Provisionally mapped in part — awaiting verification | strong | u03-32 |
 | 3.3.B11 | B: Algebra and functions | content | 14 | Awaiting verification | moderate | u13-30 |
-| 3.4.C1 | C: Coordinate geometry in the (x, y) plane | content | 14 | Awaiting verification | strong | u05-05, u05-27, u05-12 |
-| 3.4.C2 | C: Coordinate geometry in the (x, y) plane | content | 14 | Awaiting verification | strong | u05-12 |
+| 3.4.C1 | C: Coordinate geometry in the (x, y) plane | content | 14 | Provisionally mapped in part — awaiting verification | strong | u05-27 |
+| 3.4.C2 | C: Coordinate geometry in the (x, y) plane | content | 14 | Provisionally mapped in part — awaiting verification | strong | u05-28 |
 | 3.4.C3 | C: Coordinate geometry in the (x, y) plane | content | 14 | Provisionally mapped in part — awaiting verification | strong | u03-39 |
 | 3.4.C4 | C: Coordinate geometry in the (x, y) plane | content | 15 | Awaiting verification | strong | u04-17, u05-48 |
-| 3.5.D1 | D: Sequences and series | content | 15 | Awaiting verification | moderate | u03-43, u02-10 |
-| 3.5.D2 | D: Sequences and series | content | 15 | Awaiting verification | moderate | u07-39, u07-08, u06-29 |
+| 3.5.D1 | D: Sequences and series | content | 15 | Provisionally mapped in part — awaiting verification | moderate | u03-43 |
+| 3.5.D2 | D: Sequences and series | content | 15 | Provisionally mapped in part — awaiting verification | moderate | u03-41 |
 | 3.5.D3 | D: Sequences and series | content | 15 | Provisionally mapped in part — awaiting verification | strong | u07-39 |
 | 3.5.D4 | D: Sequences and series | content | 15 | Provisionally mapped in part — awaiting verification | strong | u07-39 |
 | 3.5.D5 | D: Sequences and series | content | 15 | Provisionally mapped in part — awaiting verification | strong | u07-40 |
 | 3.5.D6 | D: Sequences and series | content | 15 | Awaiting verification | strong | u07-39 |
-| 3.6.E1 | E: Trigonometry | content | 16 | Awaiting verification | moderate | u05-19, u06-06 |
+| 3.6.E1 | E: Trigonometry | content | 16 | Provisionally mapped in part — awaiting verification | moderate | u06-07 |
 | 3.6.E2 | E: Trigonometry | content | 16 | Awaiting verification | strong | u06-05, u06-02 |
-| 3.6.E3 | E: Trigonometry | content | 16 | Awaiting verification | strong | u06-02, u06-05, u06-13 |
+| 3.6.E3 | E: Trigonometry | content | 16 | Provisionally mapped in part — awaiting verification | strong | u06-13 |
 | 3.6.E4 | E: Trigonometry | content | 16 | Provisionally mapped in part — awaiting verification | strong | u06-18 |
 | 3.6.E5 | E: Trigonometry | content | 16 | Provisionally mapped in part — awaiting verification | strong | u06-21 |
-| 3.6.E6 | E: Trigonometry | content | 16 | Awaiting verification | moderate | u06-23 |
-| 3.6.E7 | E: Trigonometry | content | 17 | Awaiting verification | strong | u06-02, u06-25, u06-05 |
+| 3.6.E6 | E: Trigonometry | content | 16 | Provisionally mapped in part — awaiting verification | moderate | u06-23 |
+| 3.6.E7 | E: Trigonometry | content | 17 | Provisionally mapped in part — awaiting verification | strong | u06-25 |
 | 3.6.E8 | E: Trigonometry | content | 17 | Provisionally mapped in part — awaiting verification | strong | u06-21 |
 | 3.6.E9 | E: Trigonometry | content | 17 | Awaiting verification | strong | u06-25, u06-08, u28-08 |
 | 3.7.F1 | F: Exponentials and logarithms | content | 17 | Awaiting verification | strong | u03-23 |
 | 3.7.F2 | F: Exponentials and logarithms | content | 17 | Awaiting verification | moderate | u03-23, u03-21 |
-| 3.7.F3 | F: Exponentials and logarithms | content | 17 | Awaiting verification | moderate | u03-21, u03-23 |
+| 3.7.F3 | F: Exponentials and logarithms | content | 17 | Provisionally mapped in part — awaiting verification | moderate | u03-21 |
 | 3.7.F4 | F: Exponentials and logarithms | content | 17 | Provisionally mapped in part — awaiting verification | strong | u03-21 |
 | 3.7.F5 | F: Exponentials and logarithms | content | 17 | Provisionally mapped in part — awaiting verification | strong | u03-22 |
 | 3.7.F6 | F: Exponentials and logarithms | content | 18 | Awaiting verification | moderate | u03-23, u03-21 |
 | 3.7.F7 | F: Exponentials and logarithms | content | 18 | Awaiting verification | moderate | u21-03, u12-32 |
-| 3.8.G1 | G: Differentiation | content | 18 | Awaiting verification | moderate | u07-15, u07-07, u07-08 |
-| 3.8.G2 | G: Differentiation | content | 18 | Awaiting verification | moderate | u07-12, u06-02, u06-05 |
+| 3.8.G1 | G: Differentiation | content | 18 | Provisionally mapped in part — awaiting verification | moderate | u07-07 |
+| 3.8.G2 | G: Differentiation | content | 18 | Provisionally mapped in part — awaiting verification | moderate | u07-07 |
 | 3.8.G3 | G: Differentiation | content | 18 | Provisionally mapped in part — awaiting verification | strong | u07-08 |
 | 3.8.G4 | G: Differentiation | content | 18 | Provisionally mapped in part — awaiting verification | strong | u07-12 |
 | 3.8.G5 | G: Differentiation | content | 19 | Provisionally mapped in part — awaiting verification | strong | u07-13 |
 | 3.8.G6 | G: Differentiation | content | 19 | Awaiting verification | moderate | u10-01 |
 | 3.9.H1 | H: Integration | content | 19 | Provisionally mapped in part — awaiting verification | strong | u07-30 |
-| 3.9.H2 | H: Integration | content | 19 | Awaiting verification | moderate | u07-34 |
+| 3.9.H2 | H: Integration | content | 19 | Provisionally mapped in part — awaiting verification | moderate | u07-27 |
 | 3.9.H3 | H: Integration | content | 19 | Provisionally mapped in part — awaiting verification | strong | u07-29 |
 | 3.9.H4 | H: Integration | content | 19 | Awaiting verification | strong | u07-30, u07-28, u07-31 |
-| 3.9.H5 | H: Integration | content | 19 | Awaiting verification | likely gap | none (nearest u07-31) |
+| 3.9.H5 | H: Integration | content | 19 | Provisionally mapped in part — awaiting verification | none | u07-31 |
 | 3.9.H6 | H: Integration | content | 19 | Provisionally mapped in part — awaiting verification | strong | u07-33 |
 | 3.9.H7 | H: Integration | content | 20 | Awaiting verification | moderate | u10-03, u10-01, u10-09 |
 | 3.9.H8 | H: Integration | content | 20 | Awaiting verification | moderate | u10-05, u27-41 |
 | 3.10.I1 | I: Numerical methods | content | 20 | Awaiting verification | moderate | u07-04 |
 | 3.10.I2 | I: Numerical methods | content | 20 | Awaiting verification | likely gap | none (nearest u03-41) |
-| 3.10.I3 | I: Numerical methods | content | 20 | Awaiting verification | moderate | u07-36 |
+| 3.10.I3 | I: Numerical methods | content | 20 | Provisionally mapped in part — awaiting verification | moderate | u07-36 |
 | 3.10.I4 | I: Numerical methods | content | 20 | Awaiting verification | moderate | u07-36, u19-02, u10-13 |
-| 3.11.J1 | J: Vectors | content | 20 | Awaiting verification | moderate | u11-01, u11-08, u13-49 |
-| 3.11.J2 | J: Vectors | content | 21 | Awaiting verification | strong | u11-01 |
-| 3.11.J3 | J: Vectors | content | 21 | Awaiting verification | strong | u11-11, u11-01 |
+| 3.11.J1 | J: Vectors | content | 20 | Provisionally mapped in part — awaiting verification | moderate | u05-29 |
+| 3.11.J2 | J: Vectors | content | 21 | Provisionally mapped in part — awaiting verification | strong | u05-29 |
+| 3.11.J3 | J: Vectors | content | 21 | Provisionally mapped in part — awaiting verification | strong | u05-29 |
 | 3.11.J4 | J: Vectors | content | 21 | Provisionally mapped in part — awaiting verification | strong | u05-29 |
 | 3.11.J5 | J: Vectors | content | 21 | Awaiting verification | strong | u28-08 |
-| 3.12.K1 | K: Statistical sampling | content | 21 | Awaiting verification | moderate | u13-07 |
+| 3.12.K1 | K: Statistical sampling | content | 21 | Provisionally mapped in part — awaiting verification | moderate | u13-07 |
 | 3.13.L1 | L: Data presentation and interpretation | content | 21 | Awaiting verification | moderate | u28-09 |
-| 3.13.L2 | L: Data presentation and interpretation | content | 22 | Awaiting verification | likely gap | none (nearest u28-09) |
-| 3.13.L3 | L: Data presentation and interpretation | content | 22 | Awaiting verification | moderate | u13-01, u13-08, u12-17 |
+| 3.13.L2 | L: Data presentation and interpretation | content | 22 | Provisionally mapped in part — awaiting verification | none | u13-36 |
+| 3.13.L3 | L: Data presentation and interpretation | content | 22 | Provisionally mapped in part — awaiting verification | moderate | u13-01 |
 | 3.13.L4 | L: Data presentation and interpretation | content | 22 | Awaiting verification | moderate | u28-09, u27-19 |
 | 3.14.M1 | M: Probability | content | 22 | Provisionally mapped in part — awaiting verification | strong | u12-03 |
-| 3.14.M2 | M: Probability | content | 22 | Awaiting verification | strong | u28-20 |
+| 3.14.M2 | M: Probability | content | 22 | Provisionally mapped in part — awaiting verification | strong | u12-04 |
 | 3.14.M3 | M: Probability | content | 22 | Awaiting verification | moderate | u12-10, u12-01 |
 | 3.15.N1 | N: Statistical distributions | content | 23 | Provisionally mapped in part — awaiting verification | strong | u12-08 |
 | 3.15.N2 | N: Statistical distributions | content | 23 | Provisionally mapped in part — awaiting verification | strong | u12-30 |
 | 3.15.N3 | N: Statistical distributions | content | 23 | Awaiting verification | strong | u28-09 |
-| 3.16.O1 | O: Statistical hypothesis testing | content | 23 | Awaiting verification | moderate | u13-13, u28-09 |
-| 3.16.O2 | O: Statistical hypothesis testing | content | 23 | Awaiting verification | moderate | u13-13, u28-09 |
+| 3.16.O1 | O: Statistical hypothesis testing | content | 23 | Provisionally mapped in part — awaiting verification | moderate | u13-13 |
+| 3.16.O2 | O: Statistical hypothesis testing | content | 23 | Provisionally mapped in part — awaiting verification | moderate | u13-13 |
 | 3.16.O3 | O: Statistical hypothesis testing | content | 23 | Provisionally mapped in part — awaiting verification | strong | u13-13 |
 | 3.17.P1 | P: Quantities and units in mechanics | content | 24 | Awaiting verification | moderate | u28-08, u29-16, u08-13 |
 | 3.18.Q1 | Q: Kinematics | content | 24 | Awaiting verification | moderate | u28-08 |
 | 3.18.Q2 | Q: Kinematics | content | 24 | Awaiting verification | moderate | u28-17, u07-09, u28-08 |
-| 3.18.Q3 | Q: Kinematics | content | 24 | Awaiting verification | moderate | u28-08, u05-30 |
+| 3.18.Q3 | Q: Kinematics | content | 24 | Provisionally mapped in part — awaiting verification | moderate | u28-08 |
 | 3.18.Q4 | Q: Kinematics | content | 24 | Awaiting verification | strong | u05-30, u28-08, u08-19 |
 | 3.18.Q5 | Q: Kinematics | content | 24 | Awaiting verification | moderate | u28-08 |
 | 3.19.R1 | R: Forces and Newton’s laws | content | 24 | Awaiting verification | moderate | u28-08, u20-29 |
-| 3.19.R2 | R: Forces and Newton’s laws | content | 25 | Awaiting verification | moderate | u28-08, u20-29 |
+| 3.19.R2 | R: Forces and Newton’s laws | content | 25 | Provisionally mapped in part — awaiting verification | moderate | u28-08 |
 | 3.19.R3 | R: Forces and Newton’s laws | content | 25 | Awaiting verification | moderate | u28-08 |
 | 3.19.R4 | R: Forces and Newton’s laws | content | 25 | Awaiting verification | moderate | u28-08 |
 | 3.19.R5 | R: Forces and Newton’s laws | content | 25 | Awaiting verification | moderate | u28-08, u20-29 |
 | 3.19.R6 | R: Forces and Newton’s laws | content | 25 | Awaiting verification | moderate | u28-08, u10-45 |
-| 3.20.S1 | S: Moments | content | 25 | Awaiting verification | moderate | u13-12, u12-18, u28-08 |
+| 3.20.S1 | S: Moments | content | 25 | Provisionally mapped in part — awaiting verification | moderate | u28-08 |
