@@ -46,6 +46,10 @@ why: Water moves by osmosis towards the more concentrated side. Where the potato
 3 | Explain how active transport differs from diffusion, with one example in a plant or animal. | It moves against the gradient using energy, e.g. minerals into roots. | moves from low to high concentration ; needs energy from respiration ; example such as mineral ions into root hairs or sugar from the gut | Which direction, and at what cost?
 spec: 4.1.3.3
 why: Diffusion is passive and only goes from high to low. To gather substances that are already more concentrated inside, a cell must spend energy released by respiration.
+fig: bacterium
+3 | Name structures A, B and C of this bacterial cell. | A cell wall, B DNA loop, C plasmid | A is the cell wall ; B is the loop of DNA ; C is a plasmid | No nucleus here.
+spec: 4.1.1.1
+why: A bacterium has no nucleus, so its main DNA is a single loop in the cytoplasm. Plasmids are small extra rings that can pass between bacteria.
 ## 2 Organisation
 2 | Name the enzyme that breaks down starch and the product it makes. | Amylase makes sugars (maltose). | amylase ; sugars or maltose | It is in saliva.
 spec: 4.2.2.1
@@ -225,6 +229,10 @@ why: Auxin made at the tip spreads unevenly in one-sided light. In shoots more a
 3 | Give three uses of plant hormones in farming or gardening. | Weedkillers, rooting powder, ripening fruit. | auxins as selective weedkillers or rooting powder ; ethene to ripen fruit ; gibberellins to end dormancy or enlarge fruit | Auxin, ethene, gibberellin.
 spec: 4.5.4.2
 why: Each use borrows a natural effect: auxins control growth, ethene controls ripening and gibberellins start germination and flowering.
+fig: neurone
+3 | State what parts B and C are and explain how C helps. | B cell body with nucleus; C myelin sheath, which speeds the impulse. | B is the cell body ; C is the myelin sheath ; it insulates so impulses travel faster | The covering is an insulator.
+spec: 4.5.2.1
+why: Neurones are long to carry signals far. The fatty sheath insulates the axon so the impulse jumps along it quickly.
 ## 6 Inheritance, variation and evolution
 3 | Two parents are heterozygous (Bb) for brown eyes. B is dominant. Give the probability a child has blue eyes and explain. | 25%: only bb gives blue, one of four combinations. | offspring BB, Bb, Bb, bb ; blue requires bb ; 25% | Draw a Punnett square. | = 1/4 ~ 0.25
 spec: 4.6.1.6

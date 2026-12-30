@@ -143,6 +143,10 @@ why: Find moles of the known solution, use the equation ratio, then divide by th
 2 | Calculate the volume of 0.25 mol of gas at room temperature and pressure (24 dm³ per mole). | 6 dm³ | 0.25 × 24 ; 6 dm³ | Every gas has the same molar volume. | = 0.25*24 ~ 6
 spec: 4.3.5
 why: Equal numbers of moles of any gas occupy the same volume under the same conditions.
+fig: table | Stage, Mass of crucible and contents (g) / Before heating, 24.60 / After heating, 25.40
+3 | Magnesium was heated in a crucible. Calculate the change in mass and explain it. | 0.80 g gain: oxygen combined with the magnesium. | change 0.80 g ; increase ; oxygen from the air joined the magnesium to form magnesium oxide | After minus before. | = 25.40-24.60 ~ 0.80
+spec: 4.3.1.3
+why: The crucible itself does not change, so the difference is the oxygen that bonded to the magnesium. The total mass of reactants still equals the mass of product.
 ## 4 Chemical changes
 fig: table | Titration, Volume of acid (cm³) / Rough, 25.80 / 1, 24.90 / 2, 25.40 / 3, 25.00
 2 | Calculate the mean titre using only concordant results (within 0.10 cm³). | 24.95 cm³ | choose titrations 1 and 3 ; 24.95 cm³ | Ignore the rough and any outlier. | = (24.9+25.0)/2 ~ 24.95
@@ -280,6 +284,10 @@ why: Each link forms by condensation between the acid of one and the amine of th
 3 | Describe the structure of DNA and name one other natural polymer with its monomer. | Two polymer chains of nucleotides in a double helix; starch from glucose. | two strands of nucleotides ; forming a double helix ; starch or cellulose from glucose, or protein from amino acids | Monomers again.
 spec: 4.7.3.4
 why: Four different nucleotides give DNA its code. Living things build most large molecules from small repeating units.
+fig: table | Fraction, Carbon atoms, Boiling range (°C) / Petrol, 5 to 10, 40 to 200 / Kerosene, 11 to 15, 200 to 260 / Diesel, 15 to 19, 260 to 330
+3 | Use the table to state the link between chain length and boiling range, and give a use of one fraction. | Longer chains boil higher; petrol fuels cars. | boiling range rises as the number of carbon atoms rises ; because forces between longer molecules are stronger ; a correct use such as kerosene for jet fuel | Compare the columns.
+spec: 4.7.1.2
+why: Longer molecules attract each other more, needing more energy to separate. That difference is what lets the column separate them.
 ## 8 Chemical analysis
 2 | Describe the test for hydrogen gas and its result. | A lit splint gives a squeaky pop. | lit splint ; squeaky pop | Use a flame.
 spec: 4.8.2.1
@@ -372,4 +380,8 @@ why: A lower temperature would give more ammonia but too slowly, and higher pres
 3 | State what NPK fertilisers supply and how ammonia is used to make one. | Nitrogen, phosphorus, potassium; neutralise with acid. | supplies nitrogen, phosphorus and potassium ; ammonia reacts with an acid to make an ammonium salt such as ammonium nitrate ; potassium salts and treated phosphate rock are mined and added | Three elements.
 spec: 4.10.4.2
 why: Plants need all three. NPK is a formulation whose proportions suit the crop.
+fig: table | Stage, Paper bag energy (MJ), Plastic bag energy (MJ) / Raw materials, 0.8, 0.4 / Making, 0.6, 0.3 / Disposal, 0.2, 0.1
+3 | Calculate the total energy for each bag and explain why this alone does not show which is better. | 1.6 MJ and 0.8 MJ; other factors such as reuse, waste and pollution matter. | paper 1.6 MJ ; plastic 0.8 MJ ; other factors such as reuse, litter, water use or decay | Add each column. | = 0.8+0.6+0.2 ~ 1.6 & 0.4+0.3+0.1 ~ 0.8
+spec: 4.10.2.1
+why: A life cycle assessment covers more than energy. Plastic persists in the environment and paper uses more water and land, and how often each is reused changes the answer.
 `;
