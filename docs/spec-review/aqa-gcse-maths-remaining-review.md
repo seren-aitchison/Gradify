@@ -1,6 +1,6 @@
 # GCSE Maths 8300: remaining statements reviewed (30 Dec 2026)
 
-AQA's specification PDF (the source named in `kit/curriculum/specs/aqa-gcse-maths.json`) was read locally with `scripts/curriculum/aqa-refs.mjs`, which recovers the full text of all 97 statements (the committed index is unchanged). The 76 statements not yet recorded were read against the GCSE-tagged Maths lessons. **Nothing is recorded.** The 38 rows below are the clear fits I'd recommend recording as audited provisional partial links if you confirm them. Wording is paraphrased; AQA's text stays local.
+AQA's specification PDF (the source named in `kit/curriculum/specs/aqa-gcse-maths.json`) was read locally with `scripts/curriculum/aqa-refs.mjs`, which recovers the full text of all 97 statements (the committed index is unchanged). The 76 statements not yet recorded were read against the GCSE-tagged Maths lessons. The 39 rows below are the clear fits I'd recommend recording as audited provisional partial links if you confirm them. Wording is paraphrased; AQA's text stays local.
 
 | Statement | Paraphrase | Lesson | Why |
 |---|---|---|---|
@@ -47,4 +47,4 @@ AQA's specification PDF (the source named in `kit/curriculum/specs/aqa-gcse-math
 ## Not recommended
 - **No lesson teaches it:** A14 (reciprocal and exponential graphs), A15 (gradients and areas under graphs), A20 (iterative methods), N5 (counting and product rule at GCSE), N13 and N16 (units, bounds), R11, R13, R14, R15 (compound units, inverse proportion, rates of change), P1, P3, P5 (frequency trees, expected frequency, sampling probability), S2 to S6 (statistical diagrams, histograms, scatter graphs), G14 and G20-type unit statements.
 - **Lesson doesn't state it:** R3 and R6 (expressing one quantity as a fraction or ratio), A1 (algebraic notation), G6, G11.
-- 38 of the 76 are recommended; the rest are writer gaps. A level Maths 7357 has the same recovery available and is not yet reviewed.
+- 39 of the 76 were recommended and recorded on 30 Dec 2026 (owner decision); the rest are writer gaps or stay open. A level Maths 7357 has the same recovery available and is not yet reviewed.
