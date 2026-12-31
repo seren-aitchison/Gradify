@@ -390,6 +390,9 @@ function tabify(name) {
   if (!present.includes(cur)) cur = present[0];
   const show = (id) => {
     cur = id; activeTab.set(name, id);
+    // tabs within a screen slide the way the tab lies: right of the last one from the right, left of it from the left
+    const before = present.indexOf(root.dataset.tab), after = present.indexOf(id);
+    if (before >= 0 && before !== after) for (const k of kids) if (k.pane === id) { k.el.classList.remove("g-pane-on", "g-pane-back"); void k.el.offsetWidth; k.el.classList.add(after > before ? "g-pane-on" : "g-pane-back"); }
     for (const k of kids) if (k.pane) k.el.hidden = k.pane !== id;
     bar?.querySelectorAll("[data-tab]").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.tab === id)));
     root.dataset.tab = id;
@@ -479,8 +482,19 @@ function stageFor(seq) {
 // a new screen slides and fades in, its cards one after another (kit/app/app.css, "Arriving"). The class comes off
 // again, so a screen redrawing itself later does not replay it.
 let arriveTimer;
+// which way the slide goes: back to a screen just left comes from the left, anywhere new from the right
+const trail = [];
+function direction() {
+  const at = location.hash || "#/today";
+  if (trail[trail.length - 1] === at) return "same";
+  if (trail[trail.length - 2] === at) { trail.pop(); return "back"; }
+  trail.push(at); if (trail.length > 30) trail.shift();
+  return trail.length > 1 ? "on" : "same";
+}
 function arrive() {
   clearTimeout(arriveTimer);
+  view.dataset.dir = direction();
+  import("./fx.js").then((fx) => { fx.watchTaps(document); fx.zoom(document); }).catch(() => {});
   view.classList.remove("g-enter"); void view.offsetWidth; view.classList.add("g-enter");
   arriveTimer = setTimeout(() => view.classList.remove("g-enter"), 1000);
 }

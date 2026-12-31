@@ -3925,7 +3925,7 @@ body.app-body::before { content: ""; position: fixed; inset: 0; z-index: -1; poi
 
 /* ---------- Arriving: screens, cards, dialogs and menus (timings from transitions.dev, MIT) ---------- */
 #view.g-enter > :not(.loading) { animation: g-page .25s cubic-bezier(.22, 1, .36, 1) backwards; }
-@keyframes g-page { from { opacity: 0; translate: 10px 0; } }
+@keyframes g-page { from { opacity: 0; translate: var(--g-from, 0 10px); } }
 #view.g-enter :is(.ph-tool, .sl-tile, .sj-tile, .rd-stop, .mini-folders > a, .ph-stat, .pt-explore a) { animation: g-rise .4s cubic-bezier(.22, 1, .36, 1) backwards; }
 @keyframes g-rise { from { opacity: 0; translate: 0 14px; } }
 #view.g-enter :is(.ph-tool, .sl-tile, .sj-tile, .rd-stop, .mini-folders > a, .ph-stat, .pt-explore a):nth-child(2) { animation-delay: 40ms; }
@@ -3988,3 +3988,20 @@ body.app-body::before { content: ""; position: fixed; inset: 0; z-index: -1; poi
 @media (prefers-reduced-motion: reduce) {
   .pt-sheets i, :root:root:root body .rd-stop::before { animation: none; }
 }
+
+/* ---------- Slide-deck transitions: direction, tabs, zoom, and sections easing in as they are scrolled to ---------- */
+#view[data-dir="on"] { --g-from: 26px 0; }
+#view[data-dir="back"] { --g-from: -26px 0; }
+#view.g-enter > :not(.loading) { animation-duration: .34s; }
+.g-pane-on { animation: g-pane-on .32s cubic-bezier(.22, 1, .36, 1) backwards; }
+.g-pane-back { animation: g-pane-back .32s cubic-bezier(.22, 1, .36, 1) backwards; }
+@keyframes g-pane-on { from { opacity: 0; translate: 22px 0; } }
+@keyframes g-pane-back { from { opacity: 0; translate: -22px 0; } }
+.g-zoom { position: fixed; z-index: 190; pointer-events: none; }
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    #view:not(.g-enter) :is(.ph-sec, .st-card, .panel:not(.i-ask), .pt-h, .pt-explore, .rd-stop, .sj-grid) { animation: g-reveal linear both; animation-timeline: view(); animation-range: entry 0px entry 110px; }
+  }
+}
+@keyframes g-reveal { from { opacity: .25; translate: 0 22px; scale: .985; } }
+@media (prefers-reduced-motion: reduce) { .g-pane-on, .g-pane-back { animation: none; } }

@@ -148,3 +148,30 @@ export function burst(from) {
   doc.body.append(layer);
   win.setTimeout(() => layer.remove(), 1600);
 }
+
+// Zoom (as a slide deck's "morph"): the card that was tapped grows into the screen it opens.
+let from = null, zooming = false;
+export function watchTaps(doc) {
+  if (zooming || !doc?.addEventListener) return;
+  zooming = true;
+  doc.addEventListener("click", (e) => {
+    const a = e.target.closest?.('a[href^="#/"]:is(.ph-tool, .sl-tile, .sj-tile, .rd-card, .ph-stat, .mini-folders > a, .pt-explore a, .btn)');
+    if (!a) return;
+    const face = a.querySelector(".sj-front") || a.querySelector(":scope > span") || a;
+    from = { rect: a.getBoundingClientRect(), colour: doc.defaultView.getComputedStyle(face).backgroundColor, at: Date.now() };
+  }, true);
+}
+export function zoom(doc) {
+  const win = doc?.defaultView, was = from;
+  from = null;
+  if (!was || !win || still(win) || Date.now() - was.at > 700 || !was.rect.width) return;
+  const sheet = doc.createElement("div"); sheet.className = "g-zoom"; sheet.setAttribute("aria-hidden", "true");
+  const clear = !was.colour || /rgba\(.*,\s*0(\.\d+)?\)$|transparent/.test(was.colour);
+  Object.assign(sheet.style, { left: `${was.rect.left}px`, top: `${was.rect.top}px`, width: `${was.rect.width}px`, height: `${was.rect.height}px`, background: clear ? "var(--fg)" : was.colour });
+  doc.body.append(sheet);
+  const run = sheet.animate?.([
+    { opacity: clear ? 0.12 : 0.55, borderRadius: "16px" },
+    { left: "0px", top: "0px", width: `${win.innerWidth}px`, height: `${win.innerHeight}px`, opacity: 0, borderRadius: "0px" },
+  ], { duration: 420, easing: "cubic-bezier(.22, 1, .36, 1)" });
+  if (run) run.onfinish = () => sheet.remove(); else sheet.remove();
+}
