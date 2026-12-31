@@ -12,12 +12,17 @@ const CSS = `
 .ph-stack{position:relative;margin:0 10px calc(10px + env(safe-area-inset-bottom));padding:14px;border-radius:26px;background:var(--g-tile);border:1px solid var(--g-edge);box-shadow:0 18px 50px rgba(0,0,0,.35);display:grid;gap:8px;max-height:80vh;overflow:auto}
 .ph-stack-head{display:flex;justify-content:space-between;align-items:center;font:800 20px var(--sans)}
 .ph-x{border:0;background:none;color:var(--g-ink);width:36px;height:36px}
-.ph-later{margin:0;text-align:center;color:var(--g-sub);font:600 13px var(--sans)}
-.ph-row{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:18px;background:var(--g-tile);border:1px solid color-mix(in srgb,var(--c) 45%,var(--g-edge));border-top-width:3px;color:var(--g-ink);text-decoration:none;font:700 16px var(--sans)}
+.ph-later>summary{min-height:44px;display:flex;align-items:center;justify-content:center;gap:6px;color:var(--g-sub);font:600 14px var(--sans);cursor:pointer}
+.ph-later>summary::after{content:"+";font-size:18px}.ph-later[open]>summary::after{content:"−"}
+.ph-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ph-grid .ph-row{display:grid;justify-items:start;gap:8px;padding:12px;font-size:15px}.ph-grid .ph-note{margin:0}
+.ph-grid .ph-row:only-child{grid-column:1/-1;display:flex;align-items:center}.ph-grid .ph-row:only-child .ph-note{margin-left:auto}
+.ph-off{opacity:.62}
+.ph-row{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;background:var(--g-tile);border:1px solid color-mix(in srgb,var(--c) 45%,var(--g-edge));border-top-width:3px;color:var(--g-ink);text-decoration:none;font:700 16px var(--sans)}
 .ph-row .ph-tile{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:color-mix(in srgb,var(--c) 18%,transparent);color:var(--c)}
 .ph-row .ph-tile svg{width:20px;height:20px}
 .ph-note{margin-left:auto;font:700 13px var(--sans);color:var(--c)}
-.ph-main{background:color-mix(in srgb,var(--c) 10%,var(--g-tile));padding:18px 14px}
+.ph-main{background:color-mix(in srgb,var(--c) 10%,var(--g-tile));padding:14px}
 .ph-title{margin:0;font:800 clamp(28px,8vw,36px)/1.08 var(--sans);letter-spacing:-.035em;background:var(--g-brand);-webkit-background-clip:text;background-clip:text;color:transparent}
 .ph-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .ph-ring{--p:0;position:relative;flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:conic-gradient(var(--g-btn) calc(var(--p)*1%),var(--g-edge) 0);font:700 12px var(--sans)}

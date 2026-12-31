@@ -97,6 +97,7 @@ export function sessionPill(name) {
   document.querySelector(".ss-pill")?.remove();
   const s = active(); if (!s || name === "session") return;
   const a = document.createElement("a"); a.className = "ss-pill"; a.href = "#/session";
-  a.textContent = `Back to your session · step ${s.i + 1} of ${s.steps.length}`;
-  document.body.append(a);
+  a.textContent = `Back to your session · ${s.i + 1} of ${s.steps.length} ›`;
+  const view = document.getElementById("view");
+  if (view) view.before(a); else document.body.append(a);
 }

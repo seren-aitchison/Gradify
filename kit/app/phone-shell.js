@@ -57,12 +57,12 @@ export function liftAboveBanner(doc = document) {
 
 export function stackHtml(states) {
   const { live, add, later, laterCount } = stackRows(states);
-  const row = (s, note) => `<a class="ph-row" href="${CARD_ROUTE[s.id] || "#/cards"}" style="--c:${esc(s.colour || "#6c5ce7")}"><span class="ph-tile">${icon(s.icon || "book")}</span><b>${esc(s.name)}</b><span class="ph-note">${esc(note)}</span></a>`;
+  const card = (tag, s, note, cls = "") => `<${tag[0]} class="ph-row ${cls}"${tag[1]} style="--c:${esc(s.colour || "#6c5ce7")}"><span class="ph-tile">${icon(s.icon || "book")}</span><b>${esc(s.name)}</b><span class="ph-note">${esc(note)}</span></${tag[0]}>`;
+  const link = (s) => ["a", ` href="${CARD_ROUTE[s.id] || "#/cards"}"`];
   return `<div class="ph-stack-head"><b>Your Gradify</b><button type="button" class="ph-x" data-close aria-label="Close">${icon("x")}</button></div>
-    ${laterCount ? `<p class="ph-later">${laterCount} for later</p>` : ""}
-    ${add.map((s) => row(s, "Add")).join("")}
-    <a class="ph-row" href="#/wallet" style="--c:#e0409f"><span class="ph-tile">${icon("badge")}</span><b>Wallet</b><span class="ph-note">Proofs</span></a>
-    ${live.map((s) => `<a class="ph-row ph-main" href="${CARD_ROUTE[s.id] || "#/today"}" style="--c:${esc(s.colour || "#6c5ce7")}"><span class="ph-tile">${icon(s.icon || "book")}</span><b>${esc(s.name)}</b><span class="ph-note">Open</span></a>`).join("")}`;
+    ${live.map((s) => card(["a", ` href="${CARD_ROUTE[s.id] || "#/today"}"`], s, "Open", "ph-main")).join("")}
+    <div class="ph-grid">${add.map((s) => card(link(s), s, "Add")).join("")}${card(["a", ' href="#/wallet"'], { name: "Wallet", icon: "badge", colour: "#e0409f" }, "Proofs")}</div>
+    ${laterCount ? `<details class="ph-later"><summary>${laterCount} for later</summary><div class="ph-grid">${later.map((s) => card(["div", ""], s, s.status === "coming_soon" ? "Coming soon" : "Locked", "ph-off")).join("")}</div></details>` : ""}`;
 }
 
 function openStack(states, doc) {

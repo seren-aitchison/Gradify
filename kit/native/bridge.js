@@ -145,7 +145,10 @@ export function nativeBar(doc = document) {
 }
 
 /** the "app" look: the page is told it's in the app (the CSS hides website-only chrome, adds safe-area padding) */
-export function markNative() { if (native()) { document.documentElement.dataset.native = "1"; document.documentElement.dataset.platform = String(cap()?.getPlatform?.() || ""); if (purchasesOn()) document.documentElement.dataset.iap = "1"; wireNative(); try { nativeBar(); } catch { /* optional */ } const S = plug("StatusBar"); try { S?.setStyle?.({ style: "DARK" }); } catch { /* optional */ } } }
+export function markNative() { if (native()) { document.documentElement.dataset.native = "1"; document.documentElement.dataset.platform = String(cap()?.getPlatform?.() || ""); if (purchasesOn()) document.documentElement.dataset.iap = "1"; wireNative(); try { nativeBar(); } catch { /* optional */ } statusBar(); globalThis.document?.addEventListener?.("gradify:theme", statusBar); } }
+
+// Capacitor names the style after the background: "LIGHT" is dark text for a light screen
+export function statusBar() { try { plug("StatusBar")?.setStyle?.({ style: globalThis.document?.documentElement?.dataset?.theme === "dark" ? "DARK" : "LIGHT" })?.catch?.(() => {}); } catch { /* optional */ } }
 
 /** Sign in with Apple, the phone's own sheet (App Store rule 4.8: offered wherever Google sign-in is). Resolves { idToken, nonce }
  *  for supabase.auth.signInWithIdToken, or null if the person cancelled. The nonce Apple signs is the SHA-256 of a random one;

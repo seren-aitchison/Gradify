@@ -1368,3 +1368,12 @@ html[data-native] nav.crumbs, html[data-native] .hub-main > .updated, html[data-
 .pv-bar button { min-height: 44px; padding: 0 14px; border-radius: 12px; border: 1px solid var(--line-strong); background: transparent; color: var(--fg); font: 600 15px var(--sans); }
 .pv-bar .pv-share { background: var(--g-accent, #4641ff); border-color: transparent; color: var(--on-accent, var(--bg)); }
 .pv-frame { flex: 1; border: 0; width: 100%; background: var(--panel-strong); padding-bottom: env(safe-area-inset-bottom); }
+
+/* reading settings: the close button stays clear of the phone's status bar, and each choice is a name and its buttons */
+.a-panel { padding-top: 0; }
+.a-head { position: sticky; top: 0; z-index: 2; background: var(--bg); padding: calc(14px + env(safe-area-inset-top, 0px)) 0 10px; }
+.a-head h2 { font-size: 19px; }
+.a-x { flex: none; width: 44px; height: 44px; border-radius: 12px; }
+.a-panel .a-why { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; margin: 0; }
+.a-more > summary { min-height: 44px; display: flex; align-items: center; font-weight: 700; cursor: pointer; }
+.a-more[open] { display: grid; gap: 12px; }

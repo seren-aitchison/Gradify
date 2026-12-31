@@ -172,10 +172,14 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
     const href = local(p.href);
     return `<div class="lo-place"><a href="${esc(href)}" data-place="${esc(href)}" title="${esc(p.title)}${p.sub ? ` · ${esc(p.sub)}` : ""}">${uiIcon(kind === "pin" ? "pinned" : "clock")}<span>${esc(p.title)}</span></a>${kind === "pin" ? `<button type="button" class="lo-x" data-unpin="${i}" aria-label="Unpin ${esc(p.title)}" title="Unpin">${uiIcon("close")}</button>` : ""}</div>`;
   };
+  // on a phone the drawer is an accordion: only one heading is open, the section you're in unless you pick another
+  const narrow = () => !matchMedia("(min-width: 1100px)").matches;
+  let openSec = null;
+  const isOpen = (id, cur) => (openSec === null ? id === cur || id === "pinned" : id === openSec);
   function paint() {
     const rail = isRail(), cur = sectionOf(currentRoute());
     const mine = pins().slice(0, 8);
-    const seen = recent().filter((r) => !SETUP.test(local(r.href)) && local(r.href) !== local(here()) && !mine.some((p) => p.href === r.href)).slice(0, 5);
+    const seen = recent().filter((r) => !SETUP.test(local(r.href)) && local(r.href) !== local(here()) && !mine.some((p) => p.href === r.href)).filter((r, i, all) => all.findIndex((x) => x.title === r.title) === i).slice(0, 4);
     const group = (id, label, body, { open = true, cls = "", foldable = true } = {}) => `<div class="lo-sec ${cls}${open ? " expanded" : ""}" data-section="${id}" role="group" aria-labelledby="lo-sec-${id}">
       ${foldable ? `<button type="button" class="lo-sec-label" id="lo-sec-${id}" data-fold="${id}" aria-expanded="${open}"><span>${esc(label)}</span>${uiIcon("right", "lo-chev")}</button>` : `<span class="lo-sec-label" id="lo-sec-${id}">${esc(label)}</span>`}
       <div class="lo-sec-body">${body}</div></div>`;
@@ -184,14 +188,14 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
         <button type="button" class="lo-close" data-close aria-label="Close menu">${uiIcon("close")}</button></div>
       <button type="button" class="lo-new" data-new title="Create something new (C)">${uiIcon("plus")}<span>New</span></button>
       <button type="button" class="lo-find" data-find title="Search (${isMac() ? "⌘K" : "Ctrl+K"})">${uiIcon("search")}<span>Search or jump to…</span><kbd>${isMac() ? "⌘K" : "/"}</kbd></button>
-      ${mine.length ? group("pinned", "Pinned", mine.map((p, i) => placeRow(p, "pin", i)).join(""), { open: !folded.has("pinned"), cls: "lo-mine" }) : ""}
-      ${seen.length ? group("recent", "Recent", seen.map((p) => placeRow(p, "recent")).join(""), { open: !folded.has("recent"), cls: "lo-mine" }) : ""}
+      ${mine.length ? group("pinned", "Pinned", mine.map((p, i) => placeRow(p, "pin", i)).join(""), { open: narrow() ? isOpen("pinned", cur) : !folded.has("pinned"), cls: "lo-mine" }) : ""}
+      ${seen.length ? group("recent", "Recent", seen.map((p) => placeRow(p, "recent")).join(""), { open: narrow() ? isOpen("recent", cur) : !folded.has("recent"), cls: "lo-mine" }) : ""}
       ${sections.map(([id, label, , list]) => {
         // essentials first; the rest behind "N more" (the rail has room for every icon, so it shows them all)
         const v = visibleScreens(list, { advanced, open: rail || extras.has(id), used: recentlyUsed(usedAt()), current: screenOf(currentRoute()), choice: choices() });
         const more = v.hidden.length ? `<button type="button" class="lo-more" data-more="${id}" aria-expanded="false" title="${esc(v.hidden.map((x) => x[1]).join(", "))}">${uiIcon("more")}<span>${v.hidden.length} more</span></button>`
           : !rail && extras.has(id) && visibleScreens(list, { advanced, used: recentlyUsed(usedAt()), current: screenOf(currentRoute()), choice: choices() }).hidden.length ? `<button type="button" class="lo-more" data-more="${id}" aria-expanded="true">${uiIcon("up")}<span>Show fewer</span></button>` : "";
-        return group(id, label, v.shown.map(link).join("") + more, { open: id === cur || !folded.has(id), cls: id === cur ? "open" : "" });
+        return group(id, label, v.shown.map(link).join("") + more, { open: narrow() ? isOpen(id, cur) : id === cur || !folded.has(id), cls: id === cur ? "open" : "" });
       }).join("")}
       <div class="lo-sec lo-sec-end expanded"><div class="lo-sec-body">${link(settings)}${advanced.size ? `<button type="button" class="lo-more lo-custom" data-customise>${uiIcon("grid")}<span>Customise sidebar</span></button>` : ""}</div></div>`;
     markCurrent();
@@ -215,6 +219,7 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
     side.querySelectorAll(".lo-sec[data-section]").forEach((g) => {
       const mine = g.dataset.section === section;
       g.classList.toggle("open", mine);
+      if (narrow()) { const o = isOpen(g.dataset.section, section); g.classList.toggle("expanded", o); g.querySelector("[data-fold]")?.setAttribute("aria-expanded", String(o)); return; }
       if (mine && !g.classList.contains("expanded")) { g.classList.add("expanded"); g.querySelector("[data-fold]")?.setAttribute("aria-expanded", "true"); }
     });
     paintScreens(section);
@@ -236,6 +241,7 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
     const f = e.target.closest("[data-fold]");
     if (f) {
       const g = f.closest(".lo-sec"), id = f.dataset.fold, open = !g.classList.contains("expanded");
+      if (narrow()) { openSec = open ? id : ""; markCurrent(); return; }
       if (!open && id === sectionOf(currentRoute())) { g.classList.add("nudge"); setTimeout(() => g.classList.remove("nudge"), 300); return; }   // where you are stays open
       g.classList.toggle("expanded", open); f.setAttribute("aria-expanded", String(open));
       folded.toggle(id, !open);
@@ -299,6 +305,7 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
   }
   function closeDrawer(refocus = false) {
     if (!document.body.classList.contains("side-open")) return;
+    openSec = null; markCurrent();
     document.body.classList.remove("side-open"); scrim.hidden = true; menu.setAttribute("aria-expanded", "false");
     side.removeAttribute("role"); side.removeAttribute("aria-modal");
     if (refocus) menu.focus({ preventScroll: true });

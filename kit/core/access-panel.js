@@ -12,7 +12,7 @@ import { esc } from "./text.js";
 
 // the few most people reach for first, shown open; everything else is under "More settings" (simple defaults: nothing
 // here needs changing to use Gradify, and a new learner isn't met with twenty choices)
-export const CORE = ["size", "font", "motion", "focus", "readaloud", "block"];
+export const CORE = ["size", "font"];
 export const SETTINGS = [
   { k: "size", label: "Page size", why: "Makes everything bigger, text and controls together.", opts: [["default", "100%"], ["112", "112%"], ["125", "125%"], ["150", "150%"]] },
   { k: "font", label: "Font", why: "Atkinson Hyperlegible was designed for low-vision readers; Lexend for reading fluency. Try each and keep what reads easiest.", opts: [["default", "Gradify (Geist)"], ["hyperlegible", "Atkinson Hyperlegible"], ["lexend", "Lexend"]] },
@@ -66,11 +66,11 @@ export function openAccessPanel(from = null) {
   panel.innerHTML = `<div class="a-scrim" data-close></div>
     <section class="a-panel" role="dialog" aria-modal="true" aria-labelledby="a-title">
       <div class="a-head"><h2 id="a-title">Reading and accessibility</h2><button type="button" class="a-x" data-close aria-label="Close">×</button></div>
-      <p class="a-lead">Change anything, see it straight away. Every setting is separate, kept on this device, and works on every Gradify page.</p>
-      <div class="a-suggest"><span>Starting points some people like:</span>${SUGGESTIONS.map(([t], i) => `<button type="button" class="a-chip" data-suggest="${i}">${esc(t)}</button>`).join("")}</div>
+      <p class="a-lead">Changes apply straight away, on this device.</p>
       ${appearanceHtml()}
       ${SETTINGS.filter((s) => CORE.includes(s.k)).map((s) => setHtml(s, p)).join("")}
-      <details class="a-more"${SETTINGS.some((s) => !CORE.includes(s.k) && p[s.k] && p[s.k] !== "default") ? " open" : ""}><summary>More settings: spacing, colour, density and what to show</summary>
+      <details class="a-more"${SETTINGS.some((s) => !CORE.includes(s.k) && p[s.k] && p[s.k] !== "default") ? " open" : ""}><summary>More settings</summary>
+      <div class="a-suggest"><span>Starting points some people like:</span>${SUGGESTIONS.map(([t], i) => `<button type="button" class="a-chip" data-suggest="${i}">${esc(t)}</button>`).join("")}</div>
       ${SETTINGS.filter((s) => !CORE.includes(s.k)).map((s) => setHtml(s, p)).join("")}</details>
       <div class="a-foot"><button type="button" class="a-reset">Reset everything</button><button type="button" class="a-done" data-close>Done</button></div>
       <p class="a-note">Gradify aims for WCAG 2.2 AA on every page. If something doesn't work for you, tell us: <a href="mailto:hello@getgradify.com?subject=Accessibility">hello@getgradify.com</a>.</p>
