@@ -5,6 +5,8 @@ import { examSeasonLine } from "../data/compare.js";
 import { passwordFormHtml, wirePasswordForm } from "./password-form.js";
 import { heroArt } from "../ui/art.js";
 import { markNative } from "../native/bridge.js";
+import { pushDue } from "../native/widget.js";
+import { indexDecks } from "../native/shortcuts.js";
 markNative();   // inside the phone app: tells the page (CSS hides website-only chrome)
 import { toast as uiToast } from "../ui/feedback.js";
 import { errorState, wireEmpty } from "../ui/states.js";
@@ -194,6 +196,7 @@ function toast(msg, opts = {}) { return uiToast(typeof msg === "string" ? { html
 // ---------- Derived numbers (one place, used by every screen) ----------
 async function stats() {
   const [cards, acts, allReviews, docs] = await Promise.all([store.listCards(), store.listActivity(400), store.listReviews(400), store.listDocuments()]);
+  indexDecks(docs);   // Spotlight finds your decks by name (kit/native/shortcuts.js; does nothing outside the iPhone app)
   const reviews = allReviews.filter((r) => Date.parse(r.reviewed_at) >= Date.now() - 30 * DAY);
   const byDay = {};
   for (const a of acts) { const k = dayKey(a.at); byDay[k] = (byDay[k] || 0) + 1; }
@@ -1866,6 +1869,7 @@ function dueHtml(s, courses) {
     ...(s.due.length ? [{ label: "Your notes", site: "Library", n: s.due.length, what: `${s.due.length} flashcard${s.due.length === 1 ? "" : "s"}`, href: "#/study" }] : []),
   ].sort((a, b) => b.n - a.n);
   const total = rows.reduce((a, r) => a + r.n, 0);
+  pushDue(total);   // the Home Screen widget shows this number (kit/native/widget.js; does nothing outside the iPhone app)
   return `<article class="panel glass lo-due"><div class="panel-head"><h3>Due for review</h3><span class="pill-dark">${total ? `${total} today` : "all clear"}</span></div>
     ${rows.length ? `<ul class="lo-courses">${rows.slice(0, 5).map((r) => `<li><a href="${esc(r.href)}"><span><b>${esc(r.label)}</b><em>${esc(r.what)}</em></span><span></span><em>Review</em></a></li>`).join("")}</ul><p class="sub">Reviewing just before you'd forget is what makes learning last.</p>`
       : `<p class="sub">Nothing is due anywhere. Reviews appear here as flashcards and questions come back round.</p>`}

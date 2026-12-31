@@ -3,7 +3,30 @@
   "appName": "Gradify",
   "webDir": "app-www",
   "backgroundColor": "#000000",
-  "ios": { "contentInset": "always", "scrollEnabled": true, "limitsNavigationsToAppBoundDomains": false },
-  "android": { "allowMixedContent": false },
-  "server": { "androidScheme": "https", "iosScheme": "capacitor", "allowNavigation": ["getgradify.com", "*.supabase.co"] }
+  "ios": {
+    "contentInset": "never",
+    "scrollEnabled": true,
+    "limitsNavigationsToAppBoundDomains": false
+  },
+  "android": {
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https",
+    "iosScheme": "capacitor",
+    "allowNavigation": [
+      "getgradify.com",
+      "*.supabase.co"
+    ]
+  },
+  "plugins": {
+    "SocialLogin": {
+      "providers": {
+        "google": true,
+        "facebook": false,
+        "apple": true,
+        "twitter": false
+      }
+    }
+  }
 }

@@ -39,13 +39,13 @@ export function loadSupabase() {
 let providersP = null;
 export function authProviders({ fetch: f = globalThis.fetch } = {}) {
   return (providersP ||= (async () => {
-    if (!cloudConfigured()) return { email: false, google: false, apple: false };
+    if (!cloudConfigured()) return { email: false, google: false, apple: false, azure: false };
     try {
       const r = await f(`${SUPABASE_URL}/auth/v1/settings`, { headers: { apikey: SUPABASE_ANON_KEY } });
       if (!r.ok) throw new Error(String(r.status));
       const j = await r.json();
-      return { email: j.external?.email !== false, google: Boolean(j.external?.google), apple: Boolean(j.external?.apple), checked: true };
-    } catch { providersP = null; return { email: true, google: false, apple: false, checked: false }; }   // unknown: offer email only, ask again next time
+      return { email: j.external?.email !== false, google: Boolean(j.external?.google), apple: Boolean(j.external?.apple), azure: Boolean(j.external?.azure), checked: true };
+    } catch { providersP = null; return { email: true, google: false, apple: false, azure: false, checked: false }; }   // unknown: offer email only, ask again next time
   })());
 }
 
@@ -161,6 +161,10 @@ export class CloudStore {
     // once Pro is on sale, every request says which study device it's from (Free studies on one: kit/data/plan.js)
     const device = PLUS_ON_SALE ? deviceId() : null;
     const store = new CloudStore(window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY, device ? { global: { headers: { "x-gradify-device": device } } } : undefined));
+    // back from Google or Microsoft in the phone app's browser window (kit/native/bridge.js passes the return address on)
+    const done = (url) => store.finishOAuth(url).then((ok) => { if (ok) { location.hash = "#/account"; location.reload(); } }).catch((e) => globalThis.gradifyToast?.(e.message));
+    document.addEventListener("gradify:oauth", (e) => done(e.detail.url));
+    if (globalThis.__gradifyOauthUrl) { const u = globalThis.__gradifyOauthUrl; globalThis.__gradifyOauthUrl = null; done(u); }
     // keep the current sign-in at hand, so a save can be sent while the page is closing (beaconCourseProgress)
     store.db.auth.getSession().then(({ data }) => { store.current = data.session; }).catch(() => {});
     // Google Analytics, with consent (kit/core/consent.js): back from a sign-in link or Google, once. An account made in
@@ -170,7 +174,7 @@ export class CloudStore {
       store.current = s;
       if (!returned || e !== "SIGNED_IN" || !s?.user) return;
       returned = false;
-      const method = s.user.app_metadata?.provider === "google" ? "google" : "email";
+      const method = ({ google: "google", azure: "microsoft", apple: "apple" })[s.user.app_metadata?.provider] || "email";
       const fresh = Date.now() - new Date(s.user.created_at || 0).getTime() < 10 * 60 * 1000;
       globalThis.gradifyConsent?.event(fresh ? "sign_up" : "login", { method });
       if (fresh) savePromptSignup();   // a sign-up after a save prompt (kit/core/save-prompt.js)
@@ -221,18 +225,66 @@ export class CloudStore {
     const { error } = await this.db.auth.updateUser({ password });
     if (error) throw error;
   }
-  async signInWithGoogle() {
-    if (inApp()) throw new Error("Google sign-in isn't available in the app. Use Apple or the email link.");   // Google refuses sign-in inside an embedded web view
+  // Sign in with Google or Microsoft (Outlook, Hotmail, work and school accounts). On the website the page itself goes to the provider and back.
+  // In the phone app they open in the phone's secure browser window (Google refuses sign-in inside an app's own web view), and the
+  // provider's return address brings the app back (finishOAuth). Needs the provider switched on in Supabase, with its redirect URL list
+  // holding com.getgradify.app://auth for the app.
+  async signInWithProvider(provider) {
+    const name = ({ azure: "Outlook", apple: "Apple", google: "Google" })[provider] || "Google";
     const p = await authProviders();
-    if (!p.google) throw Object.assign(new Error(p.checked ? "Google sign-in isn't switched on for Gradify yet. Use the email link: it takes a few seconds." : "Couldn't check Google sign-in just now. Use the email link, or try again in a moment."), { disabled: true });
-    globalThis.gradifyConsent?.event("signup_started", { method: "google" });
-    const { error } = await this.db.auth.signInWithOAuth({ provider: "google", options: { redirectTo: location.origin + location.pathname } });
+    if (!p[provider]) throw Object.assign(new Error(p.checked ? `${name} sign-in isn't switched on for Gradify yet. Use the email link: it takes a few seconds.` : `Couldn't check ${name} sign-in just now. Use the email link, or try again in a moment.`), { code: "provider_off" });
+    globalThis.gradifyConsent?.event("signup_started", { method: ({ azure: "microsoft", apple: "apple", google: "google" })[provider] });
+    const scopes = ({ azure: "email profile openid", apple: "name email" })[provider];
+    const queryParams = provider === "apple" ? undefined : { prompt: "select_account" };   // Apple has no account-picker switch
+    if (inApp() && provider === "google") {   // Google's own account sheet over the app, when this build has it (kit/native/google.js)
+      const g = await import("../native/google.js");
+      if (g.available()) {
+        const token = await g.signIn();
+        if (!token) return "cancelled";
+        const { error } = await this.db.auth.signInWithIdToken({ provider: "google", token });
+        if (error) throw error;
+        location.hash = "#/account"; location.reload();
+        return "signed-in";
+      }
+    }
+    if (inApp()) {
+      const { openAuth, AUTH_RETURN, available } = await import("../native/browser.js");
+      if (!available()) throw new Error(`${name} sign-in needs the app's browser window, which isn't in this build yet. Use Apple or the email link.`);
+      const { data, error } = await this.db.auth.signInWithOAuth({ provider, options: { redirectTo: AUTH_RETURN, skipBrowserRedirect: true, scopes, queryParams } });
+      if (error) throw error;
+      if (!(await openAuth(data.url))) throw new Error(`Couldn't open the ${name} window.`);
+      return "opened";
+    }
+    const { error } = await this.db.auth.signInWithOAuth({ provider, options: { redirectTo: location.origin + location.pathname, scopes, queryParams } });
     if (error) throw error;
+    return "redirected";
   }
-  // Sign in with Apple (iPhone app only). The phone gives an identity token; Supabase checks it against the Apple provider
+  // the token Google's own web button returns (kit/data/google-web.js): signs in without leaving the page
+  async signInWithGoogleToken(token, nonce) {
+    globalThis.gradifyConsent?.event("signup_started", { method: "google" });
+    const { error } = await this.db.auth.signInWithIdToken({ provider: "google", token, nonce });
+    if (error) throw error;
+    location.hash = "#/account"; location.reload();
+  }
+  signInWithGoogle() { return this.signInWithProvider("google"); }
+  signInWithMicrosoft() { return this.signInWithProvider("azure"); }
+  // The provider sent the person back to the app (com.getgradify.app://auth?...): turn what it carries into a signed-in session.
+  async finishOAuth(url) {
+    const { readAuthReturn, closeAuth } = await import("../native/browser.js");
+    const r = readAuthReturn(url);
+    await closeAuth();
+    if (r.error) throw new Error(r.error);
+    if (r.code) { const { error } = await this.db.auth.exchangeCodeForSession(r.code); if (error) throw error; }
+    else if (r.access_token) { const { error } = await this.db.auth.setSession({ access_token: r.access_token, refresh_token: r.refresh_token }); if (error) throw error; }
+    else return false;
+    return true;
+  }
+  // Sign in with Apple (iPhone app: the native sheet). The phone gives an identity token; Supabase checks it against the Apple provider
   // (a Services ID in Supabase's Apple settings) and returns a normal session. Resolves false if the person cancelled.
+  // Elsewhere (the website, the Android app) Apple opens the same way Google and Outlook do (signInWithProvider), so iCloud mail works everywhere.
   async signInWithApple() {
-    const { signInWithApple } = await import("../native/bridge.js");
+    const { signInWithApple, appleNative } = await import("../native/bridge.js");
+    if (!appleNative()) return this.signInWithProvider("apple");
     const r = await signInWithApple();
     if (!r) return false;
     globalThis.gradifyConsent?.event("signup_started", { method: "apple" });
