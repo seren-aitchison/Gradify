@@ -41406,8 +41406,13 @@ SRC: OCR, A level Biology B (Advancing Biology) H422 specification, section 5.2.
 SRC: OpenStax, Biology 2e, section 36.5 "Vision": the layers of the retina, rods and cones, and the fovea | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/36-5-vision
 
 ## Genotype, phenotype and monohybrid inheritance
+<<<<<<< HEAD
+TIER: Expert-reviewed
+S: Why do two plants with the same alleles sometimes look different, and why do some offspring look like neither parent? This lesson sets out the language of inheritance and uses genetic diagrams to predict the results of monohybrid crosses, including codominance and multiple alleles.
+=======
 TIER: AI-checked
 S: Why do two plants with the same alleles sometimes look different, and why do some offspring look like neither parent? This lesson sets out the language of inheritance and draws genetic diagrams for monohybrid crosses to predict their outcome, including codominance and multiple alleles.
+>>>>>>> origin/main
 LV: A level · AS and A level
 O: Define genotype and phenotype and explain how the environment affects phenotype
 O: Use the terms allele, locus, dominant, recessive, codominant, homozygous and heterozygous correctly
