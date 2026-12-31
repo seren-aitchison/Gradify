@@ -5,7 +5,8 @@ import { icon } from "../core/icons.js";
 import { SUBJECTS } from "../exam-bank/subjects.js";
 import { loadPicks } from "../data/examq-store.js";
 import { nextPaper, examTimeline } from "./study-widgets.js";
-import { illustration, page as sheet, desk } from "./illustrations.js";
+import { illustration, page as sheet } from "./illustrations.js";
+import { subjectArt } from "../ui/subject-art.js";
 import { toolArt } from "./tool-art.js";
 
 export const AREAS = [
@@ -124,6 +125,6 @@ function nextSteps(view) {
 
 const PAGES = { exams, homework, timetable, sleep, "next-steps": nextSteps };
 export async function renderStudentLife(view, id, store) {
-  if (!PAGES[id]) { view.innerHTML = `<section class="sl sl-hub"><header class="sl-hero">${desk()}<div><h1>Your Gradify</h1><p>School, all in one place.</p></div></header>${tilesHtml()}</section>`; return; }
+  if (!PAGES[id]) { view.innerHTML = `<section class="sl sl-hub"><header class="sl-hero"><div><h1>Your Gradify</h1><p>School, all in one place.</p></div><svg class="sl-art" viewBox="0 0 240 200" aria-hidden="true" focusable="false">${subjectArt("course")}</svg></header>${tilesHtml()}</section>`; return; }
   await (PAGES[id] === exams ? exams(view, store) : PAGES[id](view));
 }

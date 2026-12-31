@@ -3568,3 +3568,6 @@ body.app-body::before { content: ""; position: fixed; inset: 0; z-index: -1; poi
   :root:root:root body.app-body .app-bar a.brand:not(.is-card) { display: inline-flex; align-items: center; gap: 8px; font-size: 19px !important; font-weight: 750; letter-spacing: -.02em; color: var(--fg); }
   :root:root:root body.app-body .app-bar a.brand:not(.is-card) svg { width: 32px; height: 32px; }
 }
+
+/* Your Gradify: the title, then the site's own drawing under it */
+:root:root body .sl-hero .sl-art { display: block; width: 100%; max-width: 280px; height: auto; margin: -4px auto 12px; overflow: visible; }
