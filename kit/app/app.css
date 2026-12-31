@@ -3922,3 +3922,24 @@ body.app-body::before { content: ""; position: fixed; inset: 0; z-index: -1; poi
   .t-stream-w { transition: none !important; filter: none !important; opacity: 1 !important; }
   .gx-toast, :root body input[type="checkbox"]:checked { animation: none; }
 }
+
+/* ---------- Arriving: screens, cards, dialogs and menus (timings from transitions.dev, MIT) ---------- */
+#view.g-enter > :not(.loading) { animation: g-page .25s cubic-bezier(.22, 1, .36, 1) backwards; }
+@keyframes g-page { from { opacity: 0; translate: 10px 0; } }
+#view.g-enter :is(.ph-tool, .sl-tile, .sj-tile, .rd-stop, .mini-folders > a, .ph-stat, .pt-explore a) { animation: g-rise .4s cubic-bezier(.22, 1, .36, 1) backwards; }
+@keyframes g-rise { from { opacity: 0; translate: 0 14px; } }
+#view.g-enter :is(.ph-tool, .sl-tile, .sj-tile, .rd-stop, .mini-folders > a, .ph-stat, .pt-explore a):nth-child(2) { animation-delay: 40ms; }
+#view.g-enter :is(.ph-tool, .sl-tile, .sj-tile, .rd-stop, .mini-folders > a, .ph-stat, .pt-explore a):nth-child(3) { animation-delay: 80ms; }
+#view.g-enter :is(.ph-tool, .sl-tile, .sj-tile, .rd-stop, .mini-folders > a, .pt-explore a):nth-child(4) { animation-delay: 120ms; }
+#view.g-enter :is(.ph-tool, .sl-tile, .sj-tile, .rd-stop, .pt-explore a):nth-child(n+5) { animation-delay: 160ms; }
+:root body dialog[open] { animation: g-modal .25s cubic-bezier(.22, 1, .36, 1) backwards; }
+:root body dialog[open]::backdrop { animation: g-fade .25s ease backwards; }
+:root body [role="menu"]:not([hidden]) { animation: g-modal .2s cubic-bezier(.22, 1, .36, 1) backwards; }
+@keyframes g-modal { from { opacity: 0; scale: .96; } }
+@keyframes g-fade { from { opacity: 0; } }
+.i-why-bar > i { transform-origin: left; animation: g-across .6s cubic-bezier(.22, 1, .36, 1) both; }
+@media (prefers-reduced-motion: reduce) {
+  #view.g-enter > *, #view.g-enter *, :root body dialog[open], :root body dialog[open]::backdrop, :root body [role="menu"]:not([hidden]), .i-why-bar > i { animation: none !important; }
+}
+/* the chosen filter in Studio keeps its solid fill under the glass */
+:root:root:root body #view#view#view .ph-pill.on { background: var(--invert-bg) !important; border-color: var(--invert-bg) !important; color: var(--invert-fg) !important; }

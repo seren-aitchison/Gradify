@@ -476,6 +476,14 @@ function stageFor(seq) {
     has(_, k) { return k in at(); },
   });
 }
+// a new screen slides and fades in, its cards one after another (kit/app/app.css, "Arriving"). The class comes off
+// again, so a screen redrawing itself later does not replay it.
+let arriveTimer;
+function arrive() {
+  clearTimeout(arriveTimer);
+  view.classList.remove("g-enter"); void view.offsetWidth; view.classList.add("g-enter");
+  arriveTimer = setTimeout(() => view.classList.remove("g-enter"), 1000);
+}
 async function route() {
   // every navigation gets a number: work started for an earlier screen (a slow Life render) checks it before writing
   globalThis.__gradifyRoute = (globalThis.__gradifyRoute || 0) + 1;
@@ -516,7 +524,7 @@ async function route() {
   const early = new MutationObserver(() => {
     if (seq !== routeSeq) { early.disconnect(); return; }
     if (view.querySelector(":scope > .loading")) return;
-    early.disconnect(); tabify(name);
+    early.disconnect(); tabify(name); arrive();
   });
   early.observe(view, { childList: true });
   document.documentElement.classList.remove("xq-full");   // exam practice takes the whole screen (kit/app/examq-views.js)
