@@ -161,7 +161,7 @@
 /* exam days on the month */
 .cal { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
 .cal section { padding: 14px; border-radius: 20px; border: 1px solid rgba(var(--ink-rgb), .1); background: var(--bg); }
-.cal h4 { margin: 0 0 8px; font-size: 14px; }
+.cal .cal-h { margin: 0 0 8px; font-size: 14px; }
 .cal p, .cal ol { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; margin: 0; padding: 0; list-style: none; text-align: center; font-size: 12px; }
 .cal p { color: var(--mute); margin-bottom: 4px; }
 .cal li { display: grid; place-items: center; height: 30px; border-radius: 50%; }

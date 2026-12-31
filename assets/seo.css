@@ -1243,7 +1243,8 @@ main.seo .practise a { display: block; max-width: 420px; margin: 0 auto; padding
 :root[data-theme="dark"] main.seo .practise a { background: linear-gradient(#f4f4f7, #f4f4f7) padding-box, linear-gradient(120deg, #f055dd, #ffc002 50%, #69bbff) border-box; color: #14141a; }
 main.seo .cal { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; margin: 12px 0; }
 main.seo .cal section { padding: 14px; border-radius: 20px; border: 1px solid var(--line); background: var(--panel); }
-main.seo .cal h4 { margin: 0 0 8px; font-size: 14px; }
+:root:not(#gl) body main.seo .cal h3.cal-h { display: block; margin: 0 0 8px; font-size: 14px; }
+:root:not(#gl) body main.seo .cal h3.cal-h::before { display: none !important; }
 main.seo .cal :is(p, ol) { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; margin: 0 0 4px; padding: 0; list-style: none; text-align: center; font-size: 12px; }
 main.seo .cal li { display: grid; place-items: center; height: 30px; margin: 0; border-radius: 50%; color: var(--mute); }
 main.seo .cal li:first-child { grid-column-start: var(--first); }

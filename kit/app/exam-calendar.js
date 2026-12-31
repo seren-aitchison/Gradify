@@ -12,6 +12,6 @@ export function examCalendar(papers) {
     const [y, mo] = m.split("-").map(Number), first = (new Date(Date.UTC(y, mo - 1, 1)).getUTCDay() + 6) % 7, length = new Date(Date.UTC(y, mo, 0)).getUTCDate();
     const title = new Date(Date.UTC(y, mo - 1, 1)).toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" });
     const days = Array.from({ length }, (_, i) => { const names = on.get(`${m}-${pad(i + 1)}`); return names ? `<li class="on" title="${esc(names.join(", "))}"><b>${i + 1}</b><span class="sr-only">: ${esc(names.join(", "))}</span></li>` : `<li>${i + 1}</li>`; });
-    return `<section aria-label="${title}"><h4>${title}</h4><p aria-hidden="true">${["M", "T", "W", "T", "F", "S", "S"].map((d) => `<span>${d}</span>`).join("")}</p><ol style="--first:${first + 1}">${days.join("")}</ol></section>`;
+    return `<section aria-label="${title}"><h3 class="cal-h">${title}</h3><p aria-hidden="true">${["M", "T", "W", "T", "F", "S", "S"].map((d) => `<span>${d}</span>`).join("")}</p><ol style="--first:${first + 1}">${days.join("")}</ol></section>`;
   }).join("")}</div>`;
 }
