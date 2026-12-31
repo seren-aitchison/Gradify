@@ -1524,7 +1524,7 @@ async function renderStudy(arg) {
     haptic("complete");   // the end screen below is the confirmation: no "Done" sheet over it as well
     setTimeout(() => offerInstall({ reason: "Your next reviews will be ready tomorrow. Get the Gradify app for iPhone, iPad and Mac." }), 1900);
     view.innerHTML = `<section class="done-screen">
-      <div class="done-burst">${icon("check")}</div>
+      <div class="done-burst"><span class="t-success-check" data-state="in" aria-hidden="true"><svg viewBox="0 0 48 48"><path pathLength="20" d="M11 25.5l9 9 17-19"/></svg></span></div>
       <h1>Session done</h1>
       <p class="sub">${answered} ${answered === 1 ? "answer" : "answers"} · ${Math.round((right / answered) * 100)}% right first time<span class="g-pts"> · +${Math.min(xp, 500)} XP</span></p>
       <div class="deck-stats">
@@ -2699,6 +2699,7 @@ async function renderAi(arg) {
     <p class="sub">Studying ${esc(s.n)}. Ask Gradify answers from your own evidence in this browser; when you use Gradify AI, the text it needs is sent to Anthropic's Claude API. <a href="/privacy.html#ai">How Gradify uses AI and what it sends</a>.</p>
   </section>`;
   wireAsk(view, M, { store, ai: Boolean(user), signin: store.mode !== "cloud" && cloudConfigured() });
+  import("../ui/orb.js").then((m) => m.orb(view.querySelector(".ai-route"), { state: "breathing", size: 64 })).catch(() => {});
 }
 routes.ai = renderAi;
 

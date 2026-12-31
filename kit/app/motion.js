@@ -17,3 +17,6 @@ export function play(root) {
   stagger?.classList.add("is-shown");
   panels.forEach((el) => { el.dataset.open = "true"; });
 }
+
+// iOS only shows a pressed state (:active) while something listens for touches
+globalThis.addEventListener?.("touchstart", () => {}, { passive: true });

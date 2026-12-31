@@ -68,7 +68,8 @@ export async function renderAiTools(view, c, arg) {
     e.preventDefault(); recorder?.stop(); stopSpeaking(); pod = null;
     const payload = { site: c.site || undefined, text: val("text") };
     for (const id of ["kind", "length", "exam", "examDate", "weeks", "style", "count", "minutes", "action", "instruction", "syllabus"]) if (view.querySelector(`#${id}`)) payload[id] = val(id);
-    $("#ai-status").textContent = "Working on it… long material can take a minute."; $("#ai-out").hidden = true;
+    $("#ai-status").innerHTML = `<span class="t-shimmer" data-text="Working on it… long material can take a minute.">Working on it… long material can take a minute.</span>`; $("#ai-out").hidden = true;
+    import("../ui/orb.js").then((m) => { if (/^Working/.test($("#ai-status")?.textContent || "")) m.orb($("#ai-status"), { state: "working", size: 64 }); }).catch(() => {});
     try {
       const out = await RUN[tool.mode](c.store, payload);
       result = out.result; $("#ai-status").textContent = out.usage?.allowance ? `${out.usage.used} of ${out.usage.allowance} AI study tool uses this month.` : "";
@@ -98,6 +99,7 @@ async function keep(act, tool, result, c, msg) {
 
 function renderHub(view) {
   view.innerHTML = `<section class="sup ai-hub" aria-labelledby="ai-h">${head("Gradify AI study tools", "Turn what you have (lectures, slides, notes, past papers) into things you can revise from. Everything answers from your material, not from memory.", "#/cards")}<div class="grid">${TOOLS.map((t) => `<a class="panel glass" href="#/ai/${t.mode}"><h3>${esc(t.name)}</h3><p class="sub">${esc(t.blurb)}</p></a>`).join("")}${EXPLAIN_BACK_LIVE ? `<a class="panel glass" href="#/explain"><h3>Explain it back</h3><p class="sub">Say a lesson from memory and see which points you covered. Part of Gradify Ultra.</p></a>` : ""}<a class="panel glass" href="#/mark"><h3>Mark my answer</h3><p class="sub">Type, handwrite or photograph an answer and check it against the mark scheme, point by point.</p></a><a class="panel glass" href="#/ai/voice"><h3>Voice quiz</h3><p class="sub">Have your flashcards read to you, answer out loud and hear the right answer. Free, and runs in your browser.</p></a></div></section>`;
+  import("../ui/orb.js").then((m) => { const h = view.querySelector(".ai-hub h1"); if (h && !view.querySelector(".ai-hub .g-orb")) m.orb(h.parentElement, { state: "breathing", size: 64 }); }).catch(() => {});
 }
 
 function drawExam(out, exam) {

@@ -55,12 +55,24 @@ export function statsHtml(kind, { cards, reviews, profiles, now = Date.now() }) 
     body = donut("Days you studied, last 14", [{ name: "Studied", n: on }, { name: "Rest", n: days.length - on }], "days") + bars("Answers each day", days);
   }
   return `<section class="sup st" aria-labelledby="st-h"><h1 id="st-h" class="ph-title">Your stats</h1>
-    <nav class="st-tabs" aria-label="Choose a chart">${TABS.map(([k, n]) => `<a href="#/stats/${k}"${k === which ? ' aria-current="page"' : ""}>${n}</a>`).join("")}</nav>${body}</section>`;
+    <nav class="st-tabs" aria-label="Choose a chart"><span class="st-pill" aria-hidden="true"></span>${TABS.map(([k, n]) => `<a href="#/stats/${k}"${k === which ? ' aria-current="page"' : ""}>${n}</a>`).join("")}</nav>${body}</section>`;
+}
+
+// the pill behind the chosen tab slides from the one before (the sliding tabs of transitions.dev, MIT)
+let lastTab = null;
+function slidePill(view) {
+  const nav = view.querySelector(".st-tabs"), pill = nav?.querySelector(".st-pill"), tabs = [...(nav?.querySelectorAll("a") || [])];
+  const at = tabs.findIndex((a) => a.getAttribute("aria-current") === "page");
+  if (!pill || at < 0) return;
+  const put = (a) => { pill.style.width = `${a.offsetWidth}px`; pill.style.transform = `translateX(${a.offsetLeft}px)`; };
+  if (tabs[lastTab] && lastTab !== at) { pill.style.transition = "none"; put(tabs[lastTab]); void pill.offsetWidth; pill.style.transition = ""; }
+  put(tabs[at]); lastTab = at;
 }
 
 export async function renderStats(view, kind, store) {
   const [cards, reviews] = await Promise.all([store.listCards(), store.listReviews(400)]);
   view.innerHTML = statsHtml(kind, { cards, reviews, profiles: topicProfiles(cards, reviews) });
   view.querySelectorAll(".st-bars button").forEach((b) => b.addEventListener("click", () => { b.closest(".st-card").querySelector(".st-read").textContent = b.dataset.v; }));
+  slidePill(view);
   (await import("./motion.js")).play(view);
 }
