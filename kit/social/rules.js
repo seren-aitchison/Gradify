@@ -38,7 +38,7 @@ export const GOALS = {
 export const CIRCLE_SIZE = { min: 2, max: 10 };
 
 /** Cards someone can choose to share in Selective mode. */
-export const SHARE_CARDS = { learn: "Learn", habits: "Habits", fitness: "Fitness", wellbeing: "Wellbeing", qualifications: "Qualifications" };
+export const SHARE_CARDS = { learn: "Courses", habits: "Habits", fitness: "Fitness", wellbeing: "Wellbeing", qualifications: "Qualifications" };
 
 // sites for children never show the social layer at all
 const CHILD_SITES = /^(JuniorGradify)$/;

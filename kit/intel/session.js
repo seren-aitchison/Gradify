@@ -18,7 +18,7 @@
 
 export const PHASES = {
   recap: { name: "Recap", line: "Recall the basics this builds on, so the new material has something to attach to." },
-  learn: { name: "Learn", line: "The hardest valuable thing, while your attention is freshest." },
+  learn: { name: "Courses", line: "The hardest valuable thing, while your attention is freshest." },
   apply: { name: "Apply", line: "Use it on a problem, or explain it in your own words. Recognising isn't the same as being able to use it." },
   retrieve: { name: "Retrieve", line: "Finish by testing yourself. Retrieval makes memories last far longer than rereading." },
   break: { name: "Break", line: "Stand up, look away from the screen, have some water. Breaks help focus come back." },

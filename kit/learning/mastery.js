@@ -53,12 +53,24 @@ const UNIT = "(?:min|s|sec|h|hr|mol|dm|cm|mm|nm|m|g|mg|kg|l|ml|kj|j|pa|kpa|hz)(?
 const NOT_A_NAME = new RegExp(`^[~≈<>=±\\s]*(?:\\d[\\d.,×^]*\\s*)?(?:${UNIT}\\s*[/.·]?\\s*)*$`, "i");
 /** Is this a term someone would recognise as a topic, not a bare figure or unit? Pure. */
 export const isName = (term) => !NOT_A_NAME.test(String(term).trim());
-/** A topic's title for showing: figures and units taken out; other titles exactly as they are. Pure. */
-export function topicName(topic) {
+// sentence openers and pronouns the card maker can mistake for a term ("PKa value of 13.1, Which")
+const FILLER = /^(which|what|this|that|these|those|it|its|they|the|a|an|however|also|when|where|how|why|each|there|then)$/i;
+const COMMON = new Set("notes answer about after again against answer approximately around because before being between called could during every example first following function higher large lower number other process should significant small their there these thing those through under value values where which while would".split(" "));
+/** The word a topic's cards use most, for a topic whose own title is only a figure. Pure. */
+function keyword(cards) {
+  const n = new Map();
+  for (const c of cards) for (const w of new Set(`${c.front || ""} ${c.back || ""}`.toLowerCase().match(/[a-z][a-z-]{4,}/g) || [])) if (!COMMON.has(w)) n.set(w, (n.get(w) || 0) + 1);
+  const top = [...n].sort((a, b) => b[1] - a[1])[0];
+  return top ? top[0][0].toUpperCase() + top[0].slice(1) : "";
+}
+/** A topic's title for showing: figures, units and filler words taken out; other titles exactly as they are. Pure. */
+export function topicName(topic, cards = []) {
   const raw = String(topic || "Cards"), parts = raw.replace(/\s+and more$/i, "").split(/,\s*|\s+and\s+/);
-  const named = parts.filter(isName);
-  if (named.length === parts.length) return raw;
-  return named.length ? named.join(" and ") : "Calculations";
+  const named = parts.map((p) => p.replace(/\s+of\s+(approximately\s+|about\s+)?[~≈<>]?\s*\d.*$/i, "")).filter((p) => isName(p) && !FILLER.test(p.trim()));
+  if (named.length === parts.length && named.every((p, i) => p === parts[i])) return raw;
+  if (named.length) return [...new Set(named)].join(" and ");
+  const word = keyword(cards);
+  return word ? `${word} calculations` : "Calculations";
 }
 
 /**
@@ -158,7 +170,7 @@ function profileOf(g, byCard, now, examDays) {
   const six = sixProfile(evidenceFromReviews(g.cards, g.cards.flatMap((c) => byCard.get(c.id) || [])), { now });
   return {
     six,
-    key: g.key, documentId: g.documentId, topic: topicName(g.topic), cards: g.cards.length, seen: seen.length, fresh, due: Math.max(0, due),
+    key: g.key, documentId: g.documentId, topic: topicName(g.topic, g.cards), cards: g.cards.length, seen: seen.length, fresh, due: Math.max(0, due),
     coverage, depth, mastery, level, dims, weakest, misconceptions: misconceptions.map((c) => ({ id: c.id, front: c.front })),
     underconfident, lastSeen: lastSeen || null, next, priority,
   };

@@ -16,7 +16,7 @@ import { CAREER_LIVE } from "./career/flags.js";
 import { careerPrompt } from "./career/index.js";
 
 export const CARDS = [
-  { id: "learn", name: "Learn", icon: "book", colour: "#6c5ce7", status: "active", trigger: { kind: "always" }, requires: [],
+  { id: "learn", name: "Courses", icon: "book", colour: "#6c5ce7", status: "active", trigger: { kind: "always" }, requires: [],
     evidence: ["pack_completed", "drill_completed", "lesson_completed"], shareable: true, owner: "self",
     widgets: ["today_drill", "accuracy_spark", "exam_countdown"], module: () => import("./learn/index.js") },
   { id: "qualifications", name: "Qualifications", icon: "badge", colour: "#0ea5e9", status: "available", trigger: { kind: "sessions", count: 5 }, requires: ["learn"],

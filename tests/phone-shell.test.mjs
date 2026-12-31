@@ -53,7 +53,7 @@ test("Path, Studio and Me draw from what the app has, escape it, and write nothi
   const topics = [{ topic: "Cell <b>structure</b>", level: "mastered", mastery: 0.9, cards: 4 }, { topic: "Membrane transport", level: "learning", mastery: 0.3, cards: 4 }, { topic: "Enzymes", level: "new", mastery: 0, cards: 0 }];
   assert.deepEqual(stops(topics).map((s) => s.state), ["done", "here", "next"]);
   renderPath(view, { x: { s: { topics }, learner: { welcome: { focus: "Biology: cells" } } } });
-  assert.match(view.textContent, /Biology: cells/); assert.ok(view.querySelector("svg.ph-road")); assert.ok(!view.innerHTML.includes("<b>structure"));
+  assert.match(view.textContent, /Biology: cells/); assert.equal(view.querySelectorAll(".rd .rd-stop").length, 3); assert.ok(!view.innerHTML.includes("<b>structure"));
   renderPath(view, { x: { s: { topics: [] } } });
   assert.match(view.textContent, /Your path appears once/);
   renderMake(view);

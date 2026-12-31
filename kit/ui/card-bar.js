@@ -15,7 +15,7 @@ export const CARD_BARS = {
   career: [["career"], [["career", "Next step", "flag"], ["career?s=practise", "Practise", "mic"], ["career?s=mirror", "Mirror", "sparkles"], ["qualifications", "Record", "badge"]]],
 };
 // the card's name, icon and colour (the same as kit/cards/registry.js) for the header over every one of its screens
-export const CARD_META = { learn: ["Learn", "book", "#6c5ce7"], wallet: ["Wallet", "star", "#ec4899"], qualifications: ["Qualifications", "badge", "#0ea5e9"], habits: ["Habits", "check", "#10b981"],
+export const CARD_META = { learn: ["Courses", "book", "#6c5ce7"], wallet: ["Wallet", "star", "#ec4899"], qualifications: ["Qualifications", "badge", "#0ea5e9"], habits: ["Habits", "check", "#10b981"],
   life_admin: ["Life Admin", "checklist", "#4f6ef7"], wellbeing: ["Wellbeing", "sun", "#a78bfa"], career: ["Career", "briefcase", "#f59e0b"], fitness: ["Fitness", "dumbbell", "#f2701f"] };
 /** The card whose screens include this route, or null. The first card listing it wins, so a shared button lands where its card is. */
 export const cardOf = (route) => Object.entries(CARD_BARS).find(([, [routes]]) => routes.includes(route))?.[0] || null;
