@@ -3899,3 +3899,26 @@ body.app-body::before { content: ""; position: fixed; inset: 0; z-index: -1; poi
   .ib-bell em { animation: none; }
   :root:root:root body :is(.btn, .ph-tool, .sl-tile, .mini-folders a, .pt-explore a, .ph-stat, .sj-card, .rd-card, .ph-cta):active { scale: none; }
 }
+
+/* ---------- Sliding tabs, word-by-word answers, toasts and tick boxes (after transitions.dev, MIT) ---------- */
+.g-slide { position: relative; }
+.g-pill { position: absolute; left: 0; top: 0; border-radius: 12px; pointer-events: none; z-index: 0; }
+.g-pill.is-live { transition: transform .25s cubic-bezier(.22, 1, .36, 1), width .25s cubic-bezier(.22, 1, .36, 1); }
+.g-slide > button { position: relative; z-index: 1; }
+:root:root:root body .app-nav.g-slide > .g-pill { background: rgba(var(--ink-rgb), .07); }
+:root:root:root body .app-nav.g-slide > [data-tab][aria-selected="true"] { background: transparent !important; }
+:root:root:root body #view .g-slide:not(.app-nav) > .g-pill { background: var(--fg); }
+:root:root:root body #view#view#view .g-slide > button[aria-pressed="true"] { background: transparent !important; border-color: transparent !important; color: var(--bg) !important; }
+:root { --stream-fade: .35s; --stream-blur: 3px; --stream-ease: ease; }
+.t-stream-w { opacity: 0; filter: blur(var(--stream-blur)); transition: opacity var(--stream-fade) var(--stream-ease), filter var(--stream-fade) var(--stream-ease); }
+.t-stream-w.is-in { opacity: 1; filter: blur(0); }
+.gx-toast { animation: g-toast .4s cubic-bezier(.22, 1, .36, 1) both; }
+.gx-toast.out { animation: none; }
+@keyframes g-toast { from { opacity: 0; translate: 0 16px; scale: .96; filter: blur(4px); } }
+:root body input[type="checkbox"]:checked { animation: g-tick .3s cubic-bezier(.34, 1.56, .64, 1); }
+@keyframes g-tick { from { scale: .7; } }
+@media (prefers-reduced-motion: reduce) {
+  .g-pill.is-live { transition: none; }
+  .t-stream-w { transition: none !important; filter: none !important; opacity: 1 !important; }
+  .gx-toast, :root body input[type="checkbox"]:checked { animation: none; }
+}

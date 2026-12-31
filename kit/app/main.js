@@ -398,6 +398,7 @@ function tabify(name) {
     bar.innerHTML = tabs.filter(([id]) => present.includes(id)).map(([id, l]) => `<button type="button" role="tab" data-tab="${id}" aria-selected="false">${esc(l)}</button>`).join("");
     bar.setAttribute("role", "tablist");
     bar.onclick = (e) => { const b = e.target.closest("[data-tab]"); if (!b) return; haptic("tap"); show(b.dataset.tab); scrollTo({ top: 0, behavior: "smooth" }); };
+    import("./motion.js").then((m) => m.slide(bar)).catch(() => {});
   }
   show(cur);
 }

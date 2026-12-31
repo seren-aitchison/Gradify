@@ -20,3 +20,37 @@ export function play(root) {
 
 // iOS only shows a pressed state (:active) while something listens for touches
 globalThis.addEventListener?.("touchstart", () => {}, { passive: true });
+
+// Sliding tabs (the idea from transitions.dev, MIT): one pill that glides to whichever tab or chip is chosen.
+export function slide(row) {
+  if (!row || row.querySelector(":scope > .g-pill")) return;
+  const pill = row.ownerDocument.createElement("span");
+  pill.className = "g-pill"; pill.setAttribute("aria-hidden", "true");
+  row.classList.add("g-slide"); row.prepend(pill);
+  const put = () => {
+    const on = row.querySelector(':scope > [aria-selected="true"], :scope > [aria-pressed="true"]');
+    if (!on || !on.offsetWidth) return;
+    Object.assign(pill.style, { width: `${on.offsetWidth}px`, height: `${on.offsetHeight}px`, transform: `translate(${on.offsetLeft}px, ${on.offsetTop}px)` });
+  };
+  put();
+  void pill.offsetWidth; pill.classList.add("is-live"); // the first placing is instant; later ones glide
+  const win = row.ownerDocument.defaultView;
+  new win.MutationObserver(put).observe(row, { subtree: true, attributes: true, attributeFilter: ["aria-selected", "aria-pressed"] });
+  win.requestAnimationFrame?.(put);
+}
+
+// an answer arrives word by word (streaming text, transitions.dev)
+export function stream(el) {
+  if (!el || el.children.length) return; // plain text only: links and markup are left as they are
+  const words = el.textContent.split(/(\s+)/);
+  el.textContent = "";
+  let i = 0;
+  for (const w of words) {
+    if (!w.trim()) { el.append(w); continue; }
+    const s = el.ownerDocument.createElement("span");
+    s.className = "t-stream-w"; s.textContent = w; s.style.transitionDelay = `${Math.min(i++ * 35, 1400)}ms`;
+    el.append(s);
+  }
+  void el.offsetWidth;
+  el.querySelectorAll(".t-stream-w").forEach((s) => s.classList.add("is-in"));
+}

@@ -295,6 +295,7 @@ export function wireAsk(view, m, ctx = {}) {
     const a = answer(q, { concepts: m.concepts, preds: m.preds, prio: m.prio, intel: m.intel, dailyMinutes: m.dailyMinutes, existing: m.blocks, now: Date.now() });
     out.innerHTML = `<p class="i-q">${esc(q)}</p><p class="i-lead">${esc(a.lead)}</p>${a.items.length ? `<ol>${a.items.map((x) => `<li>${x.href ? `<a href="${esc(x.href)}">` : "<span>"}<b>${esc(x.title)}</b>${x.detail ? `<em>${esc(x.detail)}</em>` : ""}${x.href ? "</a>" : "</span>"}</li>`).join("")}</ol>` : ""}${a.note ? `<p class="small muted">${esc(a.note)}</p>` : ""}`;
     out.classList.remove("in"); void out.offsetWidth; out.classList.add("in");
+    import("./motion.js").then((m) => m.stream(out.querySelector(".i-lead"))).catch(() => {});
     // Gradify AI (Claude) on top, when signed in: it sees the same model and can only point to the actions above
     if (!ctx.ai) { out.insertAdjacentHTML("beforeend", `<p class="small muted">${ctx.signin ? `<a href="#/account">Sign in</a> and Gradify AI will add its own answer, worked out from this same data.` : ""}</p>`); return; }
     const box = document.createElement("div");
@@ -303,6 +304,7 @@ export function wireAsk(view, m, ctx = {}) {
     askCoach(ctx.store, m, q, turns.slice(-6)).then((r) => {
       turns.push({ role: "learner", text: q }, { role: "coach", text: r.answer });
       box.innerHTML = `<span class="kicker">${icon("sparkles")}Gradify AI</span><p class="i-coach-a">${esc(r.answer)}</p>${r.actions.length ? `<ol class="i-coach-acts">${r.actions.map((a) => `<li><a href="${esc(a.item.href)}" data-haptic="tap"><b>${esc(a.item.title)}</b><em>${esc(a.why)}</em><span>${a.item.mins} min →</span></a></li>`).join("")}</ol>` : ""}<p class="small muted">Gradify AI answers only from your data above, and can't change your plan: it can only suggest what Gradify already offered.</p>`;
+      import("./motion.js").then((m) => m.stream(box.querySelector(".i-coach-a"))).catch(() => {});
       box.querySelectorAll("[data-haptic]").forEach((x) => x.addEventListener("click", () => haptic("tap")));
     }).catch((e) => { box.innerHTML = `<span class="kicker">${icon("sparkles")}Gradify AI</span><p class="small muted">${esc(e.message)}${e.upgrade ? ' <a href="/pricing.html">See plans</a>' : ""}</p>`; });
   };

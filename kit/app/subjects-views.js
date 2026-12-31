@@ -110,6 +110,7 @@ function subjectFilter(view) {
     });
   };
   box.addEventListener("input", show);
+  import("./motion.js").then((m) => m.slide(box.querySelector("[data-level]")?.parentElement)).catch(() => {});
   box.addEventListener("click", (e) => { const b = e.target.closest("[data-level]"); if (!b) return; level = b.dataset.level; box.querySelectorAll("[data-level]").forEach((x) => x.setAttribute("aria-pressed", String(x === b))); show(); });
 }
 
