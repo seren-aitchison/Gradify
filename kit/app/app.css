@@ -3466,3 +3466,42 @@ p:has(> .cb-r) { display: flow-root; min-height: 54px; }
 .rd-text small { font-size: 12.5px; color: var(--mute); }
 .rd-bar { display: block; height: 3px; margin-top: 2px; border-radius: 3px; background: var(--line); overflow: hidden; }
 .rd-bar i { display: block; height: 100%; background: var(--fg); }
+
+/* ==========================================================================
+   Glass: frosted, see-through surfaces over a soft wash of colour, so there is something to blur.
+   ========================================================================== */
+:root { --g-fill: color-mix(in srgb, var(--panel-strong) 58%, transparent); --g-edge: color-mix(in srgb, var(--fg) 11%, transparent); --g-shine: inset 0 1px 0 color-mix(in srgb, white 75%, transparent); --g-blur: blur(18px) saturate(1.7); --g-wash: 24%; }
+:root[data-theme="dark"] { --g-fill: color-mix(in srgb, #2a2d3b 46%, transparent); --g-edge: color-mix(in srgb, white 14%, transparent); --g-shine: inset 0 1px 0 color-mix(in srgb, white 12%, transparent); --g-wash: 36%; }
+body.app-body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background: radial-gradient(70% 38% at 0% 12%, color-mix(in srgb, #4641ff var(--g-wash), transparent), transparent 70%),
+    radial-gradient(65% 34% at 105% 36%, color-mix(in srgb, #d9468f var(--g-wash), transparent), transparent 70%),
+    radial-gradient(75% 36% at -5% 74%, color-mix(in srgb, #0f9d8a var(--g-wash), transparent), transparent 70%),
+    radial-gradient(70% 34% at 100% 96%, color-mix(in srgb, #e8791b var(--g-wash), transparent), transparent 70%); }
+:root:root:root body #view#view#view :is(.ph-sec, .ph-stat, .panel, .sj-title, .gb, .rd-card, .ph-pill, .lo-back) {
+  background: var(--g-fill) !important; -webkit-backdrop-filter: var(--g-blur); backdrop-filter: var(--g-blur);
+  box-shadow: var(--g-shine), 0 14px 30px -22px rgba(10, 12, 30, .45) !important; }
+:root:root:root body #view#view#view :is(.ph-sec, .ph-stat, .panel, .gb, .rd-card):not(.plus-lock, .lo-pro, .ss-plan, .pt-next, .pt-week, .pt-sched, .lo-due, .course-card, [data-group="Gradify AI"]) { border: 1px solid var(--g-edge) !important; }
+/* the rainbow boxes are glass too: the rainbow is drawn as a ring, so it doesn't show through the middle */
+:root:root:root body #view#view#view :is(.plus-lock, .lo-pro, .ss-plan, .pt-next, .pt-week, .pt-sched, .sl-hero, .sj-title, .ph-sec[data-group="Gradify AI"], .lo-due, .course-card, .rd-here .rd-card) {
+  position: relative; border: 2px solid transparent !important;
+  background: linear-gradient(100deg, color-mix(in srgb, #4641ff 17%, transparent), color-mix(in srgb, #f055dd 10%, transparent) 36%, color-mix(in srgb, #ff5600 9%, transparent) 66%, color-mix(in srgb, #40d4b1 15%, transparent)), var(--g-fill) !important; }
+:root:root:root body #view#view#view :is(.plus-lock, .lo-pro, .ss-plan, .pt-next, .pt-week, .pt-sched, .sl-hero, .sj-title, .ph-sec[data-group="Gradify AI"], .lo-due, .course-card, .rd-here .rd-card)::after {
+  content: ""; position: absolute; inset: -2px; border: 0; border-radius: inherit; padding: 2px; pointer-events: none; width: auto; height: auto; opacity: 1; translate: none; rotate: 0deg; transform: none;
+  background: linear-gradient(90deg, #4641ff, #8c27ca 20%, #f055dd 38%, #e52153 54%, #ff5600 70%, #ffc002 84%, #40d4b1);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); }
+/* the bars */
+@media (max-width: 1099px) {
+  :root:root:root body.app-body :is(.app-bar, .tabbar.ph-dock, .cbar) { background: var(--g-fill) !important; -webkit-backdrop-filter: blur(22px) saturate(1.8); backdrop-filter: blur(22px) saturate(1.8); }
+  :root:root:root body.app-body :is(.tabbar.ph-dock, .cbar) { border-top: 1px solid var(--g-edge) !important; }
+}
+/* folder fronts: frosted card, with the page inside showing through */
+:root:root:root body :is(.sj-front, .ph-tool > span, .sl-tile > span, .mini-folders b) { -webkit-backdrop-filter: blur(9px) saturate(1.5); backdrop-filter: blur(9px) saturate(1.5); box-shadow: inset 0 1px 0 color-mix(in srgb, white 28%, transparent), inset 0 0 0 1px color-mix(in srgb, white 14%, transparent); }
+:root:root:root body .sj-front { background: color-mix(in srgb, color-mix(in srgb, var(--site) 45%, #1b1d25) 80%, transparent) !important; }
+:root:root:root body :is(.ph-tool > span, .sl-tile > span, .mini-folders b) { background: color-mix(in srgb, var(--c, var(--site, #2c3454)) 80%, transparent) !important; }
+@media (prefers-reduced-transparency: reduce) { :root { --g-fill: var(--panel-strong); --g-blur: none; } :root[data-theme="dark"] { --g-fill: var(--panel-strong); } }
+:root:root:root body.app-body, :root:root:root body.app-body #view#view#view { background: transparent !important; }
+:root:root:root { background-color: var(--bg); }
+@media (max-width: 1099px) {
+  :root:root:root body.app-body :is(.app-bar, .tabbar.ph-dock, .cbar) { background: color-mix(in srgb, var(--g-fill) 70%, color-mix(in srgb, var(--bg) 72%, transparent)) !important; -webkit-backdrop-filter: blur(24px) saturate(1.8) !important; backdrop-filter: blur(24px) saturate(1.8) !important; }
+}
+:root:root:root body #view#view#view :is(.ph-sec, .ph-stat, .panel, .sj-title, .gb, .rd-card, .ph-pill, .lo-back, .sl-hero) { -webkit-backdrop-filter: var(--g-blur) !important; backdrop-filter: var(--g-blur) !important; }
