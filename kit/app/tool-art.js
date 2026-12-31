@@ -39,4 +39,4 @@ const ART = {
 export const toolArt = (kind) => `<svg class="ta" viewBox="0 0 80 52" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ART[kind] || ART.notes}</svg>`;
 export const TOOL_KINDS = Object.keys(ART);
 /** The colours tool cards take in turn. */
-export const TOOL_HUES = ["#2c3454", "#2e4841", "#5c4033", "#5d2e3a", "#2d4358", "#47364f", "#4a4a36", "#383c45"];
+export const TOOL_HUES = ["#4f46e5", "#0f766e", "#c2410c", "#db2777", "#1d4ed8", "#9333ea", "#15803d", "#dc2626"];

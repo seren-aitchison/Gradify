@@ -73,8 +73,8 @@ test("Today's phone top shows the date, three numbers, the next step and the sch
   assert.deepEqual([weekOf(byDay, now).studied, weekOf(byDay, now).of, weekOf(byDay, now).last7.length], [3, 14, 7]);
   const html = phoneTodayHtml({ now, lv: 32, into: 40, need: 100, due: 12, topics: [{ level: "mastered" }, { level: "new" }, { level: "new" }, { level: "new" }], byDay,
     art: "<svg class=\"g-art\"></svg>", next: { t: "Resume · Membrane transport", d: "4 cards · 32%", href: "#/study?x=<script>", cta: "Resume" }, blocks: [{ title: "DNA <i>replication</i>", start_min: 1245 }, { title: "Review 12 due cards", start_min: 1200, done: true }] });
-  assert.match(html, /g-art/); assert.doesNotMatch(html, /pt-cal/, "no calendar button"); assert.match(html, /27 Dec/); assert.match(html, /Sunday/); assert.match(html, /--p:40/);
-  assert.match(html, /<b>12<\/b><span>Cards due/); assert.match(html, /1 \/ 4/); assert.match(html, /<b>3<\/b><span>Days of 14/);
+  assert.match(html, /g-art/); assert.doesNotMatch(html, /pt-cal/, "no calendar button"); assert.match(html, /Good afternoon/); assert.doesNotMatch(html, /27 Dec/, "no date across the top"); assert.match(html, /Explore subjects/); assert.match(html, /--p:40/);
+  assert.match(html, /href="#\/stats\/reviews"/); assert.match(html, /<b>1<\/b><span>Topic mastered/); assert.match(html, /<b>3<\/b><span>Days of 14/);
   assert.ok(html.indexOf("Review 12 due cards") < html.indexOf("DNA"), "in time order");
   assert.match(html, /20:45/);
   assert.ok(!html.includes("<script>") && !html.includes("<i>replication"));

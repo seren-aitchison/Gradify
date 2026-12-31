@@ -59,7 +59,7 @@ export function liveItems(s = {}, now = Date.now()) {
   if (s.missed?.length)
     out.push({ key: `missed:${s.missed.map((m) => m.id).sort().join(",")}`, kind: "missed", title: s.missed.length === 1 ? `“${s.missed[0].title}” didn't happen` : `${s.missed.length} sessions didn't happen`, body: "That's fine. Give them a new time, or let them go.", href: "app.html#/plan", at: now, actions: ["open", "tomorrow"], group: "missed", ref: s.missed });
   if (s.dueCards > 0)
-    out.push({ key: `due:${today}`, kind: "due", title: `${s.dueCards} ${s.dueCards === 1 ? "card" : "cards"} due today`, body: `About ${Math.max(1, Math.round((s.dueCards * 25) / 60))} min.`, href: "app.html#/study", at: now, actions: ["open"], group: "due" });
+    out.push({ key: `due:${today}`, kind: "due", title: s.dueCards > 20 ? "A short set is ready" : `${s.dueCards} ${s.dueCards === 1 ? "card" : "cards"} due today`, body: `About ${s.dueCards > 20 ? 5 : Math.max(1, Math.round((s.dueCards * 25) / 60))} min.`, href: "app.html#/study", at: now, actions: ["open"], group: "due" });
   for (const f of (s.fading || []).slice(0, 5))
     out.push({ key: `fading:${today}:${f.key}`, kind: "fading", title: `${f.name} is slipping`, body: "A 3-minute review now saves relearning it.", href: `app.html#/study/t:${encodeURIComponent(f.key)}`, at: now, actions: ["open", "snooze"], group: "fading" });
   // sync: only worth saying when it's been failing a while, or offline with changes waiting a long time

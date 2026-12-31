@@ -70,7 +70,7 @@ const GROUPS = [
   ["Organise", [["Notes", "Everything you've written", "#/notes", "feather", "notes"], ["Your library", "Decks and packs", "#/library", "book", "library"], ["Collections", "Grouped your way", "#/collections", "board", "folders"], ["Community", "Shared study packs", "#/community", "people", "people"]]],
   ["Progress", [["Progress", "Mastery by topic", "#/progress", "trend", "progress"], ["Intelligence", "Forecasts and priorities", "#/intel", "sparkles", "predict"], ["History", "What you've done", "#/history", "clock", "clock"], ["Share with a parent", "Show how it's going", "#/share-progress", "people", "share"]]],
 ];
-const QUICK = [["Photo notes", "#/new", "upload", "#2c3454", "#2c3454"], ["Paste notes", "#/new", "checklist", "#2e4841", "#2e4841"], ["Flashcards", "#/study", "layers", "#5c4033", "#5c4033"], ["Voice quiz", "#/ai/voice", "mic", "#47364f", "#47364f"]];
+const QUICK = [["Photo notes", "#/new", "upload", "#4f46e5", "#4f46e5"], ["Paste notes", "#/new", "checklist", "#0f766e", "#0f766e"], ["Flashcards", "#/study", "layers", "#c2410c", "#c2410c"], ["Voice quiz", "#/ai/voice", "mic", "#9333ea", "#9333ea"]];
 
 export function renderMake(view) {
   phStyle();

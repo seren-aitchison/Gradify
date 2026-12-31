@@ -9,12 +9,12 @@ import { illustration, page as sheet, desk } from "./illustrations.js";
 import { toolArt } from "./tool-art.js";
 
 export const AREAS = [
-  { id: "subjects", name: "Revision", line: "Subjects and practice", icon: "book", colour: "#2c3454" },
-  { id: "exams", name: "Exams", line: "Dates and exam day", icon: "calendar", colour: "#5d2e3a" },
-  { id: "homework", name: "Homework", line: "What's due, and when", icon: "checklist", colour: "#5c4033" },
-  { id: "timetable", name: "Timetable", line: "Your week", icon: "grid", colour: "#2e4841" },
-  { id: "sleep", name: "Sleep", line: "Rest and how you are", icon: "moon", colour: "#2d4358" },
-  { id: "next-steps", name: "Next steps", line: "Sixth form, uni, work", icon: "route", colour: "#47364f" },
+  { id: "subjects", name: "Revision", line: "Subjects and practice", icon: "book", colour: "#4f46e5" },
+  { id: "exams", name: "Exams", line: "Dates and exam day", icon: "calendar", colour: "#db2777" },
+  { id: "homework", name: "Homework", line: "What's due, and when", icon: "checklist", colour: "#c2410c" },
+  { id: "timetable", name: "Timetable", line: "Your week", icon: "grid", colour: "#0f766e" },
+  { id: "sleep", name: "Sleep", line: "Rest and how you are", icon: "moon", colour: "#1d4ed8" },
+  { id: "next-steps", name: "Next steps", line: "Sixth form, uni, work", icon: "route", colour: "#9333ea" },
 ];
 const ART = { subjects: "folders", exams: "exam", homework: "checklist", timetable: "calendar", sleep: "moon", "next-steps": "route" };
 export const tilesHtml = () => `<div class="sl-grid">${AREAS.map((a) => `<a class="sl-tile" href="#/${a.id}" style="--c:${a.colour}"><i class="sl-pic" aria-hidden="true">${toolArt(ART[a.id])}</i><span>${icon(a.icon)}<b>${a.name}</b><small>${a.line}</small></span></a>`).join("")}</div>`;
@@ -124,6 +124,6 @@ function nextSteps(view) {
 
 const PAGES = { exams, homework, timetable, sleep, "next-steps": nextSteps };
 export async function renderStudentLife(view, id, store) {
-  if (!PAGES[id]) { view.innerHTML = `<section class="sl sl-hub"><header class="sl-hero">${desk()}<div><h1>Your Gradify</h1><p>${new Date().toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" })}</p></div></header>${tilesHtml()}</section>`; return; }
+  if (!PAGES[id]) { view.innerHTML = `<section class="sl sl-hub"><header class="sl-hero">${desk()}<div><h1>Your Gradify</h1><p>School, all in one place.</p></div></header>${tilesHtml()}</section>`; return; }
   await (PAGES[id] === exams ? exams(view, store) : PAGES[id](view));
 }

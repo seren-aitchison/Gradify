@@ -1,11 +1,11 @@
 // Gradify app: bring your notes, get a checked study pack, revise it, and watch your progress.
 // Every screen reads and writes the same store, so they always agree.
 import { TOOL_HUES } from "./tool-art.js";
-import { diagram } from "./subject-motifs.js";
 import { profileHero } from "./profile-hero.js";
 import { examSeasonLine } from "../data/compare.js";
 import { passwordFormHtml, wirePasswordForm } from "./password-form.js";
 import { heroArt } from "../ui/art.js";
+import { diagram } from "./subject-motifs.js";
 import { markNative } from "../native/bridge.js";
 import { pushDue } from "../native/widget.js";
 import { indexDecks } from "../native/shortcuts.js";
@@ -94,6 +94,7 @@ const { renderLive } = lazyModule(() => import("./live-views.js"), ["renderLive"
 const { renderClasses, renderClassStudent } = lazyModule(() => import("./class-views.js"), ["renderClasses", "renderClassStudent"]);
 const { renderAiTools } = lazyModule(() => import("./ai-views.js"), ["renderAiTools"]);
 const { renderExplain } = lazyModule(() => import("./explainback-views.js"), ["renderExplain"]);
+const { renderStats } = lazyModule(() => import("./stats-view.js"), ["renderStats"]);
 const { renderPath, renderMake, renderMe } = lazyModule(() => import("./phone-views.js"), ["renderPath", "renderMake", "renderMe"]);
 const { renderMark } = lazyModule(() => import("./photomark-views.js"), ["renderMark"]);
 const { renderMock } = lazyModule(() => import("./mock-views.js"), ["renderMock"]);
@@ -328,6 +329,7 @@ const routes = { subjects: (a, more, view) => renderSubjects(view, a, more[0], s
   ai: (a) => renderSupport((v, c) => renderAiTools(v, c, a)),
   explain: () => renderSupport((v, c) => renderExplain(v, c)),
   // the phone shell's screens (kit/app/phone-views.js): Path, Studio and Me, beside Today
+  stats: (a, more, view) => renderStats(view, a, store),
   path: () => renderSupport(renderPath), make: () => renderSupport(renderMake), me: () => renderSupport(renderMe),
   // photo marking (kit/app/photomark-views.js): photograph a handwritten answer, marked against the mark scheme; behind PHOTO_MARK_LIVE
   mark: () => renderSupport((v, c) => renderMark(v, c)),
@@ -1733,14 +1735,16 @@ async function renderToday() {
   const dueTopics = new Set(s.due.map((c) => `${c.document_id}|${c.topic || "Cards"}`)).size;
   // with no flashcards yet, the most important step across the learner's courses comes first
   const top0 = L?.next?.[0];
+  const pick = s.topics.find((t) => t.due > 0);
   const next = !s.cards.length && top0
     ? { t: esc(top0.label), d: esc(top0.why), href: esc(top0.href), cta: "Start" }
     : !s.cards.length
     ? { t: "Add your first notes", d: "Upload a PDF or paste your notes. Gradify turns them into flashcards you can trust.", href: "#/new", cta: "Add notes" }
     : shaky ? { t: `${shaky.next.label}: ${esc(shaky.topic)}`, d: esc(shaky.next.why), href: studyHref(shaky.key), cta: `Start · ${shaky.next.mins} min` }
-    : s.due.length
-      ? { t: `Review ${s.due.length} ${s.due.length === 1 ? "card" : "cards"}`, d: `About ${mins} ${mins === 1 ? "minute" : "minutes"}, across ${dueTopics} ${dueTopics === 1 ? "topic" : "topics"}. These are the cards you're about to forget: reviewing them now is what makes memory last.`, href: "#/study", cta: `Start · ${mins} min` }
-      : top ? { t: `${top.next.label}: ${esc(top.topic)}`, d: esc(top.next.why), href: stepHref(top), cta: top.next.kind === "deepen" ? "Open the deck" : `Start · ${top.next.mins} min` }
+    // never the whole backlog: one topic, a short set
+    : pick
+      ? { t: `Next up: ${esc(pick.topic)}`, d: `A short set of ${Math.min(12, pick.due)} ${Math.min(12, pick.due) === 1 ? "card" : "cards"}. One topic at a time is enough.`, href: studyHref(pick.key), cta: `Start · ${Math.max(2, Math.ceil((Math.min(12, pick.due) * SEC_PER_CARD) / 60))} min` }
+      : top ? { t: `Next up: ${esc(top.topic)}`, d: esc(top.next.why), href: stepHref(top), cta: top.next.kind === "deepen" ? "Open the deck" : `Start · ${top.next.mins} min` }
       : { t: "You're all caught up", d: "Every topic is mastered and nothing is due. Add the next lecture's notes while it's fresh.", href: "#/new", cta: "Add notes" };
   // Realistic workload: what today needs, against the time you said you have
   const capMins = profile.daily_minutes || 20;
@@ -1748,7 +1752,7 @@ async function renderToday() {
   const notReady = s.topics.reduce((a, t) => a + t.cards * (1 - t.mastery), 0);
   const needPerDay = examIn > 0 ? Math.ceil((notReady * SEC_PER_CARD * 2.5) / 60 / examIn) : null; // each card needs ~2–3 more answers
   const briefing = [];
-  if (s.cards.length) briefing.push({ ico: "clock", c: mins > capMins ? "warn" : "", t: s.due.length ? `${mins} min of reviews due today` : "No reviews due today", d: `You said you have ${capMins} min a day.${mins > capMins ? " Today needs more than that: do the oldest first and the rest will wait a day." : ""}` });
+  if (s.cards.length) briefing.push({ ico: "clock", c: mins > capMins ? "warn" : "", t: !s.due.length ? "No reviews due today" : mins > capMins ? `${capMins} minutes is enough for today` : `${mins} min of reviews today`, d: mins > capMins ? "Start with the topic above. The rest can wait." : `You said you have ${capMins} min a day.` });
   if (fading.length) briefing.push({ ico: "alert", c: "warn", t: `${fading.length} ${fading.length === 1 ? "topic is" : "topics are"} fading`, d: `${fading.slice(0, 3).map((t) => esc(t.topic)).join(", ")}. You knew ${fading.length === 1 ? "it" : "them"}, but haven't practised recently.`, href: studyHref(fading[0].key), cta: "Review" });
   if (needPerDay != null && s.cards.length) briefing.push({ ico: "calendar", c: needPerDay > capMins ? "risk" : "", t: needPerDay > capMins ? `Exam risk: you need about ${needPerDay} min a day` : `On track for your exam`, d: needPerDay > capMins ? `At ${capMins} min a day you won't reach mastery on everything in ${examIn} days. Add time in Plan, or focus on the topics below.` : `${needPerDay < 5 ? "A few minutes a day" : `About ${needPerDay} min a day`} keeps every topic on course for mastery in ${examIn} days.`, href: needPerDay > capMins ? "#/plan" : null, cta: "Open Plan" });
   const hour = new Date().getHours();
@@ -1778,7 +1782,7 @@ async function renderToday() {
   const insightNow = !firstRun && compassTime() ? insightFor(X, reviews) : null;
   // on the phone shell the top of Today is the new one (kit/app/phone-today.js); everything below it is unchanged
   const PT = PHONE_SHELL_LIVE && matchMedia("(max-width: 700px)").matches
-    ? await Promise.all([import("./phone-today.js"), import("./phone-style.js")]).then(([t, st]) => { st.phStyle(); return t.phoneTodayHtml({ lv, into, need, due: s.due.length, topics: s.topics, byDay: s.byDay, next, blocks, art: heroArt(firstRun ? "path" : mo.n ? "streak" : "cards") }); }).catch(() => "") : "";
+    ? await Promise.all([import("./phone-today.js"), import("./phone-style.js")]).then(([t, st]) => { st.phStyle(); return t.phoneTodayHtml({ lv, into, need, due: s.due.length, reviewed: reviews.filter((r) => new Date(r.reviewed_at).toDateString() === new Date().toDateString()).length, topics: s.topics, byDay: s.byDay, next, blocks, courses: LIVE_COURSES, art: heroArt(firstRun ? "path" : mo.n ? "streak" : "cards") }); }).catch(() => "") : "";
   view.innerHTML = `<section class="today">
     ${PT || `<div class="today-head"><div><span class="kicker lo-kicker">${icon("home")}Command Centre · ${fmtDate(Date.now(), { weekday: "long", day: "numeric", month: "long" })}</span>
       <h1>${hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"}${profile.display_name ? `, ${esc(profile.display_name)}` : ""} <span class="wave" aria-hidden="true">👋</span></h1>
@@ -2102,8 +2106,8 @@ async function renderLearning() {
     <h2 class="lo-h">Flashcards from your notes</h2>
     ${s.cards.length ? `<article class="panel glass"><div class="deck-stats">
         <div><b>${s.docs.length}</b><span>${s.docs.length === 1 ? "deck" : "decks"}</span></div><div><b>${s.cards.length}</b><span>cards</span></div>
-        <div><b>${s.due.length}</b><span>due now</span></div><div><b>${s.learned.length}</b><span>learned</span></div></div>
-        <div class="row-actions">${s.due.length ? `<a class="btn btn-light lg btn-sm" href="#/study"><span>Review ${s.due.length} due</span></a>` : ""}<a class="btn btn-ghost lg btn-sm" href="#/library"><span>Open your library</span></a><a class="btn btn-ghost lg btn-sm" href="#/new"><span>Add notes</span></a></div></article>`
+        <div><b>${s.learned.length}</b><span>learned</span></div></div>
+        <div class="row-actions">${s.due.length ? `<a class="btn btn-light lg btn-sm" href="#/study"><span>${s.due.length > 12 ? "Quick review" : `Review ${s.due.length} due`}</span></a>` : ""}<a class="btn btn-ghost lg btn-sm" href="#/library"><span>Open your library</span></a><a class="btn btn-ghost lg btn-sm" href="#/new"><span>Add notes</span></a></div></article>`
       : `<article class="panel glass lo-empty"><h3>Turn your own notes into flashcards</h3><p class="sub">Paste or upload notes and Gradify makes flashcards, each checked against what you wrote, then schedules your reviews.</p><a class="btn btn-light lg btn-sm" href="#/new"><span>Add notes</span></a></article>`}
     ${courses.length ? `<h2 class="lo-h">More Gradify courses</h2><div class="mini-folders">${courseFolders(L, 12)}</div>` : ""}
   </section>`;

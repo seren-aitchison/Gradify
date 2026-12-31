@@ -190,7 +190,7 @@ function nextStep({ level, fresh, due, misconceptions, weakest, dims, retention,
     why: `You were sure about ${misconceptions.length === 1 ? "an answer" : `${misconceptions.length} answers`} that turned out wrong. Fixing a misunderstanding early stops it spreading to later topics.` };
   if (level === "fading") return { kind: "review", label: "Review before you forget", mins: Math.max(3, Math.ceil(((due || 4) * 25) / 60)),
     why: `You'd remember about ${pct(retention)} of it if tested now. A short review costs far less than relearning it later.` };
-  if (level === "new") return { kind: "learn", label: `Start with ${Math.min(fresh, 10)} new cards`, mins: Math.max(3, Math.ceil((Math.min(fresh, 10) * 25) / 60)),
+  if (level === "new") return { kind: "learn", label: `Start with ${Math.min(fresh, 10)} new ${Math.min(fresh, 10) === 1 ? "card" : "cards"}`, mins: Math.max(3, Math.ceil((Math.min(fresh, 10) * 25) / 60)),
     why: "You haven't been tested on this topic yet, so Gradify can't tell what you know." };
   if (due > 0) return { kind: "review", label: `Review ${due} due ${due === 1 ? "card" : "cards"}`, mins: Math.max(2, Math.ceil((due * 25) / 60)),
     why: "These cards are due: reviewing them now, just before you'd forget, is what makes memory last." };
