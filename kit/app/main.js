@@ -266,7 +266,7 @@ function markLocks() {
 // ⌘K search: kit/app/app-nav.js
 const appNav = mountAppNav({ sections: SECTIONS, settings: SETTINGS, screenOf, sectionOf, icon, haptic, appName: SITE || "Gradify", afterPaint: () => markLocks(), advanced: ADVANCED, store: async () => store });
 // the phone shell (docs/PHONE-SHELL.md): four tabs and the Gradify card stack on a phone. Off until PHONE_SHELL_LIVE is true.
-if (PHONE_SHELL_LIVE) import("./phone-shell.js").then(async (m) => { (await import("./phone-style.js")).phStyle(); m.mountPhoneDock({ getStates: async () => (await spineData()).x.states, haptic }); }).catch((e) => console.warn("Phone shell", e?.message));
+if (PHONE_SHELL_LIVE) import("./phone-shell.js").then(async (m) => { (await import("./phone-style.js")).phStyle(); m.mountPhoneDock({ haptic }); }).catch((e) => console.warn("Phone shell", e?.message));
 // the floating quick tools: a timer that keeps running between screens, a quick note, capture and search
 mountQuickDock({ app: location.pathname, store: async () => store });
 // "From your phone" on Today: the workspace tab opens at the same point on the page it was at on the other device
@@ -307,10 +307,10 @@ mountQuickKeys({ app: location.pathname, store: async () => store });
 const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/pricing.html" : "https://getgradify.com/pricing.html";
 
 // ---------- Router ----------
-const NO_SPOTS = new Set(["examq", "papers", "subjects", "subject", "cards", "welcome", "start", "study", "swipe", "review", "print", "card", "id", "invite", "shared"]);   // screens that are a session or a card, not a page
+const NO_SPOTS = new Set(["examq", "papers", "subjects", "subject", "cards", "exams", "homework", "timetable", "sleep", "next-steps", "welcome", "start", "study", "swipe", "review", "print", "card", "id", "invite", "shared"]);   // screens that are a session or a card, not a page
 const routes = { subjects: (a, more, view) => renderSubjects(view, a, more[0], store),
     subject: (a, more, view) => renderSubjects(view, a, more[0], store),
-    examq: (a, more, view) => renderExamQ(view, a, more[0], store), mywork: (a, more, view) => renderMyWork(view), invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a, more, view) => renderWelcome(a, welcomeDeps(view)), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute, cards: renderCardsRoute, wallet: renderWalletRoute,
+    examq: (a, more, view) => renderExamQ(view, a, more[0], store), mywork: (a, more, view) => renderMyWork(view), invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a, more, view) => renderWelcome(a, welcomeDeps(view)), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute, cards: renderCardsRoute, exams: studentRoute("exams"), homework: studentRoute("homework"), timetable: studentRoute("timetable"), sleep: studentRoute("sleep"), "next-steps": studentRoute("next-steps"), wallet: renderWalletRoute,
   // Gradify Learn (learn.html, docs/LEARN.md) is its own page: students and parents use it without an account
   classroom: (a, more, view) => location.replace("/learn.html"),
   habits: () => renderSupport(renderHabits), wellbeing: () => renderSupport(renderWellbeing), recovery: () => renderSupport(renderFitness), fitness: (a) => renderSupport((v, c) => import("./fitness/shell.js").then((m) => m.renderFitnessApp(v, c, a))), admin: () => renderSupport(renderAdmin),
@@ -2180,12 +2180,11 @@ async function spineData() {
   const names = Object.fromEntries((catalogue || []).map((c) => [c.slug, c.name]));
   return { x: spineContext({ s, m, profile, learner: learnerOf(profile), events, reviews }), reviews, attempts, names };
 }
-async function renderCardsRoute() {
-  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
-  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
-  const mine = routeSeq, { x, reviews } = await spineData(); if (mine !== routeSeq) return;
-  updateFab(x); await renderCards(view, spineCtx(x, { reviews }));
+// Your Gradify and its pages: revision, exams, homework, timetable, sleep and next steps (kit/app/student-life.js)
+function studentRoute(id) {
+  return async () => { const view = routeStage, mine = routeSeq, m = await import("./student-life.js"); if (mine === routeSeq) await m.renderStudentLife(view, id, store); };
 }
+async function renderCardsRoute() { await studentRoute("cards")(); }
 async function renderWalletRoute() {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
   const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's

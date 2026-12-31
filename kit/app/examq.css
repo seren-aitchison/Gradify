@@ -12,7 +12,7 @@
 .xq-list a { display: grid; grid-template-columns: 1fr auto; gap: 8px 12px; align-items: center; padding: 14px 16px; border-radius: 16px; border: 1px solid rgba(var(--ink-rgb), .12); color: inherit; text-decoration: none; }
 .xq-list span { font-size: 13px; }
 .xq-bar { display: block; grid-column: 1 / -1; height: 8px; border-radius: 4px; background: rgba(var(--ink-rgb), .1); overflow: hidden; }
-.xq-bar i { display: block; width: var(--p); height: 100%; background: linear-gradient(90deg, #4641ff, #f055dd); }
+.xq-bar i { display: block; width: var(--p); height: 100%; background: linear-gradient(90deg, #27317a, #0f766e); }
 .xq-q { display: grid; gap: 8px; }
 .xq-num { display: flex; gap: 4px; margin: 6px 0 0; font-size: 15px; }
 .xq-num span { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 7px; border: 2px solid var(--fg); font-variant-numeric: tabular-nums; }

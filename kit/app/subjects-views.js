@@ -17,9 +17,11 @@ const css = () => `<link rel="stylesheet" href="${new URL("subjects.css", import
 export const SITE_COLOUR = { art: "f055dd", biology: "6aa84f", chemistry: "6aa84f", physics: "6aa84f", ecology: "6aa84f", maths: "69bbff", law: "9f2f17", business: "674ea6", finance: "783f04",
   engineering: "ff5600", literature: "8c27ca", health: "0e98e5", history: "b0703a", music: "a4834a", sport: "0c26b8", psychology: "bbabbe", sociology: "a44a99", computing: "666666", design: "e52153", spanish: "dd7d6b",
   french: "dd7d6b", german: "dd7d6b", geography: "3a7ca5", economics: "2f7f6f" };
-const tint = (s) => `--site:#${SITE_COLOUR[s.course] || "4641ff"}`;
+// a subject keeps its site's colour; the pinks and pale ones are shown in a deeper, more neutral shade of it
+const SHADE = { f055dd: "6d28d9", e52153: "9f1239", a44a99: "5b21b6", bbabbe: "475569", dd7d6b: "9a3412" };
+export const tint = (s) => { const c = SITE_COLOUR[s.course] || "4641ff"; return `--site:#${SHADE[c] || c}`; };
 // Gradify's own mark for a subject: three arches in the spectrum's light colours
-export const art = (s) => `<svg viewBox="0 0 200 90" aria-hidden="true" preserveAspectRatio="xMaxYMax slice">${["#ffc002", "#f055dd", "#40d4b1"].map((c, i) => `<circle cx="${150 - i * 34}" cy="${92 + (s.name.length % 3) * 6}" r="${58 - i * 12}" fill="none" stroke="${c}" stroke-width="11"/>`).join("")}</svg>`;
+export const art = (s) => `<svg viewBox="0 0 200 90" aria-hidden="true" preserveAspectRatio="xMaxYMax slice">${["#fbbf24", "#60a5fa", "#2dd4bf"].map((c, i) => `<circle cx="${150 - i * 34}" cy="${92 + (s.name.length % 3) * 6}" r="${58 - i * 12}" fill="none" stroke="${c}" stroke-width="11"/>`).join("")}</svg>`;
 const local = (d) => new Date(`${d}T12:00:00`);
 const dayKey = (t) => new Date(t).toLocaleDateString("en-CA");
 

@@ -5,7 +5,8 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { JSDOM } from "jsdom";
 import { PHONE_SHELL_LIVE } from "../kit/app/phone-flag.js";
-import { TABS, tabOf, stackRows, stackHtml, CARD_ROUTE } from "../kit/app/phone-shell.js";
+import { TABS, tabOf, stackHtml } from "../kit/app/phone-shell.js";
+import { AREAS, groupHomework, hoursSlept, daysTo, UCAS } from "../kit/app/student-life.js";
 import { CARDS } from "../kit/cards/registry.js";
 
 test("the shell is switched on, and only by this one flag", async () => {
@@ -30,13 +31,18 @@ test("every screen in the app's sections belongs to a tab, so the dock never los
   assert.equal(tabOf(""), "today");
 });
 
-test("the card stack lists active cards, cards to add, and how many are for later", () => {
-  const states = CARDS.map((c, i) => ({ id: c.id, name: c.name, icon: c.icon, colour: c.colour, status: c.id === "learn" ? "active" : i < 3 ? "available" : "locked" }));
-  const r = stackRows(states);
-  assert.equal(r.live.length, 1); assert.equal(r.add.length, 2); assert.equal(r.laterCount, states.length - 3);
-  const html = stackHtml(states);
-  assert.match(html, /Your Gradify/); assert.match(html, /for later/); assert.match(html, /Wallet/);
-  for (const c of CARDS) assert.ok(CARD_ROUTE[c.id], `${c.id} has a place to open`);
+test("Your Gradify offers the parts of a student's life, each leading to a page", () => {
+  const html = stackHtml();
+  assert.deepEqual(AREAS.map((a) => a.name), ["Revision", "Exams", "Homework", "Timetable", "Sleep", "Next steps"]);
+  for (const a of AREAS) assert.ok(html.includes(`href="#/${a.id}"`), a.id);
+  assert.doesNotMatch(html, /Wallet|Life Admin|Qualifications|Fitness/);
+});
+
+test("homework is grouped by when it's due, sleep is counted across midnight, and the UCAS dates are the published ones", () => {
+  const now = Date.parse("2026-12-31T12:00:00"), h = (due, done = false) => ({ id: due, title: due, due, done });
+  assert.deepEqual(groupHomework([h("2027-02-01"), h("2027-01-02"), h("2026-12-20"), h("2026-12-01", true)], now).map(([n]) => n), ["Overdue", "This week", "Later", "Done"]);
+  assert.equal(hoursSlept("22:30", "07:00"), 8.5); assert.equal(hoursSlept("01:00", "07:30"), 6.5);
+  assert.equal(daysTo(UCAS[1][0], now), 13); assert.equal(UCAS[1][0], "2027-01-13");
 });
 
 test("Path, Studio and Me draw from what the app has, escape it, and write nothing", async () => {

@@ -3,7 +3,7 @@
    Markup: .study-session > .flash-card (.kicker, .fc-front, .fc-type, .fc-typed, .fc-back), then .sure
    (how sure are you?) before the answer and .rate4 (Again / Hard / Good / Easy) after it. */
 .study-session kbd { font: 11px var(--mono); padding: 1px 6px; border-radius: 5px; border: 1px solid currentColor; opacity: .5; }
-.flash-card { min-height: 320px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 16px; text-align: center; padding: 32px; border-radius: 12px; border: 1px solid transparent; background: linear-gradient(115deg, rgba(70, 65, 255, .2), rgba(240, 85, 221, .13) 50%, rgba(255, 86, 0, .15)) padding-box, linear-gradient(#0d0d0d, #0d0d0d) padding-box, linear-gradient(90deg, #4641ff, #f055dd 40%, #ff5600 75%, #ffc002) border-box; background: linear-gradient(115deg, rgba(70, 65, 255, .2), rgba(240, 85, 221, .13) 50%, rgba(255, 86, 0, .15)) padding-box, linear-gradient(light-dark(#ffffff, #0d0d0d), light-dark(#ffffff, #0d0d0d)) padding-box, linear-gradient(90deg, #4641ff, #f055dd 40%, #ff5600 75%, #ffc002) border-box; box-shadow: 0 20px 60px -30px rgba(240, 85, 221, .45); }
+.flash-card { min-height: 320px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 16px; text-align: center; padding: 32px; border-radius: 12px; border: 1px solid transparent; background: linear-gradient(115deg, rgba(70, 65, 255, .2), rgba(240, 85, 221, .13) 50%, rgba(255, 86, 0, .15)) padding-box, linear-gradient(#0d0d0d, #0d0d0d) padding-box, linear-gradient(90deg, #27317a, #0f766e 40%, #b45309 75%, #b45309) border-box; background: linear-gradient(115deg, rgba(70, 65, 255, .2), rgba(240, 85, 221, .13) 50%, rgba(255, 86, 0, .15)) padding-box, linear-gradient(light-dark(#ffffff, #0d0d0d), light-dark(#ffffff, #0d0d0d)) padding-box, linear-gradient(90deg, #27317a, #0f766e 40%, #b45309 75%, #b45309) border-box; box-shadow: 0 20px 60px -30px rgba(240, 85, 221, .45); }
 .fc-front { margin: 0; font-size: clamp(22px, 3vw, 30px); font-weight: 600; letter-spacing: -.02em; line-height: 1.3; max-width: 22em; }
 .fc-back { margin: 0; font-size: 19px; color: var(--fg); max-width: 30em; line-height: 1.5; padding-top: 16px; border-top: 1px solid var(--line); }
 .rate4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
@@ -31,7 +31,7 @@
    screen's own resolution: as sharp on a 4K or Retina display as on any other. */
 @property --lg-a { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
 .study-session {
-  --lg-spectrum: conic-gradient(from var(--lg-a), #4641ff, #8b3dff, #f055dd, #ff5a4d, #ff8a00, #ffc002, #1fae8c, #3c78d8, #4641ff);
+  --lg-spectrum: conic-gradient(from var(--lg-a), #27317a, #8b3dff, #0f766e, #ff5a4d, #ff8a00, #b45309, #1fae8c, #3c78d8, #27317a);
   --lg-fill: light-dark(rgba(255, 255, 255, .58), rgba(24, 24, 34, .46));
   --lg-fill-strong: light-dark(rgba(255, 255, 255, .78), rgba(30, 30, 42, .62));
   --lg-hi: light-dark(rgba(255, 255, 255, .95), rgba(255, 255, 255, .32));
@@ -75,7 +75,7 @@
 .flash-card.shown { animation: lg-turn-over .5s var(--lg-ease) both; }
 .flash-card .fc-front { font-size: clamp(24px, 3.2vw, 34px); letter-spacing: -.025em; text-wrap: balance; }
 .flash-card .fc-back { font-size: 20px; text-wrap: pretty; border-top: 0; padding-top: 18px; position: relative; }
-.flash-card .fc-back::before { content: ""; position: absolute; top: 0; left: 50%; width: min(240px, 60%); height: 1px; translate: -50% 0; background: linear-gradient(90deg, transparent, #4641ff, #f055dd, #ff8a00, transparent); opacity: .7; }
+.flash-card .fc-back::before { content: ""; position: absolute; top: 0; left: 50%; width: min(240px, 60%); height: 1px; translate: -50% 0; background: linear-gradient(90deg, transparent, #27317a, #0f766e, #ff8a00, transparent); opacity: .7; }
 
 /* buttons: glass pills, each tinted by what it means */
 .rate4, .sure { gap: 10px; }

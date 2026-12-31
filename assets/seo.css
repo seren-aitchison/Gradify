@@ -37,7 +37,7 @@ main.seo .note { border: 1px solid var(--line); border-radius: var(--radius); pa
 main.seo, .tool { --tile: #fff; --group: #efeefb; --tile-edge: rgba(22, 22, 48, .07); --tile-shadow: 0 1px 2px rgba(22, 22, 48, .06), 0 4px 14px rgba(22, 22, 48, .05);
   --ink: #0d0d1f; --sub: #4a4a63; --ok: #12a150; --bad: #e5484d; --accent: #4641ff;
   --c70: #4641ff; --c60: #d6309a; --c50: #f25a14; --c40: #d99100; --c0: #e5484d;
-  --brand: linear-gradient(135deg, #4641ff 0%, #9b3cf0 42%, #e0409f 72%, #ff6a2b 100%); --tile-r: 12px; }
+  --brand: linear-gradient(135deg, #27317a 0%, #3730a3 42%, #1d4ed8 72%, #b45309 100%); --tile-r: 12px; }
 :root[data-theme="dark"] main.seo, :root[data-theme="dark"] .tool { --tile: #16161f; --group: #0c0c14; --tile-edge: rgba(255, 255, 255, .08); --tile-shadow: none;
   --ink: #fff; --sub: #b4b4c8; --ok: #3ddc84; --bad: #ff6b6b; --accent: #8a87ff; --c70: #8a87ff; --c60: #ff6cc4; --c50: #ff8a4c; --c40: #ffc24d; --c0: #ff6b6b; }
 .tool input, .tool select { font: inherit; font-size: 17px; color: var(--ink); background: var(--tile); border: 1px solid var(--tile-edge); border-radius: 12px; padding: 13px 14px; min-width: 0; box-shadow: 0 1px 2px rgba(0, 0, 0, .04); transition: border-color .15s; }
@@ -127,7 +127,7 @@ ul.check { list-style: none; padding: 0; } ul.check li { padding: 6px 0; border-
 ul.check li[hidden] { display: none; }
 ul.check label { display: flex; gap: 10px; align-items: flex-start; font-size: 16px; color: var(--fg); cursor: pointer; margin: 0; }
 ul.check input { width: 20px; height: 20px; flex: none; margin-top: 3px; accent-color: #f055dd; }
-.tool-progress { height: 8px; border-radius: 99px; background: var(--line); margin-top: 8px; overflow: hidden; } .tool-progress span { display: block; height: 100%; background: linear-gradient(90deg, #4641ff, #f055dd); }
+.tool-progress { height: 8px; border-radius: 99px; background: var(--line); margin-top: 8px; overflow: hidden; } .tool-progress span { display: block; height: 100%; background: linear-gradient(90deg, #27317a, #0f766e); }
 .briefs { padding-left: 20px; } .briefs h2 { font-size: 19px; margin-top: 22px; }
 .bookmarklet a { cursor: grab; }
 /* topic pages */
@@ -197,7 +197,7 @@ html.focus main.seo { padding-top: 16px; }
 .before-after > div:last-child { border-color: #f055dd; } a.chip { text-decoration: none; }
 .term-list { columns: 3 180px; padding-left: 18px; } .term-list li { break-inside: avoid; }
 .rbars { list-style: none; padding: 0; } .rbars li { display: grid; grid-template-columns: minmax(120px, 34%) 1fr 48px; gap: 10px; align-items: center; padding: 4px 0; font-size: 14px; }
-.rb { height: 12px; background: var(--line); border-radius: 99px; overflow: hidden; } .rb i { display: block; height: 100%; background: linear-gradient(90deg, #4641ff, #f055dd); } .rb-n { text-align: right; font-variant-numeric: tabular-nums; color: var(--fg); }
+.rb { height: 12px; background: var(--line); border-radius: 99px; overflow: hidden; } .rb i { display: block; height: 100%; background: linear-gradient(90deg, #27317a, #0f766e); } .rb-n { text-align: right; font-variant-numeric: tabular-nums; color: var(--fg); }
 /* batch 4: callouts that lead to the next step */
 .tool-callout, .core-rule { border: 1px solid var(--line-strong); border-left: 3px solid #4641ff; border-radius: 12px; padding: 10px 14px; margin: 14px 0; background: var(--panel); color: var(--fg) !important; }
 .tool-callout span { color: var(--faint); font-size: 14px; }
@@ -396,7 +396,7 @@ main.seo .g-action-text p a { color: var(--g-accent); font-weight: 600; }
 main.seo aside.cta-box { margin-top: 44px; }
 /* the short answer at the top: a tile with the Gradify gradient down its edge */
 main.seo .answer { position: relative; border: 1px solid var(--tile-edge); border-radius: var(--tile-r); background: var(--tile); box-shadow: var(--tile-shadow); padding: 16px 18px 16px 24px; color: var(--ink); overflow: hidden; }
-main.seo .answer::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: linear-gradient(180deg, #4641ff, #9b3cf0 40%, #e0409f 70%, #ff6a2b); }
+main.seo .answer::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: linear-gradient(180deg, #27317a, #3730a3 40%, #1d4ed8 70%, #b45309); }
 /* tiles */
 main.seo .note, main.seo .card, main.seo .flash, main.seo .resume, main.seo .quiz-live, main.seo .drill, main.seo .stage-grid > div, main.seo .before-after > div,
 main.seo .glance dl > div, main.seo .takeaway, main.seo .self-test, main.seo .cite, main.seo .tool-callout, main.seo .core-rule, main.seo .pitfalls, main.seo .series-nav {
@@ -457,7 +457,7 @@ main.seo .where-next h2 { margin-bottom: 0; }
 @media (max-width: 560px) { main.seo .related ul.cards { grid-template-columns: 1fr; gap: 10px; } main.seo .related ul.cards > li { padding: 16px 56px 16px 18px; } }
 /* the email opt-in: a soft wash of the brand colours, a white field and a gradient button */
 main.seo .optin { position: relative; border: 1px solid var(--tile-edge); border-radius: 12px; padding: 22px; box-shadow: var(--tile-shadow);
-  background: linear-gradient(135deg, color-mix(in srgb, #4641ff 9%, var(--tile)), color-mix(in srgb, #e0409f 8%, var(--tile)) 60%, color-mix(in srgb, #ff6a2b 8%, var(--tile))); }
+  background: linear-gradient(135deg, color-mix(in srgb, #27317a 9%, var(--tile)), color-mix(in srgb, #1d4ed8 8%, var(--tile)) 60%, color-mix(in srgb, #b45309 8%, var(--tile))); }
 main.seo .optin h2 { font-size: 21px; color: var(--ink); }
 main.seo .optin p { color: var(--sub); }
 main.seo .optin input { background: var(--tile); border: 1px solid var(--tile-edge); border-radius: 99px; padding: 12px 18px; color: var(--ink); }
@@ -1063,12 +1063,12 @@ main.seo .topic-exam .ex-from { font-size: 13px; color: rgba(var(--ink-rgb), .7)
    (main.seo:has(#glance)); every gradient has a flat colour before it. ---------- */
 :root:not(#gl) main.seo:has(#glance) .answer { color: #fff; border: 0; padding: 22px 24px; background: #2a1f9e;
   background: radial-gradient(30% 70% at 100% 0%, rgba(255, 184, 0, .7), transparent 72%), radial-gradient(38% 120% at 100% 100%, #ff4d6d, transparent 75%),
-    linear-gradient(100deg, #241a8c 0%, #2a1f9e 60%, #6a3ff0 84%, #f055dd 100%);
+    linear-gradient(100deg, #241a8c 0%, #2a1f9e 60%, #6a3ff0 84%, #0f766e 100%);
   box-shadow: inset 0 1px 0 rgba(255, 250, 246, .3), 0 22px 40px -26px #2a1f9e; }
 :root:not(#gl) main.seo:has(#glance) .answer::before { width: auto; inset: 0; background: linear-gradient(105deg, transparent 48%, rgba(255, 250, 246, .12) 56%, transparent 64%); }
 :root:not(#gl) main.seo:has(#glance) .answer { padding-right: min(36%, 300px); }
 @media (max-width: 640px) { :root:not(#gl) main.seo:has(#glance) .answer { padding: 18px 18px 54px;
-  background: radial-gradient(70% 46% at 100% 100%, rgba(255, 184, 0, .75), transparent 75%), linear-gradient(180deg, #241a8c 0%, #2a1f9e 64%, #6a3ff0 86%, #f055dd 100%); } }
+  background: radial-gradient(70% 46% at 100% 100%, rgba(255, 184, 0, .75), transparent 75%), linear-gradient(180deg, #241a8c 0%, #2a1f9e 64%, #6a3ff0 86%, #0f766e 100%); } }
 :root[data-a-contrast="high"]:not(#gl) main.seo:has(#glance) .answer { background: #1d1570; }
 :root:not(#gl) main.seo h2[data-gs]::before, :root:not(#gl) main.seo [data-gs] > h2:first-child::before { width: .62em; height: .62em; border-radius: .2em;
   background: var(--sk); background: linear-gradient(150deg, oklch(from var(--sk) calc(l + .12) c h), var(--sk)); box-shadow: inset 0 1px 0 rgba(255, 250, 246, .45), 0 3px 8px -3px var(--sk); }
@@ -1198,7 +1198,7 @@ main.seo .tool .rows button.icon:hover { color: #c42a8c; border-color: color-mix
 /* Gradify's edges, folders and faded shapes, as in the app */
 main.seo { position: relative; isolation: isolate; }
 main.seo::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 230px; z-index: -1; pointer-events: none; background: url("/assets/distance.svg") center top / cover no-repeat; }
-main.seo :is(.answer, .note, .card, .optin, .link-list > li, .cards > li, .flash) { border: 2px solid transparent; border-radius: 18px; background: linear-gradient(var(--bg), var(--bg)) padding-box, linear-gradient(120deg, #f055dd, #ffc002 50%, #69bbff) border-box; box-shadow: 0 3px 0 rgba(240, 85, 221, .16), 0 12px 24px -18px rgba(105, 187, 255, .8); }
+main.seo :is(.answer, .note, .card, .optin, .link-list > li, .cards > li, .flash) { border: 2px solid transparent; border-radius: 18px; background: linear-gradient(var(--bg), var(--bg)) padding-box, linear-gradient(120deg, #0f766e, #b45309 50%, #1d4ed8) border-box; box-shadow: 0 3px 0 rgba(240, 85, 221, .16), 0 12px 24px -18px rgba(105, 187, 255, .8); }
 main.seo .answer { padding: 14px 16px; }
 main.seo ul.folders { list-style: none; margin: 22px 0 34px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 28px 14px; }
 .folders li { min-width: 0; }
@@ -1239,8 +1239,8 @@ main.seo .jump { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: non
 main.seo .jump a { flex: none; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--line-strong); font-size: 13.5px; font-weight: 600; color: var(--fg); text-decoration: none; }
 main.seo .jump a:hover { background: var(--fg); color: var(--bg); }
 main.seo .practise { position: sticky; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); z-index: 6; margin: 28px 0; text-align: center; }
-main.seo .practise a { display: block; max-width: 420px; margin: 0 auto; padding: 14px 20px; border-radius: 999px; border: 2px solid transparent; background: linear-gradient(#16161d, #16161d) padding-box, linear-gradient(120deg, #f055dd, #ffc002 50%, #69bbff) border-box; color: #fff; font-weight: 700; text-decoration: none; box-shadow: 0 14px 30px -14px rgba(0, 0, 0, .6); }
-:root[data-theme="dark"] main.seo .practise a { background: linear-gradient(#f4f4f7, #f4f4f7) padding-box, linear-gradient(120deg, #f055dd, #ffc002 50%, #69bbff) border-box; color: #14141a; }
+main.seo .practise a { display: block; max-width: 420px; margin: 0 auto; padding: 14px 20px; border-radius: 999px; border: 2px solid transparent; background: linear-gradient(#16161d, #16161d) padding-box, linear-gradient(120deg, #0f766e, #b45309 50%, #1d4ed8) border-box; color: #fff; font-weight: 700; text-decoration: none; box-shadow: 0 14px 30px -14px rgba(0, 0, 0, .6); }
+:root[data-theme="dark"] main.seo .practise a { background: linear-gradient(#f4f4f7, #f4f4f7) padding-box, linear-gradient(120deg, #0f766e, #b45309 50%, #1d4ed8) border-box; color: #14141a; }
 main.seo .cal { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; margin: 12px 0; }
 main.seo .cal section { padding: 14px; border-radius: 20px; border: 1px solid var(--line); background: var(--panel); }
 :root:not(#gl) body main.seo .cal h3.cal-h { display: block; margin: 0 0 8px; font-size: 14px; }

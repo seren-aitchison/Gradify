@@ -79,7 +79,7 @@ export function knowledgeDebts(concepts = [], edges = [], courseWeak = []) {
   const out = [...debts.values()].map((d) => ({
     ...d, name: d.root.name,
     mins: Math.max(10, Math.min(20, Math.ceil(((d.root.fresh || 0) + (d.root.due || 0) + 4) * 25 / 60) + 5)),
-    why: `${d.symptoms.map((s) => s.name).slice(0, 2).join(" and ")}${d.symptoms.length > 2 ? ` and ${d.symptoms.length - 2} more` : ""} ${d.symptoms.length === 1 ? "depends" : "depend"} on ${d.root.name}, which ${d.root.level === "new" ? "you haven't been tested on yet" : "isn't secure yet"}. Fixing it first is quicker than repeating the later ${d.symptoms.length === 1 ? "topic" : "topics"}.`,
+    why: `${[...new Set(d.symptoms.map((s) => s.name))].slice(0, 2).join(" and ")}${new Set(d.symptoms.map((s) => s.name)).size > 2 ? ` and ${new Set(d.symptoms.map((s) => s.name)).size - 2} more` : ""} ${d.symptoms.length === 1 ? "depends" : "depend"} on ${d.root.name}, which ${d.root.level === "new" ? "you haven't been tested on yet" : "isn't secure yet"}. Fixing it first is quicker than repeating the later ${d.symptoms.length === 1 ? "topic" : "topics"}.`,
     because: !d.evidence[0] ? "" : d.evidence[0].term ? `“${d.evidence[0].term}” is defined in ${d.root.name} and used in ${d.evidence[0].topic} (“${d.evidence[0].card}”).` : d.evidence[0].note || "",
     confidence: d.evidence.reduce((m, e) => (e.confidence == null ? m : Math.min(m, e.confidence)), 1),
     href: `#/study/t:${encodeURIComponent(d.root.key)}`,

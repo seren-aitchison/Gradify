@@ -11,11 +11,11 @@ import { SUBJECTS } from "../exam-bank/subjects.js";
 import { loadSitting, saveSitting, saveMark } from "../data/examq-store.js";
 import { PHOTO_MARK_LIVE } from "../ai/flags.js";
 import { BOARDS } from "./papers-view.js";
-import { SITE_COLOUR } from "./subjects-views.js";
+import { tint as siteStyle } from "./subjects-views.js";
 import { esc } from "../core/text.js";
 
 const css = () => ["../styles/course.css", "examq.css", "mock.css"].map((f) => `<link rel="stylesheet" href="${new URL(f, import.meta.url).pathname}">`).join("");
-const tint = (bankId) => `--site:#${SITE_COLOUR[SUBJECTS.find((s) => s.bank === bankId)?.course] || "4641ff"}`;
+const tint = (bankId) => siteStyle(SUBJECTS.find((s) => s.bank === bankId) || {});
 const level = (b) => (b.level === "GCSE" ? "GCSE" : "A level");
 const title = (b, letter) => `${level(b)} ${b.subject}: practice paper ${letter.toUpperCase()}`;
 const clock = (ms) => { const s = Math.max(0, Math.round(ms / 1000)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };

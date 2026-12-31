@@ -30,7 +30,7 @@
   --edge: rgba(var(--ink-rgb), .08);
   --bar-bg: rgba(14, 14, 16, .9);
   /* a spectrum made from the Gradify brand colours, used sparingly */
-  --spectrum: linear-gradient(90deg, #4641ff, #8c27ca 20%, #f055dd 38%, #e52153 54%, #ff5600 70%, #ffc002 84%, #40d4b1);
+  --spectrum: linear-gradient(90deg, #27317a, #3730a3 25%, #1d4ed8 50%, #0f766e 75%, #b45309);
   --radius: 12px;
   --page: 1680px;      /* page width: wide, close to the edges, like TechGradify */
   --gutter: 32px;      /* space between the content and the window edge */
@@ -220,7 +220,7 @@ a { color: inherit; }
   padding: 3px 10px; border-radius: 12px;
   color: var(--fg); background: rgba(var(--ink-rgb), .06); border: 1px solid var(--line-strong);
 }
-.badge .spark { width: 8px; height: 8px; border-radius: 50%; background: conic-gradient(#4641ff, #f055dd, #ff5600, #ffc002, #40d4b1, #4641ff); }
+.badge .spark { width: 8px; height: 8px; border-radius: 50%; background: conic-gradient(#27317a, #0f766e, #b45309, #b45309, #0f766e, #27317a); }
 .pill-white, .pill-dark {
   display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;
   font: 600 13px var(--sans); padding: 5px 12px; border-radius: 12px;
@@ -264,7 +264,7 @@ a { color: inherit; }
 .bar .sections a.active { color: var(--fg); }
 .bar .sections a::after {
   content: ""; position: absolute; left: 14px; right: 14px; bottom: 2px; height: 2px; border-radius: 2px;
-  background: linear-gradient(90deg, #4641ff, #f055dd, #ff5600, #ffc002);
+  background: linear-gradient(90deg, #27317a, #0f766e, #b45309, #b45309);
   opacity: 0; transform: scaleX(.4); transition: opacity .2s, transform .2s;
 }
 .bar .sections a.active::after { opacity: 1; transform: scaleX(1); }
@@ -548,7 +548,7 @@ header.bar.glass, header.sub-nav.glass {
    Built by actionCard() in kit/core/action-card.js; first used for the degree tracker's "Your next best action".
    A white (dark: near-black) tile with a Gradify-gradient hairline, a gradient squircle icon, an uppercase kicker in
    the accent colour, a bold title, a muted reason and pill buttons. docs/DESIGN-SYSTEM.md, "Action card". */
-:root { --g-brand: linear-gradient(135deg, #4641ff 0%, #9b3cf0 42%, #e0409f 72%, #ff6a2b 100%); --g-accent: #8a87ff; --g-btn: #5b55ff; --g-tile: #16161f; --g-ink: #fff; --g-sub: #b4b4c8; --g-edge: rgba(255, 255, 255, .08); --g-shadow: none; }
+:root { --g-brand: linear-gradient(135deg, #27317a 0%, #3730a3 42%, #1d4ed8 72%, #b45309 100%); --g-accent: #8a87ff; --g-btn: #5b55ff; --g-tile: #16161f; --g-ink: #fff; --g-sub: #b4b4c8; --g-edge: rgba(255, 255, 255, .08); --g-shadow: none; }
 :root:not([data-theme="dark"]) { --g-accent: #4641ff; --g-btn: #4641ff; --g-tile: #fff; --g-ink: #0d0d1f; --g-sub: #4a4a63; --g-edge: rgba(22, 22, 48, .07); --g-shadow: 0 1px 2px rgba(22, 22, 48, .06), 0 4px 14px rgba(22, 22, 48, .05); }
 .g-action { position: relative; display: flex; gap: 14px; align-items: flex-start; padding: 18px; border-radius: 12px; background: var(--g-tile); color: var(--g-ink); border: 1px solid var(--g-edge); box-shadow: var(--g-shadow); }
 .g-action::before { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.5px; background: var(--g-brand); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; pointer-events: none; }
@@ -632,7 +632,7 @@ html:root body, html:root body.sub-page { background: transparent; }
 :root[data-motion="reduce"] .g-action::before { animation: none; background-position: -60% 0, 30% 0; }
 /* light mode is crisp, not pastel: big cards that were filled with a wash of brand colour are white tiles now, and keep
    their colour as an edge (the welcome card) or a faint corner (the course hero) */
-:root:not([data-theme="dark"]) .cp-welcome { background: linear-gradient(#fff, #fff) padding-box, linear-gradient(90deg, #4641ff, #f055dd 40%, #ff5600 75%, #ffc002) border-box; }
+:root:not([data-theme="dark"]) .cp-welcome { background: linear-gradient(#fff, #fff) padding-box, linear-gradient(90deg, #27317a, #0f766e 40%, #b45309 75%, #b45309) border-box; }
 :root:not([data-theme="dark"]) .co .cx-hero { background: radial-gradient(60% 120% at 0 0, color-mix(in srgb, var(--a) 8%, transparent), transparent 60%), #fff; box-shadow: var(--g-shadow); }
 
 /* ---------- Spot illustrations (kit/ui/art.js): line drawings in the lesson-diagram style. The ink follows the theme;
@@ -717,13 +717,13 @@ html:root body, html:root body.sub-page { background: transparent; }
   position: relative; border: 0; border-radius: 12px; overflow: hidden;
   background:
     linear-gradient(118deg, transparent 18%, rgba(255, 255, 255, .55) 27%, transparent 38%),
-    linear-gradient(100deg, color-mix(in srgb, var(--a, #4641ff) 13%, #fff) 0%, color-mix(in srgb, var(--b, #f055dd) 7%, #fff) 30%, #fff 56%, #fff 100%);
+    linear-gradient(100deg, color-mix(in srgb, var(--a, #27317a) 13%, #fff) 0%, color-mix(in srgb, var(--b, #0f766e) 7%, #fff) 30%, #fff 56%, #fff 100%);
   box-shadow: 0 1px 2px rgba(22, 22, 48, .06), 0 18px 44px -28px color-mix(in srgb, var(--a, #4641ff) 55%, transparent);
 }
 :root[data-theme="dark"] .co :is(.co-hero, .cx-hero) {
   background:
     linear-gradient(118deg, transparent 18%, rgba(255, 255, 255, .06) 27%, transparent 38%),
-    linear-gradient(100deg, color-mix(in srgb, var(--a, #4641ff) 22%, #0b0b10) 0%, color-mix(in srgb, var(--b, #f055dd) 10%, #070709) 30%, #000 56%, #000 100%);
+    linear-gradient(100deg, color-mix(in srgb, var(--a, #27317a) 22%, #0b0b10) 0%, color-mix(in srgb, var(--b, #0f766e) 10%, #070709) 30%, #000 56%, #000 100%);
   box-shadow: 0 18px 44px -28px color-mix(in srgb, var(--a, #4641ff) 60%, transparent);
 }
 :root .co .co-hero .co-herotext { position: relative; z-index: 2; max-width: min(640px, 58%); }
@@ -1377,3 +1377,9 @@ html[data-native] nav.crumbs, html[data-native] .hub-main > .updated, html[data-
 .a-panel .a-why { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; margin: 0; }
 .a-more > summary { min-height: 44px; display: flex; align-items: center; font-weight: 700; cursor: pointer; }
 .a-more[open] { display: grid; gap: 12px; }
+
+/* the app's top bar sits close under the clock: less space over it than the website has */
+html[data-native] { padding-top: max(0px, calc(env(safe-area-inset-top) - 10px)); }
+html[data-native]::before { height: max(0px, calc(env(safe-area-inset-top) - 10px)); }
+html[data-native] body.app-body .app-bar { margin-top: 0 !important; padding-top: 0 !important; top: max(0px, calc(env(safe-area-inset-top) - 10px)) !important; }
+html[data-native] body.app-body .sec-screens { margin-top: 6px; }

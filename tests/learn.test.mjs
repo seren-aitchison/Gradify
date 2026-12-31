@@ -5,7 +5,7 @@ import { readFile } from "node:fs/promises";
 import { JSDOM } from "jsdom";
 import { makeGroups, parseAvoid, summarize, trend, donutSvg, csv, isQuiet, eventIcs, fmtClock, goalProgress, LANGS } from "../kit/learn/rules.js";
 import { avatarSvg, avatarOf, PARTS } from "../kit/learn/avatar.js";
-import { CARD_ROUTE } from "../kit/app/phone-shell.js";
+import { AREAS } from "../kit/app/student-life.js";
 
 test("groups keep the don't-pair rules, leave nobody out and nobody alone", () => {
   const names = ["Sam", "Alex", "Bo", "Cy", "Di", "Eve", "Fin"];
@@ -43,7 +43,7 @@ test("every Gradling choice draws, and a bad saved one falls back", () => {
 });
 
 test("the Learn card opens Gradify Learn, which offers the three views; the toolkit's tools mount and stop", async () => {
-  assert.equal(CARD_ROUTE.learn, "/learn.html");
+  assert.equal(AREAS[0].id, "subjects", "Revision leads to the learner's subjects");
   const dom = new JSDOM('<body><nav></nav><main></main></body>', { url: "https://getgradify.com/learn.html" });
   Object.assign(globalThis, { document: dom.window.document, window: dom.window, location: dom.window.location, localStorage: dom.window.localStorage, addEventListener: () => {} });
   const { mountLearn } = await import("../kit/learn/app.js");

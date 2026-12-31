@@ -5,6 +5,7 @@
 //              Calendar and Seasons, the Compass and the Direction question, and one-click Proof links.
 //   the card selector: a round button, bottom right, from session 3 (kit/cards/registry.js selectorState).
 // Silent capture: nothing here says "saved!". Buttons are .pp-btn (44px, 15px, 12px corners). Events are consent-gated.
+import { illustration } from "./illustrations.js";
 import { esc } from "../core/text.js";
 import { art } from "../ui/art.js";
 import { icon } from "../core/icons.js";
@@ -64,8 +65,8 @@ export function updateFab(x) {
   let fab = document.querySelector(".card-fab");
   if (!sel.show) { fab?.remove(); return; }
   if (!fab) { fab = document.createElement("a"); fab.className = "card-fab"; fab.href = "#/cards"; document.body.append(fab); fab.addEventListener("click", () => haptic("swipe")); }
-  fab.setAttribute("aria-label", `Your cards${sel.badge ? `: ${sel.badge}` : sel.dot ? ": a new card is ready" : ""}`);
-  fab.innerHTML = `<span class="card-fab-card" aria-hidden="true">${icon(sel.icon)}</span>${sel.dot ? '<i class="card-fab-dot" aria-hidden="true"></i>' : ""}${sel.badge ? `<span class="card-fab-badge">${esc(sel.badge)}</span>` : ""}`;
+  fab.setAttribute("aria-label", "Your Gradify");
+  fab.innerHTML = `<span class="card-fab-card" aria-hidden="true">${icon("grid")}</span>`;
 }
 
 // a card's one action today (each card's own module; a card never reaches into another's folder)
@@ -113,7 +114,7 @@ const lookOf = (x, id, colour) => { const l = x.learner.studio?.cards?.[id] || {
 
 // a drawing for each card, in the style of the lesson diagrams (kit/ui/art.js): large on the primary card, small on each card in the stack
 const CARD_ART = { learn: "course", wallet: "medal", qualifications: "certificate", habits: "streak", life_admin: "plan", wellbeing: "sun", career: "business", fitness: "dumbbell", compliance: "shield", fallow: "moon" };
-const heroArt = (id) => `<div class="pcard-art" aria-hidden="true">${art(CARD_ART[id] || "lesson")}</div>`;
+const heroArt = () => illustration("home");
 const miniArt = (id) => `<span class="scard-art" aria-hidden="true">${art(CARD_ART[id] || "lesson")}</span>`;
 
 // ---------- #/cards: the Primary Card Stack ----------

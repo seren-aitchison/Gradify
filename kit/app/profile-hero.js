@@ -6,14 +6,13 @@ import { BANKS } from "../exam-bank/index.js";
 import { parseBank } from "../exam-bank/parse.js";
 import { topicScore } from "../exam-bank/plan.js";
 import { loadLog, loadMarks, loadPicks } from "../data/examq-store.js";
-import { SITE_COLOUR, activity, art, withProgress, milestones } from "./subjects-views.js";
+import { tint, activity, art, withProgress, milestones } from "./subjects-views.js";
 import { glassSquare, glassCss } from "../game/glass-badges.js";
 import { distance } from "./distance.js";
 import { examTimeline } from "./study-widgets.js";
 import { esc } from "../core/text.js";
 
 const css = () => `<link rel="stylesheet" href="${new URL("profile-hero.css", import.meta.url).pathname}">`;
-const tint = (s) => `--site:#${SITE_COLOUR[s.course] || "4641ff"}`;
 
 export async function profileHero(store, name) {
   const picks = await loadPicks(store), log = await loadLog(store);

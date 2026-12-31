@@ -54,7 +54,7 @@
 :root:not(#gl) body main :is(.ph-sec.pt-next, .ph-sec.pt-next.ph-sec) { background: var(--bg) !important; border: 1px solid rgba(var(--ink-rgb), .11) !important; box-shadow: none !important; }
 
 /* Gradify's pink, yellow and blue edges, back on the cards, with a 3px ledge underneath */
-:root { --pyb: linear-gradient(120deg, #f055dd, #ffc002 50%, #69bbff); }
+:root { --pyb: linear-gradient(120deg, #0f766e, #b45309 50%, #1d4ed8); }
 :root:not(#gl) body :is(main .panel.panel.panel.panel.panel, main :is(.ph-sec.pt-next, .ph-sec.pt-next.ph-sec), main .ph-sec, main .ph-stat, .wg, .sj-card, .sj-papers li, .sj-week, .sj-head, .ph-hero.ph-hero, .ph-shelf.ph-shelf, .xm-hero, .xq-q, .gb) {
   border: 2px solid transparent !important; background: linear-gradient(var(--edge-fill, var(--bg)), var(--edge-fill, var(--bg))) padding-box, var(--pyb) border-box !important; box-shadow: 0 3px 0 rgba(240, 85, 221, .16), 0 12px 24px -18px rgba(105, 187, 255, .8) !important; }
 :root body .gb { --edge-fill: #08080a; }

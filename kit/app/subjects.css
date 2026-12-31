@@ -88,7 +88,7 @@
 .sj-mocks a { display: flex; justify-content: space-between; gap: 10px; padding: 16px; border: 1px solid rgba(var(--ink-rgb), .12); border-radius: 14px; color: var(--fg); text-decoration: none; font-weight: 600; }
 .sj-mocks span { font-weight: 400; opacity: .65; }
 /* the page's heading box: the folders far behind it, a three-colour edge, and the words on their own clear card */
-.sj .sj-title { display: grid; justify-items: center; gap: 10px; padding: 58px 18px 20px; border-radius: 26px; text-align: center; border: 2px solid transparent; background: linear-gradient(var(--bg), var(--bg)) padding-box, linear-gradient(120deg, #f055dd, #ffc002 50%, #69bbff) border-box; box-shadow: 0 3px 0 rgba(240, 85, 221, .16), 0 14px 28px -20px rgba(105, 187, 255, .9); }
+.sj .sj-title { display: grid; justify-items: center; gap: 10px; padding: 58px 18px 20px; border-radius: 26px; text-align: center; border: 2px solid transparent; background: linear-gradient(var(--bg), var(--bg)) padding-box, linear-gradient(120deg, #0f766e, #b45309 50%, #1d4ed8) border-box; box-shadow: 0 3px 0 rgba(240, 85, 221, .16), 0 14px 28px -20px rgba(105, 187, 255, .9); }
 .sj .sj-title .dist { opacity: .5; }
 .sj-title > div { display: grid; gap: 6px; justify-items: center; padding: 16px 22px; border-radius: 20px; background: color-mix(in srgb, var(--bg) 94%, transparent); border: 1px solid rgba(var(--ink-rgb), .1); box-shadow: 0 16px 30px -20px rgba(22, 22, 48, .5); }
 .sj .sj-title h1 { margin: 0; font-size: clamp(32px, 9vw, 44px); }
@@ -195,7 +195,7 @@
 .td-week li.on i { background: var(--fg); border-color: var(--fg); color: var(--bg); }
 .td-rings { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; text-align: center; }
 .td-rings li { display: grid; justify-items: center; gap: 2px; }
-.td-rings i { width: 46px; height: 46px; border-radius: 50%; background: conic-gradient(var(--c, #f055dd) calc(var(--p) * 1%), rgba(var(--ink-rgb), .1) 0); -webkit-mask: radial-gradient(farthest-side, transparent 66%, #000 68%); mask: radial-gradient(farthest-side, transparent 66%, #000 68%); }
+.td-rings i { width: 46px; height: 46px; border-radius: 50%; background: conic-gradient(var(--c, #0f766e) calc(var(--p) * 1%), rgba(var(--ink-rgb), .1) 0); -webkit-mask: radial-gradient(farthest-side, transparent 66%, #000 68%); mask: radial-gradient(farthest-side, transparent 66%, #000 68%); }
 .td-rings li:nth-child(2) i { --c: #ffc002; }
 .td-rings li:nth-child(3) i { --c: #69bbff; }
 .td-rings b { font-size: 16px; }

@@ -51,7 +51,7 @@ body.ds :is(h1, h2, h3) { font-family: var(--ds-font-display); }
 .ds-lead { margin: var(--ds-space-5) auto 0; max-width: 32em; font-size: var(--ds-lead); line-height: var(--ds-lead-line); color: var(--ds-fg-2); text-wrap: pretty; }
 .ds-lead b, .ds-lead strong { color: var(--ds-fg); font-weight: 600; }
 /* the brand spectrum on one phrase at most per page: the moment of colour, not the wallpaper */
-.ds-spectrum { background: linear-gradient(90deg, #4641ff, #8c27ca 25%, #f055dd 50%, #ff5600 78%, #ffc002); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ds-spectrum { background: linear-gradient(90deg, #27317a, #3730a3 25%, #0f766e 50%, #b45309 78%, #b45309); -webkit-background-clip: text; background-clip: text; color: transparent; }
 /* light theme: deeper stops of the same hues, every one at least 3.8:1 on white (WCAG AA for large text; the
    bright pink, orange and yellow were 3.0, 3.2 and 1.6:1) */
 :root:not([data-theme="dark"]) .ds-spectrum { background-image: linear-gradient(90deg, #4641ff, #8c27ca 25%, #c233b0 50%, #d9480f 78%, #b86e00); }

@@ -188,7 +188,7 @@ details.gx-acc[open] > summary::after { transform: rotate(-135deg); }
 .gx-pill.s-revise { background: rgba(251, 113, 133, .16); color: light-dark(#b0123a, #fda4af); }
 .gx-pill.s-started { background: rgba(96, 165, 250, .16); color: light-dark(#1f56b0, #93c5fd); }
 .gx-bar { height: 6px; border-radius: 12px; background: rgba(var(--ink-rgb), .1); overflow: hidden; }
-.gx-bar i { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #4641ff, #f055dd, #ff5600); }
+.gx-bar i { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #27317a, #0f766e, #b45309); }
 .gx-cnext { padding: 10px 12px; border-radius: 12px; background: rgba(var(--ink-rgb), .05); }
 .gx-cnext p { margin: 2px 0 0; font-size: 13.5px; line-height: 1.4; }
 .gx-cgo { align-self: flex-start; margin-top: 2px; }
@@ -276,7 +276,7 @@ html[data-motion="reduce"] :is(.gx-toast, .gx-layer, .gx-dialog, .gx-panel, .gx-
 .gx-ex-site li span { display: grid; } .gx-ex-site li b { font-weight: 600; font-size: 14.5px; } .gx-ex-site li small { font-size: 12px; color: var(--mute); }
 .gx-ex-site li .gx-ic { width: 16px; height: 16px; color: var(--mute); }
 .gx-ex-pct { width: 54px; height: 5px; flex: none; border-radius: 12px; background: rgba(var(--ink-rgb), .12); overflow: hidden; }
-.gx-ex-pct i { display: block; height: 100%; background: linear-gradient(90deg, #4641ff, #f055dd); }
+.gx-ex-pct i { display: block; height: 100%; background: linear-gradient(90deg, #27317a, #0f766e); }
 .gx-ex-foot { margin-top: 36px; font-size: 14px; color: var(--mute); } .gx-ex-foot a { color: var(--fg); }
 /* a course */
 .gx-ex-course { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 340px); gap: 24px; align-items: end; margin-bottom: 22px; padding: 26px; border-radius: 12px; border: 1px solid var(--line); background: radial-gradient(120% 140% at 0% 0%, rgba(70, 65, 255, .16), transparent 55%), radial-gradient(90% 120% at 100% 100%, rgba(140, 39, 202, .12), transparent 60%), rgba(var(--surface-rgb), .5); }
