@@ -3901,10 +3901,10 @@ body.app-body::before { content: ""; position: fixed; inset: 0; z-index: -1; poi
 }
 
 /* ---------- Sliding tabs, word-by-word answers, toasts and tick boxes (after transitions.dev, MIT) ---------- */
-.g-slide { position: relative; }
+:where(.g-slide) { position: relative; }
 .g-pill { position: absolute; left: 0; top: 0; border-radius: 12px; pointer-events: none; z-index: 0; }
 .g-pill.is-live { transition: transform .25s cubic-bezier(.22, 1, .36, 1), width .25s cubic-bezier(.22, 1, .36, 1); }
-.g-slide > button { position: relative; z-index: 1; }
+.g-slide > :is(button, a) { position: relative; z-index: 1; }
 :root:root:root body .app-nav.g-slide > .g-pill { background: rgba(var(--ink-rgb), .07); }
 :root:root:root body .app-nav.g-slide > [data-tab][aria-selected="true"] { background: transparent !important; }
 :root:root:root body #view .g-slide:not(.app-nav) > .g-pill { background: var(--fg); }
@@ -3970,4 +3970,21 @@ body.app-body::before { content: ""; position: fixed; inset: 0; z-index: -1; poi
 @media (prefers-reduced-motion: reduce) {
   .gb-holo { display: none; }
   :root:root:root body .ph-g::before, .st-area svg { animation: none; }
+}
+
+/* ---------- Animated: topic globe, end-of-session burst, floating hero sheets, gliding dock, a light down the Path ---------- */
+.st-globe { text-align: center; overflow: hidden; }
+.g-globe { display: block; margin: 0 auto; touch-action: none; cursor: grab; }
+.g-burst { position: fixed; inset: 0; z-index: 200; pointer-events: none; overflow: hidden; }
+.g-burst i { position: absolute; width: 7px; height: 11px; border-radius: 2px; opacity: 0; animation: g-bit 1.3s cubic-bezier(.15, .8, .3, 1) both; }
+@keyframes g-bit { 0% { opacity: 1; translate: 0 0; rotate: 0deg; } 60% { opacity: 1; translate: var(--x) var(--y); } 100% { opacity: 0; translate: var(--x) calc(var(--y) + 90px); rotate: var(--r); } }
+.pt-sheets i { animation: g-float 6s ease-in-out infinite; }
+.pt-sheets i:last-child { animation-delay: -3s; }
+@keyframes g-float { 50% { translate: 0 -7px; } }
+:root:root:root body .tabbar.ph-dock > .g-pill { background: color-mix(in srgb, var(--fg) 9%, transparent); border-radius: 16px; z-index: 0; }
+:root:root:root body .tabbar.ph-dock.g-slide > a[aria-current="true"] { background: transparent !important; box-shadow: none !important; }
+:root:root:root body .rd-stop::before { width: 3px; border-radius: 3px; background: linear-gradient(180deg, #4641ff, #f055dd, #ff5600, #ffc002, #40d4b1, #4641ff); background-size: 100% 600px; background-attachment: scroll; animation: g-flow 4s linear infinite; }
+@keyframes g-flow { to { background-position: 0 600px; } }
+@media (prefers-reduced-motion: reduce) {
+  .pt-sheets i, :root:root:root body .rd-stop::before { animation: none; }
 }

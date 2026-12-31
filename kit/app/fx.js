@@ -73,3 +73,78 @@ export function touchLight(doc) {
   doc.addEventListener("pointermove", move, { passive: true });
   for (const type of ["pointerup", "pointercancel", "scroll"]) doc.addEventListener(type, end, { passive: true, capture: true });
 }
+
+/** A globe of the learner's topics: it turns by itself, a finger spins it, and a tap on a name opens the topic. */
+export function topicGlobe(host, topics) {
+  const doc = host?.ownerDocument, win = doc?.defaultView, canvas = doc?.createElement("canvas"), ctx = canvas?.getContext?.("2d");
+  if (!ctx || !topics.length) return null;
+  const size = Math.min(340, host.clientWidth || 340), dpr = Math.min(2, win.devicePixelRatio || 1), R = size * 0.4;
+  canvas.width = canvas.height = Math.round(size * dpr); canvas.style.width = canvas.style.height = `${size}px`;
+  canvas.className = "g-globe"; canvas.setAttribute("role", "img"); canvas.setAttribute("aria-label", `A globe of your topics: ${topics.map((t) => t.topic).join(", ")}`);
+  host.append(canvas);
+  // points spread evenly over a sphere (the golden spiral)
+  const sphere = (n) => Array.from({ length: n }, (_, i) => { const y = 1 - (2 * (i + 0.5)) / n, r = Math.sqrt(1 - y * y), a = i * 2.39996; return [Math.cos(a) * r, y, Math.sin(a) * r]; });
+  const dust = sphere(360), names = sphere(topics.length);
+  const HUE = { mastered: "#12b981", strong: "#f47230", progress: "#4f7cff", new: "#c04df0" };
+  let yaw = 0.6, pitch = -0.25, speed = 0.0035, drag = null, moved = 0, spots = [];
+  const turn = ([x, y, z]) => {
+    const cx = x * Math.cos(yaw) + z * Math.sin(yaw), cz = z * Math.cos(yaw) - x * Math.sin(yaw);
+    return [cx, y * Math.cos(pitch) - cz * Math.sin(pitch), y * Math.sin(pitch) + cz * Math.cos(pitch)];
+  };
+  const draw = () => {
+    const dark = doc.documentElement.dataset.theme === "dark", ink = dark ? "236,238,250" : "30,32,56";
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, size, size);
+    const glow = ctx.createRadialGradient(size / 2, size / 2, R * 0.2, size / 2, size / 2, R * 1.35);
+    glow.addColorStop(0, "rgba(124,77,255,.20)"); glow.addColorStop(0.7, "rgba(240,85,221,.08)"); glow.addColorStop(1, "rgba(124,77,255,0)");
+    ctx.fillStyle = glow; ctx.fillRect(0, 0, size, size);
+    for (const p of dust) { const [x, y, z] = turn(p); ctx.fillStyle = `rgba(${ink},${(0.14 + 0.42 * (z + 1) / 2).toFixed(2)})`; ctx.beginPath(); ctx.arc(size / 2 + x * R, size / 2 + y * R, 1.4 + z * 0.6, 0, 7); ctx.fill(); }
+    spots = [];
+    names.map((p, i) => [turn(p), topics[i]]).sort((a, b) => a[0][2] - b[0][2]).forEach(([[x, y, z], t]) => {
+      const px = size / 2 + x * R * 1.08, py = size / 2 + y * R * 1.08, near = (z + 1) / 2;
+      ctx.globalAlpha = 0.25 + 0.75 * near;
+      ctx.fillStyle = HUE[t.level] || HUE.progress; ctx.shadowColor = ctx.fillStyle; ctx.shadowBlur = 10 * near;
+      ctx.beginPath(); ctx.arc(px, py, 3 + 3 * near, 0, 7); ctx.fill(); ctx.shadowBlur = 0;
+      const label = t.topic.length > 18 ? `${t.topic.slice(0, 17)}…` : t.topic;
+      ctx.font = `600 ${(9 + 3.5 * near).toFixed(1)}px system-ui, sans-serif`; ctx.textAlign = "center"; ctx.fillStyle = `rgb(${ink})`;
+      const half = ctx.measureText(label).width / 2, lx = Math.min(size - half - 4, Math.max(half + 4, px));
+      ctx.fillText(label, lx, py - 10);
+      if (z > 0) spots.push({ x: lx, y: py - 10, half, key: t.key });
+    });
+    ctx.globalAlpha = 1;
+  };
+  canvas.addEventListener("pointerdown", (e) => { drag = [e.clientX, e.clientY]; moved = 0; canvas.setPointerCapture?.(e.pointerId); });
+  canvas.addEventListener("pointermove", (e) => {
+    if (!drag) return;
+    const dx = e.clientX - drag[0], dy = e.clientY - drag[1]; drag = [e.clientX, e.clientY]; moved += Math.abs(dx) + Math.abs(dy);
+    yaw += dx * 0.008; pitch = Math.max(-1.2, Math.min(1.2, pitch - dy * 0.008)); speed = Math.max(-0.05, Math.min(0.05, dx * 0.004)); draw();
+  });
+  const up = (e) => {
+    if (!drag) return; drag = null;
+    if (moved > 6 || e.type !== "pointerup") return;
+    const b = canvas.getBoundingClientRect(), x = e.clientX - b.left, y = e.clientY - b.top;
+    const hit = spots.findLast((s) => Math.abs(x - s.x) < s.half + 8 && Math.abs(y - s.y + 4) < 16);
+    if (hit) win.location.hash = `#/topic/${encodeURIComponent(hit.key)}`;
+  };
+  canvas.addEventListener("pointerup", up); canvas.addEventListener("pointercancel", up);
+  draw();
+  if (still(win)) return canvas;
+  const loop = () => { if (!canvas.isConnected) return; if (!drag) { yaw += speed; speed += (0.0035 - speed) * 0.03; draw(); } win.requestAnimationFrame(loop); };
+  win.requestAnimationFrame(loop);
+  return canvas;
+}
+
+/** A burst of coloured paper from `from`, once: the end of a session. */
+export function burst(from) {
+  const doc = from?.ownerDocument, win = doc?.defaultView;
+  if (!win || still(win)) return;
+  const layer = doc.createElement("div"); layer.className = "g-burst"; layer.setAttribute("aria-hidden", "true");
+  const b = from.getBoundingClientRect(), cx = b.left + b.width / 2, cy = b.top + b.height / 2;
+  const hues = ["#4641ff", "#f055dd", "#ff5600", "#ffc002", "#40d4b1"];
+  for (let i = 0; i < 46; i++) {
+    const s = doc.createElement("i"), a = (i / 46) * Math.PI * 2, far = 90 + ((i * 53) % 120);
+    s.style.cssText = `left:${cx}px;top:${cy}px;background:${hues[i % 5]};--x:${Math.cos(a) * far}px;--y:${Math.sin(a) * far - 40}px;--r:${(i * 97) % 540}deg;animation-delay:${(i % 6) * 18}ms`;
+    layer.append(s);
+  }
+  doc.body.append(layer);
+  win.setTimeout(() => layer.remove(), 1600);
+}

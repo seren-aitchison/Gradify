@@ -28,6 +28,7 @@ export function mountPhoneDock({ haptic = () => {}, doc = document } = {}) {
   if (!nav || !isPhone()) return null;
   doc.documentElement.classList.add("ph-shell");
   nav.classList.add("ph-dock");
+  queueMicrotask(() => import("./motion.js").then((m) => m.slide(nav)).catch(() => {}));
   nav.innerHTML = TABS.map(([id, label, ic, r]) => `<a href="#/${r}" data-tab="${id}">${icon(ic)}<span>${esc(label)}</span></a>`).join("") + `<button type="button" class="ph-g" aria-haspopup="dialog" aria-label="Your Gradify: cards"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="ph-gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4641ff"/><stop offset=".35" stop-color="#f055dd"/><stop offset=".7" stop-color="#ff5600"/><stop offset="1" stop-color="#ffc002"/></linearGradient></defs><path d="M22.9 10.9A8.6 8.6 0 1 0 24.6 16H16.4" fill="none" stroke="url(#ph-gg)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>`;
   const mark = () => { const t = tabOf(location.hash.replace(/^#\/?/, "")); if (t) nav.querySelectorAll("a[data-tab]").forEach((a) => a.setAttribute("aria-current", String(a.dataset.tab === t))); };
   mark(); addEventListener("hashchange", mark);

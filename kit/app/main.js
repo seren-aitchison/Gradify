@@ -1531,6 +1531,7 @@ async function renderStudy(arg) {
     const s = await stats();
     const right = answered - results.again;
     haptic("complete");   // the end screen below is the confirmation: no "Done" sheet over it as well
+    queueMicrotask(() => import("./fx.js").then((fx) => fx.burst(view.querySelector(".done-burst"))).catch(() => {}));
     setTimeout(() => offerInstall({ reason: "Your next reviews will be ready tomorrow. Get the Gradify app for iPhone, iPad and Mac." }), 1900);
     view.innerHTML = `<section class="done-screen">
       <div class="done-burst"><span class="t-success-check" data-state="in" aria-hidden="true"><svg viewBox="0 0 48 48"><path pathLength="20" d="M11 25.5l9 9 17-19"/></svg></span></div>

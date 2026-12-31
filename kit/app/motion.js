@@ -29,14 +29,14 @@ export function slide(row) {
   pill.className = "g-pill"; pill.setAttribute("aria-hidden", "true");
   row.classList.add("g-slide"); row.prepend(pill);
   const put = () => {
-    const on = row.querySelector(':scope > [aria-selected="true"], :scope > [aria-pressed="true"]');
+    const on = row.querySelector(':scope > [aria-selected="true"], :scope > [aria-pressed="true"], :scope > [aria-current="true"]');
     if (!on || !on.offsetWidth) return;
     Object.assign(pill.style, { width: `${on.offsetWidth}px`, height: `${on.offsetHeight}px`, transform: `translate(${on.offsetLeft}px, ${on.offsetTop}px)` });
   };
   put();
   void pill.offsetWidth; pill.classList.add("is-live"); // the first placing is instant; later ones glide
   const win = row.ownerDocument.defaultView;
-  new win.MutationObserver(put).observe(row, { subtree: true, attributes: true, attributeFilter: ["aria-selected", "aria-pressed"] });
+  new win.MutationObserver(put).observe(row, { subtree: true, attributes: true, attributeFilter: ["aria-selected", "aria-pressed", "aria-current"] });
   win.requestAnimationFrame?.(put);
 }
 

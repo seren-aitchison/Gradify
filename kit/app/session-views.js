@@ -90,6 +90,7 @@ export function renderSession({ view, store, toast }) {
     view.innerHTML = `<section class="ss"><article class="panel glass ss-now"><span class="ss-ph">Session complete</span><span class="t-success-check" data-state="in" aria-hidden="true"><svg viewBox="0 0 48 48"><path pathLength="20" d="M11 25.5l9 9 17-19"/></svg></span><h1>${done.length} ${done.length === 1 ? "step" : "steps"} done</h1>
       <p>${hard.length ? `You found ${hard.map((f) => esc(f.title)).join(", ")} hard. That's useful: Gradify will bring ${hard.length === 1 ? "it" : "them"} back, and next time it will start with a different way in.` : "Nothing felt like a struggle. Gradify will keep the next session moving forward."}</p>
       <div class="row-actions"><a class="btn btn-primary lg" href="#/today"><span>Back to Today</span></a><a class="btn btn-ghost lg" href="#/progress"><span>See progress</span></a></div></article></section>`;
+    import("./fx.js").then((fx) => fx.burst(view.querySelector(".ss-now .t-success-check"))).catch(() => {});
   }
 }
 /** While a session runs, a pill on every other screen brings the learner back to it. */

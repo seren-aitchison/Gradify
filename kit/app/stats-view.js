@@ -87,4 +87,10 @@ export async function renderStats(view, kind, store) {
   view.querySelectorAll(".st-bars button").forEach((b) => b.addEventListener("click", () => { b.closest(".st-card").querySelector(".st-read").textContent = b.dataset.v; }));
   slidePill(view);
   (await import("./motion.js")).play(view);
+  const topics = topicProfiles(cards, reviews).slice(0, 14);
+  if (view.querySelector('[aria-current="page"]')?.getAttribute("href") === "#/stats/mastery" && topics.length > 2) {
+    view.querySelector(".st-tabs")?.insertAdjacentHTML("afterend", `<div class="panel st-card st-globe"><h2>Your topics</h2><p class="st-read">Spin it. Tap a name to open the topic.</p></div>`);
+    const host = view.querySelector(".st-globe");
+    (await import("./fx.js")).topicGlobe(host, topics);
+  }
 }
