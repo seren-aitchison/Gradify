@@ -5,17 +5,19 @@ import { icon } from "../core/icons.js";
 import { SUBJECTS } from "../exam-bank/subjects.js";
 import { loadPicks } from "../data/examq-store.js";
 import { nextPaper, examTimeline } from "./study-widgets.js";
-import { illustration, page as sheet } from "./illustrations.js";
+import { illustration, page as sheet, desk } from "./illustrations.js";
+import { toolArt } from "./tool-art.js";
 
 export const AREAS = [
-  { id: "subjects", name: "Revision", line: "Subjects and practice", icon: "book", colour: "#4532d1" },
-  { id: "exams", name: "Exams", line: "Dates and exam day", icon: "calendar", colour: "#b81d3c" },
-  { id: "homework", name: "Homework", line: "What's due, and when", icon: "checklist", colour: "#a94f00" },
-  { id: "timetable", name: "Timetable", line: "Your week", icon: "grid", colour: "#046c57" },
-  { id: "sleep", name: "Sleep", line: "Rest and how you are", icon: "moon", colour: "#1d3f9e" },
-  { id: "next-steps", name: "Next steps", line: "Sixth form, uni, work", icon: "route", colour: "#7d1f82" },
+  { id: "subjects", name: "Revision", line: "Subjects and practice", icon: "book", colour: "#2c3454" },
+  { id: "exams", name: "Exams", line: "Dates and exam day", icon: "calendar", colour: "#5d2e3a" },
+  { id: "homework", name: "Homework", line: "What's due, and when", icon: "checklist", colour: "#5c4033" },
+  { id: "timetable", name: "Timetable", line: "Your week", icon: "grid", colour: "#2e4841" },
+  { id: "sleep", name: "Sleep", line: "Rest and how you are", icon: "moon", colour: "#2d4358" },
+  { id: "next-steps", name: "Next steps", line: "Sixth form, uni, work", icon: "route", colour: "#47364f" },
 ];
-export const tilesHtml = () => `<div class="sl-grid">${AREAS.map((a) => `<a class="sl-tile" href="#/${a.id}" style="--c:${a.colour}"><i aria-hidden="true">${icon(a.icon)}</i><b>${a.name}</b><small>${a.line}</small></a>`).join("")}</div>`;
+const ART = { subjects: "folders", exams: "exam", homework: "checklist", timetable: "calendar", sleep: "moon", "next-steps": "route" };
+export const tilesHtml = () => `<div class="sl-grid">${AREAS.map((a) => `<a class="sl-tile" href="#/${a.id}" style="--c:${a.colour}"><i class="sl-pic" aria-hidden="true">${toolArt(ART[a.id])}</i><span>${icon(a.icon)}<b>${a.name}</b><small>${a.line}</small></span></a>`).join("")}</div>`;
 
 // ---------- what's kept ----------
 const KEY = "gradify.student.v1";
@@ -122,6 +124,6 @@ function nextSteps(view) {
 
 const PAGES = { exams, homework, timetable, sleep, "next-steps": nextSteps };
 export async function renderStudentLife(view, id, store) {
-  if (!PAGES[id]) { view.innerHTML = `<section class="sl"><header class="sl-head plain"><h1>Your Gradify</h1></header>${illustration("home")}${tilesHtml()}</section>`; return; }
+  if (!PAGES[id]) { view.innerHTML = `<section class="sl sl-hub"><header class="sl-hero">${desk()}<div><h1>Your Gradify</h1><p>${new Date().toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" })}</p></div></header>${tilesHtml()}</section>`; return; }
   await (PAGES[id] === exams ? exams(view, store) : PAGES[id](view));
 }

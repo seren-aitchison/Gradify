@@ -32,9 +32,9 @@ why: Il y a means there is or there are and never changes form.
 3 | Translate into French: If it is fine, I will go to the park. | S'il fait beau, j'irai au parc. | s'il fait beau ; j'irai in the future ; au parc | Present then future.
 why: After si with a likely condition use the present, then the future.
 fig: table | Action, Personnes / recycler, 18 / prendre le bus, 12 / planter des arbres, 4
-3 | Using the table, answer in French: Quelle action est la plus courante et combien de personnes la font ? | Recycler : dix-huit personnes. | recycler ; dix-huit ; a correct sentence form | Read the top figure.
+3 | Using the table, answer in French: Quelle action est la plus courante et combien de personnes la font ? | Recycler : dix-huit personnes. | recycler ; dix-huit ; a full sentence, e.g. 'L'action la plus courante est de recycler : dix-huit personnes le font' | Read the top figure.
 why: Writing the number in words shows accurate vocabulary.
-3 | Answer in French: Décris ta ville idéale. | Ma ville idéale aurait beaucoup de parcs et il n'y aurait pas de pollution. | a conditional verb such as aurait ; a positive feature ; a negative or second feature | Would.
+3 | Answer in French: Décris ta ville idéale. | Ma ville idéale aurait beaucoup de parcs et il n'y aurait pas de pollution. | a conditional verb such as aurait or serait ; a positive feature, e.g. beaucoup de parcs or de bons transports ; another detail, e.g. il n'y aurait pas de pollution | Would.
 why: The conditional describes something imagined.
 ## 4 Grammar
 2 | Give the je form of avoir and être in the present. | j'ai; je suis | j'ai ; je suis | Two key verbs.

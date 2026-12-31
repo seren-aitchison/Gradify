@@ -73,7 +73,7 @@ why: Parallel pair gives 2 Ω, total 6 Ω, so 2 A.
 why: A hotter thermistor has lower resistance, so the fixed resistor takes more of the voltage.
 3 | Electrons drift in a copper wire of area 1.0 × 10⁻⁶ m² carrying 3.0 A. n = 8.5 × 10²⁸ m⁻³. Find the drift speed. | 2.2 × 10⁻⁴ m/s | I = nAve ; v = I/(nAe) ; 2.2 × 10⁻⁴ m/s | Rearrange the drift equation. | = 3/(8.5e28*1e-6*1.6e-19) ~ 2.21e-4
 why: I = nAve rearranged for v. Drift is slow even though the signal travels quickly.
-2 | State the property of a superconductor and one use. | Zero resistivity below a critical temperature; used for powerful electromagnets or lossless cables | Zero resistivity below the critical temperature ; A valid use | Something happens below a certain temperature.
+2 | State the property of a superconductor and one use. | Zero resistivity below a critical temperature; used for powerful electromagnets or lossless cables | zero resistivity below the critical temperature ; a use: strong electromagnets (MRI scanners, particle accelerators, maglev trains) or power cables with no energy loss | Something happens below a certain temperature.
 why: Below the critical temperature there is no energy loss to heating.
 fig: parallel | 12 V | 6 Ω, 4 Ω
 3 | Calculate the total resistance and total current. | 2.4 Ω, 5.0 A | 1/R = 1/6 + 1/4 ; 2.4 Ω ; 5.0 A | Reciprocals. | = 1/(1/6+1/4) ~ 2.4 & 12/2.4 ~ 5
@@ -91,7 +91,7 @@ why: n = pV ÷ RT. Temperature must be in kelvin for this equation.
 why: Energy lost by the metal equals energy gained by the water.
 3 | Calculate the mean kinetic energy of a gas molecule at 27 °C, and state how it changes if the absolute temperature doubles. k = 1.38 × 10⁻²³ J/K. | 6.2 × 10⁻²¹ J; it doubles | (3/2)kT with T = 300 K ; 6.2 × 10⁻²¹ J ; It doubles | Mean kinetic energy is proportional to absolute temperature. | = 1.5*1.38e-23*300 ~ 6.21e-21
 why: Mean KE = 3kT/2, proportional to kelvin temperature.
-2 | State two assumptions of the kinetic theory of ideal gases. | Molecules have negligible volume, collisions are elastic, no forces between collisions, random motion | One correct assumption ; A second correct assumption | Think about size, forces and collisions.
+2 | State two assumptions of the kinetic theory of ideal gases. | Molecules have negligible volume, collisions are elastic, no forces between collisions, random motion | one of: molecules have negligible volume; collisions are perfectly elastic ; a second, such as: no forces between molecules except in collisions; motion is random; collision time is negligible | Think about size, forces and collisions.
 why: These assumptions let collisions with walls explain pressure.
 fig: line | Time (s) | Displacement (cm) | Oscillator: 0,5 1,10 2,5 3,0 4,5
 3 | State the period, frequency and amplitude about the 5 cm midline. | 4 s, 0.25 Hz, 5 cm | period 4 s ; frequency 0.25 Hz ; amplitude 5 cm | One full cycle. | = 1/4 ~ 0.25
@@ -155,7 +155,7 @@ why: dB = 10 log(I/I₀), and the ratio here is 10⁷.
 why: Nine millimetres is three half-value thicknesses: (½)³.
 3 | Explain why coupling gel is used in an ultrasound scan. | Air between probe and skin has very different acoustic impedance, so most ultrasound would be reflected; gel matches impedance so more is transmitted | Air has a very different acoustic impedance from skin ; Most ultrasound would reflect at the air boundary ; Gel removes the air so more is transmitted | Think about acoustic impedance.
 why: Gel matches impedance so the sound enters the body.
-2 | State one advantage and one disadvantage of an MRI scan compared with a CT scan. | No ionising radiation and good soft tissue contrast; slower, expensive, unsuitable for some metal implants | A valid advantage ; A valid disadvantage | Which one uses X-rays?
+2 | State one advantage and one disadvantage of an MRI scan compared with a CT scan. | No ionising radiation and good soft tissue contrast; slower, expensive, unsuitable for some metal implants | MRI advantage: no ionising radiation, or better soft tissue contrast ; MRI disadvantage: slower, noisier, more expensive, or unsafe with some metal implants | Which one uses X-rays?
 why: Compare safety, detail, speed and cost. Give one point on each side to earn both marks.
 fig: line | Thickness (mm) | Intensity (%) | Aluminium: 0,100 3,50 6,25 9,12.5
 2 | Use the graph to state the half-value thickness and the attenuation coefficient. | 3 mm, 0.23 mm⁻¹ | half-value thickness 3 mm ; μ = ln 2 ÷ 3 = 0.23 mm⁻¹ | Where is it 50%? | = log(2)/3 ~ 0.231

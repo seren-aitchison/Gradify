@@ -67,7 +67,7 @@ fig: line | Temperature (°C) | Rate | Enzyme: 10,2 20,4 30,7 40,9 50,4 60,0
 3 | Use the graph to give the optimum and explain the fall above it. | About 40 °C; denaturation. | optimum about 40 °C ; enzyme denatures ; active site changes shape so substrate cannot fit | Shape.
 spec: 4.2.2.1
 why: The rate climbs as particles move faster and collide with the enzyme more often. The peak at about 40 °C is the optimum. Beyond it the active site is changing shape faster than collisions can help, so the line falls to zero.
-2 | Put these in order from smallest to largest: organ, cell, organ system, tissue, and give an example of a tissue. | Cell, tissue, organ, organ system; muscle. | correct order ; a suitable tissue such as muscle | Which is the building block?
+2 | Put these in order from smallest to largest: organ, cell, organ system, tissue, and give an example of a tissue. | Cell, tissue, organ, organ system; muscle. | cell, tissue, organ, organ system in that order ; a tissue: muscle, epithelial, glandular, xylem, phloem or palisade | Which is the building block?
 spec: 4.2.1
 why: Similar cells working together make a tissue, several tissues make an organ, and organs working together make a system.
 4 | Describe how you would test a food for starch and for protein, giving the positive results. | Iodine turns blue-black; biuret turns purple. | add iodine solution ; blue-black shows starch ; add biuret reagent ; purple or lilac shows protein | Two reagents, two colours.
@@ -87,7 +87,7 @@ why: Red cells are packed with haemoglobin and have no nucleus. White cells atta
 3 | Explain how coronary heart disease can be treated with a stent and one other way. | A stent holds the artery open; statins lower cholesterol. | stent keeps the coronary artery open ; so blood and oxygen reach heart muscle ; another treatment such as statins or bypass | Think of a narrowed pipe.
 spec: 4.2.2.4
 why: Fatty material narrows the coronary arteries, starving heart muscle of oxygen. A stent is a mesh that holds the artery open; statins slow the build-up.
-2 | Define health and give one way two diseases can interact. | A state of physical and mental well-being; e.g. a weak immune system makes infection more likely. | physical and mental well-being ; a suitable interaction | Health is more than not being ill.
+2 | Define health and give one way two diseases can interact. | A state of physical and mental well-being; e.g. a weak immune system makes infection more likely. | a state of physical and mental well-being ; an interaction: a weakened immune system raises the risk of infection, a virus can trigger cancer (HPV), or physical illness can cause depression | Health is more than not being ill.
 spec: 4.2.2.5
 why: Health covers mind and body. Diseases interact: immune defects raise the risk of infections, some viruses can trigger cancers, and severe physical illness can lead to depression.
 fig: bar | Lung cancer deaths per 100 000 | Non-smoker=12, 1-14 a day=80, 15+ a day=200
@@ -124,7 +124,7 @@ why: The first curve is slow and low because the body has to find the right whit
 2 | State two ways pathogens can be spread. | Through the air and by direct contact. | one way such as droplets in air ; a second such as water, food, contact or vectors | How does it travel?
 spec: 4.3.1.1
 why: Pathogens spread by air, water, food, touch and animal carriers. Each route suggests a control, such as ventilation, clean water or hygiene.
-3 | Name a viral disease, give one symptom and one way to limit its spread. | Measles: red rash; vaccination. | a viral disease such as measles, HIV or TMV ; a correct symptom ; a suitable control | Keep virus diseases separate from bacterial ones.
+3 | Name a viral disease, give one symptom and one way to limit its spread. | Measles: red rash; vaccination. | a viral disease: measles, HIV or tobacco mosaic virus ; its symptom: fever and red rash (measles), flu-like illness (HIV) or mosaic leaf discoloration (TMV) ; its control: vaccination (measles), condoms or antiretrovirals (HIV), removing infected plants and washing tools (TMV) | Keep virus diseases separate from bacterial ones.
 spec: 4.3.1.2
 why: AQA's examples are measles (fever and red rash, spread by droplets), HIV (attacks immune cells) and tobacco mosaic virus (mottled leaves). Antibiotics cannot treat any of them.
 3 | Describe how salmonella food poisoning is caught, a symptom and how it is controlled in the UK. | Contaminated food; vomiting; poultry vaccination. | eating food contaminated with the bacteria ; fever, cramps, vomiting or diarrhoea ; vaccinating poultry or good food hygiene | It starts with food.
@@ -204,7 +204,7 @@ why: Light is first bent by the clear cornea, then focused by the lens, which ch
 3 | Explain how the body cools itself when it is too hot. | Sweating and vasodilation. | sweat evaporates, taking heat from the skin ; blood vessels near the surface dilate ; more blood flows so more energy is transferred to the surroundings | Skin does the work.
 spec: 4.5.2.4
 why: Evaporating sweat uses body heat. Widening the vessels supplying skin capillaries brings more warm blood near the surface. The vessels do not move.
-3 | Name the gland that is often called the master gland and one other gland with its hormone. | Pituitary; thyroid makes thyroxine. | pituitary ; a second gland ; its correct hormone | Which gland controls others?
+3 | Name the gland that is often called the master gland and one other gland with its hormone. | Pituitary; thyroid makes thyroxine. | pituitary ; another gland: thyroid, adrenal, pancreas, ovary or testis ; its matching hormone: thyroxine, adrenaline, insulin or glucagon, oestrogen, testosterone | Which gland controls others?
 spec: 4.5.3.1
 why: The pituitary releases hormones that make other glands act. Hormones travel in the blood, so their effects are slower and longer lasting than nerves.
 3 | Explain how ADH helps when the body is short of water. | More ADH makes kidney tubules reabsorb more water. | pituitary releases more ADH ; kidney tubules become more permeable ; more water reabsorbed, less and more concentrated urine | Follow the feedback loop.
@@ -325,7 +325,7 @@ why: The first organism in a chain makes its own food, so grass is the producer.
 2 | Explain what is meant by interdependence. | Species depend on each other for food, shelter, pollination and seed dispersal. | species in a community rely on each other ; removing one can affect the whole community | Think of one species vanishing.
 spec: 4.7.1.1
 why: Links through feeding, pollination, shelter and dispersal mean a change to one population ripples through the others.
-2 | Name two abiotic factors that affect plants. | Light intensity and soil pH. | one non-living factor ; a second | Non-living only.
+2 | Name two abiotic factors that affect plants. | Light intensity and soil pH. | one of: light intensity, temperature, water, soil pH, mineral content or carbon dioxide ; a second, different one from that list | Non-living only.
 spec: 4.7.1.2
 why: Abiotic factors include light, temperature, moisture, pH, minerals, wind and carbon dioxide. Living things such as grazers are biotic.
 3 | Predict and explain the effect on red squirrels of grey squirrels arriving. | Red numbers fall because of competition and disease. | competition for food and space ; red squirrel numbers fall ; new pathogen carried by greys | A biotic change.
@@ -338,7 +338,7 @@ fig: line | Temperature (°C) | Time for milk pH to fall (hours) | Milk: 5,96 20
 3 | Use the graph to state the fastest decay temperature and explain the result at 5 °C. | 35 °C; slow enzymes at low temperature. | 35 °C ; microorganisms' enzymes work slowly at 5 °C ; fewer collisions so decay is slow | Shortest time wins.
 spec: 4.7.2.3
 why: Microbes turn milk sugar into acid. The quickest fall in pH is at 35 °C. A fridge slows the enzymes, which is why milk keeps; at high temperature they begin to denature.
-2 | Give one seasonal and one human cause of a change in where species live. | Migration with seasons; global warming. | a seasonal or geographic change such as temperature or water ; a human cause | What moves a population?
+2 | Give one seasonal and one human cause of a change in where species live. | Migration with seasons; global warming. | a seasonal cause: changing temperature or rainfall leading to migration ; a human cause: global warming, deforestation, building, pollution or introducing new species | What moves a population?
 spec: 4.7.2.4
 why: Temperature, water and atmospheric gases change seasonally, across places and through human action, and distributions shift with them.
 2 | Define biodiversity and say why a high value helps an ecosystem. | The variety of species; it makes the ecosystem stable. | variety of different species ; less dependence of one species on another for food or shelter | Variety gives options.

@@ -22,7 +22,7 @@ why: The computer follows the same path every time, so parts match and labour is
 2 | State the difference between welding and brazing. | Welding melts the parent metal; brazing does not. | welding melts the parts being joined ; brazing melts only the filler at a lower temperature | What melts?
 why: Welding joins by melting the metals themselves; brazing uses a filler with a lower melting point.
 fig: chain | Make pattern > Make mould > Pour molten metal > Cool > Remove and finish
-2 | Name the process shown and one product made this way. | Sand casting; engine block. | casting ; a suitable product such as an engine block | Molten metal in a mould.
+2 | Name the process shown and one product made this way. | Sand casting; engine block. | sand casting ; a product: engine block, manhole cover, machine bed or pump housing | Molten metal in a mould.
 why: The pouring into a mould made round a pattern identifies sand casting, suited to complex shapes.
 ## 3 Systems
 3 | A circuit has 12 V across a 48 Ω resistor. Calculate the current. | 0.25 A | I = V ÷ R ; 12 ÷ 48 ; 0.25 A | Ohm's law. | = 12/48 ~ 0.25
@@ -49,7 +49,7 @@ fig: line | Extension (mm) | Force (kN) | Metal P: 0,0 1,15 2,30 ; Metal Q: 0,0 
 2 | State which metal is stiffer and how the graph shows it. | P: more force for the same extension. | metal P ; steeper gradient, more force for the same extension | Compare at 1 mm.
 why: The steeper line needs more force per unit extension, so it is stiffer.
 ## 5 Modern technologies and impact
-2 | Name two uses of robots in manufacturing. | Welding and paint spraying. | one use ; a second use | Dangerous or repetitive work.
+2 | Name two uses of robots in manufacturing. | Welding and paint spraying. | one of: welding, spray painting, assembling parts, pick and place, packing, cutting or inspection ; a second, different use from that list | Dangerous or repetitive work.
 why: Robots suit repetitive or hazardous jobs needing accuracy.
 3 | Explain one environmental impact of extracting metals. | Habitat loss, energy use, waste. | mining damages habitats ; processing uses much energy ; producing carbon dioxide or waste | Cradle of the product.
 why: Mining removes land, smelting uses much energy and releases gases.

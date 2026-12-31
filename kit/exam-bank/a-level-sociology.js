@@ -1,7 +1,7 @@
 // AQA A level Sociology 7192: original questions by Gradify (format: parse.js). Not from the board's papers.
 export default `
 ## 1 Education
-3 | Outline three ways the hidden curriculum may reproduce inequality. | Hierarchy, punctuality, gendered expectations. | first way ; second way ; third way | Bowles and Gintis.
+3 | Outline three ways the hidden curriculum may reproduce inequality. | Hierarchy, punctuality, gendered expectations. | hierarchy: pupils learn to accept authority from those above them ; punctuality, obedience and rewards prepare working-class pupils for low-status work ; gendered or cultural expectations in subject choice, dress or staff roles | Bowles and Gintis.
 why: The hidden lessons mirror the workplace and existing roles, which favours some groups.
 4 | Explain how labelling can affect achievement. | Teacher labels become self-fulfilling prophecy. | teachers judge pupils on non-academic cues ; treat them differently ; pupils internalise the label ; achievement follows expectation | Becker, Rosenthal.
 why: The label shapes treatment, and the pupil may accept it and behave to match.

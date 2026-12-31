@@ -49,7 +49,7 @@ fig: table | Character, Appearance, Behaviour / Jekyll, tall and pleasant, respe
 3 | Complete Hyde's appearance and explain the contrast. | Small and somehow deformed; duality. | small, younger or deformed ; contrasts with Jekyll ; shows the two sides of one person | Duality.
 why: The contrast between tall, respected Jekyll and small Hyde suggests the evil side is less developed, having been repressed.
 ## 5 Poetry
-4 | Explain what a comparison paragraph about two poems should include. | A shared idea, evidence from both, methods and context. | a linking point ; quotation from each poem ; analysis of a method ; similarity or difference explained | Both poems in one paragraph.
+4 | Explain what a comparison paragraph about two poems should include. | A shared idea, evidence from both, methods and context. | a linking idea that the two poems share ; a quotation from each poem ; analysis of a method such as imagery, form or structure ; how the poems are similar or different, linked to context | Both poems in one paragraph.
 why: A comparison moves between both poems in the same paragraph, using linking words, and always says why a difference matters.
 2 | Explain the difference between a simile and a metaphor. | Simile uses like or as; metaphor says it is. | simile compares using like or as ; metaphor states one thing is another | Signal words.
 why: Both compare; a simile says one thing is like another, while a metaphor says it is, which is often stronger.

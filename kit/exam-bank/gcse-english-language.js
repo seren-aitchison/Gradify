@@ -42,7 +42,7 @@ fig: table | Source, Year, View / A, 1860, Children should work to learn discipl
 why: Comparison needs both sources in the same point and attention to how each feels, not only what each says.
 3 | State three persuasive devices. | Rhetorical questions, direct address and lists of three. | rhetorical question ; direct address ; rule of three, emotive language or statistics | How writers push.
 why: Knowing them helps both in analysing non-fiction and in writing it.
-3 | Explain the difference between fact and opinion, with an example of each. | A fact can be checked; an opinion is a view. | fact can be proved ; opinion is a judgement ; a suitable example of each | Could you test it?
+3 | Explain the difference between fact and opinion, with an example of each. | A fact can be checked; an opinion is a view. | a fact can be proved true or false ; an opinion is a personal view or judgement ; an example of each, e.g. 'Paris is in France' and 'Paris is the loveliest city' | Could you test it?
 why: Persuasive texts often dress opinions as facts, which is worth noticing.
 3 | Explain how a sarcastic tone can reveal a writer's viewpoint. | It says the opposite of what is meant to mock an idea. | words mean the reverse of what they say ; signals disapproval ; effect on the reader, such as inviting agreement | Do they mean it?
 why: Missing sarcasm reverses your reading of the whole argument.

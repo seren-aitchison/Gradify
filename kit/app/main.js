@@ -1,5 +1,7 @@
 // Gradify app: bring your notes, get a checked study pack, revise it, and watch your progress.
 // Every screen reads and writes the same store, so they always agree.
+import { TOOL_HUES } from "./tool-art.js";
+import { diagram } from "./subject-motifs.js";
 import { profileHero } from "./profile-hero.js";
 import { examSeasonLine } from "../data/compare.js";
 import { passwordFormHtml, wirePasswordForm } from "./password-form.js";
@@ -1848,10 +1850,10 @@ function nextList(items) {
   return `<ol class="lo-next">${items.map((x) => `<li><a href="${esc(x.href)}"><span class="lo-site">${esc(x.site || "Your notes")}</span><b>${esc(x.label)}</b><em>${esc(x.why)}</em></a></li>`).join("")}</ol>`;
 }
 // sites to start with when a learner has no course yet: the built course sites, this learner's own first
-function startCourses(L, n = 6) {
+function courseFolders(L, n = 12) {
   const started = new Set((L?.courses || []).map((c) => c.slug));
-  const all = Object.entries(LIVE_COURSES).filter(([slug]) => !started.has(slug));
-  return all.slice(0, n).map(([slug, href]) => `<a class="lo-chip" href="${href}">${esc(slug[0].toUpperCase() + slug.slice(1))}</a>`).join("");
+  return Object.entries(LIVE_COURSES).filter(([slug]) => !started.has(slug)).slice(0, n).map(([slug, href], i) =>
+    `<a href="${href}" style="--c:${TOOL_HUES[i % TOOL_HUES.length]}"><i aria-hidden="true">${diagram({ nursing: "health", pharmacy: "chemistry", medicine: "biology", veterinary: "biology", dentistry: "health" }[slug] || slug)}</i><b>${esc(slug[0].toUpperCase() + slug.slice(1))}</b></a>`).join("");
 }
 function proCard(sub) {
   const plan = sub ? describePlan(sub) : null;
@@ -2094,14 +2096,14 @@ async function renderLearning() {
     ${L?.next?.length ? `<article class="panel glass"><div class="panel-head"><h3>Do next, across your learning</h3><span class="pill-dark">ranked by what matters most</span></div>${nextList(L.next.slice(0, 5))}</article>` : ""}
     <h2 class="lo-h">Courses</h2>
     ${courses.length ? `<div class="lo-grid">${courses.map(courseCard).join("")}</div>`
-      : `<article class="panel glass lo-empty"><h3>No courses started yet</h3><p class="sub">Open any Gradify course and finish a lesson: it appears here with your progress and pace.</p><div class="lo-chips">${startCourses(L)}</div></article>`}
+      : `<article class="panel glass lo-empty"><h3>No courses started yet</h3><p class="sub">Open any Gradify course and finish a lesson: it appears here with your progress and pace.</p><div class="mini-folders">${courseFolders(L, 12)}</div></article>`}
     <h2 class="lo-h">Flashcards from your notes</h2>
     ${s.cards.length ? `<article class="panel glass"><div class="deck-stats">
         <div><b>${s.docs.length}</b><span>${s.docs.length === 1 ? "deck" : "decks"}</span></div><div><b>${s.cards.length}</b><span>cards</span></div>
         <div><b>${s.due.length}</b><span>due now</span></div><div><b>${s.learned.length}</b><span>learned</span></div></div>
         <div class="row-actions">${s.due.length ? `<a class="btn btn-light lg btn-sm" href="#/study"><span>Review ${s.due.length} due</span></a>` : ""}<a class="btn btn-ghost lg btn-sm" href="#/library"><span>Open your library</span></a><a class="btn btn-ghost lg btn-sm" href="#/new"><span>Add notes</span></a></div></article>`
       : `<article class="panel glass lo-empty"><h3>Turn your own notes into flashcards</h3><p class="sub">Paste or upload notes and Gradify makes flashcards, each checked against what you wrote, then schedules your reviews.</p><a class="btn btn-light lg btn-sm" href="#/new"><span>Add notes</span></a></article>`}
-    ${courses.length ? `<h2 class="lo-h">More Gradify courses</h2><div class="lo-chips">${startCourses(L, 12)}</div>` : ""}
+    ${courses.length ? `<h2 class="lo-h">More Gradify courses</h2><div class="mini-folders">${courseFolders(L, 12)}</div>` : ""}
   </section>`;
 }
 routes.learning = renderLearning;
@@ -2221,8 +2223,8 @@ async function renderProgress() {
     <p class="sub lo-intro">Your activity on every Gradify site, mastery of the topics in your own notes, and below it your level, quests and achievements.</p>
     <p class="share-progress"><button type="button" class="btn btn-ghost btn-sm" id="share-progress">Share my progress (image)</button></p>
     <article class="panel glass"><div class="panel-head"><h3>Your year</h3><span class="pill-dark">${Object.keys(s.byDay).length} active days</span></div><div class="hm-scroll">${heatmap(s.byDay, 52)}</div></article>
-    <article class="panel glass tree-panel lo-tree" data-pane="year"><div class="panel-head"><div><h3>Your Gradify Tree</h3><p class="sub">It grows from what you actually do: a limb for every Gradify site you've studied on, filling out with your last 30 days there, on an island whose grass is your last 60 days.</p></div><span class="pill-dark">${s.acts.filter((a) => Date.now() - Date.parse(a.at) < 30 * DAY).length} activities in 30 days</span></div>
-      <div class="grow-body"><div class="tree-wrap" id="lo-tree-svg"></div><aside class="grow-side" id="lo-tree-side"></aside></div></article>
+    <article class="panel glass tree-panel lo-tree" data-pane="year"><div class="panel-head"><div><h3>Your Gradify Tree</h3><p class="sub">It grows with every lesson, quiz and set of cards.</p></div></div>
+      <div class="grow-body"><div class="gd-wrap" id="lo-tree-svg"></div><aside class="grow-side" id="lo-tree-side"></aside></div></article>
     <div class="prog-grid">
       <article class="panel glass"><div class="panel-head"><h3>Mastery by topic</h3><span class="pill-dark">most urgent first</span></div>
         ${s.topics.length ? `<ul class="mastery">${s.topics.map((t) => {
@@ -2295,17 +2297,13 @@ export function treeData(acts, now = Date.now()) {
 }
 async function drawMyTree(view, acts) {   // into the Progress opening's own view
   const el = view.querySelector("#lo-tree-svg"); if (!el) return;
-  const { drawTree } = await import("../lifeos/tree.js");
+  const { gardenHtml } = await import("./garden.js");
   const { sites, bars } = treeData(acts);
-  let seed = 7; const rand = () => { seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
-  drawTree(el, { sites: sites.length ? sites : [{ n: "Gradify", c: "4641ff", act: 0, k: 0, creds: [] }], bars, rand });
+  el.innerHTML = gardenHtml(sites.filter((x) => x.act), acts.filter((a) => Date.now() - Date.parse(a.at) < 30 * DAY).length);
   const side = view.querySelector("#lo-tree-side"); if (!side) return;
   const L3 = sites.reduce((a, x) => ({ lesson: a.lesson + x.leaves.lesson, flashcard: a.flashcard + x.leaves.flashcard, quiz: a.quiz + x.leaves.quiz }), { lesson: 0, flashcard: 0, quiz: 0 });
   const leaves = L3.lesson + L3.flashcard + L3.quiz, fruit = sites.reduce((a, x) => a + x.creds.length, 0);
-  side.innerHTML = sites.length ? `<div class="grow-stats"><div><b>${leaves}</b><span>leaves · last 30 days</span></div><div><b>${fruit}</b><span>gold fruit (500 XP each)</span></div><div><b>${bars.slice(-7).reduce((a, b) => a + b, 0)}</b><span>activities this week</span></div></div>
-    <p class="leaf-key"><span><i class="lk-lesson"></i>${L3.lesson} lessons</span><span><i class="lk-flashcard"></i>${L3.flashcard} flashcard sessions</span><span><i class="lk-quiz"></i>${L3.quiz} quizzes</span></p>
-    <ul class="grow-legend">${sites.map((x) => `<li><i style="background:#${x.c}"></i><span>${esc(x.n)}</span><em>${x.act}</em></li>`).join("")}</ul>`
-    : `<p class="sub">Your tree is a seedling. Finish a lesson, review some cards or use a tool and it starts to grow.</p>`;
+  side.innerHTML = `<div class="grow-stats"><div><b>${leaves}</b><span>lessons, cards and quizzes, 30 days</span></div><div><b>${bars.slice(-7).reduce((x, y) => x + y, 0)}</b><span>activities this week</span></div><div><b>${fruit}</b><span>${fruit === 1 ? "badge" : "badges"} (500 XP each)</span></div></div>`;
 }
 
 // ---------- Plan ----------

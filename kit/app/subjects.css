@@ -96,8 +96,8 @@
 :root[data-theme="dark"] .sj-tile::after { background: linear-gradient(rgba(255, 255, 255, .2) 0 2px, color-mix(in srgb, var(--site) 30%, #101014) 2px 9px, #141418 9px); border-color: rgba(255, 255, 255, .08); }
 
 /* quiet and solid: one muted shade of the site's colour for the folder, a near-white tint of it in front; the figure is the larger paper */
-.sj-back { background: color-mix(in srgb, var(--site) 58%, #8b8f9c) !important; }
-.sj-back::before, .sj-back::after { background: color-mix(in srgb, var(--site) 58%, #8b8f9c) !important; }
+.sj-back { background: color-mix(in srgb, var(--site) 30%, #2a2c36) !important; }
+.sj-back::before, .sj-back::after { background: color-mix(in srgb, var(--site) 30%, #2a2c36) !important; }
 .sj-front { background: color-mix(in srgb, var(--site) 17%, #f7f7f8) !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; border: 1px solid color-mix(in srgb, var(--site) 36%, #d9dae0) !important; box-shadow: 0 10px 18px -14px rgba(22, 22, 48, .55) !important; }
 .sj-sheet.one { left: 5% !important; width: 48% !important; padding: 0 !important; overflow: hidden; }
 .sj-sheet.two { right: 4% !important; width: 60% !important; padding: 4px !important; }
@@ -218,3 +218,13 @@
 /* the week's answers as capsules */
 .sj-bars li { border-radius: 999px; }
 .sj-bars i { border-radius: 999px !important; min-height: 6px; }
+
+/* the title sits straight on the folders, which are bright at the top and fall away fast towards it */
+:root:root body .sj .sj-title > div { background: none; border: 0; box-shadow: none; padding: 0; }
+:root:root body .sj .sj-title .dist { opacity: 1; filter: saturate(1.25); -webkit-mask-image: linear-gradient(#000 0, rgba(0, 0, 0, .85) 24%, rgba(0, 0, 0, .25) 40%, transparent 56%); mask-image: linear-gradient(#000 0, rgba(0, 0, 0, .85) 24%, rgba(0, 0, 0, .25) 40%, transparent 56%); }
+:root:root[data-theme="dark"] body .sj .sj-title .dist { opacity: 1; filter: brightness(2.1) saturate(1.2); }
+:root:root body .sj .sj-title { padding-top: 92px; }
+.sf .sf-box { position: relative; display: block; }
+.sf .sf-box input { padding-right: 52px; }
+:root:root body .sf .sf-go { position: absolute; right: 4px; top: 50%; translate: 0 -50%; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; background: none; color: var(--fg); }
+.sf .sf-go svg { width: 21px; height: 21px; }

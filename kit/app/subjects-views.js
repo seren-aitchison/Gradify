@@ -1,5 +1,6 @@
 // #/subjects: every GCSE and A level subject. #/subject/<id>[/practice|/papers]: its home, with a colour banner, the
 // papers as date cards, the week's activity and each topic's marks; practice by topic; the written papers.
+import { icon } from "../core/icons.js";
 import { lined, diagram } from "./subject-motifs.js";
 import { distance } from "./distance.js";
 import { examCalendar } from "./exam-calendar.js";
@@ -66,8 +67,9 @@ export async function renderSubjects(view, id, tab, store) {
   const s = SUBJECTS.find((x) => x.id === id);
   if (!s) {
     const all = await withProgress(SUBJECTS, store);
-    view.innerHTML = `${css()}<section class="sj"><header class="sj-title dist-host">${distance("folders")}<div><h1>Subjects</h1><p>Your progress in every subject.</p></div></header><div class="sf" role="search"><input type="search" aria-label="Find a subject" placeholder="Find a subject"><div>${["All", "GCSE", "A level"].map((l, i) => `<button type="button" data-level="${l}" aria-pressed="${!i}">${l}</button>`).join("")}</div></div>${["GCSE", "A level"].map((l) => `<h2>${l}</h2><div class="sj-grid">${all.filter((x) => x.level === l).map(subjectTile).join("")}</div>`).join("")}${await resumeBar(store)}</section>`;
+    view.innerHTML = `${css()}<section class="sj"><header class="sj-title dist-host">${distance("folders")}<div><h1>Subjects</h1><p>Your progress in every subject.</p></div></header><div class="sf" role="search"><span class="sf-box"><input type="search" aria-label="Find a subject" placeholder="Find a subject"><button type="button" class="sf-go" aria-label="Search">${icon("search")}</button></span><div>${["All", "GCSE", "A level"].map((l, i) => `<button type="button" data-level="${l}" aria-pressed="${!i}">${l}</button>`).join("")}</div></div>${["GCSE", "A level"].map((l) => `<h2>${l}</h2><div class="sj-grid">${all.filter((x) => x.level === l).map(subjectTile).join("")}</div>`).join("")}${await resumeBar(store)}</section>`;
     subjectFilter(view);
+    view.querySelector(".sf-go").addEventListener("click", () => view.querySelector(".sf input").focus());
     return;
   }
   tab = ["practice", "papers"].includes(tab) ? tab : "home";

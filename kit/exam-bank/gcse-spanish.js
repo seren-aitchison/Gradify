@@ -19,7 +19,7 @@ why: Soler plus infinitive means usually do something.
 why: Comí is the preterite of comer for a finished event, and muchas agrees with verduras.
 2 | Translate into Spanish: You should drink more water. | Deberías beber más agua. | deberías beber ; más agua | Conditional of deber.
 why: Deber in the conditional gives should, followed by the infinitive.
-3 | Answer in Spanish: ¿Qué haces para estar en forma? | Juego al fútbol dos veces a la semana porque es divertido. | a relevant present tense verb ; a frequency expression ; an opinion or reason | Say how often and why.
+3 | Answer in Spanish: ¿Qué haces para estar en forma? | Juego al fútbol dos veces a la semana porque es divertido. | a present tense verb about keeping fit, e.g. juego, corro or nado ; how often, e.g. dos veces a la semana ; an opinion or reason, e.g. porque es divertido | Say how often and why.
 why: Answer the question asked, give how often and add porque for a reason.
 fig: bar | Alumnos | fútbol=12, natación=8, baile=5
 2 | Answer in Spanish: ¿Cuál es el deporte más popular y cuántos alumnos lo practican? | El fútbol es el más popular: doce alumnos. | el fútbol es el más popular ; doce alumnos | más + adjective.
@@ -55,7 +55,7 @@ why: Hay means there is, and mucho que hacer means a lot to do.
 why: Deberíamos is we should; use comes after menos.
 2 | Translate into Spanish: If it is sunny, I will go to the park. | Si hace sol, iré al parque. | si hace sol ; iré al parque | si + present, future.
 why: After si about a likely future use the present, then the future.
-3 | Answer in Spanish: Describe tu ciudad ideal. | Mi ciudad ideal tendría muchos parques y no habría contaminación. | conditional verb ; a positive feature ; a negative removed or second feature | tendría, habría.
+3 | Answer in Spanish: Describe tu ciudad ideal. | Mi ciudad ideal tendría muchos parques y no habría contaminación. | a conditional verb such as tendría or habría ; a positive feature, e.g. muchos parques ; another detail, e.g. no habría contaminación | tendría, habría.
 why: Tendría and habría are conditional for an imagined place.
 fig: bar | Personas | reciclar=18, andar=12, ducharse=9
 2 | Answer in Spanish: ¿Qué acción es la más común y cuántas personas la hacen? | Reciclar: dieciocho personas. | reciclar ; dieciocho personas | Numbers in words.

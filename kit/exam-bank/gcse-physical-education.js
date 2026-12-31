@@ -3,7 +3,7 @@ export default `
 ## 1 Anatomy and physiology
 2 | Name the antagonistic pair that works at the elbow. | Biceps and triceps. | biceps ; triceps | Front and back of the arm.
 why: Muscles only pull, so they work in pairs: biceps contracts to bend the elbow while triceps relaxes, and the reverse to straighten.
-3 | State three functions of the skeleton. | Support, protection, movement, blood cell production, mineral storage. | first function ; second function ; third function | Five to choose from.
+3 | State three functions of the skeleton. | Support, protection, movement, blood cell production, mineral storage. | one of: support, protection, movement, blood cell production or mineral storage ; a second, different function ; a third, different function | Five to choose from.
 why: Each function is a separate mark, so name three different ones.
 3 | Calculate cardiac output for 60 beats per minute and stroke volume 80 ml, in litres per minute. | 4.8 l/min | heart rate × stroke volume ; 4800 ml ; 4.8 litres per minute | Then convert. | = 60*80/1000 ~ 4.8
 why: Cardiac output is heart rate × stroke volume: 60 × 80 = 4800 ml, which is 4.8 litres.
@@ -43,7 +43,7 @@ why: Each letter makes a goal easier to check and more motivating.
 why: An open skill changes with opponents or weather; a closed one, such as a free throw, is performed the same way.
 3 | Describe the inverted-U theory. | Performance rises with arousal to a peak then falls. | performance improves as arousal rises ; best at a moderate level ; too much arousal reduces performance | Draw it.
 why: Too little arousal gives poor focus and too much causes tension, so the best performance is in between.
-2 | Name two types of feedback. | Intrinsic and extrinsic. | first type ; second type | From inside or outside.
+2 | Name two types of feedback. | Intrinsic and extrinsic. | one of: intrinsic, extrinsic, concurrent, terminal, knowledge of results, knowledge of performance, positive or negative ; a second, different type from that list | From inside or outside.
 why: Intrinsic feedback comes from the performer's own senses; extrinsic from others or video.
 fig: line | Arousal | Performance | Archer: 0,3 3,8 5,9 7,6 9,3
 2 | Name the theory and explain why performance falls at high arousal. | Inverted U; over-arousal reduces control. | inverted U ; tension or poor concentration | Right side of the curve.
@@ -58,7 +58,7 @@ why: Link motive to consequence: pressure to win, then bans, lost reputation and
 2 | State the difference between sportsmanship and gamesmanship. | Fair play versus bending rules for advantage. | sportsmanship is fair and respectful ; gamesmanship bends rules to gain advantage | Spirit of the rules.
 why: Sportsmanship follows the spirit of the rules; gamesmanship stretches them, such as time wasting.
 fig: bar | Participation (%) | Male=63, Female=56
-2 | State the gap and one reason for it. | 7 points; fewer role models. | 7 percentage points ; a suitable reason | Subtract. | = 63-56 ~ 7
+2 | State the gap and one reason for it. | 7 points; fewer role models. | 7 percentage points ; a reason: fewer female role models, less media coverage, stereotypes, fewer clubs or facilities, or less time | Subtract. | = 63-56 ~ 7
 why: Subtract for the gap, then give a reason such as media coverage, stereotypes or opportunity.
 ## 6 Health and wellbeing
 2 | State one physical and one mental benefit of exercise. | Lower heart disease risk; less stress. | physical benefit ; mental benefit | Body and mind.

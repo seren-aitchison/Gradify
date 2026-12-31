@@ -53,7 +53,7 @@ why: Looking closely first stops interpretation becoming guesswork.
 why: A narrow personal theme gives room to experiment and reach a conclusion.
 3 | Explain the role of the written element. | Connected prose of analysis linked to practice. | clear continuous writing ; analyses relevant artists ; connects to your own work | 1000 to 3000 words.
 why: It shows critical understanding and connects research with your own work.
-2 | State two kinds of source to cite. | Books and exhibitions visited. | first source ; second source | Acknowledge.
+2 | State two kinds of source to cite. | Books and exhibitions visited. | an artist or artwork, with title and date ; a place or publication: a gallery or museum visit, book, catalogue, website or interview | Acknowledge.
 why: Name the kinds you used: publications, visits, interviews, websites with authors.
 3 | Explain why reviewing work in progress helps. | Keeps intentions clear and guides next steps. | compare with intentions ; identify strengths and weaknesses ; plan changes | Loop.
 why: It catches drift from the intention early.

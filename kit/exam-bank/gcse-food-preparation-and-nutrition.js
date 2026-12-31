@@ -49,7 +49,7 @@ fig: bar | Temperature (°C) | Freezer=-18, Fridge=4, Room=20, Cooked=75
 2 | State which temperature shown allows bacteria to multiply fastest and why the freezer is safe. | Room temperature; freezing stops bacteria multiplying. | room temperature ; bacteria are dormant when frozen | Danger zone is 5 to 63.
 why: Bacteria multiply fastest between 5 and 63 °C. The freezer stops them multiplying, though they survive.
 ## 5 Food choice
-2 | Give two factors that affect food choice. | Cost and religion. | first factor ; second factor | Money, culture, health.
+2 | Give two factors that affect food choice. | Cost and religion. | one of: cost, taste, religion, culture, health, allergies, ethics, season or time to cook ; a second, different one from that list | Money, culture, health.
 why: Other factors include culture, health, income, time, taste and ethics.
 3 | Explain how a label helps someone with a food allergy. | Allergens are highlighted in the ingredients list. | ingredients are listed ; the main allergens are emphasised ; person can avoid them | What is in bold?
 why: The law requires the main allergens to be emphasised in the list so people can avoid them.

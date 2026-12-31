@@ -335,7 +335,11 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
   crumbs.className = "lo-crumbs"; crumbs.setAttribute("aria-label", "Breadcrumb");
   view.before(crumbs);
   // the breadcrumb and pin are redrawn for each screen; the screen's resource menu (•••) stays
-  crumbs.innerHTML = `<div class="lo-cr"></div><span class="lo-cracts"></span>`;
+  crumbs.innerHTML = `<button type="button" class="lo-back" aria-label="Back">${uiIcon("back")}</button><div class="lo-cr"></div><span class="lo-cracts"></span>`;
+  // back goes where you came from; arriving straight on a screen, it goes up one level of the breadcrumb
+  let upHref = home, steps = 0;
+  addEventListener("hashchange", () => steps++);
+  crumbs.querySelector(".lo-back").addEventListener("click", () => { if (steps > 0) history.back(); else location.hash = upHref.replace(/^[^#]*/, "") || "#/today"; });
   // what this screen can do with its resource (rename, duplicate, export, delete…) comes from the screen itself
   mountResourceActions(crumbs.querySelector(".lo-cracts"), () => resourceFromPlace(currentPlace()), { store, app: appPath, ops: pageOps, page: true });
   const tabs = mountWorkspace(crumbs, { where: "beforebegin" });
@@ -343,6 +347,10 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
   const sideWin = mountSideWindow({ shell: view.parentElement, appPath, screens });
   function paintCrumbs(title) {
     const trail = crumbTrail(location.hash, { sections, settings, screenOf, home, itemTitle: title });
+    const route = location.hash.replace(/^#\/?/, "").split(/[?/]/)[0] || "today";
+    if (trail.length === 1 && route !== "today") trail.push({ label: (route !== "cards" && title) || { cards: "Your Gradify", make: "Studio", me: "Me", examq: "Exam practice" }[route] || (route[0].toUpperCase() + route.slice(1)).replace(/-/g, " "), href: `#/${route}` });
+    upHref = trail.at(-2)?.href || home;
+    crumbs.querySelector(".lo-back").hidden = route === "today";
     const place = currentPlace(trail), on = pinned(place.href);
     crumbs.classList.toggle("deep", Boolean(title) && trail.length > 2);
     crumbs.querySelector(".lo-cr").innerHTML = `<ol>${trail.map((c, i) => i === trail.length - 1 ? `<li><span aria-current="page">${esc(c.label)}</span></li>` : `<li><a href="${esc(c.href)}">${esc(c.label)}</a></li>`).join("")}</ol>
@@ -438,7 +446,7 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
     /** after a screen has drawn: its breadcrumb, and a note in Recent (the title of what it opened, if it opened one) */
     arrived(name) {
       const deeper = location.hash.replace(/^#\/?/, "").split("?")[0].split("/").filter(Boolean).length > 1 || screenOf(name) !== name;
-      lastTitle = deeper ? (view.querySelector("h1, h2")?.textContent || "").replace(/\s+/g, " ").trim() : "";
+      lastTitle = deeper ? (view.querySelector(".xf-top b, h1, h2:not(.xq-num)")?.textContent || "").replace(/\s+/g, " ").trim() : "";
       paintCrumbs(lastTitle);
       const p = currentPlace();
       // set-up (start, offer, welcome) is not a place: not in Recent, not a tab, not in History

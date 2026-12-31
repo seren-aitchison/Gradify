@@ -67,6 +67,7 @@ export function plusPanelHtml(feature, { pricing = "/pricing.html", compact = fa
     <h3>${esc(f.name)}</h3>
     <p class="sub">${esc(f.line)}</p>
     <p class="sub">Part of Gradify Pro, ${pounds(PLAN_PRICES.plus.month)} a month: Gradify organises, optimises and manages your learning.</p>
+    <ul class="pro-gets"><li>Smart Plan builds your week</li><li>Forecasts show where you stand</li><li>The cards that matter come first</li></ul>
     <a class="btn btn-light lg btn-sm" href="${esc(pricing)}"><span>See Gradify Pro</span></a>
   </article>`;
 }

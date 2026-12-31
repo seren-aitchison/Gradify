@@ -10,10 +10,10 @@ why: Functionalists see institutions working together for everyone; Marxists see
 2 | State what an agent of social control is. | A group or institution that enforces rules. | enforces norms or laws ; example such as police or family | Formal or informal.
 why: Control can be formal, through police and courts, or informal, through family and friends.
 fig: table | Agent, Type of control / Police, formal / Family, ? / Courts, formal
-2 | Complete the table and give one sanction that agent uses. | Informal; praise or grounding. | informal ; a suitable sanction | No written law.
+2 | Complete the table and give one sanction that agent uses. | Informal; praise or grounding. | informal ; a sanction that agent uses: praise, rewards, grounding, telling off or exclusion from a friendship group | No written law.
 why: A sanction is a reward or punishment. Informal agents use informal sanctions.
 ## 2 Families
-2 | Name two family types. | Nuclear and lone-parent. | first type ; second type | Structures.
+2 | Name two family types. | Nuclear and lone-parent. | one of: nuclear, extended, lone-parent, reconstituted (blended), same-sex or beanpole ; a second, different type from that list | Structures.
 why: A nuclear family is two parents with their children; other types include extended and reconstituted.
 3 | Explain Parsons' two functions of the family. | Primary socialisation and stabilising adult personalities. | primary socialisation of children ; stabilisation of adult personalities ; through emotional support | Two only.
 why: Parsons argued that the family had lost other jobs to the state but kept these two as essential.
@@ -31,7 +31,7 @@ why: Schools teach behaviour and values without listing them, preparing pupils f
 why: Teachers' expectations shape how pupils are treated, and pupils may come to act as expected.
 4 | Explain how material deprivation can affect achievement. | Poor resources, housing, diet and need to work. | lack of money ; fewer books, devices or tutors ; poor housing or diet affects study ; lower results | Home conditions.
 why: Lack of money affects study space, equipment, health and whether a pupil can stay on in education.
-2 | Name two types of school in England. | Academy and independent. | first type ; second type | Funding.
+2 | Name two types of school in England. | Academy and independent. | one of: academy, comprehensive, grammar, independent (private), faith, free or special school ; a second, different type from that list | Funding.
 why: Academies are state funded but run by trusts; independent schools charge fees.
 fig: table | Group, 5 good GCSEs (%) / Free school meals, 40 / Others, 68
 3 | State the gap and suggest two reasons for it. | 28 points; material and cultural factors. | gap of 28 percentage points ; material deprivation ; a second reason such as cultural capital or labelling | Subtract first. | = 68-40 ~ 28
@@ -70,6 +70,6 @@ why: A pilot finds unclear questions and practical problems while they can still
 3 | Explain one ethical issue in covert observation. | People cannot give informed consent. | participants do not know ; no informed consent ; possible invasion of privacy | Hidden researcher.
 why: If people do not know they are studied, they cannot agree or withdraw, which must be justified.
 fig: table | Method, Sample, Response rate (%) / Postal, 500, 20 / Interview, 50, 90
-3 | Calculate the replies from each and give one strength of the interviews. | 100 and 45; depth or high response. | 100 postal replies ; 45 interviews ; a strength | Percent of sample. | = 500*0.2 ~ 100 & 50*0.9 ~ 45
+3 | Calculate the replies from each and give one strength of the interviews. | 100 and 45; depth or high response. | 100 postal replies ; 45 interviews ; a strength: more depth and detail, higher response rate, or questions can be explained | Percent of sample. | = 500*0.2 ~ 100 & 50*0.9 ~ 45
 why: Divide or multiply carefully, then compare: questionnaires reach more people, interviews give fuller answers.
 `;

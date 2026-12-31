@@ -5,7 +5,7 @@ export default `
 why: Odd numbers must be written generally as 2n − 1 and 2n + 1. The sum is even, and since 4n² + 1 is odd it cannot supply the second factor of 2.
 4 | Prove by contradiction that √2 is irrational. | Assume √2 = a/b in lowest terms; a² = 2b² so a is even, a = 2k; then b² = 2k² so b is even, contradicting lowest terms | Assumes √2 = a/b with a and b having no common factor ; a² = 2b², so a is even ; a = 2k gives b² = 2k², so b is even ; Contradiction, so √2 is irrational | Start by assuming the opposite. ; What does an even square tell you?
 why: Contradiction works by assuming the opposite. Both a and b turning out even breaks the "lowest terms" assumption.
-2 | Disprove the statement: n² + n + 11 is prime for every positive integer n. | n = 10 gives 121 = 11², which is not prime | Chooses a suitable n, such as 10 or 11 ; Shows the value factorises | One counter-example is enough. ; Think about making every term divisible by 11. | = 100+10+11 ~ 121
+2 | Disprove the statement: n² + n + 11 is prime for every positive integer n. | n = 10 gives 121 = 11², which is not prime | picks a value such as n = 10 or n = 11 ; shows the result factorises: 10² + 10 + 11 = 121 = 11 × 11 | One counter-example is enough. ; Think about making every term divisible by 11. | = 100+10+11 ~ 121
 why: One counter-example is enough to disprove a "for every" claim. Choosing n so that a common factor appears is the quickest route.
 3 | Prove that n³ − n is divisible by 6 for every integer n. | n³ − n = (n−1)n(n+1), three consecutive integers, which include a multiple of 2 and of 3 | Factorises as (n − 1)n(n + 1) ; At least one is even ; Exactly one is a multiple of 3, so the product is divisible by 6 | Factorise fully. ; What do three consecutive integers contain?
 why: Factorising shows three consecutive integers, so at least one is even and exactly one is a multiple of 3.
@@ -195,7 +195,7 @@ why: Use the binomial formula: 45 × 0.3² × 0.7⁸.
 why: At least one is the complement of none: 1 − 0.9²⁰.
 3 | X ~ N(50, 8²). Find P(X > 62) to 3 significant figures. | 0.0668 | z = (62 − 50)/8 = 1.5 ; 1 − Φ(1.5) ; 0.0668 | Standardise. | = (62-50)/8 ~ 1.5
 why: Standardise: z = (62 − 50) ÷ 8 = 1.5 and take the upper tail.
-2 | State two conditions for a binomial model to be suitable. | A fixed number of independent trials, two outcomes, constant probability of success | One correct condition ; A second correct condition | Think about n, p and independence.
+2 | State two conditions for a binomial model to be suitable. | A fixed number of independent trials, two outcomes, constant probability of success | a fixed number of trials, with only two outcomes (success or failure) on each ; trials are independent and the probability of success stays the same | Think about n, p and independence.
 why: Without these the binomial probabilities do not apply.
 3 | X ~ N(μ, 4²) and P(X < 30) = 0.8413. Find μ. | μ = 26 | z = 1.00 ; (30 − μ)/4 = 1 ; μ = 26 | Find the z-value for the probability. | = 30-4 ~ 26
 why: A probability of 0.8413 is one standard deviation above the mean.

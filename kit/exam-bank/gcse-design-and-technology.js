@@ -25,7 +25,7 @@ fig: forces | down=300 N, up=300 N
 2 | State the resultant force on the shelf bracket shown and what that means for it. | Zero, so it stays still. | resultant is zero ; forces are balanced so it does not move | Compare sizes and directions. | = 300-300 ~ 0
 why: Balanced forces give no acceleration; the bracket is in equilibrium.
 ## 3 Energy and new technologies
-2 | Name two renewable energy sources. | Wind and solar. | one renewable source ; a second renewable source | Will not run out.
+2 | Name two renewable energy sources. | Wind and solar. | one of: solar, wind, hydroelectric, tidal, wave, geothermal or biomass ; a second, different one from that list | Will not run out.
 why: Renewables are replaced naturally, so also hydro, tidal, biomass and geothermal.
 3 | Explain one effect of automation on workers. | Fewer repetitive jobs, new skilled jobs needing training. | machines replace repetitive tasks ; some jobs lost ; new skilled roles need retraining | Both sides.
 why: Weigh both sides: machines remove dull or dangerous work but some jobs disappear.

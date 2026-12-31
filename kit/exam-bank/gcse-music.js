@@ -25,7 +25,7 @@ fig: table | Note, Beats / Semibreve, 4 / Minim, 2 / Crotchet, 1 / Quaver, 0.5
 2 | A bar of 4/4 holds one minim and two quavers. State how many crotchet beats remain. | 1 | minim and quavers make 3 beats ; 1 beat remains | Add them. | = 4-2-0.5-0.5 ~ 1
 why: A minim is 2 beats and two quavers make 1, so 4 − 3 = 1.
 ## 3 Western classical tradition
-2 | State two features of Baroque music. | Basso continuo and ornamentation. | first feature ; second feature | c.1600–1750.
+2 | State two features of Baroque music. | Basso continuo and ornamentation. | one of: basso continuo, ornamentation, terraced dynamics, counterpoint, harpsichord or a single mood per piece ; a second, different feature from that list | c.1600–1750.
 why: The bass line with chords and decorated melodies are signature sounds of about 1600 to 1750.
 3 | Describe sonata form. | Exposition, development, recapitulation. | exposition presents themes ; development changes them ; recapitulation returns them in the home key | Three parts.
 why: Ideas are presented, then developed through keys, then return in the home key.

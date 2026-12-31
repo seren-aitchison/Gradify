@@ -50,7 +50,7 @@ why: Each step used legal form backed by violence.
 3 | State three ways the Nazi regime used terror. | The SS, Gestapo and concentration camps. | SS and SD ; Gestapo arrests ; concentration camps for opponents and targeted groups | Instruments of control.
 why: Historians also stress public cooperation, since the Gestapo relied heavily on denunciations.
 ## 5 The Cold War
-3 | Explain what containment meant and give one example. | US policy to stop communism spreading; the Truman Doctrine or Korea. | preventing further spread of communism ; through aid, alliances or force ; an example | Hold the line.
+3 | Explain what containment meant and give one example. | US policy to stop communism spreading; the Truman Doctrine or Korea. | preventing the further spread of communism ; using economic aid, alliances or military force ; an example: Truman Doctrine, Marshall Plan, Berlin Airlift, NATO or the Korean War | Hold the line.
 why: It framed US policy for decades, though the means used changed.
 3 | Explain the Berlin Blockade and its outcome. | The USSR cut land access; the West supplied by air until 1949. | Soviet blockade of West Berlin from June 1948 ; Western airlift ; lifted in May 1949 and two German states followed | How was the city fed?
 why: It was a Soviet setback that hardened the division of Germany.

@@ -34,7 +34,7 @@ why: Practising varied versions builds rules for new situations.
 2 | State the difference between massed and distributed practice. | Without breaks versus with rest intervals. | massed has little rest ; distributed has breaks | Spacing.
 why: Distributed practice suits tiring or dangerous tasks and beginners.
 fig: line | Practice sessions | Performance score | Learner: 1,10 3,30 5,50 7,52 9,70
-3 | Identify the plateau and give two ways a coach might overcome it. | Sessions 5 to 7; new goals, rest or variety. | plateau between sessions 5 and 7 ; one strategy ; a second strategy | Where is it flat?
+3 | Identify the plateau and give two ways a coach might overcome it. | Sessions 5 to 7; new goals, rest or variety. | plateau between sessions 5 and 7 ; new, harder or more specific goals to raise motivation ; vary the practice, give rest, or change the feedback or coaching method | Where is it flat?
 why: A plateau is flat performance; boredom, fatigue or limits of technique can cause it, so match the fix.
 ## 4 Psychology
 3 | Explain the catastrophe theory of arousal. | High cognitive anxiety with rising somatic arousal gives sudden drop. | performance rises with somatic arousal ; with high cognitive anxiety there is a sharp drop ; recovery needs arousal to fall well back | Not a gentle curve.

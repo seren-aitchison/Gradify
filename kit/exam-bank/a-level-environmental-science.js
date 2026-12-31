@@ -10,7 +10,7 @@ why: Breeding raises numbers safely, but animals may lose survival skills and a 
 2 | Define ecological niche. | A species' role and requirements in its habitat. | the role of a species ; including the conditions and resources it needs | Job not address.
 why: A niche covers what a species eats, where and when it is active and how it interacts.
 fig: chain | Grass (20000 kJ) > Rabbit (2000 kJ) > Fox (200 kJ)
-3 | Calculate the efficiency of energy transfer from grass to rabbit and give one reason energy is lost. | 10%; respiration, or parts not eaten or digested. | 2000 ÷ 20 000 ; 10% ; a valid reason such as respiration | Output over input. | = 2000/20000*100 ~ 10
+3 | Calculate the efficiency of energy transfer from grass to rabbit and give one reason energy is lost. | 10%; respiration, or parts not eaten or digested. | 2000 ÷ 20 000 ; 10% ; lost as heat from respiration, in faeces or urine, or in parts not eaten | Output over input. | = 2000/20000*100 ~ 10
 why: Efficiency is energy in the consumer ÷ energy in its food source × 100.
 ## 2 The physical environment
 3 | Explain how greenhouse gases warm the atmosphere. | Absorb infrared from the surface and re-emit it. | short wave sunlight passes through ; surface emits infrared ; gases absorb and re-radiate it | Wavelengths.

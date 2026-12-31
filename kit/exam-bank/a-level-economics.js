@@ -1,7 +1,7 @@
 // AQA A level Economics 7136: original questions by Gradify (format: parse.js). Not from the board's papers.
 export default `
 ## 1 The economic problem and markets
-3 | Explain what is meant by opportunity cost, using a government example. | The next best alternative given up, such as a school instead of a hospital. | the next best alternative forgone ; arises because resources are scarce ; a relevant government example | What is given up?
+3 | Explain what is meant by opportunity cost, using a government example. | The next best alternative given up, such as a school instead of a hospital. | the next best alternative forgone ; arises because resources are scarce ; a government example: spending on a hospital means giving up a school, road or tax cut | What is given up?
 why: Scarcity forces choices. The cost of any choice is the best thing you could have had instead.
 fig: table | Option, Capital goods, Consumer goods / A, 0, 100 / B, 20, 90 / C, 40, 70 / D, 60, 40
 3 | Using the table, calculate the opportunity cost of moving from B to C and explain why it rises further along. | 20 consumer goods; resources are not equally suited to both. | 90 − 70 ; 20 consumer goods ; resources are better suited to one use than the other | What do you lose for 20 more capital goods? | = 90-70 ~ 20

@@ -32,9 +32,9 @@ why: Starting with a place puts the verb before es.
 3 | Translate into German: If it is sunny, I will go to the park. | Wenn es sonnig ist, werde ich in den Park gehen. | wenn es sonnig ist ; verb first in the main clause ; in den Park gehen | wenn.
 why: After a wenn clause the main verb comes straight after the comma.
 fig: table | Aktion, Personen / recyceln, 18 / mit dem Bus fahren, 12 / Bäume pflanzen, 4
-3 | Using the table, answer in German: Welche Aktion ist am häufigsten und wie viele Personen machen das? | Recyceln: achtzehn Personen. | recyceln ; achtzehn ; a correct sentence form | Read the top figure.
+3 | Using the table, answer in German: Welche Aktion ist am häufigsten und wie viele Personen machen das? | Recyceln: achtzehn Personen. | recyceln ; achtzehn ; a full sentence, e.g. 'Am häufigsten ist Recyceln: achtzehn Personen machen das' | Read the top figure.
 why: Writing the number in words shows accurate vocabulary.
-3 | Answer in German: Beschreibe deine ideale Stadt. | Meine ideale Stadt hätte viele Parks und es gäbe keine Verschmutzung. | a conditional form such as hätte or würde ; a positive feature ; a negative or second feature | Would.
+3 | Answer in German: Beschreibe deine ideale Stadt. | Meine ideale Stadt hätte viele Parks und es gäbe keine Verschmutzung. | a conditional form such as hätte, wäre or würde ; a positive feature, e.g. viele Parks or gute Verkehrsmittel ; another detail, e.g. es gäbe keine Verschmutzung | Would.
 why: Hätte and gäbe describe something imagined.
 ## 4 Grammar
 2 | Give the ich form of haben and sein in the present. | ich habe; ich bin | ich habe ; ich bin | Two key verbs.

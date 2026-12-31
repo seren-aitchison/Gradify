@@ -9,7 +9,7 @@ why: Paul wrote that without the resurrection Christian faith would be empty.
 2 | State two sacraments recognised by most Christians. | Baptism and Holy Communion. | baptism ; Holy Communion or Eucharist | Water and bread.
 why: Catholics recognise seven sacraments; many Protestants recognise these two.
 fig: table | Festival, Remembers / Christmas, the birth of Jesus / Easter, the resurrection / Pentecost, the coming of the Holy Spirit
-2 | Using the table, name the festival linked to the Holy Spirit and one way it may be marked. | Pentecost; with services, often wearing red or white. | Pentecost ; a suitable practice such as a special service | Last row.
+2 | Using the table, name the festival linked to the Holy Spirit and one way it may be marked. | Pentecost; with services, often wearing red or white. | Pentecost ; a way it is marked: a church service, wearing red or white, baptisms or a procession | Last row.
 why: Pentecost is often seen as the birthday of the Church.
 4 | Explain two contrasting ways Christians worship. | Liturgical worship follows a set order; non-liturgical worship is freer. | liturgical worship has set words and actions ; an example such as a Catholic mass ; non-liturgical or informal worship is flexible ; an example such as an evangelical service | Set or free.
 why: Contrast questions need two ways that are clearly different, each developed.
@@ -38,7 +38,7 @@ why: Believers agree on worth but disagree about whether roles should be the sam
 5 | Evaluate the statement: living together before marriage is acceptable. Give arguments on both sides and a conclusion. | Some stress commitment and testing compatibility; many religions teach sex and family belong in marriage. | an argument for ; a reason supporting it ; an argument against from religious teaching ; a reason supporting it ; a justified conclusion | Two sides then judge.
 why: Evaluation marks reward developed chains of reasoning and a conclusion that follows from them.
 ## 4 Religion and life
-3 | Explain what Christians mean by stewardship. | Humans are responsible for caring for God's creation. | the world belongs to God ; humans are trusted to look after it ; a practical example | Caretaker.
+3 | Explain what Christians mean by stewardship. | Humans are responsible for caring for God's creation. | the world belongs to God ; humans are trusted to look after it ; a practical example: recycling, saving energy, protecting wildlife or giving to environmental charities | Caretaker.
 why: It is often set against the idea of dominion understood as free use.
 3 | Explain how the Big Bang theory can be held alongside belief in creation. | Some believers see science explaining how and religion why. | Big Bang describes how the universe developed ; some read creation accounts symbolically ; God as the cause or purpose | How and why.
 why: Views differ: some believers reject the theory, so avoid speaking for all.
@@ -50,7 +50,7 @@ why: It underpins many religious views on medical ethics.
 3 | Explain one religious attitude to the use of animals. | They may be used but must be treated with care. | animals are part of God's creation ; humans may use them within limits ; cruelty is wrong | Use and care.
 why: Teachings on stewardship and compassion shape views on food and experiments.
 ## 5 Religion, peace and conflict
-3 | State three conditions of a just war. | Just cause, lawful authority and last resort. | a just cause ; declared by a proper authority ; last resort, proportionate or with a reasonable chance of success | When is war allowed?
+3 | State three conditions of a just war. | Just cause, lawful authority and last resort. | a just cause ; declared by a proper authority ; last resort, proportionate force or a reasonable chance of success | When is war allowed?
 why: The theory limits both when war starts and how it is fought.
 3 | Explain the difference between pacifism and non-violent protest. | Pacifism rejects war and violence; non-violent protest is a method of action without violence. | pacifism: opposes all war or violence ; protest: acts to bring change ; without using violence | Belief and method.
 why: A person can protest peacefully without being a strict pacifist.

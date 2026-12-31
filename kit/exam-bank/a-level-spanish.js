@@ -27,7 +27,7 @@ why: Read the figure for the largest group before writing.
 ## 3 Artistic culture
 3 | Translate into English: El flamenco, declarado patrimonio de la humanidad, atrae a miles de turistas. | Flamenco, declared world heritage, attracts thousands of tourists. | flamenco declared ; world heritage ; attracts thousands of tourists | Past participle clause.
 why: Declarado is a past participle describing flamenco, set off by commas.
-2 | Name two elements of flamenco. | Cante and baile. | cante, baile or toque ; a second element | Song, dance, guitar.
+2 | Name two elements of flamenco. | Cante and baile. | one of: cante (song), baile (dance) or toque (guitar) ; a second, different one: cante, baile, toque or palmas (clapping) | Song, dance, guitar.
 why: Cante is the song and baile the dance; toque, the guitar, is a third.
 3 | Translate into Spanish: Gaudí was inspired by nature. | Gaudí se inspiró en la naturaleza. | Gaudí se inspiró ; en ; la naturaleza | inspirarse en.
 why: Inspirarse en means to be inspired by. The verb is reflexive, so use se with Gaudí.

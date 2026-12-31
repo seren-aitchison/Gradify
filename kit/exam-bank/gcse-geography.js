@@ -44,19 +44,19 @@ why: Both matter, and migrants are often young adults, which raises birth number
 fig: table | Year, Urban population (%) / 1950, 30 / 2000, 47 / 2020, 56
 3 | Using the table, calculate the rise between 1950 and 2020 and describe the trend. | 26 percentage points; a steady rise past half. | 26 percentage points ; steadily increasing ; more than half urban by 2020 | Subtract. | = 56-30 ~ 26
 why: A change between two percentages is measured in percentage points.
-4 | Explain one challenge of squatter settlements and one way to improve them. | Poor sanitation spreads disease; site and service schemes help. | challenge such as lack of clean water or sanitation ; effect on health or safety ; improvement such as upgrading or site and service ; how it helps | Problem then fix.
+4 | Explain one challenge of squatter settlements and one way to improve them. | Poor sanitation spreads disease; site and service schemes help. | a challenge: no clean water or sanitation, unsafe housing, crime or unemployment ; its effect: disease spreads, injury or low income ; an improvement: site and service schemes, upgrading, piped water or legal tenure ; how that improvement helps residents | Problem then fix.
 why: Improving in place keeps communities and jobs together.
 3 | State three features of sustainable urban living. | Saving water and energy, recycling and green space. | water or energy conservation ; waste recycling ; green space or public transport | Use less.
 why: Sustainable cities meet needs today without harming future residents.
 ## 5 The changing economic world
-2 | State two measures of development. | GNI per head and life expectancy. | an economic measure ; a social measure | Money and people.
+2 | State two measures of development. | GNI per head and life expectancy. | an economic measure: GNI per head or GDP per head ; a social measure: life expectancy, literacy rate, infant mortality or HDI | Money and people.
 why: No single measure is enough, which is why the Human Development Index combines them.
 3 | Explain how tourism can help a lower income country develop. | Brings money and jobs that support services. | creates jobs ; income and tax from visitors ; pays for infrastructure or services | Money in.
 why: The benefit is smaller if profits leave the country or work is seasonal.
 fig: bar | Employment (%) | Primary=2, Secondary=18, Tertiary=80
 3 | The chart shows an economy's jobs. State what kind of economy it suggests and explain. | A post-industrial higher income economy dominated by services. | tertiary is 80% ; primary and secondary are small ; typical of a developed, post-industrial economy | Which sector dominates?
 why: Economies usually shift from farming to industry to services as they develop.
-4 | Explain two ways to reduce the development gap. | Fairtrade and aid. | one strategy named ; how it raises income or services ; a second strategy ; how it helps | Trade, aid, debt.
+4 | Explain two ways to reduce the development gap. | Fairtrade and aid. | one strategy: aid, fairtrade, debt relief, investment, tourism or intermediate technology ; how it raises income or improves services ; a second, different strategy from that list ; how the second one helps | Trade, aid, debt.
 why: Others include investment, debt relief, microfinance and intermediate technology.
 3 | State three causes of the decline of UK manufacturing. | Cheaper competition, automation and policy. | cheaper labour abroad ; mechanisation ; government policy or globalisation | Why move?
 why: This is deindustrialisation, and it hit some regions far harder than others.

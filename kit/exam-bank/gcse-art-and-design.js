@@ -1,7 +1,7 @@
 // AQA GCSE Art and Design 8201: original questions by Gradify (format: parse.js). Not from the board's papers.
 export default `
 ## 1 Formal elements
-2 | Name two formal elements of art. | Line and tone. | one formal element ; a second formal element | Line, tone, colour, shape, form, texture, pattern.
+2 | Name two formal elements of art. | Line and tone. | one of: line, tone, colour, shape, form, texture, pattern or space ; a second, different one from that list | Line, tone, colour, shape, form, texture, pattern.
 why: The formal elements also include colour, shape, form, texture and space.
 3 | Explain how tone can make a flat shape look three-dimensional. | Gradual light to dark suggests a light source and form. | lighter areas where light falls ; darker areas in shadow ; gradual change suggests form | Think of a shaded sphere.
 why: Light on one side and shade on the other imitates how a real solid catches light.

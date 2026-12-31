@@ -141,7 +141,7 @@ why: An alpha particle is 2 protons and 2 neutrons, so mass falls by 4 to 222 an
 3 | Explain the difference between contamination and irradiation, and why contamination with an alpha source is especially dangerous. | Irradiation is exposure to radiation from a source outside; contamination is radioactive material on or in the object. Inside the body alpha is highly ionising and is absorbed by nearby cells | Irradiation: exposed to radiation without becoming radioactive ; Contamination: radioactive atoms are on or inside the object ; Alpha inside the body is strongly ionising and cannot escape, so damages cells | Where is the source in each case?
 spec: 4.4.2.4
 why: Irradiated objects do not become radioactive and the exposure stops when you move away. Contamination puts the source on or in you. Alpha is very ionising and, inside the body, has no skin to stop it.
-2 | Name one source of background radiation that is natural and one that is man-made. | Natural: radon gas, rocks or cosmic rays. Man-made: medical X-rays or nuclear weapons fallout | A natural source ; A man-made source | Think of the ground, space and hospitals.
+2 | Name one source of background radiation that is natural and one that is man-made. | Natural: radon gas, rocks or cosmic rays. Man-made: medical X-rays or nuclear weapons fallout | natural: radon gas, rocks and soil, cosmic rays or food ; man-made: medical X-rays, nuclear weapons fallout or nuclear accidents | Think of the ground, space and hospitals.
 spec: 4.4.3.1
 why: Background radiation is all around us from rocks, air and space, plus human uses such as medical scans. Name one of each kind, or the mark for that kind is lost.
 fig: line | Time (days) | Count rate (per s) | Source: 0,80 5,40 10,20 15,10
@@ -175,7 +175,7 @@ why: a = change in velocity ÷ time = 12 ÷ 4 = 3 m/s². Distance is average spe
 4 | Describe and explain the motion of a skydiver from jumping until reaching terminal velocity. | At first weight is the only large force so acceleration is high; air resistance grows with speed; the resultant force and acceleration fall; when air resistance equals weight the velocity is constant | Initially accelerates because of weight ; Air resistance increases as speed increases ; The resultant force, and so acceleration, decreases ; At terminal velocity air resistance equals weight and velocity is constant | What forces act at the start? ; Which one changes as they speed up?
 spec: 4.5.6.1.5
 why: Air resistance grows with speed. As it approaches the weight the resultant force shrinks, so acceleration falls. When the two are equal the resultant is zero and speed stays constant.
-2 | State the typical meaning of thinking distance and one factor that increases it. | The distance travelled during the driver's reaction time; increased by tiredness, alcohol, drugs, distraction or greater speed | Distance travelled during the reaction time ; A valid factor | It happens before the brakes are applied.
+2 | State the typical meaning of thinking distance and one factor that increases it. | The distance travelled during the driver's reaction time; increased by tiredness, alcohol, drugs, distraction or greater speed | distance travelled during the driver's reaction time ; a factor: greater speed, tiredness, alcohol, drugs or distraction | It happens before the brakes are applied.
 spec: 4.5.6.3.1
 why: Stopping distance is thinking plus braking. Thinking distance depends on the driver; braking distance depends on the car, road and speed.
 3 | A spring obeys Hooke's law. A force of 6.0 N stretches it by 0.040 m. Calculate the force needed for an extension of 0.100 m. | 15 N | k = 6.0 ÷ 0.040 = 150 N/m ; F = 150 × 0.100 ; 15 N | Find the spring constant first. | = 6/0.04*0.1 ~ 15
@@ -236,7 +236,7 @@ why: Third law pairs act on different objects, are the same type and are equal a
 2 | State a typical reaction time and one factor that lengthens it. | 0.2 to 0.9 s; tiredness. | 0.2 to 0.9 s ; a factor such as tiredness, drugs, alcohol or distraction | Fractions of a second.
 spec: 4.5.6.3.2
 why: Longer reaction time means further travelled before braking starts. It can be measured with a dropped ruler.
-3 | Give two conditions that increase braking distance and explain one. | Wet road, worn tyres: less friction. | one road or weather factor ; one vehicle factor ; less friction means a smaller braking force so longer distance | Road and car.
+3 | Give two conditions that increase braking distance and explain one. | Wet road, worn tyres: less friction. | a road or weather factor: wet or icy road, or a loose surface ; a vehicle factor: worn tyres, worn brakes or greater mass ; explains one: less friction or grip, or more energy to transfer, so a longer distance | Road and car.
 spec: 4.5.6.3.3
 why: Braking relies on friction between tyre and road. Less of it gives a smaller decelerating force.
 3 | A 1000 kg car at 20 m/s stops in 25 m. Use work done to find the braking force. | 8000 N | kinetic energy 200 000 J ; force × 25 m = 200 000 ; 8000 N | Brakes do work equal to kinetic energy. | = 0.5*1000*400/25 ~ 8000

@@ -35,7 +35,7 @@
 .xp-more summary { font-weight: 700; font-size: 14px; cursor: pointer; margin-bottom: 8px; }
 .xp-more .xp-picks { margin-bottom: 10px; }
 /* one question at a time, the whole screen: the app's bars step aside */
-:root.xq-full body :is(.app-bar, .tabbar, .subnav, .lo-pin, .qd, .card-fab, .sess-pill, .gx-ra, .cbar, .lo-crumbs, .sec-screens) { display: none !important; }
+:root.xq-full body :is(.tabbar, .subnav, .lo-pin, .qd, .card-fab, .sess-pill, .gx-ra, .cbar, .sec-screens) { display: none !important; }
 :root.xq-full body .xq-focus { padding-bottom: 96px; }
 .xf-top { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 10px; padding: 10px 4px; background: var(--bg); border-bottom: 1px solid rgba(var(--ink-rgb), .1); }
 .xf-top b { flex: 1; text-align: center; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -62,3 +62,7 @@
 .xg th { background: rgba(var(--ink-rgb), .05); }
 .xg-key { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 6px 0 0; font-size: 13px; }
 .xg-key i { display: inline-block; width: 14px; height: 4px; margin-right: 6px; vertical-align: middle; }
+
+/* exam questions keep the app's top bar and back arrow; the question's own strip scrolls with the page */
+:root.xq-full body .app-bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 40; background: var(--bg); }
+:root.xq-full body .xf-top { position: static; }

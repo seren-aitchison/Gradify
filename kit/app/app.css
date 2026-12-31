@@ -3292,3 +3292,147 @@ p:has(> .cb-r) { display: flow-root; min-height: 54px; }
 :root:root body .sl-head:not(.plain) :is(h1, p, a) { color: #fff !important; }
 :root:root body .dist { opacity: .7; }
 :root:root[data-theme="dark"] body .dist { opacity: .45; }
+
+/* ---------- A back arrow and breadcrumb under the top bar, on every screen ---------- */
+.lo-back { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: var(--panel); color: var(--fg); cursor: pointer; box-shadow: 0 2px 8px -4px rgba(0, 0, 0, .3); }
+.lo-back svg { width: 20px; height: 20px; }
+.lo-back[hidden] { display: none; }
+@media (min-width: 1100px) { .lo-back { width: 30px; height: 30px; } }
+@media (max-width: 1099px) {
+  :root:root body .lo-shell > .lo-crumbs:is(.lo-crumbs, .deep) { display: flex !important; justify-content: flex-start; margin: 8px 0 4px; min-height: 40px; }
+  :root:root body .lo-crumbs .lo-cr { flex: 1; min-width: 0; }
+  :root:root body .lo-crumbs .lo-cr > ol { display: flex !important; }
+  :root:root body .lo-crumbs:has(.lo-back[hidden]) { display: none !important; }
+  :root:root body .lo-crumbs :is(.lo-pin, [data-side]) { display: none; }
+}
+/* a study session and exam questions keep the top bar and the way back */
+:root:root:has(.study-session) body .lo-crumbs { display: flex !important; }
+
+/* ---------- The bottom bar: flush with the bottom of the screen, thin, on the page's own colour (not floating) ---------- */
+:root:root:root body :is(.tabbar.ph-dock, .cbar) { left: 0 !important; right: 0 !important; bottom: var(--ph-lift, 0px) !important; margin: 0; max-width: none; border: 0 !important; border-top: 1px solid var(--line) !important; border-radius: 0 !important; background: var(--bg) !important; box-shadow: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; box-sizing: border-box; height: auto; padding: 4px 10px max(4px, calc(env(safe-area-inset-bottom, 0px) - 16px)) !important; }
+:root:root:root body .cbar { display: grid; grid-template-columns: 1fr 44px; gap: 8px; align-items: center; }
+:root:root:root body .cbar-pill { height: 44px; padding: 0; border: 0; background: none; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+:root:root:root body .tabbar.ph-dock a, :root:root:root body .cbar-tab { min-height: 44px; justify-content: center; align-content: center; box-shadow: none; background: none; color: var(--mute); }
+:root:root:root body .tabbar.ph-dock a[aria-current="true"], :root:root:root body .cbar-tab.on { background: rgba(var(--ink-rgb), .09) !important; color: var(--fg) !important; }
+:root:root:root body .tabbar.ph-dock a[aria-current="true"] svg { color: var(--fg) !important; }
+:root:root:root body :is(.tabbar.ph-dock .ph-g, .cbar-gl) { width: 40px; height: 40px; border-radius: 12px !important; box-shadow: none; justify-self: end; }
+:root:root:root body .cbar-gl svg { width: 24px; height: 24px; }
+:root:root:root body.app-body { padding-bottom: calc(60px + env(safe-area-inset-bottom, 0px)) !important; }
+
+/* ---------- Studio: every tool, each with a sheet showing what it does, in its own colour ---------- */
+:root:root body .ph-make .ph-tools { gap: 12px 10px; }
+:root:root body .ph-make .ph-tool { position: relative; display: flex; flex-direction: column; padding: 0; border: 0; border-radius: 14px; background: color-mix(in srgb, var(--c) 45%, #0c0e22); color: hsl(0 0% 100%); overflow: hidden; }
+:root:root body .ph-make .ph-tool[hidden] { display: none; }
+.ph-sheetlet { display: block; height: 70px; margin: 9px 12px -12px; padding: 5px; border-radius: 9px 9px 0 0; background: hsl(0 0% 100%); rotate: -3deg; }
+.ph-tool:nth-child(even) .ph-sheetlet { rotate: 3deg; }
+:root body .ph-tool .ph-sheetlet svg.ta { display: block; width: 100%; height: 56px; }
+:root:root body .ph-make .ph-tool svg:not(.ta) { color: hsl(0 0% 100%); width: 18px; height: 18px; }
+.ph-tool > span { position: relative; flex: 1; display: grid; align-content: start; gap: 3px; padding: 11px 12px 12px; border-radius: 12px; background: var(--c); }
+.ph-tool > span b { font-size: 14px; line-height: 1.25; }
+:root:root body .ph-make .ph-tool small { color: hsl(0 0% 100%); opacity: .88; }
+/* milestones on Me: the same glass squares as the milestones page */
+.ph-gb ul { grid-template-columns: repeat(3, 1fr); }
+
+/* more courses: small folders, three across */
+.mini-folders { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px 10px; }
+.mini-folders a { position: relative; display: flex; flex-direction: column; justify-content: flex-end; height: 104px; text-decoration: none; color: hsl(0 0% 100%); }
+.mini-folders a::before { content: ""; position: absolute; inset: 14px 0 0; border-radius: 10px; background: color-mix(in srgb, var(--c) 55%, #0c0e22); }
+.mini-folders i { position: absolute; left: 12%; right: 12%; top: 0; height: 58px; padding: 4px; border-radius: 7px; background: hsl(0 0% 100%); rotate: -4deg; box-shadow: 0 -2px 8px rgba(0, 0, 0, .18); }
+.mini-folders i svg { width: 100%; height: 100%; }
+.mini-folders b { position: relative; display: flex; align-items: flex-end; height: 58px; padding: 8px; border-radius: 10px; background: var(--c); font-size: 12.5px; line-height: 1.2; overflow-wrap: anywhere; }
+@media (min-width: 720px) { .mini-folders { grid-template-columns: repeat(6, 1fr); } }
+
+/* ---------- Today: pictures, the level named, and ways in ---------- */
+:root:root body .pt-date { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.pt-lv { display: grid; gap: 4px; flex: none; font-size: 12px; }
+.pt-lv i { width: 64px; height: 6px; border-radius: 6px; background: linear-gradient(90deg, var(--fg) calc(var(--p) * 1%), var(--line) 0); }
+.pt-stats .ta { width: 100%; height: 34px; margin-bottom: 4px; padding: 3px; border-radius: 8px; background: hsl(0 0% 100%); box-sizing: border-box; }
+:root:root:root body #view#view#view .ph-sec.pt-next { position: relative; margin-top: 30px; background: #181a3a !important; color: hsl(0 0% 100%); border: 0 !important; overflow: visible; }
+:root:root:root body #view#view#view .pt-next :is(h2, p) { color: hsl(0 0% 100%) !important; }
+:root:root:root body #view#view#view .pt-next .btn { background: hsl(0 0% 100%) !important; color: #14141a !important; border-color: transparent !important; }
+.pt-art { position: absolute; right: 16px; top: -26px; width: 92px; padding: 6px; border-radius: 10px; background: hsl(0 0% 100%); rotate: 6deg; box-shadow: 0 10px 18px -10px rgba(0, 0, 0, .6); }
+.pt-art svg { display: block; width: 100%; height: auto; }
+.pt-jump { margin: 4px 0; }
+
+/* ---------- Plan a study session: room under the heading, and the five times in one row ---------- */
+.ss-plan .panel-head { gap: 16px; }
+.ss-plan .panel-head .sub { margin-top: 10px; }
+:root:root body .ss-plan .ss-mins { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+:root:root body .ss-plan .ss-mins .chip { padding-inline: 0; justify-content: center; text-align: center; font-size: 13px; white-space: nowrap; }
+.ss-plan .ss-mins .ss-next { grid-column: 1 / -1; }
+
+/* ---------- Gradify Pro in the rainbow box it's sold in ---------- */
+:root:root:root body #view#view#view :is(.plus-lock, .lo-pro) { border: 2px solid transparent !important; background: linear-gradient(var(--panel-strong), var(--panel-strong)) padding-box, linear-gradient(90deg, #4641ff, #8c27ca 20%, #f055dd 38%, #e52153 54%, #ff5600 70%, #ffc002 84%, #40d4b1) border-box !important; box-shadow: 0 18px 44px -22px rgba(240, 85, 221, .55) !important; }
+:root:root body .plus-lock h3 { font-size: 20px; }
+.pro-gets { display: grid; gap: 7px; margin: 4px 0 6px; padding: 0; list-style: none; font-weight: 600; font-size: 14px; }
+.pro-gets li::before { content: "✓"; display: inline-grid; place-items: center; width: 20px; height: 20px; margin-right: 8px; border-radius: 6px; background: linear-gradient(135deg, #6d69ff, #4641ff); color: hsl(0 0% 100%); font-size: 12px; }
+
+/* the top bar covers the full width, so nothing shows beside it as the page scrolls under */
+@media (max-width: 700px) { :root:root body.app-body .app-bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 40; margin-inline: 0 !important; border-radius: 0 !important; background: var(--bg) !important; border-inline: 0 !important; } :root[data-native]:root body.app-body .app-bar { top: max(0px, calc(env(safe-area-inset-top) - 10px)); } }
+
+/* ---------- The Gradify Tree: a flat plant in a round window, and the garden of the sites you study on ---------- */
+.lo-tree .gd-wrap { min-width: 0; }
+.gd { display: grid; justify-items: center; gap: 8px; padding: 22px 14px; border-radius: 22px; background: linear-gradient(180deg, #cfe9d4, #f3efdd); color: #1f3a2b; text-align: center; }
+.gd-ring { width: min(260px, 68vw); height: min(260px, 68vw); flex: none; border-radius: 50%; padding: 10px; box-sizing: border-box; background: conic-gradient(#2f7d46 calc(var(--p) * 1%), hsl(0 0% 100%) 0); }
+:root body .gd svg.gd-main { display: block; width: 100%; height: 100%; max-height: none; min-height: 0; border-radius: 50%; background: #e9f6ea; }
+.gd-name { margin: 6px 0 0; font-size: 24px; font-weight: 750; }
+.gd-next { margin: 0; font-size: 14px; }
+.gd-go { display: inline-flex; align-items: center; min-height: 46px; padding: 0 28px; margin-top: 6px; border-radius: 12px; background: #2f7d46; color: hsl(0 0% 100%); font-weight: 700; text-decoration: none; }
+.gd h4 { justify-self: start; margin: 14px 0 0; font-size: 15px; }
+.gd-bed { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; width: 100%; margin: 0; padding: 0; list-style: none; }
+.gd-bed li { display: grid; justify-items: center; gap: 2px; padding: 8px 4px; border-radius: 14px; background: hsl(0 0% 100% / .72); font-size: 12px; }
+.gd-bed svg { width: 100%; max-width: 88px; }
+:root:root:root body #view#view#view .plus-lock { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; padding: 20px; }
+:root:root:root body #view#view#view .plus-lock .sub { margin: 0; }
+
+/* ---------- Your Gradify: the desk at the top, and picture cards ---------- */
+.sl-hero { overflow: hidden; border-radius: 22px; background: #181a3a; color: hsl(0 0% 100%); }
+.ill-desk { display: block; width: 100%; height: auto; }
+.sl-hero > div { padding: 14px 18px 16px; }
+:root:root body .sl-hero h1 { margin: 0; font-size: 30px; color: hsl(0 0% 100%); }
+.sl-hero p { margin: 4px 0 0; font-size: 14px; }
+:root:root:root body .sl-grid .sl-tile { display: flex; flex-direction: column; padding: 0; overflow: hidden; background: color-mix(in srgb, var(--c) 45%, #0c0e22); }
+:root:root body .sl-grid .sl-tile i.sl-pic { display: block; width: auto; box-sizing: border-box; height: 78px; margin: 10px 14px -14px; padding: 6px; border-radius: 9px 9px 0 0; background: hsl(0 0% 100%); rotate: -3deg; }
+.sl-tile:nth-child(even) .sl-pic { rotate: 3deg; }
+:root:root body .sl-grid .sl-tile .sl-pic svg.ta { display: block; width: 100%; height: 60px; margin: 0; }
+.sl-tile > span { position: relative; flex: 1; display: grid; align-content: start; gap: 4px; padding: 12px; border-radius: 12px; background: var(--c); }
+.sl-tile > span > svg { width: 20px; height: 20px; }
+
+/* ==========================================================================
+   The grown-up pass: one quiet palette, fine plain edges, straight paper and line drawings in ink.
+   The only rainbow left is the box Gradify Pro is sold in. To bring the coloured edges back, delete --pyb here.
+   ========================================================================== */
+:root:root { --pyb: linear-gradient(var(--line-strong), var(--line-strong)); --spectrum-quiet: linear-gradient(90deg, var(--line), var(--line)); }
+:root:root body #view#view#view :is(.ph-sec, .ph-stat, .panel, .sj-title, .ph-ring) { box-shadow: 0 1px 2px rgba(10, 12, 24, .06), 0 12px 28px -22px rgba(10, 12, 24, .35); }
+:root:root:root body #view#view#view :is(.ph-sec, .ph-stat, .panel:not(.plus-lock, .lo-pro, .gd), .sj-title) { border-width: 1px !important; border-radius: 14px !important; }
+:root:root body .app-bar { border-bottom: 1px solid var(--line) !important; }
+:root:root body .app-bar::after, :root:root body .app-bar::before { background: none !important; }
+:root:root body :is(.ph-title, .sl h1, .sj-title h1, .lo-head h1) { font-weight: 650; letter-spacing: -.025em; }
+
+/* paper: warm white, square to the card, drawn in ink with little colour */
+:root:root:root body :is(.ph-sheetlet, .sl-grid .sl-tile i.sl-pic, .mini-folders i, .pt-art, .ill i, .sj-sheet, .pt-stats .ta) { background: #f2f0ea !important; rotate: 0deg !important; transform: none !important; box-shadow: none !important; }
+:root:root body :is(svg.ta, .mo-figure, .mo-page) { filter: grayscale(.9) contrast(1.08); }
+:root:root body :is(svg.ta) * { stroke-width: 1.3px; }
+:root:root:root body .sj-sheet.one { left: 9% !important; top: 22px !important; width: 46% !important; }
+:root:root:root body .sj-sheet.two { right: 9% !important; top: 10px !important; }
+.ill i:nth-child(2) { translate: 0 -8px; }
+
+/* cards: matte, deep and calm, with a hairline so they hold on black */
+:root:root:root body .sj-front { background: color-mix(in srgb, var(--site) 40%, #1b1d25) !important; }
+:root:root:root body .sj-back, :root:root body .sj-back::before, :root:root body .sj-back::after { background: color-mix(in srgb, var(--site) 26%, #14151b); }
+:root:root body .ph-shelf .cv { background: color-mix(in srgb, var(--site) 40%, #1b1d25); }
+:root:root body :is(.xm-subject, .sj-head) { background: color-mix(in srgb, var(--site) 40%, #1b1d25); --edge-fill: color-mix(in srgb, var(--site) 40%, #1b1d25); }
+:root:root body :is(.sj-front, .ph-tool > span, .sl-tile > span, .mini-folders b) { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .1); }
+:root:root:root body #view#view#view .ph-sec.pt-next { background: #1c1e26 !important; }
+:root:root body .sl-hero { background: #1c1e26; border: 1px solid rgba(255, 255, 255, .08); border-radius: 14px; }
+:root:root:root body .dist { filter: saturate(.45); }
+:root:root:root[data-theme="dark"] body .sj .sj-title .dist { filter: brightness(1.7) saturate(.5); }
+:root:root:root body .sj .sj-title .dist { filter: saturate(.55); }
+
+/* the Gradify Tree: the same plant, in quieter colours */
+.gd { filter: saturate(.7); border-radius: 14px; }
+:root:root:root body .sj-tile::after { opacity: .5; filter: saturate(.4); }
+:root[data-theme="dark"] .gd { background: linear-gradient(180deg, #17231c, #121611); color: #e6efe8; }
+:root[data-theme="dark"] .gd-ring { background: conic-gradient(#6fae80 calc(var(--p) * 1%), #2b332e 0); }
+:root[data-theme="dark"] body .gd svg.gd-main { background: #1b2a21; }
+:root[data-theme="dark"] .gd-bed li { background: rgba(255, 255, 255, .07); }
