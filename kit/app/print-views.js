@@ -43,7 +43,7 @@ export async function renderPrint(view, c) {
     if (st.insert === "topic") {
       const t = topics[+st.topic] || topics[0];
       if (!t) { out.innerHTML = `<p class="sup-note">Topic sheets come from your notes. <a href="#/new">Add notes</a> and each topic gets its own sheet.</p>`; return; }
-      const cards = (s.cards || []).filter((x) => x.document_id === t.documentId && (x.topic || "Cards") === t.topic && !x.suspended);
+      const cards = (s.cards || []).filter((x) => `${x.document_id}|${x.topic || "Cards"}` === t.key && !x.suspended);
       out.innerHTML = topicSheetSvg({ topic: t.topic, source: docs.find((d) => d.id === t.documentId)?.title || "", cards, mastery: t.mastery ?? null, paper, theme });
     } else out.innerHTML = momentumSvg({ active: Object.keys(s.byDay || {}), paper, theme });
   };

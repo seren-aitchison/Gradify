@@ -337,9 +337,11 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
   // the breadcrumb and pin are redrawn for each screen; the screen's resource menu (•••) stays
   crumbs.innerHTML = `<button type="button" class="lo-back" aria-label="Back">${uiIcon("back")}</button><div class="lo-cr"></div><span class="lo-cracts"></span>`;
   // back goes where you came from; arriving straight on a screen, it goes up one level of the breadcrumb
-  let upHref = home, steps = 0;
-  addEventListener("hashchange", () => steps++);
-  crumbs.querySelector(".lo-back").addEventListener("click", () => { if (steps > 0) history.back(); else location.hash = upHref.replace(/^[^#]*/, "") || "#/today"; });
+  // (window.history: "history" alone here is the learner's history from kit/ui/history.js)
+  let upHref = home;
+  const came = [location.hash];
+  addEventListener("hashchange", () => { if (came.at(-2) === location.hash) came.pop(); else came.push(location.hash); });
+  crumbs.querySelector(".lo-back").addEventListener("click", () => { if (came.length > 1) window.history.back(); else location.hash = upHref.replace(/^[^#]*/, "") || "#/today"; });
   // what this screen can do with its resource (rename, duplicate, export, delete…) comes from the screen itself
   mountResourceActions(crumbs.querySelector(".lo-cracts"), () => resourceFromPlace(currentPlace()), { store, app: appPath, ops: pageOps, page: true });
   const tabs = mountWorkspace(crumbs, { where: "beforebegin" });

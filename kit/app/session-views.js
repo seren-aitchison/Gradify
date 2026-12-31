@@ -19,7 +19,7 @@ const active = () => { const s = read(KEY, null); return s && s.i < s.steps.leng
 export function plannerHtml(m) {
   const next = untilNext(m.blocks || []);
   const cur = active();
-  return `<article class="panel glass ss-plan" data-pane="overview"><div class="panel-head"><div><h3>Plan a study session</h3><p class="sub">Tell Gradify how long you've got. It builds the session from your own evidence: recap, learn, apply, then test yourself${block() !== 25 ? `, in ${block()}-minute blocks` : ""}.</p></div>${cur ? `<a class="btn btn-primary lg btn-sm" href="#/session"><span>Carry on: step ${cur.i + 1} of ${cur.steps.length}</span></a>` : ""}</div>
+  return `<article class="panel glass ss-plan" data-pane="plan"><div class="panel-head"><div><h3>Plan a study session</h3><p class="sub">Tell Gradify how long you've got. It builds the session from your own evidence: recap, learn, apply, then test yourself${block() !== 25 ? `, in ${block()}-minute blocks` : ""}.</p></div>${cur ? `<a class="btn btn-primary lg btn-sm" href="#/session"><span>Carry on: step ${cur.i + 1} of ${cur.steps.length}</span></a>` : ""}</div>
     <div class="seg-chips ss-mins" role="group" aria-label="How long have you got?">${next ? `<button type="button" class="chip ss-next" data-m="${next.mins}">${next.mins} min, until ${esc(next.title)} at ${next.at}</button>` : ""}${[15, 25, 35, 45, 60].map((n) => `<button type="button" class="chip" data-m="${n}">${n} min</button>`).join("")}</div>
     <div class="ss-preview" aria-live="polite"></div></article>`;
 }

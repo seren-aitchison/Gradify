@@ -48,6 +48,19 @@ function weighted(items) {
   return (sv + 0.5 * 0.5) / (sw + 0.5);
 }
 
+// a figure or a unit on its own ("~0.011 min-1", "Min-1", "mol/dm3") that the card maker read as a term
+const UNIT = "(?:min|s|sec|h|hr|mol|dm|cm|mm|nm|m|g|mg|kg|l|ml|kj|j|pa|kpa|hz)(?:[-⁻−]?[\\d¹²³]+)?";
+const NOT_A_NAME = new RegExp(`^[~≈<>=±\\s]*(?:\\d[\\d.,×^]*\\s*)?(?:${UNIT}\\s*[/.·]?\\s*)*$`, "i");
+/** Is this a term someone would recognise as a topic, not a bare figure or unit? Pure. */
+export const isName = (term) => !NOT_A_NAME.test(String(term).trim());
+/** A topic's title for showing: figures and units taken out; other titles exactly as they are. Pure. */
+export function topicName(topic) {
+  const raw = String(topic || "Cards"), parts = raw.replace(/\s+and more$/i, "").split(/,\s*|\s+and\s+/);
+  const named = parts.filter(isName);
+  if (named.length === parts.length) return raw;
+  return named.length ? named.join(" and ") : "Calculations";
+}
+
 /**
  * Build a mastery profile for every topic.
  * @param {object[]} cards  cards with topic, kind, document_id and spaced-repetition state
@@ -145,7 +158,7 @@ function profileOf(g, byCard, now, examDays) {
   const six = sixProfile(evidenceFromReviews(g.cards, g.cards.flatMap((c) => byCard.get(c.id) || [])), { now });
   return {
     six,
-    key: g.key, documentId: g.documentId, topic: g.topic, cards: g.cards.length, seen: seen.length, fresh, due: Math.max(0, due),
+    key: g.key, documentId: g.documentId, topic: topicName(g.topic), cards: g.cards.length, seen: seen.length, fresh, due: Math.max(0, due),
     coverage, depth, mastery, level, dims, weakest, misconceptions: misconceptions.map((c) => ({ id: c.id, front: c.front })),
     underconfident, lastSeen: lastSeen || null, next, priority,
   };

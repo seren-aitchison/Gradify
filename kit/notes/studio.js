@@ -3,6 +3,7 @@
 // a chant with a beat, and an audio quiz. This preview runs entirely in the browser with
 // simple rules, the browser's own voices and Web Audio. The full version runs on Gradify AI
 // (see docs/AI-PIPELINE.md in the repo).
+import { isName } from "../learning/mastery.js";
 import { icon } from "../core/icons.js";
 import { mountVideo } from "./video3d.js";
 
@@ -247,8 +248,8 @@ function analyse(raw) {
     groups.splice(0, groups.length, ...groups.filter((g) => g.facts.length > 1), merged);
   }
   groups.forEach((g, i) => {
-    const t = g.facts.map((f) => f.term);
-    g.label = g.name || (t.length === 1 ? t[0] : t.length === 2 ? `${t[0]} and ${t[1]}` : `${t.slice(0, -1).slice(0, 2).join(", ")} and ${t.length > 3 ? "more" : t[t.length - 1]}`);
+    const t = g.facts.map((f) => f.term), named = t.filter(isName);
+    g.label = g.name || (!named.length ? "Calculations" : named.length === 1 ? named[0] : named.length === 2 ? `${named[0]} and ${named[1]}` : `${named.slice(0, 2).join(", ")} and ${named.length > 3 ? "more" : named[2]}`);
     g.acronym = t.map((x) => (/^[A-Z0-9]{2,}/.test(x) ? x[0] : x[0].toUpperCase())).join("");
     // a one-word theme for the spidermap: the word this group's facts share most
     const tally = {};

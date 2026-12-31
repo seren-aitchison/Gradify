@@ -57,7 +57,7 @@ import { focusFromProfiles } from "../learning/focus.js";
 import { access, forgetAccess, plusPanelHtml, promptPlus, deviceStatus, switchDevice, readOnly } from "../data/plan.js";
 import { packOffer, packPlan, packExam, packPreviewHtml, examSeason, examSeasonHtml, trialLine, wireProPreview } from "./pro-preview.js";
 import { schedule, preview, isDue, isLearned, fmtInterval, RATINGS } from "../learning/srs.js";
-import { topicProfiles, practiceOrder, LEVELS } from "../learning/mastery.js";
+import { topicProfiles, topicName as tidyTopic, practiceOrder, LEVELS } from "../learning/mastery.js";
 import { sixHtml, calibrationHtml, HOW } from "../learning/mastery-view.js";
 import { levelOf as gameLevelOf } from "../game/engine.js";
 import { loadLearner, COURSES, LIVE_COURSES, leafKind } from "../learning/learner-data.js";
@@ -347,7 +347,7 @@ const routes = { subjects: (a, more, view) => renderSubjects(view, a, more[0], s
 // one matching the tab's selectors; anything else (the page's heading) shows on every tab. The tab a learner was on
 // is remembered for each section during the visit.
 const SECTION_TABS = {
-  today: [["overview", "Overview", ".cp-welcome, .notify-ask, .ap-brief, .ap-catch, .i-resched, .i-next"], ["widgets", "Widgets", ".board"]],
+  today: [["overview", "Overview", ".cp-welcome, .notify-ask, .ap-brief, .ap-catch, .i-resched, .i-next"], ["week", "This week", ""], ["plan", "Study plan", ""], ["widgets", "Widgets", ".board"]],
   intel: [["overview", "Overview", ".intel-strip"], ["readiness", "Readiness", ""], ["free", "Free time", ""], ["evidence", "Concepts", ""], ["cards", "Card coach", ""], ["learning", "How you study", ""], ["control", "Controls", ""], ["log", "Activity", ""]],
   plan: [["day", "Day", ".ap-catch, .i-resched, .i-dayplan"], ["tell", "Tell Gradify", ".ap-tell"], ["week", "Calendar", "h2.lo-h, .add-block, .pc"], ["month", "Coming up", ".cal-top"], ["calendars", "Calendars", ".cal-sync"]],
   revise: [["queue", "Queue", ".seg-chips, .r-list, .revise-page > article.panel:not([data-pane])"], ["breakdown", "Break it down", ""], ["ease", "Ease off", ""]],
@@ -1094,7 +1094,7 @@ async function renderDeck(id) {
     </div>
     <div class="deck-tools"><button type="button" class="btn btn-ghost lg btn-sm" id="add-card"><span>+ Add a card</span></button>
       <button type="button" class="btn btn-ghost lg btn-sm danger" id="del-deck"><span>Delete these notes</span></button></div>
-    ${topics.map((t) => `<h3 class="topic-h">${esc(t)}</h3><div class="card-list">${cards.filter((c) => (c.topic || "Cards") === t).map(cardRow).join("")}</div>`).join("")}
+    ${topics.map((t) => `<h3 class="topic-h">${esc(tidyTopic(t))}</h3><div class="card-list">${cards.filter((c) => (c.topic || "Cards") === t).map(cardRow).join("")}</div>`).join("")}
   </section>`;
   wireSavePanel(view);
   watchSavePrompt($("#save-panel"), "deck");   // counted once it's on screen (kit/core/save-prompt.js)
@@ -1808,6 +1808,8 @@ async function renderToday() {
     ${boardHtml(boardD, boardIds)}
     ${ACCESS.has("intelligence") ? "" : plusPanelHtml("intelligence", { pricing: PRICING, compact: true })}
   </section>`;
+  // on the phone each part of Today has its own tab, so choosing one changes what's in front of you
+  if (PT) for (const el of view.querySelector(":scope > section").children) el.dataset.pane ||= el.matches(".board") ? "widgets" : el.matches(".pt-more") ? "week" : el.matches(".planner, .plus-lock, .ss-plan") ? "plan" : "overview";
   { const slot = view.querySelector("#exam-today"); if (slot && (profile.site || "Gradify") === "Gradify") Promise.resolve(mountExamToday(slot, store)).catch((e) => console.warn("Exam plan", e)); }
   contextAskInto(view.querySelector("#ctx-ask"), asked).catch(() => {}); draftsInto(view.querySelector("#drafts-slot")).catch(() => {});
   pathsPanel?.stop(); pathsPanel = pathwaysPanel(view.querySelector("#paths-slot"), { here: lastLessonCtx(), store: async () => store });
