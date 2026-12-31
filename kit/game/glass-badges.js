@@ -58,6 +58,7 @@ export function glassSquare(need, tone = "amber", kind = "count", label = short(
     ${line("M15 42C15 24 24 15 42 15H66", 3, 0.85)}
     ${line("M15 40V84", 3, 0.6, ` filter="url(#${id}b)"`)}
     ${line("M78 15C96 15 105 24 105 42", 1.3, 0.55)}
+    ${off ? "" : `<clipPath id="${id}h"><path d="${OUTER}"/></clipPath><linearGradient id="${id}f" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#69bbff" stop-opacity="0"/><stop offset=".35" stop-color="#69bbff" stop-opacity=".55"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".75"/><stop offset=".65" stop-color="#f055dd" stop-opacity=".55"/><stop offset="1" stop-color="#ffc002" stop-opacity="0"/></linearGradient><g clip-path="url(#${id}h)" style="mix-blend-mode:overlay"><rect class="gb-holo" x="-70" y="-30" width="60" height="190" fill="url(#${id}f)"/></g>`}
     ${off ? "" : `<path d="M34 107H86" stroke="#f055dd" stroke-width="2.4" stroke-linecap="round"/><path d="M52 107H68" stroke="#ffc002" stroke-width="2.4"/><path d="M68 107H86" stroke="#69bbff" stroke-width="2.4" stroke-linecap="round"/>`}
     </g>
     ${icon ? `<path class="gb-ico" d="${icon}" transform="translate(32 33) scale(2.35)" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>` : `<text x="60" y="61" text-anchor="middle" dominant-baseline="central">${esc(label)}</text>`}</svg>`;

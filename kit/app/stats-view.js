@@ -27,6 +27,18 @@ export function donut(title, parts, unit) {
     <ul>${parts.map((p, i) => `<li><i class="st-k${i + 1}"></i><span>${esc(p.name)}</span><b>${p.n}</b><em>${total ? Math.round((p.n / total) * 100) : 0}%</em></li>`).join("")}</ul></div></div>`;
 }
 
+// the same days added up: one line with a glow, its own axis starting at nothing
+export function area(title, days) {
+  let sum = 0;
+  const run = days.map((d) => (sum += d.n)), top = Math.max(1, sum), W = 300, H = 120;
+  const pts = run.map((v, i) => [(i / Math.max(1, run.length - 1)) * W, H - (v / top) * (H - 6)]);
+  const line = pts.map(([x, y], i) => `${i ? "L" : "M"}${x.toFixed(1)} ${y.toFixed(1)}`).join("");
+  return `<div class="panel st-card st-area"><h2>${esc(title)}</h2><p class="st-read">${sum} ${sum === 1 ? "answer" : "answers"} in ${days.length} days</p>
+    <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="${esc(`${title}: ${sum} answers over ${days.length} days`)}"><defs><linearGradient id="st-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--s1)" stop-opacity=".38"/><stop offset="1" stop-color="var(--s1)" stop-opacity="0"/></linearGradient></defs>
+    ${[0.5, 1].map((f) => `<line class="st-grid-line" x1="0" x2="${W}" y1="${H - f * (H - 6)}" y2="${H - f * (H - 6)}"/>`).join("")}<path d="${line}L${W} ${H}L0 ${H}Z" fill="url(#st-fill)"/><path class="st-line" d="${line}"/></svg>
+    <p><span>${esc(days[0]?.date || "")}</span><span>${esc(days[days.length - 1]?.date || "")}</span></p></div>`;
+}
+
 export function bars(title, days) {
   const max = Math.max(1, ...days.map((d) => d.n)), total = days.reduce((a, d) => a + d.n, 0);
   return `<div class="panel st-card"><h2>${esc(title)}</h2><p class="st-read" aria-live="polite">${total} answers in ${days.length} days · tap a bar</p>
@@ -42,7 +54,7 @@ export function statsHtml(kind, { cards, reviews, profiles, now = Date.now() }) 
   const month = reviews.filter((r) => Date.parse(r.reviewed_at) >= now - 30 * DAY), days = perDay(reviews, now, 14);
   let body;
   if (which === "reviews") {
-    body = bars("Answers each day", days)
+    body = area("Your momentum", days) + bars("Answers each day", days)
       + donut("How they went, last 30 days", [["Good", "good"], ["Hard", "hard"], ["Easy", "easy"], ["Again", "again"]].map(([name, r]) => ({ name, n: month.filter((x) => x.rating === r).length })), "answers")
       + donut("Your cards", [{ name: "Seen", n: cards.filter((c) => c.reps).length }, { name: "Not seen yet", n: cards.filter((c) => !c.reps).length }], "cards");
   } else if (which === "mastery") {

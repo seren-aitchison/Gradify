@@ -3,6 +3,7 @@
 // page's HTML, so if this never runs everything is simply there, still.
 export function play(root) {
   if (!root) return;
+  import("./fx.js").then((fx) => { fx.aurora(root.querySelector(".pt-hero")); fx.touchLight(root.ownerDocument); }).catch(() => {});
   const stagger = root.querySelector(".pt-hero > div");
   if (stagger) { stagger.classList.add("t-stagger"); [...stagger.children].forEach((el, i) => el.classList.add("t-stagger-line", `t-stagger-line--${i + 1}`)); }
   const panels = root.querySelectorAll(".pt-next, .st-card");
