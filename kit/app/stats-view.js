@@ -62,4 +62,5 @@ export async function renderStats(view, kind, store) {
   const [cards, reviews] = await Promise.all([store.listCards(), store.listReviews(400)]);
   view.innerHTML = statsHtml(kind, { cards, reviews, profiles: topicProfiles(cards, reviews) });
   view.querySelectorAll(".st-bars button").forEach((b) => b.addEventListener("click", () => { b.closest(".st-card").querySelector(".st-read").textContent = b.dataset.v; }));
+  (await import("./motion.js")).play(view);
 }
