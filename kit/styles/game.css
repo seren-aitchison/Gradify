@@ -568,7 +568,7 @@ body:has(.dt-sheetbg) .gx-toasts { visibility: hidden; }
 .dt-player b { padding: 3px 9px; border-radius: 12px; font: 800 12px var(--sans); letter-spacing: .03em; color: rgb(255 255 255); background: linear-gradient(135deg, var(--dt-accent), var(--dt-accent2)); }
 .dt-xpb { height: 6px; border-radius: 3px; background: var(--dt-track); overflow: hidden; }
 .dt-xpb i { display: block; height: 100%; border-radius: 3px; background: linear-gradient(90deg, var(--dt-accent2), var(--dt-accent)); box-shadow: 0 0 8px color-mix(in srgb, var(--dt-accent) 60%, transparent); transition: width .5s cubic-bezier(.2, .8, .2, 1); }
-.dt-player small { font-size: 12px; white-space: nowrap; }
+.dt-player small { font-size: 12px; white-space: nowrap; color: color-mix(in srgb, var(--dt-mute) 85%, var(--dt-ink)); }
 .dt-player:hover { background: color-mix(in srgb, var(--dt-ink) 10%, transparent); }
 .dt-player.yay { position: relative; animation: dt-pop .5s cubic-bezier(.3, 1.6, .5, 1); }
 /* streak shields */

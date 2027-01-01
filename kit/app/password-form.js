@@ -22,6 +22,7 @@ export function passwordFormHtml(id, { esc = (x) => x } = {}) {
     <p class="pw-err" role="alert"></p>
     <button class="btn btn-primary lg btn-sm pw-go" type="submit"><span>${m.go}</span></button>
     <p class="sub pw-links"><button type="button" class="btn btn-ghost btn-sm pw-switch">${m.switch}</button> <button type="button" class="btn btn-ghost btn-sm pw-forgot" hidden>Forgot your password?</button></p>
+    <p class="sub pw-age">Accounts are for people aged 13 and over. By using one you agree to the <a href="/terms.html">terms</a>; see the <a href="/privacy.html">privacy page</a>.</p>
   </form>`;
 }
 

@@ -133,6 +133,7 @@ export async function openJoin({ reason = "asked" } = {}) {
           <p class="gj-err" role="alert"></p>
           <button class="gj-go" type="submit">${MODE.up.go}</button>
           <p class="gj-switch"><span>${MODE.up.sw}</span> <button type="button" data-switch>${MODE.up.swGo}</button></p>
+          <p class="gj-hint">Accounts are for ages 13 and over. By using one you agree to the <a href="/terms.html">terms</a>; see the <a href="/privacy.html">privacy page</a>.</p>
         </form>
         <div class="gj-done" hidden tabindex="-1"></div>
         <button type="button" class="gj-skip gj-pop" style="--d:5" data-skip>Carry on without signing in</button>
