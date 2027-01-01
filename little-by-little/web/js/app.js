@@ -22,7 +22,7 @@ function chrome() {
   const mon = monday(today());
   const week = ["M", "T", "W", "T", "F", "S", "S"].map((l, i) => { const on = D().log.find(e => e.d === addDays(mon, i)); return `<span>${pearl(on ? CATS[on.c].c : "#dadcea")}<small>${l}</small></span>`; }).join("");
   const left = daysInYear(t.getFullYear()) - dayOfYear(today());
-  $("#side").innerHTML = NAV.map(([id, label, ic]) => `<button class="${id === screen ? "on" : ""}" data-a="go" data-id="${id}" ${id === screen ? 'aria-current="page"' : ""}>${icon(ic)}${label}</button>`).join("") +
+  $("#side").innerHTML = NAV.map(([id, label, ic, group], i) => (NAV[i - 1]?.[3] === group ? "" : `<small class="side-h">${group}</small>`) + `<button class="${id === screen ? "on" : ""}" data-a="go" data-id="${id}" ${id === screen ? 'aria-current="page"' : ""}>${icon(ic)}${label}</button>`).join("") +
     `<div class="side-foot"><small><b>This week</b></small><div class="week">${week}</div><small><b>My year</b></small><strong>${pct(n, YEAR_GOAL)}%</strong>${bar(pct(n, YEAR_GOAL), "#e0709a", "#6c93dc")}<small>${left} days left.<br>Plenty of time.</small></div>`;
   $("#tabs").innerHTML = NAV.filter(x => TABS.includes(x[0])).map(([id, label, ic]) => `<button class="${id === screen ? "on" : ""}" data-a="go" data-id="${id}">${icon(ic)}<span>${label}</span></button>`).join("") +
     `<button class="${TABS.includes(screen) ? "" : "on"}" data-a="more">${icon("more")}<span>More</span></button>`;
@@ -48,7 +48,7 @@ const commit = () => { save(); render(false); };
 
 function go(id) {
   if (!SCREENS[id]) return;
-  screen = id; UI.month = null; UI.area = null; UI.week = 0;
+  screen = id; UI.month = null; UI.area = null; UI.week = 0; UI.cal = null; UI.mm = null;
   closeSheet();
   try { history.replaceState(null, "", "#" + id); } catch { /* a sandboxed preview has no history */ }
   render(true);
@@ -107,10 +107,10 @@ const editors = {
     const isNew = !x; x = x || { t: "", since: today() };
     form(isNew ? "Count the days" : "Edit", [["t", "Days without…", "text", x.t], ["since", "Counting from", "date", x.since]], v => { if (!v.t) return; const d = { t: v.t, since: v.since || today() }; if (isNew) D().free.push(Object.assign({ id: uid() }, d)); else Object.assign(x, d); }, !isNew && (() => remove(D().free, x)));
   },
-  todo(t) {
-    const isNew = !t; t = t || { t: "", c: 0 };
-    form(isNew ? "A little goal" : "Edit little goal", [["t", "What is it?", "text", t.t], ["c", "Which part of life?", "cat", t.c]],
-      v => { if (!v.t) return; if (isNew) addTodo(v.t, +v.c); else { t.t = v.t; if (!t.done) t.c = +v.c; } },
+  todo(t, day) {
+    const isNew = !t; t = t || { t: "", c: 0, due: day || "", pri: 2 };
+    form(isNew ? "A little goal" : "Edit little goal", [["t", "What is it?", "text", t.t], ["c", "Which part of life?", "cat", t.c], ["due", "Due (leave blank for any time)", "date", t.due || ""], ["pri", "Priority", "select", String(t.pri ?? 2), PRIORITIES.map((x, i) => [String(i), x])]],
+      v => { if (!v.t) return; const d = { t: v.t, due: v.due, pri: +v.pri }; if (isNew) D().todos.push({ id: uid(), c: +v.c, done: null, ...d }); else { Object.assign(t, d); if (!t.done) t.c = +v.c; } },
       !isNew && (() => remove(D().todos, t)));
   },
   habit(h) {
@@ -119,15 +119,15 @@ const editors = {
       v => { if (!v.t) return; const d = { t: v.t, short: v.t, c: +v.c, icon: v.icon }; if (isNew) D().habits.push(Object.assign({ id: uid(), days: {}, best: 0 }, d)); else Object.assign(h, d); },
       !isNew && (() => remove(D().habits, h)));
   },
-  big(b) {
-    const isNew = !b; b = b || { t: "", unit: "steps", cur: 0, target: 5, steps: [], verb: "I get there in" };
-    form(isNew ? "A big goal" : "Edit big goal", [["t", "The big goal", "text", b.t], ["unit", "Counted in", "select", b.unit, [["steps", "Steps"], ["hours", "Hours"], ["dollars", "Dollars"], ["books", "Books"]]], ["cur", "So far", "number", b.cur], ["target", "Finish line", "number", b.target],
-      ["steps", "The way there (one step on each line)", "area", b.steps.map(s => s.t).join("\n")]],
+  big(b, unit) {
+    const isNew = !b; b = b || { t: "", unit: unit || "steps", cur: 0, target: 5, steps: [], verb: "I get there in" };
+    form(isNew ? "A big goal" : "Edit big goal", [["t", "The big goal", "text", b.t], ["unit", "Counted in", "select", b.unit, [["steps", "Steps"], ["hours", "Hours"], ["dollars", "Money"], ["books", "Books"]]], ["cur", "So far", "number", b.cur], ["target", "Finish line", "number", b.target],
+      ["steps", "The way there (one step on each line)", "area", b.steps.map(s => s.t).join("\n")], ["why", "Why this one matters", "text", b.why || ""], ["by", "By when", "date", b.by || ""]],
       v => {
         if (!v.t) return;
         const steps = v.steps.split("\n").map(x => x.trim()).filter(Boolean).slice(0, 8).map(x => b.steps.find(s => s.t === x) || { t: x });
         if (!steps.length) steps.push({ t: v.t });
-        const d = { t: v.t, unit: v.unit, cur: +v.cur || 0, target: +v.target || 1, steps };
+        const d = { t: v.t, unit: v.unit, cur: +v.cur || 0, target: +v.target || 1, steps, why: v.why, by: v.by };
         if (isNew) {
           const colors = ["#b52f68", "#6c93dc", "#9b86d6", "#e0709a"];
           const nb = Object.assign({ id: uid(), color: colors[D().big.length % 4], pace: v.unit === "dollars" ? 25 : v.unit === "hours" ? 2 : .5, tasks: [], verb: "I get there in" }, d);
@@ -184,7 +184,7 @@ function searchSheet() {
   const d = D();
   const all = [
     ...d.todos.map(x => [x.t, "Little goal", "home"]), ...d.big.map(x => [x.t, "Big goal", "goals"]), ...d.habits.map(x => [x.t, "Habit", "habits"]),
-    ...d.dreams.map(x => [x.t, "Dream", "dreams"]), ...d.books.map(x => [x.t, "Book", "reading"]), ...d.notes.map(x => [x.text, "Note", "notes"]),
+    ...d.dreams.map(x => [x.t, "Dream", "dreams"]), ...d.recipes.map(x => [x.t, "Recipe", "meals"]), ...d.gifts.map(x => [`${x.person} ${x.idea}`, "Gift", "gifts"]), ...d.trips.map(x => [x.t, "Trip", "trips"]), ...d.content.map(x => [x.t, "Content", "content"]), ...d.books.map(x => [x.t, "Book", "reading"]), ...d.notes.map(x => [x.text, "Note", "notes"]),
     ...NAV.map(x => [x[1], "Screen", x[0]])
   ];
   const q = $("#q");
@@ -196,7 +196,7 @@ function searchSheet() {
 }
 
 function settingsSheet() {
-  openSheet("Settings", `<form data-f="name"><label>Your name<input name="name" value="${esc(S.data.mine.name)}" placeholder="What should I call you?" autocomplete="off"></label><button class="pill dark">Save</button></form>
+  openSheet("Settings", `<form data-f="name"><label>Your name<input name="name" value="${esc(S.data.mine.name)}" placeholder="What should I call you?" autocomplete="off"></label><label>Money in<select name="currency">${Object.entries(CURRENCIES).map(([k, n]) => `<option value="${k}" ${(S.currency || guessCurrency()) === k ? "selected" : ""}>${k} ${n}</option>`).join("")}</select></label><button class="pill dark">Save</button></form>
     <div class="menu">
       <button data-a="mode">${S.mode === "example" ? "Back to my own year" : "Look at the example year"}</button>
       <button data-a="themes">Colours</button>
@@ -231,7 +231,7 @@ setInterval(() => {
 const actions = {
   go: el => go(el.dataset.id),
   close: () => closeSheet(),
-  more: () => openSheet("More", `<div class="menu grid-menu">${NAV.filter(x => !TABS.includes(x[0])).map(([id, l, ic]) => `<button data-a="go" data-id="${id}">${icon(ic)}${l}</button>`).join("")}<button data-a="settings">${icon("gear")}Settings</button></div>`),
+  more: () => openSheet("More", `<div class="menu grid-menu">${NAV.filter(x => !TABS.includes(x[0])).map(([id, l, ic, group], i, xs) => (xs[i - 1]?.[3] === group ? "" : `<small class="side-h">${group}</small>`) + `<button data-a="go" data-id="${id}">${icon(ic)}${l}</button>`).join("")}<button data-a="settings">${icon("gear")}Settings</button></div>`),
   settings: settingsSheet,
   search: searchSheet,
   bell: () => {
@@ -283,7 +283,7 @@ const actions = {
   },
   intro: () => { closeSheet(); playIntro(); },
   reset: el => {
-    if (el.dataset.sure) { S.data[S.mode] = fillData(S.mode === "example" ? exampleData() : myData()); UI.big = null; closeSheet(); commit(); toast("Done."); }
+    if (el.dataset.sure) { S.data[S.mode] = fillData(S.mode === "example" ? exampleData() : myData()); seedMine(S); UI.big = null; closeSheet(); commit(); toast("Done."); }
     else { el.dataset.sure = 1; el.textContent = "Tap again to erase. This can't be undone."; }
   },
   export: () => exportBackup(JSON.stringify(S)),
@@ -367,8 +367,9 @@ document.addEventListener("submit", e => {
   const f = e.target, v = Object.fromEntries([...new FormData(f)].map(([k, x]) => [k, String(x).trim()]));
   const kind = f.dataset.f;
   if (kind === "sheet") { const done = sheetDone; closeSheet(); done.onSave(v); return commit(); }
-  if (kind === "name") { S.data.mine.name = v.name; closeSheet(); return commit(); }
+  if (kind === "name") { S.data.mine.name = v.name; S.currency = v.currency; closeSheet(); return commit(); }
   if (!v.t) return;
+  if (LIFE_FORMS[kind]) { LIFE_FORMS[kind](v); f.reset(); buzz(); return commit(); }
   if (kind === "event") { const e = addEvent(v.t, today()); UI.week = Math.round((parse(monday(e.first)) - parse(monday(today()))) / 6048e5); toast(`${e.title}: ${e.repeat ? "repeating" : shortDate(e.first)}${e.start === null ? "" : ", " + clock12(e.start)}`); }
   if (kind.startsWith("line-")) D().review[kind.slice(5)].push(v.t);
   if (kind === "add") { addTodo(v.t, guessCat(v.t)); f.reset(); document.activeElement.blur(); toast("Added to today."); }
@@ -491,6 +492,7 @@ $("#backup").addEventListener("change", async e => {
 });
 
 /* ---------- start ---------- */
+Object.assign(actions, LIFE_ACTIONS);
 function applyTheme() {
   S.night = themeOf()[2];
   document.documentElement.dataset.theme = themeOf()[0];
@@ -503,6 +505,7 @@ async function start() {
   if (cap) {
     try { const { value } = await cap.Preferences.get({ key: KEY }); const s = value && JSON.parse(value); if (s && s.data) Object.assign(S, s); } catch { /* keep what the web view had */ }
   }
+  if (!S.currency) S.currency = guessCurrency();
   if (!S.theme) S.theme = S.night ? "bloom" : "sky";
   if (!S.focus) S.focus = { len: 1500, left: 1500, end: null, label: "" };
   seedMine(S);

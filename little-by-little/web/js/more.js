@@ -16,12 +16,14 @@ function fillData(d) {
     mandala: { center: "My " + new Date().getFullYear(), areas: ["Mind", "Body", "Money", "Love", "Work", "Home", "Rest", "Fun"].map(t => ({ t, cells: Array.from({ length: 8 }, () => ({ t: "", done: false })) })) }
   };
   for (const k in defaults) if (d[k] === undefined) d[k] = defaults[k];
-  return d;
+  return fillLife(d);
 }
 
 /* the first time: her name and her two projects. Public repository, so the second is described, not named. */
 function seedMine(state) {
   fillData(state.data.example); fillData(state.data.mine);
+  sampleLife(state.data.example);
+  if (currency() !== "$") state.data.mine.habits.forEach(h => { if (h.t === "Put $5 away") h.t = h.short = `Put ${currency()}5 away`; });
   if (state.seeded) return state;
   const d = state.data.mine, now = iso(new Date());
   if (!d.name) d.name = "Seren";
@@ -81,7 +83,7 @@ function parseEvent(text, base) {
     }
   }
   const title = rest.replace(/\s+/g, " ").trim() || text.trim();
-  return { title: title[0].toUpperCase() + title.slice(1), date: date || base, start, repeat };
+  return { title: title[0].toUpperCase() + title.slice(1), date: date || base, dated: !!date, start, repeat };
 }
 function addEvent(text, base) {
   const e = parseEvent(text, base), series = e.repeat ? uid() : null;
@@ -147,9 +149,19 @@ function sleepDial(bed, wake) {
     <text x="100" y="104" text-anchor="middle" class="dial-n">${hm(len)}</text><text x="100" y="124" text-anchor="middle">${len >= 420 && len <= 540 ? "good" : len >= 360 ? "fair" : "short"}</text></svg>`;
 }
 const sleepOf = () => D().sleep[today()] || { bed: 1380, wake: 420 };
+const MOODS = ["😔", "😕", "😐", "🙂", "🥰"];
+function moodMonth() {
+  return `<div class="mood-grid">${Array.from({ length: 28 }, (_, i) => { const day = addDays(today(), i - 27), v = D().mood[day]; return `<i title="${shortDate(day)}">${v === undefined ? "" : MOODS[v]}</i>`; }).join("")}</div>`;
+}
+function cycleCard() {
+  const c = D().cycle;
+  if (!c.last) return card("", "Cycle", "optional", `<div class="empty"><p>Add a start date to see the next one coming. It stays on this device.</p><button class="pill" data-a="cycle-edit">Add</button></div>`);
+  const since = daysBetween(c.last, today()), day = (since % c.length + c.length) % c.length + 1, left = c.length - day + 1;
+  return card("", "Cycle", addBtn("cycle-edit", "", "Edit"), `<p class="giant">${day}</p><p>day of ${c.length}, next in ${left} day${left === 1 ? "" : "s"}</p>${bar(pct(day, c.length), "#e0709a", "#9b86d6")}`);
+}
 function wellbeingScreen() {
   const d = D(), t = today(), s = sleepOf(), pages = d.pages[t] || 0, water = d.water[t] || 0;
-  const moods = ["😔", "😕", "😐", "🙂", "🥰"], names = ["Low", "Meh", "Okay", "Good", "Lovely"];
+  const moods = MOODS, names = ["Low", "Meh", "Okay", "Good", "Lovely"];
   return head("Look after the person doing it all", "How I'm", "doing") +
     `<div class="grid g-well">
       ${card("sleep-card", "Sleep", D().sleep[t] ? "logged" : "drag the moon and sun", `<div id="dial">${sleepDial(s.bed, s.wake)}</div><div class="ends"><span>Bed <b id="bed-t">${clock12(s.bed)}</b></span><span>Up <b id="wake-t">${clock12(s.wake)}</b></span></div><button class="link" data-a="sleep-exact">Set exact times</button>`)}
@@ -157,6 +169,9 @@ function wellbeingScreen() {
       ${card("pages-card", "Reading", "goal 20 pages", `<div class="step-row"><button class="round" data-a="pages-today" data-id="-1" aria-label="One page fewer">−</button><p class="giant">${pages}</p><button class="round" data-a="pages-today" data-id="1" aria-label="One page more">+</button></div><p class="foot">pages today</p>${bar(pct(pages, 20), "#e0709a", "#9b86d6")}`)}
       ${card("mood-card", "How are you today?", d.mood[t] === undefined ? "" : names[d.mood[t]], `<div class="moods">${moods.map((x, i) => `<button class="${d.mood[t] === i ? "on" : ""}" data-a="mood" data-id="${i}" aria-label="${names[i]}" aria-pressed="${d.mood[t] === i}">${x}</button>`).join("")}</div>`)}
       ${card("pills-card", "Supplements and meds", `<button class="link" data-a="new-pill">+ Add</button>`, d.pills.length ? `<ul class="todo-list">${d.pills.map(p => `<li class="todo ${p.taken[t] ? "done" : ""}"><button class="tick" style="--c:#9b86d6" data-a="pill-take" data-id="${p.id}" aria-pressed="${!!p.taken[t]}" aria-label="${esc(p.t)}">${p.taken[t] ? icon("check") : ""}</button><button class="label" data-a="edit-pill" data-id="${p.id}">${esc(p.t)}</button></li>`).join("")}</ul>` : `<div class="empty"><p>Add what you take, then tick it off.</p></div>`)}
+      ${card("", "Movement", "goal 30 minutes", `<div class="step-row"><button class="round" data-a="move-today" data-id="-5" aria-label="Five minutes fewer">−</button><p class="giant">${d.move[t] || 0}</p><button class="round" data-a="move-today" data-id="5" aria-label="Five minutes more">+</button></div><p class="foot">minutes today</p>${bar(pct(d.move[t] || 0, 30), "#9b86d6", "#76c3cb")}`)}
+      ${card("", "Mood, four weeks", "", moodMonth())}
+      ${cycleCard()}
       ${card("free-card", "Days without", `<button class="link" data-a="new-free">+ Add</button>`, d.free.length ? d.free.map(f => { const n = Math.max(0, Math.round((parse(t) - parse(f.since)) / 864e5)); const next = [1, 3, 7, 14, 30, 60, 100, 365].find(x => x > n) || n + 100; return `<div class="free-row"><button data-a="edit-free" data-id="${f.id}"><b>${n}</b><span>days ${esc(f.t)}</span><small>next medal at ${next}</small></button>${bar(pct(n, next), "#76c3cb", "#9b86d6")}</div>`; }).join("") : `<div class="empty"><p>Sugar, scrolling, late nights. Count the days.</p></div>`)}
     </div>`;
 }
@@ -168,6 +183,17 @@ function weekLetter() {
   const days = new Set(log.map(e => e.d)).size, n = [0, 0, 0, 0, 0, 0]; log.forEach(e => n[e.c]++);
   const most = CATS[n.indexOf(Math.max(...n))].n, least = CATS[n.indexOf(Math.min(...n))].n;
   return `This week you ticked ${log.length} little goal${log.length === 1 ? "" : "s"} on ${days} day${days === 1 ? "" : "s"}. Most of them went to ${most}. If there's room, give ${least} a little something next.`;
+}
+function lineList() {
+  const xs = Object.keys(D().lines).sort().reverse().slice(0, 7);
+  return xs.length ? `<ul class="plan-list">${xs.map(k => `<li><small class="day-tag">${shortDate(k)}</small>${esc(D().lines[k])}</li>`).join("")}</ul>` : `<div class="empty"><p>One sentence about today. Read them back in December.</p></div>`;
+}
+function yearNumbers() {
+  const log = yearLog(), by = Array(12).fill(0), moods = [0, 0, 0, 0, 0];
+  log.forEach(e => by[parse(e.d).getMonth()]++);
+  for (const k in D().mood) if (k.startsWith(String(yearOf()))) moods[D().mood[k]]++;
+  const rows = [["Little goals done", log.length], ["Good days", new Set(log.map(e => e.d)).size], ["Best month", log.length ? MONTHS[by.indexOf(Math.max(...by))] : "—"], ["Longest run", `${runs().best} days`], ["Most felt", Math.max(...moods) ? MOODS[moods.indexOf(Math.max(...moods))] : "—"], ["Books finished", D().books.filter(b => b.done).length]];
+  return `<ul class="plan-list">${rows.map(([a, b]) => `<li><span class="sub">${a}</span><b class="push">${b}</b></li>`).join("")}</ul>`;
 }
 function reflectScreen() {
   const r = D().review, y = yearOf(), first = monday(`${y}-01-04`), now = monday(today()), log = D().log;
@@ -181,6 +207,7 @@ function reflectScreen() {
     `<div class="g-reflect">
       ${card("weeks52", "My 52 weeks", "brighter means more done", `<div class="squares">${squares}</div>`)}
       ${card("letter", "This week", "", `<p class="affirm">${weekLetter()}</p>`)}
+      <div class="two">${card("", "One line a day", addBtn("day-line", "", D().lines[today()] ? "Edit today" : "+ Today"), lineList())}${card("", "The year in numbers", String(y), yearNumbers())}</div>
       <div class="three">${list("good", "The good things")}${list("keep", "To keep")}${list("improve", "To improve")}</div>
       <div class="three">${thought("best", "Best moment")}${thought("hardest", "Hardest moment")}${thought("lesson", "Lesson I take with me")}</div>
     </div>`;
@@ -193,7 +220,10 @@ const THEMES = [
   ["sky", "Cloud", false, ["#b9d6fa", "#d3dcf6", "#efd3e8"]],
   ["rose", "Rose", false, ["#f6bccd", "#f8d3dd", "#fbe7dc"]],
   ["sage", "Sage", false, ["#c6dccd", "#dde8d8", "#f3ead9"]],
+  ["butter", "Butter", false, ["#f8e3a6", "#fbedc6", "#fdf3e2"]],
+  ["lavender", "Lavender", false, ["#cdc2f3", "#ddd6f7", "#f3e4f4"]],
   ["bloom", "Plum night", true, ["#2a1a3d", "#48285a", "#7a4677"]],
-  ["ocean", "Deep blue", true, ["#0c2a66", "#12479c", "#2474c9"]]
+  ["ocean", "Deep blue", true, ["#0c2a66", "#12479c", "#2474c9"]],
+  ["cocoa", "Cocoa night", true, ["#231716", "#46292a", "#7c4a46"]]
 ];
 const themeOf = () => THEMES.find(t => t[0] === S.theme) || THEMES[0];

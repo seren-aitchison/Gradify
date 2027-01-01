@@ -27,7 +27,11 @@ const shortDate = s => `${MONTHS[parse(s).getMonth()].slice(0, 3)} ${parse(s).ge
 
 const uid = () => Math.random().toString(36).slice(2, 9);
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const money = n => "$" + Math.round(n).toLocaleString("en-US");
+/* pounds, euros or dollars: hers is chosen in Settings, the example year stays as it was filmed */
+const CURRENCIES = { "£": "pounds", "€": "euros", "$": "dollars" };
+const guessCurrency = (lang = navigator.language || "") => /-GB$/i.test(lang) ? "£" : /^(de|fr|es|it|nl|pt-PT)|-IE$/i.test(lang) ? "€" : "$";
+const currency = () => S.mode === "example" ? "$" : S.currency || guessCurrency();
+const money = n => (n < 0 ? "−" : "") + currency() + Math.abs(+n || 0).toLocaleString("en-US", { minimumFractionDigits: Math.abs(n % 1) > .001 ? 2 : 0, maximumFractionDigits: 2 });
 const clamp = (n, a, b) => Math.max(a, Math.min(b, n));
 const pct = (a, b) => b ? Math.floor(clamp(a / b, 0, 1) * 100) : 0;
 const rng = seed => () => (seed = (seed * 16807) % 2147483647) / 2147483647;

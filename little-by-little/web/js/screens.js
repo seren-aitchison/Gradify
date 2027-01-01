@@ -1,10 +1,12 @@
 /* The ten screens. Each returns HTML from the current data; app.js handles the taps. */
 "use strict";
 
+/* id, label, icon, the group it sits under in the side bar and the More sheet */
 const NAV = [
-  ["home", "Home", "home"], ["today", "Today", "sun"], ["week", "Week", "week"], ["year", "My year", "cal"], ["goals", "Projects", "flag"], ["habits", "Habits", "heart"],
-  ["wellbeing", "Wellbeing", "drop"], ["balance", "Balance", "balance"], ["vision", "Vision", "eye"], ["dreams", "Dreams", "image"],
-  ["adds", "It adds up", "trend"], ["reading", "Reading", "book"], ["reflect", "Reflect", "moon"], ["notes", "Notes", "note"]
+  ["home", "Home", "home", "Plan"], ["today", "Today", "sun", "Plan"], ["week", "Week", "week", "Plan"], ["calendar", "Calendar", "cal", "Plan"], ["tasks", "Tasks", "list", "Plan"],
+  ["goals", "Projects", "flag", "Grow"], ["habits", "Habits", "heart", "Grow"], ["year", "My year", "grid", "Grow"], ["adds", "It adds up", "trend", "Grow"], ["balance", "Balance", "balance", "Grow"], ["reflect", "Reflect", "moon", "Grow"],
+  ["money", "Money", "wallet", "Life"], ["meals", "Meals", "meal", "Life"], ["upkeep", "Upkeep", "spark", "Life"], ["gifts", "Gifts", "gift", "Life"], ["trips", "Trips", "plane", "Life"], ["wellbeing", "Wellbeing", "drop", "Life"], ["routines", "Routines", "repeat", "Life"],
+  ["vision", "Vision", "eye", "Keep"], ["dreams", "Dreams", "image", "Keep"], ["reading", "Reading", "book", "Keep"], ["content", "Content", "video", "Keep"], ["notes", "Notes", "note", "Keep"]
 ];
 const UI = { month: null, filter: null, big: null, december: false, draft: {}, week: 0, area: null };
 
@@ -16,7 +18,8 @@ const tag = c => `<span class="tag" style="--c:${CATS[c].c};--s:${CATS[c].soft}"
 const todoRow = t => `<li class="todo ${t.done ? "done" : ""}">
   <button class="tick" style="--c:${CATS[t.c].c}" data-a="todo" data-id="${t.id}" aria-pressed="${!!t.done}" aria-label="${esc(t.t)}">${t.done ? icon("check") : ""}</button>
   <button class="label" data-a="edit-todo" data-id="${t.id}">${esc(t.t)}</button>${tag(t.c)}</li>`;
-const todaysTodos = () => D().todos.filter(t => !t.done || t.done === today());
+/* a task with a date waits for its day, unless it's one of the top three */
+const todaysTodos = () => D().todos.filter(t => t.done ? t.done === today() : !t.due || t.due <= today() || t.top);
 
 /* ---------- Home ---------- */
 function weekBars() {
@@ -40,7 +43,7 @@ function home() {
   const pot = d.big.find(b => b.unit === "dollars");
   const name = S.mode === "example" ? (S.data.mine.name || "you") : (d.name || "you");
 
-  return head(`${WEEKDAYS[t.getDay()]}, ${MONTHS[t.getMonth()]} ${t.getDate()}`, greet, esc(name)) +
+  return head(`${WEEKDAYS[t.getDay()]}, ${MONTHS[t.getMonth()]} ${t.getDate()}`, greet, esc(name), comingChips()) +
   `<div class="grid g-home">
     ${card("ring-card", "My year so far", "Every tick fills it", yearRing(yearLog(), `<strong>${pct(n, YEAR_GOAL)}%</strong><span>${n} of ${YEAR_GOAL}</span>`) + `<div class="legend">${CATS.map(c => `<span><i style="background:${c.c}"></i>${c.n}</span>`).join("")}</div>`)}
     ${card("todos", "Little goals for today", `${todos.filter(x => x.done).length} of ${todos.length}`, todos.length ? `<ul class="todo-list">${todos.map(todoRow).join("")}</ul>` : empty("Nothing here yet. Add your first little goal.", "new-todo", "Add a little goal"))}
@@ -112,7 +115,7 @@ function paceInfo(b) {
   return { weeks, end, month: MONTHS[parse(end).getMonth()] + (parse(end).getFullYear() > yearOf() ? ` ${parse(end).getFullYear()}` : "") };
 }
 function paceRange(b) {
-  return b.unit === "hours" ? [1, 6, .5, "hours a week", "hour", "hours"] : b.unit === "dollars" ? [5, Math.max(100, Math.round(b.target / 12)), 5, "dollars a week", "$5", "$" + Math.max(100, Math.round(b.target / 12))] : [.25, Math.max(2, Math.ceil(b.target / 12)), .25, `${b.unit} a week`, "slow", "fast"];
+  return b.unit === "hours" ? [1, 6, .5, "hours a week", "hour", "hours"] : b.unit === "dollars" ? [5, Math.max(100, Math.round(b.target / 12)), 5, `${CURRENCIES[currency()]} a week`, money(5), money(Math.max(100, Math.round(b.target / 12)))] : [.25, Math.max(2, Math.ceil(b.target / 12)), .25, `${b.unit} a week`, "slow", "fast"];
 }
 function paceChart(b) {
   const W = 620, H = 300, L = 40, B = 26, t = today(), y = yearOf();
@@ -153,16 +156,16 @@ function goals() {
     `<div class="chips"><button class="chip" data-a="edit-big" data-id="${b.id}">Edit</button><button class="chip" data-a="new-big">+ Project</button></div>`) +
   `<div class="g-goals">
     <div class="goal-side">
-      <div class="goal-list">${d.big.map(g => `<button class="goal-pick ${g.id === b.id ? "on" : ""}" data-a="pick-big" data-id="${g.id}">${ring(pct(g.cur, g.target), "", "tiny", g.color, g.color)}<span><b>${esc(g.t)}</b><small>${g.unit === "dollars" ? `${Math.round(g.cur).toLocaleString()} of ${g.target.toLocaleString()} dollars` : `${g.cur} of ${g.target} ${g.unit}`}</small></span></button>`).join("")}</div>
+      <div class="goal-list">${d.big.map(g => `<button class="goal-pick ${g.id === b.id ? "on" : ""}" data-a="pick-big" data-id="${g.id}">${ring(pct(g.cur, g.target), "", "tiny", g.color, g.color)}<span><b>${esc(g.t)}</b><small>${g.unit === "dollars" ? `${money(g.cur)} of ${money(g.target)}` : `${g.cur} of ${g.target} ${g.unit}`}</small></span></button>`).join("")}</div>
       ${card("little", "Little goals", "for this one", `<ul class="todo-list">${b.tasks.map(t => `<li class="todo ${t.done ? "done" : ""}"><button class="tick" style="--c:${b.color}" data-a="big-task" data-id="${t.id}" aria-pressed="${!!t.done}" aria-label="${esc(t.t)}">${t.done ? icon("check") : ""}</button><span class="label">${esc(t.t)}</span>${t.n ? `<small>${b.unit === "dollars" ? money(t.n) : t.n + (b.unit === "hours" ? " h" : "")}</small>` : ""}</li>`).join("")}</ul><form data-f="big-task" class="inline"><input name="t" placeholder="Add a little one…" aria-label="New little goal" autocomplete="off"></form>`)}
     </div>
     <div class="goal-main">
-      ${card("way-card", `The way there, step ${Math.min(b.steps.length, doneSteps + 1)} of ${b.steps.length}`, "", wayThere(b))}
+      ${card("way-card", `The way there, step ${Math.min(b.steps.length, doneSteps + 1)} of ${b.steps.length}`, "", (b.why ? `<p class="why">${esc(b.why)}</p>` : "") + wayThere(b))}
       <div class="goal-bottom">
         ${card("hours", b.unit === "hours" ? "Hours that add up" : "How it adds up", `<i class="dot" style="background:#d5537f"></i>done <i class="dot" style="background:#6c93dc"></i>if I keep going`, `<div id="pace-chart">${paceChart(b)}</div>`)}
         <div class="pace-col">
           ${card("", b.unit === "hours" ? "How much time do I give it?" : "How much do I give it?", "", `<p class="pace-n"><strong id="pace-n">${b.pace}</strong> ${label}</p><input type="range" class="pink" min="${min}" max="${max}" step="${stepBy}" value="${b.pace}" data-r="pace" aria-label="${label}"><div class="ends"><span>${lo === "hour" ? "1 hour" : lo}</span><span>${hi === "hours" ? "6 hours" : hi}</span></div>`)}
-          ${card("when", b.verb || "I get there in", "", `<p class="fancy" id="pace-month">${b.cur >= b.target ? "Done!" : info.month}</p><small id="pace-weeks">${b.cur >= b.target ? "you did it" : `${info.weeks} week${info.weeks === 1 ? "" : "s"} from now`}</small>`)}
+          ${card("when", b.verb || "I get there in", "", `<p class="fancy" id="pace-month">${b.cur >= b.target ? "Done!" : info.month}</p><small id="pace-weeks">${b.cur >= b.target ? "you did it" : `${info.weeks} week${info.weeks === 1 ? "" : "s"} from now`}</small>${b.by ? `<small>aiming for ${longDate(b.by)}</small>` : ""}`)}
         </div>
       </div>
     </div>
@@ -188,7 +191,17 @@ function habitsScreen() {
     ${card("longest", "Longest rows", "", longest.map(x => `<div class="row-best"><span>${esc(x.h.short || x.h.t)}</span><b>${x.best} day${x.best === 1 ? "" : "s"}</b>${bar(x.best / (longest[0].best || 1) * 100, CATS[x.h.c].c)}</div>`).join(""))}
     ${card("easy", "Which days are easy for me", "", `<div class="dow-bars">${dow.map((v, i) => `<div><i style="height:${Math.max(4, v / top * 100)}%" class="${v && i === best ? "best" : ""}"></i><small>${["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"][i]}</small></div>`).join("")}</div>`)}
     ${card("month-pearls", "Pearls this month", "", `<div class="big-row"><div><p class="giant">${pearls}</p><p>on my string in ${MONTHS[m]}</p></div><svg viewBox="0 0 300 90" aria-hidden="true">${string}</svg></div>`)}
-  </div>`;
+  </div>` + habitMonth();
+}
+/* the month as a spreadsheet would show it: how full each day was, each habit's share, and what it earns */
+function habitMonth() {
+  const d = D(), t = today(), n = parse(t).getDate(), days = Array.from({ length: n }, (_, i) => t.slice(0, 8) + pad(i + 1));
+  if (!d.habits.length) return "";
+  const per = days.map(x => Math.round(d.habits.filter(h => h.days[x]).length / d.habits.length * 100));
+  const all = Math.round(per.reduce((a, x) => a + x, 0) / n);
+  return card("hab-month", `${MONTHS[parse(t).getMonth()]} so far`, `${all}% kept`, `<div class="month-bars">${per.map((v, i) => `<i style="height:${Math.max(4, v)}%" title="${i + 1}: ${v}%"></i>`).join("")}</div>
+    <div class="hab-pcts">${d.habits.map(h => { const p = Math.round(days.filter(x => h.days[x]).length / n * 100); return `<div class="row-best"><span>${esc(h.short || h.t)}</span><b>${p}%</b>${bar(p, CATS[h.c].c)}</div>`; }).join("")}</div>
+    <button class="pill" data-a="reward">${d.reward ? `${all >= 80 ? "Earned" : "At 80% I get"}: ${esc(d.reward)}` : "Set a reward"}</button>`);
 }
 
 /* ---------- Balance ---------- */

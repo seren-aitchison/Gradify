@@ -34,7 +34,10 @@ Or open `native/LittleByLittle.xcodeproj` and press Run.
 
 ## Using it
 
-- It opens on your own year, with your two projects. The **More** tab holds Week, Vision, Wellbeing, Reflect and the rest.
+- It opens on your own year, with your two projects. The **More** tab holds the rest, in four groups: planning
+  (week, calendar, tasks), growing (year, balance, reflect), life (money, meals, upkeep, gifts and birthdays,
+  trips, wellbeing, routines) and keeping (vision, dreams, reading, content, notes).
+- Money shows in pounds, euros or dollars; choose in settings. Nothing connects to a bank: you type what you spend.
 - Press **little by little** (top left) for settings: your name, colours, backup, restore, erase and the example year.
 - Your data stays on the device. iPhone and Mac do not sync; use backup and restore to move it across.
 - On a Mac, ⌘K searches.
