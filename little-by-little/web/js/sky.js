@@ -54,5 +54,5 @@ function paintSky() {
   string(-20, h * .74, w * .27, h * 1.04, -30, 5);
   string(w * .26, h * .96, w * .44, h * 1.03, -h * .09, 5);
   string(w * .68, h * 1.03, w + 20, h * .74, h * .03, 6);
-  for (let i = 0; i < 16; i++) bead(r() * w, r() * h, 2 + r() * (i < 4 ? 12 : 6));
+  for (let i = 0; i < 16; i++) bead(r() * w, h * .12 + r() * h * .88, 2 + r() * (i < 4 ? 12 : 6));   /* none under the clock */
 }
