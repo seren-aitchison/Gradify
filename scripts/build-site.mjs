@@ -43,7 +43,6 @@ export const EXCLUDE = {
     "department": "the local AI agent orchestrator (Python), run on a developer's machine",
     ".gitignore": "repository settings",
     ".mcp.json": "Claude Code MCP server settings",
-    "little-by-little": "a separate personal goals app for iPhone and Mac (little-by-little/README.md), not part of the website",
     "README.md": "repository documentation",
     "ios": "the iPhone app's Xcode project and Swift (docs/APPLE-APP-PLAN.md), built with Xcode, not the website",
     "capacitor.config.json": "the iPhone and Android app wrapper's settings (scripts/build-app.mjs, docs/APP-STORE.md), not the website",
