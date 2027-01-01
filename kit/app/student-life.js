@@ -6,7 +6,6 @@ import { SUBJECTS } from "../exam-bank/subjects.js";
 import { loadPicks } from "../data/examq-store.js";
 import { nextPaper, examTimeline } from "./study-widgets.js";
 import { illustration, page as sheet } from "./illustrations.js";
-import { subjectArt } from "../ui/subject-art.js";
 import { toolArt } from "./tool-art.js";
 
 export const AREAS = [
@@ -18,6 +17,8 @@ export const AREAS = [
   { id: "next-steps", name: "Next steps", line: "Sixth form, uni, work", icon: "route", colour: "#9333ea" },
 ];
 const ART = { subjects: "folders", exams: "exam", homework: "checklist", timetable: "calendar", sleep: "moon", "next-steps": "route" };
+const GRAD = '<svg class="sl-art" viewBox="0 0 240 190" aria-hidden="true" focusable="false"><rect x="36" y="150" width="168" height="24" rx="5" fill="#3b2fd0"/><rect x="182" y="154" width="20" height="16" rx="2" fill="#f7f3e8"/><path d="M185 159h14M185 165h14" stroke="#d8d0bd" stroke-width="1.5"/><rect x="50" y="150" width="7" height="24" fill="#ffc002"/><rect x="62" y="150" width="3" height="24" fill="#ffc002"/><rect x="48" y="126" width="148" height="24" rx="5" fill="#db2777"/><rect x="174" y="130" width="20" height="16" rx="2" fill="#f7f3e8"/><path d="M177 135h14M177 141h14" stroke="#d8d0bd" stroke-width="1.5"/><rect x="62" y="126" width="7" height="24" fill="#ffd9ec"/><rect x="74" y="126" width="3" height="24" fill="#ffd9ec"/><rect x="42" y="102" width="152" height="24" rx="5" fill="#0f766e"/><rect x="172" y="106" width="20" height="16" rx="2" fill="#f7f3e8"/><path d="M175 111h14M175 117h14" stroke="#d8d0bd" stroke-width="1.5"/><rect x="56" y="102" width="7" height="24" fill="#8ff0d8"/><rect x="68" y="102" width="3" height="24" fill="#8ff0d8"/><path d="M82 62v30c0 7 17 12 38 12s38-5 38-12V62Z" fill="#14162e"/><path d="M120 18 214 55 120 92 26 55Z" fill="#242852"/><path d="M120 92 26 55v7l94 37 94-37v-7Z" fill="#0d0f22"/><path d="M120 55 184 70v30" fill="none" stroke="#ffb800" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="120" cy="55" r="7" fill="#ffb800"/><path d="M178 98h12l5 26h-22Z" fill="#ffb800"/><path d="M180 108v14M186 108v14" stroke="#c98a00" stroke-width="2"/></svg>';
+
 export const tilesHtml = () => `<div class="sl-grid">${AREAS.map((a) => `<a class="sl-tile" href="#/${a.id}" style="--c:${a.colour}"><i class="sl-pic" aria-hidden="true">${toolArt(ART[a.id])}</i><span>${icon(a.icon)}<b>${a.name}</b><small>${a.line}</small></span></a>`).join("")}</div>`;
 
 // ---------- what's kept ----------
@@ -125,6 +126,6 @@ function nextSteps(view) {
 
 const PAGES = { exams, homework, timetable, sleep, "next-steps": nextSteps };
 export async function renderStudentLife(view, id, store) {
-  if (!PAGES[id]) { view.innerHTML = `<section class="sl sl-hub"><header class="sl-hero"><div><h1>Your Gradify</h1><p>School, all in one place.</p></div><svg class="sl-art" viewBox="0 0 240 200" aria-hidden="true" focusable="false">${subjectArt("course")}</svg></header>${tilesHtml()}</section>`; return; }
+  if (!PAGES[id]) { view.innerHTML = `<section class="sl sl-hub"><header class="sl-hero"><div><h1>Your Gradify</h1><p>School, all in one place.</p></div>${GRAD}</header>${tilesHtml()}</section>`; return; }
   await (PAGES[id] === exams ? exams(view, store) : PAGES[id](view));
 }

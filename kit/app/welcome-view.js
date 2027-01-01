@@ -149,7 +149,9 @@ export async function renderWelcome(stepArg, d) {
     ga("welcome_skip_all", { step: kind });
     await d.saveLearner(store, { skipped_at: new Date().toISOString() }); d.setProfile(await store.getProfile());
     document.documentElement.classList.remove("onb");
-    location.hash = d.getProfile().goal ? "#/today" : "#/new";
+    let first = false; // the app's first opening goes on to Today, where the guide starts
+    try { first = localStorage.getItem("gradify.tour") === "due"; } catch {}
+    location.hash = d.getProfile().goal || first ? "#/today" : "#/new";
   });
 
   // screen 3: the first card, then Today's 10-second win (it counts as a real review, so Momentum starts today)

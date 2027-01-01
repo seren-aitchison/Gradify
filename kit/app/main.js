@@ -481,6 +481,17 @@ function stageFor(seq) {
 }
 // a new screen slides and fades in, its cards one after another (kit/app/app.css, "Arriving"). The class comes off
 // again, so a screen redrawing itself later does not replay it.
+const flag = (k, v) => { try { if (v !== undefined) localStorage.setItem(k, v); return localStorage.getItem(k); } catch { return "done"; } };
+// once on each device: in the app for everyone (so an update shows it too), on the web for someone new
+function introDue() {
+  if (flag("gradify.intro") || !(globalThis.Capacitor?.isNativePlatform?.() || needsSetup(profile))) return false;
+  flag("gradify.intro", "1"); flag("gradify.tour", "due");
+  return Boolean(globalThis.Capacitor?.isNativePlatform?.());
+}
+function guide() {
+  if ((location.hash && location.hash !== "#/today") || flag("gradify.tour") !== "due") return;
+  setTimeout(() => import("./tour.js").then((m) => { if (!location.hash || location.hash === "#/today") m.tour(document, () => flag("gradify.tour", "done")); }).catch(() => {}), 900);
+}
 let arriveTimer;
 // which way the slide goes: back to a screen just left comes from the left, anywhere new from the right
 const trail = [];
@@ -494,6 +505,7 @@ function direction() {
 function arrive() {
   clearTimeout(arriveTimer);
   view.dataset.dir = direction();
+  guide();
   import("./fx.js").then((fx) => { fx.watchTaps(document); fx.zoom(document); }).catch(() => {});
   view.classList.remove("g-enter"); void view.offsetWidth; view.classList.add("g-enter");
   arriveTimer = setTimeout(() => view.classList.remove("g-enter"), 1000);
@@ -515,6 +527,8 @@ async function route() {
   // app (/lawgradify/app.html) already knows the subject, so it keeps Bring your notes first.
   // Back from a sign-in link made on the welcome's account screen, they carry on where they were.
   if (!location.hash.replace(/^#\/?/, "")) { const back = welcomeResume(); if (back) { location.replace(back); return; } }
+  // the first opening of the app starts with the welcome questions, then the guide on Today (kit/app/tour.js)
+  if (!location.hash.replace(/^#\/?/, "") && introDue()) { location.replace("#/welcome/1"); return; }
   if (needsSetup(profile) && !location.hash.replace(/^#\/?/, "")) { location.replace(SITE || welcomeVariant() === "notes-first" ? "#/new" : "#/welcome/1"); return; }
   // app.html guessed before the first paint whether set-up or the welcome opens (html.onb hides the bars): any other
   // screen shows them

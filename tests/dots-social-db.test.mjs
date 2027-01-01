@@ -98,7 +98,9 @@ test("dots social: sharing, the stream, kudos, reports, profiles and club boards
   await as(A, "update public.community_profiles set story_audience = 'friends'");
   await as(A, "insert into public.dot_story (day, lvl) values (current_date, 3), (current_date - 1, 4)");
   const pb = (await last(B, `select public.dot_profile('${A}') as p`)).p, pc = (await last(C, `select public.dot_profile('${A}') as p`)).p;
-  assert.equal(Object.keys(pb.story).length, 2, "a friend sees the story"); assert.equal(pc.story, null, "others don't");
+  // the story is this year's, so on 1 January yesterday is not in it
+  const inYear = (await d.sql("select (current_date - 1 >= date_trunc('year', current_date)::date) as y"))[0].y ? 2 : 1;
+  assert.equal(Object.keys(pb.story).length, inYear, "a friend sees the story"); assert.equal(pc.story, null, "others don't");
   assert.equal(pb.friends, true); assert.equal(pc.friends, false);
   assert.ok(pb.habits.some((x) => x.tracker === "hours") && !pc.habits.some((x) => x.tracker === "hours"), "habits as each may see them");
   assert.ok(!JSON.stringify(pb).includes("school"), "no school on a profile");

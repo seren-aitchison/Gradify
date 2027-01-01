@@ -3350,7 +3350,7 @@ p:has(> .cb-r) { display: flow-root; min-height: 54px; }
 :root:root:root body #view#view#view .ph-sec.pt-next { position: relative; margin-top: 30px; background: #181a3a !important; color: hsl(0 0% 100%); border: 0 !important; overflow: visible; }
 :root:root:root body #view#view#view .pt-next :is(h2, p) { color: hsl(0 0% 100%) !important; }
 :root:root:root body #view#view#view .pt-next .btn { background: hsl(0 0% 100%) !important; color: #14141a !important; border-color: transparent !important; }
-.pt-art { position: absolute; right: 16px; top: -26px; width: 92px; padding: 6px; border-radius: 10px; background: hsl(0 0% 100%); rotate: 6deg; box-shadow: 0 10px 18px -10px rgba(0, 0, 0, .6); }
+.pt-art { position: absolute; z-index: 5; right: 16px; top: -26px; width: 92px; padding: 6px; border-radius: 10px; background: hsl(0 0% 100%); rotate: 6deg; box-shadow: 0 10px 18px -10px rgba(0, 0, 0, .6); }
 .pt-art svg { display: block; width: 100%; height: auto; }
 .pt-jump { margin: 4px 0; }
 
@@ -4005,3 +4005,31 @@ body.app-body::before { content: ""; position: fixed; inset: 0; z-index: -1; poi
 }
 @keyframes g-reveal { from { opacity: .25; translate: 0 22px; scale: .985; } }
 @media (prefers-reduced-motion: reduce) { .g-pane-on, .g-pane-back { animation: none; } }
+
+/* nothing shows through above the top bar: the status bar's cover reaches down to where the bar starts, and the bar
+   sticks just under it */
+@media (max-width: 700px) {
+  html[data-native]:has(body.app-body)::before { height: env(safe-area-inset-top); }
+  html[data-native]:root body.app-body .app-bar.app-bar { top: env(safe-area-inset-top) !important; }
+}
+/* set-up is one screen at a time: no breadcrumb row over it */
+:root:root:root.onb body .lo-crumbs.lo-crumbs.lo-crumbs { display: none !important; }
+/* Your Gradify's cap and books: solid colour on a clean card */
+:root:root:root body #view#view#view .sl-hero { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+:root:root body .sl-hero .sl-art { opacity: 1; filter: none; }
+/* the first-run guide */
+.g-tour { position: fixed; inset: 0; z-index: 900; }
+.gt-hole { position: fixed; border-radius: 16px; box-shadow: 0 0 0 200vmax rgba(8, 8, 20, .62); outline: 2px solid hsl(0 0% 100%); transition: left .35s cubic-bezier(.22, 1, .36, 1), top .35s cubic-bezier(.22, 1, .36, 1), width .35s cubic-bezier(.22, 1, .36, 1), height .35s cubic-bezier(.22, 1, .36, 1); }
+.gt-note { position: fixed; box-sizing: border-box; padding: 14px 16px 12px; border-radius: 16px; background: var(--note); color: hsl(0 0% 100%); box-shadow: 0 18px 36px -16px rgba(0, 0, 0, .6); }
+.gt-note.is-in { animation: gt-in .35s cubic-bezier(.34, 1.4, .64, 1) backwards; }
+@keyframes gt-in { from { opacity: 0; scale: .9; } }
+.gt-note > i { position: absolute; left: var(--arrow); width: 16px; height: 16px; background: var(--note); rotate: 45deg; border-radius: 3px; }
+.gt-note[data-side="below"] > i { top: -7px; }
+.gt-note[data-side="above"] > i { bottom: -7px; }
+:root:root:root body .gt-note h2 { margin: 0 0 4px; font-size: 17px; color: hsl(0 0% 100%); -webkit-text-fill-color: hsl(0 0% 100%); }
+.gt-note p { margin: 0 0 10px; font-size: 14px; line-height: 1.45; color: hsl(0 0% 100%); }
+.gt-note > div { display: flex; align-items: center; gap: 8px; font-size: 12.5px; }
+.gt-note > div span { margin-right: auto; }
+.gt-note button { min-height: 36px; padding: 0 14px; border-radius: 12px; border: 1px solid hsl(0 0% 100% / .55); background: transparent; color: hsl(0 0% 100%); font: 600 13.5px var(--sans); cursor: pointer; }
+.gt-note .gt-next { background: hsl(0 0% 100%); border-color: hsl(0 0% 100%); color: var(--note); }
+@media (prefers-reduced-motion: reduce) { .gt-hole { transition: none; } .gt-note.is-in { animation: none; } }
