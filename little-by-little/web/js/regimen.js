@@ -104,11 +104,11 @@ function regimenScreen() {
     const xs = s.items.filter(keep); if (!xs.length) return "";
     const n = xs.filter(ticked).length, on = !!open[s.id];
     const rows = on ? `<ul class="todo-list">${xs.map(x => `<li class="todo reg ${ticked(x) ? "done" : ""}"><button class="tick" style="--c:#d5537f" data-a="reg-tick" data-id="${x.id}" aria-pressed="${ticked(x)}" aria-label="${esc(x.t)}">${ticked(x) ? icon("check") : ""}</button><button class="label" data-a="reg-edit" data-id="${x.id}"><span>${x.tier ? `<i class="tier">${"★".repeat(x.tier)}</i> ` : ""}${esc(x.t)}</span>${x.n ? `<small>${esc(x.n)}</small>` : ""}</button>${view !== "today" && x.every !== "day" ? `<small class="often">${x.every === "week" ? `${x.times || 1}× week` : x.every === "keep" ? "rule" : RHYTHMS.find(r => r[0] === x.every)[1]}</small>` : ""}</li>`).join("")}</ul>` : "";
-    return `<section class="card reg-sec"><button class="card-h reg-h" data-a="reg-open" data-id="${s.id}" aria-expanded="${on}"><h2>${esc(s.name)}</h2><span>${n} of ${xs.length} ${on ? "▾" : "▸"}</span></button>${rows}</section>`;
+    return `<section class="card reg-sec"><button class="card-h reg-h" data-a="reg-open" data-id="${s.id}" aria-expanded="${on}"><h2>${ring(pct(n, xs.length), "", "dot-ring", "#9b86d6", "#ee6f9c")}${esc(s.name)}</h2><span>${n} of ${xs.length} ${on ? "▾" : "▸"}</span></button>${rows}</section>`;
   }).join("");
   return head("Little by little, not all at once", "My", "regimen", chipRow([["today", "Today"], ["all", "Everything"], ["rules", "Rules"]], view, "reg-view")) +
     chipRow([["all", "Every tier"], ["0", "Original"], ["1", "★"], ["2", "★★"], ["3", "★★★"], ["4", "★★★★"]], String(tier), "reg-tier") +
-    card("reg-top", "Today", `${done} of ${due.length}`, `${bar(p, "#e0709a", "#9b86d6")}<div class="chips"><button class="link" data-a="regimen-file">Add from a file</button><button class="link" data-a="regimen-paste">Paste more</button></div>`) +
+    card("reg-top", "Today", `${done} of ${due.length}`, `<p class="giant glow-text">${p}%</p>${bar(p, "#e0709a", "#9b86d6")}<div class="chips"><button class="link" data-a="regimen-file">Add from a file</button><button class="link" data-a="regimen-paste">Paste more</button></div>`) +
     (sections || card("solo", "", "", empty("Nothing waiting here. Lovely.")));
 }
 SCREENS.regimen = regimenScreen;

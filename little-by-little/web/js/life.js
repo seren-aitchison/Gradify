@@ -256,7 +256,7 @@ function tripsScreen() {
     `<div class="chips">${d.trips.map(x => `<button class="chip ${x.id === tr.id ? "on" : ""}" data-a="pick-trip" data-id="${x.id}">${esc(x.t)}</button>`).join("")}<button class="chip" data-a="edit-trip" data-id="${tr.id}">Edit</button><button class="chip" data-a="new-trip">+ Trip</button></div>`) +
     `<div class="g-life">
       ${stat(n === null ? "?" : n > 0 ? n : "Go", n === null ? "set the dates to count down" : n > 0 ? `day${n === 1 ? "" : "s"} to go` : tr.to && tr.to < today() ? "what a trip that was" : "you're on it")}
-      ${card("", "What it costs", addBtn("new-cost"), `<p class="giant">${money(total)}</p><div class="split">${tr.budget.map((x, i) => `<i style="flex:${x.amt || 0};background:${CATS[i % 6].c}"></i>`).join("")}</div>${list(tr.budget.map((x, i) => `<li class="todo"><i class="pearl" style="--c:${CATS[i % 6].c}"></i><button class="label" data-a="edit-cost" data-id="${x.id}">${esc(x.t)}</button><small>${money(x.amt)}</small></li>`), "Flights, a bed, food.")}`)}
+      ${card("", "What it costs", addBtn("new-cost"), `<p class="giant">${money(total)}</p>${tr.pot && bigById(tr.pot) ? `<button class="budget" data-a="open-big" data-id="${tr.pot}"><span><b>Saved so far</b><small>${money(bigById(tr.pot).cur)}</small></span>${bar(pct(bigById(tr.pot).cur, total), "#6c93dc", "#9b86d6")}</button>` : `<button class="pill" data-a="trip-pot" data-id="${tr.id}">Start saving for it</button>`}<div class="split">${tr.budget.map((x, i) => `<i style="flex:${x.amt || 0};background:${CATS[i % 6].c}"></i>`).join("")}</div>${list(tr.budget.map((x, i) => `<li class="todo"><i class="pearl" style="--c:${CATS[i % 6].c}"></i><button class="label" data-a="edit-cost" data-id="${x.id}">${esc(x.t)}</button><small>${money(x.amt)}</small></li>`), "Flights, a bed, food.")}`)}
       ${card("", "Packing", `${packed} of ${tr.pack.length}`, list(tr.pack.map(x => line({ on: x.done, act: "pack", id: x.id, label: x.t, edit: "edit-pack", color: "#b52f68" })), "Passport first.") + mini("pack", "Add something…"))}
       ${card("span3", "Day by day", addBtn("new-plan"), list(plan.map(p => `<li class="todo"><small class="day-tag">${p.d ? shortDate(p.d) : ""}</small><button class="label" data-a="edit-plan" data-id="${p.id}">${esc(p.t)}</button></li>`), "One or two things a day is plenty."))}
     </div>`;
@@ -372,7 +372,7 @@ const LIFE_ACTIONS = {
   "edit-income": el => editIn(D().money.income, byId(D().money.income, el), "", incomeFields),
   "new-bill": () => editBill(),
   "edit-bill": el => editBill(byId(D().money.bills, el)),
-  "bill-paid": el => { const b = byId(D().money.bills, el), k = UI.mm || monthKey(today()); if (b.paid[k]) delete b.paid[k]; else { b.paid[k] = 1; buzz("success"); } commit(); },
+  "bill-paid": el => { const b = byId(D().money.bills, el), k = UI.mm || monthKey(today()); if (b.paid[k]) { delete b.paid[k]; unlog(b.id + k); } else { b.paid[k] = 1; logGoal(`Paid ${b.t}`, 1, b.id + k); buzz("success"); } commit(); },
   "new-budget": () => editIn(D().money.budgets, null, "A budget", [["t", "Name", "text"], ["amt", "Limit each month", "number"]]),
   "edit-budget": el => editIn(D().money.budgets, byId(D().money.budgets, el), "", [["t", "Name", "text"], ["amt", "Limit each month", "number"]]),
   "edit-spend": el => editIn(D().money.spend, byId(D().money.spend, el), "", [["t", "What", "text"], ["amt", "Amount", "number"], ["cat", "Budget", "select", "", D().money.budgets.map(b => [b.id, b.t])], ["d", "When", "date"]]),
@@ -383,7 +383,11 @@ const LIFE_ACTIONS = {
   meal: el => {
     const { day, id } = el.dataset, cur = (D().meals[day] || {})[id] || "", name = MEALS.find(x => x[0] === id)[1];
     form(`${name}, ${shortDate(day)}`, [["t", "What's cooking?", "text", cur], ...(D().recipes.length ? [["r", "Or pick a recipe", "select", "", [["", "—"], ...D().recipes.map(r => [r.t, r.t])]]] : [])],
-      v => { (D().meals[day] = D().meals[day] || {})[id] = v.r || v.t; });
+      v => {
+        (D().meals[day] = D().meals[day] || {})[id] = v.r || v.t;
+        const r = D().recipes.find(x => x.t === (v.r || v.t));
+        if (r) { const xs = recipeItems(r).filter(x => !have(x)); xs.forEach(addShopping); if (xs.length) toast(`${xs.length} added to the shopping list.`); }
+      });
   },
   shop: el => { const x = byId(D().shopping, el); x.done = !x.done; if (x.done) { const p = D().pantry.find(p => p.t.toLowerCase() === x.t.toLowerCase()); if (p) p.s = 0; } buzz(); commit(); },
   "edit-shop": el => editIn(D().shopping, byId(D().shopping, el), "", [["t", "Item", "text"]]),

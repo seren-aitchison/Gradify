@@ -14,7 +14,7 @@ function chrome() {
     <span class="chip date">${icon("cal")}${WEEKDAYS[t.getDay()]}, ${MONTHS[t.getMonth()]} ${t.getDate()}</span>
     <button class="chip focus-chip" data-a="go" data-id="today">${pearl("#e0709a")}Focus <b id="focus-pill">${fmtClock(focusLeft())}</b></button>
     <span class="chip dayn">Day ${dayOfYear(today())} of ${daysInYear(t.getFullYear())}</span>
-    <form class="add" data-f="add"><input name="t" placeholder="Add a little goal…" aria-label="Add a little goal" autocomplete="off"><button>Add</button></form>
+    <form class="add" data-f="add"><input name="t" placeholder="Goal, water, 20 pages, spent 4…" aria-label="Add a goal or log something" autocomplete="off"><button>Add</button></form>
     ${S.mode === "example" ? '<button class="chip mode" data-a="mode" title="Back to your own year">Example ✕</button>' : ""}
     <button class="round" data-a="search" aria-label="Search">${icon("search")}</button>
     <button class="round" data-a="bell" aria-label="What's left today">${icon("bell")}</button>
@@ -44,7 +44,7 @@ function render(fresh) {
   });
   if (key) view.querySelector(`form[data-f="${key}"] input`)?.focus({ preventScroll: true });
 }
-const commit = () => { save(); render(false); };
+const commit = () => { ripple(); save(); render(false); };
 
 function go(id) {
   if (!SCREENS[id]) return;
@@ -372,7 +372,7 @@ document.addEventListener("submit", e => {
   if (LIFE_FORMS[kind]) { LIFE_FORMS[kind](v); f.reset(); buzz(); return commit(); }
   if (kind === "event") { const e = addEvent(v.t, today()); UI.week = Math.round((parse(monday(e.first)) - parse(monday(today()))) / 6048e5); toast(`${e.title}: ${e.repeat ? "repeating" : shortDate(e.first)}${e.start === null ? "" : ", " + clock12(e.start)}`); }
   if (kind.startsWith("line-")) D().review[kind.slice(5)].push(v.t);
-  if (kind === "add") { addTodo(v.t, guessCat(v.t)); f.reset(); document.activeElement.blur(); toast("Added to today."); }
+  if (kind === "add") { const said = smartAdd(v.t); f.reset(); document.activeElement.blur(); toast(said); }
   if (kind === "head") D().head.push({ id: uid(), t: v.t, c: guessCat(v.t) });
   if (kind === "big-task") { const b = bigById(UI.big); b.tasks.push({ id: uid(), t: v.t, n: b.unit === "hours" ? 1 : 0 }); }
   if (kind === "note") { D().notes.push({ id: uid(), text: v.t, c: D().notes.length % 6, d: today() }); UI.draft.note = ""; }
@@ -516,6 +516,7 @@ async function start() {
   seedMine(S);
   paintSky.w = innerWidth; paintSky.h = innerHeight;
   applyTheme();
+  ripple();
   render(true);
   save();
   await document.fonts.ready;

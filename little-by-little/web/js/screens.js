@@ -4,7 +4,7 @@
 /* id, label, icon, the group it sits under in the side bar and the More sheet */
 const NAV = [
   ["home", "Home", "home", "Plan"], ["today", "Today", "sun", "Plan"], ["week", "Week", "week", "Plan"], ["calendar", "Calendar", "cal", "Plan"], ["tasks", "Tasks", "list", "Plan"],
-  ["goals", "Projects", "flag", "Grow"], ["habits", "Habits", "heart", "Grow"], ["year", "My year", "grid", "Grow"], ["adds", "It adds up", "trend", "Grow"], ["balance", "Balance", "balance", "Grow"], ["reflect", "Reflect", "moon", "Grow"],
+  ["progress", "Progress", "trend", "Grow"], ["goals", "Projects", "flag", "Grow"], ["habits", "Habits", "heart", "Grow"], ["year", "My year", "grid", "Grow"], ["adds", "It adds up", "trend", "Grow"], ["balance", "Balance", "balance", "Grow"], ["reflect", "Reflect", "moon", "Grow"],
   ["money", "Money", "wallet", "Life"], ["meals", "Meals", "meal", "Life"], ["upkeep", "Upkeep", "spark", "Life"], ["gifts", "Gifts", "gift", "Life"], ["trips", "Trips", "plane", "Life"], ["regimen", "Regimen", "list", "Life"], ["wellbeing", "Wellbeing", "drop", "Life"], ["routines", "Routines", "repeat", "Life"],
   ["vision", "Vision", "eye", "Keep"], ["dreams", "Dreams", "image", "Keep"], ["reading", "Reading", "book", "Keep"], ["content", "Content", "video", "Keep"], ["notes", "Notes", "note", "Keep"]
 ];
@@ -43,7 +43,7 @@ function home() {
   const pot = d.big.find(b => b.unit === "dollars");
   const name = S.mode === "example" ? (S.data.mine.name || "you") : (d.name || "you");
 
-  return head(`${WEEKDAYS[t.getDay()]}, ${MONTHS[t.getMonth()]} ${t.getDate()}`, greet, esc(name), comingChips()) +
+  return head(`${WEEKDAYS[t.getDay()]}, ${MONTHS[t.getMonth()]} ${t.getDate()}`, greet, esc(name), comingChips()) + glance() +
   `<div class="grid g-home">
     ${card("ring-card", "My year so far", "Every tick fills it", yearRing(yearLog(), `<strong>${pct(n, YEAR_GOAL)}%</strong><span>${n} of ${YEAR_GOAL}</span>`) + `<div class="legend">${CATS.map(c => `<span><i style="background:${c.c}"></i>${c.n}</span>`).join("")}</div>`)}
     ${card("todos", "Little goals for today", `${todos.filter(x => x.done).length} of ${todos.length}`, todos.length ? `<ul class="todo-list">${todos.map(todoRow).join("")}</ul>` : empty("Nothing here yet. Add your first little goal.", "new-todo", "Add a little goal"))}

@@ -37,6 +37,9 @@ Or open `native/LittleByLittle.xcodeproj` and press Run.
 - It opens on your own year, with your two projects. The **More** tab holds the rest, in four groups: planning
   (week, calendar, tasks), growing (year, balance, reflect), life (money, meals, upkeep, gifts and birthdays,
   trips, wellbeing, routines) and keeping (vision, dreams, reading, content, notes).
+- **Progress** draws the whole of it: rings, pie and bar charts, a flower for each good day, and levels.
+- One change carries through: eight glasses ticks the water habit, a planned recipe fills the shopping list, a bought
+  present shows in Money, a trip's savings pot follows its costs, and the same line on two lists ticks once.
 - **Regimen** takes a long checklist from a text file or a paste (`###` headings, `- [ ]` lines). No list is
   built in; yours is saved only on your device.
 - Money shows in pounds, euros or dollars; choose in settings. Nothing connects to a bank: you type what you spend.
