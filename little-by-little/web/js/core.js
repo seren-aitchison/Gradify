@@ -168,7 +168,7 @@ function cancelNotify() {
   if (cap) quiet(cap.LocalNotifications.cancel({ notifications: [{ id: 1 }] }));
 }
 function exportBackup(json) {
-  const name = `little-by-little-${iso(new Date())}.json`;
+  const name = `6th-house-${iso(new Date())}.json`;
   if (native) return native.postMessage({ type: "export", json });
   if (cap) return quiet(cap.Filesystem.writeFile({ path: name, data: json, directory: "CACHE", encoding: "utf8" }).then(f => cap.Share.share({ files: [f.uri] })));
   const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([json], { type: "application/json" })); a.download = name; a.click();

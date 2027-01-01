@@ -4,7 +4,7 @@ import SwiftUI
 struct LittleByLittleApp: App {
     var body: some Scene {
         #if os(macOS)
-        Window("little by little", id: "main") {
+        Window("6th house", id: "main") {
             RootView().frame(minWidth: 900, minHeight: 620)
         }
         .defaultSize(width: 1440, height: 940)

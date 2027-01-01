@@ -10,7 +10,7 @@ let screen = (location.hash.slice(1) in SCREENS) ? location.hash.slice(1) : "hom
 function chrome() {
   const t = parse(today()), n = doneCount();
   $("#top").innerHTML = `
-    <button class="brand" data-a="settings" aria-label="Settings">little by little</button>
+    <button class="brand" data-a="settings" aria-label="Settings">6th house</button>
     <span class="chip date">${icon("cal")}${WEEKDAYS[t.getDay()]}, ${MONTHS[t.getMonth()]} ${t.getDate()}</span>
     <button class="chip focus-chip" data-a="go" data-id="today">${pearl("#e0709a")}Focus <b id="focus-pill">${fmtClock(focusLeft())}</b></button>
     <span class="chip dayn">Day ${dayOfYear(today())} of ${daysInYear(t.getFullYear())}</span>
@@ -492,7 +492,7 @@ $("#backup").addEventListener("change", async e => {
     const ok = m => s.data && s.data[m] && ["log", "todos", "big", "habits", "dreams", "notes", "books"].every(k => Array.isArray(s.data[m][k]));
     if (!ok("mine") || !ok("example")) throw new Error("shape");
     Object.assign(S, s); seedMine(S); applyTheme(); closeSheet(); commit(); toast("Restored.");
-  } catch { toast("That file isn't a little by little backup."); }
+  } catch { toast("That file isn't a 6th house backup."); }
   e.target.value = "";
 });
 

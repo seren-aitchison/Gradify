@@ -1,4 +1,6 @@
-# little by little
+# 6th house
+
+Formerly "little by little"; the folder, bundle ID and workflows keep that name.
 
 A goals dashboard for iPhone, iPad and Mac. It is separate from Gradify and is not published on getgradify.com.
 
@@ -43,7 +45,7 @@ Or open `native/LittleByLittle.xcodeproj` and press Run.
 - **Regimen** takes a long checklist from a text file or a paste (`###` headings, `- [ ]` lines). No list is
   built in; yours is saved only on your device.
 - Money shows in pounds, euros or dollars; choose in settings. Nothing connects to a bank: you type what you spend.
-- Press **little by little** (top left) for settings: your name, colours, backup, restore, erase and the example year.
+- Press **6th house** (top left) for settings: your name, colours, backup, restore, erase and the example year.
 - Your data stays on the device. iPhone and Mac do not sync; use backup and restore to move it across.
 - On a Mac, ⌘K searches.
 
