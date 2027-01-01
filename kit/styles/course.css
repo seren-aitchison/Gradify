@@ -4415,3 +4415,5 @@ body:not(:has(.co-stepmode)) .ls-read { display: none; }
 :root:root[data-native] .co.co-stepmode .ls-bar::before { content: ""; position: absolute; left: -24px; right: -24px; bottom: 100%; height: calc(env(safe-area-inset-top, 0px) + 2px); background: var(--bg, #fff); }
 /* in the app the quick check is the thing to press, so it looks like it (dark mode washed it out) */
 :root:root:root[data-native] .ls-foot .ls-go.off.off { opacity: 1 !important; filter: none !important; cursor: pointer; }
+/* text leaves under the reading header through a short fade, not a hard cut */
+:root:root[data-native] .co.co-stepmode .ls-bar::after { content: ""; position: absolute; left: -24px; right: -24px; top: 100%; height: 16px; background: linear-gradient(var(--bg, #fff), transparent); pointer-events: none; }

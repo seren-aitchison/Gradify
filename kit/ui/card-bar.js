@@ -39,7 +39,8 @@ function ensureDoodles() { if (document.getElementById("cb-dd")) return; const l
 export function syncCardBar(route, icon) {
   document.querySelector(".cbar")?.remove(); document.querySelector(".cbar-head")?.remove();
   const asked = new URLSearchParams((location.hash.split("?")[1] || "")).get("card"), card = CARD_BARS[asked] ? asked : cardOf(route), root = document.documentElement;
-  const live = card && (card !== "career" || CAREER_LIVE);
+  // in the phone app the study screens keep the app's own four tabs: a second bar there reads as a different app
+  const live = card && (card !== "career" || CAREER_LIVE) && !(card === "learn" && root.dataset.native);
   root.classList.toggle("card-route", Boolean(live));
   if (live) { root.dataset.card = card; root.style.setProperty("--cc", CARD_META[card][2]); ensureDoodles(); } else { delete root.dataset.card; root.style.removeProperty("--cc"); }
   if (live) document.body.insertAdjacentHTML("beforeend", cardBarHtml(card, route, icon));

@@ -4268,3 +4268,8 @@ html.sheet-open #view { scale: .945; border-radius: 28px; transform-origin: 50% 
 .g-edge[data-side="good"] { box-shadow: inset -22px 0 28px -18px #1f9d6b; }
 .g-edge[data-side="again"] { box-shadow: inset 22px 0 28px -18px #d8435c; }
 .fc-wrap { display: grid; justify-items: center; gap: 18px; padding: 60px 0; text-align: center; }
+
+/* a strip that scrolls fades out at the edge, so a cut-off word reads as "more this way" */
+@media (max-width: 700px) { .sec-screens { -webkit-mask-image: linear-gradient(to right, #000 86%, transparent); mask-image: linear-gradient(to right, #000 86%, transparent); scroll-padding-right: 60px; } .sec-screens::after { content: ""; flex: 0 0 44px; } }
+.fc-laptop { text-align: center; }
+html[data-native] .ib-bell em { translate: -2px 2px; }

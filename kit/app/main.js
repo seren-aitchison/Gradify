@@ -1502,6 +1502,7 @@ async function renderStudy(arg) {
   const reveal = () => {
     const c = queue[i];
     if (!c) return;
+    hideUndo();   // turning the next card over puts the pill away; the rating still saves when its window closes
     attempt = view.querySelector("#typed, #attempt")?.value ?? attempt;
     grade = c.kind === "why" || c.kind === "apply" ? null : gradeTyped(attempt, c.back);
     shown = true; draw();
@@ -1552,7 +1553,7 @@ async function renderStudy(arg) {
     });
     if (!practice && r === "again" && !again.includes(c.id) && (!minSpec || queue.length < cap)) { again.push(c.id); queue.push({ ...c, ...next }); }   // a short session stays short: the rest come back when due
     i++; shown = false; sure = null; attempt = ""; grade = null; t0 = Date.now();
-    const label = `Rated ${r[0].toUpperCase()}${r.slice(1)}`;
+    const label = `Rated ${r[0].toUpperCase()}${r.slice(1)}${reschedule ? ` · back in ${fmtInterval(preview(c, srsOpts())[r])}` : ""}`;
     ui().then((m) => { if (held.open) m.showUndo(label, undo, held.ms); }).catch((e) => console.warn("Undo could not load", e));
     if (i >= queue.length) {
       // the last card gets the same chance: the results wait for the window to close, or for a tap
@@ -1610,14 +1611,21 @@ async function renderStudy(arg) {
         <div class="g-pts"><b>Level ${levelOf(s.xp)}</b><span>${s.xp} XP</span></div>
       </div>
       ${sureN ? `<p class="sub cal-line">You said “I know it” ${sureN} ${sureN === 1 ? "time" : "times"} and got ${sureRight} of ${sureN === 1 ? "it" : "them"} right.</p>` : ""}
+      <p class="fc-laptop"><button type="button" class="btn btn-ghost lg" id="laptop"><span>Carry on with exam questions on a laptop</span></button></p>
       <div class="rate-sum">${RATINGS.map((r) => `<span class="r-${r}"><b>${results[r]}</b>${r}</span>`).join("")}</div>
       ${topicKey ? `<div class="row-actions"><a class="btn btn-primary lg" href="#/topic/${encodeURIComponent(topicKey)}"><span>See ${esc(topicName)}'s mastery</span></a><a class="btn btn-ghost lg" href="#/today"><span>Back to Today</span></a></div>`
         : `<div class="row-actions"><a class="btn btn-primary lg" href="#/today"><span>Back to Today</span></a><a class="btn btn-ghost lg" href="#/progress"><span>See progress</span></a></div>`}
     </section>`;
+    view.querySelector("#laptop")?.addEventListener("click", async (e) => {
+      const label = e.currentTarget.querySelector("span");
+      const how = await (await import("../native/bridge.js")).share({ title: "Gradify exam papers", text: "Open on your computer and sign in with the same account.", url: "https://getgradify.com/app.html#/papers" });
+      if (how === "copied") label.textContent = "Link copied: open it on your laptop";
+    });
   };
   const keys = (e) => {
     // typing an answer: ⌘/Ctrl+Enter shows the model answer
     // a typed answer: Enter turns the card over and grades it
+    if (e.key === "z" && !e.target.closest("input, textarea") && held.open) { e.preventDefault(); undo(); return; }
     if (e.target.closest("input, textarea")) { if (!shown && e.key === "Enter" && (e.target.id === "typed" || e.metaKey || e.ctrlKey)) { e.preventDefault(); reveal(); } return; }
     if (!shown && (e.key === " " || e.key === "Enter")) { e.preventDefault(); reveal(); }
     else if (!shown && SURE_BUTTONS.some(([, , k]) => k.toLowerCase() === e.key.toLowerCase())) { sure = SURE_BUTTONS.find(([, , k]) => k.toLowerCase() === e.key.toLowerCase())[0]; reveal(); }
