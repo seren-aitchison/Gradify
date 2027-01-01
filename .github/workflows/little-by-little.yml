@@ -30,6 +30,9 @@ jobs:
           xcrun simctl launch "$phone" com.getgradify.littlebylittle
           sleep 25
           xcrun simctl io "$phone" screenshot build/shots/iphone.png
+          # a thumbnail in the run's notes, so the result can be checked without downloading anything
+          sips -Z 520 -s format jpeg -s formatOptions 45 build/shots/iphone.png --out build/shots/thumb.jpg >/dev/null
+          base64 -i build/shots/thumb.jpg | tr -d '\n' | fold -w 3500 | awk '{printf "::notice title=shot%02d::%s\n", NR, $0}'
       - name: Build the Mac app
         run: |
           xcodebuild -project LittleByLittle.xcodeproj -scheme LittleByLittle -configuration Release -destination 'generic/platform=macOS' -derivedDataPath build/mac CODE_SIGN_IDENTITY=- build -quiet

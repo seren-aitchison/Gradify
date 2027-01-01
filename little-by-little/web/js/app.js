@@ -49,7 +49,7 @@ function go(id) {
   if (!SCREENS[id]) return;
   screen = id; UI.month = null;
   closeSheet();
-  history.replaceState(null, "", "#" + id);
+  try { history.replaceState(null, "", "#" + id); } catch { /* a sandboxed preview has no history */ }
   render(true);
   view.scrollTop = 0; scrollTo(0, 0);
 }
