@@ -95,6 +95,7 @@ const { renderClasses, renderClassStudent } = lazyModule(() => import("./class-v
 const { renderAiTools } = lazyModule(() => import("./ai-views.js"), ["renderAiTools"]);
 const { renderExplain } = lazyModule(() => import("./explainback-views.js"), ["renderExplain"]);
 const { renderStats } = lazyModule(() => import("./stats-view.js"), ["renderStats"]);
+const { renderLessonToday } = lazyModule(() => import("./today-lesson.js"), ["renderLessonToday"]);
 const { renderPath, renderMake, renderMe } = lazyModule(() => import("./phone-views.js"), ["renderPath", "renderMake", "renderMe"]);
 const { renderMark } = lazyModule(() => import("./photomark-views.js"), ["renderMark"]);
 const { renderMock } = lazyModule(() => import("./mock-views.js"), ["renderMock"]);
@@ -330,6 +331,7 @@ const routes = { subjects: (a, more, view) => renderSubjects(view, a, more[0], s
   explain: () => renderSupport((v, c) => renderExplain(v, c)),
   // the phone shell's screens (kit/app/phone-views.js): Path, Studio and Me, beside Today
   stats: (a, more, view) => renderStats(view, a, store),
+    "lesson-today": (a, more, view) => renderLessonToday(view, a),
   path: () => renderSupport(renderPath), make: () => renderSupport(renderMake), me: () => renderSupport(renderMe),
   // photo marking (kit/app/photomark-views.js): photograph a handwritten answer, marked against the mark scheme; behind PHOTO_MARK_LIVE
   mark: () => renderSupport((v, c) => renderMark(v, c)),

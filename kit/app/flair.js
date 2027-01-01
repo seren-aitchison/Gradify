@@ -2,6 +2,7 @@
 // and Aceternity UI. No library code is included. Called by fx.liven() whenever a screen is drawn; all the motion is
 // CSS (app.css), so with less motion asked for it is a still picture.
 import { icon } from "../core/icons.js";
+import { cardHtml } from "./today-lesson.js";
 
 const G = `<svg viewBox="0 0 32 32"><defs><linearGradient id="fl-gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4641ff"/><stop offset=".35" stop-color="#f055dd"/><stop offset=".7" stop-color="#ff5600"/><stop offset="1" stop-color="#ffc002"/></linearGradient></defs><rect x=".75" y=".75" width="30.5" height="30.5" rx="9" fill="#0b0b0b"/><path d="M22.9 10.9A8.6 8.6 0 1 0 24.6 16H16.4" fill="none" stroke="url(#fl-gg)" stroke-width="3.6" stroke-linecap="round"/></svg>`;
 
@@ -34,4 +35,10 @@ function meteors(view) {
   });
 }
 
-export function flair(view) { beam(view); orbit(view); meteors(view); }
+// "Had a lesson today?" sits straight under the Today banner
+function lesson(view) {
+  const top = view.querySelector(".pt-top");
+  if (top && !view.querySelector(".tl-card")) (top.querySelector(".pt-hero") || top).insertAdjacentHTML("afterend", cardHtml());
+}
+
+export function flair(view) { lesson(view); beam(view); orbit(view); meteors(view); }

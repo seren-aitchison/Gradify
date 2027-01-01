@@ -1,19 +1,22 @@
 // The one-thing welcome (#/welcome, kit/app/welcome-view.js): one screen, one decision, then a first win.
 // Pure, so tests check every answer changes something real and nothing personal reaches Analytics.
 //
-//   1  What's the one thing you want to make progress on this week?   a subject, or in their own words
-//   2  When do you want it done by?                                   a date (exam or deadline), this week, or no date
-//   3  Your first card                                                one real recall question, then Today's 10-second win
-//   4  Save it                                                        a free account, said plainly, only after the win
+//   1  What are you studying for?            the level
+//   2  Which subjects?                       as many as six
+//   3  Which exam board?                     GCSE and A level only
+//   4  When do you want it done by?          what for, and a date, this week, or no date
+//   5  How do you like to study?             session length, who plans, and what helps
+//   6  What would you like to be easier?
+//   7  Save it                               a free account, said plainly
 //
-// No tour and no preferences quiz (docs/STRATEGY-BUILD-PLAN.md 1.5): the study set-up starts from sensible defaults
-// and learns from what the learner does. The older preference answers (styles, session, planning, easier) are still
-// read when a learner has them, so nobody's set-up changes under them.
+// Owner's decision, 1 Jan 2027 (replacing STRATEGY-BUILD-PLAN 1.5 for the welcome): ask enough to tailor the app, and
+// no practice question during set-up. Every screen can be skipped.
 //
 // Coverage: a subject is described only as strongly as kit/curriculum/coverage.js allows.
 import { coverageOf, QUALIFICATIONS, STATUS } from "../curriculum/coverage.js";
 
-export const STEPS = ["one", "when", "first", "account"];
+export const STEPS = ["level", "subjects", "board", "when", "how", "easier", "account"];
+export const BOARDS = [["aqa", "AQA"], ["edexcel", "Edexcel"], ["ocr", "OCR"], ["wjec", "WJEC or Eduqas"], ["unsure", "Not sure, or a mix"]];
 export const WHEN = [["date", "A date I'm working to", "An exam, a test or a deadline", "calendar"], ["week", "This week", "No fixed date, just real progress", "flame"], ["none", "No date", "Steady progress, my own pace", "route"]];
 export const FOCUS_MAX = 80;
 // the subjects offered as one-tap answers on the first screen (any level): the ones most learners pick
@@ -111,6 +114,7 @@ export function cleanAnswers(raw = {}) {
     session: ok(SESSIONS, raw.session) ? raw.session : null,
     planning: ok(PLANNING, raw.planning) ? raw.planning : null,
     level: ok(LEVELS, raw.level) ? raw.level : null,
+    board: ok(BOARDS, raw.board) ? raw.board : null,
     subjects: (Array.isArray(raw.subjects) ? raw.subjects : []).filter((s) => typeof s === "string" && /^[a-z-]{2,30}$/.test(s)).slice(0, 6),
     aim: ok(AIMS, raw.aim) ? raw.aim : null,
     examDate: /^\d{4}-\d{2}-\d{2}$/.test(raw.examDate || "") ? raw.examDate : null,
@@ -171,6 +175,8 @@ export function answerEvent(step, raw) {
   if (step === "level") return { step, level: a.level || "none" };
   if (step === "subjects") return { step, level: a.level || "none", subjects: a.subjects.length, first: a.subjects[0] || "none" };
   if (step === "aim") return { step, aim: a.aim || "none", has_date: a.examDate ? 1 : 0 };
+  if (step === "board") return { step, board: a.board || "none" };
+  if (step === "how") return { step, styles: a.styles.join("+") || "none", session: a.session || "none", planning: a.planning || "none" };
   if (step === "easier") return { step, easier: a.easier.join("+") || "none" };
   // the one thing: which course it named (a slug from the catalogue) and whether they typed it, never the words
   if (step === "one") return { step, subject: a.subjects[0] || "none", typed: a.focus ? 1 : 0 };

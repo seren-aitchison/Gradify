@@ -4099,3 +4099,70 @@ body.app-body::before { content: ""; position: fixed; inset: 0; z-index: -1; poi
 @keyframes g-travel { to { stroke-dashoffset: -178; } }
 @keyframes g-turn { from { rotate: 0deg; } to { rotate: 360deg; } }
 @keyframes g-fall { 0% { opacity: 0; translate: 0 0; } 8% { opacity: 1; } 55% { opacity: 0; translate: -130px 185px; } 100% { opacity: 0; translate: -130px 185px; } }
+
+/* ---------- The G button: a square ring round a square button, and the G as large as the one at the top ---------- */
+:root:root:root body .tabbar.ph-dock .ph-g { width: 44px; height: 44px; padding: 0; border-radius: 13px !important; overflow: visible; }
+:root:root:root body .tabbar.ph-dock .ph-g::before { inset: -2.5px; border-radius: 15.5px; }
+:root:root:root body .tabbar.ph-dock .ph-g svg { width: 44px; height: 44px; }
+/* ---------- Screen titles: centred, a fine-line star above, a quiet run of the brand colours through the letters ---------- */
+:root:root:root body #view#view#view h1:not(#onb-q):not(.sr-only):not(.pt-hero h1) { display: block; width: auto; text-align: center; margin: 26px auto 14px; letter-spacing: -.025em; text-wrap: balance;
+  background: linear-gradient(95deg, #26235f 8%, #5b2a86 36%, #a32a6b 62%, #b4501c 94%); -webkit-background-clip: text; background-clip: text; color: transparent !important; -webkit-text-fill-color: transparent; }
+:root[data-theme="dark"]:root body #view#view#view h1:not(#onb-q):not(.sr-only):not(.pt-hero h1) { background-image: linear-gradient(95deg, #c9c6ff 8%, #e3baff 36%, #ffb6da 62%, #ffc9a3 94%); }
+:root:root:root body #view#view#view h1:not(#onb-q):not(.sr-only):not(.pt-hero h1)::before { content: ""; display: block; width: 26px; height: 26px; margin: 0 auto 8px; background: linear-gradient(135deg, #4641ff, #f055dd 55%, #ff7a00);
+  -webkit-mask: var(--g-star) center / contain no-repeat; mask: var(--g-star) center / contain no-repeat; }
+:root { --g-star: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.2' stroke-linejoin='round'%3E%3Cpath d='M12 2c.8 5.6 4.4 9.2 10 10-5.6.8-9.2 4.4-10 10-.8-5.6-4.4-9.2-10-10 5.6-.8 9.2-4.4 10-10Z'/%3E%3C/svg%3E"); }
+
+/* ---------- Your progress: the ring, a sentence, a drawing on each number ---------- */
+.me-hero { display: flex; align-items: center; gap: 18px; padding: 20px 18px; margin: 0 0 12px; border-radius: 20px; border: 1px solid var(--line-strong); background: linear-gradient(135deg, color-mix(in srgb, #4641ff 14%, var(--bg)), color-mix(in srgb, #f055dd 10%, var(--bg)) 55%, color-mix(in srgb, #ffc002 12%, var(--bg))); }
+.me-ring { flex: none; display: grid; place-content: center; text-align: center; width: 112px; height: 112px; border-radius: 50%; background: radial-gradient(closest-side, var(--bg) 76%, transparent 78%), conic-gradient(#4641ff, #f055dd calc(var(--p) * .5%), #ff7a00 calc(var(--p) * 1%), var(--line) 0); }
+.me-ring b { font-size: 26px; line-height: 1; } .me-ring span { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--mute); }
+:root:root:root body #view#view#view .me-hero h2 { margin: 0 0 4px; font-size: 19px; text-align: left; }
+.me-hero p { margin: 0 0 12px; font-size: 14px; line-height: 1.45; }
+.me-art { display: block; height: 52px; margin: 0 0 10px; padding: 4px; border-radius: 10px; background: #f2f0ea; }
+.me-art svg { display: block; width: 100%; height: 100%; }
+
+/* ---------- "Had a lesson today?": two taps to read it or practise it ---------- */
+.tl-card { margin: 12px 0; padding: 18px; border-radius: 20px; background: #14162e; color: hsl(0 0% 100%); }
+:root:root:root body #view#view#view .tl-card h2 { margin: 0; font-size: 20px; color: hsl(0 0% 100%) !important; -webkit-text-fill-color: hsl(0 0% 100%); text-align: left; }
+:root:root:root body #view#view#view .tl-card p { margin: 2px 0 12px; font-size: 14px; color: hsl(0 0% 100% / .75) !important; }
+.tl-card nav { display: flex; flex-wrap: wrap; gap: 8px; }
+:root:root:root body #view#view#view .tl-card a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 12px; background: hsl(0 0% 100%); color: #14162e; font-weight: 700; text-decoration: none; }
+:root:root:root body #view#view#view .tl-card a.more { background: transparent; color: hsl(0 0% 100%); border: 1px solid hsl(0 0% 100% / .4); }
+.tl { max-width: 560px; margin: 0 auto; }
+.tl-sub { text-align: center; color: var(--mute); margin: 0 0 18px; }
+.tl-find { width: 100%; box-sizing: border-box; min-height: 48px; margin-bottom: 12px; padding: 0 16px; border-radius: 12px; border: 1px solid var(--line-strong); background: var(--bg); color: var(--fg); font: 500 16px var(--sans); }
+.tl-list, .tl-topics { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.tl-list a { display: flex; align-items: center; justify-content: space-between; min-height: 56px; padding: 0 18px; border-radius: 14px; border: 1px solid var(--line-strong); background: var(--bg); color: var(--fg); text-decoration: none; }
+.tl-list a[hidden] { display: none; }
+.tl-list span { font-size: 12.5px; color: var(--mute); }
+.tl-topics > li { padding: 16px; border-radius: 16px; border: 1px solid var(--line-strong); background: var(--bg); }
+.tl-topics > li > b { display: block; margin-bottom: 12px; font-size: 16.5px; }
+.tl-topics > li > div { display: flex; flex-wrap: wrap; gap: 8px; }
+.tl-topics .tl-read, .tl-do { flex: 1 1 130px; }
+.tl-topics details[open] { flex-basis: 100%; order: 2; }
+:root:root:root body #view#view#view .tl-topics :is(a.tl-read, .tl-read summary, .tl-do) { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; border-radius: 12px; font-weight: 700; text-decoration: none; cursor: pointer; list-style: none; border: 1px solid var(--line-strong); color: var(--fg); }
+:root:root:root body #view#view#view .tl-topics a.tl-do.tl-do.tl-do { background: var(--invert-bg); color: var(--invert-fg); border-color: transparent; }
+.tl-read summary::-webkit-details-marker { display: none; }
+.tl-topics svg { width: 18px; height: 18px; }
+.tl-read ul { list-style: none; margin: 8px 0 0; padding: 0; }
+.tl-read li a { display: flex; justify-content: space-between; gap: 10px; align-items: center; min-height: 46px; padding: 6px 4px; border-bottom: 1px solid var(--line); color: var(--fg); text-decoration: none; font-size: 14.5px; }
+.tl-read small { display: block; margin-top: 8px; color: var(--mute); }
+
+/* ---------- Set-up: quiet, one question a screen, rows to tap ---------- */
+:root:root:root body .wel.onb-screen .onb-head { display: block; text-align: center; margin: 18px 0 18px; }
+:root:root:root body .wel.onb-screen .onb-say { background: none; border: 0; box-shadow: none; padding: 0; }
+:root:root body .wel.onb-screen .onb-say::before, :root:root body .wel.onb-screen .onb-say::after { display: none; }
+:root:root:root body #view#view#view .wel .onb-say h1 { font-size: 27px; margin: 0 0 6px; }
+.wel.onb-screen .onb-say p { color: var(--mute); margin: 0; }
+:root:root:root body .wel.onb-screen .onb-cards { display: grid; grid-template-columns: 1fr; gap: 8px; }
+:root:root:root body .wel.onb-screen .onb-card { display: grid; grid-template-columns: auto minmax(0, 1fr) 22px; column-gap: 12px; align-items: center; min-height: 58px; padding: 10px 14px; border-radius: 16px; text-align: left !important; justify-items: start; border: 1px solid var(--line-strong); box-shadow: none; }
+.wel.onb-screen .onb-card .onb-ic { grid-row: span 2; }
+.wel.onb-screen .onb-card b { grid-column: 2; }
+.wel.onb-screen .onb-card > span:not(.onb-ic) { grid-column: 2; font-size: 13px; color: var(--mute); }
+.wel.onb-screen .onb-card::after { content: ""; grid-column: 3; grid-row: 1 / span 2; width: 20px; height: 20px; border-radius: 50%; border: 1.5px solid var(--line-strong); }
+:root:root:root body .wel.onb-screen .onb-card[aria-pressed="true"] { border-color: #4641ff; background: color-mix(in srgb, #4641ff 9%, var(--bg)); }
+:root:root:root body .wel.onb-screen .onb-card[aria-pressed="true"]::after { border: 6px solid #4641ff; }
+:root:root:root body #view#view#view .wel .wel-h { margin: 22px 0 10px; font-size: 16px; text-align: left; }
+
+/* loops rest while off screen (kit/app/fx.js) */
+.g-off, .g-off *, .g-off::before, .g-off::after, .g-off *::before, .g-off *::after { animation-play-state: paused !important; }

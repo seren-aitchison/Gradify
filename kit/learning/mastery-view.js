@@ -15,17 +15,21 @@ export const HOW = {
 };
 
 export function sixHtml(p, { how = HOW } = {}) {
-  return `<ul class="mx-six">${SIX.map((d) => {
+  // short on the row, the rest behind one disclosure: a measured kind says how much it rests on, an unmeasured one just
+  // says so, and how to measure each of those is read only when wanted
+  const answers = (n) => `${n} ${n === 1 ? "answer" : "answers"}`;
+  const rows = SIX.map((d) => {
     const v = p.dims[d.key], thin = v.certainty === "insufficient", none = v.certainty === "none";
-    const note = none ? `No evidence yet. ${how[d.key]}` : thin ? `Not enough evidence yet: ${v.n} ${v.n === 1 ? "answer" : "answers"}, ${ENOUGH} needed. ${how[d.key]}`
-      : `${d.what} · ${v.n} answers${v.assisted ? `, ${v.assisted} after feedback` : ""} · ${CERTAINTY[v.certainty]}`;
-    return `<li class="${none ? "none" : thin ? "thin" : ""}"><div class="mx-top"><b>${d.label}</b><em>${none ? "No evidence" : thin ? `~${pct(v.value)}` : pct(v.value)}</em></div>
-      <span class="mx-bar"><i style="width:${none ? 0 : Math.round(v.value * 100)}%" class="${!none && !thin && v.value >= 0.7 ? "ok" : ""}"></i></span><small>${esc(note)}</small></li>`;
-  }).join("")}</ul>`;
+    const note = none ? "" : thin ? `${answers(v.n)} so far: ${ENOUGH} needed for a score` : `${answers(v.n)}${v.assisted ? `, ${v.assisted} after feedback` : ""} · ${CERTAINTY[v.certainty]}`;
+    return `<li class="${none ? "none" : thin ? "thin" : ""}"><div class="mx-top"><b>${d.label}</b><em>${none ? "Not tested yet" : thin ? `~${pct(v.value)}` : pct(v.value)}</em></div>
+      ${none ? "" : `<span class="mx-bar"><i style="width:${Math.round(v.value * 100)}%" class="${!thin && v.value >= 0.7 ? "ok" : ""}"></i></span><small>${esc(note)}</small>`}</li>`;
+  }).join("");
+  const missing = SIX.filter((d) => ["none", "insufficient"].includes(p.dims[d.key].certainty));
+  return `<ul class="mx-six">${rows}</ul>${missing.length ? `<details class="mx-how"><summary>How to fill in the gaps</summary><dl>${missing.map((d) => `<dt>${d.label}</dt><dd>${esc(how[d.key])}</dd>`).join("")}</dl></details>` : ""}`;
 }
 
 export function calibrationHtml(p) {
   const c = p.calibration; if (!c) return "";
   const acc = c.accuracyWhenSure;
-  return `<p class="mx-cal">${c.sure ? `When you said you were sure, you were right ${pct(acc)} of the time (${c.sure} answers).` : "You haven't marked any answers as sure yet."}${c.sureWrong ? ` ${c.sureWrong} confident ${c.sureWrong === 1 ? "mistake is" : "mistakes are"} worth checking: they're the ones that turn into misconceptions.` : ""}${c.guessRight >= 3 ? ` ${c.guessRight} guesses were right, so you know more than you think.` : ""}</p>`;
+  return `<p class="mx-cal">${c.sure ? `When you said you were sure, you were right ${pct(acc)} of the time (${c.sure} ${c.sure === 1 ? "answer" : "answers"}).` : "You haven't marked any answers as sure yet."}${c.sureWrong ? ` ${c.sureWrong} confident ${c.sureWrong === 1 ? "mistake is" : "mistakes are"} worth checking: they're the ones that turn into misconceptions.` : ""}${c.guessRight >= 3 ? ` ${c.guessRight} guesses were right, so you know more than you think.` : ""}</p>`;
 }

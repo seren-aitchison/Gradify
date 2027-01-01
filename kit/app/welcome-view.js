@@ -1,11 +1,11 @@
-// The one-thing welcome on screen (#/welcome/1 … 4). What each screen asks and does is in kit/app/welcome.js.
+// The welcome on screen (#/welcome/1 … 7). What each screen asks and does is in kit/app/welcome.js.
 // It reuses the set-up screen's look (.onb-* in kit/app/app.css). Every screen can be skipped; nothing is hidden:
-// the account screen says plainly that it creates a free account, and comes only after the first win. Pro isn't
+// the account screen says plainly that it creates a free account, and comes last. Pro isn't
 // offered here at all: it's offered after a first study pack, about that pack (kit/app/pro-preview.js).
 import { passwordFormHtml, wirePasswordForm } from "./password-form.js";
 import { GROUPS as SITES } from "../core/sites.js";
 import { EXPERIMENTS, assign } from "../core/experiments.js";
-import { STEPS, WHEN, ONE_PICKS, FOCUS_MAX, matchCourse, recallFor, cleanAnswers, studySetup, profilePatch, answerEvent } from "./welcome.js";
+import { STEPS, WHEN, BOARDS, LEVELS, AIMS, STYLES, SESSIONS, PLANNING, EASIER, coursesFor, cleanAnswers, studySetup, profilePatch, answerEvent } from "./welcome.js";
 
 const RESUME = "gradify.welcome.resume";
 
@@ -59,29 +59,33 @@ export async function renderWelcome(stepArg, d) {
   const { view, store, icon, esc } = d;
   const ans = cleanAnswers(d.learnerOf(d.getProfile()).welcome || {});
   const cat = await loadCatalogue();
-  // the account screen is only shown when there's an account to make, and only after the first win
-  const order = STEPS.filter((s) => s !== "account" || (d.cloudReady() && !d.signedIn()));
+  // the account screen is only shown when there's an account to make; exam boards only where they apply
+  const school = !ans.level || ans.level === "gcse" || ans.level === "a-level";
+  const order = STEPS.filter((s) => (s !== "account" || (d.cloudReady() && !d.signedIn())) && (s !== "board" || school));
   const step = Math.min(Math.max(Number(stepArg) || 1, 1), order.length), kind = order[step - 1];
-  const course = cat.find((c) => c.slug === ans.subjects[0]) || null;
   document.documentElement.classList.add("onb");
   addEventListener("hashchange", () => { if (!/^#\/welcome/.test(location.hash)) document.documentElement.classList.remove("onb"); }, { once: true });
   ga("welcome_view", { step: kind, n: step });
 
-  const card = (group, [v, t, desc, ic], on) => `<button type="button" class="onb-card" data-g="${group}" data-v="${esc(v)}" aria-pressed="${on ? "true" : "false"}">${ic ? `<span class="onb-ic">${icon(ic)}</span>` : ""}<b>${esc(t)}</b>${desc ? `<span>${esc(desc)}</span>` : ""}</button>`;
-  const picks = ONE_PICKS.map((s) => cat.find((c) => c.slug === s)).filter(Boolean);
+  const row = (group, [v, t, desc, ic], on) => `<button type="button" class="onb-card" data-g="${group}" data-v="${esc(v)}" aria-pressed="${on ? "true" : "false"}">${ic ? `<span class="onb-ic">${icon(ic)}</span>` : ""}<b>${esc(t)}</b>${desc ? `<span>${esc(desc)}</span>` : ""}</button>`;
+  const rows = (group, list, on, label) => `<div class="onb-cards" role="group" aria-label="${label}">${list.map((x) => row(group, x, on(x[0]))).join("")}</div>`;
   // each subject in its own Gradify site's colour, as the Subjects menu shows it
   const siteC = new Map(SITES.flatMap((g) => g.items).map((x) => [x.n, "#" + x.c]));
   const hue = (c) => siteC.get(c.site) || c.accent || "#4641ff";
+  const picks = coursesFor(ans.level || "gcse", cat).filter((c) => c.slug !== "gcse");
 
   const S = {
-    one: ["What's the one thing you want to make progress on this week?", "Just one. Gradify builds your week around it, and you can change it any time.",
-      `<div class="wel-chips wel-chips-solo" role="group" aria-label="Subjects">${picks.map((c) => `<button type="button" class="wel-chip" style="--sc:${esc(hue(c))}" data-pick="${esc(c.slug)}" aria-pressed="${ans.subjects[0] === c.slug ? "true" : "false"}">${esc(c.name)}</button>`).join("")}</div>
-       <div class="onb-date wel-own"><label><span>Or say it in your own words</span><input type="text" id="wel-focus" maxlength="${FOCUS_MAX}" autocomplete="off" value="${esc(ans.focus)}" placeholder="e.g. Biology Paper 1, or my driving theory test"></label></div>`],
-    when: ["When do you want it done by?", ans.focus || course ? `For ${esc(ans.focus || course.name)}.` : "Gradify paces your week from this.",
-      `<div class="onb-cards">${WHEN.map((x) => card("when", x, ans.when === x[0])).join("")}</div>`
+    level: ["What are you studying for?", "This decides what you're shown.", rows("level", LEVELS, (v) => ans.level === v, "Level")],
+    subjects: ["Which subjects?", "Pick up to six.", `<div class="wel-chips" role="group" aria-label="Subjects">${picks.map((c) => `<button type="button" class="wel-chip" style="--sc:${esc(hue(c))}" data-pick="${esc(c.slug)}" aria-pressed="${ans.subjects.includes(c.slug) ? "true" : "false"}">${esc(c.name)}</button>`).join("")}</div>`],
+    board: ["Which exam board?", "Check a past paper or ask your teacher if you're not sure.", rows("board", BOARDS, (v) => ans.board === v, "Exam board")],
+    when: ["What are you working towards?", "Gradify paces your week from this.", rows("aim", AIMS, (v) => ans.aim === v, "Your aim")
+      + `<h2 class="wel-h">By when?</h2>` + rows("when", WHEN, (v) => ans.when === v, "By when")
       + (ans.when === "date" ? `<div class="onb-date"><label><span>The date</span><input type="date" id="wel-date" value="${esc(ans.examDate || "")}" min="${new Date().toISOString().slice(0, 10)}"></label></div>` : "")],
-    first: ["Your first card", "Answer it in your head, then check. That's the whole method.", firstHtml(course, recallFor(course), { icon, esc })],
-    account: ["Keep your progress safe", "Create your free account so today's win, and everything after it, is kept.",
+    how: ["How do you like to study?", "Choose what sounds like you.", rows("session", SESSIONS, (v) => ans.session === v, "Session length")
+      + `<h2 class="wel-h">Who plans it?</h2>` + rows("planning", PLANNING, (v) => ans.planning === v, "Planning")
+      + `<h2 class="wel-h">What helps you learn?</h2>` + rows("styles", STYLES, (v) => ans.styles.includes(v), "What helps")],
+    easier: ["What would you like to be easier?", "Pick any. Today puts these first.", rows("easier", EASIER.map(([v, t, ic]) => [v, t, "", ic]), (v) => ans.easier.includes(v), "Easier")],
+    account: ["Keep your progress safe", "Create your free account so your set-up, and everything after it, is kept.",
       `<div class="panel glass wel-account">
         <form id="wel-signin" class="signin"><label class="sr-only" for="wel-email">Email</label><input id="wel-email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn btn-primary lg" type="submit"><span>Create my free account</span></button></form>
         <button type="button" class="btn btn-light lg" id="wel-google"><span>Continue with Google</span></button>
@@ -97,13 +101,11 @@ export async function renderWelcome(stepArg, d) {
   view.innerHTML = `<section class="onb-screen wel" aria-labelledby="onb-q" data-step="${kind}">
     <div class="onb-top"><a class="onb-back" href="${step > 1 ? `#/welcome/${step - 1}` : "#/today"}" aria-label="${step > 1 ? "Back" : "Leave"}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       <ol class="onb-prog" aria-label="Step ${step} of ${order.length}">${order.map((_, k) => `<li class="${k < step - 1 ? "done" : k === step - 1 ? "here" : ""}"></li>`).join("")}</ol></div>
-    <div class="onb-head"><span class="onb-mascot" aria-hidden="true">${icon("sparkles")}</span><div class="onb-say"><h1 id="onb-q" tabindex="-1">${S[0]}</h1><p>${S[1]}</p></div></div>
+    <div class="onb-head"><div class="onb-say"><h1 id="onb-q" tabindex="-1">${S[0]}</h1><p>${S[1]}</p></div></div>
     ${S[2]}
     <div class="onb-foot">${kind === "account" ? `<a class="onb-skip" href="#/today" id="wel-later">Not now: keep it on this device</a>`
-      : kind === "first" ? `<a class="btn btn-primary lg onb-go" href="${isLast ? "#/today" : `#/welcome/${step + 1}`}" id="wel-done" hidden><span>${isLast ? "Go to Today" : "Continue"}</span></a><a class="onb-skip" href="#/new" data-first="notes">Make cards from my own notes instead</a>`
-      : `<button type="button" class="btn btn-primary lg onb-go" id="wel-next">Continue</button>
-      <button type="button" class="onb-skip" id="wel-skip-q">${kind === "when" ? "No date for now" : "Skip this question"}</button>`}
-      ${isLast || kind === "first" ? "" : `<button type="button" class="onb-skip" id="wel-skip">Skip set-up</button>`}</div>
+      : `<button type="button" class="btn btn-primary lg onb-go" id="wel-next">${isLast ? "Finish" : "Continue"}</button>`}
+      ${isLast ? "" : `<button type="button" class="onb-skip" id="wel-skip">Skip set-up</button>`}</div>
   </section>`;
   view.querySelector("#onb-q").focus({ preventScroll: true });
 
@@ -111,42 +113,35 @@ export async function renderWelcome(stepArg, d) {
   const save = async (patch) => { await d.saveLearner(store, { welcome: { ...cleanAnswers(d.learnerOf(d.getProfile()).welcome || {}), ...patch } }); d.setProfile(await store.getProfile()); };
   const now = () => cleanAnswers(d.learnerOf(d.getProfile()).welcome || {});
 
-  // screen 1: a subject in one tap, or their own words (which name a course when they can)
+  // several subjects, styles and difficulties can be on at once; everything else is one choice
   view.querySelectorAll("[data-pick]").forEach((b) => b.addEventListener("click", async () => {
-    const on = b.getAttribute("aria-pressed") !== "true";
-    view.querySelectorAll("[data-pick]").forEach((x) => x.setAttribute("aria-pressed", String(on && x === b)));
-    const c = cat.find((x) => x.slug === b.dataset.pick);
-    const f = view.querySelector("#wel-focus"); if (on && f && !f.value.trim()) f.value = c.name;
-    await save({ subjects: on ? [c.slug] : [], focus: on ? (f?.value.trim() || c.name) : "" });
+    const cur = now().subjects, slug = b.dataset.pick, on = !cur.includes(slug) && cur.length < 6;
+    const subjects = on ? [...cur, slug] : cur.filter((x) => x !== slug);
+    b.setAttribute("aria-pressed", String(on));
+    await save({ subjects, focus: cat.find((c) => c.slug === subjects[0])?.name || "" });
   }));
-  view.querySelector("#wel-focus")?.addEventListener("change", async (e) => {
-    const text = e.target.value, hit = matchCourse(text, cat), cur = now();
-    view.querySelectorAll("[data-pick]").forEach((x) => x.setAttribute("aria-pressed", String(Boolean(hit) && x.dataset.pick === hit.slug)));
-    await save({ focus: text, subjects: hit ? [hit.slug] : text.trim() ? [] : cur.subjects });
-  });
-  // screen 2: when
-  view.querySelectorAll("[data-g=when]").forEach((b) => b.addEventListener("click", async () => {
-    const v = b.dataset.v, cur = now();
-    b.closest(".onb-cards").querySelectorAll("[data-g]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
-    await save({ when: v, aim: v === "date" ? "exam" : "improve", ...(v === "date" ? {} : { examDate: null }) });
-    if ((cur.when === "date") !== (v === "date")) { const y = scrollY; await renderWelcome(step, d); scrollTo(0, y); }
+  view.querySelectorAll("[data-g]").forEach((b) => b.addEventListener("click", async () => {
+    const g = b.dataset.g, v = b.dataset.v, many = g === "styles" || g === "easier", cur = now();
+    const on = many ? b.getAttribute("aria-pressed") !== "true" : true;
+    if (!many) b.closest(".onb-cards").querySelectorAll("[data-g]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    else b.setAttribute("aria-pressed", String(on));
+    await save(many ? { [g]: on ? [...cur[g], v] : cur[g].filter((x) => x !== v) }
+      : { [g]: v, ...(g === "level" && cur.level !== v ? { subjects: [], focus: "", board: null } : {}), ...(g === "when" && v !== "date" ? { examDate: null } : {}), ...(g === "when" && !cur.aim ? { aim: v === "date" ? "exam" : "improve" } : {}) });
+    if (g === "when" && (cur.when === "date") !== (v === "date")) { const y = scrollY; await renderWelcome(step, d); scrollTo(0, y); }
   }));
-  view.querySelector("#wel-date")?.addEventListener("change", (e) => save({ examDate: e.target.value || null }));
+  view.querySelector("#wel-date")?.addEventListener("change", (e) => save({ examDate: e.target.value || null, ...(e.target.value ? { aim: "exam" } : {}) }));
 
   const next = async () => {
-    if (kind === "one") { const f = view.querySelector("#wel-focus"); if (f && f.value !== now().focus) { const hit = matchCourse(f.value, cat); await save({ focus: f.value, ...(hit ? { subjects: [hit.slug] } : {}) }); } }
-    if (["one", "when"].includes(kind)) ga("welcome_answer", answerEvent(kind, now()));
-    if (kind === "when") await finishSetup(d, cat);
-    location.hash = `#/welcome/${step + 1}`;
+    ga("welcome_answer", answerEvent(kind, now()));
+    // the answers become the profile once the last question is answered
+    if (kind === "easier") await finishSetup(d, cat);
+    if (isLast) { ga("welcome_complete"); document.documentElement.classList.remove("onb"); location.hash = "#/today"; }
+    else location.hash = `#/welcome/${step + 1}`;
   };
   view.querySelector("#wel-next")?.addEventListener("click", async (e) => { e.target.disabled = true; await next(); });
-  view.querySelector("#wel-skip-q")?.addEventListener("click", async () => {
-    ga("welcome_skip", { step: kind });
-    if (kind === "when") { await save({ when: "none", examDate: null }); await finishSetup(d, cat); }
-    location.hash = `#/welcome/${step + 1}`;
-  });
   view.querySelector("#wel-skip")?.addEventListener("click", async () => {
     ga("welcome_skip_all", { step: kind });
+    if (now().subjects.length) await finishSetup(d, cat);   // what was already answered still counts
     await d.saveLearner(store, { skipped_at: new Date().toISOString() }); d.setProfile(await store.getProfile());
     document.documentElement.classList.remove("onb");
     let first = false; // the app's first opening goes on to Today, where the guide starts
@@ -154,19 +149,7 @@ export async function renderWelcome(stepArg, d) {
     location.hash = d.getProfile().goal || first ? "#/today" : "#/new";
   });
 
-  // screen 3: the first card, then Today's 10-second win (it counts as a real review, so Momentum starts today)
-  view.querySelectorAll("[data-reveal]").forEach((b) => b.addEventListener("click", () => {
-    const box = b.closest(".wel-recall"); box.querySelector(".wel-a").hidden = false; b.hidden = true; box.querySelector(".wel-rate").hidden = false;
-  }));
-  view.querySelectorAll("[data-rate]").forEach((b) => b.addEventListener("click", async () => {
-    const box = b.closest(".wel-recall"), got = b.dataset.rate === "got";
-    ga("welcome_first_action", { action: "recall", result: b.dataset.rate, where: kind });
-    box.querySelector(".wel-rate").innerHTML = winHtml(got, { icon });
-    try { await store.logActivity({ site: d.getProfile().site, kind: "review", xp: got ? 2 : 1, detail: { cards: 1, from: "welcome" } }); } catch { /* the win still shows */ }
-    const go = view.querySelector("#wel-done"); if (go) { go.hidden = false; go.focus(); }
-  }));
-
-  // screen 4: the free account (the same sign-in Gradify uses everywhere, said plainly)
+  // the free account (the same sign-in Gradify uses everywhere, said plainly)
   view.querySelector("#wel-signin")?.addEventListener("submit", async (e) => {
     e.preventDefault();
     const btn = e.target.querySelector("button"), email = view.querySelector("#wel-email").value.trim(); btn.disabled = true;
@@ -177,16 +160,14 @@ export async function renderWelcome(stepArg, d) {
   });
   const wp = view.querySelector(".wel-account");
   if (wp) wirePasswordForm(wp, { store, toast: d.toast,
-    onStart: () => { try { localStorage.setItem(RESUME, String(at("first"))); } catch { /* storage blocked */ } ga("welcome_account", { method: "password" }); },
-    onConfirm: (email) => { wp.innerHTML = `<h3>Check your email</h3><p class="sub">We've sent a message to ${esc(email)}. Open it on this device to confirm your account, then sign in. Your study space is saved here meanwhile.</p><a class="btn btn-light lg" href="#/welcome/${at("first")}"><span>Carry on while I wait</span></a>`; } });
+    onStart: () => { try { localStorage.setItem(RESUME, String(order.length)); } catch { /* storage blocked */ } ga("welcome_account", { method: "password" }); },
+    onConfirm: (email) => { wp.innerHTML = `<h3>Check your email</h3><p class="sub">We've sent a message to ${esc(email)}. Open it on this device to confirm your account, then sign in. Your study space is saved here meanwhile.</p><a class="btn btn-light lg" href="#/welcome/${order.length}"><span>Carry on while I wait</span></a>`; } });
   view.querySelector("#wel-google")?.addEventListener("click", () => {
     ga("welcome_account", { method: "google" });
     store.signInWithGoogle().catch((err) => d.toast(esc(err.message)));
   });
   view.querySelector("#wel-later")?.addEventListener("click", () => { ga("welcome_account_later"); document.documentElement.classList.remove("onb"); });
 
-  view.querySelectorAll("[data-first]").forEach((a) => a.addEventListener("click", () => { ga("welcome_first_action", { action: a.dataset.first, where: kind }); document.documentElement.classList.remove("onb"); }));
-  view.querySelector("#wel-done")?.addEventListener("click", () => { ga("welcome_complete"); if (isLast) document.documentElement.classList.remove("onb"); });
 }
 
 // the answers saved as the profile fields the rest of Gradify reads, once the date is answered
@@ -196,24 +177,7 @@ async function finishSetup(d, cat) {
   if (p.goal && !a.examDate && a.when !== "date") delete patch.goal;   // an earlier goal isn't overwritten by "no date"
   d.setProfile(await d.store.saveProfile(patch));
   const l = d.learnerOf(d.getProfile());
-  await d.saveLearner(d.store, { subjects: [...new Set([...(l.subjects || []), ...(course ? [course.site] : [])])], onboarded_at: l.onboarded_at || new Date().toISOString(), skipped_at: null });
+  await d.saveLearner(d.store, { subjects: [...new Set([...(l.subjects || []), ...a.subjects.map((x) => cat.find((c) => c.slug === x)?.site).filter(Boolean)])], onboarded_at: l.onboarded_at || new Date().toISOString(), skipped_at: null });
   d.setProfile(await d.store.getProfile());
   globalThis.gradifyConsent?.event("welcome_setup_saved", { variant: welcomeVariant(), subject: a.subjects[0] || "none", has_date: a.examDate ? 1 : 0 });
-}
-
-function recallHtml(recall, { icon, esc }, title) {
-  return `<article class="panel glass wel-recall">
-    <span class="kicker lo-kicker">${icon("brain")}${title}</span>
-    <p class="wel-q">${esc(recall.q)}</p>
-    <button type="button" class="btn btn-light lg" data-reveal><span>Show the answer</span></button>
-    <p class="wel-a" hidden>${esc(recall.a)} <a href="${esc(recall.href)}">${esc(recall.lessonLabel)}</a></p>
-    <div class="wel-rate" hidden><button type="button" class="btn btn-light lg" data-rate="got"><span>I knew it</span></button><button type="button" class="btn btn-light lg" data-rate="not"><span>Not yet</span></button></div>
-  </article>`;
-}
-function firstHtml(course, recall, deps) {
-  return recallHtml(recall, deps, course ? `${course.name} · one card` : "One card");
-}
-/** Today's 10-second win: one card done, said calmly, with what happens next. Nothing to keep up, no score. */
-export function winHtml(got, { icon }) {
-  return `<div class="wel-win-box" role="status"><p class="wel-win">${icon("check")}<b>Today's 10-second win: done.</b></p><p class="sub">${got ? "You pulled that out of memory, which is what makes it stick." : "Seeing the answer after trying is how it sticks."} It comes back in a couple of days, just before you'd forget it.</p></div>`;
 }

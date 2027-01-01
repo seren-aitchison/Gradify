@@ -4394,3 +4394,12 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
 .aq-steps-list:empty { display: none; }
 .aq-step { border: 1px solid rgba(var(--ink-rgb), .2); border-radius: 12px; padding: 8px 14px; background: transparent; color: inherit; font: inherit; font-weight: 700; cursor: pointer; }
 .aq-retry { margin-top: 8px; }
+
+/* In the phone app the page already starts below the status bar, so the step header doesn't add that space again; the
+   Gradify bar stays on top of every step. */
+:root[data-native] .co.co-stepmode { margin-top: 0 !important; }
+:root[data-native] .co.co-stepmode .co-body { margin-top: 0; }
+:root:root[data-native]:not(#gl) .co.co-stepmode .ls-bar:not(#a) { position: sticky; flex-wrap: wrap; row-gap: 4px; top: env(safe-area-inset-top, 0px); padding-top: 2px; padding-bottom: 8px; background: var(--bg, #fff); }
+.ls-app { display: flex; align-items: center; gap: 2px; width: 100%; min-height: 48px; border-bottom: 1px solid var(--line); }
+.ls-app a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 9px; border-radius: 12px; color: var(--fg); text-decoration: none; font: 650 14px var(--sans); }
+.ls-app .ls-brand { margin-right: auto; padding-left: 0; gap: 8px; font-size: 19px; }

@@ -9,16 +9,14 @@ import { COURSES } from "../kit/curriculum/coverage.js";
 const cat = JSON.parse(readFileSync(new URL("../kit/api/v1/catalogue.json", import.meta.url))).courses;
 const syllabus = (slug) => JSON.parse(readFileSync(new URL(`../kit/api/v1/courses/${slug}.json`, import.meta.url)));
 
-test("welcome: one thing, a date, a first card, and the account only after the win; no tour, no quiz", () => {
-  assert.deepEqual(STEPS, ["one", "when", "first", "account"]);
-  assert.ok(STEPS.indexOf("first") < STEPS.indexOf("account"), "the win comes before any account");
-  for (const s of ["prefs", "level", "easier", "preview"]) assert.ok(!STEPS.includes(s), `${s}: no preference quiz or tour`);
+// Owner's decision, 1 Jan 2027: a fuller set-up to tailor the app, and no practice question in it.
+test("welcome: level, subjects, board, aim and habits, then the account; no practice question", () => {
+  assert.deepEqual(STEPS, ["level", "subjects", "board", "when", "how", "easier", "account"]);
   assert.deepEqual(WHEN.map((w) => w[0]), ["date", "week", "none"]);
   for (const slug of ONE_PICKS) assert.ok(cat.some((c) => c.slug === slug), `${slug} is a real course`);
   const view = readFileSync(new URL("../kit/app/welcome-view.js", import.meta.url), "utf8");
-  assert.match(view, /What's the one thing you want to make progress on this week\?/);
-  assert.match(view, /Today's 10-second win/);
-  assert.doesNotMatch(view, /streak/i, "no streak in the first win");
+  assert.doesNotMatch(view, /data-reveal|Your first card/, "no practice question in set-up");
+  assert.match(view, /Skip set-up/, "it can always be skipped");
   assert.doesNotMatch(view, /Explore Pro|wel-pro/, "Pro is offered after a pack, not during the welcome");
 });
 
@@ -108,5 +106,6 @@ test("welcome: Analytics parameters carry choices only, never free text", () => 
   const one = answerEvent("one", { subjects: ["biology"], focus: "Mrs Patel's biology paper 1" });
   assert.deepEqual(one, { step: "one", subject: "biology", typed: 1 });
   assert.doesNotMatch(JSON.stringify(one), /Patel|paper/i, "their words never leave the device in an event");
+  assert.deepEqual(answerEvent("board", { board: "aqa" }), { step: "board", board: "aqa" });
   assert.deepEqual(answerEvent("when", { when: "date", examDate: "2027-05-14" }), { step: "when", when: "date", has_date: 1 });
 });

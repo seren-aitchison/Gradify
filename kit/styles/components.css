@@ -1749,3 +1749,19 @@ html[data-native] { padding-top: env(safe-area-inset-top); }
 .cl-mark { padding: 0 8px; border-radius: 8px; background: var(--accent); color: #fff; }
 .cl-spark { width: 100%; max-width: 320px; height: 56px; display: block; margin: 8px 0; } .cl-tags { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 8px; } .cl-tags li { display: grid; grid-template-columns: minmax(80px, 1fr) 2fr auto; gap: 10px; align-items: center; } .cl-tags .cl-meter { margin: 0; }
 .cl-prev { padding-left: 20px; display: grid; gap: 14px; } .cl-prev fieldset { border: 0; padding: 0; margin: 0; } .cl-ropt { display: flex; gap: 8px; align-items: center; padding: 6px 0; } .cl-right { color: var(--fg); } .cl-wrongq { color: var(--fg); border-left: 3px solid #e52153; padding-left: 8px; }
+
+/* the mastery profile, given room: one row a kind, the untested ones as single quiet lines */
+.mx-six { grid-template-columns: 1fr; gap: 0; }
+.mx-six li { gap: 8px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.mx-six li:first-child { padding-top: 6px; }
+.mx-six li:last-child { border-bottom: 0; }
+.mx-six li.none { padding: 13px 0; }
+.mx-six .mx-top b { font-size: 16px; }
+.mx-six li:not(.none) .mx-top em:not(#x) { font-size: 20px; font-weight: 750; font-style: normal; color: var(--fg); }
+.mx-six li.thin .mx-top em:not(#x) { color: var(--faint); font-size: 16px; }
+.mx-six .mx-bar { height: 10px; }
+.mx-six small { font-size: 13px; }
+.mx-how { margin: 12px 0 4px; }
+.mx-how summary { min-height: 44px; display: flex; align-items: center; font-weight: 700; cursor: pointer; }
+.mx-how dt { font-weight: 700; margin-top: 10px; }
+.mx-how dd { margin: 2px 0 0; color: var(--mute); line-height: 1.5; }

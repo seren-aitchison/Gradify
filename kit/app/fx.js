@@ -253,8 +253,12 @@ export function liven(view) {
   const win = view.ownerDocument.defaultView;
   let flair;
   import("./flair.js").then((m) => { flair = m.flair; flair(view); }).catch(() => {});
+  // battery and smoothness: anything that loops stops while it's off the screen
+  const moving = ".pt-hero, .g-orbit, .g-beam, .gb, .g-globe, .pt-next, .plus-lock, .lo-pro";
+  const seen = win.IntersectionObserver && new win.IntersectionObserver((all) => all.forEach((e) => e.target.classList.toggle("g-off", !e.isIntersecting)));
   const run = () => {
     flair?.(view);
+    if (seen) view.querySelectorAll(moving).forEach((el) => seen.observe(el));
     view.querySelectorAll("h1, .pt-hero h2").forEach(words);
     view.querySelectorAll(".st-pie li b, .st-meters b").forEach(count);
     const card = view.querySelector(".study-session .flash-card:not(.g-card)");
