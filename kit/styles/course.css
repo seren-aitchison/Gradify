@@ -4413,3 +4413,5 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
 .ls-read { position: fixed; z-index: 30; left: 0; right: 0; top: env(safe-area-inset-top, 0px); height: 2px; background: var(--fg); transform-origin: 0 0; scale: 0 1; pointer-events: none; }
 body:not(:has(.co-stepmode)) .ls-read { display: none; }
 :root:root[data-native] .co.co-stepmode .ls-bar::before { content: ""; position: absolute; left: -24px; right: -24px; bottom: 100%; height: calc(env(safe-area-inset-top, 0px) + 2px); background: var(--bg, #fff); }
+/* in the app the quick check is the thing to press, so it looks like it (dark mode washed it out) */
+:root:root:root[data-native] .ls-foot .ls-go.off.off { opacity: 1 !important; filter: none !important; cursor: pointer; }

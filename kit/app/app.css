@@ -4262,3 +4262,9 @@ html.sheet-open #view { scale: .945; border-radius: 28px; transform-origin: 50% 
   #view, .g-orbit [data-i] i { transition: none; }
   html.sheet-open #view { scale: 1; }
 }
+
+/* a glow down the side you're swiping towards */
+.g-edge { position: absolute; inset: 0; border-radius: inherit; opacity: 0; pointer-events: none; }
+.g-edge[data-side="good"] { box-shadow: inset -22px 0 28px -18px #1f9d6b; }
+.g-edge[data-side="again"] { box-shadow: inset 22px 0 28px -18px #d8435c; }
+.fc-wrap { display: grid; justify-items: center; gap: 18px; padding: 60px 0; text-align: center; }

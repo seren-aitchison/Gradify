@@ -194,11 +194,13 @@ export function swipeCard(view) {
   const hint = doc.createElement("p"); hint.className = "g-swipe-hint"; hint.textContent = "Swipe right if you knew it, left to see it again";
   rate.before(hint);
   const stamp = doc.createElement("span"); stamp.className = "g-stamp"; stamp.setAttribute("aria-hidden", "true"); card.append(stamp);
+  const edge = doc.createElement("span"); edge.className = "g-edge"; edge.setAttribute("aria-hidden", "true"); card.append(edge);
   let x0 = 0, y0 = 0, dx = 0, id = null, across = false;
   const set = (d) => {
     dx = d; const k = Math.min(1, Math.abs(d) / 110);
     card.style.translate = `${d}px 0`; card.style.rotate = `${d / 28}deg`;
     stamp.textContent = d > 0 ? "Good" : "Again"; stamp.dataset.side = d > 0 ? "good" : "again"; stamp.style.opacity = String(k);
+    edge.dataset.side = stamp.dataset.side; edge.style.opacity = String(k);
   };
   card.addEventListener("pointerdown", (e) => { if (e.target.closest("a, button, input, textarea")) return; id = e.pointerId; x0 = e.clientX; y0 = e.clientY; across = false; card.style.transition = "none"; });
   card.addEventListener("pointermove", (e) => {

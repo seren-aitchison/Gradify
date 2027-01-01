@@ -58,6 +58,7 @@ import { access, forgetAccess, plusPanelHtml, promptPlus, deviceStatus, switchDe
 import { packOffer, packPlan, packExam, packPreviewHtml, examSeason, examSeasonHtml, trialLine, wireProPreview } from "./pro-preview.js";
 import { schedule, preview, isDue, isLearned, fmtInterval, RATINGS } from "../learning/srs.js";
 import { topicProfiles, topicName as tidyTopic, practiceOrder, LEVELS } from "../learning/mastery.js";
+import { undoWindow } from "../learning/undo.js";
 import { sixHtml, calibrationHtml, HOW } from "../learning/mastery-view.js";
 import { levelOf as gameLevelOf } from "../game/engine.js";
 import { loadLearner, COURSES, LIVE_COURSES, leafKind } from "../learning/learner-data.js";
@@ -1491,10 +1492,16 @@ async function renderStudy(arg) {
   let i = 0, shown = false, sure = null, t0 = Date.now(), xp = 0;
   let sureN = 0, sureRight = 0;   // felt sure against got it, shown at the end
   const again = [];
+  // a rating waits a few seconds before it's saved, so a mis-tap can be taken back (kit/learning/undo.js)
+  const held = undoWindow(5000);
+  let snap = null, wrap = null, pill = null;
+  const ui = () => (pill ||= import("../vendor/react-ui.js"));
+  const hideUndo = () => { pill?.then((m) => m.hideUndo()).catch(() => {}); };
   let attempt = "";
   let grade = null;   // how close a typed answer was (kit/learning/typed.js), once the card is turned over
   const reveal = () => {
     const c = queue[i];
+    if (!c) return;
     attempt = view.querySelector("#typed, #attempt")?.value ?? attempt;
     grade = c.kind === "why" || c.kind === "apply" ? null : gradeTyped(attempt, c.back);
     shown = true; draw();
@@ -1524,23 +1531,50 @@ async function renderStudy(arg) {
     glassIcons(view, profile.site || "Gradify").catch(() => {});
   };
   const rate = async (r) => {
-    haptic(r === "again" ? "incorrect" : "correct");
     const c = queue[i];
+    if (!c) return;
+    haptic(r === "again" ? "incorrect" : "correct");
+    snap = { r, i, sure, grade, attempt, xp, sureN, sureRight, queued: queue.length, againN: again.length, ms: Date.now() - t0 };
     // in a topic session, cards that aren't due yet only move if you've forgotten them
     const reschedule = !practice && (!topicKey || !c.reps || isDue(c) || r === "again");
     const next = reschedule ? schedule(c, r, kb?.examDate ? { ...srsOpts(), examDate: kb.examDate } : srsOpts()) : {};
     results[r]++; answeredSoFar++;
     if (sure === "sure") { sureN++; if (r !== "again") sureRight++; }
     xp += r === "again" ? 1 : 2;
-    record(store, answerEvent(c, { rating: r, confidence: sure, ms: Date.now() - t0, mode: practice ? "practice" : "scheduled", site: profile.site }));
-    const forgot = forgotEvent(c, r, profile.site); if (forgot) record(store, forgot);
-    if (!practice) {
+    const ev = answerEvent(c, { rating: r, confidence: sure, ms: Date.now() - t0, mode: practice ? "practice" : "scheduled", site: profile.site });
+    const review = { card_id: c.id, rating: r, interval_days: next.interval_days ?? null, ms: Date.now() - t0, confidence: sure, mode: reschedule ? "scheduled" : "practice" };
+    held.hold(async () => {
+      record(store, ev);
+      const forgot = forgotEvent(c, r, profile.site); if (forgot) record(store, forgot);
+      if (practice) return;
       if (reschedule) await store.updateCard(c.id, next);
-      await store.addReview({ card_id: c.id, rating: r, interval_days: next.interval_days ?? null, ms: Date.now() - t0, confidence: sure, mode: reschedule ? "scheduled" : "practice" });
-      if (r === "again" && !again.includes(c.id) && (!minSpec || queue.length < cap)) { again.push(c.id); queue.push({ ...c, ...next }); }   // a short session stays short: the rest come back when due
-    }
+      await store.addReview(review);
+    });
+    if (!practice && r === "again" && !again.includes(c.id) && (!minSpec || queue.length < cap)) { again.push(c.id); queue.push({ ...c, ...next }); }   // a short session stays short: the rest come back when due
     i++; shown = false; sure = null; attempt = ""; grade = null; t0 = Date.now();
-    if (i >= queue.length) return finish();
+    const label = `Rated ${r[0].toUpperCase()}${r.slice(1)}`;
+    ui().then((m) => { if (held.open) m.showUndo(label, undo, held.ms); }).catch((e) => console.warn("Undo could not load", e));
+    if (i >= queue.length) {
+      // the last card gets the same chance: the results wait for the window to close, or for a tap
+      view.innerHTML = `<section class="study-session fc-wrap"><h1>That was the last card</h1><button type="button" class="btn btn-primary lg" id="results"><span>See results</span></button></section>`;
+      wrap = setTimeout(done, held.ms);
+      return;
+    }
+    draw();
+  };
+  const done = async () => {
+    if (wrap === null) return;
+    clearTimeout(wrap); wrap = null; hideUndo();
+    await held.flush();
+    return finish();
+  };
+  const undo = () => {
+    if (!snap || !held.cancel()) return;
+    haptic("tap"); hideUndo(); clearTimeout(wrap); wrap = null;
+    ({ i, sure, grade, attempt, xp, sureN, sureRight } = snap);
+    results[snap.r]--; answeredSoFar--;
+    queue.length = snap.queued; again.length = snap.againN;
+    shown = true; t0 = Date.now() - snap.ms; snap = null;
     draw();
   };
   const finish = async () => {
@@ -1598,7 +1632,13 @@ async function renderStudy(arg) {
   const session = studySession = new AbortController();
   addEventListener("keydown", keys, { signal: session.signal });
   addEventListener("hashchange", () => session.abort(), { once: true });
+  // whatever is still waiting is saved if the screen or the app goes away
+  const save = () => { held.flush(); };
+  addEventListener("pagehide", save, { signal: session.signal });
+  document.addEventListener("visibilitychange", () => { if (document.hidden) save(); }, { signal: session.signal });
+  session.signal.addEventListener("abort", () => { clearTimeout(wrap); wrap = null; hideUndo(); save(); });
   view.addEventListener("click", (e) => {
+    if (e.target.closest("#results")) { done(); return; }
     if (!shown) attempt = view.querySelector("#typed, #attempt")?.value ?? attempt;
     if (e.target.closest("#reveal")) { reveal(); return; }
     const sb = e.target.closest("[data-sure]");

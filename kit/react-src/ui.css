@@ -1,0 +1,5 @@
+/* Tailwind for the React parts only. No preflight, so the rest of Gradify's styles are left alone; utilities are
+   written tw:… and marked important so the site's own button and text rules don't override them. */
+@import "tailwindcss/theme.css" prefix(tw);
+@import "tailwindcss/utilities.css" prefix(tw) important;
+@source "./";
