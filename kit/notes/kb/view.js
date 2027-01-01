@@ -305,8 +305,8 @@ let katexP = null;
 function typeset(el) {
   const spans = $$(".kb-math", el); if (!spans.length) return;
   katexP ||= new Promise((ok, no) => {
-    const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"; document.head.append(l);
-    const s = document.createElement("script"); s.src = "https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"; s.onload = () => ok(window.katex); s.onerror = () => { katexP = null; no(); }; document.head.append(s);
+    const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"; l.integrity = "sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+"; l.crossOrigin = "anonymous"; document.head.append(l);
+    const s = document.createElement("script"); s.src = "https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"; s.integrity = "sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg"; s.crossOrigin = "anonymous"; s.onload = () => ok(window.katex); s.onerror = () => { katexP = null; no(); }; document.head.append(s);
   });
   katexP.then((K) => { for (const s of spans) { try { K.render(s.textContent, s, { displayMode: s.classList.contains("block"), throwOnError: false }); s.classList.add("done"); } catch { /* shown as written */ } } }).catch(() => {});
 }

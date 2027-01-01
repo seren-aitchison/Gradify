@@ -83,7 +83,8 @@ const admin = SECRET ? createClient(Deno.env.get("SUPABASE_URL")!, SECRET) : nul
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: cors(req) });
   if (req.method !== "POST") return json(req, { error: "Use POST." }, 405);
-  const who = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "?";
+  // cf-connecting-ip first: a caller can put anything at the front of x-forwarded-for and so dodge their own limit
+  const who = req.headers.get("cf-connecting-ip")?.trim() || req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "?";
   const now = Date.now(), recent = (hits.get(who) ?? []).filter((t) => now - t < 60_000);
   if (recent.length >= 10) return json(req, { error: LIMITED.rate }, 429);
   hits.set(who, [...recent, now]);
