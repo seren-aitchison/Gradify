@@ -78,7 +78,7 @@ export function touchLight(doc) {
 export function topicGlobe(host, topics) {
   const doc = host?.ownerDocument, win = doc?.defaultView, canvas = doc?.createElement("canvas"), ctx = canvas?.getContext?.("2d");
   if (!ctx || !topics.length) return null;
-  const size = Math.min(340, host.clientWidth || 340), dpr = Math.min(2, win.devicePixelRatio || 1), R = size * 0.4;
+  const size = Math.min(340, host.clientWidth || 340), dpr = Math.min(3, win.devicePixelRatio || 1), R = size * 0.4;
   canvas.width = canvas.height = Math.round(size * dpr); canvas.style.width = canvas.style.height = `${size}px`;
   canvas.className = "g-globe"; canvas.setAttribute("role", "img"); canvas.setAttribute("aria-label", `A globe of your topics: ${topics.map((t) => t.topic).join(", ")}`);
   host.append(canvas);

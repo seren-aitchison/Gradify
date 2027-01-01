@@ -223,3 +223,29 @@ document.addEventListener("click", function (e) {
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", apply); else apply();
   window.addEventListener("storage", function (e) { if (e.key === "gradify.appicon") apply(); });
 })();
+
+// The phone app only: a spinning ring while a screen is still on its way (kit/styles/base.css draws it, and only after
+// a moment, so quick screens never flash it).
+(function () {
+  var cap = window.Capacitor;
+  if (!cap || !cap.isNativePlatform || !cap.isNativePlatform()) return;
+  var root = document.documentElement, timer = 0;
+  function done() { clearTimeout(timer); root.classList.remove("g-loading"); }
+  function wait() { root.classList.add("g-loading"); clearTimeout(timer); timer = setTimeout(done, 5000); }
+  // there's something to look at: the screen's own content has been drawn
+  function ready() { return document.querySelector("#view > *:not(.skeleton), .co-main > *, main#main > *:not(.skeleton)"); }
+  function watch() {
+    if (ready()) { done(); return; }
+    var mo = new MutationObserver(function () { if (ready()) { mo.disconnect(); done(); } });
+    mo.observe(document.body, { childList: true, subtree: true });
+  }
+  wait();
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", watch); else watch();
+  window.addEventListener("load", function () { setTimeout(done, 600); });
+  window.addEventListener("pageshow", function (e) { if (e.persisted) done(); });
+  // leaving for another page of the app (a lesson, or back from one)
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[href]"); if (!a || e.defaultPrevented) return;
+    if (a.origin === location.origin && a.pathname !== location.pathname && !a.target && !a.hasAttribute("download")) wait();
+  });
+})();

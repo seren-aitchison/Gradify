@@ -1397,3 +1397,46 @@ html[data-native] body.app-body .sec-screens { margin-top: 6px; }
 @keyframes g-leave { to { opacity: 0; translate: -14px 0; } }
 @keyframes g-come { from { opacity: 0; translate: 18px 0; } }
 @keyframes g-section { from { opacity: .2; translate: 0 26px; } }
+
+/* ---------- the phone app's flow: screens slide into each other and the bars stay put ---------- */
+@media (max-width: 700px) { @view-transition { navigation: auto; } }
+html[data-native] :is(.app-bar, .ac-top) { view-transition-name: g-top; }
+html[data-native] :is(.tabbar, .ac-dock) { view-transition-name: g-dock; }
+::view-transition-old(root) { animation: g-leave .18s ease both; }
+::view-transition-new(root) { animation: g-arrive .34s cubic-bezier(.32, .72, 0, 1) both; }
+@keyframes g-leave { to { opacity: 0; translate: -14px 0; } }
+@keyframes g-arrive { from { opacity: 0; translate: 22px 0; } }
+@media (prefers-reduced-motion: reduce) { ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; } }
+
+/* a ring in Gradify's colours while a screen is on its way */
+html.g-loading::after { content: ""; position: fixed; left: 50%; top: 50%; width: 46px; height: 46px; margin: -23px 0 0 -23px; border-radius: 50%; z-index: 2147483000; pointer-events: none; opacity: 0; background: conic-gradient(from 0deg, transparent 8%, #4641ff, #f055dd, #ff7a00); -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 4.5px), #000 calc(100% - 4px)); mask: radial-gradient(farthest-side, transparent calc(100% - 4.5px), #000 calc(100% - 4px)); animation: g-spin .8s linear infinite, g-show .2s ease .16s forwards; }
+@keyframes g-spin { to { rotate: 1turn; } }
+@keyframes g-show { to { opacity: 1; } }
+
+/* ---------- course pages wearing the app (kit/app/app-chrome.js) ---------- */
+html[data-native] body:has(#course) :is(header.sub-nav, .gx-ws, .co-head, .cx-dock, .gai-fab, .qd, .sub-foot, .gx-totop, .wf-bar, .gt, .skip-link:not(:focus)) { display: none !important; }
+.ac-top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 40; display: flex; align-items: center; gap: 8px; min-height: 52px; padding: 0 10px; background: color-mix(in srgb, var(--bg) 78%, transparent); -webkit-backdrop-filter: saturate(1.8) blur(20px); backdrop-filter: saturate(1.8) blur(20px); border-bottom: 1px solid color-mix(in srgb, var(--fg) 10%, transparent); }
+.ac-top::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: env(safe-area-inset-top, 0px); background: var(--bg); }
+.ac-top b { flex: 1; text-align: center; font-size: 17px; letter-spacing: -.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ac-top :is(button, a) { display: grid; place-items: center; width: 44px; height: 44px; border: 0; background: none; color: var(--fg); cursor: pointer; }
+.ac-top svg { width: 22px; height: 22px; }
+.ac-seg { display: flex; gap: 2px; margin: 10px 14px 6px; padding: 3px; border-radius: 12px; background: color-mix(in srgb, var(--fg) 7%, transparent); }
+.ac-seg a { flex: 1; display: grid; place-items: center; min-height: 38px; border-radius: 10px; color: var(--fg); font: 600 14px var(--sans); text-decoration: none; transition: background-color .3s; }
+.ac-seg a[aria-current="true"] { background: var(--bg); box-shadow: 0 1px 4px hsl(240 20% 10% / .12); }
+.ac-dock { position: fixed; left: 0; right: 0; bottom: 0; z-index: 45; display: flex; align-items: center; gap: 2px; padding: 6px 10px calc(6px + env(safe-area-inset-bottom, 0px)); background: color-mix(in srgb, var(--bg) 78%, transparent); -webkit-backdrop-filter: saturate(1.8) blur(20px); backdrop-filter: saturate(1.8) blur(20px); border-top: 1px solid color-mix(in srgb, var(--fg) 10%, transparent); }
+.ac-dock a:not(.ac-g) { flex: 1; display: grid; justify-items: center; gap: 2px; min-height: 44px; align-content: center; color: var(--mute); font: 600 10.5px var(--sans); text-decoration: none; }
+.ac-dock a svg { width: 22px; height: 22px; }
+.ac-dock a.ac-g { display: grid; place-items: center; width: 44px; height: 44px; }
+.ac-dock a.ac-g svg { width: 44px; height: 44px; }
+html[data-native].ac body { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
+html[data-native].ac .co:not(.co-stepmode) .co-main > * { animation: g-arrive .34s cubic-bezier(.32, .72, 0, 1) both; }
+/* reading a lesson: its own bar and Continue button are all that's needed */
+html[data-native] body:has(.co-stepmode) :is(.ac-top, .ac-seg, .ac-dock) { display: none; }
+html[data-native] body:has(.co-stepmode) { padding-bottom: 0; }
+
+/* ---------- a quieter, sharper finish: one neutral ground, white cards, capsule buttons, a press you can feel ---------- */
+:root[data-native]:not([data-theme="dark"]) body { --ac-ground: #f5f5f7; }
+:root[data-native] body:not(:has(.co-stepmode)) { background-color: var(--ac-ground, var(--bg)); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+:root:root[data-native] body .btn { border-radius: 999px; }
+html[data-native] :is(.btn, button, .chip, .ac-seg a, .ac-dock a, .tabbar a) { transition: scale .16s cubic-bezier(.22, 1, .36, 1), background-color .2s, opacity .2s; }
+html[data-native] :is(.btn, button, .chip, .ac-seg a, .ac-dock a, .tabbar a):active { scale: .96; }

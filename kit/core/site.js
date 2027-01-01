@@ -8,6 +8,7 @@ import { SITE as CONFIG_SITE } from "../../gradify.config.js";
 import { mountSubNav } from "./subnav.js";
 import { markNative } from "../native/bridge.js";
 markNative();   // inside the phone app: the same app look and behaviour on every bundled page, not only app.html
+if (globalThis.document?.documentElement.dataset.native) import("../app/app-chrome.js").then((m) => m.mountAppChrome()).catch((e) => console.warn("App bars", e?.message));
 
 export const SITES = GROUPS.flatMap((g) => g.items);
 // "MedGradify" → "medgradify", "TechGradify" → "techgradify"
