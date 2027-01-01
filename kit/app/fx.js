@@ -251,7 +251,10 @@ export function liven(view) {
   if (watching || !view) return;
   watching = true;
   const win = view.ownerDocument.defaultView;
+  let flair;
+  import("./flair.js").then((m) => { flair = m.flair; flair(view); }).catch(() => {});
   const run = () => {
+    flair?.(view);
     view.querySelectorAll("h1, .pt-hero h2").forEach(words);
     view.querySelectorAll(".st-pie li b, .st-meters b").forEach(count);
     const card = view.querySelector(".study-session .flash-card:not(.g-card)");
