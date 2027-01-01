@@ -480,6 +480,11 @@ $("#file").addEventListener("change", e => {
   img.src = URL.createObjectURL(file);
   e.target.value = "";
 });
+$("#listfile").addEventListener("change", async e => {
+  const file = e.target.files[0]; if (!file) return;
+  addedRegimen(loadRegimen(await file.text()));
+  e.target.value = ""; commit();
+});
 $("#backup").addEventListener("change", async e => {
   const file = e.target.files[0]; if (!file) return;
   try {

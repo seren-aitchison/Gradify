@@ -5,7 +5,7 @@
 const NAV = [
   ["home", "Home", "home", "Plan"], ["today", "Today", "sun", "Plan"], ["week", "Week", "week", "Plan"], ["calendar", "Calendar", "cal", "Plan"], ["tasks", "Tasks", "list", "Plan"],
   ["goals", "Projects", "flag", "Grow"], ["habits", "Habits", "heart", "Grow"], ["year", "My year", "grid", "Grow"], ["adds", "It adds up", "trend", "Grow"], ["balance", "Balance", "balance", "Grow"], ["reflect", "Reflect", "moon", "Grow"],
-  ["money", "Money", "wallet", "Life"], ["meals", "Meals", "meal", "Life"], ["upkeep", "Upkeep", "spark", "Life"], ["gifts", "Gifts", "gift", "Life"], ["trips", "Trips", "plane", "Life"], ["wellbeing", "Wellbeing", "drop", "Life"], ["routines", "Routines", "repeat", "Life"],
+  ["money", "Money", "wallet", "Life"], ["meals", "Meals", "meal", "Life"], ["upkeep", "Upkeep", "spark", "Life"], ["gifts", "Gifts", "gift", "Life"], ["trips", "Trips", "plane", "Life"], ["regimen", "Regimen", "list", "Life"], ["wellbeing", "Wellbeing", "drop", "Life"], ["routines", "Routines", "repeat", "Life"],
   ["vision", "Vision", "eye", "Keep"], ["dreams", "Dreams", "image", "Keep"], ["reading", "Reading", "book", "Keep"], ["content", "Content", "video", "Keep"], ["notes", "Notes", "note", "Keep"]
 ];
 const UI = { month: null, filter: null, big: null, december: false, draft: {}, week: 0, area: null };

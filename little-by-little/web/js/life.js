@@ -45,7 +45,7 @@ function fillLife(d) {
     meals: {}, recipes: [], shopping: [], pantry: [],
     upkeep: [], gifts: [], giftBudget: { year: 0, xmas: 0 }, trips: [],
     routines: [{ id: "am", t: "Morning", steps: [] }, { id: "pm", t: "Night", steps: [] }], ticks: {}, challenge: null,
-    content: [], lines: {}, move: {}, cycle: { last: "", length: 28 }, reward: ""
+    content: [], regimen: [], lines: {}, move: {}, cycle: { last: "", length: 28 }, reward: ""
   };
   for (const k in defaults) if (d[k] === undefined) d[k] = defaults[k];
   return d;
