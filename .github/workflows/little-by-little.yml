@@ -1,0 +1,44 @@
+# Compiles the "little by little" app (little-by-little/) on GitHub's Macs: an iPhone simulator build with a screenshot,
+# and a Mac app you can download. No secrets; nothing is published.
+name: little by little
+
+on:
+  push:
+    paths: ["little-by-little/**", ".github/workflows/little-by-little.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  apps:
+    runs-on: macos-15
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: little-by-little/native
+    steps:
+      - uses: actions/checkout@v5
+      - name: Build for the iPhone simulator
+        run: xcodebuild -project LittleByLittle.xcodeproj -scheme LittleByLittle -destination 'generic/platform=iOS Simulator' -derivedDataPath build/ios CODE_SIGNING_ALLOWED=NO build -quiet
+      - name: Screenshot it on a simulator
+        run: |
+          mkdir -p build/shots
+          phone=$(xcrun simctl list devices available | grep -m1 -E '^ +iPhone' | grep -oE '[0-9A-F-]{36}')
+          xcrun simctl boot "$phone" && xcrun simctl bootstatus "$phone" -b
+          xcrun simctl install "$phone" build/ios/Build/Products/Debug-iphonesimulator/LittleByLittle.app
+          xcrun simctl launch "$phone" com.getgradify.littlebylittle
+          sleep 25
+          xcrun simctl io "$phone" screenshot build/shots/iphone.png
+      - name: Build the Mac app
+        run: |
+          xcodebuild -project LittleByLittle.xcodeproj -scheme LittleByLittle -configuration Release -destination 'generic/platform=macOS' -derivedDataPath build/mac CODE_SIGN_IDENTITY=- build -quiet
+          ditto -c -k --keepParent build/mac/Build/Products/Release/LittleByLittle.app build/little-by-little-mac.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: little-by-little-mac
+          path: little-by-little/native/build/little-by-little-mac.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: little-by-little-screenshots
+          path: little-by-little/native/build/shots
