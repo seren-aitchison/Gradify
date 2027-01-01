@@ -1440,3 +1440,6 @@ html[data-native] body:has(.co-stepmode) { padding-bottom: 0; }
 :root:root[data-native] body .btn { border-radius: 999px; }
 html[data-native] :is(.btn, button, .chip, .ac-seg a, .ac-dock a, .tabbar a) { transition: scale .16s cubic-bezier(.22, 1, .36, 1), background-color .2s, opacity .2s; }
 html[data-native] :is(.btn, button, .chip, .ac-seg a, .ac-dock a, .tabbar a):active { scale: .96; }
+/* the "make an account" bar (kit/ui/join.js) never covers a lesson's Continue, and sits above the app's tabs elsewhere */
+html[data-native] body:has(.co-stepmode) .gj-bar { display: none; }
+html[data-native] body .gj-bar { bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
