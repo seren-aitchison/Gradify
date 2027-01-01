@@ -1,0 +1,18 @@
+{
+  "appId": "com.getgradify.littlebylittle",
+  "appName": "little by little",
+  "webDir": "web",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#cdd9f5"
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "presentationOptions": [
+        "sound",
+        "banner",
+        "list"
+      ]
+    }
+  }
+}

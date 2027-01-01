@@ -1,41 +1,43 @@
 # little by little
 
 A goals dashboard for iPhone, iPad and Mac. It is separate from Gradify and is not published on getgradify.com.
-The design follows a dashboard shown in a TikTok by @sabrinaonai; the code and drawings here are new.
 
 ```
 web/      the whole app: HTML, CSS and JavaScript, no build step
-native/   one Xcode project that wraps web/ as an iPhone/iPad app and a Mac app
+ios/      the iPhone and iPad app (Capacitor 8), which carries web/
+native/   a small Xcode project that wraps web/ as a Mac app
 ```
 
 Open `web/index.html` in a browser to try it. Add `?nointro` to skip the opening.
 
-## Put it on your Mac
+## iPhone, through TestFlight
 
-**Without Xcode:** in GitHub, open **Actions → little by little**, pick the latest run and download
-`little-by-little-mac`. Unzip it and drag the app to Applications. It isn't notarised by Apple, so the first time
-macOS will refuse to open it: go to **System Settings → Privacy & Security** and press **Open Anyway**.
+The workflow **little by little to TestFlight** builds, signs and uploads it with the repository's Apple secrets.
+Once, in App Store Connect, make the app: **Apps → + → New App**, platform iOS, bundle ID
+`com.getgradify.littlebylittle`. Apple only lists that bundle ID after the workflow has run once and registered it.
+Then each change to the number in `TESTFLIGHT` (or **Run workflow** in the Actions tab) sends a new build.
 
-**With Xcode:** open `native/LittleByLittle.xcodeproj`, choose **My Mac** and press Run.
+## iPhone, from Xcode
 
-## Put it on your iPhone
+    cd little-by-little
+    npm install
+    npx cap sync ios
+    npx cap open ios
 
-This needs a Mac with Xcode and your Apple ID.
+Choose your team under **Signing & Capabilities**, plug in the phone and press Run.
 
-1. Open `native/LittleByLittle.xcodeproj`.
-2. Click the project, then **Signing & Capabilities**, and choose your team (a free Apple ID works).
-3. Plug in your iPhone, choose it at the top of the window and press Run.
-4. If the phone asks, turn on **Developer Mode** (Settings → Privacy & Security), and trust your certificate under
-   Settings → General → VPN & Device Management.
+## Mac
 
-With a free Apple ID the app stops opening after 7 days until you press Run again. A paid Apple Developer
-account lasts a year and is what TestFlight and the App Store need.
+In GitHub, open **Actions → little by little**, pick the latest run and download `little-by-little-mac`. It isn't
+notarised, so the first time go to **System Settings → Privacy & Security** and press **Open Anyway**.
+Or open `native/LittleByLittle.xcodeproj` and press Run.
 
 ## Using it
 
-- It opens on the **example year**. Press **Example** at the top to switch to your own, which starts empty.
-- Press **little by little** (top left) for settings: your name, backup, restore and erase.
+- It opens on your own year, with your two projects. The **More** tab holds Week, Vision, Wellbeing, Reflect and the rest.
+- Press **little by little** (top left) for settings: your name, colours, backup, restore, erase and the example year.
 - Your data stays on the device. iPhone and Mac do not sync; use backup and restore to move it across.
-- On a Mac, ⌘K searches and ⌘1 to ⌘0 switch screens.
+- On a Mac, ⌘K searches.
 
-Before publishing it to the App Store, give it your own name and look: these are someone else's design.
+The ideas come from planner videos by other people (the first design is @sabrinaonai's); the code and drawings here are
+new. Before putting it on the App Store for anyone else, give it a look and name of its own.

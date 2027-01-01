@@ -151,12 +151,35 @@ const S = loadState();
 const D = () => S.data[S.mode];
 const today = () => S.mode === "example" ? EXAMPLE_TODAY : iso(new Date());
 
+/* the same app runs in a browser, in the Mac wrapper (`native`) and in the Capacitor iPhone app (`cap`) */
+const cap = window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform() ? window.Capacitor.Plugins : null;
+const quiet = p => p && p.catch && p.catch(() => {});
+
+function notifyLater(seconds, title, body) {
+  if (native) native.postMessage({ type: "notify", seconds, title, body });
+  if (cap) quiet(cap.LocalNotifications.requestPermissions().then(() => cap.LocalNotifications.schedule({ notifications: [{ id: 1, title, body, schedule: { at: new Date(Date.now() + seconds * 1000).toISOString() } }] })));
+}
+function cancelNotify() {
+  if (native) native.postMessage({ type: "cancelNotify" });
+  if (cap) quiet(cap.LocalNotifications.cancel({ notifications: [{ id: 1 }] }));
+}
+function exportBackup(json) {
+  const name = `little-by-little-${iso(new Date())}.json`;
+  if (native) return native.postMessage({ type: "export", json });
+  if (cap) return quiet(cap.Filesystem.writeFile({ path: name, data: json, directory: "CACHE", encoding: "utf8" }).then(f => cap.Share.share({ files: [f.uri] })));
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([json], { type: "application/json" })); a.download = name; a.click();
+}
+
 function save() {
   const json = JSON.stringify(S);
   try { localStorage.setItem(KEY, json); } catch (e) { if (e.name === "QuotaExceededError" && !native) toast("Storage is full. Remove a photo to keep saving."); }
   if (native) native.postMessage({ type: "save", json });
+  if (cap) quiet(cap.Preferences.set({ key: KEY, value: json }));
 }
-const buzz = (kind = "light") => { if (native) native.postMessage({ type: "haptic", kind }); };
+const buzz = (kind = "light") => {
+  if (native) native.postMessage({ type: "haptic", kind });
+  if (cap) quiet(kind === "success" ? cap.Haptics.notification({ type: "SUCCESS" }) : cap.Haptics.impact({ style: kind === "medium" ? "MEDIUM" : "LIGHT" }));
+};
 
 /* ---------- derived numbers ---------- */
 const yearOf = () => parse(today()).getFullYear();

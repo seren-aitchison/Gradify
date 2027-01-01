@@ -5,9 +5,9 @@ function paintSky() {
   const cv = document.getElementById("sky"), w = innerWidth, h = innerHeight, k = Math.min(devicePixelRatio || 1, 2);
   cv.width = w * k; cv.height = h * k;
   const g = cv.getContext("2d"); g.scale(k, k);
-  const night = S.night, r = rng(21);
+  const night = themeOf()[2], r = rng(21);
   const base = g.createLinearGradient(0, 0, w, h * .7);
-  (night ? ["#232a55", "#39356b", "#6a4a7e"] : ["#b9d6fa", "#d3dcf6", "#efd3e8"]).forEach((c, i) => base.addColorStop(i / 2, c));
+  themeOf()[3].forEach((c, i) => base.addColorStop(i / 2, c));
   g.fillStyle = base; g.fillRect(0, 0, w, h);
 
   /* each cloud is a mound of small soft puffs, lit from above, so no single circle shows */

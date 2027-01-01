@@ -2,10 +2,11 @@
 "use strict";
 
 const NAV = [
-  ["home", "Home", "home"], ["today", "Today", "sun"], ["year", "My year", "cal"], ["goals", "Big goals", "flag"], ["habits", "Habits", "heart"],
-  ["balance", "Balance", "balance"], ["dreams", "Dreams", "image"], ["adds", "It adds up", "trend"], ["reading", "Reading", "book"], ["notes", "Notes", "note"]
+  ["home", "Home", "home"], ["today", "Today", "sun"], ["week", "Week", "week"], ["year", "My year", "cal"], ["goals", "Projects", "flag"], ["habits", "Habits", "heart"],
+  ["wellbeing", "Wellbeing", "drop"], ["balance", "Balance", "balance"], ["vision", "Vision", "eye"], ["dreams", "Dreams", "image"],
+  ["adds", "It adds up", "trend"], ["reading", "Reading", "book"], ["reflect", "Reflect", "moon"], ["notes", "Notes", "note"]
 ];
-const UI = { month: null, filter: null, big: null, december: false, draft: {} };
+const UI = { month: null, filter: null, big: null, december: false, draft: {}, week: 0, area: null };
 
 const card = (cls, title, right, body) => `<section class="card ${cls}">${title ? `<div class="card-h"><h2>${title}</h2>${right ? `<span>${right}</span>` : ""}</div>` : ""}${body}</section>`;
 const head = (kicker, plain, fancy, extra = "") => `<div class="head"><div><p>${kicker}</p><h1>${plain} <em>${fancy}</em></h1></div>${extra}</div>`;
@@ -46,13 +47,13 @@ function home() {
     ${card("streak", "Good days in a row", `Best: ${r.best}`, `<div class="big-row"><p class="huge">${r.now}<small>${r.now === 1 ? "day" : "days"}</small></p>${spark(recent)}</div><div class="pearls">${Array.from({ length: 14 }, (_, i) => pearl(i < Math.min(14, r.now) ? CATS[i % 6].c : "#d9dbe8")).join("")}</div>`)}
     ${pot ? card("pot", pot.id === "portugal" ? "Trip to Portugal" : esc(pot.t), `${money(pot.target)}${pot.id === "portugal" ? " by August" : ""}`, `<div class="big-row"><p class="huge">${money(pot.cur)}</p><div class="thumb">${artSvg(pot.id === "portugal" ? "town" : "sky")}</div></div>${bar(pct(pot.cur, pot.target), "#6c93dc", "#9b86d6")}<p class="foot">every little one counts</p>`)
       : card("pot", "Something to save for", "", empty("A trip, a class, a rainy day.", "new-big", "Start a pot"))}
-    ${card("bigs", "Big goals", d.big.length ? `${d.big.length} going` : "", d.big.length ? `<div class="big-grid">${d.big.map(b => `<button class="mini" data-a="open-big" data-id="${b.id}"><span class="mini-h"><b>${esc(b.t)}</b><em style="color:${b.color}">${pct(b.cur, b.target)}%</em></span><small>${b.unit === "dollars" ? `${money(b.cur)} of ${money(b.target)}` : b.unit === "books" ? `${b.cur} read` : `${b.cur} of ${b.target} ${b.unit}`}</small>${bar(pct(b.cur, b.target), b.color)}</button>`).join("")}</div>` : empty("Four big ones is plenty.", "new-big", "Add a big goal"))}
+    ${card("bigs", "Projects", d.big.length ? `${d.big.length} going` : "", d.big.length ? `<div class="big-grid">${d.big.map(b => `<button class="mini" data-a="open-big" data-id="${b.id}"><span class="mini-h"><b>${esc(b.t)}</b><em style="color:${b.color}">${pct(b.cur, b.target)}%</em></span><small>${b.unit === "dollars" ? `${money(b.cur)} of ${money(b.target)}` : b.unit === "books" ? `${b.cur} read` : `${b.cur} of ${b.target} ${b.unit}`}</small>${bar(pct(b.cur, b.target), b.color)}</button>`).join("")}</div>` : empty("Four big ones is plenty.", "new-big", "Add a project"))}
     ${weekBars()}
   </div>`;
 }
 
 /* ---------- Today ---------- */
-const DAY_START = 480, DAY_END = 1080;
+const DAY_START = 420, DAY_END = 1320;
 const hourLabel = m => { const h = Math.floor(m / 60); return `${h % 12 || 12} ${h < 12 ? "am" : "pm"}`; };
 const timeLabel = m => `${Math.floor(m / 60) % 12 || 12}:${pad(m % 60)}`;
 const energyWord = v => v < 25 ? "running low" : v < 50 ? "getting there" : v < 80 ? "good energy" : "on a roll";
@@ -142,14 +143,14 @@ function wayThere(b) {
 }
 function goals() {
   const d = D();
-  if (!d.big.length) return head("Big goals, cut into little ones", "Start something", "big") + card("solo", "", "", empty("Pick one thing you want this year. You can cut it into little steps next.", "new-big", "Add a big goal"));
+  if (!d.big.length) return head("Projects, cut into little ones", "Start something", "big") + card("solo", "", "", empty("Pick one thing you want this year. You can cut it into little steps next.", "new-big", "Add a big goal"));
   const b = bigById(UI.big) || d.big[0]; UI.big = b.id;
   const [min, max, stepBy, label, lo, hi] = paceRange(b), info = paceInfo(b);
   const words = ["No", "One", "Two", "Three", "Four", "Five", "Six"];
   const split = b.t.split(" "), cut = Math.max(1, split.length - (split.length > 3 ? 2 : 1));
   const doneSteps = b.steps.filter(s => s.done).length;
-  return head(`${words[d.big.length] || d.big.length} big goal${d.big.length === 1 ? "" : "s"}, cut into little ones`, esc(split.slice(0, cut).join(" ")), esc(split.slice(cut).join(" ")),
-    `<div class="chips"><button class="chip" data-a="edit-big" data-id="${b.id}">Edit</button><button class="chip" data-a="new-big">+ Big goal</button></div>`) +
+  return head(`${words[d.big.length] || d.big.length} big project${d.big.length === 1 ? "" : "s"}, cut into little ones`, esc(split.slice(0, cut).join(" ")), esc(split.slice(cut).join(" ")),
+    `<div class="chips"><button class="chip" data-a="edit-big" data-id="${b.id}">Edit</button><button class="chip" data-a="new-big">+ Project</button></div>`) +
   `<div class="g-goals">
     <div class="goal-side">
       <div class="goal-list">${d.big.map(g => `<button class="goal-pick ${g.id === b.id ? "on" : ""}" data-a="pick-big" data-id="${g.id}">${ring(pct(g.cur, g.target), "", "tiny", g.color, g.color)}<span><b>${esc(g.t)}</b><small>${g.unit === "dollars" ? `${Math.round(g.cur).toLocaleString()} of ${g.target.toLocaleString()} dollars` : `${g.cur} of ${g.target} ${g.unit}`}</small></span></button>`).join("")}</div>
@@ -211,7 +212,7 @@ function balance() {
   const low = cur.indexOf(Math.min(...cur)), name = AXES[low];
   return head("How my life feels right now", "Is it in", "balance?", `<div class="chips"><button class="chip" data-a="rate">How does it feel today?</button></div>`) +
   `<div class="g-balance">
-    ${card("radar-card", `${MONTHS[first]} and ${sel === m ? "today" : MONTHS[sel]}`, `<i class="dot" style="background:#9aa0bd"></i>${MONTHS[first]} <i class="dot" style="background:#d5537f"></i>${MONTHS[sel]}`, `<div id="radar">${radar(base, cur)}</div>${m > first ? `<input type="range" class="pink" min="${first}" max="${m}" value="${sel}" data-r="month" aria-label="Month"><div class="ends">${MONTHS.slice(first, m + 1).map(x => `<span>${x.slice(0, 3)}</span>`).join("")}</div>` : ""}`)}
+    ${card("radar-card", sel === first ? "How it feels" : `${MONTHS[first]} and ${sel === m ? "today" : MONTHS[sel]}`, `<i class="dot" style="background:#9aa0bd"></i>${sel === first ? "Start" : MONTHS[first]} <i class="dot" style="background:#d5537f"></i>${sel === first ? "Now" : MONTHS[sel]}`, `<div id="radar">${radar(base, cur)}</div>${m > first ? `<input type="range" class="pink" min="${first}" max="${m}" value="${sel}" data-r="month" aria-label="Month"><div class="ends">${MONTHS.slice(first, m + 1).map(x => `<span>${x.slice(0, 3)}</span>`).join("")}</div>` : ""}`)}
     <div class="bal-right">
       ${card("grew", "What grew", `since ${MONTHS[first]}`, AXES.map((n, i) => { const diff = cur[i] - base[i]; return `<div class="grow-row">${pearl(AXIS_COLORS[i])}<span>${n}</span>${bar(cur[i], AXIS_COLORS[i])}<b>${cur[i]}</b><em style="--c:${AXIS_COLORS[i]}">${diff >= 0 ? "+" : ""}${diff}</em></div>`; }).join(""))}
       <div class="bal-two">
@@ -252,7 +253,7 @@ function adds() {
   const scale = c => dec ? (n ? counts[c] / n : 1 / 6) * YEAR_GOAL : counts[c];
   const final = [0, 1, 2, 3, 4, 5].map(scale).map(Math.floor);
   for (let i = 0, short = target - final.reduce((a, x) => a + x, 0); short > 0; i++, short--) final[i % 6]++;
-  const W = 900, H = 380, L = 44, B = 28, X = day => L + day / total * (W - L - 8), Y = v => H - B - v / Math.max(YEAR_GOAL, n) * (H - B - 20);
+  const W = 900, H = innerWidth <= 820 ? 640 : 380, L = 44, B = 28, X = day => L + day / total * (W - L - 8), Y = v => H - B - v / Math.max(YEAR_GOAL, n) * (H - B - 20);
   const at = (c, day) => {
     const done = log.filter(e => e.c === c && dayOfYear(e.d) <= Math.min(day, doy)).length;
     return day <= doy || !dec ? done : counts[c] + (final[c] - counts[c]) * (day - doy) / (total - doy || 1);
@@ -276,6 +277,7 @@ function adds() {
   if (pot) tiles.push([CATS[1].c, money(grow(pot.cur, pot.target)), pot.id === "portugal" ? "for Portugal" : esc(pot.t)]);
   if (run) tiles.push([CATS[3].c, `${grow(run.cur, run.target).toFixed(1).replace(".0", "")} km`, "without stopping"]);
   if (shop) tiles.push([CATS[2].c, grow(0, 1), "candle shop"]);
+  if (!pot && !run && !shop) d.big.slice(0, 3).forEach((g, i) => tiles.push([g.color, `${pct(grow(g.cur, g.target), g.target)}%`, esc(g.t)]));
   return head("Little goals, stacked", "And it all", "adds up", `<button class="pill dark" data-a="december">${dec ? "Back to today" : "Show me December"}</button>`) +
   `<div class="g-adds">
     ${card("area", "", "", `<div class="area-n"><p class="giant">${target}</p><p>little goals by ${dec ? "December 31" : `${MONTHS[m]} ${parse(t).getDate()}`}</p></div><svg class="chart stacked ${dec ? "grow" : ""}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${target} little goals">${grid}${xl}<g class="areas">${areas}</g>${labels}<line x1="${ex}" x2="${ex}" y1="${ey}" y2="${H - B}" stroke="#b52f68" stroke-width="2"/><circle cx="${ex}" cy="${ey}" r="8" fill="#fff" stroke="#b52f68" stroke-width="3.5"/></svg>`)}

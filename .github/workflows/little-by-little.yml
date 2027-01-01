@@ -1,5 +1,5 @@
-# Compiles the "little by little" app (little-by-little/) on GitHub's Macs: an iPhone simulator build with a screenshot,
-# and a Mac app you can download. No secrets; nothing is published.
+# Compiles "little by little" (little-by-little/) on GitHub's Macs: the Capacitor iPhone app on a simulator, with
+# screenshots, and the Mac app as a download. No secrets; nothing is published.
 name: little by little
 
 on:
@@ -11,7 +11,65 @@ permissions:
   contents: read
 
 jobs:
-  apps:
+  iphone:
+    runs-on: macos-26
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: little-by-little
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22 }
+      - run: npm ci --no-audit --no-fund
+      - run: npx cap sync ios
+      - name: Build for the iPhone simulator
+        run: |
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -destination 'generic/platform=iOS Simulator' -derivedDataPath build/ios CODE_SIGNING_ALLOWED=NO build > build.log 2>&1 \
+            || { grep -E "error:" build.log | head -8 | sed 's/^/::error::/'; exit 1; }
+      - name: Screenshot the opening
+        run: |
+          mkdir -p build/shots
+          phone=$(xcrun simctl list devices available | grep -m1 -E '^ +iPhone' | grep -oE '[0-9A-F-]{36}')
+          echo "PHONE=$phone" >> "$GITHUB_ENV"
+          xcrun simctl boot "$phone" && xcrun simctl bootstatus "$phone" -b
+          xcrun simctl install "$phone" build/ios/Build/Products/Debug-iphonesimulator/App.app
+          xcrun simctl launch "$phone" com.getgradify.littlebylittle
+          sleep 30
+          xcrun simctl io "$phone" screenshot build/shots/opening.png
+      # the simulator can't be tapped from here, so this throwaway copy starts on a given screen without the opening
+      - name: Screenshot Home and Projects
+        run: |
+          for s in home goals; do
+            app=build/ios/Build/Products/Debug-iphonesimulator/App.app
+            rm -rf build/peek && mkdir -p build/peek && cp -R "$app" build/peek/App.app
+            sed -i '' "s/if (!\/\[?&\]nointro\/.test(location.search)) playIntro();/go(\"$s\");/" build/peek/App.app/public/js/app.js
+            grep -q "go(\"$s\");" build/peek/App.app/public/js/app.js
+            xcrun simctl terminate "$PHONE" com.getgradify.littlebylittle || true
+            xcrun simctl install "$PHONE" build/peek/App.app
+            xcrun simctl launch "$PHONE" com.getgradify.littlebylittle
+            sleep 15
+            xcrun simctl io "$PHONE" screenshot build/shots/$s.png
+          done
+      # thumbnails in the run's notes, so the result can be checked without downloading anything
+      - name: Note the opening
+        run: |
+          sips -Z 500 -s format jpeg -s formatOptions 40 build/shots/opening.png --out build/shots/t.jpg >/dev/null
+          base64 -i build/shots/t.jpg | tr -d '\n' | fold -w 3500 | awk '{printf "::notice title=opening%02d::%s\n", NR, $0}'
+      - name: Note Home
+        run: |
+          sips -Z 700 -s format jpeg -s formatOptions 40 build/shots/home.png --out build/shots/t.jpg >/dev/null
+          base64 -i build/shots/t.jpg | tr -d '\n' | fold -w 3500 | awk '{printf "::notice title=home%02d::%s\n", NR, $0}'
+      - name: Note Projects
+        run: |
+          sips -Z 700 -s format jpeg -s formatOptions 40 build/shots/goals.png --out build/shots/t.jpg >/dev/null
+          base64 -i build/shots/t.jpg | tr -d '\n' | fold -w 3500 | awk '{printf "::notice title=goals%02d::%s\n", NR, $0}'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: little-by-little-screenshots
+          path: little-by-little/build/shots
+
+  mac:
     runs-on: macos-15
     timeout-minutes: 30
     defaults:
@@ -19,20 +77,6 @@ jobs:
         working-directory: little-by-little/native
     steps:
       - uses: actions/checkout@v5
-      - name: Build for the iPhone simulator
-        run: xcodebuild -project LittleByLittle.xcodeproj -scheme LittleByLittle -destination 'generic/platform=iOS Simulator' -derivedDataPath build/ios CODE_SIGNING_ALLOWED=NO build -quiet
-      - name: Screenshot it on a simulator
-        run: |
-          mkdir -p build/shots
-          phone=$(xcrun simctl list devices available | grep -m1 -E '^ +iPhone' | grep -oE '[0-9A-F-]{36}')
-          xcrun simctl boot "$phone" && xcrun simctl bootstatus "$phone" -b
-          xcrun simctl install "$phone" build/ios/Build/Products/Debug-iphonesimulator/LittleByLittle.app
-          xcrun simctl launch "$phone" com.getgradify.littlebylittle
-          sleep 25
-          xcrun simctl io "$phone" screenshot build/shots/iphone.png
-          # a thumbnail in the run's notes, so the result can be checked without downloading anything
-          sips -Z 520 -s format jpeg -s formatOptions 45 build/shots/iphone.png --out build/shots/thumb.jpg >/dev/null
-          base64 -i build/shots/thumb.jpg | tr -d '\n' | fold -w 3500 | awk '{printf "::notice title=shot%02d::%s\n", NR, $0}'
       - name: Build the Mac app
         run: |
           xcodebuild -project LittleByLittle.xcodeproj -scheme LittleByLittle -configuration Release -destination 'generic/platform=macOS' -derivedDataPath build/mac CODE_SIGN_IDENTITY=- build -quiet
@@ -41,7 +85,3 @@ jobs:
         with:
           name: little-by-little-mac
           path: little-by-little/native/build/little-by-little-mac.zip
-      - uses: actions/upload-artifact@v4
-        with:
-          name: little-by-little-screenshots
-          path: little-by-little/native/build/shots
