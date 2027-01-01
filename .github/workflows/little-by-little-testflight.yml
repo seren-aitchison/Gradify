@@ -93,3 +93,46 @@ jobs:
           xcrun altool --upload-app --type ios -f "$RUNNER_TEMP"/ipa/*.ipa --apiKey "$ASC_KEY_ID" --apiIssuer "$ASC_ISSUER" > "$RUNNER_TEMP/upload.log" 2>&1 \
             || { grep -iE "error" "$RUNNER_TEMP/upload.log" | head -8 | sed 's/^/::error::/'; exit 1; }
           echo "::notice::Uploaded build ${{ github.run_number }} to TestFlight. Apple takes a few minutes to process it."
+
+  # The real Mac app (native/). Apple's cloud holds the signing certificates, so it needs only the API key.
+  mac:
+    runs-on: macos-15
+    timeout-minutes: 45
+    env:
+      TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+      ASC_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+      ASC_ISSUER: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+      ASC_KEY_P8: ${{ secrets.APP_STORE_CONNECT_KEY_P8 }}
+    defaults:
+      run:
+        working-directory: little-by-little
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22 }
+      - name: Use Xcode 26
+        run: sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)"
+      - name: Add macOS to the app record
+        run: PLATFORM=mac node tools/asc-signing.mjs
+      - name: Archive
+        run: |
+          xcodebuild archive -project native/LittleByLittle.xcodeproj -scheme LittleByLittle -configuration Release -destination "generic/platform=macOS" \
+            -archivePath "$RUNNER_TEMP/Mac.xcarchive" CURRENT_PROJECT_VERSION="${{ github.run_number }}" DEVELOPMENT_TEAM="$TEAM_ID" CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY=- > "$RUNNER_TEMP/archive.log" 2>&1 \
+            || { grep -E "error:" "$RUNNER_TEMP/archive.log" | head -8 | sed 's/^/::error::/'; exit 1; }
+      - name: Sign and upload to TestFlight
+        run: |
+          key="$RUNNER_TEMP/AuthKey_$ASC_KEY_ID.p8"; printf '%s' "$ASC_KEY_P8" > "$key"
+          cat > "$RUNNER_TEMP/export.plist" <<PLIST
+          <?xml version="1.0" encoding="UTF-8"?>
+          <plist version="1.0"><dict>
+            <key>method</key><string>app-store-connect</string>
+            <key>destination</key><string>upload</string>
+            <key>teamID</key><string>$TEAM_ID</string>
+            <key>signingStyle</key><string>automatic</string>
+          </dict></plist>
+          PLIST
+          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/Mac.xcarchive" -exportPath "$RUNNER_TEMP/out" -exportOptionsPlist "$RUNNER_TEMP/export.plist" \
+            -allowProvisioningUpdates -authenticationKeyPath "$key" -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER" > "$RUNNER_TEMP/export.log" 2>&1 \
+            || { grep -E "error" "$RUNNER_TEMP/export.log" | head -8 | sed 's/^/::error::/'; rm -f "$key"; exit 1; }
+          rm -f "$key"
+          echo "::notice::Uploaded Mac build ${{ github.run_number }} to TestFlight."

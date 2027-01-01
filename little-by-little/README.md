@@ -30,6 +30,8 @@ Choose your team under **Signing & Capabilities**, plug in the phone and press R
 
 ## Mac
 
+The TestFlight workflow also uploads the native Mac app. Or, without TestFlight:
+
 In GitHub, open **Actions → little by little**, pick the latest run and download `little-by-little-mac`. It isn't
 notarised, so the first time go to **System Settings → Privacy & Security** and press **Open Anyway**.
 Or open `native/LittleByLittle.xcodeproj` and press Run.

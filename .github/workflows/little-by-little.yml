@@ -83,7 +83,7 @@ jobs:
       - name: Build the Mac app
         run: |
           xcodebuild -project LittleByLittle.xcodeproj -scheme LittleByLittle -configuration Release -destination 'generic/platform=macOS' -derivedDataPath build/mac CODE_SIGN_IDENTITY=- build -quiet
-          ditto -c -k --keepParent build/mac/Build/Products/Release/LittleByLittle.app build/little-by-little-mac.zip
+          ditto -c -k --keepParent "build/mac/Build/Products/Release/6th House.app" build/little-by-little-mac.zip
       - uses: actions/upload-artifact@v4
         with:
           name: little-by-little-mac

@@ -23,6 +23,16 @@ async function api(path, method = "GET", body) {
 }
 
 try {
+  /* the Mac app is signed by Apple's cloud when it's exported, so all it needs here is a Mac side to the app record */
+  if (process.env.PLATFORM === "mac") {
+    const app = (await api(`apps?filter[bundleId]=${BUNDLE_ID}`)).data.find(a => a.attributes.bundleId === BUNDLE_ID);
+    if (!app) throw new Error(`There is no app in App Store Connect for ${BUNDLE_ID} yet`);
+    if (!(await api(`apps/${app.id}/appStoreVersions?filter[platform]=MAC_OS&limit=1`)).data.length) {
+      await api("appStoreVersions", "POST", { data: { type: "appStoreVersions", attributes: { platform: "MAC_OS", versionString: "1.0" }, relationships: { app: { data: { type: "apps", id: app.id } } } } });
+      console.log("::notice::Added macOS to the app in App Store Connect");
+    }
+    process.exit(0);
+  }
   let bundle = (await api(`bundleIds?filter[identifier]=${BUNDLE_ID}&limit=200`)).data.find(b => b.attributes.identifier === BUNDLE_ID);
   if (!bundle) {
     bundle = (await api("bundleIds", "POST", { data: { type: "bundleIds", attributes: { identifier: BUNDLE_ID, name: "little by little", platform: "IOS" } } })).data;
