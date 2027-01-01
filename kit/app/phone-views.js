@@ -62,7 +62,7 @@ export function renderPath(view, c) {
 // [name, what it does, where it goes, icon, drawing (kit/app/tool-art.js)]
 const AI_ART = { summarise: "summary", predict: "predict", exam: "exam", podcast: "podcast", rewrite: "assistant", gaps: "gaps" };
 const GROUPS = [
-  ["Capture", [["Add notes", "Paste, upload or photograph", "#/new", "upload", "upload"], ["Handwriting to text", "Photograph your notes", "#/new", "feather", "handwriting"], ["YouTube to notes", "From a video's transcript", "#/new", "play", "video"]]],
+  ["Capture", [["Add material", "Photo, handwriting, PDF, paste or video", "#/new", "upload", "upload"]]],
   ["Practise", [["Flashcards", "Spaced review of your cards", "#/study", "layers", "cards"], ["Exam papers", "Timed, with mark schemes", "#/papers", "book", "papers"], ["Revision Centre", "What to revise next", "#/revise", "checklist", "checklist"], ["Voice quiz", "Cards read to you", "#/ai/voice", "mic", "voice"], ["Live quiz", "Play with a class", "#/live", "people", "live"], ["Study tools", "Quizzes, mind maps and more", "#/tools", "forge", "bulb"]]],
   ["Gradify AI", TOOLS.map((t) => [t.name.replace(/ and .*$/, ""), t.blurb.split(/[.,]/)[0], `#/ai/${t.mode}`, "sparkles", AI_ART[t.mode]])],
   ["Courses", [["Subjects", "Every GCSE and A level", "#/subjects", "book", "folders"], ["Courses", "Lessons in order", "#/learning", "cap", "cap"], ["My curriculum", "Your specification", "#/curriculum", "book", "notes"], ["My Knowledge", "What connects to what", "#/knowledge", "brain", "brain"], ["Earth", "Explore the world", "#/earth", "globe", "globe"], ["Gradify Learn", "For classes", "#/classroom", "people", "people"]]],
@@ -70,7 +70,7 @@ const GROUPS = [
   ["Organise", [["Notes", "Everything you've written", "#/notes", "feather", "notes"], ["Your library", "Decks and packs", "#/library", "book", "library"], ["Collections", "Grouped your way", "#/collections", "board", "folders"], ["Community", "Shared study packs", "#/community", "people", "people"]]],
   ["Progress", [["Progress", "Mastery by topic", "#/progress", "trend", "progress"], ["Intelligence", "Forecasts and priorities", "#/intel", "sparkles", "predict"], ["History", "What you've done", "#/history", "clock", "clock"], ["Share with a parent", "Show how it's going", "#/share-progress", "people", "share"]]],
 ];
-const QUICK = [["Photo notes", "#/new", "upload", "#4f46e5", "#4f46e5"], ["Paste notes", "#/new", "checklist", "#0f766e", "#0f766e"], ["Flashcards", "#/study", "layers", "#c2410c", "#c2410c"], ["Voice quiz", "#/ai/voice", "mic", "#9333ea", "#9333ea"]];
+const QUICK = [["Add material", "#/new", "upload", "#4f46e5", "#4f46e5"], ["Exam papers", "#/papers", "book", "#0f766e", "#0f766e"], ["Flashcards", "#/study", "layers", "#c2410c", "#c2410c"], ["Voice quiz", "#/ai/voice", "mic", "#9333ea", "#9333ea"]];
 
 export function renderMake(view) {
   phStyle();
@@ -80,7 +80,7 @@ export function renderMake(view) {
     <input class="ph-search" id="ph-find" type="search" placeholder="Find a tool" aria-label="Find a tool" autocomplete="off">
     <div class="ph-quick">${QUICK.map(([n, h, ic, a, b]) => `<a href="${h}"><span class="ph-ico" style="--a:${a};--b:${b}">${icon(ic)}</span>${esc(n)}</a>`).join("")}</div>
     <div class="ph-pills" role="group" aria-label="Filter"><button type="button" class="ph-pill on" data-g="">All</button>${GROUPS.map(([g]) => `<button type="button" class="ph-pill" data-g="${g}">${g}</button>`).join("")}</div>
-    ${GROUPS.map(([g, items]) => `<div class="ph-sec" data-group="${g}"><div class="ph-sec-h"><span>${g}</span><small>${items.length} tools</small></div><div class="ph-tools">${items.map(tool).join("")}</div></div>`).join("")}
+    ${GROUPS.map(([g, items]) => `<div class="ph-sec" data-group="${g}"><div class="ph-sec-h"><span>${g}</span><small>${items.length} ${items.length === 1 ? "tool" : "tools"}</small></div><div class="ph-tools">${items.map(tool).join("")}</div></div>`).join("")}
     <p class="fx-note" id="ph-none" hidden>No tool matches that.</p></section>`;
   const apply = () => {
     const q = view.querySelector("#ph-find").value.trim().toLowerCase(), g = view.querySelector(".ph-pill.on")?.dataset.g || "";
@@ -92,19 +92,38 @@ export function renderMake(view) {
     view.querySelector("#ph-none").hidden = any;
   };
   view.querySelector("#ph-find").addEventListener("input", apply);
-  view.querySelectorAll("[data-g]").forEach((b) => b.addEventListener("click", () => { view.querySelectorAll("[data-g]").forEach((x) => x.classList.toggle("on", x === b)); apply(); }));
+  view.querySelectorAll("[data-g]").forEach((b) => b.addEventListener("click", () => { view.querySelectorAll("[data-g]").forEach((x) => x.classList.toggle("on", x === b)); apply(); slide(b); const o = view.querySelector(".g-orbit"); if (o) o.dataset.show = b.dataset.g; }));
+  slide(view.querySelector("[data-g].on"));
+}
+
+// one dark pill that glides to the chosen filter
+function slide(on) {
+  if (!on) return;
+  const row = on.parentElement;
+  let pill = row.querySelector(".ph-slide");
+  if (!pill) { pill = document.createElement("i"); pill.className = "ph-slide"; pill.setAttribute("aria-hidden", "true"); row.prepend(pill); }
+  (globalThis.requestAnimationFrame || ((f) => f()))(() => { pill.style.cssText = `width:${on.offsetWidth}px;height:${on.offsetHeight}px;translate:${on.offsetLeft}px ${on.offsetTop}px`; });
+  on.scrollIntoView?.({ inline: "nearest", block: "nearest" });
 }
 
 export function renderMe(view, c) {
   phStyle();
   const s = c.x?.s || {}, topics = s.topics || [], mastered = topics.filter((t) => t.level === "mastered").length;
   const pct = Math.round((s.readiness || 0) * 100), st = understandingStats(c.attempts || []);
-  const earned = UNDERSTANDING.filter((m) => m.ok(st));
-  const LINKS = [["Account and plan", "#/account"], ["Appearance (colours, app icon)", "#/studio"], ["Wallet", "#/wallet"], ["History", "#/history"], ["Intelligence", "#/intel"], ["Progress in full", "#/progress"]];
+  const earned = UNDERSTANDING.filter((m) => m.ok(st)), next = UNDERSTANDING.find((m) => !earned.includes(m)), recent = s.reviews30 || 0;
+  const LINKS = [["Account and plan", "#/account"], ["Appearance (colours, app icon)", "#/studio"], ["Text and display", "#text"], ["Quick tools and timer", "#quick"], ["Carry on on a laptop", "#laptop"], ["Wallet", "#/wallet"], ["History", "#/history"], ["Intelligence", "#/intel"], ["Progress in full", "#/progress"]];
   view.innerHTML = `<section class="sup ph-me" aria-labelledby="ph-h"><div class="ph-head"><h1 id="ph-h" class="ph-title">Your progress</h1></div>
     <div class="me-hero"><div class="me-ring" role="img" aria-label="${pct}% mastery" style="--p:${pct}"><b>${pct}%</b><span>mastery</span></div>
-      <div><h2>${mastered ? `${mastered} ${mastered === 1 ? "topic" : "topics"} mastered` : (s.reviews30 ? "You're building it" : "Start your first topic")}</h2><p>${mastered ? "Keep them fresh, then take the next one." : "Every answer moves the ring. A short set today is enough."}</p><a class="btn btn-primary" href="#/lesson-today"><span>Study a topic</span></a></div></div>
+      <div><h2>${mastered ? `${mastered} ${mastered === 1 ? "topic" : "topics"} mastered` : (s.reviews30 ? "You're building it" : "Start your first topic")}</h2><p>${recent ? `${recent} ${recent === 1 ? "answer" : "answers"} in the last 30 days. ` : ""}${mastered ? "Keep them fresh, then take the next one." : "A short set today keeps it moving."}</p><a class="btn btn-primary" href="#/lesson-today"><span>Study a topic</span></a></div></div>
     <div class="ph-stats"><div class="ph-stat"><i class="me-art" aria-hidden="true">${toolArt("cards")}</i><small>Mastery</small><b>${pct}%</b><span>${(s.cards || []).length} cards</span></div><div class="ph-stat"><i class="me-art" aria-hidden="true">${diagram("biology")}</i><small>Topics</small><b>${mastered} / ${topics.length}</b><span>mastered</span></div><div class="ph-stat"><i class="me-art" aria-hidden="true">${diagram("maths")}</i><small>Answers</small><b>${s.reviews30 || 0}</b><span>last 30 days</span></div></div>
-    ${glassCss()}<div class="gb ph-gb"><header><div><h3>Milestones</h3><p>${earned.length} of ${UNDERSTANDING.length} earned</p></div></header><ul>${UNDERSTANDING.map((m, i) => { const on = earned.includes(m); return `<li class="${on ? "got" : "off"}">${glassSquare([1, 5, 10, 50, 100, 500][i % 6], on ? ["amber", "teal", "blue", "violet", "green", "pink"][i % 6] : "off", "count", String(i + 1))}<b>${esc(m.name)}</b><span>${on ? "Earned" : "Locked"}</span></li>`; }).join("")}</ul></div>
+    ${glassCss()}<div class="gb ph-gb"><header><div><h3>Milestones</h3><p>${earned.length} of ${UNDERSTANDING.length} earned</p></div></header><ul>${UNDERSTANDING.map((m, i) => { const on = earned.includes(m); return `<li class="${on ? "got" : "off"}">${glassSquare([1, 5, 10, 50, 100, 500][i % 6], on ? ["amber", "teal", "blue", "violet", "green", "pink"][i % 6] : "off", "count", String(i + 1))}<b>${esc(m.name)}</b><span>${on ? "Earned" : "Locked"}</span></li>`; }).join("")}</ul>${next ? `<a class="me-next" href="#/lesson-today"><small>Next to unlock</small><b>${esc(next.name)}</b><span>${esc(next.d)}</span><i aria-hidden="true">›</i></a>` : ""}</div>
     <div class="ph-sec ph-links">${LINKS.map(([l, h]) => `<a href="${h}">${esc(l)}<span aria-hidden="true">›</span></a>`).join("")}</div></section>`;
+  // the text and display panel has no button of its own in the app's top bar: it opens from here
+  view.querySelector('a[href="#text"]')?.addEventListener("click", (e) => { e.preventDefault(); e.stopPropagation(); document.querySelector(".access-btn")?.click(); });
+  view.querySelector('a[href="#quick"]')?.addEventListener("click", (e) => { e.preventDefault(); e.stopPropagation(); document.querySelector(".qd-b")?.click(); });
+  view.querySelector('a[href="#laptop"]')?.addEventListener("click", async (e) => {
+    e.preventDefault(); const a = e.currentTarget;
+    const how = await (await import("../native/bridge.js")).share({ title: "Gradify", text: "Open Gradify on your computer and sign in with the same account.", url: "https://getgradify.com/app.html" });
+    if (how === "copied") a.firstChild.textContent = "Link copied: open it on your laptop";
+  });
 }

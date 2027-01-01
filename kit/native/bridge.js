@@ -19,7 +19,7 @@ export function haptic(kind = "tap") {
   const H = plug("Haptics");
   try {
     if (H) {
-      if (kind === "good" || kind === "win") H.notification?.({ type: "SUCCESS" }); else if (kind === "bad") H.notification?.({ type: "ERROR" }); else H.impact?.({ style: "LIGHT" });
+      if (kind === "good" || kind === "win" || kind === "correct" || kind === "complete") H.notification?.({ type: "SUCCESS" }); else if (kind === "bad" || kind === "incorrect") H.notification?.({ type: "ERROR" }); else H.impact?.({ style: kind === "thud" ? "MEDIUM" : "LIGHT" });
       return true;
     }
     const pattern = { tap: 8, good: [12, 40, 12], bad: [40], win: [15, 50, 15, 50, 40] }[kind] ?? 8;

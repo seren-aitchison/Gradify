@@ -21,7 +21,7 @@ export function sixHtml(p, { how = HOW } = {}) {
   const rows = SIX.map((d) => {
     const v = p.dims[d.key], thin = v.certainty === "insufficient", none = v.certainty === "none";
     const note = none ? "" : thin ? `${answers(v.n)} so far: ${ENOUGH} needed for a score` : `${answers(v.n)}${v.assisted ? `, ${v.assisted} after feedback` : ""} · ${CERTAINTY[v.certainty]}`;
-    return `<li class="${none ? "none" : thin ? "thin" : ""}"><div class="mx-top"><b>${d.label}</b><em>${none ? "Not tested yet" : thin ? `~${pct(v.value)}` : pct(v.value)}</em></div>
+    return `<li class="${none ? "none" : thin ? "thin" : ""}"><div class="mx-top"><b>${d.label}</b><em>${none ? `Needs ${ENOUGH} answers` : thin ? `~${pct(v.value)}` : pct(v.value)}</em></div>
       ${none ? "" : `<span class="mx-bar"><i style="width:${Math.round(v.value * 100)}%" class="${!thin && v.value >= 0.7 ? "ok" : ""}"></i></span><small>${esc(note)}</small>`}</li>`;
   }).join("");
   const missing = SIX.filter((d) => ["none", "insufficient"].includes(p.dims[d.key].certainty));

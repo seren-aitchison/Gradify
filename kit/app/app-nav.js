@@ -353,7 +353,9 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
     if (trail.length === 1 && route !== "today") trail.push({ label: (route !== "cards" && title) || { cards: "Your Gradify", make: "Studio", me: "Me", examq: "Exam practice" }[route] || (route[0].toUpperCase() + route.slice(1)).replace(/-/g, " "), href: `#/${route}` });
     upHref = trail.at(-2)?.href || home;
     crumbs.querySelector(".lo-back").hidden = route === "today";
+    document.body.dataset.screen = route;
     const place = currentPlace(trail), on = pinned(place.href);
+    crumbs.classList.toggle("root", ["today", "goals", "make", "me"].includes(route));   // a tab's own front page needs no trail
     crumbs.classList.toggle("deep", Boolean(title) && trail.length > 2);
     crumbs.querySelector(".lo-cr").innerHTML = `<ol>${trail.map((c, i) => i === trail.length - 1 ? `<li><span aria-current="page">${esc(c.label)}</span></li>` : `<li><a href="${esc(c.href)}">${esc(c.label)}</a></li>`).join("")}</ol>
       <button type="button" class="lo-pin" data-pin aria-pressed="${on}" title="${on ? "Unpin" : "Pin"} this to your sidebar">${uiIcon(on ? "pinned" : "pin")}<span>${on ? "Pinned" : "Pin"}</span></button>${inPane ? "" : `<button type="button" class="lo-sidebtn" data-side aria-pressed="${sideWin.isOpen()}" title="${sideWin.isOpen() ? "Close the side window" : "Open a side window"}">${uiIcon("split")}<span>Side window</span></button>`}`;

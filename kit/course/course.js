@@ -2066,9 +2066,14 @@ export function mountCourse(root, cfg) {
         <ol class="ls-prog" aria-label="Step ${n + 1} of ${steps.length}">${steps.map((x, k) => `<li class="${k < n ? "done" : k === n ? "here" : ""}"><a href="${href(k)}" tabindex="${k <= (S.step[id] || 0) ? 0 : -1}" aria-label="Step ${k + 1}${k === n ? " (current)" : ""}"></a></li>`).join("")}</ol>
         <a class="ls-close" href="#/lesson/${id}?notes" data-lview="notes" aria-label="Leave step-by-step and read as notes" title="Read as notes">${ic("notes")}</a></header>
       <div class="ls-body">${body}</div>
-      ${primary ? `<footer class="ls-foot"><a class="btn btn-light lg ls-go${needsAnswer ? " off" : ""}" href="${href(n + 1)}" ${needsAnswer ? 'aria-disabled="true"' : ""}>${esc(primary)}</a>${needsAnswer ? `<p class="ls-why">Answer ${needsAnswer === 1 ? "the question" : "each question"} to continue</p>` : ""}</footer>` : ""}
+      ${primary ? `<footer class="ls-foot"><a class="btn btn-light lg ls-go${needsAnswer ? " off" : ""}" href="${href(n + 1)}" ${needsAnswer ? 'aria-disabled="true"' : ""}>${esc(needsAnswer ? "Check understanding" : primary)}</a>${needsAnswer ? `<p class="ls-why">${needsAnswer === 1 ? "One quick question" : `${needsAnswer} quick questions`}, then carry on</p>` : ""}</footer>` : ""}
     </article>`;
     root.classList.add("co-stepmode");
+    if (document.documentElement.dataset.native && !document.querySelector(".ls-read")) {
+      const line = document.createElement("i"); line.className = "ls-read"; line.setAttribute("aria-hidden", "true"); document.body.append(line);
+      const mark = () => { const max = document.documentElement.scrollHeight - innerHeight; line.style.scale = `${root.classList.contains("co-stepmode") && max > 0 ? Math.min(1, scrollY / max) : 0} 1`; };
+      addEventListener("scroll", mark, { passive: true }); addEventListener("hashchange", () => requestAnimationFrame(mark));
+    }
     LZ.vis.hydrateDiagrams(main); mountIxSlots(main); glassIcons(main, cfg.site).catch(() => {});
     // Continue unlocks once every question on the step has an answer (right or wrong: the feedback teaches)
     const answered = new Set(), go_ = main.querySelector(".ls-go");
@@ -2080,7 +2085,7 @@ export function mountCourse(root, cfg) {
       const box = main.querySelector(`.aq[data-key="${CSS.escape(it.key)}"]`);
       if (s.kind === "block" && !res.correct && !res.self && box && !box.querySelector(".ls-rethink")) { box.insertAdjacentHTML("beforeend", `<div class="ls-rethink" role="note"><b>Before you go on</b>${pits.length ? `<p>A common slip here:</p><ul>${pits.map((x) => `<li>${inline(x)}</li>`).join("")}</ul>` : ""}<p><button type="button" class="ls-tool" data-reread>${ic("book")} Re-read the explanation</button></p></div>`);
         box.querySelector("[data-reread]").addEventListener("click", () => { const t = main.querySelector(".ls-teach"); t?.scrollIntoView({ behavior: "smooth", block: "start" }); t?.setAttribute("tabindex", "-1"); t?.focus({ preventScroll: true }); }); }
-      if (go_ && answered.size >= needsAnswer) { go_.classList.remove("off"); go_.removeAttribute("aria-disabled"); main.querySelector(".ls-why")?.remove(); }
+      if (go_ && answered.size >= needsAnswer) { go_.classList.remove("off"); go_.removeAttribute("aria-disabled"); go_.textContent = primary; main.querySelector(".ls-why")?.remove(); }
     });
     go_?.addEventListener("click", (e) => { if (go_.classList.contains("off")) { e.preventDefault(); main.querySelector(".ls-q .aq, .ls-q")?.scrollIntoView({ behavior: "smooth", block: "center" }); } });
     main.querySelector("[data-capture]")?.addEventListener("click", (e) => saveLesson(l, N, e.currentTarget));

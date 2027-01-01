@@ -1489,6 +1489,7 @@ async function renderStudy(arg) {
   const total = queue.length;
   const results = { again: 0, hard: 0, good: 0, easy: 0 };
   let i = 0, shown = false, sure = null, t0 = Date.now(), xp = 0;
+  let sureN = 0, sureRight = 0;   // felt sure against got it, shown at the end
   const again = [];
   let attempt = "";
   let grade = null;   // how close a typed answer was (kit/learning/typed.js), once the card is turned over
@@ -1504,7 +1505,7 @@ async function renderStudy(arg) {
     const deep = c.kind === "why" || c.kind === "apply";
     view.innerHTML = `<section class="study-session">
       <div class="sess-top"><a href="${kb ? kb.back : topicKey ? `#/topic/${encodeURIComponent(topicKey)}` : deckId ? `#/deck/${deckId}` : "#/today"}" class="back">✕ End</a><span class="goal-bar"><i style="width:${(i / total) * 100}%"></i></span><span class="sub">${Math.min(i + 1, total)} / ${total}${practice ? " · practice" : ""}${topicName ? ` · ${esc(topicName)}` : ""}${ordered ? ` · <span title="Fading and important cards first, foundations before what builds on them, topics mixed">ordered by Gradify</span>` : ""}</span></div>
-      <article class="flash-card ${shown ? "shown" : ""}" aria-live="polite">
+      <article class="flash-card ${shown ? "shown" : "enter"}${queue.length - i > 2 ? " peek-2" : queue.length - i > 1 ? " peek-1" : ""}" aria-live="polite">
         <span class="fc-icon" data-g3d="${esc(`${c.topic || ""} ${c.front}`)}" data-g3d-size="58"></span>
         <span class="kicker">${deep ? `<b class="kind-tag ${c.kind}">${c.kind === "why" ? "Explain" : "Apply"}</b>` : ""}${esc(c.topic || "")}${c.reps ? "" : " · new"}</span>
         ${c._front ? `<div class="fc-front fc-img">${shown ? c._back : c._front}</div>` : `<p class="fc-front">${esc(c.front)}</p>`}
@@ -1529,6 +1530,7 @@ async function renderStudy(arg) {
     const reschedule = !practice && (!topicKey || !c.reps || isDue(c) || r === "again");
     const next = reschedule ? schedule(c, r, kb?.examDate ? { ...srsOpts(), examDate: kb.examDate } : srsOpts()) : {};
     results[r]++; answeredSoFar++;
+    if (sure === "sure") { sureN++; if (r !== "again") sureRight++; }
     xp += r === "again" ? 1 : 2;
     record(store, answerEvent(c, { rating: r, confidence: sure, ms: Date.now() - t0, mode: practice ? "practice" : "scheduled", site: profile.site }));
     const forgot = forgotEvent(c, r, profile.site); if (forgot) record(store, forgot);
@@ -1573,6 +1575,7 @@ async function renderStudy(arg) {
         <div><b>${s.due.length}</b><span>still due</span></div>
         <div class="g-pts"><b>Level ${levelOf(s.xp)}</b><span>${s.xp} XP</span></div>
       </div>
+      ${sureN ? `<p class="sub cal-line">You said “I know it” ${sureN} ${sureN === 1 ? "time" : "times"} and got ${sureRight} of ${sureN === 1 ? "it" : "them"} right.</p>` : ""}
       <div class="rate-sum">${RATINGS.map((r) => `<span class="r-${r}"><b>${results[r]}</b>${r}</span>`).join("")}</div>
       ${topicKey ? `<div class="row-actions"><a class="btn btn-primary lg" href="#/topic/${encodeURIComponent(topicKey)}"><span>See ${esc(topicName)}'s mastery</span></a><a class="btn btn-ghost lg" href="#/today"><span>Back to Today</span></a></div>`
         : `<div class="row-actions"><a class="btn btn-primary lg" href="#/today"><span>Back to Today</span></a><a class="btn btn-ghost lg" href="#/progress"><span>See progress</span></a></div>`}
@@ -1599,7 +1602,7 @@ async function renderStudy(arg) {
     if (!shown) attempt = view.querySelector("#typed, #attempt")?.value ?? attempt;
     if (e.target.closest("#reveal")) { reveal(); return; }
     const sb = e.target.closest("[data-sure]");
-    if (sb) { haptic("tap"); sure = sb.dataset.sure; reveal(); return; }
+    if (sb) { haptic(sb.dataset.sure === "sure" ? "thud" : "tap"); sure = sb.dataset.sure; reveal(); return; }
     const r = e.target.closest("[data-r]");
     if (r) rate(r.dataset.r);
   }, { signal: session.signal });
@@ -2195,7 +2198,7 @@ async function renderTopic(arg) {
     </article>
     <div class="prog-grid">
       <article class="panel glass"><div class="panel-head"><h3>Mastery profile</h3><span class="pill-dark">from your answers</span></div>
-        ${sixHtml(t.six, { how: SIX_HOW })}${calibrationHtml(t.six)}
+        ${sixHtml(t.six, { how: SIX_HOW })}${calibrationHtml(t.six)}${t.next.kind !== "done" && Object.values(t.six.dims).some((v) => v.certainty === "none") ? `<a class="btn btn-primary mx-go" href="${stepHref(t)}"><span>Practise to fill the gaps</span></a>` : ""}
       </article>
       <div class="topic-side">
         ${t.misconceptions.length ? `<article class="panel glass warn-card"><div class="panel-head"><h3>Possible misconceptions</h3></div>

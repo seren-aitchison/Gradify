@@ -23,7 +23,7 @@ function beam(view) {
 function orbit(view) {
   const find = view.querySelector('input[placeholder="Find a tool"]');
   if (!find || view.querySelector(".g-orbit")) return;
-  const ring = (cls, names) => `<div class="go-ring ${cls}">${names.map((n, i) => `<span style="--a:${Math.round((360 / names.length) * i)}deg"><i>${icon(n)}</i></span>`).join("")}</div>`;
+  const ring = (cls, names) => `<div class="go-ring ${cls}">${names.map((n, i) => `<span data-i="${n}" style="--a:${Math.round((360 / names.length) * i)}deg"><i>${icon(n)}</i></span>`).join("")}</div>`;
   (find.closest("label, form, .ph-search, div:not(#view)") || find).before(make(view.ownerDocument, "g-orbit", `${ring("one", ["upload", "layers", "calendar"])}${ring("two", ["brain", "checklist", "flame", "clock", "sparkles"])}<span class="go-g">${G}</span>`));
 }
 

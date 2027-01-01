@@ -3029,7 +3029,8 @@ body:has(.co-modal) .cx-dock { visibility: hidden; }
 .ls[data-step="orient"] .ls-kicker, .ls[data-step="next"] .ls-kicker { padding: 0; background: none; }
 :root[data-theme="dark"] .ls[data-step] .ls-kicker, :root[data-theme="dark"] .ls-check h2 { color: color-mix(in srgb, var(--k, var(--mute)) 35%, #fff); }
 .ls-q { margin: 0 0 18px; }
-.ls-foot { position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; display: grid; justify-items: center; gap: 6px; padding: 14px max(16px, env(safe-area-inset-right, 0px)) calc(14px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); background: linear-gradient(transparent, var(--bg, #fff) 30%); }
+.ls-foot { position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; display: grid; justify-items: center; gap: 6px; padding: 14px max(16px, env(safe-area-inset-right, 0px)) calc(14px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); background: var(--bg, #fff); border-top: 1px solid var(--line); }
+.ls[data-step] { padding-bottom: calc(150px + env(safe-area-inset-bottom, 0px)); }
 .ls-go { width: min(720px, 100%); justify-content: center; font-size: 17px; min-height: 54px; }
 /* locked Continue: solid, so the lesson text never shows through the button */
 :root .ls-go.btn-light.lg.off, .ls-go.off { opacity: 1; cursor: not-allowed; --glow: 0, 0, 0; background: color-mix(in srgb, var(--fg) 38%, var(--bg, #fff)); border-color: transparent; color: var(--bg, #fff); box-shadow: none; }
@@ -4403,3 +4404,12 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
 .ls-app { display: flex; align-items: center; gap: 2px; width: 100%; min-height: 48px; border-bottom: 1px solid var(--line); }
 .ls-app a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 9px; border-radius: 12px; color: var(--fg); text-decoration: none; font: 650 14px var(--sans); }
 .ls-app .ls-brand { margin-right: auto; padding-left: 0; gap: 8px; font-size: 19px; }
+
+/* the app's reading page: warm paper by day, deep slate at night, and room between the lines */
+:root[data-native] body:has(.co-stepmode) { --bg: hsl(40 43% 97%); background: var(--bg); }
+:root[data-native][data-theme="dark"] body:has(.co-stepmode) { --bg: hsl(216 18% 6%); }
+:root[data-native] .co-stepmode .ls-teach p, :root[data-native] .co-stepmode .ls-teach li { line-height: 1.72; }
+:root[data-native] .co-stepmode .ls-teach { font-variant-numeric: tabular-nums; }
+.ls-read { position: fixed; z-index: 30; left: 0; right: 0; top: env(safe-area-inset-top, 0px); height: 2px; background: var(--fg); transform-origin: 0 0; scale: 0 1; pointer-events: none; }
+body:not(:has(.co-stepmode)) .ls-read { display: none; }
+:root:root[data-native] .co.co-stepmode .ls-bar::before { content: ""; position: absolute; left: -24px; right: -24px; bottom: 100%; height: calc(env(safe-area-inset-top, 0px) + 2px); background: var(--bg, #fff); }
