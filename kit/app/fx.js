@@ -175,3 +175,88 @@ export function zoom(doc) {
   ], { duration: 420, easing: "cubic-bezier(.22, 1, .36, 1)" });
   if (run) run.onfinish = () => sheet.remove(); else sheet.remove();
 }
+
+// ---- Written for Gradify after ideas in React Bits (card stack, blur text), Cult UI (dynamic island) and
+// Magic UI (number ticker, shimmer button). No library code is included. ----
+
+/** A flashcard that behaves like a card: tap to turn it over, then throw it right (good) or left (again). */
+export function swipeCard(view) {
+  const card = view?.querySelector(".study-session .flash-card");
+  if (!card) return;
+  const doc = view.ownerDocument, win = doc.defaultView;
+  const rate = view.querySelector(".rate4");
+  card.classList.add("g-card");
+  if (!rate) { // not turned over yet
+    card.addEventListener("click", (e) => { if (!e.target.closest("input, textarea, button, a, label, summary")) view.querySelector("#reveal")?.click(); });
+    return;
+  }
+  card.classList.add("g-flipped");
+  const hint = doc.createElement("p"); hint.className = "g-swipe-hint"; hint.textContent = "Swipe right if you knew it, left to see it again";
+  rate.before(hint);
+  const stamp = doc.createElement("span"); stamp.className = "g-stamp"; stamp.setAttribute("aria-hidden", "true"); card.append(stamp);
+  let x0 = 0, y0 = 0, dx = 0, id = null, across = false;
+  const set = (d) => {
+    dx = d; const k = Math.min(1, Math.abs(d) / 110);
+    card.style.translate = `${d}px 0`; card.style.rotate = `${d / 28}deg`;
+    stamp.textContent = d > 0 ? "Good" : "Again"; stamp.dataset.side = d > 0 ? "good" : "again"; stamp.style.opacity = String(k);
+  };
+  card.addEventListener("pointerdown", (e) => { if (e.target.closest("a, button, input, textarea")) return; id = e.pointerId; x0 = e.clientX; y0 = e.clientY; across = false; card.style.transition = "none"; });
+  card.addEventListener("pointermove", (e) => {
+    if (e.pointerId !== id) return;
+    const x = e.clientX - x0, y = e.clientY - y0;
+    if (!across) { if (Math.abs(x) < 10 || Math.abs(x) < Math.abs(y)) return; across = true; card.setPointerCapture?.(id); }
+    set(x);
+  });
+  const end = (e) => {
+    if (e.pointerId !== id) return;
+    id = null; card.style.transition = "";
+    const btn = view.querySelector(`.rate4 [data-r="${dx > 0 ? "good" : "again"}"]`);
+    if (e.type === "pointerup" && across && Math.abs(dx) > 100 && btn) {
+      set(Math.sign(dx) * win.innerWidth); card.style.opacity = "0";
+      win.setTimeout(() => btn.click(), 180);
+    } else if (dx) { set(0); }
+  };
+  card.addEventListener("pointerup", end); card.addEventListener("pointercancel", end);
+}
+
+const done = new WeakSet();
+// headlines come into focus a word at a time. Gradient-filled lettering is left alone: splitting it would blank it
+function words(h) {
+  if (done.has(h) || h.children.length || still(h.ownerDocument.defaultView)) return;
+  done.add(h);
+  if (h.ownerDocument.defaultView.getComputedStyle(h).backgroundClip === "text") return;
+  const parts = h.textContent.split(/(\s+)/);
+  h.textContent = "";
+  let i = 0;
+  for (const p of parts) {
+    if (!p.trim()) { h.append(p); continue; }
+    const s = h.ownerDocument.createElement("span"); s.className = "g-word"; s.style.animationDelay = `${i++ * 70}ms`; s.textContent = p; h.append(s);
+  }
+}
+function count(el) {
+  const win = el.ownerDocument.defaultView, m = /^(\d+)(%?)$/.exec(el.textContent.trim());
+  if (done.has(el) || !m || +m[1] < 2 || still(win)) return;
+  done.add(el);
+  const to = +m[1], from = win.performance.now();
+  const step = (now) => {
+    const k = Math.min(1, (now - from) / 700);
+    el.textContent = `${Math.round(to * (1 - (1 - k) ** 3))}${m[2]}`;
+    if (k < 1) win.requestAnimationFrame(step);
+  };
+  el.textContent = `0${m[2]}`; win.requestAnimationFrame(step);
+}
+let watching = false;
+/** Watches the screen area and brings each newly drawn headline, number and flashcard to life. */
+export function liven(view) {
+  if (watching || !view) return;
+  watching = true;
+  const win = view.ownerDocument.defaultView;
+  const run = () => {
+    view.querySelectorAll("h1, .pt-hero h2").forEach(words);
+    view.querySelectorAll(".st-pie li b, .st-meters b").forEach(count);
+    const card = view.querySelector(".study-session .flash-card:not(.g-card)");
+    if (card) swipeCard(view);
+  };
+  new win.MutationObserver(run).observe(view, { childList: true, subtree: true });
+  run();
+}

@@ -4033,3 +4033,29 @@ body.app-body::before { content: ""; position: fixed; inset: 0; z-index: -1; poi
 .gt-note button { min-height: 36px; padding: 0 14px; border-radius: 12px; border: 1px solid hsl(0 0% 100% / .55); background: transparent; color: hsl(0 0% 100%); font: 600 13.5px var(--sans); cursor: pointer; }
 .gt-note .gt-next { background: hsl(0 0% 100%); border-color: hsl(0 0% 100%); color: var(--note); }
 @media (prefers-reduced-motion: reduce) { .gt-hole { transition: none; } .gt-note.is-in { animation: none; } }
+
+/* ---------- Flashcards you can tap and throw ---------- */
+:root:root body .study-session .flash-card.g-card { touch-action: pan-y; transition: translate .28s cubic-bezier(.22, 1, .36, 1), rotate .28s cubic-bezier(.22, 1, .36, 1), opacity .2s; filter: drop-shadow(0 7px 0 color-mix(in srgb, #4641ff 30%, var(--bg))) drop-shadow(0 7px 0 color-mix(in srgb, #f055dd 18%, var(--bg))); margin-bottom: 20px; position: relative; }
+@media (prefers-reduced-motion: no-preference) {
+  .study-session .flash-card.g-card:not(.g-flipped) { animation: g-deal .34s cubic-bezier(.22, 1, .36, 1) backwards; }
+  .study-session .flash-card.g-flipped { animation: g-flip .45s cubic-bezier(.34, 1.25, .64, 1) backwards; }
+}
+@keyframes g-deal { from { opacity: 0; scale: .93; } }
+@keyframes g-flip { from { transform: perspective(900px) rotateY(-88deg); } }
+.g-stamp { position: absolute; top: 14px; left: 14px; padding: 4px 12px; border-radius: 10px; border: 2px solid currentColor; font: 800 15px var(--sans); opacity: 0; pointer-events: none; color: #15803d; background: var(--bg); }
+.g-stamp[data-side="again"] { color: #dc2626; left: auto; right: 14px; }
+.g-swipe-hint { margin: 0 0 8px; text-align: center; font-size: 12.5px; color: var(--fg); opacity: .72; }
+/* ---------- The way back to a session, as an island ---------- */
+:root:root:root body .ss-pill { display: flex; align-items: center; gap: 9px; min-height: 40px; padding: 6px 16px 6px 10px; border-radius: 999px; border: 0; background: #0d0e16; color: hsl(0 0% 100%); box-shadow: 0 10px 22px -12px rgba(0, 0, 0, .65); }
+.ss-pill svg { width: 24px; height: 24px; flex: none; rotate: -90deg; fill: none; stroke-width: 3; }
+.ss-pill circle { stroke: hsl(0 0% 100% / .22); }
+.ss-pill circle.on { stroke: #ffb020; stroke-linecap: round; }
+@media (prefers-reduced-motion: no-preference) { .ss-pill { animation: g-island .55s cubic-bezier(.34, 1.4, .64, 1) backwards; } }
+@keyframes g-island { from { scale: .5 .8; opacity: 0; } }
+/* ---------- Headlines into focus, and a shine across the main buttons ---------- */
+.g-word { display: inline-block; animation: g-word .55s cubic-bezier(.22, 1, .36, 1) backwards; }
+@keyframes g-word { from { opacity: 0; filter: blur(9px); translate: 0 8px; } }
+@media (prefers-reduced-motion: no-preference) {
+  :root:root:root body #view#view#view :is(.pt-next .ph-cta, .onb-go) { background-image: linear-gradient(110deg, transparent 38%, color-mix(in srgb, #8c7bff 55%, transparent) 50%, transparent 62%) !important; background-size: 260% 100% !important; animation: g-shine 3.6s ease-in-out infinite; }
+}
+@keyframes g-shine { 0% { background-position: 120% 0; } 55%, 100% { background-position: -60% 0; } }

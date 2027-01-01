@@ -98,7 +98,9 @@ export function sessionPill(name) {
   document.querySelector(".ss-pill")?.remove();
   const s = active(); if (!s || name === "session") return;
   const a = document.createElement("a"); a.className = "ss-pill"; a.href = "#/session";
-  a.textContent = `Back to your session · ${s.i + 1} of ${s.steps.length} ›`;
+  // a small dark island: a ring for how far through, and the way back
+  const done = Math.round((s.i / Math.max(1, s.steps.length)) * 100);
+  a.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle class="on" cx="12" cy="12" r="9" pathLength="100" stroke-dasharray="${Math.max(6, done)} 100"/></svg><span>Back to your session · ${s.i + 1} of ${s.steps.length} ›</span>`;
   const view = document.getElementById("view");
   if (view) view.before(a); else document.body.append(a);
 }

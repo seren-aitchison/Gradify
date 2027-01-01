@@ -506,7 +506,7 @@ function arrive() {
   clearTimeout(arriveTimer);
   view.dataset.dir = direction();
   guide();
-  import("./fx.js").then((fx) => { fx.watchTaps(document); fx.zoom(document); }).catch(() => {});
+  import("./fx.js").then((fx) => { fx.watchTaps(document); fx.zoom(document); fx.liven(view); }).catch(() => {});
   view.classList.remove("g-enter"); void view.offsetWidth; view.classList.add("g-enter");
   arriveTimer = setTimeout(() => view.classList.remove("g-enter"), 1000);
 }
