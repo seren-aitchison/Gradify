@@ -62,7 +62,7 @@
 .sub-badge:hover { background: rgba(var(--ink-rgb), .08); }
 .sub-hero h1 { margin: 26px 0 0; font-size: clamp(38px, 4.5vw, 72px); line-height: 1.03; letter-spacing: -.045em; font-weight: 700; }
 .sub-hero h1 > span { display: block; white-space: nowrap; }
-.sub-hero h1 .fade { color: #fff; }
+.sub-hero h1 .fade { color: var(--fg); }
 .sub-hero .lede { margin: 26px 0 0; max-width: 31em; font-size: clamp(16px, 1.6vw, 19px); line-height: 1.6; color: var(--mute); }
 .sub-ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; }
 .sub-ctas .btn { font-size: 17px; padding: 15px 26px; }
