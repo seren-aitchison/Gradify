@@ -1,0 +1,82 @@
+// Pharmacy diagrams: pharm-flow (numbered steps in order), pharm-columns (things compared side by side)
+// and pharm-timeline (dated changes in date order). Checks tie every box back to the lesson text.
+import { register, text, line, arrow, wrap, col, check } from "./renderers.js";
+
+const TONES = ["a1", "a4", "a3", "a2", "a5"];
+const tone = (i) => col(TONES[i % TONES.length]);
+// how many characters fit a width at a size
+const fit = (w, size) => Math.max(8, Math.floor(w / (size * 0.58)));
+const lines = (x, y, s, w, { size = 13, weight = 500, anchor = "start", fill } = {}) => {
+  const ls = wrap(s, fit(w, size)), lh = size * 1.32;
+  return { svg: ls.map((l, i) => text(x, y + lh / 2 + i * lh, l, { size, weight, anchor, ...(fill ? { fill } : {}) })).join(""), h: ls.length * lh };
+};
+const box = (x, y, w, h, c, o = 0.08) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="${c}" fill-opacity="${o}" stroke="${c}" stroke-width="1.8"/>`;
+const badge = (x, y, n, c) => `<circle cx="${x}" cy="${y}" r="13" fill="${c}"/>` + text(x, y + 0.5, String(n), { size: 13, weight: 800, fill: "#fff" });
+
+function flow(spec, W) {
+  let y = 10, out = "";
+  const x = 10, w = W - 20;
+  spec.steps.forEach((s, i) => {
+    const c = tone(i), t = lines(x + 48, y + 10, s.title, w - 62, { size: 14, weight: 700 });
+    const d = lines(x + 48, y + 12 + t.h, s.detail, w - 62, { size: 13 });
+    const h = t.h + d.h + 24;
+    out += box(x, y, w, h, c) + badge(x + 24, y + h / 2, i + 1, c) + t.svg + d.svg;
+    y += h;
+    if (i < spec.steps.length - 1) { out += arrow(W / 2, y + 2, W / 2, y + 24, { stroke: col("line"), w: 2, head: 9 }); y += 26; }
+  });
+  return { s: out, H: y + 10 };
+}
+
+function columns(spec, W, narrow) {
+  const per = narrow ? 1 : Math.min(spec.per || 3, spec.columns.length), gap = 14, w = (W - 20 - gap * (per - 1)) / per;
+  let y = 10, out = "";
+  for (let r = 0; r < spec.columns.length; r += per) {
+    const cells = spec.columns.slice(r, r + per).map((c, j) => {
+      const x = 10 + j * (w + gap), colour = tone(r + j);
+      const t = lines(x + w / 2, y + 12, c.title, w - 20, { size: 15, weight: 800, anchor: "middle", fill: colour });
+      let cy = y + 12 + t.h + 10, body = line(x + 14, cy - 5, x + w - 14, cy - 5, { stroke: colour, w: 1.2 });
+      for (const item of c.items) {
+        const b = lines(x + 24, cy + 2, item, w - 36, { size: 13 });
+        body += `<circle cx="${x + 14}" cy="${cy + 11}" r="3" fill="${colour}"/>` + b.svg;
+        cy += b.h + 8;
+      }
+      return { x, colour, svg: t.svg + body, h: cy - y + 4 };
+    });
+    const h = Math.max(...cells.map((c) => c.h));
+    out += cells.map((c) => box(c.x, y, w, h, c.colour, 0.07) + c.svg).join("");
+    y += h + gap;
+  }
+  return { s: out, H: y };
+}
+
+function timeline(spec, W, narrow) {
+  const dateW = narrow ? 82 : 150, axis = dateW + 22;
+  let y = 12, out = "";
+  const dots = [];
+  spec.events.forEach((e, i) => {
+    const c = tone(i), d = lines(dateW, y + 8, e.label, dateW - 8, { size: 13, weight: 800, anchor: "end", fill: c });
+    const w = W - axis - 30, t = lines(axis + 30, y + 8, e.text, w - 20, { size: 13 });
+    const h = Math.max(d.h, t.h) + 18;
+    out += box(axis + 20, y, w, h, c) + d.svg + t.svg;
+    dots.push([y + h / 2, c]);
+    y += h + 14;
+  });
+  out = line(axis, dots[0][0], axis, dots.at(-1)[0], { stroke: col("line"), w: 2.5 }) + out + dots.map(([cy, c]) => `<circle cx="${axis}" cy="${cy}" r="7" fill="${c}"/>`).join("");
+  return { s: out, H: y };
+}
+
+// every box names a phrase from the lesson (its `key`), so a diagram can't drift from the text beside it
+const keyed = (items, lessonText) => {
+  // the drafts' checker renders a spec without its lesson; the library build passes the lesson
+  if (!lessonText) return check("every part names its phrase in the lesson", items.every((s) => s.key));
+  const t = lessonText.replace(/^DIA:.*$/gm, "").replace(/\*\*/g, "").toLowerCase();
+  const missing = items.filter((s) => !s.key || !t.includes(s.key.toLowerCase())).map((s) => s.key || "(no key)");
+  return check("every part of the diagram is taught in the lesson", !missing.length, missing.join("; "));
+};
+const unique = (names) => check("no repeated parts", new Set(names).size === names.length, names.join("; "));
+
+register({
+  "pharm-flow": { draw: flow, widths: [707, 380], checks: (s, t) => [check("two or more steps", s.steps.length > 1), unique(s.steps.map((x) => x.title)), keyed(s.steps, t)] },
+  "pharm-columns": { draw: columns, widths: [707, 380], checks: (s, t) => [check("two or more columns", s.columns.length > 1), unique(s.columns.map((x) => x.title)), keyed(s.columns, t)] },
+  "pharm-timeline": { draw: timeline, widths: [707, 380], checks: (s, t) => [check("dates are in order", s.events.every((e, i) => !i || e.date >= s.events[i - 1].date)), unique(s.events.map((x) => x.text)), keyed(s.events, t)] },
+});
