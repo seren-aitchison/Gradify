@@ -75,3 +75,12 @@ test("both phone builds install the plugins the site uses, and Sign in with Appl
   const m = readFileSync(new URL("../kit/app/main.js", import.meta.url), "utf8"); assert.equal((m.match(/id="(save-)?apple" data-ios-only/g) || []).length, 2);
   assert.match(readFileSync(new URL("../kit/styles/components.css", import.meta.url), "utf8"), /html:not\(\[data-platform="ios"\]\) \[data-ios-only\]/);
 });
+
+test("the iPhone app declares a scene, so it opens when built with the current SDK", () => {
+  const plist = readFileSync(new URL("../ios/App/App/Info.plist", import.meta.url), "utf8");
+  const swift = readFileSync(new URL("../ios/App/App/AppDelegate.swift", import.meta.url), "utf8");
+  assert.match(plist, /<key>UIApplicationSceneManifest<\/key>/);
+  assert.match(plist, /\$\(PRODUCT_MODULE_NAME\)\.SceneDelegate/);
+  // with a scene, iOS sends these to the scene delegate, never the app delegate
+  for (const f of [/class SceneDelegate: UIResponder, UIWindowSceneDelegate/, /openURLContexts/, /continue userActivity: NSUserActivity/, /performActionFor shortcutItem/]) assert.match(swift, f);
+});
