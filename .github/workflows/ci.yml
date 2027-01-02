@@ -39,6 +39,18 @@ jobs:
       - name: Tests
         run: npm test
 
+      - name: The 3D studios typecheck, build, and match what's committed
+        # platform/ (TypeScript, React, Astro) builds into universe/, which is published as it is
+        run: |
+          npm ci --prefix platform --no-audit --no-fund
+          npm run --prefix platform build
+          npm run --prefix platform check
+          test -z "$(git status --porcelain -- universe platform/public)" || {
+            echo "::error::universe/ is out of date. Run npm run build in platform/, then commit."
+            git status --short -- universe platform/public
+            exit 1
+          }
+
       - name: Release statuses match content
         run: node scripts/audit-sites.mjs
 

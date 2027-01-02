@@ -1,0 +1,45 @@
+---
+import "../styles/global.css";
+interface Props { title: string; description: string; here: "universe" | "molecules" | "graph" | "waves" }
+const { title, description, here } = Astro.props;
+const base = "/universe/";
+const tabs = [
+  ["universe", "Universe", base],
+  ["molecules", "Molecules", `${base}molecules/`],
+  ["graph", "Surfaces", `${base}graph/`],
+  ["waves", "Waves", `${base}waves/`],
+] as const;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Gradify" />
+    <meta property="og:image" content="https://getgradify.com/assets/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#05060f" />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/assets/fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin />
+  </head>
+  <body>
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 glass px-4 py-2">Skip to content</a>
+    <header class="fixed inset-x-0 top-0 z-30 flex items-center justify-between gap-2 p-3">
+      <a href="/" aria-label="Gradify home" class="glass px-3 py-2 text-sm font-semibold">G<span class="hidden sm:inline">radify</span></a>
+      <nav aria-label="Studios" class="glass flex gap-0.5 p-1 text-[13px] sm:gap-1 sm:text-sm">
+        {tabs.map(([id, label, href]) => (
+          <a href={href} aria-current={id === here ? "page" : undefined} class="rounded-xl px-2 py-1.5 sm:px-2.5 text-white/70 hover:text-white aria-[current=page]:bg-white aria-[current=page]:text-black">{label}</a>
+        ))}
+      </nav>
+    </header>
+    <main id="main" class="relative h-dvh w-full overflow-hidden"><slot /></main>
+  </body>
+</html>

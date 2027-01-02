@@ -1,0 +1,8 @@
+---
+import Stage from "../layouts/Stage.astro";
+import Molecules from "../components/Molecules.tsx";
+---
+<Stage title="3D molecules you can turn and inspect · Gradify" description="Turn checked 3D molecules, switch between ball-and-stick, space-filling and charge views, and tap any atom." here="molecules">
+  <Molecules client:only="react"><p slot="fallback" class="grid h-full place-items-center text-white/70">Loading…</p></Molecules>
+  <noscript><p class="absolute inset-x-6 top-24">This needs JavaScript.</p></noscript>
+</Stage>

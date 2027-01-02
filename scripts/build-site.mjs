@@ -29,6 +29,8 @@ export const PUBLISH = {
   // folders published whole, apart from EXCLUDE.inside. Sub-site folders (lawgradify/, medgradify/ …) are matched by
   // name and must each be registered in kit/core/site.js.
   folders: ["assets", "kit", "sitemaps",
+    // the 3D studios, built from platform/ (Astro, React, Three.js)
+    "universe",
     // search pages written by scripts/build-seo.mjs (SEO_FOLDERS there)
     "tools", "guides", "compare", "glossary", "templates", "topics", "study-plan", "pdf-to-flashcards", "lecture-notes-to-mind-map", "notes-to-cheat-sheet",
     "checklists", "vs", "questions", "exam-traps", "verified", "exam-boards", "exam-prep", "subjects", "revision", "library", "changelog", "youtube-to-flashcards", "notes-to-study-chant", "notes-to-flashcards", "powerpoint-to-flashcards", "study-guide-maker", "what-is-a-good-gpa", "how-to-take-notes", "harvard-referencing", "gcse", "a-level", "set-texts", "poems", "reference", "how-to-memorise", "how-to-revise", "ap", "test-prep", "times-tables", "ks2", "worksheets", ".well-known", "terms", "research", "lessons", "features"],
@@ -44,6 +46,7 @@ export const EXCLUDE = {
     ".gitignore": "repository settings",
     ".mcp.json": "Claude Code MCP server settings",
     "README.md": "repository documentation",
+    "platform": "source of the 3D studios; what it builds into universe/ is what's published",
     "ios": "the iPhone app's Xcode project and Swift (docs/APPLE-APP-PLAN.md), built with Xcode, not the website",
     "capacitor.config.json": "the iPhone and Android app wrapper's settings (scripts/build-app.mjs, docs/APP-STORE.md), not the website",
     "extension": "the Chrome extension: packaged and published through the Chrome Web Store, not the website",

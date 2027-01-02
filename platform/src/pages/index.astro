@@ -1,0 +1,8 @@
+---
+import Stage from "../layouts/Stage.astro";
+import Universe from "../components/Universe.tsx";
+---
+<Stage title="Gradify Universe: every course and lesson as a 3D map" description="Fly through every Gradify course in 3D, search thousands of lessons and open any of them." here="universe">
+  <Universe client:only="react"><p slot="fallback" class="grid h-full place-items-center text-white/70">Mapping every lesson…</p></Universe>
+  <noscript><p class="absolute inset-x-6 top-24">The map needs JavaScript. <a class="underline" href="/explore.html">Browse every course as a list</a>.</p></noscript>
+</Stage>

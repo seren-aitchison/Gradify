@@ -1,0 +1,8 @@
+---
+import Stage from "../layouts/Stage.astro";
+import Surfaces from "../components/Surfaces.tsx";
+---
+<Stage title="3D graph plotter for functions of two variables · Gradify" description="Type z = f(x, y) and see the surface in 3D, with moving waves, saddles and normal curves." here="graph">
+  <Surfaces client:only="react"><p slot="fallback" class="grid h-full place-items-center text-white/70">Loading…</p></Surfaces>
+  <noscript><p class="absolute inset-x-6 top-24">This needs JavaScript.</p></noscript>
+</Stage>

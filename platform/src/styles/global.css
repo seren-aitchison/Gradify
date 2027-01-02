@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@font-face { font-family: "Inter"; src: url("/assets/fonts/Inter-Variable.woff2") format("woff2"); font-weight: 400 800; font-display: swap; }
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --color-void: #05060f;
+}
+
+html, body { margin: 0; height: 100%; background: var(--color-void); color: #f5f5f7; color-scheme: dark; }
+.glass { background: rgb(14 16 32 / .72); border: 1px solid rgb(255 255 255 / .1); border-radius: 16px; backdrop-filter: blur(18px) saturate(140%); }
+:focus-visible { outline: 2px solid #a29fff; outline-offset: 2px; }
+input[type="range"] { accent-color: #7c74ff; width: 100%; }

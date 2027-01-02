@@ -728,3 +728,10 @@ body.ds .hero-v2 :is(.ds-eyebrow, .ds-lead) { text-shadow: 0 0 10px var(--bg), 0
 
 /* the box has a border now, so the placeholder's margin no longer folds into it: without this it starts lower and jumps */
 .home-study [data-study-picker] > p:first-child { margin-top: 0; }
+
+/* the 3D studios teaser */
+.home-universe { display: block; max-width: 1080px; margin: 32px auto 0; border-radius: 12px; overflow: hidden; border: 1px solid var(--line-strong); }
+.home-universe img { display: block; width: 100%; height: auto; transition: transform .6s cubic-bezier(.28, .11, .32, 1); }
+.home-universe:hover img { transform: scale(1.025); }
+#universe .home-sample-links { justify-content: center; max-width: 1080px; margin-inline: auto; }
+@media (prefers-reduced-motion: reduce) { .home-universe img { transition: none; } .home-universe:hover img { transform: none; } }

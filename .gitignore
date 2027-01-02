@@ -38,3 +38,6 @@ app-www/
 # ios/ is committed: it holds the app's own Swift (Sign in with Apple, entitlements, privacy manifest). Its own .gitignore leaves out the bundled
 # web folder, Pods and build output. android/ is still generated each time.
 android/
+
+# the 3D studios' generated types (platform/)
+platform/.astro/

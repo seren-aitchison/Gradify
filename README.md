@@ -4,7 +4,7 @@
 
 The parent site for the Gradify family of learning sites. It links out to every Gradify site, plus TechGradify and Klerio.
 
-It's a plain static site with no build step: HTML, CSS and JavaScript modules.
+The site is static HTML, CSS and JavaScript modules that need no build step. The one exception is the 3D studios at /universe/ (TypeScript, React, Astro and Three.js): their source is in [platform/](platform/README.md), and what it builds is committed in `universe/`.
 
 Everything that Gradify's sub-sites share lives in **`kit/`, the Gradify Kit**: the study app, the notes pipeline, spaced repetition, the Mastery Engine, the 3D globe, the LifeOS components and the design system. This site uses the kit itself, so what's live here is what the sub-sites get. Every sub-site lives in its own folder here, at getgradify.com/<name>/ (for example getgradify.com/medgradify/), and uses the same `kit/`. Start one with `npm run new-site -- MedGradify`; see [kit/README.md](kit/README.md).
 
