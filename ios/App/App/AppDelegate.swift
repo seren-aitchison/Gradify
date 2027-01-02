@@ -42,7 +42,7 @@ public class GradifyWidgetPlugin: CAPPlugin, CAPBridgedPlugin {
     }
 }
 
-@UIApplicationMain
+@main
 class AppDelegate: UIResponder, UIApplicationDelegate {
 
     var window: UIWindow?
@@ -52,12 +52,10 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         return true
     }
 
-    /// Home Screen quick actions (press and hold the icon): handed to the page as com.getgradify.app://go/<screen>
-    func application(_ application: UIApplication, performActionFor shortcutItem: UIApplicationShortcutItem, completionHandler: @escaping (Bool) -> Void) {
-        if let path = shortcutItem.userInfo?["path"] as? String, let url = URL(string: "com.getgradify.app://" + path) {
-            _ = ApplicationDelegateProxy.shared.application(application, open: url, options: [:])
-        }
-        completionHandler(true)
+    /// Apps built with the iOS 27 SDK (Xcode 27) are stopped at launch unless they use the scene life cycle, so the window,
+    /// links, Spotlight results and quick actions all arrive in SceneDelegate below.
+    func application(_ application: UIApplication, configurationForConnecting connectingSceneSession: UISceneSession, options: UIScene.ConnectionOptions) -> UISceneConfiguration {
+        return UISceneConfiguration(name: "Default Configuration", sessionRole: connectingSceneSession.role)
     }
 
     func applicationWillResignActive(_ application: UIApplication) {
@@ -82,24 +80,6 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         // Called when the application is about to terminate. Save data if appropriate. See also applicationDidEnterBackground:.
     }
 
-    func application(_ app: UIApplication, open url: URL, options: [UIApplication.OpenURLOptionsKey: Any] = [:]) -> Bool {
-        // Called when the app was launched with a url. Feel free to add additional processing here,
-        // but if you want the App API to support tracking app url opens, make sure to keep this call
-        return ApplicationDelegateProxy.shared.application(app, open: url, options: options)
-    }
-
-    func application(_ application: UIApplication, continue userActivity: NSUserActivity, restorationHandler: @escaping ([UIUserActivityRestoring]?) -> Void) -> Bool {
-        // A deck found in Spotlight: remember which, and the page opens it (GradifyShortcuts, kit/native/shortcuts.js)
-        if userActivity.activityType == CSSearchableItemActionType, let id = userActivity.userInfo?[CSSearchableItemActivityIdentifier] as? String {
-            GradifyRoute.set(id)
-            return true
-        }
-        // Called when the app was launched with an activity, including Universal Links.
-        // Feel free to add additional processing here, but if you want the App API to support
-        // tracking app url opens, make sure to keep this call
-        return ApplicationDelegateProxy.shared.application(application, continue: userActivity, restorationHandler: restorationHandler)
-    }
-
     // Push notifications (@capacitor/push-notifications): hand the phone's token, or the failure, to the plugin
     func application(_ application: UIApplication, didRegisterForRemoteNotificationsWithDeviceToken deviceToken: Data) {
         NotificationCenter.default.post(name: .capacitorDidRegisterForRemoteNotifications, object: deviceToken)
@@ -109,4 +89,62 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         NotificationCenter.default.post(name: .capacitorDidFailToRegisterForRemoteNotifications, object: error)
     }
 
+}
+
+/// The app's one window. Each event is handed to Capacitor exactly as the app delegate used to hand it over.
+/// The class lives in this file so that the Xcode project needs no new file reference.
+class SceneDelegate: UIResponder, UIWindowSceneDelegate {
+
+    /// Filled by UIKit from Main.storyboard (UISceneStoryboardFile in Info.plist).
+    var window: UIWindow?
+
+    func scene(_ scene: UIScene, willConnectTo session: UISceneSession, options connectionOptions: UIScene.ConnectionOptions) {
+        // plugins that still look for the window on the app delegate find it there
+        (UIApplication.shared.delegate as? AppDelegate)?.window = window
+        // build the web view, and with it the plugins, before passing on whatever launched the app, or nobody is listening
+        window?.rootViewController?.loadViewIfNeeded()
+
+        open(connectionOptions.urlContexts)
+        connectionOptions.userActivities.forEach { handle($0) }
+        if let item = connectionOptions.shortcutItem { _ = handle(item) }
+    }
+
+    /// A link with the app's own scheme: sign-in returning from the browser, a widget or a Live Activity tap
+    func scene(_ scene: UIScene, openURLContexts URLContexts: Set<UIOpenURLContext>) {
+        open(URLContexts)
+    }
+
+    func scene(_ scene: UIScene, continue userActivity: NSUserActivity) {
+        handle(userActivity)
+    }
+
+    /// Home Screen quick actions (press and hold the icon) while the app is already running
+    func windowScene(_ windowScene: UIWindowScene, performActionFor shortcutItem: UIApplicationShortcutItem, completionHandler: @escaping (Bool) -> Void) {
+        completionHandler(handle(shortcutItem))
+    }
+
+    private func open(_ contexts: Set<UIOpenURLContext>) {
+        for context in contexts {
+            var options: [UIApplication.OpenURLOptionsKey: Any] = [.openInPlace: context.options.openInPlace]
+            if let source = context.options.sourceApplication { options[.sourceApplication] = source }
+            if let annotation = context.options.annotation { options[.annotation] = annotation }
+            _ = ApplicationDelegateProxy.shared.application(UIApplication.shared, open: context.url, options: options)
+        }
+    }
+
+    private func handle(_ userActivity: NSUserActivity) {
+        // A deck found in Spotlight: remember which, and the page opens it (GradifyShortcuts, kit/native/shortcuts.js)
+        if userActivity.activityType == CSSearchableItemActionType, let id = userActivity.userInfo?[CSSearchableItemActivityIdentifier] as? String {
+            GradifyRoute.set(id)
+            return
+        }
+        // Universal Links
+        _ = ApplicationDelegateProxy.shared.application(UIApplication.shared, continue: userActivity, restorationHandler: { _ in })
+    }
+
+    /// Quick actions are handed to the page as com.getgradify.app://go/<screen>
+    private func handle(_ shortcutItem: UIApplicationShortcutItem) -> Bool {
+        guard let path = shortcutItem.userInfo?["path"] as? String, let url = URL(string: "com.getgradify.app://" + path) else { return false }
+        return ApplicationDelegateProxy.shared.application(UIApplication.shared, open: url, options: [:])
+    }
 }
