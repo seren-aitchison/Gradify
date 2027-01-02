@@ -29582,14 +29582,14 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, Uni
 SRC: Pearson, BTEC National in Applied Human Biology specification, Unit 5 | standard | 2026-12-10 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
 
 ## Eukaryotes and prokaryotes
-TIER: Expert-reviewed
+TIER: AI-checked
 S: Every living thing is built from cells, and cells come in two basic designs. Eukaryotic cells, such as plant and animal cells, keep their DNA inside a nucleus; prokaryotic cells, such as bacteria, have no nucleus and are far smaller. Telling the two apart, and getting a feel for just how small cells are, underpins the rest of cell biology.
 LV: GCSE · Foundation and Higher
 O: Describe the features that plant and animal (eukaryotic) cells share
 O: Describe the structure of a bacterial (prokaryotic) cell and explain how to tell it apart from a eukaryotic cell
 O: Compare the sizes of cells using micrometres, standard form and orders of magnitude
-O: Describe the cell wall, capsule and shapes of bacteria, explain Gram staining, and compare bacteria with viruses
-O: Convert between milli, micro, nano and pico units, and calculate with numbers in standard form
+O: Going beyond AQA GCSE: describe the cell wall, capsule and shapes of bacteria, explain Gram staining, and compare bacteria with viruses
+O: Use the prefixes centi, milli, micro and nano (and pico, for Edexcel), and calculate with numbers in standard form
 REQ: aqa-gcse-biology:4.1.1.1.a @1
 REQ: aqa-gcse-biology:4.1.1.1.b @2
 REQ: aqa-gcse-biology:4.1.1.1.c @3
@@ -29603,6 +29603,7 @@ P: In a **eukaryotic cell**, the DNA is kept inside a **nucleus**, a compartment
 - **cytoplasm**, the jelly-like liquid inside, where most of the cell's chemical reactions take place
 - a **nucleus**, which holds the genetic material
 D: bio-gcse-eukaryotic-cell
+D: bio-gcse-eukaryotic-plant-cell
 P: Plant cells have some extra parts, such as a cell wall and chloroplasts; you will meet them in the next lesson. They don't change the design: what makes a cell eukaryotic is that its DNA is in a nucleus.
 ALT: analogy | Think of the DNA as a set of master plans. A eukaryotic cell is like a large office that keeps its plans locked in a separate room (the nucleus). A bacterium is like a one-room workshop: the plans are kept out on the bench, in the same space where the work happens.
 MS1@1: Which of these are found in both plant cells and animal cells? | Cell membrane ; Cytoplasm ; Nucleus | Cell wall ; Chloroplasts ; Plasmids | Plant and animal cells are both eukaryotic, so each one has a nucleus, with cytoplasm and a cell membrane around it. Cell walls and chloroplasts are found in plant cells but not animal cells, and plasmids are found in bacteria.
@@ -29627,6 +29628,7 @@ K: Look for a nucleus first: a nucleus means eukaryotic, no nucleus means prokar
 H: How small are cells? @3
 HOOK: A human egg cell is just about big enough to see without a microscope, as a tiny speck. How many bacteria, laid end to end, would stretch across it: about 3, 30 or 100?
 P: Cells are measured in **micrometres** (µm). There are 1000 micrometres in a millimetre, so a micrometre is a millionth of a metre. Very small things, such as viruses and the parts inside cells, are measured in **nanometres** (nm): 1000 nanometres make one micrometre.
+E: 1 cm = 10 mm
 E: 1 mm = 1000 µm
 E: 1 µm = 1000 nm
 E: 1 µm = 1 × 10^{-6} m
@@ -29659,30 +29661,31 @@ K: An order of magnitude is a factor of 10. Bacteria (about 1 µm) are one to tw
 IX: cell-scale
 M3@2,3: A student sees a cell 50 µm across with a nucleus and no cell wall, and says it is a bacterium because it is too small to see without a microscope. Which correction is right? | It has a nucleus, so it is eukaryotic, and it is 10 to 50 times bigger than most bacteria | It has no cell wall, so it is prokaryotic, but it is too big to be a bacterium | It has a nucleus, so it is a bacterium, as it is too small to be a plant or animal cell | Being too small to see by eye shows it is prokaryotic, whatever its structures | The nucleus decides it: this cell is eukaryotic. 50 µm is a normal size for a plant or animal cell and well over the 1–5 µm of bacteria. Nearly all cells are too small to see by eye, so that tells you nothing.
 SA2@3: Explain why scientists write cell sizes in standard form when comparing a virus, a bacterium and a human egg cell. | Their sizes cover a huge range, from about 1 × 10^{-7} m for a flu virus to about 1 × 10^{-4} m for an egg cell, so written in metres they need long strings of zeros that are easy to miscount. In standard form the power of ten shows the size at a glance, and subtracting powers of ten shows how many orders of magnitude apart two sizes are: the egg cell (10^{-4} m) is two orders of magnitude bigger than a bacterium (10^{-6} m). | The sizes span several orders of magnitude ; Avoids lots of zeros (long strings that are easy to miscount) ; The power of ten shows the size (at a glance) ; Subtracting powers of ten gives the orders of magnitude between two sizes
-H: Bacteria up close, and viruses @4
+H: Beyond AQA GCSE: bacteria up close, and viruses @4
+P: **Extra reading.** AQA GCSE Biology section 4.1.1.1 does not ask for anything in this part. Read it to stretch yourself, or skip to the units of size.
 P: An **electron microscope** shows much more detail than a light microscope, including the small **ribosomes** of bacteria and the **mitochondria** and **chloroplasts** of a plant cell such as a palisade cell.
 - **Cell wall**: in bacteria it is made of **peptidoglycan**, not the cellulose found in plant cell walls.
 - **Capsule** (slime layer): a sticky outer layer in some bacteria. It helps them stick to surfaces and protects them from drying out and from white blood cells.
 - **Gram staining**: **Gram-positive** bacteria have a thick peptidoglycan wall that keeps a purple stain. **Gram-negative** bacteria have a thin wall with an extra outer membrane, so they lose the purple and look pink.
 - Shapes: **cocci** are spheres, **bacilli** are rods and **spirilla** are spirals.
-- **Viruses** are not cells. A virus is a protein coat around DNA or RNA, with no cytoplasm, membrane or ribosomes. Most are about 20–300 nm across, so they can only be seen with an electron microscope.
+- **Viruses** are not cells. A virus is a protein coat around DNA or RNA, with no cytoplasm, membrane or ribosomes. Most are about 20–300 nm across. A light microscope cannot separate details closer than about 200 nm, so seeing what a virus looks like takes an electron microscope.
 - **Units**: each smaller unit is 1000 times smaller: 1 mm = 10⁻³ m, 1 µm = 10⁻⁶ m, 1 nm (**nanometre**) = 10⁻⁹ m and 1 pm (**picometre**) = 10⁻¹² m. A virus 100 nm across is 0.1 µm, or 1 × 10⁻⁷ m.
-D: bio-gcse-bacterial-cell
 M1@4: Which feature do bacteria have but viruses do not? | Ribosomes | Genetic material | A protein coat | A nucleus | Viruses have genetic material inside a protein coat, but no ribosomes; neither has a nucleus.
 K: Bacterial walls are **peptidoglycan**; Gram-positive walls are thick, Gram-negative are thin with an outer membrane. Shapes: **cocci**, **bacilli**, **spirilla**. **Viruses** are not cells: just nucleic acid in a protein coat.
 H: Converting units of size @5
 HOOK: A cell is about 0.00002 m across. Is there an easier way to write that?
-D: bio-gcse-cell-sizes
 P: Cells and the things inside them are tiny, so we use smaller units than the metre. Each unit has a **prefix** that tells you what power of ten it stands for.
+- **centi** (c) = 10⁻²: 1 cm = 0.01 m
 - **milli** (m) = 10⁻³: 1 mm = 0.001 m
 - **micro** (µ) = 10⁻⁶: 1 µm = 0.000 001 m
 - **nano** (n) = 10⁻⁹: 1 nm = 0.000 000 001 m
-- **pico** (p) = 10⁻¹²: 1 pm = 0.000 000 000 001 m
-P: Sizes are **quantitative** data, so knowing the **relationship** between the units matters in every calculation in this topic. Each prefix is **1000 times** smaller than the one before it, so in relation to the metre each step down adds three to the negative power. To change to a **smaller** unit, multiply by 1000 for each step; to change to a **larger** unit, divide by 1000 for each step. For example, 20 µm = 20 × 1000 nm = 20 000 nm, and 20 µm = 20 ÷ 1000 mm = 0.02 mm.
+- **pico** (p) = 10⁻¹²: 1 pm = 0.000 000 000 001 m (Edexcel asks for pico; AQA GCSE does not)
+P: Sizes are **quantitative** data, so knowing the **relationship** between the units matters in every calculation in this topic. A **centimetre** is 10 **millimetres**. From milli downwards, each prefix is **1000 times** smaller than the one before it. To change to a **smaller** unit, multiply; to change to a **larger** unit, divide. From mm to µm to nm, that is by 1000 for each step. For example, 20 µm = 20 × 1000 nm = 20 000 nm, and 20 µm = 20 ÷ 1000 mm = 0.02 mm.
 P: Writing sizes in **standard form** keeps the numbers simple. A cell 20 µm across is 2 × 10⁻⁵ m, and a virus 100 nm across is 1 × 10⁻⁷ m. To compare them, divide: (2 × 10⁻⁵) ÷ (1 × 10⁻⁷) = 2 × 10², so the cell is 200 times wider.
 !: "To go from mm to µm you divide by 1000." Micrometres are smaller units, so there are more of them: multiply by 1000 (1 mm = 1000 µm).
 M1@5: How many nanometres are there in 3 µm? | 3000 nm | 0.003 nm | 300 nm | 3 000 000 nm | Nanometres are 1000 times smaller than micrometres, so multiply by 1000: 3 × 1000 = 3000 nm.
-K: **milli** = 10⁻³, **micro** = 10⁻⁶, **nano** = 10⁻⁹, **pico** = 10⁻¹². Each step is a factor of **1000**: multiply going to a smaller unit, divide going to a larger one.
+M1@5: A leaf is 4 cm wide. How wide is it in millimetres? | 40 mm | 0.4 mm | 400 mm | 4000 mm | There are 10 mm in 1 cm, so 4 × 10 = 40 mm. The factor of 1000 applies between milli, micro and nano, not between centi and milli.
+K: **centi** = 10⁻², **milli** = 10⁻³, **micro** = 10⁻⁶, **nano** = 10⁻⁹. 1 cm = 10 mm; from milli downwards each step is a factor of **1000**.
 EXAM3#biology-u15-01-e1@2: Describe how the genetic material in a bacterial cell is different from the genetic material in an animal cell. | 3 | In an animal cell, the DNA is enclosed in a nucleus. A bacterial cell has no nucleus, so its DNA is not inside a nucleus: it lies free in the cytoplasm as a single loop. Bacteria may also have small rings of DNA called plasmids. | Animal cell: DNA inside a nucleus ; Bacterial cell: DNA not inside a nucleus (free in the cytoplasm) ; Bacterial DNA is a single loop ; Bacteria may have plasmids (small rings of DNA) | Saying bacteria have no DNA, rather than no nucleus ; Calling plasmids the bacterium's nucleus or main DNA ; Describing only the bacterium, with nothing about the animal cell |  | A describe question rewards accurate facts, one mark each. It asks for a difference, so say where the DNA is in both cells: in a nucleus in the animal cell, free in the cytoplasm in the bacterium. The single loop and the plasmids are the other marks.
 EXAM3#biology-u15-01-e2@1,2: Compare the structure of a eukaryotic cell with the structure of a prokaryotic cell. | 4 | Both have a cell membrane and cytoplasm, and both contain genetic material (DNA). In a eukaryotic cell the DNA is in a nucleus, but a prokaryotic cell has no nucleus. Prokaryotic DNA is a single loop, and there may be plasmids. Prokaryotic cells are much smaller than eukaryotic cells. | Both have a cell membrane ; Both have cytoplasm ; Both have genetic material (DNA) ; Nucleus (in eukaryotic cells only) ; Prokaryotic DNA is a single loop (and may have plasmids) ; Prokaryotic cells are much smaller | Giving only differences: "compare" needs at least one similarity ; Saying prokaryotic cells have no DNA ; Saying a cell wall shows a cell is prokaryotic, when plant cells have one too |  | Compare means similarities and differences, so the best answers pair them using words such as "both", "but" and "whereas". The nucleus is the difference examiners look for first; the DNA loop and the size difference earn the rest.
 EXAM3#biology-u15-01-e3@2: Explain why a cell that is 2 µm long, with a cell wall but no nucleus, cannot be a plant cell. | 3 | The cell has no nucleus, so it is prokaryotic, most likely a bacterium. Plant cells are eukaryotic, so a plant cell would have a nucleus. Bacteria have cell walls too, so having a cell wall does not show it is a plant cell. | Has no nucleus, so it is a bacterium (prokaryotic) ; → Plant cells are eukaryotic, so they would have a nucleus ; Bacteria have cell walls too, so a wall does not mean plant | Saying only that it is too small, without using the missing nucleus ; Saying "it has no nucleus" without linking it to what a plant cell would have |  | An explain question rewards reasons that are linked. The mark most often missed is the linking one: not just "it has no nucleus", but that a plant cell is eukaryotic and so would have one. The cell wall point shows why the obvious clue is a trap.
@@ -29695,9 +29698,10 @@ T: Cell wall | A layer outside the cell membrane that strengthens the cell; foun
 T: Plasmid | A small ring of DNA, separate from the main DNA loop, found in many bacteria
 T: Micrometre (µm) | One millionth of a metre (1 × 10^{-6} m); 1000 µm make 1 mm
 T: Order of magnitude | A factor of ten: two orders of magnitude bigger means about 100 times bigger
-T: Peptidoglycan | The substance that bacterial cell walls are made of
-T: Capsule | A sticky protective layer outside the cell wall of some bacteria
-T: Gram stain | A stain that sorts bacteria into Gram-positive and Gram-negative by the structure of their cell walls
+T: Centimetre (cm) | One hundredth of a metre (10⁻² m); 1 cm = 10 mm
+T: Peptidoglycan | Beyond AQA GCSE: the substance that bacterial cell walls are made of
+T: Capsule | Beyond AQA GCSE: a sticky protective layer outside the cell wall of some bacteria
+T: Gram stain | Beyond AQA GCSE: a stain that sorts bacteria into Gram-positive and Gram-negative by the structure of their cell walls
 T: Virus | A non-living particle of DNA or RNA inside a protein coat, which can only reproduce inside a host cell
 T: Nanometre (nm) | One thousand-millionth of a metre (10⁻⁹ m); 1000 nm = 1 µm
 T: Picometre (pm) | One million-millionth of a metre (10⁻¹² m); 1000 pm = 1 nm
@@ -29709,7 +29713,8 @@ Q: What should you look for first to decide if a cell is eukaryotic or prokaryot
 Q: How many micrometres are there in one millimetre? | 1000. One micrometre is 1 × 10^{-6} m.
 Q: How big are most bacteria compared with plant and animal cells? | Most bacteria are about 1 µm long; plant and animal cells are about 10–100 µm, one to two orders of magnitude bigger.
 Q: Something is about 1000 times bigger than another thing. How many orders of magnitude is that? | Three, because 1000 = 10 × 10 × 10 = 10^{3}.
-Q: Why do Gram-negative bacteria not stay purple in a Gram stain? | Their peptidoglycan wall is thin and covered by an outer membrane, so the purple stain washes out.
+Q: How many millimetres are there in one centimetre? | 10. A centimetre is 10⁻² m and a millimetre is 10⁻³ m.
+Q: Beyond AQA GCSE: why do Gram-negative bacteria not stay purple in a Gram stain? | Their peptidoglycan wall is thin and covered by an outer membrane, so the purple stain washes out.
 Q: What power of ten does the prefix nano stand for? | 10⁻⁹ (one thousand-millionth).
 SUM: Plant and animal cells are eukaryotic: their genetic material sits inside a nucleus, surrounded by cytoplasm and a cell membrane.
 SUM: Bacterial cells are prokaryotic: they have a cell membrane, cytoplasm and a cell wall, but no nucleus.
@@ -29717,10 +29722,11 @@ SUM: A bacterium's main DNA is a single loop free in the cytoplasm, and many bac
 SUM: To tell the designs apart, look for a nucleus; a cell wall alone doesn't decide it, because plant cells have one too.
 SUM: Most bacteria are about 1 µm long, while plant and animal cells are about 10–100 µm: one to two orders of magnitude bigger.
 SUM: An order of magnitude is a factor of ten, and sizes in standard form can be compared by subtracting their powers of ten.
-SUM: Bacteria have peptidoglycan walls and come in three shapes; viruses are not cells at all.
-SUM: The prefixes milli, micro, nano and pico stand for 10⁻³, 10⁻⁶, 10⁻⁹ and 10⁻¹², so each is 1000 times smaller than the one before.
+SUM: Beyond AQA GCSE: bacteria have peptidoglycan walls and come in three shapes; viruses are not cells at all.
+SUM: The prefixes centi, milli, micro and nano stand for 10⁻², 10⁻³, 10⁻⁶ and 10⁻⁹; from milli downwards each is 1000 times smaller than the one before.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.1.1 "Eukaryotes and prokaryotes" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 4.2 "Prokaryotic Cells": structure, and cell sizes (prokaryotic 0.1–5.0 µm; eukaryotic 10–100 µm; Figure 4.6) | secondary | 2026-12-05 | https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells
+SRC: Wikipedia, "Optical microscope": resolving power typically limited to about 200 nm | secondary | 2027-01-02 | https://en.wikipedia.org/wiki/Optical_microscope
 SRC: OpenStax, Biology 2e, section 4.1 "Studying Cells": red blood cell about 8 µm across | secondary | 2026-12-05 | https://openstax.org/books/biology-2e/pages/4-1-studying-cells
 
 ## Animal and plant cells

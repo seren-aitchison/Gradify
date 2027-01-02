@@ -1,0 +1,34 @@
+{
+ "id": "bio-gcse-eukaryotic-plant-cell",
+ "renderer": "cellmap",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Eukaryotes and prokaryotes",
+ "title": "A plant cell is eukaryotic too",
+ "caption": "A plant cell has the same three parts as the animal cell: a cell membrane, cytoplasm and a nucleus holding its DNA. It also has a cell wall outside the membrane. Its other extra parts come in the next lesson.",
+ "alt": "A box-shaped plant cell with four labels: the cell wall on the outside, the cell membrane just inside it, the cytoplasm, and the nucleus, which holds the DNA.",
+ "description": [
+  "The cell wall is the outer layer, around the cell membrane.",
+  "The cell membrane surrounds the cytoplasm.",
+  "The nucleus holds the cell's genetic material, so this is a eukaryotic cell."
+ ],
+ "cell": "plant",
+ "bare": true,
+ "labels": [
+  "cell wall",
+  "plasma membrane",
+  "cytoplasm",
+  "nucleus"
+ ],
+ "names": {
+  "plasma membrane": "cell membrane"
+ },
+ "claims": [
+  {
+   "type": "lacks",
+   "structures": [
+    "plasmid"
+   ]
+  }
+ ]
+}

@@ -77994,13 +77994,13 @@
  "bio-gcse-cell-sizes": {
   "title": "How big are cells?",
   "caption": "Sizes on a logarithmic scale, where each step is ten times the one before. A bacterium (about 1 µm) is one to two orders of magnitude smaller than plant and animal cells (about 10–100 µm). A human egg cell, about 0.1 mm, is near the smallest thing the naked eye can see; almost every other cell needs a microscope.",
-  "alt": "A logarithmic size scale from 10 nanometres to 1 millimetre. Marked from smallest to largest: a flu virus at about 0.1 µm, a bacterium at about 1 µm, a red blood cell at about 8 µm, a typical animal cell at about 20 µm, a typical plant cell at about 50 µm and a human egg cell at about 0.1 mm. Bands below show what is needed to see each size: an electron microscope below about 0.1 µm, a light microscope from 0.1 µm to 0.1 mm, and the naked eye from 0.1 mm.",
+  "alt": "A logarithmic size scale from 10 nanometres to 1 millimetre. Marked from smallest to largest: a flu virus at about 0.1 µm, a bacterium at about 1 µm, a red blood cell at about 8 µm, a typical animal cell at about 20 µm, a typical plant cell at about 50 µm and a human egg cell at about 0.1 mm. Bands below show what is needed to see each size: an electron microscope below about 0.2 µm, a light microscope from 0.2 µm to 0.1 mm, and the naked eye from 0.1 mm.",
   "description": [
    "The scale is logarithmic: each labelled step is ten times bigger than the one before.",
    "A flu virus is about 0.1 µm (1 × 10⁻⁷ m), and a bacterium about 1 µm (1 × 10⁻⁶ m).",
    "A red blood cell is about 8 µm; typical animal and plant cells are about 10–100 µm.",
    "A human egg cell is about 0.1 mm (1 × 10⁻⁴ m), two orders of magnitude bigger than a bacterium.",
-   "An electron microscope is needed below about 0.1 µm, a light microscope from 0.1 µm to 0.1 mm; the naked eye sees things from about 0.1 mm."
+   "An electron microscope is needed below about 0.2 µm, a light microscope from about 0.2 µm to 0.1 mm; the naked eye sees things from about 0.1 mm."
   ],
   "course": "biology",
   "lesson": "Eukaryotes and prokaryotes",
@@ -78030,22 +78030,22 @@
    {
     "name": "bacterium (1 µm) is in the light microscope region",
     "ok": true,
-    "detail": "1 × 10^{-6} against 1 × 10^{-7}–1 × 10^{-4}"
+    "detail": "1 × 10^{-6} against 2 × 10^{-7}–1 × 10^{-4}"
    },
    {
     "name": "red blood cell (8 µm) is in the light microscope region",
     "ok": true,
-    "detail": "8 × 10^{-6} against 1 × 10^{-7}–1 × 10^{-4}"
+    "detail": "8 × 10^{-6} against 2 × 10^{-7}–1 × 10^{-4}"
    },
    {
     "name": "animal cell (20 µm) is in the light microscope region",
     "ok": true,
-    "detail": "2 × 10^{-5} against 1 × 10^{-7}–1 × 10^{-4}"
+    "detail": "2 × 10^{-5} against 2 × 10^{-7}–1 × 10^{-4}"
    },
    {
     "name": "plant cell (50 µm) is in the light microscope region",
     "ok": true,
-    "detail": "5 × 10^{-5} against 1 × 10^{-7}–1 × 10^{-4}"
+    "detail": "5 × 10^{-5} against 2 × 10^{-7}–1 × 10^{-4}"
    },
    {
     "name": "a human egg cell is two orders of magnitude bigger than a bacterium",
@@ -116412,6 +116412,62 @@
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
     "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-gcse-eukaryotic-plant-cell": {
+  "title": "A plant cell is eukaryotic too",
+  "caption": "A plant cell has the same three parts as the animal cell: a cell membrane, cytoplasm and a nucleus holding its DNA. It also has a cell wall outside the membrane. Its other extra parts come in the next lesson.",
+  "alt": "A box-shaped plant cell with four labels: the cell wall on the outside, the cell membrane just inside it, the cytoplasm, and the nucleus, which holds the DNA.",
+  "description": [
+   "The cell wall is the outer layer, around the cell membrane.",
+   "The cell membrane surrounds the cytoplasm.",
+   "The nucleus holds the cell's genetic material, so this is a eukaryotic cell."
+  ],
+  "course": "biology",
+  "lesson": "Eukaryotes and prokaryotes",
+  "also": [],
+  "renderer": "cellmap",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Eukaryotes and prokaryotes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the cell type plant is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled structure is found in a plant cell",
+    "ok": true,
+    "detail": "4 structures"
+   },
+   {
+    "name": "every labelled structure is drawn",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "a plant cell has no plasmid",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "720px wide, shown at 98% (labels 14.7px)"
    }
   ]
  }

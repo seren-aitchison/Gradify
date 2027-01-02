@@ -25,8 +25,10 @@ const practical = (P, id) => (P.lessons[id].reqs || []).some((r) => /\.RP\d+[a-z
 // Empty from 12 Dec 2026, when Seren Aitchison reviewed the last 31 biology lessons as edited that day.
 // biology: 4 AQA A level lessons approved on 12 Dec 2026, then edited on 13 Dec 2026 with the owner's go-ahead
 // (AQA mark-scheme evidence lines), so the approval no longer covers their text (rule 14).
+// u15-01 was approved on 12 Dec 2026, then corrected on 2 Jan 2027 at the owner's request (AQA 4.1.1.1: centi prefix,
+// extra material labelled, diagrams), so it waits for review again.
 const AWAITING_EXPERT = {
-  biology: ["u15-106", "u15-115", "u15-116", "u15-149"],
+  biology: ["u15-01", "u15-106", "u15-115", "u15-116", "u15-149"],
 };
 
 test("expert-reviewed lessons name their reviewer, and their text is what was approved", async () => {

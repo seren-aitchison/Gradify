@@ -577,7 +577,7 @@ export const PUBLISHED = {
   "u15-01": {
    "topic": "biology/eukaryotes-and-prokaryotes",
    "module": "Cell biology",
-   "tier": "Expert-reviewed",
+   "tier": "AI-checked",
    "hash": "5e2bf897ae02ad0e",
    "reqs": [
     "aqa-gcse-biology:4.1.1.1.a",
@@ -585,10 +585,7 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.1.1.1.c",
     "pearson-gcse-biology-1bi0:topic-1.6"
    ],
-   "publishedOn": "2026-12-05",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "b54fbb320c62bc57"
+   "publishedOn": "2026-12-05"
   },
   "u15-02": {
    "topic": "biology/animal-and-plant-cells",
