@@ -5,7 +5,7 @@
   "scripts": {
     "data": "python3 data/build_universe.py",
     "dev": "astro dev",
-    "build": "npm run data && astro build",
+    "build": "npm run data && astro build && node data/head-tags.mjs",
     "check": "astro check"
   },
   "dependencies": {
