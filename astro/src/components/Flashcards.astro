@@ -1,0 +1,37 @@
+---
+// A deck made from the page's own questions. Nothing extra is downloaded: it reads them from the page.
+---
+<gradify-deck hidden>
+  <div class="deck">
+    <button type="button" class="card" aria-live="polite"><span class="face"></span><small></small></button>
+    <div class="deck-row">
+      <button type="button" data-step="-1" aria-label="Previous card">←</button>
+      <output></output>
+      <button type="button" data-step="1" aria-label="Next card">→</button>
+    </div>
+  </div>
+</gradify-deck>
+<script>
+  customElements.define("gradify-deck", class extends HTMLElement {
+    connectedCallback() {
+      const cards = [...document.querySelectorAll<HTMLDetailsElement>(".lesson-qa details")]
+        .map((d) => ({ q: d.querySelector("h3")!.textContent!, a: d.querySelector("p")!.textContent! }));
+      if (!cards.length) return;
+      this.hidden = false;
+      const card = this.querySelector<HTMLButtonElement>(".card")!, face = card.querySelector(".face")!, hint = card.querySelector("small")!, out = this.querySelector("output")!;
+      let at = 0, turned = false;
+      const draw = () => {
+        const c = cards[at]!;
+        face.textContent = turned ? c.a : c.q;
+        hint.textContent = turned ? "Answer · tap to turn back" : "Tap to see the answer";
+        card.classList.toggle("turned", turned);
+        out.textContent = `${at + 1} of ${cards.length}`;
+      };
+      card.addEventListener("click", () => { turned = !turned; draw(); });
+      this.querySelectorAll<HTMLButtonElement>("[data-step]").forEach((b) => b.addEventListener("click", () => {
+        at = (at + Number(b.dataset.step) + cards.length) % cards.length; turned = false; draw();
+      }));
+      draw();
+    }
+  });
+</script>

@@ -50,6 +50,7 @@ export const EXCLUDE = {
     "docs": "internal documentation, plans and audit records",
     "campaign": "marketing: ad copy, video scripts and ad creatives",
     "scripts": "operational and deployment scripts",
+    "astro": "the Astro trial for the lesson pages (astro/README.md); not published",
     "supabase": "database migrations and server function source",
     "data": "catalogue source data, schemas and fictional fixtures (docs/CATALOGUE.md); not published until the owner approves Stage 3 (G3)",
     "tests": "automated tests",

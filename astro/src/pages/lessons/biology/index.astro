@@ -1,0 +1,15 @@
+---
+import Page from "../../../layouts/Page.astro";
+import { biologyLessons } from "../../../lib/lessons";
+const lessons = await biologyLessons();
+---
+<Page title="Biology revision notes · Gradify" description="Free biology revision notes on cells, with diagrams, questions and exam practice." canonical="/lessons/biology/">
+  <section class="hero">
+    <p class="kicker">GCSE and A level</p>
+    <h1>Cell biology</h1>
+    <p class="lead">{lessons.length} lessons, each with notes, diagrams, quick questions and exam practice.</p>
+  </section>
+  <ol class="grid">
+    {lessons.map((l, i) => <li><a href={`/lessons/biology/${l.id}/`}><small>Lesson {i + 1}</small><b set:html={l.h1} /></a></li>)}
+  </ol>
+</Page>

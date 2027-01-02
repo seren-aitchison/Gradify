@@ -1,0 +1,47 @@
+---
+import Page from "../../../layouts/Page.astro";
+import Flashcards from "../../../components/Flashcards.astro";
+import { biologyLessons, type Lesson } from "../../../lib/lessons";
+
+export async function getStaticPaths() {
+  return (await biologyLessons()).map((lesson) => ({ params: { id: lesson.id }, props: { lesson } }));
+}
+const { lesson } = Astro.props as { lesson: Lesson };
+---
+<Page title={lesson.title} description={lesson.description} canonical={`/lessons/biology/${lesson.id}/`} schema={lesson.schema}>
+  <section class="hero">
+    <p class="kicker">{lesson.kicker}</p>
+    <h1 set:html={lesson.h1} />
+    <p class="lead" set:html={lesson.lead} />
+    <p class="actions">
+      <a class="btn" href={lesson.course}>Practise this lesson</a>
+      <a class="btn quiet" href="#questions">Quick questions</a>
+    </p>
+  </section>
+  <div class="columns">
+    <nav class="toc" aria-label="On this page">
+      <h2>On this page</h2>
+      <ol>{lesson.sections.map((s) => <li><a href={`#${s.id}`}>{s.label}</a></li>)}</ol>
+      <a class="model" href="/scigradify/3d.html"><img src="/kit/models/previews/cell-960.webp" alt="" width="960" height="540" loading="lazy" /><b>Explore the cell in 3D</b></a>
+    </nav>
+    <article>
+      <Flashcards />
+      <Fragment set:html={lesson.html} />
+      <nav class="pager" aria-label="Previous and next lessons">
+        {lesson.prev && <a href={lesson.prev.href} rel="prev"><small>Previous</small>{lesson.prev.label}</a>}
+        {lesson.next && <a href={lesson.next.href} rel="next"><small>Next</small>{lesson.next.label}</a>}
+      </nav>
+    </article>
+  </div>
+</Page>
+<script>
+  // which section is being read, marked in "On this page"
+  const links = new Map([...document.querySelectorAll<HTMLAnchorElement>(".toc ol a")].map((a) => [a.hash.slice(1), a]));
+  const seen = new IntersectionObserver((entries) => {
+    for (const e of entries) if (e.isIntersecting) {
+      links.forEach((a) => a.removeAttribute("aria-current"));
+      links.get(e.target.id)?.setAttribute("aria-current", "true");
+    }
+  }, { rootMargin: "-15% 0px -70% 0px" });
+  links.forEach((_, id) => { const el = document.getElementById(id); if (el) seen.observe(el.closest("section") ?? el); });
+</script>
