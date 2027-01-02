@@ -1,8 +1,5 @@
-// How Gradify answers your hand, on every page: cards light up under the pointer (a soft glow in the card's own
-// colour that follows it), press down when tapped, and the cards further down a page rise into place as they come
-// into view. Small, the same everywhere, and still for reduced motion (the system setting or the learner's own,
-// html[data-motion="reduce"]) and high contrast. Loaded from kit/core/theme-boot.js once the page is quiet.
-//
+// How Gradify answers your hand, on every page: cards press down when tapped. Still for reduced motion (the system
+// setting or the learner's own).
 //   import { mountPlay } from "kit/ui/play.js";   mountPlay();   // idempotent
 
 /** the cards that respond: the course's modules, the homepage's tiles and steps, Explore's tiles, the free pages' cards */
@@ -12,8 +9,6 @@ export const CARDS = [
   ".tool-card", ".topic-card", ".hub-card", ".related a", ".cards > a", ".grid > a.card", "a.card",
   ".lo-tile", ".cp-card", ".course-card", ".goal-card", ".start-card", ".cx-widget",
 ].join(", ");
-// what rises into view as you scroll: the same cards, not the page's text
-const RISE = CARDS;
 
 const still = () => matchMedia("(prefers-reduced-motion: reduce)").matches || document.documentElement.dataset.motion === "reduce"
   || document.documentElement.getAttribute("data-a-contrast") === "high";
@@ -212,57 +207,13 @@ export function mountPlay(doc = document) {
   foldRuns(doc);
   // printing shows every item of a folded list
   addEventListener("beforeprint", () => doc.querySelectorAll('[hidden="until-found"]').forEach((el) => el.removeAttribute("hidden")));
-  // printing shows every card, whether or not it has scrolled into view
-  addEventListener("beforeprint", () => doc.querySelectorAll(".gp-rise").forEach((el) => el.classList.add("gp-in")));
-  const fine = matchMedia("(hover: hover) and (pointer: fine)").matches;
-
-  // the glow: one layer inside the card under the pointer, moved with it
-  if (fine) {
-    let card = null, glow = null, raf = 0, x = 0, y = 0;
-    const move = () => { raf = 0; if (!card || !glow) return; const r = card.getBoundingClientRect(); glow.style.setProperty("--gx", `${x - r.left}px`); glow.style.setProperty("--gy", `${y - r.top}px`); };
-    doc.addEventListener("pointerover", (e) => {
-      if (still()) return;
-      const c = e.target.closest?.(CARDS);
-      if (c === card) return;
-      glow?.remove(); card = c; glow = null;
-      if (!c) return;
-      // the glow sits above the card's background and under its words (z-index -1 in the card's own layer)
-      const cs = getComputedStyle(c);
-      if (cs.position === "static") c.style.position = "relative";
-      if (cs.isolation !== "isolate") c.style.isolation = "isolate";
-      glow = doc.createElement("span"); glow.className = "gp-glow"; glow.setAttribute("aria-hidden", "true");
-      c.append(glow);
-    });
-    doc.addEventListener("pointermove", (e) => { if (!glow) return; x = e.clientX; y = e.clientY; if (!raf) raf = requestAnimationFrame(move); }, { passive: true });
-    doc.addEventListener("pointerleave", () => { glow?.remove(); glow = null; card = null; });
-  }
-
-  // rising into view: only what starts below the fold, once
-  if (!still() && "IntersectionObserver" in window) {
-    const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("gp-in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -6% 0px" });
-    const scan = () => {
-      for (const el of doc.querySelectorAll(RISE)) {
-        if (el.dataset.gp) continue;
-        el.dataset.gp = "1";
-        // the up-next cover-flow cards carry their own tilt (transform), which a rise would wipe out
-        if (el.closest(".cx-flow")) continue;
-        if (el.getBoundingClientRect().top > innerHeight) { el.classList.add("gp-rise"); io.observe(el); }
-      }
-    };
-    scan();
-    // pages that draw their views later (a course's routes, the app's screens)
-    let t = 0;
-    new MutationObserver(() => { clearTimeout(t); t = setTimeout(scan, 120); }).observe(doc.body, { childList: true, subtree: true });
-  }
 }
 
 const PRESS = CARDS.split(", ").filter((s) => s !== ".cx-fcard").join(", ");
 const CSS = `
-.gp-glow{position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;background:radial-gradient(260px circle at var(--gx,50%) var(--gy,50%),color-mix(in srgb,var(--mk,var(--rk,var(--g-accent,#4641ff))) 16%,transparent),transparent 70%);opacity:0;animation:gp-fade .25s ease forwards}
 @keyframes gp-fade{to{opacity:1}}
 /* a press: the card sinks a little under your finger (the coverflow cards have their own movement) */
 :is(${PRESS}):active{transform:translateY(2px) scale(.985);transition:transform .08s}
-:root[data-theme="dark"] .gp-glow{background:radial-gradient(260px circle at var(--gx,50%) var(--gy,50%),color-mix(in srgb,var(--mk,var(--rk,var(--g-accent,#5b55ff))) 26%,transparent),transparent 70%)}
 .gp-more{display:flex;align-items:center;gap:7px;width:max-content;max-width:100%;min-height:36px;margin:10px 0 0;padding:0 14px;border-radius:12px;border:1px solid color-mix(in srgb,var(--sk,var(--g-accent,#4641ff)) 24%,transparent);background:color-mix(in srgb,var(--sk,var(--g-accent,#4641ff)) 6%,transparent);color:color-mix(in srgb,var(--sk,var(--g-accent,#4641ff)) 82%,var(--fg));font:650 13.5px/1 var(--sans);letter-spacing:-.005em;cursor:pointer;transition:background .15s,border-color .15s}
 .gp-more:hover{background:color-mix(in srgb,var(--sk,var(--g-accent,#4641ff)) 11%,transparent);border-color:color-mix(in srgb,var(--sk,var(--g-accent,#4641ff)) 45%,transparent)}
 .gp-more::after{content:"";width:6px;height:6px;margin-top:-3px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:rotate(45deg)}
@@ -280,9 +231,5 @@ const CSS = `
 .gp-stack td[data-label]:nth-child(3)::before{color:color-mix(in srgb,var(--g-accent,#4641ff) 80%,#111)}
 :root[data-theme="dark"] .gp-stack td[data-label]:nth-child(3)::before{color:#b9b6ff}
 }
-.gp-rise{opacity:0;transform:translateY(18px)}
-.gp-rise.gp-in{opacity:1;transform:none;transition:opacity .5s cubic-bezier(.2,.8,.2,1),transform .5s cubic-bezier(.2,.8,.2,1)}
-@media (prefers-reduced-motion:reduce){.gp-glow{display:none}:is(${PRESS}):active{transform:none}.gp-rise{opacity:1;transform:none}}
-:root[data-motion="reduce"] .gp-glow{display:none}:root[data-motion="reduce"] .gp-rise{opacity:1;transform:none}
-@media print{.gp-rise{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){:is(${PRESS}):active{transform:none}}
 `;

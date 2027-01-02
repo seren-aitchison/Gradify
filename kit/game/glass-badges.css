@@ -52,3 +52,5 @@
 :root[data-theme="dark"] .gb .gb-prog i i { background: #14141a; }
 :root[data-theme="dark"] .gb .gb-weeks { border-top-color: #dcdde4; }
 :root[data-theme="dark"] .gb .gb-weeks li i { background: rgba(20, 20, 30, var(--o)); }
+/* on Your journey the run sits on the page itself, not on the dark collection card: use the page's own quiet ink */
+.gj .gb-weeks :is(span, small) { color: var(--mute, #5f5f68); }

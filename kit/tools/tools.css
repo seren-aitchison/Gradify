@@ -199,7 +199,7 @@
 
 /* story posters */
 .ps { padding: 22px; display: grid; gap: 14px; }
-.ps-title { margin: 0; font-size: clamp(24px, 4vw, 38px); background: linear-gradient(90deg, #4641ff, #f055dd, #ff5600, #ffc002); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ps-title { margin: 0; font-size: clamp(24px, 4vw, 38px); color: light-dark(#4641ff, #a29fff); }
 .ps-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
 .ps-panel { position: relative; padding: 16px; border-radius: 12px; border: 1px solid color-mix(in srgb, var(--a) 55%, transparent); background: linear-gradient(135deg, color-mix(in srgb, var(--a) 16%, transparent), color-mix(in srgb, var(--b) 10%, transparent)); }
 .ps-panel h3 { margin: 6px 0; font-size: 15px; color: var(--b); }

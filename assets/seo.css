@@ -59,7 +59,7 @@ main.seo, .tool { --tile: #fff; --group: #efeefb; --tile-edge: rgba(22, 22, 48, 
 .tool .row.two { grid-template-columns: 1fr 1fr auto; }
 .tool .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
 .tool .result { margin-top: 14px; padding: 18px 20px; border-radius: var(--tile-r); background: var(--tile); color: var(--ink); min-height: 1.6em; border: 1px solid var(--tile-edge); box-shadow: var(--tile-shadow); }
-.tool .result .big { display: block; font-size: 46px; font-weight: 700; letter-spacing: -.035em; line-height: 1.1; margin-bottom: 4px; font-variant-numeric: tabular-nums; background: var(--brand); -webkit-background-clip: text; background-clip: text; color: transparent; width: fit-content; }
+.tool .result .big { display: block; font-size: 46px; font-weight: 700; letter-spacing: -.035em; line-height: 1.1; margin-bottom: 4px; font-variant-numeric: tabular-nums; color: light-dark(#4641ff, #a29fff); width: fit-content; }
 .tool textarea { width: 100%; font: 13px/1.5 var(--mono); color: var(--fg); background: var(--inset); border: 1px solid var(--line); border-radius: 10px; padding: 10px; }
 .tool button.icon { background: var(--tile); border: 0; color: var(--mute); border-radius: 12px; padding: 13px 15px; cursor: pointer; }
 @media (max-width: 560px) { .tool .row { grid-template-columns: 1fr 1fr; } }
@@ -199,10 +199,10 @@ html.focus main.seo { padding-top: 16px; }
 .rbars { list-style: none; padding: 0; } .rbars li { display: grid; grid-template-columns: minmax(120px, 34%) 1fr 48px; gap: 10px; align-items: center; padding: 4px 0; font-size: 14px; }
 .rb { height: 12px; background: var(--line); border-radius: 99px; overflow: hidden; } .rb i { display: block; height: 100%; background: linear-gradient(90deg, #4641ff, #f055dd); } .rb-n { text-align: right; font-variant-numeric: tabular-nums; color: var(--fg); }
 /* batch 4: callouts that lead to the next step */
-.tool-callout, .core-rule { border: 1px solid var(--line-strong); border-left: 3px solid #4641ff; border-radius: 12px; padding: 10px 14px; margin: 14px 0; background: var(--panel); color: var(--fg) !important; }
+.tool-callout, .core-rule { border: 1px solid var(--line-strong); border-radius: 12px; padding: 10px 14px; margin: 14px 0; background: var(--panel); color: var(--fg) !important; }
 .tool-callout span { color: var(--faint); font-size: 14px; }
 .core-rule { border-left-color: #ffc002; }
-.pitfalls { border: 1px solid var(--line-strong); border-left: 3px solid #ff6b6b; border-radius: 12px; padding: 4px 16px; margin: 16px 0; background: var(--panel); }
+.pitfalls { border: 1px solid var(--line-strong); border-radius: 12px; padding: 4px 16px; margin: 16px 0; background: var(--panel); }
 .pitfalls h2.h3 { margin-top: 10px !important; } .pitfalls li::marker { content: "⚠ "; }
 .related-inline { font-size: 15px; }
 .read-steps li { margin: 4px 0; } .decide, .traps-strip { font-size: 15px; }
@@ -313,7 +313,7 @@ main.seo .g-action, .tool .g-action { --g-tile: var(--tile); --g-ink: var(--ink)
 .co-ex, .co-frame section, .co-auth { margin: 14px 0; padding: 12px 16px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); }
 .co-ex > b, .co-pit > b, .co-safe > b { display: block; color: var(--fg); margin-bottom: 4px; }
 .mv-key { border-left: 3px solid #ffc002; padding-left: 12px; color: var(--fg) !important; }
-.co-pit, .co-safe { margin: 14px 0; padding: 10px 14px; border-radius: 12px; border-left: 3px solid #ff6b6b; background: var(--panel); color: var(--mute); }
+.co-pit, .co-safe { margin: 14px 0; padding: 10px 14px; border-radius: 12px; border: 1px solid color-mix(in srgb, #ff6b6b 45%, transparent); background: var(--panel); color: var(--mute); }
 .co-terms dt { font-weight: 600; color: var(--fg); } .co-terms dd { margin: 0 0 8px; }
 .co-auth-k { font: 600 11px var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--faint); }
 .co-sources { font-size: 14px; }
@@ -402,7 +402,7 @@ main.seo .note, main.seo .card, main.seo .flash, main.seo .resume, main.seo .qui
 main.seo .glance dl > div, main.seo .takeaway, main.seo .self-test, main.seo .cite, main.seo .tool-callout, main.seo .core-rule, main.seo .pitfalls, main.seo .series-nav {
   background: var(--tile); border: 1px solid var(--tile-edge); box-shadow: var(--tile-shadow); border-radius: 12px; color: var(--ink); }
 main.seo .note, main.seo .quiz-live, main.seo .drill, main.seo .pitfalls, main.seo .resume { border-radius: var(--tile-r); }
-main.seo .tool-callout { border-left: 4px solid var(--k1); } main.seo .core-rule { border-left: 4px solid var(--k4); } main.seo .pitfalls { border-left: 4px solid var(--bad); }
+main.seo .tool-callout { border-color: color-mix(in srgb, var(--k1) 45%, transparent); } main.seo .core-rule { border-color: color-mix(in srgb, var(--k4) 45%, transparent); } main.seo .pitfalls { border-color: color-mix(in srgb, var(--bad) 45%, transparent); }
 main.seo .before-after > div:last-child { border-color: color-mix(in srgb, var(--k2) 55%, transparent); }
 main.seo .series-nav { border-style: solid; }
 main.seo .flash.lit { border-color: var(--k2); }
@@ -758,7 +758,7 @@ main.seo .lesson-page .lesson-notes :is(.ll-callbox, .ll-bigidea) > .ll-hasmini 
 .front-door { margin: 22px 0 8px; padding: 0 18px 6px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
 .front-door h2 { margin-top: 14px !important; }
 .front-door .cards > li { background: var(--bg); }
-.subject-first { margin: 12px 0 18px; padding: 10px 14px; border-left: 3px solid var(--accent, var(--fg)); background: var(--panel); border-radius: 0 var(--radius) var(--radius) 0; font-size: 15px; }
+.subject-first { margin: 12px 0 18px; padding: 10px 14px; border: 1px solid color-mix(in srgb, var(--accent, var(--fg)) 45%, transparent); background: var(--panel); border-radius: 0 var(--radius) var(--radius) 0; font-size: 15px; }
 .subject-first a { font-weight: 600; }
 
 /* the tool on a "notes → flashcards" landing page (scripts/seo/tools.mjs handoffForm) and its worked example */
@@ -867,7 +867,7 @@ main.seo .mt-table td.hit { background: var(--fg); color: var(--bg); font-weight
 @media print { .ws-sheet { color: #000; } .ws-list { columns: 2; } }
 
 /* "Checked against the evidence": the line that says where a page's content was checked (exam traps, Verified) */
-.checked-line { border-left: 3px solid #16a34a; padding: 6px 12px; background: rgba(22, 163, 74, .08); border-radius: 0 10px 10px 0; }
+.checked-line { border: 1px solid color-mix(in srgb, #16a34a 45%, transparent); padding: 6px 12px; background: rgba(22, 163, 74, .08); border-radius: 0 10px 10px 0; }
 /* getgradify.com/verified/ */
 .vsteps li { margin: 6px 0; }
 .vtable { width: 100%; border-collapse: collapse; font-size: 14px; }
@@ -886,7 +886,7 @@ main.seo .mt-table td.hit { background: var(--fg); color: var(--bg); font-weight
 .lesson-checked { color: var(--fg, #151826); font-weight: 600; }
 
 /* about.html: the founder's own note */
-.founder-note { margin: 12px 0 0; padding: 16px 20px; border-left: 3px solid var(--accent, #4641ff); background: var(--group, rgba(127,127,127,.06)); border-radius: 0 12px 12px 0; }
+.founder-note { margin: 12px 0 0; padding: 16px 20px; border: 1px solid color-mix(in srgb, var(--accent, #4641ff) 45%, transparent); background: var(--group, rgba(127,127,127,.06)); border-radius: 0 12px 12px 0; }
 .founder-note p { margin: 0 0 10px; line-height: 1.6; }
 .founder-note .founder-sig { margin: 0; font-weight: 600; color: var(--mute, #6b6b75); }
 main.seo .topic-exam .ex-from { font-size: 13px; color: rgba(var(--ink-rgb), .7); }

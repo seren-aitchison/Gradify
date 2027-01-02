@@ -1664,7 +1664,7 @@ em.up { color: #178a6f; font-style: normal; font-weight: 600; } em.dn { color: #
 /* Story hero: a big number between two wells, then four tiles */
 .dt-hero { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px; padding: 8px 0 4px; }
 .dt-flank { display: grid; justify-items: center; gap: 4px; text-align: center; } .dt-flank b { font: 750 20px var(--sans); } .dt-flank small { font-size: 12px; color: var(--dt-mute); }
-.dt-herobig { display: grid; justify-items: center; } .dt-herobig b { font: 800 76px/1 var(--sans); letter-spacing: -.05em; background: linear-gradient(180deg, var(--dt-ink), color-mix(in srgb, var(--dt-ink) 55%, transparent)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.dt-herobig { display: grid; justify-items: center; } .dt-herobig b { font: 800 76px/1 var(--sans); letter-spacing: -.05em; color: var(--dt-ink); }
 .dt-herobig small { margin-top: 4px; font: 600 14px var(--sans); color: var(--dt-ink); }
 .dt-ststats.dt-tiles { gap: 8px; border: 0; padding: 4px 0 12px; }
 .dt-ststats.dt-tiles div { padding: 12px; border: 0 !important; border-radius: 12px; background: color-mix(in srgb, var(--dt-ink) 4.5%, transparent); }

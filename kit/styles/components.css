@@ -398,7 +398,7 @@ a.badge:hover { border-color: rgba(var(--ink-rgb), .4); }
 .cal-dayhead b { font-size: 18px; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; }
 .cal-dayhead.today b { background: #ff4d4d; color: #fff; }
 .allday { width: 100%; display: flex; flex-direction: column; gap: 2px; min-height: 4px; }
-.allday span { font-size: 10px; padding: 2px 6px; border-radius: 5px; background: color-mix(in srgb, var(--c) 30%, #111); background: color-mix(in srgb, var(--c) 30%, light-dark(#ffffff, #111)); border-left: 3px solid var(--c); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.allday span { font-size: 10px; padding: 2px 6px; border-radius: 5px; background: color-mix(in srgb, var(--c) 30%, #111); background: color-mix(in srgb, var(--c) 30%, light-dark(#ffffff, #111)); border: 1px solid color-mix(in srgb, var(--c) 45%, transparent); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .cal-times { position: sticky; left: 0; z-index: 2; background: #0b0b0b; background: light-dark(#ffffff, #0b0b0b); display: grid; grid-template-rows: repeat(17, var(--hr)); }
 .cal-times span { font-size: 11px; color: var(--faint); text-align: right; padding-right: 8px; transform: translateY(-7px); }
 .cal-times span:first-child { transform: none; }
@@ -1025,7 +1025,7 @@ code { font: 12px var(--mono); color: var(--mute); }
 .mine-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .mine-grid article { min-width: 0; }
 .mine-next { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
-.mine-next li { padding: 10px 12px 10px 14px; border-radius: 12px; border: 1px solid var(--line); border-left: 3px solid var(--c, #8fbaff); background: rgba(var(--ink-rgb), .02); }
+.mine-next li { padding: 10px 12px 10px 14px; border-radius: 12px; border: 1px solid var(--line); background: rgba(var(--ink-rgb), .02); }
 .mine-next a { color: var(--fg); font-weight: 600; text-decoration: none; }
 .mine-next a:hover { text-decoration: underline; }
 .mine-next small { display: block; color: var(--mute); font-size: 13px; margin-top: 2px; }
