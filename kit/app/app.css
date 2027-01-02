@@ -4273,3 +4273,25 @@ html.sheet-open #view { scale: .945; border-radius: 28px; transform-origin: 50% 
 @media (max-width: 700px) { .sec-screens { -webkit-mask-image: linear-gradient(to right, #000 86%, transparent); mask-image: linear-gradient(to right, #000 86%, transparent); scroll-padding-right: 60px; } .sec-screens::after { content: ""; flex: 0 0 44px; } }
 .fc-laptop { text-align: center; }
 html[data-native] .ib-bell em { translate: -2px 2px; }
+
+/* ---------- Explore in 3D (#/3d, kit/react-src/explore3d.tsx) ---------- */
+.x3 { max-width: 880px; margin: 0 auto; padding-bottom: 24px; }
+.x3 h1 { text-align: center; margin-bottom: 4px; }
+.x3 > .sub { text-align: center; margin-top: 0; }
+.x3-find { width: 100%; min-height: 44px; margin: 12px 0 10px; padding: 0 16px; border-radius: 12px; border: 1px solid color-mix(in srgb, var(--fg) 14%, transparent); background: var(--bg); color: var(--fg); font: 16px var(--sans); }
+.x3-filters { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; touch-action: pan-x pan-y; padding-bottom: 12px; }
+:root:root:root body .x3-filters button { position: relative; flex: none; min-height: 44px; padding: 0 16px; border: 0; border-radius: 999px; background: color-mix(in srgb, var(--fg) 7%, transparent); color: var(--fg); font: 600 14px var(--sans); cursor: pointer; box-shadow: none; }
+.x3-filters button i { position: absolute; inset: 0; border-radius: 999px; background: var(--fg); }
+:root:root:root body .x3-filters button[aria-pressed="true"] { color: var(--bg); }
+.x3-filters button span { position: relative; }
+.x3-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(156px, 1fr)); gap: 12px; position: relative; }
+.x3-card { display: grid; border-radius: 16px; overflow: hidden; background: hsl(230 18% 8%); color: hsl(0 0% 100%); text-decoration: none; box-shadow: 0 10px 24px -16px hsl(230 40% 10% / .6); }
+.x3-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.x3-card span { display: grid; gap: 2px; align-content: start; padding: 10px 12px 12px; }
+.x3-card b { font-size: 15px; line-height: 1.25; color: hsl(0 0% 100%); }
+.x3-card small { font-size: 12px; line-height: 1.35; color: hsl(0 0% 100% / .7); }
+.x3-h { margin: 24px 0 12px; font-size: 19px; }
+.x3-h small { color: var(--mute); font-weight: 600; }
+.x3-mols { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px; }
+.x3-mol b { font-size: 13px; }
+.x3-none { text-align: center; color: var(--mute); }

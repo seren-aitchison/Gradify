@@ -110,3 +110,44 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     }
 
 }
+
+/// The app's window, handed over by iOS as a "scene": apps built with Xcode 27 are stopped at launch without one. Once
+/// there is a scene, iOS delivers links, Spotlight results and quick actions here instead of to AppDelegate, so each is
+/// passed on to the same handlers above. Info.plist names this class (UIApplicationSceneManifest).
+class SceneDelegate: UIResponder, UIWindowSceneDelegate {
+    var window: UIWindow?
+    private var app: AppDelegate? { UIApplication.shared.delegate as? AppDelegate }
+
+    func scene(_ scene: UIScene, willConnectTo session: UISceneSession, options: UIScene.ConnectionOptions) {
+        app?.window = window   // some plugins still ask the app delegate for the window
+        // opened by a link, a Spotlight result or a quick action while the app wasn't running
+        open(options.urlContexts)
+        options.userActivities.forEach(handle)
+        if let item = options.shortcutItem { run(item) }
+    }
+
+    func scene(_ scene: UIScene, openURLContexts contexts: Set<UIOpenURLContext>) { open(contexts) }
+
+    func scene(_ scene: UIScene, continue userActivity: NSUserActivity) { handle(userActivity) }
+
+    func windowScene(_ windowScene: UIWindowScene, performActionFor shortcutItem: UIApplicationShortcutItem, completionHandler: @escaping (Bool) -> Void) {
+        run(shortcutItem)
+        completionHandler(true)
+    }
+
+    private func open(_ contexts: Set<UIOpenURLContext>) {
+        for context in contexts {
+            var options: [UIApplication.OpenURLOptionsKey: Any] = [.openInPlace: context.options.openInPlace]
+            if let source = context.options.sourceApplication { options[.sourceApplication] = source }
+            _ = app?.application(UIApplication.shared, open: context.url, options: options)
+        }
+    }
+
+    private func handle(_ activity: NSUserActivity) {
+        _ = app?.application(UIApplication.shared, continue: activity, restorationHandler: { _ in })
+    }
+
+    private func run(_ item: UIApplicationShortcutItem) {
+        app?.application(UIApplication.shared, performActionFor: item, completionHandler: { _ in })
+    }
+}

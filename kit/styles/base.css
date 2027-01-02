@@ -1414,6 +1414,7 @@ html.g-loading::after { content: ""; position: fixed; left: 50%; top: 50%; width
 @keyframes g-show { to { opacity: 1; } }
 
 /* ---------- course pages wearing the app (kit/app/app-chrome.js) ---------- */
+html[data-native] body:has(> .wrap #model) :is(header.sub-nav, .sub-foot, .cx-dock, .qd, .gx-totop) { display: none !important; }
 html[data-native] body:has(#course) :is(header.sub-nav, .gx-ws, .co-head, .cx-dock, .gai-fab, .qd, .sub-foot, .gx-totop, .wf-bar, .gt, .skip-link:not(:focus)) { display: none !important; }
 .ac-top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 40; display: flex; align-items: center; gap: 8px; min-height: 52px; padding: 0 10px; background: color-mix(in srgb, var(--bg) 78%, transparent); -webkit-backdrop-filter: saturate(1.8) blur(20px); backdrop-filter: saturate(1.8) blur(20px); border-bottom: 1px solid color-mix(in srgb, var(--fg) 10%, transparent); }
 .ac-top::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: env(safe-area-inset-top, 0px); background: var(--bg); }

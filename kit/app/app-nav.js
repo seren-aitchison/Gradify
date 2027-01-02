@@ -350,7 +350,7 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
   function paintCrumbs(title) {
     const trail = crumbTrail(location.hash, { sections, settings, screenOf, home, itemTitle: title });
     const route = location.hash.replace(/^#\/?/, "").split(/[?/]/)[0] || "today";
-    if (trail.length === 1 && route !== "today") trail.push({ label: (route !== "cards" && title) || { cards: "Your Gradify", make: "Studio", me: "Me", examq: "Exam practice" }[route] || (route[0].toUpperCase() + route.slice(1)).replace(/-/g, " "), href: `#/${route}` });
+    if (trail.length === 1 && route !== "today") trail.push({ label: (route !== "cards" && title) || { cards: "Your Gradify", make: "Studio", me: "Me", examq: "Exam practice", "3d": "Explore in 3D", "lesson-today": "Today’s lesson" }[route] || (route[0].toUpperCase() + route.slice(1)).replace(/-/g, " "), href: `#/${route}` });
     upHref = trail.at(-2)?.href || home;
     crumbs.querySelector(".lo-back").hidden = route === "today";
     document.body.dataset.screen = route;

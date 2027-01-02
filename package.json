@@ -6,6 +6,7 @@
     "pretest": "node -e \"require('fs').existsSync('node_modules')||(console.error('Run npm ci first: the tests need the dev dependencies (PGlite, bcryptjs).'),process.exit(1))\"",
     "test": "node --test tests/*.mjs",
     "build:react": "node scripts/build-react.mjs",
+    "typecheck": "tsc --noEmit",
     "a11y": "node scripts/a11y/learn.cjs",
     "eval": "node scripts/eval-notes.mjs",
     "eval:claude": "node scripts/eval-notes.mjs --claude",
@@ -47,6 +48,8 @@
     "@anthropic-ai/sdk": "0.133.0",
     "@electric-sql/pglite": "0.5.15",
     "@tailwindcss/cli": "^4.3.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
     "axe-core": "4.10.3",
     "bcryptjs": "2.4.3",
     "esbuild": "^0.25.0",
@@ -56,6 +59,7 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "tailwindcss": "^4.3.5",
-    "ts-fsrs": "4.7.1"
+    "ts-fsrs": "4.7.1",
+    "typescript": "^5.9.3"
   }
 }

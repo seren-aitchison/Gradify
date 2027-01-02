@@ -30,4 +30,8 @@ end
 
 post_install do |installer|
   assertDeploymentTarget(installer)
+  # Xcode 27 refuses anything older than iOS 15, which is also the app's own minimum
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each { |c| c.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.0' if c.build_settings['IPHONEOS_DEPLOYMENT_TARGET'].to_f < 15.0 }
+  end
 end

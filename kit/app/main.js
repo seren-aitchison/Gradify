@@ -272,6 +272,18 @@ function markLocks() {
 const appNav = mountAppNav({ sections: SECTIONS, settings: SETTINGS, screenOf, sectionOf, icon, haptic, appName: SITE || "Gradify", afterPaint: () => markLocks(), advanced: ADVANCED, store: async () => store });
 // the phone shell (docs/PHONE-SHELL.md): four tabs and the Gradify card stack on a phone. Off until PHONE_SHELL_LIVE is true.
 if (PHONE_SHELL_LIVE) import("./phone-shell.js").then(async (m) => { (await import("./phone-style.js")).phStyle(); m.mountPhoneDock({ haptic }); }).catch((e) => console.warn("Phone shell", e?.message));
+/** Explore in 3D: every model and molecule on one screen (kit/react-src/explore3d.tsx). */
+async function renderExplore3d(view = routeStage) {
+  const $ = (sel, el = view) => el.querySelector(sel);
+  view.innerHTML = `<section class="x3" aria-labelledby="x3-h"><h1 id="x3-h">Explore in 3D</h1><p class="sub">Turn it, zoom in, tap any part.</p><div id="x3-root"><p class="sub">Loading the models…</p></div></section>`;
+  if (!document.querySelector("link[data-react-css]")) { const css = document.createElement("link"); css.rel = "stylesheet"; css.dataset.reactCss = ""; css.href = new URL("../vendor/react-ui.css", import.meta.url).href; document.head.append(css); }
+  try {
+    const [ui, mols] = await Promise.all([import("../vendor/react-ui.js"), import("../visuals/molecule.js").then((m) => m.molecules()).catch(() => [])]);
+    const root = $("#x3-root");
+    if (root) ui.mountExplore(root, mols.filter((m) => m.ok !== false));
+  } catch { const root = $("#x3-root"); if (root) root.innerHTML = `<p class="sub">The 3D library didn't load. Check your connection and try again.</p>`; }
+}
+
 // the floating quick tools: a timer that keeps running between screens, a quick note, capture and search
 mountQuickDock({ app: location.pathname, store: async () => store });
 // "From your phone" on Today: the workspace tab opens at the same point on the page it was at on the other device
@@ -329,6 +341,7 @@ const routes = { subjects: (a, more, view) => renderSubjects(view, a, more[0], s
   // the Studio, the small things and vision boards (kit/app/studio-views.js)
   // Gradify AI study tools (kit/app/ai-views.js): summariser, exam predictor, practice exam, podcast, notes assistant, gaps, voice quiz
   ai: (a) => renderSupport((v, c) => renderAiTools(v, c, a)),
+  "3d": (a, more, view) => renderExplore3d(view),
   explain: () => renderSupport((v, c) => renderExplain(v, c)),
   // the phone shell's screens (kit/app/phone-views.js): Path, Studio and Me, beside Today
   stats: (a, more, view) => renderStats(view, a, store),

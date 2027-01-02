@@ -12,12 +12,12 @@ const VIEWS = [["Overview", "#/"], ["Revise", "#/revise"], ["Progress", "#/me"]]
 
 export function mountAppChrome(doc = document, win = window) {
   if (doc.body.classList.contains("app-body") || doc.querySelector(".ac-top")) return false;
-  const course = doc.getElementById("course");
-  if (!course) return false;
-  const name = doc.title.replace(/^Free\s+|\s+Course.*$|\s+[:|·–-].*$/g, "").trim() || "Lessons";
+  const course = doc.getElementById("course"), model = doc.getElementById("model");
+  if (!course && !model) return false;
+  const name = model ? "3D model" : doc.title.replace(/^Free\s+|\s+Course.*$|\s+[:|·–-].*$/g, "").trim() || "Lessons";
   doc.documentElement.classList.add("ac");
-  doc.body.insertAdjacentHTML("afterbegin", `<header class="ac-top"><button type="button" class="ac-back" aria-label="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><b>${esc(name)}</b><a href="${APP}#/lesson-today" aria-label="All topics">${icon("book")}</a></header>
-    <nav class="ac-seg" aria-label="${esc(name)}">${VIEWS.map(([l, h]) => `<a href="${h}">${l}</a>`).join("")}</nav>`);
+  doc.body.insertAdjacentHTML("afterbegin", `<header class="ac-top"><button type="button" class="ac-back" aria-label="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><b>${esc(name)}</b><a href="${APP}#/${model ? "3d" : "lesson-today"}" aria-label="${model ? "All 3D models" : "All topics"}">${icon(model ? "cube" : "book")}</a></header>
+    ${model ? "" : `<nav class="ac-seg" aria-label="${esc(name)}">${VIEWS.map(([l, h]) => `<a href="${h}">${l}</a>`).join("")}</nav>`}`);
   doc.body.insertAdjacentHTML("beforeend", `<nav class="ac-dock" aria-label="Gradify">${TABS.map(([l, ic, r]) => `<a href="${APP}#/${r}">${icon(ic)}<span>${l}</span></a>`).join("")}<a class="ac-g" href="${APP}#/cards" aria-label="Your Gradify">${G}</a></nav>`);
   doc.querySelector(".ac-back").addEventListener("click", () => { if (win.history.length > 1) win.history.back(); else win.location.href = `${APP}#/today`; });
   const mark = () => {

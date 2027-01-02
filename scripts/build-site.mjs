@@ -59,6 +59,7 @@ export const EXCLUDE = {
     "content": "the content engine's research briefs, drafts, ledgers and run records: unpublished until approved",
     "knowledge-engine": "handover files for sessions working on the content engine",
     "package.json": "development tooling",
+    "tsconfig.json": "development tooling",
     "package-lock.json": "development tooling",
   },
   // inside published folders: developer material nothing loads (a trailing / means the whole folder). The sub-site
