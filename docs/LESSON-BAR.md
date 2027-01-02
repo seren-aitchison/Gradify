@@ -41,7 +41,7 @@ A subject with no suitable renderer adds its own `kit/diagrams/<subject>-rendere
 - **Reuse first.** If `kit/courses/` already has a lesson teaching a point, record it instead of writing it again.
 - **No exam-board specification for your folder?** Take your course's existing lessons in order and write upgraded versions to this bar
   as drafts (`upgrade/<lesson id>-<slug>.txt`, without REQ: lines; the checker's REQ complaint is then expected).
-- **Boards:** AQA first, then Pearson Edexcel, OCR, Eduqas; GCSE before A level. WJEC, CCEA and SQA sites are blocked for now.
+- **Boards:** AQA first, then Pearson Edexcel, OCR, Eduqas; GCSE before A level. WJEC, CCEA and SQA sites were opened on 2 Jan 2027.
 - **A batch is 3 lessons.** For each: write, run the checker with `--png`, look at the drawings, fix until PASS, re-check every fact and
   sum against your sources, then `git commit` that lesson. Don't run `npm test` (shared 4-core machine). Don't push.
 - **Also write** `content/drafts/builders/<your folder>/COVERAGE.md`: every specification you found for your subject (board, code, link),
